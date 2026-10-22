@@ -3,12 +3,13 @@ name: research/wall/wallb/d1/recert_quantum_l296/doors
 desc: |
   Doors of L296: the open M >= 3 ramps (recorded as they stand at
   this claim's arithmetic; the gauge lives on L299/L300, the
-  saturation on L532) and the open corridor floor cell (17, 27),
-  which survives this claim's exact arithmetic.
+  saturation on L532) and the closed corridor floor cell (17, 27),
+  which survives this claim's exact arithmetic but not L307's
+  integrality pinch.
 tags: []
 sources: []
 created: 2026-07-24T02:20:39Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-19T07:39:49Z
 ---
 
 # research/wall/wallb/d1/recert_quantum_l296/doors
@@ -33,9 +34,9 @@ the M >= 4 saturation live on L299/L300/L532's rows.
 
 ***
 
-The two open faces of the re-certification quantum: the M >= 3 ramps
+The two faces of the re-certification quantum: the open M >= 3 ramps
 (the cone speaks at every depth, but within this claim the exact
 deficit is computed only at M = 2 — the pricing lives on
-L299/L300/L532's rows) and the corridor floor cell (17, 27), which
-the pair (funded form, ramp) cannot kill (L307's integrality pinch,
-which reads more than the word, kills it).
+L299/L300/L532's rows) and the closed corridor floor cell (17, 27),
+which the pair (funded form, ramp) cannot kill (L307's integrality
+pinch, which reads more than the word, kills it).

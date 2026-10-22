@@ -11,9 +11,8 @@ desc: |
   currency.
 tags: []
 sources: []
-status: open
 created: 2026-07-31T12:05:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-19T20:42:08Z
 ---
 
 # theory/g1_tower/L602_quasi_affine_reach_package/derivation
@@ -41,7 +40,8 @@ audit. main.py aggregates and asserts every all-green closing line
 
 ***
 
-**Status: open lead, tier 0 (author-recorded); candidate proof
+**Standing: see the claim card,
+[[theory/g1_tower/L602_quasi_affine_reach_package/_index|L602]]. Candidate proof
 throughout, and every irrationality statement is conditional on the
 published Vaananen-Wallisser theorem (Manuscripta Math. 65 (1989)
 199-212). This page records the exact currency of chain link 4 — the
@@ -71,7 +71,7 @@ the census numbers of item 6 are corrupted, so its exit 0 does not
 gate them; and the drivers check Lemmas B-C only at late anchors, not
 at every anchor of the 407 schedules.
 
-## What this lead settles
+## What this package settles
 
 1. **Collapse classification (candidate proof).** Under the normalized
    named-move grammar, a positive block schedule collapses onto a finite

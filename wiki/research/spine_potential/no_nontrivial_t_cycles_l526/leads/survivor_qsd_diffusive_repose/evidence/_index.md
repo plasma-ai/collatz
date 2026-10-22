@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-03T05:46:17Z
-updated: 2026-10-08T00:02:50Z
+updated: 2026-10-18T10:13:13Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/survivor_qsd_diffusive_repose/evidence
@@ -29,6 +29,6 @@ reviewer's record and the distinct grader's grade.
 
 The two conversions of Champagnat and Villemonais that the review read
 (`champagnat_villemonais_2016_arxiv_v1.md` and
-`champagnat_villemonais_2016_arxiv_v2.md`) have not been held in the
-repository since 2026-10-13, so the passages it cites from them are no longer
-reproducible from the tree. The records stand as examined.
+`champagnat_villemonais_2016_arxiv_v2.md`) are not held in the repository,
+so the passages it cites from them cannot be reproduced from the tree. The
+records stand as examined.

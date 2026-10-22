@@ -39,7 +39,7 @@ tier: 0
 depends_on:
   - L274
 created: 2026-07-24T12:45:00Z
-updated: 2026-10-07T20:43:14Z
+updated: 2026-10-22T05:54:56Z
 ---
 
 # theory/models_computation/L275_per_r_decider_artifact
@@ -47,8 +47,8 @@ updated: 2026-10-07T20:43:14Z
 [[theory/models_computation/_index|..]]
 
 [[theory/models_computation/L275_per_r_decider_artifact/evidence/_index|evidence/]]: Machine evidence for L275 (3): a bounded exhaustive census of
-cyclic parity words with m <= 7 odd steps and length n <= 24
-(--full: 28), both signs -- integer cycles found at exactly the
+cyclic parity words with m <= 7 odd steps and length n <= 28
+(--quick: 24), both signs -- integer cycles found at exactly the
 three known c = -1 cycles and the trivial c = +1 cycle.
 
 ***
@@ -86,12 +86,12 @@ cycle-face headline]].
 **How to verify.** `evidence/main.py` corroborates clause (3)'s
 headline on the bounded slice it can reach without the automata:
 it enumerates EVERY parity word with 1 <= m <= 7 ones and length
-n <= 24 (`--full`: n <= 28), both signs, solves the cycle equation
-x_0 = rho_c(w)/(2^n - 3^m) exactly, keeps integer solutions whose
-orbits genuinely realize the word, and checks that the surviving
-cycles are exactly the three known c = -1 cycles and the trivial
-c = +1 cycle; exact integers throughout (exit 0 = green; ~10 s
-quick, ~2 min full). The automaton's no-length-cap verdict is
+n <= 28 (`--quick`: n <= 24), both signs, solves the cycle
+equation x_0 = rho_c(w)/(2^n - 3^m) exactly, keeps integer
+solutions whose orbits genuinely realize the word, and checks that
+the surviving cycles are exactly the three known c = -1 cycles and
+the trivial c = +1 cycle; exact integers throughout (exit
+0 = green; seconds). The automaton's no-length-cap verdict is
 adopted at recorded standing; re-proving it here means porting the
 decider -- the promotion path, not claimed by this filing. L274's
 Lemma CYC-A and its machine leg decide the same cycle face at
@@ -107,7 +107,7 @@ Consumer: L284's definability-corpus read.
 ## Roadmap
 
 - [x] Clause (3)'s headline corroborated in-tree: the bounded
-  exhaustive census (m <= 7, n <= 24, --full 28, both signs) finds
+  exhaustive census (m <= 7, n <= 28, --quick 24, both signs) finds
   integer cycles at exactly the three known c = -1 cycles and the
   trivial c = +1 cycle; evidence green.
 - [x] All clauses adopted from the source row of record, with the

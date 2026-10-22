@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T06:00:00Z
-updated: 2026-09-05T00:00:00Z
+updated: 2026-10-19T19:45:29Z
 ---
 
 # weaving
@@ -129,12 +129,12 @@ the missing implication instead of presenting it as an established edge.
   from a stale target.** A link whose target names a claim, door, or shelf
   **directory** without `/_index` does not resolve as a wikilink, and
   `wiki lint` fails it; a target whose page does not exist is only noted by
-  `wiki lint`, and the reference linter's wikilink sweep, where the repository
-  has one, fails it as a dangling wikilink (the test is whether each target plus
-  `.md` exists on disk). Repairing this form is a weave task in its own right:
-  it converts an edge that does not arrive into one that does, and a dependency
-  row linked this way still reads as unwoven to any census. A label may wrap
-  across lines — the corpus does this widely — but the target may not.
+  `wiki lint`, and the repository gate fails on that stale-link note (the test
+  is whether the target plus `.md` exists under the wiki root). Repairing this
+  form is a weave task in its own right: it converts an edge that does not
+  arrive into one that does, and a dependency row linked this way still reads as
+  unwoven to any census. A label may wrap across lines — the corpus does this
+  widely — but the target may not.
 
 - **Wikilinks resolve within one wiki root only.** A reference from `docs/` to
   `wiki/` is a plain path, and the reference linter checks any inline markdown
@@ -153,10 +153,11 @@ input, grouped by the part of the claim each serves.
 
 ## The roadmap currency test
 
-For theory claim Roadmaps, anatomy rules that delivered items fold into the
-standing prose or drop when the section is rewritten. Research notes are not
-required to carry Roadmaps. Folding is the step that gets skipped, so it is the
-step to check:
+For theory claim Roadmaps, anatomy has the section rewritten in place and a
+discharged item checked in the change that discharges it. Research notes are not
+required to carry Roadmaps. A rewrite may fold a delivered item into the
+standing prose or drop its box; folding is the step that gets skipped, so it is
+the step to check:
 
 1. **Read the item's fact, then look for it on the page.** A delivered item
    whose fact is already stated in the standing prose (or in the page's `desc:`)

@@ -1,0 +1,12 @@
+{
+  "initial_depth": 2,
+  "initial_core": [1, 1],
+  "stages": [
+    {"depth": 2, "gap": 6, "next_depth": 6, "ordinary_blocks": 47, "valuation_before": 0, "valuation_after": 3},
+    {"depth": 6, "gap": 486, "next_depth": 332, "ordinary_blocks": 323, "valuation_before": 0, "valuation_after": 7}
+  ],
+  "first_core": [5, 4],
+  "first_state": 4,
+  "actual_reset_seed": 1507,
+  "actual_reset": [2, 6, 1, 0, 3]
+}

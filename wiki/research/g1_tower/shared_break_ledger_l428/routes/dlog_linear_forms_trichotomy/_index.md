@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T17:20:00Z
-updated: 2026-10-07T22:29:03Z
+updated: 2026-10-19T01:45:17Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy
@@ -249,9 +249,10 @@ two constants.
 
 The burst regime gains a second, exponential floor: the Ellison bound
 `|2^j − 3^q| > 2.56^q/2` for `q > 12` (Rozier–Terracol arXiv:2502.00948
-v5 Lemma B.1; primary fetched and transcribed — W. J. Ellison, "On
-a Theorem of S. Sivasankaranarayana Pillai", Sém. Théorie des Nombres
-de Bordeaux 1970–71, printed exposé n° 12, Numdam id
+v5 Lemma B.1; primary carded, claims checked on
+[[../library/ellison_1971_theorem_pillai/_index|the Ellison (1971) card]]
+— W. J. Ellison, "On a Theorem of S. Sivasankaranarayana Pillai", Sém.
+Théorie des Nombres de Bordeaux 1970–71, printed exposé n° 12, Numdam id
 STNB_1970-1971____A10_0; the finite patch
 independently re-verified exactly for `q = 13..3000`, tightest margin
 1.165752 at `q = 17`). Primary-fidelity facts the citation must carry:
@@ -262,10 +263,16 @@ closes "of theorem 2" [sic]; the p. 12-08 Theorem 3 is a Fel'dman-based
 superseded by L328); the printed theorem is conditioned on a 16-element
 exceptional set S (max element 27) — the inhabited pole
 `2^27 − 3^17 = 5077565` sits INSIDE S (printed in Ellison's own Remark
-(a) as the largest exceptional value), and a constant-chase from the
-printed theorem alone reaches Lemma B.1 only from `q ≥ 920`, so the
-finite patch is LOAD-BEARING on `13 <= q <= 919`, never
-belt-and-braces; Rozier–Terracol's derivation is sound as printed
+(a) as the largest exceptional value), and the printed theorem alone
+gives Lemma B.1 at every `q >= 18` (both near-resonant exponents `j`
+exceed 27 and `2^j·e^{−j/10} > 2.56^q/2`, recomputed exactly on the card
+for `q = 18..3000` and true for every `q`, since `j > q·log₂3 − 1` gives
+`2^j·e^{−j/10} > (3e^{−log₂3/10})^q/(2e^{−1/10})` with
+`3e^{−log₂3/10} ≈ 2.5603 > 2.56` and `2e^{−1/10} < 2`) and at
+`13 <= q <= 16` (`j <= 26`, outside S; exact computation), so the finite
+patch is LOAD-BEARING exactly at the pole `q = 17`, where `j = 27 ∈ S`,
+never belt-and-braces;
+Rozier–Terracol's derivation is sound as printed
 (Ellison applied only at `j >= 28 ∉ S`; the band `13 <= q <= 18`
 handled numerically); the printed S is non-minimal at exactly `x = 9`.
 Do not consume Knight's intermediate form (Discrete Math. 349 (2026)
@@ -342,9 +349,9 @@ pays visibly (`Δ_n ≈ (L3−1)·n ≈ 0.195·Q_n`), as only integrality kills 
    ((I.3)–(I.4)). The quotation-at-minting law is satisfied at the row;
    the print-discipline seams above ride any consumer.
 1b. **The Ellison import (the burst leg's one new source):** the
-   primary is fetched and transcribed (facts above); what
-   remains for a mint is the row itself carrying the two-Theorem-3
-   disambiguation and the load-bearing patch, with the three-schedule
+   primary is carded (facts above); what remains for a mint is
+   the row itself carrying the two-Theorem-3 disambiguation and the
+   load-bearing patch at `q = 17`, with the three-schedule
    evidence harness (silent on both record-margin separation schedules,
    visibly charging the escape schedule `d_n = n + 2`). The
    certified-CF floor above, once minted, makes this import OPTIONAL

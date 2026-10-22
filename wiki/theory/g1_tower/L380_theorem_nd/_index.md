@@ -59,7 +59,7 @@ status: proved
 tier: 0
 depends_on: [L332, L376, L379]
 created: 2026-07-23T22:10:00Z
-updated: 2026-10-07T22:40:08Z
+updated: 2026-10-22T06:00:40Z
 ---
 
 # theory/g1_tower/L380_theorem_nd
@@ -138,11 +138,10 @@ the ledger, the endpoint bracket, the climb input, ND-A and ND-B leg
 structure, and THEOREM ND at every plus pair, verifies the tightest
 recorded gap-regime witness x_0 = 48314527 step by step, proves the
 E-7 line's equality case and walks the deep-top box exhaustively
-(B(40,18) by default, the recorded B(64,22) under --full, B(28,14)
-under --quick), re-runs the break-inclusive twin
-census to V <= 600 (exactly the 5-cycle and the 17-cycle, the
-latter with 7 odd / 4 even steps, N = 11 = floor(7 log2 3)), and
-walks the three twin Dd = 3 scope witnesses end to end
+(the recorded B(64,22) by default, B(28,14) under --quick), re-runs
+the break-inclusive twin census to V <= 600 (exactly the 5-cycle and
+the 17-cycle, the latter with 7 odd / 4 even steps, N = 11 = floor(7
+log2 3)), and walks the three twin Dd = 3 scope witnesses end to end
 (x_0 = 25104713858611985 and its class siblings x_0 + 2^57,
 x_0 + 3 2^57: consecutive qualifying twin anchors (0, 25), counters
 (17, 0, 7, 1, 7), the naked rate violated inside the priced

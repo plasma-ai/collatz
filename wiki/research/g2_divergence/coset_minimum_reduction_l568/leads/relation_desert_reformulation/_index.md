@@ -13,7 +13,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-31T06:20:00Z
-updated: 2026-10-07T20:47:51Z
+updated: 2026-10-19T05:34:28Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/relation_desert_reformulation
@@ -101,7 +101,7 @@ sweep re-runs via `evidence/probe_relation_desert.py --output
 result.json --progress progress.json` (sympy; under a second), and
 `evidence/independent_verify.py --input result.json --output
 audit.json` re-certifies every row; the evidence page gives the
-`uv run --with sympy` lines.
+`uv run --no-sync` lines.
 
 **Sign-site.** The `+1` enters through `M_π`. Twin: the relation
 lattice degenerates to `ℤ²` at `M = 1` — realized twin cycles have

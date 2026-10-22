@@ -6,8 +6,10 @@ desc: |
   out of slope extraction; the degraded weak cones force
   alpha = 0 at c = 1 and the triple zero at c < 1), the four
   quadrant kills, and the location of the residual A'' corridor.
+tags: []
+sources: []
 created: 2026-07-24T03:00:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # theory/wall/wallb/d2_d3/L248_growth_amortization/_proof

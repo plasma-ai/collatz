@@ -14,7 +14,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:29:16Z
+updated: 2026-10-21T19:30:53Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526
@@ -41,6 +41,26 @@ cycles to the m = 92 corner cell, the corner dies by the
 integrality residue or the floor raise to L230's closing price,
 and the remaining distance is the program-reliance leg plus a
 uniform-in-m Delta instrument.
+
+[[research/spine_potential/no_nontrivial_t_cycles_l526/whole_conductor_proof_map|whole_conductor_proof_map]]: Maps the full denominator-one extraction target through joint support,
+dual rounding, positive block cones, exact integer returns and original
+relations or traces. Binary coarsening preserves the original gcd but
+terminates at zero on integral inputs. Integer-tail extraction gives a
+least-basin consumer; fixed periodic templates have an exact ternary
+boundary limit. Adaptive run joins have exact gain families, but their
+normalized permutation retains the original conductor. These consumers
+do not supply the uniform exclusion.
+
+[[research/spine_potential/no_nontrivial_t_cycles_l526/whole_conductor_sketch|whole_conductor_sketch]]: Combined cycle sketch with the exact surviving integral complement,
+qualified fixed-defect and parse inputs, unrestricted affine rank
+data and an exact algebra retaining every conductor component.
+Twelve sufficient structural classes include repeated factors,
+balanced block order and positive integral block cones. Subset-support
+and integer-return consumers retain the original gcd. Dual rounding,
+integral splitting, selected minors and trace estimates leave the
+uniform exact-integrality supplier open. A qualified integral height
+bound supplies a polynomial consumer; tested division operations
+still lack its arithmetic and nonvanishing inputs.
 
 ***
 

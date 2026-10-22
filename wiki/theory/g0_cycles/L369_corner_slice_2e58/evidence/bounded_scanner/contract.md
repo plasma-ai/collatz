@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-11T23:36:59Z
-updated: 2026-09-11T23:36:59Z
+updated: 2026-10-22T06:01:18Z
 ---
 
 # theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/contract
@@ -182,11 +182,11 @@ the required 64-bit unsigned-long platform and the two bounded domains.
 
 The default [driver](main.py) builds and freshly scans both cases, then invokes
 the checker as a separate process for each output. It runs the supplied
-[reference driver](../main.py) with `--full` and requires its successful exit
-and both reported kill scopes. It separately regenerates the reference
-candidate lists and compares every offset literally with the scanner stream.
-No cached summary participates. The reference's other larger-rung operations
-are census formulas, not kill scans.
+[reference driver](../main.py) in its default full mode and requires its
+successful exit and both reported kill scopes. It separately regenerates the
+reference candidate lists and compares every offset literally with the scanner
+stream. No cached summary participates. The reference's other larger-rung
+operations are census formulas, not kill scans.
 
 The quick mode executes only the complete 332-candidate case. Replay validates
 both retained pairs without discovery or reference killing; quick replay

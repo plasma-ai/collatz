@@ -1,0 +1,16 @@
+{
+  "word_blocks": 64,
+  "word_lengths": [23349, 5449],
+  "forbidden_free_maxima": [5, 8],
+  "drift_lower_indices": [4, 8, 16, 32, 64],
+  "fast_completions": [1, 2, 4, 8, 12, 16],
+  "coded_completions": [1, 2, 4, 8, 16, 32, 64],
+  "pd_checkpoints": 170,
+  "completion_seed_bits": [37, 122, 374, 1262, 2661, 4577, 113, 260, 581, 1327, 3040, 6959, 15793],
+  "power_blocks": 64,
+  "power_counts": [13499, 34975],
+  "longest_factor_match": [5119, 5214, 93],
+  "positive_record_counts": [29, 10],
+  "signed_record_counts": [5, 1],
+  "halo_record_counts": [9, 7]
+}

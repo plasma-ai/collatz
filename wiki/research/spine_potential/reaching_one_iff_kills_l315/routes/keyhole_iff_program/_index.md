@@ -13,12 +13,21 @@ tags: []
 sources: []
 status: open
 created: 2026-08-06T00:16:05Z
-updated: 2026-10-07T21:04:28Z
+updated: 2026-10-20T19:41:55Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/routes/keyhole_iff_program
 
 [[research/spine_potential/reaching_one_iff_kills_l315/routes/_index|..]]
+
+[[research/spine_potential/reaching_one_iff_kills_l315/routes/keyhole_iff_program/keyhole_attack/_index|keyhole_attack/]]: G1-K attack by selected-return descent or a smaller seed sharing
+the full H1 tail. Carry mergers work on ternary classes; tested
+uniform covers and local ranks fail. A finite pd-profile completion
+also rejects local Goodstein composition and linear-depth exits.
+Continued-fraction lifts fail their denominator and height tests.
+Guarded inverses and complete carry grids expose separate missing
+whole-H1 availability and consumption laws.
+The H1 exclusion link remains open.
 
 ***
 

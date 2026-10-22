@@ -25,10 +25,10 @@ from typing import Iterable, Sequence
 FIXED_RANDOM_SEED = 582_2026_0731
 
 CARD = (
-    "math/theory/g2_divergence/div/"
+    "wiki/theory/g2_divergence/div/"
     "L582_finite_word_convergent_completion/_index.md"
 )
-LEDGER = "math/lemmas.md"
+LEDGER = "wiki/lemmas.md"
 STATEMENT = (
     "lean/Collatz/G2Divergence/"
     "L582_FiniteWordConvergentCompletion/Statement.lean"

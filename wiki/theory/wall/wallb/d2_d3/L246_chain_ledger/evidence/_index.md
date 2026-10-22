@@ -7,8 +7,10 @@ desc: |
   ceilings, and forward cross-validation. Quick ~0.1 s (19
   checks, r <= 5, 200-bit forward start); full ~1.1 s (32 checks,
   r <= 16, 20011-bit forward start). Exit 0 = green.
+tags: []
+sources: []
 created: 2026-07-24T02:37:50Z
-updated: 2026-09-17T06:55:00Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # theory/wall/wallb/d2_d3/L246_chain_ledger/evidence

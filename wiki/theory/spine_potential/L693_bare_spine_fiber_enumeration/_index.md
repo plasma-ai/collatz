@@ -50,18 +50,18 @@ status: proved
 tier: 0
 depends_on: [L690]
 created: 2026-08-01T06:15:00Z
-updated: 2026-10-07T20:43:14Z
+updated: 2026-10-19T20:41:47Z
 ---
 
 # theory/spine_potential/L693_bare_spine_fiber_enumeration
 
 [[theory/spine_potential/_index|..]]
 
-[[theory/spine_potential/L693_bare_spine_fiber_enumeration/derivation/_index|derivation/]]: Tier-0 lead: on any cofinal admissible (LC) spine the residue
-readings alone enumerate the exact seed fiber by a cross-rung lift
-filter; infinite binary support is constant on every fiber; and the
-four tape shells admit coordinate-only iff-components with no lift
-index and no tight rung.  A provably-(LC) cofinal spine inside the
+[[theory/spine_potential/L693_bare_spine_fiber_enumeration/derivation/_index|derivation/]]: Tier-0 derivation package: on any cofinal admissible (LC) spine the
+residue readings alone enumerate the exact seed fiber by a cross-rung
+lift filter; infinite binary support is constant on every fiber; and
+the four tape shells admit coordinate-only iff-components with no
+lift index and no tight rung.  A provably-(LC) cofinal spine inside the
 lossy band discharges the spine hypothesis.  The S-dominance
 shortcut is refuted, so the maximal-size keeper stays the exact
 conditional.

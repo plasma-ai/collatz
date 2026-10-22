@@ -68,7 +68,7 @@ status: proved
 tier: 0
 depends_on: [L2, L119, L183, L228, L229, L230, L371]
 created: 2026-07-23T18:40:00Z
-updated: 2026-10-07T21:09:03Z
+updated: 2026-10-22T05:59:49Z
 ---
 
 # theory/g0_cycles/L370_duty_atlas_descent
@@ -89,7 +89,7 @@ rotation identity, the exhaustive (14,22) twin enumeration
 descent-rung boundary arithmetic, the certified CF layer and
 corner floor from directed-rounding integer series, the W92* odd
 census under both endpoint conventions, and the atlas accounting
-identities. Under a second; --full ~1 s.
+identities. About a second; --quick under a second.
 
 ***
 
@@ -124,12 +124,13 @@ means killing its base. Conflating the layers either overstates the
 unconditional content or understates the census; every consumer
 should cite the layer it needs.
 
-**How to verify.** Run `evidence/main.py` (under a second; `--full`
-widens the identity batteries, ~1 s). It re-proves the exact word
-calculus (D1, the shadow transport, D2, Lemma M) on deterministic
-batteries, reconstructs the 3n-1 twin 17-cycle from the rotation
-identity, enumerates the twin cell (14, 22) exhaustively (203,490
-words, exactly 7 realized solutions, every one the doubled 17-cycle
+**How to verify.** Run `evidence/main.py` (about a second;
+`--quick` narrows the identity batteries). It re-proves the exact
+word calculus (D1, the shadow transport, D2, Lemma M) on
+deterministic batteries, reconstructs the 3n-1 twin 17-cycle from
+the rotation identity, enumerates the twin cell (14, 22)
+exhaustively (203,490 words, exactly 7 realized solutions, every
+one the doubled 17-cycle
 — the descent sector realized as pure shadow), checks the boundary
 arithmetic (m/L <= 91 below 184; R = {m : m/lpf(m) >= 92}; first odd
 member 279), certifies the continued-fraction layer and the corner

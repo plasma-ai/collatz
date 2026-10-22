@@ -1,0 +1,26 @@
+{
+  "binary_length": 8,
+  "natural_seeds": [0, 1, 2, 3, 7, 27, 151],
+  "natural_order": 32,
+  "family_depths": [1, 2, 3, 4, 5, 6],
+  "content_witness": {
+    "seed": 3,
+    "order": 8,
+    "columns": [
+      [[-18, 9, 9, -18, 15], [0, 0, -2, -1]],
+      [[81, 27, -18, -9], [0, 0, 9, 12, 10]]
+    ],
+    "degrees": [4, 4],
+    "record": {
+      "b": 3,
+      "E": [2, 10],
+      "pivot": 2,
+      "leading": 12,
+      "correction": 27,
+      "contents": [8, 48],
+      "D": 150,
+      "heights": [1840, 1408],
+      "evaluations": [512, 256]
+    }
+  }
+}

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-21T10:08:55Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors
@@ -50,12 +50,11 @@ census (least period exactly 15 a gated theorem, periods 2-14 and
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/stabilization_bridge/_index|stabilization_bridge/]]: Open door, out (ii) of the PF-H2-minus residual: contradict NT (a
 theorem on divergent orbits from L683, tier 0, and L325(e), tier 1)
-from H2. Theorems narrow the instrument space to one datum,
-Archimedean stabilization of the least cylinder representatives,
-consumed through an orbit-level law; word data, local residues,
-mantissa and absolute-value bounds, the depth-1 carry-correction
-product and consecutive-repetition arithmetic are fence-crossed
-(bricks). Bar fixed in advance.
+from H2. Archimedean stabilization of the least cylinder
+representatives is a distinguished input, not a proved sole one.
+Fixed-anchor mantissa ratios and the depth-1 correction product
+reduce to held ledgers. Repetition affordability has only a finite
+control; the signed AF density pinch does not exclude NT words.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/steady_drift_lift_forcing/_index|steady_drift_lift_forcing/]]: Open door: prove P5 — no positive integer realizes any infinite
 steady-drift germ (depths in {2,3} forever), i.e. every

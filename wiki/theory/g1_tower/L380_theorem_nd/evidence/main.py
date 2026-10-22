@@ -22,8 +22,8 @@ What this checks (exit 0 = all green):
   5. the E-7 rigidity line: plus positivity and the twin equality
      case (2, 1) unique over a scan, plus the exhaustive deep-top
      box walk under the tight-inclusive anchor hop map — zero
-     in-box cycles (quick B(28,14); default B(40,18); --full the
-     recorded B(64,22), 132,120,576 states);
+     in-box cycles (by default the recorded B(64,22), 132,120,576
+     states; B(28,14) under --quick);
   6. the break-inclusive twin cycle census to V <= 600: exactly the
      5-cycle and the 17-cycle (7 odd / 4 even steps,
      N = 11 = floor(7 log2 3));
@@ -43,8 +43,9 @@ What this checks (exit 0 = all green):
   9. negative controls: a fake rate the witness must violate and a
      planted ledger defect that must break the exact identity.
 
-Expected runtime: ~2 s default, ~0.3 s --quick, ~45 s --full (the
-full box walk is the recorded 132M-state computation). Deterministic.
+Expected runtime: ~45 s by default (the box walk is the recorded
+132M-state computation); ~0.3 s with --quick, reduced coverage. --full
+is accepted and runs the default. Deterministic.
 """
 
 import sys
@@ -55,7 +56,7 @@ from tools.core.exactlog import log2_enclosure
 
 parser = evidence_parser(__doc__)
 parser.add_argument('--full', action='store_true',
-                    help='walk the recorded B(64,22) box (~45 s)')
+                    help='the default full box walk (accepted for recorded commands)')
 arguments = parser.parse_args()
 checker = Checker()
 
@@ -372,13 +373,10 @@ def box_walk(V, t):
 
 if arguments.quick:
     V, t = 28, 14
-elif arguments.full:
-    V, t = 64, 22
 else:
-    V, t = 40, 18
+    V, t = 64, 22
 n_states, n_cycles = box_walk(V, t)
-expect = {(64, 22): 132120576, (40, 18): 5111808,
-          (28, 14): 221184}[(V, t)]
+expect = {(64, 22): 132120576, (28, 14): 221184}[(V, t)]
 checker.check(f'deep-top box walk B({V},{t}): {n_states} states '
               'exhaustively walked, zero in-box cycles',
               n_cycles == 0 and n_states == expect)

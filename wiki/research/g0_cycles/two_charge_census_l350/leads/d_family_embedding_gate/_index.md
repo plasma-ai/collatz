@@ -4,17 +4,17 @@ desc: |
   Open literature lead: the d-family algebra here is the in-tree
   half of the published 3x+d embedding (Belaga-Mignotte, Exp.
   Math. 7:2 (1998)): every admissible cyclic word is an integer
-  3x+d cycle at d its own determinant and multiples -- so any
-  (M92)/(M92+) residue candidate not consuming d = 1 integrality
-  (D | rho at d = 1) is false in the member realizing the corner
-  word class. A runnable general-d falsifier gate stronger than
-  the c = +-1 twin gate. Tier-0 context.
+  3x+d cycle at d its own determinant and its multiples prime
+  to 6 -- so any (M92)/(M92+) residue candidate not consuming
+  d = 1 integrality (D | rho at d = 1) is false in the member
+  realizing the corner word class. A runnable general-d falsifier
+  gate stronger than the c = +-1 twin gate. Tier-0 context.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:48:13Z
+updated: 2026-10-19T01:47:04Z
 ---
 
 # research/g0_cycles/two_charge_census_l350/leads/d_family_embedding_gate
@@ -24,8 +24,8 @@ updated: 2026-10-07T20:48:13Z
 ***
 
 **Status: open.** The corpus's d-family algebra is the in-tree
-half of a published embedding, and the embedding's other half is
-cited nowhere on the tree. In-tree:
+half of a published embedding, whose other half is the carded paper
+cited below. In-tree:
 [[theory/g0_cycles/L6_cycle_algebra_package/_index|L6 supplies the
 rational side -- every parity vector is realized by a rational
 T_d-cycle at d = +-1, and that cycle is integral iff D | rho]],
@@ -34,14 +34,18 @@ and this claim realizes pair statistics at its cell
 corner cell) as censuses of closed two-charge (3x+d)-type chains
 riding the divisors of q = 2^21 + 3^13, the cofactor of the
 doubled-cell determinant Delta2 = p q. Published (tier-0 context,
-cited as literature, not refiled; no shelf copy yet): E. G. Belaga
-and M. Mignotte,
+cited as literature, not refiled; carded on
+[[../library/belaga_mignotte_1998_embedding_3x1_in_3xd/_index|its
+card]]): E. G. Belaga and M. Mignotte,
 "Embedding the 3x+1 Conjecture in a 3x+d Context", Experimental
-Mathematics 7:2 (1998), 145-151, prove -- Prop. 3.11 with Remark
-3.13, via the Prop. 3.6 integrality criterion -- that every
+Mathematics 7:2 (1998), 145-151, prove -- Prop. 3.11, via the
+Prop. 3.6 integrality criterion, with Remark 3.13 stated without
+proof for the multiples -- that every
 admissible cyclic word (rotations distinct, 2^{p_k} > 3^k) is
 realized as an integer 3x+d cycle with d the word's own
-determinant 2^{p_k} - 3^k and with its multiples; the primitive
+determinant 2^{p_k} - 3^k and with its multiples by positive
+integers prime to 6 (Remark 3.13, page 149: an even or
+3-divisible d leaves the paper's domain); the primitive
 divisor-determined d = D/gcd(D, rho) follows from the same
 criterion -- cf.
 [[research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|the
@@ -81,15 +85,18 @@ Delta > 0]]: the d-family gate prices in advance which
 residue-statement shapes can possibly empty the corner trap,
 before any candidate is spent on the one cell that matters.
 
-**Upgrade.** Two steps. Hold the embedding statement against the
-printed paper -- a library shelf acquisition; the citation above
-is carried in prose only until the PDF sits under the shelf --
-then wire a d-family control leg into every M92+ residue
-candidate before it is spent: this claim's censuses at (13, 21)
-show the witness shape, the m = 92 corner cell needs its own
-realizing members, and a candidate that empties a nonempty
-d-family member is refuted by witness before it says anything
-about d = 1. **Kill:** if the printed criterion does not deliver
+**Upgrade.** Two steps. The first, holding the embedding statement
+against the printed paper, is met at claims-checked grade: the
+card reads Prop. 3.6, Prop. 3.11 and Remark 3.13 (pages 148-149)
+clause by clause, proofs not verified, and the admissibility
+hypotheses are exactly the two above, 2^{p_k} > 3^k and distinct
+rotations; at a cell (K, A) with gcd(K, A) = 1 every word has
+distinct rotations. The second is to wire a d-family control leg
+into every M92+ residue candidate before it is spent: this claim's
+censuses at (13, 21) show the witness shape, the m = 92 corner
+cell needs its own realizing members, and a candidate that empties
+a nonempty d-family member is refuted by witness before it says
+anything about d = 1. **Kill:** if the printed criterion does not deliver
 the realization at the corner word class as stated -- e.g. the
 admissibility hypotheses exclude the corner cell's words -- this
 entry records that verdict and the gate reverts to the c = +-1

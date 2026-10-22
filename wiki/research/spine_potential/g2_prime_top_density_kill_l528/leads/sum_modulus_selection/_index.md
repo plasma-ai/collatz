@@ -13,12 +13,159 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-09-09T00:40:00Z
-updated: 2026-09-09T00:40:00Z
+updated: 2026-10-22T00:19:22Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/_index|..]]
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/bounded_pivot_avoidance/_index|bounded_pivot_avoidance/]]: An exact bounded-pivot lift isolates the missing congruence estimate.
+A qualifying window has a cyclic chart whose escaping free minimum is
+ceil(delta/8), even in ten dimensions. Every bounded pivot and
+ten-coordinate block with nonzero prime character has a large gap
+above its index's tenth root. The exponential selector remains open.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/c_local_removal/_index|c_local_removal/]]: Balanced orders supply short formally independent pairs, but scalar
+removal of their evaluation factor can exceed the full exponential
+budget. A qualifying window has a much shorter polynomial repair.
+Uniform selection of that repair remains open.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/carry_factor_lifting/_index|carry_factor_lifting/]]: Exact carry factors explain a failure of dense-relation nonvanishing
+and can be stripped integrally inside the height budget. A qualifying
+window has controlled real conditioning but a large integer escaping
+minimum. Neither observation supplies the uniform selector height.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/complement_splice_selection/_index|complement_splice_selection/]]: Infinite modular selection on the uncountable complement-splice class
+AC: L798 gives Q_m=1+X^(L_m) in the original, unshifted kernel with
+height 1 and Q_m(1)=2. Theorem SM excludes every positive realizer.
+The class is outside QP, TW, the named automatic tails, and the
+equal-factor collision face. Independently reviewed partial below P5.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/cyclotomic_alternative/_index|cyclotomic_alternative/]]: Cyclotomic kernel polynomials with controlled multiplicity at one satisfy
+the height and real-separation budgets without a sparse multiplier.
+A qualifying seven-period window separates this test from a
+six-binomial cover. The inverse selection implication remains open.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/degree_adapted_removal/_index|degree_adapted_removal/]]: Two polynomial multipliers always cancel a rational evaluated ratio,
+with an exact least scale and correction coset. Balanced degree-filtered
+families provide the rows and a small polynomial index. Their uniform
+integral removal cost remains open.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/degree_filtered_outputs/_index|degree_filtered_outputs/]]: Stable polynomial growth gives a range of actual integral output
+quotients. Their mandatory index growth does not pay an escaping
+minimum: scalar polynomial division spends the same degree allowance.
+Backward division instead spends order and needs an initial-coefficient
+lift. The source-dependent height estimate remains open.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/difference_quotient|difference_quotient]]: Exact negacyclic elimination for central defects and an integer
+quotient for arbitrary three-block prefixes. Central defects and
+two narrow relocated clusters already have large signed-agreement
+scores. The general quotient does not bound modular witness height.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/discrepancy_content/_index|discrepancy_content/]]: Four exact first-failure constructors pay finite selectors, including
+repairs outside two trapped families. Cofinal complexity surplus
+supplies nonprincipal actual levels, but their integral height remains open.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/evaluated_denominator_selection/_index|evaluated_denominator_selection/]]: A homogeneous derivative gives the proposed G2 denominator divisor.
+Corrected higher jets survive repeated roots and a paid carrier
+recovers the exact denominator. Qualified finite tests retain the
+original row costs; unbounded source selection remains open.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/evidence/_index|evidence/]]: Jump-level height battery: all 268 reference F_5/F_23 jump levels
+r* <= 40 with LLL bases certified exactly, spanning heights at most 8
+and witness heights at most 6, the end-defect and EF28 controls with
+lambda_(r+1) = g_0, interior controls, witness shapes, and EF28 with a
+declared Thue-Morse tail. Finite; decides nothing infinite.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/integrated_selector_sketch/_index|integrated_selector_sketch/]]: Composes integral lifting with the same-level modular consumer and
+weighted order and height with their separate escape condition.
+Exact modular corrections and grouped remainder lifts pay supplied
+character classes. A qualified whole-family failure rejects a local
+contraction; its finite repair does not supply unbounded favorable
+levels. The weighted output quotient has a paid correction but no
+escaping-height bound. Real separation is paid on a fixed paired
+source class. Both general source estimates remain open.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/lower_degree_selection/_index|lower_degree_selection/]]: A lower-degree family pays for every admissible polynomial shift and
+supplies rational joint-root escape. A bilinear integral construction
+has an explicit sufficient cost. A finite normal prefix defeats a
+stronger global scalar-map bound, leaving actual-source selection open.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/minor_content_selection/_index|minor_content_selection/]]: Tests the common-content circuit bound on actual signed low-collision
+jump windows. A cyclic pivot quotient gives a different full rational
+spanning construction from congruence lattices. Complete residue
+covers and original-coordinate anchor completion isolate arithmetic
+inputs. An all-witness obstruction and a first-failure selector make
+level selection part of the remaining universal height argument.
+Division at one completes a short sum-zero space or forces a long
+exact prefix with a same-prime unit constant coefficient.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/modular_fiber_count|modular_fiber_count]]: Exact weighted fiber counts characterize short modular witnesses.
+The proposed inverse-concentration import lacks its polynomial
+concentration hypothesis. A rational dual certificate can disprove
+a height bound, but no low-collision selection estimate is supplied.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/modular_remainder_selection/_index|modular_remainder_selection/]]: A modular jump supplies an integral correction lattice without an exact
+rational prefix recurrence. Constant remainders can be too expensive
+throughout their complete lattice; additional remainder coefficients
+permit a separate simultaneous correction. Uniform height remains open.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/nested_antiperiodic/_index|nested_antiperiodic/]]: A computable source and an uncountable class with bounded signed
+scores have height-one integral selectors at unbounded actual full
+and untrapped jumps. A separate three-block transfer leaves pair
+balance. Universal residual selection and variable-contraction
+extensions remain open.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/primitive_factor_failure/_index|primitive_factor_failure/]]: A short multiple gives an exponential bound for its primitive factor.
+A first discrepancy not divisible by 256 then excludes a fixed rational
+value along unbounded exact prefixes. Source occurrence remains open.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/primitive_order_basis/_index|primitive_order_basis/]]: An exact primitive two-column recurrence supplies the rational Padé
+spanning family. Its proposed factor-16 local height law fails at
+adjacent low-collision, full, untrapped jump levels 569 and 570.
+No eventual height theorem or general selector is refuted.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/real_separation_selection/_index|real_separation_selection/]]: A norm-one mixed-sign construction works at unbounded normal levels of
+a fixed paired source class. Taylor-value prescriptions have an all-pair
+height obstruction. General fixed-source real selection remains open.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/remainder_coupling/_index|remainder_coupling/]]: Complete integral remainder charts and simultaneous reduction preserving
+the original sum modulo the same prime. Whole-family failures distinguish
+character progress from coordinate growth. Integral block retractions pay
+specified delays, while the source-uniform exponential estimate stays open.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/restricted_minima/_index|restricted_minima/]]: Sublattice avoidance retains a determinant/minimum estimate after an
+exact integral lift. A qualifying window has 613 independent
+height-one nonescaping directions and a certified escaping height
+strictly between 2^704 and 2^708. No asymptotic selector is proved.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/short_image_selection/_index|short_image_selection/]]: Principal whole spaces have automatic short supply. Primitive
+divided-image content gives a paid two-input escape criterion.
+A qualifying nonprincipal window defeats the entire short
+sum-zero family, but a direct two-parameter lift supplies a short
+integral selector at that same level. Uniform occurrence stays open.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/simultaneous_jet_removal/_index|simultaneous_jet_removal/]]: Removing all evaluation factors at once preserves order and degree.
+A qualifying finite window has an expensive complete multiplier
+lattice for a chosen pair, while row selection and degree filtering
+repair it. The whole-family height question remains open.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/simultaneous_output_selection/_index|simultaneous_output_selection/]]: Bounded shifts supply a short correction space inside the actual
+joint-division lattice. Its quotient has exactly the local determinant
+multiplicity as dimension. The escaping integral class still needs
+a uniform height estimate.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/surplus_defect_quotient/_index|surplus_defect_quotient/]]: Complete integral defect quotients and paid reconstruction settle
+the one-flip family positively throughout 0<=h<=6552. Backward
+shifts restore a full short rational span. Source-uniform surplus
+height control remains open.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/variable_block_selection/_index|variable_block_selection/]]: Arithmetic exclusion for varying 222/322 compositions. Single and
+interlaced quadratic event classes are excluded at author tier 0.
+A centered lift gives every binary source a large span of budgeted
+integer order pairs. Selecting a pair with nonzero evaluated
+remainder remains the uniform gap.
 
 ***
 
@@ -47,7 +194,26 @@ rule: at `r=28` it exhibits a full, untrapped level at which every pair
 inside SP's exact bound has `Q(1)=0`. It does not obstruct Theorem SM's
 broader `2^(c r)` budget at that same level. Theorem CS separately rules
 out automatic SR2 from coprimality on the original real-place route.
-Neither limitation supplies the missing positive-seed exclusion.
+Neither limitation supplies the missing positive-seed exclusion. The
+height-one, two-term witnesses `1 + z^k` are exactly the source's
+anti-agreement runs. The explicit class AC has such witnesses at
+unbounded unshifted levels, with the whole exclusion and its placement
+outside the earlier named classes proved in
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/complement_splice_selection/_index|the complement-splice composition]].
+Every fixed-weight unbounded-score criterion covers only a null set
+of sources
+([[research/spine_potential/g2_prime_top_density_kill_l528/leads/sign_run_exclusion/_index|the sign-run exclusion lead]]),
+so these criteria alone do not cover every source. Extending this direct
+selection to every aperiodic source requires unbounded weights, or an
+additional restriction on the sources of realizers; neither is proved.
+
+The [[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/difference_quotient|difference-coordinate
+approach gives exact defect operators but leaves the inverse estimate open]].
+Central defects and two narrow relocated defect clusters already have a
+large signed-agreement score. For arbitrary broad clusters the integer
+quotient is equivalent to the original selection problem up to fixed norm
+factors. A useful next estimate must address prefixes outside the large-score
+alternative; the defect formulas alone supply no such estimate.
 
 **Dependency disclosure, at the standing actually consumed.** THEOREM U of
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index|carry_nonstabilization_principle]]
@@ -555,6 +721,16 @@ full, untrapped reduction modulo 5 are checked exactly. Required line:
 
     python3 <path>/sum_modulus_selection.py /tmp/sum_modulus_selection.json
 
+The jump-level height table of section 10 is checked by this page's own
+driver (python-flint proposes the reduced bases, exact integer arithmetic
+certifies them; a few seconds). Its retained input
+`evidence/assets/jump_height_table.json` contains the exact source prefixes
+and one modular witness with its height at every row. The driver recomputes
+the complete level list and spanning bounds, checks every saved witness,
+and rejects a mutated witness:
+
+    uv run --no-sync python wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/evidence/main.py
+
 These are finite checks of the algebra and of the lemma's predictions. The
 proofs are the text above; no finite run establishes the conditional
 theorem's hypothesis or any unbounded exclusion.
@@ -591,11 +767,29 @@ exactly against the `2^(c r)` budget in the peel-window coordinates of
 section 6, where every budgeted kernel vector is orthogonal to the reversed
 peel window `(u_(2r+1), ..., u_1)`.
 
-An exact experiment that would discriminate between candidate height laws
-is a table of `lambda_(r+1)(Lambda_r)` at every jump level `r* <= 40` of the
-five source families of section 9. The driver checks those 268 levels for
-fullness and trap and computes LLL spanning certificates only at
-`r = 4, 8, 16, 24`; the table would decide nothing infinite.
+**The jump-level height table.** `evidence/main.py` beside this page
+certifies, at all 268 reference jump levels `r* <= 40` of the five source
+families of section 9 (over `F_5` and `F_23`), a basis of `Lambda_r`
+proposed by LLL and checked exactly (kernel membership, rank `r + 1`, equal
+Gram determinant). The largest spanning height is 8 (Thue–Morse), so
+`lambda_(r+1)(Lambda_r) <= 8` at every one of these levels; the least modular
+witness found among reduced rows and their pairwise sums has height at most
+6. On the pseudorandom family, at `r = 20, 30, 36` and `40`, the least-height
+reduced rows with `115` not dividing `Q(1)` have height at most 2 and at
+least 16 nonzero coefficients; on Thue–Morse a reduced row is an
+anti-agreement run `1 + z^k`. At the three end-defect controls and at
+EF28 the certified basis has height exactly `g_0`, so there
+`lambda_(r+1)(Lambda_r) = g_0` (27, 234, 6208 and 13306782); the four
+interior-defect controls have spanning height 1. Completing EF28 by the
+Thue–Morse tail `a_n = (-1)^popcount(n-85)` (`n >= 85`), outside the 268
+rows, makes `r = 28` no `F_5` jump level, and the jump levels `r = 23, ..., 27`
+inherit certified heights 25, 57, 249, 2435 and 3584407, all far below
+`2^(5r)`. All 43 jump rows of this declared completion are retained beside
+the 268 reference rows. The driver also preserves the 400 Lemma J1
+implications, the full/untrapped defect checks, and EF28's primitive
+inverse-column and folded-kernel identities, including its exact-SP norm
+comparison. The table decides nothing infinite: an LLL height is an upper bound
+on `lambda_(r+1)`, and no row bears on the asymptotic law.
 
 Automatic sources provide a calibration problem. In the driver's
 paperfolding convention, `F(z)=F(z^2)+z/(1+z^2)` and

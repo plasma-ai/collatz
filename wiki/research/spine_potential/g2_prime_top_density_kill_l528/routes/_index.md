@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-21T10:18:08Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes
@@ -124,11 +124,11 @@ partial Phi-trigger on f1-collapsed cells.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form/]]: Open reformulation route, equivalent direction: the H2 face freeze
 on the anchor stream. Global cofinal tameness localizes losslessly
-(same W) to anchor boundaries, where it is a slope condition in
-THEOREM U's coordinates, and H2 forces cofinally many clearance
-resets -- both face conjuncts live on one stream; no threading
-theorem needed. Two fences: neither the depth/gap ledger nor
-finite-depth mantissa residues close the frozen CARRY face. Bounds
+(same W at a fixed base) to all anchor boundaries, where it is a
+slope condition. H2 supplies cofinally bounded future clearance;
+its one-hop consequence is weaker. The exact scope composition
+leaves PF-H2-minus as the whole post-FLOOR residual. Neither the
+depth/gap ledger nor finite-depth mantissa residues close the face. Bounds
 nothing; lead language throughout.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/fifth_wall_kick_forcing/_index|fifth_wall_kick_forcing/]]: The E-steady realizer condition IS the pointwise x3-digit-window

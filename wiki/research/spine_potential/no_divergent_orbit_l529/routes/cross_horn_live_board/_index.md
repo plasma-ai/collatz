@@ -6,19 +6,25 @@ desc: |
   break-ledger rate law; the G2' branch runs through the held floor
   (L683 with L325(e)) on the DIV side and the CARRY
   template/coset-minimum board.  Every live tier and scope fence is
-  carried; the DIV/CARRY-to-H2 interface is a narrowed gap -- the face
+  carried; the DIV/CARRY-to-H2 scopes are explicit -- the global face
   freeze stands at tier 0 on L528's ladder, with the choice of face
   reading and the lanes' scope debts remaining.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T00:00:00Z
-updated: 2026-10-07T22:11:02Z
+updated: 2026-10-21T23:42:02Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/routes/cross_horn_live_board
 
 [[research/spine_potential/no_divergent_orbit_l529/routes/_index|..]]
+
+[[research/spine_potential/no_divergent_orbit_l529/routes/cross_horn_live_board/arithmetic_supplier_interfaces|arithmetic_supplier_interfaces]]: Reconciles conditional cycle, contact, inverse-join and CARRY arguments.
+Keeps exact integer closure, full original conductors, literal affordable
+rows and common-cofinal occurrence separate from relaxed controls.
+Includes paired-parity, repeated-factor and inverse-join consumers with
+every whole-target supplier and its degree or height cost explicit.
 
 [[research/spine_potential/no_divergent_orbit_l529/routes/cross_horn_live_board/evidence/_index|evidence/]]: Machine evidence for the cross-horn map: the weakest-joint probe
 at the head of the first gap -- the exact falsification of the
@@ -39,6 +45,53 @@ recombines them.  Every tier quoted below is read live from `wiki/lemmas.md` at
 composition time and re-read at each reconciliation; the map never carries a
 frozen snapshot as authority.  In particular, L527, L528, and L529 are open
 statement shells; no tier rides any of them.
+
+The [arithmetic certificate interfaces](arithmetic_supplier_interfaces.md)
+reconcile the conditional cycle, contact, selector, inverse-join and CARRY
+arguments. They distinguish an affordable full span from a chosen subspace,
+one fixed source from source-selecting constructions, and separate cofinal
+sets from a common occurrence theorem. Each whole-target supplier remains
+explicitly open. In particular, the logarithmic-depth G1 cover supplies
+cofinal formal rank two while leaving evaluated separation open on
+the same mixed coefficients. The steady-drift constructions pay
+conditional correction and denominator-extraction interfaces. A weighted
+periodic-completion pair also pays unbounded same-source separation
+on its specified paired class; general original-height suppliers remain
+open. The inverse and CARRY
+returns preserve actual endpoint, original-seed and same-pair
+requirements; selected progressions and finite profile obstructions
+do not supply occurrence on an arbitrary fixed divergent source.
+The decoder constructions retain contact and content, with strict
+primitive height still unpaid. These are author-level advances in
+the component arguments, not closures of either divergence gap.
+
+Cycle exclusion remains the separate L526 obligation of the full Collatz
+assembly. The author-recorded arguments for paired parity conductors and
+structured windows supply conditional consumers on its exact integral
+domain, as the interface page details. They still require exact positive
+integer forcing and closure on the same state set; rational closed words
+and integer nonclosing paths do not supply that conjunction. The stronger
+repeated-factor bound stays within the existing F10 class and removes no
+new part of the cycle residual. Uniform simple-path occupation pays
+nonperiodic inverse comparison; it supplies neither exponential time
+control nor a bound removing repeated cycle returns. Exact basin-kernel
+transfer and conditional rigidity leave semantic finiteness and the
+all-input state identity unproved. The [cycle argument map](../../../no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion/argument_map.md)
+keeps these author-level links and their distinct open suppliers explicit.
+They supply neither divergence gap below.
+
+The retained reviewed results include the
+[[research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/seed_irrationality|single automatic witness's irrationality]],
+[[theory/g1_tower/L821_primitive_matrix_seed_transcendence/_index|L821's
+primitive-matrix seed transcendence]],
+[[theory/g1_tower/L822_cascade_tower_seed_irrationality/_index|L822's
+literal cascade-tower irrationality]], and
+[[theory/g1_tower/L824_normalized_cluster_seed_irrationality/_index|L824's
+near-critical linear-run class]], at their accepted tier-1 scopes.
+L823 supplies the finite-cluster criterion used by the stated consumers.
+The [source-qualified integral circuit bound](../../../no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/integral_cycle_bound.md)
+has its separate independent review. These family results do not
+exclude every positive integer cycle or every divergent schedule.
 
 ## The chain
 
@@ -127,6 +180,71 @@ statement shells; no tier rides any of them.
    the clearance and not on the depths.
    A law of this strength would close L527; a qualitative restatement of
    tending depth would not.
+
+   The author-recorded finite-profile results give a precise test of this
+   interface. Within the run, `B_(r+t)=3d-2r-5t`, so comparison with its
+   remaining decreasing run scores and its post-exit maximum gives
+   `r+t is pd iff 5(d-t)>=Q_r`, for `0<=t<=d`. In particular the first
+   even exit is pd exactly when `Q_r=0`. The
+   [[theory/g1_tower/L839_finite_pd_record_ancestry_recycling/_index|completed
+   staircase controls]] have `Q_r=3d_next-2` on each nonfinal unit-gap
+   run and `Q_r=0` on the final run. The
+   [[theory/g1_tower/L830_ternary_prescribed_pd_completion/_index|ternary-phase]]
+   and
+   [[theory/g1_tower/L840_post_support_pd_profile_completion/_index|post-support]]
+   constructions realize arbitrarily long finite profiles on natural orbits,
+   with whole-future certification of those finite pd flags. Different
+   profiles may use different seeds; this is no construction of one natural
+   orbit with tending clearance. Likewise L839's finite recycling examples
+   do not refute a law whose hypotheses include the entire TENDING history.
+   The
+   [[research/spine_potential/reaching_one_iff_kills_l315/routes/keyhole_iff_program/keyhole_attack/carry_ancestry/_index|carry
+   account]] and
+   [[research/spine_potential/reaching_one_iff_kills_l315/routes/keyhole_iff_program/keyhole_attack/guarded_inverse/_index|guarded-inverse
+   account]] retain those finite controls and their scope. The remaining
+   input must connect the whole pd history to quantitative supply before
+   the relevant height-arrival threshold, in the stated injection currency.
+
+   The [[theory/g1_tower/L913_fixed_dimension_carry_compression/_index|fixed-dimensional
+   carry compression]] gives a restricted arithmetic exclusion at author
+   tier 0. Conditional on Evertse's stated finiteness theorem, it excludes
+   repeated canonical small landings on the specified deep, gap-one,
+   all-pd tail, and uniformly geometric depth growth. H1 supplies neither
+   restricted tail hypothesis. At author tier 0,
+   [[theory/g1_tower/L914_windowed_chain_finiteness/_index|the windowed
+   chain equation]] retains only the two endpoint banks as prime-to-6
+   content. Conditional on Evertse, canonical-final triples with a
+   whole-future pd source and bounded total even count are finite, with
+   margin `1/(5(E+1)2^E)`. Intermediate anchors need not be pd. The even
+   count can grow, and this supplies neither its rate nor a whole-H1 law.
+   The
+   [[research/spine_potential/g1_tower_kill_l527/routes/pd_threading_demand/_index|threading
+   sketch]] also retains an exact convergent positive orbit refuting the
+   coefficient-5 clock law at clearance threshold 60 for every `C<319`,
+   including the trial `C=32`. The original `C<36` range suffices for
+   composition at the same floor; any fixed finite constant could also
+   compose using a larger eventual TENDING floor, so this witness does not
+   refute every possible constant. Neither that finite counterexample nor
+   the restricted exclusions settle the history-sensitive demand law. The
+   [[research/spine_potential/reaching_one_iff_kills_l315/outside_methods/reset_quotient_energy/_index|reset-quotient
+   energy calculation]] leaves an endpoint-height cost: its terminating
+   natural controls disprove the stated finite-profile supplier, while a
+   whole-H1 height budget remains open.
+
+   The author-recorded [[research/spine_potential/g1_tower_kill_l527/routes/pd_threading_demand/unit_term_reach|term-count
+   scope calculation]] shows that direct unlinked term-count finiteness
+   through infinitely many covered margin passages misses the uniform
+   long-factor positive-even-density face. The
+   [[research/spine_potential/g1_tower_kill_l527/routes/pd_threading_demand/lacunary_carry_attempt|positive
+   prefix truncation]] changes the source to the actual intermediate bank;
+   the tested determinant certificates supply no general primitive-height
+   estimate. A separate [[research/spine_potential/g1_tower_kill_l527/routes/pd_threading_demand/sustained_margin_count|conditional
+   count]] starts from global finiteness F(V) of actual sustained
+   5/8-margin passages and gives
+   `N <= (1105/V) log2(y+1)+(1105+5C_V)/V`. With one late actual source
+   fixed, this would contradict TENDING and L577's recurrence of pd anchors.
+   F(V), its least-residue discrepancy supplier, and an effective C_V remain
+   unproved. This implication supplies no financing payment or binding time.
 
 4. **HELD --
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]],
@@ -237,6 +355,42 @@ statement shells; no tier rides any of them.
    so its closure through the floor and L393(a) retires that corner on both
    faces, at L393(a)'s standing.
 
+   The [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/carry_balance|carry-balance
+   construction]] keeps exact pd positions, expiry and disjoint selection,
+   but supplies no payment. At author tier 0,
+   [[theory/g2_divergence/L786_local_row_storage_rigidity/_index|L786]]
+   rules out an extensive reserve from the stated bounded-below finite-pattern
+   two-row energies with affine column weights and a uniform reciprocal
+   almost-decrease law on high finite segments. This does not rule out a
+   delayed fixed-threshold payment or a nonlocal resource using the full
+   NT history. The missing balance remains a separate quantitative input.
+
+   The sufficient orbit-only renewal form keeps the same finite initial
+   reserve across full completion intervals. The
+   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/real_completion_payment|real
+   completion attempt]] forces an integer rounding event in every late
+   fixed-horizon certificate, but its exact telescope gives summable
+   reciprocal-size charges, not a positive event price. The
+   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/rotated_prefix_join|rotated-prefix
+   attempt]] has genuine smaller joining seeds, but absent an intermediate
+   smaller join its two copied blocks have lengths bounded in terms of the
+   original seed. No H2 supplier for the bounded source guards is proved.
+   Both attempts remain at author standing; neither closes entry 6.
+
+   The [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/_index|source-conditioned
+   inverse sketch]] retains a phase-free integer-tail consumer and exact
+   efficient joining words. Its unrestricted supplier is still open.
+   Minimum real completion makes a putative source geodesic, but full
+   formal H2 and nonzero rounded defects do not force shortening: an
+   all-order periodic family has none. The actual negative-shadow
+   construction fails more strongly than a local-prefix test: efficient
+   words require a negative terminal value superlinear in the source
+   clock, so the small rounded terminal companion cannot supply them
+   even with an unrestricted initial anchor. The remaining operation
+   must change the head and force its complete signed carry return
+   using the fixed positive source. These author-recorded failures do
+   not exclude arbitrary inverse words or resolve the residual.
+
 7. **HELD --
    [[theory/g2_divergence/L396_carry_deep_sat_reduction/_index|L396]],
    [[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402]],
@@ -272,13 +426,57 @@ statement shells; no tier rides any of them.
    [[research/g2_divergence/carry_four_gap_reduction_l566/doors/seam_gap/_index|seam_gap]],
    and
    [[research/g2_divergence/carry_four_gap_reduction_l566/doors/drs_pricing/_index|drs_pricing]]).**
-   The missing mathematics must upgrade Kummer-gauge Cesàro saturation to a
-   positive-density statement that actually consumes the
-   \(v_2(x+1)\) toll, prove the unowned saturation/occupancy seam, and price the
-   deep-run spray stratum.  It would exclude every bounded-depth CARRY witness.
-   First construction: pin the survivor predicate and quantify the seam as a
-   claim before attempting its density estimate; L566 records that this seam
-   had no owner even in the source registry.
+   One proposed mechanism upgrades Kummer-gauge Cesàro saturation to a
+   positive-density statement consuming the \(v_2(x+1)\) toll. It would
+   require a saturation/occupancy seam and a price for the deep-run spray stratum.
+   This is an alternative route to bounded-depth exclusion. The global
+   CARRY sketch owns its exact survivor predicate and recurrence question;
+   these density obligations are not extra conjuncts after a complete
+   actual-word SAT termination theorem.
+
+   The [[research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_interface/_index|global
+   CARRY sketch]] pins the bounded-depth survivor set. Its
+   [[theory/g2_divergence/L785_bounded_depth_survivor_bounds/_index|L785]]
+   proves the occupancy/mass and scalar Cesaro fragments at tier 0.
+   An upper Cesaro bound still supplies neither small zero count nor
+   recurrence of positional saturation; this entry's dynamical gap remains.
+   At author tier 0,
+   [[theory/g2_divergence/L873_bounded_depth_sat_face_identification/_index|L873]]
+   identifies this global SAT face with bounded-depth positive divergence.
+   [[theory/g2_divergence/L874_divergent_orbit_positional_sparsity/_index|L874]]
+   gives zero upper Banach visitation density for fixed sparse leading-prefix
+   languages on the odd-point clock. A contradiction would therefore follow
+   from positive upper Banach density of a fixed bounded zero-count or
+   carry-defect class; cofinal sparse pd returns do not suffice. The
+   [[research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_interface/bounded_depth_sat/actual_configuration|actual-configuration
+   reduction]] supplies cofinal pd bases with an all-future relative floor,
+   not that recurrence. The convergent completions in
+   [[theory/g2_divergence/L875_joint_prefix_survivor_completion/_index|L875]]
+   reject the stated universal finite-prefix descent mechanisms without
+   refuting a value-dependent law on those selected bases. The positional
+   forcing and conversion to the consumer's clock remain owed.
+
+   The author-recorded [[research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_interface/sat_rewriting_interface|rewriting
+   interface]] instead keeps positive finite integer representations with
+   prefix-residue labels modulo `2^(B+1)`. Its rules preserve actual
+   execution while imposing avoidance of `-1` in that modulus. Depth one
+   descends; depth two reaches the held source's open 7-mod-8 question.
+   No termination certificate for every B, or actual recurrence estimate,
+   is supplied by the finite annotation.
+
+   [[theory/g2_divergence/L876_linear_floor_bases_bounded_shadow/_index|L876]],
+   at author tier 0, splits the bounded-depth case by
+   `g=liminf log_2(x_t)/t`. If g>0, every slope 0<c<g supplies
+   whole-future linear-floor bases with positive lower density on the
+   shortcut clock and bounded real shadow error at those bases. If g=0,
+   no positive-slope floor base exists. Neither case is excluded. Those
+   bases need not be the pd or fixed-H2 checkpoints used elsewhere, and
+   bounded shadow does not imply the positional returns or consecutive
+   rounding confinement required by a consumer. The actual-configuration
+   argument retains independent leading-prefix and parity coordinates
+   only when k+m<=L, for bit length L, leading precision k and parity
+   horizon m. The overlapping range k+m>L remains a coupling question;
+   interaction can start before m=L.
 
 9. **GAP -- weld and repel the DEEP coset family (owners:
    [[research/g2_divergence/deep_funnel_identification_l567/doors/identity_weld/_index|L567's
@@ -308,10 +506,13 @@ statement shells; no tier rides any of them.
    identity rather than residual naming would silently assume the gap.  Before
    attempting a bound, the
    [[research/g2_divergence/carry_four_gap_reduction_l566/routes/rung_quantifier_lemma/_index|rung_quantifier_lemma
-   route]] requires statement work deciding whether the consumer needs every
-   rung, all but finitely many rungs with summable slack, or one sufficiently
-   deep rung with orbit-uniform constants; its RIDER prevents spending the
-   apparent margin before that quantifier and the conductor weld are proved.
+   route]] requires statement work deciding whether this coset consumer
+   needs every rung, all but finitely many rungs with summable slack, or one
+   sufficiently deep rung with orbit-uniform constants. Its RIDER prevents
+   spending the apparent margin before that quantifier and the conductor
+   weld are proved. This is a conditional debt of the coset route, not an
+   extra requirement on a different complete DEEP exclusion mechanism.
+   The global CARRY sketch retains this alternative and its reopening test.
    RE-ASSESSED against the owning program's refutation certificates (its
    forced-window reduction route, walled on that program's board with exact
    certificates): the residual read as "a lower bound on a windowed
@@ -328,40 +529,116 @@ statement shells; no tier rides any of them.
    demands must be posed on windows meeting that rule; any assessment of
    this entry that predates the rule is stale.
 
-10. **GAP, NARROWED -- the face freeze exists at tier 0; what remains is
-    the choice of face reading and the lanes' scope debts (owner:
+   The [[research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_interface/_index|signed
+   lift interface]] proves the exact repeated-word lift and exhibits actual
+   maximal repetitions with unbounded lift. Its sufficient forcing joint
+   asks for bounded lifts at strict interior addresses on a cofinal common
+   set of events from one fixed divergent H2 orbit. The conductor transport
+   alone proves no such inventory or size bound.
+
+   The author-recorded
+   [[theory/g2_divergence/L883_bounded_lift_mechanical_powers/_index|bounded-lift
+   mechanical-power result]] rules out unbounded one-copy supply and
+   nonprimitive regrouping under the stated lift bound. It supplies no
+   events; the surviving inventory must use actual primitive powers on
+   the same fixed orbit. Separately,
+   [[research/g2_divergence/coset_minimum_reduction_l568/leads/number_wall_certificates/state_reopen/_index|L789--L796's
+   arithmetic wall construction]] separates the first-pair collisions and
+   evaluates every supplied finite halo at author standing, using a growing
+   circuit and precision. It is not a fixed ordinary-wall substitution.
+   The [[research/g2_divergence/coset_minimum_reduction_l568/leads/number_wall_certificates/state_reopen/window_interface|physical-window
+   implication]] uses unreduced addresses and covers a zero block only
+   when a nonzero determinant's entire halo lies inside it.
+   [[theory/g2_divergence/L884_source_sensitive_inverse_window_floor/_index|L884]]
+   supplies a growing floor and a fixed-cell cover on the precise
+   near-critical Farey family with J=[0,A+2], both signs and
+   beta=K_u-1+kappa, 0<=kappa<=floor(K_v/2). Its source qualifications
+   are L328 at tier 1 and Bugeaud--Laurent Theorem 3 as published;
+   the new composition is author tier 0. The graph and precision grow.
+   For an actual mechanical power w^r with 0<|y|<D, its sign is
+   s=sign(y), the left address is j_L=(r-1)A+1, and the original
+   right anchor and window translate by A_u. The r=1,2 addresses
+   are strictly interior. Neither sign, three-shift nor address may
+   be replaced by a convenient normalized value.
+
+   At author tier 0,
+   [[theory/g2_divergence/L887_farey_source_linear_window_escape/_index|L887]]
+   extends the arithmetic escape to every fixed linear box
+   `|j|,|kappa|<=M K`, both signs, with a qualitative threshold.
+   It uses Levin's published Theorem 3.2 at its claims-checked,
+   proof-unverified source standing and eliminates its exceptional
+   translates for this family. Every rotation of an actual mechanical
+   power with bounded repetition fits such a box at the literal address
+   `j=(r-1)A+1+a`, with `kappa=k_a`; the right anchor and window
+   still translate together by A_u. Hence a supplied growing inventory
+   with one nonzero lift bound must have repetition tending to infinity.
+   The [[research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_interface/linear_window_gcd/_index|fixed-orbit
+   map]] supplies neither that inventory nor a bound for unbounded
+   repetition. It preserves the same-event and common-cofinal obligations.
+
+   The missing joint is now actual cofinal selection in that arithmetic
+   family with one orbit-dependent lift ceiling, or another consumer
+   for the surviving events. At arbitrary repetition count,
+   [[theory/g2_divergence/L885_signed_lift_parent_continuation/_index|L885]]
+   gives a growing lift when a Farey parent actually precedes or follows;
+   maximality and a possible predecessor do not supply actual context.
+   [[theory/g2_divergence/L886_mechanical_power_renewal_height/_index|L886]]
+   excludes every bounded-lift replacement square and cyclic mechanical
+   one-copy event inside its certified short halo around a long power,
+   even when the replacement period changes. Nonlocal renewal and
+   long-address estimates remain open. The floor, lift bound and event
+   selection must hold on the same common cofinal family from one fixed
+   orbit; unrelated cofinal families do not give a CARRY exclusion.
+
+10. **HELD SCOPE COMPOSITION, open suppliers -- the global face freeze
+    and its literal domain restrictions (owner:
     [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|the open L528
     shell]], the choice and its prosecution the L528 program's).**  The first
     construction this entry demanded is done: the
     [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form
     route]] freezes the two face predicates on the *global* L393
-    cofinal-tameness clock (FaceDIV = H2-realization and CT, FaceCARRY =
-    H2-realization and NT), with every quantifier explicit, and both
+    cofinal-tameness clock (FaceDIV = Div and H2 and CT, FaceCARRY =
+    Div and H2 and NT), with every quantifier explicit, and both
     implications -- coverage/disjointness and
     \(\mathrm{L528}\Longleftrightarrow\operatorname{kill}(\mathrm{FaceDIV})
     \wedge\operatorname{kill}(\mathrm{FaceCARRY})\) -- are quantified logic
     under that freeze, with the logical core machine-checked against the
-    kernel L528 shell (candidate proof; a scratch check, no tier).  What the
-    freeze does NOT close: the corpus's named direction gap
-    (FLOOR \(\Longleftrightarrow\) kill(DIV), fenced at L393(c)) is untouched;
-    the literal same-checkpoint reading of the area chapter's phrase is
-    obstructed (\(\neg\)ACT \(\not\Rightarrow\) NT -- grammar countermodel),
-    so reading the recorded working advice as the global freeze is a
-    definitional choice the owning program must make explicitly; and the lanes
-    stand asymmetrically to their faces -- L396/L566 target exactly FaceCARRY
-    while L393/L565 target the strictly larger \(\{Div\wedge CT\}\), so the
-    H2 conjunct is unspent on the DIV face (the route's second posed
-    sub-problem).  Only after that choice may entries 6, 8, and 9 cash out as
-    L528.  Once this residual and the G1 gap are closed, entry 1 assembles
-    L527 and L528 to L529 in the kernel.
+    kernel L528 shell (candidate proof; a scratch check, no tier). The
+    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/scope_composition|exact
+    scope composition]] separates this logical partition from L393's
+    global FLOOR factorization. Without L683, the latter's unproved
+    reverse is kill(DIV) implying emptiness of the NT, non-F cell;
+    it is not a missing direction of the face partition. Formal-word
+    controls do not refute that implication about positive integer orbits.
 
-The ordered gap list is entries 3, 6, 8, 9, and 10.  Entry 3 is the posed
-sub-problem of record because it is the first break in chain order.  Entry 10
-has narrowed from the widest logical seam to a reading-choice-plus-residuals
-gap: the face theorem exists at tier 0 under the global freeze, and completed
-DIV and CARRY programs would constitute L528 once that freeze is taken as the
-face definition -- with the caveat that the DIV lane as it stands buys more
-than FaceDIV needs, at FLOOR's price, a price L683 (tier 0) has paid.
+    L396/L566's literal domain is Div and NT without an H2 assumption;
+    their conditional templates may be restricted to FaceCARRY. L565 is
+    a conditional financing lemma, not a CT kill. FaceDIV is a restriction
+    of the global CT cell, but strict inclusion is not proved and both
+    cells are empty on the held L683/L325 ground. A direct H2-sensitive
+    DIV proof remains a separate alternative if the FLOOR premise is
+    withheld, not an extra conjunct on the held ground. Its L581 cap must
+    meet count escape on the same tame endpoints, or on a proved common
+    cofinal family. Sharing the full anchor stream does not identify
+    unrelated cofinal subsequences.
+
+    The same composition retains H2's full future cone and L577(E)'s
+    cofinal bound on Q. The one-hop inequality alone is weaker, as the
+    displayed alternating-depth H1 countermodel proves. The signed
+    L304 AF(ii) defect estimate does not exclude formal NT fence words.
+    These repairs supply no new orbit exclusion. The
+    [[research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_interface/_index|global
+    CARRY sketch]] owns the SAT/DEEP supplier obligations on the restricted
+    class. Entry 6 alone would close L528 on the held ground; entries 8
+    and 9 together are one proposed way to prove it, not additional
+    conjuncts after its completion. Once this residual and the G1 gap
+    close, entry 1 assembles L527 and L528 to L529 in the kernel.
+
+The independent open horn obligations here are entries 3 and 6. Entry 3
+is first in chain order. Entries 8 and 9 are the bounded/unbounded-depth
+attack on entry 6; entry 10 records their scope and common-subsequence
+obligations. Its composition is author-recorded, not an independent audit
+or a solution of a supplier.
 
 ## Composed warrant and adjacent-seam audit
 
@@ -493,10 +770,120 @@ for entry 9, not a lower bound.  Keeping these rows visible but outside the
 ordered implication prevents a local theorem from masquerading as a horn
 kill.
 
+The separate
+[[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_interval_approximation/chronological_contact/_index|chronological
+contact route]] has an all-word height supplier:
+[[theory/g1_tower/L849_chronological_height_supplier/_index|L849]], at
+author tier 0, supplies cofinally many affordable nonzero contact rows
+for every DIV* word. Under a hypothetical rational seed, their cleared
+integer evaluations are divisible by a power of two exceeding their
+absolute values, hence equal zero. The remaining step is a row with
+nonzero actual evaluation at that same weighted price. A nonzero formal
+row, or free cancellation of a common root at 2, does not supply it.
+This route is distinct from entry 3's demand law and excludes no new
+general DIV* or H1 word by its height theorem alone.
+
+[[theory/g1_tower/L850_limiting_growth_evaluated_rows/_index|L850]] pays
+common-root removal when the logarithmic growth rate has a limit,
+including every choice in its logarithmic-depth family. Its nonzero
+evaluated pair may still lie on the fixed literal seed line. The
+[[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_interval_approximation/chronological_contact/evaluated_escape/_index|lower-jet
+certificate]] uses all denominator jets below the first nonzero
+residual jet and saturates the integer weight lattice at its full
+price. It does not follow from the gcd of the values alone. The
+paired-row certificate, signed Bernstein cone and renewal-height
+suppliers must hold on the same rows; their separate existence does
+not discharge the literal-exclusion step.
+
+The adjoining
+[[research/spine_potential/g1_tower_kill_l527/routes/chronological_fiber_conditioning/_index|chronological
+fiber selector]] keeps the same height and compares the real angle
+with the whole-future pd floor, using L683 and the quantitative GT(6)
+import at their recorded standing. Its author argument forces every
+sufficiently late affordable row to have zero coefficient sum. An
+extreme-column argument reduces rows with one position on either sign
+side to repeated windows, which natural-state injectivity excludes at
+that price. The remaining mixed-sign transports still lack a supplier
+with independently nonzero literal evaluation or sufficient real angle.
+A free DIV*/TENDING periodic control defeats an every-scale angular
+inference but is itself excluded by repeated windows. Neither the
+fiber count nor these structural restrictions close L527.
+
+The [[research/spine_potential/reaching_one_iff_kills_l315/outside_methods/zero_tail_interpolation/companion_pairs|zero-position
+companion]] provides nonvanishing under natural H1 with its height
+still open. Its real limit agrees with the chronological carrier after
+the exact finite correction recorded on the fiber-selector page;
+there is no price-preserving identification of their approximation
+rows. The author-recorded [[research/spine_potential/reaching_one_iff_kills_l315/outside_methods/zero_tail_interpolation/two_place_matching|ternary
+trace at one]] gives another exact evaluation, but the tested matching
+constructions spend its guaranteed divisor in evaluated content. With
+one extra degree and unrestricted odd clearing, the matched image is
+the original binary congruence lattice and exact-error coset. The
+[[research/spine_potential/reaching_one_iff_kills_l315/outside_methods/signed_cofactor_elimination/_index|signed
+cofactor operation]] retains the original core pairing. Its displayed
+absolute bound and the common-orbit column bound cannot cross the
+strict contradiction threshold; the real renewal contraction uses a
+weight that does not bound the required integer coefficients. A generic
+escaping-vector bound pays the full covolume, with Bombieri--Vaaler
+retaining its claims-checked, proof-unverified source standing. The
+missing estimate must control the same nonzero auxiliary using the
+entire natural H1 future.
+
+The [[research/spine_potential/reaching_one_iff_kills_l315/routes/keyhole_iff_program/keyhole_attack/carry_exchange/_index|carry-exchange
+alternative]] instead needs an actual common future with a smaller
+positive seed, at the correct ternary residue and height for one fixed
+natural H1 source. Families which vary the source by CRT, or terminating
+controls, do not supply that availability law. The
+[[research/spine_potential/reaching_one_iff_kills_l315/routes/keyhole_iff_program/keyhole_attack/carry_exchange/affine_relays|affine-reset
+obstructions]] concern the stated functional policies on formal H1
+words. The smaller natural join from 111 and 55 at 167 escapes that
+restriction. A general relative map must attain its exact point equality
+on an actual source endpoint; a small slope or a negative-cycle reset
+supplies no whole-H1 availability theorem.
+
+On the separate steady-drift slice, the
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/integrated_selector_sketch/_index|integral
+selector composition]] retains two different obligations. L784, L800
+and L802 give conditional integral full-span constructions with every
+image-clearing and anchor-height cost retained; L799 and L801 decide
+specific finite inputs. They do not supply short anchors at unbounded
+qualifying levels for every source. L774--L776 exclude their explicit
+weighted event families, while L777 supplies arbitrary-source short
+order/height forms separately from arbitrary-height evaluated escape.
+Their joint short escape remains open. These new results are author
+tier 0; the inherited L797/L798 consumers retain only their accepted
+scopes. The weighted [periodic completion](../../../g2_prime_top_density_kill_l528/leads/sum_modulus_selection/real_separation_selection/construction.md)
+supplies original centered norm-one pairs with contact, same-index
+normality and strict real separation at unbounded levels of its fixed
+paired source class. It excludes positive fixed-anchor literal
+realization of that class under the `222/322` depth hypotheses. Its
+`512/729`, denominator-217 model remains distinct from the original
+`128/243`, denominator-230 selector. The general weighted joint bound
+and the original same-prime height supplier remain open. None
+establishes the whole steady-drift class or L528.
+
+[[theory/g2_divergence/L803_actual_jump_height_separation/_index|L803]]
+separates those quantifiers on one literal source: every integral escape
+at its qualifying level r=8191 exceeds the stated height budget, while
+the later qualifying level r=12287 has a height-385 escape.
+[[theory/g2_divergence/L805_long_prefix_first_failure_selector/_index|L805]]
+supplies an integral selector at the first failure of a sufficiently
+long exact prefix, without a minimality assumption. Its two modular
+units and complete height budget still need to occur at unbounded
+levels. The
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/degree_adapted_removal/_index|two-multiplier
+removal interface]] retains the complete correction coset and its
+price; a cube count does not pay that price. L778--L780 additionally
+enlarge bounded weighted spans, pay moving-anchor height and normalize
+fixed-anchor forms. They require escape in the same bounded span and
+the valuation-height margin at the same nonzero indices. Their macro
+hypotheses are not a supplier for the whole chronological H1 class.
+
 ## Literature flags for the owning programs
 
-No external theorem is imported by this draft.  Before a program claims novelty
-or fixes a final statement, entry 3 is flagged for a primary-source check
+External inputs enter only through the named claims and qualified source
+imports above; this board supplies no independent verification of them.
+Before a program claims novelty or fixes a final statement, entry 3 is flagged for a primary-source check
 against the classical parity-vector/\(2\)-adic conjugacy and stopping-time
 literature; the KS-mass program retained under entry 6 is flagged for a
 source-level scope check on every Lemma-ST/corridor estimate L565 inherited;

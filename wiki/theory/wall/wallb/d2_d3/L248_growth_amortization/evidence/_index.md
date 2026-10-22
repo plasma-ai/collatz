@@ -9,8 +9,10 @@ desc: |
   triple-zero forcing with exact (1-c, 1) cancellations, the
   hop(2^200) = 1 scoping exhibit, and the chain-scale fence data.
   Quick ~0.1 s; full ~0.8 s. Exit 0 = green.
+tags: []
+sources: []
 created: 2026-07-24T03:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # theory/wall/wallb/d2_d3/L248_growth_amortization/evidence

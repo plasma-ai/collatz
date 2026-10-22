@@ -1,0 +1,20 @@
+{
+  "terminal_controls": [
+    {"depths": [1, 2, 3], "repeat": 0, "exponent": 1421, "period": 1458, "seed_bits": 1412, "residual_bits": 1405},
+    {"depths": [1, 2, 3], "repeat": 1, "exponent": 2879, "period": 1458, "seed_bits": 2870, "residual_bits": 2863},
+    {"depths": [2, 3, 4], "repeat": 0, "exponent": 35786, "period": 39366, "seed_bits": 35772, "residual_bits": 35766},
+    {"depths": [2, 3, 4], "repeat": 1, "exponent": 75152, "period": 39366, "seed_bits": 75138, "residual_bits": 75132},
+    {"depths": [1, 2, 3, 4], "repeat": 0, "exponent": 48910, "period": 118098, "seed_bits": 48895, "residual_bits": 146665},
+    {"depths": [1, 2, 3, 4], "repeat": 1, "exponent": 167008, "period": 118098, "seed_bits": 166993, "residual_bits": 500959}
+  ],
+  "cylinder": {
+    "depths": [2, 3, 4, 5],
+    "initial_seed": 745563,
+    "modulus": 21233664,
+    "denominator_slopes": [47775744, 80621568, 204073344],
+    "parameters": [0, 1, 2, 5, 19, 1000],
+    "residual_bits": [41, 56, 59, 62, 68, 85],
+    "v2": 13,
+    "v3": 7
+  }
+}

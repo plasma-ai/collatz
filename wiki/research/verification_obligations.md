@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-10-07T21:29:46Z
+updated: 2026-10-22T02:27:14Z
 ---
 
 # research/verification_obligations
@@ -104,6 +104,45 @@ candidate verdict. The same restriction applies to
 address the repaired forms, not merely rerun checks on earlier inputs.
 
 ## Package verification
+
+**Perron seed arithmetic.** The
+[[theory/g1_tower/L765_perron_schedule_seed_transcendence/_index|finite-cone
+value-independence claim]] remains open. Its
+[[theory/g1_tower/L765_perron_schedule_seed_transcendence/evidence/verify/_index|whole-conclusion
+review and passing contract grade]] retain the adverse verdict
+**proof defective; statement unresolved**. The general near-unit source
+inference has an explicit common-scale counterexample. The fixed-S
+exact-unit specialization and L765's statement are not refuted. The
+separate arithmetic repair still requires its two unexamined original
+arithmetic proofs; no favorable whole-statement warrant is supplied.
+
+[[theory/g1_tower/L821_primitive_matrix_seed_transcendence/_index|L821]]
+uses a distinct argument through
+[[theory/g1_tower/L823_lacunary_run_seed_transcendence/_index|L823]].
+Their [[theory/g1_tower/L823_lacunary_run_seed_transcendence/evidence/verify/_index|independent
+review and separate grade]] cover the literal telescope, distinguished
+subsums, scalar heights, number-field normalization and exact use of
+Corvaja–Zannier (2002), Theorem 4, including singular matrices, bounded
+gaps, finite prefixes and the outside-cone TENDING example. L823 was
+accepted first under the exact polynomial-boundary correction condition;
+the original adverse finding and unchanged statement remain retained.
+The older conditional coset argument supplies no warrant for this proof.
+
+**Moving-tail seed exclusions.**
+[[theory/g1_tower/L822_cascade_tower_seed_irrationality/evidence/verify/_index|L822's
+independent review and separate passing grade]] cover the literal cascade,
+leading zero, three-run asymptotics, rational moving-tail height bound
+and irrationality conclusion. No transcendence or DIV*/TENDING membership
+is included in that acceptance.
+[[theory/g1_tower/L824_normalized_cluster_seed_irrationality/evidence/verify/_index|L824's
+review and separate grade]] cover fixed-denominator cancellation,
+the normalized criterion, linear-family irrationality, both families'
+DIV*/TENDING membership, strict subcriticality and the logarithmic-depth
+boundary. Its dependency-ordered pass was applied only after L823's
+unchanged consumed interface was accepted at nonstale tier 1.
+The logarithmic-depth seed exclusion and full tower horn remain open.
+These distinct examinations do not verify L601's equivalence or any
+general uniform height supplier. Finite controls prove no infinite result.
 
 **Mahler and schedule grammar.** The
 [[research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/_index|digit-forcing package]]
@@ -297,9 +336,9 @@ L325's correspondence materials are in
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/_index|its verification home]].
 The kernel source directories are under `lean/Collatz/` by claim name.
 L393's staged record is part of its evidence, not a grant of whole-row fidelity.
-The conditional L328 and finite-census formalization shapes, L577's exact
-fences and seed-27 control, and the shared-dependency fingerprint blind spot
-are explained in the frontier map; none is discharged by this inventory.
+The conditional L328 and finite-census formalization shapes, and L577's exact
+fences and seed-27 control, are explained in the frontier map; none is
+discharged by this inventory.
 
 ## Independent records that must remain reachable
 

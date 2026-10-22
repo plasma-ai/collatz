@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T22:12:08Z
+updated: 2026-10-20T01:24:19Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate
@@ -28,6 +28,11 @@ disproof, the menu-resolution and polynomial-classification
 machine faces, the radical-currency slack checks, the Psi-form bar
 calibrations, and the pd-stream census recount — exact integers,
 mutation-controlled.
+
+[[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/moving_threshold_recurrence/_index|moving_threshold_recurrence/]]: Exit-price recurrence screening: an exact geometric null, its bank-payment
+pushforward, and a coalesced gap-one return count. The count remains H1-free;
+quantization is word-determined; finite cosets supply no tail exclusion.
+Raw payment excess reverses under block deduplication. No tower kill follows.
 
 ***
 
@@ -231,7 +236,7 @@ content is exactly the separate provability of (i) from arithmetic and
 | `Θ_w(K) = (2^K+1)/H*_w(p_w(K))` — the collision mechanism | proved (the firing inequality `2^K + 2 ≤ M·H*_w(p_w(K)) + 1`, `positional_height_complexity_fence`) | **FALSE** | THEOREM N: `sup_K Θ_w ≤ 2^{64}+1` on an explicit positive-entropy member (`collision_firing_boundary`), memberwise, K-range closed at every `K ≥ 65` by T1/T2 and finitely below; the reach bounds filed on `collision_firing_boundary` price it numerically (rate ceiling `γ·2^h ≤ log₂(9/4) < 2` so `K_0 ≥ 3` always; firing window `(log₂(M·h_1 − 1), K_0(γ,h))`, so reach is `M < 2^{K_0}+1`) |
 | `Ψ_desc(w,N) = 2^{K(w↾N) − a·log₂N − a} − 1` — description length | proved (the coding inequality `K(σ) ≤ log₂(R_N(σ)+1) + a·log₂N + a`; the additive constant is load-bearing — the constant-free display fails at `(N, R_N) = (1, 0)`, where its right side is zero while prefix-free universality forces `K(0) ≥ 1`; for `N ≥ 2` the constant absorbs into `a·log₂N`) | **FALSE** | the descriptive-axis wall (W3): L614's saturation word is a computable member of `C_res`, and computable words have `K(w↾N) = O(log N)` |
 | `Ψ_lock(w,r) = (2^{⌈Q_r/5⌉} − 1)/H_w(r)` — the LOCK in the clearance currency | proved (below) | **not new** | Observation Z (below): unbounded only where the mantissa bank stays bounded — an inventory of which L579 excludes only the consecutive bounded-gap face on divergent orbits |
-| the per-fiber 2-adic irrationality measure ([[research/spine_potential/g1_tower_kill_l527/routes/measure_extraction_endgame/_index|measure_extraction_endgame]], reach widened by [[research/spine_potential/g1_tower_kill_l527/routes/qlane_fold_program/_index|qlane_fold_program]]) | proved-candidate on covered fibers, height-arrival PASSED (a tail-consuming instrument; certificates of height `2^{0.9796K} < 2^K`) | **fails by GRAMMAR-ARRIVAL** | the instrument requires exact-ladder words, and generic residual-cell members never arrive; a landed measure yields the per-fiber zero-run modulus `≤ (μ − 1)N + log₂(1/C)` — the lift-bit tail killed on the covered fibers; the integer-slice weakening `μ_Z` (denominators `A₁ = 1`) is all TIF* needs |
+| the per-fiber 2-adic irrationality measure ([[research/spine_potential/g1_tower_kill_l527/routes/measure_extraction_endgame/_index\|measure_extraction_endgame]], reach widened by [[research/spine_potential/g1_tower_kill_l527/routes/qlane_fold_program/_index\|qlane_fold_program]]) | proved-candidate on covered fibers, height-arrival PASSED (a tail-consuming instrument; certificates of height `2^{0.9796K} < 2^K`) | **fails by GRAMMAR-ARRIVAL** | the instrument requires exact-ladder words, and generic residual-cell members never arrive; a landed measure yields the per-fiber zero-run modulus `≤ (μ − 1)N + log₂(1/C)` — the lift-bit tail killed on the covered fibers; the integer-slice weakening `μ_Z` (denominators `A₁ = 1`) is all TIF* needs |
 
 **Ψ_lock, stated and proved (candidate proof, tier 0, own chain).**
 
@@ -1083,6 +1088,40 @@ cosets. The nearest staged candidate on this address is the
 route]] (consecutive low pairs only; import-gated; its named residue —
 single-sided returns, pair-max localization, levels → increments — is
 the distance to bar clause 1).
+
+## Obstruction record — endpoint counts do not supply an exit price
+
+The [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/moving_threshold_recurrence/_index|moving-threshold
+recurrence screen]] gives the exact null, a gap-one endpoint count with
+displayed constants, and the ordered supplier dispositions, all at author
+standing. The count uses genuine Diophantine input and permits arbitrary
+pd-history selection, but its **first failed exit-law screen is the currency
+conclusion**: an upper bound on short low-low returns provides no payment
+lower bound. Every counted set can be empty. Independently, the proof uses
+no H1 hypothesis and fails the H2-overlap requirement. The bank-rail
+supplier's dyadic payment is exactly `floor(log2(3^d))-1-d'`; finite adaptive
+cosets supply no additional integer-exclusion input.
+
+The full exit census and four mandatory schedules reproduce their exact
+signatures. On gap-one bank-rise exits, the raw mean bank-quantum residual
+against the source-depth-matched geometric null is positive, while complete
+block deduplication makes it negative. Neither weighting is an independence
+model, and no blanket no-excess finding is valid. The next-anchor part of
+source-pd conditioning truncates the unconditioned geometric tail, but is
+already implied by a gap-one bank rise. The two-hop necessary score filter
+does change the exit-conditioned bank tail: an exact cell gives `124/187`
+instead of `2/3`. Neither finite filter is the full suffix-pd law.
+
+**Post-mortem.** Coalescing the unit carries sharpens the count without moving
+the required implication: a small supply of low-low pairs does not require
+any low landing, price high banks additively, or exclude sparse recurrence.
+The surviving complement is the entire unbounded-bank face, including
+single-sided low returns after high excursions and returns beyond the
+moving span; no new case of L527 is excluded. Retrying these suppliers needs
+a TENDING-specific lower-supply or deterministic integer-avoidance theorem
+with its index, threshold, and budget inequality stated. Improving the
+fixed-bank count or extending the convergent census does not provide that
+input. The finite-modulus wall's noncongruential reopenings remain open.
 
 ## Why this bar and not a weaker one (rationale, each fact carried by its
 row or lead)

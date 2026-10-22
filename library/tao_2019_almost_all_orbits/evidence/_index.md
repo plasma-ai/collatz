@@ -4,7 +4,7 @@ desc: Exact inputs and scoped assessments for the Tao source.
 tags: []
 sources: []
 created: 2026-09-11T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-18T10:13:13Z
 ---
 
 # tao_2019_almost_all_orbits/evidence
@@ -17,6 +17,6 @@ updated: 2026-10-05T06:03:24Z
 
 The [[tao_2019_almost_all_orbits/evidence/verify/_index|independent reading records]] retain source-facing assessments and their immutable subjects. Their stated limits determine what was checked.
 
-The source PDF that these records examined has not been held in the
-repository since 2026-10-13, so the page images and file details they cite
-are no longer reproducible from the tree. The records stand as examined.
+The source PDF that these records examined is not held in the repository, so
+the page images and file details they cite cannot be reproduced from the tree.
+The records stand as examined.

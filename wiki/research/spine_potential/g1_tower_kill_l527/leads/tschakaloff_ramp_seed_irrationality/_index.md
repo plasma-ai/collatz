@@ -15,7 +15,7 @@ research_state: blocked
 review_status: reviewed
 last_reviewed: 2026-10-02
 created: 2026-07-30T10:25:06Z
-updated: 2026-10-13T07:28:26Z
+updated: 2026-10-19T01:04:30Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality
@@ -739,8 +739,9 @@ bridge (assessed as new identity work, not citation), and the case-(ii)
 place-count reading (the printed "one place to consider" vs the
 proof's all-of-`M` vanishing hypothesis, `M = {∞, 2}` at this `q`)
 carries a flagged reading debt. Windows remaining on the shelf,
-SV 2007 opened on its card and the other two not, named with
-their deciding quantities: Sankilampi–Väänänen,
+SV 2007 and Matala-aho 2002 opened on their cards and
+Bundschuh–Väänänen 2011 not, named with their deciding quantities:
+Sankilampi–Väänänen,
 Results Math. 50 (2007), 141–153 (carded on
 [[../library/sankilampi_vaananen_2007_heine_series_algebraic_points/_index|its card]],
 claims checked there for Theorem 1 with its window (5) on page 142,
@@ -751,10 +752,16 @@ equals 2 iff `M = 2`);
 Bundschuh–Väänänen, Int. J. Number Theory 7 (2011), 431–447 (p-adic
 Nesterenko dimension route at rational `q`, bound unread — dimension
 `≥ 2` at `(3,2)` would be a qualitative second citation);
-Matala-aho, Proc. Roy. Soc. Edinburgh A 132 (2002), 639–659 (window
-untranscribed; the AMV machinery cites its (3.22)–(3.28) as engine —
-expected same loss profile). No located print trades conclusion
-strength (integer-exclusion only) for a wider window; and beyond
+Matala-aho, Proc. Roy. Soc. Edinburgh A 132 (2002), 639–659 (carded on
+[[../library/matala_aho_2002_diophantine_approximations_q_functional_equations/_index|its card]],
+claims checked there; its Theorem 4.1, page 648, gives no window for the
+Tschakaloff series, whose second-order equation has `A = 1 > B = 1/2`
+against the hypothesis `B > A`; the order-two windows containing
+`log₂3`, Corollary 4.5 and Example 4.6 on page 650, are for
+q-exponential-type series; the (3.22)–(3.28) that the AMV machinery
+cites as engine close the proof of its Theorem 3.3, page 647). No
+located print trades conclusion strength (integer-exclusion only) for
+a wider window; and beyond
 exact q-power-ladder rays this shelf has no instrument — the
 sub-critical, non-theta-laddered band has no printed tool in this
 genre, restating the digit-forcing door's standing obstruction with

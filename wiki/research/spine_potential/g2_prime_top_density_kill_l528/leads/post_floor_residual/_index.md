@@ -9,17 +9,39 @@ desc: |
   distinguished (not proved sole) datum. NT does not separate the
   L34 ghost; the twin duty is non-transport; the transfer
   consumption leaves one firing statement, one named gap (G-W1).
+  Local storage and nonlocal real-completion attempts retain exact
+  certificate timing and a forced rounding event, but no payment.
+  The signed density pinch does not exclude the NT fence words.
 tags: []
 sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-30T11:25:00Z
-updated: 2026-10-08T01:55:21Z
+updated: 2026-10-21T22:30:42Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/_index|..]]
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/carry_balance|carry_balance]]: A finite-support carry attempt at PF-H2-minus. Local affine row
+storage is bounded under the zero-charge law, and wall energies
+fail. Exact pd expiry and disjoint selection retain positions,
+but the delayed fixed-horizon payment law remains open. Its
+sufficient orbit-only renewal form keeps one initial reserve
+across full intervals, without the extra all-segment scope.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/complete_carry_diagrams|complete_carry_diagrams]]: A complete-diagram attempt at PF-H2-minus. Canonical binary cuts
+minimize positive carry work; backward factoring can violate token
+availability. Exact discounted and entropy ledgers retain every
+boundary. A terminating family has arbitrarily many full-pd height
+records at depth at most three. No residual exclusion follows.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/critical_regularity/_index|critical_regularity/]]: Critical carry regularity does not yet supply PF-H2-minus. Complete
+complex estimates give a universal nonzero critical scaling limit;
+normalizing preserves it. The full cone controls even carry degree,
+but its majorant fails near two, and low-digit continuation loses
+the source. Exact terminating controls delimit these failures.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/evidence/_index|evidence/]]: Corroborating leg for PF-H2-minus: the clock-identity + ghost-law
 harness. 15 convergent-fixture cells check door tame clock =
@@ -29,6 +51,34 @@ the last-tame-time boundary at widths 0-8 (width 0 sentinel; law
 holds for W >= 1); plus the mantissa-clock two-sided bound on
 bounded-depth pairs, dropped-factor control.
 Alignment/separation only; proves nothing about divergent orbits.
+Carry-balance controls also check exact row identities and separate
+dynamic pd expiry from the delayed fixed horizon.
+Nonlocal controls check real-tail rounding on 235 periods, the
+quadratic-band remainder bounds and five actual rotated-prefix
+joins. No payment or source-availability theorem is certified.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/fixed_endpoint_defect_transfer/_index|fixed_endpoint_defect_transfer/]]: Fixed-endpoint inverse transfer on one positive source. Exact source
+conditioning and a completion-normalized ancestor measure give one
+finite reserve. The actual path weight remains, and forced rounded
+defects have no proved positive charge against this reserve.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/real_completion_payment|real_completion_payment]]: A nonlocal payment attempt using the real affine completion of
+one fixed positive orbit. Exact rounding forces an integer defect
+in every sufficiently late fixed-horizon certificate, but its
+available logarithmic charge is summable. A quadratic H2 word
+rejects bounded-error storage; the full payment remains open.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/rotated_prefix_join|rotated_prefix_join]]: A joint count/time attempt at a smaller original seed: rotate an
+actual prefix AB to BA, with an odd prelude and even padding.
+Exact guards and a positive joining family hold. Unless a smaller
+join already occurs at an intermediate cut, both copied blocks
+have lengths below four times ceil(log2(n+1)). H2 availability is open.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/_index|source_conditioned_inverse_join/]]: An editable inverse-join sketch for the whole PF-H2-minus residual.
+Integer-tail extraction and inverse efficiency give exact consumers.
+Signed source-return supply is open. Periodic geodesics defeat a
+word-uniform forcing step; a rounded-shadow splice fails its terminal
+height bound. A successful late repair must change the source head.
 
 ***
 
@@ -39,6 +89,24 @@ obligation, not a result. This page is the DIV-face residual of record
 for the map
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill/_index|div_face_direct_kill]]
 (entry 4, post-FLOOR reading).
+
+The [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/complete_carry_diagrams|complete carry-diagram attempt]]
+retains every positive source, upper carry and insertion. Its canonical-cut
+obstruction and exact entropy ledger reject the specified positive pullback
+and scalar payment rules. The terminating depth-three record family is a
+control for those rules, not a residual counterexample; a strict marked
+order or genuinely H2-dependent payment remains open.
+
+The [critical-regularity account](critical_regularity/_index.md) retains
+the same complete ledger on one fixed source. Under Div and (F), its
+critical scaling limit and omitted future tail are positive. The
+two-qualified-cut identity is global subtraction, and the tested
+compactness, normalization and continuation repairs supply no additional
+H2 constraint. The remaining arithmetic must couple the full future pd
+cone across its growing verification window to upper carries, with the
+terminal tail retained. These analytic repairs are parked until such a
+relation is supplied; the varying-source terminating controls do not
+refute a theorem on the full residual.
 
 ## The statement
 
@@ -146,8 +214,9 @@ The exact residue datum at a bounded-depth pd cell is word data — at
 every index, d_j = v_2(x_j+1) = d iff the parity block is 1^d 0 iff
 x_j ≡ 2^d − 1 (mod 2^{d+1})
 ([[theory/wall/wallb/d1/L265_run_ledger/_index|L265]] Lemma RL1, tier 0, plus
-the definition of v_2) — so residue-coupling proposals die on the
-counting fence with no further argument. Beyond the residues, one
+the definition of v_2). Thus fixed-precision residue data alone do not
+distinguish one fixed integer from the formal words of the counting fence;
+an arithmetic coupling to its height needs its own argument. Beyond the residues, one
 two-sided bound is proved. With d_k = v_2(x_k+1), m_k = (x_k+1)/2^{d_k}
 odd, and two times k_0 < k_1 at depths ≤ V, the clock ratio
 A = 3^O/2^{k_1−k_0} and correction P = prod(1 + 1/(3x_j)) over the
@@ -185,10 +254,16 @@ consecutive-repetition arithmetic
 — is not shown to cut the fence words: that page's candidate member c
 passes the law on a finite 100,275-letter census at a 906-bit seed,
 and whether c defeats the law at infinite depth is open there. So a
-bridge cannot rest on that mechanism as filed and must consume the
-stabilization datum through an ORBIT-LEVEL law; the working model is the O(log N / N)
-density pinch on bounded-depth pd times, the one non-word-level law
-that provably cuts every fence word. Fences: the L34 ghost has no
+bridge cannot claim an infinite exclusion from that finite census. The
+fixed-integer stabilization datum remains a possible input to an orbit-level
+law. The O(log N / N) bound of L304 AF(ii) is on the **signed** defect
+`1/log2(3)-O/N`; it does not cut the NT fence words. The
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/scope_composition|scope
+calculation]] proves that every formal NT word with pd times admits
+the corresponding one-sided inequality already with zero correction.
+For the `{P,Q}` fence the limiting defect is negative, by `3^16>2^25`.
+Neither its integer realizability nor its infinite repetition affordability
+is resolved by this inequality. Fences: the L34 ghost has no
 x+1 depth register and fails the exact odd-step relation at its first
 transition (12 ≠ 13); the twin bound transports at v_2(x−1) with
 P_− = prod(1 − 1/(3x_j)) ≤ 1, but L683 has no twin counterpart, so
@@ -318,3 +393,92 @@ checks that consumption first.
 band-locking and no schedule hypothesis — the band conventions on the
 transfer card bind only its applications — so the closure covers
 general valuation-forced schedules, not just band-locked ones.
+
+## Finite-support carry construction
+
+The [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/carry_balance|carry-balance
+sketch]] keeps one fixed integer, absolute pd positions and a finite
+initial reserve. Its proposed reciprocal payment law would exclude
+Div+H2_V+(F). [[theory/g2_divergence/L786_local_row_storage_rigidity/_index|L786]]
+(tier 0) forces the specified local affine row storage to be bounded;
+exact dynamic expiry and disjoint selection supply certificate timing,
+not payment. The fixed-horizon balance remains open. This construction
+changes none of the equivalence or verification conclusions above.
+The carry-balance section and its added evidence have not been
+independently examined.
+
+## Nonlocal construction and the remaining link
+
+The orbit-only renewal form of the
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/carry_balance|carry
+sketch]] is sufficient for the whole target and need not hold on every high
+finite segment. Its constants and initial reserve belong to one fixed
+positive integer, across the full intervals between selected completions.
+
+The [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/real_completion_payment|real
+completion attempt]] supplies an exact integer rounding defect in every
+sufficiently late fixed-horizon certificate. The natural telescope assigns
+only a summable reciprocal-size charge to those events. Bounded rounding
+storage is not forced by the full formal H2 condition: the existing
+quadratic greedy word has linearly growing completion errors. These are
+author-recorded calculations, not a payment or an orbit exclusion.
+
+An alternative [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/rotated_prefix_join|rotation
+of the actual prefix]] changes both odd count and time and has a genuine
+positive joining family. Its two crossed literal matches bound every
+nondegenerate successful source cut by the original seed's size; an
+unbounded presentation must already contain an intermediate smaller join.
+No H2 argument forces either that earlier join or a hit in the bounded region.
+
+The [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/integer_tail|integer-tail
+construction]] gives a stronger conditional consumer on the same fixed source.
+For an actual prefix of length `N`, odd count `O` and carry `C_w`, let a
+same-time word `v` have two extra ones and integral nonnegative
+`t=(C_v-C_w)/3^O`. Deleting a head `u` of length `r` containing exactly
+two ones gives the actual positive joining seed
+`y=(n-t+C_u)/2^r<n` for `n>=2`. Its endpoint equation has the complete
+denominator `3^O`; the longer word's additional mod-nine phase is not
+required. The more general unequal-time criterion retains its separate
+height hypotheses. No full-H2 argument yet supplies the integral
+nonnegative surplus on every residual source.
+
+This signed retiming can change both copied blocks, so the rotation access
+bound does not cover it. Termwise-positive retained contributions, zero-debt
+copied transport, and positive trailing padding of an already guarded
+candidate fail in the exact classes proved on the
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/_index|source-conditioned
+sketch]]. These failures favor a direct signed carry return; they do not
+force that return or exclude a residual orbit. The least-seed consumer
+preserves Div, NT, reciprocal convergence and the full H2 future cone under
+a positive integer join, with the H2 bound allowed to vary before taking
+the minimum. It does not assume all smaller integers converge.
+
+The [fixed-source transfer](fixed_endpoint_defect_transfer/source_reserve.md)
+does supply a uniform critical inverse reserve along one actual source.
+Its bound comes from finite real completion of every positive odd
+ancestor and summation of their actual path weights. Newly entering
+all-count ancestor branches are disjoint on a divergent orbit, so the
+reserve has an exact positive renewal increment. The strict-discount
+variant retains an uncontrolled odd-count offset, and the rounding
+defects above do not force a uniformly priced new ancestor. The
+critical reserve therefore does not yet pay the proposed full-interval
+law. This argument is author-recorded and uses no assumed inverse
+growth theorem.
+
+The hardest link is still a positive full-interval payment, or an actual
+smaller original seed, on **every** PF-H2-minus orbit. The strengthened
+inverse consumer still lacks a fixed-source forcing mechanism. The
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/inverse_efficiency|efficiency
+attempt]] makes the gap precise: a minimum-real-completion source has no
+strictly efficient join, while formal H2 periodic words can be geodesic
+at every prefix. A late local edit must change the early source prefix.
+The actual
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/rounded_shadow_join|negative-shadow
+splice]] supplies complete branch guards but requires a superlinear
+negative terminal height; the rounded companion is too small even with
+an unrestricted initial anchor. These are scoped failures of proposed
+suppliers, not a solution or a no-go for all inverse words.
+The exact H2 future cone, the
+fixed seed and the inherited L683/L325 standing remain part of any renewed
+attempt. The SAT/DEEP program is an alternative attack on this same residual,
+not additional work needed after the residual is solved.

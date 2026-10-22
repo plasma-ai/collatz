@@ -11,9 +11,8 @@ desc: |
   consecutive boundary-hit pass-gap upper bound.
 tags: []
 sources: []
-status: open
 created: 2026-07-31T18:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-19T20:42:08Z
 ---
 
 # theory/spine_potential/L607_transducer_carry_sustainability/derivation
@@ -33,7 +32,7 @@ boundary-return census, intercept pinning).
 
 ***
 
-**Status: open. Tier 0 — candidate proof awaiting independent
+**Standing: see the claim cards. Candidate proof awaiting independent
 adversarial audit. The claim of record for this package is
 [[theory/spine_potential/L607_transducer_carry_sustainability/_index|L607]].
 The claim of record for the occupancy-residue pincer package
@@ -41,8 +40,8 @@ The claim of record for the occupancy-residue pincer package
 [[theory/spine_potential/L608_occupancy_residue_pincer/_index|L608]]; for the
 occupancy bootstrap, lifetime density, and running maximum (N24, N24.1,
 N24.2) it is
-[[theory/spine_potential/L609_lifetime_occupancy_density/_index|L609]]. This lead
-remains the derivation home for all three.**
+[[theory/spine_potential/L609_lifetime_occupancy_density/_index|L609]]. This
+package remains the derivation home for all three.**
 
 Put `ell(x)=len ⟨x⟩`. Along a positive shortcut orbit, let `O(t)` be the number of odd source times below `t`; enumerate the even passes and let `c_i in {1,2}` be their terminal carries. Set `delta_i=len ⟨c_i⟩ in {1,2}`. The candidate theorem is
 
@@ -261,7 +260,7 @@ survives, walled at the Z-wall question; this arm-2 package does not close
 ## Lens record
 
 - **Completion pair:** tape length is the archimedean scale; accepted terminal carry is the finite-completion datum. The exact length telescope transfers between them.
-- **Transfer identities / carriers:** `N'_k=2N_k+c_k`, the accepting telescope, and `delta=len ⟨c⟩` are carried by `halving_realizer_correctness`; the append-1 law is carried by the route's printed bridge block; L577(E) carries H1's anchor form. This lead carries only their exact composition, the window theorems, and the length-class/rotation identifications.
+- **Transfer identities / carriers:** `N'_k=2N_k+c_k`, the accepting telescope, and `delta=len ⟨c⟩` are carried by `halving_realizer_correctness`; the append-1 law is carried by the route's printed bridge block; L577(E) carries H1's anchor form. This package carries only their exact composition, the window theorems, and the length-class/rotation identifications.
 - **Sign-site:** the `+1` is the forced LSD digit 1. It contributes exactly one unit of tape-length income per odd step, and it is what moves a value up one length class (the offset of the next even pass is the threshold test on where it lands). Those same bottom writes feed the future arriving carry; freeing that carry is exactly the information loss that prevents the NFA from being a kill.
 - **Non-positional input:** the full composite consumes per-pass finite canonicity/integrality at the accept condition. The window relations retain finite canonical top windows but not the unseen bottom witnesses, so they do not enforce one coherent integral orbit across time. The exact test `x >= 2 n_{k-1}` is not positional; every positional approximation to it caps at a computed height range. The phase-engine theorems consume the same non-positional input in closed form — `0 <= theta_k <= 1` plus per-pass integrality — which is why the short-factor bans escape the computed height caps.
 - **Ghost verdict:** the schedule-driven whole-tape process is faithful and ghost-opaque; the top-window abstractions are ghost-admitting. Their forbidden factors and cycle means are unconditional necessary constraints only. No factor-language-only conclusion is asserted to settle L527.

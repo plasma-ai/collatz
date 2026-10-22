@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-18T08:15:36Z
+updated: 2026-10-18T11:55:28Z
 ---
 
 # verification
@@ -865,6 +865,15 @@ digest covers:
   180-4 vectors for the empty string, `abc` and the two-block message, so that
   the fingerprints in `lean/Manifest.json` rest on a routine that is itself
   checked; the vectors are code and are never swept.
+
+**Records copied from the Erdős problems repository.** Some library sources came
+here from the Erdős problems repository together with their filed records. Those
+records keep their wording, as every filed record does: where one says "this
+repository", or names a shelf path such as `library/<shelf>/<card>/` or a
+problem page such as `wiki/problems/<area>/E<n>/_index.md`, it means the Erdős
+problems repository as it stood when the record was written. Here the cards sit
+at their flat paths, `library/<card>/`, and no statement, check or verdict of
+those records changed.
 
 **Audit checklist.** The canonical failure modes include one more here, demotion
 on sight like the rest and taking its own verdict under report part (b):

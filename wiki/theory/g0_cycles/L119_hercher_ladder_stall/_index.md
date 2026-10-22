@@ -49,7 +49,7 @@ status: proved
 tier: 0
 depends_on: [L183]
 created: 2026-07-23T17:40:00Z
-updated: 2026-10-07T20:19:30Z
+updated: 2026-10-22T06:00:53Z
 ---
 
 # theory/g0_cycles/L119_hercher_ladder_stall
@@ -189,8 +189,9 @@ certificate, the ceiling enclosure and semiconvergent identity, the
 by-product rows m <= 100/124/186/669 as exact fixpoints, the
 Cor-24 stall-mode gate, the defective-print certificate, and the
 floor ladder 2^72 - 1 .. 2^75 - 1 with the sharp 2^74 - 1
-exclusion. `--quick` runs in a couple of seconds; `--full` adds the
-deeper floor scan m = 92..100 and the transition-pair pin.
+exclusion. The default run includes the deeper floor scan
+m = 92..100 and the transition-pair pin; `--quick` omits them and
+runs in a couple of seconds.
 
 **Standing.** Proved, in the honest-negative sense: the machinery's exhaustion
 at this floor is certified, and what remains is priced. The three doors carry

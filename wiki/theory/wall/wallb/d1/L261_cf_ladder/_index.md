@@ -11,7 +11,6 @@ desc: |
 tags: []
 sources: []
 id: L261
-lean: Collatz.L261.claim
 statement: |
   Map convention: T(x) = (3x+1)/2 for odd x, x/2 for even x (the
   shared tools package fixes the definitions); the parity word of an
@@ -157,10 +156,11 @@ statement: |
   committed domain]
 status: proved
 tier: 0
+lean: Collatz.L261.claim
 depends_on:
   - L260
 created: 2026-07-24T02:00:00Z
-updated: 2026-10-07T22:50:10Z
+updated: 2026-10-19T07:40:59Z
 ---
 
 # theory/wall/wallb/d1/L261_cf_ladder

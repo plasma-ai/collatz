@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-10-08T02:00:39Z
+updated: 2026-10-19T01:45:17Z
 ---
 
 # No nontrivial cycle of the 3x+1 map
@@ -44,12 +44,13 @@ bounds K, L and the least element beyond]] and
 [[problems/collatz/no_nontrivial_cycles/claims/2022_01_02_hercher|Hercher
 2023 excludes every m-cycle with m ≤ 91, the highest rung the corpus
 holds]]. Without a page: Steiner 1977, the ladder's first rung, is not held;
-Eliahou 1993's cycle-length lower bound is not held, and the held
-Eliahou–Verger-Gaugry 2025 note is a base-3/2 reformulation, not a cycle
-result; Lagarias 1990's rational cycles place the problem among the 3x + d
-maps and settle nothing about the 3x + 1 cycles themselves, nor do two 2026
-Zenodo works on other maps of the family, read only at their abstracts,
-Shimizu's computation that
+Eliahou 1993's cycle-length lower bound is carded, its Theorem 1.1 (page 46)
+giving every nontrivial cycle whose least element exceeds 2^40 at least
+17,087,915 elements, and the held Eliahou–Verger-Gaugry 2025 note is a
+base-3/2 reformulation, not a cycle result; Lagarias 1990's rational cycles
+place the problem among the 3x + d maps and settle nothing about the 3x + 1
+cycles themselves, nor do two 2026 Zenodo works on other maps of the family,
+read only at their abstracts, Shimizu's computation that
 for each prime q from 5 to 97 every start below 2^48 reaches a known
 cycle of the 3x + q map, and Smarandache and Leyva Vázquez's corrected
 cycle table for the 3n ± p maps with a Lean formalization of their
@@ -85,9 +86,11 @@ read the problem inside Kohl's group G_T. The conjecture itself is
 
 ## Sources
 
-[[../library/simons_2005_no_two_cycles/_index|Simons 2005]] and
+[[../library/simons_2005_no_two_cycles/_index|Simons 2005]],
 [[../library/simons_de_weger_2010_mcycles_bounds/_index|Simons–de Weger
-2010]] are carded;
+2010]] and
+[[../library/eliahou_1993_lower_bounds_cycle_lengths/_index|Eliahou 1993]] are
+carded;
 [[../library/hercher_2023_no_mcycles_91/_index|Hercher 2023]] and
 [[../library/lagarias_1990_rational_cycles/_index|Lagarias 1990]] are held;
 [[../library/collatz_cycles|the cycles shelf]] lists the rest of the cycle

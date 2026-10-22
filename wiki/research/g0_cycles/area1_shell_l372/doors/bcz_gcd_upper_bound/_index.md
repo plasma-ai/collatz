@@ -10,18 +10,9 @@ desc: |
   months-scale theory, unwalked.
 tags: []
 sources: []
-statement: |
-  Prove an effective gcd bound of subspace-theorem shape on
-  Bohm–Sontacchi pairs:
-  log gcd(rho(w), D) <= eps * A uniformly off the trivial-necklace
-  powers, for some eps small enough that (with the effective
-  irrationality measure for log2 3) eps * A beats log D on the
-  cycle-relevant cells; conclude finiteness of both twins'
-  nontrivial cycles, completed below threshold by the verified
-  floor.
 status: open
 created: 2026-07-23T23:01:20Z
-updated: 2026-10-07T20:35:49Z
+updated: 2026-10-22T02:27:14Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound
@@ -29,6 +20,15 @@ updated: 2026-10-07T20:35:49Z
 [[research/g0_cycles/area1_shell_l372/doors/_index|..]]
 
 ***
+
+**Target.** Prove an effective gcd bound of subspace-theorem shape on
+Bohm–Sontacchi pairs:
+log gcd(rho(w), D) <= eps * A uniformly off the trivial-necklace
+powers, for some eps small enough that (with the effective
+irrationality measure for log2 3) eps * A beats log D on the
+cycle-relevant cells; conclude finiteness of both twins'
+nontrivial cycles, completed below threshold by the verified
+floor.
 
 **The reduction.** Every word w at cell (K, A) realizes exactly one
 primitive 3x+d cycle with d_w = D/gcd(D, rho_w), D = 2^A - 3^K (a
@@ -67,29 +67,49 @@ hits are the rotations of the twin 17-cycle word, with the cycle
 elements recomputed from x = c rho / D) is the same fibration read at
 a realized point; the 17-cycle's cell is non-convergent.
 
-**Recorded instrument (from its original derivation, not re-run here): the
-parse-collapse route to the run decomposition.** The gap this door
-owns on
+**Literal parse instrument and its scope.** The gap this door owns on
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/_index|s_unit_ascent_path]]
 link 7 — a finite rank/run decomposition writing every remaining
-cycle-shaped rho(w) as a controlled moving-target S-unit sum — has a
-recorded first object: a master parse identity
-D(v) * rho(w) - rho(v) * D = W * S_u (verified exact on 300/300
-instances at its original derivation), whose corridor cap
-E_i < i * alpha + 1 excludes every {s_{r-1}, s_{r-2}}-parsable word at
-every Delta > 0 cell once q_{r-1} > log_3(2 M' T); the exclusion fired
-119/119 at four cells including rung-sum tower cells, with 120/120
-controlled misses below the bar. The cap consumes Archimedean corridor
-structure jointly with the closure divisibility (L5-compliant by
-construction), and it converges with the
+cycle-shaped rho(w) as a controlled moving-target S-unit sum — has an exact
+conditional instrument in the
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/parse_collapse/_index|literal parse reconstruction]].
+For a supplied concatenation of u = s_{r-1} and v = s_{r-2}, set
+W = D(v) rho(u) - rho(v) D(u), and let S_u sum
+2^{P_h} 3^{K-Q_h-|u|} over the u-block starts (Q_h,P_h). Telescoping gives
+D(v) rho(w) - rho(v) Delta = W S_u. With M' equal to the number of
+u-blocks and T = 3^K/Delta, the full corridor E_i < i alpha + 1 implies
+nondivisibility when Delta > 0, M' > 0 and
+q_{r-1} > log_3(2 M' T). The proof and 300 deterministic checks are
+author-recorded. The cap consumes the Archimedean corridor and closure
+divisibility together.
+
+This instrument does not complete link 7. At a fixed basis, the literal
+term count and normalized positive sum are unbounded even in the corridor,
+and T is unbounded along positive convergent cells. At every depth and cut,
+the parser accepts only letters 1 and 2, hence only m = A-K. An explicit
+cofinal omitted family meets every fixed m, including m >= 92, outside the
+small shells. For m >= 2 this omitted family is a one-defect circuit word,
+whose integer realizations are excluded by the source-qualified
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/integral_cycle_bound|integral circuit argument]];
+it is not a surviving integral complement. Conversely, the cap excludes
+s_5^6 s_4^5 at (306,485), whose
+minimum necklace height area is 6 and whose rational cycle spans more than
+a factor of 2: top-band containment cannot be strengthened to containment
+in the small shells. These statements concern the literal parser, leaving
+other representations and solutionhood-dependent reductions open.
+
+The reconstruction names four cells and checks both adjacent parse bases
+there, including a 120/120 missed-cap control. The recorded 119/119
+exclusions and 120/120 misses at four unnamed cells do not specify their
+populations; the new table neither identifies nor refutes them. The
+function-field comparison preserves the identity, with its extra Wronskian
+factor 1+t, but the cap's domain and corridor do not hold for the committed
+witnesses at (7,14) and (15,30).
+
+The next global interface remains the general 1-run formula on the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/quotient_t_slice_pipeline/_index|quotient_t_slice_pipeline]]
-route, which measures the quotient the parse identity controls. Posed
-sub-problem: file the identity as link 7's run-decomposition route.
-Flagged reconstruction-owing at filing: the recorded row does not
-exhibit its own objects (the block operands v and u of the parse, the
-cofactor W, the block sum S_u, or the constants M', T), so it cannot
-be carried as warrant — the filing must reconstruct the identity and its
-verification data before any standing is claimed for it.
+route: it accepts the omitted larger letters, but needs a theorem controlling
+its unbounded number of terms or its exceptional families.
 
 **Sign stratification.** D > 0 is the Collatz fiber; the
 exceptional locus at the odd-branch fixed point is x = -1
@@ -97,9 +117,21 @@ exceptional locus at the odd-branch fixed point is x = -1
 leg consumes Archimedean smallness of 2^A 3^{-K} - 1 on the D > 0
 side.
 
-**First test.** Write the exact quantifier gap between Levin's
-strongest theorem (Theorem 1.1, p. 494, fixed f and g) and the
-staircase-sum statement
-needed here; then prove the bounded-K / moving-A sub-case. The
-first leg is a memo, not a computation; the full program is
-months-scale theory.
+**Source comparison and next test.** The
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/parse_collapse/source_comparison|quantifier-gap memo]]
+gives the fixed-K specialization of Levin's Theorem 1.1 (claims checked),
+including the origin and coprimality hypotheses and its unclassified
+exceptional union. It supplies no uniform result for growing K or effective
+threshold. The same account proves an elementary effective K = 2 bound:
+for n = |A-2b| > 0, gcd(2^b+3,2^A-9) < 6^{floor(sqrt(2n))}; on A = 2b
+the gcd is exactly 2^b+3. Its mechanism is a second independent
+multiplicative relation modulo the gcd. The next discriminating test is
+whether the K = 3 carry and conductor force an analogous small
+multiplicative group outside explicit exceptional exponent planes. No such
+relation or unbounded-rank theorem is supplied by the literal parse.
+To advance link 7, this test must expose a relation modulo the whole word's
+gcd with nonzero determinant bounded by C A^{2-delta}, for effective C and
+delta > 0 independent of the number of runs, and a controlled exceptional
+class. The elementary group bound would then give a sublinear logarithmic
+gcd bound. A result confined to three-letter subwords does not provide
+this interface, since their carries need not share the whole word's gcd.

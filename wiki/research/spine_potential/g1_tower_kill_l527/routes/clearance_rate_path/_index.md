@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T15:15:00Z
-updated: 2026-10-07T20:34:57Z
+updated: 2026-10-22T02:27:14Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/clearance_rate_path
@@ -282,12 +282,21 @@ this kill as its first gap in chain order is accurate.
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/_index|reset-toll
    ceiling]], machine-checked; carried here from L529's reassessment).
    The adaptive-coset anti-correlation on the `g ≡ 1` face survives as
-   the other first step. Sharpest local form of the remaining gap: at
-   fixed `(d, g)` the landing depth is exactly geometric over the
-   admissible coset class (`P(d' ≥ k) = 2^{−(k−1)}`, measured to four
-   decimals), while H1 demands `d_{i+1} ≥ k` eventually always at pd
-   anchors — the equidistribution gap, where injections (3) and (4) act;
-   and the divergent side must EXIT the near-critical gap-1
+   the other first step. At fixed `(d, g)`, uniform counting in the
+   admissible residue class gives the exact geometric landing law
+   `P(d' ≥ k) = 2^{−(k−1)}`. Suffix-pd and first-exit selection need
+   not preserve this law. H1 requires `Q_r` to tend to infinity along
+   pd anchors; its maximizing witness can be a later anchor, beyond
+   the immediate next one. It supplies no immediate-landing-depth
+   tending condition. The
+   [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/moving_threshold_recurrence/_index|gap-one recurrence screen]]
+   proves the exact null and exhibits the forward-separation word
+   and a finite later-anchor conditioning bias. Its true upper count
+   of short low-bank returns gives neither lower return supply nor
+   an injection-payment bound, and does not use TENDING. The missing
+   link remains a pd-history-conditioned moving-threshold recurrence
+   or payment law in the injection currencies. The divergent side
+   must EXIT the near-critical gap-1
    non-increasing-bank regime infinitely often (L579(iv) applied to the
    witness mechanism), so the law may target the exit price alone.
    Instrument ledger (the gap's candidate instruments, updated at each

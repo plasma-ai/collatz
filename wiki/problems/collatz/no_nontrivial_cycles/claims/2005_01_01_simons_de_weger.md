@@ -13,12 +13,13 @@ claim: proved
 scope: partial
 evidence:
 - refereed
+published: 2005
 submitted: null
 links:
 - url: https://doi.org/10.4064/aa117-1-3
   kind: paper
 created: 2026-10-07T05:07:09Z
-updated: 2026-10-07T19:46:50Z
+updated: 2026-10-17T21:47:30Z
 ---
 
 ***

@@ -60,7 +60,7 @@ status: proved
 tier: 0
 depends_on: [L2, L3, L5, L116, L183]
 created: 2026-07-23T16:50:00Z
-updated: 2026-10-07T20:09:14Z
+updated: 2026-10-22T05:59:49Z
 ---
 
 # theory/g0_cycles/L136_q7_ladder_anatomy
@@ -80,8 +80,8 @@ band, the Lemma-22 mechanism against Stern--Brocot, the m = 92
 stall replay, witness checks W1-W3 with the m = 91 negative
 control, the Part D transfer leg, four coverage tails certified
 minimal, the F' boundary M_1 = 18823 two-sided, and mutation
-falsifiability. Certified interval arithmetic, no floats; ~3 s
-(--full ~7 s).
+falsifiability. Certified interval arithmetic, no floats; ~7 s
+(--quick ~2 s).
 
 ***
 
@@ -178,8 +178,9 @@ mechanism against Stern--Brocot, the m = 92 stall replay and ratio
 pins, W1-W3 for both witnesses with the m = 91 negative control, the
 Part D transfer leg, the four coverage tails certified minimal, the
 F' boundary M_1 = 18823 certified two-sided, and mutation
-falsifiability of the harness. Default run ~3 s; `--full` adds the
-stall sweep to m = 200 and the F' floor samples (~7 s).
+falsifiability of the harness. The default run, ~7 s, includes the
+stall sweep to m = 200 and the F' floor samples; `--quick` omits
+them (~2 s).
 
 **Dependency roles.**
 [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2 supplies the

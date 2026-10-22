@@ -12,7 +12,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-09-12T04:28:47Z
-updated: 2026-10-07T20:29:18Z
+updated: 2026-10-18T10:04:43Z
 ---
 
 # Symbolic finite-prefix certificates for the retained slices
@@ -510,11 +510,11 @@ and provides the actual default replay for every retained comparison.
 
 | Contribution | Retained result | Scope and standing |
 | --- | --- | --- |
-| [[theory/g0_cycles/L721_clipped_fixed_word_partitions/_index|Fixed-word clipping and lower witnesses]] | Simultaneous object/letter minima at h50, h54 and h55; h55 depth/exponent and singleton bounds | Author tier 0; fixed PINCH/DIP/BUDGET grammar, no singleton or encoded-size optimum |
-| [[theory/g0_cycles/L722_clipped_terminal_tail_partitions/_index|Terminal-tail clipping]] | h50 minimum 96 objects and 4516 valuation parameters | Author tier 0; separate grammar, no retained h54/h55 tail construction |
-| [[theory/g0_cycles/L720_finite_depth_three_corner_band/_index|Finite depth-three band construction]] | 501465628781 of 537027836109 first-order r=20 candidates fire | Author tier 0; uniform finite H, 35562207328 nonfiring, no whole-band closure |
-| [[theory/g0_cycles/L723_conditional_alpha_survival_bound/_index|Conditional moment bound]] | Exponential upper bound on alpha-test survival | Author tier 0; geometric-law premise only, no finite-coverage or exact-exponent implication |
-| [[theory/g0_cycles/L724_phase_threshold_coverage_obstructions/_index|Direct phase obstructions]] | Persistent rational alpha phase and a positive-Haar H failure cylinder | Author tier 0; no L620 premise or finite integer survivor inferred |
+| [[theory/g0_cycles/L721_clipped_fixed_word_partitions/_index\|Fixed-word clipping and lower witnesses]] | Simultaneous object/letter minima at h50, h54 and h55; h55 depth/exponent and singleton bounds | Author tier 0; fixed PINCH/DIP/BUDGET grammar, no singleton or encoded-size optimum |
+| [[theory/g0_cycles/L722_clipped_terminal_tail_partitions/_index\|Terminal-tail clipping]] | h50 minimum 96 objects and 4516 valuation parameters | Author tier 0; separate grammar, no retained h54/h55 tail construction |
+| [[theory/g0_cycles/L720_finite_depth_three_corner_band/_index\|Finite depth-three band construction]] | 501465628781 of 537027836109 first-order r=20 candidates fire | Author tier 0; uniform finite H, 35562207328 nonfiring, no whole-band closure |
+| [[theory/g0_cycles/L723_conditional_alpha_survival_bound/_index\|Conditional moment bound]] | Exponential upper bound on alpha-test survival | Author tier 0; geometric-law premise only, no finite-coverage or exact-exponent implication |
+| [[theory/g0_cycles/L724_phase_threshold_coverage_obstructions/_index\|Direct phase obstructions]] | Persistent rational alpha phase and a positive-Haar H failure cylinder | Author tier 0; no L620 premise or finite integer survivor inferred |
 
 The [[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/_index|2^60 door still requires complete coverage and the exact reported-gap inputs]].
 The [[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/_index|full-window route still requires a finite exclusion of every occupied candidate]].

@@ -12,19 +12,9 @@ desc: |
   S-unit premise and 92.8/76.0 split are repaired as unsupported.
 tags: []
 sources: []
-statement: |
-  Extend the area-1 shell theorem to the metric area-2 shell at
-  convergent levels. Two +-1 height defects at distinct seams of a
-  rotation of s_j collapse, by the D_{j-1} (or, at a_j = 1, the
-  D_{j-2}) unit multiplication and the Wronskian ladder, to a
-  THREE-monomial integer (five signed 2-3-monomials with the unit
-  conductor expanded; a moving quotient if written as an equality)
-  whose non-divisibility by D_j must be certified uniformly in j.
-  The magnitude-2 single-defect component of the metric shell is a
-  separately named leg with its own collapse, not a sub-case.
 status: open
 created: 2026-07-23T18:20:00Z
-updated: 2026-10-07T22:29:55Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/two_defect_frontier
@@ -61,6 +51,16 @@ recorded reopen condition — "only if the audit of L576's dossier
 refutes a load-bearing leg" — was MET by the old dossier's
 refutation; the superseded poses reopened where the repair needed
 them, and the repair consumed none of them.**
+
+**Target.** Extend the area-1 shell theorem to the metric area-2 shell at
+convergent levels. Two +-1 height defects at distinct seams of a
+rotation of s_j collapse, by the D_{j-1} (or, at a_j = 1, the
+D_{j-2}) unit multiplication and the Wronskian ladder, to a
+THREE-monomial integer (five signed 2-3-monomials with the unit
+conductor expanded; a moving quotient if written as an equality)
+whose non-divisibility by D_j must be certified uniformly in j.
+The magnitude-2 single-defect component of the metric shell is a
+separately named leg with its own collapse, not a sub-case.
 
 **The object, exactly.** The area-1 proof kills each defect's reduced
 integer by size or by a single valuation pin. With two distinct unit

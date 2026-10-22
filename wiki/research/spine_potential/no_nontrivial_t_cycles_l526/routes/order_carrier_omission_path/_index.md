@@ -13,12 +13,30 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T13:25:00Z
-updated: 2026-10-07T22:36:59Z
+updated: 2026-10-21T08:27:13Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/_index|..]]
+
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/ideal_relation/_index|ideal_relation/]]: An open attempt to extract a short binomial from the complete carrier.
+Moment, cofactor, trace and polynomial tests expose degree, transfer
+and height costs. Coordinate saturation kills only zero values.
+Integral grids retain their conductor charge. Ramified substitutions
+lose multiplicity; two ordered cuts repair it but retain the full
+norm and height costs. The quantitative supplier remains open.
+
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/integral_lattice/_index|integral_lattice/]]: The positive-cell cycle matrix has a positive inverse and retains the
+original denominator. Integer firing gives an exact energy decrease,
+but superstability fails even for distinct odd subsolutions above
+every cutoff. A fixed determinant margin has an explicit arithmetic
+consumer; its extraction from exact unit carries remains open.
+
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/torsion_carrier/_index|torsion_carrier/]]: An exact finite free algebra for every exponent cell, including
+gcd(K,A)>1. Its two-term element has norm -Delta, and the ideal
+generated with the word element has index gcd(Delta,rho).
+The algebra has rank K; no arithmetic bound follows yet.
 
 ***
 

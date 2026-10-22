@@ -1,20 +1,21 @@
 ---
 name: research/g2_divergence/b2/tao_consumption_map_l434/leads/wegner_offset_transfer
 desc: |-
-  Open lead (literature): a reported constant-offset counterpart of
-  the [IMPORT-CS] beta != 1 transfer -- Wegner (arXiv:2101.08060,
-  not held) is reported to relate the Syracuse-iterate distributions
-  of 3x+k across all k coprime to 6 and to show the oscillation
-  quantity Tao's mechanism consumes is k-independent, so the decay
-  piece of the proof holds for all such 3x+k: the transfer at
-  integer beta. Constant offsets only; for [GAP-J2b]'s offset words
-  an unrecorded targeted search reported nothing. Tier-0 context.
+  Open lead (literature): a constant-offset counterpart of the
+  [IMPORT-CS] beta != 1 transfer -- Wegner (arXiv:2101.08060,
+  carded) relates the mod 3^n Syracuse-iterate distributions of 3x+k
+  for all k prime to 6 exactly, P_{k,n}(x) = P_{1,n}(k^{-1}x), so
+  Tao's oscillation Osc_{m,n} is k-independent; the relation is
+  distribution-level only, and its integer-beta Fourier form follows
+  but is not printed. Constant offsets only; for [GAP-J2b]'s
+  offset words an unrecorded targeted search reported nothing.
+  Tier-0 context.
 tags: []
 sources: []
-research_state: blocked
+research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:30:54Z
+updated: 2026-10-19T01:04:30Z
 ---
 
 # research/g2_divergence/b2/tao_consumption_map_l434/leads/wegner_offset_transfer
@@ -24,14 +25,17 @@ updated: 2026-10-07T22:30:54Z
 ***
 
 **Status: open.** A literature lead: the beta != 1 transfer that
-the [IMPORT-CS] door keeps open is reported for every constant
-integer offset at once -- a preprint generalizing Tao's mechanism to
-3x+k is reported to perform the decay-piece transfer at integer
-beta. Wegner's preprint is not held, so what is said of it below is
-an unchecked summary. Literature is tier-0 context throughout;
-nothing below asserts standing, and the transfer remains open until
-the door itself records how the class import supplies its beta
-clause.
+the [IMPORT-CS] door keeps open has a printed counterpart for every
+constant integer offset at once -- a preprint generalizing Tao's
+mechanism to 3x+k relates the 3x+k distributions to the 3x+1 ones by
+an exact relabeling, from which the Fourier form at integer beta
+follows by a substitution the print does not state. Wegner's preprint is
+carded at
+[[../library/wegner_2021_collatz_problem_generalized_3x_k/_index|Wegner
+(2021)]], its claims checked against the print and its proofs not
+verified. Literature is tier-0 context throughout; nothing below
+asserts standing, and the transfer remains open until the door itself
+records how the class import supplies its beta clause.
 
 **The observation.** The
 [[research/g2_divergence/b2/tao_consumption_map_l434/doors/character_sum_import/_index|character_sum_import
@@ -40,32 +44,42 @@ beta-scaling identity is exact, but how it supplies the chosen beta
 clause must be recorded before the import is claimed; its former
 rider, that xi <-> beta xi preserve 3-adic digit-block complexity up
 to O(1), is not a hypothesis of the pinned Proposition 1.17]]. The
-reported counterpart is Franz Wegner, "The Collatz problem
-generalized to 3x+k", arXiv:2101.08060 (2021): Wegner is reported
-to obtain a simple relation between the Syracuse-iterate probability
-distributions across all k coprime to 6 and to show the oscillation
-quantity Tao's mechanism consumes does not depend on k, so that
-piece of the proof of Tao's almost-bounded-values theorem -- T.
-Tao, "Almost all orbits of the Collatz map attain almost bounded
-values", Forum of Mathematics, Pi 10 (2022), e12 (arXiv:1909.03562;
+printed counterpart is Franz Wegner, "The Collatz problem
+generalized to 3x+k", arXiv:2101.08060 (2021): for every k prime to
+6, of either sign, every n >= 1 and every x mod 3^n, the mod 3^n law
+P_{k,n} of the 3x+k Syracuse iterates satisfies
+P_{k,n}(x) = P_{1,n}(k^{-1}x), with k^{-1} the inverse of k mod 3^n
+(display (37), page 11), and Tao's oscillation Osc_{m,n}, the
+quantity of his Proposition 1.14, does not depend on k (displays
+(47)-(48), page 13), so that piece of the proof of Tao's
+almost-bounded-values theorem -- T. Tao, "Almost all orbits of the
+Collatz map attain almost bounded values", Forum of Mathematics, Pi
+10 (2022), e12 (arXiv:1909.03562;
 [[../library/tao_2019_almost_all_orbits/_index|the library card
 records Tao's arXiv:1909.03562v7, not the
-publisher edition; Wegner's preprint is not held]]) -- holds for all
-such 3x+k. Wegner transfers the oscillation/decay piece of the proof,
-not the full theorem. That would be a stated transfer of the decay
-statement across constant offsets, which is the beta != 1 transfer at
-integer beta: the claim page's exact scaling identity
+publisher edition]]) -- holds for all such 3x+k. Wegner transfers the
+oscillation piece of the proof, not the full theorem. The relation is
+exact but holds at distribution level only: the print states no
+character-sum form, no frequency set and no decay rate of its own,
+and its "decay property" (page 2) is Tao's bound on Osc_{m,n}, not
+the character decay of Tao's Proposition 1.17, which Tao's Remark
+1.18 relates to it. The beta != 1 transfer at integer beta must
+therefore be derived: the substitution y = k^{-1}x in (37) gives the
+Fourier form, the transform of the 3x+k law at xi equal to the 3x+1
+transform at k xi, which is the claim page's exact scaling identity
 |E e_{3^m}(xi F_m^beta)| = |E e_{3^m}((beta xi) F_m^1)|
-([_proof.md](../../../../../../theory/g2_divergence/b2/L434_tao_consumption_map/_proof.md), the T4 [IMPORT-CS] row) carries the
-coefficients across the offsets, and Wegner's reported k-independence
-would be the statement that the decay survives the crossing -- the
-survival the door's beta clause needs. This route is independent
+([_proof.md](../../../../../../theory/g2_divergence/b2/L434_tao_consumption_map/_proof.md), the T4 [IMPORT-CS] row) at beta = k,
+carrying the coefficients across the offsets. Wegner's
+k-independence is a printed statement that the oscillation survives
+the crossing; that the character decay survives it -- the survival
+the door's beta clause needs -- is the derivation's to record. This
+route is independent
 of [[research/g2_divergence/b2/tao_consumption_map_l434/leads/headline_decay_pin/_index|the
 sibling headline decay pin, which records that Tao's own Proposition
 1.17 carries no digit-block hypothesis and keeps a conditional
 transfer to every unit beta, pending the class identification]]:
-narrower in scope (integer beta only) but a transfer stated as such,
-and it carries a boundary fact the sibling does not.
+narrower in scope (integer beta only) but stated in print for the
+oscillation, and it carries a boundary fact the sibling does not.
 
 **The boundary fact.** Wegner's relation covers constant offsets
 only. For
@@ -95,21 +109,22 @@ the divergence face]].
 
 **What it rests on.** The door's beta clause as recorded; the claim
 page's proved beta-scaling identity and the T4 inventory row naming
-[IMPORT-CS] ([_proof.md](../../../../../../theory/g2_divergence/b2/L434_tao_consumption_map/_proof.md)); the Wegner citation in
-prose above, tier-0 literature context cited in full and consumed
-by nothing in-tree; the Tao arXiv v7 as the text whose
-mechanism Wegner generalizes.
+[IMPORT-CS] ([_proof.md](../../../../../../theory/g2_divergence/b2/L434_tao_consumption_map/_proof.md)); Wegner's relation (37) and
+oscillation statement as its card records them, tier-0 literature
+context consumed by nothing in-tree; the Tao arXiv v7 as the text
+whose mechanism Wegner generalizes.
 
-**What would upgrade it.** Pin Wegner's distribution relation at
-quantifier grade against the door's pin mandate -- which
-frequencies, which decay rate, uniformity in the rotation. If Wegner's
-relation is distribution-level only, derive the decay transfer it
-implies for integer beta and file that derivation on the door as its
-beta clause at integer beta. Either way, repeat the [GAP-J2b] search
-with a retained record and file its no-print verdict on the
-compliance claim's door, giving that gap its boundary:
-constant offsets covered in print, offset words covered nowhere the
-search reached.
+**What would upgrade it.** Wegner's distribution relation is pinned
+at quantifier grade on its card against the door's pin mandate: it
+holds exactly for every k prime to 6 of either sign, every n >= 1
+and every x in Z/3^nZ, uniformly in k, with no frequency set and no
+decay rate of its own. Since the relation is distribution-level only,
+derive the decay transfer it implies for integer beta and file that
+derivation on the door as its beta clause at integer beta. Then
+repeat the [GAP-J2b] search with a retained record and file its
+no-print verdict on the compliance claim's door, giving that gap its
+boundary: constant offsets covered in print, offset words covered
+nowhere the search reached.
 
 **Fence.** Navigation and possibility only: literature is tier-0
 context, never verification; nothing here moves standing, asserts a

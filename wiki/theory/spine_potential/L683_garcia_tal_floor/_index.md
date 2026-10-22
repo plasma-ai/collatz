@@ -27,8 +27,9 @@ statement: |
 status: proved
 tier: 0
 lean: Collatz.L683.claim
+depends_on: []
 created: 2026-07-30T08:29:27Z
-updated: 2026-10-07T21:45:18Z
+updated: 2026-10-19T07:42:38Z
 ---
 
 # theory/spine_potential/L683_garcia_tal_floor
@@ -120,6 +121,14 @@ card of its own and is recorded on the research side
   L325(e) — the CARRY-face consequences that need no L393 clause.
 - The import record's own consumers section carries the assembly-level
   reading (L529) and the open uniformity question.
+
+## Roadmap
+
+- [ ] **Tier-2 gate:** a graded fresh-context fidelity review of the
+  current statement, a non-author clean gate and an asserting grade or
+  decision; the kernel triple (`Collatz.L683.claim`) and the ungraded
+  non-author fidelity audit (fidelity-confirmed;
+  `evidence/verify/fidelity_report.md`) are retained.
 
 ## Research
 

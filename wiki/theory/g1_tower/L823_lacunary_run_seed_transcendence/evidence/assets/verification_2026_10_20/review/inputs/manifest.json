@@ -1,0 +1,329 @@
+{
+  "subject": "L823 whole statement and all consequences, then L821 whole primitive-matrix application with every stated matrix case, finite prefixes, literal seed, TIF*/DIV*/TENDING and outside-every-tail 7B/11B consequence.",
+  "examined": "2026-10-20",
+  "files": [
+    {
+      "path": "mathematics/l823_statement.md",
+      "access": "read",
+      "source": "wiki/theory/g1_tower/L823_lacunary_run_seed_transcendence/_index.md",
+      "selection": "Complete statement field; other frontmatter and card sections omitted.",
+      "dependency_role": "Whole-statement batch subject, including all quantified cases and finite-prefix assertions."
+    },
+    {
+      "path": "mathematics/l823_consequences.md",
+      "access": "read",
+      "source": "wiki/theory/g1_tower/L823_lacunary_run_seed_transcendence/_index.md",
+      "selection": "Complete mathematical Significance section, with source-review wording cut.",
+      "dependency_role": "Auditable consequence and scope sentences of the batch subject."
+    },
+    {
+      "path": "mathematics/l821_statement.md",
+      "access": "read",
+      "source": "wiki/theory/g1_tower/L821_primitive_matrix_seed_transcendence/_index.md",
+      "selection": "Complete statement field; other frontmatter and card sections omitted.",
+      "dependency_role": "Whole-statement batch subject, including all quantified cases and finite-prefix assertions."
+    },
+    {
+      "path": "mathematics/l821_consequences.md",
+      "access": "read",
+      "source": "wiki/theory/g1_tower/L821_primitive_matrix_seed_transcendence/_index.md",
+      "selection": "Complete mathematical Significance section, with source-review wording cut.",
+      "dependency_role": "Auditable consequence and scope sentences of the batch subject."
+    },
+    {
+      "path": "mathematics/l823_proof.md",
+      "access": "read",
+      "source": "wiki/theory/g1_tower/L823_lacunary_run_seed_transcendence/_proof.md",
+      "selection": "Complete mathematical proof \u00a7\u00a71\u20135; frontmatter, title and author/source-standing introductory paragraph omitted.",
+      "dependency_role": "Whole proof of L823, including bounded-gap paired dyadic and cascade consequences."
+    },
+    {
+      "path": "mathematics/l821_proof.md",
+      "access": "read",
+      "source": "wiki/theory/g1_tower/L821_primitive_matrix_seed_transcendence/_proof.md",
+      "selection": "Complete Perron-to-L823 deduction and finite-prefix cases; final standing/alternative-argument paragraph omitted.",
+      "dependency_role": "Whole proof of L821; batch-internal reliance on L823."
+    },
+    {
+      "path": "mathematics/matrix_application_support.md",
+      "access": "read",
+      "source": "wiki/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_matrix_transcendence.md",
+      "selection": "Statement/scope paragraphs beginning All constants; complete \u00a7\u00a71\u20133; \u00a76 with the novelty phrase in its heading and only the isolated clause ', and (7) remains nonzero' uniformly cut. That clause refers to equation (7) in excluded \u00a75, an unconsumed alternative proof. The signed-difference, bounded-gap and value-dependence controls remain. Conditional arithmetic premise and \u00a7\u00a74\u20135 are not consumed by L821.",
+      "dependency_role": "Full literal seed, coordinate convention, finite-prefix and all matrix controls, including 7B/11B DIV*/TENDING/outside-every-tail membership proof; supporting arguments under examination, not assumptions."
+    },
+    {
+      "path": "support/l822_statement.md",
+      "access": "read",
+      "source": "wiki/theory/g1_tower/L822_cascade_tower_seed_irrationality/_index.md",
+      "selection": "Complete statement field.",
+      "dependency_role": "Exact cascade word definition. L822's irrationality assertion is not assumed by this batch."
+    },
+    {
+      "path": "support/l822_block_geometry.md",
+      "access": "read",
+      "source": "wiki/theory/g1_tower/L822_cascade_tower_seed_irrationality/_proof.md",
+      "selection": "Complete \u00a7\u00a71\u20132; every step in the consumed literal block calculation.",
+      "dependency_role": "Supporting derivation for L823 \u00a75, to rederive within this examination; no L822 acceptance imported."
+    },
+    {
+      "path": "context/l601_definitions.md",
+      "access": "read",
+      "source": "wiki/theory/g1_tower/L601_tape_infinitude_form/_index.md",
+      "selection": "Vocabulary in full; literal TIF* display; implication-form WordH1 convention through eventual-absence vacuity. Wider proposition, equivalence, standing and roadmap excluded.",
+      "dependency_role": "Definition-only seed/DIV*/TIF*/TENDING interface; wider L601 theorems are not assumed."
+    },
+    {
+      "path": "context/l765_cone_definition.md",
+      "access": "read",
+      "source": "wiki/theory/g1_tower/L765_perron_schedule_seed_transcendence/_index.md",
+      "selection": "Statement prefix defining the recurrence, six positive streams and literal word, stopping before its conclusions.",
+      "dependency_role": "Comparison target only for outside-every-tail claim; no L765 theorem or value independence assumed."
+    },
+    {
+      "path": "context/l577_statement.md",
+      "access": "read",
+      "source": "wiki/theory/g1_tower/L577_anchor_clearance_reduction/_index.md",
+      "selection": "Complete statement field.",
+      "dependency_role": "Comparison/definition interface for TENDING and anchor clearance; its realized-orbit theorem is not applied to an unrealized word."
+    },
+    {
+      "path": "context/dependency_rows.md",
+      "access": "read",
+      "source": "wiki/standing.md; wiki/lemmas.md",
+      "selection": "Exact frozen rows for L577, L601, L765 and L822 only. No batch subject standing is supplied.",
+      "dependency_role": "Frozen external interface standing, not a verdict or prospective acceptance. A narrow live check is separately required."
+    },
+    {
+      "path": "sources/cz2002_exact_unit_statement.md",
+      "access": "read",
+      "source": "library/corvaja_zannier_2002_subspace_applications/theorem_4.md",
+      "selection": "Complete Statement used section; source-proof summary and standing omitted.",
+      "dependency_role": "Actual exact-unit specialization invoked by L823; its fidelity is part of the source interface examination."
+    },
+    {
+      "path": "evidence/perron/description.md",
+      "access": "read",
+      "source": "wiki/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/evidence/_index.md",
+      "selection": "Mathematical evidence description; generated navigation and unconsumed other-subject evidence link omitted.",
+      "dependency_role": "Finite coverage, rerun instructions and limitations are auditable."
+    },
+    {
+      "path": "evidence/perron/main.py",
+      "access": "read-and-execute",
+      "source": "wiki/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/evidence/main.py",
+      "selection": "Complete frozen bytes.",
+      "dependency_role": "Finite evidence under examination; no infinite proof or source theorem is certified."
+    },
+    {
+      "path": "evidence/perron/perron_witness_probe.py",
+      "access": "read-and-execute",
+      "source": "wiki/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/evidence/perron_witness_probe.py",
+      "selection": "Complete frozen bytes.",
+      "dependency_role": "Finite evidence under examination; no infinite proof or source theorem is certified."
+    },
+    {
+      "path": "evidence/cascade/description.md",
+      "access": "read",
+      "source": "wiki/theory/g1_tower/L822_cascade_tower_seed_irrationality/evidence/_index.md",
+      "selection": "Mathematical evidence description; generated navigation and unconsumed other-subject evidence link omitted.",
+      "dependency_role": "Finite coverage, rerun instructions and limitations are auditable."
+    },
+    {
+      "path": "evidence/cascade/main.py",
+      "access": "read-and-execute",
+      "source": "wiki/theory/g1_tower/L822_cascade_tower_seed_irrationality/evidence/main.py",
+      "selection": "Complete frozen bytes.",
+      "dependency_role": "Finite evidence under examination; no infinite proof or source theorem is certified."
+    },
+    {
+      "path": "runtime/tools/__init__.py",
+      "access": "runtime-only",
+      "source": "tools/__init__.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/cli/__init__.py",
+      "access": "runtime-only",
+      "source": "tools/cli/__init__.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/cli/cmd/__init__.py",
+      "access": "runtime-only",
+      "source": "tools/cli/cmd/__init__.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/cli/cmd/tools.py",
+      "access": "runtime-only",
+      "source": "tools/cli/cmd/tools.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/cli/main.py",
+      "access": "runtime-only",
+      "source": "tools/cli/main.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/cli/utils.py",
+      "access": "runtime-only",
+      "source": "tools/cli/utils.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/constants.py",
+      "access": "runtime-only",
+      "source": "tools/constants.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/core/__init__.py",
+      "access": "runtime-only",
+      "source": "tools/core/__init__.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/core/audits.py",
+      "access": "runtime-only",
+      "source": "tools/core/audits.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/core/display_extinction.py",
+      "access": "runtime-only",
+      "source": "tools/core/display_extinction.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/core/dyadic.py",
+      "access": "runtime-only",
+      "source": "tools/core/dyadic.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/core/evidence.py",
+      "access": "runtime-only",
+      "source": "tools/core/evidence.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/core/exactlog.py",
+      "access": "runtime-only",
+      "source": "tools/core/exactlog.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/core/files.py",
+      "access": "runtime-only",
+      "source": "tools/core/files.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/core/gate.py",
+      "access": "runtime-only",
+      "source": "tools/core/gate.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/core/harness.py",
+      "access": "runtime-only",
+      "source": "tools/core/harness.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/core/hooks.py",
+      "access": "runtime-only",
+      "source": "tools/core/hooks.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/core/ledger.py",
+      "access": "runtime-only",
+      "source": "tools/core/ledger.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/core/maps.py",
+      "access": "runtime-only",
+      "source": "tools/core/maps.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/core/orbits.py",
+      "access": "runtime-only",
+      "source": "tools/core/orbits.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/core/problem_claims.py",
+      "access": "runtime-only",
+      "source": "tools/core/problem_claims.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/core/reflint.py",
+      "access": "runtime-only",
+      "source": "tools/core/reflint.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/core/screen.py",
+      "access": "runtime-only",
+      "source": "tools/core/screen.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/core/words.py",
+      "access": "runtime-only",
+      "source": "tools/core/words.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "runtime/tools/typing.py",
+      "access": "runtime-only",
+      "source": "tools/typing.py",
+      "selection": "Complete frozen repository module.",
+      "dependency_role": "Repository runtime import closure; execute/import only, no source reading."
+    },
+    {
+      "path": "environment/pyproject.toml",
+      "access": "environment-only",
+      "source": "pyproject.toml",
+      "selection": "Complete frozen environment bytes; .txt is a lossless node-record transport mapping for uv.lock.",
+      "dependency_role": "Identify installed environment only; no install or synchronization."
+    },
+    {
+      "path": "environment/uv.lock.txt",
+      "access": "environment-only",
+      "source": "uv.lock",
+      "selection": "Complete frozen environment bytes; .txt is a lossless node-record transport mapping for uv.lock.",
+      "dependency_role": "Identify installed environment only; no install or synchronization."
+    }
+  ],
+  "omitted": "Administrative launchers, identities and operating records remain private. Licensed primary text and images are not redistributed. The review's source-interface account identifies the published theorem and read regions."
+}

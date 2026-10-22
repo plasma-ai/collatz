@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-21T02:25:41Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads
@@ -322,14 +322,10 @@ produce an inequivalent root FROM a closure stratum without
 factor-equivalent information; no positive toy closure exists to
 calibrate such a map.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/shmerkin_flattening_ceiling/_index|shmerkin_flattening_ceiling/]]: Open lead, not yet probed: the ×2×3 field's one borrowable
-finitary engine — Shmerkin/Hochman inverse-theorem flattening —
-typed via the spectrum's top-peel recursion as the phase-blind
-CEILING HALF only: an explicit-constant one-scale L^q
-window-multiplicity ceiling, with the published theorems'
-ineffective exact-dimension input replaced by the spectrum's
-perfect integer separation and exact binomial census. Three
-pre-registered kills; the phase half stays the route's surface.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/shmerkin_flattening_ceiling/_index|shmerkin_flattening_ceiling/]]: Open lead through balanced conditional convolution: the literal
+top-peel convolution is refuted by {1,2,4}, and the specified folded
+source cover stops at its norm-flat root. The conditional product is
+exact; a useful joint estimate retaining the closing phase remains open.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/signed_schreier_geometry/_index|signed_schreier_geometry/]]: Open lead: Kohl's three-involution Collatz group turns reaching one
 into transitivity, and the section map s bijects its orbits on Z

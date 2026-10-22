@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:29:42Z
-updated: 2026-10-08T14:06:59Z
+updated: 2026-10-19T19:45:15Z
 ---
 
 # docs
@@ -64,17 +64,18 @@ views, evidence hygiene, formatting conventions, and the update/lint cycle.
 Complements anatomy.md (the law); this page is the tooling how-to, with the
 Collatz-specific rules in their own section.
 
-[[research|research]]: Develop editable arguments, preserve useful partial work
-and obstructions, connect research to precise targets, source results, and
-evidence, and state the lead page format, with the Collatz-specific target
-identifiers, status words, and generated views in their own section.
+[[research|research]]: Advance each target along an editable proof sketch,
+attempt boldly where known methods stall, keep the partial results and
+obstructions met on the way, connect research to precise targets, source
+results, and evidence, and state the lead page format, with the Collatz-specific
+target identifiers, status words, and generated views in their own section.
 
 [[tools|tools]]: The shared Python layer: the evidence harness, the ledger
-generator and gate battery contracts, how evidence code builds on them, and the
-boundary between structural validation and mathematical verification, with the
-Collatz-specific library (maps, orbit calculus, exact arithmetic) and the
-reference linter, display gate, merge screen, and hook installer contracts in
-their own section.
+generator, gate battery, evidence command, and one-off lead and license audit
+contracts, how evidence code builds on them, and the boundary between structural
+validation and mathematical verification, with the Collatz-specific library
+(maps, orbit calculus, exact arithmetic) and the reference linter, display gate,
+problem claims, merge screen, and hook installer contracts in their own section.
 
 [[verification|verification]]: Selective independent review of pivotal
 uncertainty, focused assessments, and whole-statement verification: exact

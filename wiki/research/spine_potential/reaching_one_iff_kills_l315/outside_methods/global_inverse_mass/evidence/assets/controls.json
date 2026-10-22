@@ -1,0 +1,18 @@
+{
+  "source_limit": 64,
+  "maximum_steps": 10000,
+  "green_forcing": 3,
+  "periodic_labels": [1, 2],
+  "green_state_count": 141,
+  "transient_state_count": 139,
+  "certificate": {
+    "source": 27,
+    "time": 64,
+    "target": 20,
+    "smaller_ancestors": [7, 9, 11, 13, 14, 15, 17, 18, 19, 20, 22, 23, 25, 26],
+    "inverse_cutoffs": [0, 1, 32, 63]
+  },
+  "no_smaller_source": 3,
+  "no_smaller_stem": [3, 5, 8, 4],
+  "harmonic_maximum": 256
+}

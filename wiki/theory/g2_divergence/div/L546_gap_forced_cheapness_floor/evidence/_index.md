@@ -2,7 +2,7 @@
 name: theory/g2_divergence/div/L546_gap_forced_cheapness_floor/evidence
 desc: |
   Fresh exact checks for L546: exhaustive returned down-windows
-  through level 17 (--full: through level 23), the transfer and
+  through level 23 (--quick: through level 17), the transfer and
   carry-capacity bounds, the master inequality, the gap floor and
   cheapness contrapositive, exact coefficient certificates, the
   excess identity with its run-mass criterion and geometric/dip
@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-22T06:01:19Z
 ---
 
 # theory/g2_divergence/div/L546_gap_forced_cheapness_floor/evidence
@@ -39,11 +39,12 @@ python evidence/main.py
 python evidence/main.py --full
 ```
 
-`--quick` truncates the census at level 14; `--full` extends it through
-level 23 (1,134,923 windows: antecedent emptiness, the global excess
-maximum, and the fences' total count; no per-window clause checks there).
-The default run finishes in seconds; `--full` in a few minutes on one
-worker.  The \(D\ge2\) antecedent has no member anywhere in the censused
+The default run extends the census through level 23 (1,134,923 windows:
+antecedent emptiness, the global excess maximum, and the fences' total count;
+no per-window clause checks past level 17); `--quick` stops at level 17
+without that deep scan. The default run finishes in a few minutes on one
+worker; `--quick` in seconds; `--full` is accepted and runs the default. The
+\(D\ge2\) antecedent has no member anywhere in the censused
 range, and the leg prints that count explicitly: the conditional clauses
 are exercised by their unconditional parts only, exactly as the claim's
 fences disclose.  Exit 0 means every stated finite check passes; it is not

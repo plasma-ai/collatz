@@ -2,11 +2,15 @@
 """Complete bounded L369 evidence, with no 2^58 or 2^60 candidate scan.
 
 Default: compile C/GMP; freshly scan and separately check all 332 + 581,384
-candidates at heights 2^50 and 2^54; run the supplied reference main.py --full;
+candidates at heights 2^50 and 2^54; run the supplied reference main.py;
 compare exact candidate streams; exercise planted faults and cap refusal.
 --quick: the same operations for the COMPLETE 2^50 case only (332 candidates).
 --replay: replay retained assets for both cases (only 2^50 with --quick), plus
 checker fault controls; no compiler, scanner discovery, or reference kill run.
+
+Dependencies: the repository's Python environment; for the default and
+--quick runs, also a C compiler (cc, or the command in $CC) and GMP, which
+pkg-config locates. --replay needs neither.
 
 Expected cost: seconds for --quick, a few minutes for default or full replay.
 All computations use one core at a time. Timings are diagnostics; acceptance
@@ -237,8 +241,8 @@ def main():
                               execution.output / 'rejected.json'], allowed=(2,))
             harness.check('scanner refuses malformed inputs and excessive census before scanning', True)
             reference_command = [sys.executable, '-B', PRODUCT.parent / 'main.py']
-            if not args.quick:
-                reference_command.append('--full')
+            if args.quick:
+                reference_command.append('--quick')
             result, reference_event = execution.run('reference', reference_command)
             reference_event['inputs'] = [input_record(h) for h in heights]
             execution.save()

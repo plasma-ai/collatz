@@ -42,7 +42,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T01:45:00Z
-updated: 2026-10-07T22:41:42Z
+updated: 2026-10-18T10:04:43Z
 ---
 
 # theory/g2_divergence/div/L169_index_fixed_record_identity
@@ -171,7 +171,7 @@ as a reviewer leg, without a report or grade, so it confers no tier.
   [[research/g2_divergence/div/index_fixed_record_identity_l169/doors/tail_kappa2_refinement/_index|tail_kappa2_refinement]]
   (dormant) and
   [[research/g2_divergence/div/index_fixed_record_identity_l169/doors/driver_mass_columns/_index|driver_mass_columns]]
-  (dormant): instrument extensions, never queued.
+  (dormant): instrument extensions.
 
 **Next:**
 1. Walk

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import os
 import pathlib
 import shutil
@@ -11,11 +12,11 @@ import sys
 import pytest
 
 import tools.core.screen
-from tools.constants import MATH_DIR
+from tools.constants import MATH_DIR, WIKI_ROOTS
 from tools.core.ledger import stale_views, write_views
 from tools.core.screen import Admission, run_screen
 
-from .._helpers import write_claim, write_page
+from .._helpers import run_git, write_claim, write_page
 
 __all__ = [
     'test_clean_candidate_passes_every_check',
@@ -24,9 +25,13 @@ __all__ = [
     'test_invalid_id_blocks_fail_before_git',
     'test_malformed_candidate_metadata_blocks_with_a_complete_record',
     'test_baseline_failures_report_bounded_diagnostics',
+    'test_baseline_lints_every_wiki_root',
     'test_c6_emits_one_verdict_and_preserves_owed_legs',
     'test_precommit_screens_only_the_paths_its_configuration_covers',
     'test_c6_enumeration_failure_blocks_without_running_hooks',
+    'test_c6_lints_every_present_wiki_root',
+    'test_c6_blocks_on_a_stale_wikilink_note',
+    'test_c6_blocks_a_stale_cross_root_link_in_an_untouched_root',
     'test_tier_increase_flags_and_refuted_deletion_blocks',
     'test_custody_blocks_a_non_custodian_card_touch',
     'test_excluded_prefixes_are_explicit_and_never_admit_other_paths',
@@ -42,20 +47,24 @@ __all__ = [
 ]
 
 
-def git(cwd: pathlib.Path, *args: str) -> subprocess.CompletedProcess:
-    """Run git in ``cwd``, isolated from machine-global config."""
-    env = dict(os.environ)
-    env['GIT_CONFIG_GLOBAL'] = os.devnull
-    env['GIT_CONFIG_SYSTEM'] = os.devnull
-    result = subprocess.run(
-        ['git', '-c', 'user.name=t', '-c', 'user.email=t@t', *args],
-        cwd=cwd,
-        capture_output=True,
-        text=True,
-        env=env,
+#: a clean ``wiki lint --json`` report
+_CLEAN_LINT = json.dumps(
+    {'issues': [], 'notes': [], 'summary': {'issues': 0, 'notes': 0}}
+)
+
+
+def lint_stdout(name: str, *args: str) -> str:
+    """Return the clean lint report for a ``wiki lint`` call, else nothing."""
+    return _CLEAN_LINT if (name, *args[:1]) == ('wiki', 'lint') else ''
+
+
+def stale_lint(text: str) -> str:
+    """Return a ``wiki lint --json`` report with one stale-link note beside an advisory one."""
+    advisory = {'severity': 'note', 'kind': 'desc_long', 'text': 'advisory note'}
+    stale = {'severity': 'note', 'kind': 'link_stale', 'text': text}
+    return json.dumps(
+        {'issues': [], 'notes': [advisory, stale], 'summary': {'issues': 0, 'notes': 2}}
     )
-    assert result.returncode == 0, (args, result.stdout, result.stderr)
-    return result
 
 
 @pytest.fixture
@@ -75,10 +84,10 @@ def repo(tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch) -> pathlib.Pat
         'repos: []',
     )
     write_views(tmp_path / 'wiki')
-    git(tmp_path, 'init', '-q', '-b', 'main')
-    git(tmp_path, 'add', '-A')
-    git(tmp_path, 'commit', '-qm', 'seed')
-    git(tmp_path, 'branch', 'lane')
+    run_git(tmp_path, 'init', '-q', '-b', 'main')
+    run_git(tmp_path, 'add', '-A')
+    run_git(tmp_path, 'commit', '-qm', 'seed')
+    run_git(tmp_path, 'branch', 'lane')
 
     # stub the external battery legs green; the fixture ledger legs stay real
     def runner(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
@@ -94,7 +103,7 @@ def repo(tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch) -> pathlib.Pat
         return subprocess.CompletedProcess(
             args=(name, *args),
             returncode=int(bool(stale)),
-            stdout=', '.join(stale),
+            stdout=', '.join(stale) or lint_stdout(name, *args),
             stderr='',
         )
 
@@ -104,15 +113,15 @@ def repo(tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch) -> pathlib.Pat
 
 def lane_commit(repo: pathlib.Path, message: str) -> None:
     """Commit the working tree onto the ``lane`` branch."""
-    git(repo, 'checkout', '-q', 'lane')
-    git(repo, 'add', '-A')
-    git(repo, 'commit', '-qm', message)
-    git(repo, 'checkout', '-q', 'main')
+    run_git(repo, 'checkout', '-q', 'lane')
+    run_git(repo, 'add', '-A')
+    run_git(repo, 'commit', '-qm', message)
+    run_git(repo, 'checkout', '-q', 'main')
 
 
 def test_clean_candidate_passes_every_check(repo: pathlib.Path) -> None:
     """Test that an in-docket candidate with a fresh mint in block passes."""
-    git(repo, 'checkout', '-q', 'lane')
+    run_git(repo, 'checkout', '-q', 'lane')
     write_claim(repo / 'wiki', 'wall', 2, 'second')
     write_views(repo / 'wiki')
     lane_commit(repo, 'mint L2')
@@ -135,7 +144,7 @@ def test_out_of_docket_paths_block_and_admissions_waive(
     repo: pathlib.Path,
 ) -> None:
     """Test C1 blocking on foreign paths and the recorded-waiver mechanism."""
-    git(repo, 'checkout', '-q', 'lane')
+    run_git(repo, 'checkout', '-q', 'lane')
     write_page(repo / 'wiki' / 'theory' / 'g1_tower' / 'stray.md', '# stray')
     lane_commit(repo, 'stray write')
     # unwaived: the foreign path blocks
@@ -179,7 +188,7 @@ def test_fresh_mint_outside_block_and_missing_block_fail_safe(
     repo: pathlib.Path,
 ) -> None:
     """Test the block-bounds law: out-of-block mints and no-block both block."""
-    git(repo, 'checkout', '-q', 'lane')
+    run_git(repo, 'checkout', '-q', 'lane')
     write_claim(repo / 'wiki', 'wall', 9, 'ninth')
     write_views(repo / 'wiki')
     lane_commit(repo, 'mint L9')
@@ -263,7 +272,9 @@ def test_malformed_candidate_metadata_blocks_with_a_complete_record(
     assert check in result.blocks
     assert any('invalid' in line and value in line for line in result.lines)
     assert result.lines[-1].startswith('FINAL: BLOCK')
-    assert git(repo, 'worktree', 'list', '--porcelain').stdout.count('worktree ') == 1
+    assert (
+        run_git(repo, 'worktree', 'list', '--porcelain').stdout.count('worktree ') == 1
+    )
 
 
 @pytest.mark.parametrize('leg', ['ledger', 'wiki', 'reflint'])
@@ -281,7 +292,7 @@ def test_baseline_failures_report_bounded_diagnostics(
         return subprocess.CompletedProcess(
             args=(name, *args),
             returncode=9 if failed else 0,
-            stdout='',
+            stdout='' if failed else lint_stdout(name, *args),
             stderr=stderr if failed else '',
         )
 
@@ -300,7 +311,35 @@ def test_baseline_failures_report_bounded_diagnostics(
     assert all('\n' not in line for line in result.lines)
     assert result.lines[-1].startswith('FINAL: BASELINE')
     assert not any('C6 gates' in line for line in result.lines)
-    assert git(repo, 'worktree', 'list', '--porcelain').stdout.count('worktree ') == 1
+    assert (
+        run_git(repo, 'worktree', 'list', '--porcelain').stdout.count('worktree ') == 1
+    )
+
+
+def test_baseline_lints_every_wiki_root(
+    repo: pathlib.Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Test a stale wikilink on the base outside the mathematics wiki fails the baseline."""
+    original = tools.core.screen._run_tool
+    stale = 'guide.md: Stale link [[absent]]'
+
+    def runner(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
+        if args == ('lint', '--path', 'docs', '--json'):
+            return subprocess.CompletedProcess((name, *args), 0, stale_lint(stale), '')
+        return original(name, *args, cwd=cwd)
+
+    monkeypatch.setattr(tools.core.screen, '_run_tool', runner)
+    result = run_screen(
+        repo,
+        owner='wall',
+        docket='wiki/theory/wall',
+        target='main',
+        candidate='lane',
+    )
+    assert result.exit_code == 2, result.lines
+    assert any(f'lint docs: {stale}' in line for line in result.lines), result.lines
+    assert result.lines[-1].startswith('FINAL: BASELINE')
+    assert not any('C6 gates' in line for line in result.lines)
 
 
 @pytest.mark.parametrize(
@@ -366,14 +405,16 @@ def test_c6_emits_one_verdict_and_preserves_owed_legs(
         assert 'Lean build + audit + self-test stamp required' in c6[0]
     if returncode == 127:
         assert 'pre-commit unavailable' in c6[0]
-    assert git(repo, 'worktree', 'list', '--porcelain').stdout.count('worktree ') == 1
+    assert (
+        run_git(repo, 'worktree', 'list', '--porcelain').stdout.count('worktree ') == 1
+    )
 
 
 def test_precommit_screens_only_the_paths_its_configuration_covers(
     repo: pathlib.Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
     """Test pre-commit screens only the paths the configuration's exclude leaves in."""
-    git(repo, 'checkout', '-q', 'lane')
+    run_git(repo, 'checkout', '-q', 'lane')
     write_page(repo / 'wiki' / 'research' / 'wall' / 'note.md', '# note')
     write_page(repo / 'lean' / 'Collatz' / 'Basic.lean', '-- lean')
     write_page(repo / 'lean' / 'scripts' / 'README.md', '# scripts')
@@ -447,7 +488,114 @@ def test_c6_enumeration_failure_blocks_without_running_hooks(
     assert 'enumeration denied' in c6[0]
     assert '\n' not in c6[0]
     assert result.lines[-1].startswith('FINAL: BLOCK')
-    assert git(repo, 'worktree', 'list', '--porcelain').stdout.count('worktree ') == 1
+    assert (
+        run_git(repo, 'worktree', 'list', '--porcelain').stdout.count('worktree ') == 1
+    )
+
+
+@pytest.mark.parametrize('wiki_root', [r for r in WIKI_ROOTS if r != MATH_DIR])
+def test_c6_lints_every_present_wiki_root(
+    repo: pathlib.Path, monkeypatch: pytest.MonkeyPatch, wiki_root: str
+) -> None:
+    """Test C6 runs wiki lint on every wiki root present, touched or not."""
+    write_page(repo / wiki_root / 'probe.md', '# probe')
+    lane_commit(repo, 'candidate wiki page')
+    original = tools.core.screen._run_tool
+    linted = []
+
+    def runner(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
+        # the rehearsed candidate is the tree holding the probe page
+        candidate = (cwd / wiki_root / 'probe.md').is_file()
+        if candidate and name == 'wiki' and args[:2] == ('lint', '--path'):
+            linted.append(args[2])
+        return original(name, *args, cwd=cwd)
+
+    monkeypatch.setattr(tools.core.screen, '_run_tool', runner)
+    result = run_screen(
+        repo,
+        owner='contributor',
+        docket=wiki_root,
+        target='main',
+        candidate='lane',
+    )
+    assert result.exit_code == 0, result.lines
+    present = {MATH_DIR, 'docs', wiki_root}
+    assert linted == [root for root in WIKI_ROOTS if root in present]
+
+
+def test_c6_blocks_on_a_stale_wikilink_note(
+    repo: pathlib.Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Test C6 blocks on a stale wikilink though wiki lint reports it as a note."""
+    write_page(repo / 'docs' / 'guide.md', '# guide', '', 'See [[absent]].')
+    lane_commit(repo, 'candidate page with a stale link')
+    original = tools.core.screen._run_tool
+    stale = 'guide.md: Stale link [[absent]]'
+
+    def runner(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
+        # the candidate's docs/ root carries the stale link; the base lints clean
+        candidate = (cwd / 'docs' / 'guide.md').is_file()
+        if candidate and args == ('lint', '--path', 'docs', '--json'):
+            return subprocess.CompletedProcess((name, *args), 0, stale_lint(stale), '')
+        return original(name, *args, cwd=cwd)
+
+    monkeypatch.setattr(tools.core.screen, '_run_tool', runner)
+    result = run_screen(
+        repo,
+        owner='contributor',
+        docket='docs',
+        target='main',
+        candidate='lane',
+    )
+    assert result.blocks == ['C6'], result.lines
+    c6 = [line for line in result.lines if 'C6 gates:' in line]
+    assert c6 == [f'[BLOCK] C6 gates: lint docs: {stale}'], result.lines
+
+
+def test_c6_blocks_a_stale_cross_root_link_in_an_untouched_root(
+    repo: pathlib.Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Test a mathematics-only candidate deleting a page a library card links to blocks C6.
+
+    The wiki tool reports a stale cross-root link on the root holding the
+    linking page, so C6 lints library/ although the candidate never touches it.
+    """
+    # main holds a research note and a library card linking to it
+    write_page(repo / 'wiki' / 'research' / 'note.md', '# note')
+    write_page(
+        repo / 'library' / 'paper' / '_index.md',
+        '# paper',
+        '',
+        'See [[../wiki/research/note]].',
+    )
+    run_git(repo, 'add', '-A')
+    run_git(repo, 'commit', '-qm', 'note and card')
+    run_git(repo, 'checkout', '-q', 'lane')
+    run_git(repo, 'merge', '-q', 'main')
+    # the candidate deletes the note and touches nothing else
+    (repo / 'wiki' / 'research' / 'note.md').unlink()
+    lane_commit(repo, 'delete the note')
+    original = tools.core.screen._run_tool
+    stale = 'paper/_index.md: Stale link [[../wiki/research/note]]'
+
+    def runner(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
+        # the wiki tool reports the missing note on the card's root
+        missing = not (cwd / 'wiki' / 'research' / 'note.md').is_file()
+        if missing and args == ('lint', '--path', 'library', '--json'):
+            return subprocess.CompletedProcess((name, *args), 0, stale_lint(stale), '')
+        return original(name, *args, cwd=cwd)
+
+    monkeypatch.setattr(tools.core.screen, '_run_tool', runner)
+    result = run_screen(
+        repo,
+        owner='contributor',
+        docket='wiki/research',
+        target='main',
+        candidate='lane',
+    )
+    assert result.blocks == ['C6'], result.lines
+    c6 = [line for line in result.lines if 'C6 gates:' in line]
+    assert c6 == [f'[BLOCK] C6 gates: lint library: {stale}'], result.lines
 
 
 def test_tier_increase_flags_and_refuted_deletion_blocks(
@@ -455,12 +603,12 @@ def test_tier_increase_flags_and_refuted_deletion_blocks(
 ) -> None:
     """Test C4 flagging a tier move and C7 blocking refuted-card removal."""
     # land a refuted claim on main first
-    write_claim(repo / 'wiki', 'wall', 3, 'third', status='refuted')
+    write_claim(repo / 'wiki', 'wall', 3, 'third', status='refuted', tier=0)
     write_views(repo / 'wiki')
-    git(repo, 'add', '-A')
-    git(repo, 'commit', '-qm', 'refuted L3')
-    git(repo, 'checkout', '-q', 'lane')
-    git(repo, 'merge', '-q', 'main')
+    run_git(repo, 'add', '-A')
+    run_git(repo, 'commit', '-qm', 'refuted L3')
+    run_git(repo, 'checkout', '-q', 'lane')
+    run_git(repo, 'merge', '-q', 'main')
     # the lane proves L1 at tier 1 and deletes the refuted card
     index = repo / 'wiki' / 'theory' / 'wall' / 'L1_first' / '_index.md'
     index.write_text(
@@ -494,7 +642,7 @@ def test_tier_increase_flags_and_refuted_deletion_blocks(
 
 def test_custody_blocks_a_non_custodian_card_touch(repo: pathlib.Path) -> None:
     """Test C2 blocking a custodial claim edit by another contributor."""
-    git(repo, 'checkout', '-q', 'lane')
+    run_git(repo, 'checkout', '-q', 'lane')
     index = repo / 'wiki' / 'theory' / 'wall' / 'L1_first' / '_index.md'
     index.write_text(
         index.read_text(encoding='utf-8') + '\nEdited prose.\n', encoding='utf-8'
@@ -517,8 +665,8 @@ def test_excluded_prefixes_are_explicit_and_never_admit_other_paths(
     repo: pathlib.Path,
 ) -> None:
     """Test that only explicitly excluded paths leave the screened delta."""
-    git(repo, 'checkout', '-q', 'lane')
-    estate = repo / '.fractal' / 'main.lane' / 'memory' / 'notes.md'
+    run_git(repo, 'checkout', '-q', 'lane')
+    estate = repo / '.worktrees' / 'main.lane' / 'memory' / 'notes.md'
     estate.parent.mkdir(parents=True)
     estate.write_text('estate scratch\n', encoding='utf-8')
     lane_commit(repo, 'estate write')
@@ -541,17 +689,18 @@ def test_excluded_prefixes_are_explicit_and_never_admit_other_paths(
         target='main',
         candidate='lane',
         custody=('wiki/theory/wall=wall',),
-        exclude_prefix=('.fractal/',),
+        exclude_prefix=('.worktrees/',),
     )
     assert result.exit_code == 0, result.lines
     assert any(
-        '1 path(s) excluded under prefixes: .fractal/' in line for line in result.lines
+        '1 path(s) excluded under prefixes: .worktrees/' in line
+        for line in result.lines
     )
     assert any('[PASS] C1 scope' in line for line in result.lines)
     # a stray beside the estate still blocks: exclusion is per path, not per lane
-    git(repo, 'checkout', '-q', 'lane')
+    run_git(repo, 'checkout', '-q', 'lane')
     write_page(repo / 'wiki' / 'theory' / 'g1_tower' / 'stray.md', '# stray')
-    write_page(repo / '.fractal-looking' / 'stray.md', '# another stray')
+    write_page(repo / '.worktrees-looking' / 'stray.md', '# another stray')
     lane_commit(repo, 'stray beside the estate')
     result = run_screen(
         repo,
@@ -560,7 +709,7 @@ def test_excluded_prefixes_are_explicit_and_never_admit_other_paths(
         target='main',
         candidate='lane',
         custody=('wiki/theory/wall=wall',),
-        exclude_prefix=('.fractal/',),
+        exclude_prefix=('.worktrees/',),
     )
     assert result.exit_code == 1
     assert any(
@@ -568,7 +717,7 @@ def test_excluded_prefixes_are_explicit_and_never_admit_other_paths(
         for line in result.lines
     )
     assert any(
-        '[BLOCK] C1 scope' in line and '.fractal-looking/stray.md' in line
+        '[BLOCK] C1 scope' in line and '.worktrees-looking/stray.md' in line
         for line in result.lines
     )
 
@@ -583,8 +732,8 @@ def test_excluded_prefixes_are_explicit_and_never_admit_other_paths(
 def test_research_is_exempt_from_custody_but_theory_approaches_are_not(
     repo: pathlib.Path, path: str, blocked: bool
 ) -> None:
-    """Test the research boundary replaces the old lead/route exemptions."""
-    git(repo, 'checkout', '-q', 'lane')
+    """Test that research pages are exempt from custody while approach pages under a theory claim are not."""
+    run_git(repo, 'checkout', '-q', 'lane')
     write_page(repo / path, '# Idea')
     lane_commit(repo, 'record an approach')
     result = run_screen(
@@ -600,7 +749,7 @@ def test_research_is_exempt_from_custody_but_theory_approaches_are_not(
 
 def test_research_pages_do_not_mint_claim_ids(repo: pathlib.Path) -> None:
     """Test claim-id and tier checks only interpret theory claim pages."""
-    git(repo, 'checkout', '-q', 'lane')
+    run_git(repo, 'checkout', '-q', 'lane')
     write_claim(repo / 'wiki' / 'research', 'wall', 99, 'idea', tier=1)
     lane_commit(repo, 'research metadata')
     result = run_screen(
@@ -620,10 +769,10 @@ def test_precommit_screens_every_changed_non_deleted_file(
 ) -> None:
     """Test later batches can fail screening and deleted files are omitted."""
     write_page(repo / 'docs' / 'deleted.md', '# Delete me')
-    git(repo, 'add', '-A')
-    git(repo, 'commit', '-qm', 'old page')
-    git(repo, 'checkout', '-q', 'lane')
-    git(repo, 'merge', '-q', 'main')
+    run_git(repo, 'add', '-A')
+    run_git(repo, 'commit', '-qm', 'old page')
+    run_git(repo, 'checkout', '-q', 'lane')
+    run_git(repo, 'merge', '-q', 'main')
     (repo / 'docs' / 'deleted.md').unlink()
     expected = set()
     for index in range(205):
@@ -642,7 +791,7 @@ def test_precommit_screens_every_changed_non_deleted_file(
         return subprocess.CompletedProcess(
             args=(name, *args),
             returncode=int(failed),
-            stdout='bad final page' if failed else '',
+            stdout='bad final page' if failed else lint_stdout(name, *args),
             stderr='',
         )
 
@@ -722,10 +871,10 @@ def test_python_surface_changes_run_the_relocated_suite(
 ) -> None:
     """Test source, tests, configuration and lock changes all run pytest."""
     write_page(repo / 'pyproject.toml', '[tool.pytest.ini_options]')
-    git(repo, 'add', 'pyproject.toml')
-    git(repo, 'commit', '-qm', 'Python configuration')
-    git(repo, 'checkout', '-q', 'lane')
-    git(repo, 'merge', '-q', 'main')
+    run_git(repo, 'add', 'pyproject.toml')
+    run_git(repo, 'commit', '-qm', 'Python configuration')
+    run_git(repo, 'checkout', '-q', 'lane')
+    run_git(repo, 'merge', '-q', 'main')
     write_page(repo / path, 'changed Python input')
     lane_commit(repo, 'change a Python input')
 
@@ -738,7 +887,7 @@ def test_python_surface_changes_run_the_relocated_suite(
         return subprocess.CompletedProcess(
             args=(name, *args),
             returncode=int(failed),
-            stdout='relocated suite failed' if failed else '',
+            stdout='relocated suite failed' if failed else lint_stdout(name, *args),
             stderr='',
         )
 
@@ -840,19 +989,19 @@ def test_screen_reloads_same_size_same_mtime_source(
         '    print("baseline")',
         '    raise SystemExit(0)',
     )
-    git(root, 'init', '-q', '-b', 'main')
-    git(root, 'add', '-A')
-    git(root, 'commit', '-qm', 'baseline source')
-    git(root, 'checkout', '-qb', 'lane')
+    run_git(root, 'init', '-q', '-b', 'main')
+    run_git(root, 'add', '-A')
+    run_git(root, 'commit', '-qm', 'baseline source')
+    run_git(root, 'checkout', '-qb', 'lane')
     source.write_text(
         source.read_text(encoding='utf-8')
         .replace('baseline', 'modified')
         .replace('SystemExit(0)', 'SystemExit(7)'),
         encoding='utf-8',
     )
-    git(root, 'add', '-A')
-    git(root, 'commit', '-qm', 'candidate source')
-    git(root, 'checkout', '-q', 'main')
+    run_git(root, 'add', '-A')
+    run_git(root, 'commit', '-qm', 'candidate source')
+    run_git(root, 'checkout', '-q', 'main')
     baseline_stat = source.stat()
 
     # seed bytecode outside the screen, including an inherited cache location
@@ -876,7 +1025,7 @@ def test_screen_reloads_same_size_same_mtime_source(
     assert baseline.stdout == 'baseline\n'
 
     # reuse the checkout with a same-size edit inside the bytecode timestamp
-    git(root, 'checkout', '-q', 'lane')
+    run_git(root, 'checkout', '-q', 'lane')
     os.utime(source, ns=(baseline_stat.st_atime_ns, baseline_stat.st_mtime_ns))
     assert source.stat().st_size == baseline_stat.st_size
     assert source.stat().st_mtime_ns == baseline_stat.st_mtime_ns

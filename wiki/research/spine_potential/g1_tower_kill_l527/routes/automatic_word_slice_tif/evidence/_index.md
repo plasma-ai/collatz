@@ -1,14 +1,14 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/evidence
 desc: |
-  The five-state 2-automatic witness: exact-integer generation and
-  exhaustive verification through 2^17 letters (DFAO agreement, pd
-  suffix records, endpoint ratios) plus the candidate infinite
-  argument for DIV* and H1-tending; stdlib only, exit 0 = green.
+  Exact finite checks of the automatic word, pd records, prefix counts,
+  rational-completion errors and four-series decomposition, with firing
+  controls and explicit failure exits. The linked infinite proofs carry
+  the DIV*, H1 and seed-irrationality conclusions.
 tags: []
 sources: []
 created: 2026-07-31T15:26:17Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-20T17:48:44Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/evidence
@@ -17,14 +17,45 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/evidence/automatic_word_probe.py|automatic_word_probe.py]]: ...
 
-[[research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/evidence/automatic_word_proof|automatic_word_proof]]: The exact infinite argument that the probed five-state 2-automatic witness satisfies DIV* and H1 in the TENDING form for all N — blockwise the word is 1^{d_m} 0^{2^m - d_m} with d_m = ceil(2^{m+1}/3) (ceil, not floor, is the correct threshold count), anchor scores place the pd positions exactly at the odd-m anchors with depths tending to infinity, and the block-boundary ones count forces P_N -> infinity because 3^2 > 2^3.
+[[research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/evidence/automatic_word_proof|automatic_word_proof]]: Exact word-side DIV* and H1 proofs for the ceil-defined dyadic block
+witness, with exact prefix counts, all late pd positions identified,
+and a five-state automaton recognizing its binary threshold.
+
+[[research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/evidence/main.py|main.py]]: ...
 
 [[research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/evidence/nu_witness_mahler.py|nu_witness_mahler.py]]: ...
 
+[[research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/evidence/verify/_index|verify/]]: Independent examinations of the literal automatic-word seed and membership argument.
+
 ***
 
-[[research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/evidence/nu_witness_mahler.py|nu_witness_mahler.py]]: The Mahler cast of the rung: exact-integer verification that the
-four-point 4-Mahler decomposition of ν(w) equals L601's telescope to
-2-adic precision 2^14 bits, plus the functional-equation and
-digit-window checks. Run: `python3 nu_witness_mahler.py`; expect
-`RESULT OK nu_mahler_decomposition PREC=16384` and exit 0.
+Run from the repository root:
+
+```sh
+uv run --no-sync python wiki/research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/evidence/main.py
+```
+
+The deterministic entry point uses exact Python integers, `Fraction`,
+and the repository's `tools.Checker`. It writes no files and takes
+about ten seconds. All obligations remain active under `python -O`;
+exit 0 means the finite checks passed.
+
+The domain is word indices below `2^17`, pd positions below `2^14`,
+rational completions at `r = 4^J` for `J = 1..7` with 32768-bit
+precision, and the four-series identity with 16384-bit precision.
+The word is generated literally and by the five-state machine;
+finite block sums are compared with the literal cylinder recurrence.
+The floor mutation at index `3` and the numerator mutation by `2^17`
+at `J = 3` must be detected. The latter changes the error valuation
+from `107` to `17`.
+
+[automatic_word_probe.py](automatic_word_probe.py) runs the word and
+pd portion alone. [nu_witness_mahler.py](nu_witness_mahler.py) runs
+the four-series portion alone; its functional equations are checked
+after clearing powers of 2. Neither command supplies an independent
+verification or an infinite lifting theorem.
+
+[[research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/evidence/automatic_word_proof|The exact membership argument]]
+and
+[[research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/seed_irrationality|the rational-completion proof]]
+are the infinite arguments. A passing finite run is not their warrant.

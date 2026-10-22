@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-10-07T19:45:23Z
+updated: 2026-10-19T01:45:17Z
 ---
 
 # Collatz's 1932 permutation: the cycle of 8
@@ -33,8 +33,10 @@ cycle of α have finite length?
 **Standing.** Open. No claim page is recorded, so the frontmatter carries
 `status: open`, `claim: none`, the standing zero claims derive. What is known,
 read in carded sources: α has at most finitely many cycles of any given finite
-length (Keller, as Kohl 2010 records on page 6), and whether the cycle of 8 is
-finite is not known (Wirsching, the same page); there are fixed recursive
+length (Keller 1999, carded, Theorem 1 on page 155, stated for a permutation g_3
+that a shift by one conjugates to α; Kohl 2010 records it on page 6), and
+whether the cycle of 8 is finite is not known (Wirsching, as Kohl 2010 records
+on the same page); there are fixed recursive
 permutations of N for which it is undecidable whether a given point lies on a
 finite cycle (Lehtonen 2008, Theorem 8, and Lehtonen 2009, Theorem 1), but
 they are built from codings of machine computations, are not
@@ -68,6 +70,9 @@ card concerns α.
 6 and 7): α displayed, Keller's finiteness of cycles of each length,
 Wirsching's open cycle of 8, and the explicit factorization of α into class
 transpositions with {2,3}-smooth moduli]];
+[[../library/keller_1999_finite_cycles_periodically_linear_permutations/_index|Keller
+1999 (page 155): Theorem 1, finitely many cycles of each length for the
+permutations g_p, of which g_3 is conjugate to α]];
 [[../library/lehtonen_2008_two_undecidable_variants_collatz_problems/theorem_8|Lehtonen
 2008, Theorem 8, posed after this permutation]] and
 [[../library/lehtonen_2009_undecidable_permutation_natural_numbers/theorem_1|Lehtonen

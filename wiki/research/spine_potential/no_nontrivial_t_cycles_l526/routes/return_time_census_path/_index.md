@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T15:20:00Z
-updated: 2026-10-07T20:32:54Z
+updated: 2026-10-19T01:45:17Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/return_time_census_path
@@ -148,7 +148,14 @@ stack is the pinning stack — and diverge at every gap.
    Deleting both cuts costs zero — the budget cut subsumes them at
    every measured horizon (identical nodes and survivors,
    25 <= h <= 34). They may be cited only in convergence-census
-   contexts, where they are prior art (Angeltveit, arXiv:2602.10466).
+   contexts, where they are prior art: the path-merging cut is
+   Lemmas 2.7-2.8 of Angeltveit, arXiv:2602.10466 (pages 5-6), and the
+   mod-9 cut is that paper's Lemma 2.6 (page 5), which it calls a
+   standard sieve, citing as an example the 3^k sieve of
+   [[../library/barina_2025_improved_verification_limit/_index|Barina
+   (2025)]], Section 3.2
+   ([[../library/angeltveit_2026_improved_collatz_check_algorithm/_index|Angeltveit's
+   card]]).
 
    The cost, bracketed rigorously from both sides (both ends exact
    word-DP computations, no growth fit): 2^56.15 <= census cost <=

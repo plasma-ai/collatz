@@ -177,7 +177,7 @@ depends_on:
   - L441
   - L362
 created: 2026-07-30T00:00:00Z
-updated: 2026-10-07T22:41:35Z
+updated: 2026-10-19T07:42:38Z
 ---
 
 # theory/g2_divergence/z/L584_canonical_word_values_form_all_scale
@@ -254,3 +254,9 @@ repair is superseded by the separate claim for the surviving core:
 the minted statement as the refuted historical record; its evidence
 tree moved with the core to L583. Cite L583, never this row, for the
 values-form kill.
+
+## Roadmap
+
+Closed -- refuted as stated above. The surviving core and the live work
+are carried by
+[[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]].

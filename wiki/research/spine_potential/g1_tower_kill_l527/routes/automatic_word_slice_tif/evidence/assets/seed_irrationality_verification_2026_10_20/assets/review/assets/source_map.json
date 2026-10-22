@@ -1,0 +1,217 @@
+{
+  "subject_extraction_prepared_utc": "2026-10-20T05:01:21+00:00",
+  "omission_marker": "[cut]",
+  "preservation": "Each listed asset is an unchanged copy of the supplied extraction or executable runtime. No original corpus file was newly extracted.",
+  "files": [
+    {
+      "asset": "assets/subject/seed_irrationality.md",
+      "source": "wiki/research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/seed_irrationality.md",
+      "selected": "Lines 14-17; line 19 beginning The finite checks below through line 152; lines 160-172. Statement and conventions, Exact prefix counts, Rational completion and exact error, Ordinary height, Irrationality, the quantitative role paragraph, and all evidence paragraphs are retained.",
+      "access_during_review": "read"
+    },
+    {
+      "asset": "assets/subject/evidence/automatic_word_proof.md",
+      "source": "wiki/research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/evidence/automatic_word_proof.md",
+      "selected": "Lines 14-17 and 24-124: every mathematical section from The word and its machine through Finite checks.",
+      "access_during_review": "read"
+    },
+    {
+      "asset": "assets/subject/evidence/_index.md",
+      "source": "wiki/research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/evidence/_index.md",
+      "selected": "Body beginning Run from the repository root, through end.",
+      "access_during_review": "read"
+    },
+    {
+      "asset": "assets/subject/evidence/main.py",
+      "source": "wiki/research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/evidence/main.py",
+      "selected": "Whole, byte-exact",
+      "access_during_review": "read"
+    },
+    {
+      "asset": "assets/subject/evidence/automatic_word_probe.py",
+      "source": "wiki/research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/evidence/automatic_word_probe.py",
+      "selected": "Whole, byte-exact",
+      "access_during_review": "read"
+    },
+    {
+      "asset": "assets/subject/evidence/nu_witness_mahler.py",
+      "source": "wiki/research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/evidence/nu_witness_mahler.py",
+      "selected": "Whole, byte-exact",
+      "access_during_review": "read"
+    },
+    {
+      "asset": "assets/dependencies/L601_conventions.md",
+      "source": "wiki/theory/g1_tower/L601_tape_infinitude_form/_index.md",
+      "selected": "Vocabulary lines 91-121; literal TIF* proposition display lines 171-172; Convention on pd-free words opening through the sentence ending every Boolean stream.",
+      "access_during_review": "read"
+    },
+    {
+      "asset": "assets/dependencies/L577_conventions.md",
+      "source": "wiki/theory/g1_tower/L577_anchor_clearance_reduction/_index.md",
+      "selected": "Statement field: setting through the displayed D3 expression, pd predicate, anchor definition through e(r)=r+d, and the parenthetical TENDING definition of H1.",
+      "access_during_review": "read"
+    },
+    {
+      "asset": "assets/dependencies/standing_frozen.md",
+      "source": "wiki/standing.md",
+      "selected": "L577 and L601 rows only at subject pin",
+      "access_during_review": "read"
+    },
+    {
+      "asset": "assets/dependencies/standing_at_preparation.md",
+      "source": "wiki/standing.md",
+      "selected": "L577 and L601 rows only at recorded current commissioning branch revision",
+      "access_during_review": "read"
+    },
+    {
+      "asset": "assets/runtime/tools/__init__.py",
+      "source": "tools/__init__.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/constants.py",
+      "source": "tools/constants.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/typing.py",
+      "source": "tools/typing.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/cli/__init__.py",
+      "source": "tools/cli/__init__.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/cli/main.py",
+      "source": "tools/cli/main.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/cli/utils.py",
+      "source": "tools/cli/utils.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/cli/cmd/__init__.py",
+      "source": "tools/cli/cmd/__init__.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/cli/cmd/tools.py",
+      "source": "tools/cli/cmd/tools.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/core/__init__.py",
+      "source": "tools/core/__init__.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/core/audits.py",
+      "source": "tools/core/audits.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/core/display_extinction.py",
+      "source": "tools/core/display_extinction.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/core/dyadic.py",
+      "source": "tools/core/dyadic.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/core/evidence.py",
+      "source": "tools/core/evidence.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/core/exactlog.py",
+      "source": "tools/core/exactlog.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/core/files.py",
+      "source": "tools/core/files.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/core/gate.py",
+      "source": "tools/core/gate.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/core/harness.py",
+      "source": "tools/core/harness.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/core/hooks.py",
+      "source": "tools/core/hooks.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/core/ledger.py",
+      "source": "tools/core/ledger.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/core/maps.py",
+      "source": "tools/core/maps.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/core/orbits.py",
+      "source": "tools/core/orbits.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/core/problem_claims.py",
+      "source": "tools/core/problem_claims.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/core/reflint.py",
+      "source": "tools/core/reflint.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/core/screen.py",
+      "source": "tools/core/screen.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    },
+    {
+      "asset": "assets/runtime/tools/core/words.py",
+      "source": "tools/core/words.py",
+      "selected": "Whole, byte-exact, runtime only",
+      "access_during_review": "runtime-only"
+    }
+  ]
+}

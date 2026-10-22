@@ -3,17 +3,17 @@ name: research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze
 desc: |
   Open reformulation route, equivalent direction: the H2 face freeze
   on the anchor stream. Global cofinal tameness localizes losslessly
-  (same W) to anchor boundaries, where it is a slope condition in
-  THEOREM U's coordinates, and H2 forces cofinally many clearance
-  resets -- both face conjuncts live on one stream; no threading
-  theorem needed. Two fences: neither the depth/gap ledger nor
-  finite-depth mantissa residues close the frozen CARRY face. Bounds
+  (same W at a fixed base) to all anchor boundaries, where it is a
+  slope condition. H2 supplies cofinally bounded future clearance;
+  its one-hop consequence is weaker. The exact scope composition
+  leaves PF-H2-minus as the whole post-FLOOR residual. Neither the
+  depth/gap ledger nor finite-depth mantissa residues close the face. Bounds
   nothing; lead language throughout.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T12:20:00Z
-updated: 2026-10-07T20:54:52Z
+updated: 2026-10-21T10:08:55Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form
@@ -29,17 +29,26 @@ witness counts, the joint NT/H2 witness stream, and the anchor-layer
 lift realizing its finite prefixes by honest orbit segments -- each
 with a mutation control.
 
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/scope_composition|scope_composition]]: Exact DIV, CARRY, H2 and FLOOR interfaces. The face partition is
+logical; FLOOR leaves PF-H2-minus as the whole residual. H2 is a
+future-clearance condition, not its one-hop consequence. The signed
+AF density bound does not exclude the formal NT fence words.
+
 ***
 
 **Status: open.**
 
-**Implication direction: equivalent.** Every statement below is an exact
-restatement of the frozen face predicates on
+**Implication direction: equivalent for the face partition.** The frozen
+face predicates use
 [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]]'s own H2, in the
 coordinates of
 [[research/spine_potential/g1_tower_kill_l527/routes/anchor_clearance_reduction/_index|L527's
 anchor-clearance route]]. **Bridge obligation: none outstanding for the
-reformulation** — the equivalences are proved in place. **Contingency, which is
+reformulation** — the equivalences are proved in place. The one-hop
+inequality in (4) is only a necessary consequence, not a replacement for
+H2. The [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/scope_composition|scope
+composition]] gives the exact domain restrictions and remaining obligations.
+**Contingency, which is
 not a bridge but must be read as one by any consumer:** clauses (A)–(E) of the
 anchor-clearance route are filed as
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (proved, tier 1),
@@ -49,27 +58,26 @@ open as it found it. Tier 0 by construction; lead language throughout.
 
 ## Mechanism — why the reformulation could matter
 
-The G2' working decomposition splits a hypothetical H2 realization by whether
-its bounded-depth anchor times are cofinally tame. Freezing that split faces an
-apparent dilemma over which stream the tameness is read on. Read it **at** the
+The adopted split partitions divergent H2 realizations by **global** cofinal
+tameness. A different proposed split reads tameness only **at** the
 bounded-depth checkpoints and the complement does not imply the
 never-cofinally-tame hypothesis that
 [[theory/g2_divergence/L396_carry_deep_sat_reduction/_index|L396]] and
 [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]] carry — tame times may
 recur cofinally away from every checkpoint, so a threading theorem would be owed,
-and no row supplies one. Read it **globally** and the carriers reach the faces
-unchanged, but then the freeze has said nothing about *where* in the stream the
-H2 hypothesis lives, and the two conjuncts sit on what look like two unrelated
-clocks: a pd/depth clock and a multiplicative schedule clock. The seam appears to
-owe either a new theorem or a third face.
+and no row supplies one. L396 and L566 concern `Div and NT` without an
+explicit H2 hypothesis; their conditional conclusions may be restricted to
+the adopted H2 face. This restriction does not identify tame checkpoints
+with bounded-depth pd checkpoints.
 
 The dilemma is an artifact of counting two clocks. The anchor-clearance route
 proves that no non-anchor time carries any information about `D3`, `pd`, `H1` or
 `H2`. This entry shows tameness is likewise a functional of the anchor stream
-alone. Both face conjuncts then live on one autonomous hop sequence, the global
-reading keeps the carriers, no threading theorem is needed, and the H2
-hypothesis becomes a readable inequality on the same data — which is what makes
-the second posed sub-problem below statable at all.
+alone. Both predicates can therefore be read on one autonomous hop sequence.
+No threading theorem is needed for the logical partition. A proposed
+contradiction using both predicates on the **same cofinal subsequence** must
+still prove that common-subsequence property; it does not follow from sharing
+a coordinate system.
 
 ## The reformulation
 
@@ -121,7 +129,11 @@ Tame_W  <=>  3^{sum d}  <=  2^{sum d + sum g + W}
 with `1.7095 < 1/(log2 3 - 1) < 1.7096` the constant certified at
 [[theory/g2_divergence/div/L546_gap_forced_cheapness_floor/_index|L546]].
 
-**The boundary restriction is lossless (same `W`, no shift).** The display
+The displayed sums use the first anchor as base. For an even seed whose first
+anchor is at `r_0`, they translate width `W` at base zero to `W+r_0`.
+This rebase is separate from the following restriction, which fixes its base.
+
+**The boundary restriction is lossless (same `W`, fixed base).** The display
 holds at block boundaries; that it captures the global predicate is its own
 small lemma: (i) a `W`-tame time inside a run pulls back to the run's anchor —
 all times in `[r, k)` are odd, so `3^{O(r)}/2^r = (3^{O(k)}/2^k)(2/3)^{k-r}`,
@@ -147,14 +159,19 @@ so
 
 > **H2 forces cofinally many blocks with `3 d_{i+1} <= 2 g_i + 5V`.**
 
-Slope `2/3` at those blocks, against the `1.7095` tameness threshold of (3): H2
-forces cofinally many blocks individually far tamer than cofinal tameness needs.
+This is only one term of the future-clearance condition. Cofinal occurrence
+of this inequality does not imply H2: the formal alternating depths
+`j+2,1`, with all gaps one, obey it at every large-to-small hop but have
+minimum pd depths tending to infinity. The
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/scope_composition|scope
+composition]] proves this countermodel and retains the whole H2 future cone.
 
 **(5) The frozen faces, restated.** With
-`FaceDIV = H2-realization AND CT`, `FaceCARRY = H2-realization AND NT` (the
-global reading, so L393/L396/L566 reach them unchanged), the two conjuncts of
-each face are (3)'s slope inequality and (4)'s clearance condition on the same
-stream. `NT <=> not CT` is exact, so the faces cover and are disjoint, and
+`FaceDIV = Div AND H2 AND CT`, `FaceCARRY = Div AND H2 AND NT`, the CT/NT
+predicate is (3) on the full anchor stream and the H2 predicate is the full
+clearance condition of (4). L396/L566 may be restricted to this H2 domain.
+`NT <=> not CT` is exact, so the faces cover the divergent H2 realizations,
+are disjoint, and
 `L528 <=> kill(FaceDIV) AND kill(FaceCARRY)` is quantifier logic.
 
 ## The fence this route carries
@@ -320,17 +337,24 @@ Thus the former `NT AND H2 AND sum_j 2^{-R_j} = infinity` corner — L393(a)'s
 old adaptive grammar and Family N's band sub-family remain valid ledger
 fences but are not divergent-orbit candidates.
 
-The pre-FLOOR ledger record is preserved: the former corner is verbatim the
-`kill(FD)` cell of [[theory/g2_divergence/L393_exact_factorization/_index|L393]](a)
-— the second factor of FLOOR, with a filed reduction (L393(d)) to the
-two-band residual at the `2^j/j^{2+ε}` count shape (cone
-L330 + L343 + L341 + L535); two explicit words over this fence's own two
-block types land inside it (a stage-doubled word, exponent `c ≤ 0.5098`, and
-an adaptive-greedy word, exponent `1/2` — both machine-checked, both now
-orbit-dead as divergent-orbit candidates while remaining valid ledger
-fences); and the region is **not Diophantine** — a construction with
-vanishing per-block `Δ` would force the convergents of `log_2 3`, but the
-witnesses need none.
+The divergent-series ledger corner is verbatim the `kill(FD)` cell of
+[[theory/g2_divergence/L393_exact_factorization/_index|L393]](a).
+L393(d)'s proposed two-band reduction at the `2^j/j^{2+ε}` count shape
+has dependency cone L330 + L343 + L341 + L535 and remains conditional
+on the **open** [[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]].
+The adaptive-greedy word over this fence's two block types has exponent
+`1/2`: it satisfies NT and H2 and has a divergent ledger series.
+The proof is on
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]],
+“The repaired witness, all steps”. It is a formal ledger fence, not a
+positive integer orbit; FLOOR excludes its realization by a divergent
+positive orbit.
+
+The stage-doubled word on the same page has a **convergent** ledger
+series, with sum below 108, as “The removed witness, retained as an
+obstruction certificate” proves. It does not witness the divergent-series
+cell. The adaptive construction needs no vanishing per-block `Δ` or
+convergent of `log_2 3`; no Diophantine construction is asserted by it.
 
 The FLOOR-compatible corner is
 `NT AND H2 AND sum_j 2^{-R_j} < infinity`. It is still satisfiable in the
@@ -345,9 +369,11 @@ residual prices the former cell and has no direct purchase on the latter.
 
 ## The posed sub-problem
 
-**On the autonomous hop `m' 2^{d'+g} = 3^d m + (2^g - 1)`, show that the NT slope
-runaway of (3) cannot coexist with cofinally many clearance resets
-`3 d' <= 2 g + 5V` of (4).** The fences above say the `(d, g)` projection of
+**On one fixed divergent positive integer orbit, show that the NT slope
+runaway of (3) cannot coexist with cofinally many pd blocks having the full
+future clearance `Q<=5V` of (4).** Retain the exact autonomous hop
+`m' 2^{d'+g} = 3^d m + (2^g - 1)` and integrality at every stage.
+The one-hop inequality alone is not this target. The fences above say the `(d, g)` projection of
 this demand is satisfiable and that no finite-depth mantissa-residue reading
 refutes it either, so any attempt must consume unbounded-precision mantissa
 content. The named handles the corpus owns and this entry does not consume:
@@ -366,35 +392,28 @@ the CARRY-side reductions
 
 ## A second posed sub-problem: the unspent H2 conjunct on the DIV face
 
-The two lanes do not stand in the same relation to their faces.
-[[theory/g2_divergence/L396_carry_deep_sat_reduction/_index|L396]] and
-[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]] define the CARRY face
-as the never-cofinally-tame branch of the working decomposition **of an H2
-realization**, so their target is exactly `FaceCARRY` — scope matches obligation.
-[[theory/g2_divergence/L393_exact_factorization/_index|L393]](a), by contrast,
-classifies *divergent orbits* and sets `kill(DIV)` to the emptiness of the
-(cofinally tame, divergent reciprocal sum) cell, and
-[[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]] is the DIV face's
-conditional cashing lemma on distinct-values (all divergent) orbits — its
-superseded unconditional closure of the DIV face was refuted as stated, and the
-re-scoped row asserts no DIV-face closure. Neither mentions H2, so their target
-is `{divergent and cofinally tame}` — **strictly larger than `FaceDIV`**.
+The literal L393 factorization concerns all divergent orbits. Its tame
+cell restricts to `FaceDIV` after imposing H2; strict inclusion is not
+established. The literal L396/L566 CARRY domain likewise acquires H2 by
+restriction. L565 is a conditional financing lemma, not an unconditional
+kill of either cell. The
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/scope_composition|scope
+composition]] keeps these domains separate.
 
-The DIV half is therefore bought via FLOOR, at a strictly higher price than L528
-needs, and **the H2 conjunct is entirely unspent there**. So:
+An alternative proof may therefore ask:
 
 **Show `{divergent and cofinally tame and H2} = empty` directly, spending the H2
 conjunct, without proving FLOOR.** A killer working this target may assume
 cofinally many bounded-depth pd anchors — that is, may consume the clearance
 bound `Q_r <= 5V` of (4) alongside (3)'s cofinal slope dips — and is attacking a
-smaller cell with one more hypothesis in hand. L565's card names one
+restricted cell with one more hypothesis in hand. L565's card names one
 H2-restricted alternative, the strict-candidate program on the
 windowed_minimum_bound door of the L568 coset-minimum route; no argument that
-spends H2 on this cell is filed. The contrast in prices is what makes this
-worth posing: FLOOR's converse is fenced by L393(c), and L565 carries its slate
-of open debts (the clause-(2) split's two uncarried count hypotheses, the
-Lemma-ST source scope, threshold pinning, allocation, tail, domination), while
-an H2-restricted DIV argument is subject to neither.
+spends H2 on this cell is filed. For the L581 count-escape consumer, an
+H2 cap must hold on the same tame endpoints carrying the unbounded count,
+or on a proved common subsequence. A cap only on some cofinal cheap-pd
+subsequence does not suffice. The open reverse `kill(DIV)=>FLOOR` in an
+argument without L683 is separate from the logical face partition.
 
 A corollary for the ranking of the L528 routes, not for this entry's: with
 FLOOR held by L683 (proved, tier 0), `{divergent and cofinally tame}` is empty
@@ -448,7 +467,7 @@ priority risk found; tier-0 survey verdict, not a claim of record.
 
 It files no claim and mints no id. It does not rank — the L528 routes index owns
 ranking. It grants L393(b) no tier and does not touch L393's own doors. It
-does not repair the area chapter's working-decomposition wording, though it
-supplies what a repair needs: the recorded phrase splits on "bounded-depth
-anchor times cofinally tame", and (3) is the statement that makes the anchor
-reading and the carriers' global reading the same object.
+does not repair the area chapter's working-decomposition wording. Its
+boundary lemma concerns all anchors at a fixed base. It does not identify
+the phrase "bounded-depth anchor times cofinally tame" with global CT;
+any consumer of that narrower phrase still owes a threading argument.

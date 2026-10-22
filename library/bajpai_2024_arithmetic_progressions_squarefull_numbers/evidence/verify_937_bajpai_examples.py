@@ -1,3 +1,4 @@
+# evidence: entry
 """Certify the finite computations and examples used in Section 5.
 
 Checked clauses: the discriminant factorization and the two reduction
@@ -15,7 +16,7 @@ the inputs are the literal constants below and there is no reduced mode.
 Dependencies are the standard library and the root ``tools`` package of the
 repository environment. Full command, from the repository root:
 
-    uv run --no-sync python library/diophantine_problems/bajpai_2024_arithmetic_progressions_squarefull_numbers/evidence/verify_937_bajpai_examples.py
+    uv run --no-sync python library/bajpai_2024_arithmetic_progressions_squarefull_numbers/evidence/verify_937_bajpai_examples.py
 
 Expected runtime is well under one second. A failed obligation is named,
 produces a failure summary and exits one, including under ``python -O``.

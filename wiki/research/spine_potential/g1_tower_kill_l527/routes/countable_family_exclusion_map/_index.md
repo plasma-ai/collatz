@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T05:00:00Z
-updated: 2026-10-07T21:07:06Z
+updated: 2026-10-19T01:45:17Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/countable_family_exclusion_map
@@ -89,7 +89,12 @@ record.
    records the Amou–Matala-aho–Väänänen window as negative coverage at
    the pair `(3, 2)` (its Theorem 5.1 window tops out at `1.0725 < log₂3`
    at the Tschakaloff parameters), so that print does not supply this
-   input.
+   input. Nor does the companion, carded on
+   [[../library/matala_aho_2002_diophantine_approximations_q_functional_equations/_index|the
+   Matala-aho (2002) card]]: it has no multi-point statement, and its
+   Theorem 4.1 (page 648) concerns the values `F(t), …, F(q^{m−1}t)` of
+   one solution along one q-orbit, concludes only that their span has
+   dimension `d ≥ 2`, and gives no window for the Tschakaloff series.
 
 6. **GAP — the ratio-corridor lacunarity candidate** (owner: this
    shell's program, behind its posed independent verification). A

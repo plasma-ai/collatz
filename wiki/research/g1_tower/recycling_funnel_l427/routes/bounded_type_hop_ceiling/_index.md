@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T17:20:00Z
-updated: 2026-10-07T22:28:45Z
+updated: 2026-10-18T10:04:43Z
 ---
 
 # research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling
@@ -287,10 +287,10 @@ mint:**
 
 | cell | owner | display |
 |---|---|---|
-| `W = 1` sizes, both completions closed | [[theory/g1_tower/L610_two_run_hop_ceiling/_index|L610]] | `d ≤ Psi_0(M)` universal; `d ≤ 9.4·10^13·λ_M` for `M ≤ 10^100` (the posed `7.5·10^13·ln M` is REFUTED by certificate at that mint and is not quotable); counting `(4.1)`, value threshold `(4.2)`, single-sided `κ = 1` floor `§5` |
-| all-`W` sizes, interior banks free | [[theory/g1_tower/L592_moving_threshold_bridge_height/_index|L592]] §1 | the display above; hypothesis-lighter than posed here (no distinct-values needed for the display) |
-| all-`W` counts | [[theory/g1_tower/L612_low_low_hop_census/_index|L612]] / [[theory/g1_tower/L613_pair_uniform_census_rate/_index|L613]] | `≤ B_W` identity-words per ordered pair, orbit-free (L613(a)); `≤ ⌈M/2⌉²·B_W` low-low pairs per span, `C_M(K)` cumulative, Banach density zero, return-gap quantiles (L612); `log B_1 = 4·18^9` |
-| rate sharpness | [[theory/g1_tower/L613_pair_uniform_census_rate/_index|L613]](e) | the eulerian ceiling: no multiplicity-only input beats the `2·sqrt(N/B_1)` bank record or yields an onset |
+| `W = 1` sizes, both completions closed | [[theory/g1_tower/L610_two_run_hop_ceiling/_index\|L610]] | `d ≤ Psi_0(M)` universal; `d ≤ 9.4·10^13·λ_M` for `M ≤ 10^100` (the posed `7.5·10^13·ln M` is REFUTED by certificate at that mint and is not quotable); counting `(4.1)`, value threshold `(4.2)`, single-sided `κ = 1` floor `§5` |
+| all-`W` sizes, interior banks free | [[theory/g1_tower/L592_moving_threshold_bridge_height/_index\|L592]] §1 | the display above; hypothesis-lighter than posed here (no distinct-values needed for the display) |
+| all-`W` counts | [[theory/g1_tower/L612_low_low_hop_census/_index\|L612]] / [[theory/g1_tower/L613_pair_uniform_census_rate/_index\|L613]] | `≤ B_W` identity-words per ordered pair, orbit-free (L613(a)); `≤ ⌈M/2⌉²·B_W` low-low pairs per span, `C_M(K)` cumulative, Banach density zero, return-gap quantiles (L612); `log B_1 = 4·18^9` |
+| rate sharpness | [[theory/g1_tower/L613_pair_uniform_census_rate/_index\|L613]](e) | the eulerian ceiling: no multiplicity-only input beats the `2·sqrt(N/B_1)` bank record or yields an onset |
 
 The cells do not imply one another: the censuses' own scope blocks
 disclaim heights ("counts but does not locate"), L610 is per-hop and

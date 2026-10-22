@@ -19,9 +19,11 @@ __all__ = [
     'test_assumes_marks_the_lean_cell_at_every_tier_and_status',
     'test_generation_preserves_existing_frontmatter',
     'test_stale_views_names_each_missing_or_stale_view',
-    'test_scan_prunes_evidence_and_library_subtrees',
+    'test_scan_ignores_evidence_subtrees_and_pages_outside_theory',
     'test_scan_rejects_claims_outside_legal_homes',
     'test_scan_aggregates_every_frontmatter_problem',
+    'test_a_closed_claim_requires_a_tier',
+    'test_lean_pins_name_one_of_the_claims_own_triple',
     'test_assumes_requires_one_value_and_the_own_proof_pin',
 ]
 
@@ -300,13 +302,14 @@ def test_stale_views_names_each_missing_or_stale_view(tmp_path: pathlib.Path) ->
     assert write_views(math_root) == []
 
 
-def test_scan_prunes_evidence_and_library_subtrees(tmp_path: pathlib.Path) -> None:
-    """Test that claim-shaped folders under ``evidence/`` and ``library/`` are ignored."""
-    # build one real claim with decoys in pruned subtrees
+def test_scan_ignores_evidence_subtrees_and_pages_outside_theory(
+    tmp_path: pathlib.Path,
+) -> None:
+    """Test that claim-shaped folders under ``evidence/`` or outside ``theory/`` are ignored."""
+    # build one real claim with decoys under evidence/ and outside theory/
     math_root = tmp_path / 'wiki'
     claim = write_claim(math_root, 'wall', 1, 'real')
     write_claim(claim / 'evidence' / 'util', 'fixtures', 99, 'decoy')
-    write_claim(math_root, 'library', 98, 'catalog_decoy')
     write_claim(math_root / 'research', 'wall', 97, 'research_decoy')
     # only the real claim scans
     claims = scan_claims(math_root)
@@ -315,17 +318,19 @@ def test_scan_prunes_evidence_and_library_subtrees(tmp_path: pathlib.Path) -> No
 
 
 def test_scan_rejects_claims_outside_legal_homes(tmp_path: pathlib.Path) -> None:
-    """Test that claim-shaped folders inside ladders or claims never mint rows."""
+    """Test that claim-shaped folders inside ladders, claims or no area never mint rows."""
     # a legal claim alone scans into one row
     math_root = tmp_path / 'wiki'
     claim = write_claim(math_root, 'wall', 1, 'real')
     ids = [claim.id for claim in scan_claims(math_root)]
     assert ids == [1]
-    # well-formed decoys land under each rung folder and inside the claim
+    # well-formed decoys land under each rung folder, inside the claim, and
+    # directly under theory/ outside every area
     write_claim(claim, 'leads', 90, 'lead_decoy')
     write_claim(claim, 'routes', 91, 'route_decoy')
     write_claim(claim, 'doors', 92, 'door_decoy')
     write_claim(math_root / 'theory' / 'wall', 'L1_real', 93, 'nested_decoy')
+    write_claim(math_root, 'theory', 94, 'area_decoy')
     # the scan raises loudly, naming every illegal home -- no false rows
     with pytest.raises(ValueError) as error:
         scan_claims(math_root)
@@ -338,8 +343,9 @@ def test_scan_rejects_claims_outside_legal_homes(tmp_path: pathlib.Path) -> None
     assert 'wall/L1_real/L93_nested_decoy: claim-shaped folder under L1_real/' in (
         message
     )
+    assert 'theory/L94_area_decoy: claim needs an area folder' in message
     problem_count = len(message.split('\n'))
-    assert problem_count == 4, message
+    assert problem_count == 5, message
 
 
 def test_scan_aggregates_every_frontmatter_problem(tmp_path: pathlib.Path) -> None:
@@ -375,37 +381,88 @@ def test_scan_aggregates_every_frontmatter_problem(tmp_path: pathlib.Path) -> No
     assert problem_count == 8, message
 
 
+@pytest.mark.parametrize('status', ['proved', 'refuted'])
+def test_a_closed_claim_requires_a_tier(tmp_path: pathlib.Path, status: str) -> None:
+    """Test that a proved or refuted claim without a tier fails the scan by name."""
+    # build one closed claim with no tier
+    math_root = tmp_path / 'wiki'
+    write_claim(math_root, 'wall', 1, 'closed', status=status)
+    # the scan raises once, naming the one problem
+    with pytest.raises(ValueError) as error:
+        scan_claims(math_root)
+    assert f'{error.value}' == (
+        'theory/wall/L1_closed/_index.md: closed claims require an explicit tier of'
+        ' 0, 1 or 2'
+    )
+
+
 @pytest.mark.parametrize(
-    argnames=('assumes', 'lean', 'problem'),
+    'lean',
+    [
+        # another claim's declaration, on an open claim that surfaces nowhere
+        'Collatz.L2.statement',
+        # an interior declaration of the claim's own namespace
+        'Collatz.L1.interior',
+        # a file path, not a declaration
+        'lean/Collatz/L1.lean',
+    ],
+    ids=['foreign-claim', 'interior', 'path'],
+)
+def test_lean_pins_name_one_of_the_claims_own_triple(
+    tmp_path: pathlib.Path, lean: str
+) -> None:
+    """Test that every present pin names one of the claim's own triple declarations."""
+    # build one open claim pinned off its own triple
+    math_root = tmp_path / 'wiki'
+    write_claim(math_root, 'wall', 1, 'pinned', lean=lean)
+    # the scan raises once, naming the one problem
+    with pytest.raises(ValueError) as error:
+        scan_claims(math_root)
+    assert f'{error.value}' == (
+        'theory/wall/L1_pinned/_index.md: lean must name one of its own triple'
+        ' declarations'
+    )
+
+
+@pytest.mark.parametrize(
+    argnames=('assumes', 'lean', 'problems'),
     argvalues=[
         # the key takes exactly one sanctioned value
         (
             'kernel',
             'Collatz.L1.claim',
-            "invalid assumes 'kernel' (expected compiler or absent)",
+            ["invalid assumes 'kernel' (expected compiler or absent)"],
         ),
         # and rides the claim's own proof declaration: never a statement,
         # foreign, or absent pin
         (
             'compiler',
             'Collatz.L1.statement',
-            "assumes: compiler requires lean to name the claim's own proof declaration",
+            [
+                "assumes: compiler requires lean to name the claim's own proof declaration"
+            ],
         ),
+        # a foreign pin also fails the triple check, so both problems report
         (
             'compiler',
             'Collatz.L2.claim',
-            "assumes: compiler requires lean to name the claim's own proof declaration",
+            [
+                'lean must name one of its own triple declarations',
+                "assumes: compiler requires lean to name the claim's own proof declaration",
+            ],
         ),
         (
             'compiler',
             None,
-            "assumes: compiler requires lean to name the claim's own proof declaration",
+            [
+                "assumes: compiler requires lean to name the claim's own proof declaration"
+            ],
         ),
     ],
     ids=['unsanctioned-value', 'statement-pin', 'foreign-pin', 'missing-pin'],
 )
 def test_assumes_requires_one_value_and_the_own_proof_pin(
-    tmp_path: pathlib.Path, assumes: str, lean: Optional[str], problem: str
+    tmp_path: pathlib.Path, assumes: str, lean: Optional[str], problems: list[str]
 ) -> None:
     """Test that a malformed or unpinned compiler assumption fails the scan by name."""
     # build one proved claim carrying the assumption under test
@@ -420,7 +477,9 @@ def test_assumes_requires_one_value_and_the_own_proof_pin(
         assumes=assumes,
         lean=lean,
     )
-    # the scan raises once, naming the one problem
+    # the scan raises once, naming each problem
     with pytest.raises(ValueError) as error:
         scan_claims(math_root)
-    assert f'{error.value}' == f'theory/wall/L1_assumed/_index.md: {problem}'
+    assert f'{error.value}'.split('\n') == [
+        f'theory/wall/L1_assumed/_index.md: {problem}' for problem in problems
+    ]

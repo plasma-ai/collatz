@@ -374,5 +374,7 @@ def s7_branch(x):
 def s7_step(x):
     a, b, e = s7_branch(x)[2:]
     y = a * x + b
-    assert y % (1 << e) == 0, (x, y, e)
+    if y % (1 << e):
+        raise ValueError('S7 step at x = %d: %d is not divisible by 2^%d'
+                         % (x, y, e))
     return y >> e

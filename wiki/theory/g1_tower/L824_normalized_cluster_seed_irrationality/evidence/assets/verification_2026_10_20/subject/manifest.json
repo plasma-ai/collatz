@@ -1,0 +1,358 @@
+{
+  "subject": "L824",
+  "frozen_at_utc": "2026-10-20T10:24:14Z",
+  "description": "Exact copies of the commissioned extraction; this inventory does not expand its read permissions.",
+  "runtime_repository_modules": [
+    "runtime/tools/__init__.py",
+    "runtime/tools/cli/__init__.py",
+    "runtime/tools/cli/cmd/__init__.py",
+    "runtime/tools/cli/cmd/tools.py",
+    "runtime/tools/cli/main.py",
+    "runtime/tools/cli/utils.py",
+    "runtime/tools/constants.py",
+    "runtime/tools/core/__init__.py",
+    "runtime/tools/core/audits.py",
+    "runtime/tools/core/display_extinction.py",
+    "runtime/tools/core/dyadic.py",
+    "runtime/tools/core/evidence.py",
+    "runtime/tools/core/exactlog.py",
+    "runtime/tools/core/files.py",
+    "runtime/tools/core/gate.py",
+    "runtime/tools/core/harness.py",
+    "runtime/tools/core/hooks.py",
+    "runtime/tools/core/ledger.py",
+    "runtime/tools/core/maps.py",
+    "runtime/tools/core/orbits.py",
+    "runtime/tools/core/problem_claims.py",
+    "runtime/tools/core/reflint.py",
+    "runtime/tools/core/screen.py",
+    "runtime/tools/core/words.py",
+    "runtime/tools/typing.py"
+  ],
+  "files": [
+    {
+      "path": "statement.md",
+      "source_path": "wiki/theory/g1_tower/L824_normalized_cluster_seed_irrationality/_index.md",
+      "role": "Entire target statement with its scope qualifications.",
+      "access_during_examination": "read",
+      "selected_spans": [
+        {
+          "first_line": 11,
+          "last_line": 37,
+          "start_anchor": "statement: |\n",
+          "end_anchor_excluded": "\nstatus:"
+        },
+        {
+          "first_line": 81,
+          "last_line": 87,
+          "start_anchor": "The proof also establishes DIV*, TENDING and strict subcriticality",
+          "end_anchor_excluded": "\n## How to verify"
+        }
+      ]
+    },
+    {
+      "path": "proof.md",
+      "source_path": "wiki/theory/g1_tower/L824_normalized_cluster_seed_irrationality/_proof.md",
+      "role": "Whole mathematical proof; uniform cuts remove attribution, assessment and comparison-to-prior-work text.",
+      "access_during_examination": "read",
+      "selected_spans": [
+        {
+          "first_line": 15,
+          "last_line": 16,
+          "start_anchor": "# Normalized finite clusters and a near-critical family\n",
+          "end_anchor_excluded": "\nThis is the author proof"
+        },
+        {
+          "first_line": 19,
+          "last_line": 247,
+          "start_anchor": "Use the card's literal word and carry conventions.",
+          "end_anchor_excluded": " L823's\nposition-ratio exclusion"
+        },
+        {
+          "first_line": 251,
+          "last_line": 289,
+          "start_anchor": "## 5. Strict subcriticality on all one-windows\n",
+          "end_anchor_excluded": "This proves the final clause of the card and shows"
+        },
+        {
+          "first_line": 289,
+          "last_line": 289,
+          "start_anchor": "This proves the final clause of the card",
+          "end_anchor_excluded": " and shows"
+        },
+        {
+          "first_line": 293,
+          "last_line": 332,
+          "start_anchor": "## 6. A surviving DIV*/TENDING class\n",
+          "end_anchor_excluded": null
+        }
+      ]
+    },
+    {
+      "path": "evidence/description.md",
+      "source_path": "wiki/theory/g1_tower/L824_normalized_cluster_seed_irrationality/evidence/_index.md",
+      "role": "Frozen evidence coverage and rerun description; the packet runner supersedes the original direct-run command.",
+      "access_during_examination": "read",
+      "selected_spans": [
+        {
+          "first_line": 21,
+          "last_line": 42,
+          "start_anchor": "From the repository root:\n",
+          "end_anchor_excluded": null
+        }
+      ]
+    },
+    {
+      "path": "evidence/main.py",
+      "source_path": "wiki/theory/g1_tower/L824_normalized_cluster_seed_irrationality/evidence/main.py",
+      "role": "Unmodified subject evidence entry point; finite coverage only.",
+      "access_during_examination": "read-and-execute",
+      "selected_spans": null
+    },
+    {
+      "path": "dependencies/L823_statement.md",
+      "source_path": "wiki/theory/g1_tower/L823_lacunary_run_seed_transcendence/_index.md",
+      "role": "Declared proof dependency: the literal telescope interface is consumed; algebraic-degree theorem is not used.",
+      "access_during_examination": "read",
+      "selected_spans": [
+        {
+          "first_line": 11,
+          "last_line": 26,
+          "start_anchor": "statement: |\n",
+          "end_anchor_excluded": "\nstatus:"
+        }
+      ]
+    },
+    {
+      "path": "dependencies/L823_interface.md",
+      "source_path": "wiki/theory/g1_tower/L823_lacunary_run_seed_transcendence/_proof.md",
+      "role": "Consumed exact telescope, finite-tail valuation and subsum nonvanishing interface.",
+      "access_during_examination": "read",
+      "selected_spans": [
+        {
+          "first_line": 25,
+          "last_line": 71,
+          "start_anchor": "## 1. The literal telescope and all subsums\n",
+          "end_anchor_excluded": "\n## 2. Bounding the moving tail's height"
+        }
+      ]
+    },
+    {
+      "path": "sources/cz2002_exact_unit_specialization.md",
+      "source_path": "library/corvaja_zannier_2002_subspace_applications/theorem_4.md",
+      "role": "Frozen mathematical source-card formulation and proof mechanism; own source assessment removed.",
+      "access_during_examination": "read",
+      "selected_spans": [
+        {
+          "first_line": 14,
+          "last_line": 60,
+          "start_anchor": "# Theorem 4: approximation with one distinguished S-integer\n",
+          "end_anchor_excluded": "\n**Standing.**"
+        }
+      ]
+    },
+    {
+      "path": "sources/cz2002_bibliography.md",
+      "source_path": "library/corvaja_zannier_2002_subspace_applications/_index.md",
+      "role": "Exact edition, printed-page mapping and primary URL only.",
+      "access_during_examination": "read",
+      "selected_spans": [
+        {
+          "first_line": 28,
+          "last_line": 35,
+          "start_anchor": "Pietro Corvaja and Umberto Zannier,",
+          "end_anchor_excluded": "\nThe first page prints"
+        }
+      ]
+    },
+    {
+      "path": "environment/pyproject.toml",
+      "source_path": "pyproject.toml",
+      "role": "Exact frozen environment specification; uv.lock is retained as text, with no installation or synchronization authorized.",
+      "access_during_examination": "environment-only",
+      "selected_spans": null
+    },
+    {
+      "path": "environment/uv.lock.txt",
+      "source_path": "uv.lock",
+      "role": "Exact frozen environment specification; uv.lock is retained as text, with no installation or synchronization authorized.",
+      "access_during_examination": "environment-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/__init__.py",
+      "source_path": "tools/__init__.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/cli/__init__.py",
+      "source_path": "tools/cli/__init__.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/cli/cmd/__init__.py",
+      "source_path": "tools/cli/cmd/__init__.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/cli/cmd/tools.py",
+      "source_path": "tools/cli/cmd/tools.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/cli/main.py",
+      "source_path": "tools/cli/main.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/cli/utils.py",
+      "source_path": "tools/cli/utils.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/constants.py",
+      "source_path": "tools/constants.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/core/__init__.py",
+      "source_path": "tools/core/__init__.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/core/audits.py",
+      "source_path": "tools/core/audits.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/core/display_extinction.py",
+      "source_path": "tools/core/display_extinction.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/core/dyadic.py",
+      "source_path": "tools/core/dyadic.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/core/evidence.py",
+      "source_path": "tools/core/evidence.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/core/exactlog.py",
+      "source_path": "tools/core/exactlog.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/core/files.py",
+      "source_path": "tools/core/files.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/core/gate.py",
+      "source_path": "tools/core/gate.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/core/harness.py",
+      "source_path": "tools/core/harness.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/core/hooks.py",
+      "source_path": "tools/core/hooks.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/core/ledger.py",
+      "source_path": "tools/core/ledger.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/core/maps.py",
+      "source_path": "tools/core/maps.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/core/orbits.py",
+      "source_path": "tools/core/orbits.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/core/problem_claims.py",
+      "source_path": "tools/core/problem_claims.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/core/reflint.py",
+      "source_path": "tools/core/reflint.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/core/screen.py",
+      "source_path": "tools/core/screen.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/core/words.py",
+      "source_path": "tools/core/words.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    },
+    {
+      "path": "runtime/tools/typing.py",
+      "source_path": "tools/typing.py",
+      "role": "Frozen repository module in the tools import closure; execute/import only, not source reading.",
+      "access_during_examination": "runtime-only",
+      "selected_spans": null
+    }
+  ]
+}

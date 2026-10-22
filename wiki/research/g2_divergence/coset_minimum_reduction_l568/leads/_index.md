@@ -14,7 +14,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-10-13T11:13:50Z
+updated: 2026-10-21T02:28:42Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads
@@ -190,14 +190,13 @@ capped — lowest-endpoint read density below 2^-13, so
 near-criticality yields no mass.  Beside these, the exact (h, B, j)
 lowest-endpoint read classification.  Tier 0.
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/number_wall_certificates/_index|number_wall_certificates/]]: Open lead: the refuted t-adic Littlewood conjecture over
-F_3 is the one published theorem of exactly this
-weighted-windowed-repulsion shape, proved by number walls --
-finite local Hankel certificates propagated by a self-similar
-substitution rule; the transfer is a certificate FORMAT, hunting a
-substitution law along the mediant recursion. Venue verified (Duke
-Math. J.). Low odds, high ceiling, cheap first test. Tier-0 lead
-material.
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/number_wall_certificates/_index|number_wall_certificates/]]: Open number-wall certificate lead: the first informative rung pair
+rejects the specified position-free, transport-aligned wall-patch coding
+over F_2 and three finite valuation alphabets, with exact witnesses and
+field-frame checks. A growing arithmetic carry strip now separates the
+collision and evaluates finite determinant halos at author tier 0.
+Fixed ordinary-wall substitution and uniform physical-window coverage
+remain open; the external source supplies a certificate format only.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/orbit_selection_functional/_index|orbit_selection_functional/]]: A canonical non-lift completion-reading relation for L568
 anchored events: the score vanishes exactly on local

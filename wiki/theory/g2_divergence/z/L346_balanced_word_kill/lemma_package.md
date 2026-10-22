@@ -8,8 +8,10 @@ desc: |
   Theorem J5), Prop R, the one-defect extension, and the assembled
   BK-1 with its residue table -- every lemma with exact constants
   and a machine leg.
+tags: []
+sources: []
 created: 2026-07-24T06:31:19Z
-updated: 2026-10-07T22:41:41Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # theory/g2_divergence/z/L346_balanced_word_kill/lemma_package

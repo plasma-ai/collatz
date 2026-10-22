@@ -1,0 +1,13 @@
+{
+  "source_columns": [83, 95],
+  "target_columns": [64, 76],
+  "anchors": [
+    {"A": 5, "K": 3, "D": 5, "D_previous": 1, "positive": 1, "negative": 4, "return": 4},
+    {"A": 8, "K": 5, "D": 13, "D_previous": 5, "positive": 8, "negative": 5, "return": 12},
+    {"A": 19, "K": 12, "D": 7153, "D_previous": 13, "positive": 2201, "negative": 4952, "return": 1705}
+  ],
+  "collisions": [
+    {"target_sign": 1, "source_base": 5, "transported_base": 4, "target_base": 2201, "row0": [0, 1], "row8": [41, 15]},
+    {"target_sign": -1, "source_base": 8, "transported_base": 9, "target_base": 4952, "row0": [1, 0], "row8": [30, 8]}
+  ]
+}

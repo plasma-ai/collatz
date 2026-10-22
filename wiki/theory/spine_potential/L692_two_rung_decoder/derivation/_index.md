@@ -1,19 +1,18 @@
 ---
 name: theory/spine_potential/L692_two_rung_decoder/derivation
 desc: |
-  Open lead (direction EQUIVALENT): the tape predicates in keyhole
-  coordinates. On a spread subsequence a 2-adic seed is natural iff
-  its residue family eventually vanishes; on a tight subsequence the
-  anchor (4,3) plus one high rung (A,1) pins the seed mod 2^A up to
-  {0,1}, giving DIV*, H1 and word-periodicity coordinate forms. No
-  fixed finite reading family decides DIV* or H1. The coordinate is
-  the rigidity leads' residue family, NOT L568's coset minimum.
-  Equivalence, never reduction; tier 0.
+  Derivation package (direction EQUIVALENT): the tape predicates in
+  keyhole coordinates. On a spread subsequence a 2-adic seed is
+  natural iff its residue family eventually vanishes; on a tight
+  subsequence the anchor (4,3) plus one high rung (A,1) pins the seed
+  mod 2^A up to {0,1}, giving DIV*, H1 and word-periodicity coordinate
+  forms. No fixed finite reading family decides DIV* or H1. The
+  coordinate is the rigidity package's residue family, NOT L568's coset
+  minimum. Equivalence, never reduction; tier 0.
 tags: []
 sources: []
-status: open
 created: 2026-07-31T05:07:58Z
-updated: 2026-10-07T22:42:26Z
+updated: 2026-10-19T20:42:38Z
 ---
 
 # theory/spine_potential/L692_two_rung_decoder/derivation
@@ -31,7 +30,9 @@ driver, and two fail-closed mutation audits.
 
 ***
 
-**Status: open; tier 0.** Candidate renderings awaiting adversarial audit. All
+**Standing: see the claim card,
+[[theory/spine_potential/L692_two_rung_decoder/_index|L692]].** Candidate
+renderings awaiting adversarial audit. All
 of it composes the kernel-checked tape bridges with elementary propositions
 about the keyhole reading. It is coordinate mathematics, not a kill: no
 windowed minimum, no TIF\* case, no shell fragment and no Collatz implication
@@ -39,7 +40,7 @@ is proved or used.
 
 ## Setting
 
-The rung vocabulary is the `keyhole_ladder_rigidity` lead's: rungs
+The rung vocabulary is the `keyhole_ladder_rigidity` package's: rungs
 \((A_j,K_j)\), \(K_j\ge1\), with \(A_1<A_2<\cdots\),
 \(D_j=\lvert2^{A_j}-3^{K_j}\rvert\) with \(1<D_j<2^{A_j}\) (so \(D_j\) odd),
 and for a 2-adic seed \(\nu\)
@@ -51,9 +52,9 @@ and for a 2-adic seed \(\nu\)
  2^{A_j}=Q_jD_j+S_j .
 \]
 
-That lead establishes that \((r_j)_j\) is the exact information content of the
-keyhole reading. The tape vocabulary is L601's: \(\nu(w)\in\mathbb Z_2\) is a
-parity word's 2-adic seed, `HasFiniteBinarySupport` says the seed has only
+That package establishes that \((r_j)_j\) is the exact information content of
+the keyhole reading. The tape vocabulary is L601's: \(\nu(w)\in\mathbb Z_2\)
+is a parity word's 2-adic seed, `HasFiniteBinarySupport` says the seed has only
 finitely many nonzero binary digits — equivalently, is a natural number —
 `DIV*` is the cylinder-scale divergence condition
 \(P_N(1+S_N)\to\infty\), and `H1` is the positional depth condition (depths
@@ -136,7 +137,7 @@ ladder prefix. In particular one admissible ladder satisfying (LC) can
 contain the whole pinned transport spine, infinitely many tight rungs, and
 a spread subsequence: on a single ladder the keyhole reading then carries
 the transport geometry, identity on \(\mathbb Z_2\setminus\{0\}\) (the
-rigidity lead's Question-3 optimum — added rungs only shrink fibers), and
+rigidity package's Question-3 optimum — added rungs only shrink fibers), and
 the integrality rendering above. A `Collatz ⟺ keyhole` statement may
 therefore demand all three of its ladder without loss.
 
@@ -156,7 +157,7 @@ construction above needs neither side.
 ## The two-rung decoder (tight subsequence)
 
 The single-rung translate criterion and the exact ladder optimum are the
-rigidity lead's — Lemma (iii) there gives \(r(\nu+1)=r(\nu)\iff\widehat
+rigidity package's — Lemma (iii) there gives \(r(\nu+1)=r(\nu)\iff\widehat
 X(\nu)<2^{A}-D\), and Theorem (iv) proves the full family \(L^{*}\) faithful
 on \(\mathbb Z_2\setminus\{0\}\) with sole collision \(\{0,1\}\), via the
 anchor numbers \([11\cdot0]_{16}=0\), \([11\cdot5]_{16}=7\),
@@ -176,7 +177,7 @@ z\equiv z'\ (\mathrm{mod}\ 2^A)
 \{z\bmod2^A,\,z'\bmod2^A\}=\{0,1\}.
 \]
 
-*Proof sketch (full proof in the evidence and the rigidity lead's
+*Proof sketch (full proof in the evidence and the rigidity package's
 vocabulary).* At the tight rung \((A,1)\), a positioned residue has at most
 two canonical numerators \(r,r+D\) in \([0,2^A)\) (\(r+2D\ge2^{A+1}-6>2^A\)),
 so fibers have size at most two and collided seeds are adjacent. By Lemma
@@ -186,14 +187,14 @@ numerators \(0,7,14\) against the threshold \(5\) kill the last two. The
 converse is the universal collision: \(\widehat X(0)=0\) and
 \(\widehat X(1)=D\equiv0\) at every admissible rung. \(\square\)
 
-Compared with the rigidity lead's Theorem (iv), this is finite at one
+Compared with the rigidity package's Theorem (iv), this is finite at one
 height: a **single** high tight rung plus the fixed anchor already cuts
 \(\mathbb Z/2^A\) into singletons plus \(\{0,1\}\); consequently any
 **cofinal** set of tight heights (not all \(A\ge5\)) carries the full
 faithful coordinate, and the dependency chain is shorter — one-rung
 tightness replaces the Lemma-1/(LC) chaining. Everything else (the
 criterion, the optimum, the three pure-\((A,1)\) collision pairs, "added
-rungs only shrink fibers") is the rigidity lead's and is cited, not
+rungs only shrink fibers") is the rigidity package's and is cited, not
 re-proved.
 
 **The tail decoder.** For a valid tight coordinate \(\rho\) let
@@ -331,7 +332,7 @@ valuation is not a class function of the coset. The missing map is a
 bidirectional orbit-state inventory carrying the **integer lift** at the
 correct window anchor (and, for the joint reading, the 2/3-prime
 identification) — exactly hypotheses of L568's conditional inventory
-clause, which this lead does not consume. The disclaimer stands, with this
+clause, which this package does not consume. The disclaimer stands, with this
 sharp reason. What is proved is that this particular map fails,
 not that no identification exists.
 
@@ -405,7 +406,7 @@ and matches L684's \(n\in\{1,2\}\) on \(n\ge1\). This is the north-star
 **statement shape** in the rigidity residue coordinate, at candidate
 standing — it asserts no truth of any factor, and it does not touch the
 windowed coset-minimum geometry (previous section). The bridges' tiers are
-read live from the ledger; this lead inherits their standing and the
+read live from the ledger; this package inherits their standing and the
 candidates' standing jointly, never exceeding either.
 
 ## Scope and sign-site
@@ -465,8 +466,8 @@ their reach from it, and no novelty is claimed for either. Kronecker
 density and the convergent inequalities are classical. The single-rung
 translate criterion, the ladder optimum, the pure-\((A,1)\) collision
 pairs, and "added rungs only shrink fibers" are the
-`keyhole_ladder_rigidity` lead's and are cited above. The corpus-local
-content of this lead is: the integrality rendering on spread subsequences
+`keyhole_ladder_rigidity` package's and are cited above. The corpus-local
+content of this package is: the integrality rendering on spread subsequences
 with unconditional spread-ladder existence; the heightwise-finite two-rung
 decoder and its tail form; the exact DIV\*/H1 renderings with their EP
 sharpenings; the finite-reading impossibility theorem; the sharpened
@@ -487,7 +488,7 @@ L568-lift obstruction; and the conditional coordinate-only shell forms.
    elementary and quantifier-clean; the natural first kernel target is the
    decoder theorem at a fixed height, then the EP sharpenings.
 3. The cross-rung-chaining horn is discharged by the sibling
-   `bare_spine_composition` lead: the reading family over an (LC) spine
+   `bare_spine_composition` package: the reading family over an (LC) spine
    enumerates its exact fiber, and the shells compose over readings and
    fiber members with no lift index. What remains of this item is the
    other horn — L568's bidirectional lift-and-anchor inventory (anchor

@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-08T00:02:50Z
+updated: 2026-10-18T10:04:43Z
 ---
 
 # research/g2_divergence/div/corridor_entrance_band_package_l536/leads/bracket_engine_weld
@@ -74,8 +74,8 @@ conditional KS-mass cashing lemma, carries as a named hypothesis of its
 primary charge route]]; L565 lists L536 among its financing legs, but
 its re-scoped statement consumes none of the package.
 [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528, the G2'
-top-density front]], records the KS-mass composite as no longer needed
-for its DIV face, which closes on L683 with L325(e). A discharged L536
+top-density front]], records the KS-mass composite as not needed for
+its DIV face, which closes on L683 with L325(e). A discharged L536
 caveat strengthens L536 itself; it moves neither L565 nor L528.
 
 **Sign-site.** The brackets certify survival-side spectral data; the

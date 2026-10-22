@@ -9,8 +9,10 @@ desc: |
   sha256 digests; live no-3-deep assertion; osc/r ceilings).
   Quick ~0.1 s (r <= 5); full ~0.8 s (r <= 16 + digests + the
   m = 4 +9/2 datum). Exit 0 = green.
+tags: []
+sources: []
 created: 2026-07-24T02:37:50Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # theory/wall/wallb/d2_d3/L247_shallow_chain_kill/evidence

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-08T01:51:36Z
+updated: 2026-10-18T10:04:43Z
 ---
 
 # wiki
@@ -39,16 +39,17 @@ and verification standing.
 
 ***
 
-The conjecture remains open. This mathematics wiki has four branches:
+The conjecture remains open. This mathematics wiki has three branches, and the
+library is a second wiki beside it:
 
-- [[../library/_index|Library]] records source literature and its reusable
-  results.
 - [[problems/_index|Problems]] records the problems the corpus tracks, their
   derived standing and the results claimed about them from outside the project.
 - [[research/_index|Research]] records approaches, experiments, obstructions,
   and useful ways forward.
 - [[theory/_index|Theory]] records precise propositions at every status, with
   their proofs, refutations, evidence, and verification standing.
+- [[../library/_index|Library]] records source literature and its reusable
+  results.
 
 The [[lemmas|claim ledger]] is generated from claim metadata by
 `collatz ledger`. The repository conventions are in

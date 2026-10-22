@@ -6,8 +6,10 @@ desc: |
   shallow reads cancel; the funnel budget is a rearrangement; and
   exact finite evidence prices every committed chain at the
   minimum of its validity points.
+tags: []
+sources: []
 created: 2026-07-27T12:57:21Z
-updated: 2026-07-27T13:10:50Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # theory/wall/wallb/d2_d3/L559_chain_ledger_repair/_proof

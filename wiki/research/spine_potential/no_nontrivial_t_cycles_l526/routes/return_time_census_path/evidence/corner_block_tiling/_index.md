@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T05:41:06Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-19T01:45:17Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/return_time_census_path/evidence/corner_block_tiling
@@ -40,8 +40,14 @@ python3 wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/return_
 ```
 
 Lineage: the shared-prefix recursion, pathmerge, and mod-9 mechanisms
-are prior art (V. Angeltveit, arXiv:2602.10466); the corner-budget
-predicate is
+are prior art. The recursion (Algorithm 2) and the pathmerge cut
+(Lemmas 2.7-2.8) are V. Angeltveit's, arXiv:2602.10466; the mod-9 cut
+is that paper's Lemma 2.6, which it calls a standard sieve, citing as
+an example the 3^k sieve of
+[[../library/barina_2025_improved_verification_limit/_index|Barina
+(2025)]], Section 3.2
+([[../library/angeltveit_2026_improved_collatz_check_algorithm/_index|Angeltveit's
+card]]). The corner-budget predicate is
 [[theory/g0_cycles/L619_corner_prefix_budget_exclusion/_index|L619]]'s.
 Uniformity standing: candidate computer-assisted (the descent
 envelope certifies constant decisions across the window; the

@@ -13,12 +13,18 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T23:02:38Z
-updated: 2026-10-07T20:49:19Z
+updated: 2026-10-21T03:28:39Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/mixed_exponent_prime_frontier
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/_index|..]]
+
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/mixed_exponent_prime_frontier/word_sensitive_selection/_index|word_sensitive_selection/]]: Original-conductor selectors from periodic residuals, legal-state
+capacity, repeated factors, block commutators, bounded digit carries
+and exact integer return defects.
+Exact valuations and whole-gcd bounds retain every component.
+Structural extraction from unrestricted integral words remains open.
 
 ***
 

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-21T22:35:19Z
 ---
 
 # theory/g2_divergence
@@ -196,6 +196,349 @@ fixed positive coefficient and cutoff give at least cX starts below
 every X >= X0 reaching 1 within (523/50) log n ordinary Collatz steps.
 Native adaptation; kernel proof with independently graded whole-statement
 fidelity, tier 2.
+
+[[theory/g2_divergence/L773_nested_antiperiodic_selection/_index|L773_nested_antiperiodic_selection/]]: L773: a nested two-channel construction gives a computable aperiodic
+sign source and an uncountable class with bounded signed-agreement
+scores. At unbounded actual full and untrapped jumps, four-term
+integral kernel polynomials have height one and sum four.
+
+[[theory/g2_divergence/L774_weighted_tschakaloff_pade/_index|L774_weighted_tschakaloff_pade/]]: L774: explicit integer Padé polynomials for cumulative-event weights
+at 512/729 have order 2n+1, controlled coefficient height, and an
+exact nonzero 2-adic remainder. Their quadratic valuation margin
+proves irrationality for every stated parameter pair. Author tier 0.
+
+[[theory/g2_divergence/L775_quadratic_event_block_exclusion/_index|L775_quadratic_event_block_exclusion/]]: L775: 222/322 depth substitutions with quadratic event positions
+have irrational 2-adic seeds and no integer realizers. Their
+compositions vary, their mean depth is two, and their equal-factor
+collision excess is finite. Finite depth prefixes preserve these
+conclusions. Author tier 0.
+
+[[theory/g2_divergence/L776_interlaced_weighted_exclusion/_index|L776_interlaced_weighted_exclusion/]]: L776: a common product gives simultaneous integral Padé forms for
+two interlaced quadratic event streams. Exact clearing, height,
+and a unique least-valuation remainder prove irrationality of
+their weighted sum and exclude the associated 222/322 realizers.
+
+[[theory/g2_divergence/L777_uniform_weighted_order_height/_index|L777_uniform_weighted_order_height/]]: L777: every binary cumulative-weight source has short integral order
+pairs within the 222/322 forcing budget. Aperiodicity gives escaping
+integer pairs at unbounded levels without a height bound. The
+joint short-escape hypothesis remains explicit and unproved.
+
+[[theory/g2_divergence/L778_centered_weighted_short_span/_index|L778_centered_weighted_short_span/]]: L778: a centered integral lift pays for both numerator clearing and an
+extra 2-adic valuation. Budgeted vectors span all but fewer than r/16
+dimensions of every weighted order kernel. Escape from the seed
+functional remains an explicit additional condition.
+
+[[theory/g2_divergence/L779_moving_tail_weighted_separation/_index|L779_moving_tail_weighted_separation/]]: L779: the centered forcing budget permits tails moving linearly with
+the order level. The preceding source gives a growing exact modulus
+for their anchors. A separating integral pair anywhere in a bounded
+family's rational span suffices; uniform selection remains open.
+
+[[theory/g2_divergence/L780_primitive_seed_hankel_forms/_index|L780_primitive_seed_hankel_forms/]]: L780: a bordered integer determinant gives primitive linear forms in
+a fixed actual anchor, with an exact valuation and unbounded
+nonvanishing. A source-only primitive-height condition would exclude
+the realizer; that height condition remains unproved.
+
+[[theory/g2_divergence/L783_weighted_root_division/_index|L783_weighted_root_division/]]: L783: division by 729X-512 preserves the centered integer lift and
+contracts its norm. An explicit height threshold forces equal root
+multiplicities. Closure of the bounded span at unbounded normal
+indices would supply the missing arithmetic escape.
+
+[[theory/g2_divergence/L784_cyclic_congruence_kernel_span/_index|L784_cyclic_congruence_kernel_span/]]: L784: a cyclic quotient of a pivot cokernel reduces integral kernel
+lifting to two-variable congruences. Its finite kernel is cleared
+explicitly. Short independent pairs give a full rational kernel
+span with a Cramer height bound. Author-recorded, tier 0.
+
+[[theory/g2_divergence/L785_bounded_depth_survivor_bounds/_index|L785_bounded_depth_survivor_bounds/]]: Bounded trailing-one depth gives a parity-prefix occupancy bound and
+finite reciprocal mass for the entire survivor set. A separate exact
+carry telescope gives the Kummer-gauge Cesaro bound. Neither bound
+forces positional saturation or excludes bounded-depth divergence.
+
+[[theory/g2_divergence/L786_local_row_storage_rigidity/_index|L786_local_row_storage_rigidity/]]: A bounded-below finite-pattern energy of two adjacent binary carry
+rows, with constant or affine column weights, is bounded if every
+high finite Collatz segment increases it by at most a uniform
+constant plus odd reciprocal mass. This is a storage restriction,
+not a bound on certified pd events or a divergence exclusion.
+
+[[theory/g2_divergence/L789_reciprocal_carry_strip/_index|L789_reciprocal_carry_strip/]]: L789: a fixed alphabet of binary addition, division-by-three and delay
+cells generates S-unit reciprocals and corrects compatible source digits
+to target digits. A bounded-height wall decoder recovers finite valuation
+symbols without nonunit division. Strip width grows with the exponents.
+
+[[theory/g2_divergence/L790_unit_skip_wall_identity/_index|L790_unit_skip_wall_identity/]]: L790: a four-row polynomial identity computes a Toeplitz-wall entry
+through an even condensation pivot whenever two earlier diagonal
+entries are units. It gives a fixed-radius finite-ring branch at
+arbitrary row height; larger nonunit regions remain uncovered.
+
+[[theory/g2_divergence/L791_wall_window_rank_profile/_index|L791_wall_window_rank_profile/]]: L791: in a completed field-zero square of a Toeplitz wall, matrix
+nullity equals distance to its nonzero frame. For integer digits,
+a parity window therefore forces determinant divisibility by that
+power of two; depth at least q is zero modulo 2^q.
+
+[[theory/g2_divergence/L792_unit_frame_inverse_completion/_index|L792_unit_frame_inverse_completion/]]: L792: inside a completed parity-zero window, q-bit determinants are
+either forced zero by depth or recoverable from a unit frame matrix
+within q-1 wall steps by a determinant of order at most q-1. Full
+boundary inverses and the needed digit blocks are explicit inputs.
+
+[[theory/g2_divergence/L793_compact_unit_frame_carrier/_index|L793_compact_unit_frame_carrier/]]: L793: two q-bit vectors reconstruct a unit Toeplitz inverse by a
+division-free displacement recurrence. Unit border updates propagate
+them around a parity window, whose interior is then filled without
+nonunit division. Carrier length grows with the wall row.
+
+[[theory/g2_divergence/L794_word_loop_reciprocal_gluing/_index|L794_word_loop_reciprocal_gluing/]]: L794: arbitrary words of delay and division-by-three cells give causal
+reciprocal loops. Concatenating paths realizes coordinate addition and
+mediant graph gluing, uniformly without conductor or order data.
+
+[[theory/g2_divergence/L795_unit_wall_connectivity/_index|L795_unit_wall_connectivity/]]: L795: nonzero vertices of a field Toeplitz wall are connected to the
+empty-matrix row. For periodic sequences, zero components are finite
+framed squares above a terminal zero half-plane; no period calculation
+is needed for the structural proof.
+
+[[theory/g2_divergence/L796_periodized_halo_wall_code/_index|L796_periodized_halo_wall_code/]]: L796: periodizing one finite digit halo gives a finite unit-carrier
+construction of its Toeplitz determinant modulo 2^q, initialized only
+by the empty matrix. Binary precision refinement also recovers exact
+zero. Geometry grows with wall height, independently of conductor/order.
+
+[[theory/g2_divergence/L797_sign_run_rational_bound/_index|L797_sign_run_rational_bound/]]: L797 (relation-run bound at 128/243): if a +-1 series has a rational
+2-adic value u/v at alpha = 128/243, every right-maximal relation
+run of 2-adic leading valuation at most 6 obeys
+115*2^(7R+v_2(c_R))*128^(i_T) < W*243^(i_T)*(115|u|+243|v|). For
+sign runs: 7R - (i_0+k)log_2(243/128) < log_2(|u|+243|v|/115), so
+unbounded run scores of either sign force an irrational value.
+Proved, tier 1.
+
+[[theory/g2_divergence/L798_complement_splice_modular_selection/_index|L798_complement_splice_modular_selection/]]: L798: an uncountable class AC of aperiodic complement-spliced sources
+has explicit height-one modular Padé witnesses at unbounded unshifted
+levels. Its pair-balanced germs have finite collision excess and lie
+outside QP and TW; its sources are not Thue-Morse or paperfolding tails.
+Proved, tier 1. Independent review and a separate PASS grade cover
+the literal construction and the direct AC/SM exclusion.
+
+[[theory/g2_divergence/L799_minor_content_height_separation/_index|L799_minor_content_height_separation/]]: L799: a literal actual low-collision jump at r=12288 has
+common-minor quotient above 2^(5r), while an explicit integral
+family spans its entire rational kernel below 2^((9/2)r).
+
+[[theory/g2_divergence/L800_image_quotient_residue_cover/_index|L800_image_quotient_residue_cover/]]: L800: common minor content reduces the clearing factor in a pivot
+quotient. A certified fundamental domain on selected free columns
+gives a full integral rational span with an explicit height bound.
+
+[[theory/g2_divergence/L801_residue_cover_height_separation/_index|L801_residue_cover_height_separation/]]: L801: a complete 16-column residue cover yields a full integral span
+below 2^13483 at r=12288. At actual r=613 every anchor choice in a
+natural chart fails the small-cover premise, but integral anchor
+completion still supplies a full span below 2^708.
+
+[[theory/g2_divergence/L802_integral_anchor_completion/_index|L802_integral_anchor_completion/]]: L802: a small integral kernel span on columns generating the image
+completes to a full rational kernel span by rounding in the original
+coefficient space, without a lattice basis or a residue-cover bound.
+
+[[theory/g2_divergence/L803_actual_jump_height_separation/_index|L803_actual_jump_height_separation/]]: L803: a literal qualifying r=8191 window has every integral escape
+and every full rational spanning family above 2^(5r). Its first
+recurrence failure gives an actual qualifying r=12287 selector
+of height 385, so the finite obstruction does not prevent selection.
+
+[[theory/g2_divergence/L804_first_failure_modular_selector/_index|L804_first_failure_modular_selector/]]: L804: a first failure of a minimal difference recurrence gives an
+integral modular escape at its actual jump. A weight-sixteen bound
+or a weighted triangular-discrepancy certificate gives rate c=9/2.
+
+[[theory/g2_divergence/L805_long_prefix_first_failure_selector/_index|L805_long_prefix_first_failure_selector/]]: L805: a first unit discrepancy after a sufficiently long exact
+recurrence prefix gives an actual complexity jump and an integral
+modular escape of height at most 2^((9/2)r), without minimality.
+
+[[theory/g2_divergence/L806_primitive_factor_first_failure/_index|L806_primitive_factor_first_failure/]]: L806: a short integer multiple bounds its primitive recurrence factor
+exponentially. A first later discrepancy not divisible by 256 then
+gives a rational-value lower bound without a triangular tail budget.
+
+[[theory/g2_divergence/L807_principal_sum_zero_supply/_index|L807_principal_sum_zero_supply/]]: L807: a principal whole sum-zero kernel has a primitive generator
+of weight at most 2^(r+3)(2r+1)^(5/2), without a supplied basis.
+Its shifts have height at most 2^(2r) for r>=16, and its generator
+cannot contain 243X-128. First-failure noncancellation stays open.
+
+[[theory/g2_divergence/L808_short_sum_zero_image_separation/_index|L808_short_sum_zero_image_separation/]]: L808: at one actual low-collision r=8191 jump, the entire short
+sum-zero family has a deficient divided image and no full span
+below 2^(5r), although the whole kernel has an integral basis
+below 2^(3r), including two explicit escapes modulo23.
+
+[[theory/g2_divergence/L809_principal_block_certificate/_index|L809_principal_block_certificate/]]: L809: an actual low-collision jump has a whole short principal
+sum-zero space whose first discrepancy is 256. Two terms nevertheless
+certify noncancellation on the same source. The prefix admits a
+computable aperiodic bounded-score continuation.
+
+[[theory/g2_divergence/L810_discrepancy_content_selection/_index|L810_discrepancy_content_selection/]]: L810: four integral first-failure constructions with explicit height,
+actual jump and same-prime escape paid together.
+
+[[theory/g2_divergence/L811_cofinal_complexity_surplus/_index|L811_cofinal_complexity_surplus/]]: L811: every aperiodic sign source has unbounded actual same-prime
+full and untrapped jumps with difference complexity at least6r/5-1.
+Under eventual low score, these levels have nonprincipal whole S0.
+
+[[theory/g2_divergence/L873_bounded_depth_sat_face_identification/_index|L873_bounded_depth_sat_face_identification/]]: A depth ceiling at every time makes present-dominated times syndetic,
+so H2 holds at the ceiling, and divergence then forces NT by L785.
+The bounded-depth branch of the global CARRY face is therefore exactly
+the set of divergent orbits with bounded odd-point depth; no such
+orbit is excluded here.
+
+[[theory/g2_divergence/L874_divergent_orbit_positional_sparsity/_index|L874_divergent_orbit_positional_sparsity/]]: On any positive divergent orbit, binary logarithms of successive odd
+points are uniformly distributed modulo one, uniformly over moving
+windows. Languages with vanishing leading-prefix proportion therefore
+have zero upper Banach visitation density. This includes bounded zero
+count and bounded carry defect. A full depth ceiling gives an explicit
+Fourier bound; no bounded-depth orbit is excluded.
+
+[[theory/g2_divergence/L875_joint_prefix_survivor_completion/_index|L875_joint_prefix_survivor_completion/]]: Every fixed capped parity prefix and every fixed leading binary
+prefix occur together on infinitely many convergent positive orbits
+with that full depth cap. An explicit backward chain of depth-one
+survivors supplies all leading prefixes. A bounded continuous
+phase/parity correction cannot make logarithmic height nonincreasing
+on all survivors. Neither result is a counterexample to SAT.
+
+[[theory/g2_divergence/L876_linear_floor_bases_bounded_shadow/_index|L876_linear_floor_bases_bounded_shadow/]]: On a positive divergent orbit with positive lower growth rate g, the
+times whose whole future grows at slope c<g have positive lower
+density, and there the future reciprocal sum is O(1/z_u) and the real
+shadow error is bounded. With a depth ceiling this splits SAT into
+g=0 and g>0; no orbit is excluded.
+
+[[theory/g2_divergence/L881_bounded_lift_bridge_cells/_index|L881_bounded_lift_bridge_cells/]]: Bounded nonzero integer lifts and bounded bridge defect force at
+least one of four parent exponents to be bounded. The proof handles
+every vanishing subsum using the imported S-unit count. It supplies
+no orbit inventory and no effective exponent cutoff.
+
+[[theory/g2_divergence/L882_pd_separated_deep_bridge_growth/_index|L882_pd_separated_deep_bridge_growth/]]: The bridge between maximal odd runs has an odd positive carry in
+the x+1 coordinate. A bounded-depth present-dominated checkpoint
+forces that carry to grow exponentially with the next run depth.
+This supplies a cofinal inventory but no DEEP exclusion.
+
+[[theory/g2_divergence/L883_bounded_lift_mechanical_powers/_index|L883_bounded_lift_mechanical_powers/]]: Bounded nonzero lifts on growing actual mechanical cells require
+genuine powers of primitive words. One-copy bounded returns have
+an effective length ceiling, using a finite factor collision and
+L328. This restricts a proposed DEEP inventory; it supplies none.
+
+[[theory/g2_divergence/L884_source_sensitive_inverse_window_floor/_index|L884_source_sensitive_inverse_window_floor/]]: L884: a source-sensitive 3-adic quotient gives an explicit inverse-window
+floor. It grows uniformly on near-critical Farey brackets with the
+specified three-shifts. Fixed binary cell rules construct the signed
+bilateral digits and covers on a growing graph; no orbit inventory follows.
+
+[[theory/g2_divergence/L885_signed_lift_parent_continuation/_index|L885_signed_lift_parent_continuation/]]: L885: exact 2-adic criteria decide following Farey parents, and exact
+3-adic criteria decide positive parent predecessors, for the same signed
+lift after arbitrary mechanical repetition. Any such adjacent parent
+forces a growing lift on near-critical brackets.
+
+[[theory/g2_divergence/L886_mechanical_power_renewal_height/_index|L886_mechanical_power_renewal_height/]]: A long near-critical mechanical power cannot contain a bounded-lift
+replacement square, of any new period, in a sufficiently short
+two-sided halo. Mechanical one-copy replacements are excluded too.
+This prices local event renewal; it supplies no divergent-orbit inventory.
+
+[[theory/g2_divergence/L887_farey_source_linear_window_escape/_index|L887_farey_source_linear_window_escape/]]: L887: signed Farey-source residues escape every fixed finite set
+uniformly over physical addresses and three-shifts of size O(K).
+An outside-S gcd argument retains all exceptional translates.
+Every rotated mechanical event with bounded repetition and lift
+is excluded at growing conductor; event supply remains open.
+
+[[theory/g2_divergence/L888_long_run_local_coalescence/_index|L888_long_run_local_coalescence/]]: L888: after a sufficiently long odd run and a prescribed even gap,
+all smaller positive predecessors at the same elapsed time are
+the unit neighbor and, when integral, the divided neighbor.
+Odd counts may differ. This supplies no descent below an earlier seed.
+
+[[theory/g2_divergence/L917_positive_residue_rewrite_simulation/_index|L917_positive_residue_rewrite_simulation/]]: Prefix-residue mixed-base rewrites preserve actual positive words
+and simulate the shortcut map exactly until one or the depth guard.
+An explicit lexicographic rank proves depth-one termination only.
+
+[[theory/g2_divergence/L918_fixed_residue_polynomial_rank_obstruction/_index|L918_fixed_residue_polynomial_rank_obstruction/]]: Positive guarded 110 blocks expand while returning to a fixed binary
+residue, excluding every finite lexicographic natural-valued rank
+whose coordinates are fixed-residue polynomials in the value.
+
+[[theory/g2_divergence/L919_affine_prefix_rank_rigidity/_index|L919_affine_prefix_rank_rigidity/]]: At depth two every nonnegative additive affine cost of actual
+incoming prefixes that weakly decreases on all valid rewrites is
+invariant. An exact rational dual certifies all 127 rule slacks.
+
+[[theory/g2_divergence/L920_capped_same_horizon_predecessor_obstruction/_index|L920_capped_same_horizon_predecessor_obstruction/]]: A sufficiently large actual (1^B0)^r prefix has no smaller capped
+predecessor of its endpoint within the same horizon. Arbitrarily
+large convergent whole-survivor examples exist for every B>=2.
+
+[[theory/g2_divergence/L921_terminal_affine_prefix_rank_obstruction/_index|L921_terminal_affine_prefix_rank_obstruction/]]: At depth two, nonnegative affine prefix charges plus a nonnegative
+residue-selected affine terminal charge cannot decrease at a left
+conversion or be coercive on binary words. An exact rational dual
+also covers signed charges with an affine storage certificate.
+
+[[theory/g2_divergence/L922_typed_coercive_word_bound/_index|L922_typed_coercive_word_bound/]]: State-dependent terminal vectors and weak natural-matrix inequalities,
+together with binary-length coercivity, bound every guarded positive
+orbit. A scalar depth-one certificate calibrates the criterion; the
+depth-two and all-depth constructions remain open.
+
+[[theory/g2_divergence/L923_canonical_binary_window_rank_obstruction/_index|L923_canonical_binary_window_rank_obstruction/]]: Exact positive-step identities force the zero-loop charge of every
+weak signed binary-window rank with at most four bits of memory to
+be nonpositive. Such a rank cannot grow along the powers of two.
+
+[[theory/g2_divergence/L924_signed_binary_envelope_bound/_index|L924_signed_binary_envelope_bound/]]: Signed canonical binary costs can be combined by a maximum with a
+bit-length baseline. Exact carry-transducer potentials give a finite
+sufficient certificate for bounded capped orbits; only a depth-one
+instance is supplied.
+
+[[theory/g2_divergence/L925_large_power_bridge_separation/_index|L925_large_power_bridge_separation/]]: L925: two long near-critical mechanical powers with bounded nonzero
+signed lifts require a separator of length asymptotically at least
+rA+sB/log_2(3/2). A four-term S-unit estimate permits a growing
+actual bridge defect. It supplies no events or recurrence.
+
+[[theory/g2_divergence/L926_actual_bridge_core_escape/_index|L926_actual_bridge_core_escape/]]: On a divergent positive orbit, a run bridge with polynomial primitive
+height relative to its minimum value has growing primitive odd-core
+cofactors. Bounded cofactors require height beyond every fixed power.
+
+[[theory/g2_divergence/L927_finite_rational_companion_rigidity/_index|L927_finite_rational_companion_rigidity/]]: On one divergent positive orbit, a finite synchronous rational
+companion has eventually constant states or affine states preserving
+odd counts up to a bounded state potential. Sparse guards do not evade
+this rigidity. A last-run-marker construction remains unprovided.
+
+[[theory/g2_divergence/L949_integral_defect_position_quotient/_index|L949_integral_defect_position_quotient/]]: L949: a single defect in an exact rational prefix has a complete
+integral parameter lattice with an explicit section. A triangular
+correction transports a supplied selector, with its full height cost.
+
+[[theory/g2_divergence/L950_surplus_defect_selection/_index|L950_surplus_defect_selection/]]: L950: all 6553 positions in a qualifying one-defect family at
+r=8191 have a full integral quotient, a modulo-23 selector below
+2^20525 and a full rational integer span below 2^20536.
+
+[[theory/g2_divergence/L957_odd_multiplier_circulation_lattice/_index|L957_odd_multiplier_circulation_lattice/]]: The input and output circulation lattice of an odd binary multiplier
+has finite index in all equal-length circulation pairs. Its input
+projection is onto, and a common positive circulation preserves both
+profiles. The proof is uniform in the finite binary memory.
+
+[[theory/g2_divergence/L958_finite_binary_profile_rank_obstruction/_index|L958_finite_binary_profile_rank_obstruction/]]: Every finite binary-window profile, even with an arbitrary fixed
+low residue and arbitrary nonlinear readout, admits an expanding
+profile cycle made of actual positive depth-two segments. It cannot
+support a coercive weak bound or a strict well-founded rank.
+
+[[theory/g2_divergence/L959_longest_binary_run_rank_obstruction/_index|L959_longest_binary_run_rank_obstruction/]]: Exact positive 110 families preserve both longest binary runs and
+any fixed low residue while increasing every sufficiently large
+binary length by one. No coercive readout of these ordered statistics
+can decrease on all depth-two guarded steps.
+
+[[theory/g2_divergence/L960_joint_profile_run_rank_obstruction/_index|L960_joint_profile_run_rank_obstruction/]]: A complete carry-circuit pump preserves both longest binary runs while
+making an expanding cycle of finite-window profiles. No coercive
+readout of their joint data can decrease on every depth-two step.
+
+[[theory/g2_divergence/L961_complementary_matrix_rank_obstruction/_index|L961_complementary_matrix_rank_obstruction/]]: Two exact positive carry families reject finite sums and maxima of
+nondegenerate complementary two-state ordinary matrix ranks, even
+mixing determinant signs, persistent modes and shear modes.
+
+[[theory/g2_divergence/L962_positive_two_state_rank_obstruction/_index|L962_positive_two_state_rank_obstruction/]]: Actual positive carry loops rule out every single strictly positive
+two-state ordinary matrix product, with positive low-residue boundaries
+and a binary-length maximum, as a weak bounded-depth SAT rank.
+
+[[theory/g2_divergence/L963_sparse_zero_slope_rank_obstruction/_index|L963_sparse_zero_slope_rank_obstruction/]]: Opposite triangular max-plus products cannot give a depth-two weak
+rank when zero diagonals are at most the persistent length slope.
+Positive multiplier permutations and powers of nine force the
+steady one slope down to one, contradicting actual long 110 runs.
+
+[[theory/g2_divergence/L964_capped_unequal_horizon_coalescence/_index|L964_capped_unequal_horizon_coalescence/]]: For every depth cap B>=2, compatible congruences construct
+infinitely many actual positive coalescences with a smaller start
+and a longer capped prefix. The selected classes supply no
+recurrence on an arbitrary capped divergent orbit.
+
+[[theory/g2_divergence/L965_simultaneous_output_quotient/_index|L965_simultaneous_output_quotient/]]: L965: the smaller joint-division lattice has an explicit quotient of
+dimension e and a short integral correction space. Its rational
+classes admit low-degree representatives; a uniform small escaping
+integral class remains an additional requirement.
+
+[[theory/g2_divergence/L966_output_degree_separation/_index|L966_output_degree_separation/]]: L966: a complete saturated normal-degree output plane misses its
+actual-degree allowance, while a larger slice of the same literal
+source has a short full span. A second prefix admits directly paid
+normal-degree outputs. These are finite controls, not forced-line cases.
 
 [[theory/g2_divergence/b1/_index|b1/]]: Structural foundations of the bad set and the predecessor-pressure
 ladder: B's skeleton and floor, the parity-word calculus above it,

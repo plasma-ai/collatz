@@ -11,9 +11,8 @@ desc: |
   index) and the supply side.
 tags: []
 sources: []
-status: open
 created: 2026-07-29T21:00:00Z
-updated: 2026-10-07T22:29:18Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # research/g1_tower/recycling_funnel_l427/routes/moving_threshold_bridge_height/height_recursion_law

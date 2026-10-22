@@ -69,7 +69,7 @@ depends_on:
   - L533
   - L534
 created: 2026-07-24T11:55:00Z
-updated: 2026-10-07T22:41:51Z
+updated: 2026-10-22T05:55:08Z
 ---
 
 # theory/g2_divergence/div/L341_spray_window_census
@@ -77,9 +77,9 @@ updated: 2026-10-07T22:41:51Z
 [[theory/g2_divergence/div/_index|..]]
 
 [[theory/g2_divergence/div/L341_spray_window_census/evidence/_index|evidence/]]: Machine evidence for L341's census core: exhaustive orbit-free
-per-block down-window census at j = 10, 12 (--full adds j = 14),
-exact integers -- the pin, word rigidity and the per-word cap, the
-Theorem T3 bound, cheap-E confinement, and the no-skip return,
+per-block down-window census at j = 10, 12, 14 (--quick: j = 10,
+12), exact integers -- the pin, word rigidity and the per-word cap,
+the Theorem T3 bound, cheap-E confinement, and the no-skip return,
 checked on every returned window.
 
 ***
@@ -154,13 +154,13 @@ has narrowed to this claim's own analytic clauses (v)-(vii), which remain
 at their recorded standing.
 
 **How to verify.** `evidence/main.py` runs the exhaustive
-orbit-free census at j = 10 and 12 (`--full` adds j = 14): for
-every odd x in B_j with a downward Syracuse step it follows the
-excursion to first return and checks, with exact integer
+orbit-free census at j = 10, 12 and 14 (`--quick`: j = 10 and 12):
+for every odd x in B_j with a downward Syracuse step it follows
+the excursion to first return and checks, with exact integer
 arithmetic, the pin (i) on every returned window, word rigidity
 and the per-word cap (ii), the T3 bound (iii) per (g,E) cell, and
-cheap-E confinement (iv). Exit 0 = all checks pass; runtime
-seconds (quick) / under a minute (full).
+cheap-E confinement (iv). Exit 0 = all checks pass; runtime under
+a minute by default, seconds with `--quick`.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
 L341 as the counting backbone of its spray frontier: the down-window

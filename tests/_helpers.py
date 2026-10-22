@@ -42,10 +42,13 @@ def write_claim(
     assumes: Optional[str] = None,
     lean: Optional[str] = None,
     depends_on: Optional[list[str]] = None,
+    depends_on_block: bool = False,
     folder_id: Optional[int] = None,
 ) -> pathlib.Path:
     """Write one claim folder with its ``_index.md`` under ``math_root``.
 
+    ``depends_on`` is written as an inline list, or with
+    ``depends_on_block`` as a block list of one ``- L<n>`` row per id.
     ``folder_id`` overrides the id in the folder name (leaving the
     frontmatter id at ``claim_id``) to build mismatch scenarios.
     """
@@ -70,7 +73,10 @@ def write_claim(
         lines.append(f'assumes: {assumes}')
     if lean is not None:
         lines.append(f'lean: {lean}')
-    if depends_on is not None:
+    if depends_on is not None and depends_on_block:
+        lines.append('depends_on:')
+        lines.extend(f'  - {claim}' for claim in depends_on)
+    elif depends_on is not None:
         lines.append(f'depends_on: [{", ".join(depends_on)}]')
     lines.extend(['---', '', f'# {name}', ''])
     # write the claim index

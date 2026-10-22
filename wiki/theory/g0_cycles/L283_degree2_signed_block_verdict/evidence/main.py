@@ -55,14 +55,25 @@ Legs (mirroring the executed source battery):
      gate-rejection over all sixteen decisions.
 
 Deterministic; exact arithmetic in every verdict-bearing statement.
-Runtime: --quick (default) ~ the K = 2 battery, under a minute;
---full adds K = 4 (documented in _index.md).
+Runtime: the default runs the whole battery, K in {2, 4} (documented in
+_index.md); --quick runs the K = 2 battery, under a minute, reduced
+coverage. --full is accepted and runs the default.
 Exit 0 iff every check passes.
 """
 
 import random
 import sys
 from fractions import Fraction
+
+
+def require(condition, message):
+    """Raise ValueError unless ``condition`` holds.
+
+    Unlike assert, this survives ``python -O``.
+    """
+    if not condition:
+        raise ValueError(message)
+
 
 # ---------------------------------------------------------------
 # polynomials in L3 over Q
@@ -145,7 +156,7 @@ def log2_enc(n: int, p: int):
     """(lo, hi) with lo <= log2 n <= hi, by directed-rounding
     repeated squaring in fixed point; proved by integer comparisons
     only."""
-    assert n >= 1
+    require(n >= 1, 'log2_enc: n >= 1 fails')
     if n == 1:
         return Fraction(0), Fraction(0)
     e = n.bit_length() - 1
@@ -167,7 +178,7 @@ def log2_enc(n: int, p: int):
         return out + (scale if up else 0)
 
     lo, hi = run(False), run(True)
-    assert lo <= hi
+    require(lo <= hi, 'log2_enc: lo <= hi fails')
     return lo, hi
 
 
@@ -201,7 +212,7 @@ def sign_pol(poly: Pol) -> int:
 
 
 def nu2(n: int) -> int:
-    assert n != 0
+    require(n != 0, 'nu2: n != 0 fails')
     return (n & -n).bit_length() - 1
 
 
@@ -245,7 +256,7 @@ class Fam:
             s = sts[-1]
             if s.B % 2:
                 B2 = 3 * s.B + sign * s.D
-                assert B2 % 2 == 0
+                require(B2 % 2 == 0, 'Fam.__init__: B2 % 2 == 0 fails')
                 sts.append(St(s.o + 1, s.sh + 1, B2 // 2, s.D))
             else:
                 sts.append(St(s.o, s.sh + 1, s.B // 2, s.D))
@@ -267,7 +278,13 @@ class Fam:
     def atom_val(self, s, c, a):
         v = c * s.B + a * s.D
         if v == 0:
-            assert self.u_mode == "odd", (self.name, "deep read in class")
+            require(
+                self.u_mode == "odd",
+                (
+                    'Fam.atom_val: self.u_mode == "odd" fails',
+                    (self.name, "deep read in class"),
+                ),
+            )
             return Val(1, 0, pc(-s.sh))
         return Val(0, 0, pc(nu2(v)))
 
@@ -291,7 +308,10 @@ class Fam:
     def member(self, t, w):
         tt = t if self.u_mode == "odd" else self.t_fixed
         num = (1 << (tt + self.g_off)) * self.u_of(t, w) + self.B0
-        assert num % self.D0 == 0 and num > 0
+        require(
+            num % self.D0 == 0 and num > 0,
+            'Fam.member: num % self.D0 == 0 and num > 0 fails',
+        )
         return num // self.D0
 
 
@@ -323,7 +343,7 @@ def catalog(K, m, sign=1):
                 picked += 1
                 if picked == 2:
                     break
-        assert picked == 2, (K, m, t0)
+        require(picked == 2, ('catalog: picked == 2 fails', (K, m, t0)))
     return fams
 
 
@@ -403,7 +423,13 @@ def response(fam, mono):
     e0 = _endpoint(fam, fam.states[0], mono)
     eK = _endpoint(fam, fam.states[-1], mono)
     d = {k: eK[k] - e0[k] for k in GSKEYS}
-    assert d["SS"].is_zero(), (fam.name, mono, "S^2 fails to cancel")
+    require(
+        d["SS"].is_zero(),
+        (
+            'response: d["SS"].is_zero() fails',
+            (fam.name, mono, "S^2 fails to cancel"),
+        ),
+    )
     if fam.u_mode == "odd":
         g = fam.g_off
         return {"tt": d["GG"], "tS": d["GS"],
@@ -473,7 +499,7 @@ def _pdiv(a, b):
         for i, x in enumerate(bc):
             r[off + i] -= f * x
         r.pop()
-    assert all(x == 0 for x in r), "non-exact polynomial division"
+    require(all(x == 0 for x in r), "non-exact polynomial division")
     return Pol(out)
 
 
@@ -484,7 +510,7 @@ class QL3:
 
     def __init__(self, n, d=None):
         d = pc(1) if d is None else d
-        assert not d.is_zero()
+        require(not d.is_zero(), 'QL3.__init__: not d.is_zero() fails')
         if n.is_zero():
             d = pc(1)
         elif len(n.c) > 1 or len(d.c) > 1:
@@ -514,7 +540,7 @@ class QL3:
         return QL3(self.n * o.n, self.d * o.d)
 
     def __truediv__(self, o):
-        assert not o.n.is_zero()
+        require(not o.n.is_zero(), 'QL3.__truediv__: not o.n.is_zero() fails')
         return QL3(self.n * o.d, self.d * o.n)
 
     def sign(self):
@@ -994,9 +1020,11 @@ def reverify(tree, slots, base):
             rows = list(base)
             for key in path:
                 rows.extend(bundles[key])
-            assert check_cert(rows, node["cert"]), (
-                "independent certificate re-verification failed", path)
-            n[0] += 1
+            # a failed re-check is not counted: the count check fails
+            if check_cert(rows, node["cert"]):
+                n[0] += 1
+            else:
+                print(f"  certificate re-check failed at {path}")
         else:
             raise AssertionError("non-dead leaf in reverify: " + st)
 
@@ -1059,7 +1087,7 @@ def cell_of(y, sign, cap=10 ** 7):
     raises on cap exhaustion (a cap artifact is never certified).
     Revisit detection stores small values only (every known cycle is
     small; a hypothetical huge cycle exhausts the cap and raises)."""
-    assert y >= 1
+    require(y >= 1, 'cell_of: y >= 1 fails')
     r = E = 0
     x = y
     seen = set()
@@ -1084,16 +1112,31 @@ def chain_stats(v, sign, cap=10 ** 7):
     identities asserted -- residual identity 2^E - 3^r v = c*rho with
     rho > 0, blind bar rho >= 3^r - 2^r, and the realization
     congruence rho == c * 2^E (mod 3^r)."""
-    assert v % 2 == 1 and v > 1
+    require(v % 2 == 1 and v > 1, 'chain_stats: v % 2 == 1 and v > 1 fails')
     cell = cell_of(v, sign, cap)
-    assert cell is not None, (v, "not INTO-1")
+    require(
+        cell is not None,
+        ('chain_stats: cell is not None fails', (v, "not INTO-1")),
+    )
     r, E = cell
-    assert r >= 1
+    require(r >= 1, 'chain_stats: r >= 1 fails')
     rho = sign * ((1 << E) - 3 ** r * v)
-    assert rho > 0, (v, r, E, rho)
-    assert rho >= 3 ** r - 2 ** r, (v, "blind bar violated")
-    assert (rho - sign * pow(2, E, 3 ** r)) % (3 ** r) == 0, (
-        v, "realization congruence violated")
+    require(rho > 0, ('chain_stats: rho > 0 fails', (v, r, E, rho)))
+    require(
+        rho >= 3 ** r - 2 ** r,
+        (
+            'chain_stats: rho >= 3 ** r - 2 ** r fails',
+            (v, "blind bar violated"),
+        ),
+    )
+    require(
+        (rho - sign * pow(2, E, 3 ** r)) % (3 ** r) == 0,
+        (
+            'chain_stats: (rho - sign * pow(2, E, 3 ** r)) % (3 ** r) == 0 '
+            'fails',
+            (v, "realization congruence violated"),
+        ),
+    )
     return r, E, rho
 
 
@@ -1195,8 +1238,14 @@ def sub6(a, b):
 # (2^s - 1)/3^t exactly for s == 0 (mod 2*3^(t-1)).
 for _t in range(1, 41):
     _M = 3 ** _t
-    assert pow(2, 3 ** (_t - 1), _M) == _M - 1, _t
-    assert pow(2, 2 * 3 ** (_t - 1), _M) == 1, _t
+    require(
+        pow(2, 3 ** (_t - 1), _M) == _M - 1,
+        ('module: pow(2, 3 ** (_t - 1), _M) == _M - 1 fails', _t),
+    )
+    require(
+        pow(2, 2 * 3 ** (_t - 1), _M) == 1,
+        ('module: pow(2, 2 * 3 ** (_t - 1), _M) == 1 fails', _t),
+    )
 del _t, _M
 
 
@@ -1235,7 +1284,11 @@ class ClimbIn1(SubFam):
 
     def __init__(self, K, sign, parent):
         self.K, self.sign, self.parent = K, sign, parent
-        assert parent.name == "CLIMB" and parent.sign == sign
+        require(
+            parent.name == "CLIMB" and parent.sign == sign,
+            'ClimbIn1.__init__: parent.name == "CLIMB" and parent.sign == '
+            'sign fails',
+        )
         # CLIMB states carry B_i = -sign throughout, so every pinned
         # read is of an integer with small nu2 and pins for
         # t - K >= 3; the free part u = (2^s + sign)/3^t is
@@ -1251,9 +1304,9 @@ class ClimbIn1(SubFam):
     def member(self, t, j):
         s = self.s_of(t, j)
         num = (1 << s) + self.sign
-        assert num % 3 ** t == 0
+        require(num % 3 ** t == 0, 'ClimbIn1.member: num % 3 ** t == 0 fails')
         u = num // 3 ** t
-        assert u % 2 == 1
+        require(u % 2 == 1, 'ClimbIn1.member: u % 2 == 1 fails')
         return (1 << t) * u - self.sign
 
     def atom_end(self, name, end):
@@ -1288,7 +1341,11 @@ class JumpX1In1(SubFam):
     def __init__(self, K, sign, parent, climb_in1):
         self.K, self.sign, self.parent = K, sign, parent
         self.inner = climb_in1
-        assert parent.name == "JUMP_X1" and parent.sign == sign
+        require(
+            parent.name == "JUMP_X1" and parent.sign == sign,
+            'JumpX1In1.__init__: parent.name == "JUMP_X1" and parent.sign == '
+            'sign fails',
+        )
         self.t_min = max(K + 4, 4)
         self.name = "JUMP_X1_IN1"
 
@@ -1337,7 +1394,11 @@ class CurveFam(SubFam):
         return j
 
     def member(self, t, j):
-        assert (j - self.j_min) % self.j_step == 0 and j >= self.j_min
+        require(
+            (j - self.j_min) % self.j_step == 0 and j >= self.j_min,
+            'CurveFam.member: (j - self.j_min) % self.j_step == 0 and j >= '
+            'self.j_min fails',
+        )
         return self._member(j)
 
     def atom_end(self, name, end):
@@ -1353,7 +1414,13 @@ class CurveFam(SubFam):
 def _const_read(x_of_j, probes):
     """Evaluate x_of_j on the probes and assert constancy."""
     vals = {x_of_j(j) for j in probes}
-    assert len(vals) == 1, ("non-constant read", sorted(vals)[:3])
+    require(
+        len(vals) == 1,
+        (
+            '_const_read: len(vals) == 1 fails',
+            ("non-constant read", sorted(vals)[:3]),
+        ),
+    )
     return vals.pop()
 
 
@@ -1364,9 +1431,9 @@ def r1_head(j, sign):
         num = (1 << (2 * j)) - 1
     else:
         num = (1 << (2 * j + 1)) + 1
-    assert num % 3 == 0
+    require(num % 3 == 0, 'r1_head: num % 3 == 0 fails')
     v = num // 3
-    assert v % 2 == 1
+    require(v % 2 == 1, 'r1_head: v % 2 == 1 fails')
     return v
 
 
@@ -1468,15 +1535,18 @@ def make_ap_wrong(K, sign):
     guard (OFF at the head) and the union guard (ON) differ, plus an
     in-window sign-guard transition (endpoint cell (1, 6 - K + 2j)
     with E even: AP_+ ON)."""
-    assert sign > 0 and K in (2, 4)
+    require(
+        sign > 0 and K in (2, 4),
+        'make_ap_wrong: sign > 0 and K in (2, 4) fails',
+    )
     j_min, j_step = 4, 3
     probes = (4, 7, 10, 13)
 
     def mem(j):
         num = (1 << (6 + 2 * j)) - 67
-        assert num % 9 == 0
+        require(num % 9 == 0, 'make_ap_wrong.mem: num % 9 == 0 fails')
         v = num // 9
-        assert v % 2 == 1
+        require(v % 2 == 1, 'make_ap_wrong.mem: v % 2 == 1 fails')
         return v
 
     def xk(j):                               # x_K = 2^(6-K) * h(j)
@@ -1581,7 +1651,10 @@ def response6(sf, mono, gkind="ap"):
              _end_form(sf, mono, 0, gkind))
     if sf.kind == "1p":
         for k in ("tt", "ts", "t"):
-            assert d[k].is_zero(), (sf.name, mono, k)
+            require(
+                d[k].is_zero(),
+                ('response6: d[k].is_zero() fails', (sf.name, mono, k)),
+            )
     return d
 
 
@@ -1816,9 +1889,11 @@ def reverify_signed(tree, slots, base):
             rows = list(base)
             for key in path:
                 rows.extend(bundles[key])
-            assert check_cert(rows, node["cert"]), (
-                "independent certificate re-verification failed", path)
-            n[0] += 1
+            # a failed re-check is not counted: the count check fails
+            if check_cert(rows, node["cert"]):
+                n[0] += 1
+            else:
+                print(f"  certificate re-check failed at {path}")
         elif st != "FEASIBLE":
             raise AssertionError("unexpected leaf in reverify: " + st)
 
@@ -1844,21 +1919,40 @@ def verify_cycles():
         per = len(cyc)
         r = sum(1 for x in cyc if x % 2)
         for i, x in enumerate(cyc):
-            assert t_step(x, -1) == cyc[(i + 1) % per], (cyc, i)
+            require(
+                t_step(x, -1) == cyc[(i + 1) % per],
+                (
+                    'verify_cycles: t_step(x, -1) == cyc[(i + 1) % per] fails',
+                    (cyc, i),
+                ),
+            )
         v0 = min(x for x in cyc if x % 2)
         rho = -((1 << per) - 3 ** r) * v0    # c = -1 cycle identity
-        assert rho > 0, (cyc, rho)
+        require(rho > 0, ('verify_cycles: rho > 0 fails', (cyc, rho)))
         for x in cyc:
             # first-hit convention: cell_of(1) = (0, 0) (the trivial
             # zero-step chain; atoms 0, guards off); every OTHER
             # cycle value is proven never-INTO-1 by revisit detection
             if x == 1:
-                assert cell_of(x, -1) == (0, 0)
+                require(
+                    cell_of(x, -1) == (0, 0),
+                    'verify_cycles: cell_of(x, -1) == (0, 0) fails',
+                )
             else:
-                assert cell_of(x, -1) is None, (x, "cycle INTO-1?!")
+                require(
+                    cell_of(x, -1) is None,
+                    (
+                        'verify_cycles: cell_of(x, -1) is None fails',
+                        (x, "cycle INTO-1?!"),
+                    ),
+                )
         out.append({"v0": v0, "r": r, "E": per, "rho": rho})
-    assert [(c["r"], c["E"], c["v0"], c["rho"]) for c in out] == [
-        (1, 1, 1, 1), (2, 3, 5, 5), (7, 11, 17, 2363)]
+    require(
+        [(c["r"], c["E"], c["v0"], c["rho"]) for c in out] == [
+            (1, 1, 1, 1), (2, 3, 5, 5), (7, 11, 17, 2363)],
+        'verify_cycles: [(c["r"], c["E"], c["v0"], c["rho"]) for c in out] == '
+        '[(1, 1, 1, 1), (2, 3, 5, 5), (7, 11, 17, 2363)] fails',
+    )
     return out
 
 
@@ -1880,12 +1974,24 @@ def cycle_ring_exhibit(K, monos_all, gkind="ap"):
             for i in range(per):
                 acc[(i + K) % per] += 1      # + M(x_{i+K})
                 acc[i] -= 1                  # - M(x_i)
-            assert all(a == 0 for a in acc), (cyc, mo)
+            require(
+                all(a == 0 for a in acc),
+                (
+                    'cycle_ring_exhibit: all(a == 0 for a in acc) fails',
+                    (cyc, mo),
+                ),
+            )
         # concrete zero-check for the integer-valued columns (the
         # value 1 carries the trivial (0, 0) cell: atoms 0, guard off)
         for x in cyc:
-            assert cell_of(x, -1) in (None, (0, 0))
-            assert guard_of(x, -1, gkind) == 0
+            require(
+                cell_of(x, -1) in (None, (0, 0)),
+                'cycle_ring_exhibit: cell_of(x, -1) in (None, (0, 0)) fails',
+            )
+            require(
+                guard_of(x, -1, gkind) == 0,
+                'cycle_ring_exhibit: guard_of(x, -1, gkind) == 0 fails',
+            )
         reports.append({
             "cycle_v0": min(x for x in cyc if x % 2), "period": per,
             "verdict": "INFEASIBLE"})
@@ -1930,18 +2036,39 @@ def verify_subfam(sf, cap=10 ** 7):
         s = sf.s_of(t, j)
         tv = t if sf.kind == "2p" else 0
         xs = _window_vals(x0, K, sign)
-        assert 1 not in xs[:-1], (sf.name, "window crosses 1")
+        require(
+            1 not in xs[:-1],
+            (
+                'verify_subfam: 1 not in xs[:-1] fails',
+                (sf.name, "window crosses 1"),
+            ),
+        )
         for end, x in ((0, xs[0]), (1, xs[-1])):
             # chain data from the actual orbit
             cell = cell_of(x, sign, cap)
-            assert cell is not None, (sf.name, t, j, end)
+            require(
+                cell is not None,
+                ('verify_subfam: cell is not None fails', (sf.name, t, j, end)),
+            )
             r_got, e_got = cell
             ar_p, ae_p = sf.chain_end(end)
             for aff, got in ((ar_p, r_got), (ae_p, e_got)):
                 pred = aff.eval_exact(tv, s)
-                assert len(pred.c) <= 1, (sf.name, "L3 in chain form")
-                assert (pred.c[0] if pred.c else 0) == got, (
-                    sf.name, t, j, end, "chain", got)
+                require(
+                    len(pred.c) <= 1,
+                    (
+                        'verify_subfam: len(pred.c) <= 1 fails',
+                        (sf.name, "L3 in chain form"),
+                    ),
+                )
+                require(
+                    (pred.c[0] if pred.c else 0) == got,
+                    (
+                        'verify_subfam: (pred.c[0] if pred.c else 0) == got '
+                        'fails',
+                        (sf.name, t, j, end, "chain", got),
+                    ),
+                )
                 n += 1
             # generator identities at the odd part of x
             y = x
@@ -1953,17 +2080,40 @@ def verify_subfam(sf, cap=10 ** 7):
             # guards, both kinds
             for gk in ("ap", "apu"):
                 got_g = guard_of(x, sign, gk, cap)
-                assert got_g == sf.guard_end(gk, end), (
-                    sf.name, t, j, end, gk, got_g)
+                require(
+                    got_g == sf.guard_end(gk, end),
+                    (
+                        'verify_subfam: got_g == sf.guard_end(gk, end) fails',
+                        (sf.name, t, j, end, gk, got_g),
+                    ),
+                )
                 n += 1
             # window atoms
             for name, (c, a) in atoms_U(K):
                 v = c * x + a
-                assert v != 0, (sf.name, "vanishing read")
+                require(
+                    v != 0,
+                    (
+                        'verify_subfam: v != 0 fails',
+                        (sf.name, "vanishing read"),
+                    ),
+                )
                 pred = sf.atom_end(name, end).eval_exact(tv, s)
-                assert len(pred.c) <= 1, (sf.name, name, "L3 in nu2")
-                assert (pred.c[0] if pred.c else 0) == nu2(v), (
-                    sf.name, t, j, end, name, nu2(v))
+                require(
+                    len(pred.c) <= 1,
+                    (
+                        'verify_subfam: len(pred.c) <= 1 fails',
+                        (sf.name, name, "L3 in nu2"),
+                    ),
+                )
+                require(
+                    (pred.c[0] if pred.c else 0) == nu2(v),
+                    (
+                        'verify_subfam: (pred.c[0] if pred.c else 0) == '
+                        'nu2(v) fails',
+                        (sf.name, t, j, end, name, nu2(v)),
+                    ),
+                )
                 n += 1
             # aL by certified containment: |realized - predicted|
             # within the eta budget (parent eta + the S-substitution
@@ -1973,16 +2123,28 @@ def verify_subfam(sf, cap=10 ** 7):
             plo, phi = piv.eval_interval(lo3, hi3)
             tol = (Fraction(2) ** (4 - min(s, 200))
                    + Fraction(1, 1 << 20))
-            assert llo - tol <= phi and plo <= lhi + tol, (
-                sf.name, t, j, end, "aL containment")
+            require(
+                llo - tol <= phi and plo <= lhi + tol,
+                (
+                    'verify_subfam: llo - tol <= phi and plo <= lhi + tol '
+                    'fails',
+                    (sf.name, t, j, end, "aL containment"),
+                ),
+            )
             n += 1
         # the coboundary lemma, machine-checked on this window:
         # Delta a_r = -(odd steps), Delta a_E = -K exactly
         c0 = cell_of(xs[0], sign, cap)
         cK = cell_of(xs[-1], sign, cap)
         o = sum(x % 2 for x in xs[:-1])
-        assert cK[0] - c0[0] == -o and cK[1] - c0[1] == -K, (
-            sf.name, t, j, "coboundary")
+        require(
+            cK[0] - c0[0] == -o and cK[1] - c0[1] == -K,
+            (
+                'verify_subfam: cK[0] - c0[0] == -o and cK[1] - c0[1] == -K '
+                'fails',
+                (sf.name, t, j, "coboundary"),
+            ),
+        )
         n += 1
     return n
 
@@ -2006,13 +2168,25 @@ def hand_exhibit(K, sign):
         tot = {k: r_al[k] + r_ae[k] for k in KEYS6}
         for k in KEYS6:
             if k != "one":
-                assert tot[k].is_zero(), (sf.name, k, "non-constant")
+                require(
+                    tot[k].is_zero(),
+                    (
+                        'hand_exhibit: tot[k].is_zero() fails',
+                        (sf.name, k, "non-constant"),
+                    ),
+                )
         gap = tot["one"] - B                 # want < 0 (bar-beating)
-        assert sign_pol(gap) < 0, (sf.name, "fails to beat the bar")
+        require(
+            sign_pol(gap) < 0,
+            (
+                'hand_exhibit: sign_pol(gap) < 0 fails',
+                (sf.name, "fails to beat the bar"),
+            ),
+        )
         if worst is None or sign_pol(tot["one"] - worst) > 0:
             worst = tot["one"]
     eps = B - worst                          # exact margin above bar
-    assert sign_pol(eps) > 0
+    require(sign_pol(eps) > 0, 'hand_exhibit: sign_pol(eps) > 0 fails')
     return {"sup_response": worst, "margin_eps": eps}
 
 
@@ -2095,7 +2269,7 @@ def leg_A(Ks):
         check("A1 the three c=-1 cycles: tuples "
               "(1,1,1,1)/(2,3,5,5)/(7,11,17,2363)", True,
               f"{len(cyc)} cycles")
-    except AssertionError as exc:
+    except (AssertionError, ValueError) as exc:
         check("A1 the three c=-1 cycles", False, repr(exc))
         return
     nring = 0
@@ -2105,7 +2279,7 @@ def leg_A(Ks):
             reps = cycle_ring_exhibit(K, list(pure) + list(ext))
             nring += sum(1 for rep in reps
                          if rep["verdict"] == "INFEASIBLE")
-        except AssertionError as exc:
+        except (AssertionError, ValueError) as exc:
             check(f"A2 ring exhibits K{K}", False, repr(exc))
             return
     check(f"A2 cycle-ring Motzkin refutation: {nring}/{3 * len(Ks)} "
@@ -2124,7 +2298,7 @@ def leg_B(Ks, signs):
             try:
                 for sf in build_sfams(K, sg):
                     total += verify_subfam(sf)
-            except AssertionError as exc:
+            except (AssertionError, ValueError) as exc:
                 ok = False
                 print("    FAILED:", repr(exc))
             check(f"B sub-family verification K{K} c{sg:+d}: "
@@ -2216,7 +2390,7 @@ def leg_D(Ks, quick):
                 check(f"D1 exhibit K{K} c{sg:+d}: R = aL + aE margin "
                       f"exactly {K} above the bar", eps_ok and sup_ok,
                       f"sup = {K}*L3 - {2 * K}")
-            except AssertionError as exc:
+            except (AssertionError, ValueError) as exc:
                 check(f"D1 exhibit K{K} c{sg:+d}", False, repr(exc))
         # identical exact margins at both signs = the sign-blindness
         # proof for the coboundary class (checked above per sign)
@@ -2252,23 +2426,23 @@ def leg_E(Ks):
 
 def main():
     import time
-    full = "--full" in sys.argv[1:]
-    Ks = (2, 4) if full else (2,)
+    quick = "--quick" in sys.argv[1:]
+    Ks = (2,) if quick else (2, 4)
     t0 = time.time()
     leg_A(Ks)
     leg_B(Ks, (1, -1))
     leg_C(Ks, (1, -1))
-    leg_D(Ks, quick=not full)
+    leg_D(Ks, quick=quick)
     leg_E(Ks)
     npass = sum(1 for _, ok in CHECKS if ok)
     print(f"\n{npass}/{len(CHECKS)} checks pass "
           f"({time.time() - t0:.1f} s, "
-          f"{'full' if full else 'quick'} mode)")
+          f"{'quick' if quick else 'full'} mode)")
     if npass != len(CHECKS):
         sys.exit(1)
     print("exit 0 = green: the signed block is gate-rejected as "
-          "recorded" + (" (full battery, K in {2,4})" if full else
-                        " (quick subset, K = 2; --full adds K = 4)"))
+          "recorded" + (" (quick subset, K = 2, reduced coverage)" if quick else
+                        " (full battery, K in {2,4})"))
 
 
 if __name__ == "__main__":

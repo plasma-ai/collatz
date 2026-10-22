@@ -72,7 +72,7 @@ status: proved
 tier: 1
 depends_on: [L376, L328]
 created: 2026-07-23T21:10:00Z
-updated: 2026-10-07T20:21:06Z
+updated: 2026-10-19T05:34:28Z
 ---
 
 # theory/g1_tower/L379_break_rewrite_dissolved
@@ -228,7 +228,9 @@ mathematics changed). Its closing scope note now limits the
 unconditional full-stratum death to deep-top all-tight cycles
 (S-dagger (a)) and says that all-tight cycles with a depth-1 hop, the
 trivial cycle among them, are not excluded; this narrows examined
-proof text. Apart from path moves and `updated:` stamps, since the
+proof text. Section 9 of the proof no longer lists Eliahou under the
+irrationality-measure mechanism, since his bounds use the explicit continued
+fraction of log2 3 (attribution only; no mathematics changed). Apart from path moves and `updated:` stamps, since the
 review the folder has also changed in this card's tier line and body,
 the `verify/` index row in `evidence/_index.md` and the added
 `evidence/verify/` record. Earlier passes on this row left no retained

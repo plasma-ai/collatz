@@ -2,19 +2,20 @@
 
 Seven surfaces are checked across the repository: every relative path
 reference in markdown resolves on disk (including the plain relative
-links that cross the ``wiki/`` and ``docs/`` roots), every wikilink
-under the three wiki roots resolves to a page or asset, the generated
-views (the ledger and the standing table) regenerate to an empty diff,
-every ``depends_on`` id names an existing claim, the claim surface and
-``lean/Manifest.json`` join coherently when ``lean/`` exists (tier-2
-claims name manifest declarations, manifest claim-surface declarations
-belong to pinned claims whose status matches what was declared, every
-kernel dependency the manifest records for a claim is disclosed in that
-claim's ``depends_on`` frontmatter, and a row's compiler axioms and the
-card's ``assumes: compiler`` require each other), and every non-ignored
+links that cross the ``wiki/`` and ``docs/`` roots), the generated views
+(the ledger and the standing table) regenerate to an empty diff, every
+``depends_on`` id names an existing claim, the tier or status a research
+page writes beside a cited claim id is the ledger's and no refuted claim
+is cited as a warrant, the claim surface and ``lean/Manifest.json`` join
+coherently when ``lean/`` exists (tier-2 claims name manifest
+declarations, manifest claim-surface declarations belong to pinned
+claims whose status matches what was declared, every kernel dependency
+the manifest records for a claim is disclosed in that claim's
+``depends_on`` frontmatter, and a row's compiler axioms and the card's
+``assumes: compiler`` require each other), and every non-ignored
 working-tree text file is free of machine-local references
 (absolute home paths, the private temp root, paths into another
-checkout's ``.fractal/`` or ``.worktrees/`` tree) -- the convention-8
+checkout's ``.worktrees/`` tree) -- the convention-8
 sweep, unmasked and repository-wide -- and every tracked or non-ignored
 untracked text file outside the retained copies and the filed records
 listed in this module is free of retired conventions paths, the
@@ -22,12 +23,15 @@ thirteen conventions pages and the ``nodes/`` folder named under the
 folder that held them before 2026-10-05 (the mathematics root since)
 in a plain path, a relative link or a wikilink, with no ``<name>.md``
 page and no ``nodes/`` folder at the top of that root taking one of
-the names -- the swap guard, unmasked like the convention-8 sweep.
+the names -- the swap guard, unmasked like the convention-8 sweep. A
+relative markdown link that climbs above the repository root at any step
+is a finding, whatever exists outside the clone. Wikilinks are the wiki
+tool's to resolve: the gate's wiki legs fail on a stale one.
 Findings are ``path:line: message`` diagnostics (a reserved name is
 reported by its path with no line); advisory notes (a skipped manifest
 check while ``lean/`` is
 absent, a proof landed ahead of its wiki promotion) travel separately.
-The two markdown surfaces skip a library canonical -- the ``.md`` at a
+The markdown surface skips a library canonical -- the ``.md`` at a
 held PDF's stem in its ``library/<folder>/``, the paper's own
 words in full and never a page.
 """
@@ -47,7 +51,6 @@ from tools.constants import (
     LEDGER_FILE,
     MATH_DIR,
     STANDING_FILE,
-    WIKI_ROOTS,
 )
 from tools.core.files import is_library_canonical, readable_files, repository_files
 from tools.typing import PathLike
@@ -57,20 +60,25 @@ __all__ = [
     'lint_references',
 ]
 
-#: wiki root directories scanned for wikilinks, at the repository root
-_WIKI_ROOTS = WIKI_ROOTS
 #: a retained copy's folder under an evidence tree: the examined text of its
-#: own revision, whose links reflect that revision and are not swept
+#: own revision, whose references reflect that revision and are not swept
 _RETAINED_COPY = re.compile(r'(^|/)evidence/(.+/)?(assets|frozen_subject[^/]*)/')
 
 #: inline markdown link (or image), capturing the target
 _LINK_PATTERN = re.compile(r'!?\[[^\]]*\]\(([^()\s]+)(?:\s+"[^"]*")?\)')
 
-#: Capture the target separately: labels can contain single brackets and wrap.
-_WIKILINK_PATTERN = re.compile(r'\[\[([^\]|]+)(?:\|.*?)?\]\]', re.DOTALL)
-
 #: URL schemes that mark a link as external
 _SCHEME_PATTERN = re.compile(r'^[a-z][a-z0-9+.-]*:')
+
+#: the code blanked before the markdown scans: a fence opener indented three
+#: spaces at most (the block runs to the closing fence of the same character,
+#: at least as long, alone on its line) and an indented code block (a line
+#: indented four columns or more, a tab counting as four, after a blank line or
+#: at the start of the page, running through indented and blank lines to a line
+#: indented less; a list item's continuation indents as far and is prose, so no
+#: block opens while a list marker is the last unindented line)
+_FENCE_PATTERN = re.compile(r'^ {0,3}(`{3,}|~{3,})')
+_LIST_ITEM_PATTERN = re.compile(r' {0,3}(?:[-*+]|\d{1,9}[.)])(?:\s|$)')
 
 #: claim-surface Lean declaration (``Collatz.L<id>.<leaf>``)
 _SURFACE_PATTERN = re.compile(r'^Collatz\.L(\d+)\.(statement|claim|refutation)$')
@@ -101,12 +109,11 @@ def lint_references(root: PathLike) -> LintReport:
     """Lint every reference surface of the repository at ``root``.
 
     Walks all non-ignored working-tree markdown for relative path references that
-    fail to resolve, resolves every wikilink under the wiki roots,
-    regenerates the ledger and the standing view against ``wiki/``
-    to verify an empty diff, checks that every ``depends_on`` id names
-    an existing claim, checks that the tier or status a research page
-    states for a cited claim is the ledger's and that no refuted claim is
-    cited as a warrant, cross-checks the claim surface against
+    fail to resolve or climb above the root, regenerates the ledger and the
+    standing view against ``wiki/`` to verify an empty diff, checks that every
+    ``depends_on`` id names an existing claim, checks that the tier or status a
+    research page states for a cited claim is the ledger's and that no refuted
+    claim is cited as a warrant, cross-checks the claim surface against
     ``lean/Manifest.json`` in both directions -- skipping that check
     with a note while ``lean/`` is absent -- and sweeps every tracked or
     non-ignored untracked text file for machine-local references and,
@@ -121,7 +128,6 @@ def lint_references(root: PathLike) -> LintReport:
     issues = []
     notes = []
     issues.extend(_lint_markdown_links(root))
-    issues.extend(_lint_wikilinks(root))
     issues.extend(_lint_generated(root))
     issues.extend(_lint_depends_on(root))
     issues.extend(_lint_cited_standing(root))
@@ -143,10 +149,12 @@ def _lint_markdown_links(root: pathlib.Path) -> list[str]:
     """Check that every relative markdown path reference resolves on disk.
 
     External schemes, pure anchors, and wikilinks are out of scope
-    (wikilinks resolve within one wiki root and are the wikilink
-    sweep's surface); fenced code blocks and inline code spans are masked so
-    example links never count. Absolute-path targets are findings --
-    intra-repo references must survive clones and worktrees.
+    (wikilinks resolve within one wiki root and are the wiki tool's to
+    check); fenced and indented code blocks and inline code spans are
+    masked so example links never count. Absolute-path targets are findings --
+    intra-repo references must survive clones and worktrees -- and so is
+    a target that climbs above the repository root at any step, whatever
+    exists outside the clone.
     """
     # walk every markdown file outside skipped subtrees
     issues = []
@@ -165,63 +173,19 @@ def _lint_markdown_links(root: pathlib.Path) -> list[str]:
                         f'{relative}:{number}: absolute path reference {target!r}'
                     )
                     continue
-                # resolve the target against the referencing file
+                # flag a climb above the repository root (it breaks in
+                # every other clone, whatever exists outside this one)
                 anchor = target.split('#', 1)[0]
+                if _leaves_root(root, path.parent, anchor):
+                    issues.append(
+                        f'{relative}:{number}: reference outside the repository'
+                        f' {target!r}'
+                    )
+                    continue
+                # resolve the target against the referencing file
                 resolved = (path.parent / anchor).resolve()
                 if not resolved.exists():
                     issues.append(f'{relative}:{number}: broken reference {target!r}')
-    # return the findings
-    return issues
-
-
-def _lint_wikilinks(root: pathlib.Path) -> list[str]:
-    """Check that every wikilink under the wiki roots resolves on disk.
-
-    ``wiki lint`` is blind to directory-form links that do not arrive,
-    so every ``[[target]]`` under the wiki roots is resolved here:
-    root-relative first, then relative to the referencing page. Page
-    links carry no extension and resolve as ``<target>.md``; asset
-    links (evidence scripts, PDFs) carry theirs and resolve as-is.
-    Fenced code blocks and inline code spans are masked so example
-    links never count, and placeholder targets (carrying ``…`` or
-    ``<``) are doc examples -- skipped, never gated. Retained copies under
-    ``evidence/**/assets/`` and ``frozen_subject*/`` folders carry the
-    links of their own revision and are not swept, as ``wiki lint``
-    excludes them.
-    """
-    # walk every markdown file under the wiki roots present
-    issues = []
-    markdown = _markdown_files(root)
-    for wiki_root in (root / name for name in _WIKI_ROOTS):
-        if not wiki_root.is_dir():
-            continue
-        for path in (path for path in markdown if path.is_relative_to(wiki_root)):
-            relative = path.relative_to(root).as_posix()
-            # a retained copy's links reflect its own revision, not the tree
-            if _RETAINED_COPY.search(relative):
-                continue
-            # scan the masked page whole -- labels wrap across lines
-            masked = _mask_code(path.read_text(encoding='utf-8'))
-            for match in _WIKILINK_PATTERN.finditer(masked):
-                number = masked.count('\n', 0, match.start()) + 1
-                # Table cells may escape the label pipe as \|; discard
-                # that escape along with any fragment before resolving.
-                target = match.group(1).split('#')[0]
-                target = target.rstrip('\\').strip()
-                # skip empty targets and placeholder doc examples
-                if not target or '…' in target or '<' in target:
-                    continue
-                # extensionless targets are pages and resolve as
-                # <target>.md; targets with one resolve as-is; an
-                # extensionless target naming a real artifact file
-                # (e.g. lean-toolchain) resolves literally -- the wiki
-                # generator itself emits such link rows
-                name = target if pathlib.Path(target).suffix else f'{target}.md'
-                if (wiki_root / name).is_file() or (wiki_root / target).is_file():
-                    continue
-                if (path.parent / name).is_file() or (path.parent / target).is_file():
-                    continue
-                issues.append(f'{relative}:{number}: dangling wikilink {target!r}')
     # return the findings
     return issues
 
@@ -369,7 +333,9 @@ def _wikilink_label(match: re.Match) -> str:
     return target.rstrip('/').rsplit('/', 1)[-1]
 
 
-def _standing_mismatches(sentence: str, ledger: dict[int, object]) -> list[str]:
+def _standing_mismatches(
+    sentence: str, ledger: dict[int, tools.core.ledger.Claim]
+) -> list[str]:
     """Return the mismatches between a sentence's cited standings and the ledger.
 
     A citation whose surrounding clause dates, conditions or negates it is the
@@ -413,7 +379,7 @@ def _standing_mismatches(sentence: str, ledger: dict[int, object]) -> list[str]:
         *_CITED_STATUS_PAREN.finditer(sentence),
         *_CITED_STATUS_VERB.finditer(sentence),
     ]:
-        if _hedged(sentence, match):
+        if _hedged(sentence, match) or _negated_before(sentence, match):
             continue
         claim = ledger.get(int(match.group(1)))
         word = match.group(2).lower()
@@ -441,6 +407,26 @@ def _hedged(sentence: str, match: re.Match) -> bool:
     return _SKIPPED_SENTENCE.search(_clause(sentence, match)) is not None
 
 
+def _negated_before(sentence: str, match: re.Match) -> bool:
+    """Return whether a negation before ``match`` in its own clause denies the citation.
+
+    "No selector or L528 is proved" denies the status: the claim sits inside the
+    negated phrase. The negation counts only when no verb or auxiliary stands
+    between it and the claim, so in "This does not need L5 and L528 is proved"
+    it governs another clause; a colon or a comma before a coordinating
+    conjunction also ends the scope.
+    """
+    start = max(
+        (m.end() for m in _NEGATION_BREAK.finditer(sentence, 0, match.start())),
+        default=0,
+    )
+    negations = list(_SUBJECT_NEGATION.finditer(sentence, start, match.start()))
+    if not negations:
+        return False
+    between = sentence[negations[-1].end() : match.start()]
+    return _VERB_OR_AUXILIARY.search(between) is None
+
+
 def _clause(sentence: str, match: re.Match) -> str:
     """Return the clause of ``sentence`` holding ``match``: between clause separators."""
     start = max(
@@ -450,7 +436,7 @@ def _clause(sentence: str, match: re.Match) -> str:
     return sentence[start : after.start() if after else len(sentence)]
 
 
-def _ledger_standing(claim: object) -> str:
+def _ledger_standing(claim: tools.core.ledger.Claim) -> str:
     """Render a claim's live standing as the ledger prints it."""
     status = claim.status + (' (stale)' if claim.standing == 'stale' else '')
     return f'{status}, tier {claim.tier}' if claim.tier is not None else status
@@ -460,6 +446,22 @@ def _ledger_standing(claim: object) -> str:
 _WIKILINK_LABEL = re.compile(r'\[\[([^\]|]+)(?:\|([^\]]*))?\]\]')
 #: a clause ends at a semicolon, a parenthesis or a dash
 _CLAUSE_BREAK = re.compile(r'[;()]|\s[\u2014\u2013]\s|\s--\s')
+#: the scope of a negation: a clause break, a colon, or a comma before a conjunction
+_NEGATION_BREAK = re.compile(
+    r'[;:()]|\s[\u2014\u2013]\s|\s--\s|,\s+(?:and|but|while|whereas|yet|so)\b',
+    flags=re.I,
+)
+#: a negation of the claim it precedes (``no``, ``neither``), not ``without``
+_SUBJECT_NEGATION = re.compile(
+    r'\bno\b|\bnot\b|\bnever\b|\bnone\b|\bnothing\b|\bneither\b|\bnor\b',
+    flags=re.I,
+)
+#: a verb or auxiliary that ends a negated phrase before the claim it would deny
+_VERB_OR_AUXILIARY = re.compile(
+    r'\b(?:is|are|was|were|be|been|has|have|had|does|do|did|needs?|needed'
+    r'|requires?|required|holds?|follows?|remains?)\b',
+    flags=re.I,
+)
 #: the stale mark a stale row's citation carries
 _STALE_WORD = re.compile(r'\bstale\b', flags=re.I)
 #: a sentence that dates, conditions or negates its statement is not a live citation
@@ -697,52 +699,47 @@ _WEB_URL = re.compile(r'https?://[^\s<>()\[\]"\'`]+')
 #: names some of them by content hash); any other match there is a finding
 _PRINTED_LOCAL_PATHS = (
     (
+        'library/adiceam_nesharim_lunnon_2021_t_adic_littlewood/',
+        '/Users' + '/fred/temp/dragon_codes.dat',
+    ),
+    (
+        'library/adiceam_nesharim_lunnon_2021_t_adic_littlewood/',
+        '/Users' + '/fred/temp/dragon_infls.dat',
+    ),
+    (
         'library/lidbetter_2023_improved_bound_gerver_ramsey_collinearity_problem/',
         '/home' + '/finn/traps.png',
     ),
+    (
+        'library/robertson_2023_number_walls_pt_adic_littlewood/',
+        'C:/Users' + '/steve/Documents/4H project',
+    ),
 )
 
-#: convention-8 patterns: machine-local homes and cross-world node paths.
+#: convention-8 patterns: machine-local homes and cross-world worktree paths.
 #: Each source is written so it never matches its own text (bracketed
 #: slashes), keeping this module clean under its own sweep.
 _MACHINE_LOCAL_PATTERNS = (
     ('machine-local home path', re.compile(r'[/]Users[/]')),
     ('machine-local home path', re.compile(r'[/]home[/][a-z]')),
     ('machine-local temp path', re.compile(r'[/]private[/]tmp')),
-    # A dotted name under the estate directory is one node's private tree
-    # and a finding even when a revision anchors it (`<rev>:` right before
-    # it, the form `git show` takes, which retained text no longer carries
-    # under convention 9): a retained copy is cited by its path and the
-    # date it was recovered from, never by the node path. A bracketed name
-    # under the estate directory is a placeholder whatever it holds and
-    # never matches; a retained copy that brackets a real node name records
-    # the substitution on its home page.
-    (
-        'cross-world node path',
-        re.compile(r'\.fractal[/][A-Za-z0-9_-]+\.[A-Za-z0-9_.-]*'),
-    ),
     # Bare runtime roots and placeholder recipes are portable documentation;
     # a named checkout points at a particular private working tree.
     ('cross-world worktree path', re.compile(r'\.worktrees[/][A-Za-z0-9_-]+')),
 )
 
-#: tracked path prefixes exempt from the convention-8 sweep: the node
-#: estates themselves (private runtime content on local branches)
+#: tracked path prefixes exempt from the convention-8 sweep: the named
+#: checkouts themselves (private runtime content on local branches)
 # (prefixes assembled so this module never matches its own sweep)
-_MACHINE_LOCAL_EXEMPT = ('.fractal' + '/', '.worktrees' + '/')
+_MACHINE_LOCAL_EXEMPT = ('.worktrees' + '/',)
 
 
 def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
     """Sweep every non-ignored working-tree text file for machine-local references.
 
     Convention 8: committed content never references other worlds — no
-    absolute home paths, no private temp root, no cross-world node
-    estate paths. A node estate path stays a finding when a revision
-    anchors it (``<rev>:`` right before it, as ``git show`` takes it; a
-    form retained text no longer carries under convention 9): a retained
-    copy is cited by its path and the date it was recovered from. A
-    bracketed name under the estate directory is a placeholder whatever
-    it holds and is not a finding. The sweep is unmasked (code spans and
+    absolute home paths, no private temp root, no named checkout under
+    another checkout's worktrees tree. The sweep is unmasked (code spans and
     fences count, since code and recipes carry paths too) and covers ALL
     tracked and non-ignored untracked files; binary files are sniffed and
     skipped. Ignored scratch stays outside the sweep. Outside a Git checkout
@@ -796,8 +793,7 @@ def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
                     issues.append(f'{name}:{number}: {label} {match.group(0)!r}')
                     break
     notes.append(
-        'machine-local sweep exempts the .fractal/ and .worktrees/ trees'
-        ' (private runtime state)'
+        'machine-local sweep exempts the .worktrees/ tree (private runtime state)'
     )
     return issues, notes
 
@@ -918,7 +914,7 @@ def _lint_retired_paths(root: pathlib.Path) -> list[str]:
     path with no line (``wiki/research/`` is a folder of the root and
     not a page, so it passes). The sweep is unmasked (records cite pages
     in code spans) and covers every file the convention-8 sweep does,
-    with the same estate exemption; binary files are sniffed and
+    with the same worktrees exemption; binary files are sniffed and
     skipped. Three classes keep the old paths by rule and are not swept:
     retained copies, the filed records listed in
     ``_RECORDS_KEEPING_RETIRED_PATHS`` (their history rule at the swap;
@@ -1005,13 +1001,13 @@ def _manifest_rows(
     """Read the claim rows of ``lean/Manifest.json`` under the strict shape.
 
     Returns a map from claim id to the axiom names in the row's
-    ``compiler`` list (one record per admitted axiom, with string
-    ``axiom``, ``declaration``, and ``module`` fields), a map from claim
-    id to the row's ``depends`` ids (``L<n>`` strings), and the
-    malformed-manifest findings: a manifest without the ``claims``
-    array, a row whose ``compiler`` or ``depends`` is missing or of
-    another shape, and a surfaced declaration without its row. A missing
-    ``compiler`` is never read as an empty list.
+    ``compiler`` list (one record per admitted axiom and per declaration
+    that uses it, with string ``axiom``, ``declaration``, and ``module``
+    fields), a map from claim id to the row's ``depends`` ids (``L<n>``
+    strings), and the malformed-manifest findings: a manifest without
+    the ``claims`` array, a row whose ``compiler`` or ``depends`` is
+    missing or of another shape, and a surfaced declaration without its
+    row. A missing ``compiler`` is never read as an empty list.
     """
     # parse the JSON (the declarations reader has already vetted the object)
     data = json.loads(path.read_text(encoding='utf-8'))
@@ -1112,28 +1108,78 @@ def _markdown_files(root: pathlib.Path) -> list[pathlib.Path]:
 
 
 def _mask_code(text: str) -> str:
-    """Blank out fenced code blocks and inline code spans.
+    """Blank out fenced and indented code blocks and inline code spans.
 
     Replaces masked characters with spaces so line and column numbers
     survive, keeping diagnostics accurate while example links inside
     code never register.
     """
-    # mask fenced blocks line-by-line
+    # mask code blocks line-by-line
     lines = text.split('\n')
-    masked = []
     fence = None
-    for line in lines:
-        stripped = line.lstrip()
-        if fence is None and stripped.startswith(('```', '~~~')):
-            fence = stripped[:3]
-            masked.append(' ' * len(line))
-            continue
+    indented = False
+    listed = False
+    blank = True
+    for index, line in enumerate(lines):
+        match = _FENCE_PATTERN.match(line)
+        # inside a fenced block, a closing fence of the same character, at
+        # least as long and alone on its line, ends the block, and the line
+        # after it may open an indented one as a line after a blank may
         if fence is not None:
-            if stripped.startswith(fence):
+            if (
+                match
+                and match.group(1)[0] == fence[0]
+                and len(match.group(1)) >= len(fence)
+                and not line[match.end() :].strip()
+            ):
                 fence = None
-            masked.append(' ' * len(line))
+                blank = True
+            lines[index] = ' ' * len(line)
+            continue
+        # a blank line closes no block and lets an indented one open
+        if not line.strip():
+            blank = True
+            continue
+        # an opening fence starts a block; its info string is blanked too
+        if match:
+            fence = match.group(1)
+            indented = False
+            lines[index] = ' ' * len(line)
+            continue
+        # an indented code block opens on a line indented four columns or more
+        # (a tab counts as four) after a blank line, unless a list item is open
+        # above it, whose continuation indents as far; a line indented less
+        # closes the block and re-reads the list context
+        expanded = line.expandtabs(4)
+        if len(expanded) - len(expanded.lstrip(' ')) < 4:
+            indented = False
+            listed = bool(_LIST_ITEM_PATTERN.match(expanded))
+        elif blank and not listed:
+            indented = True
+        blank = False
+        if indented:
+            lines[index] = ' ' * len(line)
             continue
         # mask inline code spans on content lines
-        masked.append(re.sub(r'`[^`]*`', lambda m: ' ' * len(m.group(0)), line))
+        lines[index] = re.sub(r'`[^`]*`', lambda m: ' ' * len(m.group(0)), line)
     # return the masked text
-    return '\n'.join(masked)
+    return '\n'.join(lines)
+
+
+def _leaves_root(root: pathlib.Path, base: pathlib.Path, target: str) -> bool:
+    """Return whether ``target``, read from ``base`` inside ``root``, climbs above it.
+
+    The climb is walked step by step rather than judged by where it ends, so a
+    target that leaves the repository and comes back in through the checkout's
+    own folder name still leaves it.
+    """
+    # walk the target's steps from the base's depth below the root
+    depth = len(base.relative_to(root).parts)
+    for part in pathlib.PurePosixPath(target).parts:
+        if part == '..':
+            depth -= 1
+            if depth < 0:
+                return True
+        else:
+            depth += 1
+    return False

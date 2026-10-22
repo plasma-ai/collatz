@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-22T05:35:57Z
 ---
 
 # Halbeisen–Hungerbühler (1997): Optimal bounds for the length of rational Collatz cycles
@@ -109,8 +109,10 @@ conjecture is verified for all initial values x_0 <= 212 366 032 807 211
 the one verified at its writing (printed page 2; the example is worked in
 Section 4.4, printed pages 11–12). Carded because the Christoffel inequality TP,
 [[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]],
-is open with no proof recorded, and its roadmap names the owed Lemma-9
-literature pass as binding before any mint-grade consumption of TP.
+is proved at reviewed tier 1 on an independent whole-statement review
+and grade of 2026-10-21, with no literature comparison made, and its
+roadmap names the owed Lemma-9 literature pass as binding before any
+mint-grade consumption of TP.
 
 The Lemma-9 leg of L411's literature pass remains unread. The existing catalog
 also records L46's Eliahou-style neighborhood as consistency-only with no source

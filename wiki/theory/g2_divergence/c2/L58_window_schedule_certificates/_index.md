@@ -39,7 +39,7 @@ status: proved
 tier: 0
 depends_on: [L15, L16]
 created: 2026-07-23T21:00:00Z
-updated: 2026-10-07T19:38:34Z
+updated: 2026-10-18T10:04:43Z
 ---
 
 # theory/g2_divergence/c2/L58_window_schedule_certificates
@@ -109,7 +109,7 @@ windows [Bhi/2, Bhi] and binary per-cell retirement schedules.
 | 1 | 0 (provably none) | 0 (provably none; _proof.md Proposition P2) | -- |
 | 2 | 283/1000 = 0.2830 | 917/2500 = 0.3668 | +0.084 |
 | 3 | 3881/10000 (L15 row) | not searched | -- |
-| 4 | 1093/2500 (L15 row) | not searched here -- the level-4 windowed floor 321/500 = 0.6420 (staged window search, D = 78) is certified and filed with [[theory/g2_divergence/c2/L164_level4_barrier_bracket/_index|L164]] | -- |
+| 4 | 1093/2500 (L15 row) | not searched here -- the level-4 windowed floor 321/500 = 0.6420 (staged window search, D = 78) is certified and filed with [[theory/g2_divergence/c2/L164_level4_barrier_bracket/_index\|L164]] | -- |
 | 5 | 4641/10000 = 0.4641 | 3077/5000 = 0.6154 | +0.151 |
 | 6 | 99/200 = 0.4950 | 6317/10000 = 0.6317 | +0.137 |
 | 7 | 2561/5000 = 0.5122 | 82/125 = 0.6560 | +0.144 |

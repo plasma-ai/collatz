@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T23:05:00Z
-updated: 2026-10-07T21:08:53Z
+updated: 2026-10-18T10:04:43Z
 ---
 
 # research/g2_divergence/div/divclose_equivalence_package_l325/doors/face_internal_contradiction
@@ -54,7 +54,7 @@ occupancy. The door stays blocked on the sweeper pin exactly as above;
 what changes is that a future sweeper instrument now meets a certified
 partner rather than a prose one.
 
-**The face is closed by another route.** The target's face no longer waits
+**The face is closed by another route.** The target's face does not depend
 on this door:
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (proved, tier 0,
 kernel-checked) supplies the reciprocal-sum floor on every divergent orbit,

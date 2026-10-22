@@ -1,0 +1,263 @@
+{
+  "frozen_utc": "2026-10-20T05:18:14.827633+00:00",
+  "files": [
+    {
+      "snapshot": "assets/subject/mathematics/statement.md",
+      "original": "wiki/theory/g2_divergence/L798_complement_splice_modular_selection/_index.md",
+      "selection": "statement field only, frozen lines 14\u201340; all author standing, descriptions and navigation omitted",
+      "access": "read"
+    },
+    {
+      "snapshot": "assets/subject/mathematics/proof.md",
+      "original": "wiki/theory/g2_divergence/L798_complement_splice_modular_selection/_proof.md",
+      "selection": "entire mathematical body, lines 18\u2013181, including final Bernoulli-measure consequence; frontmatter/title only omitted",
+      "access": "read"
+    },
+    {
+      "snapshot": "assets/subject/mathematics/ac_composition.md",
+      "original": "wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/complement_splice_selection/_index.md",
+      "selection": "lines 33\u2013165, 172\u2013175 and 202\u2013207; only inline author-standing labels cut. Retains stronger L797 alternative, seven instrument boundaries, twin/ghost/creature, control limits, universal gap and finite-evidence limits. Lines 167\u2013171 probability assertion and 177\u2013194 historical post-mortems are outside the charged implication and omitted.",
+      "access": "read"
+    },
+    {
+      "snapshot": "assets/subject/mathematics/sm_and_jump_lemmas.md",
+      "original": "wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/_index.md",
+      "selection": "lines 87\u2013187; 221\u2013337; 357\u2013435; 444\u2013450; 470\u2013520; 597\u2013608. All theorem hypotheses and proofs in these ranges retained. Inline standing labels and prior-reading statement cut. EF28 extension/placement assertion and its proof omitted together (outside the AC composition); periodic-code cross-references omitted, exact arithmetic controls retained.",
+      "access": "read"
+    },
+    {
+      "snapshot": "assets/subject/mathematics/pair_balance_identity.md",
+      "original": "wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index.md",
+      "selection": "lines 56\u201362 pair-balancing convention; 88\u201390 deposit sign-site; 99\u2013135 whole U statement/proof/injectivity; 151\u2013162 exact finite evidence scope. Inline author-standing label cut; broader NSP and other theorem families omitted",
+      "access": "read"
+    },
+    {
+      "snapshot": "assets/subject/mathematics/seed_identification.md",
+      "original": "wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/confinement_digit_ledger/_index.md; wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index.md; wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/collision_face_ceiling/_index.md",
+      "selection": "confinement lines 39\u2013102, then I.5 proof lines 111\u2013113 through positive realizer of W_epsilon only; return-system line 110 and lines 114\u2013125; collision conventions lines 49\u201355. The full L528/pd equivalence and THEOREM G restriction are not used by AC/SM and are not included; the complete actual seed-identification implication is included",
+      "access": "read"
+    },
+    {
+      "snapshot": "assets/subject/context/placement_definitions.md",
+      "original": "wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index.md; wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/collision_face_ceiling/_index.md",
+      "selection": "QP definition lines 1255\u20131258 only, omitting its exclusion assertion; TW parameters lines 1477\u20131483 and hypothesis lines 1533\u20131536 only, omitting its exclusion assertion; PB4 source/germ definition line 363 only; pair balancing/PB1 lines 328\u2013339. QP/TW/PB4 exclusion theorems are not premises",
+      "access": "read"
+    },
+    {
+      "snapshot": "assets/subject/context/l601.md",
+      "original": "wiki/theory/g1_tower/L601_tape_infinitude_form/_index.md; wiki/standing.md",
+      "selection": "statement field; relevant vocabulary/scope; frozen dependency standing row only. Excludes own significance, evidence results and review history",
+      "access": "read"
+    },
+    {
+      "snapshot": "assets/subject/context/l797.md",
+      "original": "wiki/theory/g2_divergence/L797_sign_run_rational_bound/_index.md; wiki/standing.md",
+      "selection": "statement field; relevant vocabulary/scope; frozen dependency standing row only. Excludes own significance, evidence results and review history",
+      "access": "read"
+    },
+    {
+      "snapshot": "assets/subject/evidence/leads/sum_modulus_selection/complement_splice_selection/evidence/main.py",
+      "original": "wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/complement_splice_selection/evidence/main.py",
+      "selection": "whole exact frozen file",
+      "access": "read-and-execute"
+    },
+    {
+      "snapshot": "assets/subject/evidence/leads/sum_modulus_selection/evidence/main.py",
+      "original": "wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/evidence/main.py",
+      "selection": "whole exact frozen file",
+      "access": "read-and-execute"
+    },
+    {
+      "snapshot": "assets/subject/evidence/leads/steady_drift_return_residual/evidence/sum_modulus_selection.py",
+      "original": "wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/evidence/sum_modulus_selection.py",
+      "selection": "whole exact frozen file",
+      "access": "read-and-execute"
+    },
+    {
+      "snapshot": "assets/subject/evidence/leads/confinement_digit_ledger/evidence/confinement_digit_driver.py",
+      "original": "wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/confinement_digit_ledger/evidence/confinement_digit_driver.py",
+      "selection": "whole exact frozen file",
+      "access": "read-and-execute"
+    },
+    {
+      "snapshot": "assets/subject/evidence/leads/sum_modulus_selection/evidence/assets/jump_height_table.json",
+      "original": "wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/evidence/assets/jump_height_table.json",
+      "selection": "whole exact frozen file",
+      "access": "data-read"
+    },
+    {
+      "snapshot": "assets/subject/evidence/leads/carry_nonstabilization_principle/evidence/u_sections_abc.py",
+      "original": "wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/evidence/resolve_battery.py",
+      "selection": "hand-selected executable prefix: original line 1 and lines 13\u2013378 (helpers and complete A/B/C); original docstring and all D\u2013H/report flush omitted with [cut]. No check rewritten or added. This prefix has no report write and exits silently after successful checks.",
+      "access": "read-and-execute"
+    },
+    {
+      "snapshot": "assets/subject/mathematics/evidence_scope.md",
+      "original": "wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/complement_splice_selection/_index.md; wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index.md; wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/_index.md",
+      "selection": "AC lines 202\u2013207; U lines 151\u2013162; SM lines 545\u2013576 minus required-output prompt, 581\u2013587, 591\u2013593 and 627\u2013649. Cached output and earlier review records excluded; numerical assertions identify finite evidence obligations, not supplied receipts",
+      "access": "read"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/__init__.py",
+      "original": "tools/__init__.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/cli/__init__.py",
+      "original": "tools/cli/__init__.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/cli/cmd/__init__.py",
+      "original": "tools/cli/cmd/__init__.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/cli/cmd/tools.py",
+      "original": "tools/cli/cmd/tools.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/cli/main.py",
+      "original": "tools/cli/main.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/cli/utils.py",
+      "original": "tools/cli/utils.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/constants.py",
+      "original": "tools/constants.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/core/__init__.py",
+      "original": "tools/core/__init__.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/core/audits.py",
+      "original": "tools/core/audits.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/core/display_extinction.py",
+      "original": "tools/core/display_extinction.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/core/dyadic.py",
+      "original": "tools/core/dyadic.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/core/evidence.py",
+      "original": "tools/core/evidence.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/core/exactlog.py",
+      "original": "tools/core/exactlog.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/core/files.py",
+      "original": "tools/core/files.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/core/gate.py",
+      "original": "tools/core/gate.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/core/harness.py",
+      "original": "tools/core/harness.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/core/hooks.py",
+      "original": "tools/core/hooks.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/core/ledger.py",
+      "original": "tools/core/ledger.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/core/maps.py",
+      "original": "tools/core/maps.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/core/orbits.py",
+      "original": "tools/core/orbits.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/core/problem_claims.py",
+      "original": "tools/core/problem_claims.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/core/reflint.py",
+      "original": "tools/core/reflint.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/core/screen.py",
+      "original": "tools/core/screen.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/core/words.py",
+      "original": "tools/core/words.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/runtime/tools/typing.py",
+      "original": "tools/typing.py",
+      "selection": "whole exact module; import only, no source reading",
+      "access": "runtime-only"
+    },
+    {
+      "snapshot": "assets/subject/environment/pyproject.toml",
+      "original": "pyproject.toml",
+      "selection": "whole exact environment identity; no installation or synchronization",
+      "access": "environment-only"
+    },
+    {
+      "snapshot": "assets/subject/environment/uv.lock",
+      "original": "uv.lock",
+      "selection": "whole exact environment identity; no installation or synchronization",
+      "access": "environment-only"
+    }
+  ]
+}

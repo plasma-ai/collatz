@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:30:00Z
-updated: 2026-10-07T22:39:12Z
+updated: 2026-10-18T10:04:43Z
 ---
 
 # theory/g0_cycles/L367_rc0_statement/_proof
@@ -136,11 +136,10 @@ source claim at recorded standing with riders named.
   in-corpus, cell-generic: the floor with its equality case is the
   two-word spectrum of [[theory/g0_cycles/L371_t_equals_f/_index|L371]]
   (ii), refined per block count by L371 (v); on the corner cell
-  this is the F of L371. Disposition of the old id L350: the
-  floor half is subsumed by that register; the residual two-charge
-  census identity is not floor content and is minted thin under the
-  old id
-  ([[theory/g0_cycles/L350_two_charge_census/_index|L350]]).]
+  this is the F of L371. Disposition of L350's floor-plus-census
+  content: the floor half is subsumed by that register; the residual
+  two-charge census identity is not floor content and is the thin
+  claim [[theory/g0_cycles/L350_two_charge_census/_index|L350]].]
 - **(U4) Not a balanced necklace.** The halving word a is not a
   rotation of a primitive Christoffel word over {1, 2}
   (equivalently, not 1-balanced). [Theorem X below — the
@@ -326,10 +325,10 @@ page; so do the (U7) residue closed forms
 ([[theory/g0_cycles/L337_necklace_gcd_package/_index|L337]], N5/N5-general,
 at recorded grade on its page); and the (U3) floor lemma is
 subsumed cell-generically by
-[[theory/g0_cycles/L371_t_equals_f/_index|L371]] (ii)/(v) — the old
-id L350 splits: its floor half is retired by that
+[[theory/g0_cycles/L371_t_equals_f/_index|L371]] (ii)/(v) — L350's
+floor-plus-census content splits: its floor half is retired by that
 subsumption, recorded at the (U3) clause, while its two-charge
-census identity is minted thin under the old id
+census identity is the thin claim
 ([[theory/g0_cycles/L350_two_charge_census/_index|L350]], tier 0,
 self-contained — an instrument this statement does not consume);
 the S2 and J conductor families of (U5) and (U7) ride

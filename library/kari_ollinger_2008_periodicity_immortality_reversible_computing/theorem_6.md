@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T02:02:46Z
-updated: 2026-10-07T12:52:08Z
+updated: 2026-10-19T01:45:17Z
 ---
 
 # Theorem 6: a periodic configuration is undecidable for complete reversible three-counter machines
@@ -56,7 +56,12 @@ has no periodic configurations the only periodic configurations of M' are
 those on which M is simulated back and forth between s_1 and s_2, which exist
 iff s_1 reaches s_2. Morita's construction then converts the three-counter
 machine into a 2-RCM preserving periodic orbits, but not completeness.
-Morita's results are cited and not held; nothing was verified here.
+Morita's paper is carded, but
+[[morita_1996_reversible_two_counter_machine/_index|its card]] finds that it
+states neither the undecidability of reachability nor a conversion that
+preserves periodic orbits: its theorems relate only halting runs from
+designated start configurations, so both steps rest on properties of Morita's
+constructions that the print does not record. Nothing was verified here.
 
 Read beside the statement, the corpus's own observations (author-recorded):
 the periodic configuration exists iff a reachability condition holds, so the

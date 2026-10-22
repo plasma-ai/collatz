@@ -11,9 +11,8 @@ desc: |
   interval-membership count for the moving-modulus tail target.
 tags: []
 sources: []
-status: open
 created: 2026-08-01T01:04:56Z
-updated: 2026-10-07T21:35:31Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # The moving-conductor LCM decay program

@@ -1,0 +1,21 @@
+{
+  "deep_boundary_depths": [22, 24, 40, 64],
+  "first_run_join": {
+    "source": 4863,
+    "source_word": "11111111",
+    "endpoint": 124658,
+    "candidate": 4263,
+    "candidate_word": "111011011111011001101001111111",
+    "closure_size": 209
+  },
+  "pd_ancestor": {
+    "source": 63,
+    "source_time": 31,
+    "endpoint": 319,
+    "good_gap": 11,
+    "good_seed": 435541,
+    "bad_gap": 5,
+    "bad_seed": 6805
+  },
+  "missed_reset_exponents": [8, 26, 44]
+}

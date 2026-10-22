@@ -11,23 +11,9 @@ desc: |
   partition cycle-vacuous.
 tags: []
 sources: []
-statement: |
-  Extend the area-1 shell theorem to the three-distinct-unit-seam
-  component of the metric area-3 shell at convergent levels, by the
-  reduction U_3(j) <== Cond_3(j) OR UC_mS(j,3) OR B_3(j): the r-free
-  staircase cover at Cond_3 levels, the usable depth collapse at
-  Cond_3-failing levels above the exact base, the definition-first
-  base tables at j = 3,4,5,6. UC_mS(j,R) demands, per configuration
-  not otherwise closed: a depth m >= 2 with r = j - m,
-  gcd(D_r, D_j) = 1, every coefficient of the inverse-free collapsed
-  integer (the continuant K_{r,j} included) under a proved
-  Archimedean bound after normalization, and 0 < |C'| < |D_j| with
-  nonzero certified by an explicit valuation witness. Identity plus
-  coprimality is NOT a substitute: gcd(K_{r,j}, D_j) = gcd(D_r, D_j)
-  exactly, and no current result bounds the normalized collapse.
 status: open
 created: 2026-07-29T21:45:00Z
-updated: 2026-10-13T20:24:43Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse
@@ -187,6 +173,20 @@ WALLED (selector_l328_obstruction; obituary below). The open acts are
 bar 7's non-author audits and the residue in its sharp form: a
 1-heavy-run bound on the CF of log₂3 against the (G) ceiling, plus
 the tail-continuant gcd leg (bar 5 binds: no universal gcd claim).**
+
+**Target.** Extend the area-1 shell theorem to the three-distinct-unit-seam
+component of the metric area-3 shell at convergent levels, by the
+reduction U_3(j) <== Cond_3(j) OR UC_mS(j,3) OR B_3(j): the r-free
+staircase cover at Cond_3 levels, the usable depth collapse at
+Cond_3-failing levels above the exact base, the definition-first
+base tables at j = 3,4,5,6. UC_mS(j,R) demands, per configuration
+not otherwise closed: a depth m >= 2 with r = j - m,
+gcd(D_r, D_j) = 1, every coefficient of the inverse-free collapsed
+integer (the continuant K_{r,j} included) under a proved
+Archimedean bound after normalization, and 0 < |C'| < |D_j| with
+nonzero certified by an explicit valuation witness. Identity plus
+coprimality is NOT a substitute: gcd(K_{r,j}, D_j) = gcd(D_r, D_j)
+exactly, and no current result bounds the normalized collapse.
 
 **Paths the record names.** The corner re-verification report
 (`evidence/verify/corner_rescope_report.md`), whose Subject 6 section

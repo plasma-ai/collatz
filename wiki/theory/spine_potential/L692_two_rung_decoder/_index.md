@@ -26,21 +26,21 @@ status: proved
 tier: 0
 depends_on: [L691]
 created: 2026-07-31T16:55:23Z
-updated: 2026-10-07T19:47:48Z
+updated: 2026-10-19T20:42:26Z
 ---
 
 # theory/spine_potential/L692_two_rung_decoder
 
 [[theory/spine_potential/_index|..]]
 
-[[theory/spine_potential/L692_two_rung_decoder/derivation/_index|derivation/]]: Open lead (direction EQUIVALENT): the tape predicates in keyhole
-coordinates. On a spread subsequence a 2-adic seed is natural iff
-its residue family eventually vanishes; on a tight subsequence the
-anchor (4,3) plus one high rung (A,1) pins the seed mod 2^A up to
-{0,1}, giving DIV*, H1 and word-periodicity coordinate forms. No
-fixed finite reading family decides DIV* or H1. The coordinate is
-the rigidity leads' residue family, NOT L568's coset minimum.
-Equivalence, never reduction; tier 0.
+[[theory/spine_potential/L692_two_rung_decoder/derivation/_index|derivation/]]: Derivation package (direction EQUIVALENT): the tape predicates in
+keyhole coordinates. On a spread subsequence a 2-adic seed is
+natural iff its residue family eventually vanishes; on a tight
+subsequence the anchor (4,3) plus one high rung (A,1) pins the seed
+mod 2^A up to {0,1}, giving DIV*, H1 and word-periodicity coordinate
+forms. No fixed finite reading family decides DIV* or H1. The
+coordinate is the rigidity package's residue family, NOT L568's coset
+minimum. Equivalence, never reduction; tier 0.
 
 [[theory/spine_potential/L692_two_rung_decoder/evidence/_index|evidence/]]: Dispatcher running the shell-rendering lead's decoder certificates: the
 exhaustive two-rung partition at its stated heights across the full

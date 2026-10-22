@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-23T17:05:00Z
-updated: 2026-10-07T22:34:08Z
+updated: 2026-10-18T10:04:43Z
 ---
 
 # research/models_computation/m3_survival_growth_floor_l497/doors/beat_the_worst_window
@@ -25,7 +25,7 @@ updated: 2026-10-07T22:34:08Z
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-survival argument]]
 derives the exact entropy rate and polynomial correction at author
 standing. This door retains methods for explicit finite-window lower
-certificates; determining the asymptotic rate no longer depends on them.
+certificates; determining the asymptotic rate does not depend on them.
 Its [[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/effective_bounds|effective refinement]]
 also gives the all-length floor $N_3(k)\ge(193/100)^{k-23}$ at
 author standing. This direct estimate uses a binomial lower bound and

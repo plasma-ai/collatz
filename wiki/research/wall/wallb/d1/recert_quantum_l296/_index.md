@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:34:58Z
+updated: 2026-10-19T07:39:26Z
 ---
 
 # research/wall/wallb/d1/recert_quantum_l296
@@ -21,8 +21,9 @@ updated: 2026-10-07T21:34:58Z
 
 [[research/wall/wallb/d1/recert_quantum_l296/doors/_index|doors/]]: Doors of L296: the open M >= 3 ramps (recorded as they stand at
 this claim's arithmetic; the gauge lives on L299/L300, the
-saturation on L532) and the open corridor floor cell (17, 27),
-which survives this claim's exact arithmetic.
+saturation on L532) and the closed corridor floor cell (17, 27),
+which survives this claim's exact arithmetic but not L307's
+integrality pinch.
 
 ***
 

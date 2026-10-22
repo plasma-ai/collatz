@@ -35,6 +35,7 @@ __all__ = [
     'test_arxiv_records_map_to_card_terms',
     'test_reserved_against_a_mapped_record_is_a_note',
     'test_arxiv_checks_cover_only_held_pdfs_with_vocabulary_terms',
+    'test_an_unreadable_arxiv_record_is_a_finding_on_its_card',
     'test_every_file_but_the_pages_and_records_is_held',
     'test_a_transcription_is_held_when_its_file_is_not',
     'test_sidecars_beside_no_held_file_are_held_under_the_card_terms',
@@ -43,8 +44,6 @@ __all__ = [
     'test_each_transcription_defect_is_one_finding',
     'test_only_a_page_without_frontmatter_transcribes_a_pdf',
     'test_a_pdf_below_the_card_folder_needs_no_transcription',
-    'test_a_node_checkout_reports_a_missing_transcription_as_pending',
-    'test_a_missing_transcription_is_a_finding_outside_a_node_checkout',
     'test_card_depth_selects_the_cards',
     'test_missing_library_is_a_note',
     'test_audit_requires_a_math_root_inside_a_checkout',
@@ -64,13 +63,6 @@ _PDFS = (_PDF, _SECOND)
 #: a license over the two held PDFs, and the text of a transcription
 _PDF_TERMS = ('license:', f'  {_PDF}: MIT', f'  {_SECOND}: MIT')
 _TEXT = ('The paper.',)
-
-#: the first PDF's missing transcription, a finding outside a node checkout
-_UNTRANSCRIBED = (
-    f'held PDF {_PDF} has neither its transcription first.md nor a transcription reason'
-)
-#: a node's branch, forked from the branch the fixture checks out
-_NODE_BRANCH = 'main.first'
 
 #: a mapping over the two held files, in byte order
 _MAPPING = ('license:', f'  {_PDF}: CC-BY-4.0', f'  {_TARBALL}: MIT')
@@ -746,6 +738,41 @@ def test_arxiv_checks_cover_only_held_pdfs_with_vocabulary_terms(
     )
 
 
+@pytest.mark.parametrize(
+    argnames=('content', 'problem'),
+    argvalues=[
+        pytest.param(b'{"id": "2305.07', 'is not JSON (', id='truncated'),
+        pytest.param(
+            b'<<<<<<< HEAD\n{"id": "2305.07394"}\n=======\n{}\n>>>>>>> other\n',
+            'is not JSON (',
+            id='conflict-marked',
+        ),
+        pytest.param(b'{"id": "\xff"}', 'is not UTF-8 text', id='not-utf-8'),
+        pytest.param(b'[]', 'is a JSON list, not an object', id='list'),
+    ],
+)
+def test_an_unreadable_arxiv_record_is_a_finding_on_its_card(
+    repository: pathlib.Path, content: bytes, problem: str
+) -> None:
+    """Test that a record the audit cannot read is a finding naming it, and the audit goes on."""
+    record = repository / 'library' / 'first' / '.arxiv' / 'first.json'
+    record.parent.mkdir(parents=True)
+    record.write_bytes(content)
+    _card(repository, 'first', 'license: MIT', files=(_PDF,))
+    # a second card is still audited
+    _card(repository, 'second', 'license: unknown', files=('second.pdf',))
+    findings, notes = audit_library_licenses(repository)
+    assert len(findings) == 2, findings
+    assert findings[0].startswith(
+        f'{_CARD}: arXiv record library/first/.arxiv/first.json {problem}'
+    )
+    assert (
+        findings[1]
+        == f"library/second/_index.md: license term 'unknown' is not {_TERMS}"
+    )
+    assert notes == ['license-audit: 2 cards, 2 held files, 2 findings, 0 notes']
+
+
 # ------ scope
 
 
@@ -1069,62 +1096,6 @@ def test_a_pdf_below_the_card_folder_needs_no_transcription(
     assert audit_library_licenses(repository) == (
         [],
         ['license-audit: 1 cards, 1 held files, 0 findings, 0 notes'],
-    )
-
-
-@pytest.mark.parametrize(
-    argnames='checkout_branch',
-    argvalues=[_NODE_BRANCH, f'{_NODE_BRANCH}.child'],
-    ids=['the node', 'a descendant'],
-)
-def test_a_node_checkout_reports_a_missing_transcription_as_pending(
-    repository: pathlib.Path, monkeypatch: pytest.MonkeyPatch, checkout_branch: str
-) -> None:
-    """Test that a held PDF without its transcription is a note, not a finding, in a node checkout."""
-    # the node's own checkout, on the branch its step's environment names, or a
-    # descendant's, where the node's step commits a child's inputs
-    run_git(repository, 'switch', '-q', '-c', checkout_branch)
-    monkeypatch.setenv('NODE_BRANCH', _NODE_BRANCH)
-    _card(repository, 'first', 'license: MIT', files=(_PDF,), transcribe=False)
-    assert audit_library_licenses(repository) == (
-        [],
-        [
-            f'{_CARD}: {_UNTRANSCRIBED}: pending in a node checkout, a finding in'
-            ' any other checkout',
-            'license-audit: 1 cards, 1 held files, 0 findings, 1 notes',
-        ],
-    )
-
-
-@pytest.mark.parametrize(
-    argnames=('node_branch', 'checkout_branch'),
-    argvalues=[
-        (None, None),
-        (_NODE_BRANCH, None),
-        (_NODE_BRANCH, f'{_NODE_BRANCH}_sibling'),
-    ],
-    ids=['no node', 'an ancestor', 'a branch sharing its prefix'],
-)
-def test_a_missing_transcription_is_a_finding_outside_a_node_checkout(
-    repository: pathlib.Path,
-    monkeypatch: pytest.MonkeyPatch,
-    node_branch: Optional[str],
-    checkout_branch: Optional[str],
-) -> None:
-    """Test that a held PDF without its transcription is a finding in a checkout off the node's subtree."""
-    # an ordinary run names no node; a node's step run in another checkout,
-    # such as the clone its run lands in, on an ancestor's branch, or one whose
-    # branch only shares the node's name as a prefix, is no node's
-    if checkout_branch is not None:
-        run_git(repository, 'switch', '-q', '-c', checkout_branch)
-    if node_branch is None:
-        monkeypatch.delenv('NODE_BRANCH', raising=False)
-    else:
-        monkeypatch.setenv('NODE_BRANCH', node_branch)
-    _card(repository, 'first', 'license: MIT', files=(_PDF,), transcribe=False)
-    assert audit_library_licenses(repository) == (
-        [f'{_CARD}: {_UNTRANSCRIBED}'],
-        ['license-audit: 1 cards, 1 held files, 1 findings, 0 notes'],
     )
 
 

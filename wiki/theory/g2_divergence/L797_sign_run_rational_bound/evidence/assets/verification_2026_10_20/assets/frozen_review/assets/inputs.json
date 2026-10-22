@@ -1,0 +1,35 @@
+{
+  "rational": {
+    "horizon": 24,
+    "max_head_length": 2,
+    "max_period_length": 4,
+    "scales": [1, 2, -6],
+    "relation_positions": [0, 1, 2, 3],
+    "weights": [-2, -1, 1, 2],
+    "additional_relations": [
+      {"positions": [0], "weights": [127]},
+      {"positions": [0], "weights": [128]},
+      {"positions": [0, 1], "weights": [64, -63]},
+      {"positions": [0, 1], "weights": [63, 63]},
+      {"positions": [0, 1], "weights": [128, -1]},
+      {"positions": [0, 1], "weights": [243, -13]}
+    ]
+  },
+  "seed": {
+    "max_period_length": 8,
+    "source_length": 700,
+    "precisions": [96, 288, 576],
+    "lcg_seed": 138003,
+    "lcg_words": 8
+  },
+  "splice": {
+    "length": 9000,
+    "choice_length": 10000
+  },
+  "coverage": {
+    "signs": [1, 1, 1, -1],
+    "omitted_suffix": [1, 1, 1],
+    "copied_flip_control": {"base": 10, "size": 20, "flip": 15}
+  },
+  "controls": ["value", "valuation", "seed_constant", "alpha", "pairs", "splice", "endpoint", "coverage", "copied_flip", "slack"]
+}

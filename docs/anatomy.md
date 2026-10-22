@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:32:25Z
-updated: 2026-09-05T00:00:00Z
+updated: 2026-10-19T20:42:08Z
 ---
 
 # anatomy
@@ -60,8 +60,7 @@ fact in its own right: the date a review examined or accepted something; the
 date a Lean clean check or carry-forward check ran; the date of a literature
 search whose findings the page reports, found or not found, since the literature
 changes ("no journal version was found in a search on 2026-09-17"); a snapshot
-of an outside source that can change and that the page relies on, such as the
-erdosproblems.com page as the Source line accessed it ("accessed 2026-09-04"), a
+of an outside source that can change and that the page relies on, such as a
 forum thread, a registry, a live page ("page last edited 2026-04-06") or a
 repository ("its commit of 2026-09-15"), and the reading of a license page,
 whether or not the release holds the file; and an outside event in the history
@@ -133,9 +132,10 @@ in the claim's row of `lean/Manifest.json`, and the card says so. It requires
 `lean`, and is independent of `tier` and of `status`; status-to-role coherence
 stays the reference linter's job. It is dropped in the change that lands a
 kernel-only proof of the same declaration. The reference linter fails a card
-whose manifest row lists compiler axioms without the key, and a card with the
-key whose row lists none; the card's standing paragraph carries the compiler
-sentence under [[compiler_trust]].
+without the key whose manifest row lists compiler axioms and whose claim surface
+includes a `claim` or `refutation` declaration, and a card with the key whose
+row lists none; the card's standing paragraph carries the compiler sentence
+under [[compiler_trust]].
 
 `depends_on` declares substantive consumption, no more and no less. A claim
 declares an edge to another claim exactly when its statement or proof uses that
@@ -297,9 +297,12 @@ constructions made by a fresh-context verifier. Computational legs follow the
 same executable contract as `main.py`: deterministic, with failure reported by a
 nonzero exit. Noncomputational legs retain the mathematical derivation and
 attacks. These are frozen records, not continuously gated checks; the evidence
-command (`collatz evidence`) runs the computational legs in its reports, which
-gate nothing. Re-run relevant computational legs when assessing their content
-and for promotion, re-verification, and removal of a stale mark.
+command (`collatz evidence`) runs only the legs enrolled as its entry points (a
+`main.py`, or a program declared `# evidence: entry`) in its reports, which gate
+nothing; [[tools]] "Evidence command contract" states which programs it starts
+and which program regions it reports as coverage gaps. Re-run relevant
+computational legs when assessing their content and for promotion,
+re-verification, and removal of a stale mark.
 
 Verification legs are **maintained, never re-derived**: mechanical maintenance
 of paths, filenames, comments, or self-containment is legal and listed on the
@@ -414,24 +417,23 @@ check: the ids of the other claims whose namespace constants the proof closure
 of the claim's triple reaches. The reference linter gates every recorded id
 against the claim page's `depends_on`, so a page always discloses what its
 kernel proof relies on. `compiler` lists the compiler axioms that
-`native_decide` minted in the triple's closure, each with the declaration and
-module that minted it; the reference linter matches them to the card's
-`assumes: compiler` in both directions.
+`native_decide` minted in the triple's closure, each with a declaration whose
+proof term uses it and that declaration's module; the reference linter matches
+them to the card's `assumes: compiler` in both directions.
 
-A claim's `lean:` field names a fully qualified declaration in that claim's own
-namespace (`Collatz.L<id>.*`). The field certifies the claim's own
-statement/claim/refutation triple. It never points into another claim's
-namespace or at a declaration outside every claim namespace. When a card's
-statement is held in the kernel only by an interior theorem of another claim, or
-only by a disclosed fragment landed outside its own namespace (a vocabulary
-landing), the card leaves the field empty and names the holding declarations in
-its standing prose. The reference linter's forward check verifies the pin
-against the manifest for tier-2 claims only. An own-namespace pin on a claim
-below tier 2 that names no surfaced declaration (a partial-warrant pin) is
-therefore not covered by the forward check; only a source grep checks it. The
-backward check gates the pin of every claim that surfaces in the manifest, at
-any tier, which enforces the own-namespace rule for surfaced claims. The rule
-binds unsurfaced pins too, even though only a source grep can check them.
+A claim's `lean:` field names one of that claim's own triple declarations
+(`Collatz.L<id>.statement`, `.claim` or `.refutation`). The field certifies the
+claim's own statement/claim/refutation triple. It never points into another
+claim's namespace or at a declaration outside every claim namespace. When a
+card's statement is held in the kernel only by an interior theorem of another
+claim, or only by a disclosed fragment landed outside its own namespace (a
+vocabulary landing), the card leaves the field empty and names the holding
+declarations in its standing prose. The ledger scan enforces this rule on every
+pin, at every tier. The reference linter's forward check verifies the pin
+against the manifest for tier-2 claims only. A pin on a claim below tier 2 that
+names no surfaced declaration is therefore not covered by the forward check;
+only a source grep checks that its declaration exists. The backward check gates
+the pin of every claim that surfaces in the manifest, at any tier.
 
 Generated files carry whatever their tooling writes, including the manifest's
 statement fingerprints. They are never hand-edited and never cited by digest:
@@ -498,15 +500,26 @@ source than the record establishes.
 A problem is a folder under the mathematics wiki's `problems/` tree whose
 `_index.md` is the problem page; the results claimed about it from outside the
 project are claim pages in a `claims/` folder beside that page, one page per
-claimant's result, named `<YYYY_MM_DD>_<claimant>.md` by the claim's date and
-its claimant. The claim's date is the earliest date the result was public, such
-as an arXiv posting or an online-first date before the print issue. No day or
-month is invented: where only the year or the month is known, the name fills the
-rest with `01` (`1936_04_01` for April 1936), and a `date` field gives only what
-is known (`1936-04`, not `1936-04-01`). The project's own theorems are claim
-cards (`L<n>`) and keep their form. When one of them settles a problem, the
-problem derives its standing like any other: a claim page names the project as
-claimant, under the name it uses for itself, links the card under **Depends
+claimant's result, named `<YYYY_MM_DD>_<claimant>.md` by the claim's date (for a
+claim not yet public, the day its page was filed) and its claimant. When one
+claimant has more than one public claim page for the same day, every one of them
+takes a lowercase roman suffix, the first included, numbered from `_i` without a
+gap up to at most `_x` (`2026_10_19_plasma_ai_i.md`,
+`2026_10_19_plasma_ai_ii.md`, and so on); a lone page keeps the plain name. A
+last word reads as a suffix only when it is `_i` or another page of the same day
+and claimant has a suffix too, since a claimant's own name may end in such a
+word. A page not yet public (`published: null`) carries a temporary name: its
+filing day, with a suffix from `_i` when the plain name is taken or another
+pending page of the claimant shares that day. The release renames it to the
+release day and assigns the final suffixes, and never renames a public page. The
+claim's date is the earliest date the result was public, such as an arXiv
+posting or an online-first date before the print issue. No day or month is
+invented: where only the year or the month is known, the name fills the rest
+with `01` (`1936_04_01` for April 1936), and the claim page's `published` gives
+only what is known (`1936-04`, not `1936-04-01`). The project's own theorems are
+claim cards (`L<n>`) and keep their form. When one of them settles a problem,
+the problem derives its standing like any other: a claim page names the project
+as claimant, under the name it uses for itself, links the card under **Depends
 on.** and lists only the evidence that exists, `formalized` when a landed Lean
 proof checks the statement and `reviewed` only for an outside reviewer; without
 either it stays `claimed`.
@@ -545,7 +558,8 @@ A claim page carries `authors`, `status` (`claimed`, `accepted`, `rejected` or
 `withdrawn`), `claim` (the problem values without `none` and `contested`, plus
 `not_provable` and `not_disprovable`, which are always partial, and `decidable`,
 a reduction to a finite check, which is always partial), `scope` (`full`,
-`partial` or `conditional`), `evidence`, `submitted`, `links` and, on a partial
+`partial` or `conditional`), `evidence`, `published`, `submitted`, `claim_id`
+when the site the claim was submitted to gave it one, `links` and, on a partial
 claim of a problem that lists its parts, `settles`. `authors`, after `desc` and
 before `status`, lists the authors the claim's publication credits with the
 result, in the order printed, each name as the paper, preprint, book, post or
@@ -571,43 +585,51 @@ month or the year is known. A link names an external commit only where the claim
 relies on that exact content, as the external-version case of [[verification]]
 "Exact subjects and durable evidence" states; a release, DOI or arXiv version is
 preferred, and a link that only points at a project uses the project URL.
-`submitted` is `null` on this repository's claim pages, since collatz has no
-catalog site or registry to submit a claim to. The body says what a partial
-claim settles under **Covers.**, what the claim rests on under **Depends on.**
-(wikilinks to wiki pages, or to library result pages, which the check reports
-with their read status and never counts toward the standing; an accepted claim
-depends on no unaccepted wiki page, a `solved` problem page counting as
-accepted), and states unproven hypotheses in prose. Claims are scoped and valued
-against the statement the problem page shows, the modified Statement where there
-is one: a theorem of the whole statement is `full`, one on a narrower range is
-`partial`, and the claim value follows the statement's polarity. A result that
-answers only the erdosproblems.com wording keeps its claim page with `status`
-`rejected` and the reason "answers the erdosproblems.com wording, not the
-modified Statement". A result that answers only a variant, a reading or version
-of the problem that the problem page sets aside, settles no instance of the
-problem. Such a result submitted to erdosproblems.com as a claim keeps its claim
-page with `status` `rejected`, the reason "answers a variant, not the
-Statement", and a note that its mathematics answers the named variant and so
-does not settle the problem; every claim erdosproblems.com shows has a claim
-page, rejected if need be, and which of them a presentation of the corpus
-displays is the presentation's choice. A result never submitted as a claim, such
-as a theorem of the literature, has no claim page; the problem page records it
-among its known results as answering the variant. On a problem that asks for an
-order of growth or a best bound, a bound has a partial claim page only when it
-improves the best established bound (accepted, or published and refereed) that
-the problem page lists from before its date; a pending claim's bound counts once
-it is accepted. A bound that does not improve it is recorded among the page's
-known results. A submitted claim (one with a `submitted` date) that does not
-improve it keeps its claim page, with `status` `rejected` and the reason "does
-not improve the best known bound". That a problem is falsifiable or verifiable
-is a body note on an open problem, not a claim.
+`published`, just before `submitted`, is the claim's date as the page name gives
+it: the earliest day the result was public, a preprint, arXiv posting or forum
+post included, and not the date a journal printed it, whose refereeing
+`evidence` records as `refereed`. It is written to the precision known:
+`YYYY-MM-DD`, or `YYYY-MM` or `YYYY` when only the month or the year is known,
+so that filling its missing parts with `01` gives the name's date. A claim not
+yet public, such as the project's own unreleased result, has `published: null`,
+and its page name carries the day the page was filed, which the check does not
+compare; its `links` are `[]` or list only postings that will be public by its
+release day, such as the project's formalization repository. On the day the
+claim is made public, `published` becomes that day, the page is renamed to it
+and its public postings are added. `links` is empty only while `published` is
+`null`. `claim_id`, just after `submitted`, is the claim's id on the site the
+claim was submitted to, so that the site can match the claim page to that claim;
+it is absent unless the site gave one, never `null`, and no two claim pages
+carry the same id. `submitted` is `null`, and `claim_id` absent, on this
+repository's claim pages, since collatz has no catalog site or registry to
+submit a claim to. The body says what a partial claim settles under **Covers.**,
+what the claim rests on under **Depends on.** (wikilinks to wiki pages, or to
+library result pages, which the check reports with their read status and never
+counts toward the standing; an accepted claim depends on no unaccepted wiki
+page, a `solved` problem page counting as accepted), and states unproven
+hypotheses in prose. Claims are scoped and valued against the statement the
+problem page shows: a theorem of the whole statement is `full`, one on a
+narrower range is `partial`, and the claim value follows the statement's
+polarity. A result that answers only a variant, a reading or version of the
+problem that the problem page sets aside, settles no instance of the problem and
+has no claim page; the problem page records it among its known results as
+answering the variant. On a problem that asks for an order of growth or a best
+bound, a bound has a partial claim page only when it improves the best
+established bound (accepted, or published and refereed) that the problem page
+lists from before its date; a pending claim's bound counts once it is accepted.
+A bound that does not improve it is recorded among the page's known results. A
+submitted claim (one with a `submitted` date) that does not improve it keeps its
+claim page, with `status` `rejected` and the reason "does not improve the best
+known bound". That a problem is falsifiable or verifiable is a body note on an
+open problem, not a claim.
 
 Acceptance lives on the claim page: a claim moves from `claimed` to `accepted`
 only with the evidence it lists, and the problem's `status` and `claim` follow
 by derivation. The `problem claims` gate leg checks the keys and their
-vocabularies, the claim names, the evidence order, the shape of `links` and
-`submitted`, the **Covers.** and **Depends on.** paragraphs, the dependency
-rule, the `parts` and `settles` labels and the derivation; the `problem-claims`
+vocabularies, the claim names and the `published` date each name gives, the
+evidence order, the shape of `links` and `submitted`, the uniqueness of
+`claim_id`, the **Covers.** and **Depends on.** paragraphs, the dependency rule,
+the `parts` and `settles` labels and the derivation; the `problem-claims`
 command runs the same check and, with `--write`, sets the derived values, both
 over the problems `--problem` selects when it is given.
 
@@ -646,6 +668,11 @@ its day, `math`, which resolve under `theory/<area>/` or `research/<area>/`, and
 this sentence stands as the record of that move for every page that names such a
 path.
 
+A claim folder may hold one derivation package (a supporting folder, such as
+`derivation/`, with its own `_index.md`, pages and `evidence/`), which is
+theory, not research, carries no `status:` word, and takes its standing from the
+claim cards that cite it.
+
 ### Problem pages
 
 - **A problem is named in words.** This corpus follows no problem site, so a
@@ -672,8 +699,7 @@ path.
 - **The project's results are credited to Plasma AI.** Plasma AI is the name the
   project uses for itself: a claim of its own lists `Plasma AI` as its author,
   and the corpus credits its own results and checks to Plasma AI, never to a
-  person. Acceptance prose names the project's reviewer, for a review or a
-  sign-off, as "Jacob Parish at Plasma AI", and an agent reviewer by role and
+  person. Acceptance prose names its reviewers, each an agent, by role and
   model, as [[verification]] "Independence and the assignment" states for review
   records.
 
@@ -692,23 +718,44 @@ formatter-owned.
 ### Library
 
 - **Conversion sidecars sit beside the PDF.** An arXiv source may carry
-  `.arxiv/` (the fetched source at the held version), `.tex/` and `.html/` (its
-  extracted source and rendered pages) in its folder; a source bundle from
-  outside arXiv may sit in `.tex/` the same way, without an `.arxiv/` record,
-  its terms recorded on the card; `.convert/` holds the converter's working
-  output, its renderings and each work's records (state file, ledger, review
-  notes and repair page payloads). Of these only the `.arxiv/` record is
-  tracked, since the license audit reads it ([[tools]] "License audit
-  contract"), and it is never edited by hand. The others are working files: the
-  root `.gitignore` ignores them, so a clone has none, and the tools that fetch
-  and convert sources rebuild them in the checkout where they run; the
-  converter's records stay there. A converter pass in a fresh clone finds no
-  record for a canonical, so it treats a tracked canonical as curated and never
-  replaces it without a deliberate re-conversion. The canonical
-  `author_year_slug.md` beside the PDF is kept out of the library wiki by the
-  exclude patterns in `library/.wiki/settings.json`, and it lands byte-exact, as
-  the `.arxiv/` record does: pre-commit's rewriting hooks skip them. The
-  converter writes one canonical `author_year_slug.md` beside each PDF: a
-  faithful conversion of the paper, the one place the paper's own words are kept
-  in full, distinct from the card and result pages written in the corpus's own
-  words. A hand-made transcription already at that name is kept as it stands.
+  `.arxiv/` (the arXiv record of the held version: its id, version, dates and
+  license), `.tex/` and `.html/` (its extracted source and rendered pages) in
+  its folder; a source bundle from outside arXiv may sit in `.tex/` the same
+  way, without an `.arxiv/` record, its terms recorded on the card; `.convert/`
+  holds the converter's working output, its renderings and each work's records
+  (state file, ledger, review notes and repair page payloads). Of these only the
+  `.arxiv/` record is tracked, since the license audit reads it ([[tools]]
+  "License audit contract"), and it is never edited by hand. The others are
+  working files: the root `.gitignore` ignores them, so a clone has none, and
+  the tools that fetch and convert sources rebuild them in the checkout where
+  they run; the converter's records stay there. A converter pass in a fresh
+  clone finds no record for a canonical, so it treats a tracked canonical as
+  curated and never replaces it without a deliberate re-conversion. The
+  canonical `author_year_slug.md` beside the PDF is kept out of the library wiki
+  by the exclude patterns in `library/.wiki/settings.json`, and it lands
+  byte-exact, as the `.arxiv/` record does: pre-commit's rewriting hooks skip
+  them. The converter writes one canonical `author_year_slug.md` beside each
+  PDF: a faithful conversion of the paper, the one place the paper's own words
+  are kept in full, distinct from the card and result pages written in the
+  corpus's own words. A hand-made transcription already at that name is kept as
+  it stands.
+
+#### Source identity and local artifacts
+
+For a new or revised source, make its author, title, stable bibliographic
+identifier when available, selected version, and local artifact clear in the
+digest. Multi-version or ambiguous sources also need a compact local-artifact
+list linking each retained file and explaining its version, role, and material
+differences. Result locators identify the artifact actually used; give a page or
+label mapping when versions differ. Text extraction and transcriptions are
+reading aids, not interchangeable primary versions.
+
+Keep source slugs and result paths stable when version labels change. Record
+aliases separately from identity. A matching file hash is evidence of identical
+bytes, not sufficient reason to merge source homes without checking their
+identity, annotations and incoming links. Preserve substantive annotations and
+review the old-to-new mapping when consolidating a confirmed duplicate.
+
+A page-range extract, excerpt, or local typesetting the repository produced
+carries no provenance line of its own; the card of the downloaded volume or
+source file supplies it.

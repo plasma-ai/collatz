@@ -1,0 +1,32 @@
+{
+  "runtime_files": [
+    "runtime/tools/__init__.py",
+    "runtime/tools/cli/__init__.py",
+    "runtime/tools/cli/cmd/__init__.py",
+    "runtime/tools/cli/cmd/tools.py",
+    "runtime/tools/cli/main.py",
+    "runtime/tools/cli/utils.py",
+    "runtime/tools/constants.py",
+    "runtime/tools/core/__init__.py",
+    "runtime/tools/core/audits.py",
+    "runtime/tools/core/display_extinction.py",
+    "runtime/tools/core/dyadic.py",
+    "runtime/tools/core/evidence.py",
+    "runtime/tools/core/exactlog.py",
+    "runtime/tools/core/files.py",
+    "runtime/tools/core/gate.py",
+    "runtime/tools/core/harness.py",
+    "runtime/tools/core/hooks.py",
+    "runtime/tools/core/ledger.py",
+    "runtime/tools/core/maps.py",
+    "runtime/tools/core/orbits.py",
+    "runtime/tools/core/problem_claims.py",
+    "runtime/tools/core/reflint.py",
+    "runtime/tools/core/screen.py",
+    "runtime/tools/core/words.py",
+    "runtime/tools/typing.py"
+  ],
+  "required_imports": [
+    "packaging.licenses"
+  ]
+}

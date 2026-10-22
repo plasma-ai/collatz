@@ -7,14 +7,16 @@ desc: |
   on a stated SUB-critical sub-class, or establish the exact
   obstruction. BAR MET AT CLAIM RUNG (L696-L699, tier 0, pending
   independent audit): the doubled-pair Mahler family meets the
-  forcing horn; L699 relocates the obstruction to the
-  schedule-decidable collapse question, concentrated on the tower
-  word w*.
+  forcing horn. L822 excludes the literal cascade tower and L823
+  excludes every bounded-gap paired-dyadic word at author standing.
+  L824 reaches an arbitrary-choice near-critical linear-depth family.
+  General words satisfying every finite-cluster ratio bound remain
+  outside these value arguments.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T17:20:00Z
-updated: 2026-10-07T20:53:56Z
+updated: 2026-10-20T01:14:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors/digit_forcing
@@ -24,6 +26,12 @@ updated: 2026-10-07T20:53:56Z
 [[research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/leads/_index|leads/]]: The digit-forcing door's own lead ladder: products of the door
 program filed lead-first per the door law, beside the door page
 whose frontier prose they serve.
+
+[[research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/tower_mahler_obstruction/_index|tower_mahler_obstruction/]]: Signed consecutive-block telescopes and bounded polynomial Mahler
+relations for THEOREM T's literal tower are excluded by L781's
+exponent/valuation argument. Exact seed diagnostics and reduced-height
+quality estimates accompany the obstruction. Value-only and other
+explicitly untested representations remain open; no seed kill follows.
 
 ***
 
@@ -134,9 +142,28 @@ reads the same wound as its link-5 gap.
   *schedule*, not on the packet. This is instrument reach, not the door's
   exact obstruction — an escaping schedule says nothing about whether its
   `ν` is rational.
-- *Standing obstruction, relocated.* The universal sub-critical problem and
-  the concentrated tower word `w*` remain open, but the obstruction is no
-  longer absence of any pointwise non-archimedean mechanism. The
+- *Finite-unit value argument.*
+  [[theory/g1_tower/L822_cascade_tower_seed_irrationality/_index|L822]]
+  proves the literal cascade seed irrational at tier 1, by pricing a
+  moving rational tail against three run-end units. The argument uses
+  Corvaja–Zannier (2002), Theorem 4, and no L699 premise.
+  [[theory/g1_tower/L823_lacunary_run_seed_transcendence/_index|L823]]
+  proves transcendence for every bounded-gap paired-dyadic word, with
+  no periodicity assumption. More generally, an algebraic seed of
+  degree D forces `limsup r_(k+J)/r_k <= D log_2(3)` for every fixed J.
+  [[theory/g1_tower/L824_normalized_cluster_seed_irrationality/_index|L824]]
+  instead compares a local cluster with logarithmic symbolic height,
+  using denominator cancellation under rationality. It excludes
+  arbitrary rounding choices in a near-critical linear-depth family,
+  with DIV*, TENDING and strict subcriticality proved directly.
+  Their cards retain distinct whole-conclusion reviews and separate
+  passing grades at tier 1, with L823 accepted before its consuming
+  deductions and all stated family boundaries preserved.
+- *Standing obstruction, relocated.* The universal sub-critical problem
+  remains open. A logarithmic-depth family satisfies DIV*, TENDING,
+  strict subcriticality and both fixed-J bounds while its seed values
+  remain undetermined by these criteria. Thus TENDING alone cannot
+  supply their sufficient cluster margin. The
   doubled-pair family shows a schedule-owned nonstationary functional
   equation can beat the deficit wall. And the margin can never again be the
   wall inside this genre: THEOREM NT (candidate proof, tier 0, own chain —
@@ -165,22 +192,25 @@ reads the same wound as its link-5 gap.
   grammar reaches exactly the eventually-periodic codes. This other-shell
   result informs, but does not support, the periodic-gap reach frontier
   above.
-- *Where the next push enters.* First, the staged independent fresh-context
-  audit of L696--L699, prioritizing the separation between 2-adic rational
+- *Where the next push enters.* The
+  [[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/finite_unit_seed_exclusion|finite-unit
+  sketch]] names the surviving logarithmic-depth class and poses
+  arithmetic compression of intervals with increasing run counts.
+  Whole-conclusion examinations of L822–L824 are retained on their
+  cards. The logarithmic-depth seed exclusion and a uniform arithmetic
+  compression or nonvanishing supplier remain open.
+  Separately, the staged
+  independent fresh-context audit of L696--L699 retains its scope, prioritizing the separation between 2-adic rational
   equality and real coefficient bounds, the exact cleared exponents
   `5D2^{n−1}` / `11D2^{n−1}` and their tightness, and the Padé
   existence-and-nonvanishing step at general auxiliary degree. The
   forced-collar family `R > √L3`, with its seed quantifier eliminated, is a
   candidate concentrated digit-forcing instance: it has no page of its
   own yet, and its `Q2`-equivalence one-pager is the admission test before
-  it is taken up or ranked on this door. In parallel,
-  the **collapse frontier**, not the margin: decide whether the tower word
-  `w*`'s zero-exponent grammar closes under a finite integer Mahler grammar
-  `H = P + cH(x^s)`, and if it does not, state the exact grammar
-  obstruction (which exponent relation fails) — that statement is
-  schedule-decidable and would be the bar's obstruction horn in legal form
-  on the concentrated instance. That question is now closed on the *raw*
-  presentation (candidate proof, tier 0, this door's chain): `w*`'s
+  it is taken up or ranked on this door. The **collapse frontier**
+  concerns which formal representations exist, separately from seed
+  exclusion. On the *raw* tower presentation the grammar question is
+  closed (candidate proof, tier 0, this door's chain): `w*`'s
   zero-exponent series `H_*(x) = Σ_j 2^j x^{S_j}` — with
   `−ν(w*)/2 − 1 = H_*(2/3)`, the leading `2` recording the construction's
   single leading zero — satisfies no scalar finite fixed-base equation
@@ -193,22 +223,45 @@ reads the same wound as its link-5 gap.
   `S_{j_i+R} − sS_{j_i} → −∞` for every fixed `R` and `s ≥ 2`. (The
   hypothesis `r_i > R+1` is load-bearing: below the threshold the first
   `R+1` runs reach the anchor and the defect can be positive — `+566` at
-  `(R,s) = (12,2)`, block 10.) A future L699 attack on `w*` must therefore
-  exhibit a genuinely **non-termwise** exact repackaging — regrouping
-  finitely many residue streams provably cannot work — state how it changes
-  the series, and preserve the `+1` sign-site. This decides the *named
-  genre*, not the integrality of `ν(w*)`, which is untouched. Non-constant gaps are settled in exact form
+  `(R,s) = (12,2)`, block 10.) The
+  [[theory/g1_tower/L781_tower_mahler_linear_obstruction/_index|L781 obstruction]]
+  (author-recorded, tier 0) also excludes signed non-termwise regrouping
+  into any finite common-base rational affine system whose output
+  recovers `H_*` rational-linearly. Its proof permits cancellations and
+  polynomial shifts: at a block start, a collision with a smaller
+  dilation forces an unbounded run-index difference, so fixed
+  coefficients cannot cancel the term of least 2-adic valuation.
+  It excludes every finite-order polynomial linear Mahler relation at
+  every integer base. The
+  [[research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/tower_mahler_obstruction/_index|exact repackaging account]]
+  defines and settles all starts of one-to-four-block telescopes and
+  the order-four degree-64 dyadic class, with a separate all-level
+  proof, retained finite diagnostics, and the evaluation identity.
+  Reopening requires a representation outside that class: for example
+  an identity valid only at the value, nonlinear recovery, unrelated
+  bases, or a level-dependent system. None is supplied by the
+  obstruction, and the seed's integrality is untouched. L781 uses no
+  L699 premise and therefore does not trigger the staged value-package
+  audit. Non-constant gaps are settled in exact form
   by the periodic-gap reach lead: the grammar survives exactly the
   eventually-periodic gap sequences, and every bounded gap sequence keeps
   the standing hypotheses.
 - *Related routes, assessed on this ladder (own-chain judgment; no
   verification tier asserted).* Three tier-0 routes on L527's ladder
-  are assessed here. The complexity-amplification floor ranks first, and only
-  in its `w*`-scoped form: it is an independent combinatorial/2-adic route
-  to seed irrationality — strictly stronger than the bar it would clear —
-  parallel to rather than an answer to the Mahler grammar-collapse
-  question, and it awaits both an explicit completion-pair transfer and an
-  audit of its Adamczewski–Bugeaud attribution before it is relied on. The unified
+  are assessed here. The complexity-amplification floor in its
+  `w*`-scoped form is equivalent to seed irrationality by Lothaire's
+  one-sided theorem and the rational/eventually-periodic digit lemma.
+  Its finite measurements are reproduced through factor length 12 and
+  cumulative kernel rank 255, but provide no independent arithmetic
+  input. Adamczewski--Bugeaud Theorem 1B assumes irrationality.
+  The
+  [[research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/tower_mahler_obstruction/quality|tower quality calculation]]
+  puts raw truncations at limit `1/log_2(3)` and one-tail completions
+  at uniform limsup `5/(4log_2(3))<1`; the fixed-dimensional S-unit
+  screen on a fixed full prefix leaves its growing-term-count
+  hypothesis open. L822 instead moves the distinguished tail and uses
+  exactly three units; its strict height margin is a separate
+  argument, not a conclusion of either truncation-quality screen. The unified
   pullback ranks last: its congruence family is the banked alignment
   dictionary, and its one genuinely non-archimedean face — 3-adic
   cancellation in the reduced pullback center, measured by

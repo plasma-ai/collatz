@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:40:00Z
-updated: 2026-10-07T20:08:13Z
+updated: 2026-10-18T10:04:43Z
 ---
 
 # theory/g1_tower/L308_tower_ledger/boundary_map
@@ -46,7 +46,7 @@ narrative frame stays under L305's atlas). Verdict words in full.
 | 1 | window-clock c > 2/3, any inventory | DEAD unconditionally | OL1/RC0 (committed, cited) |
 | 2 | window-clock c = 2/3, finite consecutive-pd spans | ATTAINED in vivo (117-step chained-saturated staircase) | L309 F1 |
 | 3 | elapsed-clock c in (log2(62/41), 2/3], at scale | DEAD (value system); exhibits live to N* ~ (n+1)/(c - log2(62/41)) off their start term only | lock pinch (e) consumed + TL3/TL4 (this claim); L309 FG5 |
-| 4 | the Q = 0 saturated face at scale (all hops cone-tied) | DEAD at scale (its rate 2/3 sits above the value wall; span <= 15 (C_s + eta~) by (e) at rate 2/3, CITED); exact anatomy: drain recurrence with equality, dv even, OL4-boundary ridden, drain >= g/15 bits per stage, m = 1 endpoint is the pure germ point 2^t - 1 with LTE-readable coast | lock pinch (e) cited + [[theory/g1_tower/L308_tower_ledger/scale_ledger|scale_ledger]] SL2 |
+| 4 | the Q = 0 saturated face at scale (all hops cone-tied) | DEAD at scale (its rate 2/3 sits above the value wall; span <= 15 (C_s + eta~) by (e) at rate 2/3, CITED); exact anatomy: drain recurrence with equality, dv even, OL4-boundary ridden, drain >= g/15 bits per stage, m = 1 endpoint is the pure germ point 2^t - 1 with LTE-readable coast | lock pinch (e) cited + [[theory/g1_tower/L308_tower_ledger/scale_ledger\|scale_ledger]] SL2 |
 | 5 | anchored funding-window tower, divergent orbits | DEAD (committed) | lock pinch (b)/(c) + the wall lane's scope annotation (consumed) |
 | 6 | the anchored SUB-CRITICAL DENSITY REGIME itself (delta < delta*_3 on >= 41 windows, funded or not) | START-TERM-BOUNDED: N <= 13 log2 x_s, rational constant from three integer certificates (gamma > 1/13); no N_i -> infinity hypothesis is realizable there | lock pinch (b) route 2 (committed, cited) specialized by scale_ledger SL1; in vivo 9,430 prefixes inside the tighter realized form, max ratio 9.4 of 13 |
 | 7 | moving/re-anchored funding-window tower | FENCED per-start, NOT killed (each window of length N re-banks ~(13/5) eps L3 N bits at its own start); realized re-anchored at finite horizons; the successor kill must read the BANKING mechanism | lock pinch [d2] (consumed) + L309 F2 |

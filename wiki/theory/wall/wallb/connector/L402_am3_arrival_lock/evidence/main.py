@@ -10,8 +10,9 @@ arithmetic:
   C1  2^(s+v_s) * m_s mod 3^o(s) is CONSTANT on each word class
       (the word constant C_W(s) exists) -- every realized class.
 
-Quick: 3 <= x_0 < 60000, s = 12 (seconds).  --full:
-3 <= x_0 < 400000, s in {12, 16} (< 1 min).  Exit 0 iff all checks pass.
+Default: 3 <= x_0 < 400000, s in {12, 16} (< 1 min).  --quick:
+3 <= x_0 < 60000, s = 12 (seconds), reduced coverage.  --full is
+accepted and runs the default.  Exit 0 iff all checks pass.
 """
 
 import sys
@@ -54,8 +55,8 @@ def run(top, s_len):
 
 
 def main():
-    full = "--full" in sys.argv[1:]
-    jobs = [(400000, 12), (400000, 16)] if full else [(60000, 12)]
+    quick = "--quick" in sys.argv[1:]
+    jobs = [(60000, 12)] if quick else [(400000, 12), (400000, 16)]
     fails = []
     for top, s_len in jobs:
         fails += run(top, s_len)

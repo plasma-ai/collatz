@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T20:28:07Z
-updated: 2026-10-07T22:36:03Z
+updated: 2026-10-19T01:04:30Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence
@@ -271,9 +271,9 @@ along a subsequence `λp_w(K)+1−K → −∞`. ∎
 Corollary 4 is not new mathematics — it is Corollary A1, the
 slope-`1.7095` floor this corpus already records, attributed to Dubickas (2009, Thm 5) on
 [[research/spine_potential/g1_tower_kill_l527/leads/novelty_pass_mn_family/_index|novelty_pass_mn_family]];
-no library card holds that paper, so the attribution is unchecked against a
-held source. What Lemma 1 adds is that the threshold needs no realizer and no
-per-orbit constant.
+[[../library/dubickas_2009_integer_sequences_linear_maps/_index|the paper's card]]
+confirms the attribution against the print (Theorem 5, page 246). What Lemma 1
+adds is that the threshold needs no realizer and no per-orbit constant.
 
 > **COROLLARY 5 (intermediate heights).** If `H*_w(N) ≤ c·2^{N^θ}` with
 > `θ ∈ (0,1)` and `p_w(K) = o(K^{1/θ})`, then (F) holds.
@@ -583,8 +583,8 @@ leg mutation-controlled; 22 checks, 5 mutations fired, 0 failures, exit 0.
 
 The **mechanism is entirely filed and is not new here** — Theorem A / the
 firing condition, resting on L260(T1) (tier 0). Corollary 4 is the filed
-Corollary A1, the slope attributed to Dubickas (2009; attribution unchecked
-against a held source, as above). What this page adds:
+Corollary A1, the slope of Dubickas (2009, Theorem 5; attribution checked
+against the print, as above). What this page adds:
 (α) the `G = 0` branch of the growth grading, where the floor is exponential
 rather than linear; (β) Lemma 1 and the `M`-uniform positional form (F), with
 Proposition 2's exactness; (γ) Corollary 6, the class-level statement.

@@ -44,7 +44,7 @@ depends_on:
   - L325
   - L329
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T22:08:35Z
+updated: 2026-10-22T02:27:14Z
 ---
 
 # theory/g2_divergence/L542_bounded_depth_occupancy_split
@@ -62,6 +62,10 @@ generating-function mass identity and geometric tail,
 small bounded-depth orbit prefixes, and the depth-one descent.
 
 ***
+
+[[theory/g2_divergence/L785_bounded_depth_survivor_bounds/_index|L785]]
+supplies a separate author-recorded proof of the bounded-depth occupancy/mass
+fragment; the positional recurrence and DRS gaps remain open.
 
 **Significance.** This files the unconditional bounded-depth occupancy theorem
 quoted in the SAT branch of the superseded statement of

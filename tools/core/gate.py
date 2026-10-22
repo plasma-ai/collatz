@@ -5,8 +5,9 @@ tests and package doctests, and working files. Mathematical evidence is never
 discovered or executed. Native Lean validation is expensive and therefore opt-in,
 with an explicit visible skip otherwise: ``--lean`` runs it, ``--lean-if-changed``
 runs it unless the validated-tree receipt (``lean/.lake/validated.json``) already
-names the prospective ``lean/`` tree, and ``--strict`` fails a leg whose required
-tool is unavailable instead of skipping it.
+names the prospective ``lean/`` tree, ``--intake`` skips the repository tests for
+a merge whose later full battery runs them, and ``--strict`` fails a leg whose
+required tool is unavailable instead of skipping it.
 """
 
 from __future__ import annotations
@@ -88,6 +89,7 @@ def run_gate(
     lean: bool = False,
     lean_if_changed: bool = False,
     precommit: bool = True,
+    intake: bool = False,
     strict: bool = False,
     settled: bool = False,
 ) -> list[LegResult]:
@@ -95,10 +97,11 @@ def run_gate(
 
     ``lean`` runs the Lean leg unconditionally and refreshes its validated-tree
     receipt; ``lean_if_changed`` runs it only when the prospective ``lean/``
-    tree differs from the receipt's; ``strict`` fails a leg whose required tool
-    is unavailable instead of skipping it; ``settled`` makes a problem whose
-    provisional standing rests on no claim page a failure of the problem
-    claims leg instead of counted transition debt.
+    tree differs from the receipt's; ``intake`` skips the repository tests, a
+    deliberate skip, for a merge whose later full battery runs them; ``strict``
+    fails a leg whose required tool is unavailable instead of skipping it;
+    ``settled`` makes a problem whose provisional standing rests on no claim
+    page a failure of the problem claims leg instead of counted transition debt.
     """
     # check generated corpus structure
     root = root.resolve()
@@ -116,7 +119,9 @@ def run_gate(
     legs.append(_display_gate_leg(root))
 
     # run tests and the remaining repository checks
-    if not (root / 'pyproject.toml').is_file():
+    if intake:
+        legs.append(LegResult('pytest', 'SKIPPED', 'disabled by --intake'))
+    elif not (root / 'pyproject.toml').is_file():
         legs.append(LegResult('pytest', 'FAIL', 'missing pyproject.toml'))
     else:
         pytest = _run_binary(
@@ -149,7 +154,7 @@ def _ledger_leg(root: pathlib.Path) -> LegResult:
     try:
         stale = tools.core.ledger.stale_views(root / MATH_DIR)
     except ValueError as e:
-        return LegResult('ledger --check', 'FAIL', f'{e}')
+        return LegResult('ledger --check', 'FAIL', '; '.join(f'{e}'.split('\n')))
     if stale:
         names = ', '.join(stale)
         return LegResult(
@@ -218,7 +223,12 @@ def _display_gate_leg(root: pathlib.Path) -> LegResult:
 
 
 def _wiki_leg(root: pathlib.Path, wiki_root: str) -> LegResult:
-    """Check generated navigation and lint one required wiki root."""
+    """Check generated navigation and lint one required wiki root.
+
+    The lint reads ``wiki lint --json``: an issue fails the leg, and so does a
+    stale wikilink, which the wiki tool reports as a ``link_stale`` note; every
+    other note stays advisory.
+    """
     # require the wiki root
     name = f'wiki {wiki_root}'
     if not (root / wiki_root).is_dir():
@@ -229,10 +239,20 @@ def _wiki_leg(root: pathlib.Path, wiki_root: str) -> LegResult:
         return LegResult(name, 'SKIPPED', 'wiki unavailable', unavailable=True)
     if update.returncode:
         return LegResult(name, 'FAIL', f'update: {_tail(update)}')
-    # lint authored wiki content
-    lint = _run_binary('wiki', 'lint', '--path', wiki_root, cwd=root)
+    # lint authored wiki content: an issue or a stale wikilink fails the leg
+    lint = _run_binary('wiki', 'lint', '--path', wiki_root, '--json', cwd=root)
+    try:
+        report = json.loads(lint.stdout)
+        findings = [row['text'] for row in report['issues']]
+        findings.extend(
+            row['text'] for row in report['notes'] if row['kind'] == 'link_stale'
+        )
+    except (ValueError, KeyError, TypeError):
+        return LegResult(name, 'FAIL', f'lint: {_tail(lint)}')
+    if findings:
+        return LegResult(name, 'FAIL', f'lint: {_lint_detail(findings)}')
     if lint.returncode:
-        return LegResult(name, 'FAIL', f'lint: {_lint_detail(lint)}')
+        return LegResult(name, 'FAIL', f'lint: {_tail(lint)}')
     return LegResult(name, 'PASS')
 
 
@@ -579,13 +599,9 @@ def _command_leg(name: str, result: subprocess.CompletedProcess) -> LegResult:
     )
 
 
-def _lint_detail(result: subprocess.CompletedProcess, limit: int = 500) -> str:
-    """Keep wiki issues visible ahead of advisory notes and later findings."""
-    # Wiki exits 1 for issues on stdout; advisory notes use stderr. Command
-    # errors exit 2. Use that contract without parsing the prose report.
-    if result.returncode != 1 or not result.stdout.strip():
-        return _tail(result)
-    text = ' '.join(result.stdout.split())
+def _lint_detail(findings: list[str], limit: int = 500) -> str:
+    """Keep wiki lint's failing findings, issues first, within the summary budget."""
+    text = ' '.join('; '.join(findings).split())
     return text[:limit] + (' ...' if len(text) > limit else '')
 
 

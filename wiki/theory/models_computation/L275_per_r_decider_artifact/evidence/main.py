@@ -12,7 +12,8 @@ odd integer solutions whose orbit under T_c genuinely realizes w
   C2  the surviving c = +1 cycles are exactly the trivial {1, 2}
       (odd support {1}).
 
-Quick: N_MAX = 24 (~10 s).  --full: N_MAX = 28 (~2 min).
+Default: N_MAX = 28 (seconds).  --quick: N_MAX = 24, reduced coverage.
+--full is accepted and runs the default.
 Exit 0 iff both checks pass.  This is a bounded corroboration of
 the decider's no-length-cap verdict, not a re-proof.
 """
@@ -41,7 +42,7 @@ def orbit_realizes(x0, w, c):
 
 
 def main():
-    n_max = 28 if "--full" in sys.argv[1:] else 24
+    n_max = 24 if "--quick" in sys.argv[1:] else 28
     found = {1: set(), -1: set()}
     n_words = 0
     for m in range(1, 8):

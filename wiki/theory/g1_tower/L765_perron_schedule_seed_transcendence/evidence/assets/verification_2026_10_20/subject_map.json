@@ -1,0 +1,56 @@
+{
+  "frozen_utc": "2026-10-20T05:02:43.442316+00:00",
+  "omission_marker": "[cut]",
+  "selections": [
+    {
+      "path": "mathematics/statement.md",
+      "access": "read",
+      "source": "wiki/theory/g1_tower/L765_perron_schedule_seed_transcendence/_index.md",
+      "selection": "statement field; literal-word conventions and mathematical scope in Significance; project-citation interface only",
+      "retained": "reviewed/assets/statement.md"
+    },
+    {
+      "path": "mathematics/proof.md",
+      "access": "read",
+      "source": "wiki/theory/g1_tower/L765_perron_schedule_seed_transcendence/_proof.md",
+      "selection": "body sections 1\u20137, all equations and consequences; final mathematical scope sentence; [cut] at omitted boundaries",
+      "retained": "reviewed/assets/proof.md"
+    },
+    {
+      "path": "mathematics/source_interface.md",
+      "access": "read",
+      "source": "wiki/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/source_audit.md",
+      "selection": "bibliographic identification, actual input/output, imported proof chain and limits, reciprocal comparison, exact mathematical scope",
+      "retained": "reviewed/assets/source_interface.md"
+    },
+    {
+      "path": "mathematics/evidence.md",
+      "access": "read",
+      "source": "wiki/theory/g1_tower/L765_perron_schedule_seed_transcendence/evidence/_index.md",
+      "selection": "whole authored evidence body; no prior-review text occurs",
+      "retained": "reviewed/assets/evidence.md"
+    },
+    {
+      "path": "evidence/main.py",
+      "access": "read-and-execute",
+      "source": "wiki/theory/g1_tower/L765_perron_schedule_seed_transcendence/evidence/main.py",
+      "selection": "whole exact file",
+      "retained": "reviewed/assets/author_main.py"
+    },
+    {
+      "path": "context/l577.md",
+      "access": "read",
+      "source": "wiki/theory/g1_tower/L577_anchor_clearance_reduction/_index.md; wiki/standing.md",
+      "selection": "L577 statement field; frozen standing row; contextual interface only",
+      "retained": "reviewed/assets/l577_interface.md"
+    },
+    {
+      "path": "context/l601.md",
+      "access": "read",
+      "source": "wiki/theory/g1_tower/L601_tape_infinitude_form/_index.md; wiki/standing.md",
+      "selection": "L601 statement field; Vocabulary; frozen standing row; contextual interface only",
+      "retained": "reviewed/assets/l601_interface.md"
+    }
+  ],
+  "note": "Exact mathematical excerpts are retained under reviewed/assets. Licensed print and raw administration remain private."
+}

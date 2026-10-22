@@ -11,9 +11,8 @@ desc: |
   remain external; five and nine states are realization counts.
 tags: []
 sources: []
-status: open
 created: 2026-07-31T17:30:00Z
-updated: 2026-10-07T20:22:45Z
+updated: 2026-10-19T20:42:08Z
 ---
 
 # theory/spine_potential/L606_halving_realizer_correctness/derivation
@@ -40,10 +39,10 @@ every position. Exact arithmetic throughout.
 
 ***
 
-**Status: open. Tier 0 — candidate proof awaiting independent
+**Standing: see the claim card. Candidate proof awaiting independent
 adversarial audit. The claim of record for this package is
 [[theory/spine_potential/L606_halving_realizer_correctness/_index|L606]]; this
-lead remains the derivation home.**
+package remains the derivation home.**
 
 For LSD-first canonical base-3/2 words, let `R` be the explicit raw
 five-state inverse of the doubling carry machine (three carries
@@ -83,7 +82,7 @@ upon intersecting the output tape with `L_{3/2}`.
 - **Completion pair:** the LSD carry is the finite-completion end; tape
   length is the archimedean scale. The exact terminal carry and the
   length offset connect them.
-- **Transfer identity / carrier:** this lead carries `N'_k = 2N_k +
+- **Transfer identity / carrier:** this package carries `N'_k = 2N_k +
   c_k` and its telescoped accepting-split identity
   `[input] = 2[output]`.
 - **Sign-site:** the lemma is pure numeration arithmetic. In the

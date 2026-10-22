@@ -6,6 +6,11 @@ under `Collatz/` from the filesystem (the same set the lakefile glob
 builds -- a module that fails to import is a hard failure, never
 silence), imports them into a fresh environment, and checks:
 
+0. No audit-library imports: no corpus module may import a
+   non-corpus module of this repository (the audit library under
+   `Audit/`, which shares the Lake package) -- such a constant would
+   enter a statement's surface by name and type only, never
+   expanded, so the surface could miss an edit to it.
 1. Universal axiom hygiene: EVERY constant originating in a
    `Collatz.*` module reaches the kernel through at most
    {propext, Classical.choice, Quot.sound} plus the compiler axioms
@@ -37,8 +42,11 @@ silence), imports them into a fresh environment, and checks:
    `Collatz.L<id>.statement`; a `refutation` must have type
    syntactically `¬ Collatz.L<id>.statement`.
 4. The manifest: `--emit` writes `Manifest.json` (committed);
-   `--check` re-derives it and fails on any difference. Without a
-   flag, checks 1-3 run alone. Each claim row records `depends`: the
+   `--check` re-derives it and fails on any difference; `--print`
+   writes it to standard output between the report lines and the
+   verdict line, whether or not the audit passes, and neither reads
+   nor writes the file (the self-test reads a probe's rows). Without a
+   flag, checks 0-3 run alone. Each claim row records `depends`: the
    kernel dependency check -- the ids of the other claims whose
    namespace constants the claim triple's transitive constant
    closure reaches. The walk expands corpus constants only (a
@@ -52,12 +60,13 @@ silence), imports them into a fresh environment, and checks:
    not distinguish riding on a definition from riding on a theorem.
    The corpus reference check (`collatz reflint`) joins each row's
    `depends` against the claim page's dependency disclosure. Each row
-   also records `compiler`: the admitted axioms its triple's axiom
-   closure reaches, each with the declaration whose proof term uses
-   it and that declaration's module; the top-level `compiler` array
-   lists every admitted axiom in the corpus the same way, so a result
-   without a claim row is still visible. Each row also records
-   `surface`: the SHA-256 of a canonical serialization of the
+   also records `compiler`: one record per admitted axiom its triple's
+   axiom closure reaches and per declaration whose proof term uses it,
+   with that declaration's module; the top-level `compiler` array
+   holds the same records for the whole corpus, so a result without a
+   claim row is still visible (an admitted axiom that no declaration
+   uses has none, though the summary line counts it). Each row also
+   records `surface`: the SHA-256 of a canonical serialization of the
    statement's definitional closure -- the walk from the statement's
    type and value through every corpus constant it reaches, stopping
    at the Mathlib boundary (Audit/Surface.lean) -- with the counts of
@@ -527,7 +536,7 @@ def printManifestDiff (committed : String) (fresh : Json) : IO Unit := do
         localized := true
     unless localized do
       IO.println "  claim rows identical -- a non-claim field moved \
-        (declarations, modules, or pp pins)"
+        (declarations, the top-level compiler array, modules, or pp pins)"
 
 end Audit
 
@@ -538,8 +547,9 @@ unsafe def main (args : List String) : IO UInt32 := do
     | [] => pure "audit"
     | ["--emit"] => pure "emit"
     | ["--check"] => pure "check"
+    | ["--print"] => pure "print"
     | _ => do
-      IO.eprintln "usage: lake exe audit [--emit | --check]"
+      IO.eprintln "usage: lake exe audit [--emit | --check | --print]"
       return 2
   -- enumerate the corpus modules from the filesystem (the lakefile
   -- glob's set); run from lean/
@@ -564,7 +574,7 @@ unsafe def main (args : List String) : IO UInt32 := do
     IO.println s!"NOTE {note}"
   for failure in result.failures do
     IO.println s!"FAIL {failure}"
-  -- manifest emit / check
+  -- manifest emit / print / check
   let mut manifestFailure := false
   if mode != "audit" then
     let rendered := (manifestJson ourModules result).pretty ppWidth ++ "\n"
@@ -574,6 +584,8 @@ unsafe def main (args : List String) : IO UInt32 := do
         IO.println s!"wrote {manifestPath}"
       else
         IO.println s!"FAIL not writing {manifestPath}: the audit is failing"
+    else if mode == "print" then
+      IO.print rendered
     else
       let committed ← try IO.FS.readFile manifestPath catch _ => pure ""
       if committed != rendered then

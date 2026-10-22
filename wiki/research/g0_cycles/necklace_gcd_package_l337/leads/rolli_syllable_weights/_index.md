@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:00:46Z
+updated: 2026-10-19T01:45:17Z
 ---
 
 # research/g0_cycles/necklace_gcd_package_l337/leads/rolli_syllable_weights
@@ -35,17 +35,28 @@ package, and then show the defect stays bounded. Published
 mathematics already holds that template. P. Rolli, "Quasi-morphisms
 on Free Groups", arXiv:0911.4234 [math.GR], 2009, constructs
 non-counting quasimorphisms on free groups and free products by
-splitting a word into syllables and weighting the exponents: on the
-free group with basis {a, b},
+splitting a word into syllables and weighting the exponents. Its
+Section 2 weights every generator by one bounded odd sequence; the
+two-weight form on the free group with basis {a, b},
 
   phi(a^{n_1} b^{m_1} a^{n_2} b^{m_2} ...) =
     sum_i lambda_1(n_i) + sum_j lambda_2(m_j)
 
-for arbitrary bounded odd lambda_1, lambda_2 : Z -> R, with an
-explicit defect bound and uncountably many linearly independent
-nonzero classes in H^2_b. The paper is not in the library; the citation
-is tier-0 context -- read for navigation, never verification -- and
-no standing moves along any edge here.
+for arbitrary bounded odd lambda_1, lambda_2 : Z -> R, is the case of
+Section 4's free products with two copies of Z (Proposition 4.1 with
+Remark (i), page 10; also Remark (i), page 5). Its explicit defect
+bound, three times the larger sup norm of lambda_1 and lambda_2, is
+in the proof of Proposition 4.1 (page 9), whose statement says only
+that the map is a quasimorphism; the exact defect (Proposition 2.4) is
+proved for one weight only. The weights map injectively to classes in H^2_b
+(Propositions 2.2 and 4.2), so there are uncountably many linearly
+independent nonzero classes, since the bounded sequences have
+uncountable dimension; the print itself states the injectivity and
+the infinite dimension of H^2_b (Corollary 2.3). The paper is carded
+at [[../library/rolli_2009_quasimorphisms_free_groups/_index|Rolli
+(2009)]], its arXiv v2 read with claims checked and proofs not
+verified; the citation is tier-0 context -- read for navigation,
+never verification -- and no standing moves along any edge here.
 
 **What it rests on.** Three matches, each load-bearing.
 

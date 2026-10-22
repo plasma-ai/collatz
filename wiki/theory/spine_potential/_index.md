@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-10-07T20:22:08Z
+updated: 2026-10-22T05:36:39Z
 ---
 
 # theory/spine_potential
@@ -270,6 +270,11 @@ fixed expanding word and any finite depth schedule an explicit
 positive integer orbit chains shadow entries at the prescribed
 depths with certified exits. Finite symbolic chaining is
 unobstructed. Stage 2 (mixed words) open; map: Syr.
+
+[[theory/spine_potential/L976_floor_no_cofinal_tameness/_index|L976_floor_no_cofinal_tameness/]]: L976: no divergent positive T-orbit is cofinally tame -- for every
+start and every fixed W it has only finitely many W-tame times. The
+composition of L683 (FLOOR, tier 0) with L325(e) (DIV-CLOSE, tier 1),
+bounded by L683's standing. Map: T.
 
 ***
 

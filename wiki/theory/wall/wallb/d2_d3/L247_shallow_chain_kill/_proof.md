@@ -5,8 +5,10 @@ desc: |
   qualified slope rows; alpha = 0 dies by L559's shallow ledger against
   the backward construction, whose correctness (legality, stage
   invariant, dichotomy, no-3-deep, X4 trick) is proved here.
+tags: []
+sources: []
 created: 2026-07-24T02:37:50Z
-updated: 2026-10-07T21:34:09Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # theory/wall/wallb/d2_d3/L247_shallow_chain_kill/_proof

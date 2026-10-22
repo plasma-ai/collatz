@@ -1,0 +1,34 @@
+{
+  "description": "Exact sparse-support theorem controls and a complete five-term counterfamily. These finite inputs do not classify arbitrary binary words.",
+  "boundary": {
+    "bits": "001",
+    "numerator": [1, -7, -1],
+    "denominator": [1, -8, 6]
+  },
+  "four_term": {
+    "bits": "000000010010001",
+    "numerator": [1, 1, 1, -1, -1, -1, 3, -1],
+    "denominator": [1, 0, 0, -2, 0, 0, 4, -4],
+    "cap": 7,
+    "depth": 7
+  },
+  "contact_loss": {
+    "bits": "00000001000",
+    "numerator": [1],
+    "denominator": [1, -1],
+    "contact": 8,
+    "cap": 7,
+    "depth": 7
+  },
+  "small_families": [
+    {"terms": 4, "h": 3, "count": 27, "depth": 7, "extra_degree": 0, "reconstruct": true},
+    {"terms": 4, "h": 4, "count": 36, "depth": 8, "extra_degree": 0, "reconstruct": false},
+    {"terms": 5, "h": 11, "count": 35, "depth": 7, "extra_degree": 0, "reconstruct": true}
+  ],
+  "coupled_families": [
+    {"n": 7, "extra_degree": 0},
+    {"n": 8, "extra_degree": 0},
+    {"n": 9, "extra_degree": 3},
+    {"n": 10, "extra_degree": 7}
+  ]
+}

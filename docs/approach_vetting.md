@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T15:00:00Z
-updated: 2026-09-06T00:00:00Z
+updated: 2026-10-19T02:42:21Z
 ---
 
 # approach_vetting
@@ -55,10 +55,13 @@ through what it enables. Counts of claim cards, verified statements, computed
 cases, or closed boxes do not measure progress toward the target. Continue while
 useful work remains within the actual assignment and resources. A failed idea, a
 preliminary result, or the fact that the target is open does not end the
-attempt. Locate the obstruction and try a materially different attack when the
-mechanism fails; avoid repeatedly polishing the same stalled argument. At an
-assignment boundary, preserve the unresolved gap and best next attempt. There is
-no quota of successful lemmas per interval.
+attempt. When the mechanism fails, locate where it broke and write a post-mortem
+that asks from first principles whether to retry the same angle or a slightly
+different one, or to revise the sketch and try a wholly different angle
+([[research]] "Develop the argument"); a retry carries what the post-mortem
+taught, rather than polishing the same stalled argument. At an assignment
+boundary, preserve the unresolved gap and best next attempt. There is no quota
+of successful lemmas per interval.
 
 Integrate inexpensive checks into discovery where they can change the next move.
 Try to falsify pivotal conjectures; test boundary cases, quantifier order, and

@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:29:16Z
+updated: 2026-10-19T01:45:17Z
 ---
 
 # research/g2_divergence/b1/asymptotic_size_floor_l83/leads/ccchallenge_pipeline
@@ -95,9 +95,12 @@ J. C. Lagarias, "The 3x+1 conjugacy map", Canad. J. Math. 48 (1996)
 carded 1996 author preprint on the analytic shelf); S. Eliahou,
 "The 3x+1 problem:
 new lower bounds on nontrivial cycle lengths", Discrete Math. 118
-(1993) 45-56 (no held copy; citation only). The pipeline's status
-lines -- what is queued, what is in formalization -- are the
-tracking site's self-report and warrant nothing beyond navigation.
+(1993) 45-56
+([[../library/eliahou_1993_lower_bounds_cycle_lengths/_index|carded; its
+card checks the cycle-length bound, Theorem 1.1 (page 46)]]). The
+pipeline's status lines -- what is queued, what is in formalization
+-- are the tracking site's self-report and warrant nothing beyond
+navigation.
 
 **Chains toward.** G2' via this claim's x^0.84 B-floor branch: a
 certified K-L feasible point closes the exact_lp_certification

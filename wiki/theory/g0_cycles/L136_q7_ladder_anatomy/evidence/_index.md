@@ -7,12 +7,12 @@ desc: |
   stall replay, witness checks W1-W3 with the m = 91 negative
   control, the Part D transfer leg, four coverage tails certified
   minimal, the F' boundary M_1 = 18823 two-sided, and mutation
-  falsifiability. Certified interval arithmetic, no floats; ~3 s
-  (--full ~7 s).
+  falsifiability. Certified interval arithmetic, no floats; ~7 s
+  (--quick ~2 s).
 tags: []
 sources: []
 created: 2026-07-23T17:02:57Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-22T06:01:00Z
 ---
 
 # theory/g0_cycles/L136_q7_ladder_anatomy/evidence

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-10-07T21:18:24Z
+updated: 2026-10-22T02:27:14Z
 ---
 
 # research/frontiers
@@ -208,12 +208,82 @@ tier 0) excludes every positive integral cycle quotient on one-defect circuit
 words, uniformly in the length and circuit parameters, from L328's width bound
 at tier 1, an exact 2-adic depth, and Hercher's Theorem 23 for at most 91 local
 minima at claims-checked standing. It closes neither L526 nor the corner. Its
-named successor is the
+named successor, the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/_index|two-defect
-circuit words route]] (open, tier 0): the words `C' C^s C'' C^t` with two
-circuits distinct from the repeated one, where the composite-block Wronskian
-transfer is the foothold and a separation-uniform statement about
-`W(C, C' C^s C'')` is the missing input.
+circuit words route]], has a complete author-recorded candidate exclusion
+of `C' C^s C'' C^t`, uniformly in both runs and all six circuit parameters.
+Its
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/uniform_closure|signed-depth
+closure]] bounds `K<8192` for a prospective Wronskian-divisible member
+with `m>=92`, then an exact finite width certificate closes that range.
+The small-`m` leg retains Hercher's qualified source standing. Whole-conclusion
+independent review is owed; no claim ID or accepted family theorem is
+asserted. The
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/bounded_defect_sketch|cyclic
+depth extension]] excludes the stronger Wronskian-divisibility condition
+through three defects. The
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/integral_cycle_bound|actual
+integral-entrance argument]] gives `K<11(64/25)^r(10+14 log2 K)` for
+every fixed defect count, uniformly in every circuit and run parameter.
+It excludes integral quotients through seventeen defects using Hercher's
+published all-m floor at claims-checked standing, with its source and
+computation qualifications. Its whole-conclusion independent review
+and separate passing grade preserve that conditional source use and the
+L328 qualification. The remaining hard
+link is the exponential dependence on `r`; the finite reduction for each
+count does not bound a count that grows with the cycle.
+
+The [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion/_index|balanced
+phase-exclusion sketch]] takes a separate counting route to the whole
+cycle problem. Its exact conditional convolution repairs the false
+two-point top-peel premise in the Shmerkin lead. Its integer-count
+consumer retains the actual zero residue. The eventual total-count
+phase bound in its
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion/repetition_consumer|repetition
+consumer]], with all repetitions included, is equivalent to L526 at
+the stated author standing: the forward implication repeats any
+hypothetical cycle into the estimate's range; conversely L526 makes
+the closing count H zero throughout the nontrivial entropy strip, so
+the exact identity `1+R=Delta H/binomial(A,K)` makes the bound immediate.
+It is therefore a whole-target supplier, not an easier intermediate
+milestone. A useful coarse-scale estimate must separately control its
+structured complement, including repetitions. That supplier remains
+open; the sketch excludes no new nontrivial-cycle family.
+
+The [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion/contribution_interfaces|composed
+phase interfaces]] retain the complete right factor needed by L893's
+folded norm estimate and the affine endpoint in L894's renewal operator.
+Neither supplies a signed point estimate. The remaining local input is
+an arithmetic bound on the actual paired conditional labels, retaining
+original masses, repeated words, frozen classes and all propagated errors.
+The fixed mixed-radix endpoint still owes its displayed terminal factor;
+the adaptive endpoint has complete accounting but no uniform payment.
+
+The S-unit route's
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/parse_collapse/_index|literal two-block parse]]
+has an author-recorded conditional cap, but its term count and cell factor
+are unbounded and it omits letters above 2. Its displayed omitted family
+for `m>=2` is already a one-defect circuit family; it does not show failure
+on the surviving integral target. The cap separately excludes an area-6
+word with at least 52 circuit defects. The remaining global interface
+requires whole-word gcd control uniform in the number of runs; the
+fixed-K Levin specialization and effective K=2 calculation do not provide it.
+
+The
+[[research/spine_potential/no_nontrivial_t_cycles_l526/whole_conductor_sketch|whole-conductor
+sketch]] retains the original gcd on the exact remaining integral domain.
+Its author-recorded structural exclusions cover specified residual,
+independent-channel, terminal-block and coefficient-width classes; they
+do not classify all survivors. The
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/integral_lattice/relation_margin|signed-relation
+consumer]] would close the cycle comparison from a uniform determinant
+margin, with its qualified L328 and Hercher inputs. No such relation
+extractor is proved. The tier-0
+[[theory/g0_cycles/L725_primitive_large_gcd_bounded_spread/_index|primitive
+rational counterfamily]] rules out the proposed relaxed margin, while
+the integral-lattice controls show why nonnegative residual inequalities
+cannot replace the original exact unit-carry equations. These obstructions
+leave the positive integral target open.
 
 The moving-conductor question is an **avoidance count**, not a multiplicity
 bound. In the notation of the
@@ -284,6 +354,75 @@ vacuity-family witnesses are present, including both parallel witness modules.
 The row is `proved`, tier 0, with a Lean rendering; its repaired whole-statement
 and fidelity obligations are still open.
 
+The
+[[research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/seed_irrationality|dyadic
+block witness has an independently reviewed seed-irrationality argument]]:
+completing selected prefixes by ones gives rational approximants whose
+exact 2-adic errors beat their ordinary heights. Its exact word argument
+establishes DIV* and H1/TENDING. Its whole-conclusion review and
+separate passing grade retain the exact scope and helper-method
+qualification. This supplies a TIF* instance for one designed word;
+it does not settle the other word families or the full horn.
+
+[[theory/g1_tower/L765_perron_schedule_seed_transcendence/_index|L765's
+finite-cone value-independence statement remains open]]. Its direct
+recurrence, functional and literal DIV*/TENDING arguments are separate
+from the failed general analytic source inference. The
+[[theory/g1_tower/L765_perron_schedule_seed_transcendence/_refutation|common-scale
+family]] contradicts the printed near-unit theorem but is not an
+exact-unit family for fixed S, so it does not refute L765's statement.
+An exact-unit replacement is a precise arithmetic obligation. The
+separate seed theorem below does not establish independence of the
+two individual series values with 1.
+
+The
+[[theory/g1_tower/L821_primitive_matrix_seed_transcendence/_index|primitive-matrix
+theorem L821 excludes the whole positive-projection Perron stratum at
+tier 1]]: every valid positive-run, positive-gap schedule on a
+fixed primitive nonnegative integer-matrix orbit has transcendental seed.
+Finite prefixes, singular matrices, reducible characteristic polynomials,
+and bounded positive gaps are allowed. Its proof uses
+[[theory/g1_tower/L823_lacunary_run_seed_transcendence/_index|L823's
+fixed-cluster degree bound]], which applies Corvaja–Zannier (2002),
+Theorem 4, to a moving tail and finitely many exact units. This proof
+does not consume the unresolved analytic coset-cover premise.
+The 7B/11B x^5=x+1 family has DIV*/TENDING and lies outside every
+tail of L765's cone. L823 also proves seed transcendence for every
+paired-dyadic word with arbitrary bounded positive gaps. Their
+[[theory/g1_tower/L823_lacunary_run_seed_transcendence/evidence/verify/_index|whole-conclusion
+review and passing grade]] retain the polynomial-boundary correction,
+with L823 accepted before L821. The stronger independence conclusions
+and source concern of L765 remain separate.
+
+[[theory/g1_tower/L822_cascade_tower_seed_irrationality/_index|L822]]
+proves irrationality of THEOREM T's literal cascade-tower seed at
+tier 1. Its three-unit approximation is independent of the
+tower's candidate membership assertions and of L696–L699.
+[[theory/g1_tower/L824_normalized_cluster_seed_irrationality/_index|L824]]
+uses cancellation in the rational normalized tail to exclude an
+arbitrary-choice near-critical family with linear run depths. Its
+DIV*, TENDING and strict subcriticality are proved directly.
+The [[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/finite_unit_seed_exclusion|combined
+sketch]] gives an explicit logarithmic-depth DIV*/TENDING family
+that defeats both fixed-cluster criteria. No full horn exclusion
+follows. These value arguments have separate whole-conclusion
+reviews and passing grades at tier 1; the remaining uniform approximation
+suppliers retain author standing and their stated gaps.
+
+For the logarithmic-depth family, the
+[[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_interval_approximation/residual_certificates/_index|residual-certificate
+argument]] refutes a uniform short evaluated pair at the fixed degree cap on
+actual binary-choice windows. Degree slack repairs the two-run subclass and
+supplies short formally independent rows in the stated module-degree branch.
+Evaluated independence at the rational point and coverage of the rational
+exceptions remain open. The separate
+[[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_interval_approximation/run_prefix_normalization/_index|run-prefix
+normalization]] prices ordered gap discrepancy and gives a conditional
+height margin; it does not supply affordable windows for every DIV*/TENDING
+word. Its literal word controls show that TENDING can coexist with arbitrarily
+long bursts of bounded odd-run depth. These are author-recorded results;
+neither all-run depth growth nor a general window supplier follows from H1.
+
 [[theory/g1_tower/L604_toll_transfer_seed_lift/_index|L604]] gives the exact
 toll-transfer seed-lift law, and
 [[theory/g1_tower/L605_toll_selected_subcritical_family/_index|L605]] gives two
@@ -293,10 +432,20 @@ L527. The
 [[research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/_index|digit-forcing]]
 Mahler package L696–L699, with its `periodic_gap_family_reach` companion, is
 also tier 0. Its scope is the stated schedule grammar. The owning approach
-records a tier-0 obstruction to raw scalar fixed-base and normalized termwise
-finite-residue grammars for `w*`; the surviving possibility requires exact
-non-termwise repackaging with the sign-site preserved. Bounded-gap family
-reach is exactly eventual periodicity at the recorded candidate standing.
+records the broader independently verified
+[[theory/g1_tower/L781_tower_mahler_linear_obstruction/_index|L781 obstruction]]:
+the literal tower series has no nonzero finite linear Mahler relation at
+any integer base, and no finite common-base rational-affine auxiliary
+system can recover it. Signed consecutive-block telescoping does not
+evade that result. Its exact evaluation identity preserves the odd-branch
+constant; the proof uses none of L696–L699. Value-only identities,
+nonlinear or non-rational recovery, unrelated substitutions or bases,
+and infinite or level-dependent systems remain outside the conclusion.
+No seed irrationality or nonintegrality follows from that formal
+obstruction. L822 supplies the separate value argument above.
+Bounded-gap reach within that Mahler grammar is exactly eventual
+periodicity at the recorded candidate standing; L823's arithmetic
+exclusion also covers aperiodic bounded gaps.
 The digit-forcing alignment bridge has an independent
 six-part verification record distinguishing narrow refutations from surviving
 cores.
@@ -325,14 +474,25 @@ A surviving rate argument must instead supply an ineffective per-orbit tail
 law, or a functional `Psi(w,K)` that lower-bounds every realizer and tends to
 infinity on the residual cell.
 
+The author-recorded
+[[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/moving_threshold_recurrence/_index|exit-price recurrence screen]]
+gives an exact residue-class null and an endpoint-only short-return
+count. The count supplies no lower exit payment and uses no TENDING
+hypothesis. Suffix-pd selection can bias the null, and H1 controls
+clearance, not immediate next-anchor depth. The finite census has
+raw payment excess and block-deduplicated deficit; neither settles a
+divergent-side law. A new TENDING-specific lower-supply or integer-orbit
+avoidance argument is still needed. No case of L527 is removed.
+
 The
 [[research/spine_potential/g1_tower_kill_l527/doors/kesten_timetable_discrepancy/_index|Kesten timetable discrepancy]]
 approach reopens only if a verified statement forces unboundedly many
 fixed-band revisits or a forbidden rotation interval, so the forced count
-exceeds `O(1)` per band. On `w*`, the exact digit-forcing target remains
-`beta(N) -> infinity`. Its obstruction is nested-cylinder amortization:
-packet nonvanishing does not follow from the alignment recurrence alone.
-The missing theorem must control the cofinal family, not isolated packets.
+exceeds `O(1)` per band. For general words, packet nonvanishing does
+not follow from the alignment recurrence alone: the missing theorem
+must control the cofinal family, not isolated packets. L822's value
+argument excludes the particular cascade word without establishing
+that general amortization law.
 
 ## G2 prime: no bounded-depth horn
 
@@ -389,6 +549,19 @@ and
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/steady_drift_lift_forcing/_index|steady-drift lift forcing]]
 (exclude positive integer realizers of infinite steady-drift germs).
 
+The [[research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_interface/_index|global
+CARRY interface]] explicitly adopts global never-cofinal tameness and
+separates bounded from unbounded odd-point depth. Its
+[[theory/g2_divergence/L785_bounded_depth_survivor_bounds/_index|bounded-depth
+survivor bound]] supplies occupancy, reciprocal mass and the scalar
+Kummer Cesaro estimate at tier 0, without the general FLOOR input.
+Recurrence of consumable configurations remains open. On the unbounded
+branch, signed repetition lifts identify the size and interior-address
+conditions that an actual-orbit inventory must force. Maximal repetition
+alone does not bound the lift. The accompanying number-wall period test
+constrains a specified finite-state coding model and does not supply the
+inventory or a windowed-minimum theorem.
+
 On the canonical depth-{2,3} unit-gap cell, the
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady-drift return residual lead]]
 records, at tier 0, the PB4 realizability verdict: the countable class of
@@ -396,11 +569,45 @@ pair-balanced germs whose source zero/one set is eventually a quadratic
 progression, including PB4's germ `d*`, has no positive integer realizer, from
 the consumed author-recorded seed identity (THEOREM U, at tier-0 candidate
 standing) and the 2-adic irrationality of Tschakaloff values; an effective
-prescribed-prefix bound and an uncountable window-exclusion class follow. P5 and
-rung (ii) stay open. For general aperiodic pair-balanced source words,
-evaluating a short-form remainder nontrivially at `128/243` for unbounded order,
-or an infinite selection satisfying the real lower bound SR2, remains open; this
-is not yet a construction for all P5 germs.
+prescribed-prefix bound and an uncountable window-exclusion class follow.
+
+The
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/complement_splice_selection/_index|complement-splice construction]]
+supplies a separate independently reviewed exclusion on the explicit uncountable
+aperiodic class AC. Its depth germs have finite collision excess and lie
+outside QP and TW; its sources are not eventually shifts of Thue–Morse,
+paperfolding or their complements.
+[[theory/g2_divergence/L798_complement_splice_modular_selection/_index|L798]]
+supplies `Q=1+X^L` of height one, with `Q(1)=2`, in the unshifted order
+window at unbounded levels. The positive-integer exclusion composes this
+selection with THEOREM U, I.5/(0.1) and SM0–SM2 at the precise
+interfaces covered by the whole-conclusion review and passing grade.
+Their enclosing packages are not promoted outside that use; L683 is not
+consumed. The separate
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sign_run_exclusion/_index|sign-run argument]]
+uses L797's rational-value bound to exclude sources with unbounded
+right-maximal anti-agreement scores. Its fixed-weight measure bound supplies
+no pointwise statement about positive integer realizers.
+
+The separate author-recorded
+[[theory/g2_divergence/L773_nested_antiperiodic_selection/_index|nested
+anti-periodic construction]] supplies a computable source and an uncountable
+class with bounded signed-agreement scores, actual qualifying jumps, and
+height-one selectors with value four at one. Its
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/nested_antiperiodic/three_block_transfer|223/322
+transfer]] derives its own affine seed identity at `1024/2187` and its own
+modulus `1163`. It excludes an aperiodic class outside pair balance at tier 0.
+The `222/322` extension has weights depending on cumulative choices; a
+relation among the signs need not annihilate those weights. That transfer
+requires a new kernel and height argument.
+
+P5 and rung (ii) stay open. For general aperiodic pair-balanced sources, the
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/_index|sum-modulus criterion]]
+still needs sufficiently short kernel vectors with `Q(1)` nonzero modulo
+5 or 23 at infinitely many levels, or another value-nonvanishing input.
+The finite height table and the designed classes do not supply that
+general selection. The three-block extension also covers only its specified
+classes, leaving the full P5 germ family open.
 
 The
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/twisted_continuant_invariant/_index|twisted-continuant]]
@@ -478,6 +685,47 @@ tier: equivalence over every stated spread ladder, with the bridge to L315
 still an obligation and no conjunct proved. The NatKR rendering remains
 fidelity-sensitive across L684–L689. A conditional interface or a coordinate
 change must not be read as a proof of any kill.
+
+The author-recorded
+[[research/spine_potential/reaching_one_iff_kills_l315/routes/keyhole_iff_program/keyhole_attack/prefix_mergers|prefix-merger construction]]
+preserves the whole future tail, but its tested uniform inverse covers fail:
+[[theory/g1_tower/L827_positive_anchor_backtrace_bound/_index|L827]]
+prices positive-anchor backtracing and
+[[theory/g1_tower/L828_single_run_companion_cover_bound/_index|L828]]
+bounds the single-run cover. These results leave adaptive inverse availability
+open. The
+[[theory/g1_tower/L829_finite_pd_profile_completion/_index|finite pd-profile completion]]
+supplies actual natural witnesses without asserting H1. Applied to the
+[[research/spine_potential/reaching_one_iff_kills_l315/outside_methods/goodstein_descent/_index|hereditary-base comparison]],
+it rules out the proposed local composition and every fixed linear-depth exit
+bound; the unrestricted later-exit implication remains open. All three claims
+are tier 0, and none proves a conjunct of L714.
+
+The author-recorded
+[[theory/g1_tower/L830_ternary_prescribed_pd_completion/_index|ternary-phase]]
+and
+[[theory/g1_tower/L840_post_support_pd_profile_completion/_index|post-support]]
+completions extend this finite-profile freedom. They do not produce one
+natural seed realizing an infinite prescribed H1 history. The
+[[research/spine_potential/reaching_one_iff_kills_l315/routes/keyhole_iff_program/keyhole_attack/guarded_inverse/_index|guarded-inverse
+operations]] retain exact phase and height conditions; L831's complete
+controls rule out the tested greedy and height-cap policies, while
+whole-H1 availability stays open. The
+[[research/spine_potential/reaching_one_iff_kills_l315/routes/keyhole_iff_program/keyhole_attack/carry_ancestry/_index|ordered
+carry account]] proves live-label preservation and conservative normalized
+mass transport in L838, with L839's finite pd-floor recycling controls.
+Those currencies supply no irreversible consumption law. The
+[[research/spine_potential/reaching_one_iff_kills_l315/outside_methods/continued_fraction_lifts/_index|continued-fraction
+transfers]] also retain their exact denominator and height obstructions.
+The
+[[research/spine_potential/reaching_one_iff_kills_l315/outside_methods/reciprocity_transport/_index|quadratic-symbol
+transport]] retains primitive content and the positive reset carrier.
+Its moving symbols do not telescope, and actual pd triples defeat the
+proposed symbol-preserving pair lift. Reanchoring restores the endpoint
+identity at a conductor dividing the initial core. A different transport
+and an incompatible endpoint forced by the whole H1 tail remain missing.
+All these results are tier 0; a new whole-H1 arithmetic coupling remains
+necessary for the keyhole exclusion or the cross-horn demand law.
 
 ### Orbit-free sufficient conditions
 
@@ -572,7 +820,9 @@ kernel-only pass is owed only when a full problem is closed on it. A named
 census predicate plus a proved reduction, or explicitly small-scale clauses,
 preserves the distinction between finite computation and kernel certification.
 
-Claim-local unfolded fingerprints do not cover shared bare-namespace
-dependencies. The proposed per-claim `sharedDeps` digest is a tooling gap
-described in `docs/lean_authoring.md`; no completeness guarantee follows from
-the current fingerprint alone.
+Claim-local unfolded statement digests do not cover shared bare-namespace
+dependencies; each `lean/Manifest.json` row's `surface` fingerprint does,
+digesting the statement's whole definitional closure, as
+`docs/lean_authoring.md` states under "Statement digests and the bare shared
+namespace". The fingerprints detect change; a change in meaning still needs a
+fresh grade.

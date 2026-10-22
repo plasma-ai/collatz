@@ -1,0 +1,19 @@
+{
+  "threshold": 2048,
+  "residual_bound_max": 12,
+  "missing_exponent_cutoff": {"bound": 1, "modulus": 7, "x": 1, "y": 1, "exponent": 5, "residual": 28},
+  "matrix_box": {"minimum_length": 2, "maximum_length": 5, "words": 305, "coefficient_vectors": 61047, "proper_splits": 1124},
+  "large_gcd": {
+    "decoration_periods": [64, 65],
+    "length": 24960,
+    "exponent_sum": 41600,
+    "gcd_bits": 40319,
+    "denominator_bits": 1282,
+    "minimum_rotation": 1,
+    "coefficient_l1": 26575,
+    "coefficient_min": -2,
+    "coefficient_max": 7,
+    "phase_distance_bits": 40317,
+    "radius_ceiling_bits": 14846
+  }
+}

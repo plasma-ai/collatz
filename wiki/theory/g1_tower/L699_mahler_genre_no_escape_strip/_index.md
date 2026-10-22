@@ -80,7 +80,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-31T23:25:09Z
-updated: 2026-10-07T19:32:51Z
+updated: 2026-10-22T05:04:45Z
 ---
 
 # theory/g1_tower/L699_mahler_genre_no_escape_strip
@@ -296,6 +296,17 @@ quantification to its filed form.
 - [ ] Independent fresh-context audit of the general auxiliary construction,
   `c`-bookkeeping, and statement fidelity.
 - [ ] Decide the zero-exponent grammar of `w*`; this row supplies no answer.
+  [[theory/g1_tower/L781_tower_mahler_linear_obstruction/_index|L781]],
+  proved at reviewed tier 1, settles one class: the literal tower series
+  `H_*`, with `-nu(w*)/2-1=H_*(2/3)`, satisfies no nonzero finite linear
+  Mahler relation over `Q(x)` at any one integer base, and no finite
+  common-base rational-affine system recovers its consecutive-block
+  telescopes. Untested are identities that hold only after evaluation at
+  `2/3`, nonlinear or non-rational recovery, substitutions outside the
+  power-dilation class, noncommensurable multiple-base systems, and
+  infinite-state or level-dependent rules; L781 gives no arithmetic
+  conclusion about the seed. Its proof uses none of L696--L699, whose staged
+  audit is still owed.
 
 **Next:**
 

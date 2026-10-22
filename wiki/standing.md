@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-22T05:37:26Z
 ---
 
 # standing
@@ -358,7 +358,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L393 | [exact factorization](theory/g2_divergence/L393_exact_factorization/_index.md) | g2_divergence | proved | 0 |  |
 | L396 | [carry deep sat reduction](theory/g2_divergence/L396_carry_deep_sat_reduction/_index.md) | g2_divergence | proved | 0 |  |
 | L402 | [am3 arrival lock](theory/wall/wallb/connector/L402_am3_arrival_lock/_index.md) | wall | proved | 0 |  |
-| L411 | [theorem tp christoffel exclusion](theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index.md) | g0_cycles | open |  |  |
+| L411 | [theorem tp christoffel exclusion](theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index.md) | g0_cycles | proved | 1 |  |
 | L413 | [twin dwell cap](theory/g2_divergence/div/L413_twin_dwell_cap/_index.md) | g2_divergence | proved | 0 |  |
 | L415 | [blind f ownership](theory/wall/sign_datum/L415_blind_f_ownership/_index.md) | wall | open |  |  |
 | L416 | [ks mass closing composite](theory/g2_divergence/L416_ks_mass_closing_composite/_index.md) | g2_divergence | refuted | 0 |  |
@@ -501,3 +501,164 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L722 | [clipped terminal tail partitions](theory/g0_cycles/L722_clipped_terminal_tail_partitions/_index.md) | g0_cycles | proved | 0 |  |
 | L723 | [conditional alpha survival bound](theory/g0_cycles/L723_conditional_alpha_survival_bound/_index.md) | g0_cycles | proved | 0 |  |
 | L724 | [phase threshold coverage obstructions](theory/g0_cycles/L724_phase_threshold_coverage_obstructions/_index.md) | g0_cycles | proved | 0 |  |
+| L725 | [primitive large gcd bounded spread](theory/g0_cycles/L725_primitive_large_gcd_bounded_spread/_index.md) | g0_cycles | proved | 0 |  |
+| L749 | [relative slab subspaces](theory/g1_tower/L749_relative_slab_subspaces/_index.md) | g1_tower | proved | 0 |  |
+| L750 | [primitive pole certificate](theory/g1_tower/L750_primitive_pole_certificate/_index.md) | g1_tower | proved | 0 |  |
+| L751 | [binomial relative rows](theory/g1_tower/L751_binomial_relative_rows/_index.md) | g1_tower | proved | 0 |  |
+| L752 | [three run relative rows](theory/g1_tower/L752_three_run_relative_rows/_index.md) | g1_tower | proved | 0 |  |
+| L753 | [binomial divisor coverage](theory/g1_tower/L753_binomial_divisor_coverage/_index.md) | g1_tower | proved | 0 |  |
+| L754 | [binary feedback relative rows](theory/g1_tower/L754_binary_feedback_relative_rows/_index.md) | g1_tower | proved | 0 |  |
+| L755 | [rotated renewal conductor](theory/g1_tower/L755_rotated_renewal_conductor/_index.md) | g1_tower | proved | 0 |  |
+| L756 | [renewal degree price](theory/g1_tower/L756_renewal_degree_price/_index.md) | g1_tower | proved | 0 |  |
+| L757 | [first discrepancy collision](theory/g1_tower/L757_first_discrepancy_collision/_index.md) | g1_tower | proved | 0 |  |
+| L758 | [small model literal exit](theory/g1_tower/L758_small_model_literal_exit/_index.md) | g1_tower | proved | 0 |  |
+| L759 | [denominator exit certificate](theory/g1_tower/L759_denominator_exit_certificate/_index.md) | g1_tower | proved | 0 |  |
+| L760 | [shifted wrong sign control](theory/g1_tower/L760_shifted_wrong_sign_control/_index.md) | g1_tower | proved | 0 |  |
+| L761 | [depth relative width exit](theory/g1_tower/L761_depth_relative_width_exit/_index.md) | g1_tower | proved | 0 |  |
+| L762 | [binary nonzero root control](theory/g1_tower/L762_binary_nonzero_root_control/_index.md) | g1_tower | proved | 0 |  |
+| L763 | [single defect window exit](theory/g1_tower/L763_single_defect_window_exit/_index.md) | g1_tower | proved | 0 |  |
+| L764 | [balanced literal orbit](theory/g1_tower/L764_balanced_literal_orbit/_index.md) | g1_tower | proved | 0 |  |
+| L765 | [perron schedule seed transcendence](theory/g1_tower/L765_perron_schedule_seed_transcendence/_index.md) | g1_tower | open |  |  |
+| L766 | [height adapted rational model exit](theory/g1_tower/L766_height_adapted_rational_model_exit/_index.md) | g1_tower | proved | 0 |  |
+| L767 | [structured denominator evaluation](theory/g1_tower/L767_structured_denominator_evaluation/_index.md) | g1_tower | proved | 0 |  |
+| L768 | [structured denominator model exit](theory/g1_tower/L768_structured_denominator_model_exit/_index.md) | g1_tower | proved | 0 |  |
+| L769 | [sparse dyadic contact count](theory/g1_tower/L769_sparse_dyadic_contact_count/_index.md) | g1_tower | proved | 0 |  |
+| L770 | [value discounted evaluation repair](theory/g1_tower/L770_value_discounted_evaluation_repair/_index.md) | g1_tower | proved | 0 |  |
+| L771 | [literal denominator transport](theory/g1_tower/L771_literal_denominator_transport/_index.md) | g1_tower | proved | 0 |  |
+| L772 | [iterated evaluation root repair](theory/g1_tower/L772_iterated_evaluation_root_repair/_index.md) | g1_tower | proved | 0 |  |
+| L773 | [nested antiperiodic selection](theory/g2_divergence/L773_nested_antiperiodic_selection/_index.md) | g2_divergence | proved | 0 |  |
+| L774 | [weighted tschakaloff pade](theory/g2_divergence/L774_weighted_tschakaloff_pade/_index.md) | g2_divergence | proved | 0 |  |
+| L775 | [quadratic event block exclusion](theory/g2_divergence/L775_quadratic_event_block_exclusion/_index.md) | g2_divergence | proved | 0 |  |
+| L776 | [interlaced weighted exclusion](theory/g2_divergence/L776_interlaced_weighted_exclusion/_index.md) | g2_divergence | proved | 0 |  |
+| L777 | [uniform weighted order height](theory/g2_divergence/L777_uniform_weighted_order_height/_index.md) | g2_divergence | proved | 0 |  |
+| L778 | [centered weighted short span](theory/g2_divergence/L778_centered_weighted_short_span/_index.md) | g2_divergence | proved | 0 |  |
+| L779 | [moving tail weighted separation](theory/g2_divergence/L779_moving_tail_weighted_separation/_index.md) | g2_divergence | proved | 0 |  |
+| L780 | [primitive seed hankel forms](theory/g2_divergence/L780_primitive_seed_hankel_forms/_index.md) | g2_divergence | proved | 0 |  |
+| L781 | [tower mahler linear obstruction](theory/g1_tower/L781_tower_mahler_linear_obstruction/_index.md) | g1_tower | proved | 1 |  |
+| L782 | [binary graded image delay](theory/g1_tower/L782_binary_graded_image_delay/_index.md) | g1_tower | proved | 0 |  |
+| L783 | [weighted root division](theory/g2_divergence/L783_weighted_root_division/_index.md) | g2_divergence | proved | 0 |  |
+| L784 | [cyclic congruence kernel span](theory/g2_divergence/L784_cyclic_congruence_kernel_span/_index.md) | g2_divergence | proved | 0 |  |
+| L785 | [bounded depth survivor bounds](theory/g2_divergence/L785_bounded_depth_survivor_bounds/_index.md) | g2_divergence | proved | 0 |  |
+| L786 | [local row storage rigidity](theory/g2_divergence/L786_local_row_storage_rigidity/_index.md) | g2_divergence | proved | 0 |  |
+| L789 | [reciprocal carry strip](theory/g2_divergence/L789_reciprocal_carry_strip/_index.md) | g2_divergence | proved | 0 |  |
+| L790 | [unit skip wall identity](theory/g2_divergence/L790_unit_skip_wall_identity/_index.md) | g2_divergence | proved | 0 |  |
+| L791 | [wall window rank profile](theory/g2_divergence/L791_wall_window_rank_profile/_index.md) | g2_divergence | proved | 0 |  |
+| L792 | [unit frame inverse completion](theory/g2_divergence/L792_unit_frame_inverse_completion/_index.md) | g2_divergence | proved | 0 |  |
+| L793 | [compact unit frame carrier](theory/g2_divergence/L793_compact_unit_frame_carrier/_index.md) | g2_divergence | proved | 0 |  |
+| L794 | [word loop reciprocal gluing](theory/g2_divergence/L794_word_loop_reciprocal_gluing/_index.md) | g2_divergence | proved | 0 |  |
+| L795 | [unit wall connectivity](theory/g2_divergence/L795_unit_wall_connectivity/_index.md) | g2_divergence | proved | 0 |  |
+| L796 | [periodized halo wall code](theory/g2_divergence/L796_periodized_halo_wall_code/_index.md) | g2_divergence | proved | 0 |  |
+| L797 | [sign run rational bound](theory/g2_divergence/L797_sign_run_rational_bound/_index.md) | g2_divergence | proved | 1 |  |
+| L798 | [complement splice modular selection](theory/g2_divergence/L798_complement_splice_modular_selection/_index.md) | g2_divergence | proved | 1 |  |
+| L799 | [minor content height separation](theory/g2_divergence/L799_minor_content_height_separation/_index.md) | g2_divergence | proved | 0 |  |
+| L800 | [image quotient residue cover](theory/g2_divergence/L800_image_quotient_residue_cover/_index.md) | g2_divergence | proved | 0 |  |
+| L801 | [residue cover height separation](theory/g2_divergence/L801_residue_cover_height_separation/_index.md) | g2_divergence | proved | 0 |  |
+| L802 | [integral anchor completion](theory/g2_divergence/L802_integral_anchor_completion/_index.md) | g2_divergence | proved | 0 |  |
+| L803 | [actual jump height separation](theory/g2_divergence/L803_actual_jump_height_separation/_index.md) | g2_divergence | proved | 0 |  |
+| L804 | [first failure modular selector](theory/g2_divergence/L804_first_failure_modular_selector/_index.md) | g2_divergence | proved | 0 |  |
+| L805 | [long prefix first failure selector](theory/g2_divergence/L805_long_prefix_first_failure_selector/_index.md) | g2_divergence | proved | 0 |  |
+| L806 | [primitive factor first failure](theory/g2_divergence/L806_primitive_factor_first_failure/_index.md) | g2_divergence | proved | 0 |  |
+| L807 | [principal sum zero supply](theory/g2_divergence/L807_principal_sum_zero_supply/_index.md) | g2_divergence | proved | 0 |  |
+| L808 | [short sum zero image separation](theory/g2_divergence/L808_short_sum_zero_image_separation/_index.md) | g2_divergence | proved | 0 |  |
+| L809 | [principal block certificate](theory/g2_divergence/L809_principal_block_certificate/_index.md) | g2_divergence | proved | 0 |  |
+| L810 | [discrepancy content selection](theory/g2_divergence/L810_discrepancy_content_selection/_index.md) | g2_divergence | proved | 0 |  |
+| L811 | [cofinal complexity surplus](theory/g2_divergence/L811_cofinal_complexity_surplus/_index.md) | g2_divergence | proved | 0 |  |
+| L821 | [primitive matrix seed transcendence](theory/g1_tower/L821_primitive_matrix_seed_transcendence/_index.md) | g1_tower | proved | 1 |  |
+| L822 | [cascade tower seed irrationality](theory/g1_tower/L822_cascade_tower_seed_irrationality/_index.md) | g1_tower | proved | 1 |  |
+| L823 | [lacunary run seed transcendence](theory/g1_tower/L823_lacunary_run_seed_transcendence/_index.md) | g1_tower | proved | 1 |  |
+| L824 | [normalized cluster seed irrationality](theory/g1_tower/L824_normalized_cluster_seed_irrationality/_index.md) | g1_tower | proved | 1 |  |
+| L825 | [pd return local charge obstruction](theory/g1_tower/L825_pd_return_local_charge_obstruction/_index.md) | g1_tower | proved | 0 |  |
+| L826 | [rational reset budget obstruction](theory/g1_tower/L826_rational_reset_budget_obstruction/_index.md) | g1_tower | proved | 0 |  |
+| L827 | [positive anchor backtrace bound](theory/g1_tower/L827_positive_anchor_backtrace_bound/_index.md) | g1_tower | proved | 0 |  |
+| L828 | [single run companion cover bound](theory/g1_tower/L828_single_run_companion_cover_bound/_index.md) | g1_tower | proved | 0 |  |
+| L829 | [finite pd profile completion](theory/g1_tower/L829_finite_pd_profile_completion/_index.md) | g1_tower | proved | 0 |  |
+| L830 | [ternary prescribed pd completion](theory/g1_tower/L830_ternary_prescribed_pd_completion/_index.md) | g1_tower | proved | 0 |  |
+| L831 | [greedy inverse trap](theory/g1_tower/L831_greedy_inverse_trap/_index.md) | g1_tower | proved | 0 |  |
+| L832 | [inverse spine localization](theory/g1_tower/L832_inverse_spine_localization/_index.md) | g1_tower | proved | 0 |  |
+| L833 | [inverse weight height obstruction](theory/g1_tower/L833_inverse_weight_height_obstruction/_index.md) | g1_tower | proved | 0 |  |
+| L834 | [literal decoder qdifference obstruction](theory/g1_tower/L834_literal_decoder_qdifference_obstruction/_index.md) | g1_tower | proved | 0 |  |
+| L838 | [ordered reset ancestry preservation](theory/g1_tower/L838_ordered_reset_ancestry_preservation/_index.md) | g1_tower | proved | 0 |  |
+| L839 | [finite pd record ancestry recycling](theory/g1_tower/L839_finite_pd_record_ancestry_recycling/_index.md) | g1_tower | proved | 0 |  |
+| L840 | [post support pd profile completion](theory/g1_tower/L840_post_support_pd_profile_completion/_index.md) | g1_tower | proved | 0 |  |
+| L849 | [chronological height supplier](theory/g1_tower/L849_chronological_height_supplier/_index.md) | g1_tower | proved | 0 |  |
+| L850 | [limiting growth evaluated rows](theory/g1_tower/L850_limiting_growth_evaluated_rows/_index.md) | g1_tower | proved | 0 |  |
+| L857 | [binary contact pole product](theory/g1_tower/L857_binary_contact_pole_product/_index.md) | g1_tower | proved | 0 |  |
+| L858 | [short binary contact small poles](theory/g1_tower/L858_short_binary_contact_small_poles/_index.md) | g1_tower | proved | 0 |  |
+| L865 | [exact repeated word exits](theory/g0_cycles/L865_exact_repeated_word_exits/_index.md) | g0_cycles | proved | 0 |  |
+| L866 | [finite coordinate return loops](theory/g0_cycles/L866_finite_coordinate_return_loops/_index.md) | g0_cycles | proved | 0 |  |
+| L867 | [height selected word exits](theory/g0_cycles/L867_height_selected_word_exits/_index.md) | g0_cycles | proved | 0 |  |
+| L868 | [selected exit digit regeneration](theory/g0_cycles/L868_selected_exit_digit_regeneration/_index.md) | g0_cycles | proved | 0 |  |
+| L869 | [finite radix path reduction](theory/g0_cycles/L869_finite_radix_path_reduction/_index.md) | g0_cycles | proved | 0 |  |
+| L873 | [bounded depth sat face identification](theory/g2_divergence/L873_bounded_depth_sat_face_identification/_index.md) | g2_divergence | proved | 0 |  |
+| L874 | [divergent orbit positional sparsity](theory/g2_divergence/L874_divergent_orbit_positional_sparsity/_index.md) | g2_divergence | proved | 0 |  |
+| L875 | [joint prefix survivor completion](theory/g2_divergence/L875_joint_prefix_survivor_completion/_index.md) | g2_divergence | proved | 0 |  |
+| L876 | [linear floor bases bounded shadow](theory/g2_divergence/L876_linear_floor_bases_bounded_shadow/_index.md) | g2_divergence | proved | 0 |  |
+| L881 | [bounded lift bridge cells](theory/g2_divergence/L881_bounded_lift_bridge_cells/_index.md) | g2_divergence | proved | 0 |  |
+| L882 | [pd separated deep bridge growth](theory/g2_divergence/L882_pd_separated_deep_bridge_growth/_index.md) | g2_divergence | proved | 0 |  |
+| L883 | [bounded lift mechanical powers](theory/g2_divergence/L883_bounded_lift_mechanical_powers/_index.md) | g2_divergence | proved | 0 |  |
+| L884 | [source sensitive inverse window floor](theory/g2_divergence/L884_source_sensitive_inverse_window_floor/_index.md) | g2_divergence | proved | 0 |  |
+| L885 | [signed lift parent continuation](theory/g2_divergence/L885_signed_lift_parent_continuation/_index.md) | g2_divergence | proved | 0 |  |
+| L886 | [mechanical power renewal height](theory/g2_divergence/L886_mechanical_power_renewal_height/_index.md) | g2_divergence | proved | 0 |  |
+| L887 | [farey source linear window escape](theory/g2_divergence/L887_farey_source_linear_window_escape/_index.md) | g2_divergence | proved | 0 |  |
+| L888 | [long run local coalescence](theory/g2_divergence/L888_long_run_local_coalescence/_index.md) | g2_divergence | proved | 0 |  |
+| L889 | [central balanced carry envelope](theory/g0_cycles/L889_central_balanced_carry_envelope/_index.md) | g0_cycles | proved | 0 |  |
+| L890 | [dyadic carry address covariance](theory/g0_cycles/L890_dyadic_carry_address_covariance/_index.md) | g0_cycles | proved | 0 |  |
+| L891 | [thin balanced fiber flattening bound](theory/g0_cycles/L891_thin_balanced_fiber_flattening_bound/_index.md) | g0_cycles | proved | 0 |  |
+| L892 | [prefix conditioned coarse gain](theory/g0_cycles/L892_prefix_conditioned_coarse_gain/_index.md) | g0_cycles | proved | 0 |  |
+| L893 | [folded conditional coarse gain](theory/g0_cycles/L893_folded_conditional_coarse_gain/_index.md) | g0_cycles | proved | 0 |  |
+| L894 | [length twisted renewal contraction](theory/g0_cycles/L894_length_twisted_renewal_contraction/_index.md) | g0_cycles | proved | 0 |  |
+| L895 | [minimum parity decoder](theory/g0_cycles/L895_minimum_parity_decoder/_index.md) | g0_cycles | proved | 0 |  |
+| L896 | [minimum residue stopping equivalence](theory/g0_cycles/L896_minimum_residue_stopping_equivalence/_index.md) | g0_cycles | proved | 0 |  |
+| L897 | [located overlap not monotone](theory/g0_cycles/L897_located_overlap_not_monotone/_index.md) | g0_cycles | proved | 0 |  |
+| L898 | [common grid shift not enough](theory/g0_cycles/L898_common_grid_shift_not_enough/_index.md) | g0_cycles | proved | 0 |  |
+| L899 | [crossing flux scalar obstruction](theory/g0_cycles/L899_crossing_flux_scalar_obstruction/_index.md) | g0_cycles | proved | 0 |  |
+| L900 | [crossing return precision tail](theory/g0_cycles/L900_crossing_return_precision_tail/_index.md) | g0_cycles | proved | 0 |  |
+| L901 | [inverse transfer potential obstruction](theory/g0_cycles/L901_inverse_transfer_potential_obstruction/_index.md) | g0_cycles | proved | 0 |  |
+| L902 | [positive inverse green potential](theory/g0_cycles/L902_positive_inverse_green_potential/_index.md) | g0_cycles | proved | 0 |  |
+| L903 | [inverse word entropy concentration](theory/g0_cycles/L903_inverse_word_entropy_concentration/_index.md) | g0_cycles | proved | 0 |  |
+| L904 | [powered green transient obstruction](theory/g0_cycles/L904_powered_green_transient_obstruction/_index.md) | g0_cycles | proved | 0 |  |
+| L905 | [coarse negative cycle burden](theory/g0_cycles/L905_coarse_negative_cycle_burden/_index.md) | g0_cycles | proved | 0 |  |
+| L906 | [compact positive phase lattice bound](theory/g0_cycles/L906_compact_positive_phase_lattice_bound/_index.md) | g0_cycles | proved | 0 |  |
+| L907 | [scalar suffix relaxation obstruction](theory/g0_cycles/L907_scalar_suffix_relaxation_obstruction/_index.md) | g0_cycles | proved | 0 |  |
+| L908 | [fixed endpoint inverse transfer](theory/g0_cycles/L908_fixed_endpoint_inverse_transfer/_index.md) | g0_cycles | proved | 0 |  |
+| L913 | [fixed dimension carry compression](theory/g1_tower/L913_fixed_dimension_carry_compression/_index.md) | g1_tower | proved | 0 |  |
+| L914 | [windowed chain finiteness](theory/g1_tower/L914_windowed_chain_finiteness/_index.md) | g1_tower | proved | 0 |  |
+| L917 | [positive residue rewrite simulation](theory/g2_divergence/L917_positive_residue_rewrite_simulation/_index.md) | g2_divergence | proved | 0 |  |
+| L918 | [fixed residue polynomial rank obstruction](theory/g2_divergence/L918_fixed_residue_polynomial_rank_obstruction/_index.md) | g2_divergence | proved | 0 |  |
+| L919 | [affine prefix rank rigidity](theory/g2_divergence/L919_affine_prefix_rank_rigidity/_index.md) | g2_divergence | proved | 0 |  |
+| L920 | [capped same horizon predecessor obstruction](theory/g2_divergence/L920_capped_same_horizon_predecessor_obstruction/_index.md) | g2_divergence | proved | 0 |  |
+| L921 | [terminal affine prefix rank obstruction](theory/g2_divergence/L921_terminal_affine_prefix_rank_obstruction/_index.md) | g2_divergence | proved | 0 |  |
+| L922 | [typed coercive word bound](theory/g2_divergence/L922_typed_coercive_word_bound/_index.md) | g2_divergence | proved | 0 |  |
+| L923 | [canonical binary window rank obstruction](theory/g2_divergence/L923_canonical_binary_window_rank_obstruction/_index.md) | g2_divergence | proved | 0 |  |
+| L924 | [signed binary envelope bound](theory/g2_divergence/L924_signed_binary_envelope_bound/_index.md) | g2_divergence | proved | 0 |  |
+| L925 | [large power bridge separation](theory/g2_divergence/L925_large_power_bridge_separation/_index.md) | g2_divergence | proved | 0 |  |
+| L926 | [actual bridge core escape](theory/g2_divergence/L926_actual_bridge_core_escape/_index.md) | g2_divergence | proved | 0 |  |
+| L927 | [finite rational companion rigidity](theory/g2_divergence/L927_finite_rational_companion_rigidity/_index.md) | g2_divergence | proved | 0 |  |
+| L933 | [strict inverse rate ancestor growth](theory/g0_cycles/L933_strict_inverse_rate_ancestor_growth/_index.md) | g0_cycles | proved | 0 |  |
+| L934 | [inverse rate basin stopping time](theory/g0_cycles/L934_inverse_rate_basin_stopping_time/_index.md) | g0_cycles | proved | 0 |  |
+| L935 | [off f green branch obstruction](theory/g0_cycles/L935_off_f_green_branch_obstruction/_index.md) | g0_cycles | proved | 0 |  |
+| L936 | [uniform green branch convergence](theory/g0_cycles/L936_uniform_green_branch_convergence/_index.md) | g0_cycles | proved | 0 |  |
+| L937 | [haar green branch concentration](theory/g0_cycles/L937_haar_green_branch_concentration/_index.md) | g0_cycles | proved | 0 |  |
+| L938 | [adaptive haar green drift obstruction](theory/g0_cycles/L938_adaptive_haar_green_drift_obstruction/_index.md) | g0_cycles | proved | 0 |  |
+| L939 | [polynomial inverse rate stopping time](theory/g0_cycles/L939_polynomial_inverse_rate_stopping_time/_index.md) | g0_cycles | proved | 0 |  |
+| L940 | [adaptive inverse stopping certificate](theory/g0_cycles/L940_adaptive_inverse_stopping_certificate/_index.md) | g0_cycles | proved | 0 |  |
+| L941 | [proper binary contact spans](theory/g1_tower/L941_proper_binary_contact_spans/_index.md) | g1_tower | proved | 0 |  |
+| L942 | [binary hankel weighting](theory/g1_tower/L942_binary_hankel_weighting/_index.md) | g1_tower | proved | 0 |  |
+| L943 | [sparse binary contact models](theory/g1_tower/L943_sparse_binary_contact_models/_index.md) | g1_tower | proved | 0 |  |
+| L944 | [unbounded binary denominator coefficients](theory/g1_tower/L944_unbounded_binary_denominator_coefficients/_index.md) | g1_tower | proved | 0 |  |
+| L949 | [integral defect position quotient](theory/g2_divergence/L949_integral_defect_position_quotient/_index.md) | g2_divergence | proved | 0 |  |
+| L950 | [surplus defect selection](theory/g2_divergence/L950_surplus_defect_selection/_index.md) | g2_divergence | proved | 0 |  |
+| L957 | [odd multiplier circulation lattice](theory/g2_divergence/L957_odd_multiplier_circulation_lattice/_index.md) | g2_divergence | proved | 0 |  |
+| L958 | [finite binary profile rank obstruction](theory/g2_divergence/L958_finite_binary_profile_rank_obstruction/_index.md) | g2_divergence | proved | 0 |  |
+| L959 | [longest binary run rank obstruction](theory/g2_divergence/L959_longest_binary_run_rank_obstruction/_index.md) | g2_divergence | proved | 0 |  |
+| L960 | [joint profile run rank obstruction](theory/g2_divergence/L960_joint_profile_run_rank_obstruction/_index.md) | g2_divergence | proved | 0 |  |
+| L961 | [complementary matrix rank obstruction](theory/g2_divergence/L961_complementary_matrix_rank_obstruction/_index.md) | g2_divergence | proved | 0 |  |
+| L962 | [positive two state rank obstruction](theory/g2_divergence/L962_positive_two_state_rank_obstruction/_index.md) | g2_divergence | proved | 0 |  |
+| L963 | [sparse zero slope rank obstruction](theory/g2_divergence/L963_sparse_zero_slope_rank_obstruction/_index.md) | g2_divergence | proved | 0 |  |
+| L964 | [capped unequal horizon coalescence](theory/g2_divergence/L964_capped_unequal_horizon_coalescence/_index.md) | g2_divergence | proved | 0 |  |
+| L965 | [simultaneous output quotient](theory/g2_divergence/L965_simultaneous_output_quotient/_index.md) | g2_divergence | proved | 0 |  |
+| L966 | [output degree separation](theory/g2_divergence/L966_output_degree_separation/_index.md) | g2_divergence | proved | 0 |  |
+| L973 | [separator clock transfer](theory/g0_cycles/L973_separator_clock_transfer/_index.md) | g0_cycles | proved | 0 |  |
+| L974 | [binary unit ternary kernel](theory/g0_cycles/L974_binary_unit_ternary_kernel/_index.md) | g0_cycles | proved | 0 |  |
+| L975 | [periodic basin restriction rigidity](theory/g0_cycles/L975_periodic_basin_restriction_rigidity/_index.md) | g0_cycles | proved | 0 |  |
+| L976 | [floor no cofinal tameness](theory/spine_potential/L976_floor_no_cofinal_tameness/_index.md) | spine_potential | proved | 0 |  |

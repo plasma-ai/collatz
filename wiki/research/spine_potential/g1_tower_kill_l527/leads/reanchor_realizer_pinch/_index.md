@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T13:20:00Z
-updated: 2026-10-07T20:36:25Z
+updated: 2026-10-22T02:27:14Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/reanchor_realizer_pinch
@@ -251,9 +251,12 @@ witness — a pd time of depth 2 at position 233 in the verified instance. The
 the extremal pinch geometry, the explicit floors, and T5's margin divergence on
 one word. `w*` is a single word (any metric/dimension supply question stays
 with the corridor packages), its one-density tends to 1 (the degenerate edge of
-every measured density window), and **no claim is made that `w*` is or is not
-realized** — that question is exactly the open kill-shaped question, now
-concentrated on one explicit word.
+every measured density window). THEOREM T itself makes no realizability
+claim. The separate
+[[theory/g1_tower/L822_cascade_tower_seed_irrationality/_index|L822
+argument]] proves its literal seed irrational at its independently reviewed tier-1 scope,
+without assuming T's candidate H1 or DIV* assertions. Thus this one word
+has no nonnegative integer realizer; the class-wide horn remains open.
 
 ## LEMMA R (the realized floor: the `x̂` branch is not a lemma but the kill)
 
@@ -293,8 +296,10 @@ Top-bit index `β(N) = ⌊log₂ m_0⌋`:
 `β(N)/N` sits at essentially 1 at every scale — on a single word, cofinally:
 every `m < 2^{β(N)}` is refuted as a realizer of `w*` at scale `N`, and `β`
 strictly increases block over block. This is the digit-growth shadow of
-"`ν(w*) ∉ Z_{≥0}`", which remains open. *Computational evidence* only: a
-finite-prefix measurement; nothing here proves `w*` unrealized.
+"`ν(w*) ∉ Z_{≥0}`". These are finite-prefix measurements and prove
+no infinite exclusion. That exclusion is supplied separately by L822's
+three-unit approximation argument, whose source and whole-conclusion
+review remain explicit.
 
 ## Remaining gap and the successor pose (as the tower re-aims it)
 
@@ -339,8 +344,9 @@ the nine selected anchors are maximal odd runs of the built word.
 
 **Fences on this note.** (i) NO β-growth theorem: the nine values are
 finite data; compatibility permits arbitrarily long zero-bit stretches
-between checkpoints, and `β(N) → ∞` on `w*` IS the open statement that
-`w*`'s seed is not a nonnegative integer — extrapolation forbidden.
+between checkpoints. L822 supplies `β(N) → ∞` by a separate infinite
+argument; neither a rate nor any extrapolation from these nine values
+is justified.
 (ii) **Finite-prefix pd caveat, load-bearing:** with the word cut at
 40,302 (inside `1^{8192}`), the final positions become vacuous
 suffix-maxima and block 9 reports minimum pd depth 1, against
@@ -350,3 +356,13 @@ finite check must pad past the block or argue the tail analytically.
 (iii) The carry-seed alignment recurrence holds on the eight consecutive
 selected-anchor transfers of `w*` (verified) — a consistency check on
 the construction, not evidence about realizability.
+
+The
+[[research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/tower_mahler_obstruction/_index|retained eleven-block reconstruction]]
+reproduces this table by the literal recurrence and orbit replay, checks
+the pd inventory only with a later block present, and preserves the
+terminal correction in the seed telescope. Its formal-series
+obstruction, L781 (independently verified, tier 1), excludes finite linear
+Mahler repackagings at a common integer base. It assumes none of this
+note's candidate H1 or DIV* assertions and does not establish beta
+growth or seed nonintegrality.

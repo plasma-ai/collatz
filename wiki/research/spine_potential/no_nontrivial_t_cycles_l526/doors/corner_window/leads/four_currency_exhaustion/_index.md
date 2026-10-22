@@ -13,7 +13,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-31T16:30:12Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-18T10:04:43Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/four_currency_exhaustion
@@ -47,10 +47,10 @@ its power from one of exactly four currencies:
 
 | currency | what it provides pointwise | the committed fence that annihilates it at the corner |
 |---|---|---|
-| **F1 — a named place** (Strassmann/Skolem-Mahler-Lech at a known p; Yu's p-adic logarithms; Beukers-Padé) | exact zero counts, valuation caps at p | Delta's factorization is unknown; naming a factor is the class the fixed-conductor amendment walls (dominated at every depth); at the only accessible places 2 and 3 the demand's p-adic data degenerate to parity-cylinder data — [[theory/g0_cycles/L118_joint_local_blindness/_index|L118]] is exactly the statement that this layer alone is blind |
-| **F2 — bounded multiplicative order** (Mann; Conway-Jones; Dvornicich-Zannier vanishing-sum classifications mod p) | complete classification of vanishing configurations | the sieve's scanned floor: every prime of Delta has ord_p(g) > 20000 ([[research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/_index|the small_order_strata_sieve route]]), i.e. the corner demand lives strictly in the huge-order regime where the classification is silent; the machinery's one live residue is the route's already-posed small-order trichotomy repair |
+| **F1 — a named place** (Strassmann/Skolem-Mahler-Lech at a known p; Yu's p-adic logarithms; Beukers-Padé) | exact zero counts, valuation caps at p | Delta's factorization is unknown; naming a factor is the class the fixed-conductor amendment walls (dominated at every depth); at the only accessible places 2 and 3 the demand's p-adic data degenerate to parity-cylinder data — [[theory/g0_cycles/L118_joint_local_blindness/_index\|L118]] is exactly the statement that this layer alone is blind |
+| **F2 — bounded multiplicative order** (Mann; Conway-Jones; Dvornicich-Zannier vanishing-sum classifications mod p) | complete classification of vanishing configurations | the sieve's scanned floor: every prime of Delta has ord_p(g) > 20000 ([[research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/_index\|the small_order_strata_sieve route]]), i.e. the corner demand lives strictly in the huge-order regime where the classification is silent; the machinery's one live residue is the route's already-posed small-order trichotomy repair |
 | **F3 — fewness of terms** (Pillai equations; Baker two-log; Győry-Yu; Evertse-Schlickewei-Schmidt unit equations; effective only at ≤ 3-4 terms / ≤ 2 unknowns) | effective exact determination in the few-term regime | the door's fourth amendment forces m ≥ 92 at the cell — 184 unit terms, 184 coupled unknowns; the ≤ 91 range is precisely the consumed Hercher ladder (L119/L183); the published effective reach corresponds to the part already closed in-tree |
-| **F4 — Archimedean size** (two-log lower bounds at the pair; abc-conditional gaps; Padé/‖(3/2)^k‖ bounds) | lower bounds on Delta, gap avoidance | [[theory/g0_cycles/L5_real_relaxation_barrier/_index|L5]] plus the fourth amendment: the size window is exhausted at the cell, and the corpus's certified brackets on Delta already beat every published Archimedean bound at the distinguished pair |
+| **F4 — Archimedean size** (two-log lower bounds at the pair; abc-conditional gaps; Padé/‖(3/2)^k‖ bounds) | lower bounds on Delta, gap avoidance | [[theory/g0_cycles/L5_real_relaxation_barrier/_index\|L5]] plus the fourth amendment: the size window is exhausted at the cell, and the corpus's certified brackets on Delta already beat every published Archimedean bound at the distinguished pair |
 
 The regime of the demand sits in the intersection of the four "outside"
 regions at once, so the emptiness is structural: it is not that no one has

@@ -14,7 +14,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-10-13T21:16:40Z
+updated: 2026-10-21T10:08:55Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads
@@ -338,6 +338,9 @@ ratios to the tame clock, Archimedean stabilization the
 distinguished (not proved sole) datum. NT does not separate the
 L34 ghost; the twin duty is non-transport; the transfer
 consumption leaves one firing statement, one named gap (G-W1).
+Local storage and nonlocal real-completion attempts retain exact
+certificate timing and a forced rounding event, but no payment.
+The signed density pinch does not exclude the NT fence words.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/published_frontier_baseline/_index|published_frontier_baseline/]]: Baseline lead: six published-frontier facts divergence-side leads
 are read against. (a) Reciprocal sums on
@@ -391,6 +394,15 @@ all-odd tail is eventually constant depth 2 (-1 in <8> mod 3^v kills
 the digit window). The capital ledger toward (H) is dead as stated;
 the periodic bridge uses the reduced conductor M_pi and belongs to
 the sibling lead.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sign_run_exclusion/_index|sign_run_exclusion/]]: Sign-run exclusion for pair-balanced germs: a realizer z bounds every
+right-maximal source run, agreement or anti-agreement, by
+7R - (i_0+k)log_2(243/128) < log_2((3105z+4644)/2) (L797 plus SM0).
+On aperiodic sources, agreement runs give back the collision face;
+anti-agreement runs give
+a new excluded class ANTI with explicit members off the face, outside
+QP and TW. Every fixed-weight run class is null, which limits its
+coverage without deciding P5 or the general SM height gap.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual/]]: P5 on unit-gap depth-{2,3} germs: return system, lift criterion,
 scoped walls and conserved-offset window. Candidate proofs exclude

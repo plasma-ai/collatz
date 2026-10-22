@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:24:11Z
-updated: 2026-10-07T19:25:10Z
+updated: 2026-10-22T05:04:36Z
 ---
 
 # Theorem 3: S-unit zeros of a power series lie in finitely many cosets
@@ -76,3 +76,12 @@ route's description of the hypotheses matches the print, its "explicit
 y² = 1 + 2^m + 6^n under the Corollary of Theorem 1 rather than an
 instance of this theorem, and what Adamczewski–Faverjon derive from the
 theorem is not checked here. No claim consumes it.
+
+Its proof (page 91) applies Proposition 3, whose proof uses Lemma 3
+(page 90). The printed near-S-unit generality of both fails, as
+[[corvaja_zannier_2005_ens/_index|the source digest]] records, but the
+failing points carry a growing common factor outside S, which exact
+S-units for one fixed S cannot. For the S-unit points of this theorem
+the step Lemma 3 supplies follows from the S-unit theorem in its
+projective form, so the failure does not touch this statement; that
+repair is not in print, and the proof is not verified.

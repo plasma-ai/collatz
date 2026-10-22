@@ -10,9 +10,8 @@ desc: |
   tube_certificate.py rides as the reproduction path. Exit 0 = green.
 tags: []
 sources: []
-status: open
 created: 2026-07-30T19:29:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/tube_cap_refinement/evidence

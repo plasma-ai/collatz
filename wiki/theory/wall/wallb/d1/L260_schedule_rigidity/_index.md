@@ -12,7 +12,6 @@ desc: |
 tags: []
 sources: []
 id: L260
-lean: Collatz.L260.claim
 statement: |
   Map convention: T(x) = (3x+1)/2 for odd x, x/2 for even x (the
   shared tools package fixes the definitions); the parity word of
@@ -124,9 +123,10 @@ statement: |
   q-uniform]
 status: proved
 tier: 0
+lean: Collatz.L260.claim
 depends_on: []
 created: 2026-07-24T01:10:00Z
-updated: 2026-10-07T21:32:45Z
+updated: 2026-10-19T07:40:59Z
 ---
 
 # theory/wall/wallb/d1/L260_schedule_rigidity

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-10-13T18:09:42Z
+updated: 2026-10-21T22:35:48Z
 ---
 
 # theory/g1_tower
@@ -388,6 +388,256 @@ q=(2/3)^D.  The guaranteed lower bound for the one-point pinch
 ratio tends to 2>log2(3), so margin never obstructs this genre;
 the schedule-side entry condition is finite Mahler-grammar collapse.
 Author-recorded tier 0, with audit and scope fences explicit.
+
+[[theory/g1_tower/L749_relative_slab_subspaces/_index|L749_relative_slab_subspaces/]]: Every binary contact window admits a large affordable subspace
+inside the relative-error slab. Dimension and coefficient size
+alone do not supply a row outside that slab.
+
+[[theory/g1_tower/L750_primitive_pole_certificate/_index|L750_primitive_pole_certificate/]]: General common-factor removal costs only an exponential in degree.
+A quantitative pole exclusion then certifies relative escape,
+including a conditional common-function branch of the contact kernel.
+
+[[theory/g1_tower/L751_binomial_relative_rows/_index|L751_binomial_relative_rows/]]: Rational divisors of dyadic binomial products give cheap relative
+contact rows on a cofinal band, with a smaller height bound after gcd removal.
+
+[[theory/g1_tower/L752_three_run_relative_rows/_index|L752_three_run_relative_rows/]]: Explicit cheap relative rows for three runs of binary choices;
+every admissible row fails constant dominance at radius 1/2,
+and no binomial product fits the original degree budget.
+
+[[theory/g1_tower/L753_binomial_divisor_coverage/_index|L753_binomial_divisor_coverage/]]: Rational divisors of arbitrary dyadic binomial products form a
+subexponential denominator class and cannot cover every binary window.
+
+[[theory/g1_tower/L754_binary_feedback_relative_rows/_index|L754_binary_feedback_relative_rows/]]: Arbitrary binary feedback blocks supply cheap relative rows with a
+surviving pole outside every dyadic-binomial divisor class.
+
+[[theory/g1_tower/L755_rotated_renewal_conductor/_index|L755_rotated_renewal_conductor/]]: Rotated two-run words have a unique short-degree renewal row
+passing the weak cone and relative escape but requiring quadratic
+logarithmic height. A cheap period row survives on the same words.
+
+[[theory/g1_tower/L756_renewal_degree_price/_index|L756_renewal_degree_price/]]: Arbitrary binary windows have affordable renewal rows after
+O(M/d) extra denominator degrees. Two-run words require
+Omega(M/d) such degrees, even after all allowed cancellations.
+
+[[theory/g1_tower/L757_first_discrepancy_collision/_index|L757_first_discrepancy_collision/]]: A first coefficient discrepancy whose valuation is separated from
+the remaining coefficients forces a large evaluated denominator
+in any polynomial row colliding with the comparison value.
+
+[[theory/g1_tower/L758_small_model_literal_exit/_index|L758_small_model_literal_exit/]]: A quantitative proper rational comparison class gives literal
+nonvanishing for binary run windows: an early discrepancy is
+too expensive, or the model continues to a distinct fixed-depth
+parity word.
+
+[[theory/g1_tower/L759_denominator_exit_certificate/_index|L759_denominator_exit_certificate/]]: An integral monomial Bezout certificate bounds cancellation
+outside 2 and 3 in a rational approximant's denominator.
+Denominator growth then gives literal non-equality for every
+fixed rational original seed.
+
+[[theory/g1_tower/L760_shifted_wrong_sign_control/_index|L760_shifted_wrong_sign_control/]]: A proper dyadic row can have the wrong real sign while its
+approximant satisfies the preceding-run 3-adic congruence.
+Its nontrivial reduced denominator supplies a separate exit.
+
+[[theory/g1_tower/L761_depth_relative_width_exit/_index|L761_depth_relative_width_exit/]]: Exact run depth turns a relative real-error bound into a
+denominator lower bound and a signed literal nonvanishing test.
+
+[[theory/g1_tower/L762_binary_nonzero_root_control/_index|L762_binary_nonzero_root_control/]]: A proper binary-prefix row has a nonzero common root modulo 17
+that is hit by an actual dyadic evaluation point.
+
+[[theory/g1_tower/L763_single_defect_window_exit/_index|L763_single_defect_window_exit/]]: A binary window differing in at most one bit from a periodic word
+admits a long recentered periodic row with a signed literal exit.
+
+[[theory/g1_tower/L764_balanced_literal_orbit/_index|L764_balanced_literal_orbit/]]: A finite rational run orbit has proper polynomial lifts with one
+shared denominator, balanced coefficients and five-valued carries.
+
+[[theory/g1_tower/L765_perron_schedule_seed_transcendence/_index|L765_perron_schedule_seed_transcendence/]]: Open finite-cone value-independence claim with direct DIV*/TENDING
+and functional arguments. The supplied proof's general analytic
+source inference fails; the required exact-unit value consequence
+remains an explicit unresolved arithmetic obligation.
+
+[[theory/g1_tower/L766_height_adapted_rational_model_exit/_index|L766_height_adapted_rational_model_exit/]]: A rational seed in the logarithmic-depth family has real shifted
+size comparable to its prefix multiplier. At windows chosen from
+that size, an infinitely recurring one-direction contact space
+forces irrationality, with an explicit row-height price.
+
+[[theory/g1_tower/L767_structured_denominator_evaluation/_index|L767_structured_denominator_evaluation/]]: Near-unit approximation gives subexponential real loss for
+integer polynomials with a bounded number of narrow exponent
+bands, or a tight distribution of irreducible factor degrees.
+
+[[theory/g1_tower/L768_structured_denominator_model_exit/_index|L768_structured_denominator_model_exit/]]: A short contact row whose denominator has narrow exponent
+bands or a tight factor-degree distribution excludes a
+rational seed in the logarithmic-depth family, for either sign.
+
+[[theory/g1_tower/L769_sparse_dyadic_contact_count/_index|L769_sparse_dyadic_contact_count/]]: An affine dimension argument bounds the binary words
+admitting a polynomial contact row with a sparse denominator.
+Sublinear denominator support cannot cover every word.
+
+[[theory/g1_tower/L770_value_discounted_evaluation_repair/_index|L770_value_discounted_evaluation_repair/]]: A simple determinant root gives an exact divisor of the common
+model's rational denominator and a value-discounted correction.
+Either a growing denominator divisor or the explicit correction
+margin excludes the logarithmic-family literal seed.
+
+[[theory/g1_tower/L771_literal_denominator_transport/_index|L771_literal_denominator_transport/]]: The derivative of a collinear literal polynomial pair gives
+an outside-{2,3} denominator certificate. Integral polynomial
+row combinations can only decrease it. Constant integer-span
+saturation strengthens it without increasing degree or height;
+unit affine transport and numerator carries preserve it.
+
+[[theory/g1_tower/L772_iterated_evaluation_root_repair/_index|L772_iterated_evaluation_root_repair/]]: A degree-compatible polynomial relation between evaluated row
+coordinates removes one determinant root without losing contact.
+Iteration removes every such root, with a product bound for the
+complete coefficient-height cost. The bound supplies a conditional
+repeated-root class, not a uniform supplier of cheap relations.
+
+[[theory/g1_tower/L781_tower_mahler_linear_obstruction/_index|L781_tower_mahler_linear_obstruction/]]: The literal cascade tower series satisfies no nonzero finite linear
+Mahler relation over Q(x), at any integer base. A block-start exponent
+collision forces unbounded run-index separation and hence unequal
+coefficient valuations. This also excludes finite common-base affine
+systems recovering its consecutive-block telescopes. Independently verified at tier 1.
+
+[[theory/g1_tower/L782_binary_graded_image_delay/_index|L782_binary_graded_image_delay/]]: Dividing the evaluated common content of an affordable binary
+contact row can require a linear increase in degree, even with
+no height restriction. The obstruction persists under a combined
+sublinear degree increase and contact loss. Its periodic models
+are positive and bounded, so it does not obstruct the full cover.
+
+[[theory/g1_tower/L821_primitive_matrix_seed_transcendence/_index|L821_primitive_matrix_seed_transcendence/]]: Seed transcendence for every positive-run, positive-gap
+schedule from a primitive nonnegative integer matrix with positive
+Perron projections. L823 applies to the geometric growth of its
+run starts, including singular matrices and bounded positive gaps.
+
+[[theory/g1_tower/L822_cascade_tower_seed_irrationality/_index|L822_cascade_tower_seed_irrationality/]]: The literal cascade tower with L_i=2^(i+4) and cutoff 25(i+1)
+has an irrational 2-adic seed. Three consecutive run-end units
+cross the height of a moving rational tail. No finite Mahler
+representation or unreviewed membership assertion is a premise.
+
+[[theory/g1_tower/L823_lacunary_run_seed_transcendence/_index|L823_lacunary_run_seed_transcendence/]]: An algebraic seed of degree D forces every fixed-size cluster of
+positive one-runs and zero-gaps to have limiting start-position
+ratio at most D log_2(3). Unbounded cluster ratios force
+transcendence, without a recurrence or finite Mahler representation.
+
+[[theory/g1_tower/L824_normalized_cluster_seed_irrationality/_index|L824_normalized_cluster_seed_irrationality/]]: A rational seed on a divergent symbolic schedule bounds each
+fixed cluster's next run-end distance by its logarithmic symbolic
+height. Exact denominator cancellation yields irrationality for
+an arbitrary-choice family of near-critical linear run schedules.
+
+[[theory/g1_tower/L825_pd_return_local_charge_obstruction/_index|L825_pd_return_local_charge_obstruction/]]: No bounded-below affine charge on adjacent binary patterns and depth
+decreases uniformly at every sufficiently deep selected pd return.
+Repeatable multiplication-by-three carries and convergent terminal
+completions obstruct this proposed sufficient G1 certificate at every
+depth threshold.
+
+[[theory/g1_tower/L826_rational_reset_budget_obstruction/_index|L826_rational_reset_budget_obstruction/]]: Positive dyadic rational block states satisfy the exact positive-carry
+recurrence, real depth floors, ternary valuation laws and positional H1
+while making infinitely many exponentially costly ternary resets.
+These premises alone cannot bound the total reset cost; binary
+normalization is absent, and no natural Collatz orbit is constructed.
+
+[[theory/g1_tower/L827_positive_anchor_backtrace_bound/_index|L827_positive_anchor_backtrace_bound/]]: An integral inverse shortcut word applied to alpha*n+beta, with
+positive integer alpha and beta, has value at least
+(alpha/beta)*n+1 when its one-count a satisfies 3^a dividing n.
+Hence bounded-one-count inverse words cannot lower sufficiently
+3-divisible seeds through positive affine partners with alpha>=beta.
+
+[[theory/g1_tower/L828_single_run_companion_cover_bound/_index|L828_single_run_companion_cover_bound/]]: All smaller predecessors of 2n+1 formed by one odd block and then
+even steps reduce to one ternary congruence per even-step count.
+Their seeds have relative upper density at most 1/6 in every
+fixed binary residue class, so no finite parity prefix forces one.
+
+[[theory/g1_tower/L829_finite_pd_profile_completion/_index|L829_finite_pd_profile_completion/]]: A positive-carry congruence and 3O appended zero steps realize a
+prescribed finite parity word by a positive natural seed with at
+most four times the word's bit length. Every pd decision through
+the word's end is fixed by its finite depth profile.
+
+[[theory/g1_tower/L830_ternary_prescribed_pd_completion/_index|L830_ternary_prescribed_pd_completion/]]: A finite word starting with one and containing at least three ones
+has a positive natural realization in any class modulo 3^A.
+Padding certifies its initial pd decisions against the entire future.
+
+[[theory/g1_tower/L831_greedy_inverse_trap/_index|L831_greedy_inverse_trap/]]: At n=5871 the least-exponent inverse policy is permanently trapped
+above n, although a 12-odd-step predecessor 5791 exists. Its minimum
+possible peak is 125252, above the endpoint's whole forward maximum.
+
+[[theory/g1_tower/L832_inverse_spine_localization/_index|L832_inverse_spine_localization/]]: An inverse join with bounded excess over its necessary height cost
+can leave a long odd spine only near its beginning in forward time.
+A signed integer shadow gives an exact finite-prefix reduction;
+ternary approximation to zero or one gives a separate inverse-depth bound.
+
+[[theory/g1_tower/L833_inverse_weight_height_obstruction/_index|L833_inverse_weight_height_obstruction/]]: The proposed positive shortcut-inverse transfer operator has no
+superharmonic weight uniformly comparable to a fixed power of
+ordinary height. Both inverse branches remain in the obstruction.
+
+[[theory/g1_tower/L834_literal_decoder_qdifference_obstruction/_index|L834_literal_decoder_qdifference_obstruction/]]: Arbitrarily long odd runs followed by zeros prevent either literal
+time-indexed decoder series from satisfying a finite linear
+q-difference equation over rational functions. The obstruction does
+not concern a reindexed series or the arithmetic of one value.
+
+[[theory/g1_tower/L838_ordered_reset_ancestry_preservation/_index|L838_ordered_reset_ancestry_preservation/]]: Complete positive integer reset grids preserve every live union
+origin and transport the forced low block into the next unit bit.
+Conservative colored mass has an exact multiplicative transport,
+so neither origin extinction nor normalized mass loss supplies
+a finite carry-consumption budget.
+
+[[theory/g1_tower/L839_finite_pd_record_ancestry_recycling/_index|L839_finite_pd_record_ancestry_recycling/]]: Exact natural pd profiles recycle initial live-wire origins
+across increasing finite depth floors. One transplanted profile
+makes two consecutive advances through the same bounded ancestry
+set. A deletion separates live labels from functional dependence.
+
+[[theory/g1_tower/L840_post_support_pd_profile_completion/_index|L840_post_support_pd_profile_completion/]]: Every finite Boolean profile beginning with one has an exact
+positive integer realization after the seed's binary support.
+A linear bound on the prelude and a bound on every later score
+certify its full-orbit pd flags; the terminal zero remains pd.
+
+[[theory/g1_tower/L849_chronological_height_supplier/_index|L849_chronological_height_supplier/]]: Every DIV* word has cofinally many integral chronological contact
+rows whose weighted global height saves at least N/400 bits.
+A limsup contact profile and a correlated deficit integral supply
+the rows. Evaluated nonvanishing is a separate, open obligation.
+
+[[theory/g1_tower/L850_limiting_growth_evaluated_rows/_index|L850_limiting_growth_evaluated_rows/]]: A DIV* word with a limiting logarithmic growth rate has integral
+chronological contact rows with a nonzero evaluated pair and a
+positive height margin. Odd content pays common-root removal.
+Literal seed equality remains a separate obligation.
+
+[[theory/g1_tower/L857_binary_contact_pole_product/_index|L857_binary_contact_pole_product/]]: Binary-ratio contact bounds the geometric mean of the poles of a
+reduced rational function. If all poles have one modulus, this gives
+the eventual quarter-radius gap at logarithmic contact.
+
+[[theory/g1_tower/L858_short_binary_contact_small_poles/_index|L858_short_binary_contact_small_poles/]]: An exact family has degree h, maximal binary contact 2h, and a
+negative pole tending exponentially to zero, while the geometric
+mean of its pole radii tends to one half.
+
+[[theory/g1_tower/L913_fixed_dimension_carry_compression/_index|L913_fixed_dimension_carry_compression/]]: L913: grouping the early gap-one carries and retaining a fixed number
+of final monomials gives a fixed-dimensional primitive equation with
+an explicit prime-to-6 content bound. Conditional on Evertse, this
+excludes repeated canonical landings on deep all-pd gap-one tails
+and uniformly geometric depth growth. Slow growth and general pd
+windows remain outside the conclusion.
+
+[[theory/g1_tower/L914_windowed_chain_finiteness/_index|L914_windowed_chain_finiteness/]]: L914: the identity between two anchors, with the window carry expanded
+into its even-step unit terms, is a primitive nondegenerate unit
+equation whose only non-unit content is the two endpoint banks.
+Conditional on Evertse, canonical passages with relative margin across
+a bounded number of even steps are finite, globally; canonical gap-one
+landings with pd-type sources are finite on every divergent orbit.
+A pd source also supplies a uniform margin across two arbitrary
+windows when their total number of even steps is bounded.
+
+[[theory/g1_tower/L941_proper_binary_contact_spans/_index|L941_proper_binary_contact_spans/]]: Complete affordable binary contact spans can have formal rank two
+while missing one kernel dimension, throughout the logarithmic
+price regime. An explicit cheap pair nevertheless separates at
+every prescribed evaluation point.
+
+[[theory/g1_tower/L942_binary_hankel_weighting/_index|L942_binary_hankel_weighting/]]: A complete binary contact-line family has exponentially large raw
+finite-state norms at the coupled scales. Dyadic weighting gives
+a uniform spectral certificate, and its exact common comparison
+remains bounded independently of the price enlargement.
+
+[[theory/g1_tower/L943_sparse_binary_contact_models/_index|L943_sparse_binary_contact_models/]]: Strict surplus contact forces a denominator with at most four
+terms to have constant coefficient one and dyadic coefficients
+within their binary bounds. Three terms are impossible. The same
+integer row has small error, full restored contact and a width bound.
+
+[[theory/g1_tower/L944_unbounded_binary_denominator_coefficients/_index|L944_unbounded_binary_denominator_coefficients/]]: At the coupled logarithmic scales, one binary word has complete paid
+contact lines whose primitive denominators have unbounded second
+coefficient. All reciprocal poles have modulus sqrt(2), and explicit
+scalar and width bounds still supply the literal exit.
 
 ***
 

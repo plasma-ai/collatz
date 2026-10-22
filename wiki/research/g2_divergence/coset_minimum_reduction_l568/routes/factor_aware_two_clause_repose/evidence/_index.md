@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T06:35:17Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-19T05:34:28Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/factor_aware_two_clause_repose/evidence
@@ -36,19 +36,19 @@ verify_certificates.py against tower_certificates.json without
 regenerating the tower.
 
 `census_orders.py`, `calibration.py` and `probe_tower.py` import
-`sympy`, which is not in the repository's dependency groups; supply it
-on the command line. From this evidence directory (the census takes
+`sympy`, from the repository's `evidence` dependency group. From this
+evidence directory (the census takes
 its period ceiling and output path as positional arguments; the tower
 probe accepts m = 7 or 8 and reads its certificate bank from
 `assets/`):
 
 ```sh
 mkdir -p output
-uv run --no-sync --with sympy python census_orders.py 22 output/s1_out.json
-uv run --no-sync --with sympy python calibration.py
-uv run --no-sync --with sympy python probe_tower.py --m 7 \
+uv run --no-sync python census_orders.py 22 output/s1_out.json
+uv run --no-sync python calibration.py
+uv run --no-sync python probe_tower.py --m 7 \
   --output output/tower_m7.json
-uv run --no-sync --with sympy python probe_tower.py --m 8 \
+uv run --no-sync python probe_tower.py --m 8 \
   --output output/tower_m8.json
 ```
 

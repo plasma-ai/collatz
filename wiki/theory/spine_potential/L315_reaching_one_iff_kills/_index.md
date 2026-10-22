@@ -24,7 +24,7 @@ tier: 2
 lean: Collatz.L315.claim
 depends_on: [L526, L527, L528, L529, L25]
 created: 2026-07-23T20:35:00Z
-updated: 2026-09-18T08:23:00Z
+updated: 2026-10-22T04:56:13Z
 ---
 
 # theory/spine_potential/L315_reaching_one_iff_kills
@@ -128,8 +128,10 @@ every later change to the build inputs while (a) the ordinary gate passes and
 every field both rows carry except `module`, and the `statement:` field above.
 A later change under `lean/` does not lower this card; only a change that ends
 coverage is listed here, with what it touched, until the claim is re-graded,
-and none is listed. The statement text is unchanged since the reviewed
-revision; the change that lowered the row changed only standing prose.
+and none is listed. The carry-forward check last ran on 2026-10-22, over that
+day's tree, and found the statement unchanged in meaning. The statement text is
+unchanged since the reviewed revision; the change that lowered the row changed
+only standing prose.
 Dependency reading at filing: L25, consumed only through its kernel
 declaration `Collatz.L25.claim` in the proof, read proved, tier 0 at
 filing (for want of its own retained fidelity

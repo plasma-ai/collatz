@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T01:20:48Z
-updated: 2026-10-07T20:38:24Z
+updated: 2026-10-19T01:45:17Z
 ---
 
 # research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/cycle_lineage_prior_pass
@@ -34,7 +34,8 @@ retained in this repository; the durable facts are restated here):
 Steiner 1977 and the Qx+1 twins (1981), Simons 2005,
 Simons–de Weger (m ≤ 68 printed 2005; v1.44 m ≤ 75), Hercher 2023
 (m ≤ 91), Eliahou 1993 via substitutes with Halbeisen–Hungerbühler 1997
-primary.
+primary (Eliahou 1993 itself is carded:
+[[../library/eliahou_1993_lower_bounds_cycle_lengths/_index|its card]]).
 
 ## The verdicts (four-clause sweep: whole-ladder, object-not-id, coordinate substitutions, both clocks)
 

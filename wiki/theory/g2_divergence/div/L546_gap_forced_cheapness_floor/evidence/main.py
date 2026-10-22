@@ -24,11 +24,11 @@ consequent gap floor: the two populations must not be conflated.  The script
 checks that split and reports the minimum g/(j-1) on the above-floor survivor
 set, carefully not as D >= 2 sharpness.
 
-``--quick`` truncates at j=14.  ``--full`` extends the census through j=23
-(no per-window clause checks there: D >= 2 emptiness, the global excess
-maximum, and the total count backing the statement's fences) and overrides
-``--quick``.  Expected runtime is a few seconds for the default run and a few
-minutes for ``--full``, on one worker.  Exit 0 means only that these finite
+The default also extends the census through j=23 (no per-window clause
+checks there: D >= 2 emptiness, the global excess maximum, and the total count
+backing the statement's fences).  ``--quick`` omits that deep scan, reduced
+coverage; ``--full`` is accepted and runs the default.  Expected runtime is a
+few minutes by default and a few seconds with ``--quick``, on one worker.  Exit 0 means only that these finite
 exact checks pass; it is not an independent verification of the theorem.
 """
 
@@ -395,10 +395,10 @@ def main() -> None:
     parser.add_argument(
         "--full",
         action="store_true",
-        help="extend the census scan through j=23 (the fences' emptiness datum)",
+        help="the default full run (accepted for recorded commands)",
     )
     args = parser.parse_args()
-    max_j = 14 if args.quick and not args.full else 17
+    max_j = 17
     checker = Checker()
     started = time.monotonic()
 
@@ -476,7 +476,7 @@ def main() -> None:
     check_identity_clauses(checker, windows)
     check_power_certificates(checker)
     check_corridor_comparison(checker)
-    if args.full:
+    if not args.quick:
         run_deep_scan(checker, windows)
     elapsed = time.monotonic() - started
     print(f"L546 finite evidence completed in {elapsed:.3f}s")

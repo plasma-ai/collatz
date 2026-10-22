@@ -56,7 +56,7 @@ def find_root(start: str) -> str:
 
 
 def corpus_spine(root: str) -> tuple:
-    """AST-literal import of SPINE from ladder_step_closure's evidence."""
+    """AST-literal import of RECORDED_SPINE from ladder_step_closure's evidence."""
     path = os.path.join(
         root, "wiki", "research", "g2_divergence", "coset_minimum_reduction_l568",
         "leads", "ladder_step_closure", "evidence", "main.py")
@@ -65,9 +65,9 @@ def corpus_spine(root: str) -> tuple:
     for node in ast.walk(tree):
         if isinstance(node, ast.Assign):
             for tgt in node.targets:
-                if isinstance(tgt, ast.Name) and tgt.id == "SPINE":
+                if isinstance(tgt, ast.Name) and tgt.id == "RECORDED_SPINE":
                     return ast.literal_eval(node.value)
-    raise SystemExit(f"SPINE literal not found in {path}")
+    raise SystemExit(f"RECORDED_SPINE literal not found in {path}")
 
 
 class Verdict:

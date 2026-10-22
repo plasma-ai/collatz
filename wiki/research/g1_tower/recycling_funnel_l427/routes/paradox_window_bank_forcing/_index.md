@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T04:00:00Z
-updated: 2026-10-07T21:19:09Z
+updated: 2026-10-18T10:04:43Z
 ---
 
 # research/g1_tower/recycling_funnel_l427/routes/paradox_window_bank_forcing
@@ -113,7 +113,7 @@ non-value-sourced bank certificate.
 
 ## The elementary discharge (the box and the rate; candidate proofs)
 
-The composition no longer waits on the gate — it holds at the harmonic
+The composition does not need the gate — it holds at the harmonic
 reading, import-free:
 
 > **The box.** Every paradoxical window with harmonic mean `h ≤ M` whose

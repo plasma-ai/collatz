@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:11:17Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-22T05:06:14Z
 ---
 
 # Evertse (1984): sums of S-units and linear recurrences
@@ -104,7 +104,7 @@ printed: every finiteness statement is qualitative, and ineffective by the
 method, though the paper prints no effectivity remark. Part of the results
 were obtained independently by van der Poorten and Schlickewei (page 225).
 
-The corpus consumes Theorem 1 in its S-unit case only, as published and never
+The corpus consumes Theorem 1 in its S-unit case, as published and never
 re-proved.
 [[../wiki/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580's bounded-bank S-unit exclusions]] name it as their conditionality: finitely
 many projective S-unit solutions of x_0 + ... + x_n = 0 with no vanishing
@@ -134,6 +134,12 @@ cycle-lineage prior pass]] and
 coset-minimum duality route]] sweep its reverse citation graph; and
 [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/_index|the
 reset-toll ceiling lead]] names it as an external input it has not checked.
+Theorem 2 has one consumer:
+[[../wiki/theory/g2_divergence/L925_large_power_bridge_separation/_index|L925]]
+consumes its display (14) (page 228) at this card's standing, claims checked
+and proof unverified, at its published qualitative strength with ineffective
+constants and onset, and its page discloses that the underlying proof of
+Schlickewei's theorem is unread.
 The coefficient-uniform count successors have their own cards,
 [[evertse_gyory_1988_weighted_unit_equations/_index|Evertse–Győry
 1988]] and

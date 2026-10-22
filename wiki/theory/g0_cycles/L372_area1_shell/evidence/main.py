@@ -57,7 +57,7 @@ power comparison):
 
 Runtime: ~2 s with --quick; the default full run (exhaustive j = 8,
 direct big-modulus sweeps j = 9..11, gcd table to j = 16, U census
-to k = 140, K counts to CF depth 2997) takes ~5-15 minutes.
+to k = 140, K counts to CF depth 2997) takes about 30 seconds.
 """
 
 import random
@@ -376,20 +376,22 @@ def leg_certified_sweeps(checker, terms, convs, quick):
                     pow3b = pow3b * 3 % dj
                     pow2a = pow2a * (1 << word[m - 1]) % dj
             # wrap: R' = 3^{n+1} 2^{P-2} + sigma' 2^{p_j + v_n} D_{j-1}
-            # over n; 2^{P-2} and D_{j-1} mod D_j are constants,
-            # 3^{n+1} and 2^{p_j + heights[n]} evolve stepwise
+            # over n; both products are carried as residues mod D_j and
+            # advanced by a small factor per step (3, and 2^{word[n]}), with
+            # 2^{-1} folded in once for d = -1 (v_n = heights[n] - 1)
             c_head = pow(2, big_p - 2, dj)
             inv2 = pow(2, -1, dj)
             for d in (1, -1):
                 sigmap = ((-1) ** j) * (1 if d == 1 else -1)
-                pow3 = 3 % dj
-                pow2h = pow(2, p, dj)  # 2^{p_j + heights[n]}, n = 0
+                head = 3 * c_head % dj  # 3^{n+1} 2^{P-2}, n = 0
+                tail = pow(2, p, dj) * dprev % dj  # 2^{p_j + heights[n]} D_{j-1}
+                if d == -1:
+                    tail = tail * inv2 % dj
                 for n in range(q - 1):
-                    pv = pow2h if d == 1 else pow2h * inv2 % dj
-                    if (pow3 * c_head + sigmap * pv * dprev) % dj == 0:
+                    if (head + sigmap * tail) % dj == 0:
                         hits += 1
-                    pow3 = pow3 * 3 % dj
-                    pow2h = pow2h * (1 << word[n]) % dj
+                    head = head * 3 % dj
+                    tail = tail * (1 << word[n]) % dj
             checker.check(f'direct big-modulus base+wrap sweep j = {j}: '
                           f'zero hits', hits == 0)
 

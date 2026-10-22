@@ -1,0 +1,38 @@
+{
+  "first_transport": {
+    "left": [11, 7],
+    "right": [8, 5],
+    "target": [19, 12],
+    "delta": -7153,
+    "carry": 1568693,
+    "inverse_window": [0, 21],
+    "cases": [
+      {"sign": -1, "left_base": 4225, "right_base": 4823, "minimum": [1089, 12], "cover_length": 3, "cover_floor": 895},
+      {"sign": 1, "left_base": 2928, "right_base": 2330, "minimum": [183, 4], "cover_length": 6, "cover_floor": 112}
+    ]
+  },
+  "large_certificate": {
+    "left": [16785921, 10590737],
+    "right": [17087915, 10781274],
+    "target": [33873836, 21372011],
+    "t": 27,
+    "r": 205,
+    "height_ceiling": 99766717,
+    "floor": 515422571636472811057038228272472461110733505834964093
+  },
+  "local_recenter": {
+    "first_repetition": 1111,
+    "repetition_step": 1705,
+    "exit_bound": 3,
+    "word_bound": 4,
+    "count_bound": 2
+  },
+  "continuations": [
+    {"depth": 0, "repetitions": 1111, "lift": -1, "left_next": false, "right_next": false},
+    {"depth": 1, "repetitions": 752, "lift": -2, "left_next": false, "right_next": false},
+    {"depth": 6, "repetitions": 662, "lift": -64, "left_next": false, "right_next": false},
+    {"depth": 7, "repetitions": 303, "lift": -128, "left_next": false, "right_next": true},
+    {"depth": 10, "repetitions": 931, "lift": -1024, "left_next": false, "right_next": false},
+    {"depth": 11, "repetitions": 572, "lift": -2048, "left_next": true, "right_next": false}
+  ]
+}

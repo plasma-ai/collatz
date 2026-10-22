@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T21:11:00Z
-updated: 2026-09-07T11:39:29Z
+updated: 2026-10-22T02:27:14Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/one_defect_uck_rung
@@ -70,13 +70,17 @@ L587 is open and is not consumed. All newly proved links remain tier 0.
 **Next family.** The
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/_index|two-defect
 circuit words, with two circuits distinct from the repeated one, are the
-next family increment]] (open route, tier 0): `w = C' C^s C'' C^t` with
+next family increment]] (complete author-recorded candidate, tier 0):
+`w = C' C^s C'' C^t` with
 `C' != C`, `C'' != C` and `s + t >= 1`. Lemmas 1 to 4 of the transfer sketch
 and the block identity transfer to them; Lemma 5, Lemma 6's size window,
 Theorems A and B and the closures do not. The foothold there is the
 composite-block transfer `D(C) rho(w) = r_C Delta + 3^{tk} W(C, C' C^s C'')`,
-and the missing input is a separation-uniform statement about that
-Wronskian.
+and the
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/uniform_closure|candidate
+uniform closure]] supplies a separation-uniform exclusion using both
+signed depths and a finite width certificate after bounding `K`.
+Its whole-conclusion independent review remains owed.
 
 ## The block identity
 

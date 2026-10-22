@@ -23,23 +23,20 @@ repository root with their documented commands.
   moved file is compared with its old text, and with an unreadable side, a
   construct the stripper does not follow or a move under `lean/` counted as code
   changed. Exit 0 when every changed file is comment-only.
-- `rename_status_values.py` renames the problem standing values in the
-  frontmatter of problem pages and claim pages, a problem's derived `status`
-  `accepted` to `solved` and the claim value `solved` to `answered`; it touches
-  no prose, writes nothing unless every page reads back, and supports
-  `--dry-run`.
 
 The shared importable API and the gate live in `tools/`, not here. Use the root
 Python project and its repository-local environment:
 
 ```sh
-uv sync --group test --group lint --group type
+uv sync --locked --group test --group lint --group type
 uv run --no-sync pre-commit install
 uv run --no-sync wiki config --path wiki
 uv run --no-sync wiki config --path library
 uv run --no-sync wiki config --path docs
 uv run --no-sync collatz gate
 ```
+
+Run each program through that environment, for example:
 
 ```sh
 uv run --no-sync python scripts/claim_carry_forward.py L315 <bound-revision>

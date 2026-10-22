@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:21:17Z
-updated: 2026-10-07T23:44:34Z
+updated: 2026-10-18T10:04:43Z
 ---
 
 # research/wall/foundations/mahler_windows_level_blind_l290/doors
@@ -40,5 +40,6 @@ Two open doors, no walled ones -- the walls here ARE the claim.
 The survivors door records what the kill deliberately leaves alive
 (the tail functionals any future Mahler/Fourier attempt must live
 in); the pair-verification door records the standing warrant demand
-posed for the L289/L290 pair, discharged for L289 by its own review
-(tier 1) and standing for L290 (tier 0).
+posed for the L289/L290 pair; L289's own review discharged it for L289
+alone, a fresh review of L289's corrected text then found two of its
+gloss sentences false, and L289 and L290 both stand at tier 0.

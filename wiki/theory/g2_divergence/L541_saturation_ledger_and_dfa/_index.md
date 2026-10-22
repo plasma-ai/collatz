@@ -66,7 +66,7 @@ tier: 0
 depends_on:
   - L325
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T21:55:54Z
+updated: 2026-10-22T02:27:14Z
 ---
 
 # theory/g2_divergence/L541_saturation_ledger_and_dfa
@@ -85,6 +85,10 @@ finite corroboration of clause (e)'s seam identity through thirty
 bits on the saturated stratum.
 
 ***
+
+[[theory/g2_divergence/L785_bounded_depth_survivor_bounds/_index|L785]]
+supplies a separate author-recorded proof of the scalar Cesaro fragment;
+the positional recurrence and DRS gaps remain open.
 
 **Significance.** This files the structured half of the saturation ledger, the
 SAT input quoted by [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]].

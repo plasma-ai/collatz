@@ -15,7 +15,7 @@ sources: []
 research_state: ready
 review_status: reviewed
 created: 2026-07-30T05:41:20Z
-updated: 2026-10-07T21:44:50Z
+updated: 2026-10-22T05:37:26Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import
@@ -115,7 +115,8 @@ ledger records that tier.
   face of [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]]
   closes there. That composition is recorded at
   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]
-  and owes its own claim card.
+  and is carded as
+  [[theory/spine_potential/L976_floor_no_cofinal_tameness/_index|L976]] (tier 0).
 - **kill(FD) through L393(a):** read through the four-cell factorization of
   [[theory/g2_divergence/L393_exact_factorization/_index|L393]](a), FLOOR also
   empties the (R_p -> infinity, divergent-sum) cell, which is kill(FD).

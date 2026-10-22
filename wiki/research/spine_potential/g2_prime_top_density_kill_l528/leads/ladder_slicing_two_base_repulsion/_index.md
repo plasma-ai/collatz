@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T03:28:07Z
-updated: 2026-10-07T20:55:56Z
+updated: 2026-10-19T01:04:30Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion
@@ -99,7 +99,9 @@ The path, one link per entry:
    published record.
 
 3. **Held as source, unminted — the slicing/counting theorems** (Shmerkin's
-   L^q inverse-theorem line; Wu's CP-chain proof; Yu's counting refinement
+   L^q inverse-theorem line at
+   [[../library/shmerkin_2019_furstenberg_intersection_lq_norms/_index|Shmerkin (2019)]];
+   Wu's CP-chain proof; Yu's counting refinement
    at [[../library/yu_han_2021_tams_arxiv/_index|Han Yu (2021)]], which, when
    dim_H A_2 + dim_H A_3 < 1, makes the box-dimension-zero bound for the
    intersection uniform over |u| ∈ (γ, γ^{−1}) and all v (Corollary 1.7) and

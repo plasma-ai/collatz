@@ -863,7 +863,9 @@ def audit_display_extinction(
     A library canonical -- the ``.md`` at a held PDF's stem in its
     ``library/<folder>/``, the paper's own words in full -- is not
     swept, nor is any path with a dot-directory part, such as the
-    converter's record files under ``.convert/``.
+    converter's record files under ``.convert/``. Nor is an evidence
+    asset, any file under an ``assets`` folder below an ``evidence``
+    folder, an input or a byte-exact copy the wiki's settings also leave out.
     """
     repository = pathlib.Path(root).expanduser().resolve()
     math_root = repository / MATH_DIR
@@ -884,6 +886,10 @@ def audit_display_extinction(
             continue
         # a dot directory holds tool records (the converter's .convert/), not pages
         if any(part.startswith('.') for part in path.relative_to(repository).parts):
+            continue
+        # an evidence asset is an input or a byte-exact copy, not a page
+        parts = path.relative_to(repository).parts
+        if 'evidence' in parts and 'assets' in parts[parts.index('evidence') + 1 : -1]:
             continue
         # a library canonical is the paper's own text, not a page
         if is_library_canonical(repository, path):

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-22T06:00:53Z
 ---
 
 # theory/g0_cycles/L119_hercher_ladder_stall/evidence
@@ -28,7 +28,7 @@ independent Stern-Brocot walk asserted to agree, the SdW entry and
 ceiling bands) in exact rational arithmetic -- int/Fraction only,
 certified atanh-series enclosures for ln 2 / ln 3, two-sided dyadic
 2^v enclosures for the sharp floor rows, every rounding outward --
-and checks every constant of the claim. `--quick` (default): 56
-checks, about 1-2 s. `--full`: 68 checks, about 3-5 s, adding the
-one-bit floor brackets m = 92..100 and the method-true two-sided
-transition pair. Exit 0 = green; deterministic.
+and checks every constant of the claim. By default: 68 checks, about
+3-5 s, including the one-bit floor brackets m = 92..100 and the
+method-true two-sided transition pair. `--quick`: 56 checks, about
+1-2 s, without them. Exit 0 = green; deterministic.

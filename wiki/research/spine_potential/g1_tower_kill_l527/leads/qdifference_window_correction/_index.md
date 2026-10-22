@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T17:20:00Z
-updated: 2026-10-07T22:37:02Z
+updated: 2026-10-19T01:45:17Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction
@@ -61,8 +61,10 @@ certificate `2^3 < 3^2` says exactly: (3,2) fails an `ω < 3/2` window.
   update below (D2 retired negative there); no fetched source contains
   the "directly relevant 2-adic q-difference theorem" the fence's
   phrasing suggests. Named debts: D2 (AMV) and D3 (Matala-aho, Proc.
-  Roy. Soc. Edinburgh A 132 (2002) — the found candidate for v-adic
-  place-generality).
+  Roy. Soc. Edinburgh A 132 (2002), carded on
+  [[../library/matala_aho_2002_diophantine_approximations_q_functional_equations/_index|the
+  Matala-aho (2002) card]], claims checked there — place-general at the
+  statement level: its Theorems 3.1, 3.3 and 4.1 hold at any place `v`).
 
 ## The arithmetic that decides
 
@@ -81,8 +83,9 @@ fence's certificate, empirically) and positive at β = 3/5 and 55/89
 fails hugely; the below-3/2 pair (5,4) passes at β = 0; dropping the
 `q1^{m(m−1)/2}` clearing factor leaves denominator exactly `3^36` at
 `(n, m) = (16, 9)` — the clearing is sharp. (The transposition is a
-~10-line derivation over the fetched algebra, not a citation, until D2/D3 or a
-fresh verification lands.)
+~10-line derivation over the fetched algebra, not a citation, until a
+fresh verification lands: neither D2 nor D3 supplies its window, as the
+retrieval update below records.)
 
 ## What still holds the lane shut (the faithful fence)
 
@@ -116,10 +119,24 @@ reproduces from the printed formulas), shrinking in `m` along
 `ω₂ = log₂3 = 1.58496`; the decrease past `m = 4` is extrapolated, not
 proved. Settled twice independently in the same sweep. R1's letter
 ("D2/D3 contain a p-adic window covering `ω₂ = log₂3`") is therefore DEAD
-on the D2 half; D3
-(Matala-aho, PRSE A 132 (2002)) remains window-untranscribed with the
-same expected loss profile (AMV cites its (3.22)–(3.28) as the engine
-and states its own H-dependence is worse than the explicit-Padé line).
+on the D2 half.
+
+**D3 gives no Tschakaloff window.** Matala-aho, PRSE A 132
+(2002), is read on the card named on the shelf above. The card
+re-evaluates the printed window of Theorem 4.1 (page 648) at the
+Tschakaloff series: its second-order equation
+`q²tφ(q²t) = (1 + qt)φ(qt) − φ(t)` has `A = 1 > B = 1/2`, so the
+hypothesis `B > A` (4.2) fails and the theorem gives no window at any
+place — a larger loss than D2's. R1 does not fire on the D3 half
+either: the order-two windows that do contain `ω₂ = log₂3`, Corollary
+4.5 and Example 4.6 (page 650), with `μ = 2/(2 − log₂3) ≈ 4.819`,
+belong to the q-exponential class, series with the q-factorial in the
+denominator, not to values on the theta ladder. AMV cites D3's
+(3.22)–(3.28) as the engine and states its own H-dependence is worse
+than the explicit-Padé line; those displays close the proof of D3's
+Theorem 3.3 on page 647, a measure at any place from approximation forms
+that meet its hypotheses, and the paper constructs no such forms for the
+Tschakaloff series.
 
 **R1's spirit fires through a different print pair.** The published
 p-adic windows covering `ω₂ = log₂3` on the exact theta ladder are the

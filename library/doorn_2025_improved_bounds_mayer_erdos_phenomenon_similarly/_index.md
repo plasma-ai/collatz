@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-16T00:44:01Z
+updated: 2026-10-22T05:35:57Z
 ---
 
 # Van Doorn (2025): Improved bounds for the Mayer-Erdős phenomenon on similarly ordered Farey fractions
@@ -143,10 +143,10 @@ and the card cites the edition it names above.
 
 ## Bears on
 
-**Bears on.** Weak context only, not a consumed result. The open cycle
-statement
+**Bears on.** Weak context only, not a consumed result. The cycle statement
 [[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]]
-(Conjecture TP) ranges over Farey-adjacent pairs of lower Christoffel words,
+(labelled Conjecture TP, proved at reviewed tier 1) ranges over
+Farey-adjacent pairs of lower Christoffel words,
 of slopes $p_1/q_1$ and $p_2/q_2$ with $|p_1q_2-p_2q_1|=1$, and
 [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer/_index|the center_gate_descent_transfer route]]
 draws its conductor asymptotics along the convergents of $\log_23$ from the

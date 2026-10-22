@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T22:46:36Z
-updated: 2026-10-07T19:59:06Z
+updated: 2026-10-22T02:27:14Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/transfer_gap_complement_atlas
@@ -147,8 +147,9 @@ bookkeeping). Best published import law reaches Ω(2) = 1.281 < L3.
 
 ## The void's quality law (effort guidance)
 
-Deep-stratum truncations have quality → 1/L3 ≈ 0.631 with pure 3-power
-denominators: below every classical Diophantine threshold (Ridout's
+In the ones-density-one examples, raw prefix truncations have quality
+→ 1/L3 with pure 3-power denominators: below every classical Diophantine
+threshold (Ridout's
 S-unit form included, threshold 1 [as recalled]) — even ALGEBRAIC
 targets would be out of reach at this quality. Quality > 1 must be
 manufactured, and the manufacturing devices are exactly the three
@@ -158,6 +159,19 @@ boundaries are the corpus images of the three classical lanes, and the
 void is the no-man's-land between them: foreign-import surveys into
 (III-d) are predicted dead by shape, not by window — the void is
 Collatz-specific work through the realization-side horn or nothing.
+
+**Tower completion qualification.** Raw truncations and one-tail
+completions need separate prices. On THEOREM T's literal tower, the
+[[research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/tower_mahler_obstruction/quality|exact reduced-height calculation]]
+gives raw quality tending to `1/log_2(3)` and maximal one-tail
+completion quality of uniform limsup `5/(4log_2(3))<1`, attained at
+the anchors. The first window starts attain the former limit, and
+fixed near-anchor cascade strata have intermediate limits. Every
+maximal zero gap is one, so the completion numerator has zero 3-adic
+valuation at each run start; no hidden denominator reduction improves
+these prices. This is an obstruction for these approximants, not for
+every possible Diophantine construction, and it supplies no theorem
+about the tower seed's rationality.
 
 ## The (R, beta) sub-chart of the deep void (III-d)
 

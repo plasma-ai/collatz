@@ -21,8 +21,9 @@ What this checks
 4. The bottom gap: the least candidate of the 2^58 slice sits at
    height 87,456,263,410,090 above the floor, zero-run length 47.
 5. The kill engine (DIP/BUDGET exact-integer certificates): the full
-   2^50 slice re-killed -- 332/332, zero survivors, max depth 67
-   (--full adds the full 2^54 slice: 581,384/581,384, max depth 138).
+   2^50 slice re-killed -- 332/332, zero survivors, max depth 67 --
+   and the full 2^54 slice: 581,384/581,384, max depth 138 (omitted
+   under --quick).
 6. Controls: the genuine cycle at cell (K, A) = (2, 4) with minimum
    x = 1 is NOT killed at any legal depth (and the certificate
    false-fires one step past the legal range -- the depth bound is
@@ -41,8 +42,9 @@ consumes, re-derives its certificate inequalities, and re-kills full
 smaller slices with the identical discipline instead of re-running
 it.  Exit 0 iff all checks pass.
 
-Runtime: ~0.2 s (--quick and default); --full adds the 2^54 slice
-kill, roughly 1-3 min single-core depending on machine load.
+Runtime: roughly 1-3 min single-core by default, depending on machine
+load, for the 2^54 slice kill; ~0.2 s with --quick, which omits it,
+reduced coverage. --full is accepted and runs the default.
 """
 
 import json
@@ -87,7 +89,7 @@ parser = evidence_parser(
     'the corner-cell bottom slice (T, T + 2^58].')
 parser.add_argument(
     '--full', action='store_true',
-    help='also re-kill the full 2^54 slice (roughly 1-3 min)')
+    help='the default full run (accepted for recorded commands)')
 arguments = parser.parse_args()
 checker = Checker()
 
@@ -169,7 +171,7 @@ checker.check(
     count == 332 and not survivors and depth_max == 67
     and kinds['DIP'] + kinds['BUDGET'] == 332)
 
-if arguments.full:
+if not arguments.quick:
     count, kinds, depth_max, survivors = kill_slice(54)
     checker.check(
         f'2^54 slice killed outright: {count:,}/581,384 candidates, '

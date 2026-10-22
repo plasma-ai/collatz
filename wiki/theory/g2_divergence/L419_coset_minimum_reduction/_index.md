@@ -62,7 +62,7 @@ status: refuted
 tier: 0
 depends_on: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T22:39:47Z
+updated: 2026-10-18T10:04:43Z
 ---
 
 # theory/g2_divergence/L419_coset_minimum_reduction
@@ -122,13 +122,6 @@ reduction's owed items as doors: the windowed coset-minimum lower bound (the
 single missing object L419's text named -- the center gate of the funnel
 programs), the windowed-table verification pass (met at recorded standing on
 L568's copy of the door), and the scope-fence overlap.
-
-[[theory/g2_divergence/L419_coset_minimum_reduction/evidence/_index|evidence/]]:
-Machine evidence for L419's identity clauses: the zero-run law, the z_max
-formula, the run census, twin negation, the sign-split criterion, and the sieve
-property verified over randomized conductors and the first ladder rungs. The
-nine-rung minima table and all windowed constants stay at recorded standing.
-Exit 0 = green.
 
 [[research/g2_divergence/coset_minimum_reduction_l419/leads/_index|leads/]]: The claim's
 lead folder: durable author-recorded observations on the windowed

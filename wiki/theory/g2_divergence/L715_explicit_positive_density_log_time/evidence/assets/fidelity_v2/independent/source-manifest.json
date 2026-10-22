@@ -1,8 +1,7 @@
 {
   "schema": "collatz.fidelity.definition-only-reproduction.v1",
   "source_date": "2026-09-07T12:32:13Z",
-  "asset_pin": "f1f9195dffcd7b88641c4eb84eb7f0cfb2247aa6",
-  "asset_pin_status": "Not in this repository's history; the reviewed assets are preserved as the plain files under evidence/assets/fidelity_v2/ that the rows below name.",
+  "asset_pin_status": "The review revision of 2026-09-07 is not in this repository's history; the reviewed assets are preserved as the plain files under evidence/assets/fidelity_v2/ that the rows below name.",
   "definition_only_project": [
     {
       "asset": "native/lean/Collatz/Core.lean.txt",

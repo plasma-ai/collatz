@@ -1,0 +1,29 @@
+{
+  "files": [
+    "tools/__init__.py",
+    "tools/cli/__init__.py",
+    "tools/cli/cmd/__init__.py",
+    "tools/cli/cmd/tools.py",
+    "tools/cli/main.py",
+    "tools/cli/utils.py",
+    "tools/constants.py",
+    "tools/core/__init__.py",
+    "tools/core/audits.py",
+    "tools/core/display_extinction.py",
+    "tools/core/dyadic.py",
+    "tools/core/evidence.py",
+    "tools/core/exactlog.py",
+    "tools/core/files.py",
+    "tools/core/gate.py",
+    "tools/core/harness.py",
+    "tools/core/hooks.py",
+    "tools/core/ledger.py",
+    "tools/core/maps.py",
+    "tools/core/orbits.py",
+    "tools/core/problem_claims.py",
+    "tools/core/reflint.py",
+    "tools/core/screen.py",
+    "tools/core/words.py",
+    "tools/typing.py"
+  ]
+}

@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-10-07T00:43:40Z
-updated: 2026-10-07T22:34:27Z
+updated: 2026-10-19T01:45:17Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence
@@ -97,7 +97,10 @@ window checks of the evidence probe, which reproduces both rows on windows,
 [[../library/kohl_2010_residue_class_simple_group/_index|Kohl 2010]] records
 (page 2) that the cycle structure of α is unknown, citing Keller and
 Wirsching, and in its Section 5 (page 6) that α has at most finitely many
-cycles of any given finite length (Keller 1999) and that it is not known
+cycles of any given finite length (Keller 1999, carded:
+[[../library/keller_1999_finite_cycles_periodically_linear_permutations/_index|its
+card]] reads it as Theorem 1 at p = 3, page 155, whose permutation g_3 a
+shift by one conjugates to α) and that it is not known
 whether the cycle (… 12 8 11 15 …) of α is finite or infinite (Wirsching); the
 same section shows α ∈ CT(Z) by an explicit factorization (page 7). Every
 modulus in that factorization is {2,3}-smooth: its factors are τ, class
@@ -317,7 +320,12 @@ problem page records the caveat).
 1. The source chain. G1 is pinned, and the model and the pointwise notion
    fit the composition; what the pinning did not remove is that Theorem 3's
    proof rests on Morita's conversion of counter machines, which
-   Kari-Ollinger cite and the corpus does not hold (the main-text sketch of
+   Kari-Ollinger cite as preserving mortality: the paper is carded, but
+   [[../library/morita_1996_reversible_two_counter_machine/_index|its card]]
+   finds that its simulation theorems (Theorems 3.1 and 4.1, pages 308 and
+   313) relate only halting runs from designated start configurations and
+   never mention mortality, so that step still needs a check against
+   Morita's constructions or a proof of its own (the main-text sketch of
    Theorem 1, page 4, also rests on Hooper's theorem, not held, which the
    appendix proof, page 14, replaces by a direct four-counter argument from
    Minsky's halting result, based on an idea from Blondel-Cassaigne-Nichitiu,

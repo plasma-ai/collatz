@@ -1,0 +1,1 @@
+| L1 | [cycle bijection](theory/g0_cycles/L1_cycle_bijection/_index.md) | g0_cycles | proved | 1 | `Collatz.L1.claim` |

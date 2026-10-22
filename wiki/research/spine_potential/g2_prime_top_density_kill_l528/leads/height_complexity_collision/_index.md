@@ -8,16 +8,12 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-30T15:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-19T07:38:44Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/height_complexity_collision
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/_index|..]]
-
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/height_complexity_collision/evidence/_index|evidence/]]: Empty by design — the folded filing's machine evidence lives under
-band_to_digit_transfer's evidence/demand_law_flank/; this stub
-preserves the link target.
 
 ***
 

@@ -2,14 +2,13 @@
 name: problems/collatz/collatz_conjecture/claims
 title: Claims on the Collatz conjecture
 desc: |
-  The 9 claim pages of the Collatz conjecture, one per claimant's result from
-  outside the project: the stopping-time and density theorems of Terras,
-  Everett, Krasikov, Applegate and Lagarias, Krasikov and Lagarias, Tao and
-  Mazur, every one a partial claim on an open problem.
+  Claims from outside the project about the Collatz conjecture:
+  stopping-time and density results, and a pending full-proof preprint.
+  Each page distinguishes the claimed scope from accepted evidence.
 tags: []
 sources: []
 created: 2026-10-07T05:20:48Z
-updated: 2026-10-13T12:01:08Z
+updated: 2026-10-20T12:59:25Z
 ---
 
 # Claims on the Collatz conjecture
@@ -39,6 +38,10 @@ predecessors up to x for all large x. Refereed; partial; preprint read.
 [[problems/collatz/collatz_conjecture/claims/2019_09_08_tao|2019_09_08_tao]]: Tao's Theorem 1.3 (Forum Math. Pi 2022; arXiv 2019) that for every function
 f tending to infinity the orbit minimum satisfies Col_min(N) < f(N) for
 almost all N in logarithmic density. Refereed; partial; arXiv v7 read.
+
+[[problems/collatz/collatz_conjecture/claims/2025_10_27_cain|2025_10_27_cain]]: Cain's Figshare preprint claims convergence of every positive Collatz
+orbit through finite ascents and unavoidable strong descents.
+Metadata and abstract read; proof unexamined and no acceptance recorded.
 
 [[problems/collatz/collatz_conjecture/claims/2026_07_21_mazur|2026_07_21_mazur]]: Mazur's Theorem 1.1 (ProofAtlas, version 2) that for every f tending to
 infinity, natural density one of starts have an ordinary iterate below f(N)

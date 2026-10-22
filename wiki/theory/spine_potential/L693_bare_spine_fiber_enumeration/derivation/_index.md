@@ -1,19 +1,18 @@
 ---
 name: theory/spine_potential/L693_bare_spine_fiber_enumeration/derivation
 desc: |
-  Tier-0 lead: on any cofinal admissible (LC) spine the residue
-  readings alone enumerate the exact seed fiber by a cross-rung lift
-  filter; infinite binary support is constant on every fiber; and the
-  four tape shells admit coordinate-only iff-components with no lift
-  index and no tight rung.  A provably-(LC) cofinal spine inside the
+  Tier-0 derivation package: on any cofinal admissible (LC) spine the
+  residue readings alone enumerate the exact seed fiber by a cross-rung
+  lift filter; infinite binary support is constant on every fiber; and
+  the four tape shells admit coordinate-only iff-components with no
+  lift index and no tight rung.  A provably-(LC) cofinal spine inside the
   lossy band discharges the spine hypothesis.  The S-dominance
   shortcut is refuted, so the maximal-size keeper stays the exact
   conditional.
 tags: []
 sources: []
-status: open
 created: 2026-07-31T00:00:00Z
-updated: 2026-10-07T20:22:23Z
+updated: 2026-10-19T20:42:38Z
 ---
 
 # theory/spine_potential/L693_bare_spine_fiber_enumeration/derivation
@@ -31,7 +30,9 @@ with its 3e6 firstness screen.
 
 ***
 
-**Status: open; tier 0.** Author-recorded material. One independent
+**Standing: see the claim card,
+[[theory/spine_potential/L693_bare_spine_fiber_enumeration/_index|L693]].**
+Author-recorded material. One independent
 fresh-context adversarial pass is on the record under `evidence/verify/`: the
 reconstruction theorems, the empty census and the composition with its spine
 construction survived on the mathematics, and Theorem 6's unqualified
@@ -42,7 +43,7 @@ an exact re-encoding of the tape shells through the windowed reading family,
 never a simplification of them. The twin transport and the constant-stride
 ghost are admitted exactly as a non-killing equivalence must admit them.
 
-This lead discharges the cross-rung-chaining horn of
+This package discharges the cross-rung-chaining horn of
 `keyhole_shell_rendering`'s geometry upgrade item (prove faithfulness on a
 lossy subsequence) and answers `keyhole_coordinate_intrinsics` §3's closing
 alternative: the route from a tight-subsequence rendering to the lossy
@@ -138,7 +139,7 @@ gives \(\delta\equiv0\pmod{M_J}\), and (LC) gives
 \(\lvert\delta\rvert<M_J\), so \(\delta=0\). (3) Nonincreasing positive
 integers drop finitely often; injections between equal-size finite sets are
 bijections. (4) The thread set is the fiber by (1)'s two directions; the
-translate-run structure and the size bound are the rigidity lead's Theorem 2,
+translate-run structure and the size bound are the rigidity package's Theorem 2,
 whose (LC) hypothesis is implied by the maximal form above. \(\square\)
 
 This is a streaming inverse-limit enumeration. It does **not** claim a
@@ -246,7 +247,7 @@ That the member quantifier can never be removed by a better spine is
 `keyhole_ladder_rigidity` Question 3(i) (the universal adjacent collision
 \(r(0)=r(1)=0\)): no admissible spine coordinate is injective on
 \(\mathbb Z_2\), and the minimum fiber size 2 is attained by tight spines
-(ibid. (ii), (iv)). This lead adds nothing to that proposition and cites it.
+(ibid. (ii), (iv)). This package adds nothing to that proposition and cites it.
 
 ## The bare-spine composition
 
@@ -418,7 +419,7 @@ witness inside the second, and
 \]
 
 is conditional **only** on the tier-0 rows (L601, L684–L689 statement
-fidelity) and the rigidity lead's Lemma 1 / Theorem 2 — no unverified spine
+fidelity) and the rigidity package's Lemma 1 / Theorem 2 — no unverified spine
 hypothesis remains in the statement.
 
 **Scope, stated loud.** \(L(6)\) is **not** the pinned Stern–Brocot
@@ -596,7 +597,7 @@ itself.**
 
 ## Relation to the north star
 
-This is the lossy-regime analog of the well-posedness the rigidity lead's
+This is the lossy-regime analog of the well-posedness the rigidity package's
 Question 3 settles for tight ladders: a `Collatz ⟺ keyhole` statement on a
 lossy spine is exactly (8) — the keyhole side quantifies over valid readings
 and their reading-computable fibers, at the price of a finite universal
@@ -608,7 +609,7 @@ L601/L684–L689 and, on the pinned spine, all-scale (LC).
 ## Classical-contact and dependencies
 
 The parity-vector bijection and the 2-adic conjugacy are classical
-(attributed on L601's card and the rigidity lead); Dirichlet's approximation
+(attributed on L601's card and the rigidity package); Dirichlet's approximation
 theorem and König's lemma are classical; no novelty is claimed for any of
 them, nor for interval pigeonhole. Corpus-local content: the reading-only
 lift filter and its exactness (Theorems 1–2), the empty census (Theorem 4),

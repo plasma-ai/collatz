@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T22:30:01Z
+updated: 2026-10-22T05:23:23Z
 ---
 
 # Hercher (2023): There are no Collatz m-cycles with m <= 91
@@ -28,6 +28,21 @@ the file is arXiv's PDF of v3 (`https://arxiv.org/pdf/2201.00406v3`). Held as
 [hercher_2023_no_mcycles_91.pdf](hercher_2023_no_mcycles_91.pdf).
 The arXiv record for v3 states the Creative Commons Attribution
 4.0 license (https://creativecommons.org/licenses/by/4.0/).
+
+The journal's two-page *Corrigendum to Article 23.3.5*, by the author, is linked
+from the [article
+page](https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.html) and
+served at `https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/corrigendum.pdf`;
+it prints no date. The copy read was
+`hercher_2023_no_mcycles_91_corrigendum.pdf` (124,287 bytes), fetched on
+2026-10-22. It prints no copyright or license notice, and the article page names
+none; the journal's [copyright
+statement](https://cs.uwaterloo.ca/journals/JIS/), read on 2026-10-22, says that
+authors retain the copyright of their papers and grant the journal "a perpetual,
+royalty-free license to publish this paper in any collection of Journal papers
+in any form", which names no open license. Only the arXiv edition, under its
+open license, is held; the corrigendum is not, since no license on record
+permits its redistribution, and the card cites it at the address above.
 
 ## Digest and reading status
 
@@ -70,7 +85,19 @@ published at this card's claims-checked standing by
 family exclusion]], for its actual-hit branch at m <= 91 only; the m >= 92
 branch there uses none of this source.
 
-Read status: claims checked — Theorem 21 read at proof level against both the arXiv v3 and the JIS version of record (its printed proof found broken at the window-minima step and repaired as Theorem 21' on L183, whose evidence re-runs the seven printed calibration rounds exactly), its inventory [H] Lemma 8, Lemma 20, Remark 7, Theorem 14, Theorem 16 and Lemma 22 each read at proof level there (Lemma 22 re-implemented in L183's evidence), and Definition 4, Corollary 19, Theorem 23, Corollary 24 Table 1, Corollary 29 and Remark 31 read against both texts on L4's proof page with the load-bearing constants cross-checked by two independent extractions; the computational corollaries (19, 24, 29) are consumed as printed statements with their computer proofs unverified (C++ programs for Corollaries 19 and 29, a Sagemath worksheet resting on Theorem 21, Corollary 19 and the cited m-independent bound for Corollary 24; the Corollary 29 program is recorded defective as a certifier), so the card stops short of proof verified. The converter's reading copy prints Simons-de Weger's bound on page 2 as m > 68 where the print reads m >= 68; the PDF governs the sentence. The printed m >= 68 is itself off by one under the paper's convention for the 2010 update, where m >= 76 means that m <= 75 is excluded: the published Simons-de Weger edition excludes m <= 68, as [[../wiki/problems/collatz/no_nontrivial_cycles/claims/2005_01_01_simons_de_weger|its claim page]] records.
+The journal's corrigendum finds an error in the derivation of the individual
+inequalities T(n_{m−m2+1+ℓ}) < 3/(2^v − 1)^δ in the proof of Theorem 21 (the
+bottom of the journal version's page 14), the step
+[[../wiki/theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]] (A) records
+as unjustified, and proves instead the aggregate bound
+T(n_{m−m2+1}) + Σ_{i=m−m2+2}^{m} T(n_i) < 3/(2^v − 1) + 3(m2 − 1)/(2^v − 1)^δ
+that the proof uses later, by maximizing a convex sum over the polytope that
+Lemmas 8 and 20 and the sum condition cut out for x_i = log_2(n_i + 1). The
+all-m row of Corollary 24's Table 1, the cycle floor the corpus consumes, comes
+in the print from the m-independent statement it cites, not from Theorem 21
+(proof of Corollary 24, page 16), so the corrigendum leaves it untouched.
+
+Read status: claims checked — Theorem 21 read at proof level against both the arXiv v3 and the JIS version of record (its printed proof found broken at the window-minima step and repaired as Theorem 21' on L183, whose evidence re-runs the seven printed calibration rounds exactly), its inventory [H] Lemma 8, Lemma 20, Remark 7, Theorem 14, Theorem 16 and Lemma 22 each read at proof level there (Lemma 22 re-implemented in L183's evidence), and Definition 4, Corollary 19, Theorem 23, Corollary 24 Table 1, Corollary 29 and Remark 31 read against both texts on L4's proof page with the load-bearing constants cross-checked by two independent extractions; the computational corollaries (19, 24, 29) are consumed as printed statements with their computer proofs unverified (C++ programs for Corollaries 19 and 29, a Sagemath worksheet resting on Theorem 21, Corollary 19 and the cited m-independent bound for Corollary 24; the Corollary 29 program is recorded defective as a certifier), so the card stops short of proof verified. The printed m >= 68 is itself off by one under the paper's convention for the 2010 update, where m >= 76 means that m <= 75 is excluded: the published Simons-de Weger edition excludes m <= 68, as [[../wiki/problems/collatz/no_nontrivial_cycles/claims/2005_01_01_simons_de_weger|its claim page]] records. The journal's corrigendum was read clause by clause on its two page images on 2026-10-22; its argument is not verified.
 
 The JIS version of record is not held. As L4's proof page records, it differs
 from v3 in load-bearing constants: its Definition 4 gives X_0 = 695 * 2^60

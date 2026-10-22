@@ -5,14 +5,17 @@ desc: |
   Manuscript version 1.0 claims that for every positive target a not divisible
   by 3 the ordinary-map predecessors of a have positive lower natural density,
   with constants depending on a and not effective, and a Lean development.
-  Statements checked; proof not verified here.
+  The frontier map calls its Corollary 1.2 dichotomy a criterion; the
+  bad-set and size-floor pages cite the dichotomy for the density of the bad
+  set. PDF read; statements and Appendix A checked against the print; proof
+  not verified here.
 tags: []
 sources:
 - Lech Mazur, Positive Lower Density of Collatz Predecessors, manuscript
   version 1.0, September 6, 2026, ProofAtlas, 8 pages.
 license: reserved
 created: 2026-10-13T12:01:07Z
-updated: 2026-10-13T12:28:40Z
+updated: 2026-10-19T07:38:05Z
 ---
 
 # Mazur (2026): positive lower density of Collatz predecessors
@@ -33,17 +36,23 @@ ordinary map. The constants depend on a and are not effective.
 
 ***
 
+## Source and access
+
 Lech Mazur, *Positive Lower Density of Collatz Predecessors*, manuscript
-version 1.0, September 6, 2026, 8 pages. The canonical inspected text is the
-[version 1.0 PDF](https://www.proofatlas.ai/papers/positive-lower-density-collatz-predecessors/paper-v1.pdf),
-read 2026-10-13; its first page prints "Date: September 6, 2026; version
-1.0". No notice is printed; the publisher's
-[formalization page](https://www.proofatlas.ai/formalizations/positive-lower-density-collatz-predecessors/)
-states that the paper has hosting permission from the rightsholder and no
-general open-content license (read 2026-10-13), so every other right is
-reserved; the Apache-2.0 term there covers the new Lean code and
-verification tools only, which this card does not hold. The paper is a
-companion to the same author's
+version 1.0, September 6, 2026, 8 pages, an unrefereed manuscript hosted by
+ProofAtlas. The file read is the publisher's version 1.0 PDF, the edition
+this card and its result pages cite, fetched from
+https://www.proofatlas.ai/papers/positive-lower-density-collatz-predecessors/paper-v1.pdf;
+its first page prints "Date: September 6, 2026; version 1.0", and no
+download stamp appears on its pages. The file prints no copyright or license
+notice. The publisher's
+[formalization page](https://www.proofatlas.ai/formalizations/positive-lower-density-collatz-predecessors/),
+which links that PDF, states "Hosting authorized by the rightsholder" and
+that the paper has "exact hosting permission, not a general open-content
+license" (read 2026-10-18), so every other right is reserved; the Apache-2.0
+term there covers the new Lean code and its build and verification tools
+only, which this card does not hold. The paper is a companion to the same
+author's
 [[mazur_2026_positive_density_log_time/_index|positive-density
 logarithmic-time paper]]: it reuses that paper's weighted inverse-path
 estimates before the seed is specialized to one reaching 1, and adds the
@@ -51,19 +60,101 @@ arguments that carry them to an arbitrary target. It is a different paper
 from the [[mazur_2026_natural_density_log_time/_index|natural-density
 almost-bounded paper]].
 
+No file of this source is held: no license on record permits its redistribution,
+and the card cites the edition it names above.
+
+## Digest and reading status
+
+File pages 1–8 carry printed pages 1–8; every page number on this card and
+its result pages is both.
+
+**Appendix A (pages 6–8).** The appendix derives Proposition 3.1 from the
+preceding paper, citing its version 2.0, and stops before any count of
+distinct sources. A.1 takes the reference weights ρ_k = (2/3)3^k μ_k, where
+μ_k is the law of the residue recursion Y_0 = 0,
+Y_{k+1} = 2^{−E_{k+1}}(3Y_k + 1) mod 3^{k+1} with independent geometric E_i,
+and reads (3.4) off them and off that paper's mixing bound (2.3) at
+exponent 2 after enlarging the coefficient to a positive integer C_*, which
+is at least (2/3)C_2 by the form (2.3) takes in version 2.1 of that paper.
+A.2 fixes that paper's enlarged allowances (b = 2^80, seeds at least
+B_0 = 16^b, b_{n+1} = b_n + ⌊b_n/100⌋, overshoot caps K_n = 16 + ⌊n/100⌋,
+residue levels k_n = ⌊b_n/4⌋), chooses a unit residue y whose pulled-back
+weight is at least 255/256 by its (8.7), and charges the later losses 1/16,
+1/8 and 1/8, so that the residue-weighted sum is at least
+255/256 − 1/16 − 1/8 − 1/8 = 175/256 > 2/3 at every late stage (A.1), as
+in its (8.8) but before the seed is required to reach 1. A.3 trims each final
+word's overshoot to 0 or 1 by lowering its last inverse valuation by 2j,
+which sends a trimmed source x back to Ψ_j(x) with weight 4^{−j} times the
+trimmed weight, j <= J = ⌊K_n/2⌋; the endpoint bounds of its Lemma 6.1 and
+(5.1) put the trimmed sources in [X, 32X), and this gives (3.6). A.4 takes
+H(R, m) from its Lemma 6.2, so that every real X > H is admissible at some
+late stage, and gets 3^k <= X from X > 16^{b_n}/(4·3^{b_n}) >= 3^{b_n}
+>= 3^{k_n}.
+
+Each estimate the appendix cites was found in version 2.1 of the preceding
+paper, the edition its card reads, with the content the appendix gives it:
+(2.2)–(2.3), the barrier (3.1), the central restriction of Section 3, the
+final-word restriction (5.2), Proposition 3.1 there (stated uniformly in the
+odd starting integer), the trimming and the bound X > 16^b/(4·3^b) in the
+proof of its Proposition 5.3, its Lemma 6.1 and (5.1), its Lemma 6.2, the
+allowances of its Sections 8.2–8.3, and (8.7), (8.8) and the three loss
+bounds of its Section 8.3. The arithmetic of (A.1) and of the scale bound
+was checked. Version 2.0 was not read, so the appendix's numbering was
+compared with version 2.1 only. Not checked: that the proofs behind the
+cited estimates nowhere use convergence of the seed, which the appendix says
+they do not. Version 2.1 states its construction for any odd seed at least
+16^{b_0} (Section 3) and calls the Section 8.3 majorants root-independent,
+but the proofs were not re-read for that point.
+
+Prospective consumers:
+[[../wiki/research/frontiers|the frontier map, which records the Corollary
+1.2 dichotomy as a criterion and no progress on either horn]];
+[[../wiki/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83,
+whose record status compares the corollary's linear count with its refereed
+x^0.84 import and keeps the import]], and
+[[../wiki/research/g2_divergence/b1/asymptotic_size_floor_l83/doors/_index|L83's
+doors index]];
+[[../wiki/research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|L9's
+density-zero door]] and
+[[../wiki/research/g2_divergence/b1/power_law_size_floor_l81/doors/density_clash/_index|L81's
+density-clash door]], for which the corollary makes a zero-density statement
+about the bad set as strong as the conjecture;
+[[../wiki/research/g2_divergence/b1/root_uniform_predecessor_pressure_l40/doors/literature_transfer/_index|L40's
+literature-transfer door]], for which Theorem 1.1's ineffective threshold is
+as fatal as the refereed import's;
+[[../wiki/research/g2_divergence/c1/odd_children_rotation_l14/leads/wirsching_predecessor_density/_index|L14's
+Wirsching predecessor-density lead]], which records that the theorem leaves
+Wirsching's uniform c/a bound open;
+[[../wiki/research/models_computation/survival_spectral_gap_l492/leads/tao_diagonal_decay_shadow/_index|L492's
+Tao diagonal-decay lead]] and
+[[../wiki/theory/g2_divergence/_index|the divergence theory index]], which
+set the theorem's ineffective linear count beside the certified exponents
+they seek;
+[[../wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]],
+which notes that the theorem reuses its construction without the clock; and
+[[../wiki/problems/collatz/collatz_conjecture/claims/2026_09_06_mazur|the
+claim page on the Collatz conjecture]],
+[[../wiki/problems/collatz/collatz_conjecture/_index|the Collatz conjecture
+problem]], [[../wiki/problems/collatz/no_divergent_orbit/_index|the
+no-divergent-orbit problem]] and
+[[../wiki/problems/collatz/no_nontrivial_cycles/_index|the
+no-nontrivial-cycles problem]], which record the result as an unrefereed
+partial claim. Each page's account of Theorem 1.1 and Corollary 1.2 agrees
+with the print; no claim card depends on either.
+
 **Read status: claims checked.** The extracted statements of Theorem 1.1 and
 Corollary 1.2, the map comparison (1.3), the statement of Proposition 3.1
 (the input inherited from the preceding paper), Lemmas 2.1–2.3 and 4.1–4.2,
 Remark 4.3 and the counting and density conventions were read against the
-primary text (pages 1–6). The proof discussion below is a digest of the
-author's argument, not an independent proof verification; Appendix A, which
-derives Proposition 3.1 from the preceding paper, was not checked. The
+PDF (pages 1–6), and the result and proof digest below was compared
+with the same pages. Appendix A (pages 6–8) was read clause by clause and
+its citations compared with the preceding paper as recorded above. The proof
+discussion below is a digest of the author's argument, not an independent
+proof verification, and the derivation in Appendix A is not verified as a
+proof. The
 [[mazur_2026_positive_lower_density_predecessors/formalization|formalization
 record]] describes the public Lean statements and the publisher's reported
 checks; the corpus has not built them.
-
-No file of this source is held: no license on record permits its
-redistribution, and the card cites the edition it names above.
 
 ## Result and limits
 

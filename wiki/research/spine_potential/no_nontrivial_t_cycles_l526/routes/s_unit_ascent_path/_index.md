@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T16:45:00Z
-updated: 2026-10-07T20:32:54Z
+updated: 2026-10-20T01:20:58Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path
@@ -25,6 +25,13 @@ whose gcd with Delta_t = t^A + (1+t)^K has degree >= A/2 (k = 3, 4;
 exhaustive at k = 3, pinned witness at k = 4), against exhaustive
 off-family controls where the ratio stays small. The char-2
 Frobenius is the mechanism.
+
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/parse_collapse/_index|parse_collapse/]]: Literal two-standard-block parse identity, its conditional exclusion cap,
+and exact limits of its proposed global use. The block count and cell
+factor are unbounded even in a narrow corridor; every such parse stays
+at m=A-K. Includes a shell-containment counterexample, the function-field
+comparison, and the fixed-K Levin specialization with an effective K=2
+base case. Author-recorded.
 
 ***
 
@@ -167,9 +174,16 @@ Bohm-Sontacchi divisibility toward a global moving-target gcd bound.
    remaining cycle-shaped rho(w) as a controlled moving-target S-unit
    sum with complexity parameters acceptable to a gcd theorem — the
    step that turns the low-area mechanism into base cases of a genuine
-   global induction. First step: the exact quantifier-gap memo between
-   the needed growing-rank family and the strongest applicable
-   moving-target theorem, then the bounded-K moving-A subcase.
+   global induction. The
+   [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/parse_collapse/_index|literal two-block reconstruction]]
+   supplies a valid conditional identity and cap, but its literal term count
+   and cell factor are unbounded and its language omits every word with a
+   letter above 2. It therefore does not supply this global link. The
+   associated source comparison gives the fixed-K Levin specialization and
+   an elementary effective K = 2 bound off A = 2b. The live replacement
+   interface is control of the exceptional loci or complexity of the general
+   1-run collapse; a K = 3 small-group test probes the arithmetic input
+   before any claim at unbounded rank.
 8. **Gap — effective moving-target gcd upper bound (owner: the
    bcz_gcd_upper_bound door).** What must exist: an effective estimate,
    off the classified trivial-necklace powers,
@@ -226,6 +240,20 @@ arbitrary cycle words have unbounded rank. L576's evidence records the
 concrete falsifier of the shortcut (the moving quotient and the generic
 five-monomial count), so link 7 is mandatory — without it this is a
 bare arrow-chain, not an end-to-end map.
+
+The literal standard-block proposal has a precise boundary: its telescoping
+identity survives exact checks, while global coverage and a uniform bound on
+its own positive block sum fail. The
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/parse_collapse/scope_and_uniformity|quantified obstruction]]
+exhibits omitted words at every fixed m and distinguishes the top m-band
+from the smaller metric shells. For m >= 2 the displayed omitted family
+is a one-defect circuit word, so the
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/integral_cycle_bound|integral circuit argument]]
+already excludes its integer realizations at its stated source-qualified
+standing. The parser obstruction concerns the unrestricted word domain;
+it does not demonstrate failure on the surviving integral target.
+Additive carry merging and reductions using integer solutionhood remain
+open, as does the unbounded-run link.
 
 ## Conditional hypotheses (the Vojta/moving-gcd overlay)
 
@@ -289,3 +317,11 @@ required +1/archimedean consumption. Upgrade path: transcribe the
 door's Padé-staircase rung through the fixture — a staircase argument
 that survives the transcription is ring-generic and dead on arrival; one
 that breaks exactly at the Frobenius names its char-0 consumption.
+
+The
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/parse_collapse/function_field|literal parse comparison]]
+applies this fence to the conditional link-7 cap. Its formal identity
+transports, with Wronskian factor 1+t retained, but the two primitive
+witnesses have no such parse and the integer corridor does not imply its
+degree-norm analogue. Thus the restricted cap survives this test without
+supplying the global gcd bound that the witnesses refute.

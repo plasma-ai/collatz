@@ -60,13 +60,14 @@ entry-level disposition lives on the entry card.
 
 Scope
 -----
-``--quick`` (default) exhausts the alphabet {1,2} at total pair/triple
-length <= 9; ``--full`` at total length <= 12 (81,924 ordered pairs and
-376,824 ordered triples).  Both modes use all ten ladder rungs, all four
-cycle-word calibrations, and the full structural check battery.  Standard
-library only, deterministic, exact integers/fractions; runtime is under ten
-seconds in either mode.  Writes ``output/results.json`` (the committed copy
-is the quick run's) and exits nonzero on any mismatch.
+The default exhausts the alphabet {1,2} at total pair/triple length
+<= 12 (81,924 ordered pairs and 376,824 ordered triples); ``--quick`` at
+total length <= 9, reduced coverage; ``--full`` is accepted and runs the
+default.  Both modes use all ten ladder rungs, all four cycle-word
+calibrations, and the full structural check battery.  Standard library
+only, deterministic, exact integers/fractions; runtime is under ten
+seconds in either mode.  Writes ``output/results.json`` and exits nonzero
+on any mismatch.
 """
 
 from __future__ import annotations
@@ -79,6 +80,16 @@ from dataclasses import dataclass
 from fractions import Fraction
 from pathlib import Path
 from typing import Iterable
+
+
+def require(condition, message):
+    """Raise ValueError unless ``condition`` holds.
+
+    Unlike assert, this survives ``python -O``.
+    """
+    if not condition:
+        raise ValueError(message)
+
 
 CF = (1, 1, 1, 2, 2, 3, 1, 5, 2, 23)
 EXPECTED_CONVERGENTS = (
@@ -128,7 +139,7 @@ def primitive(word: tuple[int, ...]) -> int:
     if not word:
         return 0
     value = sign(determinant(word))
-    assert value != 0  # unique factorization: 2^E != 3^n for n,E > 0
+    require(value != 0, 'primitive: value != 0 fails')
     return value
 
 
@@ -174,7 +185,10 @@ def standard_words(
 
 
 def signed_power_of_two(exponent: int, coefficient: int) -> str:
-    assert coefficient in (-1, 1)
+    require(
+        coefficient in (-1, 1),
+        'signed_power_of_two: coefficient in (-1, 1) fails',
+    )
     return ("-" if coefficient < 0 else "+") + f"2^{exponent}"
 
 
@@ -222,7 +236,7 @@ CYCLES = (
 
 
 def valuation_two(value: int) -> int:
-    assert value != 0
+    require(value != 0, 'valuation_two: value != 0 fails')
     value = abs(value)
     exponent = 0
     while value % 2 == 0:
@@ -235,8 +249,14 @@ def follow_cycle(seed: int, word: tuple[int, ...], epsilon: int) -> int:
     x = seed
     for exponent in word:
         numerator = 3 * x + epsilon
-        assert valuation_two(numerator) == exponent
-        assert numerator % (1 << exponent) == 0
+        require(
+            valuation_two(numerator) == exponent,
+            'follow_cycle: valuation_two(numerator) == exponent fails',
+        )
+        require(
+            numerator % (1 << exponent) == 0,
+            'follow_cycle: numerator % (1 << exponent) == 0 fails',
+        )
         x = numerator // (1 << exponent)
     return x
 
@@ -265,8 +285,17 @@ def exhaustive_checks(max_total_length: int) -> dict[str, object]:
                     delta_d = coboundary_of_primitive(u, v)
                     if c != delta_d:
                         identity_mismatches += 1
-                    assert c == delta_d, (u, v, c, delta_d)
-                    assert c in (-1, 1)
+                    require(
+                        c == delta_d,
+                        (
+                            'exhaustive_checks: c == delta_d fails',
+                            (u, v, c, delta_d),
+                        ),
+                    )
+                    require(
+                        c in (-1, 1),
+                        'exhaustive_checks: c in (-1, 1) fails',
+                    )
                     defect_values.add(c)
                     primitive_values.add(primitive(u + v))
                     pair_count += 1
@@ -274,10 +303,24 @@ def exhaustive_checks(max_total_length: int) -> dict[str, object]:
     empty: tuple[int, ...] = ()
     for length in range(1, max_total_length):
         for word in by_length[length]:
-            assert prescribed_defect(empty, word) == 0
-            assert prescribed_defect(word, empty) == 0
-            assert coboundary_of_primitive(empty, word) == 0
-            assert coboundary_of_primitive(word, empty) == 0
+            require(
+                prescribed_defect(empty, word) == 0,
+                'exhaustive_checks: prescribed_defect(empty, word) == 0 fails',
+            )
+            require(
+                prescribed_defect(word, empty) == 0,
+                'exhaustive_checks: prescribed_defect(word, empty) == 0 fails',
+            )
+            require(
+                coboundary_of_primitive(empty, word) == 0,
+                'exhaustive_checks: coboundary_of_primitive(empty, word) == '
+                '0 fails',
+            )
+            require(
+                coboundary_of_primitive(word, empty) == 0,
+                'exhaustive_checks: coboundary_of_primitive(word, empty) == '
+                '0 fails',
+            )
             normalized_identity_boundary_checks += 4
 
     for length_u in range(1, max_total_length):
@@ -296,7 +339,13 @@ def exhaustive_checks(max_total_length: int) -> dict[str, object]:
                                 + prescribed_defect(u, v + w)
                                 - prescribed_defect(u, v)
                             )
-                            assert residual == 0, (u, v, w, residual)
+                            require(
+                                residual == 0,
+                                (
+                                    'exhaustive_checks: residual == 0 fails',
+                                    (u, v, w, residual),
+                                ),
+                            )
                             cocycle_count += 1
 
     # Direct periodic check for the primitive's homogenization.  The proof
@@ -306,7 +355,11 @@ def exhaustive_checks(max_total_length: int) -> dict[str, object]:
     for length in range(1, min(7, max_total_length)):
         for word in by_length[length]:
             for power in range(1, 13):
-                assert primitive(word * power) == primitive(word)
+                require(
+                    primitive(word * power) == primitive(word),
+                    'exhaustive_checks: primitive(word * power) == '
+                    'primitive(word) fails',
+                )
                 periodic_power_checks += 1
 
     return {
@@ -344,7 +397,11 @@ def homogenization_witness_scan(
     homogenizations: dict[tuple[int, ...], Fraction] = {}
     for word in words_up_to(ALPHABET, max_word_length):
         for power in range(1, 13):
-            assert primitive(word * power) == primitive(word)
+            require(
+                primitive(word * power) == primitive(word),
+                'homogenization_witness_scan: primitive(word * power) == '
+                'primitive(word) fails',
+            )
         homogenizations[word] = Fraction(0)
 
     witness: tuple[tuple[int, ...], tuple[int, ...], Fraction] | None = None
@@ -380,10 +437,17 @@ def homogenization_witness_scan(
 def ladder_checks() -> list[dict[str, object]]:
     p, q = convergents(CF)
     words = standard_words(CF)
-    assert tuple(zip(p, q)) == EXPECTED_CONVERGENTS
-    assert all(
-        (sum(word), len(word)) == EXPECTED_CONVERGENTS[j]
-        for j, word in enumerate(words)
+    require(
+        tuple(zip(p, q)) == EXPECTED_CONVERGENTS,
+        'ladder_checks: tuple(zip(p, q)) == EXPECTED_CONVERGENTS fails',
+    )
+    require(
+        all(
+            (sum(word), len(word)) == EXPECTED_CONVERGENTS[j]
+            for j, word in enumerate(words)
+        ),
+        'ladder_checks: all((sum(word), len(word)) == '
+        'EXPECTED_CONVERGENTS[j] for j, word in enumerate(words)) fails',
     )
 
     rhos = [rho(word) for word in words]
@@ -399,19 +463,36 @@ def ladder_checks() -> list[dict[str, object]]:
         )
         exponent = p[j] + p[j - 1] - 2
         expected_wronskian = (-1) ** j * (1 << exponent)
-        assert actual_wronskian == expected_wronskian
-        assert actual_wronskian == wronskian_cochain(previous, current)
+        require(
+            actual_wronskian == expected_wronskian,
+            'ladder_checks: actual_wronskian == expected_wronskian fails',
+        )
+        require(
+            actual_wronskian == wronskian_cochain(previous, current),
+            'ladder_checks: actual_wronskian == wronskian_cochain(previous, '
+            'current) fails',
+        )
         normalized_wronskian = Fraction(
             actual_wronskian, 1 << (p[j] + p[j - 1])
         )
-        assert normalized_wronskian == Fraction((-1) ** j, 4)
+        require(
+            normalized_wronskian == Fraction((-1) ** j, 4),
+            'ladder_checks: normalized_wronskian == Fraction((-1) ** j, 4) '
+            'fails',
+        )
 
         defect = prescribed_defect(previous, current)
         delta_d = coboundary_of_primitive(previous, current)
         concat_sign = primitive(previous + current)
-        assert defect == delta_d
-        assert concat_sign == primitive(previous)
-        assert defect == -sign(actual_wronskian)
+        require(defect == delta_d, 'ladder_checks: defect == delta_d fails')
+        require(
+            concat_sign == primitive(previous),
+            'ladder_checks: concat_sign == primitive(previous) fails',
+        )
+        require(
+            defect == -sign(actual_wronskian),
+            'ladder_checks: defect == -sign(actual_wronskian) fails',
+        )
 
         rows.append(
             {
@@ -461,8 +542,14 @@ def named_correction_checks() -> dict[str, object]:
     sign_residual = (
         sign_terms[0] - sign_terms[1] + sign_terms[2] - sign_terms[3]
     )
-    assert sign_terms == (-1, -1, -1, 0)
-    assert sign_residual == -1
+    require(
+        sign_terms == (-1, -1, -1, 0),
+        'named_correction_checks: sign_terms == (-1, -1, -1, 0) fails',
+    )
+    require(
+        sign_residual == -1,
+        'named_correction_checks: sign_residual == -1 fails',
+    )
 
     raw_terms = (
         wronskian_cochain(v, w),
@@ -471,24 +558,44 @@ def named_correction_checks() -> dict[str, object]:
         wronskian_cochain(u, v),
     )
     raw_residual = raw_terms[0] - raw_terms[1] + raw_terms[2] - raw_terms[3]
-    assert raw_terms == (-2, -10, -4, 0)
-    assert raw_residual == 4
+    require(
+        raw_terms == (-2, -10, -4, 0),
+        'named_correction_checks: raw_terms == (-2, -10, -4, 0) fails',
+    )
+    require(
+        raw_residual == 4,
+        'named_correction_checks: raw_residual == 4 fails',
+    )
 
     # In the natural affine normalization, D is the scalar coboundary
     # 1-lambda.  rho is not: letters 1 and 2 force incompatible
     # cobounding constants -1 and +1.
     lambda_one = Fraction(3, 2)
     lambda_two = Fraction(3, 4)
-    assert normalized_determinant(one) == 1 - lambda_one
-    assert normalized_determinant(two) == 1 - lambda_two
+    require(
+        normalized_determinant(one) == 1 - lambda_one,
+        'named_correction_checks: normalized_determinant(one) == 1 - '
+        'lambda_one fails',
+    )
+    require(
+        normalized_determinant(two) == 1 - lambda_two,
+        'named_correction_checks: normalized_determinant(two) == 1 - '
+        'lambda_two fails',
+    )
     rho_coboundary_constant_one = (
         normalized_rho(one) / normalized_determinant(one)
     )
     rho_coboundary_constant_two = (
         normalized_rho(two) / normalized_determinant(two)
     )
-    assert rho_coboundary_constant_one == -1
-    assert rho_coboundary_constant_two == 1
+    require(
+        rho_coboundary_constant_one == -1,
+        'named_correction_checks: rho_coboundary_constant_one == -1 fails',
+    )
+    require(
+        rho_coboundary_constant_two == 1,
+        'named_correction_checks: rho_coboundary_constant_two == 1 fails',
+    )
 
     # phi=log_2(rho/2^E) has unbounded defect.  Exponentiating its
     # defect on u=(1)^n, v=(2)^(2n) gives the exact positive ratio below.
@@ -503,7 +610,7 @@ def named_correction_checks() -> dict[str, object]:
             * normalized_rho(contracting)
             / normalized_rho(expanding + contracting)
         )
-        assert ratio > 0
+        require(ratio > 0, 'named_correction_checks: ratio > 0 fails')
         log_defect_ratio_rows.append(
             {
                 "n": n,
@@ -512,7 +619,11 @@ def named_correction_checks() -> dict[str, object]:
                 "ratio_gt_2_to_36": ratio > (1 << 36),
             }
         )
-    assert log_defect_ratio_rows[-1]["ratio_gt_2_to_36"]
+    require(
+        log_defect_ratio_rows[-1]["ratio_gt_2_to_36"],
+        'named_correction_checks: '
+        'log_defect_ratio_rows[-1]["ratio_gt_2_to_36"] fails',
+    )
 
     # The fixed-point ratio rho/D is exactly power-invariant.  Its log
     # therefore either has unbounded defect or is bounded; the derivation
@@ -522,9 +633,11 @@ def named_correction_checks() -> dict[str, object]:
         fixed_point = Fraction(rho(word), determinant(word))
         for power in range(1, 13):
             powered = word * power
-            assert (
+            require(
                 Fraction(rho(powered), determinant(powered))
-                == fixed_point
+                    == fixed_point,
+                'named_correction_checks: Fraction(rho(powered), '
+                'determinant(powered)) == fixed_point fails',
             )
             fixed_point_power_checks += 1
 
@@ -577,21 +690,41 @@ def twin_cycle_checks() -> list[dict[str, object]]:
         word = calibration.word
         rr = rho(word)
         dd = determinant(word)
-        assert rr > 0 and dd != 0
-        assert rr % dd == 0
-        assert rr // dd == calibration.plus_seed
-        assert -rr // dd == calibration.minus_seed
-        assert follow_cycle(
-            calibration.plus_seed, word, epsilon=1
-        ) == calibration.plus_seed
-        assert follow_cycle(
-            calibration.minus_seed, word, epsilon=-1
-        ) == calibration.minus_seed
+        require(
+            rr > 0 and dd != 0,
+            'twin_cycle_checks: rr > 0 and dd != 0 fails',
+        )
+        require(rr % dd == 0, 'twin_cycle_checks: rr % dd == 0 fails')
+        require(
+            rr // dd == calibration.plus_seed,
+            'twin_cycle_checks: rr // dd == calibration.plus_seed fails',
+        )
+        require(
+            -rr // dd == calibration.minus_seed,
+            'twin_cycle_checks: -rr // dd == calibration.minus_seed fails',
+        )
+        require(
+            follow_cycle(
+                calibration.plus_seed, word, epsilon=1
+            ) == calibration.plus_seed,
+            'twin_cycle_checks: follow_cycle(calibration.plus_seed, word, '
+            'epsilon=1) == calibration.plus_seed fails',
+        )
+        require(
+            follow_cycle(
+                calibration.minus_seed, word, epsilon=-1
+            ) == calibration.minus_seed,
+            'twin_cycle_checks: follow_cycle(calibration.minus_seed, word, '
+            'epsilon=-1) == calibration.minus_seed fails',
+        )
 
         plus_primitive = primitive(word)
         # The twin changes rho to -rho and leaves D fixed.
         minus_primitive = primitive(word)
-        assert plus_primitive == minus_primitive
+        require(
+            plus_primitive == minus_primitive,
+            'twin_cycle_checks: plus_primitive == minus_primitive fails',
+        )
         rows.append(
             {
                 "name": calibration.name,
@@ -641,7 +774,10 @@ def structure_group_checks() -> dict[str, object]:
                 collisions += 1
             else:
                 seen[key] = word
-        assert collisions == 0
+        require(
+            collisions == 0,
+            'structure_group_checks: collisions == 0 fails',
+        )
         injectivity_rows.append(
             {
                 "alphabet": list(alphabet),
@@ -656,23 +792,42 @@ def structure_group_checks() -> dict[str, object]:
     law_checks = 0
     for u in words_up_to((1, 2, 3), 3):
         for v in words_up_to((1, 2, 3), 3):
-            assert matrix(u + v) == matrix_multiply(matrix(v), matrix(u))
+            require(
+                matrix(u + v) == matrix_multiply(matrix(v), matrix(u)),
+                'structure_group_checks: matrix(u + v) == '
+                'matrix_multiply(matrix(v), matrix(u)) fails',
+            )
             law_checks += 1
     for word in words_up_to((1, 2, 3), 4):
         m = matrix(word)
-        assert m[2] == 0 and m[0] > 0 and m[3] > 0
+        require(
+            m[2] == 0 and m[0] > 0 and m[3] > 0,
+            'structure_group_checks: m[2] == 0 and m[0] > 0 and m[3] > 0 '
+            'fails',
+        )
 
     # The slope character: lambda multiplicative, lambda = 2^(-alpha)
     # exactly (i.e. lambda * 2^E = 3^|w|), and sgn D = sgn(1 - lambda).
     character_checks = 0
     for u in words_up_to((1, 2, 3), 3):
         lam_u = Fraction(3 ** len(u), 1 << sum(u))
-        assert lam_u * (1 << sum(u)) == 3 ** len(u)
-        assert sign(determinant(u)) == sign(1 - lam_u)
+        require(
+            lam_u * (1 << sum(u)) == 3 ** len(u),
+            'structure_group_checks: lam_u * (1 << sum(u)) == 3 ** len(u) '
+            'fails',
+        )
+        require(
+            sign(determinant(u)) == sign(1 - lam_u),
+            'structure_group_checks: sign(determinant(u)) == sign(1 - lam_u) '
+            'fails',
+        )
         for v in words_up_to((1, 2, 3), 3):
             lam_v = Fraction(3 ** len(v), 1 << sum(v))
             lam_uv = Fraction(3 ** len(u + v), 1 << sum(u + v))
-            assert lam_uv == lam_u * lam_v
+            require(
+                lam_uv == lam_u * lam_v,
+                'structure_group_checks: lam_uv == lam_u * lam_v fails',
+            )
             character_checks += 1
 
     # Twin-oddness is cheap: rho > 0 on every word, so s = sgn rho is +1
@@ -683,23 +838,33 @@ def structure_group_checks() -> dict[str, object]:
     sgn_rho_defects: set[int] = set()
     sgn_rho_pairs = 0
     for word in words_up_to((1, 2, 3, 4), 4):
-        assert rho(word) > 0
+        require(rho(word) > 0, 'structure_group_checks: rho(word) > 0 fails')
     for u in words_up_to((1, 2), 5):
         s_u = sign(rho(u))
         twin_s_u = sign(-rho(u))
-        assert s_u == 1 and twin_s_u == -1
+        require(
+            s_u == 1 and twin_s_u == -1,
+            'structure_group_checks: s_u == 1 and twin_s_u == -1 fails',
+        )
         for v in words_up_to((1, 2), 5):
             s_v = sign(rho(v))
             s_uv = sign(rho(u + v))
             defect = s_u + s_v - s_uv
             cobounding_constant = 1
-            assert defect == (
-                cobounding_constant + cobounding_constant
-                - cobounding_constant
+            require(
+                defect == (
+                    cobounding_constant + cobounding_constant
+                    - cobounding_constant
+                ),
+                'structure_group_checks: defect == (cobounding_constant + '
+                'cobounding_constant - cobounding_constant) fails',
             )
             sgn_rho_defects.add(defect)
             sgn_rho_pairs += 1
-    assert sgn_rho_defects == {1}
+    require(
+        sgn_rho_defects == {1},
+        'structure_group_checks: sgn_rho_defects == {1} fails',
+    )
 
     # The honest twin-odd package instrument, the fixed point rho/D, has a
     # defect already exceeding 90 at total length <= 10 and grows without
@@ -715,15 +880,22 @@ def structure_group_checks() -> dict[str, object]:
             gap = abs(fixed_uv - fixed_u - fixed_v)
             if gap > worst:
                 worst, worst_pair = gap, (u, v)
-    assert worst > 90
-    assert worst_pair is not None
+    require(worst > 90, 'structure_group_checks: worst > 90 fails')
+    require(
+        worst_pair is not None,
+        'structure_group_checks: worst_pair is not None fails',
+    )
 
     std = standard_words(CF)
     ratios = [
         abs(Fraction(rho(word), determinant(word))) for word in std[:8]
     ]
-    assert all(
-        ratios[i] < ratios[i + 1] for i in range(1, len(ratios) - 1)
+    require(
+        all(
+            ratios[i] < ratios[i + 1] for i in range(1, len(ratios) - 1)
+        ),
+        'structure_group_checks: all(ratios[i] < ratios[i + 1] for i in '
+        'range(1, len(ratios) - 1)) fails',
     )
 
     return {
@@ -783,29 +955,54 @@ def counting_class_checks() -> dict[str, object]:
         for v in words_up_to((1, 2), 6):
             defect = occurrences(u + v) - occurrences(u) - occurrences(v)
             junction = 1 if (u[-1] == 1 and v[0] == 2) else 0
-            assert defect == junction, (u, v, defect, junction)
+            require(
+                defect == junction,
+                (
+                    'counting_class_checks: defect == junction fails',
+                    (u, v, defect, junction),
+                ),
+            )
             defect_values.add(defect)
             pairs_checked += 1
-    assert defect_values == {0, 1}
+    require(
+        defect_values == {0, 1},
+        'counting_class_checks: defect_values == {0, 1} fails',
+    )
 
     # Exact homogenization on the three calibration words: phi((1)^m) and
     # phi((2)^m) vanish; phi((1,2)^m) = m exactly (every junction is
     # (2, 1)), so the first differences are constant and the exact limit
     # is 1.  Nonadditive: 1 != 0 + 0.
     for power in range(1, 13):
-        assert occurrences((1,) * power) == 0
-        assert occurrences((2,) * power) == 0
-        assert occurrences((1, 2) * power) == power
+        require(
+            occurrences((1,) * power) == 0,
+            'counting_class_checks: occurrences((1,) * power) == 0 fails',
+        )
+        require(
+            occurrences((2,) * power) == 0,
+            'counting_class_checks: occurrences((2,) * power) == 0 fails',
+        )
+        require(
+            occurrences((1, 2) * power) == power,
+            'counting_class_checks: occurrences((1, 2) * power) == power '
+            'fails',
+        )
     differences = {
         occurrences((1, 2) * (m + 1)) - occurrences((1, 2) * m)
         for m in range(1, 12)
     }
-    assert differences == {1}
+    require(
+        differences == {1},
+        'counting_class_checks: differences == {1} fails',
+    )
     homogenized = {"(1)": 0, "(2)": 0, "(1,2)": 1}
     additivity_gap = (
         homogenized["(1,2)"] - homogenized["(1)"] - homogenized["(2)"]
     )
-    assert additivity_gap == 1
+    require(
+        additivity_gap == 1,
+        'counting_class_checks: additivity_gap == 1 fails',
+    )
 
     return {
         "instrument": "phi(w) = #occurrences of the factor (1,2)",
@@ -838,14 +1035,20 @@ def kesten_goldie_checks() -> dict[str, object]:
     expected_a = sum(a for a, _ in branches) / 2
     expected_abs_b = sum(abs(b) for _, b in branches) / 2
     expected_a_at_kappa_one = sum(a for a, _ in branches) / 2
-    assert expected_a == 1
-    assert expected_abs_b == Fraction(1, 4)
-    assert expected_a_at_kappa_one == 1
+    require(expected_a == 1, 'kesten_goldie_checks: expected_a == 1 fails')
+    require(
+        expected_abs_b == Fraction(1, 4),
+        'kesten_goldie_checks: expected_abs_b == Fraction(1, 4) fails',
+    )
+    require(
+        expected_a_at_kappa_one == 1,
+        'kesten_goldie_checks: expected_a_at_kappa_one == 1 fails',
+    )
 
     # E log A = (1/2) log(3/4) < 0, certified by 3 < 4.
-    assert 3 < 4
+    require(3 < 4, 'kesten_goldie_checks: 3 < 4 fails')
     # E[A log A] = (1/4) log(27/16) > 0, certified by 27 > 16.
-    assert 27 > 16
+    require(27 > 16, 'kesten_goldie_checks: 27 > 16 fails')
 
     # Prime exponent vectors of 1/2 and 3/2 in the (2,3) basis.
     # A centered arithmetic support would put both logarithms in h Z,
@@ -856,13 +1059,19 @@ def kesten_goldie_checks() -> dict[str, object]:
         exponent_vector_half[0] * exponent_vector_three_halves[1]
         - exponent_vector_half[1] * exponent_vector_three_halves[0]
     )
-    assert abs(independence_determinant) == 1
+    require(
+        abs(independence_determinant) == 1,
+        'kesten_goldie_checks: abs(independence_determinant) == 1 fails',
+    )
 
     # Fixed points of x -> Ax+B on the two branches are 0 and -1.
     fixed_points = []
     for a, b in branches:
         fixed_points.append(b / (1 - a))
-    assert fixed_points == [0, -1]
+    require(
+        fixed_points == [0, -1],
+        'kesten_goldie_checks: fixed_points == [0, -1] fails',
+    )
 
     return {
         "branch_pairs_A_B": [
@@ -929,20 +1138,20 @@ def parse_args() -> argparse.Namespace:
     group.add_argument(
         "--quick",
         action="store_true",
-        help="total pair/triple word length at most 9 (default)",
+        help="total pair/triple word length at most 9 (reduced coverage)",
     )
     group.add_argument(
         "--full",
         action="store_true",
-        help="total pair/triple word length at most 12",
+        help="the default full run (accepted for recorded commands)",
     )
     return parser.parse_args()
 
 
 def main() -> None:
     args = parse_args()
-    mode = "full" if args.full else "quick"
-    max_total_length = 12 if args.full else 9
+    mode = "quick" if args.quick else "full"
+    max_total_length = 9 if args.quick else 12
 
     exhaustive = exhaustive_checks(max_total_length)
     witness_scan = homogenization_witness_scan(max_word_length=8)
@@ -953,11 +1162,19 @@ def main() -> None:
     kesten_goldie = kesten_goldie_checks()
     named_corrections = named_correction_checks()
 
-    assert all(
-        row["relation"] == "defect = -sign(wronskian)"
-        for row in ladder
+    require(
+        all(
+            row["relation"] == "defect = -sign(wronskian)"
+            for row in ladder
+        ),
+        'main: all(row["relation"] == "defect = -sign(wronskian)" for row in '
+        'ladder) fails',
     )
-    assert all(not row["candidate_separates_twins"] for row in twin_cycles)
+    require(
+        all(not row["candidate_separates_twins"] for row in twin_cycles),
+        'main: all(not row["candidate_separates_twins"] for row in '
+        'twin_cycles) fails',
+    )
 
     verdict = select_verdict(exhaustive, witness_scan)
 
@@ -1040,9 +1257,12 @@ def main() -> None:
     )
     print(verdict)
     print(f"wrote {output_path}")
-    assert verdict == RECORDED_VERDICT, (
-        "computed verdict drifted from the recorded outcome",
-        verdict,
+    require(
+        verdict == RECORDED_VERDICT,
+        (
+            'main: verdict == RECORDED_VERDICT fails',
+            ("computed verdict drifted from the recorded outcome", verdict,),
+        ),
     )
 
 

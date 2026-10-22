@@ -10,9 +10,8 @@ desc: |
   and a deep-ladder probe are executable beside the page.
 tags: []
 sources: []
-status: open
 created: 2026-07-31T02:58:33Z
-updated: 2026-10-07T19:54:02Z
+updated: 2026-10-19T20:42:38Z
 ---
 
 # theory/spine_potential/L690_keyhole_ladder_rigidity/derivation
@@ -28,7 +27,9 @@ ladder optimum with its single unavoidable fiber.
 
 ***
 
-**Status: open; tier 0.** A candidate sharpening. Its components C1–C8 went
+**Standing: see the claim card,
+[[theory/spine_potential/L690_keyhole_ladder_rigidity/_index|L690]].** A
+candidate sharpening. Its components C1–C8 went
 through one independent fresh-context adversarial verification cycle (record at
 `evidence/verify/`): six refutation-failed, and C4 (Corollary 3's closing
 sentence) and C7 (the evidence coverage of (v)) were refuted as stated and
@@ -200,7 +201,7 @@ exact fiber by a cross-rung lift filter, the fiber is a run of consecutive
 ordinary-integer translates, and infinite binary support is constant on it
 with an empty exceptional census; hence the tape iff-components admit
 bare-spine forms quantifying over every enumerated member (the sibling
-`bare_spine_composition` lead), and no lift index is needed for statement
+`bare_spine_composition` package), and no lift index is needed for statement
 formation — only for faithfulness. The member quantifier is load-bearing,
 not decorative: in the exact fiber \(\{-6,\ldots,-1\}\), H1 holds at \(-6\)
 and fails at \(-5\), so a representative-only rendering is a different, and
@@ -344,7 +345,7 @@ rung \((4,3)\), which excludes \(-\tfrac13\) and \(-\tfrac23\). Both are present
 The extra spine rungs can only shrink fibers further, and (LC) is checked pair
 by pair: at each junction the spine rung's \(\ell\) is bounded by
 \(\lceil2^{A}/D\rceil\) — \(7,20,74,\ldots\) — against \(2^{A_j}\) of the lower
-rung, which the lead's own (LC) verification already covers, and the
+rung, which the package's own (LC) verification already covers, and the
 tight-rung junctions contribute \(\ell\le2\). \(\square\)
 
 **(vi) The design ruling, in its final form.** The keyhole reading's deficit is
@@ -386,8 +387,8 @@ which is what (v) shows — but they are not served by the same rungs, so a
 keyhole statement that silently reuses the transport spine and nothing else
 inherits a \(7\)-element ambiguity it never needed to carry.
 
-**Scope and sign-site.** (i) closes faithfulness on the lead's stated domain
-\(\mathbb Z_2\), all gcd strata included as on the companion information
+**Scope and sign-site.** (i) closes faithfulness on the package's stated
+domain \(\mathbb Z_2\), all gcd strata included as on the companion information
 ledger; (iv)–(vi) settle the restricted questions per ladder: on \(L^{*}\) and
 \(L^{**}\) the coordinate is faithful on \(\mathbb Z_2\setminus\{0\}\), hence
 on \(\mathbb Z_{\ge1}\), while on the bare transport spine it is not. All of
@@ -461,7 +462,7 @@ assignment, never a retyped one.
 
 ## What would upgrade it
 
-1. Fresh-context audit of the L690/L691 card-to-lead pairings (those
+1. Fresh-context audit of the L690/L691 card-to-package pairings (those
    rows' own open roadmap boxes); Lemma 1, Theorem 2 and (LC) survived
    the independent hostile verification (C2/C3
    refutation-failed, record at `evidence/verify/`).

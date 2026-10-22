@@ -13,6 +13,7 @@ claim: proved
 scope: partial
 evidence:
 - refereed
+published: 2002-04-30
 submitted: null
 links:
 - url: https://arxiv.org/abs/math/0205002v1
@@ -21,7 +22,7 @@ links:
 - url: https://doi.org/10.4064/aa109-3-4
   kind: paper
 created: 2026-10-07T05:06:38Z
-updated: 2026-10-07T19:46:57Z
+updated: 2026-10-17T21:47:30Z
 ---
 
 ***

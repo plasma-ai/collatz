@@ -46,7 +46,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:20:00Z
-updated: 2026-10-07T21:35:04Z
+updated: 2026-10-22T05:59:52Z
 ---
 
 # theory/g0_cycles/L167_marf_no_decrease_certificate
@@ -144,12 +144,13 @@ coordinate and leaves -L3 < 0; the K = 1 compound adds the EVEN3X1
 family with weights (1, L3-1, 1, L3-1, L3-1). Then run
 `evidence/main.py`: it re-proves the enclosure from integer powers,
 re-derives every family increment vector from live orbit members
-(starts beyond 2^200 in full mode), checks the claimed constancy and
+(starts beyond 2^200 by default), checks the claimed constancy and
 directions per coordinate, redoes the Farkas cancellation exactly in
 Q[L3] at all 32 template cells, certifies the congruence-only
 subclass death and the mod-2^m strong connectivity, demonstrates the
 scale-tuned-form exclusion, and checks mutation falsifiability.
-Default run ~0.1 s; `--full` widens the member sweep.
+The run takes well under a second; `--quick` narrows the member
+sweep.
 
 **Standing.** Proved: the kill re-derived on this page's terms with
 green evidence. The claim consumes nothing load-bearing from other

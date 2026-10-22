@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry
 """Replay the finite analytic bounds used in Dusart's 1999 prime estimate.
 
 Only integer interval arithmetic is used for acceptance. The imported
@@ -18,7 +19,7 @@ PDF beside it is named by path in the result and is not read. Dependencies are
 the standard library and the root ``tools`` package of the repository
 environment. Full command, from the repository root:
 
-    uv run --no-sync python library/primes/dusart_1999_kth_prime_lower_bound/evidence/verify_dusart1999.py
+    uv run --no-sync python library/dusart_1999_kth_prime_lower_bound/evidence/verify_dusart1999.py
 
 Optional ``--output PATH`` also saves the JSON result. Expected runtime is
 about one second; there is no reduced mode. Stdout carries one line per

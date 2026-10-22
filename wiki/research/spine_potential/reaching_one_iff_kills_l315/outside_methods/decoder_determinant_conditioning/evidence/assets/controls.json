@@ -1,0 +1,25 @@
+{
+  "changed_carrier": {
+    "length": 24,
+    "initial_depth": 5,
+    "a": 32,
+    "normalization": 257,
+    "carriers": [397, 707, 197],
+    "parameters": {
+      "0": [32, 257],
+      "5": [3264928, 15801075],
+      "10": [1327284649984, 239014216310441]
+    }
+  },
+  "literal_ramp": {
+    "length": 16,
+    "initial_depth": 5,
+    "a": 2,
+    "normalization": 3,
+    "parameters": {
+      "0": [2, 3],
+      "5": [32, 405],
+      "10": [2048, 489003]
+    }
+  }
+}

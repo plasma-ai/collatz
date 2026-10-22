@@ -14,7 +14,8 @@ measured here per (r, mu).
 """
 from decimal import Decimal, getcontext
 from fractions import Fraction
-from itertools import combinations, product
+from itertools import combinations, islice, product
+from math import comb
 getcontext().prec = 120
 
 
@@ -80,10 +81,11 @@ for j in (5, 7):
     w = sw(j)
     for r, mu in ((1, 1), (1, 2), (1, 3), (2, 1), (2, 2), (3, 1), (4, 1)):
         tot = valid = 0
-        seamsets = list(combinations(range(1, q + 1), r))
-        if len(seamsets) > 4000:
-            seamsets = seamsets[:4000]           # bounded sample, reported
-        for ss in seamsets:
+        # take the first 4000 supports without listing all binom(q, r) of
+        # them, which at j = 7, r = 4 is 358,200,540 tuples
+        supports = comb(q, r)
+        seamsets = islice(combinations(range(1, q + 1), r), 4000)
+        for ss in seamsets:                      # bounded sample, reported
             for ds in product((mu, -mu), repeat=r):
                 z = list(w)
                 for s, d in zip(ss, ds):
@@ -92,6 +94,6 @@ for j in (5, 7):
                     z[raw] -= d
                 tot += 1
                 valid += all(e >= 1 for e in z)
-        note = "" if len(list(combinations(range(1, q + 1), r))) <= 4000 \
-            else f" (support sample: first 4000 of {len(list(combinations(range(1,q+1),r)))})"
+        note = "" if supports <= 4000 \
+            else f" (support sample: first 4000 of {supports})"
         print(f"j={j} r={r} mu={mu}: letter-valid {valid}/{tot}{note}")

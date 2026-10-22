@@ -1,0 +1,30 @@
+{
+  "prefix_recycling_success": {
+    "seed": 241663,
+    "endpoint": 966653,
+    "terminal_word": "11111111111101000100100001111010000001100101101111100000110010001011100111101011011101111010011101101111110011110001010100010011100001000",
+    "prefix": "100111111",
+    "time": 9,
+    "odd_count": 7,
+    "carry": 6049,
+    "padding": 0,
+    "predecessor": 226301,
+    "pd_endpoint": 4129055,
+    "pd_depth": 5
+  },
+  "predecessor_absences": [
+    {
+      "seed": 7,
+      "endpoint": 29
+    },
+    {
+      "seed": 25839,
+      "endpoint": 103357
+    },
+    {
+      "seed": 492783,
+      "endpoint": 1971133
+    }
+  ],
+  "small_terminal_word": "11101001000"
+}

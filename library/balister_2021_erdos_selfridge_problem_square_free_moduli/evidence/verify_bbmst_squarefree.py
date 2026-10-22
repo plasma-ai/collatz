@@ -1,3 +1,4 @@
+# evidence: entry
 """Verify the finite certificates in BBMST's square-free covering proof.
 
 Uses only the Python 3.10+ standard library, with the root ``tools`` package
@@ -20,7 +21,7 @@ f_21 <= 138.877, and the logarithmic termination criterion is reached at a
 checkpoint index. Inputs resolve relative to this script. Full command, from
 the repository root:
 
-    uv run --no-sync python library/covering_systems/balister_2021_erdos_selfridge_problem_square_free_moduli/evidence/verify_bbmst_squarefree.py
+    uv run --no-sync python library/balister_2021_erdos_selfridge_problem_square_free_moduli/evidence/verify_bbmst_squarefree.py
 
 ``--component`` selects one part, ``--certificate PATH`` replaces the measure
 attachment and ``--output PATH`` also saves the JSON result. Expected runtime

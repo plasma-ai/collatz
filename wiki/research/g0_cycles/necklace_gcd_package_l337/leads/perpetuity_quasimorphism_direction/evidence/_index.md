@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-22T06:01:07Z
 ---
 
 # research/g0_cycles/necklace_gcd_package_l337/leads/perpetuity_quasimorphism_direction/evidence
@@ -28,5 +28,4 @@ computed results and pinned to the recorded outcome, so exit 0 =
 every identity, calibration, and expected failure holds and the
 selection still reads DEFECT-IS-BOUNDED-COBOUNDARY (kill) -- the
 kill names the prescribed D-sign candidate only; the entry-level
-disposition lives on the entry card. Writes output/results.json
-(the committed copy is the quick run's).
+disposition lives on the entry card. Writes output/results.json.

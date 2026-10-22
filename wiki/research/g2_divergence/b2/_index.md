@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-13T07:26:33Z
+updated: 2026-10-19T01:01:25Z
 ---
 
 # research/g2_divergence/b2
@@ -69,8 +69,9 @@ with no class-level proof, and the character-sum decay import
 Proposition 1.17 in arXiv v7 while the class identification
 and beta transfer remain open. Two literature leads bear on the
 import: that Proposition 1.17 pin, which carries no digit-block
-hypothesis, and Wegner's constant-offset 3x+k relation, reported from
-an unheld preprint and unchecked.
+hypothesis, and Wegner's constant-offset 3x+k relation, checked on
+its card as exact at distribution level with no character-sum form
+or rate.
 
 [[research/g2_divergence/b2/tao_grade_boundary_l437/_index|tao_grade_boundary_l437/]]: The remainder of L437's boundary: does the O(1)-slack tight counting
 class admit any divergent member at all? Neither kill lemma covers its

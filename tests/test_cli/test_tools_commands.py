@@ -22,11 +22,12 @@ from .conftest import run_collatz
 __all__ = [
     'test_version_flag_reports_the_package_version',
     'test_ledger_command_writes_checks_and_converges',
+    'test_ledger_check_reports_claim_problems_as_findings',
     'test_ledger_command_fails_cleanly_off_a_repository',
     'test_gate_rejects_lean_with_lean_if_changed',
     'test_gate_reports_missing_pytest_configuration_without_a_traceback',
     'test_gate_reports_missing_repository_as_command_error',
-    'test_gate_forwards_the_receipt_and_strict_flags',
+    'test_gate_forwards_the_receipt_intake_and_strict_flags',
     'test_gate_splits_findings_and_disclosures_between_streams',
     'test_evidence_rejects_bad_options_before_any_program_starts',
     'test_evidence_lists_entry_points_declarations_and_gaps',
@@ -36,6 +37,8 @@ __all__ = [
     'test_lead_audit_reports_unusable_roots_as_command_errors',
     'test_license_audit_reports_findings_with_exit_codes',
     'test_license_audit_reports_unusable_roots_as_command_errors',
+    'test_problem_claims_reports_findings_with_exit_codes',
+    'test_problem_claims_reports_unusable_roots_as_command_errors',
     'test_reflint_command_reports_findings_with_exit_codes',
     'test_display_gate_command_reports_hits_and_findings_with_exit_codes',
     'test_screen_exclusions_are_optional_and_repeatable',
@@ -100,6 +103,31 @@ def test_ledger_command_writes_checks_and_converges(tmp_path: pathlib.Path) -> N
     )
 
 
+def test_ledger_check_reports_claim_problems_as_findings(
+    tmp_path: pathlib.Path,
+) -> None:
+    """Test that --check reports claim problems as findings while the writer refuses."""
+    # two malformed claims: an unknown status and a proved claim without a tier
+    write_claim(tmp_path / 'wiki', 'wall', 1, 'first', status='wrong')
+    write_claim(tmp_path / 'wiki', 'wall', 2, 'second', status='proved')
+    # the check prints one finding per problem on stdout and exits 1
+    result = run_collatz(tmp_path, 'ledger', '--check')
+    assert result.returncode == 1, (result.stdout, result.stderr)
+    assert result.stdout == (
+        "wiki/theory/wall/L1_first/_index.md: invalid status 'wrong'"
+        ' (expected open | proved | refuted)\n'
+        'wiki/theory/wall/L2_second/_index.md: closed claims require an explicit'
+        ' tier of 0, 1 or 2\n'
+    )
+    assert result.stderr == ''
+    # the writer refuses to write: a command error on stderr, exit 2
+    result = run_collatz(tmp_path, 'ledger')
+    assert result.returncode == 2, (result.stdout, result.stderr)
+    assert result.stdout == ''
+    assert result.stderr.startswith('Error: theory/wall/L1_first/_index.md: ')
+    assert not (tmp_path / 'wiki' / 'lemmas.md').exists()
+
+
 def test_ledger_command_fails_cleanly_off_a_repository(
     tmp_path: pathlib.Path,
 ) -> None:
@@ -142,11 +170,11 @@ def test_gate_reports_missing_repository_as_command_error(
     assert 'Traceback' not in result.stderr
 
 
-def test_gate_forwards_the_receipt_and_strict_flags(
+def test_gate_forwards_the_receipt_intake_and_strict_flags(
     tmp_path: pathlib.Path,
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
-    """Test that the conditional Lean and strict flags reach the battery unchanged."""
+    """Test that the conditional Lean, intake and strict flags reach the battery."""
     received: dict[str, object] = {}
 
     def run_gate(
@@ -158,7 +186,7 @@ def test_gate_forwards_the_receipt_and_strict_flags(
     # stub only the result boundary; core tests own the gate decisions
     monkeypatch.setattr(tools.core.gate, 'run_gate', run_gate)
     app = gate(typer.Typer())
-    arguments = ['--path', str(tmp_path), '--lean-if-changed', '--strict']
+    arguments = ['--path', str(tmp_path), '--lean-if-changed', '--intake', '--strict']
     result = CliRunner().invoke(app, arguments)
     assert result.exit_code == 0, result.output
     assert received == {
@@ -166,6 +194,7 @@ def test_gate_forwards_the_receipt_and_strict_flags(
         'lean': False,
         'lean_if_changed': True,
         'precommit': True,
+        'intake': True,
         'strict': True,
         'settled': False,
     }
@@ -494,6 +523,80 @@ def test_license_audit_reports_unusable_roots_as_command_errors(
     assert 'Traceback' not in result.stderr
 
 
+def test_problem_claims_reports_findings_with_exit_codes(
+    tmp_path: pathlib.Path,
+) -> None:
+    """Test the stream split, the final line, the scoped write and the exit codes."""
+    root = tmp_path / 'repo'
+    first = _problem_page(root, 'first', 'open', 'none')
+    notes = 'Schema checks read the claims as recorded and award no standing.\n'
+    # a clean tree passes, with the notes as disclosures on stderr
+    result = run_collatz(root, 'problem-claims')
+    assert result.returncode == 0, (result.stdout, result.stderr)
+    assert result.stdout == 'Problem claims check passed.\n'
+    assert result.stderr == (
+        '1 problem(s); 0 claim page(s); 0 provisional standing(s) without a claim'
+        ' page; 0 claim page(s) without authors\n' + notes
+    )
+    # a provisional standing without a claim page is counted, and with
+    # --settled a finding on stdout with exit 1
+    _problem_page(root, 'second', 'solved', 'proved')
+    result = run_collatz(root, 'problem-claims')
+    assert result.returncode == 0, (result.stdout, result.stderr)
+    result = run_collatz(tmp_path, 'problem-claims', '--path', f'{root}', '--settled')
+    assert result.returncode == 1, (result.stdout, result.stderr)
+    assert result.stdout == (
+        "wiki/problems/collatz/second/_index.md: provisional 'solved'/'proved' with"
+        ' no claim page\n'
+    )
+    assert result.stderr == (
+        '2 problem(s); 0 claim page(s); 1 provisional standing(s) without a claim'
+        ' page; 0 claim page(s) without authors\n' + notes
+    )
+    # --write --problem writes and checks the named problem alone
+    _problem_page(root, 'first', 'open', 'none', claimed=True)
+    third = _problem_page(root, 'third', 'open', 'none', claimed=True)
+    untouched = third.read_text(encoding='utf-8')
+    result = run_collatz(root, 'problem-claims', '--write', '--problem', 'first')
+    assert result.returncode == 0, (result.stdout, result.stderr)
+    assert result.stdout == 'Problem claims check passed.\n'
+    assert result.stderr == (
+        'wrote wiki/problems/collatz/first/_index.md\n'
+        '1 problem(s); 1 claim page(s); 0 provisional standing(s) without a claim'
+        ' page; 0 claim page(s) without authors\n' + notes
+    )
+    assert 'status: solved\nclaim: proved\n' in first.read_text(encoding='utf-8')
+    assert third.read_text(encoding='utf-8') == untouched
+    # an unknown problem folder is a finding
+    result = run_collatz(root, 'problem-claims', '--problem', 'nowhere')
+    assert result.returncode == 1, (result.stdout, result.stderr)
+    assert result.stdout == 'nowhere: no problem folder of that name\n'
+
+
+@pytest.mark.parametrize(
+    argnames=('root', 'message'),
+    argvalues=[
+        ('missing', 'Error: No repository at '),
+        ('no problems', 'Error: No problem directory at '),
+    ],
+    ids=['missing', 'no problems'],
+)
+def test_problem_claims_reports_unusable_roots_as_command_errors(
+    tmp_path: pathlib.Path,
+    root: str,
+    message: str,
+) -> None:
+    """Test that a missing root or one without a problems tree exits 2 on stderr."""
+    path = tmp_path / 'repo'
+    if root == 'no problems':
+        write_page(path / 'wiki' / '_index.md', f'# {MATH_DIR}')
+    result = run_collatz(tmp_path, 'problem-claims', '--path', f'{path}')
+    assert result.returncode == 2, (result.stdout, result.stderr)
+    assert result.stdout == ''
+    assert message in result.stderr
+    assert 'Traceback' not in result.stderr
+
+
 def test_reflint_command_reports_findings_with_exit_codes(
     tmp_path: pathlib.Path,
 ) -> None:
@@ -560,7 +663,7 @@ def test_display_gate_command_reports_hits_and_findings_with_exit_codes(
 
 @pytest.mark.parametrize(
     'prefixes',
-    [(), ('.fractal/', 'private-runtime/')],
+    [(), ('.worktrees/', 'private-runtime/')],
 )
 def test_screen_exclusions_are_optional_and_repeatable(
     tmp_path: pathlib.Path,
@@ -968,3 +1071,53 @@ def _license_repository(tmp_path: pathlib.Path) -> pathlib.Path:
     run_git(root, 'add', '-A')
     run_git(root, 'commit', '-qm', 'seed')
     return root
+
+
+def _problem_page(
+    root: pathlib.Path,
+    slug: str,
+    status: str,
+    claim: str,
+    *,
+    claimed: bool = False,
+) -> pathlib.Path:
+    """Write one problem page, with an accepted full claim page when ``claimed``."""
+    folder = root / 'wiki' / 'problems' / 'collatz' / slug
+    page = write_page(
+        folder / '_index.md',
+        '---',
+        f'name: problems/collatz/{slug}',
+        'desc: A synthetic question.',
+        'tags: [collatz]',
+        f'status: {status}',
+        f'claim: {claim}',
+        '---',
+        '',
+        '***',
+        '',
+        '**Statement.** A synthetic question.',
+    )
+    if claimed:
+        write_page(
+            folder / 'claims' / '2026_01_02_claimant.md',
+            '---',
+            'desc: A synthetic claim.',
+            'authors:',
+            '- A. Claimant',
+            'status: accepted',
+            'claim: proved',
+            'scope: full',
+            'evidence:',
+            '- refereed',
+            'published: 2026-01-02',
+            'submitted: 2026-01-02',
+            'links:',
+            '- url: https://example.org/paper',
+            '  kind: paper',
+            '---',
+            '',
+            '***',
+            '',
+            '**Depends on.** Nothing beyond the cited paper.',
+        )
+    return page

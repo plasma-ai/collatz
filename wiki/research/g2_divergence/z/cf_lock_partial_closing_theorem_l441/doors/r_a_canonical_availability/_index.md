@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T01:05:00Z
-updated: 2026-10-07T22:34:36Z
+updated: 2026-10-18T10:04:43Z
 ---
 
 # research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/doors/r_a_canonical_availability
@@ -56,7 +56,7 @@ both terms of the sufficient form above are artifacts of the shorter
 window, and the requirement collapses to h' >= max(B + 2, 8), served at
 every value scale with no CF-growth hypothesis]]. The inequality at
 window h' - 2 stays open as stated; the canonical kill at every scale
-no longer waits on it, at L583's author-recorded standing.
+does not depend on it, at L583's author-recorded standing.
 
 **The budget refinement (cross-claim, load-bearing for the splice
 route).** The multiplicative term exists because the crude in-claim

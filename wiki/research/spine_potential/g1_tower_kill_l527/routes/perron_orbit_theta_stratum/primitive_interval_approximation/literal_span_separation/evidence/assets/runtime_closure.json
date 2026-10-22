@@ -1,0 +1,44 @@
+{
+  "scope": "Observed repository imports from the complete normal execution; dynamically loaded mathematical input is listed separately. This is not a cached success or a hash binding.",
+  "entry_point": "wiki/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_interval_approximation/literal_span_separation/evidence/main.py",
+  "repository_imports": [
+    "tools/__init__.py",
+    "tools/cli/__init__.py",
+    "tools/cli/cmd/__init__.py",
+    "tools/cli/cmd/tools.py",
+    "tools/cli/main.py",
+    "tools/cli/utils.py",
+    "tools/constants.py",
+    "tools/core/__init__.py",
+    "tools/core/audits.py",
+    "tools/core/display_extinction.py",
+    "tools/core/dyadic.py",
+    "tools/core/evidence.py",
+    "tools/core/exactlog.py",
+    "tools/core/files.py",
+    "tools/core/gate.py",
+    "tools/core/harness.py",
+    "tools/core/hooks.py",
+    "tools/core/ledger.py",
+    "tools/core/maps.py",
+    "tools/core/orbits.py",
+    "tools/core/problem_claims.py",
+    "tools/core/reflint.py",
+    "tools/core/screen.py",
+    "tools/core/words.py",
+    "tools/typing.py"
+  ],
+  "source_file_inputs": [
+    "wiki/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_interval_approximation/literal_span_separation/evidence/main.py",
+    "wiki/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_interval_approximation/affordable_lattice_width/evidence/main.py"
+  ],
+  "mathematical_assets": [
+    "wiki/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_interval_approximation/literal_span_separation/evidence/assets/fixtures.json"
+  ],
+  "environment_inputs": [
+    "pyproject.toml",
+    "uv.lock"
+  ],
+  "external_dependency": "python-flint from the pinned environment, one thread",
+  "limits": "Finite controls only; no uniform supplier, infinite seed or independent verification."
+}

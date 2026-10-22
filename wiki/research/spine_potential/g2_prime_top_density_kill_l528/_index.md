@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-10-22T02:27:14Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528
@@ -57,3 +57,12 @@ constructions, and obstructions; each entry states its own support and limits.
 The area's own research collections sit in
 [[research/g2_divergence/_index|research/g2_divergence]] and its precise claims in
 the [[theory/g2_divergence/_index|g2_divergence theory chapter]].
+
+Within the steady-drift cell, the
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/complement_splice_selection/_index|AC complement-splice construction]]
+gives an author-recorded whole-class exclusion beyond QP and TW while
+retaining finite collision excess. L798 supplies the exact height-one
+modular selection; the realizer conclusion also consumes the candidate
+seed and integer-height identities named on that page. The selection
+problem for arbitrary aperiodic pair-balanced sources, the passage beyond
+pair balance, and hence P5 and L528 remain open.

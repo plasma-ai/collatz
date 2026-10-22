@@ -15,7 +15,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-13T07:26:33Z
+updated: 2026-10-19T01:01:25Z
 ---
 
 # research/g0_cycles/difference_lattice_autocorrelation_l135/leads
@@ -27,10 +27,11 @@ separation in the ergodic line -- Sinai's Structure Theorem realizes
 each Syracuse valuation word by a SINGLE arithmetic progression,
 printed as Theorems 5.1(iii) and 5.2 of the
 Kontorovich-Lagarias restatement. Run-start separation would be the
-all-ones specialization; that specialization and the Pi-domain
-reconciliation are not yet checked at source grade. The print covers
-positive run starts prime to 3 only; negative and 3-divisible starts
-need a separate line.
+all-ones specialization; neither primary source prints it, so that
+specialization and the Pi-domain reconciliation are the corpus's own
+computation from the printed theorem. The print covers positive run
+starts prime to 3 only; negative and 3-divisible starts need a
+separate line.
 
 [[research/g0_cycles/difference_lattice_autocorrelation_l135/leads/terras_run_start_source/_index|terras_run_start_source/]]: Open lead: the Terras coding statement is pinned to Theorem 1.2
 and Corollary 1.3. The searched article pages do not supply a located

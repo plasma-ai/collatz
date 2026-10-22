@@ -1,0 +1,11 @@
+{
+  "description": "Exact inputs for the weighted Hankel certificate and complete contact-line counterfamily. Small matrices are independently reconstructed. Large cases use the proved sparse polynomial-quotient identity; they are not a finite census for an all-word claim.",
+  "dense_blocks": [3, 4],
+  "coupled": [
+    {"n": 9, "extra_degree": 0, "ordinary_failure": false, "same_row": false},
+    {"n": 10, "extra_degree": 0, "ordinary_failure": false, "same_row": false},
+    {"n": 11, "extra_degree": 0, "ordinary_failure": false, "same_row": false},
+    {"n": 12, "extra_degree": 3, "ordinary_failure": true, "same_row": true},
+    {"n": 13, "extra_degree": 7, "ordinary_failure": true, "same_row": false}
+  ]
+}

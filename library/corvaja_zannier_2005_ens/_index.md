@@ -2,18 +2,18 @@
 name: corvaja_zannier_2005_ens
 title: "Corvaja–Zannier (2005): S-unit points on analytic hypersurfaces"
 desc: |
-  Corvaja–Zannier (2005), Ann. Sci. ENS 38: Theorem 3, at a fixed but
-  arbitrary absolute value ν of a number field, puts S-unit points
-  tending to 0 in K_ν^n, with heights O(−log max|x_hi|_ν), on which a
-  C_ν-convergent power series with algebraic coefficients vanishes into
-  finitely many cosets on which the series vanishes, the tori depending
-  only on the series; the vanishing theorem one route names. Distinct
-  from the Monatshefte height paper.
+  Corvaja–Zannier (2005), Ann. Sci. ENS 38: Theorem 3, at an arbitrary
+  absolute value ν of a number field, puts S-unit points tending to 0
+  in K_ν^n, with heights O(−log max|x_hi|_ν), on which a
+  C_ν-convergent power series with algebraic coefficients vanishes
+  into finitely many cosets on which it vanishes. The printed Lemma 3,
+  Theorem 1 and Proposition 3 fail for near-S-unit points with a
+  growing common factor; the exact S-unit case is untouched.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:24:11Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-22T05:04:36Z
 ---
 
 # Corvaja–Zannier (2005): S-unit points on analytic hypersurfaces
@@ -111,47 +111,89 @@ cosets on which f vanishes, with tori depending only on f. A Remark
 (page 80) allows the Taylor coefficients to generate an infinite-degree
 extension of Q. Section 2 (pages 80 ff.) defines subgroups passing
 through 0 (Definition 1) and gives equivalent conditions for a torus to
-pass through 0 (Proposition 1, pages 80–81). The proofs, and everything
-after page 81, were not read.
+pass through 0 (Proposition 1, pages 80–81). Section 3 (pages 86–91)
+proves Theorem 1. Lemma 2 (page 86) recalls Theorem 4 of
+[[corvaja_zannier_2002_subspace_applications/_index|Corvaja–Zannier
+(2002)]], a consequence of the Subspace Theorem. Lemma 3 (pages 86–87)
+is the S-unit-equation input, proved from Evertse's theorem as stated on
+page 91 of Nishioka, *Algebraic independence by Mahler's method and
+S-unit equations*, Compositio Math. 92 (1994). Proposition 3 (stated on
+pages 88–89, proved on pages 89–91) covers the points at which a series
+is small by finitely many cosets on which it vanishes, and Theorem 1
+follows from it (page 88).
 
-The corpus names the paper on one research page.
-[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/_index|The
-perron_orbit_theta_stratum route]] lists "the Masser/Corvaja–Zannier
-vanishing theorems" among the arithmetic legs of Adamczewski–Faverjon's
-lifting theory that are "place-free or algebraic" and, in its lead-level
-survey of arXiv:1809.04823's lemma chain, writes that "the vanishing
-theorem AF derive their condition-(C) supply from — is Corvaja–Zannier,
-*S-unit points on analytic hypersurfaces*, Ann. Sci. ENS (4) 38 (2005),
-no. 1, 76–92, Theorem 3 (…), which is PRINTED at an arbitrary place ν of
-the number field (C_ν-convergent series, S-unit points tending to 0 in
-K_ν, height control; an explicit 2-adic instance runs on p. 78), so it
-needs no transposition at all, and a p-adic Masser print is not needed
-(Masser's role is subsumed)", the ellipsis standing for its link to the
-result page here. Against the print: Theorem 3 is indeed stated for the
-fixed absolute value ν of K of page 77, which may be any place, for a
-series with algebraic coefficients converging in C_ν^n, for S-units
-tending to zero in K_ν^n, and under the height condition
-ĥ(x_h) = O(−log max_i |x_{hi}|_ν). The 2-adic mention on page
-78 is the parenthesis on y² = 1 + 2^m + 6^n under the Corollary of
-Theorem 1, which names the 2-adic absolute value as an admissible choice
-of ν; it is not an instance of Theorem 3 and is not worked out on the
-page. What Adamczewski–Faverjon derive from Theorem 3 and whether
-Masser's theorem is thereby subsumed are the route's readings of
-arXiv:1809.04823 and are not checked here; the print's own comparison
-with Masser is the one quoted above; the route records these cautions
-beside its sentence. The same route carries the caveat that "CZ05
-Proposition 3's at-ν display was not sighted (only the ramified-gauge
-branch consumes it; this route's analytic gauge never does)";
-Proposition 3 is not among the statements read for this card,
-which therefore does not check it. No claim consumes the theorem, and
-the route uses it at lead level.
+**The printed generality fails.** Lemma 3 as printed asks of each
+coordinate only that h_S(w_i) + h_S(w_i^−1) < d·h(w_i), with the height
+of that coordinate on its own, while the last step of its proof (page
+87) bounds the same sum by the projective height h(w) of the whole
+vector, which is what Evertse's theorem needs; a common factor that
+grows separates the two. With K = Q, S = {∞, 2}, N = 3, d = 1/24 and
+w = 2^(24t)(1, t, −(t+1)) for t ≥ 2, every hypothesis holds, while the
+pair ratios 1/t, −1/(t+1) and −t/(t+1) are injective in t, so no finite
+set Q serves: Lemma 3 as printed is false. Its projective-height form is
+Evertse's theorem and holds. The same points x_t, at the 2-adic place,
+meet every hypothesis of Theorem 1 (page 78) for
+f = (1 + X_2 + X_3)/(1 − X_1), with f(x_t) = 1, while every proper coset
+holds only finitely many x_t and f is not a polynomial on the whole
+torus; g = X_1 + X_2 + X_3 defeats the first conclusion of Proposition 3
+(pages 88–89) the same way. So Theorem 1 and Proposition 3 as printed
+are false for near-S-unit sequences with a growing common S-unit factor,
+and their proofs break at Lemma 3. The family and its checks are
+recorded in
+[[../wiki/theory/g1_tower/L765_perron_schedule_seed_transcendence/_refutation|the
+account of L765's failed source inference]], whose independent review
+found it; the statements and the family were checked again on the page
+images, in exact arithmetic, on 2026-10-20. A search on 2026-10-20 found
+no erratum in zbMATH, Crossref or Numdam; MathSciNet and the authors'
+later book were not read.
+
+**What survives.** Exact S-units of K for one fixed S carry no such
+growing outside-S factor, and for them the step Lemma 3 supplies follows
+from the S-unit theorem in its projective form. The family therefore
+touches neither Theorem 3 nor the exact S-unit form of Theorem 1 (S-unit
+points, values in K, the place ν in S) on the printed hypotheses. That
+repair is not in print, and the rest of the proof has not been
+re-verified in the exact S-unit case.
+
+**Corpus use.**
+[[../wiki/theory/g1_tower/L765_perron_schedule_seed_transcendence/_index|L765]]
+proposed Theorem 1, at a place above 2 with its four height hypotheses
+checked, as the input to its value step. Its independent review found
+that appeal to the general theorem defective, and L765 stays open, the
+exact-unit consequence it needs an explicit unproved obligation. The
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_matrix_transcendence|conditional
+primitive-matrix argument]] keeps that exact-unit, integer-value coset
+conclusion as its stated premise.
+[[../wiki/theory/g1_tower/L821_primitive_matrix_seed_transcendence/_index|L821]]
+uses Corvaja–Zannier (2002), Theorem 4, instead, and consumes neither
+Theorem 1 nor Lemma 3 of this paper. The
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/source_audit|source
+audit]] records the author reading of the proof chain behind these uses;
+it confers no verification standing on this card.
+
+The
+[[../wiki/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/_index|perron_orbit_theta_stratum
+route]] names Theorem 3 as the vanishing theorem behind
+Adamczewski–Faverjon's condition (C). As checked on
+[[adamczewski_faverjon_2018_mahler_several_variables_i/_index|the
+Adamczewski–Faverjon (2018) card]], their Theorem 4.3 applies Theorem 3
+(their page 19), whereas their Theorem 3.4 invokes Masser's
+complex-place theorem (their page 13), so Masser's theorem is not
+subsumed for a check that goes through Theorem 3.4. An analytic gauge
+avoids their separate ramified-gauge use of Proposition 3; it does not
+remove Proposition 3 from the proof of Theorem 3 (page 91). The 2-adic
+mention on page 78 is the parenthesis on y² = 1 + 2^m + 6^n under the
+Corollary of Theorem 1, which names the 2-adic absolute value as an
+admissible choice of ν; it is not a worked instance of Theorem 3.
 
 **Read status: claims checked.** Theorem 3 (pages 79–80) with the
 notation of page 77 was read clause by clause on the page images;
-Theorem 1, its Corollary, Theorem 2, the remarks of pages 78–80 and
-Definition 1 and Proposition 1 of Section 2 (pages 80–81) were read as
-statements on the same images. The proofs and pages 82–92 were not read,
-and no proof is verified.
+Theorem 1, its Corollary, Theorem 2, the remarks of pages 78–80,
+Definition 1 and Proposition 1 of Section 2 (pages 80–81), and Lemmas 2
+and 3 and Proposition 3 of Section 3 (pages 86–89) were read as
+statements on the same images, with the steps of pages 87–91 that the
+failure above names. No proof is verified, and no independent
+verification of the source is retained.
 
 ## Extracted result
 

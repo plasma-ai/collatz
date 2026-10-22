@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T16:38:27Z
-updated: 2026-09-07T16:38:27Z
+updated: 2026-10-18T10:04:43Z
 ---
 
 # L715 independent whole-statement fidelity examination
@@ -74,9 +74,8 @@ are interpreted through the publication notes and do not promise absent files in
 - **Assignment type.** Independent kernel/prose/source whole-statement fidelity examination
   (commission "L715 independent fidelity commission"). Not a tier-1 proof audit; not a focused
   decision review; no tier is asserted here and this report is not self-graded.
-- **Frozen subject.** Review revision `f1f9195dffcd7b88641c4eb84eb7f0cfb2247aa6` (external
-  validation commit), parent = the native source as it stood on 2026-09-07T12:32:13Z (identities
-  confirmed by the reviewer).
+- **Frozen subject.** Review revision: an external validation commit of 2026-09-07, parent = the
+  native source as it stood on 2026-09-07T12:32:13Z (identities confirmed by the reviewer).
   The review revision is not in this repository's history; the native source revision is. The
   exact reviewed pages are preserved as plain files under `../assets/fidelity_v2/`, listed by
   asset path and original path in the [subject inventory](../assets/fidelity_v2/subject.json);

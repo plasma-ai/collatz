@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T04:00:00Z
-updated: 2026-10-07T20:38:48Z
+updated: 2026-10-19T01:04:30Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/quantized_record_improvement
@@ -123,13 +123,15 @@ selection, not on Haar cylinders.
 
 ## The published supply ceiling any frequency law must respect
 
-Ellison 1971's Corollary 2 with Pillai's 1931 asymptotic (both printed
-in the fetched primary): the number `N(c)` of pairs `(j, q)` with
-`0 < |2^j − 3^q| ≤ c` satisfies
+Pillai's 1931 asymptotic, which
+[[../library/ellison_1971_theorem_pillai/_index|Ellison (1971)]] reports
+on page 12-05 without proving it: the number `N(c)` of pairs `(j, q)`
+with `0 < |2^j − 3^q| ≤ c` satisfies
 `N(c)·(log 2)(log 3)/(log c)² → 1` — a published exact lattice density
-of near-resonances, ghost-blind by construction (supply side). Orbits
-SAMPLE this lattice; a minted frequency law's counts must be consistent
-with this ceiling on the `(j, q)` lattice.
+of near-resonances, ghost-blind by construction (supply side). Ellison's
+own Corollary 2 (page 12-04) proves only the upper half, `lim sup ≤ 1`.
+Orbits SAMPLE this lattice; a minted frequency law's counts must be
+consistent with this ceiling on the `(j, q)` lattice.
 
 ## What would sharpen this
 

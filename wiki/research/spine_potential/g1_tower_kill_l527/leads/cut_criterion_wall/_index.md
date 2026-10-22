@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T15:12:00Z
-updated: 2026-10-07T20:31:55Z
+updated: 2026-10-19T01:45:17Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/cut_criterion_wall
@@ -99,8 +99,8 @@ the q-factorial carries `3^i − 2^i`, 2-adic UNITS — never `v_2(x+1)`,
 `2^g − 1`, or a `(3x_j + 1)` window factor; nothing in it distinguishes
 genuine T from the L34 ghost). Both foreign-field lanes are fenced, by
 different arguments. Reopening events R1/R2/R3 and the primary debts
-(the AMV primary D2 retired negative, D3 untranscribed) are recorded on
-the correction lead.
+(the AMV primary D2 retired negative, and D3, Matala-aho 2002, giving
+no Tschakaloff window) are recorded on the correction lead.
 
 **What would unwall it.** A criterion that survives `H_n` BOUNDED — one
 whose archimedean side does not need `3^{J_n}/2^{t_{J_n}} → 0`. Every

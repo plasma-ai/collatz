@@ -1,0 +1,162 @@
+{
+  "generation": "Exact specified random.Random(seed).choice((-1,1)) patterns; stored values are inputs, not certified results.",
+  "cases": [
+    {
+      "r": 9,
+      "seed": 9000,
+      "kind": "end",
+      "pattern": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "claimed_g0": 27
+    },
+    {
+      "r": 12,
+      "seed": 12005,
+      "kind": "end",
+      "pattern": [
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "claimed_g0": 234
+    },
+    {
+      "r": 16,
+      "seed": 16005,
+      "kind": "end",
+      "pattern": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "claimed_g0": 6208
+    },
+    {
+      "r": 14,
+      "seed": 1401,
+      "kind": "interior",
+      "pattern": [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "claimed_g0": null
+    },
+    {
+      "r": 14,
+      "seed": 1402,
+      "kind": "interior",
+      "pattern": [
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "claimed_g0": null
+    },
+    {
+      "r": 18,
+      "seed": 1801,
+      "kind": "interior",
+      "pattern": [
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "claimed_g0": null
+    },
+    {
+      "r": 18,
+      "seed": 1802,
+      "kind": "interior",
+      "pattern": [
+        1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "claimed_g0": null
+    }
+  ]
+}

@@ -14,6 +14,16 @@ floats on any path.
 
 from fractions import Fraction
 
+
+def require(condition, message):
+    """Raise ValueError unless ``condition`` holds.
+
+    Unlike assert, this survives ``python -O``.
+    """
+    if not condition:
+        raise ValueError(message)
+
+
 __all__ = [
     'Dyad',
     'PrecisionExhausted',
@@ -39,7 +49,7 @@ class Dyad:
     __slots__ = ('lo', 'hi', 'P')
 
     def __init__(self, lo, hi, P):
-        assert lo <= hi
+        require(lo <= hi, 'Dyad.__init__: lo <= hi fails')
         self.lo = lo
         self.hi = hi
         self.P = P
@@ -57,7 +67,10 @@ class Dyad:
 
     def _coerce(self, other):
         if isinstance(other, Dyad):
-            assert other.P == self.P
+            require(
+                other.P == self.P,
+                'Dyad._coerce: other.P == self.P fails',
+            )
             return other
         if isinstance(other, int):
             return Dyad.from_int(other, self.P)
@@ -89,7 +102,7 @@ class Dyad:
         return Dyad(lo, hi, self.P)
 
     def div_int(self, n):
-        assert n > 0
+        require(n > 0, 'Dyad.div_int: n > 0 fails')
         return Dyad(self.lo // n, -((-self.hi) // n), self.P)
 
     def recip(self):
@@ -153,7 +166,7 @@ class Dyad:
 def atanh2(numerator, denominator, P):
     """2 * atanh(numerator/denominator) as a Dyad, 0 < x < 1."""
     x = Fraction(numerator, denominator)
-    assert 0 < x < 1
+    require(0 < x < 1, 'atanh2: 0 < x < 1 fails')
     x_squared = Dyad.from_fraction(x * x, P)
     total = Dyad.from_int(0, P)
     term = Dyad.from_fraction(x, P)
@@ -173,7 +186,7 @@ def atanh2(numerator, denominator, P):
 
 def exp_small(x, P):
     """e^x for a Dyad x certified within [0, 1.6)."""
-    assert x.lo >= 0 and x.hi < ((1 << P) * 8) // 5, 'exp_small domain'
+    require(x.lo >= 0 and x.hi < ((1 << P) * 8) // 5, 'exp_small domain')
     total = Dyad.from_int(1, P)
     term = Dyad.from_int(1, P)
     j = 0
@@ -200,7 +213,7 @@ def pow2(v, ln2, P):
 def ln_fraction(value, P):
     """ln(value) for a positive Fraction: 2^e normalization + atanh."""
     value = Fraction(value)
-    assert value > 0
+    require(value > 0, 'ln_fraction: value > 0 fails')
     e = 0
     while value >= 2:
         value /= 2
@@ -219,7 +232,7 @@ def ln_fraction(value, P):
 
 def ln_of_dyad(x, P):
     """ln of the real enclosed by a positive Dyad: endpoint union."""
-    assert x.lo > 0
+    require(x.lo > 0, 'ln_of_dyad: x.lo > 0 fails')
     lo = ln_fraction(Fraction(x.lo, 1 << P), P)
     hi = ln_fraction(Fraction(x.hi, 1 << P), P)
     return Dyad(lo.lo, hi.hi, P)
@@ -284,7 +297,7 @@ def min_denominator_in_open(a, b):
     """The unique smallest-denominator rational in the open interval
     (a, b), by the Stern--Brocot descent, exact Fractions."""
     a, b = Fraction(a), Fraction(b)
-    assert a < b
+    require(a < b, 'min_denominator_in_open: a < b fails')
     floor_a = a.numerator // a.denominator
     if a < floor_a + 1 < b:
         return Fraction(floor_a + 1)

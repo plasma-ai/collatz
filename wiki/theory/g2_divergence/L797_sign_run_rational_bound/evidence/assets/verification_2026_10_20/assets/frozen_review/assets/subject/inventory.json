@@ -1,0 +1,81 @@
+{
+  "frozen_extraction_date": "2026-10-20",
+  "omission_marker": "[cut]",
+  "files": [
+    {
+      "snapshot": "assets/subject/mathematics/statement.md",
+      "source": "wiki/theory/g2_divergence/L797_sign_run_rational_bound/_index.md",
+      "selection": "Complete statement field, lines 15\u201333; every hypothesis and clauses (a), (b), (c)."
+    },
+    {
+      "snapshot": "assets/subject/mathematics/proof.md",
+      "source": "wiki/theory/g2_divergence/L797_sign_run_rational_bound/_proof.md",
+      "selection": "Complete mathematical body, lines 21\u201385: notation, Steps 1\u20134, clauses (b),(c), and all Remarks."
+    },
+    {
+      "snapshot": "assets/subject/mathematics/scope.md",
+      "source": "wiki/theory/g2_divergence/L797_sign_run_rational_bound/_index.md",
+      "selection": "Lines 98\u2013102 through \u201cTHEOREM U and the confinement lemma I.5/(0.1)\u201d; mathematical scope retained, standing/novelty/roadmap omitted."
+    },
+    {
+      "snapshot": "assets/subject/mathematics/ap_irrationality_support.md",
+      "source": "wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/sign_run_exclusion/_index.md",
+      "selection": "Lines 54\u201362 definitions; 89\u201391 through \u201c(`sigma = -1`) do.\u201d; AP label with standing/placement subtitle omitted; 122\u2013132 through \u201clies in `ANTI`\u201d; 139\u2013147 Anti-runs and construction proof; 177\u2013180 from \u201cOutside `W_0`\u201d through \u201cpositive upper density\u201d; 198\u2013201 from \u201c`W_m` contains\u201d through aperiodicity. No collision/QP/TW/automatic-placement or uncountability conclusion is part of this extraction."
+    },
+    {
+      "snapshot": "assets/subject/mathematics/ac_irrationality_support.md",
+      "source": "wiki/theory/g2_divergence/L798_complement_splice_modular_selection/_index.md; wiki/theory/g2_divergence/L798_complement_splice_modular_selection/_proof.md; wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/complement_splice_selection/_index.md",
+      "selection": "L798 statement lines 14\u201325 through \u201cpreceding W block.\u201d; proof lines 18\u201341 complete conventions/splice construction, 128\u2013133 through \u201crespectively.\u201d, 159\u2013161 through \u201ceventually periodic.\u201d; AC route lines 90\u201397 through \u201cirrational seed.\u201d. Exactly the AC construction, growth, density/aperiodicity support and the L797 irrationality alternative; modular selection and other placement claims omitted. The initial comparative sentence on line 90 is omitted uniformly; the retained consequence begins \u201cAt each splice\u201d."
+    },
+    {
+      "snapshot": "assets/subject/mathematics/coverage_boundary.md",
+      "source": "wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/sign_run_exclusion/_index.md",
+      "selection": "Lines 265\u2013268; 270\u2013285 whole BW assertion and proof with subtitle/standing label replaced by [cut]; 287\u2013293 through \u201cadditional mathematics.\u201d. Supplied because L797\u2019s own scope asserts the almost-everywhere bounded-score limitation; no general irrationality or realizer conclusion."
+    },
+    {
+      "snapshot": "assets/subject/mathematics/pair_balance_identity.md",
+      "source": "wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/_index.md",
+      "selection": "Lines 56\u201360 morphism/pair-balance convention through the equation epsilon_(2n)+epsilon_(2n+1)=1; remaining density/Thue\u2013Morse assertions cut; 99\u2013107 affine identity with candidate label cut; 112\u2013129 its complete proof; 151\u2013160 literal finite evidence scope. Injectivity and other infinite instances are not needed as premises."
+    },
+    {
+      "snapshot": "assets/subject/mathematics/seed_ledger.md",
+      "source": "wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/confinement_digit_ledger/_index.md",
+      "selection": "Lines 39\u201355 block/seed conventions and (0.1), with the introductory attribution phrase before \u201cthe cylinder carry\u201d uniformly omitted; 59\u201371 complete I.1 assertion and proof. I.2\u2013I.6 and general L528 identification are outside this seed-irrationality subject."
+    },
+    {
+      "snapshot": "assets/subject/context/l601_conventions.md",
+      "source": "wiki/theory/g1_tower/L601_tape_infinitude_form/_index.md",
+      "selection": "Vocabulary lines 93\u2013105: shortcut cylinder recurrence, seed, residue compatibility and S_N convention; lines 119\u2013121 finite binary support convention. L601\u2019s TIF*/L527 proposition is not a premise."
+    },
+    {
+      "snapshot": "assets/subject/context/l601_standing.md",
+      "source": "wiki/theory/g1_tower/L601_tape_infinitude_form/_index.md; wiki/standing.md; wiki/lemmas.md",
+      "selection": "Exact L601 metadata and rows only, frozen pin and current commissioning revision named in manifest; no L797/L798 standing or other verdict supplied."
+    },
+    {
+      "snapshot": "assets/subject/evidence/l797/main.py",
+      "source": "wiki/theory/g2_divergence/L797_sign_run_rational_bound/evidence/main.py",
+      "selection": "Whole exact frozen source."
+    },
+    {
+      "snapshot": "assets/subject/evidence/ap/main.py",
+      "source": "wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/sign_run_exclusion/evidence/main.py",
+      "selection": "Whole exact frozen source. Its additional finite collision/placement/27-test checks do not expand the commissioned theorem conclusion."
+    },
+    {
+      "snapshot": "assets/subject/evidence/ac/main.py",
+      "source": "wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/complement_splice_selection/evidence/main.py",
+      "selection": "Whole exact frozen source. Its modular/placement checks are retained unchanged, but do not expand the commissioned theorem conclusion."
+    },
+    {
+      "snapshot": "assets/subject/evidence/seed/u_sections_ab.py",
+      "source": "wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/evidence/resolve_battery.py",
+      "selection": "Exact hand-selected executable prefix: original line 1; lines 13\u2013343, all helpers and complete sections A/B; [cut] comments mark omitted docstring and C onward/report flush. No assertion is rewritten or added. Silent success, nonzero failure, no report file."
+    },
+    {
+      "snapshot": "assets/subject/context/evidence_scope.md",
+      "source": "wiki/theory/g2_divergence/L797_sign_run_rational_bound/evidence/_index.md; wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/sign_run_exclusion/evidence/_index.md; wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/complement_splice_selection/evidence/_index.md",
+      "selection": "Literal finite-check usage/limitations only; actual packet commands are in README. No cached results or gates."
+    }
+  ]
+}

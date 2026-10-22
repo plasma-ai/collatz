@@ -1,0 +1,24 @@
+[cut]
+
+statement: |
+  Conventions: T_c(x) = (3x + c)/2 for odd x, x/2 for even x,
+  c in {+1, -1}; the parity word of an orbit stretch writes 1 at
+  odd values, 0 at even; for a finite word w of length N with b
+  ones, D(w) = 2^N - 3^b and rho_c(w) = c sum over the positions
+  k with w_k = 1 of 3^{(number of ones after k)} 2^k, so that a
+  periodic orbit of T_c with word w has value
+  x_0 = rho_c(w)/D(w), and w is an INTEGER CYCLE WORD iff
+  D(w) divides rho_c(w) (integrality at one rotation forces it at
+  all, since T_c preserves integrality). The lower Christoffel
+  word of slope p/q (gcd(p,q) = 1) is the length-(p+q) word with
+  w_i = floor((i+1)p/(p+q)) - floor(ip/(p+q)). CONJECTURE TP: for
+  every Farey-adjacent pair u, v of lower Christoffel words
+  (|p_1 q_2 - p_2 q_1| = 1) with D(u) and D(v) of the SAME SIGN
+  and |D(u) D(v)| >= 2, and for ALL m, n >= 1 and both signs c:
+  gcd(rho_c(u^m v^n), D(u^m v^n)) <= |D(u^m v^n)|/2. Hence no
+  rotation of any u^m v^n is an integer cycle word. ENGINE (split
+  rigidity): gcd(rho_c(w), D(w)) divides the splitting form
+  X(u, v) = rho_c(u) D(v) - rho_c(v) D(u) at EVERY factorization
+  w = u v. [map: T_c, both signs, named in-statement]
+
+[cut]

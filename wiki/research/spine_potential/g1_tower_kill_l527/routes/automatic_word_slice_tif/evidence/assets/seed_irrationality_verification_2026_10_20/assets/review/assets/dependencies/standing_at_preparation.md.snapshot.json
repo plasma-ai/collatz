@@ -1,0 +1,6 @@
+{
+  "kind": "Exact frozen record before link relocation",
+  "original_path": "standing_at_preparation.md",
+  "encoding": "utf-8",
+  "source": "# Definition-source standing at preparation\n\nRead at 2026-10-20T05:01:21+00:00.\n\n| ID | Name | Area | Status | Tier | Lean |\n| --- | --- | --- | --- | --- | --- |\n| L577 | [anchor clearance reduction](theory/g1_tower/L577_anchor_clearance_reduction/_index.md) | g1_tower | proved | 1 |  |\n| L601 | [tape infinitude form](theory/g1_tower/L601_tape_infinitude_form/_index.md) | g1_tower | proved | 0 | `Collatz.L601.claim` |\n"
+}

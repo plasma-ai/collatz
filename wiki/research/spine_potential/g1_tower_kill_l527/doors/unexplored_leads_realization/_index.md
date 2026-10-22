@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-08-05T20:35:00Z
-updated: 2026-10-07T21:00:58Z
+updated: 2026-10-22T02:27:14Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_realization
@@ -272,9 +272,13 @@ produces independent value graduates to its own claim.
 - **Print killers for instrument design.** Akin: the Rationality
   Conjecture is FALSE for non-integer rational multipliers — a
   printed 3-specificity warning for any "works for all `a`" design.
-  Canales Chacón–Vielhaber: `Q_infinity` has bounded tree complexity
-  via a 5-state shift-commutator automaton — the printed handle for
-  carry-automaton formalizations. The deposit sum's published
+  Canales Chacón–Vielhaber's
+  [ECCC TR04-057](https://eccc.weizmann.ac.il/report/2004/057/download/),
+  Definition 30 and Theorem 34 on pages 15 and 17, distinguish the
+  parity map `c=Q_infinity`, with `T(c,h)>=h+1`, from its shift
+  commutator `C(c)`, with `T(C(c),h)<=5`. The five-state construction
+  computes the commutator; it supplies no bounded-state model for
+  the parity map. The deposit sum's published
   numeration home is the Z-number literature (Mahler 1968; AFS 2008;
   Kari 2012) — a wall-hardness transfer and sanity-kill template for
   numeration poses. Blecksmith–McCallum–Selfridge 1998 print `C_N`

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-10-13T20:24:43Z
+updated: 2026-10-19T07:40:08Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads
@@ -117,7 +117,7 @@ run-coordinate toll N2 and endpoint-wedge R2, the branch stays
 open on the sub-critical region, w* inside.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/equal_composition_debruijn_class/_index|equal_composition_debruijn_class/]]: The equal-composition de Bruijn class W_dB: a HORN-B witness for the
-(H)-cap (candidate proof; _proof.md). De Bruijn coding of
+(H)-cap (candidate proof; derivation.md). De Bruijn coding of
 equal-composition gap cells pumps factor complexity past every
 polynomial while block geometry, the greedy band, DIV* and H1
 survive pointwise — the cap with arbitrary polynomial margin

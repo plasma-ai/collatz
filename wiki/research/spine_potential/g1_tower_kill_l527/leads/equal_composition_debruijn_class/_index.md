@@ -2,7 +2,7 @@
 name: research/spine_potential/g1_tower_kill_l527/leads/equal_composition_debruijn_class
 desc: |
   The equal-composition de Bruijn class W_dB: a HORN-B witness for the
-  (H)-cap (candidate proof; _proof.md). De Bruijn coding of
+  (H)-cap (candidate proof; derivation.md). De Bruijn coding of
   equal-composition gap cells pumps factor complexity past every
   polynomial while block geometry, the greedy band, DIV* and H1
   survive pointwise — the cap with arbitrary polynomial margin
@@ -14,21 +14,21 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T07:12:25Z
-updated: 2026-10-07T21:02:53Z
+updated: 2026-10-19T07:40:08Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/equal_composition_debruijn_class
 
 [[research/spine_potential/g1_tower_kill_l527/leads/_index|..]]
 
-[[research/spine_potential/g1_tower_kill_l527/leads/equal_composition_debruijn_class/_proof|_proof]]: The full candidate-proof derivation (tier 0) that the de-Bruijn-coded greedy-band class W_dB satisfies the strong (H) cap (H_infty) — quantified target, class construction, preservation of the greedy band, polynomial height, DIV* and H1, the superpolynomial complexity lower bound, the appearance horizon, the concluding cap with THEOREM D' transfer to maximum window excess, and the adversarial obligations. No integer-realizer claim is made.
+[[research/spine_potential/g1_tower_kill_l527/leads/equal_composition_debruijn_class/derivation|derivation]]: The full candidate-proof derivation (tier 0) that the de-Bruijn-coded greedy-band class W_dB satisfies the strong (H) cap (H_infty) — quantified target, class construction, preservation of the greedy band, polynomial height, DIV* and H1, the superpolynomial complexity lower bound, the appearance horizon, the concluding cap with THEOREM D' transfer to maximum window excess, and the adversarial obligations. No integer-realizer claim is made.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/equal_composition_debruijn_class/evidence/_index|evidence/]]: Stdlib-only exact-arithmetic drivers for the W_dB Horn-B construction — candidate_check.py (the construction battery), probe_families.py (exact (H)-coordinate probes on W-star, the coded word and a plateau family), adversarial_check.py (refutation-first pd audit recomputed from raw suffix scores) and word_tools.py (the shared exact-word library; log2 3 by rigorous rational interval). Finite checks only — the asymptotic claims are carried by _proof.md.
+[[research/spine_potential/g1_tower_kill_l527/leads/equal_composition_debruijn_class/evidence/_index|evidence/]]: Stdlib-only exact-arithmetic drivers for the W_dB Horn-B construction — candidate_check.py (the construction battery), probe_families.py (exact (H)-coordinate probes on W-star, the coded word and a plateau family), adversarial_check.py (refutation-first pd audit recomputed from raw suffix scores) and word_tools.py (the shared exact-word library; log2 3 by rigorous rational interval). Finite checks only — the asymptotic claims are carried by derivation.md.
 
 ***
 
 **Lead, tier 0 (author-recorded); candidate proof awaiting independent
-adversarial audit.** Full derivation: `_proof.md`. Conventions are
+adversarial audit.** Full derivation: `derivation.md`. Conventions are
 `positional_height_complexity_fence`'s (λ, H*, E, R_w(K), h_K = R_w(K)+K)
 and `pd_ladder_and_h1_reach`'s (the W★ greedy band, the two-arc rotation,
 the pd criterion).
@@ -43,7 +43,7 @@ ones-count, and endpoint-attained height minima, so the height ledger,
 the β-band, and the pd grammar are pointwise invariant — while the free
 control bits carry
 `2^{⌊√K/4⌋} ≤ p_w(K) ≤ poly(K)·2^{√K+3}` (lower bound for `K ≥ 1024`,
-`_proof.md` (5.3)) and a five-type local-factor
+`derivation.md` (5.3)) and a five-type local-factor
 classification gives `R_w(K) ≤ (12K+121)·2^{3K+10}` with
 `log₂H*_w(h_K) ≤ (32K+222)/5`. Hence
 

@@ -8,13 +8,14 @@ desc: |
   when g is eventually periodic — extending L696's digit forcing to
   all eventually-periodic gaps, settling L699's nonconstant-gaps
   scope note. Candidate proofs, author-recorded tier 0, own chain;
-  THEOREM Y2 conditional on L699 at its filed tier.
+  THEOREM Y2 conditional on L699 at its filed tier. The independent
+  L823 value argument excludes every bounded gap sequence at tier 0.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T02:23:50Z
-updated: 2026-10-07T20:55:12Z
+updated: 2026-10-22T02:27:14Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/leads/periodic_gap_family_reach
@@ -185,10 +186,18 @@ applies exactly when the gap sequence is eventually periodic — a predicate
 that reads the schedule and computes no lift packet. Bounded-but-aperiodic
 gap sequences satisfy every hypothesis and still escape the grammar.
 
-**Scope fence.** This is an *instrument-reach* characterization, not the
-door's exact obstruction: an escaping gap sequence says nothing about whether
-its `ν` is rational — whether bounded-aperiodic gap words have irrational
-`ν` is open. The theorems above say nothing about the tower word `w*` (the
+**Value exclusion beyond the grammar.** Independently of L699,
+[[theory/g1_tower/L823_lacunary_run_seed_transcendence/_index|L823]]
+proves at author standing that `ν(W_{D,g})` is transcendental for every
+bounded positive gap sequence, including aperiodic ones. Its proof uses
+`r_(j+2)/r_j -> 2` and finite-unit approximation, not a Mahler grammar.
+The literal word is the one defined here; neither Y1's membership
+argument nor Y2's conditional value argument is a premise of L823.
+
+**Scope fence.** Y2 is an *instrument-reach* characterization, not the
+door's exact obstruction. Bounded aperiodic gaps escape that grammar
+while being arithmetically excluded by L823. The theorems above say
+nothing about the tower word `w*` (the
 evidence directory's final section records the companion block-start defect
 computation consumed by the door page's collapse-frontier prose); no
 universal sub-critical statement is proved; and no novelty or priority is

@@ -1,0 +1,44 @@
+{
+  "authors": [
+    "Steven Robertson"
+  ],
+  "category": "math.NT",
+  "date": "2025-10-31",
+  "fetched": "2026-10-18",
+  "html": {
+    "bytes": 3355675,
+    "files": 45,
+    "sha256": "4f70eef8f7e0640b9c02bee9454a579de762c15ee4c1116daf8c723061d0aefc",
+    "skipped": [],
+    "url": "https://arxiv.org/html/2307.00955v3"
+  },
+  "id": "2307.00955",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "pdf": {
+    "bytes": 2321194,
+    "previous": [
+      {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "version": null
+      }
+    ],
+    "sha256": "6448e631d37342a3ccfbe54c126d28233634d2111fb8d175b3602ed2907df8a9",
+    "url": "https://arxiv.org/pdf/2307.00955v3"
+  },
+  "schema": 1,
+  "stamp": null,
+  "tex": {
+    "archive": {
+      "bytes": 1635861,
+      "name": "arXiv-2307.00955v3.tar.gz",
+      "sha256": "e356995f0aa82cbb4a7ecc4d94cfa508378e4c4c5757d5183db82d5599637ee6"
+    },
+    "bytes": 2053894,
+    "files": 48,
+    "sha256": "3c39d920b126a31e1e45147efba3534877e9084227990c50245732c5700a4492",
+    "url": "https://arxiv.org/src/2307.00955v3"
+  },
+  "title": "Combinatorics on Number Walls and the $P(t)$-adic Littlewood Conjecture",
+  "version": 3
+}

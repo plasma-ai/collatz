@@ -29,6 +29,7 @@ __all__ = [
     'test_old_form_fixture_tree_fails_with_correct_directions',
     'test_library_canonicals_are_outside_the_scan',
     'test_dot_directory_files_are_outside_the_scan',
+    'test_evidence_assets_are_outside_the_scan',
     'test_every_registered_site_deletion_fails',
     'test_regression_fixture_and_registered_tree_pass',
 ]
@@ -217,6 +218,36 @@ def test_dot_directory_files_are_outside_the_scan(tmp_path: pathlib.Path) -> Non
     assert report.files_swept == 1
     assert [hit.path for hit in report.offending] == [
         'library/author_2001_slug/theorem_1.md'
+    ]
+
+
+def test_evidence_assets_are_outside_the_scan(tmp_path: pathlib.Path) -> None:
+    """Test inputs and copies in evidence assets never count while pages do."""
+    # a Git checkout, whose enumeration lists the untracked files below wiki/
+    run_git(tmp_path, 'init', '-q')
+    # a result page and its evidence program, a preserved tool copy in the
+    # evidence assets, a review note in nested evidence assets, and a page in an
+    # assets folder outside any evidence folder, each with one rounded display
+    result = tmp_path / 'wiki' / 'theory' / 'L1_result'
+    copy = result / 'evidence' / 'assets' / 'runtime' / 'tools' / 'core'
+    review = result / 'evidence' / 'review' / 'assets'
+    figures = tmp_path / 'wiki' / 'research' / 'assets'
+    for folder in (copy, review, figures):
+        folder.mkdir(parents=True)
+    for path in (
+        result / 'L1_result.md',
+        result / 'evidence' / 'main.py',
+        copy / 'display_extinction.py',
+        review / 'report.md',
+        figures / 'notes.md',
+    ):
+        path.write_text('55/128 = 0.4297\n', encoding='utf-8')
+    report = audit_display_extinction(tmp_path, require_registered=False)
+    assert report.files_swept == 3
+    assert [hit.path for hit in report.offending] == [
+        'wiki/research/assets/notes.md',
+        'wiki/theory/L1_result/L1_result.md',
+        'wiki/theory/L1_result/evidence/main.py',
     ]
 
 

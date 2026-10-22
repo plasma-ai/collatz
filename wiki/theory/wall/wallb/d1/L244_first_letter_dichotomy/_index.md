@@ -11,7 +11,6 @@ desc: |
 tags: []
 sources: []
 id: L244
-lean: Collatz.L244.claim
 statement: |
   Over the integers: for odd v and odd q >= 3, EXACTLY ONE of
   v_2(qv + 1), v_2(qv - 1) equals 1, where "exactly one" is the
@@ -29,9 +28,10 @@ statement: |
   valuations of odd qv]
 status: proved
 tier: 0
+lean: Collatz.L244.claim
 depends_on: []
 created: 2026-07-24T00:52:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-19T07:40:59Z
 ---
 
 # theory/wall/wallb/d1/L244_first_letter_dichotomy

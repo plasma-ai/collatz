@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-07T00:43:40Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-19T01:45:17Z
 ---
 
 # Kari–Ollinger (2008): periodicity and immortality in reversible computing
@@ -116,15 +116,17 @@ Section 1, reversible counter machines (pages 3–6).
 [[kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_3|Theorem
 3 (page 5): it is undecidable whether a given 2-RCM is periodic]], with
 Theorem 1 (page 4): it is undecidable whether a given 2-RCM is immortal,
-proved by Hooper's undecidability of 2-CM immortality and Morita's
-immortality-preserving conversion of a k-CM into a 2-RCM, or directly
-(Appendix A, page 14) by a four-counter machine that is mortal iff a given
-2-CM halts from its initial configuration (s_0, 0, 0); the remark after
-Theorem 1 forces the constructed 2-RCM to have a mortal reverse. Theorem 2
-(page 4) and Theorem 4 (page 5, full proof page 15): uniform mortality and
-uniform periodicity are decidable for k-CM, by induction on k. Theorem 5
-(page 5, cited to Blondel–Cassaigne–Nichitiu): it is undecidable whether a
-given complete 2-DCM admits a periodic configuration.
+proved by Hooper's undecidability of 2-CM immortality and a conversion of a
+k-CM into a 2-RCM that the sketch attributes to Morita as
+immortality-preserving, a property
+[[morita_1996_reversible_two_counter_machine/_index|Morita's paper]] does not
+state, or directly (Appendix A, page 14) by a four-counter machine that is
+mortal iff a given 2-CM halts from its initial configuration (s_0, 0, 0); the
+remark after Theorem 1 forces the constructed 2-RCM to have a mortal reverse.
+Theorem 2 (page 4) and Theorem 4 (page 5, full proof page 15): uniform
+mortality and uniform periodicity are decidable for k-CM, by induction on k.
+Theorem 5 (page 5, cited to Blondel–Cassaigne–Nichitiu): it is undecidable
+whether a given complete 2-DCM admits a periodic configuration.
 [[kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_6|Theorem
 6 (pages 5–6): it is undecidable whether a given complete 3-RCM admits a
 periodic configuration, and whether a given, not necessarily complete, 2-RCM
@@ -162,9 +164,17 @@ undecidable.
 clause on the page images; the proof sketches of Theorems 1, 3, 6, 7, 8 and 12
 and the appendix proofs of Theorems 1, 4 and 8 were read as exposition and are
 not verified; Morita's conversion of counter machines and
-Hooper's theorem, cited by the main-text sketches of Theorems 1, 3 and 6 (the
-appendix proof of Theorem 1 rests on Minsky's halting result and Morita's
-conversion instead), are not held; Appendix B was not read beyond its purpose.
+Hooper's theorem are cited by the main-text sketches of Theorems 1, 3 and 6, and
+Morita's paper also by that of Theorem 7 (the appendix proof of Theorem 1 rests
+on Minsky's halting result and Morita's conversion instead). Hooper's theorem is
+not held. Morita's paper is carded, but
+[[morita_1996_reversible_two_counter_machine/_index|its card]] finds that its
+theorems relate only halting runs from designated start configurations. They
+preserve reachability between those configurations, but state no preservation
+of mortality or of periodic orbits, which the sketches of Theorems 1, 3 and 6
+take from them, and not the undecidability of reachability or of halting, which
+the sketches of Theorems 6 and 7 take from them. Appendix B was not read beyond
+its purpose.
 The converter's reading copy misread several glyphs: a calligraphic T for the
 test-value set Υ of page 3, a fraktur Q for the delimiter @ of page 9, ← for ⊢
 in the instruction listings of page 18, where it also ran the endtest2 and
@@ -201,8 +211,9 @@ complete and every increment (s, u, i, +, t) has its partner (s, u′, i, +, t),
 u′ differing from u only at i (the corpus's own check, author-recorded).
 (iii) The proof gives no Π^0_2-hardness. As the sketches and Appendix A read,
 the chain is: a 2-CM halts from (s_0, 0, 0) iff the four-counter machine of page
-14 is mortal; Morita's conversion preserves mortality, two counters suffice, and
-the reverse can be made mortal; the complete 2-RCM of Theorem 3's proof is
+14 is mortal; Morita's conversion preserves mortality (as the appendix says;
+Morita's print does not state it), two counters suffice, and the reverse can
+be made mortal; the complete 2-RCM of Theorem 3's proof is
 periodic iff that machine is mortal. So the periodic instances are exactly the
 halting ones, and periodicity of complete 2-RCM is Σ^0_1-hard by this proof,
 while the property itself is Π^0_2. (iv) The immortality theorems are Theorem 1

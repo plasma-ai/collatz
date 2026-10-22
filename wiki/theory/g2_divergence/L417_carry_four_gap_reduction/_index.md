@@ -83,7 +83,7 @@ depends_on:
   - L419
   - L548
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T22:08:35Z
+updated: 2026-10-18T10:04:43Z
 ---
 
 # theory/g2_divergence/L417_carry_four_gap_reduction
@@ -139,12 +139,6 @@ open work.
 reduction's four named gaps as doors: the Cesaro-to-positive-density upgrade
 (G1), the saturation chain's seam (G2/SEAM), the deep-run spray pricing
 (price(DRS)), and the coset-coherence inequality that is the DEEP residual.
-
-[[theory/g2_divergence/L417_carry_four_gap_reduction/evidence/_index|evidence/]]: The
-reduction's own arithmetic displays verified exactly: the pin-ceiling crossover
-deficit's sign (9 > 8) and its displayed 7-place truncation of log2 3 - 3/2, by
-integer power certificates; the quoted constants are named hypotheses, not
-re-derived. Exit 0 = green (~2 s).
 
 [[research/g2_divergence/carry_four_gap_reduction_l417/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the
 carry-face reduction -- the undecidability compass pricing where

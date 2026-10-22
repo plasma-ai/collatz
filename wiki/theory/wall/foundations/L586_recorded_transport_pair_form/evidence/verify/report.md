@@ -2,8 +2,10 @@
 name: theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/report
 title: Fresh-context capacity verification report
 desc: Fresh-context two-claim refutation report for the frozen L586 recorded-transport pair form and the six a-adic capacity claim surfaces.
+tags: []
+sources: []
 created: 2026-07-30T00:34:59Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # Fresh-context capacity verification report

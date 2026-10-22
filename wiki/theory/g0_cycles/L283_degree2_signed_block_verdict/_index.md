@@ -31,7 +31,7 @@ status: proved
 tier: 0
 depends_on: [L281, L282]
 created: 2026-07-23T20:20:00Z
-updated: 2026-10-07T20:45:47Z
+updated: 2026-10-22T05:55:48Z
 ---
 
 # theory/g0_cycles/L283_degree2_signed_block_verdict
@@ -51,8 +51,8 @@ re-implemented from scratch -- exact cycle-ring Motzkin refutations,
 sub-family soundness by orbit runs with coboundary checks, sixteen
 signed decisions with pinned counts and independent exact
 re-verification, the canonical exhibit's exact margin and certified
-hunts, and twin plain-catalog DEATH decisions. Quick = K2 battery;
-full = K in {2,4}.
+hunts, and twin plain-catalog DEATH decisions. Default = K in {2,4};
+--quick = K2 battery.
 
 ***
 
@@ -73,9 +73,9 @@ degree-2 respawn.
 
 ## How to verify
 
-Run `evidence/main.py` (`--quick`, the default, runs the K = 2
-battery in under a minute; `--full` runs the whole battery, K in
-{2, 4}, roughly four to five minutes). Legs A–E re-implement the
+Run `evidence/main.py` (by default it runs the whole battery, K in {2,
+4}, roughly four to five minutes; `--quick` runs the K = 2
+battery in under a minute). Legs A–E re-implement the
 signed decision layer from scratch on
 [[theory/g0_cycles/L281_degree2_window_engine/_index|L281's degree-2 window
 engine]] — the stepper, response-polynomial, and guard machinery this

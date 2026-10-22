@@ -1,3 +1,4 @@
+# evidence: entry
 """Replay the finite arithmetic in Mian–Siddique's odd-covering exclusion.
 
 Checked clauses: the odd non-deficient integers at most 10000 are exactly the
@@ -10,7 +11,7 @@ build. Inputs are the literal constants below. Dependencies are the standard
 library and the root ``tools`` package of the repository environment. Run
 from any directory; the full command, from the repository root, is
 
-    uv run --no-sync python library/covering_systems/mian_2026_kernel_checked_exclusions_odd_covering/evidence/verify_e0007_capacity.py
+    uv run --no-sync python library/mian_2026_kernel_checked_exclusions_odd_covering/evidence/verify_e0007_capacity.py
 
 Optional ``--output PATH`` also saves the deterministic JSON result. Expected
 runtime is well under one second; there is no reduced mode. Stdout carries

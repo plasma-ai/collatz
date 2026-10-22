@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-11T23:36:59Z
-updated: 2026-09-13T04:56:25Z
+updated: 2026-10-22T06:18:22Z
 ---
 
 # theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner
@@ -45,7 +45,9 @@ orbit map. The [driver](main.py) generates and checks exactly its declared
 scope, and the [fault controls](util/controls.py) exercise rejection of bad
 coverage and certificates.
 
-Run from the repository root with its local uv environment:
+Run from the repository root with its local uv environment. The default and
+`--quick` runs also need a C compiler (`cc`, or the command in `CC`) and GMP,
+which `pkg-config` locates; `--replay` needs neither:
 
 ```sh
 uv run --no-sync python wiki/theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/main.py
@@ -54,8 +56,9 @@ uv run --no-sync python wiki/theory/g0_cycles/L369_corner_slice_2e58/evidence/bo
 
 The default builds the scanner, freshly scans the complete 2^50 and 2^54
 cases, checks both outputs in separate processes, and runs the supplied
-reference engine with `--full`. It compares the reference enumeration with
-every actual candidate record, then exercises invalid-input and depth-cap
+reference engine in its default full mode (with `--quick` under `--quick`).
+It compares the reference enumeration with every actual candidate record,
+then exercises invalid-input and depth-cap
 controls. `--replay` checks both retained h50/h54 witness files and checker
 fault controls; it performs no scanner discovery or reference kill run. Either
 mode with `--quick` checks only the complete 2^50 case, containing 332

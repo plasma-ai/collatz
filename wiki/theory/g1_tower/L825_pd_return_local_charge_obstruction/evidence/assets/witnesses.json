@@ -1,0 +1,55 @@
+{
+  "cycles": [
+    {
+      "state": [1, 1, 1],
+      "prefix": "1",
+      "input": "001",
+      "output": "101",
+      "gain": [-1, 1, 0],
+      "boundary": [0, 1, 0]
+    },
+    {
+      "state": [2, 1, 0],
+      "prefix": "11",
+      "input": "101",
+      "output": "100",
+      "gain": [1, -1, 0],
+      "boundary": [1, -1, 1]
+    },
+    {
+      "state": [1, 1, 1],
+      "prefix": "1",
+      "input": "01",
+      "output": "11",
+      "gain": [0, 2, -1],
+      "boundary": [0, 1, 0]
+    },
+    {
+      "state": [1, 1, 1],
+      "prefix": "1",
+      "input": "10001",
+      "output": "00101",
+      "gain": [-1, -1, 1],
+      "boundary": [0, 1, 0]
+    }
+  ],
+  "finite_dual": [
+    {"n": 11, "return": 17, "time": 1, "delta": [1, -1, 1, -1], "weight": 24},
+    {"n": 659, "return": 989, "time": 1, "delta": [-1, 6, -2, -1], "weight": 4},
+    {"n": 731, "return": 823, "time": 3, "delta": [1, 0, -1, 1], "weight": 13},
+    {"n": 28287, "return": 241663, "time": 8, "delta": [0, 0, -1, 5], "weight": 3}
+  ],
+  "terminal": {
+    "d": 4,
+    "b": 7,
+    "L": 12,
+    "O": 11,
+    "carry": 208043,
+    "terminal_exponent": 5103,
+    "seed_bits": 5098,
+    "return_bits": 5099,
+    "return_time": 5,
+    "features_before": [1184, 1311, 1300, 4],
+    "features_after": [1248, 1291, 1277, 7]
+  }
+}

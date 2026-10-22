@@ -24,12 +24,14 @@ __all__ = [
     'test_wiki_lint_failure_reports_issues_before_advisory_notes',
     'test_wiki_lint_command_errors_keep_their_diagnostics',
     'test_wiki_lint_advisory_notes_do_not_fail_the_gate',
+    'test_wiki_lint_stale_wikilinks_fail_the_gate',
     'test_gate_fails_on_a_stale_ledger_leg',
     'test_gate_collects_root_tests_and_package_doctests_only',
     'test_missing_pytest_configuration_fails_without_starting_pytest',
+    'test_intake_skips_only_the_repository_tests',
     'test_missing_required_roots_fail_their_legs_by_name',
-    'test_lean_legs_skip_by_default_and_never_silently_certify',
-    'test_untrackable_lean_tree_runs_the_legs_and_states_why',
+    'test_lean_leg_skips_by_default_and_never_silently_certifies',
+    'test_untrackable_lean_tree_runs_the_leg_and_states_why',
     'test_precommit_covers_all_existing_working_files',
     'test_precommit_does_not_follow_working_tree_symlinks',
     'test_precommit_fails_closed_on_unenumerable_working_files',
@@ -55,6 +57,19 @@ _RECEIPT_SKIP = (
 _CHANGED_INPUTS = (
     'inputs under lean/ changed during validation; rerun the gate (no receipt written)'
 )
+
+
+def _lint_report(*rows: dict[str, str]) -> str:
+    """Render a ``wiki lint --json`` document carrying ``rows``, issues and notes."""
+    issues = [row for row in rows if row['severity'] == 'issue']
+    notes = [row for row in rows if row['severity'] == 'note']
+    summary = {'issues': len(issues), 'notes': len(notes)}
+    return json.dumps({'issues': issues, 'notes': notes, 'summary': summary})
+
+
+def _lint_row(severity: str, kind: str, text: str) -> dict[str, str]:
+    """Build one ``wiki lint --json`` finding of ``kind`` with its rendered ``text``."""
+    return {'severity': severity, 'kind': kind, 'path': 'page.md', 'text': text}
 
 
 def _warm_cache(root: pathlib.Path) -> None:
@@ -132,8 +147,10 @@ def stub_binaries(monkeypatch: pytest.MonkeyPatch) -> dict[str, int]:
         calls[name] = calls.get(name, 0) + 1
         if name == 'bash':
             return real(name, *args, cwd=cwd)
+        # a clean wiki lint reports its findings as one JSON document
+        stdout = _lint_report() if (name, *args[:1]) == ('wiki', 'lint') else ''
         return subprocess.CompletedProcess(
-            args=(name, *args), returncode=0, stdout='', stderr=''
+            args=(name, *args), returncode=0, stdout=stdout, stderr=''
         )
 
     monkeypatch.setattr(tools.core.gate, '_run_binary', runner)
@@ -241,15 +258,15 @@ def test_wiki_lint_failure_reports_issues_before_advisory_notes(
     (tmp_path / 'docs').mkdir()
     runner = tools.core.gate._run_binary
     issue = 'library/example.md:59: Hyphen dangle: rejoin the wrapped line.'
+    report = _lint_report(
+        _lint_row('issue', 'hyphen_dangle', issue),
+        *[_lint_row('issue', 'hyphen_dangle', 'Another hard issue.')] * 100,
+        *[_lint_row('note', 'desc_long', 'unrelated.md: advisory note')] * 100,
+    )
 
     def lint(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
         if name == 'wiki' and args[0] == 'lint':
-            return subprocess.CompletedProcess(
-                (name, *args),
-                1,
-                stdout=issue + '\n' + 'Another hard issue.\n' * 100,
-                stderr='unrelated.md: advisory description note\n' * 100,
-            )
+            return subprocess.CompletedProcess((name, *args), 1, report, '')
         return runner(name, *args, cwd=cwd)
 
     monkeypatch.setattr(tools.core.gate, '_run_binary', lint)
@@ -294,20 +311,47 @@ def test_wiki_lint_advisory_notes_do_not_fail_the_gate(
     (tmp_path / 'docs').mkdir()
     runner = tools.core.gate._run_binary
 
+    report = _lint_report(
+        *[_lint_row('note', 'desc_long', 'page.md: advisory note')] * 30
+    )
+
     def lint(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
         if name == 'wiki' and args[0] == 'lint':
-            return subprocess.CompletedProcess(
-                (name, *args),
-                0,
-                stdout='No issues found (30 notes).',
-                stderr='Advisory description note\n' * 30,
-            )
+            return subprocess.CompletedProcess((name, *args), 0, report, '')
         return runner(name, *args, cwd=cwd)
 
     monkeypatch.setattr(tools.core.gate, '_run_binary', lint)
     leg = next(leg for leg in run_gate(tmp_path) if leg.name == 'wiki docs')
     assert leg.state == 'PASS'
     assert leg.detail == ''
+
+
+def test_wiki_lint_stale_wikilinks_fail_the_gate(
+    tmp_path: pathlib.Path,
+    stub_binaries: dict[str, int],
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """A stale wikilink fails the leg although wiki lint reports it as a note."""
+    (tmp_path / 'docs').mkdir()
+    runner = tools.core.gate._run_binary
+    stale = 'guide.md: Stale link [[absent]]'
+    report = _lint_report(
+        _lint_row('note', 'desc_long', 'page.md: advisory note'),
+        _lint_row('note', 'link_stale', stale),
+    )
+    arguments = []
+
+    def lint(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
+        if name == 'wiki' and args[0] == 'lint':
+            arguments.append(args)
+            return subprocess.CompletedProcess((name, *args), 0, report, '')
+        return runner(name, *args, cwd=cwd)
+
+    monkeypatch.setattr(tools.core.gate, '_run_binary', lint)
+    leg = next(leg for leg in run_gate(tmp_path) if leg.name == 'wiki docs')
+    assert leg.failed
+    assert leg.detail == f'lint: {stale}'
+    assert ('lint', '--path', 'docs', '--json') in arguments
 
 
 def test_gate_fails_on_a_stale_ledger_leg(
@@ -406,6 +450,49 @@ def test_missing_pytest_configuration_fails_without_starting_pytest(
 
 
 @pytest.mark.parametrize('strict', [False, True])
+def test_intake_skips_only_the_repository_tests(
+    tmp_path: pathlib.Path,
+    stub_binaries: dict[str, int],
+    monkeypatch: pytest.MonkeyPatch,
+    strict: bool,
+) -> None:
+    """Test that --intake skips a failing test suite visibly and runs every other leg."""
+    _repository(tmp_path)
+    run_git(tmp_path, 'init', '-q', '-b', 'main')
+    run_git(tmp_path, 'add', '-A')
+    run_git(tmp_path, 'commit', '-qm', 'seed')
+    green = tools.core.gate._run_binary
+    suites: list[str] = []
+
+    def failing_suite(
+        name: str, *args: str, cwd: pathlib.Path
+    ) -> subprocess.CompletedProcess:
+        if name != 'python':
+            return green(name, *args, cwd=cwd)
+        suites.append(name)
+        return subprocess.CompletedProcess(
+            args=(name, *args), returncode=1, stdout='1 failed', stderr=''
+        )
+
+    monkeypatch.setattr(tools.core.gate, '_run_binary', failing_suite)
+    # the full battery runs the suite and fails on it
+    full = {leg.name: leg for leg in run_gate(tmp_path, strict=strict)}
+    assert full['pytest'].state == 'FAIL'
+    assert suites == ['python']
+    # the intake battery runs every other leg and never starts the suite
+    legs = run_gate(tmp_path, intake=True, strict=strict)
+    assert [leg.name for leg in legs] == list(full)
+    by_name = {leg.name: leg for leg in legs}
+    assert by_name['pytest'].state == 'SKIPPED'
+    assert by_name['pytest'].detail == 'disabled by --intake'
+    assert all(
+        leg.state == 'PASS' for leg in legs if leg.name not in ('pytest', _LEAN_LEG)
+    )
+    assert not any(leg.failed for leg in legs)
+    assert suites == ['python']
+
+
+@pytest.mark.parametrize('strict', [False, True])
 def test_missing_required_roots_fail_their_legs_by_name(
     tmp_path: pathlib.Path, stub_binaries: dict[str, int], strict: bool
 ) -> None:
@@ -428,13 +515,13 @@ def test_missing_required_roots_fail_their_legs_by_name(
     assert stub_binaries['wiki'] == 2
 
 
-def test_lean_legs_skip_by_default_and_never_silently_certify(
+def test_lean_leg_skips_by_default_and_never_silently_certifies(
     tmp_path: pathlib.Path, fake_lake: pathlib.Path
 ) -> None:
-    """Test that lean legs run only under a flag, else report SKIPPED.
+    """Test that the lean leg runs only under a flag, else reports SKIPPED.
 
     A requested leg without the launcher fails by name. Off a git checkout
-    there is no prospective tree to record, so both flags run the legs and
+    there is no prospective tree to record, so both flags run the leg and
     neither writes a receipt.
     """
     write_claim(tmp_path / 'wiki', 'wall', 1, 'first')
@@ -452,7 +539,7 @@ def test_lean_legs_skip_by_default_and_never_silently_certify(
     assert 'never certified' in by_name['lean build+audit+stamp'].detail
     assert by_name['lean build+audit+stamp'].unavailable is False
     assert not fake_lake.exists()
-    # --lean runs both legs; off a git checkout no receipt can be recorded
+    # --lean runs the leg; off a git checkout no receipt can be recorded
     legs = run_gate(tmp_path, lean=True)
     by_name = {leg.name: leg for leg in legs}
     assert by_name['lean build+audit+stamp'].state == 'PASS'
@@ -464,7 +551,7 @@ def test_lean_legs_skip_by_default_and_never_silently_certify(
         'build',
         'exe audit --check',
     ]
-    # --lean-if-changed falls back to running the legs, saying why
+    # --lean-if-changed falls back to running the leg, saying why
     legs = run_gate(tmp_path, lean_if_changed=True)
     by_name = {leg.name: leg for leg in legs}
     assert by_name['lean build+audit+stamp'].state == 'PASS'
@@ -483,14 +570,14 @@ def test_lean_legs_skip_by_default_and_never_silently_certify(
     assert not (tmp_path / 'lean' / '.lake' / 'validated.json').exists()
 
 
-def test_untrackable_lean_tree_runs_the_legs_and_states_why(
+def test_untrackable_lean_tree_runs_the_leg_and_states_why(
     tmp_path: pathlib.Path, fake_lake: pathlib.Path
 ) -> None:
-    """Test that a lean/ tree Git cannot fingerprint runs the legs, saying why.
+    """Test that a lean/ tree Git cannot fingerprint runs the leg, saying why.
 
     A checkout whose lean/ holds only ignored content has no prospective
     tree, which is not the same as being outside a checkout: the detail
-    carries Git's reason, the legs run every time, and no receipt is
+    carries Git's reason, the leg runs every time, and no receipt is
     written.
     """
     # a committed checkout whose entire lean/ project is ignored
@@ -502,7 +589,7 @@ def test_untrackable_lean_tree_runs_the_legs_and_states_why(
     run_git(root, 'init', '-q', '-b', 'main')
     run_git(root, 'add', '-A')
     run_git(root, 'commit', '-qm', 'seed')
-    # the legs run, the detail names git's reason, and nothing is recorded
+    # the leg runs, the detail names git's reason, and nothing is recorded
     legs = run_gate(root, lean_if_changed=True)
     leg = _lean(legs)
     assert leg.state == 'PASS', leg
@@ -516,7 +603,7 @@ def test_untrackable_lean_tree_runs_the_legs_and_states_why(
         'exe audit --check',
     ]
     assert not (root / tools.core.gate._LEAN_RECEIPT).exists()
-    # with nothing recorded, the next conditional run runs the legs again
+    # with nothing recorded, the next conditional run runs the leg again
     legs = run_gate(root, lean_if_changed=True)
     assert _lean(legs).state == 'PASS'
     assert (
@@ -535,7 +622,7 @@ def test_precommit_covers_all_existing_working_files(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
     """Test untracked coverage, ignored/deleted omissions, and complete batches."""
-    subprocess.run(['git', 'init', '-q', str(tmp_path)], check=True)
+    run_git(tmp_path, 'init', '-q', '-b', 'main')
     write_page(
         tmp_path / '.pre-commit-config.yaml',
         'exclude: ^wiki/|^lean/(?!scripts/.*\\.sh$)',
@@ -544,7 +631,7 @@ def test_precommit_covers_all_existing_working_files(
     write_page(tmp_path / '.gitignore', 'ignored.py')
     write_page(tmp_path / 'existing.py', 'pass')
     write_page(tmp_path / 'deleted.py', 'pass')
-    subprocess.run(['git', 'add', '.'], cwd=tmp_path, check=True)
+    run_git(tmp_path, 'add', '.')
     (tmp_path / 'deleted.py').unlink()
     write_page(tmp_path / 'ignored.py', 'pass')
     expected = {'.pre-commit-config.yaml', '.gitignore', 'existing.py'}
@@ -742,7 +829,7 @@ def test_precommit_failures_name_the_hook_and_the_files_written(
         assert text not in leg.detail
 
 
-# ------ conditional lean legs
+# ------ conditional lean leg
 
 
 @pytest.mark.parametrize('conditional', [False, True])
@@ -753,11 +840,11 @@ def test_lean_if_changed_writes_a_receipt_then_skips_unchanged_inputs(
 
     The receipt names the prospective ``lean/`` tree, so on a clean
     checkout it equals the committed subtree; a docs-only change leaves
-    it matching, an explicit ``--lean`` always runs the legs, and the
+    it matching, an explicit ``--lean`` always runs the leg, and the
     real index is never touched along the way.
     """
     index = run_git(lean_repo, 'ls-files', '-s').stdout
-    # the first conditional run finds no receipt: both legs run and record the tree
+    # the first conditional run finds no receipt: the leg runs and records the tree
     legs = run_gate(lean_repo, lean_if_changed=True)
     leg = _lean(legs)
     assert leg.state == 'PASS', leg
@@ -786,7 +873,7 @@ def test_lean_if_changed_writes_a_receipt_then_skips_unchanged_inputs(
         'build',
         'exe audit --check',
     ]
-    # an explicit --lean always runs the legs and refreshes the receipt
+    # an explicit --lean always runs the leg and refreshes the receipt
     legs = run_gate(lean_repo, lean=True, lean_if_changed=conditional)
     assert _lean(legs).state == 'PASS'
     assert (
@@ -881,7 +968,7 @@ def test_lean_gate_requires_a_fresh_selftest_stamp(
 def test_lean_changes_invalidate_the_receipt(
     lean_repo: pathlib.Path, fake_lake: pathlib.Path, change: str
 ) -> None:
-    """Test that every kind of lean/ change makes the conditional legs run again.
+    """Test that every kind of lean/ change makes the conditional leg run again.
 
     The fingerprint reads the working tree as a commit made now would,
     so an unstaged edit, a bare deletion, a rename, and an ignored file
@@ -916,7 +1003,7 @@ def test_lean_changes_invalidate_the_receipt(
     elif change == 'committed without the gate':
         source.write_text('theorem t : True := by trivial\n', encoding='utf-8')
         run_git(lean_repo, 'commit', '-qam', 'force-save')
-    # the receipt no longer matches: both legs run again
+    # the receipt no longer matches: the leg runs again
     legs = run_gate(lean_repo, lean_if_changed=True)
     leg = _lean(legs)
     assert leg.state == 'PASS', leg
@@ -983,7 +1070,7 @@ def test_lean_failures_and_shifting_inputs_write_no_receipt(
 
     A build or audit failure fails the leg, a launcher that cannot run fails
     it whether or not the gate is strict, and inputs that shift while the
-    legs run fail it too, since the validated bytes are not the bytes a
+    leg runs fail it too, since the validated bytes are not the bytes a
     commit would record. No case writes a receipt.
     """
     monkeypatch.setenv('LEAN_TEST_SCENARIO', scenario)

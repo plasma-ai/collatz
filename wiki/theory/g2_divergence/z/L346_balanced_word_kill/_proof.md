@@ -6,8 +6,10 @@ desc: |
   every positive drift), the BK-2 assembly over the lemma package
   plus the classical balanced classification, Proposition U, and
   Proposition J7 with the endpoint-corrected threshold s_3*.
+tags: []
+sources: []
 created: 2026-07-24T06:31:19Z
-updated: 2026-10-07T21:10:22Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # theory/g2_divergence/z/L346_balanced_word_kill/_proof

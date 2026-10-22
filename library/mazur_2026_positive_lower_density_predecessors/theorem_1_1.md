@@ -10,7 +10,7 @@ sources:
 - Lech Mazur, Positive Lower Density of Collatz Predecessors, manuscript
   version 1.0, Theorem 1.1, display (1.3), Section 4 and Remark 4.3.
 created: 2026-10-13T12:01:07Z
-updated: 2026-10-13T12:01:07Z
+updated: 2026-10-19T01:14:03Z
 ---
 
 # Theorem 1.1: positive lower density of the predecessors of a fixed target
@@ -73,7 +73,9 @@ The proof is assembled on page 5 from Lemma 2.3, Proposition 3.1 and Lemmas
 4.1–4.2; the [[mazur_2026_positive_lower_density_predecessors/_index|source
 digest]] maps its steps. Proposition 3.1 is the input inherited from the
 [[mazur_2026_positive_density_log_time/_index|preceding paper]]; its
-derivation in Appendix A was not checked here.
+derivation in Appendix A (pages 6–8) was read clause by clause and its
+citations compared with that paper, as the source digest records, but it is
+not verified as a proof.
 
 The public formal declaration is
 `CollatzPredecessorDensity.predecessors_positive_lower_density`; the

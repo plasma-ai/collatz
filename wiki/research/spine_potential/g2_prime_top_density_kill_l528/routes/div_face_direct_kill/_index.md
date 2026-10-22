@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T13:50:00Z
-updated: 2026-10-07T20:29:39Z
+updated: 2026-10-22T02:27:14Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill
@@ -46,9 +46,10 @@ that datum or it is wall-blind.
 2. HELD (route level, tier 0) -- the face split at the cofinal-tameness
    clock, taken at the global reading from
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]]:
-   its (3) proves the boundary restriction lossless (same W, both
-   directions, mutation-convicted), so anchor-reading = global-reading at
-   the CT level and L393/L396/L566 reach the frozen faces unchanged; its
+   its (3) proves restriction to the full anchor stream lossless at a
+   fixed base (same W, both directions, mutation-convicted). It does not
+   restrict CT to the bounded-depth pd subsequence. L396/L566's literal
+   `Div and NT` carriers may be restricted to H2; its
    (5) gives L528 iff kill(FaceDIV) and kill(FaceCARRY) as quantifier
    logic; the route's evidence re-runs green (fresh runs of record on this
    front). Contingency, named: the H2-coordinate legs ((4)/(5)'s clearance
@@ -74,8 +75,10 @@ that datum or it is wall-blind.
    convergent orbit's initial segment satisfies -- with (ii) Div and CT
    forcing limsup Psi = infinity (the archimedean side: divergence along
    cofinally tame returns must be funded), and (iii) the H2 depth cap
-   bounding Psi along the pd subsequence (the 2-adic side: bounded
-   commitment). Why the shape is forced, each clause carried by a filed
+   bounding Psi on the same endpoints carrying that unboundedness, or
+   on a proved common cofinal subsequence (the 2-adic side). A cap on
+   an unrelated cofinal pd subsequence does not suffice. The proposed
+   shape is motivated by the following filed
    certificate: the depth cap constrains only the -1 core, every
    supercritical +1 center is sign-repelled below zero with commitment
    prepaid in value (the
@@ -191,11 +194,14 @@ that datum or it is wall-blind.
    lead + map judgment. No finite-precision/residue-local instrument
    closes this face (the finite-word fence, L582's brick; local residues
    are word data by L265 RL1); H2 is spent at the mantissa layer at
-   unbounded precision (value growth, mass, size); the counting/word-level
-   route is closed against the full post-FLOOR hypothesis set by explicit
-   witness (the post_floor_counting_fence lead on this ladder), and
-   word-level consecutive-repetition arithmetic is fence-crossed (the
-   law-affordable member on repetition_length_rigidity). Ground gained
+   unbounded precision (value growth, mass, size); word-level counting
+   proposals meet the explicit formal witnesses of
+   post_floor_counting_fence. The repetition_length_rigidity member is
+   law-affordable only in its stated finite census; its infinite
+   affordability remains open. The signed AF density bound does not
+   exclude it, as the face route's
+   [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/scope_composition|scope
+   composition]] shows. Ground gained
    on the face's parity flank, banked but NOT shortening this entry:
    the eventually-periodic subclass of the corner grammar is dead
    through period 32

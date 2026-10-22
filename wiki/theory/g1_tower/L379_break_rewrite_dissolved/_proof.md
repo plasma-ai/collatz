@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:10:00Z
-updated: 2026-10-07T22:39:59Z
+updated: 2026-10-19T05:34:28Z
 ---
 
 # theory/g1_tower/L379_break_rewrite_dissolved/_proof
@@ -386,8 +386,9 @@ QED
   the single-bin cap on cycles is the Eliahou-genre minimum-element
   bound; deficit pinning is the forced cycle exponent; the
   telescope-plus-irrationality-measure mechanism of E1/E2/E3 is the
-  classical cycle-exclusion genre (Steiner; Eliahou;
-  Simons–de Weger), which stratifies by W — the depth-floor
+  classical cycle-exclusion genre (Steiner; Simons–de Weger; Eliahou's
+  bounds use the explicit continued fraction of log2 3 over a finite
+  range instead of an irrationality measure), which stratifies by W — the depth-floor
   (delta-)stratification in tower coordinates is the new-to-corpus
   content. New here besides it: the unified carry, the ledger split
   (duty vs deficit, with certificates), the two-bin split, the

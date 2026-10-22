@@ -4,7 +4,7 @@ desc: Retained source-fidelity evidence and its exact review subjects.
 tags: []
 sources: []
 created: 2026-09-11T03:54:36Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-18T10:13:13Z
 ---
 
 # krasikov_lagarias_2003_bounds_difference_inequalities/evidence
@@ -18,6 +18,6 @@ updated: 2026-10-05T06:03:24Z
 These records concern the source statements and their attributed uses. Their
 individual scopes distinguish fidelity from mathematical proof and claim standing.
 
-The source PDF that these records examined has not been held in the
-repository since 2026-10-13, so the page images and file details they cite
-are no longer reproducible from the tree. The records stand as examined.
+The source PDF that these records examined is not held in the repository, so
+the page images and file details they cite cannot be reproduced from the tree.
+The records stand as examined.

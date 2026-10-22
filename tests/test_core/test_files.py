@@ -5,7 +5,6 @@ from __future__ import annotations
 import json
 import pathlib
 import re
-import subprocess
 
 import pytest
 import wiki.util.glob
@@ -38,10 +37,10 @@ __all__ = [
 
 def test_files_follow_unstaged_moves_and_ignore_scratch(tmp_path: pathlib.Path) -> None:
     """Deleted sources disappear, new destinations remain, and scratch is ignored."""
-    subprocess.run(['git', 'init', '-q'], cwd=tmp_path, check=True)
+    run_git(tmp_path, 'init', '-q', '-b', 'main')
     original = tmp_path / 'old.md'
     original.write_text('# Old\n', encoding='utf-8')
-    subprocess.run(['git', 'add', 'old.md'], cwd=tmp_path, check=True)
+    run_git(tmp_path, 'add', 'old.md')
     moved = tmp_path / 'new.md'
     original.rename(moved)
     (tmp_path / '.gitignore').write_text('tmp/\n', encoding='utf-8')

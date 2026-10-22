@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:01:57Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-18T10:04:43Z
 ---
 
 # research/g1_tower/bounded_bank_sunit_exclusion_l580/leads
@@ -76,5 +76,14 @@ to refute (no record retained).
 
 ***
 
-Link rows below are generated -- run `wiki update --path wiki`; do not
-hand-author them.
+Six leads live here. Three are primary-source passes serving the claim's
+citations: the cycle-lineage pass finds every load-bearing Baker-method step
+of the Steiner, Simons-de Weger and Hercher line cycle-closed; the Evertse
+1984 pass licenses each seam of the claim's import as printed and finds the
+finiteness ineffective; and the Erdos-Stewart-Tijdeman check finds that the
+many-solutions lower bounds do not touch the uniform-count import. Three are
+mathematical: the two-completion pinch makes the bounded-bank hop equation
+effective in the sixteen 3-power-ratio cells with banks at most 15; the ESS
+uniform count replaces the imported qualitative finiteness by an explicit
+bound on bounded-bank anchor pairs; and the smooth-support exclusion strictly
+implies L580(a).

@@ -3,17 +3,16 @@ name: research/spine_potential/g2_prime_top_density_kill_l528/doors/stabilizatio
 desc: |
   Open door, out (ii) of the PF-H2-minus residual: contradict NT (a
   theorem on divergent orbits from L683, tier 0, and L325(e), tier 1)
-  from H2. Theorems narrow the instrument space to one datum,
-  Archimedean stabilization of the least cylinder representatives,
-  consumed through an orbit-level law; word data, local residues,
-  mantissa and absolute-value bounds, the depth-1 carry-correction
-  product and consecutive-repetition arithmetic are fence-crossed
-  (bricks). Bar fixed in advance.
+  from H2. Archimedean stabilization of the least cylinder
+  representatives is a distinguished input, not a proved sole one.
+  Fixed-anchor mantissa ratios and the depth-1 correction product
+  reduce to held ledgers. Repetition affordability has only a finite
+  control; the signed AF density pinch does not exclude NT words.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T15:40:00Z
-updated: 2026-10-07T22:11:40Z
+updated: 2026-10-22T02:27:14Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors/stabilization_bridge
@@ -46,19 +45,21 @@ opening is a single named mechanism, not a space to search.
 
 A candidate out-(ii) instrument passes this door only if ALL of:
 
-1. **It consumes the surviving datum**: the Archimedean stabilization
+1. **It consumes the fixed-integer datum**: the Archimedean stabilization
    of the least cylinder representatives (w is the parity word of a
    fixed nonnegative integer n iff r_N = n for all large N) — or a
    demonstrably equivalent one-fixed-integer-at-unbounded-precision
-   datum — consumed through an ORBIT-LEVEL law. Word data and local
-   x+1 residues are pre-killed (the counting fence + L265 RL1);
-   bounded-depth mantissa bounds and absolute-value bounds are the
-   clock in disguise (the residual lead's datum collapse);
+   datum — consumed through an ORBIT-LEVEL law. Finite word counts and
+   fixed-precision x+1 residues alone do not distinguish that fixed
+   integer (the counting fence + L265 RL1);
+   bounded-depth mantissa ratios against one fixed anchor are clock
+   data (the residual lead's two-sided bound); that bound does not
+   erase the absolute value or prove an exhaustive datum classification;
    the accumulated depth-1 carry-correction product is pinned by the
    FLOOR ledger (the fence page's cocycle subsumption); word-level
-   consecutive-repetition arithmetic is fence-crossed (the
-   law-affordable member c on
-   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/repetition_length_rigidity/_index|repetition_length_rigidity]]).
+   consecutive-repetition arithmetic has a finite law-affordable
+   control c, with infinite affordability still open, on
+   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/repetition_length_rigidity/_index|repetition_length_rigidity]].
 2. **It fails on the L34 ghost at a named exact step** — the ghost
    satisfies NT, so the whole ghost duty rests on exact + integrality
    (the residual lead's standing fence).
@@ -74,11 +75,12 @@ A candidate out-(ii) instrument passes this door only if ALL of:
    lead's "what any proof must do", items 1–5 — including plus
    orientation at the carry per the sign separation).
 
-The working model for the orbit-level law leg is the O(log N / N)
-density pinch on bounded-depth pd times — the one non-word-level law
-that provably cuts every fence-family word — coupled to the
-stabilization datum. A candidate that cannot say where the +1 enters
-its pinch is excluded before any attempt, per the vetting lens.
+The O(log N / N) bound of L304 AF(ii) is a one-sided bound on the
+signed density defect, not a supplied exclusion mechanism. The
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/scope_composition|exact
+scope calculation]] shows its compatibility with the NT fence words.
+A candidate still owes its own orbit-level contradiction and the exact
+step where the positive carry and fixed integer enter it.
 
 ## Fence-crossed instruments (bricks; never re-walk)
 
@@ -86,16 +88,16 @@ its pinch is excluded before any attempt, per the vetting lens.
   witness family (positive entropy, all post-FLOOR laws satisfied).
 - Local x+1 residues at pd cells — brick: L265 RL1 (residues are word
   data).
-- Bounded-depth mantissa bounds; absolute-value bounds — brick: the
-  mantissa-clock collapse (the residual lead; L683 + L325's ledger).
+- Bounded-depth mantissa ratios against a fixed anchor — brick: the
+  two-sided mantissa-clock bound (the residual lead; L683 + L325's ledger).
 - The accumulated product of depth-1 plus-carry corrections — brick:
   the cocycle subsumption (exactly determined by {m_0, m_q, P_{0,q}},
   floored by 1/(2P_∞)).
-- Word-level consecutive-repetition arithmetic alone — brick: the
-  law-affordable member c (every repetition affordable past seed 906
-  bits); the demand-minus-supply-relative restatement of the pinch
-  conjecture is the surviving open form, with c its first mandatory
-  test case.
+- Consecutive-repetition arithmetic has an open infinite inventory,
+  not a proved infinite counterexample: c's 100,275-letter census is
+  law-affordable at 906 bits at the source page's stated numerical
+  scope. The demand-minus-supply conjecture remains open, with c a
+  mandatory test case.
 - The naive signed zero-run weld — brick: a candidate proof (the
   lifted long-division identity on
   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]

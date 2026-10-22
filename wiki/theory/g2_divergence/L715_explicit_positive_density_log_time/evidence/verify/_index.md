@@ -5,8 +5,10 @@ desc: |
   preserving the frozen subject and exact limits of the kernel checks,
   and clean_gate/, the non-author clean gate of 2026-10-13 of the Lean
   v4.34.1 tree.
+tags: []
+sources: []
 created: 2026-09-07T16:39:50Z
-updated: 2026-10-13T20:38:04Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # theory/g2_divergence/L715_explicit_positive_density_log_time/evidence/verify
@@ -33,3 +35,11 @@ The [graded account](fidelity_v2_graded.md) evaluates the
 constant comparison. Its qualifications control the standing warranted by this
 evidence. `clean_gate/` holds the non-author clean gate of 2026-10-13 over the
 Lean v4.34.1 tree: the receipt, the captured log and the runner's wrapper.
+
+Both fidelity records are edited in place under convention 9: the review
+revision, a validation commit of 2026-09-07 that is not in this repository's
+history, is named by its date in the report's frozen subject and in the graded
+account's provenance paragraph, and the reproduction helper
+`../assets/fidelity_v2/independent/source-manifest.json` drops its commit
+member, its status line naming the revision by the same date. Paths, scope,
+dates and verdicts are unchanged.

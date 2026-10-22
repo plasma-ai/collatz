@@ -1,3 +1,4 @@
+# evidence: entry
 """Replay sufficient numerical bounds in BBMST's published density paper.
 
 Uses only Python 3.10+ standard-library integer and rational arithmetic, with
@@ -17,7 +18,7 @@ indices 2, 3 and 51000; and the 36-entry antichain table of Lemma 9.3 with
 every nonexceptional entry at most 31/36. The source PDF is named by path
 in the result and is not read. Full command, from the repository root:
 
-    uv run --no-sync python library/covering_systems/balister_2018_erdos_covering_problem_density_uncovered_set/evidence/verify_bbmst_density.py
+    uv run --no-sync python library/balister_2018_erdos_covering_problem_density_uncovered_set/evidence/verify_bbmst_density.py
 
 Optional ``--output PATH`` also saves the JSON result, for example under the
 owner's ignored ``evidence/output/``. Expected runtime is about ten seconds;

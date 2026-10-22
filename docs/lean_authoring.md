@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T06:42:50Z
-updated: 2026-09-05T00:00:00Z
+updated: 2026-10-19T19:45:33Z
 ---
 
 # lean_authoring
@@ -31,19 +31,19 @@ does not establish its premises or close the final target.
 
 ## Build loop
 
-- `lake exe cache get` once per fresh worktree, then build. This lake rejects
-  `-j4` ("unknown short option") — omit the flag; module builds are near-serial
-  anyway.
+- `lake exe cache get` once per fresh checkout, then build. This Lake rejects
+  `-j4` ("unknown short option"): omit the flag and set `LEAN_NUM_THREADS`
+  instead, as `lean/README.md` "Building" describes.
 - Bootstrap shortcut: APFS-clone a sibling worktree's `.lake` after
   byte-checking that its `lake-manifest.json` and `lean-toolchain` match —
   faster than a fresh `lake exe cache get`.
 - Iterate with targeted builds: `lake build <module>`. A leaf builds in ~1-10 s
   once mathlib is cached.
-- Regenerate `lean/Manifest.json` with `lake exe audit --emit` after landing;
-  `--check` must be green at every commit. `--emit` needs a FULL `lake build`
-  (with `LEAN_NUM_THREADS=4`, as `lean/README.md` states) first (it imports
-  every glob module's `.olean`) — a targeted build of your own claim is not
-  enough.
+- Regenerate `lean/Manifest.json` with `lake exe audit --emit` before committing
+  a change to accepted modules; `--check` must be green at every commit.
+  `--emit` needs a FULL `lake build` first, because it imports every globbed
+  module's `.olean`; a targeted build of your own claim is not enough. Run that
+  build with `LEAN_NUM_THREADS=4`, as `lean/README.md` states.
 - The module docstring `/-! -/` comes AFTER the import block, never before it.
 - Instance names must be unique library-wide: the audit imports every glob
   module into one environment, so duplicate instance names across files collide
@@ -318,16 +318,16 @@ inside them honest.
   fix the clustered mechanical errors (def-unfold, Fin literals, omega
   nonlinearity, pin renames); factor analytic cores into small `have`s with
   explicit positivity facts — those compile essentially first-try.
-- **The legacy `statement.sha256` is BLIND inside named parts**: it fingerprints
+- **The plain `statement.sha256` is BLIND inside named parts**: it fingerprints
   `ppExpr` of the `statement` body without delta-unfolding, so for the
   named-parts shape (`statement := partA ∧ partB ∧ ...`) the digest renders only
   the part names and is invariant under ANY edit inside a part — a part-body
-  edit ships a byte-identical legacy field. The additive
-  `statement.sha256Unfolded` field closes this class: it delta-unfolds every
-  constant in the claim's own `Collatz.L<id>` namespace before digesting (the
-  `deltaExpand` step of `lean/Audit/Main.lean`). Never cite the legacy field as
-  statement-fidelity evidence for a named-parts claim; the Fidelity pins and
-  hand-transcription probes remain the actual defense.
+  edit ships a byte-identical `statement.sha256`. The `statement.sha256Unfolded`
+  field closes this class: it delta-unfolds every constant in the claim's own
+  `Collatz.L<id>` namespace before digesting (the `deltaExpand` step of
+  `lean/Audit/Main.lean`). Never cite `statement.sha256` as statement-fidelity
+  evidence for a named-parts claim; the Fidelity pins and hand-transcription
+  probes remain the actual defense.
 - **Statement digests and the bare shared namespace.** Constants in the bare
   `Collatz` namespace (shared coordinates, connector decls) are tracked by
   neither statement digest: `sha256Unfolded` unfolds the claim's own namespace
@@ -371,7 +371,13 @@ governs here.
 - **Accepted closure.** Kernel evaluation and compiled evaluation are both
   permissible under the axiom policy; the accepted closure is `lean/Collatz/`,
   and a proof that uses `native_decide` records `assumes: compiler` on its card
-  under [[compiler_trust]].
+  under [[compiler_trust]]. Here the Lean gate reads the sources before the
+  build and refuses a `native_decide`, `decide +native` or `native :=` option
+  inside an `example`, whose compiler axiom no declaration carries, so a
+  Fidelity pin that needs compiled evaluation is a `#guard`. It also refuses, in
+  a corpus module, a `set_option` line that mentions `sorry`, any spelling of
+  the `warn.sorry` option and `#guard_msgs`, comments included, since each could
+  hide the build's sorry warning (`lean/README.md` "Warrant model").
 - **Accumulator twin, in-tree shape.**
   `Collatz/Wall/L261_CfLadderFloors/Cells.lean` holds `wordCP`, `wordCP_spec`,
   and `chkRot1054`.

@@ -71,8 +71,8 @@ statement: |
   exhaustive exact census of all 1134923 returned down-windows
   through level 23 contains no window with D>=2, the largest excess
   observed being 2^D = 2^20/3^12 < 2 (the claim's evidence leg
-  re-runs this census: through level 17 by default, through level
-  23 with --full).  The finite evidence therefore exercises (b),
+  re-runs this census: through level 23 by default, through level 17
+  with --quick). The finite evidence therefore exercises (b),
   (d), and the unconditional parts of (e) and (f), and supplies no
   instance of the D>=2 antecedent anywhere it appears: clause (a)
   and the D>=2-conditional implications of (e) and (f) stand on
@@ -85,7 +85,7 @@ tier: 0
 depends_on:
   - L341
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T22:41:14Z
+updated: 2026-10-22T05:59:49Z
 ---
 
 # theory/g2_divergence/div/L546_gap_forced_cheapness_floor
@@ -97,7 +97,7 @@ the general-excess inequality, the certified coefficient bracket,
 and the excess identity with its run-mass and geometric floors.
 
 [[theory/g2_divergence/div/L546_gap_forced_cheapness_floor/evidence/_index|evidence/]]: Fresh exact checks for L546: exhaustive returned down-windows
-through level 17 (--full: through level 23), the transfer and
+through level 23 (--quick: through level 17), the transfer and
 carry-capacity bounds, the master inequality, the gap floor and
 cheapness contrapositive, exact coefficient certificates, the
 excess identity with its run-mass criterion and geometric/dip
@@ -214,8 +214,10 @@ disposition note and the adopted harness; the reviewer's report itself is not
 retained, and the grader is named only by the commissioning role while the
 reviewed card reads "Recorded by the filing author", so no grade distinct
 from the author is shown.  A tier-1 promotion therefore needs a retained
-review record as well as the dependency gate.  Since
-2026-07-27 the statement field is unchanged; the proof's opening paragraph
+review record as well as the dependency gate. Since 2026-07-27 the statement
+field differs from the examined text only in its evidence-mode sentence, which
+now reads "through level 23 by default, through level 17 with --quick" since
+the program runs its full census by default; the proof's opening paragraph
 and section 8 were rewritten to disclose L341(vi)'s quoted entrance slope as
 an import beside L341(iv) (the reviewed text named only L341(iv)), and
 section 5's last sentence was corrected to name the cheapness

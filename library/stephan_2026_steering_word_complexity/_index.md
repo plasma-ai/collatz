@@ -15,7 +15,7 @@ license:
   stephan_2026_steering_word_complexity_arxiv_v2.pdf: CC0-1.0
   stephan_2026_steering_word_complexity_arxiv_v3.pdf: CC0-1.0
 created: 2026-09-09T18:05:16Z
-updated: 2026-10-07T20:08:07Z
+updated: 2026-10-19T01:04:30Z
 ---
 
 # Stephan (2026): superlinear complexity of the (3/2)^n steering word
@@ -105,7 +105,10 @@ the trivial repulsion floor 2^c ‖(3/2)^c − (3/2)^a‖ ≥ 1 for 1 ≤ a < c
 (Lemma 2.8, from the odd numerator 3^a(3^{c−a} − 2^{c−a})); these give aperiodicity
 (Theorem 2.9) and the linear floor p_T(k) ≥ (41/24)k − 3 (Theorem 2.10,
 with the certificate 3^{41} ≤ 2^{65}; Remark 2.11 credits Dubickas
-[Dub09] with the analogous bound for the digit words of ⌈(p/q)^n⌉).
+[Dub09] with the analogous bound for the digit words of ⌈(p/q)^n⌉,
+where [[dubickas_2009_integer_sequences_linear_maps/_index|Dubickas's
+print]] states it for the iterates x_n = ⌈px_{n−1}/q⌉, Theorem 3 and
+Corollary 4, page 245).
 Remark 2.13 records that synchronized windows have
 ε_{c+j} − ε_{a+j} = (3/2)^j(ε_c − ε_a), an expansion by exactly 3/2 per
 step. Stage 1 (Section 3) reduces superlinearity to the kernel (K):

@@ -1,0 +1,168 @@
+{
+  "grid_maximum": 511,
+  "cost_grid_maximum": 128,
+  "cost_grid_time": 64,
+  "trap_parameters": [
+    {
+      "depth": 1,
+      "rounds": 1,
+      "precision": 1,
+      "gap": 1,
+      "candidate_ones": 2,
+      "terminal_exponent": 7
+    },
+    {
+      "depth": 2,
+      "rounds": 1,
+      "precision": 2,
+      "gap": 3,
+      "candidate_ones": 6,
+      "terminal_exponent": 2283
+    },
+    {
+      "depth": 3,
+      "rounds": 1,
+      "precision": 4,
+      "gap": 27,
+      "candidate_ones": 47,
+      "terminal_exponent": 393456995510381275247613
+    },
+    {
+      "depth": 4,
+      "rounds": 1,
+      "precision": 5,
+      "gap": 81,
+      "candidate_ones": 139,
+      "terminal_exponent": 80849377312239807870248124173592300227833074787490649864623300152533
+    },
+    {
+      "depth": 1,
+      "rounds": 2,
+      "precision": 3,
+      "gap": 9,
+      "candidate_ones": 16,
+      "terminal_exponent": 63632035
+    },
+    {
+      "depth": 2,
+      "rounds": 2,
+      "precision": 6,
+      "gap": 243,
+      "candidate_ones": 416,
+      "terminal_exponent": 9756745563265311502591399844459920734793669984834966180524815185909732625937341976852043669749211372983344665502198818578728192043414477307847603143224420401768478450764821680910523772174541956288717
+    }
+  ],
+  "simple_trap_parameters": [
+    {
+      "depth": 1,
+      "precision": 1,
+      "terminal_exponent": 7
+    },
+    {
+      "depth": 2,
+      "precision": 2,
+      "terminal_exponent": 15
+    },
+    {
+      "depth": 3,
+      "precision": 4,
+      "terminal_exponent": 873
+    },
+    {
+      "depth": 4,
+      "precision": 5,
+      "terminal_exponent": 8235
+    },
+    {
+      "depth": 5,
+      "precision": 7,
+      "terminal_exponent": 15633
+    },
+    {
+      "depth": 6,
+      "precision": 8,
+      "terminal_exponent": 938709
+    }
+  ],
+  "join": {
+    "endpoint": 319,
+    "source": {
+      "seed": 63,
+      "word": "1111110001101110111101001110110",
+      "count": 21,
+      "carry": 26045031923,
+      "pd_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        12,
+        13,
+        16,
+        17,
+        18,
+        19,
+        21,
+        24,
+        25,
+        31
+      ]
+    },
+    "candidate": {
+      "seed": 27,
+      "word": "110111110101101110111101001110110",
+      "count": 23,
+      "carry": 198323306519,
+      "pd_indices": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11,
+        14,
+        15,
+        18,
+        19,
+        20,
+        21,
+        23,
+        26,
+        27,
+        33
+      ]
+    }
+  },
+  "non_pd_join": {
+    "endpoint": 31,
+    "source": {
+      "seed": 31,
+      "word": "",
+      "count": 0,
+      "carry": 0,
+      "pd_indices": [
+        0
+      ]
+    },
+    "candidate": {
+      "seed": 27,
+      "word": "110",
+      "count": 2,
+      "carry": 5,
+      "pd_indices": [
+        3
+      ]
+    }
+  },
+  "monotone_anchors": [
+    111,
+    167,
+    251,
+    319
+  ]
+}

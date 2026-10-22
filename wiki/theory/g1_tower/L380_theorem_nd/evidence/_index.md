@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:09:55Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-22T06:00:40Z
 ---
 
 # theory/g1_tower/L380_theorem_nd/evidence
@@ -26,5 +26,5 @@ updated: 2026-09-05T00:54:50Z
 The evidence re-derives every certificate and margin identity in
 exact integer/Fraction arithmetic, audits every harvested anchor
 pair against the full ND chain, and reproduces the recorded
-132,120,576-state box walk under --full. Runtime ~2 s default,
-~45 s --full.
+132,120,576-state box walk. Runtime ~45 s by default, ~0.3 s with
+--quick.

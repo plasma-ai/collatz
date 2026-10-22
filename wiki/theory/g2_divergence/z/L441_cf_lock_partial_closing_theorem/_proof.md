@@ -8,8 +8,10 @@ desc: |
   Lemma D by the chord/tangent bound |2^t - 1| <= |t|; Theorem L by
   the zero window feeding the wall's chained defect floor at zero
   defects; and the exact residual (R-a)/(R-b) derivations.
+tags: []
+sources: []
 created: 2026-07-24T01:05:00Z
-updated: 2026-10-07T21:08:39Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/_proof

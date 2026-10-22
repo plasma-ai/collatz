@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T17:35:00Z
-updated: 2026-10-07T20:55:56Z
+updated: 2026-10-22T02:27:14Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/sunit_alignment_bridge
@@ -309,6 +309,19 @@ sequence of affine root cylinders of \(w^*\) at the required depth.  That is
 the genuine growing-\(n\) wound, and it is the route's ONLY open
 obligation besides the consumer's fixed-\(\eta\) height comparison.  A
 fixed-\(n\) theorem with its constants renamed does not touch it.
+
+For the literal tower, the
+[[research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/tower_mahler_obstruction/quality|raw and one-tail approximation screen]]
+does not provide a replacement for this growing-dimension input.
+With ordinary reduced rational height, raw truncation quality tends to
+`1/log_2(3)` and the maximal one-tail completions have uniform limsup
+`5/(4log_2(3))<1`. Thus the two-coordinate approximation attempt lacks
+a positive valuation-over-height excess, while the displayed S-unit
+attempt still lacks uniform finiteness across increasing term counts.
+These are different missing hypotheses. Neither the tower's finite
+digit complexity nor the fixed-dimensional S-unit theorem supplies G1.
+A renewed tower attack needs new control on the cofinal cylinder roots;
+the named approximation and complexity screens have not supplied it.
 
 ## Lens
 

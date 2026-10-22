@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-10-13T20:24:43Z
+updated: 2026-10-22T01:15:55Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes
@@ -44,13 +44,10 @@ Buys adversary removal and the Omega-closure bridge; the
 tail-exclusion stays outside; the sharp constant sits unnamed in
 L218's proof Step 0(a).
 
-[[research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/_index|automatic_word_slice_tif/]]: The automatic slice of TIF* made concrete: an explicit five-state
-2-automatic word satisfying DIV* and H1 in the TENDING form — the
-first word class where the seed series' exponent staircase is
-k-regular, opening the printed Mahler-method/k-regular shelf on the
-exact object. Capped by the chart's design law (automatic sits
-inside polynomial complexity): the value is the foreign-method
-beachhead, never the kill alone. Lead language throughout.
+[[research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/_index|automatic_word_slice_tif/]]: The dyadic five-state automatic word has an independently reviewed irrational
+seed proof by rational completions of its long one-runs, with exact
+DIV* and H1 membership. Its Mahler representation remains a separate
+possible method; general lifting and full TIF* remain open.
 
 [[research/spine_potential/g1_tower_kill_l527/routes/backward_toll_window/_index|backward_toll_window/]]: The backward toll: the hit recurrence composed backward and reduced
 mod powers of three gives a seed-free congruence H_i ≡ ε_i (mod 3^D)
@@ -79,6 +76,11 @@ constant doubled. Strategic scope: the discharged cell is already
 removable by finite-support localization; the DIV* cell is
 untouched.
 
+[[research/spine_potential/g1_tower_kill_l527/routes/chronological_fiber_conditioning/_index|chronological_fiber_conditioning/]]: An open whole-H1 selection route joining chronological height to a
+whole-future real tail. Affordable rows have zero coefficient sum;
+repeated windows give literal escape, leaving mixed-sign transports.
+A periodic control separates real conditioning from literal escape.
+
 [[research/spine_potential/g1_tower_kill_l527/routes/clearance_carry_perimeter_rail/_index|clearance_carry_perimeter_rail/]]: The residual lane's first inhabitant record: the lane's kill is a
 BCZ-shaped per-sequence 2-3 anti-correlation law with one fully
 coupled evolving mantissa (WBCZ), posed first on the g=1 rail against
@@ -95,14 +97,12 @@ and the demand fragments as held links; the demand rate law
 ordered gap list. Restates the G1 leg of L529's cross-horn map in
 L527's own coordinates. Lead language throughout.
 
-[[research/spine_potential/g1_tower_kill_l527/routes/complexity_amplification_floor/_index|complexity_amplification_floor/]]: Reformulation entry (direction: STRONGER; bridge: Morse-Hedlund,
-elementary). The complexity floor p_{bits(nu(w))}(n) >= n+1 for every
-H1 word implies the tracked-integrality frontier's minimal form and
-also kills rational seeds. Machine datum: the tower word pairs
-minimal input complexity p(n) = n+1 with maximal amplification in
-bits(nu(w*)) — full p(n) = 2^n through n = 9. The regularity lane's
-polarity inverts; identification lanes are dead; the floor is the
-live pose.
+[[research/spine_potential/g1_tower_kill_l527/routes/complexity_amplification_floor/_index|complexity_amplification_floor/]]: The complexity floor for the tower seed is equivalent to
+irrationality by the one-sided eventual-periodicity theorem.
+Exact finite reconstruction gives full seed complexity through
+length 12 and cumulative kernel ranks through 255, but parity
+complexity already exceeds n+1 at length 13. The floor supplies
+no independent arithmetic input for excluding an integer seed.
 
 [[research/spine_potential/g1_tower_kill_l527/routes/countable_family_exclusion_map/_index|countable_family_exclusion_map/]]: Map: the per-stratum exclusion program over the tower kill's
 explicit enemy inventory, in tape coordinates. Seven links: the L601
@@ -225,14 +225,26 @@ total. Names the kernel-vs-prose H1 convention seam, whose note
 L601's card carries. Posed sub-problem: mint the corollary and
 trichotomy. Tier 0.
 
-[[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/_index|perron_orbit_theta_stratum/]]: Several-variable Mahler carrier for a genuinely non-quasi-affine
-stratum of the collapse complement: Perron block schedules
-(exponent streams on primitive integer-matrix orbits, dim >= 3)
-collapse onto regular singular T-Mahler systems whose
-Adamczewski-Faverjon admissibility condition IS DIV*; the one
-leg missing for TIF* on the stratum is the 2-adic transposition
-of the analytic lemma chain. Carries the strata map and the
-truncation boundary law. Lead language.
+[[research/spine_potential/g1_tower_kill_l527/routes/pd_threading_demand/_index|pd_threading_demand/]]: Pd-threading demand sketch with exact window pins. The trial clock
+seed bounds are refuted at thresholds 10 and 60. L913 and L914
+exclude restricted canonical returns, conditional on Evertse. Long
+merged passages always meet a margin, but on polynomial free tails
+their spans grow linearly. Direct term-count finiteness misses tails
+with positive even density. For a nonrational word series, a seed
+certificate is nonzero somewhere in the full kernel at infinitely
+many levels. Its orbit-value form gives a floor with no sparsity or
+density hypothesis. With f^2 and L+1 constraints, affordable kernel
+vectors exist on words of regular even density, but a realizer forces
+their evaluations into one plane; excluding that is open. The
+sign-floor timing and two linear selectors leave that gap. A
+two-window progress order exists on an orbit at some threshold
+exactly when H1 fails there; coordinate and binary-weight orders
+rise on exact controls.
+No L527 proof.
+
+[[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/_index|perron_orbit_theta_stratum/]]: Finite S-unit approximation proves seed transcendence on the
+positive-run, positive-gap primitive-matrix stratum at tier 1. A general cluster-ratio theorem supplies the arithmetic
+step; alternative coset and Mahler imports retain their own gaps.
 
 [[research/spine_potential/g1_tower_kill_l527/routes/pin_deficit_ledger/_index|pin_deficit_ledger/]]: Pin-deficit ledger route on gap g1: the seed-free 3-adic mantissa
 pin composed with the exact drift identity certifies per-word

@@ -35,9 +35,10 @@ Fractions, no floats):
    X* = 17233559145553948757361 is consumed as L230's certified
    closing price (ceil-enclosure exact there), not re-derived.
 
-Exit 0 = every check green.  Runtime: under a second (--quick,
-default; the (14,22) enumeration dominates); --full widens the
-identity batteries ~10x (~1 s).  The fused duty atlas itself (26,244 cells m = 92..105, 515
+Exit 0 = every check green.  Runtime: about a second by default, with the
+identity batteries at n = 5000 (the (14,22) enumeration dominates);
+--quick narrows them ~10x, reduced coverage; --full is accepted and
+runs the default.  The fused duty atlas itself (26,244 cells m = 92..105, 515
 live windows; 751,847 cells to m = 112) is NOT re-run here: five
 independent certified engines produced it and a full re-run costs
 hours of compute; its stated outputs are recorded in the claim pages
@@ -252,11 +253,11 @@ def leg_atlas_accounting():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--quick', action='store_true',
-                        help='default battery (~5 s); the default')
+                        help='~10x narrower identity batteries, reduced coverage')
     parser.add_argument('--full', action='store_true',
-                        help='~10x wider identity batteries (~30 s)')
+                        help='the default full batteries (accepted for recorded commands)')
     args = parser.parse_args()
-    n = 5000 if args.full else 500
+    n = 500 if args.quick else 5000
 
     rng = random.Random(370)
     leg_d1(rng, n)
@@ -275,7 +276,7 @@ def main():
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(
         {'checks': len(CHECKS), 'failed': bad,
-         'mode': 'full' if args.full else 'quick'}, indent=2) + '\n')
+         'mode': 'quick' if args.quick else 'full'}, indent=2) + '\n')
     print(f'\n{len(CHECKS) - len(bad)}/{len(CHECKS)} checks green')
     return 1 if bad else 0
 

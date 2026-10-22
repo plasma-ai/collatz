@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T12:10:00Z
-updated: 2026-10-07T20:40:19Z
+updated: 2026-10-19T01:45:17Z
 ---
 
 # research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition
@@ -110,7 +110,8 @@ as recorded on
 [[research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|the
 window correction lead]], where the wall lead places them: R1 (a
 published p-adic-place window covering `ω₂ = log₂3` — of its named
-candidates D2 and D3 below, D2 is retired negative and D3 is unread,
+candidates D2 and D3 below, D2 is retired negative and D3 gives no
+Tschakaloff window,
 and the Väänänen–Wallisser prints under Published anchors cover the
 pair), R2 (fresh-context verification of THIS transposition — the
 audit this candidate awaits), R3 (a non-stationary-ladder construction — the
@@ -161,20 +162,30 @@ L34 ghost, and no direct horn use is possible or asserted.
   `log₂3`, so D2 is retired negative, as
   [[research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|L527's
   qdifference_window_correction lead]] records.
-- **T6 (debt D3, unread):** Matala-aho, Proc. Roy. Soc. Edinburgh A
-  132 (2002) 639–659 — the found candidate for v-adic
-  place-generality.
+- **T6 (debt D3, carded, claims checked on its card, unread here):**
+  Matala-aho, Proc. Roy. Soc. Edinburgh A 132 (2002) 639–659 — carded on
+  [[../library/matala_aho_2002_diophantine_approximations_q_functional_equations/_index|the
+  Matala-aho (2002) card]]. Theorems 3.1, 3.3 and 4.1 (pages 642–648)
+  are stated at an arbitrary place `v` of the number field, and Example
+  4.3 (page 649) names the real and p-adic cases, so the v-adic
+  place-generality holds at the statement level. The card re-evaluates
+  the printed window at the Tschakaloff series: its second-order
+  equation `q²tφ(q²t) = (1 + qt)φ(qt) − φ(t)` has `A = 1 > B = 1/2`,
+  so the hypothesis `B > A` of Theorem 4.1 (page 648) fails and the
+  theorem gives no window at any place. The order-two windows that do
+  contain `log₂3` (Corollary 4.5 and Example 4.6, page 650) are for
+  q-exponential-type series, not the theta ladder.
 
-D2 is retired negative and D3 is unread; the published p-adic windows
-that do cover the pair are the Väänänen–Wallisser prints recorded under
-Published anchors below.
+D2 is retired negative and D3 gives no Tschakaloff window; the
+published p-adic windows that do cover the pair are the
+Väänänen–Wallisser prints recorded under Published anchors below.
 
 ## What would sharpen this
 
 The R2 fresh-context adversarial verification of the transposition
 (the awaited audit — the criterion display, the clearing integrality,
 and the ultrametric nonvanishing argument, against T1's algebra as
-printed); D3 retrieval; and any bridge object carrying a +1 site
+printed); and any bridge object carrying a +1 site
 into the construction-owned-heights criterion shape — the one use this
 candidate is held for.
 
@@ -195,8 +206,7 @@ fresh-context verification belongs in a single pass, and no G1 chain
 consumes the criterion before that pass survives. The ramp lead
 records two independent fresh-context refutation cycles survived by
 its derivation, whose specialized 2-adic lemma is this criterion at
-`β = 3/5`; the general transposition on this page has had none. D3
-retrieval remains open.
+`β = 3/5`; the general transposition on this page has had none.
 
 ## Published anchors at the pair (3,2)
 

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-20T09:30:47Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors
@@ -32,9 +32,11 @@ prove H1's alignment windows force unbounded nu(w) digit support
 on a stated SUB-critical sub-class, or establish the exact
 obstruction. BAR MET AT CLAIM RUNG (L696-L699, tier 0, pending
 independent audit): the doubled-pair Mahler family meets the
-forcing horn; L699 relocates the obstruction to the
-schedule-decidable collapse question, concentrated on the tower
-word w*.
+forcing horn. L822 excludes the literal cascade tower and L823
+excludes every bounded-gap paired-dyadic word at author standing.
+L824 reaches an arbitrary-choice near-critical linear-depth family.
+General words satisfying every finite-cluster ratio bound remain
+outside these value arguments.
 
 [[research/spine_potential/g1_tower_kill_l527/doors/kesten_timetable_discrepancy/_index|kesten_timetable_discrepancy/]]: Walled door: bounded-remainder / Kesten discrepancy machinery
 against the deep-horn timetable. Killed by a categorical

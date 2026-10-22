@@ -13,6 +13,7 @@ claim: proved
 scope: partial
 evidence:
 - refereed
+published: 1995-01
 submitted: null
 links:
 - url: https://doi.org/10.1090/S0025-5718-1995-1270613-2
@@ -20,7 +21,7 @@ links:
 - url: https://doi.org/10.1090/S0025-5718-1995-1270612-0
   kind: paper
 created: 2026-10-07T05:06:38Z
-updated: 2026-10-07T05:30:00Z
+updated: 2026-10-18T03:30:10Z
 ---
 
 ***

@@ -6,8 +6,10 @@ desc: |
   census, in-window zeros). Verbatim C source in the fenced block
   below — a wiki page-name rule bars raw .c files, so the source
   ships fenced; extract to scan_ext.c and compile with cc -O3.
+tags: []
+sources: []
 created: 2026-07-30T11:30:29Z
-updated: 2026-07-30T11:30:29Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # theory/wall/wallb/d2_d3/L644_drift_carry_identity_and_p1/scan_ext_c

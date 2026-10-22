@@ -7,9 +7,8 @@ desc: >
   discipline) and its structured verdict.
 tags: []
 sources: []
-status: open
 created: 2026-07-31T00:44:42Z
-updated: 2026-09-17T16:43:23Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/complexity_lane_closure/evidence

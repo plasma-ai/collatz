@@ -246,20 +246,27 @@ def main() -> int:
     anchor_word = bytes(ds)
     anchor_complexities = factor_complexities(anchor_word, complexity_lengths)
     expected_fixture = {"8": 20, "16": 61, "32": 215, "64": 688, "128": 1832}
-    fixture_ok = all(
-        anchor_complexities.get(k) == v
-        for k, v in expected_fixture.items()
-        if int(k) in complexity_lengths
-    )
-    if not fixture_ok:
-        raise AssertionError(
-            "survey fixture was not reproduced on either identified stream: "
-            f"anchor={anchor_complexities}, expected={expected_fixture}"
+    # The survey counted the factors of the 60,000-anchor prefix.  A shorter
+    # prefix has fewer factors, so the fixture is checked only at that length.
+    fixture_anchors = 60_000
+    fixture_ok = None
+    fixture_stream_mislabeled = None
+    if args.anchors == fixture_anchors:
+        fixture_ok = all(
+            anchor_complexities.get(k) == v
+            for k, v in expected_fixture.items()
+            if int(k) in complexity_lengths
         )
-    # The report labels these numbers as T-word complexities, but exact
-    # recomputation locates them on the anchor depth word.  Keep the correction
-    # explicit; the true T-word counts are smaller and do not hurt the pinch.
-    fixture_stream_mislabeled = complexities != expected_fixture
+        if not fixture_ok:
+            raise AssertionError(
+                "survey fixture was not reproduced on either identified stream: "
+                f"anchor={anchor_complexities}, expected={expected_fixture}"
+            )
+        # The report labels these numbers as T-word complexities, but exact
+        # recomputation locates them on the anchor depth word.  Keep the
+        # correction explicit; the true T-word counts are smaller and do not
+        # hurt the pinch.
+        fixture_stream_mislabeled = complexities != expected_fixture
     complexity_rows = []
     for n in complexity_lengths:
         p = complexities[str(n)]
@@ -353,6 +360,8 @@ def main() -> int:
     )
     print("T_complexities=" + json.dumps(complexities, sort_keys=True))
     print("anchor_complexities=" + json.dumps(anchor_complexities, sort_keys=True))
+    if fixture_ok is None:
+        print(f"survey_fixture=unchecked (recorded at anchors={fixture_anchors})")
     print(f"survey_fixture_stream_mislabeled={fixture_stream_mislabeled}")
     print(
         f"Theorem_A_nonvacuous={theorem_a['nonvacuous_cases']} "

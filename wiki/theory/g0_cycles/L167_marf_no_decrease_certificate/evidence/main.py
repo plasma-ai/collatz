@@ -14,8 +14,8 @@ What this checks
    sample sets including 2-adically deep members.
 3. Family realization, honest map, U_PRIMARY, full grid
    K in {2,3,4,6,8,10,12} x m in {0,2,4}: from live orbit members
-   (several t and w per cell, starts up to ~2^80 default, ~2^200
-   with --full), the four families realize exactly the claimed
+   (several t and w per cell, starts up to ~2^200 by default, ~2^80
+   with --quick), the four families realize exactly the claimed
    increment data -- CLIMB: parity word 1^K, o = K, D_{x+1} = -K,
    every other observable and both gamma endpoints constant with
    Delta gamma = 0; DESC: word 0^K, D_x = -K; JUMP_X1: every
@@ -70,9 +70,10 @@ every sign decision is certified by interval evaluation over the
 integer-power enclosure. No floats on any claim-bearing path.
 Deterministic (fixed sample sets). Exit 0 iff all checks pass.
 
-Runtime: ~0.1 s default; --full widens the member sweep to starts
-~2^200 and a longer t range (still well under a second; the whole
-grid is endpoint arithmetic on big ints). Single-threaded.
+Runtime: well under a second; the default sweeps members with starts
+~2^200 and the longer t range, and --quick narrows the sweep to starts
+~2^80, reduced coverage (the whole grid is endpoint arithmetic on big
+ints). --full is accepted and runs the default. Single-threaded.
 """
 
 import os
@@ -186,11 +187,11 @@ def main():
         're-derived from live orbit members on the full template grid.')
     parser.add_argument(
         '--full', action='store_true',
-        help='widen the member sweep (starts ~2^200, more w samples)')
+        help='the default full sweep (accepted for recorded commands)')
     args = parser.parse_args()
     chk = Checker()
 
-    if args.full:
+    if not args.quick:
         w_samples = (0, 1, 6, (1 << 60) + 9, (1 << 200) + 5)
         t_extra = 8
     else:

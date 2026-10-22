@@ -64,10 +64,10 @@ Exact integer/Fraction arithmetic for every load-bearing decision;
 floats appear only as scan accelerators with exact borderline
 fallback. Deterministic. Exit 0 iff all checks pass.
 
-Runtime: ~13 s default (scan levels 1..9, ratio heights <= 9, BD
-battery heights <= 15), ~6 s --quick (levels 1..7, heights <= 7,
-BD heights <= 9), ~46 s --full (levels 1..12 with O < q_13 = 190537,
-scan heights <= 13 + stress twins, the full 226-ratio BD battery).
+Runtime: ~46 s by default (levels 1..12 with O < q_13 = 190537, scan
+heights <= 13 + stress twins, the full 226-ratio BD battery); ~6 s
+with --quick (levels 1..7, heights <= 7, BD heights <= 9), reduced
+coverage. --full is accepted and runs the default.
 """
 
 import math
@@ -83,16 +83,14 @@ parser = evidence_parser(
     'teeth, the BD amplifier battery, and the equal-delta lattice.'
 )
 parser.add_argument('--full', action='store_true',
-                    help='full battery: scan levels 1..12, all 226 BD ratios')
+                    help='the default full battery (accepted for recorded commands)')
 arguments = parser.parse_args()
 checker = Checker()
 
-if arguments.full:
-    SCAN_LEVELS, SCAN_H, BD_H, SEED_MAX, LAG = 12, 13, 33, 4001, 4
-elif arguments.quick:
+if arguments.quick:
     SCAN_LEVELS, SCAN_H, BD_H, SEED_MAX, LAG = 7, 7, 9, 1001, 2
 else:
-    SCAN_LEVELS, SCAN_H, BD_H, SEED_MAX, LAG = 9, 9, 15, 2001, 3
+    SCAN_LEVELS, SCAN_H, BD_H, SEED_MAX, LAG = 12, 13, 33, 4001, 4
 
 # 1. certified CF ladder of L3 -------------------------------------------
 lo3, hi3 = log2_enclosure(3, 2600)
@@ -212,7 +210,7 @@ def census_ratios(hmax):
 
 targets = [('beta=0', 0, 1), ('u=3', 3, 1)]
 targets += [(f'u={b}/{a}', b, a) for (b, a) in census_ratios(SCAN_H)]
-if arguments.full:
+if not arguments.quick:
     targets += [('u=33/31', 33, 31), ('u=17/15', 17, 15)]
 
 # 3.-4. SEP + PW-2 exhaustive scan on low levels ---------------------------
@@ -462,7 +460,7 @@ full_census = census_ratios(33)
 checker.check('the height <= 33 non-3-smooth census has exactly 226 '
               'ratios', len(full_census) == 226)
 
-bd_ratios = full_census if arguments.full else census_ratios(BD_H)
+bd_ratios = census_ratios(BD_H) if arguments.quick else full_census
 K_TOP = 245
 coverage_ok = True
 kappa_worst = []

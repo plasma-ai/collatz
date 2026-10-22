@@ -8,8 +8,10 @@ desc: |
   and forward cross-validation. Quick (~0.1 s) checks r <= 5; full
   (~1.1 s) checks all exhibits through r = 16. Exit 0 means every
   named finite check passes.
+tags: []
+sources: []
 created: 2026-07-27T12:57:21Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # theory/wall/wallb/d2_d3/L559_chain_ledger_repair/evidence

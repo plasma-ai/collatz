@@ -19,6 +19,7 @@ waivers reproduces the decision, not just the blocks.
 from __future__ import annotations
 
 import dataclasses
+import json
 import os
 import re
 import shutil
@@ -27,7 +28,7 @@ import tempfile
 from pathlib import Path
 
 import tools.core.files
-from tools.constants import DOCS_DIR, LEDGER_FILE, LIBRARY_DIR, MATH_DIR, STANDING_FILE
+from tools.constants import DOCS_DIR, LEDGER_FILE, MATH_DIR, STANDING_FILE, WIKI_ROOTS
 
 __all__ = [
     'Admission',
@@ -400,24 +401,22 @@ def run_screen(
             result.verdict('C5 freshness', 'PASS', 'generated ledger current')
 
         # ---- C6 gate battery: synced to the binding convention-6 gates -------
-        # wiki lint per touched root, reflint, and display-gate always; the
+        # wiki lint on every wiki root present, as the gate runs it (a stale
+        # cross-root link is reported on the root that holds the linking page,
+        # so an untouched root can carry a candidate's break), reflint, and
+        # display-gate always; the
         # pytest runs on tools/, tests/, or root Python configuration changes;
         # pre-commit runs on any touch its configuration covers (the
         # converter's sidecars and canonicals, the evidence records and lean/
         # apart from its README and gate scripts stay out); a lean/ touch is
         # flagged — the Lean build, audit, and self-test stamp checks are too
         # heavy to run per-merge and never silently certified.
-        roots = {MATH_DIR}
-        for _, p in changed:
-            if p.startswith(f'{LIBRARY_DIR}/'):
-                roots.add(LIBRARY_DIR)
-            if p.startswith(f'{DOCS_DIR}/'):
-                roots.add(DOCS_DIR)
         c6_fail, c6_flags = [], []
-        for root_name in sorted(roots):
-            r1 = _run_tool('wiki', 'lint', '--path', root_name, cwd=wt)
-            if r1.returncode:
-                c6_fail.append(f'lint {root_name}: {_failure_detail(r1)}')
+        roots = [name for name in WIKI_ROOTS if (wt / name).is_dir()]
+        for root_name in roots:
+            r1 = _wiki_lint(wt, root_name)
+            if r1:
+                c6_fail.append(f'lint {root_name}: {r1}')
         r2 = _run_tool('collatz', 'reflint', cwd=wt)
         if r2.returncode:
             c6_fail.append(f'reflint: {_failure_detail(r2)}')
@@ -493,7 +492,7 @@ def run_screen(
             result.verdict(
                 'C6 gates',
                 'PASS',
-                f'lint clean on {sorted(roots)}; reflint, display-gate'
+                f'lint clean on {roots}; reflint, display-gate'
                 ' and conditional legs clean',
             )
 
@@ -576,12 +575,40 @@ def _baseline_battery(wt: Path) -> str:
     drift = _ledger_check(wt)
     if drift:
         return f'ledger: {drift}'
-    lint = _run_tool('wiki', 'lint', '--path', MATH_DIR, cwd=wt)
-    if lint.returncode:
-        return f'lint: {_failure_detail(lint)}'
+    roots = [name for name in WIKI_ROOTS if (wt / name).is_dir()]
+    for root_name in roots:
+        lint = _wiki_lint(wt, root_name)
+        if lint:
+            return f'lint {root_name}: {lint}'
     ref = _run_tool('collatz', 'reflint', cwd=wt)
     if ref.returncode:
         return f'reflint: {_failure_detail(ref)}'
+    return ''
+
+
+def _wiki_lint(wt: Path, root_name: str) -> str:
+    """Lint one wiki root of the worktree; return the failure, '' when it holds.
+
+    The lint reads ``wiki lint --json``: an issue fails it, and so does a stale
+    wikilink, which the wiki tool reports as a ``link_stale`` note; every other
+    note stays advisory.
+    """
+    lint = _run_tool('wiki', 'lint', '--path', root_name, '--json', cwd=wt)
+    try:
+        report = json.loads(lint.stdout)
+        findings = [row['text'] for row in report['issues']]
+        findings.extend(
+            row['text'] for row in report['notes'] if row['kind'] == 'link_stale'
+        )
+    except (ValueError, KeyError, TypeError):
+        return _failure_detail(lint)
+    if findings:
+        text = ' '.join('; '.join(findings).split())
+        return text[:_FAILURE_DETAIL_LIMIT] + (
+            ' ...' if len(text) > _FAILURE_DETAIL_LIMIT else ''
+        )
+    if lint.returncode:
+        return _failure_detail(lint)
     return ''
 
 

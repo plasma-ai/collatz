@@ -68,25 +68,26 @@ checker = Checker()
 
 # ---- cited financing-leg card ---------------------------------------------------
 MATH_ROOT = Path(__file__).resolve().parents[3]
+# each cited card at the standing this claim's card records for it (Contract (e))
 CITED_CARDS = [
-    ("g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index.md", "L545", "[map: charter family"),
+    ("g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index.md", "L545", "open", "[map: charter family"),
 ]
 
 
-def cited_card_ok(relative_path, live_id, map_fragment):
+def cited_card_ok(relative_path, live_id, status, map_fragment):
     target = MATH_ROOT / relative_path
     if not target.is_file():
         return False
     text = target.read_text()
     return (
         f"id: {live_id}\n" in text
-        and "status: proved\n" in text
+        and f"status: {status}\n" in text
         and map_fragment in text
     )
 
 
 checker.check(
-    "cited financing-leg card L545 exists and is proved",
+    "cited financing-leg card L545 exists at its recorded standing (open)",
     all(cited_card_ok(*card) for card in CITED_CARDS),
 )
 rng = random.Random(419)

@@ -5,8 +5,10 @@ desc: |
   delta-validity along hop chains; with alpha = 0 the drop budget
   is boundary reads + osc(gamma); shallow ends pin the reads and
   cancel B0; the hop-funneling corollary follows by rearrangement.
+tags: []
+sources: []
 created: 2026-07-24T02:37:50Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # theory/wall/wallb/d2_d3/L246_chain_ledger/_proof

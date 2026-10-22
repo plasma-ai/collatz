@@ -1,0 +1,21 @@
+{
+  "endpoints": [
+    {"n": 2043, "y": 2299, "word": "110", "one": 469, "exit": 1573,
+     "max_vertices": 50, "max_value": 5012, "future_status": "exit"},
+    {"n": 59, "y": 67, "word": "110", "one": 36, "exit": 22,
+     "max_vertices": 19, "max_value": 116, "future_status": "one"},
+    {"n": 7163, "y": 7651, "word": "11011011010", "one": 1143, "exit": 6019,
+     "max_vertices": 55, "max_value": 18944, "future_status": "one"}
+  ],
+  "first_break": [7163, 8059, 9067, 10201, 7651],
+  "fixed_endpoint_domain": {
+    "bounds": [2, 3, 4], "endpoint_max": 128,
+    "block_min": 2, "block_max": 4, "tail_max": 20,
+    "integral_counts": [29, 3, 4]
+  },
+  "power_control": {
+    "r": 1, "e": 6, "j": 36,
+    "S": 6438065019674566696797594902310393,
+    "period": 15018933029959449607893431916515094
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "parameters": {"m": 1, "a": 0, "h": 0},
+  "events": [0, 1, 3, 6],
+  "eta": [1, 1, 0, 1, 0, 0, 1],
+  "depths": [3, 2, 2, 3, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2, 2, 2, 2, 3, 2, 2],
+  "parity": "1110110110111011011011011011011101101101101101101101101101110110110",
+  "clock": 67,
+  "odd_steps": 46,
+  "shortcut_residue": 122103445068029409959,
+  "anchor_residue": 122103445068029409960,
+  "pade_degree": 1,
+  "clearing_factor": 1594323,
+  "integer_q": [1594323, -524288],
+  "integer_p": [1594323, 222208],
+  "first_remainder_coefficient": [-61080069946212352, 4052555153018976267],
+  "first_remainder_valuation": 48,
+  "wrong_exponent_degree_two": [116500987904, 2541865828329],
+  "missing_three_coefficient": [-524288, 3],
+  "old_sign_degree_three": 0,
+  "weighted_degree_three": [8, 9]
+}

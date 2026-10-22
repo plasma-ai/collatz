@@ -1,0 +1,21 @@
+{
+  "L": 121,
+  "M": 98,
+  "b": "--++--++--+++---+----+-++++++-+---+-+++++++-+-+-+--++--++-+-+--+++---+++--+-----+++--+++-++++-++-+++++-++-+--++++++---+++",
+  "c": "++-+-+++++---+-+-+-+--++-+--+-++----+-++-+-+++++++++-+---++--+++--+-----+--+--+--+--+-++-+------+-",
+  "expected": {
+    "prefix_length": 1314,
+    "initial_complexity": 98,
+    "denominator_degree": 438,
+    "jump_length": 875,
+    "jump_before_after": [437, 438],
+    "level": 438,
+    "matrix_ranks": [438, 439],
+    "selector_exponents": [0, 196, 242, 438],
+    "maximum_label_multiplicity": 7,
+    "selected_nonloop_edges": 647145,
+    "signed_runs": 432095,
+    "maximum_score_numerator": 8918,
+    "maximum_run": [16, 6, 8, -1]
+  }
+}

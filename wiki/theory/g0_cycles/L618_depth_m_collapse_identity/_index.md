@@ -53,7 +53,7 @@ status: proved
 tier: 0
 depends_on: [L372, L375]
 created: 2026-07-30T02:15:00Z
-updated: 2026-10-07T20:36:59Z
+updated: 2026-10-19T07:42:38Z
 ---
 
 # theory/g0_cycles/L618_depth_m_collapse_identity
@@ -96,7 +96,7 @@ identity package. No tier is asserted.
 gcd(rho_j, D_j) = 1]] to the proof dossier; apart from that and the
 L372(iii) import, everything is proved inside the dossier.
 
-**Roadmap.** The batch fresh-context verification (report of record
+**Standing.** The batch fresh-context verification (report of record
 at `evidence/verify/report.md`) returned
 refuted-as-stated on part (e) alone — L337 (tier 0) was a declared
 load-bearing premise (N1/N2/N6) and depends_on omitted L372 while the
@@ -120,20 +120,7 @@ unrelated size-law lead). The repaired
 sentence names exactly the two preserved implementations plus
 the distinct cross-check — a successor tier-0 statement, not an
 upgrade; the fifth-route survival is the re-verification's finding,
-citable as the report's, never a tier. Open acts: the size-law
-addendum is FILED against the repaired statement
-(size_law_addendum.md beside the proof, candidate tier 0); its batch
-non-author audit returned refuted-as-stated (frozen on 2026-07-31; its
-harness is retained at `evidence/verify/size_law_addendum_audit/` and
-reruns green — see
-[[theory/g0_cycles/L618_depth_m_collapse_identity/verification_record|verification_record]]:
-the undefined F-cap inventory and the inadmissible L618(ii) consumption
-decide, with the two-sided size law and all 135 exact rows surviving by
-name), and the recorded repair shapes are the open act at the owner's
-pen — the verdict rides the addendum, never the identity package.
-Evidence at evidence/size_law_135/. Consumers: the
-[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/_index|area_r_usable_depth_collapse]]
-door (the depth engine of UC_mS); L576's W2S is clause (i) at m = 2.
+citable as the report's, never a tier.
 
 **Paths the records name.** The batch verification report
 (`evidence/verify/report.md`) and the corner re-verification report
@@ -161,3 +148,19 @@ exist under L618's `evidence/size_law_135/` (`_index.md`, `pairs.tsv`,
 comparable with the files the report read, and no `SHA256SUMS.txt`
 exists there. Pages the records name that have since moved are
 re-pointed in the records at their current homes.
+
+## Roadmap
+
+Open acts: the size-law addendum is FILED against the repaired statement
+(size_law_addendum.md beside the proof, candidate tier 0); its batch
+non-author audit returned refuted-as-stated (frozen on 2026-07-31; its
+harness is retained at `evidence/verify/size_law_addendum_audit/` and
+reruns green — see
+[[theory/g0_cycles/L618_depth_m_collapse_identity/verification_record|verification_record]]:
+the undefined F-cap inventory and the inadmissible L618(ii) consumption
+decide, with the two-sided size law and all 135 exact rows surviving by
+name), and the recorded repair shapes are the open act at the owner's
+pen — the verdict rides the addendum, never the identity package.
+Evidence at evidence/size_law_135/. Consumers: the
+[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/_index|area_r_usable_depth_collapse]]
+door (the depth engine of UC_mS); L576's W2S is clause (i) at m = 2.

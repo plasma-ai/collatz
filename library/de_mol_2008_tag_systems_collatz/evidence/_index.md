@@ -4,7 +4,7 @@ desc: Retained source-comparison inputs, focused review and scope-check entry po
 tags: []
 sources: []
 created: 2026-09-14T06:29:28Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-18T10:13:13Z
 ---
 
 # de_mol_2008_tag_systems_collatz/evidence
@@ -21,6 +21,6 @@ The entry point checks that the retained scientific inputs are present and that 
 
 The records identify their subject by a date (`subject_date`, 2026-09-14), and `main.py` checks that this date agrees across the records.
 
-The source PDF that these records examined has not been held in the
-repository since 2026-10-13, so the page images and file details they cite
-are no longer reproducible from the tree. The records stand as examined.
+The source PDF that these records examined is not held in the repository, so
+the page images and file details they cite cannot be reproduced from the tree.
+The records stand as examined.

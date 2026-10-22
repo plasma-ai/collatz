@@ -5,12 +5,12 @@ desc: |
   Proves an absolute constant c exists such that Farey fractions of order n at
   index distance k are similarly ordered once n exceeds ck, extending Mayer's
   theorems on the ordering of Farey series. Weak Farey-sequence context for
-  the open Christoffel-word cycle exclusion L411.
+  the Christoffel-word cycle exclusion L411.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-16T00:44:01Z
+updated: 2026-10-22T05:35:57Z
 ---
 
 # Erdős (1943): A note on Farey series
@@ -111,16 +111,17 @@ and the card cites the edition it names above.
 
 ## Bears on
 
-**Bears on.** Weak context only, not a consumed result. The open cycle
-statement
+**Bears on.** Weak context only, not a consumed result. The cycle statement
 [[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]]
-(Conjecture TP) ranges over Farey-adjacent pairs of lower Christoffel words,
+(labelled Conjecture TP, proved at reviewed tier 1) ranges over
+Farey-adjacent pairs of lower Christoffel words,
 of slopes $p_1/q_1$ and $p_2/q_2$ with $|p_1q_2-p_2q_1|=1$, and its evidence
 checks a small-slope Farey grid. This note is the origin of the result that
 Farey fractions of order $n$ at index distance $k$ are similarly ordered once
 $n>ck$ for an absolute constant $c$ ($c=400$ for $k\ge3$ from the printed
 thresholds): ordering information on fractions $k$ places apart in a Farey
 sequence. L411 neither states nor uses such an ordering, so the note is
-background on the Farey sequences its pairs come from and supplies no step of
-the conjecture or of its evidence; it says nothing about Christoffel words,
+background on the Farey sequences its pairs come from and supplies no
+step of the statement, its proof or its evidence; it says nothing about
+Christoffel words,
 cycle words or the divisibility $D(w)\mid\rho_c(w)$.

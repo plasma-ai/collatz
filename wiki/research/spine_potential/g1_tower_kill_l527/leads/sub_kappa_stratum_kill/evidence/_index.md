@@ -11,9 +11,8 @@ desc: |
   Exit 0 = green.
 tags: []
 sources: []
-status: open
 created: 2026-07-30T19:29:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/sub_kappa_stratum_kill/evidence

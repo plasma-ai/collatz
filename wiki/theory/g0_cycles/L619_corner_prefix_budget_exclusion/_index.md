@@ -65,7 +65,7 @@ tier: 0
 lean: Collatz.L619.claim
 depends_on: [L2, L230, L370, L371]
 created: 2026-07-30T05:41:06Z
-updated: 2026-10-07T21:09:03Z
+updated: 2026-10-19T07:42:38Z
 ---
 
 # theory/g0_cycles/L619_corner_prefix_budget_exclusion
@@ -102,10 +102,11 @@ map's gap r2 (the class-level instrument of its certified census) and by
 the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/_index|corner_window]]
 door's bar accounting through that route's evidence. The novelty scope
-is honest: the shared-prefix class recursion, pathmerge, and mod-9
-sieves are prior art (V. Angeltveit, arXiv:2602.10466 -- and the
-pathmerge/mod-9 cuts are UNSOUND as cycle-minimum exclusions, per the
-route page's binding fence); B_k is the classical cycle-equation
+is honest: the shared-prefix class recursion and pathmerge sieve are
+prior art (V. Angeltveit, arXiv:2602.10466), and the mod-9 sieve is the
+3^k sieve of D. Barina (2025, Section 3.2), which Angeltveit cites as an
+example (the pathmerge/mod-9 cuts are UNSOUND as cycle-minimum
+exclusions, per the route page's binding fence); B_k is the classical cycle-equation
 numerator rho_k reparametrized (rho_k = 3^f(1 + B_k) - 2^k); the new
 object is R_min and the class predicate it certifies at the named
 exponent pair.
@@ -150,7 +151,7 @@ residue step (section 4) has been corrected from 3x+1 == 4 (mod 8) to
 3x+1 == 0 (mod 8); the step needs only 4 | 3x+1, and clause (ii) is
 unchanged.
 
-**Roadmap.**
+## Roadmap
 
 - Independent adversarial audit: FIRST CYCLE SURVIVED
   (refutation-failed; the batch corner re-verification's L619 section,
@@ -191,7 +192,10 @@ unchanged.
 - The primary-source literature check on the budget cut at a named
   exponent pair (recorded frontier: V. Angeltveit, arXiv:2602.10466;
   also Simons-de Weger / Hercher / Eliahou-style deviation analyses) --
-  the one open novelty item; no primary-source pass has been run.
+  the one open novelty item. The
+  [[../library/angeltveit_2026_improved_collatz_check_algorithm/_index|Angeltveit
+  card]] is a primary-source pass on that frontier and finds no budget cut
+  of this kind; the other analyses have had no such pass.
 
 ## Research
 

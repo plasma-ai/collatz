@@ -10,12 +10,24 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-10-21T22:18:09Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/_index|..]]
+
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/adaptive_run_joins/_index|adaptive_run_joins/]]: Exact count-changing integer joins, two- and three-event gain bounds,
+and a normalized affine return carrying every valuation. Single-zero
+edges cannot be threaded by actual shortcut trajectories, and the
+complete monodromy retains the original conductor. Uniform gain from
+a least nontrivial-cycle basin member remains open.
+
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/additive_rotation_support/_index|additive_rotation_support/]]: Subset-sum spacing bounds the entire original gcd. Cardinality marking
+retains the unit carry and gives an explicit conditional consumer.
+Transporting collisions introduces a full hierarchy of markers;
+full transport rank does not imply the required support growth.
+Rounding the exact dual carries returns whole-conductor multiples.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/area2_shell_battery/_index|area2_shell_battery/]]: Open route: the five-step exclusion battery as the g3 uniformity
 template -- size bound, 3-adic pin, 2-adic pin, CRT join, head-fold --
@@ -32,6 +44,20 @@ partition reduces exactly on the area_r_usable_depth_collapse door
 (U_3 <== Cond_3 OR UC_mS OR B_3); the staircase-span law and the
 semiconvergent extension are the stratum's sharpenings. Lead
 language throughout.
+
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion/_index|balanced_phase_exclusion/]]: Open cycle-exclusion sketch using exact conditional convolutions and
+the actual closing phase. A compact tent has a complete conditional
+consumer, a critical upper bound and a proved fixed-endpoint inverse
+transfer. Dropping literal suffix realizability fails. The required
+strict inverse estimate and nonlinear branch bound remain open.
+
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/binary_carry_extinction/_index|binary_carry_extinction/]]: Simultaneous binary division gives an exact nonlinear carry map and
+preserves the original gcd by a unit multiplier. Integral positive
+cycles terminate at zero. Neither that descent nor finite propagation
+supplies the needed period bound; primitive integer cycles with a
+different constant forcing extinguish in sublinear time.
+
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/bounded_climb_exit_rank/_index|bounded_climb_exit_rank/]]: Exact exits, canonical deadlines and paid carry ancestry define an absorption-packet rank; positive non-exhaustion and cycle exclusion remain open.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/carry_spectrum_order_gaps/_index|carry_spectrum_order_gaps/]]: Open route: one-sided order-statistic gaps of the carry spectrum at
 the multiples x·Delta — the p-adic depth wall's sole survivor. At
@@ -59,12 +85,24 @@ price, and the remaining distance is the program-reliance leg
 plus a uniform-in-m instrument consuming Delta > 0. Lead
 language throughout.
 
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/integer_flow_balance/_index|integer_flow_balance/]]: Exact positive integer transitions balance every prime valuation and
+ordinary row size without closing. A 22-edge example has distinct
+inputs and distinct outputs, so injectivity does not repair the
+projection. Full integer-state matching and the whole-conductor
+estimate remain open.
+
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/loop_charge_duality/_index|loop_charge_duality/]]: Open reformulation route: no T-cycle above a threshold is equivalent
 to the existence of a value function non-increasing along T-edges and
 strictly decreasing at odd points -- no well-foundedness, no uniform
 margin -- re-opening the certificate search in the one quantifier shape
 the impossibility stratum did not close, with the truncated-Bellman
 defect census as the posed experiment. Lead language throughout.
+
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/marked_digit_boundaries/_index|marked_digit_boundaries/]]: Exact finite-support digit-carry diagrams for whole positive cycles.
+The ordinary tile quotient is affine, fixed-itinerary deletion is
+rigid, and an exact unbounded family refutes the tested marked local
+cycle-cost potential. A dyadic quotient retains the original
+denominator in its remainder. No unrestricted cycle exclusion follows.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/minus_two_ledger_port/_index|minus_two_ledger_port/]]: Open reformulation route: the Jacobi symbol of -2 against the
 conductor reads the Archimedean sign for A >= 3, so L526 there is
@@ -108,6 +146,22 @@ as: the positive-2-power-coefficient manifold misses the ideal (h),
 a carry-propagation statement that closes only at full period. Lead
 language throughout.
 
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/paired_parity_conductors/_index|paired_parity_conductors/]]: Complementary periodic words have two exact carry systems. Their
+common-conductor consumer needs only the qualified Rhin input and
+an exact small-cell check. Product closure, shifted integer rows and
+reciprocal normalization do not supply the positive-integer transfer.
+
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/periodic_integer_tail/_index|periodic_integer_tail/]]: A least-basin consumer for signed integer tails, an exact backward
+carry lattice, and a ternary bound for repeated retiming templates.
+Stationary templates require whole-conductor integral cycles and
+removable loops. The trajectory from 27 separates shorter equal-count
+joins from arbitrary descent. The unrestricted supplier remains open.
+
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/positive_block_cones/_index|positive_block_cones/]]: Positive composition weights and a two-column determinant exclude
+same-sign block monoids, including arbitrary switching of adjacent
+Christoffel words. Positive integral refinement extends the consumer
+to more block types. Actual unrestricted extraction remains open.
+
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/quadratic_genus_sign_ledger/_index|quadratic_genus_sign_ledger/]]: Open route: at corner parity (K even, A odd) the conductor is
 represented as Delta = 2x^2 - y^2 with an explicit smooth square root
 of 2 modulo Delta, the divisibility Delta | rho becomes one ideal
@@ -149,6 +203,8 @@ false (the third branch is inhabited); the Mann/Conway-Jones/
 Dvornicich-Zannier classification is the repair skeleton. Posed:
 rebuild the R_d harness, repair the branch, extend the scan.
 
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/structured_window_transfer/_index|structured_window_transfer/]]: A ceiling-strengthened whole-conductor consumer and a fully charged rank-partition interface; closed rational controls and nonclosing integer paths locate the missing simultaneous integrality and closure.
+
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/theta_quotient_phase_certificate/_index|theta_quotient_phase_certificate/]]: Dead route: the discrete-Gaussian theta quotient (Banaszczyk /
 Aharonov-Regev) evaluated AT the literal avoiding phase t = 0. A
 toy-scale rational Q < 1 certificate is computed exactly at a
@@ -158,12 +214,10 @@ identically, so a Q < 1 certificate can never beat a direct
 emptiness proof — the mechanism survives only as the census-free
 emptiness proof, never as an independent decider.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/_index|two_defect_circuit_words/]]: Open route: extend L717's one-defect exclusion to circuit words with
-two circuits distinct from the repeated one, w = C' C^s C'' C^t. The
-composite-block Wronskian transfer is the foothold; the missing input
-is a separation-uniform statement about W(C, C' C^s C'') strong enough
-for L328 width control at m >= 92. Author-recorded throughout, tier 0;
-no claim ID.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/_index|two_defect_circuit_words/]]: Complete author-recorded candidate exclusion of the two-defect circuit
+family, uniform in both runs and all six parameters. Signed depth bounds
+and an exact width certificate close m >= 92; the qualified published
+small-cycle theorem covers the rest. Tier 0; independent review owed.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/uck_interface/_index|uck_interface/]]: Open reformulation route: the uniform cell kill interface -- UCK(43),
 cell-emptiness at every live cell above the corner denominator, is

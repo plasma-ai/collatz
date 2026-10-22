@@ -12,6 +12,7 @@ from .hooks import *
 from .ledger import *
 from .maps import *
 from .orbits import *
+from .problem_claims import *
 from .reflint import *
 from .screen import *
 from .words import *

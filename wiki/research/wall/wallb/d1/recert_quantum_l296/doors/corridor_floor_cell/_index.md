@@ -10,9 +10,9 @@ desc: |
   kills the cell.
 tags: []
 sources: []
-status: closed
+status: complete
 created: 2026-07-24T02:20:00Z
-updated: 2026-10-07T22:38:08Z
+updated: 2026-10-19T07:39:49Z
 ---
 
 # research/wall/wallb/d1/recert_quantum_l296/doors/corridor_floor_cell

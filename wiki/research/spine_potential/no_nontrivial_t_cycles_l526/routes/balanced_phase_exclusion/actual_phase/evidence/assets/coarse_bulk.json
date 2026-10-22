@@ -1,0 +1,25 @@
+{
+  "finite_entry": {"limit": 200000, "step_cap": 10000},
+  "positive_wrap": {
+    "cycle_start": -5,
+    "cycle_word": "110",
+    "t": 500024,
+    "zero_length": 84968,
+    "A": 1585040,
+    "K": 1000048,
+    "m": 2,
+    "density_denominator": 600000,
+    "log_terms": 90
+  },
+  "inverse_controls": {
+    "p": [3, 4],
+    "sigma": 2,
+    "lambda": 1,
+    "cylinder_levels": 4,
+    "path_depth": 4,
+    "max_exponent": 6,
+    "largest_odd_root": 31,
+    "pole_odd_levels": [3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31],
+    "green_levels": [1, 2, 3, 4, 8, 16, 32]
+  }
+}

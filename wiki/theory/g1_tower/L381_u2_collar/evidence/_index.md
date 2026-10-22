@@ -6,12 +6,12 @@ desc: |
   decisions, the exception census, the ledger dictionary and
   K5/R/Q/LOCK legs on harvested T-orbit windows with negative
   controls, the BD amplifier battery through 10^105, the equal-delta
-  lattice, and the K5 benchmark bracket. 20 checks; ~13 s default,
-  ~6 s --quick, ~46 s --full.
+  lattice, and the K5 benchmark bracket. 20 checks; ~46 s by default,
+  ~6 s with --quick.
 tags: []
 sources: []
 created: 2026-07-23T23:00:35Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-22T06:00:46Z
 ---
 
 # theory/g1_tower/L381_u2_collar/evidence

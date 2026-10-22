@@ -48,7 +48,7 @@ status: open
 depends_on:
   - L159
 created: 2026-07-24T12:02:00Z
-updated: 2026-10-07T22:50:01Z
+updated: 2026-10-22T05:53:49Z
 ---
 
 # theory/wall/sign_datum/L415_blind_f_ownership
@@ -57,7 +57,7 @@ updated: 2026-10-07T22:50:01Z
 
 [[theory/wall/sign_datum/L415_blind_f_ownership/evidence/_index|evidence/]]: Machine evidence for L415 (iii): the standard-model valuation
 law v2(3^N + 1) = 2 (N odd) / 1 (N even) verified by direct
-exact-integer valuation over N = 1..4000 (--full: 40000), plus
+exact-integer valuation over N = 1..40000 (--quick: 4000), plus
 the two mod-8 congruences that prove it.
 
 ***
@@ -83,8 +83,9 @@ carries their verdict and criteria, not a re-execution.
 (mod 8), so 3^N == 3 (mod 8) for N odd (giving 3^N + 1 == 4
 (mod 8), v2 = 2) and 3^N == 1 (mod 8) for N even (giving
 3^N + 1 == 2 (mod 8), v2 = 1). `evidence/main.py` re-verifies the
-law by direct exact-integer valuation over N = 1..4000 (`--full`:
-N = 1..40000) and checks the two mod-8 congruences at every N of
+law by direct exact-integer valuation over N = 1..40000
+(`--quick`: N = 1..4000) and checks the two mod-8 congruences at
+every N of
 the same range; exit 0 = green, runtime seconds. Clauses (i)
 and (ii) are author-recorded; verifying them here means constructing
 the models and executing the discharge table against the committed
@@ -103,7 +104,7 @@ discharge table are author-recorded and not held in this
 repository. Clause (iii), the standard-model valuation law
 v2(3^N + 1) = 2 for N odd and 1 for N even, stands proved as
 L159's R2 (cap leg), whose proof is on L159; evidence/main.py
-re-verifies it exactly over N = 1..4000 (--full: 40000) and it is
+re-verifies it exactly over N = 1..40000 (--quick: 4000) and it is
 not this row's own content. The closure this row records remains
 the named gap of the prop3_below_induction door, and L159's A0
 verdict-table row stays conditional until the constructions and the

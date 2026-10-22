@@ -21,8 +21,9 @@ and fails if any leg fails:
 
 Default run = the full registered bounds of the probe record (expected
 runtime: ~15 s). --quick reduces the band probe's anchor and orbit
-bounds for a smoke run; the checker legs always run at their registered
-defaults (they are cheap).
+bounds for a smoke run, which leaves the survey's complexity fixture
+(recorded at the full 60,000 anchors) unchecked; the checker legs always
+run at their registered defaults (they are cheap).
 
 Exit 0 = all legs green.
 """
@@ -85,7 +86,7 @@ def main() -> int:
     run_leg(
         "greedy_polynomial_complexity_check.py",
         [
-            "--anchors", anchors,
+            "--anchors", "60000",
             "--output", str(OUT / "greedy_poly_result.json"),
         ],
     )

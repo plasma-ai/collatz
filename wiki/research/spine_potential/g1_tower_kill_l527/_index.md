@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-10-22T02:27:14Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527
@@ -51,3 +51,55 @@ constructions, and obstructions; each entry states its own support and limits.
 The area's own research collections sit in
 [[research/g1_tower/_index|research/g1_tower]] and its precise claims in the
 [[theory/g1_tower/_index|g1_tower theory chapter]].
+
+The independently examined seed arguments include the
+[[research/spine_potential/g1_tower_kill_l527/routes/automatic_word_slice_tif/seed_irrationality|automatic block witness]]
+and
+[[theory/g1_tower/L821_primitive_matrix_seed_transcendence/_index|L821's
+primitive-matrix Perron theorem with positive Perron projections]].
+The latter gives seed transcendence for every valid schedule with
+positive runs, positive gaps and positive Perron projections, including
+singular matrices and reducible characteristic polynomials. It proves
+DIV*/TENDING for a displayed family outside
+[[theory/g1_tower/L765_perron_schedule_seed_transcendence/_index|L765's
+finite cone]], whose stronger individual-value independence remains
+open. L821 uses
+[[theory/g1_tower/L823_lacunary_run_seed_transcendence/_index|L823's
+finite-unit degree bound]] and does not consume the
+[[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/source_audit|unresolved
+analytic source premise]]. L823 also covers arbitrary bounded
+positive gaps in the paired-dyadic family. These accepted arguments
+supply neither a general C_2 lifting theorem nor an exclusion of
+the full horn.
+
+For THEOREM T's different cascade word, the
+[[research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/tower_mahler_obstruction/_index|tower repackaging account]]
+derives the seed evaluation identity and proves L781's formal obstruction
+to finite linear integer-base Mahler relations and common-base
+rational-affine recovery. This independently verified obstruction uses none of
+L696–L699. It narrows the grammar question to the account's exact
+untested complement. Independently,
+[[theory/g1_tower/L822_cascade_tower_seed_irrationality/_index|L822]]
+proves irrationality of that literal word's seed by a three-unit
+approximation. It does not assume the tower's membership claims.
+
+[[theory/g1_tower/L824_normalized_cluster_seed_irrationality/_index|L824]]
+excludes an arbitrary-choice near-critical family with linear run
+depths, proving DIV*, TENDING and strict subcriticality directly.
+Its normalized-tail bound reaches beyond position lacunarity.
+The [[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/finite_unit_seed_exclusion|combined
+seed sketch]] identifies an explicit logarithmic-depth family
+satisfying those same word conditions but surviving both criteria.
+L821–L824 are tier-1 results with distinct whole-conclusion reviews
+and separate passing grades. Their cards retain the exact acceptance
+limits, L823's polynomial-boundary correction and the dependency order.
+The residual approximation sketch remains author work with its uniform
+height and nonvanishing inputs open.
+
+The
+[[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/moving_threshold_recurrence/_index|exit-price recurrence account]]
+retains the exact geometric null, its conditioning limits, and a true
+short-return upper count at author standing. That count forces no
+payment in the block's injection currencies and uses no TENDING input.
+Its rejected suppliers leave the demand-law target and all residual
+integer-orbit cases open.

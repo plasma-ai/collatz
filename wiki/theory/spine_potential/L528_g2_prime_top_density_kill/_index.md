@@ -18,7 +18,7 @@ status: open
 lean: Collatz.L528.statement
 depends_on: [L527, L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-10-07T22:42:41Z
+updated: 2026-10-22T05:06:40Z
 ---
 
 # theory/spine_potential/L528_g2_prime_top_density_kill
@@ -39,11 +39,13 @@ decomposition. The pd vocabulary (D3, pd times, depths) is L527's; the
 divergence notion is L529's.
 
 **Qualitative by design.** H2 here is the qualitative bounded-depth
-subsequence shape. The `O(log N / N)` density pinch on bounded-depth pd
-times is a proved consequence that a G2' killer consumes as ammunition;
-it is deliberately NOT part of the target shape, so that a kill of this
-claim kills exactly the horn and not an artifact of the pinch's
-constants.
+subsequence shape. The `O(log N / N)` bound of
+[[theory/wall/wallb/d1/L304_end_to_end_map/_index|L304]] AF(ii) is a
+one-sided bound on the signed defect of the odd-step density over a
+window between pd times, not a count of pd events and not a supplied
+exclusion mechanism; it is deliberately NOT part of the target shape, so
+that a kill of this claim kills exactly the horn and not an artifact of
+the bound's constants.
 
 **Standing.** Open. The Lean statement shell is the declaration named in
 the `lean:` field; it passes the axiom audit, and no tier rides a

@@ -1,0 +1,31 @@
+{
+  "domain": {"modulus": 7153, "source_modulus": 13, "source_shift": 19, "inverse_columns": [64, 96], "physical_doubling_columns": [-95, -63]},
+  "cases": [
+    {
+      "sign": 1, "original_source": 5, "transported_source": 4, "target": 2201,
+      "states_at_64_76": [[1, 1], [1, 0]], "row8_at_64_76": [41, 15],
+      "projection_at_17_29": [[0, 1], [0, 1]], "successors_at_18_30": [[0, 1], [1, 1]],
+      "minimum": [627, 72],
+      "unit_core": {"row": 8, "column": 76, "rows": [1, 2, 3, 4, 5, 6, 7], "columns": [0, 1, 2, 3, 4, 5, 6], "determinant": -5, "border_minors": [[-8, 5], [-7, -5]], "sign": -1, "target_determinant": 15},
+      "covers": [
+        {"length": 4, "floor": 448, "witnesses": [[0, 62, 1], [0, 66, 1], [0, 68, 1], [0, 72, 1], [0, 76, 1], [0, 80, 1], [0, 82, 1], [0, 86, 1], [0, 90, 1], [0, 92, 1]]},
+        {"length": 7, "floor": 56, "witnesses": [[2, 61, -1], [2, 64, 1], [2, 67, 1], [3, 69, -1], [3, 70, 1], [2, 72, 1], [2, 75, -1], [2, 77, 1], [2, 80, 1], [2, 82, 1], [3, 84, 1], [2, 86, 1], [2, 89, 1], [2, 92, 1]]}
+      ]
+    },
+    {
+      "sign": -1, "original_source": 8, "transported_source": 9, "target": 4952,
+      "states_at_64_76": [[0, 0], [0, 1]], "row8_at_64_76": [30, 8],
+      "projection_at_17_29": [[1, 0], [1, 0]], "successors_at_18_30": [[1, 0], [0, 0]],
+      "minimum": [569, 83],
+      "unit_core": {"row": 8, "column": 76, "rows": [2, 3, 4, 5, 6, 7, 8], "columns": [0, 1, 2, 3, 4, 5, 6], "determinant": -3, "border_minors": [[-2, -7], [-4, -2]], "sign": 1, "target_determinant": 8},
+      "covers": [
+        {"length": 4, "floor": 448, "witnesses": [[0, 63, 1], [0, 67, 1], [0, 71, 1], [0, 73, 1], [0, 77, 1], [0, 79, 1], [0, 83, 1], [0, 87, 1], [0, 91, 1]]},
+        {"length": 7, "floor": 56, "witnesses": [[3, 60, -1], [3, 61, 1], [2, 63, 1], [2, 66, 1], [2, 69, 1], [2, 72, 1], [3, 74, -1], [3, 75, 1], [2, 77, 1], [2, 79, 1], [3, 81, 1], [2, 83, 1], [2, 86, 2], [2, 89, 1], [2, 92, 1]]}
+      ]
+    }
+  ],
+  "long_zero_runs": [
+    {"s": 1, "r": 5, "a": 51, "k": 32, "zero_run": 7},
+    {"s": 2, "r": 9, "a": 819, "k": 512, "zero_run": 11}
+  ]
+}

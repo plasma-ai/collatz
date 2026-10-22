@@ -1,0 +1,13 @@
+{
+  "window_lengths": [1, 2, 4],
+  "run_lengths": [1, 2, 7, 32],
+  "minus_jump_exponents": [21, 39, 57],
+  "plus_jump_exponents": [23, 41, 59],
+  "triadic_transport_exponents": [2, 4, 12],
+  "progression_seed_floor": 1000000,
+  "expected_paths": 24,
+  "expected_path_edges": 252,
+  "expected_jumps": 18,
+  "expected_transition_words": 44,
+  "expected_triadic_rows": 264
+}

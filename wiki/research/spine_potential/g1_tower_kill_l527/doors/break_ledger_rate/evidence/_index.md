@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T20:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-19T05:34:28Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/evidence
@@ -93,13 +93,13 @@ writes under `output/` carry zero evidentiary weight — re-run to
 verify.
 
 `block_census.py` and `indep_controls.py` import `sympy` (`factorint`
-and `n_order`), which is not in the repository's dependency groups.
-Supply it on the command line; from this evidence directory:
+and `n_order`), from the repository's `evidence` dependency group. From this
+evidence directory:
 
 ```sh
-uv run --no-sync --with sympy python block_census.py \
+uv run --no-sync python block_census.py \
   --output output/block_census_results.json
-uv run --no-sync --with sympy python indep_controls.py
+uv run --no-sync python indep_controls.py
 ```
 
 The census writes its JSON and the three TSV tables beside the named

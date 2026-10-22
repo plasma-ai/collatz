@@ -1,0 +1,61 @@
+{
+  "description": "Exact finite controls; M is one plus the transition count. No cofinal or all-word inference.",
+  "cases": [
+    {
+      "label": "three_run",
+      "bits": "000000000000000000000111111111111111111111000000000000000000000",
+      "cap": 40,
+      "depth": 16,
+      "width_bits": 8,
+      "origin": "0^21 1^21 0^21; 64 coefficients"
+    },
+    {
+      "label": "proper_affordable_span",
+      "bits": "1111111111111111111111100000000000000000000000001111111111111111111111100000000000000000000000001111111111111111111111100000000",
+      "cap": 80,
+      "depth": 6,
+      "width_bits": 8,
+      "origin": "First 127 transitions of (1^23 0^25)^infinity"
+    },
+    {
+      "label": "punctured_period",
+      "bits": "000000000000000011111111011111110000000000000000111111111111111",
+      "cap": 40,
+      "depth": 16,
+      "width_bits": 8,
+      "origin": "h=8 in wiki/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_interval_approximation/evaluated_residual/bernstein_price/punctured_period.md"
+    },
+    {
+      "label": "quadratic_delay",
+      "bits": "010101010101100110010101011001010110010110010101010110100101010101011010010101010110010110010101100101010110011",
+      "cap": 70,
+      "depth": 16,
+      "width_bits": 8,
+      "origin": "Pairs 10 at n=6 mod 7 or n=8 mod 9, otherwise 01; first 111 transitions"
+    },
+    {
+      "label": "overlap",
+      "bits": "00101111011000010111110110010101",
+      "cap": 20,
+      "depth": 16,
+      "width_bits": 8,
+      "origin": "wiki/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_interval_approximation/relative_width/binary_feedback/overlap_controls.md; next bit 0 and six further bits"
+    },
+    {
+      "label": "unbiased_prefix128",
+      "bits": "0000110011000101000111110010111110111100111000100011110000100100101010001001011110001101100001110001110001110001001110011010010",
+      "cap": 80,
+      "depth": 16,
+      "width_bits": 8,
+      "origin": "First 127 transitions of unbiased in wiki/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_interval_approximation/evidence/assets/witnesses.json"
+    },
+    {
+      "label": "changing_bias_prefix128",
+      "bits": "0100001111000000001000001000000011001000110000000100000001000100000110010000001110010100000000100110000001010101000100100011010",
+      "cap": 80,
+      "depth": 16,
+      "width_bits": 8,
+      "origin": "First 127 transitions of changing_bias in wiki/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_interval_approximation/evidence/assets/witnesses.json"
+    }
+  ]
+}

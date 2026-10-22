@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-22T04:07:51Z
-updated: 2026-10-07T21:29:46Z
+updated: 2026-10-22T02:27:14Z
 ---
 
 # research/leads
@@ -29,8 +29,10 @@ restatement: the shelf's page owns its exact claims, qualifications, and tier,
 and [[research/frontiers|the frontier map]] places the live shelves among the
 routes and doors.
 
-The page is hand-kept. A contributor who adds or removes a `leads/` shelf adds
-or removes its row here, under the area, collection, and folder that hold it.
+The page is hand-kept. A contributor who adds, removes, moves, or renames a
+`leads/` shelf, or rewrites the opening of its description (closing a lead does,
+with its `Closed (<outcome>): ` prefix), adds, removes, or re-quotes its row
+here in the same change, under the area, collection, and folder that hold it.
 The following command lists the shelves in the tree so the rows can be checked
 against it from the repository root:
 
@@ -199,8 +201,9 @@ The shelf folder is
   Delta) splits Delta, witnessed at (8,13), Delta = 1631 = 7 * 233 — but the
   branch is the elementary root-splitting lemma.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/shmerkin_flattening_ceiling/_index|shmerkin_flattening_ceiling]]:
-  Open lead, not yet probed: the ×2×3 field's one borrowable finitary engine —
-  Shmerkin/Hochman inverse-theorem flattening ...
+  Open lead through balanced conditional convolution: the literal
+  top-peel two-point convolution is refuted by the carry support
+  {1,2,4}.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/signed_schreier_geometry/_index|signed_schreier_geometry]]:
   Open lead: Kohl's three-involution Collatz group turns reaching one into
   transitivity, and the section map s bijects its orbits on Z with the
@@ -345,7 +348,7 @@ The shelf folder is
   the ruling it forces (all candidate proof, tier 0; nothing closes L527).
 - [[research/spine_potential/g1_tower_kill_l527/leads/equal_composition_debruijn_class/_index|equal_composition_debruijn_class]]:
   The equal-composition de Bruijn class W_dB: a HORN-B witness for the (H)-cap
-  (candidate proof; _proof.md).
+  (candidate proof; derivation.md).
 - [[research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif/_index|eventually_periodic_tif]]:
   Tier-0 record: TIF* holds outright on the eventually-periodic parity-word
   class, with no H1 hypothesis -- the divergent regime forces the 2-adic seed to
@@ -1306,7 +1309,7 @@ shelf folder is
   Open literature lead: the d-family algebra here is the in-tree half of the
   published 3x+d embedding (Belaga-Mignotte, Exp. Math. 7:2 (1998)): every
   admissible cyclic word is an integer 3x+d cycle at d its own determinant and
-  multiples ...
+  its multiples prime to 6 ...
 
 ### w92_window_l229
 
@@ -1679,7 +1682,7 @@ its shelf folder is
   Open literature lead: canonical statements in Tao arXiv v7 pin
   primitive-frequency decay and fine-scale mixing.
 - [[research/g2_divergence/b2/tao_consumption_map_l434/leads/wegner_offset_transfer/_index|wegner_offset_transfer]]:
-  Open lead (literature): a reported constant-offset counterpart of the
+  Open lead (literature): a constant-offset counterpart of the
   [IMPORT-CS] beta != 1 transfer ...
 
 ### c1/odd_children_rotation_l14
@@ -1871,9 +1874,9 @@ its shelf folder is
   orbit-global gate, sieved here: R1-R3 are jointly satisfiable yet carry zero
   R4 mass ...
 - [[research/g2_divergence/coset_minimum_reduction_l568/leads/number_wall_certificates/_index|number_wall_certificates]]:
-  Open lead: the refuted t-adic Littlewood conjecture over F_3 is the one
-  published theorem of exactly this weighted-windowed-repulsion shape, proved by
-  number walls ...
+  Open number-wall certificate lead: the first informative rung pair
+  rejects the specified position-free, transport-aligned wall-patch coding
+  over F_2 and three finite valuation alphabets ...
 - [[research/g2_divergence/coset_minimum_reduction_l568/leads/orbit_selection_functional/_index|orbit_selection_functional]]:
   A canonical non-lift completion-reading relation for L568 anchored events: the
   score vanishes exactly on local completion-reading.

@@ -11,9 +11,8 @@ desc: |
   of those caught beyond depth one.
 tags: []
 sources: []
-status: open
 created: 2026-07-31T23:24:34Z
-updated: 2026-10-07T21:20:27Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # research/g0_cycles/corner_slice_2e58_l369/doors/full_window/two_crossing_band_kill

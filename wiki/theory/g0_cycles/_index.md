@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-10-13T19:53:10Z
+updated: 2026-10-22T05:35:35Z
 ---
 
 # theory/g0_cycles
@@ -358,14 +358,13 @@ continued-fraction convergent of log2(3) whenever k^2 <= x_min.
 The hinge every Diophantine cycle attack turns on; the sign flips
 on the negative cycles. Proved; map: shortcut T.
 
-[[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411_theorem_tp_christoffel_exclusion/]]: L411 (TP, beyond-pair Christoffel exclusion; open): for every
-same-sign Farey-adjacent pair of lower Christoffel words u, v with
-|D(u) D(v)| >= 2 and all m, n >= 1, gcd(rho(u^m v^n),
-D(u^m v^n)) <= |D|/2 -- no rotation of u^m v^n is an integer
-cycle word, both maps 3x +- 1. No proof; statement unresolved:
-its review of 2026-09-18 refuted an escape sentence absent from the
-statement (the T_{-1} 17-cycle has |D| = 139); not disproved. The
-small-slope grid covers base cases. Map: T, both signs.
+[[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411_theorem_tp_christoffel_exclusion/]]: L411 (TP, beyond-pair Christoffel exclusion; proved, reviewed tier
+1): for every same-sign Farey-adjacent pair of lower Christoffel
+words u, v with |D(u) D(v)| >= 2 and all m, n >= 1, gcd(rho(u^m
+v^n), D(u^m v^n)) <= |D|/2 -- no rotation of u^m v^n is an integer
+cycle word, both maps 3x +- 1. Accepted by an independent
+whole-statement review and grade of 2026-10-21; no literature
+comparison made. Map: T, both signs.
 
 [[theory/g0_cycles/L46_records_are_rungs/_index|L46_records_are_rungs/]]: L46 (records are rungs): the record set of the log2(3) near-miss
 margin delta(k) is exactly the above-side convergent/semiconvergent
@@ -526,6 +525,11 @@ with a uniform threshold and local cycle-equation exclusion; tier 0.
 
 [[theory/g0_cycles/L724_phase_threshold_coverage_obstructions/_index|L724_phase_threshold_coverage_obstructions/]]: A rational 2-adic alpha survivor and a positive-Haar threshold obstruction do not imply occupied finite integer survivors.
 
+[[theory/g0_cycles/L725_primitive_large_gcd_bounded_spread/_index|L725_primitive_large_gcd_bounded_spread/]]: Primitive positive rational words with normalized coefficient spread 1,
+almost full original gcd, and a subexponential rational denominator.
+Every nonparallel relation modulo that gcd has at least quadratic
+determinant cost.
+
 [[theory/g0_cycles/L73_divisor_lattice_structure/_index|L73_divisor_lattice_structure/]]: L73 (divisor-lattice structure): any prime p dividing any member of
 {2^n - 3^k} is coprime to 6, and the family's divisibility by p is
 exactly a rank-2 lattice L_p with Z^2/L_p isomorphic to
@@ -612,6 +616,16 @@ collapses to one congruence and then to the (d,T)-parity
 dichotomy (admission impossible for d > 2); ray primes have
 d | K. Map-free, sign-indifferent. Proved.
 
+[[theory/g0_cycles/L865_exact_repeated_word_exits/_index|L865_exact_repeated_word_exits/]]: Exact repetition counts for shortcut parity words, including the zero-coordinate exception, and the residual valuation forced by a change of maximal run type.
+
+[[theory/g0_cycles/L866_finite_coordinate_return_loops/_index|L866_finite_coordinate_return_loops/]]: Arbitrarily high ascending cap-two orbit segments preserve any fixed finite list of polynomial valuations and reduced-quotient residues, obstructing finite-coordinate monotone exit ranks.
+
+[[theory/g0_cycles/L867_height_selected_word_exits/_index|L867_height_selected_word_exits/]]: A parity word selected at the binary height of its positive odd anchor has no zero return coordinate above 1 and repeats at most twice; contracting selected words occur only once.
+
+[[theory/g0_cycles/L868_selected_exit_digit_regeneration/_index|L868_selected_exit_digit_regeneration/]]: Exact cap-four height-selected exits regenerate arbitrary higher binary residues from inputs with all constant digit runs bounded by seventeen, while preserving the endpoint raw type and its two coordinate valuations.
+
+[[theory/g0_cycles/L869_finite_radix_path_reduction/_index|L869_finite_radix_path_reduction/]]: A finite halving budget eliminates fractional paths in the rational-base word graph; every nonzero closed path has integer values and actual Collatz parity.
+
 [[theory/g0_cycles/L86_rung_word_octave_law/_index|L86_rung_word_octave_law/]]: L86 (rung-word octave law): at every ladder rung (n, k), k >= 2,
 the odd elements of the characteristic Sturmian word's rational
 T-cycle form the uniform log2 grid {m/k} perturbed pointwise by
@@ -620,6 +634,152 @@ x*/ln 2 with explicit certified error factors, the octave ratio
 tends to 2, and the all-odd-elements floor test against
 x* = 2 ln 2 B follows with two-sided thresholds. Says nothing
 about other parity words or integer cycles. Proved.
+
+[[theory/g0_cycles/L889_central_balanced_carry_envelope/_index|L889_central_balanced_carry_envelope/]]: Every rotation-invariant fixed-weight family meets the central balanced
+fiber, with a factor-A counting loss, including repeated words. For
+closing carries this gives a central-fiber consumer and explicit coarse
+norm and entropy bounds. It supplies no signed zero-residue estimate.
+
+[[theory/g0_cycles/L890_dyadic_carry_address_covariance/_index|L890_dyadic_carry_address_covariance/]]: In a balanced carry product, the remainder modulo the right dilation
+identifies the left word. The quotient's L2 gain is exactly the
+remainder-quotient covariance energy after explicit normalization.
+Retaining marginal supports does not retain the closing phase.
+
+[[theory/g0_cycles/L891_thin_balanced_fiber_flattening_bound/_index|L891_thin_balanced_fiber_flattening_bound/]]: An actual nonsingleton balanced fiber in every cell (24n,14n) has
+only 12n atoms in one factor. At an exponential coarse window its
+convolution can gain at most that polynomial factor, refuting a
+uniform exponential gain over all nonsingleton fibers.
+
+[[theory/g0_cycles/L892_prefix_conditioned_coarse_gain/_index|L892_prefix_conditioned_coarse_gain/]]: In an entropy-rich central balanced fiber, exposing any actual prefix
+of length at most A/8 leaves a uniform exponential coarse convolution
+gain on every conditional fiber. The prefix addresses and weights are
+exact; the remaining low quotient bits still enter the closing phase.
+
+[[theory/g0_cycles/L893_folded_conditional_coarse_gain/_index|L893_folded_conditional_coarse_gain/]]: Explicit coarse norm decay for the actual conductor-folded central
+carry factors, uniform over every nonempty left restriction while the
+right factor stays full. A labelled signed operator bound retains the
+coarse addresses; no closing-residue estimate is asserted.
+
+[[theory/g0_cycles/L894_length_twisted_renewal_contraction/_index|L894_length_twisted_renewal_contraction/]]: An explicit two-step L2 contraction for a length-twisted geometric
+affine operator at the actual conductor. A monomial packet shows
+that its optimal two-step norm tends to one; the bound does not
+imply a signed closing-count estimate.
+
+[[theory/g0_cycles/L895_minimum_parity_decoder/_index|L895_minimum_parity_decoder/]]: At a positive rational cycle minimum, A+ceil(log_2 K) periodic parity
+bits identify exactly the closing integer in the product pin interval.
+A nonzero return defect gives the exact first mismatching bit.
+
+[[theory/g0_cycles/L896_minimum_residue_stopping_equivalence/_index|L896_minimum_residue_stopping_equivalence/]]: Coefficient stopping-time agreement is equivalent to a strict
+least-parity-residue gap above every positive rational cycle minimum
+greater than one. The equivalence does not prove either assertion.
+
+[[theory/g0_cycles/L897_located_overlap_not_monotone/_index|L897_located_overlap_not_monotone/]]: Located coarse overlap at the actual closing phase can increase
+under refinement, both in the complete balanced mixture and in
+a central even-weight fiber. Exact positive deep-conductor
+counterexamples to a signed monotonicity supplier; tier 0.
+
+[[theory/g0_cycles/L898_common_grid_shift_not_enough/_index|L898_common_grid_shift_not_enough/]]: At (30,18), every common dyadic grid shift has coarse actual-zero
+overlap above one, both for the full mixture and for the central
+fiber. Two and three explicit word pairs certify the bounds; tier 0.
+
+[[theory/g0_cycles/L899_crossing_flux_scalar_obstruction/_index|L899_crossing_flux_scalar_obstruction/]]: At the even-weight deep cell (24,14), no fixed real signed
+combination of the two actual crossing overlap profiles is
+nonincreasing at every scale. Two exact conductor refinements
+impose incompatible coefficient bounds; tier 0.
+
+[[theory/g0_cycles/L900_crossing_return_precision_tail/_index|L900_crossing_return_precision_tail/]]: Exact first-return counts in the unequal crossing slice. A return
+of length nearly A/2 has probability of order 1/A on an infinite
+positive deep-strip family, so its exponential precision moment
+cannot fit a polynomial or small-exponent budget; tier 0.
+
+[[theory/g0_cycles/L901_inverse_transfer_potential_obstruction/_index|L901_inverse_transfer_potential_obstruction/]]: A positive odd inverse-transfer operator cannot have the required
+contraction with a power weight and finitely many residue or rational
+pole labels. The exact lower threshold exceeds the coarse consumer's
+exponent; this obstructs the certificate class, not the cycle target.
+
+[[theory/g0_cycles/L902_positive_inverse_green_potential/_index|L902_positive_inverse_green_potential/]]: The positive odd inverse transfer has a finite critical Green
+potential with an explicit polynomial height bound and an exact
+strict drift identity. Its drift has no uniform improvement below
+the critical factor, so it does not supply the cycle-exclusion gap.
+
+[[theory/g0_cycles/L903_inverse_word_entropy_concentration/_index|L903_inverse_word_entropy_concentration/]]: At positive roots congruent to -1 modulo 3^m, the complete weighted
+inverse-word law has bounded entropy and exponentially concentrated
+all-one prefixes. Uniform finite-horizon branching gain therefore
+fails; the roots vary with the horizon.
+
+[[theory/g0_cycles/L904_powered_green_transient_obstruction/_index|L904_powered_green_transient_obstruction/]]: Powers of a finite critical Green function have an exact branching
+gain. For every base exponent at least three, the actual positive
+transient at 3077 defeats the uniform factor needed by the cycle
+consumer, for every power greater than one.
+
+[[theory/g0_cycles/L905_coarse_negative_cycle_burden/_index|L905_coarse_negative_cycle_burden/]]: A uniform coarse kernel bound on positive conductor cells imposes a
+necessary exponent on every negative cycle. At exponent 1/25 it would
+classify negative cycles as the known three. The implication is proved
+at author standing; its uniform-bound antecedent remains open.
+
+[[theory/g0_cycles/L906_compact_positive_phase_lattice_bound/_index|L906_compact_positive_phase_lattice_bound/]]: A compact actual-phase average has an exact positive suffix/predecessor
+formula and an unconditional polynomial-height upper bound. Its
+exponent exceeds the cycle-consumer exponent by an explicit positive
+amount; the needed strict improvement remains open.
+
+[[theory/g0_cycles/L907_scalar_suffix_relaxation_obstruction/_index|L907_scalar_suffix_relaxation_obstruction/]]: Keeping the exact prefix law, original cut coefficients and real
+restriction does not permit replacing literal suffix predecessors
+by arbitrary positive odd integers. An explicit unrealizable return
+then violates every proposed subcritical compact phase bound.
+
+[[theory/g0_cycles/L908_fixed_endpoint_inverse_transfer/_index|L908_fixed_endpoint_inverse_transfer/]]: A compact actual-phase slice at a fixed positive endpoint is bounded
+by the literal inverse path sum. A comparison between densities
+transfers any strict geometric inverse estimate at the density fence
+to the cycle consumer, with only a finite endpoint constant.
+
+[[theory/g0_cycles/L933_strict_inverse_rate_ancestor_growth/_index|L933_strict_inverse_rate_ancestor_growth/]]: A strict decay rate for the positive inverse transfer at a root is
+equivalent, up to the power, to exponential growth of its least
+ancestor at each depth. The strict full-cycle inverse link is such a
+growth law above rate 1/600000; L526 is its rate-free form.
+
+[[theory/g0_cycles/L934_inverse_rate_basin_stopping_time/_index|L934_inverse_rate_basin_stopping_time/]]: The positive inverse decay rate can only fall along a forward orbit.
+At the root one it is a logarithmic bound on total odd stopping
+times, so a strict inverse rate at every positive root, as the cycle
+consumer states it, implies such a bound with constant below 600000.
+
+[[theory/g0_cycles/L935_off_f_green_branch_obstruction/_index|L935_off_f_green_branch_obstruction/]]: The complete positive inverse Green branch through 283763 owns more
+than 249999/250000 of the mass at the transient 425645 for every
+base exponent at least 5/2. This defeats the adequate uniform
+powered drift outside the verified interval through 200000.
+
+[[theory/g0_cycles/L936_uniform_green_branch_convergence/_index|L936_uniform_green_branch_convergence/]]: A uniform strict bound on full incoming Green branch fractions
+excludes every positive orbit with infinitely many distinct values.
+At the cycle consumer's threshold it implies full convergence and
+a logarithmic bound on total odd stopping times.
+
+[[theory/g0_cycles/L937_haar_green_branch_concentration/_index|L937_haar_green_branch_concentration/]]: The complete inverse Green function has an exact conditional Haar
+mean for 1<s<2. Near the negative fixed address its Green-weighted
+dominant branch tends to full mass, while dense rational poles
+prevent an automatic transfer to positive integer roots.
+
+[[theory/g0_cycles/L938_adaptive_haar_green_drift_obstruction/_index|L938_adaptive_haar_green_drift_obstruction/]]: Averaging the complete Green function at a ternary depth chosen
+from the positive integer's size gives finite full-address
+potentials, but one actual off-F branch expands every power.
+
+[[theory/g0_cycles/L939_polynomial_inverse_rate_stopping_time/_index|L939_polynomial_inverse_rate_stopping_time/]]: A strict inverse rate outside the verified set whose root constants
+grow at most like n^u is, on the basin of one, the same statement as
+a logarithmic bound on total odd stopping times with constant below
+600000. This applies to polynomially controlled all-time suppliers,
+including powers of the complete Green potential.
+
+[[theory/g0_cycles/L940_adaptive_inverse_stopping_certificate/_index|L940_adaptive_inverse_stopping_certificate/]]: Bounded inverse stopping policies have a complete conditional
+cycle consumer. A full finite-height certificate at 86093441 has
+cost below 691/1000 and depth at most 106. Existence at every
+required positive integer remains open.
+
+[[theory/g0_cycles/L973_separator_clock_transfer/_index|L973_separator_clock_transfer/]]: An exact change of shortcut word moves steps across an earlier separator
+at a displaced endpoint. Integer acceptance, a bound on intermediate
+values and a finite family at arbitrary depth are explicit; periodic
+continuation is not supplied.
+
+[[theory/g0_cycles/L974_binary_unit_ternary_kernel/_index|L974_binary_unit_ternary_kernel/]]: L974: the binary kernel of a shortcut-invariant function is exactly the function together with its ternary restrictions at unit residues. Every unit restriction has a literal inverse construction of at most four shortcut steps per odd step. This gives no kernel finiteness.
+
+[[theory/g0_cycles/L975_periodic_basin_restriction_rigidity/_index|L975_periodic_basin_restriction_rigidity/]]: L975: if a shortcut-invariant function has an ultimately periodic restriction n -> f(3n+2), it is constant on the positive integers. Equivalently its two unit restrictions f(3n+1) and f(3n+2) agree. No automatic-sequence theorem is used.
 
 ***
 
@@ -846,21 +1006,20 @@ classification, subset-lattice Gauss-sum bound
 spine hover-root arithmetic — the unconditional anti-merge ray
 kill and the twin-flow defect decomposition
 ([[theory/g0_cycles/L351_spine_hover_root_kills/_index|L351]]) — are
-minted at tier 0 under their old ids. The old floor-plus-census
-row L350 splits: its floor half is retired by subsumption into
+tier-0 claims under the ids their bundles carried. L350's floor-plus-census
+content splits: its floor half is retired by subsumption into
 [[theory/g0_cycles/L371_t_equals_f/_index|L371]] (ii)/(v), recorded at
 RC-0's register, while its two-charge census identity — spectral
 pair statistics at the corner cell's prime determinant counted
-exactly by closed two-charge chains at the doubled cell — is minted
-thin under the old id
-([[theory/g0_cycles/L350_two_charge_census/_index|L350]]).
+exactly by closed two-charge chains at the doubled cell — is the
+thin claim [[theory/g0_cycles/L350_two_charge_census/_index|L350]].
 Six full-window kills against the census cells come free as
 exact-integer certificates, and the spine-2/3/4 ladder closures
 land at no computational cost — while a previously priced
 certification form is refuted by measurement
 ([[theory/g0_cycles/L374_m92_free_kills/_index|L374]]). The C1 kernel
 packages — the loophole-word classification checked with zero
-informal imports — landed in the kernel:
+informal imports — are in the kernel:
 [[theory/g0_cycles/L375_c1_kernel/_index|L375]] is author-recorded
 (tier 0): its declaration passes the universal axiom audit, and no
 independent whole-statement fidelity audit of it is retained. Its

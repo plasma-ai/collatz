@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:50:00Z
-updated: 2026-10-07T20:29:29Z
+updated: 2026-10-22T05:35:57Z
 ---
 
 # theory/wall
@@ -425,8 +425,9 @@ conventions with its own warrant. The Blind_F ownership is filed as
 [[theory/wall/sign_datum/L415_blind_f_ownership/_index|L415]] with its
 own disposition here; the Christoffel inequality TP is
 [[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]],
-an open claim with no proof recorded (the U4-C flank is recorded in
-L411's fidelity notes).
+proved at reviewed tier 1 on an independent whole-statement review and
+grade of 2026-10-21, with no literature comparison made (the U4-C flank
+is recorded in L411's fidelity notes).
 
 **Unminted instruments.** Three tribunal-cleared statement banks
 targeting this area's lanes were never minted; their statements

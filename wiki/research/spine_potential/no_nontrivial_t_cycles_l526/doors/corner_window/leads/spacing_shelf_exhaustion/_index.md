@@ -14,7 +14,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-08-05T12:00:00Z
-updated: 2026-10-07T21:16:05Z
+updated: 2026-10-18T10:04:43Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/spacing_shelf_exhaustion
@@ -49,7 +49,7 @@ committed fence has already annihilated:
 
 | genre | what it proves | the collision that walls it |
 |---|---|---|
-| **three-distance family** (Steinhaus/Sós/Świerczkowski; generalizations to higher dimensions, subsequences, `{n^2 alpha}`-type, finite unions of progressions) | gap structure of rotation orbits `{n alpha}`, whole-orbit | the spectrum is not a rotation orbit and no bounded union of them: the naive port is dead on exact structure ([[research/spine_potential/no_nontrivial_t_cycles_l526/leads/three_gap_rotation_port/_index|three_gap_rotation_port]] — rank increments 233 down to 1 across one window, gap alphabet roughly doubling per octave), and the generalizations keep the rotation currency the spectrum does not have |
+| **three-distance family** (Steinhaus/Sós/Świerczkowski; generalizations to higher dimensions, subsequences, `{n^2 alpha}`-type, finite unions of progressions) | gap structure of rotation orbits `{n alpha}`, whole-orbit | the spectrum is not a rotation orbit and no bounded union of them: the naive port is dead on exact structure ([[research/spine_potential/no_nontrivial_t_cycles_l526/leads/three_gap_rotation_port/_index\|three_gap_rotation_port]] — rank increments 233 down to 1 across one window, gap alphabet roughly doubling per octave), and the generalizations keep the rotation currency the spectrum does not have |
 | **lacunary replacements** (pair correlations and gap distributions for `{q^n alpha}` mod 1, the Rudnick–Zaharescu school — the shelf that replaces three-distance where it fails on lacunary sequences) | metric statements: almost-every `alpha`, average spacing statistics | the average-vs-at-the-point fence: an almost-everywhere or ensemble-averaged law reads no gap at one specified element; the demand's `alpha` and its element are both distinguished |
 | **powers-mod-N** (Dirichlet-type spacing and distribution results for `2^n mod N`, `g^n mod N`) | spacing laws on average over moduli, or for almost all `N` | the demand sits at ONE modulus `Delta` of unknown factorization, where the shelf is silent — the same named-place/average collision the distinguished-point exhaustion booked |
 | **Ostrowski staircase** (Berthé–Imbert staircases; Ostrowski-adjacent spacing results) | structure and description theorems for Ostrowski-representable sequences | description is not a gap theorem at a specified element; the sharpest adjacent in-tree fact, the L188 anchor dichotomy (bare id — prior art read live), decides anchor parity bands, not the displacement demand |

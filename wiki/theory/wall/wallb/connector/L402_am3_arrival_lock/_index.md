@@ -48,7 +48,7 @@ tier: 0
 depends_on:
   - L336
 created: 2026-07-24T12:15:00Z
-updated: 2026-10-07T22:21:06Z
+updated: 2026-10-22T05:54:32Z
 ---
 
 # theory/wall/wallb/connector/L402_am3_arrival_lock
@@ -63,8 +63,8 @@ statement's open part and are not proved here.
 [[theory/wall/wallb/connector/L402_am3_arrival_lock/evidence/_index|evidence/]]: Machine evidence for L402 (i): the word-determination
 congruence -- 2^(s+v_s) m_s mod 3^o(s) constant on every realized
 parity-word class -- checked exhaustively over all odd starts
-3 <= x_0 < 60000 at s = 12 (--full: 3 <= x_0 < 400000, s = 12 and
-16).
+3 <= x_0 < 400000 at s = 12 and 16 (--quick: 3 <= x_0 < 60000,
+s = 12).
 
 ***
 
@@ -117,13 +117,14 @@ certified 41/24 downward rounding]] — naming edges only, consuming
 nothing here.
 
 **How to verify.** Clause (i) is exhaustively checkable:
-`evidence/main.py` walks every odd start 3 <= x_0 < 60000 for s = 12
-shortcut steps (`--full`: 3 <= x_0 < 400000, s = 12 and 16), groups
-stretches by parity word, and checks that 2^{s+v_s} m_s mod
-3^{o(s)} is a single constant per word class (2048 realized
-classes at the quick setting; exact integers; exit 0 = green;
-seconds quick, under a minute full). Clauses (ii)-(iv) are
-author-recorded; re-proving (ii) here means re-deriving the
+`evidence/main.py` walks every odd start 3 <= x_0 < 400000 for
+s = 12 and 16 shortcut steps (`--quick`: 3 <= x_0 < 60000,
+s = 12), groups stretches by parity word, and checks that
+2^{s+v_s} m_s mod 3^{o(s)} is a single constant per word class
+(2048 realized classes at s = 12; exact integers; exit 0 = green;
+under a minute by default, seconds with `--quick`). Clauses
+(ii)-(iv) are author-recorded; re-proving (ii) here means
+re-deriving the
 canonicalization threshold against window data regenerated and
 held in this repository -- the promotion path, deliberately not
 claimed by this filing.

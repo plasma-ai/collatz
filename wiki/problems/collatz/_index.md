@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T04:31:28Z
-updated: 2026-10-07T20:08:03Z
+updated: 2026-10-20T12:59:25Z
 ---
 
 # problems/collatz
@@ -20,9 +20,10 @@ Collatz's 1932 permutation α of Z (α(3n) = 2n, α(3n + 1) = 4n + 1, α(3n + 2)
 lies in CT_{2,3}(Z) and Keller bounds the cycles per length.
 
 [[problems/collatz/collatz_conjecture/_index|collatz_conjecture/]]: Every
-positive integer reaches 1 under C(n) = n/2 for even n and 3n + 1 for odd n.
-Open; the Lean-proved reduction L315 splits it into the no-cycle and
-no-divergence problems, and the literature's partial results are its claims.
+positive integer reaches 1 under C(n) = n/2 for even n and 3n + 1 for odd n. No
+accepted full solution; a pending full-proof preprint is unexamined. The
+Lean-proved reduction L315 separates the cycle and divergence problems,
+alongside established partial results.
 
 [[problems/collatz/no_divergent_orbit/_index|no_divergent_orbit/]]: No positive
 integer has a shortcut-map orbit tending to infinity. Open; no published result

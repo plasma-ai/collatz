@@ -1,0 +1,45 @@
+[cut]
+
+## Vocabulary
+
+`T` the shortcut map. For a parity word `w = (ω_0, ω_1, …)` put
+`O_N = Σ_{k<N} ω_k`, and let `C_N` be the cylinder carry `C_0 = 0`,
+`C_{N+1} = 3^{ω_N} C_N + ω_N 2^N`, so that any seed realizing the word
+satisfies `2^N x_N = 3^{O_N} n + C_N`. The **2-adic seed** of `w` is
+
+    ν(w) := lim_N (−C_N 3^{−O_N})  ∈ Z_2,
+
+the limit of the cylinder residues `R_N ≡ −C_N 3^{−O_N} (mod 2^N)`; it
+exists because the residues are prefix-compatible. Write
+
+    S_N := Σ_{k<N} ω_k 2^k 3^{−O_{k+1}}   (≥ 0, positional),
+
+so that for an integer seed `n ≥ 1`, `x_N = 3^{O_N}(n + S_N)/2^N`.
+
+Call a property **positional** when it is a function of the parity word
+alone. Write `P_N := 3^{O_N}/2^N`. Since
+`C_N = Σ_{k<N} 3^{O_N − O_{k+1}} ω_k 2^k = 3^{O_N} S_N`, the cylinder
+identity reads, **exactly**,
+
+    x_N = P_N · (n + S_N),
+
+so with `1 ≤ n < ∞` fixed and `P_N(1+S_N) ≤ x_N ≤ n·P_N(1+S_N)`:
+
+    DIV*(w)  :≡  P_N (1 + S_N) → ∞   —  positional, and *equivalent* to
+                                        divergence for every seed n ≥ 1.
+
+`ν(w) ∈ Z_{≥0}` **iff** its binary expansion terminates — a 2-adic
+integer is a non-negative rational integer exactly when it has finitely
+many nonzero binary digits.
+[cut]
+
+> **(TIF\*)** for every parity word `w` with DIV\*(w) and H1(w), the
+> 2-adic seed `ν(w)` has **infinitely many** nonzero binary digits.
+[cut]
+
+**Convention on pd-free words.** `WordH1(w)` uses the literal
+implication-form quantifiers
+`∀ V, ∃ K, ∀ k ≥ K, WordIsPd w k → V < runDepth w k`; consequently it
+is vacuously true when pd positions are eventually absent.
+
+[cut]

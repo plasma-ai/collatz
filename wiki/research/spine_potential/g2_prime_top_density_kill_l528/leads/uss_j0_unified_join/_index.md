@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T05:19:25Z
-updated: 2026-10-07T20:47:45Z
+updated: 2026-10-18T10:04:43Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/uss_j0_unified_join
@@ -160,7 +160,7 @@ pd) versus sparse strata; ownership as filed:
 | bounded depth (syndetic pd) | `g ≡ 1, d ∈ {2,3}` | FULL (confinement I/C/D/A/E) | confinement_digit_ledger |
 | bounded depth | `g ≥ 2` present, bounded `(d,g)` | NONE — unfilled flag; Φ-currency only (L647's word law; DICT at bounded depth; the `d ∈ {1,2}` corner sits below `U`'s depth floor with its own machinery) | flagged for this front: the Mersenne-run raw-column criterion is cheap to derive and unfiled |
 | sparse, sub-critical | unit-gap | inside `U` — this join's grammar covers it | this entry's posed statement |
-| sparse, super-critical | any gaps | archimedean channel — the [[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/_index|digit_forcing_alignment_bridge]]'s N1(2)/R2 at tier-0 candidate standing, quoted in the repaired two-channel N1′ frame (`δ` and `δ̂` separate unboundedly; growth constant `4·log₂3 − 5`) | the bridge (cross-pointer only) |
+| sparse, super-critical | any gaps | archimedean channel — the [[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/_index\|digit_forcing_alignment_bridge]]'s N1(2)/R2 at tier-0 candidate standing, quoted in the repaired two-channel N1′ frame (`δ` and `δ̂` separate unboundedly; growth constant `4·log₂3 − 5`) | the bridge (cross-pointer only) |
 | sparse, sub-critical | non-unit gaps | NONE — unfilled flag (NT + convergent ledger become hypotheses at this boundary) | none — second flag for this front |
 
 The boundary, exactly: at `d = 1` the bank diverges and the dictionary

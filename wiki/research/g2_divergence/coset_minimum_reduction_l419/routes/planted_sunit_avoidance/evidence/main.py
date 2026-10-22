@@ -95,14 +95,14 @@ What is checked
 
 Failure meaning
 ---------------
-The Checker exits nonzero on a failed mediant identity; an asserted planted
-membership without an exact exponent witness; an accidental early smooth
-remainder; an unplanted nonprincipal coset minimum below D/(8I); a planted
-value in the fireable band
-2^t >= D and t <= A; a direct/congruence/offset mismatch; a finite-equivalence
-mismatch; or incomplete A,K <= 12 enumeration.  Every such failure prints a
-reproducible witness.  A finite pass could not prove an asymptotic gap,
-windowed-minimum bound, L419, or Collatz.
+The run exits nonzero, through the Checker or a raised require(), on a failed
+mediant identity; a planted membership without an exact exponent witness; an
+accidental early smooth remainder; an unplanted nonprincipal coset minimum
+below D/(8I); a planted value in the fireable band 2^t >= D and t <= A; a
+direct/congruence/offset mismatch; a finite-equivalence mismatch; or incomplete
+A,K <= 12 enumeration. Every such failure prints a reproducible witness. A
+finite pass could not prove an asymptotic gap, windowed-minimum bound, L419, or
+Collatz.
 
 THE OBSERVED OUTCOME, stated up front: the A,K <= 8 terrain the route page
 discloses passes every gate (89 of 89 and 19 of 19 planted coset minima), and
@@ -139,6 +139,16 @@ from fractions import Fraction
 from math import comb, gcd, prod
 
 from tools import Checker, evidence_parser
+
+
+def require(condition, message):
+    """Raise ValueError unless ``condition`` holds.
+
+    Unlike assert, this survives ``python -O``.
+    """
+    if not condition:
+        raise ValueError(message)
+
 
 
 parser = evidence_parser(
@@ -337,7 +347,7 @@ def conductor(a: int, k: int) -> int:
 
 def factor23(n: int) -> tuple[int, int, int]:
     """Return x,y,free with n = 2^x 3^y free by exact repeated division."""
-    assert n > 0
+    require(n > 0, 'factor23: n > 0 fails')
     x = y = 0
     while n % 2 == 0:
         x += 1
@@ -395,7 +405,10 @@ def offsets_index(d: int, cap: int) -> tuple[dict[int, int], int | None]:
     power = 1
     for t in range(cap):
         if power in first:
-            assert power == 1 and first[power] == 0
+            require(
+                power == 1 and first[power] == 0,
+                'offsets_index: power == 1 and first[power] == 0 fails',
+            )
             return first, t
         first[power] = t
         power = 2 * power % d
@@ -868,7 +881,7 @@ def two_subgroup(d: int) -> list[int]:
     while not out or value != 1:
         out.append(value)
         value = 2 * value % d
-        assert len(out) <= d
+        require(len(out) <= d, 'two_subgroup: len(out) <= d fails')
     return out
 
 
@@ -929,7 +942,7 @@ def enumerate_grid(n: int) -> GridResult:
         subgroup = two_subgroup(d)
         order = len(subgroup)
         phi = sum(gcd(x, d) == 1 for x in range(1, d))
-        assert phi % order == 0
+        require(phi % order == 0, 'enumerate_grid: phi % order == 0 fails')
         index = phi // order
         cuts = {c: strict_cut(d, c, index) for c in (2, 8, 32)}
         seen = bytearray(d)
@@ -988,13 +1001,15 @@ def enumerate_grid(n: int) -> GridResult:
             if gcd(x, d) != 1:
                 continue
             low_units += 1
-            assert x in low_info
+            require(x in low_info, 'enumerate_grid: x in low_info fails')
             anchor, offset = low_info[x]
             witness = PLANTED.get(x)
             if witness is not None:
                 low_planted += 1
-                assert witness_holds(x, witness)
-                assert anchor * pow(2, offset, d) % d == x
+                require(witness_holds(x, witness),
+                        f'planted value {x} mod {d}: its exponent witness fails')
+                require(anchor * pow(2, offset, d) % d == x,
+                        f'planted value {x} mod {d}: anchor and offset do not give it')
                 if first_planted is None:
                     first_planted = (x, witness, anchor, offset)
             else:

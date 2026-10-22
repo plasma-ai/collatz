@@ -11,9 +11,8 @@ desc: |
   CHECKS PASSED.
 tags: []
 sources: []
-status: open
 created: 2026-07-30T22:22:46Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_resonant_comb_extension/evidence

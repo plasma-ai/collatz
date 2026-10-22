@@ -1,10 +1,10 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/equal_composition_debruijn_class/evidence
-desc: Stdlib-only exact-arithmetic drivers for the W_dB Horn-B construction — candidate_check.py (the construction battery), probe_families.py (exact (H)-coordinate probes on W-star, the coded word and a plateau family), adversarial_check.py (refutation-first pd audit recomputed from raw suffix scores) and word_tools.py (the shared exact-word library; log2 3 by rigorous rational interval). Finite checks only — the asymptotic claims are carried by _proof.md.
+desc: Stdlib-only exact-arithmetic drivers for the W_dB Horn-B construction — candidate_check.py (the construction battery), probe_families.py (exact (H)-coordinate probes on W-star, the coded word and a plateau family), adversarial_check.py (refutation-first pd audit recomputed from raw suffix scores) and word_tools.py (the shared exact-word library; log2 3 by rigorous rational interval). Finite checks only — the asymptotic claims are carried by derivation.md.
 tags: []
 sources: []
 created: 2026-07-31T07:12:25Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-19T07:40:27Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/equal_composition_debruijn_class/evidence
@@ -29,4 +29,4 @@ recomputes pd times from the raw word's suffix scores rather than
 trusting the block criterion; every verdict against `log₂3` uses
 `word_tools.py`'s rigorous rational interval. Each driver takes an
 output directory and exits 0 when its finite checks pass — the
-asymptotic claims are carried by `_proof.md`, not here.
+asymptotic claims are carried by `derivation.md`, not here.

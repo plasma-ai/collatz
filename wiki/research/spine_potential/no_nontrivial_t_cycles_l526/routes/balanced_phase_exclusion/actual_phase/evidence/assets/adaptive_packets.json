@@ -1,0 +1,561 @@
+{
+  "global_failure": {
+    "A": 40,
+    "K": 23,
+    "s": 20,
+    "t": 3,
+    "h": 1,
+    "block": 4,
+    "D": 1005368448949,
+    "width": 1048576,
+    "N": 5512195260,
+    "root": 4968,
+    "stages": [
+      {
+        "before": 4968,
+        "global": [
+          5832,
+          7776,
+          5184,
+          5184,
+          5760
+        ],
+        "after": 0,
+        "variation": 0,
+        "nodes": 207,
+        "next_nodes": 0,
+        "choices": [
+          0,
+          1,
+          5,
+          9,
+          192
+        ],
+        "frozen": 0
+      }
+    ],
+    "final": 0
+  },
+  "local_trials": [
+    {
+      "A": 24,
+      "K": 14,
+      "s": 12,
+      "t": 0,
+      "h": 0,
+      "block": 1,
+      "D": 11994247,
+      "width": 4096,
+      "N": 166320,
+      "root": 61,
+      "stages": [
+        {
+          "before": 61,
+          "global": [
+            69,
+            58
+          ],
+          "after": 27,
+          "variation": 73,
+          "nodes": 51,
+          "next_nodes": 12,
+          "choices": [
+            17,
+            34
+          ],
+          "frozen": 0
+        },
+        {
+          "before": 27,
+          "global": [
+            63,
+            36
+          ],
+          "after": 24,
+          "variation": 51,
+          "nodes": 12,
+          "next_nodes": 6,
+          "choices": [
+            2,
+            10
+          ],
+          "frozen": 0
+        },
+        {
+          "before": 24,
+          "global": [
+            72,
+            16
+          ],
+          "after": 16,
+          "variation": 56,
+          "nodes": 6,
+          "next_nodes": 2,
+          "choices": [
+            0,
+            6
+          ],
+          "frozen": 0
+        },
+        {
+          "before": 16,
+          "global": [
+            48,
+            16
+          ],
+          "after": 16,
+          "variation": 32,
+          "nodes": 2,
+          "next_nodes": 1,
+          "choices": [
+            0,
+            2
+          ],
+          "frozen": 0
+        },
+        {
+          "before": 16,
+          "global": [
+            48,
+            0
+          ],
+          "after": 0,
+          "variation": 48,
+          "nodes": 1,
+          "next_nodes": 0,
+          "choices": [
+            0,
+            1
+          ],
+          "frozen": 0
+        }
+      ],
+      "final": 0
+    },
+    {
+      "A": 40,
+      "K": 23,
+      "s": 20,
+      "t": 0,
+      "h": 0,
+      "block": 1,
+      "D": 1005368448949,
+      "width": 1048576,
+      "N": 5512195260,
+      "root": 5850,
+      "stages": [
+        {
+          "before": 5850,
+          "global": [
+            5856,
+            5872
+          ],
+          "after": 2026,
+          "variation": 7676,
+          "nodes": 5381,
+          "next_nodes": 978,
+          "choices": [
+            1879,
+            3502
+          ],
+          "frozen": 0
+        },
+        {
+          "before": 2026,
+          "global": [
+            5625,
+            1990
+          ],
+          "after": 1784,
+          "variation": 4047,
+          "nodes": 978,
+          "next_nodes": 438,
+          "choices": [
+            41,
+            937
+          ],
+          "frozen": 0
+        },
+        {
+          "before": 1784,
+          "global": [
+            5334,
+            1688
+          ],
+          "after": 1676,
+          "variation": 3670,
+          "nodes": 438,
+          "next_nodes": 207,
+          "choices": [
+            1,
+            437
+          ],
+          "frozen": 0
+        },
+        {
+          "before": 1676,
+          "global": [
+            5028,
+            1656
+          ],
+          "after": 1656,
+          "variation": 3372,
+          "nodes": 207,
+          "next_nodes": 103,
+          "choices": [
+            0,
+            207
+          ],
+          "frozen": 0
+        },
+        {
+          "before": 1656,
+          "global": [
+            4968,
+            1648
+          ],
+          "after": 1648,
+          "variation": 3320,
+          "nodes": 103,
+          "next_nodes": 51,
+          "choices": [
+            0,
+            103
+          ],
+          "frozen": 0
+        },
+        {
+          "before": 1648,
+          "global": [
+            4944,
+            1728
+          ],
+          "after": 1728,
+          "variation": 3216,
+          "nodes": 51,
+          "next_nodes": 27,
+          "choices": [
+            0,
+            51
+          ],
+          "frozen": 0
+        },
+        {
+          "before": 1728,
+          "global": [
+            5184,
+            1920
+          ],
+          "after": 1920,
+          "variation": 3264,
+          "nodes": 27,
+          "next_nodes": 15,
+          "choices": [
+            0,
+            27
+          ],
+          "frozen": 0
+        },
+        {
+          "before": 1920,
+          "global": [
+            5760,
+            2560
+          ],
+          "after": 2560,
+          "variation": 3200,
+          "nodes": 15,
+          "next_nodes": 10,
+          "choices": [
+            0,
+            15
+          ],
+          "frozen": 0
+        },
+        {
+          "before": 2560,
+          "global": [
+            7680,
+            1536
+          ],
+          "after": 1536,
+          "variation": 6144,
+          "nodes": 10,
+          "next_nodes": 3,
+          "choices": [
+            0,
+            10
+          ],
+          "frozen": 0
+        },
+        {
+          "before": 1536,
+          "global": [
+            4608,
+            1024
+          ],
+          "after": 1024,
+          "variation": 3584,
+          "nodes": 3,
+          "next_nodes": 1,
+          "choices": [
+            0,
+            3
+          ],
+          "frozen": 0
+        },
+        {
+          "before": 1024,
+          "global": [
+            3072,
+            2048
+          ],
+          "after": 2048,
+          "variation": 1024,
+          "nodes": 1,
+          "next_nodes": 1,
+          "choices": [
+            0,
+            1
+          ],
+          "frozen": 0
+        },
+        {
+          "before": 2048,
+          "global": [
+            6144,
+            0
+          ],
+          "after": 0,
+          "variation": 6144,
+          "nodes": 1,
+          "next_nodes": 0,
+          "choices": [
+            0,
+            1
+          ],
+          "frozen": 0
+        }
+      ],
+      "final": 0
+    },
+    {
+      "A": 48,
+      "K": 28,
+      "s": 24,
+      "t": 0,
+      "h": 0,
+      "block": 4,
+      "D": 258598184255695,
+      "width": 16777216,
+      "N": 975567959520,
+      "root": 62902,
+      "stages": [
+        {
+          "before": 62902,
+          "global": [
+            52569,
+            38394,
+            68328,
+            52752,
+            61008
+          ],
+          "after": 936,
+          "variation": 0,
+          "nodes": 58755,
+          "next_nodes": 58,
+          "choices": [
+            38,
+            319,
+            748,
+            2648,
+            55002
+          ],
+          "frozen": 0
+        },
+        {
+          "before": 936,
+          "global": [
+            73224,
+            24624,
+            11232,
+            4416,
+            1152
+          ],
+          "after": 1152,
+          "variation": 0,
+          "nodes": 58,
+          "next_nodes": 4,
+          "choices": [
+            0,
+            0,
+            0,
+            0,
+            58
+          ],
+          "frozen": 0
+        },
+        {
+          "before": 1152,
+          "global": [
+            93312,
+            27648,
+            0,
+            0,
+            0
+          ],
+          "after": 0,
+          "variation": 0,
+          "nodes": 4,
+          "next_nodes": 0,
+          "choices": [
+            0,
+            0,
+            0,
+            0,
+            4
+          ],
+          "frozen": 0
+        }
+      ],
+      "final": 0
+    },
+    {
+      "A": 12,
+      "K": 6,
+      "s": 6,
+      "t": 0,
+      "h": 0,
+      "block": 1,
+      "D": 3367,
+      "width": 64,
+      "N": 120,
+      "root": 2,
+      "stages": [
+        {
+          "before": 2,
+          "global": [
+            3,
+            2
+          ],
+          "after": 2,
+          "variation": 1,
+          "nodes": 2,
+          "next_nodes": 1,
+          "choices": [
+            0,
+            2
+          ],
+          "frozen": 0
+        },
+        {
+          "before": 2,
+          "global": [
+            6,
+            4
+          ],
+          "after": 4,
+          "variation": 2,
+          "nodes": 1,
+          "next_nodes": 1,
+          "choices": [
+            0,
+            1
+          ],
+          "frozen": 0
+        },
+        {
+          "before": 4,
+          "global": [
+            12,
+            8
+          ],
+          "after": 8,
+          "variation": 4,
+          "nodes": 1,
+          "next_nodes": 1,
+          "choices": [
+            0,
+            1
+          ],
+          "frozen": 0
+        },
+        {
+          "before": 8,
+          "global": [
+            24,
+            16
+          ],
+          "after": 16,
+          "variation": 8,
+          "nodes": 1,
+          "next_nodes": 1,
+          "choices": [
+            0,
+            1
+          ],
+          "frozen": 0
+        },
+        {
+          "before": 16,
+          "global": [
+            48,
+            32
+          ],
+          "after": 32,
+          "variation": 16,
+          "nodes": 1,
+          "next_nodes": 1,
+          "choices": [
+            0,
+            1
+          ],
+          "frozen": 0
+        },
+        {
+          "before": 32,
+          "global": [
+            96,
+            64
+          ],
+          "after": 64,
+          "variation": 32,
+          "nodes": 1,
+          "next_nodes": 1,
+          "choices": [
+            0,
+            1
+          ],
+          "frozen": 0
+        }
+      ],
+      "final": 64
+    }
+  ],
+  "four_survivors": [
+    {
+      "q": 256,
+      "x": 13429230113694,
+      "y": 13429235712414,
+      "word": "000101010011110110101111110101101111001001101001"
+    },
+    {
+      "q": 256,
+      "x": 222808829234955,
+      "y": 222808836637707,
+      "word": "000101011011101101001111101100110010110111101001"
+    },
+    {
+      "q": 256,
+      "x": 88512845669529,
+      "y": 88512849941145,
+      "word": "010010001111111100011101000001011111011010110111"
+    },
+    {
+      "q": 384,
+      "x": 249729274090510,
+      "y": 249729269829262,
+      "word": "001000111110101110101101000100101111010111011101"
+    }
+  ]
+}

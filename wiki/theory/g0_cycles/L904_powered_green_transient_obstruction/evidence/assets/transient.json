@@ -1,0 +1,19 @@
+{
+  "root": 3077,
+  "dominant_predecessor": 2051,
+  "source_limit": 100000,
+  "step_cap": 1000,
+  "odd_sources": 50000,
+  "off_branch_arrivals": [
+    [8205, 1, 3, 8205],
+    [32821, 1, 5, 32821],
+    [43761, 2, 7, 32821],
+    [87523, 2, 8, 131285]
+  ],
+  "growth_path": {
+    "start": 27,
+    "odd_steps": 32,
+    "exponent_sum": 44,
+    "last_predecessor": 2051
+  }
+}

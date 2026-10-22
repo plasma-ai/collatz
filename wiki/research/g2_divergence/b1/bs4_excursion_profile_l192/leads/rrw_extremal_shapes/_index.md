@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:47:18Z
+updated: 2026-10-19T01:45:17Z
 ---
 
 # research/g2_divergence/b1/bs4_excursion_profile_l192/leads/rrw_extremal_shapes
@@ -57,17 +57,26 @@ as (1/2 log 3/4)^{-1} ~ -0.1453 in both papers, a misprint: the printed
 vertices give -2/13.905 ~ -0.1438 = (1/2) log(3/4), the walk's mean
 drift, and this page reads the descent at -0.1438. Ya. G.
 Sinai, "Statistical (3x+1) problem", Comm. Pure Appl. Math. 56 (2003),
-Theorem 3.1, supplies the typical scale: after drift removal and
-normalization by sqrt(M) the model trajectories have a Wiener limit
-with some diffusion constant sigma > 0, fixing the CLT-typical
-fluctuation scale sqrt(p) that separates typical profiles from the
-large-deviation extremal strata. Since the parent's R_j = 3^j/2^{e_j}
-tracks x_j/x_0 up to the (1 + 1/(3x)) block corrections, every such
-described profile is directly a demand-table test input: the
-two-segment shape is an excursion profile with explicit peak height and
-cadence, the stratum parameter sweeps out a whole family of them, and
-the Sinai scale calibrates which strata the p^{5/6} bar can and cannot
-bite.
+Theorem 3.1 ([[../library/sinai_2003_statistical_3x1_problem/_index|its
+card]], read in arXiv v2), supplies the typical scale. Page 2 states it
+as a Wiener limit with some diffusion constant sigma > 0 for the
+drift-removed log trajectory normalized by sqrt(M), but Section 3
+proves only the single-time case (page 3 says the general case "can
+be obtained in a similar way"), and the theorem as proved (page 8) is
+a central limit theorem: under natural density over starts x_0 prime
+to 6, (log(T^m x_0/x_0) + m(2 log 2 - log 3))/sqrt(sigma m) tends to
+the standard normal law as m grows. It concerns Sinai's odd-to-odd map
+T itself, the independent geometric exponents coming from the density
+of the realizer progressions (display (3.1)), not a separate model,
+and the print does not compute sigma. That one-time statement fixes
+the CLT-typical fluctuation scale sqrt(p) that separates typical
+profiles from the large-deviation extremal strata. Since the parent's
+R_j = 3^j/2^{e_j} tracks x_j/x_0 up to the (1 + 1/(3x)) block
+corrections, every such described profile is directly a demand-table
+test input: the two-segment shape is an excursion profile with
+explicit peak height and cadence, the stratum parameter sweeps out a
+whole family of them, and the Sinai scale calibrates which strata the
+p^{5/6} bar can and cannot bite.
 
 **Later claims for actual orbits (2026; low trust).** Eleven Zenodo
 deposits by David Leen, all of 2026-10-09 under CC BY 4.0 (ten
@@ -93,12 +102,15 @@ public proves only that some coefficient above mu occurs infinitely
 often. Other deposits in the
 batch treat the stopping-time histogram, the density of Tao's Syracuse
 random variable and the coalescence of consecutive starts. If the
-descent law holds, Sinai's model scale becomes a theorem about typical
-orbits; it still describes no divergent candidate, which is what the
-demand gate tests. Low trust: one author, eleven deposits in one day,
-no referee and no corpus check. Reading the extremal-coefficient paper
-against the Applegate-Lagarias card, with its certificate rerun, is
-the first step if either result is to be used.
+descent law holds, the Brownian scale, proved under density at fixed
+m (at a single time by Sinai, and at several times jointly by
+Kontorovich-Sinai's Theorem 3.2, named under Upgrade below), extends
+to a process-level theorem about typical orbits; it still describes no
+divergent candidate, which is what the demand gate tests. Low trust: one
+author, eleven deposits in one day, no referee and no corpus check.
+Reading the extremal-coefficient paper against the Applegate-Lagarias
+card, with its certificate rerun, is the first step if either result
+is to be used.
 
 **Where it points.** The BS-4 corridor confrontation toward G2'. The
 bar instruments the corridor part (2) of
@@ -143,5 +155,18 @@ censused table.
 [[../library/lagarias_weiss_1992_stochastic_models/_index|Lagarias-Weiss
 (1992) is on the stochastic_models shelf beside the Kontorovich-Lagarias
 survey, its scan read and claims checked there for Theorems 2.1-2.4, the
-two-segment passage (p. 239) and Theorem 3.1]]; acquire Sinai (2003)
-if the Wiener-scale calibration is consumed beyond a single constant.
+two-segment passage (p. 239) and Theorem 3.1]]. Sinai (2003) is carded
+with Theorem 3.1 checked in its stated and proved forms; it proves only
+the one-time scale and leaves sigma uncomputed. A calibration that
+consumes the Wiener form beyond that single scale can rest on
+Kontorovich-Sinai (2002), Theorem 3.2 (page 6 of their arXiv text;
+[[../library/kontorovich_sinai_2002_structure_theorem_dgh_maps/_index|its
+card]]): for the (d, g, h)-maps, Sinai's odd-to-odd map at d = 2,
+g = 3, the increments of ln T^{m_i}(x) at m_i = floor(t_i m), centred
+by the drift and divided by sqrt(2m) ln 2 at d = 2, converge jointly
+under natural density to independent Gaussians, a Brownian limit with
+drift ln 3 - 2 ln 2. Its card's caveats: the displayed limit has unit
+variances, although increment i should have variance t_{i+1} - t_i,
+so the Wiener-measure reading in words is the consistent one; the
+statement is checked on the 2006 arXiv posting, not the journal
+print; and the proof is not verified.

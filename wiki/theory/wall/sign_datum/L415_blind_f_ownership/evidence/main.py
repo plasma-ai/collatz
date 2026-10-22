@@ -12,7 +12,8 @@ The law bounds v2(3^N + 1) by 2 in the standard model; a model
 with these valuations cofinal in its own order (clause (i)'s
 deviant-exponential construction) is therefore non-elementary.
 
-Range: N = 1..4000 (seconds); --full extends to N = 1..40000.
+Range: N = 1..40000 by default (under a second); --quick reduces it to
+N = 1..4000. --full is accepted and runs the default.
 Exit 0 iff all checks pass.
 """
 
@@ -24,7 +25,7 @@ def v2(n):
 
 
 def main():
-    top = 40000 if "--full" in sys.argv[1:] else 4000
+    top = 4000 if "--quick" in sys.argv[1:] else 40000
     fails = []
     p = 1
     for n in range(1, top + 1):

@@ -3,26 +3,26 @@ name: problems/collatz/collatz_conjecture
 title: "The Collatz conjecture (the 3x+1 problem)"
 desc: |
   Every positive integer reaches 1 under C(n) = n/2 for even n and 3n + 1 for
-  odd n. Open; the Lean-proved reduction L315 splits it into the no-cycle and
-  no-divergence problems, and the literature's partial results are its claims.
+  odd n. No accepted full solution; a pending full-proof preprint is
+  unexamined. The Lean-proved reduction L315 separates the cycle and
+  divergence problems, alongside established partial results.
 tags:
 - collatz
 - collatz_surveys
 - collatz_analytic
-status: open
-claim: none
+status: claimed
+claim: proved
 created: 2026-10-07T04:31:28Z
-updated: 2026-10-13T12:04:38Z
+updated: 2026-10-20T12:59:25Z
 ---
 
 # The Collatz conjecture (the 3x+1 problem)
 
 [[problems/collatz/_index|..]]
 
-[[problems/collatz/collatz_conjecture/claims/_index|claims/]]: The 9 claim pages of the Collatz conjecture, one per claimant's result from
-outside the project: the stopping-time and density theorems of Terras,
-Everett, Krasikov, Applegate and Lagarias, Krasikov and Lagarias, Tao and
-Mazur, every one a partial claim on an open problem.
+[[problems/collatz/collatz_conjecture/claims/_index|claims/]]: Claims from outside the project about the Collatz conjecture:
+stopping-time and density results, and a pending full-proof preprint.
+Each page distinguishes the claimed scope from accepted evidence.
 
 ***
 
@@ -32,9 +32,13 @@ Equivalently, for the shortcut map T(n) = n/2 for even n and (3n + 1)/2 for odd
 n, every positive T-orbit reaches the cycle {1, 2}; the two forms are the same
 problem, since T skips the halving that follows every odd step of C.
 
-**Standing.** Open: `status: open`, `claim: none`, derived from nine claim
-pages, every one `partial`, none settling the problem. Accepted on refereed
-publication:
+**Standing.** No accepted full solution. The catalog values
+`status: claimed`, `claim: proved` derive from
+[[problems/collatz/collatz_conjecture/claims/2025_10_27_cain|Cain's pending
+full-proof preprint]], whose primary metadata and abstract have been read
+but whose proof is unexamined. These values record a claim, not its
+acceptance. The other nine claim pages concern partial results.
+Accepted on refereed publication:
 [[problems/collatz/collatz_conjecture/claims/1976_01_01_terras|Terras 1976,
 the natural density of starts whose stopping time is at least k exists for
 every k and tends to zero, so almost every start has an iterate below

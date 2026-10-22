@@ -1,0 +1,27 @@
+{
+  "small": {
+    "word": [1, 1, 2, 1, 3],
+    "states": [11, 17, 25, 19, 29],
+    "edge_residuals": [0, 2, 0, 0, 0],
+    "rational_numerators": [251, 383, 581, 439, 665],
+    "delta": 13,
+    "rho": 251,
+    "gcd": 1
+  },
+  "tail": {
+    "initial": 511,
+    "initial_ones": 8,
+    "block": [1, 1, 2, 1, 1, 1, 2],
+    "copies": 11566,
+    "length": 80971,
+    "exponent_sum": 128336,
+    "terminal_exponent": 24234,
+    "circuits": 23133,
+    "minimum_defects": 11567,
+    "gcd": 1,
+    "denominator_bits": 128326,
+    "nonzero_residual_rows": 46146,
+    "first_states": [511, 767, 1151, 1727, 2591, 3887, 5831, 8747, 13121, 19681, 29521],
+    "first_residuals": [0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 0]
+  }
+}

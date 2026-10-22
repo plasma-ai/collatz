@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-17T00:00:00Z
-updated: 2026-09-17T00:00:00Z
+updated: 2026-10-19T09:16:07Z
 ---
 
 # evidence
@@ -177,9 +177,9 @@ line among its leading comments, after any shebang and before the docstring:
 for one that needs external supervision or dedicated machine time, `historical`
 for one that read an earlier text, which its page dates, and is never run,
 `lean` for one that needs the built Lean project, `entry` to enroll a program
-not named `main.py`, and `args <argv>` for documented full-check arguments.
-Without a line the program runs in both modes and needs only the repository
-environment.
+other than a `main.py` under an `evidence/` folder, and `args <argv>` for
+documented full-check arguments. Without a line the program runs in both modes
+and needs only the repository environment.
 
 Checks must test the stated property and have meaningful failure cases. A bound
 or enclosure routine must fail on exhausted limits rather than returning an

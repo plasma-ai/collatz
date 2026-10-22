@@ -1,16 +1,17 @@
 ---
 name: tools
 desc: |
-  The shared Python layer: the evidence harness, the ledger generator and
-  gate battery contracts, how evidence code builds on them, and the boundary
-  between structural validation and mathematical verification, with the
-  Collatz-specific library (maps, orbit calculus, exact arithmetic) and the
-  reference linter, display gate, merge screen, and hook installer contracts
-  in their own section.
+  The shared Python layer: the evidence harness, the ledger generator, gate
+  battery, evidence command, and one-off lead and license audit contracts,
+  how evidence code builds on them, and the boundary between structural
+  validation and mathematical verification, with the Collatz-specific
+  library (maps, orbit calculus, exact arithmetic) and the reference
+  linter, display gate, problem claims, merge screen, and hook installer
+  contracts in their own section.
 tags: []
 sources: []
 created: 2026-07-23T12:10:08Z
-updated: 2026-09-05T00:00:00Z
+updated: 2026-10-22T05:48:29Z
 ---
 
 # tools
@@ -21,16 +22,16 @@ updated: 2026-09-05T00:00:00Z
 machine evidence (distribution `collatz-tools`, import name `tools`, one console
 script `collatz`). Root `pyproject.toml` owns packaging, dependencies, and check
 configuration; the tracked root `uv.lock` pins the local `.venv/`. From the
-repository root, install with `uv sync --group test --group lint --group type`,
-then prefix commands below with `uv run --no-sync` to use that environment.
-Verify the suite with `uv run --no-sync python -m pytest` from the same root.
-The root `pyproject.toml` holds the tooling block: the dependency groups
-(`evidence`, `test`, `lint`, `type`, `docs`, `security`) and the four-worker
-pytest default (`-n 4`). The block is shared with the sibling repository; change
-it on both sides. Everything computes with exact integer and
-`fractions.Fraction` arithmetic -- no floats anywhere. `tools/README.md`
-documents the package itself; this page records the contracts contributors build
-against.
+repository root, install with
+`uv sync --locked --group test --group lint --group type`, then prefix commands
+below with `uv run --no-sync` to use that environment. Verify the suite with
+`uv run --no-sync python -m pytest` from the same root. The root
+`pyproject.toml` holds the tooling block: the dependency groups (`evidence`,
+`test`, `lint`, `type`, `docs`, `security`) and the four-worker pytest default
+(`-n 4`). The block is shared with the sibling repository; change it on both
+sides. Everything computes with exact integer and `fractions.Fraction`
+arithmetic -- no floats anywhere. `tools/README.md` documents the package
+itself; this page records the contracts contributors build against.
 
 ## Library surface
 
@@ -64,19 +65,23 @@ valid empty views. Generation preserves each existing file's frontmatter
 byte-for-byte (the wiki sweep owns its stamps and re-stamps `updated:` only on a
 write of its own) and rewrites only the body, so the gate is
 regenerate-and-diff-empty. Malformed claim frontmatter (missing id or statement,
-id/folder mismatch, invalid status, standing, or tier, tier on an open claim,
-tier 2 without `lean:`, `assumes` without the claim's own proof pin, duplicate
-ids), a claim-shaped folder outside a legal claim home (under a `leads/`,
-`routes/`, or `doors/` folder or inside another claim), or a claim-shaped folder
-at a legal home without an `_index.md` fails the run, naming every offending
-folder.
+id/folder mismatch, invalid status, standing, or tier, tier on an open claim, no
+tier on a proved or refuted claim, tier 2 without `lean:`, a `lean:` pin that is
+not one of the claim's own statement, claim or refutation declarations,
+`assumes` without the claim's own proof pin, duplicate ids), a claim-shaped
+folder outside a legal claim home (directly under `wiki/theory/` rather than in
+an area folder, under a `leads/`, `routes/`, or `doors/` folder or inside
+another claim), or a claim-shaped folder at a legal home without an `_index.md`
+fails the run, naming every offending folder.
 
 Regeneration is explicit, never a side effect of a wiki sweep: `collatz ledger`
 rewrites each stale view and names it (`Wrote standing.md.`),
-`collatz ledger --check` names each stale view without writing (exit 1 when
-either is stale). Run the writer before `wiki update --path wiki` so a claim
-edit and its rows land together. The gate's ledger leg, the reference linter,
-and `wiki update --check` report stale generated views without rewriting them.
+`collatz ledger --check` names each stale view without writing and prints each
+problem that fails the run as a `wiki/<path>: <problem>` finding (exit 1 when
+either view is stale or any claim has a finding). Run the writer before
+`wiki update --path wiki` so a claim edit and its rows land together. The gate's
+ledger leg, the reference linter, and `wiki update --check` report stale
+generated views without rewriting them.
 
 **The stream convention, shared by every command:** findings/issues print to
 stdout; advisory notes and informational detail print to stderr. Scripted
@@ -131,8 +136,8 @@ no hook, such as a configuration error, keeps its tail.
   `[SKIPPED] unchanged inputs previously validated (receipt lean/.lake/validated.json)`;
   a missing, obsolete, malformed, or mismatching receipt runs the full gate.
   Outside a Git checkout, or when Git cannot produce the prospective tree (a
-  `lean/` holding no trackable content), the legs run, the leg's detail states
-  the reason, and no receipt is written.
+  `lean/` holding no trackable content), the leg runs, its detail states the
+  reason, and no receipt is written.
 - The receipt `lean/.lake/validated.json` (`{"version": 2, "tree": "<sha>"}`,
   relative paths only, so it travels between worktrees with identical `lean/`
   content) is written only after build, audit, and stamp validation pass and the
@@ -155,11 +160,16 @@ no hook, such as a configuration error, keeps its tail.
   shell's command-not-found exit (127), also before any build. Either way a
   requested leg fails outright, never a skip.
 - The launcher and the self-test harness export `LEAN_NUM_THREADS` (default 4)
-  before any Lake command, capping the concurrent compiles; `lean/README.md`
+  before any Lake command, capping the concurrent compiles, and each refuses a
+  value that is not a positive whole number (exit 2); `lean/README.md`
   "Building" states the reasoning and the memory a build needs.
+- `--intake` keeps the fast structural legs, here every leg but pytest, for a
+  merge whose later full battery runs the repository tests: pytest reports
+  `SKIPPED` with `disabled by --intake`, and the Lean leg follows the Lean flag
+  as it does without the option.
 - `--strict` turns a `SKIPPED` leg whose required tool is unavailable (`wiki`,
-  `pre-commit`) into `FAIL`; deliberate skips (no Lean flag, `--no-precommit`, a
-  receipt match) stay `SKIPPED`.
+  `pre-commit`) into `FAIL`; deliberate skips (no Lean flag, `--no-precommit`,
+  `--intake`, a receipt match) stay `SKIPPED`.
 
 ## Evidence command contract
 
@@ -169,24 +179,26 @@ leg, pre-commit hook, merge screen check or merge step runs it. A wrapper that
 schedules it records exit 1 as "failures reported" and keeps going.
 
 - **Entry points.** Every `main.py` under an `evidence/` folder of the
-  mathematics wiki or the library, plus every program there declared
-  `# evidence: entry`, among the tracked and non-ignored untracked files; an
-  `assets/`, `util/` or `output/` folder or a dot-folder between `evidence/` and
-  the file keeps it out. Each carries a kind -- `owner`
-  (`<owner>/evidence/main.py`), `leg` (below `verify/`) or `probe` (any other)
-  -- that is reported, never used to filter. The owner is the path before the
-  first `evidence/` component.
+  mathematics wiki or the library, plus every program anywhere in either of them
+  declared `# evidence: entry`, among the tracked and non-ignored untracked
+  files; an `assets/`, `util/` or `output/` folder or a dot-folder between
+  `evidence/` and the file keeps it out. Each carries a kind -- `owner`
+  (`<owner>/evidence/main.py`), `leg` (below `verify/` in an `evidence/` tree)
+  or `probe` (any other) -- that is reported, never used to filter. The owner is
+  the path before the first `evidence/` component, or, for a declared program
+  outside an `evidence/` tree, the folder that holds it.
 - **Declarations.** The runner reads one optional `# evidence:` line among the
   leading comment lines, after any shebang and before the docstring: `full`
   (runs only in the full run), `manual` (never started; its page states the
   procedure), `historical` (never started; its page dates the text it read),
-  `lean` (runs only with `--lean`), `entry` (enrolls a program not named
-  `main.py`) and `args <argv>` (the documented full-check arguments, where
-  `{output}` names a private output directory the runner supplies). An unknown
-  word, two mode words, a second line, or a declaration on a program that is
-  neither `main.py` nor `entry` fails the program without running it. Whether a
-  program takes `--quick` or `--stop-file` is read from its source: the flag as
-  a string literal, or for `--quick` a call of `evidence_parser(...)` without
+  `lean` (runs only with `--lean`), `entry` (enrolls a program other than a
+  `main.py` under an `evidence/` folder) and `args <argv>` (the documented
+  full-check arguments, where `{output}` names a private output directory the
+  runner supplies). An unknown word, two mode words, a second line, or a
+  declaration on a program that is neither a `main.py` under an `evidence/`
+  folder nor `entry` fails the program without running it. Whether a program
+  takes `--quick` or `--stop-file` is read from its source: the flag as a string
+  literal, or for `--quick` a call of `evidence_parser(...)` without
   `quick=False`.
 - **Modes.** The full run (the default) starts every entry point not declared
   `manual` or `historical` with its declared arguments and no time limit.
@@ -213,8 +225,9 @@ schedules it records exit 1 as "failures reported" and keeps going.
   fail the command before any program starts: a child must `import tools`, and
   no file under the mathematics wiki or the library may be a Git LFS pointer.
   The third-party packages the programs import form the `evidence` dependency
-  group, a default group that `uv sync --group test --group lint --group type`
-  installs; a failure ending in `ModuleNotFoundError` reads
+  group, a default group that
+  `uv sync --locked --group test --group lint --group type` installs; a failure
+  ending in `ModuleNotFoundError` reads
   `missing module X (sync the evidence group)` and is still a FAIL.
 - **Output.** Streams follow the convention above. Each program prints one line
   as it completes -- `[PASS] path  1.2 s`,
@@ -224,20 +237,21 @@ schedules it records exit 1 as "failures reported" and keeps going.
   `evidence: N entry points: P passed, F failed, S stopped, K skipped; G program regions without a main.py`,
   with `(quick run: reduced scope)` appended in a quick run. The run ends with
   `Evidence run passed.` on stdout and exit 0 only when at least one entry point
-  ran and none failed or stopped. Otherwise it prints
-  `Evidence run incomplete: S stopped, K skipped` and exits 1, as any failure
-  does. A command or usage error exits 2: no Git checkout, a bad option, an
-  unmatched `--select`, a report path Git would publish, a stop file present at
-  start, or a failed preflight.
+  ran and none failed or stopped. A failed program or a changed tree exits 1
+  with no closing line; any other run prints
+  `Evidence run incomplete: S stopped, K skipped` and exits 1. A command or
+  usage error exits 2: no Git checkout, a bad option, an unmatched `--select`, a
+  report path Git would publish, a stop file present at start, or a failed
+  preflight.
 - **Report.** The private report is JSON Lines at `--report` (default
   `tmp/evidence/<UTC stamp>-<full|quick>.jsonl`, ignored): a header record
-  (mode, lean, jobs, UTC start, root, HEAD, dirty paths, Python), one record per
-  program written as it finishes (path, owner, kind, declaration, argv, state,
-  detail, exit code, milliseconds, the last 4,000 characters of each stream),
-  one per gap, a tree record, and a summary record, so a crash still leaves a
-  valid prefix. A `--report` path inside the repository that Git does not ignore
-  is refused. Git runs with `--no-optional-locks`. Tracked pages cite a run by
-  program path and date only.
+  (mode, lean, jobs, UTC start, root, HEAD, dirty paths, Python version and
+  executable, entry-point count), one record per program written as it finishes
+  (path, owner, kind, declaration, argv, state, detail, exit code, milliseconds,
+  the last 4,000 characters of each stream), one per gap, a tree record, and a
+  summary record, so a crash still leaves a valid prefix. A `--report` path
+  inside the repository that Git does not ignore is refused. Git runs with
+  `--no-optional-locks`. Tracked pages cite a run by program path and date only.
 - **Tree check.** When the working tree is clean at the start -- a checkout
   dedicated to the run -- `git status --porcelain` is compared after the run:
   any change is a run-level FAIL naming the paths, and a moved HEAD is a note. A
@@ -338,15 +352,7 @@ card records. The gate's `library licenses` leg runs the same audit.
   when every held PDF has its transcription, a scalar reason when the card holds
   one PDF, and a mapping from each untranscribed PDF's file name to its reason,
   keys in byte order, when it holds several. Other held files need no
-  transcription; [[anatomy]] "Library cards" states the rule. In a node checkout
-  a held PDF with neither is a note, not a finding: a node converts nothing, so
-  its transcription is pending there. A node checkout is one whose current
-  branch is the one the `NODE_BRANCH` environment variable names, or a
-  descendant node's branch under it (that name, a dot and the rest), where a
-  node's step commits a child's inputs; the engine running a node exports the
-  variable into each step it launches, so the commit hook and the merge
-  validation a step runs inherit it. Every other checkout, the clone a run lands
-  in among them, reports the finding whatever the variable names.
+  transcription; [[anatomy]] "Library cards" states the rule.
 - **Vocabulary.** An SPDX license identifier as the SPDX list spells it, a
   single identifier with no space, `+` or parenthesis
   (`packaging.licenses.canonicalize_license_expression(term) == term`); a
@@ -373,8 +379,10 @@ card records. The gate's `library licenses` leg runs the same audit.
   ones named) or are out of byte order; a term outside the vocabulary; a held
   file, or the sidecars beside none, under a term that is not an open license,
   under the holding policy; the term of a PDF disagreeing with its arXiv record;
-  a record URL with no mapping; a held PDF with neither its transcription nor a
-  transcription reason, outside a node checkout; a reason for a PDF that has its
+  a record URL with no mapping; a record that cannot be read (not UTF-8 text,
+  not JSON, as a truncated or conflict-marked file is, or not a JSON object),
+  which skips only that PDF's cross-check; a held PDF with neither its
+  transcription nor a transcription reason; a reason for a PDF that has its
   transcription, for a file that is not a held PDF or on a card holding no PDF;
   a reason outside the vocabulary; a `transcription` mapping for one PDF, a
   scalar for several, or keys out of byte order; frontmatter missing or invalid,
@@ -446,28 +454,34 @@ schema". Look one ledger row up with `grep '^| L527 |' wiki/lemmas.md`.
 
 ### Reference linter contract
 
-`collatz reflint [--path <repo root>]` checks eight surfaces and exits nonzero
+`collatz reflint [--path <repo root>]` checks seven surfaces and exits nonzero
 on findings (`path:line: message` on stdout, advisory notes on stderr):
 
 1. Every relative path reference in the repository's markdown resolves on disk,
-   including plain cross-root links between `wiki/` and `docs/`. External URLs,
-   anchors, and code-masked text are out of scope; absolute paths are findings.
-   Wikilinks belong to the wikilink sweep.
-2. Every wikilink under the three wiki roots (`wiki/`, `library/` and `docs/`)
-   resolves to a page or asset -- `wiki lint` is blind to directory-form targets
-   that never arrive, so this sweep owns them; code-masked and placeholder
-   targets never count.
-3. Generated files regenerate to an empty diff: the ledger and the standing
+   including plain cross-root links between `wiki/` and `docs/`. External URLs
+   and anchors are out of scope, and so is code: a fenced block (its fence
+   indented three spaces at most), an indented block (indented four columns or
+   more, a tab counting as four, after a blank line and outside a list item,
+   whose continuation indents as far) and an inline code span. Absolute paths
+   are findings. A relative path that climbs above the repository root at any
+   step is a finding (`reference outside the repository`), whatever exists
+   outside the clone. Wikilinks are the wiki tool's: each wiki leg of the gate
+   reads `wiki lint --json` and fails on a stale wikilink (a `link_stale` note)
+   as on any lint issue, such as a relative or outside link. Folder links are
+   checked only for folders the wiki indexes; a link to an excluded folder goes
+   unchecked.
+2. Generated files regenerate to an empty diff: the ledger and the standing
    view, each reported as missing or stale by name. The ledger scan's own
    findings surface here too: malformed claim frontmatter and, inside
-   `wiki/theory/`, claim-shaped folders lacking an `_index.md` or nested under a
-   `leads/`, `routes/`, or `doors/` folder or inside another claim. Research has
-   no required lead/route/door taxonomy; its optional organizing labels do not
+   `wiki/theory/`, claim-shaped folders lacking an `_index.md`, placed directly
+   in `wiki/theory/` rather than under an area, or nested under a `leads/`,
+   `routes/`, or `doors/` folder or inside another claim. Research has no
+   required lead/route/door taxonomy; its optional organizing labels do not
    create claims or verification tiers.
-4. Every `depends_on` id in claim frontmatter names an existing claim: an edge
+3. Every `depends_on` id in claim frontmatter names an existing claim: an edge
    naming no claim books exposure against nothing and is unreachable by any
    blast-radius sweep.
-5. Cited standings: a page of the research layer (`wiki/research/` and
+4. Cited standings: a page of the research layer (`wiki/research/` and
    `wiki/theory/`, outside evidence records, refutation records and the folders
    of refuted claims) that writes a tier or a status beside a claim id, in the
    forms the check reads (`L21 (tier 1)`, `L147(c) (proved, tier 0)`,
@@ -476,19 +490,25 @@ on findings (`path:line: message` on stdout, advisory notes on stderr):
    a refuted claim is not cited as a warrant (`by L419`, `L419 gives`) in a
    sentence that does not say it is refuted. A clause that dates, conditions or
    negates the citation is the page's own history or hypothesis and is not
-   checked; wikilinks are read by their labels; code is masked. The drift this
-   catches is the research layer's: a tier raised or lowered on a card, or a row
-   refuted, while the pages that cite it keep the old words.
-6. The claim surface and `lean/Manifest.json` join coherently, both directions.
+   checked. A negation denies a citation only when the claim sits inside the
+   negated phrase: it stands before the citation in its own clause, where a
+   colon or a comma before a conjunction also ends the clause, with no verb or
+   auxiliary between it and the claim. "No selector or L528 is proved" is not
+   checked, while "No further hypothesis is needed and L528 is proved" is.
+   Wikilinks are read by their labels; code is masked. The drift this catches is
+   the research layer's: a tier raised or lowered on a card, or a row refuted,
+   while the pages that cite it keep the old words.
+5. The claim surface and `lean/Manifest.json` join coherently, both directions.
    Forward: every `tier: 2` claim's `lean:` declaration appears in the manifest.
    Kernel-dependency disclosure: every id in a manifest claim row's `depends`
    list (the other claims whose namespace constants the proof closure reaches)
    must appear in that claim page's `depends_on` — a kernel proof never rides an
    undisclosed input. Compiler assumption: a manifest claim row whose `compiler`
-   list is nonempty requires `assumes: compiler` on the card, and the key
-   requires a nonempty list. The manifest's shape is checked before the join: a
-   claim row whose `compiler` or `depends` is missing or malformed, a manifest
-   without the `claims` array, or a surfaced declaration without its row is a
+   list is nonempty requires `assumes: compiler` on the card when the claim's
+   surface declares a proof role (`claim` or `refutation`), and the key requires
+   a nonempty list. The manifest's shape is checked before the join: a claim row
+   whose `compiler` or `depends` is missing or malformed, a manifest without the
+   `claims` array, or a surfaced declaration without its row is a
    malformed-manifest finding, and a missing `compiler` is never read as an
    empty list. Backward: every claim-surface declaration there
    (`Collatz.L<id>.statement|claim|refutation`) belongs to an existing claim
@@ -501,38 +521,25 @@ on findings (`path:line: message` on stdout, advisory notes on stderr):
    landed first) is an advisory note -- wiki promotion by a non-author remains
    pending -- never a finding. While `lean/` is absent the check is skipped with
    a note.
-7. Machine-local references (convention 8): every tracked or non-ignored
+6. Machine-local references (convention 8): every tracked or non-ignored
    untracked text file, read from `git ls-files` and swept UNMASKED (code spans
    and fences count, since code and recipes carry paths too), is free of
    references into another machine or checkout: absolute home paths (a leading
-   slash before `Users/` or `home/`), the private temp root, paths into a
-   Fractal node's private state, and named checkouts under `.worktrees/`. A
-   match inside an `http://` or `https://` URL is the web server's path, not
-   this machine's, and passes; a `file://` URL, a bare path and an image target
-   stay findings. A machine-local path that a held source prints in its own
-   text, which its transcription and sidecars keep as printed, passes only in
-   files under that source's folder, by its entry in the register
+   slash before `Users/` or `home/`), the private temp root, and named checkouts
+   under `.worktrees/`. A match inside an `http://` or `https://` URL is the web
+   server's path, not this machine's, and passes; a `file://` URL, a bare path
+   and an image target stay findings. A machine-local path that a held source
+   prints in its own text, which its transcription and sidecars keep as printed,
+   passes only in files under that source's folder, by its entry in the register
    `_PRINTED_LOCAL_PATHS` in `tools/core/reflint.py` (the folder and the exact
    printed string); registering one is a tools change covered by the tools test
-   suite, and any other match in those files is still a finding. A node's state
-   lives at `.fractal/<node>/`; a child node's name carries a dot (Fractal names
-   each child after its branch, `<parent>.<child>`, while the root node rides
-   the user's own branch), so a dotted name under `.fractal/` points into one
-   child node's private tree and is a finding labeled `cross-world node path`; a
-   named checkout under `.worktrees/` (where Fractal keeps the per-node Git
-   worktrees) is labeled `cross-world worktree path`. A `git show <rev>:<path>`
-   citation is for corpus paths: a dotted node path under `.fractal/` stays a
-   `cross-world node path` finding even with a revision anchored to it, so a
-   retained copy is cited by the commit it was recovered from ("recovered from
-   commit `<rev>`, where it was the verifier's tracked `REPORT.md`"), never by
-   the node path. A bracketed name under `.fractal/` is a placeholder whatever
-   it holds and passes, and a retained copy that brackets a real node name
-   records the substitution on its home page. The `.fractal/` and `.worktrees/`
-   trees are themselves exempt, with a note on stderr. Private runtime data must
-   not appear in the publication tree. Outside a Git checkout the machine-local
-   sweep is skipped with a note.
-8. Retired conventions paths (the swap guard): every tracked or non-ignored
-   untracked text file, swept UNMASKED like surface 7, is free of the thirteen
+   suite, and any other match in those files is still a finding. A named
+   checkout under `.worktrees/` is a finding labeled
+   `cross-world worktree path`. The `.worktrees/` tree is itself exempt, with a
+   note on stderr. Private runtime data must not appear in the publication tree.
+   Outside a Git checkout the machine-local sweep is skipped with a note.
+7. Retired conventions paths (the swap guard): every tracked or non-ignored
+   untracked text file, swept UNMASKED like surface 6, is free of the thirteen
    conventions page names and the `nodes/` folder under `wiki/`, the folder the
    conventions left at the folder swap (now the mathematics wiki) -- in a plain
    path ending at `.md` (or at the folder's slash), in a relative link that
@@ -549,9 +556,9 @@ on findings (`path:line: message` on stdout, advisory notes on stderr):
    to that page alone, exactly one pair, and a marker elsewhere or an unpaired
    one is a finding.
 
-Surfaces 1 and 2 skip a converter canonical -- the `.md` at a held PDF's stem in
-its `library/<folder>/`, the paper's own words in full and never a page -- and
-the predicate is `is_library_canonical` in `tools/core/files.py`, so widening or
+Surface 1 skips a converter canonical -- the `.md` at a held PDF's stem in its
+`library/<folder>/`, the paper's own words in full and never a page -- and the
+predicate is `is_library_canonical` in `tools/core/files.py`, so widening or
 narrowing the exemption is a tools change covered by the tools test suite.
 
 **Manifest schema the linter reads** (the contract for `lake exe audit`): an
@@ -559,10 +566,11 @@ object whose `declarations` array holds fully qualified declaration-name strings
 or objects carrying a `name` field. Anything else is a finding. Claim rows ride
 the manifest's `claims` array (`id`: an `L<n>` string, `depends`: a list of
 `L<n>` strings, `compiler`: a list of objects with string fields `axiom`,
-`declaration`, `module`); a present `compiler` value of another shape is the
-finding `compiler must be a list of axiom records`. The kernel-dependency and
-compiler-assumption checks read only what the manifest records, so a manifest
-emitted without claim rows silently skips them.
+`declaration`, `module`); a `compiler` value that is missing or of another shape
+is the finding `compiler must be a list of axiom records`. A manifest without
+the `claims` array is the finding `claims must be a list of claim rows`, and a
+surfaced declaration without its row is `declaration '<name>' has no claim row`,
+so the kernel-dependency and compiler-assumption checks never skip silently.
 
 ### Display gate contract
 
@@ -580,33 +588,38 @@ at a held PDF's stem in its `library/<folder>/`, the paper's own words in full
 and never edited to satisfy a check -- and the predicate is
 `is_library_canonical` in `tools/core/files.py`, so the exemption is a tools
 change covered by the tools test suite. The scan also skips any path with a
-dot-directory part, such as the converter's record files under `.convert/`.
+dot-directory part, such as the converter's record files under `.convert/`. It
+skips every file under an `assets` folder below an `evidence` folder too: those
+evidence assets, which the wiki's settings also exclude, hold inputs and
+byte-exact copies that are never edited to satisfy a check.
 
 ### Gate battery command
 
-`collatz gate [--path <repo root>] [--lean | --lean-if-changed] [--strict] [--settled] [--precommit/--no-precommit]`
+`collatz gate [--path <repo root>] [--lean | --lean-if-changed] [--intake] [--strict] [--settled] [--precommit/--no-precommit]`
 runs the whole binding convention-6 battery as one command, printing and exiting
 under the gate output contract above: both generated views current, the problem
 and claim pages consistent with the claims schema (the `problem claims` leg,
 below), `wiki update --check` + `wiki lint` clean per wiki root, the reference
 linter clean, the display gate clean, the library license audit clean (the
-`library licenses` leg), the root Python test suite green, and pre-commit clean
-on every working file the configuration covers. The gate reads the top-level
-`files` and `exclude` patterns of `.pre-commit-config.yaml` and applies them as
-pre-commit does, so the two agree without a hand-kept mirror: the hooks stay off
-the converter's sidecars and canonical conversions, the evidence records (an
-`evidence/` folder's `assets/`, and its `verify/` apart from the Markdown report
-pages) and the Lean project apart from `lean/README.md` and the three gate
-scripts under `lean/scripts/` (`audit_selftest.sh`, `gate.sh`,
-`selftest_digest.sh`, checked by shfmt and shellcheck); the Markdown formatter
-also stays off the problem folders (the problem pages and their claim pages),
-the library, research and theory pages, whose LaTeX it would escape, and off the
-generated claim views. Mutating hook coverage uses Git's file list and fails on
-Git errors, excluding symlinks and paths below symlinked directories. It does
-not use the explicit non-Git fallback available to read-only reference/display
-inspection. The native gate covers the accepted native closure, compiler-assumed
-proofs included: the audit re-evaluates every compiler axiom on each run under
-[[compiler_trust]].
+`library licenses` leg), the root Python test suite green (skipped under
+`--intake`), and pre-commit clean on every working file the configuration
+covers. The gate reads the top-level `files` and `exclude` patterns of
+`.pre-commit-config.yaml` and applies them as pre-commit does, so the two agree
+without a hand-kept mirror: the hooks stay off the converter's sidecars and
+canonical conversions, the evidence records (an `evidence/` folder's `assets/`,
+and its `verify/` apart from the Markdown report pages) and the Lean project
+apart from `lean/README.md` and the three gate scripts under `lean/scripts/`
+(`audit_selftest.sh`, `gate.sh`, `selftest_digest.sh`, checked by shfmt and
+shellcheck); the Markdown formatter also stays off the problem folders (the
+problem pages and their claim pages), the library, research and theory pages,
+whose LaTeX it would escape, and off the generated claim views. Mutating hook
+coverage uses Git's file list and fails on Git errors, excluding symlinks and
+paths below symlinked directories. It does not use the explicit non-Git fallback
+available to read-only reference/display inspection. The native gate covers the
+accepted native closure, compiler-assumed proofs included: the audit
+re-evaluates every compiler axiom on each run under [[compiler_trust]]. A wiki
+leg reads `wiki lint --json` and fails on a stale-wikilink note (`link_stale`)
+as on a lint issue.
 
 The three wiki roots validate page names by the same rules, `ascii` and
 `identifier` in each root's `.wiki/settings.json` naming block. The mathematics
@@ -621,34 +634,45 @@ under `wiki/problems/` carrying a `status`) and the claim pages of its `claims/`
 folder, and checks them against the claims schema in [[anatomy]] "Problems and
 claims": the keys and their vocabularies (`tags` against `PROBLEM_TAGS` in
 `tools/constants.py` when that constant closes the vocabulary), the claim page
-name `<YYYY_MM_DD>_<claimant>.md`, the `authors` list (distinct nonempty names
-after `desc` and before `status`; a claim page without it is counted in the
-leg's detail and is a finding with `--settled`), the evidence list's fixed
-order, its presence on an accepted claim and its absence from a pending one,
-each link's `url`-first shape, kind and date (`YYYY-MM-DD`, or `YYYY-MM` or
-`YYYY` when only the month or the year is known), the `submitted` date (a
-calendar date, or `null`), the **Covers.** paragraph of a partial claim, the
-**Depends on.** wikilinks (wiki pages, each resolving, none unaccepted under an
-accepted claim; or library result pages, each resolving, reported as a note with
-the page's read status and never counted toward the standing, a card in place of
-a result page being a finding), the optional `parts` list (distinct short
-labels) and each partial claim's `settles` labels (only on partial claims, only
-labels the problem lists), and the derivation of the problem's `status` and
-`claim` from its claims, part by part where parts are listed. A `not_provable`
-or `not_disprovable` claim states one side of an independence result and must be
-partial: on its own it leaves the problem, or the part it settles, open, and one
-accepted claim of each kind settles it as `independent`. A problem with no claim
-page that stands `open` with claim `none` has the standing zero claims derive,
-so the leg neither counts it nor fails it. Any other standing on a problem with
-no claim page is provisional: the leg counts such problems in its detail and
-passes; with `--settled` each is a finding, the mode a release gate uses once
-the claim pages are written. `collatz problem-claims` runs the same check
-standalone, and `collatz problem-claims --write` sets the derived values on
-every problem that has claim pages before checking; repeatable
-`--problem <slug>` selections scope the write and the check alike. The leg reads
-frontmatter and the two labeled paragraphs only; it assesses no mathematics and
-awards no standing. The shared module `tools.core.problem_claims` is the sibling
-repositories' common code and knows no problem numbering, area list or site.
+name `<YYYY_MM_DD>_<claimant>.md`, with a roman suffix `_i`, `_ii`, ... up to
+`_x` on every one of a claimant's same-day public pages and on no lone page (a
+pending page's temporary name is not checked against the rule), and the page's
+`published` (the earliest day the result was public, not a journal's date, as
+`YYYY-MM-DD`, or `YYYY-MM` or `YYYY` when only the month or the year is known,
+just before `submitted`, equal to the name's date once its missing parts are
+filled with `01`; or `null` while the claim is not yet public, when the name's
+date is the filing day and is not compared), the `authors` list (distinct
+nonempty names after `desc` and before `status`; a claim page without it is
+counted in the leg's detail and is a finding with `--settled`), the evidence
+list's fixed order, its presence on an accepted claim and its absence from a
+pending one, `links` nonempty, or `[]` only while `published` is `null`, each
+link's `url`-first shape, kind and date (`YYYY-MM-DD`, or `YYYY-MM` or `YYYY`
+when only the month or the year is known), the `submitted` date (a calendar
+date, or `null`), the optional `claim_id` (a nonempty string just after
+`submitted`, absent rather than `null`, and carried by no other claim page, a
+page outside a `--problem` selection included), the **Covers.** paragraph of a
+partial claim, the **Depends on.** wikilinks (wiki pages, each resolving, none
+unaccepted under an accepted claim; or library result pages, each resolving,
+reported as a note with the page's read status and never counted toward the
+standing, a card in place of a result page being a finding), the optional
+`parts` list (distinct short labels) and each partial claim's `settles` labels
+(only on partial claims, only labels the problem lists), and the derivation of
+the problem's `status` and `claim` from its claims, part by part where parts are
+listed. A `not_provable` or `not_disprovable` claim states one side of an
+independence result and must be partial: on its own it leaves the problem, or
+the part it settles, open, and one accepted claim of each kind settles it as
+`independent`. A problem with no claim page that stands `open` with claim `none`
+has the standing zero claims derive, so the leg neither counts it nor fails it.
+Any other standing on a problem with no claim page is provisional: the leg
+counts such problems in its detail and passes; with `--settled` each is a
+finding, the mode a release gate uses once the claim pages are written.
+`collatz problem-claims` runs the same check standalone, and
+`collatz problem-claims --write` sets the derived values on every problem that
+has claim pages before checking; repeatable `--problem <slug>` selections scope
+the write and the check alike. The leg reads frontmatter and the two labeled
+paragraphs only; it assesses no mathematics and awards no standing. The shared
+module `tools.core.problem_claims` is the sibling repositories' common code and
+knows no problem numbering, area list or site.
 
 ### Merge screen contract
 
@@ -663,17 +687,26 @@ in a self-managed scratch worktree, one verdict line per check (C1 scope, C2
 custody, C3 ids, C4 tiers, C5 freshness, C6 gates, C7 refuted standing), and a
 final verdict. Explicit private bookkeeping exclusions must be named with
 `--exclude-prefix`; no runtime directory is excluded by default. Exit 0 iff no
-BLOCK and the baseline holds (2 on a failed baseline). C6 runs the binding gates
-on the rehearsed tree: wiki lint per touched root, the reference linter, the
-display gate, plus the conditional legs — pytest when `tools/`, `tests/`, root
-`pyproject.toml`, or root `uv.lock` is touched, pre-commit on the touched paths
-the configuration's top-level `files` and `exclude` patterns cover, read from
-`.pre-commit-config.yaml` as the gate reads them; a `lean/` touch is FLAGGED
-(build, audit, and self-test stamp validation owed, never silently certified). A
-recorded waiver — `--admit CHECK:path` paired in order with `--warrant '<text>'`
-— prints a `[WAIVED]` verdict line carrying the warrant, so the screen's output
-is the complete decision record: re-running with the recorded waivers reproduces
-the decision, not just the blocks. Unused admissions are disclosed as notes.
+BLOCK and the baseline holds, 1 on a BLOCK, and 2 on a failed baseline as well
+as on a command or usage error. The screen departs from the stream convention
+above: its whole decision record (the resolved hashes, every verdict line, PASS
+included, and the notes) prints on stdout with nothing on stderr, and a failed
+baseline is told apart from a command error by its `FINAL: BASELINE` line on
+stdout, where a command error prints only `Error: <message>` on stderr. C6 runs
+the binding gates on the rehearsed tree: wiki lint on every wiki root, the
+reference linter, the display gate, plus the conditional legs — pytest when
+`tools/`, `tests/`, root `pyproject.toml`, or root `uv.lock` is touched,
+pre-commit on the touched paths the configuration's top-level `files` and
+`exclude` patterns cover, read from `.pre-commit-config.yaml` as the gate reads
+them; a `lean/` touch is FLAGGED (build, audit, and self-test stamp validation
+owed, never silently certified). A recorded waiver — `--admit CHECK:path` paired
+in order with `--warrant '<text>'` — prints a `[WAIVED]` verdict line carrying
+the warrant, so the screen's output is the complete decision record: re-running
+with the recorded waivers reproduces the decision, not just the blocks. Unused
+admissions are disclosed as notes. C6 and the baseline lint every wiki root
+present and read `wiki lint --json` as the gate's wiki legs do, failing on an
+issue or a stale-wikilink note; a stale cross-root link shows on the root that
+holds the linking page, so a candidate can break a root it never touches.
 
 The CLI rejects malformed allocation blocks, empty docket/custody components,
 and unpaired admissions before inspecting the repository. Malformed candidate

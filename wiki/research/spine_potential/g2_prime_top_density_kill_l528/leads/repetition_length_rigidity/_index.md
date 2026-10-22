@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T00:07:18Z
-updated: 2026-10-07T22:18:44Z
+updated: 2026-10-22T02:27:14Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/repetition_length_rigidity
@@ -308,12 +308,14 @@ Sieve-survivorship must never be read as law-affordability.
 **Scope, stated loud.** c is NOT claimed realizable — realizability of
 an infinite word by one positive integer is PF-H2⁻'s own subject. Nor is c
 proved to defeat consecutive-repetition arithmetic at infinite depth: that
-claim is the open inventory obligation above. The orbit-level O(log N / N)
-density pinch on
-bounded-depth pd times already excludes every fence-family word — c
-included — as an actual orbit word; nothing here weakens that. What c
-establishes at present is a demanding finite test case for instrument
-inventory. The law's twin form is
+claim is the open inventory obligation above. The O(log N / N) bound
+in L304 AF(ii) concerns the signed defect `1/log2(3)-O/N`; it does
+not exclude these words. Each P or Q has 16 odd symbols in 25 positions,
+and `3^16>2^25`, so c's limiting defect is negative. The
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/scope_composition|scope
+calculation]] also proves the formal NT compatibility directly. Thus c
+remains a finite test case with both its infinite affordability and its
+integer realizability unproved. The law's twin form is
 sign-blind (the same affine composition runs at v_2(x−1)), so c's
 evasion is twin-valid and no plus/twin separation is claimed. The L34
 ghost is not a {P,Q} word (it fails the exact odd-step relation at its

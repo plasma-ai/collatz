@@ -65,7 +65,7 @@ tier: 0
 depends_on:
   - L167
 created: 2026-07-23T18:20:00Z
-updated: 2026-10-07T22:38:42Z
+updated: 2026-10-22T05:59:59Z
 ---
 
 # theory/g0_cycles/L179_marf_checker_benchmarks
@@ -121,12 +121,13 @@ should be computed on the honest map and transported, not
 recomputed, into accelerations, where exhaustive class enumeration
 costs 2^(KJ+m).
 
-**How to verify.** Run `evidence/main.py` (~0.2 s; `--full` extends
-the S7 brute-force sweep to 10^6, ~0.7 s). It re-derives, with no
-floats anywhere: the enclosure witnesses and the exact window
-decision; the five GCD branch certificates and their coverage; the
-three twin cycles, the [1, 136] basin audit, and the cycle-path
-premises; exact decrease witnesses for all 444 zoo rows (both
+**How to verify.** Run `evidence/main.py` (~0.7 s, with the S7
+brute-force sweep to 10^6; `--quick` stops it at 10^5, ~0.2 s). It
+re-derives, with no floats anywhere: the enclosure witnesses and
+the exact window decision; the five GCD branch certificates and
+their coverage; the three twin cycles, the [1, 136] basin audit,
+and the cycle-path premises; exact decrease witnesses for all 444
+zoo rows (both
 systems and the basin re-run); the four-family transport and Farkas
 kill on all 40 A_J templates; the seven-class exact PASS derivation
 for S7 plus the brute-force sweep, the alpha-only failure at

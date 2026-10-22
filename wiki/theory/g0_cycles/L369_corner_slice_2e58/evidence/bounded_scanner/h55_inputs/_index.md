@@ -5,8 +5,10 @@ desc: |
   Complete ordered h55 PINCH-complement inputs with 3,841,302 exact DIP/BUDGET
   witnesses, a separately computed congruence census, rejection controls,
   reproducible construction, and explicit incomplete-input semantics.
+tags: []
+sources: []
 created: 2026-09-13T04:56:25Z
-updated: 2026-09-17T00:52:45Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # Exact h55 numerical inputs

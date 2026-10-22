@@ -7,10 +7,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-16T00:44:01Z
+updated: 2026-10-22T05:32:59Z
 ---
 
 # library
+
+[[abbott_2009_bounds_factors_zx/_index|abbott_2009_bounds_factors_zx/]]: Degree-sensitive coefficient bounds for integer polynomial factors.
+Section 3.2 records the Mahler--Mignotte bound by the Euclidean
+coefficient norm of the product; statements checked, proofs unverified.
 
 [[abouzaid_2006_jtnb/_index|abouzaid_2006_jtnb/]]: Abouzaid (2006): the complete lists of n-defective Lucas pairs for
 n in {2, 3, 4, 6} and Lehmer pairs for n in {3, 4, 5, 6, 8, 10, 12},
@@ -45,6 +49,14 @@ S-unit shelf.
 
 [[adamczewski_bugeaud_2007_digit_complexity/_index|adamczewski_bugeaud_2007_digit_complexity/]]: Subspace-theorem restrictions on actual Hensel digit sequences, distinct from Collatz parity words.
 
+[[adamczewski_faverjon_2018_mahler_several_variables_i/_index|adamczewski_faverjon_2018_mahler_several_variables_i/]]: Adamczewski–Faverjon (2018), arXiv:1809.04823: for regular singular
+Mahler systems in several variables, algebraic relations between values
+at regular admissible points lift to the functions (Theorem 2.1; linear
+independence, Corollary 2.2), with admissibility characterized (Theorem
+3.4) and a vanishing theorem built on Corvaja–Zannier (Theorem 4.3). The
+hypothesis check and lemma-chain inventory of L527's
+perron_orbit_theta_stratum route. arXiv v1 read; claims checked.
+
 [[adamczewski_faverjon_2020_multivariate_mahler/_index|adamczewski_faverjon_2020_multivariate_mahler/]]: Multivariate Mahler methods with an explicit main-paper/addendum version seam.
 
 [[adamczewski_faverjon_2023_nishioka/_index|adamczewski_faverjon_2023_nishioka/]]: Regular-point transcendence-degree transfer and homogeneous relation lifting.
@@ -60,6 +72,14 @@ sets or of translated lattices can be uniformly discrete dense forests; a
 uniform Diophantine type on the lattice generators gives an explicit
 visibility bound. Low-confidence context for the bounded-remainder cards and
 the effective irrationality measure of log2(3) on G1.
+
+[[adiceam_nesharim_lunnon_2021_t_adic_littlewood/_index|adiceam_nesharim_lunnon_2021_t_adic_littlewood/]]: Adiceam, Nesharim and Lunnon (2021), Duke Math. J. 170: a
+computer-assisted counterexample to the t-adic Littlewood conjecture
+over F_3 (Theorem 1.1; every field of characteristic 3, Corollary 1.2),
+proved by showing that the number wall of the paperfolding sequence is
+an automatic tiling obeying local frame constraints. The anchor and
+certificate format of the number_wall_certificates leads under L568 and
+L419. arXiv v2 read; claims checked, proofs not verified.
 
 [[agrawal_et_al_2025_more_sum_product_problem_integers_few_prime_factors/_index|agrawal_et_al_2025_more_sum_product_problem_integers_few_prime_factors/]]: Proves sum-product growth |A|^(12/7-o(1)) for finite integer sets whose
 elements have boundedly many prime factors, and near-quadratic A+AA growth
@@ -188,6 +208,15 @@ p^k for every k; ergodicity of B-functions on small p-adic spheres.
 [[anashin_2011_van_der_put_automata/_index|anashin_2011_van_der_put_automata/]]: Anashin (2011): finiteness criterion for automata in terms of the van der
 Put series of the automaton function -- which 1-Lipschitz maps are
 finite-state.
+
+[[angeltveit_2026_improved_collatz_check_algorithm/_index|angeltveit_2026_improved_collatz_check_algorithm/]]: An algorithm for verifying that every n < 2^N reaches 1 under the
+shortcut map: a recursion that adds one high bit at a time to classes
+sharing their low bits (Algorithm 2), four sieves (descent, mod 9
+preimage, path merging, odd-even-even) and lookahead bitvectors, run on
+a GPU to 2^60. The return-time census route on L526 ports Algorithm 2
+and the path-merging sieve (Lemmas 2.7-2.8) into its evidence and
+credits the paper as prior art. PDF read; claims checked, proofs not
+verified.
 
 [[applegate_lagarias_1995_density_bounds_1/_index|applegate_lagarias_1995_density_bounds_1/]]: Applegate-Lagarias (1995), part I: Theorem 1.2 gives a target-dependent
 signed predecessor bound; its statement and counting conventions are extracted.
@@ -390,6 +419,10 @@ progression of difference d longer than (1 + epsilon) log_2 d; a
 counterexample pattern for claims about long monochromatic progressions in
 parity words, beside Tao's discrepancy theorem.
 
+[[beckermann_labahn_2000_fraction_free_matrix_interpolants/_index|beckermann_labahn_2000_fraction_free_matrix_interpolants/]]: Exact algorithms for matrix rational interpolation and matrix gcds.
+A prospective source for primitive order-basis constructions; no
+coefficient-height bound for the Collatz selector is imported.
+
 [[bedert_2023_unique_sums_abelian_groups/_index|bedert_2023_unique_sums_abelian_groups/]]: Bounds the subset-sum span of a finite multiset in an abelian group by its
 additive dimension, |Sigma(Z)| <= (4|Z|/d)^(2d) (Proposition 1, Corollary
 1), with the ternary compression of a set onto a maximal dissociated
@@ -400,6 +433,15 @@ L526's corner-window p-adic depth wall, not a consumed result.
 given order is asymptotic to 1/n, and identifies that order exactly for all
 large n; a random baseline for the orders and cycle structures of
 permutations the corpus studies, such as the conjugacy map mod 2^n.
+
+[[belaga_mignotte_1998_embedding_3x1_in_3xd/_index|belaga_mignotte_1998_embedding_3x1_in_3xd/]]: E. G. Belaga and M. Mignotte (1998), Experimental Math. 7:2, 145–151:
+the maps S_d(n) = odd(3n + d) on positive integers prime to 6, their
+fixed points, loops and cycles; Proposition 3.11 with Remark 3.13
+realizes every valuation word with distinct rotations and 2^{p_k} > 3^k
+as a k-cycle of S_d at d = 2^{p_k} − 3^k and at its multiples prime to
+6. L350's d_family_embedding_gate lead turns this into a falsifier gate
+for M92+ residue candidates. PDF read; claims checked, proofs not
+verified.
 
 [[belgikar_2024_new_applications_ergodic_theory_sets_differences/_index|belgikar_2024_new_applications_ergodic_theory_sets_differences/]]: Reproves and generalizes the Stewart-Tijdeman and Ruzsa theorems on
 difference sets of sets of positive upper density by pointwise ergodic
@@ -584,6 +626,11 @@ context for the corpus's rational approximation of log2(3).
 [[bohm_sontacchi_1978_cycles_given_length/_index|bohm_sontacchi_1978_cycles_given_length/]]: Böhm–Sontacchi (1978): the rational cycle formula for the shortcut map and
 the effective test for integer cycles of a given length.
 
+[[bombieri_vaaler_1983_siegel_lemma/_index|bombieri_vaaler_1983_siegel_lemma/]]: Integer kernel vectors bounded by the Gram determinant divided by
+maximal-minor content, including a product bound for independent
+solutions. This does not assert an integral kernel basis or a
+lower bound on a shortest vector.
+
 [[borda_2023_reciprocals_fractional_parts/_index|borda_2023_reciprocals_fractional_parts/]]: Borda (2023; Acta Arith. 212 (2024)): precise asymptotics for the sums
 of 1/||n alpha|| and 1/(n ||n alpha||) up to N for general irrationals
 through continued fractions; the corpus consumes two proof steps: the
@@ -660,6 +707,13 @@ k-colorable, and that a relation giving each point at most k others splits
 its set into 2k+1 independent sets; for k = 1, every self-map without fixed
 points splits its domain into three sets that never hold both x and f(x).
 Context for the functional graphs of T and of Collatz's 1932 permutation.
+
+[[bruyere_hansel_michaux_villemaire_1994_logic_p_recognizable/_index|bruyere_hansel_michaux_villemaire_1994_logic_p_recognizable/]]: A survey, with proofs, of the sets of integers whose base-p expansions a
+finite automaton recognizes: Theorem 6.1 (page 207), a subset of N^m is
+p-recognizable iff it is first-order definable in ⟨N, +, V_p⟩, Corollary
+6.2's decidability of that theory, and Cobham–Semenov by Muchnik's proof.
+L274's decidability step consumes Theorem 6.1 at p = 2 and Corollary 6.2.
+EMIS edition read; claims checked, proofs not verified.
 
 [[bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|bugeaud_corvaja_zannier_2003_gcd_upper_bound/]]: Bugeaud-Corvaja-Zannier (2003): the subexponential upper bound gcd(a^n-1,
 b^n-1) < exp(epsilon n) via the Schmidt subspace theorem.
@@ -958,6 +1012,11 @@ support problem, and proves the analogue for points on an elliptic curve.
 Context for the orders of 2 and 3 mod p in the cycle question's
 divisor-lattice band (L73).
 
+[[corvaja_zannier_2002_subspace_applications/_index|corvaja_zannier_2002_subspace_applications/]]: Theorem 4 bounds approximation of one S-integer by a fixed number
+of exact S-units at any place, unless a subsum containing that
+distinguished term vanishes. Supplies the moving-tail arithmetic
+input for lacunary run schedules and the cascade tower seed.
+
 [[corvaja_zannier_2004_powers_algebraic_number/_index|corvaja_zannier_2004_powers_algebraic_number/]]: Corvaja–Zannier (2004): the Main Theorem -- for a finitely generated group
 Γ of algebraic numbers, δ ≠ 0 algebraic and ε > 0, only finitely many pairs
 (q, u) ∈ Z × Γ have |δqu| > 1, δqu not pseudo-Pisot and
@@ -966,13 +1025,13 @@ divisor-lattice band (L73).
 band_return_seed_floors route lists it as the source of its lingering-face
 import.
 
-[[corvaja_zannier_2005_ens/_index|corvaja_zannier_2005_ens/]]: Corvaja–Zannier (2005), Ann. Sci. ENS 38: Theorem 3, at a fixed but
-arbitrary absolute value ν of a number field, puts S-unit points
-tending to 0 in K_ν^n, with heights O(−log max|x_hi|_ν), on which a
-C_ν-convergent power series with algebraic coefficients vanishes into
-finitely many cosets on which the series vanishes, the tori depending
-only on the series; the vanishing theorem one route names. Distinct
-from the Monatshefte height paper.
+[[corvaja_zannier_2005_ens/_index|corvaja_zannier_2005_ens/]]: Corvaja–Zannier (2005), Ann. Sci. ENS 38: Theorem 3, at an arbitrary
+absolute value ν of a number field, puts S-unit points tending to 0
+in K_ν^n, with heights O(−log max|x_hi|_ν), on which a
+C_ν-convergent power series with algebraic coefficients vanishes
+into finitely many cosets on which it vanishes. The printed Lemma 3,
+Theorem 1 and Proposition 3 fail for near-S-unit points with a
+growing common factor; the exact S-unit case is untouched.
 
 [[corvaja_zannier_2005_height_sunit_points/_index|corvaja_zannier_2005_height_sunit_points/]]: Corvaja-Zannier (2005): height lower bounds for rational functions at S-unit
 points -- the height form of the gcd bound, for a fixed group and function.
@@ -1219,6 +1278,14 @@ consumed.
 
 [[dubickas_2006_fractional_parts_lacunary/_index|dubickas_2006_fractional_parts_lacunary/]]: Avoidance for lacunary real frequencies with a chosen multiplier and a fixed shift.
 
+[[dubickas_2009_integer_sequences_linear_maps/_index|dubickas_2009_integer_sequences_linear_maps/]]: Artūras Dubickas (2009), Glasgow Math. J. 51, 243–252: linear
+combinations of x_n = ⌊βx_{n−1} + γ⌋ (Theorems 1–2), the complexity
+floor liminf P(w, n)/n ≥ log q/log(p/q) for x_n = ⌈px_{n−1}/q⌉
+(Theorem 3), and the floor P(X, n) > 1.70951129n for the parity word of
+⌈3x/2⌉ (Corollary 4) and of a divergent 3x+1 orbit (Theorem 5, page
+246). The published slope-κ floor L527's sub_kappa_stratum_kill lead
+re-derives. PDF read; claims checked, proofs not verified.
+
 [[dubroff_2021_note_erdos_distinct_subset_sums_problem/_index|dubroff_2021_note_erdos_distinct_subset_sums_problem/]]: Proves that a set of n positive integers with distinct subset sums has
 largest element at least binom(n, floor(n/2)), asymptotically
 (sqrt(2/pi) - o(1)) n^(-1/2) 2^n, once by Berry–Esseen and once by
@@ -1332,6 +1399,15 @@ doors of the wall.
 
 [[einsiedler_katok_lindenstrauss_2006_littlewood/_index|einsiedler_katok_lindenstrauss_2006_littlewood/]]: Higher-rank measure rigidity and the distinction between small exceptional sets and no exceptional points.
 
+[[eliahou_1993_lower_bounds_cycle_lengths/_index|eliahou_1993_lower_bounds_cycle_lengths/]]: S. Eliahou (1993), Discrete Math. 118, 45–56: the product of (3 + 1/n)
+over a cycle's odd elements is 2 to its length (Lemma 2.2), which with
+the upper convergents of log2 3 (Theorem 3.2, Tables 1–2) shows that a
+nontrivial cycle of the shortcut map with minimum above 2^40 has at
+least 17,087,915 elements (Theorem 1.1). L46's ladder-exact floors at
+2^68 and 2^71 coincide with its Table 2 row (21, 1), and L271's cycle
+pricing restates Lemma 2.2. PDF read; claims checked, proofs not
+verified.
+
 [[eliahou_verger_gaugry_2025_cras/_index|eliahou_verger_gaugry_2025_cras/]]: Eliahou–Verger-Gaugry (2025): the base-3/2 words <n> of the integers
 meet the shortcut map T: the digit recursion a_0 = 2n_0 mod 3,
 n_1 = (2n_0 - a_0)/3 (Proposition 2), the append-1 law <T(n)> = <n>1
@@ -1350,6 +1426,15 @@ power of the least kth power non-residue is asymptotic to a constant times
 x/log x, confirming a conjecture of Erdős; Kummer-theory lemmas give the
 densities of primes at which given small primes are kth power residues.
 Context for the corpus's power-residue densities for 2 and 3.
+
+[[ellison_1971_theorem_pillai/_index|ellison_1971_theorem_pillai/]]: W. J. Ellison, Sém. Théorie des Nombres de Bordeaux 1970–71, exposé no.
+12: Baker's bound made explicit for Pillai's |a·m^x − b·n^y| ≥
+m^{(1−δ)x} or a·m^x = b·n^y (Theorem 1, Corollary 1), the count of
+0 < |m^x − n^y| ≤ c (Corollary 2), and |2^x − 3^y| > 2^x·e^{−x/10} off
+an explicit exceptional set (the first of two theorems labeled 3). The
+published supply ceiling and 1/D-dip wall of the L428 routes and L527's
+valuation_axis_ceiling lead. PDF read; claims checked, proofs not
+verified.
 
 [[elsenhans_2025_billion_digit_verification/_index|elsenhans_2025_billion_digit_verification/]]: Fast affine block composition for huge random starting integers; no exhaustive interval claim.
 
@@ -1381,7 +1466,7 @@ the natural-boundary arguments of the orbit generating-function line.
 [[erdos_1943_note_farey_series/_index|erdos_1943_note_farey_series/]]: Proves an absolute constant c exists such that Farey fractions of order n at
 index distance k are similarly ordered once n exceeds ck, extending Mayer's
 theorems on the ordering of Farey series. Weak Farey-sequence context for
-the open Christoffel-word cycle exclusion L411.
+the Christoffel-word cycle exclusion L411.
 
 [[erdos_1945_lemma_littlewood_offord/_index|erdos_1945_lemma_littlewood_offord/]]: Erdős (1945): at most binom(N, floor(N/2)) of the 2^N signed sums of N real
 inputs of absolute value at least one lie in an open interval of length two,
@@ -2045,6 +2130,14 @@ the cover-density trade-off of the non-lift congruence cover on L568.
 
 [[flajolet_sedgewick_2009_analytic_combinatorics/_index|flajolet_sedgewick_2009_analytic_combinatorics/]]: Flajolet and Sedgewick: exact symbolic counting, transfer matrices, and asymptotic coefficient methods.
 
+[[flatto_1992_z_numbers_beta_transformations/_index|flatto_1992_z_numbers_beta_transformations/]]: Leopold Flatto (1992), Contemp. Math. 135, 181–201: Mahler's Z-numbers
+through the β-transformation f(r) = {3r/2}; Proposition P (page 185)
+decouples a Z-number into an integer-part orbit and an f-orbit with the
+same digits, and Theorem 6.1 (page 196) improves Mahler's count to
+|Z(x)| = O(x^{log₂(3/2)}). The carry-decoupling seed count L527's
+mahler_sparse_decoupling lead adapts. PDF read; claims checked, proofs
+not verified.
+
 [[flatto_lagarias_pollington_1995_fractional_parts/_index|flatto_lagarias_pollington_1995_fractional_parts/]]: Flatto–Lagarias–Pollington (1995): generalized Z-numbers Z_{p/q}(s, s+t),
 Mahler's decoupling of integer and fractional parts with the O(x^γ)
 count, Pollington's partial band, and the spread bound
@@ -2439,6 +2532,11 @@ to codimension, and Nochka-type bounds in subgeneral position; ineffective,
 off a proper Zariski-closed set. Context for the subspace-school gcd bounds
 that the cycle routes name.
 
+[[henk_thiel_2014_restricted_successive_minima/_index|henk_thiel_2014_restricted_successive_minima/]]: Lattice-point bounds outside forbidden sublattices. Corollary 1.3
+bounds the first escaping minimum for one proper full-rank
+sublattice; its determinant and first-minimum factors remain
+essential in the sum-modulus application.
+
 [[hercher_2023_no_mcycles_91/_index|hercher_2023_no_mcycles_91/]]: Hercher (2023): there are no Collatz m-cycles with m <= 91 -- the frontier
 of the Diophantine exclusion ladder at its 2023 publication.
 
@@ -2634,6 +2732,14 @@ more than epsilon(rho) from 0 mod 1, so its Cayley graph on Z has finite
 chromatic number, which is characterized by non-recurrence. Context for
 Mahler's 3/2 problem as a lacunary avoidance theorem.
 
+[[keller_1999_finite_cycles_periodically_linear_permutations/_index|keller_1999_finite_cycles_periodically_linear_permutations/]]: For the permutations g_p(pq + r) = (p + (−1)^r)q + r of Z with p > 1 odd,
+only finitely many cycles of each length (Theorem 1, page 155); g_3 is
+conjugate to Collatz's 1932 permutation, whose cycles of length at most 50
+are the four known (Corollary, by computer). The 1932-permutation problem
+page cites Theorem 1 directly. Publisher's PDF read; claims
+checked, proofs not verified; the print's limit γ_p for the cycle ratio
+should be γ_p/(1 + γ_p), which leaves Theorem 1 standing.
+
 [[kelley_2023_strong_bounds_3_progressions/_index|kelley_2023_strong_bounds_3_progressions/]]: Proves that a subset of {1,...,N} with no nontrivial three-term
 progression has density at most 2^{-Omega((log N)^beta)}, by density
 increments onto Bohr sets and generalized progressions of bounded rank;
@@ -2760,6 +2866,14 @@ a U-trajectory conjecture generalizing 3n+1.
 [[kontorovich_lagarias_2009_stochastic_models/_index|kontorovich_lagarias_2009_stochastic_models/]]: Kontorovich-Lagarias (2009): stochastic models for the 3x+1 and 5x+1
 problems -- the canonical negative control separating what heuristics
 predict from what they prove.
+
+[[kontorovich_sinai_2002_structure_theorem_dgh_maps/_index|kontorovich_sinai_2002_structure_theorem_dgh_maps/]]: A. V. Kontorovich and Ya. G. Sinai (2002), Bull. Braz. Math. Soc. (N.S.)
+33, 213–224, read in its 2006 arXiv posting: the Structure Theorem for
+the (d, g, h)-maps that generalize 3x+1 (Theorem 1.2) and a
+Brownian-motion limit (Theorem 3.2). The second primary source for the
+Structure Theorem that Kontorovich–Lagarias restate, wanted by L135's
+sinai_structure_source lead. PDF read; claims checked, proofs not
+verified.
 
 [[konyagin_1981_littlewood_problem/_index|konyagin_1981_littlewood_problem/]]: Proves the Littlewood conjecture that the L1 norm of a sum of M
 exponentials with integer frequencies, not necessarily distinct, is at
@@ -3114,6 +3228,10 @@ Its statement of Baker's explicit abc conjecture, with Laishram–Shorey's
 consequence c < N(abc)^{7/4}, bears on the explicit abc constant L526's
 abc-strip rider asks for.
 
+[[lunnon_2001_number_wall_algorithm/_index|lunnon_2001_number_wall_algorithm/]]: Toeplitz determinant walls and zero-window frame identities over
+integral domains. The frame divisions require nonzero entries;
+they do not provide division or valuation recovery modulo powers of two.
+
 [[lyons_peres_2016_probability_trees_networks/_index|lyons_peres_2016_probability_trees_networks/]]: Lyons and Peres: branching, cutsets, electrical networks, and random walks on trees.
 
 [[maciejewski_2026_bounded_box_reductions_subbarao_warren_problem/_index|maciejewski_2026_bounded_box_reductions_subbarao_warren_problem/]]: Within a bounded box of source kernels, Zsigmondy-type filters and a 2-adic
@@ -3159,6 +3277,18 @@ copies of the simplicial matroid of a join of point sets, one set per prime
 dividing n; corollaries count its bases and, for two primes, its
 independent sets. Context for the rational relation spaces that L526's
 small-order strata sieve classifies at d = 6, 18 and 28.
+
+[[massey_1969_shift_register_synthesis/_index|massey_1969_shift_register_synthesis/]]: Minimal linear feedback registers over an arbitrary field. A failed
+next prediction determines the new minimum length, but neither
+forces future discrepancies nor bounds integral coefficient heights.
+
+[[matala_aho_2002_diophantine_approximations_q_functional_equations/_index|matala_aho_2002_diophantine_approximations_q_functional_equations/]]: Matala-aho (2002), Proc. Roy. Soc. Edinburgh A 132: dimension bounds
+at any place from linear forms with q-power growth (Theorem 3.1; Theorem
+3.3 adds a measure) and for values of solutions of q-functional equations
+(Theorem 4.1, with a measure only when d = 2). Debt D3 of the L527 and
+L601 q-difference leads: place-general, but Theorem 4.1 gives no window
+for the Tschakaloff series; its 2-adic windows at log₂3 (Corollary 4.5,
+Example 4.6) are for another class. PDF read; claims checked.
 
 [[matomaki_2016_multiplicative_functions_short_intervals/_index|matomaki_2016_multiplicative_functions_short_intervals/]]: Shows that the short-interval average of a bounded multiplicative function
 matches its long average in almost all intervals of any growing length.
@@ -3225,7 +3355,10 @@ Lean package. Statements checked; source proof standing is recorded separately.
 [[mazur_2026_positive_lower_density_predecessors/_index|mazur_2026_positive_lower_density_predecessors/]]: Manuscript version 1.0 claims that for every positive target a not divisible
 by 3 the ordinary-map predecessors of a have positive lower natural density,
 with constants depending on a and not effective, and a Lean development.
-Statements checked; proof not verified here.
+The frontier map calls its Corollary 1.2 dichotomy a criterion; the
+bad-set and size-floor pages cite the dichotomy for the density of the bad
+set. PDF read; statements and Appendix A checked against the print; proof
+not verified here.
 
 [[mcnew_2026_densities_covering_numbers_abundant_numbers/_index|mcnew_2026_densities_covering_numbers_abundant_numbers/]]: McNew and Setty study the covering numbers, the n whose divisors greater
 than one carry a covering by classes with distinct moduli: each is abundant,
@@ -3302,6 +3435,14 @@ and of the Cuntz-type C*(S_1, S_2) (Theorem 4.3.10) is equivalent to the
 conjecture; irreducibility of the single-operator C*(T) (Corollary 4.1.3) is
 proved sufficient only; Lemma 4.2.2 identifies each basis vector's cyclic
 subspace with the span of its orbit class.
+
+[[morita_1996_reversible_two_counter_machine/_index|morita_1996_reversible_two_counter_machine/]]: A deterministic k-counter machine is simulated by a reversible one with two
+more counters (Theorem 3.1), without garbage with k + 2 more (Theorem 3.2),
+and a reversible one by a reversible two-counter machine through prime-power
+coding (Theorem 4.1), so reversible two-counter machines are universal
+(Theorem 4.2). Kari–Ollinger, behind L19's fence lead, cite it for
+mortality- and period-preserving conversions the print does not state.
+Publisher's scan read; claims checked, proofs not verified.
 
 [[morris_2011_mather_sets_jsr/_index|morris_2011_mather_sets_jsr/]]: Morris (2011): Mather sets for sequences of matrices — the
 ergodic-optimization structure theory of maximal-growth products and joint
@@ -3943,6 +4084,13 @@ remainder bounds used to certify explicit survival constants.
 
 [[robert_2000_padic_analysis/_index|robert_2000_padic_analysis/]]: Robert (2000): p-adic topology, continuous-function expansions, and analytic prerequisites.
 
+[[robertson_2023_number_walls_pt_adic_littlewood/_index|robertson_2023_number_walls_pt_adic_littlewood/]]: Robertson (2023; Mathematika 72, 2026): a counterexample to the t-adic
+Littlewood conjecture yields one for every irreducible P(t), over any
+field (Theorem 1.1.1), and a combinatorial theory of number walls proves
+metric results on t-adic multiplicative approximation. The number-wall
+dictionary the number_wall_certificates leads under L568 and L419 name.
+arXiv v3 held under CC BY 4.0; claims checked, proofs not verified.
+
 [[roche_newton_et_al_2026_more_sum_product_type_counterexamples_products_shifts_aa/_index|roche_newton_et_al_2026_more_sum_product_type_counterexamples_products_shifts_aa/]]: Arbitrarily large finite real sets A with |AA+A+A| <= |A|^(2-c), so that
 A+A, AA, AA+A, A(A+1) and (A+1)(A+1) all stay O(|A|^(2-c)), built in
 totally real fields of growing degree. Context for the sum-product route
@@ -3966,6 +4114,14 @@ theorem for q-hypergeometric values with the explicit threshold
 (1.13); the paper has no arXiv version, and the 2010 note
 arXiv:1006.5413, cited by its id on two route pages that never name
 this paper, is a distinct paper carded apart.
+
+[[rolli_2009_quasimorphisms_free_groups/_index|rolli_2009_quasimorphisms_free_groups/]]: On a free group of rank at least 2, a bounded odd weight σ on the exponents
+of the syllables s^k gives a quasimorphism g_σ of defect at most 3‖σ‖_∞
+(Proposition 2.1), exactly def σ (Proposition 2.4), with σ ↦ [∂g_σ]
+injective into H^2_b (Proposition 2.2) and Gromov norm def σ (Proposition
+3.8); also free products and groups without small subgroups. L337's
+rolli_syllable_weights lead takes the construction and its seam bound as
+a template. arXiv v2 read; claims checked, proofs not verified.
 
 [[romanoff_1934_uber_einige_satze_der_additiven/_index|romanoff_1934_uber_einige_satze_der_additiven/]]: The integers that are a prime plus a kth power (k fixed), and those that are
 a prime plus a power of a fixed integer a, have positive lower density; the
@@ -4097,6 +4253,15 @@ elements, and the popular differences of A and B have small dissociation
 dimension. Context for the additive-energy step of the
 Bourgain-Glibichuk-Konyagin exponential-sum route over small subgroups.
 
+[[shmerkin_2019_furstenberg_intersection_lq_norms/_index|shmerkin_2019_furstenberg_intersection_lq_norms/]]: Pablo Shmerkin, Ann. of Math. 189 (2019), 319–391 (arXiv:1609.07802v3
+read): an inverse theorem for the decay of L^q norms under convolution
+(Theorem 2.1), the L^q dimensions of dynamically driven self-similar
+measures (Theorem 1.11), and as a corollary Furstenberg's intersection
+conjecture for every affine copy (Theorem 1.2). The engine of L526's
+shmerkin_flattening_ceiling lead and one leg of L528's
+ladder_slicing_two_base_repulsion. PDF read in part; claims checked,
+proofs not verified.
+
 [[shorey_1980_greatest_prime_factor/_index|shorey_1980_greatest_prime_factor/]]: Shorey (1980), Acta Arith. 36, 21–25: an effective Theorem (page 21) on
 w z^m = f(x, y) for a binary form f with f(x, 1) having at least two
 distinct roots, and its Corollary (page 22),
@@ -4162,6 +4327,14 @@ design.
 that congruences with square-free moduli leave uncovered, and a Bell-number
 formula, which together rule out odd square-free distinct covering systems
 on at most 17 primes. A possible technique for L568's congruence covers.
+
+[[sinai_2003_statistical_3x1_problem/_index|sinai_2003_statistical_3x1_problem/]]: Ya. G. Sinai (2003), Comm. Pure Appl. Math. 56, 1016–1028, read in arXiv
+v2: the Structure Theorem (one arithmetic progression of starts prime to
+6 per valuation word and residue mod 6) and a central limit theorem for
+log T^m x_0 (Theorem 3.1). L135's sinai_structure_source lead wants the
+Structure Theorem for Part B's run-start separation; L192's
+rrw_extremal_shapes lead takes its scale from Theorem 3.1. PDF read;
+claims checked, proofs not verified.
 
 [[slater_1967_pcps/_index|slater_1967_pcps/]]: Slater (1967), Gaps and steps for the sequence n theta mod 1, Proc.
 Cambridge Philos. Soc. 63, 1115-1123: no copy held, nothing read
@@ -4604,6 +4777,15 @@ orbit nonvanishing condition -- the source Bugeaud-Yao cite for their
 transcendence step (first-order equations meet the degree conditions
 outright).
 
+[[wegner_2021_collatz_problem_generalized_3x_k/_index|wegner_2021_collatz_problem_generalized_3x_k/]]: Limit cycles of the 3x+k map for k prime to 6 up to 9997, from starts in
+[-2·10^7, 2·10^7], and the relation P_{k,n}(x) = P_{1,n}(k^{-1}x)
+between the mod 3^n distributions of Syracuse iterates, by which Tao's
+oscillation Osc_{m,n} is the same for every such k. The
+wegner_offset_transfer lead on L434 needs that relation at quantifier
+grade: it is an exact relabeling at distribution level, with no
+character-sum statement or rate of its own. PDF read; claims checked,
+proofs not verified.
+
 [[welsh_1969_transversal_theory_matroids/_index|welsh_1969_transversal_theory_matroids/]]: Welsh's finite matroid criteria for transversals with prescribed and
 bounded multiplicities, reconstructed relative to Rado's theorem, with two
 false printed theorems separated from corrected results. Context for the
@@ -4777,40 +4959,40 @@ source holding and extraction policy; the law it applies is
 ## Holding policy
 
 Each source has one folder, `author_year_slug/`, and its `_index.md` is the
-source card: a "Source" or "Source and access" section records the citation, the
-copy inspected and the file held, and a digest and a read status follow. The
-source is the PDF under the folder's name when one is held. A folder that holds
-several editions (a journal print beside an arXiv version, an original beside
-its translation, a paper beside its addendum) suffixes the folder name with the
-edition (`_journal`, `_arxiv_v2`, `_english`); its card says which file its page
-numbers refer to and where the editions differ in the statements consumed. A
-file filed under another name says so on its card. Where a PDF is held it is
-canonical: result pages, digests and hook sentences cite it by page and theorem
-number, provenance-grade locations (page, display, equation number) are read on
-its page images, and a text layer never overrules it. Each held PDF has its
-markdown transcription beside it as `author_year_slug.md`, a reading aid, unless
-the card's `transcription` key records why not; where the two disagree, the PDF
-wins. When no PDF is
-held (a book consulted but not held, a preprint served only through a
-publication record) the card gives the public bibliographic or full-text
-reference explicitly, with the URL, version and date it saw; a web source that
-exists in no PDF form may be held as that markdown file, which is then the
-source itself and records its URL and capture date. Access to a catalog record
-does not imply access to the complete text.
+source card. The card's text below its result rows opens with the citation,
+untitled or under a first heading such as "Source" or "Source and access"; a
+digest and a read status follow, and the card records the copy inspected and the
+file held. The source is the PDF under the folder's name when one is held. A
+folder that holds several editions (a journal print beside an arXiv version, an
+original beside its translation, a paper beside its addendum) suffixes the
+folder name with the edition (`_journal`, `_arxiv_v2`, `_english`); its card
+says which file its page numbers refer to and where the editions differ in the
+statements consumed. A file filed under another name says so on its card. Where
+a PDF is held it is canonical: result pages, digests and hook sentences cite it
+by page and theorem number, provenance-grade locations (page, display, equation
+number) are read on its page images, and a text layer never overrules it. Each
+held PDF has its markdown transcription beside it as `author_year_slug.md`, a
+reading aid, unless the card's `transcription` key records why not; where the
+two disagree, the PDF wins. When no PDF is held (a book consulted but not held,
+a preprint served only through a publication record) the card gives the public
+bibliographic or full-text reference explicitly, with the URL, version and date
+it saw; a web source that exists in no PDF form may be held as that markdown
+file, which is then the source itself and records its URL and capture date.
+Access to a catalog record does not imply access to the complete text.
 
 The repository holds a paper's file only under an open license; otherwise the
 card cites the source, names the version read and says that no file is held
 because no license on record permits redistribution. Held files live in Git LFS:
-PDFs by the `*.pdf` pattern in `.gitattributes`, and any other holding over 1 MB
-(an upstream archive, a data asset) by its own exact path line under "Data
-assets over 1 MB", added by the change that lands the file. Source files retain
-their exact bytes; text and page-image conversions are regenerated from the
-canonical PDF. The card's provenance line names which edition the held file is
-(a publisher PDF, an author preprint or a scan) and the URL it was fetched from,
-where known, and gives no retrieval date, since the held bytes identify it; a
-held archive, such as a source bundle, is named the same way; the file's size
-and SHA-256 are the Git LFS pointer's, not the card's, a held file outside Git
-LFS (a non-PDF under 1 MB) is identified by its path, and result pages and
+PDFs by the `*.[pP][dD][fF]` pattern in `.gitattributes`, and any other holding
+over 1 MB (an upstream archive, a data asset) by its own exact path line under
+"Data assets over 1 MB", added by the change that lands the file. Source files
+retain their exact bytes; text and page-image conversions are regenerated from
+the canonical PDF. The card's provenance line names which edition the held file
+is (a publisher PDF, an author preprint or a scan) and the URL it was fetched
+from, where known, and gives no retrieval date, since the held bytes identify
+it; a held archive, such as a source bundle, is named the same way; the file's
+size and SHA-256 are the Git LFS pointer's, not the card's, a held file outside
+Git LFS (a non-PDF under 1 MB) is identified by its path, and result pages and
 consumers link the card rather than repeat it. When the held edition differs
 from the one a claim card or a research page cites, the card says so and result
 pages cite the held edition's pages. Each card records the terms it observed for

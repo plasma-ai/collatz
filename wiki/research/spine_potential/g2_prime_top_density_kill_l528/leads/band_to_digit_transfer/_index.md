@@ -15,7 +15,7 @@ research_state: ready
 review_status: reviewed
 last_reviewed: 2026-10-02
 created: 2026-07-30T18:52:00Z
-updated: 2026-10-07T22:11:40Z
+updated: 2026-10-19T01:04:30Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer
@@ -38,10 +38,11 @@ mathematical rung stated in place — candidate proof unless marked
 otherwise — checked by two independent fresh-context
 re-implementations and an audit re-derivation (four implementations
 total), working hygiene rather than a tier. The cited rows are
-consumed at their live `wiki/lemmas.md` standing. Since the
-re-review, the demand-law flank's attribution of the `1.7095`
-complexity slope to a published Dubickas bound is marked unchecked —
-L544(c) records the slope from quoted pages and names no author; it
+consumed at their live `wiki/lemmas.md` standing. The demand-law
+flank's attribution of the `1.7095` complexity slope to
+[[../library/dubickas_2009_integer_sequences_linear_maps/_index|Dubickas (2009)]],
+Theorem 5 (page 246), is checked against the print on that card; L544(c)
+records the slope from quoted pages and names no author. The attribution
 touches no examined statement, proof, code or input.
 
 **Reconciliation note (discharged by the fold).** The independent
@@ -537,8 +538,10 @@ recovers
 [[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544]](c)
 records as its AM-9 complexity floor from quoted pages (attributed here to
 Dubickas' lower bound for the complexity of Collatz words encoding
-divergent trajectories — an attribution neither L544 nor any held library
-source carries, so it is unchecked); taking the
+divergent trajectories, Theorem 5 of
+[[../library/dubickas_2009_integer_sequences_linear_maps/_index|Dubickas (2009)]],
+page 246, an attribution L544 does not carry and that card checks against
+the print); taking the
 two equal factors to be consecutive block copies recovers
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/repetition_length_rigidity/_index|repetition_length_rigidity]]'s
 law at `K = L(j−1)`. What this flank adds is that **all three are one
@@ -1000,12 +1003,14 @@ by the extension.
 
 ### Novelty, stated
 
-The collision mechanism is **reported published** (attributed to Dubickas'
-complexity lower bound for Collatz words encoding divergent trajectories, an
-attribution no held source carries — the `1.7095` slope L544(c) records from
-quoted pages, as `escape_time_complexity_floor` notes) and
-**filed** (that page's Theorem A and Corollary A1). Subexponential subword
-complexity for words of the form `⌈θn + κ'log(n+2)⌉`-increments is very
+The collision mechanism is **published** (Dubickas' complexity lower bound
+for Collatz words encoding divergent trajectories,
+[[../library/dubickas_2009_integer_sequences_linear_maps/_index|Dubickas (2009)]],
+Theorem 5, page 246, with the proof on pages 249–250 — the `1.7095`
+slope L544(c) records from quoted pages, as `escape_time_complexity_floor`
+notes) and **filed** (that page's Theorem A and Corollary A1).
+Subexponential subword complexity for words of the form
+`⌈θn + κ'log(n+2)⌉`-increments is very
 likely **published in strictly greater generality**: Konieczny and Müllner,
 *Bracket words along Hardy field sequences* (Ergodic Theory Dynam. Systems 44
 (2024) 2621–2648; arXiv:2302.09626) prove bracket words along Hardy field

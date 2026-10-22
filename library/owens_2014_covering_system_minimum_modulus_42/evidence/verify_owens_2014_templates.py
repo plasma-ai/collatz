@@ -1,3 +1,4 @@
+# evidence: entry
 """Exact and structural checks for the Owens 2014 reconstruction.
 
 The source is the 26-physical-page BYU master's thesis PDF beside this
@@ -27,7 +28,7 @@ all resolved relative to this script.  Dependencies are the
 standard library and the root ``tools`` package of the repository
 environment.  Full command, from the repository root:
 
-    uv run --no-sync python library/covering_systems/owens_2014_covering_system_minimum_modulus_42/evidence/verify_owens_2014_templates.py
+    uv run --no-sync python library/owens_2014_covering_system_minimum_modulus_42/evidence/verify_owens_2014_templates.py
 
 Expected runtime is well under one second; there is no reduced mode.  Stdout
 carries the one-line check summary followed by the JSON certificate, whose

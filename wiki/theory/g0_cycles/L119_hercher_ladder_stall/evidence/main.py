@@ -37,12 +37,13 @@ claim-bearing paths) and checks every constant of the claim:
     unreachable at the [HJ] floor; the true rung 4640282259296926456);
 10. Cor 19 never beats the Thm-21 width in any round of any run.
 
---quick (default): checks 1-9 (56 checks), about 1-2 s.
---full: adds the one-bit floor brackets m = 92..100 (first-clear
+The default runs checks 1-10 (68 checks), about 3-5 s: it adds to
+    checks 1-9 the one-bit floor brackets m = 92..100 (first-clear
     exponents 74, 75, 75, 76, 76, 76, 76, 76, 76) and the transition
     pair at adjacent integers 17233559145608796768219 / ...220
     (printed-Thm-21 widths, method-true two-sided at both
-    endpoints); 68 checks, about 3-5 s.
+    endpoints). --quick runs checks 1-9 (56 checks), about 1-2 s,
+    reduced coverage. --full is accepted and runs the default.
 
 Exit 0 = all checks pass.
 """
@@ -50,6 +51,16 @@ Exit 0 = all checks pass.
 import argparse
 import sys
 from fractions import Fraction as F
+
+
+def require(condition, message):
+    """Raise ValueError unless ``condition`` holds.
+
+    Unlike assert, this survives ``python -O``.
+    """
+    if not condition:
+        raise ValueError(message)
+
 
 sys.set_int_max_str_digits(0)
 
@@ -62,7 +73,7 @@ def snap(lo, hi):
     """Round an enclosure outward onto the 1/GRID grid."""
     lo2 = F(lo.numerator * GRID // lo.denominator, GRID)
     hi2 = F(-((-hi.numerator * GRID) // hi.denominator), GRID)
-    assert lo2 <= lo <= hi <= hi2
+    require(lo2 <= lo <= hi <= hi2, 'snap: lo2 <= lo <= hi <= hi2 fails')
     return lo2, hi2
 
 
@@ -73,7 +84,7 @@ def atanh_enclosure(x, terms=200):
         return -hi, -lo
     if x == 0:
         return F(0), F(0)
-    assert 0 < x < F(1, 2)
+    require(0 < x < F(1, 2), 'atanh_enclosure: 0 < x < F(1, 2) fails')
     s = F(0)
     xp = x
     x2 = x * x
@@ -93,7 +104,10 @@ class Consts:
         a15 = atanh_enclosure(F(1, 5))            # ln(3/2) = 2 atanh(1/5)
         self.ln3 = snap(self.ln2[0] + 2 * a15[0], self.ln2[1] + 2 * a15[1])
         self.delta = snap(self.ln3[0] / self.ln2[1], self.ln3[1] / self.ln2[0])
-        assert self.delta[1] - self.delta[0] < F(1, 10**140)
+        require(
+            self.delta[1] - self.delta[0] < F(1, 10**140),
+            'Consts.__init__: self.delta[1] - self.delta[0] < F(1, 10**140) fails',
+        )
         self.cf, self.q = interval_cf(self.delta, cf_terms)
 
     def ln_of_rational(self, c):
@@ -205,7 +219,7 @@ def pow2_hi(v):
 def simplest_in_open(a, b):
     """Smallest-denominator fraction in the open interval (a, b),
     0 < a < b (Stern-Brocot / continued-fraction walk)."""
-    assert 0 < a < b
+    require(0 < a < b, 'simplest_in_open: 0 < a < b fails')
     fa = a.numerator // a.denominator
     n = fa + 1
     if n < b:
@@ -228,7 +242,7 @@ def lemma22_qgamma(cf_a, q_a, iv_beta, depth=60):
         if cf_a[i] != cf_b[i]:
             k = i
             break
-    assert k is not None, 'CF expansions agree to certified depth'
+    require(k is not None, 'CF expansions agree to certified depth')
     qm1 = q_a[k - 1] if k >= 1 else 0
     qm2 = q_a[k - 2] if k >= 2 else 1
     return (min(cf_a[k], cf_b[k]) + 1) * qm1 + qm2
@@ -256,7 +270,7 @@ def thm21_eps(consts, x0, m, m2, B, b1_variant=73, sharp=False):
         # eta = 3 * 2^-floor(v_lo) (sound for v_lo >= 1:
         # log2(1 - x) >= -2.9 x for 0 < x <= 1/2)
         nfl = min(v_lo.numerator // v_lo.denominator, EXP_CAP)
-        assert nfl >= 1
+        require(nfl >= 1, 'thm21_eps: nfl >= 1 fails')
         v_cap = min(v_lo, F(EXP_CAP))
         v_eff = v_cap - 3 * F(1, 2**nfl)
         t2 = F(3) / (pow2_lo(v_cap) - 1)
@@ -268,10 +282,10 @@ def thm21_eps(consts, x0, m, m2, B, b1_variant=73, sharp=False):
         t2l = F(3) / pow2_hi(v_hic)
         t3l = F(3 * (m2 - 1)) / pow2_hi(v_hic * dhi) if m2 > 1 else F(0)
         eps_lo = (b1 + t2l + t3l) / (B * 3 * consts.ln2[1])
-        assert eps_lo <= eps_hi
+        require(eps_lo <= eps_hi, 'thm21_eps: eps_lo <= eps_hi fails')
     else:
         n = min(v_lo.numerator // v_lo.denominator, EXP_CAP)
-        assert n >= 1
+        require(n >= 1, 'thm21_eps: n >= 1 fails')
         t2 = F(3, 2**n - 1)
         nd = (v_lo - 1) * dlo
         nd = min(nd.numerator // nd.denominator, EXP_CAP)
@@ -326,7 +340,7 @@ def run_ladder(consts, x0, m, B_entry, max_rounds=60, b1_variant=73,
         beta = (dlo + eps, dhi + eps)
         q_l22 = lemma22_qgamma(consts.cf, consts.q, beta)
         q_sb = simplest_in_open(dlo, dhi + eps).denominator
-        assert q_sb == q_l22, f'Lemma22 vs Stern-Brocot at m={m} r={r}'
+        require(q_sb == q_l22, f'Lemma22 vs Stern-Brocot at m={m} r={r}')
         rounds.append((r, m2, q_sb, c19_beats))
         if q_sb <= B:
             status = 'stalled'
@@ -385,8 +399,8 @@ def stall_certificate(consts, x0, ck, label):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--full', action='store_true')
-    ap.add_argument('--quick', action='store_true')  # default; explicit ok
+    ap.add_argument('--full', action='store_true')  # the default; accepted
+    ap.add_argument('--quick', action='store_true')
     args = ap.parse_args()
 
     ck = Checker()
@@ -413,7 +427,7 @@ def main():
         a = F(rng.randint(1, 5 * qd), qd)
         b = a + F(1, rng.randint(2, 2000))
         got = simplest_in_open(a, b)
-        assert a < got < b
+        require(a < got < b, 'main: a < got < b fails')
         best = None
         for q in range(1, got.denominator + 1):
             p = (a.numerator * q) // a.denominator + 1
@@ -534,7 +548,7 @@ def main():
     # the q'-round width enclosure at 2^74-1 (two-sided, m2 = 91)
     eps_hi74, eps_lo74, _ = thm21_eps(consts, 2**74 - 1, 92, 91, QP,
                                       sharp=True)
-    assert eps_lo74 is not None
+    require(eps_lo74 is not None, 'main: eps_lo74 is not None fails')
     ck.check('q\'-round width at 2^74-1 in [5.88779e-43, 5.88780e-43]',
              F(588779, 10**48) <= eps_lo74
              and eps_hi74 <= F(588780, 10**48))
@@ -567,8 +581,8 @@ def main():
              and rung3 - dlo <= F(838469, 10**44)
              and b1only > rung3 - dlo)
 
-    if args.full:
-        print('== 10. (--full) one-bit floor brackets m = 92..100')
+    if not args.quick:
+        print('== 10. one-bit floor brackets m = 92..100')
         expect_b = [74, 75, 75, 76, 76, 76, 76, 76, 76]
         for m, b in zip(range(92, 101), expect_b):
             st_lo, _, _, _ = run_ladder(consts, 2**(b - 1) - 1, m, ENTRY,
@@ -583,7 +597,7 @@ def main():
                                    sharp=True)
         _, eps_lo_s, _ = thm21_eps(consts, TRANS_STALL, 92, 91, QP,
                                    sharp=True)
-        assert eps_lo_s is not None
+        require(eps_lo_s is not None, 'main: eps_lo_s is not None fails')
         ck.check('at X_0 = ...220: q\'-round width < rung distance '
                  '(method-true EXCLUSION)', eps_hi_s < dist_lo_true)
         ck.check('at X_0 = ...219: q\'-round width > rung distance '

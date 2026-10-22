@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-08-05T00:00:00Z
-updated: 2026-10-07T21:16:05Z
+updated: 2026-10-19T01:45:17Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_full_modulus
@@ -226,8 +226,13 @@ kill-or-continue experiment, unrun unless marked.
   1993 publication and is superseded at the current published floors
   ([[theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4]]
   records the unconditional K > 7.20*10^10 odd elements); the
-  lattice-decomposition part of that literature is training-grade
-  only. Companion datum: Simons-de Weger's m-cycle
+  lattice decomposition is that paper's Theorem 1.1 (page 46): a
+  nontrivial cycle of the shortcut map T, T(n) = n/2 or (3n + 1)/2,
+  whose least element exceeds 2^40 has length
+  301994a + 17087915b + 85137581c for nonnegative integers a, b, c
+  with b > 0 and ac = 0, read on
+  [[../library/eliahou_1993_lower_bounds_cycle_lengths/_index|the
+  paper's card]]. Companion datum: Simons-de Weger's m-cycle
   exclusion frontier is m <= 68 in the journal version and m <= 75
   in web version v1.44 (the border analysis lives on
   [[theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116]]; the corpus

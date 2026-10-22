@@ -16,7 +16,7 @@ sources:
   - "D. H. Lehmer, Euclid's algorithm for large numbers, Amer. Math. Monthly 45 (1938) 227-233; R. P. Brent, Computation of the regular continued fraction for Euler's constant, Math. Comp. 31 (1977) 771-777 (the certified digits -> certified quotients template)"
 status: open
 created: 2026-07-30T04:30:00Z
-updated: 2026-10-07T20:31:55Z
+updated: 2026-10-19T01:45:17Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor
@@ -70,7 +70,12 @@ trichotomy route's certified-CF section; L328's harness, tier 1 behind
 the ladder; above the horizon the floor degrades polynomially through
 L328's measure, never vanishing). Certification state: the raw-power
 harness certifies 14 terms (`a_max = 23` through `q = 190537`, so
-`c = 2(a_max+2) = 50` there — 28× below Ellison's printed 1404), and
+`c = 2(a_max+2) = 50` there — about 39× below `1932 = 2(964+2)`, the
+value over the denominators up to `10^{160}` that
+[[../library/ellison_1971_theorem_pillai/_index|Ellison (1971)]] covers
+on page 12-07; the `1404 = 2(700+2)` from the print's partial-quotient
+bound 700 is wrong, since log 2/log 3 has `a_231 = 964` in that range),
+and
 the floor `F(D) ≥ ln2/(50·D)` is verified exactly, zero violations, on
 `13 ≤ D ≤ 3000` with the planted-quotient mutation firing (probe
 record). **The deep horizon is closed in substance — the
@@ -179,8 +184,9 @@ are sub-Legendre, all 11 rung multiples.
    ARBITRARY enemy ramps can exist; every display above is
    (N, X)-window-quantified exactly for this reason. This is the
    cumulative completion of the printed per-block dip wall (Ellison's
-   `F(D) ≍ 1/D` infinitely often, the trichotomy route's Ellison-leg
-   fidelity block).
+   `F(D) = O(1/D)` infinitely often, part (1) of the theorem on page
+   12-08, which prints the dip only and no matching lower bound; the
+   trichotomy route's Ellison-leg fidelity block).
 2. **The geometric face.** On staircase ramps (`d_{n+1} = ⌈d_n·L3⌉`) the
    mass is a powers-mod-1 (Mahler-class) object: the door's killed
    cheap-window lane (Gelfond–Schneider + Kronecker–Weyl) walls every

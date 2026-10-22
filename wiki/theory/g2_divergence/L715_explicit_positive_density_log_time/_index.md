@@ -27,7 +27,7 @@ tier: 2
 lean: Collatz.L715.claim
 depends_on: []
 created: 2026-09-07T00:00:00Z
-updated: 2026-10-07T19:28:30Z
+updated: 2026-10-22T04:56:13Z
 ---
 
 # theory/g2_divergence/L715_explicit_positive_density_log_time
@@ -133,8 +133,10 @@ every later change to the build inputs while (a) the ordinary gate passes and
 every field both rows carry except `module`, and the `statement:` field above. A
 later change under `lean/` does not lower this card; only a change that ends
 coverage is listed here, with what it touched, until the claim is re-graded, and
-none is listed. The earlier non-author clean gates checked the trees of
-2026-09-07T16:43:09Z, the filing gate, and 2026-10-04T22:49:57Z, on
+none is listed. The carry-forward check last ran on 2026-10-22, over that day's
+tree, and found the statement unchanged in meaning. The earlier non-author clean
+gates checked the trees of 2026-09-07T16:43:09Z, the filing gate, and
+2026-10-04T22:49:57Z, on
 Lean v4.32.0-rc1; the grader's clean gate, over the tree of
 2026-09-07T12:32:13Z, is supporting history.
 

@@ -1,0 +1,9 @@
+{
+  "description": "Complete periodic-superposition contact lines. Finite coupled failures of coefficient bases three and four have bounded comparison and paid width. The unbounded-base conclusion is algebraic.",
+  "models": [
+    {"periods": [11, 13, 17], "count": 210, "depth": 10, "extra_degree": 0, "reconstruct": true, "failed_base": 0},
+    {"periods": [47, 53, 59, 61, 67, 71], "n": 11, "extra_degree": 0, "reconstruct": false, "failed_base": 3},
+    {"periods": [43, 47, 53, 59, 61, 67, 71, 73, 79, 83], "n": 12, "extra_degree": 3, "reconstruct": false, "failed_base": 4}
+  ],
+  "parameter_only_n": [7, 10, 20, 40, 80, 120]
+}

@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T00:10:00Z
-updated: 2026-10-07T21:02:46Z
+updated: 2026-10-22T02:27:14Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/stretch_exit_block_form
@@ -135,8 +135,8 @@ type-A exit gaps oscillate with stretch length — at exact length 2 the
 `g = 3` share is 0.7676 and the `g = 2` share 0.1499, while at exact
 length 1 the shares invert to `g = 2` at 0.4859 and `g = 3` at 0.2728
 (exact census fractions 24785/32287, 4840/32287, 26371/54272,
-14804/54272; the unconditioned entry-coset tree instead gives the
-prefix-independent geometric law `P(g = t) = 2^{1−t}` — shares 1/2 and
+14804/54272; the entry-coset tree, conditioned on `g >= 2`, instead gives the
+prefix-independent geometric law `P(g = t | g >= 2) = 2^{1−t}` for `t >= 2` — shares 1/2 and
 1/4 always — so the oscillation is a property of the orbit-generated
 entry multiset, not of Haar cylinders) — a screening table every
 foreign import must reproduce). This census prices the currencies of the designed
@@ -162,6 +162,15 @@ N(1/2) ≤ 12, N(1/4) ≤ 6, N(1/10) ≤ 3 fail at `d_0` = 15,252, 12,835
 and 12,999 (the door's killed lane).
 
 ## Lens and fences
+
+The [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/moving_threshold_recurrence/_index|gap-one
+recurrence screen]] coalesces the unit carries into a positive ESS equation
+with `W+1` variables and group rank `W+1`. Its endpoint count, constants,
+and moving-threshold packing are explicit, but the count supplies no
+exit-payment lower bound and its proof is H1-free. The screen also gives
+the exact geometric null's bank-quantum pushforward and the source-pd
+necessary-barrier correction. It leaves this route open at the
+recurrence-to-payment implication, with no new tower exclusion.
 
 Completion pair: Z_2 (the ordered valuation word and the gap event) vs
 R (the dominated archimedean staircase and the bank budget), through

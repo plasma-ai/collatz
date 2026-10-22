@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-05T20:35:00Z
-updated: 2026-10-07T20:30:39Z
+updated: 2026-10-19T01:04:30Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register
@@ -112,8 +112,12 @@ their shells; nothing here kills a word or asserts a tier.
   consequence extracted. No reverse-mathematics placement of the
   conjecture exists in print (a cheap external publication). No
   rigidity-implies-Collatz theorem and no slicing-to-Collatz
-  application exist in print. The Ellison 1970/71 constant is unpinned
-  in print (and dominated anyway).
+  application exist in print. The Ellison 1970/71 constants are not a
+  print absence:
+  [[../library/ellison_1971_theorem_pillai/_index|Ellison (1971)]] prints
+  them explicitly — Corollary 1's `x_0 = (2^{31} log A/Δ)^{49}` (page
+  12-04) and `|2^x − 3^y| > 2^x·e^{−x/10}` off a printed sixteen-element
+  exceptional set (page 12-05) — and they are dominated anyway.
 - **Novelty deltas.** L371(ii)'s exact two-word
   bottom spectrum appears unpublished — adjacent to Tao 2011's
   Littlewood–Offord reduction, same channel, two ends; the datum

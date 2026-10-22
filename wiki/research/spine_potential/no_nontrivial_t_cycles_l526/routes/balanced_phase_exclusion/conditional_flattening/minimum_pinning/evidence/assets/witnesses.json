@@ -1,0 +1,114 @@
+{
+  "survivors": [
+    {
+      "word": "11101101111111011011100111011110111010110100010110111100001011000",
+      "A": 65,
+      "K": 41,
+      "delta": 420491770248316829,
+      "minimum_numerator": 74650683266434865003,
+      "least_core": 446440350140695469,
+      "least_pair": [4, 1],
+      "cofactor": 420491770248316829,
+      "minimum_floor": 177,
+      "M": 1192,
+      "residue": 28282154994771484839
+    },
+    {
+      "word": "11111110110111110111111011111001000110110100010010111101010001010",
+      "A": 65,
+      "K": 41,
+      "delta": 420491770248316829,
+      "minimum_numerator": 68625462095371960547,
+      "least_core": 539421514575158417,
+      "least_pair": [1, 0],
+      "cofactor": 420491770248316829,
+      "minimum_floor": 163,
+      "M": 1192,
+      "residue": 3147600353315537535
+    },
+    {
+      "word": "11110111011111101111111111101100111110100100000101001000111100100",
+      "A": 65,
+      "K": 41,
+      "delta": 420491770248316829,
+      "minimum_numerator": 69247275634710808723,
+      "least_core": 493181750950592899,
+      "least_pair": [62, 6],
+      "cofactor": 22131145802542991,
+      "minimum_floor": 164,
+      "M": 1192,
+      "residue": 27178688387099841007
+    }
+  ],
+  "one_period_floor": {
+    "word": "111101011011101111010011101101111110011110001010100010",
+    "A": 54,
+    "K": 34,
+    "delta": 1337216809815415,
+    "minimum_numerator": 44834791551842521,
+    "minimum_floor": 33,
+    "M": 146,
+    "residue": 47,
+    "endpoint": 46,
+    "least_core": 323575750149245,
+    "least_pair": [14, 0]
+  },
+  "paradoxical_segment": {
+    "start": 7,
+    "word": "11101001",
+    "values": [7, 11, 17, 26, 13, 20, 10, 5, 8],
+    "first_coefficient_crossing": 7
+  },
+  "height_segments": {
+    "offset": 1,
+    "a": 2,
+    "h": 2,
+    "c": 45,
+    "odd_lengths": [24, 48, 72],
+    "modulus": 35,
+    "features": [
+      {"prime": 2, "coefficients": [0, 1]},
+      {"prime": 2, "coefficients": [1, 1]},
+      {"prime": 3, "coefficients": [0, 1]},
+      {"prime": 3, "coefficients": [1, 1]},
+      {"prime": 3, "coefficients": [1, 2]},
+      {"prime": 5, "coefficients": [0, 1]},
+      {"prime": 5, "coefficients": [1, 0, 1]},
+      {"prime": 7, "coefficients": [1, 2]}
+    ],
+    "start_signature": [1, 2, 0, 0, 1, 0, 0, 0, 0],
+    "end_signature": [11, 0, 2, 0, 1, 0, 0, 0, 0]
+  },
+  "pair_energy_sets": [
+    {
+      "name": "below",
+      "offset": 1,
+      "values": [5, 10, 23, 41, 62],
+      "images": [5, 8, 31, 35, 62],
+      "mixed_ratio": [11776, 1183],
+      "vandermonde_ratio": [621, 2366],
+      "side": -1
+    },
+    {
+      "name": "above",
+      "offset": 1,
+      "values": [5, 10, 11, 17, 26],
+      "images": [5, 8, 13, 17, 26],
+      "mixed_ratio": [13312, 105],
+      "vandermonde_ratio": [117, 35],
+      "side": 1
+    }
+  ],
+  "affine_controls": [
+    {"offset": 1, "start": 1, "word": "10", "least_core_values": 1},
+    {"offset": 1, "start": -1, "word": "1", "least_core_values": null},
+    {"offset": 1, "start": -5, "word": "110", "least_core_values": 1},
+    {"offset": 1, "start": -17, "word": "11110111000", "least_core_values": 1},
+    {"offset": 5, "start": 19, "word": "11100", "least_core_values": 1},
+    {"offset": 5, "start": 23, "word": "11010", "least_core_values": 1},
+    {"offset": 5, "start": 187, "word": "111111011101101001011110000", "least_core_values": 1},
+    {"offset": 5, "start": 347, "word": "111110011111010100011011010", "least_core_values": 1},
+    {"offset": 29, "start": 3811, "word": "11111111010011110111011111110111100111000011010111110000010100100", "least_core_values": 5},
+    {"offset": 29, "start": 7055, "word": "11011110111111110100110101111111011000010011001111100101101010010", "least_core_values": 7}
+  ]
+}

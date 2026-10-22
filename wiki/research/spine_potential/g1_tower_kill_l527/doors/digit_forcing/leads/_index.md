@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T02:23:50Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-20T09:30:47Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/leads
@@ -21,7 +21,8 @@ sub-critical), and the filed Mahler instrument applies EXACTLY
 when g is eventually periodic — extending L696's digit forcing to
 all eventually-periodic gaps, settling L699's nonconstant-gaps
 scope note. Candidate proofs, author-recorded tier 0, own chain;
-THEOREM Y2 conditional on L699 at its filed tier.
+THEOREM Y2 conditional on L699 at its filed tier. The independent
+L823 value argument excludes every bounded gap sequence at tier 0.
 
 ***
 

@@ -49,14 +49,25 @@ Checks:
       improvement means degree 2 ALIASES the linear bar.
 
 Deterministic; exact arithmetic in every verdict-bearing statement.
-Runtime: --quick (default) ~ the four m = 0 instances K in
-{1, 2, 3, 4}; --full all sixteen (documented in _index.md).
+Runtime: the default decides all sixteen instances (documented in
+_index.md); --quick decides the four m = 0 instances K in {1, 2, 3, 4},
+reduced coverage. --full is accepted and runs the default.
 Exit 0 iff every check passes.
 """
 
 import random
 import sys
 from fractions import Fraction
+
+
+def require(condition, message):
+    """Raise ValueError unless ``condition`` holds.
+
+    Unlike assert, this survives ``python -O``.
+    """
+    if not condition:
+        raise ValueError(message)
+
 
 # ---------------------------------------------------------------
 # polynomials in L3 over Q
@@ -139,7 +150,7 @@ def log2_enc(n: int, p: int):
     """(lo, hi) with lo <= log2 n <= hi, by directed-rounding
     repeated squaring in fixed point; proved by integer comparisons
     only."""
-    assert n >= 1
+    require(n >= 1, 'log2_enc: n >= 1 fails')
     if n == 1:
         return Fraction(0), Fraction(0)
     e = n.bit_length() - 1
@@ -161,7 +172,7 @@ def log2_enc(n: int, p: int):
         return out + (scale if up else 0)
 
     lo, hi = run(False), run(True)
-    assert lo <= hi
+    require(lo <= hi, 'log2_enc: lo <= hi fails')
     return lo, hi
 
 
@@ -195,7 +206,7 @@ def sign_pol(poly: Pol) -> int:
 
 
 def nu2(n: int) -> int:
-    assert n != 0
+    require(n != 0, 'nu2: n != 0 fails')
     return (n & -n).bit_length() - 1
 
 
@@ -239,7 +250,7 @@ class Fam:
             s = sts[-1]
             if s.B % 2:
                 B2 = 3 * s.B + sign * s.D
-                assert B2 % 2 == 0
+                require(B2 % 2 == 0, 'Fam.__init__: B2 % 2 == 0 fails')
                 sts.append(St(s.o + 1, s.sh + 1, B2 // 2, s.D))
             else:
                 sts.append(St(s.o, s.sh + 1, s.B // 2, s.D))
@@ -261,7 +272,13 @@ class Fam:
     def atom_val(self, s, c, a):
         v = c * s.B + a * s.D
         if v == 0:
-            assert self.u_mode == "odd", (self.name, "deep read in class")
+            require(
+                self.u_mode == "odd",
+                (
+                    'Fam.atom_val: self.u_mode == "odd" fails',
+                    (self.name, "deep read in class"),
+                ),
+            )
             return Val(1, 0, pc(-s.sh))
         return Val(0, 0, pc(nu2(v)))
 
@@ -285,7 +302,10 @@ class Fam:
     def member(self, t, w):
         tt = t if self.u_mode == "odd" else self.t_fixed
         num = (1 << (tt + self.g_off)) * self.u_of(t, w) + self.B0
-        assert num % self.D0 == 0 and num > 0
+        require(
+            num % self.D0 == 0 and num > 0,
+            'Fam.member: num % self.D0 == 0 and num > 0 fails',
+        )
         return num // self.D0
 
 
@@ -317,7 +337,7 @@ def catalog(K, m, sign=1):
                 picked += 1
                 if picked == 2:
                     break
-        assert picked == 2, (K, m, t0)
+        require(picked == 2, ('catalog: picked == 2 fails', (K, m, t0)))
     return fams
 
 
@@ -397,7 +417,10 @@ def response(fam, mono):
     e0 = _endpoint(fam, fam.states[0], mono)
     eK = _endpoint(fam, fam.states[-1], mono)
     d = {k: eK[k] - e0[k] for k in GSKEYS}
-    assert d["SS"].is_zero(), (fam.name, mono, "S^2 fails to cancel")
+    require(
+        d["SS"].is_zero(),
+        ('response: d["SS"].is_zero() fails', (fam.name, mono, "S^2 fails to cancel")),
+    )
     if fam.u_mode == "odd":
         g = fam.g_off
         return {"tt": d["GG"], "tS": d["GS"],
@@ -467,7 +490,7 @@ def _pdiv(a, b):
         for i, x in enumerate(bc):
             r[off + i] -= f * x
         r.pop()
-    assert all(x == 0 for x in r), "non-exact polynomial division"
+    require(all(x == 0 for x in r), "non-exact polynomial division")
     return Pol(out)
 
 
@@ -478,7 +501,7 @@ class QL3:
 
     def __init__(self, n, d=None):
         d = pc(1) if d is None else d
-        assert not d.is_zero()
+        require(not d.is_zero(), 'QL3.__init__: not d.is_zero() fails')
         if n.is_zero():
             d = pc(1)
         elif len(n.c) > 1 or len(d.c) > 1:
@@ -508,7 +531,7 @@ class QL3:
         return QL3(self.n * o.n, self.d * o.d)
 
     def __truediv__(self, o):
-        assert not o.n.is_zero()
+        require(not o.n.is_zero(), 'QL3.__truediv__: not o.n.is_zero() fails')
         return QL3(self.n * o.d, self.d * o.n)
 
     def sign(self):
@@ -988,9 +1011,11 @@ def reverify(tree, slots, base):
             rows = list(base)
             for key in path:
                 rows.extend(bundles[key])
-            assert check_cert(rows, node["cert"]), (
-                "independent certificate re-verification failed", path)
-            n[0] += 1
+            # a failed re-check is not counted: the count check fails
+            if check_cert(rows, node["cert"]):
+                n[0] += 1
+            else:
+                print(f"  certificate re-check failed at {path}")
         else:
             raise AssertionError("non-dead leaf in reverify: " + st)
 
@@ -1149,7 +1174,7 @@ def alias_check(K, m):
     is K*L3 - K + (eta terms) -> constant row equals the bar."""
     fams = instance_catalog(K, m)
     climb = fams[0]
-    assert climb.name == "CLIMB"
+    require(climb.name == "CLIMB", 'alias_check: climb.name == "CLIMB" fails')
     r = response(climb, ("lin", "aL"))
     return (r["tt"].is_zero() and r["tS"].is_zero()
             and r["t"].is_zero() and r["S"].is_zero()
@@ -1193,20 +1218,20 @@ def run_instance(K, m, verbose=True):
 
 def main():
     import time
-    full = "--full" in sys.argv[1:]
-    inst = GRID if full else [(1, 0), (2, 0), (3, 0), (4, 0)]
+    quick = "--quick" in sys.argv[1:]
+    inst = [(1, 0), (2, 0), (3, 0), (4, 0)] if quick else GRID
     t0 = time.time()
     for K, m in inst:
         run_instance(K, m)
     npass = sum(1 for _, ok in CHECKS if ok)
     print(f"\n{npass}/{len(CHECKS)} checks pass "
           f"({time.time() - t0:.1f} s, "
-          f"{'full' if full else 'quick'} mode)")
+          f"{'quick' if quick else 'full'} mode)")
     if npass != len(CHECKS):
         sys.exit(1)
-    print("exit 0 = green: ALL SIXTEEN DEATH re-established"
-          if full else
-          "exit 0 = green (quick subset; --full runs all sixteen)")
+    print("exit 0 = green (quick subset, reduced coverage; the default runs all sixteen)"
+          if quick else
+          "exit 0 = green: ALL SIXTEEN DEATH re-established")
 
 
 if __name__ == "__main__":

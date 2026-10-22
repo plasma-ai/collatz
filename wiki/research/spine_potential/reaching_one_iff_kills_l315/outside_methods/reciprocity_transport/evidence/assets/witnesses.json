@@ -1,0 +1,30 @@
+{
+  "triangle": {
+    "states": [43, 49, 37],
+    "cores": [11, 25, 19],
+    "edge_symbols": [1, 1],
+    "endpoint_symbol": -1
+  },
+  "pair_flip": {
+    "states": [33, 25, 19],
+    "cores": [17, 13, 5],
+    "edge_symbols": [1, -1]
+  },
+  "deep_pair": {
+    "depths": [20, 22, 24],
+    "gaps": [3, 5],
+    "parameter": 4,
+    "cores": [167788542763063785, 17435624407910473481, 1019143255175601503705],
+    "edge_symbols": [-1, 1],
+    "pd_cutoffs": [946, 1052, 1148]
+  },
+  "matched_residues": {
+    "depths": [20, 30],
+    "gap": 11,
+    "residue_modulus": 1680,
+    "parameters": [0, 2],
+    "first_cores": [812189908337, 14778248467217777],
+    "symbols": [1, -1],
+    "core_residues": [17, 767]
+  }
+}

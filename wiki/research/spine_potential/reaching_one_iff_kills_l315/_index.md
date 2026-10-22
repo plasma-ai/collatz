@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:29:31Z
+updated: 2026-10-20T19:08:15Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315
@@ -29,6 +29,13 @@ orbit-free sufficiency conditions sharing one cycle clause, the
 keyhole and tape coordinates, welds between fronts -- and
 conditional external inputs, each with what it would establish
 and what remains open.
+
+[[research/spine_potential/reaching_one_iff_kills_l315/outside_methods/_index|outside_methods/]]: Arithmetic operations screened against G1-K: finite synchronous
+seed maps, local charges, matrix envelopes, reset budgets,
+back-tracing height, hereditary base change and continued fractions. The tested
+transfers fail; binary normalization and the full H1 future
+remain essential. Controlled pd-profile completion supplies
+exact natural witnesses, not a horn exclusion.
 
 [[research/spine_potential/reaching_one_iff_kills_l315/routes/_index|routes/]]: Developed approaches to the three-kill reduction L315, with their
 mathematical scope, prerequisites, and unresolved obligations.

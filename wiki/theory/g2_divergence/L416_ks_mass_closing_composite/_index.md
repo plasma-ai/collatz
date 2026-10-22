@@ -54,7 +54,7 @@ depends_on:
   - L330
   - L343
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-07T22:39:47Z
+updated: 2026-10-18T10:04:43Z
 ---
 
 # theory/g2_divergence/L416_ks_mass_closing_composite
@@ -104,13 +104,6 @@ open work.
 composite's honest gaps as doors: the composed write-up (G1), the up-window tail
 past the exact-certificate range (G2), Lemma ST's scope (G3), and the
 threshold/convention pin (G4).
-
-[[theory/g2_divergence/L416_ks_mass_closing_composite/evidence/_index|evidence/]]:
-Machine evidence for L416: the composition's convergence arithmetic verified
-exactly with the financing caps as named hypotheses -- threshold comparison,
-both charge routes' summability (termwise integer bounds + telescoping closed
-forms), the analytic tail's geometric domination via integer certificates, and
-the below-threshold constant. Exit 0 = green.
 
 [[research/g2_divergence/ks_mass_closing_composite_l416/leads/_index|leads/]]: The claim's
 lead folder: durable recorded observations on the KS-mass composite and its

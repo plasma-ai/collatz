@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T01:45:00Z
-updated: 2026-10-07T21:06:34Z
+updated: 2026-10-18T10:04:43Z
 ---
 
 # research/g2_divergence/div/index_fixed_record_identity_l169/doors/tail_kappa2_refinement
@@ -48,7 +48,7 @@ correlation, it collapses; any surviving concentration at matched
 pair statistics would be a genuine anomaly worth escalating.
 
 **Why dormant.** Named by the source as the natural refinement "if
-any consumer needs it" and never queued; the headline verdict (no
-generic collapse, no coboundary signature) does not depend on it.
+any consumer needs it"; the headline verdict (no generic collapse, no
+coboundary signature) does not depend on it.
 Reopen only for a consumer whose claim turns on the residual's
 mechanism.

@@ -120,11 +120,12 @@ def scan_claims(root: PathLike) -> list[Claim]:
     ``_index.md`` under ``theory/``; ``evidence/`` subtrees and dot
     directories are never descended into. Library and research pages never
     mint claims, even when a folder resembles a claim. Claims live at claim homes
-    only: a claim-shaped directory under a ladder folder (``leads/``,
-    ``routes/``, ``doors/``) or inside another claim aggregates as an
-    issue, never a row, and so does a claim-shaped directory at a legal
-    home that holds no ``_index.md``. Problems aggregate before raising,
-    so one pass reports every offending file.
+    only: a claim-shaped directory directly under ``theory/`` (outside every
+    area), under a ladder folder (``leads/``, ``routes/``, ``doors/``) or
+    inside another claim aggregates as an issue, never a row, and so does a
+    claim-shaped directory at a legal home that holds no ``_index.md``.
+    Problems aggregate before raising, so one pass reports every offending
+    file.
 
     Returns:
         Claims sorted by id.
@@ -132,11 +133,13 @@ def scan_claims(root: PathLike) -> list[Claim]:
     Raises:
         ValueError: If any claim frontmatter is malformed (missing or
             mismatched id, missing statement, invalid status, standing,
-            tier, or assumes, tier 2 without a lean declaration, assumes
-            without the claim's own proof declaration, duplicate ids),
-            any claim-shaped folder sits outside a legal claim home, or
-            any claim-shaped folder lacks its ``_index.md``; the message
-            carries one ``path: problem`` line per issue.
+            tier, or assumes, a closed claim without an explicit tier,
+            tier 2 without a lean declaration, a lean declaration that is
+            not one of the claim's own triple, assumes without the claim's
+            own proof declaration, duplicate ids), any claim-shaped folder
+            sits outside a legal claim home, or any claim-shaped folder
+            lacks its ``_index.md``; the message carries one
+            ``path: problem`` line per issue.
 
     """
     # normalize the root
@@ -147,9 +150,7 @@ def scan_claims(root: PathLike) -> list[Claim]:
     issues = []
     for dirpath, dirnames, _ in os.walk(root / THEORY_DIR):
         dirnames[:] = sorted(
-            name
-            for name in dirnames
-            if not name.startswith('.') and name not in ('evidence', 'library')
+            name for name in dirnames if not name.startswith('.') and name != 'evidence'
         )
         for name in dirnames:
             if not pattern.match(name):
@@ -173,6 +174,10 @@ def scan_claims(root: PathLike) -> list[Claim]:
                     f'{relative}: claim-shaped folder under {illegal}/'
                     f' (claims never nest inside ladders or other claims)'
                 )
+                continue
+            # a claim folder sits under an area, never directly under theory/
+            if len(ancestry) == 1:
+                issues.append(f'{relative}: claim needs an area folder')
                 continue
             # a claim folder without its index is itself an issue
             if not index.is_file():
@@ -386,9 +391,17 @@ def _read_claim(
             )
     if (status == 'open') and (tier is not None):
         problems.append(f'{where}: tier must be absent while status is open')
+    if (status in ('proved', 'refuted')) and (tier_value is None):
+        problems.append(f'{where}: closed claims require an explicit tier of 0, 1 or 2')
     lean = format.read_frontmatter_field(frontmatter, 'lean')
     if (tier == 2) and not lean:
         problems.append(f'{where}: tier 2 requires a lean declaration')
+    # every present pin names one of the claim's own triple declarations
+    triple = tuple(
+        f'Collatz.L{folder_id}.{role}' for role in ('statement', 'claim', 'refutation')
+    )
+    if lean and (lean not in triple):
+        problems.append(f'{where}: lean must name one of its own triple declarations')
     # the compiler assumption rides the claim's own proof declaration
     assumes = format.read_frontmatter_field(frontmatter, 'assumes')
     proofs = (f'Collatz.L{folder_id}.claim', f'Collatz.L{folder_id}.refutation')

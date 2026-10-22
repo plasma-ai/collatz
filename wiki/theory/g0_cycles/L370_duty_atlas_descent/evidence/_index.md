@@ -8,11 +8,11 @@ desc: |
   descent-rung boundary arithmetic, the certified CF layer and
   corner floor from directed-rounding integer series, the W92* odd
   census under both endpoint conventions, and the atlas accounting
-  identities. Under a second; --full ~1 s.
+  identities. About a second; --quick under a second.
 tags: []
 sources: []
 created: 2026-07-23T18:33:31Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-22T06:00:26Z
 ---
 
 # theory/g0_cycles/L370_duty_atlas_descent/evidence

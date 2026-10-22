@@ -36,8 +36,8 @@ What this checks
    full slice (T'_2, floor + 2^51] covering X*_2(93) with margin
    1,013,975,117,323,197 -- census 7,026, zero survivors; spine-4
    EMPTY certificate (zero pinch-consistent integers below
-   X*_4(94)); spine-3 census 3,928,423 with a spread sample killed
-   (--full kills all 3,928,423, ~80 s single-core).
+   X*_4(94)); spine-3 census 3,928,423 killed in full (--quick kills a
+   spread sample, every 997th candidate).
 6. The FIFO instrument's exact frame: duty-window and raw-box
    denominators re-derived (910,244,215,367,314,699,595 and
    1,724,323,616,395,236,705,045), the measured ledger's exact mass
@@ -57,9 +57,10 @@ runs whose load-bearing integer content is re-certified above;
 re-running them is an hours-scale compiled workload documented in the
 claim page rather than repeated here.  Exit 0 iff all checks pass.
 
-Runtime: ~20 s (--quick and default; the two-precision pinch gate
-dominates); --full kills the whole spine-3 census as well, ~80 s
-single-core.
+Runtime: ~80 s single-core by default, which kills the whole spine-3
+census; --quick kills every 997th candidate, ~20 s (the two-precision
+pinch gate dominates), reduced coverage. --full is accepted and runs
+the default.
 """
 
 import sys
@@ -122,7 +123,7 @@ parser = evidence_parser(
     'frame.')
 parser.add_argument(
     '--full', action='store_true',
-    help='also kill the whole spine-3 census (~80 s)')
+    help='the default full census kill (accepted for recorded commands)')
 arguments = parser.parse_args()
 checker = Checker()
 rng_x = [4 * (1 << 300 | h) + 3
@@ -398,7 +399,7 @@ checker.check(
     f'spine-3 census: {SPINE3_CENSUS} pinch-consistent candidates in '
     '(T\'_3, X*_3(94)]', n3 == SPINE3_CENSUS)
 t3_lo220 = cell3[0] >> (SB - 220)
-stride = 1 if arguments.full else 997
+stride = 997 if arguments.quick else 1
 sampled = survivors3 = 0
 for i, x in enumerate(slice_candidates(cell3[0], floor3, top3)):
     if i % stride:
@@ -407,11 +408,11 @@ for i, x in enumerate(slice_candidates(cell3[0], floor3, top3)):
     if kill(x, t3_lo220) is None:
         survivors3 += 1
 checker.check(
-    ('spine-3 kill (FULL census): ' if arguments.full
-     else 'spine-3 kill (every 997th candidate; --full for all): ')
+    ('spine-3 kill (every 997th candidate; reduced coverage): ' if arguments.quick
+     else 'spine-3 kill (FULL census): ')
     + f'{sampled} candidates scanned, zero survivors',
-    survivors3 == 0 and sampled == (SPINE3_CENSUS if arguments.full
-                                    else 1 + (SPINE3_CENSUS - 1) // 997))
+    survivors3 == 0 and sampled == (1 + (SPINE3_CENSUS - 1) // 997 if arguments.quick
+                                    else SPINE3_CENSUS))
 
 # -- 6. the FIFO instrument frame ------------------------------------
 duty = count_congruent(TOWER_FLOORS[1] // 2, XS[(2, 94)], 4, 3)

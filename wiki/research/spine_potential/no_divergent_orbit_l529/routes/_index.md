@@ -15,7 +15,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-21T10:08:55Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/routes
@@ -35,7 +35,7 @@ partition.  The G1 branch runs from the pd ledger to the shared
 break-ledger rate law; the G2' branch runs through the held floor
 (L683 with L325(e)) on the DIV side and the CARRY
 template/coset-minimum board.  Every live tier and scope fence is
-carried; the DIV/CARRY-to-H2 interface is a narrowed gap -- the face
+carried; the DIV/CARRY-to-H2 scopes are explicit -- the global face
 freeze stands at tier 0 on L528's ladder, with the choice of face
 reading and the lanes' scope debts remaining.
 

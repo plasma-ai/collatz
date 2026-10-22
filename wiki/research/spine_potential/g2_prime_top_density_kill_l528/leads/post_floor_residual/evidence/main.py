@@ -8,8 +8,10 @@ set elementwise as cleared-integer inequalities, (I3) A = R at odd points
 with the Syracuse e_p cross-representation, (I4) the tame-value bound,
 and (G) the L34 ghost's last-tame-time law floor(W/(log2(3)-1)) at widths
 0-8 by exact boundary comparison. It proves nothing about divergent
-orbits (its header says so); the page's equivalence is logic over two
-tier-1 rows. Exit 0 = verdict line printed.
+orbits (its header says so); the page's equivalence retains L683 at tier 0 and L325(e) at tier 1.
+Also runs the carry-balance, nonlocal-completion and complete-diagram
+controls. No leg
+proves the open payment inequality. Exit 0 requires all legs.
 """
 
 import pathlib
@@ -29,4 +31,13 @@ sys.stderr.write(proc.stderr)
 if proc.returncode != 0 or "Q2_BRANCH_CLOCK_IDENTITY_PASS" not in proc.stdout:
     print("LEG FAILED")
     sys.exit(1)
+code = subprocess.call([sys.executable, str(HERE / "carry_balance" / "main.py")])
+if code != 0:
+    sys.exit(code)
+code = subprocess.call([sys.executable, str(HERE / "nonlocal_completion.py")])
+if code != 0:
+    sys.exit(code)
+code = subprocess.call([sys.executable, str(HERE / "diagram_reductions.py")])
+if code != 0:
+    sys.exit(code)
 print("PF_H2_MINUS_CORROBORATION_PASS")

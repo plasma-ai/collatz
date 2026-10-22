@@ -4,7 +4,7 @@ desc: Retained source-review records for Chamberland’s unnumbered extension de
 tags: []
 sources: []
 created: 2026-09-11T07:39:11Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-18T10:13:13Z
 ---
 
 # chamberland_1996_continuous_extension_real_line/evidence
@@ -19,6 +19,6 @@ This home preserves source-statement review records and their exact inputs.
 A source-fidelity decision does not certify a mathematical proof or a
 consumer application.
 
-The source PDF that these records examined has not been held in the
-repository since 2026-10-13, so the page images and file details they cite
-are no longer reproducible from the tree. The records stand as examined.
+The source PDF that these records examined is not held in the repository, so
+the page images and file details they cite cannot be reproduced from the tree.
+The records stand as examined.

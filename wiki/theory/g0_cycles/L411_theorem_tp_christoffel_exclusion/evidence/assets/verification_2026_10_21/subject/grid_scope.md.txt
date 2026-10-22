@@ -1,0 +1,16 @@
+[cut]
+
+`main.py` (deterministic, exact integers, exit 0 = green;
+seconds quick, under a minute full) regenerates the lower
+Christoffel words, selects every same-sign Farey-adjacent pair
+with |D(u) D(v)| >= 2, and checks the gcd bound on every
+concatenation u^m v^n in range (4176 cases quick, 20480 full).
+
+The grid is base-case coverage of the statement, which quantifies
+over infinitely many pairs and all m, n >= 1: it is not a proof. [cut] Its 4176 quick cases are 856 distinct rotation
+classes (1900 distinct words), the tested quantity being rotation-
+and sign-invariant; the |du dv| < 2 branch never fires on the grid;
+and the grid omits the trivial words 0 and 1 (slopes 0/1 and 1/0),
+which the statement's formula admits.
+
+[cut]

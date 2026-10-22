@@ -68,7 +68,7 @@ status: proved
 tier: 0
 depends_on: [L49, L96, L97, L99, L100]
 created: 2026-07-23T21:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-18T10:04:43Z
 ---
 
 # theory/g2_divergence/kl/L101_kl_question_routing
@@ -212,7 +212,7 @@ claim historically cited for it is not a dependency.
   [[research/g2_divergence/kl/kl_question_routing_l101/doors/level2_perron_certificate/_index|level2_perron_certificate]]
   -- an explicit matrix and rational certificate quantifying the forced
   pattern and improving L97's engine floor. Positive-density
-  existence no longer waits on this certificate.
+  existence does not depend on this certificate.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of
   an independent fresh-context refutation review naming its subject
   revision, paths and verdict, graded by a separate grader. The retained

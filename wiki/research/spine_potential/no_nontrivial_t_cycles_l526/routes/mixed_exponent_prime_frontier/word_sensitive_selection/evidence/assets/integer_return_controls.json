@@ -1,0 +1,111 @@
+{
+  "cases": [
+    {
+      "source_case": "pair_size_failure",
+      "sign": 1,
+      "r": 75011819,
+      "end": 72174077,
+      "B": 1418871,
+      "mu": 4300839,
+      "p": 5,
+      "valuations": [1, 0, 0, 0],
+      "selected": 5,
+      "orders": [[1, [4, 4, 2]]]
+    },
+    {
+      "source_case": "same_cell",
+      "sign": 1,
+      "r": 195357791,
+      "end": 187967251,
+      "B": 3695270,
+      "mu": 4300839,
+      "p": 71,
+      "valuations": [1, 0, 0, 0],
+      "selected": 71,
+      "orders": [[1, [35, 35, 10]]]
+    },
+    {
+      "source_case": "original_torsion",
+      "sign": 1,
+      "r": 1391,
+      "end": 991,
+      "B": 200,
+      "mu": 243,
+      "p": 59,
+      "valuations": [1, 0, 0, 0],
+      "selected": 59,
+      "orders": [[1, [58, 29, 29]]]
+    },
+    {
+      "source_case": "attained_twin",
+      "sign": 1,
+      "r": 4079,
+      "end": 4357,
+      "B": -139,
+      "mu": 62,
+      "p": 139,
+      "valuations": [1, 1, 1, 0],
+      "selected": null,
+      "orders": [[1, [138, 138, 46]]]
+    },
+    {
+      "source_case": "attained_twin",
+      "sign": -1,
+      "r": 17,
+      "end": 17,
+      "B": 0,
+      "mu": 77,
+      "p": 139,
+      "valuations": [1, 1, null, 0],
+      "selected": null,
+      "orders": [[1, [138, 138, 23]]],
+      "path": [17, 25, 37, 55, 41, 61, 91, 17]
+    },
+    {
+      "source_case": "nonunit_lift",
+      "sign": 1,
+      "r": 56039156164259359555359488657972422251,
+      "end": 801375817727775459381569670837048961,
+      "B": 27618890173265792047988959493567686645,
+      "mu": 38334579863030067979756465855041589091,
+      "p": 5,
+      "valuations": [3, 1, 1, 0],
+      "selected": 25,
+      "orders": [[2, [20, 20, 5]], [3, [100, 100, 25]]]
+    }
+  ],
+  "negative_defect": {
+    "word": [4, 1, 1, 1, 1, 2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 2, 3],
+    "rho": 1106233681,
+    "delta": 5077565,
+    "B": -1,
+    "first_shortcut_dip": 2,
+    "path": [165, 31, 47, 71, 107, 161, 121, 91, 137, 103, 155, 233, 175, 263, 395, 593, 445, 167]
+  },
+  "coprime_negative_defect": {
+    "word": [2, 2, 2, 3, 2, 1, 1, 1, 1, 2, 2, 1, 2, 1, 1, 2, 1],
+    "rho": 2110240573,
+    "delta": 5077565,
+    "B": -3,
+    "first_shortcut_dip": 2,
+    "path": [257, 193, 145, 109, 41, 31, 47, 71, 107, 161, 121, 91, 137, 103, 155, 233, 175, 263]
+  },
+  "envelope": {
+    "threshold": 512,
+    "positive_cells": 54038,
+    "max_cell": [5, 8],
+    "max_ratio": [1121, 6656]
+  },
+  "crt_cases": [
+    {"source_case": "pair_size_failure", "m": 5, "solvable": false},
+    {"source_case": "same_cell", "m": 5, "solvable": true},
+    {"source_case": "same_cell", "m": 71, "solvable": false},
+    {"source_case": "original_torsion", "m": 5, "solvable": true},
+    {"source_case": "original_torsion", "m": 59, "solvable": false},
+    {"source_case": "original_torsion", "m": 295, "solvable": false},
+    {"source_case": "nonunit_lift", "m": 5, "solvable": true},
+    {"source_case": "nonunit_lift", "m": 25, "solvable": false},
+    {"source_case": "nonunit_lift", "m": 125, "solvable": false}
+  ],
+  "fixed_moduli": [1, 5, 25, 59, 295, 1001, 1555200]
+}

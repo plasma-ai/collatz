@@ -4,7 +4,7 @@ desc: Retained source-review records and preserved reviewed pages for Mahler's p
 tags: []
 sources: []
 created: 2026-09-11T10:15:59Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-18T10:13:13Z
 ---
 
 # mahler_1968_powers_three_halves/evidence
@@ -18,6 +18,6 @@ updated: 2026-10-05T06:03:24Z
 This directory holds the retained source-review records and the exact pages they
 reviewed.
 
-The source PDF that these records examined has not been held in the
-repository since 2026-10-13, so the page images and file details they cite
-are no longer reproducible from the tree. The records stand as examined.
+The source PDF that these records examined is not held in the repository, so
+the page images and file details they cite cannot be reproduced from the tree.
+The records stand as examined.

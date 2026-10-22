@@ -10,12 +10,23 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T20:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-20T11:37:31Z
 ---
 
 # research/g0_cycles/locked_block_exclusion_l368/doors/multi_block_cycles
 
 [[research/g0_cycles/locked_block_exclusion_l368/doors/_index|..]]
+
+[[research/g0_cycles/locked_block_exclusion_l368/doors/multi_block_cycles/cyclic_carry_differences/_index|cyclic_carry_differences/]]: A complete cyclic comparison gives nonnegative affine carries, a
+smaller numerator at a specified cut, and an exact whole-conductor
+transfer with a recovery congruence. Prime-period supports block
+iteration, global heights can grow, and signed differences need
+separate size control.
+
+[[research/g0_cycles/locked_block_exclusion_l368/doors/multi_block_cycles/three_band_rank_rotation|three_band_rank_rotation]]: Integer spacing and cycle injectivity force a rank rotation after
+normalization of a cycle in three adjacent dyadic bands. Height
+decorations remain in the cycle numerator, and general first
+returns do not preserve the required circular order.
 
 ***
 
@@ -39,3 +50,30 @@ to hold across all of it. An in-block cycle has ~0.58q falling runs; a
 two-block cycle interpolates toward the Hercher-side geometry, so any
 success here bites directly into the residual class from the opposite
 side to the m-graded window instruments.
+
+**A first-return induction that fails.** An attempted way to reach
+arbitrary excursions is to normalize each odd point x in [M,8M)
+as x/2^b in [M,2M), and require the induced first-return map to
+preserve circular order. This universal assertion is false for the
+integer Syracuse map. At M=4 the exact first-return paths are
+
+```text
+23 -> 35 -> 53 -> 5,
+25 -> 19,
+27 -> 41 -> 31.
+```
+
+The intermediate points 35,53,41 lie outside [4,32). The ordered
+normalized inputs are 23/4<25/4<27/4, whereas their images are
+5,19/4,31/4. These images have two descents around the cyclic seam,
+since 19/4<5<31/4; they are not a cyclic-order-preserving image.
+Each arrow follows by removing all powers of two from 3x+1.
+
+This refutes the proposed universal first-return lemma, not an
+assertion restricted to a hypothetical complete cycle. The
+post-mortem is specific: higher excursions can reorder the normalized
+points, so source and target bands alone lose information needed for
+induction. A replacement must retain the induced permutation and its
+full affine translations, then prove a uniform arithmetic consequence.
+Neither the example nor a larger census supplies the missing
+adjacent-difference or whole-conductor bound.

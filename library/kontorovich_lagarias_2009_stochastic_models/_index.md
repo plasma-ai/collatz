@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-19T01:04:30Z
 ---
 
 # Kontorovich–Lagarias (2009): Stochastic Models for the 3x + 1 and 5x + 1 Problems
@@ -116,9 +116,11 @@ sinai_structure_source lead; Theorems 4.1-4.4 and the two-segment extremal shape
 corrects to -0.1438) quoted at L192's rrw_extremal_shapes lead, the theorems
 without page pins. All three are open leads whose upgrade computations have not
 run; proofs not verified (the paper attributes them to Lagarias-Weiss, claims
-checked on its card, and Kontorovich-Sinai, not held); the pervasive 5x+1
-falsifier discipline consumes the paper's heuristic divergence prediction as
-attribution only, no theorem; nothing is consumed at warranted grade.
+checked on its card, and Kontorovich-Sinai, claims checked on
+[[kontorovich_sinai_2002_structure_theorem_dgh_maps/_index|its card]]); the
+pervasive 5x+1 falsifier discipline consumes the paper's heuristic divergence
+prediction as attribution only, no theorem; nothing is consumed at warranted
+grade.
 
 
 No file of this source is held: no license on record permits its redistribution,

@@ -9,13 +9,15 @@ range; both signs c in {+1, -1}.  Checks with exact integers:
 
   C1  gcd(rho_c(u^m v^n), D(u^m v^n)) <= |D(u^m v^n)| / 2.
 
-Quick grid: p <= 13, q <= 8, m, n <= 3 (seconds).
---full: p <= 21, q <= 13, m, n <= 4 (< 1 min).
+Full grid, the default: p <= 21, q <= 13, m, n <= 4 (< 1 min).
+--quick: p <= 13, q <= 8, m, n <= 3 (seconds), reduced coverage.
 Exit 0 iff C1 holds on every generated case.
 """
 
 import sys
 from math import gcd
+
+from tools import evidence_parser
 
 
 def christoffel(p, q):
@@ -36,8 +38,9 @@ def rho_d(w, c):
 
 
 def main():
-    full = "--full" in sys.argv[1:]
-    pmax, qmax, emax = (21, 13, 4) if full else (13, 8, 3)
+    args = evidence_parser('Check the L411 TP gcd bound on the small-slope '
+                           'Farey grid.').parse_args()
+    pmax, qmax, emax = (13, 8, 3) if args.quick else (21, 13, 4)
     slopes = [(p, q) for q in range(1, qmax + 1)
               for p in range(1, pmax + 1) if gcd(p, q) == 1]
     fails = []
@@ -65,7 +68,8 @@ def main():
         print("FAIL " + f)
     print(("GREEN" if not fails else "RED") +
           f": TP gcd bound on {tested} cases "
-          f"(p <= {pmax}, q <= {qmax}, m,n <= {emax})")
+          f"(p <= {pmax}, q <= {qmax}, m,n <= {emax})" +
+          (" -- quick: reduced coverage" if args.quick else ""))
     return 1 if fails else 0
 
 

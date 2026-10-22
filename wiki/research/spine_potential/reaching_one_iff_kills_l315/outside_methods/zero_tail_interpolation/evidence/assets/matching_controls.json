@@ -1,0 +1,27 @@
+{
+  "orbit_bounds": [
+    {"seed": 3, "times": [0], "depths": [2], "determinant": 5, "term": [5, 1], "majorant": [5, 1]},
+    {"seed": 4, "times": [0, 2], "depths": [0, 1], "determinant": 0, "term": [2, 1], "majorant": [4, 1]},
+    {"seed": 25, "times": [0, 2], "depths": [1, 2], "determinant": 10, "term": [10, 1], "majorant": [10, 1]},
+    {"seed": 27, "times": [9, 11, 14, 18], "depths": [1, 2, 3, 4], "determinant": -38, "term": [104, 9], "majorant": [1318, 9]},
+    {"seed": 523, "times": [0, 27], "depths": [2, 4], "determinant": -2, "term": [886, 3], "majorant": [1778, 3]}
+  ],
+  "natural_constant_matches": [
+    {"seed": 2, "order": 1, "traces": [3, 4], "trace_v3": 0, "content": 3, "primitive_row": [5, -1], "target_value": 2},
+    {"seed": 1, "order": 2, "traces": [0, 1], "trace_v3": 0, "content": 21, "primitive_row": [2, -1], "target_value": 0},
+    {"seed": 72, "order": 3, "traces": [729, 729], "trace_v3": 6, "content": 8748, "primitive_row": [583, -7], "target_value": 72},
+    {"seed": 48, "order": 4, "traces": [6561, 6561], "trace_v3": 8, "content": 472392, "primitive_row": [261, -5], "target_value": 16},
+    {"seed": 19, "order": 6, "traces": [0, -81], "trace_v3": 4, "content": 1006883865, "primitive_row": [20, -1], "target_value": 0}
+  ],
+  "matched_preimages": [
+    {"family": "natural", "seed": 2, "order": 1, "content_v3": 1, "value_v3": 0, "trace_floor": 0},
+    {"family": "natural", "seed": 1, "order": 2, "content_v3": 1, "value_v3": 0, "trace_floor": 0},
+    {"family": "natural", "seed": 72, "order": 3, "content_v3": 3, "value_v3": 0, "trace_floor": 1},
+    {"family": "natural", "seed": 48, "order": 4, "content_v3": 4, "value_v3": 0, "trace_floor": 2},
+    {"family": "natural", "seed": 19, "order": 6, "content_v3": 4, "value_v3": 0, "trace_floor": 2},
+    {"family": "ramp", "order": 22, "content_v3": 3, "value_v3": 1, "trace_floor": 2},
+    {"family": "ramp", "order": 66, "content_v3": 12, "value_v3": 0, "trace_floor": 7},
+    {"family": "free_valley", "order": 21, "content_v3": 6, "value_v3": 0, "trace_floor": 0},
+    {"family": "free_valley", "order": 65, "content_v3": 19, "value_v3": 2, "trace_floor": 14}
+  ]
+}

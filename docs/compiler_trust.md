@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T23:36:34Z
-updated: 2026-09-18T23:36:34Z
+updated: 2026-10-19T19:46:06Z
 ---
 
 # compiler_trust
@@ -95,11 +95,11 @@ enclosing binder. Universe parameters on `e` are carried into the evaluation as
 `nativeEqTrue` carries them. A hand-written axiom of the shape is admitted
 exactly when it asserts an evaluation the audit observed;
 `axiom foo : decide False = true` fails. The deprecated `Lean.ofReduceBool` and
-`Lean.trustCompiler` originate in Init, so the existing forbidden-axiom check
-refuses them. Admission is by shape plus the audit's own re-evaluation, never by
-name or declaration range: the pinned Lean records no origin on a minted axiom,
-and a name or range rule would admit `axiom spoof : decide False = true` and
-prove anything. The audit also refuses `@[csimp]` on any corpus constant.
+`Lean.trustCompiler` originate in Init, so the forbidden-axiom check refuses
+them. Admission is by shape plus the audit's own re-evaluation, never by name or
+declaration range: the pinned Lean records no origin on a minted axiom, and a
+name or range rule would admit `axiom spoof : decide False = true` and prove
+anything. The audit also refuses `@[csimp]` on any corpus constant.
 
 The audit reports one NOTE line per declaration whose proof uses admitted
 axioms,
@@ -113,18 +113,22 @@ reach it. Its refusal lines are
 axioms:
 `audited N constants in M modules, K claims, C compiler axioms: AUDIT PASS|FAIL`.
 `AUDIT PASS` with a nonzero compiler-axiom count is a pass with a recorded
-assumption. Everything the audit refuses it keeps refusing: `sorryAx`, custom
-axioms, unsafe, opaque and partial constants, `implemented_by`, `extern`,
-metaprogramming, and claim-shape defects.
+assumption. The admission covers compiler axioms only: the audit refuses
+`sorryAx`, custom axioms, unsafe, opaque and partial constants,
+`implemented_by`, `extern`, metaprogramming, a corpus module importing the audit
+library, and claim-shape defects.
 
 The refusal suite under `lean/scripts/selftest/` carries the admit fixture
 `native_decide_admitted.lean` (`-- MODE: admit`), which must pass with its
 expected NOTE line, `... 1 compiler axiom evaluated true`, and fails the suite
-if the audit ever refuses a `native_decide` proof again; the refusal fixtures
-`compiler_axiom_false.lean`, `compiler_axiom_noncomputable.lean` and
-`csimp_attr.lean`, which must fail with their expected diagnostics; and
-`custom_axiom.lean`, whose hand-written axiom of another type keeps its
-`is an axiom` refusal.
+if the audit refuses a `native_decide` proof; the print fixture
+`compiler_record.lean` (`-- MODE: print`), a `native_decide` claim and a claim
+that uses it, whose manifest printed by `lake exe audit --print` must hold the
+minted axiom's record in both claim rows and in the top-level array, as the
+consumer rule below says; the refusal fixtures `compiler_axiom_false.lean`,
+`compiler_axiom_noncomputable.lean` and `csimp_attr.lean`, which must fail with
+their expected diagnostics; and `custom_axiom.lean`, whose hand-written axiom of
+another type keeps its `is an axiom` refusal.
 
 The audit re-evaluates every compiler axiom on each run: the gate's `--check`,
 `--emit`, and every audit run of the refusal suite (one per fixture plus the
@@ -137,22 +141,24 @@ reason: hours at the most, never days.
 
 Each claim row of `lean/Manifest.json` carries a `compiler` list, rendered
 between `decls` and `axioms`, with one record per admitted axiom the row's
-declarations reach:
+declarations reach and per declaration that uses it:
 
 ```json
 "compiler": [
   {"axiom": "Collatz.L<n>.claim._native.native_decide.ax_1",
    "declaration": "Collatz.L<n>.claim",
-   "module": "Collatz.L<n>"}
+   "module": "Collatz.<Area>.L<n>_<CamelSlug>.Proof"}
 ]
 ```
 
 The top-level `compiler` array, rendered between `declarations` and `claims`,
-lists every admitted axiom in the corpus in the same shape, so a source-owned
-result that uses `native_decide` without a claim row is still visible. The row's
-`axioms` field stays the complete transitive set, minted names included, so a
-reader of that field alone sees the compiler axioms. A kernel-only corpus writes
-`"compiler": []` in both places.
+holds the same records for the whole corpus, one per admitted axiom and per
+declaration that uses it, so a source-owned result that uses `native_decide`
+without a claim row is still visible; an admitted axiom that no declaration uses
+has no record, though the summary line counts it. The row's `axioms` field stays
+the complete transitive set, minted names included, so a reader of that field
+alone sees the compiler axioms. A kernel-only corpus writes `"compiler": []` in
+both places.
 
 ## The claim card and the views
 
@@ -254,11 +260,16 @@ The rules below are specific to this repository and hold in addition to the
 shared text above; a sentence that differs from the shared text says that it
 governs here.
 
-The policy rests on the owner's ruling: "Proofs using the compiler are fine.
-Only if we close a full problem will we try to make it bullet-proof and get rid
-of native_decide."
+The policy rests on the maintainer's ruling: "Proofs using the compiler are
+fine. Only if we close a full problem will we try to make it bullet-proof and
+get rid of native_decide."
 
 A card's standing paragraph here is its `**Standing.**` paragraph.
+
+Here the Lean gate refuses a `native_decide`, `decide +native` or `native :=`
+option inside an `example` before the build: an example leaves no declaration,
+so the audit would never see or re-evaluate the axiom it mints (`lean/README.md`
+"Warrant model").
 
 ### Problem closure here
 

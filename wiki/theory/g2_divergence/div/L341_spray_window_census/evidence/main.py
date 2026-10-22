@@ -16,7 +16,8 @@ window:
       E - floor(g log2 3) in {0, 1, 2}.
   C5  no-skip: every first return lands in B_j.
 
-Runs j = 10, 12 by default (seconds); --full adds j = 14 (< 1 min).
+Runs j = 10, 12, 14 by default (< 1 min); --quick runs j = 10, 12 only
+(seconds), reduced coverage. --full is accepted and runs the default.
 Exit 0 iff every check passes on every window.
 """
 
@@ -88,7 +89,7 @@ def census(j):
 
 
 def main():
-    levels = [10, 12] + ([14] if "--full" in sys.argv[1:] else [])
+    levels = [10, 12] + ([] if "--quick" in sys.argv[1:] else [14])
     fails = []
     for j in levels:
         fails += census(j)

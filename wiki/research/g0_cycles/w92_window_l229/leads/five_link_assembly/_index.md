@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:01:30Z
+updated: 2026-10-19T01:45:17Z
 ---
 
 # research/g0_cycles/w92_window_l229/leads/five_link_assembly
@@ -113,10 +113,13 @@ entry adds their composition, never a duplicate of any one of them.
   embedding gate on L350 owns the ground]]: E. G. Belaga and
   M. Mignotte, "Embedding the 3x+1 Conjecture in a 3x+d Context",
   Experimental Mathematics 7:2 (1998), 145-151 (tier-0 context,
-  cited as literature; the citation is carried in prose -- no shelf
-  copy under the library) prove every admissible cyclic word is
-  realized as an integer 3x+d cycle at d its own determinant and
-  multiples, and
+  cited as literature; carded on
+  [[../library/belaga_mignotte_1998_embedding_3x1_in_3xd/_index|its
+  card]]) prove every admissible cyclic word is realized as an
+  integer 3x+d cycle at d its own determinant (Proposition 3.11,
+  page 149) and state without proof the same at the determinant's
+  multiples by positive integers prime to 6 (Remark 3.13, page 149),
+  and
   [[theory/g0_cycles/L6_cycle_algebra_package/_index|L6 supplies the
   in-tree rational side: every parity vector is realized by a
   rational T_d-cycle at d = +-1, integral iff D | rho]] -- so any candidate

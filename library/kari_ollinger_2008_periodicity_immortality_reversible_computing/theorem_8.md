@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T02:02:46Z
-updated: 2026-10-07T19:30:08Z
+updated: 2026-10-19T01:45:17Z
 ---
 
 # Theorem 8: periodicity of complete reversible Turing machines is undecidable
@@ -54,8 +54,12 @@ mortal, hence, for an A without periodic configurations, iff A is mortal.
 Theorem 7 (page 8; full proof pages 16–18), the paper's main result, makes
 immortality of RTMs undecidable by a reversible form of Hooper's construction,
 and its first remark (page 9) notes that the machines it constructs have no
-periodic configurations. Hooper's and Morita's cited results are not held;
-nothing was verified here.
+periodic configurations. Hooper's cited result is not held. Morita's paper
+is carded, but [[morita_1996_reversible_two_counter_machine/_index|its card]]
+finds that it does not state the undecidability of halting for reversible
+two-counter machines that Theorem 7's sketch takes from it; that follows from
+its Theorem 4.2 (page 319) and the halting problem once its undefined
+"simulates" is made precise. Nothing was verified here.
 
 Role in the corpus: the theorem
 [[belk_bleak_2017_undecidability_torsion_brin_thompson_2v/theorem_1_1|Belk–Bleak

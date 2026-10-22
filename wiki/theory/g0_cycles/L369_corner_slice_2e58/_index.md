@@ -33,7 +33,7 @@ status: proved
 tier: 0
 depends_on: [L2]
 created: 2026-07-23T18:05:00Z
-updated: 2026-10-07T20:21:13Z
+updated: 2026-10-22T06:01:18Z
 ---
 
 # theory/g0_cycles/L369_corner_slice_2e58
@@ -84,15 +84,15 @@ statement and all certificates here use T'. (The reconciliation of
 the two conventions across the corpus is the subject of L371, the
 T = F repair.)
 
-**How to verify.** Run `evidence/main.py` (~0.2 s; `--full` adds a
-complete smaller-slice kill run, the 2^54 slice, ~1-3 min). It rebuilds
-every consumed constant from scratch by directed-rounding integer
-series — the floor, the working constant floor(T' 2^220) bit-for-bit
-(89 digits), and the 200 band edges with their no-tie audits — then
-recomputes the candidate census on two independent enumeration
+**How to verify.** Run `evidence/main.py` (~1-3 min, with a complete
+smaller-slice kill run, the 2^54 slice; `--quick` omits it, ~0.2 s). It
+rebuilds every consumed constant from scratch by directed-rounding
+integer series — the floor, the working constant floor(T' 2^220)
+bit-for-bit (89 digits), and the 200 band edges with their no-tie audits
+— then recomputes the candidate census on two independent enumeration
 geometries (per-band and per-zero-run), checks the whole-slice accounting
-identity at every rung, re-kills the full 2^50 and (with `--full`)
-2^54 slices with the exact DIP/BUDGET certificates, and runs the
+identity at every rung, re-kills the full 2^50 and 2^54 slices with the
+exact DIP/BUDGET certificates, and runs the
 positive and mutation controls.
 [[theory/g0_cycles/L369_corner_slice_2e58/_proof|_proof]]
 gives the complete soundness chain.

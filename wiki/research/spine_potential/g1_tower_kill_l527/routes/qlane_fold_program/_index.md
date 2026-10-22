@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T06:10:00Z
-updated: 2026-10-07T20:06:49Z
+updated: 2026-10-19T01:45:17Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/qlane_fold_program
@@ -64,13 +64,21 @@ quality.
   coefficient growth: Duverney (Port. Math. 53 (1996); Period. Math.
   Hungar. 35 (1997)); Amou–Katsurada, J. Number Theory 77 (1999) and
   104 (2004); the place-general measure framework is Matala-aho,
-  Proc. Roy. Soc. Edinburgh A 132 (2002) 639–659. The retrieval
+  Proc. Roy. Soc. Edinburgh A 132 (2002) 639–659, Theorem 3.3 (page
+  643; carded on
+  [[../library/matala_aho_2002_diophantine_approximations_q_functional_equations/_index|the
+  Matala-aho (2002) card]], claims checked there). The retrieval
   question — does their fold tolerate S-unit coefficient streams
   `2^{E}·3^{−E'}` with `E = o(i²)`? — is answered NO at printed
-  strength: the printed ceilings are log-height `O(n^{1+η})` with
-  `η < 1/2` (resp. `O(n)` with a measure), at integer `q`, at the
-  archimedean place. The covered-strata jump does not fire by
-  citation. The sharper missing-object boundary is the conjunction
+  strength: the Mahler-method prints' ceilings are log-height
+  `O(n^{1+η})` with `η < 1/2` (resp. `O(n)` with a measure), at integer
+  `q`, at the archimedean place; Matala-aho's framework allows any `q`
+  of the number field with `|q|_v < 1` at any place, and only its
+  Section 4 equations have fixed polynomial coefficients, so coefficient
+  streams lie outside its Theorem 4.1, while its Theorem 3.3 takes any
+  approximation forms that meet its growth bounds and the paper
+  constructs none for coefficient streams. The covered-strata jump does
+  not fire by citation. The sharper missing-object boundary is the conjunction
   (integer-q → split-height-q) AND (`O(n^{1+η})` → `o(n²)`) AND
   (`C` → `Z₂`), with the lcm mechanism of the printed proofs the
   interaction site where the three relaxations meet.

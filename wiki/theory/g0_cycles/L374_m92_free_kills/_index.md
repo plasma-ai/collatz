@@ -39,7 +39,7 @@ status: proved
 tier: 0
 depends_on: [L2, L119, L183, L238, L369]
 created: 2026-07-23T19:20:00Z
-updated: 2026-10-07T20:04:49Z
+updated: 2026-10-22T05:59:49Z
 ---
 
 # theory/g0_cycles/L374_m92_free_kills
@@ -56,8 +56,8 @@ record.
 [[theory/g0_cycles/L374_m92_free_kills/evidence/_index|evidence/]]: Evidence for L374: certified threshold tower, K1-K6 kill algebra
 and decisive window inequalities as exact integers, two-precision
 pinch gate, full spine-2 ladder re-kill (7,026, zero survivors),
-spine-4 EMPTY, spine-3 census + sample (--full kills all
-3,928,423), exact FIFO frame, controls. ~20 s; exit 0 = green.
+spine-4 EMPTY, spine-3 census killed in full (3,928,423; --quick
+kills a sample), exact FIFO frame, controls. ~80 s; exit 0 = green.
 
 ***
 
@@ -89,14 +89,14 @@ form of the job remains only as a fallback.
 
 ## How to verify
 
-Run `evidence/main.py` (~20 s; exit 0 = green): certifies the
+Run `evidence/main.py` (~80 s; exit 0 = green): certifies the
 threshold tower floors from integer series, verifies the K1-K6 kill
 algebra as exact identities, checks every decisive window inequality
 as exact integers, gate-checks the [L183] pinch integers at two
 precisions, re-runs the spine-2 ladder in full (7,026 candidates,
 zero survivors) and the spine-4 EMPTY certificate, censuses spine-3
-(3,928,423) with a spread kill sample (`--full` kills all, ~80 s),
-re-derives the FIFO denominators and conservation identity exactly,
+(3,928,423) and kills it in full (`--quick` kills a spread sample, ~20
+s), re-derives the FIFO denominators and conservation identity exactly,
 and runs positive/mutation controls. Then read `_proof.md` alongside
 its sections. The engine computations behind the measured legs (the
 engine class runs, the FIFO tree builds, the K8/K9/K10/NS drains) are

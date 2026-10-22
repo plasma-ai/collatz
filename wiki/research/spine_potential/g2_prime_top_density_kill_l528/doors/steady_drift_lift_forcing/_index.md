@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-08-01T05:49:09Z
-updated: 2026-10-07T20:41:48Z
+updated: 2026-10-22T02:27:14Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors/steady_drift_lift_forcing
@@ -205,6 +205,16 @@ too quickly to give the unbounded conclusion. Proposition EF28 gives a
 full, untrapped level whose exact-SP feasible set contains no modular
 witness. CS's pairs, by contrast, pass the modular test while failing
 SR2. Rung (ii) is still not met: the class is pair-balanced.
+
+The
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/complement_splice_selection/_index|complement-splice class AC]]
+discharges the direct modular selection on an uncountable aperiodic
+class: L798 supplies height-one witnesses `1+X^(L_m)` in the original
+kernel at unbounded levels, with value 2 at 1, and Theorem SM(a) excludes
+its realizers. Its germs lie outside QP, TW and the equal-factor collision
+face, and its sources are not Thue--Morse or paperfolding tails. The
+construction and composition remain author-recorded, tier 0; they leave
+the universal full-kernel height law and P5 open.
 
 TP bounds disagreement with PB4, which need not be departure from the
 alphabet `{2,3}`. TW's finite-prefix universality does not establish the

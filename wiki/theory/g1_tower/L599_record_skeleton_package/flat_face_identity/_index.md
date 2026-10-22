@@ -10,9 +10,8 @@ desc: |
   for free. Bounds nothing about L527.
 tags: []
 sources: []
-status: open
 created: 2026-07-29T20:45:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-19T20:42:08Z
 ---
 
 # theory/g1_tower/L599_record_skeleton_package/flat_face_identity
@@ -27,7 +26,9 @@ exact integers, four mutation controls.
 
 ***
 
-**Status: open (a priced face, with the surviving complement named).**
+**Standing: see the claim card,
+[[theory/g1_tower/L599_record_skeleton_package/_index|L599]]. This package is a
+priced face, with the surviving complement named.**
 
 Row citations here read the repaired rows; the consumed fragments —
 L577(C)'s inclusive recursion and L577(D), L579(vi)'s exact telescope —
@@ -104,7 +105,7 @@ height admitted. The door's repaired clause 1 carries the
 per-window/stretch closure this two-rail reading feeds; the
 divergent-side self-termination of the near-critical family (L579(iv)
 applied to the witness mechanism) lives there as the door's sharpened
-exit-price question. This lead prices the FLAT corner only — the two
+exit-price question. This package prices the FLAT corner only — the two
 pages together are the complete two-rail account.
 
 ## Evidence

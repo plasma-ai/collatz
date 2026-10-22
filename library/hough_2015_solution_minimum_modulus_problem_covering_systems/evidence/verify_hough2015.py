@@ -1,3 +1,4 @@
+# evidence: entry
 """Certify Hough (Annals 2015), pp. 377--379, at the stated parameters.
 
 Python 3.10+ standard library plus the root ``tools`` package; no downloaded
@@ -15,7 +16,7 @@ scalar comparisons, not Rosser--Schoenfeld's infinite prime estimate or the
 ordinary local-lemma proof.  The accompanying numerical_certificate.md proves
 the enclosure and sieve algorithms.  Full command, from the repository root:
 
-    uv run --no-sync python library/covering_systems/hough_2015_solution_minimum_modulus_problem_covering_systems/evidence/verify_hough2015.py
+    uv run --no-sync python library/hough_2015_solution_minimum_modulus_problem_covering_systems/evidence/verify_hough2015.py
 
 Optional ``--output PATH`` writes the deterministic JSON certificate there
 instead of stdout.  Expected runtime is about ten seconds; there is no

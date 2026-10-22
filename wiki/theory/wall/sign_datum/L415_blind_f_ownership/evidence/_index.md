@@ -3,12 +3,12 @@ name: theory/wall/sign_datum/L415_blind_f_ownership/evidence
 desc: |
   Machine evidence for L415 (iii): the standard-model valuation
   law v2(3^N + 1) = 2 (N odd) / 1 (N even) verified by direct
-  exact-integer valuation over N = 1..4000 (--full: 40000), plus
+  exact-integer valuation over N = 1..40000 (--quick: 4000), plus
   the two mod-8 congruences that prove it.
 tags: []
 sources: []
 created: 2026-07-24T12:16:04Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-22T05:53:52Z
 ---
 
 # theory/wall/sign_datum/L415_blind_f_ownership/evidence

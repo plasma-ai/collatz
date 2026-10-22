@@ -68,7 +68,10 @@ def ledger(app: typer.Typer) -> typer.Typer:
     path_help = 'Repository root (default: the cwd).'
     path = typer.Option(None, '--path', help=path_help)
     # check flag
-    check_help = 'Report staleness without writing (exit 1 when either view is stale).'
+    check_help = (
+        'Report staleness without writing (exit 1 when either view is stale or a'
+        ' claim has a finding).'
+    )
     check = typer.Option(False, '--check', help=check_help)
 
     @command(app, 'ledger')
@@ -86,14 +89,20 @@ def ledger(app: typer.Typer) -> typer.Typer:
         empty views. Malformed claim frontmatter, a claim-shaped folder
         outside a legal claim home, or one without an `_index.md` fails
         the run, naming every offending folder. With --check, reports
-        each stale view without writing; scripts should branch on the
-        exit code (0 current, 1 stale).
+        each stale view without writing, and each such claim problem as a
+        finding; scripts should branch on the exit code (0 current, 1
+        stale views or claim findings, 2 a command or usage error).
         """
         # resolve the repository root
         root = resolve_root(path)
-        # check mode: report staleness without writing
+        # check mode: report staleness and claim findings without writing
         if check:
-            stale = tools.core.ledger.stale_views(root / MATH_DIR)
+            try:
+                stale = tools.core.ledger.stale_views(root / MATH_DIR)
+            except ValueError as e:
+                for line in f'{e}'.split('\n'):
+                    typer.echo(f'{MATH_DIR}/{line}')
+                raise SystemExit(1) from None
             if stale:
                 for name in stale:
                     typer.echo(f'{name} is stale (run `collatz ledger` to apply).')
@@ -123,24 +132,29 @@ def reflint(app: typer.Typer) -> typer.Typer:
         """Lint every reference surface of the repository.
 
         Checks seven surfaces: relative markdown path references resolve
-        (including plain cross-root links); wikilinks under the wiki
-        roots resolve to a page or asset; generated files regenerate
+        (including plain cross-root links); generated files regenerate
         to an empty diff (the ledger scan's claim-frontmatter findings
         surface here); every `depends_on` id names an existing claim;
+        every tier or status a research page writes beside a cited claim
+        id is the ledger's, and no refuted claim is cited as a warrant;
         the claim surface and the Lean manifest name each other
         exactly and agree on the compiler assumption (skipped with a
         note while lean/ is absent); every tracked or non-ignored
         untracked text file is free of machine-local references (home
         paths, the private temp root, paths into another checkout's
-        `.fractal/` or `.worktrees/` tree; those two trees are
-        themselves exempt and noted); and every tracked or non-ignored
+        `.worktrees/` tree; that tree is itself exempt and noted); and
+        every tracked or non-ignored
         untracked text file outside the retained copies and the records
         listed in the linter is free of retired conventions paths (the
         thirteen conventions pages and the `nodes/` folder under the
         folder they left on 2026-10-05, now the mathematics root, in a
         plain path, a relative link or a wikilink; the dated note's
         marker block is skipped, and no `<name>.md` page or `nodes/`
-        folder at the top of that root may take one of the names).
+        folder at the top of that root may take one of the names). A
+        relative markdown link that climbs above the repository root at
+        any step is a finding, whatever exists outside the clone.
+        Wikilinks are the wiki tool's: the gate's wiki legs fail on a
+        stale one.
         Scripts should branch on the exit code rather than parse the
         findings (0 clean, 1 findings).
         """
@@ -237,6 +251,12 @@ def gate(app: typer.Typer) -> typer.Typer:
         '--precommit/--no-precommit',
         help=precommit_help,
     )
+    # intake flag
+    intake_help = (
+        'Skip the repository tests, reported SKIPPED, for a merge whose later'
+        ' full battery runs them.'
+    )
+    intake = typer.Option(False, '--intake', help=intake_help)
     # strict flag
     strict_help = (
         'Fail a leg whose required tool (wiki, pre-commit) is unavailable'
@@ -257,6 +277,7 @@ def gate(app: typer.Typer) -> typer.Typer:
         lean: bool = lean,
         lean_if_changed: bool = lean_if_changed,
         precommit: bool = precommit,
+        intake: bool = intake,
         strict: bool = strict,
         settled: bool = settled,
     ) -> None:
@@ -267,12 +288,14 @@ def gate(app: typer.Typer) -> typer.Typer:
         validated-tree receipt (lean/.lake/validated.json); ``--lean-if-changed``
         skips it while the receipt names the prospective lean/ tree and runs it
         otherwise. The receipt is a gate convenience, never an acceptance
-        record. With ``--strict``, a leg whose required tool (wiki, pre-commit)
-        is unavailable fails instead of skipping. With ``--settled``, the
-        problem claims leg fails on a problem whose provisional standing rests
-        on no claim page; without it such problems are counted and reported.
-        An open/none problem without a claim page has the standing zero
-        claims derive and is neither counted nor a finding.
+        record. With ``--intake``, the repository tests are skipped visibly, for
+        a merge whose later full battery runs them. With ``--strict``, a leg
+        whose required tool (wiki, pre-commit) is unavailable fails instead of
+        skipping. With ``--settled``, the problem claims leg fails on a problem
+        whose provisional standing rests on no claim page; without it such
+        problems are counted and reported. An open/none problem without a claim
+        page has the standing zero claims derive and is neither counted nor a
+        finding.
 
         Scripts should branch on the exit code rather than parse the findings
         (0 all requested legs passed, 1 failed legs, 2 command or usage error).
@@ -290,6 +313,7 @@ def gate(app: typer.Typer) -> typer.Typer:
             lean=lean,
             lean_if_changed=lean_if_changed,
             precommit=precommit,
+            intake=intake,
             strict=strict,
             settled=settled,
         )
@@ -389,9 +413,9 @@ def evidence(app: typer.Typer) -> typer.Typer:
 
         No gate leg, hook or merge step runs this command. Scripts should
         branch on the exit code rather than parse the lines (0 at least
-        one program passed and none failed or stopped, 1 a failure or
-        nothing passed, 2 a command or usage error, a stop file present
-        at start included).
+        one program passed and none failed or stopped, 1 a failure, a
+        stopped program or nothing passed, 2 a command or usage error, a
+        stop file present at start included).
         """
         # validate arguments before any program starts
         if jobs < 1:
@@ -545,25 +569,24 @@ def license_audit(app: typer.Typer) -> typer.Typer:
         tracked and non-ignored untracked files -- and prints one line
         per defect of its `license` key against the third-party files
         the card folder holds (every file directly in it but its
-        markdown pages and `.json` records, a transcription whose file
-        is not held, and the conversion sidecars beside no held file):
-        held files or sidecars without a `license`, a mapping for one
-        held file or a scalar for several, mapping keys that do not
-        name exactly the held files in byte order, a term outside the
-        vocabulary (an SPDX license identifier, an unversioned Creative
-        Commons `LicenseRef-CC-*` term, `reserved` or `unstated`), a
-        held file or sidecar under a term that is not an open license
-        when the holding policy is enforced, the term of a PDF
-        disagreeing with its arXiv record, a record naming a license URL
-        with no mapping, a held PDF with neither its transcription
-        (`<stem>.md` beside it) nor a reason in the card's
-        `transcription` key (`book`, `terms` or `unreadable`), a reason
-        that does not fit, or frontmatter that is missing or invalid.
-        `reserved` terms whose arXiv record maps differently are notes,
-        as are a missing `library/` and, in a node checkout (the
-        checkout on the branch the `NODE_BRANCH` environment variable
-        names), a held PDF with neither its transcription nor a reason,
-        its transcription pending there. Nothing is written.
+        markdown pages and `.json` or `.json.gz` records, a
+        transcription whose file is not held, and the conversion
+        sidecars beside no held file): held files or sidecars without a
+        `license`, a mapping for one held file or a scalar for several,
+        mapping keys that do not name exactly the held files in byte
+        order, a term outside the vocabulary (an SPDX license
+        identifier, an unversioned Creative Commons `LicenseRef-CC-*`
+        term, `reserved` or `unstated`), a held file or sidecar under a
+        term that is not an open license when the holding policy is
+        enforced, the term of a PDF disagreeing with its arXiv record, a
+        record naming a license URL with no mapping, a record that
+        cannot be read (not UTF-8, not JSON or not a JSON object), a
+        held PDF with neither its transcription (`<stem>.md` beside it)
+        nor a reason in the card's `transcription` key (`book`, `terms`
+        or `unreadable`), a reason that does not fit, or frontmatter
+        that is missing or invalid. `reserved` terms whose arXiv record
+        maps differently are notes, as is a missing `library/`. Nothing
+        is written.
 
         The gate's `library licenses` leg runs the same audit; no hook or
         merge step runs this command. Scripts should branch on the exit
@@ -617,7 +640,8 @@ def problem_claims(app: typer.Typer) -> typer.Typer:
         Reads every problem page (an index page under the problems tree
         carrying a status) and the claim pages of its ``claims/`` folder, and
         prints one line per defect: a key outside its vocabulary, a claim page
-        name that is not ``<YYYY_MM_DD>_<claimant>.md``, evidence missing on an
+        name that is not ``<YYYY_MM_DD>_<claimant>.md`` (a claimant's same-day
+        public pages all take a roman suffix ``_i``, ``_ii``, ...), evidence missing on an
         accepted claim or out of its fixed order, a link without ``url`` first
         or with a kind outside the vocabulary, a partial claim without its
         ``Covers.`` paragraph, a ``Depends on.`` link that is not a wiki page,

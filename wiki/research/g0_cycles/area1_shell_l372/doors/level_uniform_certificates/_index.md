@@ -10,15 +10,9 @@ desc: |
   ~2.4e20 (its own rank ell - 1 ~ 1.7e7 is some thirteen orders short).
 tags: []
 sources: []
-statement: |
-  Certify the area-1 (or wider) shell empty at every convergent
-  level by exhibiting, per level j, primes ell | D_j whose subgroup
-  <2, 3> mod ell has order T_ell large enough that the sweep
-  families' coset conditions have no joint survivor -- uniformly in
-  j, i.e. with T_ell on the order of q_j.
 status: dormant
 created: 2026-07-23T18:20:00Z
-updated: 2026-10-07T22:29:55Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/level_uniform_certificates
@@ -26,6 +20,12 @@ updated: 2026-10-07T22:29:55Z
 [[research/g0_cycles/area1_shell_l372/doors/_index|..]]
 
 ***
+
+**Target.** Certify the area-1 (or wider) shell empty at every convergent
+level by exhibiting, per level j, primes ell | D_j whose subgroup
+<2, 3> mod ell has order T_ell large enough that the sweep
+families' coset conditions have no joint survivor -- uniformly in
+j, i.e. with T_ell on the order of q_j.
 
 The certificate route works beautifully at fixed levels -- the
 j = 13 joint certificate (15661 and 714517, survivor counts 15 and

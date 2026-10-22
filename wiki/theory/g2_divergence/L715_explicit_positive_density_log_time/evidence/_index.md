@@ -3,8 +3,10 @@ name: theory/g2_divergence/L715_explicit_positive_density_log_time/evidence
 desc: |
   Exact source inputs, independent statement checks and graded
   whole-statement fidelity evidence for L715.
+tags: []
+sources: []
 created: 2026-09-07T16:39:50Z
-updated: 2026-10-13T20:38:33Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # theory/g2_divergence/L715_explicit_positive_density_log_time/evidence

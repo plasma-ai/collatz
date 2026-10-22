@@ -1,0 +1,33 @@
+{
+  "valuation_cases": [
+    {
+      "name": "several_primes",
+      "modulus": 72,
+      "observations": [[2, [5, 1]], [3, [5, 1]], [5, [1, 1]], [7, [1, 0, 1]]],
+      "r": 3,
+      "return_power": 2
+    },
+    {
+      "name": "fixed_point_root_is_avoided",
+      "modulus": 72,
+      "observations": [[2, [3767, 139]], [3, [5, 1]]],
+      "r": 4,
+      "return_power": 1
+    },
+    {
+      "name": "pole_prime_uses_permutation",
+      "modulus": 10008,
+      "observations": [[2, [5, 1]], [3, [5, 1]], [139, [5, 1]]],
+      "r": 3,
+      "return_power": 139
+    }
+  ],
+  "lengths_per_case": 6,
+  "inverse_bounds": [1, 2, 3, 4, 5],
+  "inverse_endpoint_max": 128,
+  "renewal_repetitions": [1, 2, 3, 4],
+  "height_bounds": [2, 3, 4, 5],
+  "height_start_max": 512,
+  "height_blocks_max": 12,
+  "height_nonmax_max": 3
+}

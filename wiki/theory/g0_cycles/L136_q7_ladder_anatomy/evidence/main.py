@@ -57,9 +57,9 @@ What this checks
     Psi(A) = C^14.3 * A^176.89 and A_1 = (162 ln2/73) X_0:
     Psi(A_1) < delta^(m-1) LG certified at m = 18823 and
     Psi(A_1) > delta^(m-1) LG certified at m = 18822, so
-    M_1 = 18823 exactly. Full mode prints the required-floor samples
+    M_1 = 18823 exactly. The default run prints the required-floor samples
     log10 X_0_req(m) at m = 10^3..10^6 and checks they increase.
-12. Stall sweep (--full only): m in {95, 98, 100, 105, 110, 120,
+12. Stall sweep (omitted under --quick): m in {95, 98, 100, 105, 110, 120,
     150, 200} all STALL below flip and ceiling, with the recorded
     stall values 77692117359936589403 (m <= 98),
     27444133206411171953 (100..110), 4640282259296926456 (120..200).
@@ -73,8 +73,9 @@ dyadic intervals (evidence/util/exactreal.py); certified predicates
 return True/False only when the enclosures decide them; no floats on
 any claim-bearing path. Deterministic. Exit 0 iff all checks pass.
 
-Runtime: ~2 s quick, ~3 s default; --full adds the m-sweep at higher
-precision and the F' floor samples (~7 s total). Single-threaded.
+Runtime: ~7 s by default, with the m-sweep at higher precision and the
+F' floor samples; ~2 s with --quick, reduced coverage. --full is
+accepted and runs the default. Single-threaded.
 """
 
 import os
@@ -98,6 +99,16 @@ from util.exactreal import (  # noqa: E402  (path shim above)
     min_denominator_in_open,
     pow2,
 )
+
+
+def require(condition, message):
+    """Raise ValueError unless ``condition`` holds.
+
+    Unlike assert, this survives ``python -O``.
+    """
+    if not condition:
+        raise ValueError(message)
+
 
 # ------------------------------------------------------------------ #
 # Published constants of the per-m line (map: T; margin              #
@@ -206,9 +217,9 @@ class QSevenEngine:
         B1 = Dyad.from_fraction(self.b1_fraction(m, m2), P)
         # v = (m2/m) K (delta - 1)/(delta^m2 - 1)
         denom = self.dpow[m2] - 1
-        assert denom.lo > 0
+        require(denom.lo > 0, 'QSevenEngine.epsilon: denom.lo > 0 fails')
         v = ((self.delta - 1) * denom.recip()).mul_int(m2 * K).div_int(m)
-        assert v.lo >= 0, 'v not certified nonnegative'
+        require(v.lo >= 0, 'v not certified nonnegative')
         if (v.lo >> P) > 2 * P:
             # 2^v below resolution: 3/(2^v - 1) < 2^(-2P+2), enclosed
             # outward by [0, 2^-(2P/3)] per term
@@ -218,7 +229,7 @@ class QSevenEngine:
         else:
             p2v = pow2(v, self.ln2, P)
             base = p2v - 1
-            assert base.lo > 0
+            require(base.lo > 0, 'QSevenEngine.epsilon: base.lo > 0 fails')
             t2 = base.recip().mul_int(3)
             if m2 >= 2:
                 # (2^v - 1)^delta = 2^(v delta) (1 - 2^-v)^delta with
@@ -227,13 +238,16 @@ class QSevenEngine:
                 shrink = Dyad.from_int(1, P) - p2v.recip()
                 low = (p2vd.lo * (shrink * shrink).lo) >> P
                 powered = Dyad(low, p2vd.hi, P)
-                assert powered.lo > 0
+                require(
+                    powered.lo > 0,
+                    'QSevenEngine.epsilon: powered.lo > 0 fails',
+                )
                 t3 = powered.recip().mul_int(3 * (m2 - 1))
             else:
                 t3 = Dyad.from_int(0, P)
         eps = ((B1 + t2 + t3)
                * Dyad.from_int(3 * K, P).recip() * self.ln2.recip())
-        assert eps.lo > 0, 'epsilon not certified positive'
+        require(eps.lo > 0, 'epsilon not certified positive')
         return eps
 
     @staticmethod
@@ -271,10 +285,10 @@ class QSevenEngine:
             beta_terms, _, _ = cf_of_dyad(
                 self.delta + eps, max_terms=len(cf_terms))
             K_next = self.lemma22(cf_terms, cf_qs, beta_terms)
-            assert K_next is not None, 'no certified CF divergence'
+            require(K_next is not None, 'no certified CF divergence')
             trace.append((K, m2, K_next))
             over = Dyad.from_int(K_next, self.P).gt(ceiling_m)
-            assert over is not None, 'ceiling compare uncertain'
+            require(over is not None, 'ceiling compare uncertain')
             if over:
                 status = 'EXCLUDED'
                 break
@@ -313,7 +327,7 @@ def main():
         'witness no-go, and Rhin-tail boundary in exact arithmetic.')
     parser.add_argument(
         '--full', action='store_true',
-        help='also run the stall sweep m in {95..200} and F\' samples')
+        help='the default full run (accepted for recorded commands)')
     args = parser.parse_args()
     chk = Checker()
 
@@ -508,7 +522,7 @@ def main():
               ln_psi.lt(ln_tflip_floor(18823)) is True)
     chk.check('Rhin tail: Psi(A1) > delta^(m-1) LG at m = 18822',
               ln_psi.gt(ln_tflip_floor(18822)) is True)
-    if args.full:
+    if not args.quick:
         ln10 = ln_fraction(Fraction(10), P)
         samples = []
         for m in (1000, 10000, 100000, 1000000):
@@ -524,8 +538,8 @@ def main():
                   all(samples[i].lt(samples[i + 1]) is True
                       for i in range(len(samples) - 1)))
 
-    # -- 12. stall sweep (--full) ------------------------------------------
-    if args.full:
+    # -- 12. stall sweep (not under --quick) -------------------------------
+    if not args.quick:
         sweep_engine = QSevenEngine(6000, 210)
         sweep_terms, _, sweep_qs = cf_of_dyad(
             sweep_engine.delta, q_stop=10 ** 24)

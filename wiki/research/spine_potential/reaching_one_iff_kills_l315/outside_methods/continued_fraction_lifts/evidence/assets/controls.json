@@ -1,0 +1,36 @@
+{
+  "controls": [
+    {
+      "seed": 731,
+      "first_time": 3,
+      "first_return": 823,
+      "second_time": 4,
+      "second_return": 1235,
+      "depths": [2, 3],
+      "cayley_quotient": "-259/50142",
+      "cayley_odd_denominator": 25071,
+      "cayley_nu_lower_bound": "206/183",
+      "ones_at_returns": [2, 3],
+      "pullback_complete_quotients": ["9/6584", "27/19760"],
+      "pullback_quotient": "-130099597/177768",
+      "pullback_odd_denominator": 22221,
+      "pullback_primitive_gcd": 677329
+    },
+    {
+      "seed": 28287,
+      "first_time": 8,
+      "first_return": 241663,
+      "second_time": 9,
+      "second_return": 362495,
+      "depths": [7, 12],
+      "cayley_quotient": "-134975/1709033664",
+      "cayley_odd_denominator": 26703651,
+      "cayley_nu_lower_bound": "1888/221",
+      "ones_at_returns": [7, 8],
+      "pullback_complete_quotients": ["2187/61865728", "6561/185597440"],
+      "pullback_quotient": "-11482120726187413/405901041408",
+      "pullback_odd_denominator": 1585550943,
+      "pullback_primitive_gcd": 58401005569
+    }
+  ]
+}

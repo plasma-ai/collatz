@@ -53,7 +53,7 @@ The single Python project is configured at the repository root, not inside this
 directory. From the repository root:
 
 ```sh
-uv sync --group test --group lint --group type
+uv sync --locked --group test --group lint --group type
 uv run --no-sync pre-commit install
 uv run --no-sync wiki config --path wiki
 uv run --no-sync wiki config --path library
@@ -134,7 +134,8 @@ non-checkout root, or an enumeration error fails the leg, even without
 display checks fall back to a filesystem walk outside Git and then do not
 establish complete Git publication coverage. A missing `wiki` or `pre-commit`
 binary skips its leg visibly and marks it unavailable; `--strict` fails it
-instead. `--no-precommit` is an explicit visible skip.
+instead. `--no-precommit` is an explicit visible skip. `--intake` skips the
+repository tests visibly, for a merge whose later full battery runs them.
 
 The gate exits 0 when its requested checks pass, 1 when a check fails, and 2
 when the command itself cannot run (for example, an invalid repository path).
@@ -195,10 +196,11 @@ The default run is each program's full declared computation; `--quick` is the
 reduced run, `--lean` admits programs declared `lean` and unblocks the Lean
 toolchain, `--jobs` sets how many owners run at once, and `--stop-file` names
 the cooperative stop. Exit 0 means at least one program passed and none failed
-or stopped; 1 a failure or nothing passed; 2 a command or usage error. The
-third-party packages the evidence programs import live in the `evidence`
-dependency group, a default group the sync above installs. No gate leg or hook
-runs the command; `docs/tools.md` "Evidence command contract" states its rules.
+or stopped; 1 a failure, a stopped program or nothing passed; 2 a command or
+usage error. The third-party packages the evidence programs import live in the
+`evidence` dependency group, a default group the sync above installs. No gate
+leg or hook runs the command; `docs/tools.md` "Evidence command contract" states
+its rules.
 
 ## Lead audit
 
@@ -235,26 +237,24 @@ uv run --no-sync collatz license-audit --path .
 directly under `library/` (`LIBRARY_CARD_DEPTH` in `tools/constants.py`, 1
 here), among the tracked and non-ignored untracked files -- and prints one line
 per defect of its `license` key against the third-party files the card folder
-holds (every file directly in it but its markdown pages and `.json` records, a
-transcription whose file is not held, and the conversion sidecars beside no held
-file): held files or sidecars without a `license`, a mapping for one held file
-or a scalar for several, mapping keys that do not name exactly the held files in
-byte order, a term outside the vocabulary (an SPDX license identifier, an
-unversioned Creative Commons `LicenseRef-CC-*` term, `reserved` or `unstated`),
-a held file under a term that is not an open license when the holding policy is
-enforced (`LIBRARY_OPEN_TERMS_ONLY` in `tools/constants.py`, on here: the
-library holds a file only under an open license), the term of a PDF disagreeing
-with its arXiv record, a record naming a license URL with no mapping, a held PDF
-with neither its transcription (`<stem>.md` beside it) nor a reason in the
-card's `transcription` key (`book`, `terms` or `unreadable`), a reason that does
-not fit, or frontmatter that does not parse. `reserved` terms whose arXiv record
-maps differently are notes, as are a missing `library/` and, in a node checkout
-(the checkout on the branch the `NODE_BRANCH` environment variable names, or on
-a descendant node's branch under it), a held PDF with neither its transcription
-nor a reason, its transcription pending there. It writes nothing. Exit 0 means
-no findings; 1 findings; 2 a command or usage error. The gate's
-`library licenses` leg runs the same audit; `docs/tools.md` "License audit
-contract" states its rules.
+holds (every file directly in it but its markdown pages and `.json` or
+`.json.gz` records, a transcription whose file is not held, and the conversion
+sidecars beside no held file): held files or sidecars without a `license`, a
+mapping for one held file or a scalar for several, mapping keys that do not name
+exactly the held files in byte order, a term outside the vocabulary (an SPDX
+license identifier, an unversioned Creative Commons `LicenseRef-CC-*` term,
+`reserved` or `unstated`), a held file under a term that is not an open license
+when the holding policy is enforced (`LIBRARY_OPEN_TERMS_ONLY` in
+`tools/constants.py`, on here: the library holds a file only under an open
+license), the term of a PDF disagreeing with its arXiv record, a record naming a
+license URL with no mapping, a record that cannot be read (not UTF-8, not JSON
+or not a JSON object), a held PDF with neither its transcription (`<stem>.md`
+beside it) nor a reason in the card's `transcription` key (`book`, `terms` or
+`unreadable`), a reason that does not fit, or frontmatter that does not parse.
+`reserved` terms whose arXiv record maps differently are notes, as is a missing
+`library/`. It writes nothing. Exit 0 means no findings; 1 findings; 2 a command
+or usage error. The gate's `library licenses` leg runs the same audit;
+`docs/tools.md` "License audit contract" states its rules.
 
 ## Reference lint
 
@@ -265,31 +265,33 @@ uv run --no-sync collatz reflint --path .
 ```
 
 The linter checks tracked and non-ignored untracked working files, including new
-destinations of unstaged moves. Ignored scratch is excluded. Eight surfaces are
+destinations of unstaged moves. Ignored scratch is excluded. Seven surfaces are
 checked: every relative markdown path reference resolves (including plain
-cross-root links between `wiki/` and `docs/`); every wikilink under the wiki
-roots (`wiki/`, `library/`, `docs/`) resolves to a page or asset; generated
-files regenerate to an empty diff (the ledger scan's claim-frontmatter and
-claim-shape findings surface here); every `depends_on` id names an existing
-claim; every tier or status a research page writes beside a cited claim id is
-the ledger's and no refuted claim is cited as a warrant (the cited-standing
-check, surface 5 of `docs/tools.md`); when `lean/` is present, the claim surface
-and `lean/Manifest.json` name each other exactly (tier-2 claims name manifest
+cross-root links between `wiki/` and `docs/`); generated files regenerate to an
+empty diff (the ledger scan's claim-frontmatter and claim-shape findings surface
+here); every `depends_on` id names an existing claim; every tier or status a
+research page writes beside a cited claim id is the ledger's and no refuted
+claim is cited as a warrant (the cited-standing check, surface 4 of
+`docs/tools.md`); when `lean/` is present, the claim surface and
+`lean/Manifest.json` name each other exactly (tier-2 claims name manifest
 declarations, manifest claim-surface declarations belong to pinned claims whose
-status matches what was declared, and every kernel dependency the manifest
-records for a claim is disclosed in that claim's `depends_on` frontmatter; while
+status matches what was declared, every kernel dependency the manifest records
+for a claim is disclosed in that claim's `depends_on` frontmatter, and a row's
+compiler axioms and the card's `assumes: compiler` require each other; while
 `lean/` is absent this check is skipped with a note on stderr); every tracked or
 non-ignored untracked text file is free of machine-local references -- absolute
-home paths, the private temp root, and paths into another checkout's `.fractal/`
-or `.worktrees/` tree, a match inside an http or https URL or a registered path
-a held source prints excepted -- with those two trees themselves exempt and
-noted on stderr; and every tracked or non-ignored untracked text file outside
-the retained copies and the records the linter lists is free of retired
-conventions paths -- the thirteen conventions pages and the `nodes/` folder
-named under the folder that held them before the folder swap, now the
-mathematics root, in a plain path, a relative link or a wikilink -- with the
-dated note's marker block skipped and no `<name>.md` page or `nodes/` folder at
-the top of that root taking one of the names. The two markdown surfaces skip a
+home paths, the private temp root, and paths into another checkout's
+`.worktrees/` tree, a match inside an http or https URL or a registered path a
+held source prints excepted -- with that tree itself exempt and noted on stderr;
+and every tracked or non-ignored untracked text file outside the retained copies
+and the records the linter lists is free of retired conventions paths -- the
+thirteen conventions pages and the `nodes/` folder named under the folder that
+held them before the folder swap, now the mathematics root, in a plain path, a
+relative link or a wikilink -- with the dated note's marker block skipped and no
+`<name>.md` page or `nodes/` folder at the top of that root taking one of the
+names. A relative markdown link that climbs above the repository root at any
+step is a finding, whatever exists outside the clone. Wikilinks are the wiki
+tool's: the gate's wiki legs fail on a stale one. The markdown surface skips a
 converter canonical -- the `.md` at a held PDF's stem in its
 `library/<folder>/`, the paper's own words in full and never a page. Findings
 print as `path:line: message` diagnostics; the exit code is the contract (0
@@ -327,7 +329,7 @@ never mint claim rows; research has no mandatory lead/route/door taxonomy:
 
 ```sh
 uv run --no-sync collatz ledger --path .
-uv run --no-sync collatz ledger --path . --check   # exit 1 when stale
+uv run --no-sync collatz ledger --path . --check   # exit 1 when stale or malformed
 ```
 
 The views are regenerated explicitly, never as a side effect of a wiki sweep:

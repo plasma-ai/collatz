@@ -7,8 +7,10 @@ desc: |
   every serialized row, the twin gate is mechanical, and the
   pricing clauses are exact margin computations at the ghost. The
   heavy steps are machine-checked; this page fixes the logic.
+tags: []
+sources: []
 created: 2026-07-24T06:23:58Z
-updated: 2026-10-07T20:22:46Z
+updated: 2026-10-19T19:53:44Z
 ---
 
 # theory/g2_divergence/div/L278_welded_lp_feasibility_verdict/_proof

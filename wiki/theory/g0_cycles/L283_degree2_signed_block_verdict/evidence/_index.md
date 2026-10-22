@@ -6,12 +6,12 @@ desc: |
   sub-family soundness by orbit runs with coboundary checks, sixteen
   signed decisions with pinned counts and independent exact
   re-verification, the canonical exhibit's exact margin and certified
-  hunts, and twin plain-catalog DEATH decisions. Quick = K2 battery;
-  full = K in {2,4}.
+  hunts, and twin plain-catalog DEATH decisions. Default = K in {2,4};
+  --quick = K2 battery.
 tags: []
 sources: []
 created: 2026-07-23T19:47:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-22T06:00:12Z
 ---
 
 # theory/g0_cycles/L283_degree2_signed_block_verdict/evidence
@@ -23,5 +23,5 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 `main.py` is the whole warrant: deterministic, exits 0 = green,
-`--quick` (default) runs the K = 2 battery, `--full` the whole
-battery K in {2, 4}.
+by default runs the whole battery K in {2, 4}, and `--quick` the
+K = 2 battery.

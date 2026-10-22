@@ -93,8 +93,8 @@
   ],
   "external_input": {
     "result": "Finite directed integral max-flow/min-cut",
-    "canonical_page": "library/extremal_graph_theory/ford_1957_maximal_network_flows_hitchcock/integer_max_flow_min_cut",
-    "supporting_page": "library/extremal_graph_theory/ford_1957_maximal_network_flows_hitchcock/node_capacities",
+    "canonical_page": "library/ford_1957_maximal_network_flows_hitchcock/integer_max_flow_min_cut",
+    "supporting_page": "library/ford_1957_maximal_network_flows_hitchcock/node_capacities",
     "qualification": "Exact later external input for a compilation expansion of the Menger method; not an attribution of Ford1957 to the original1945 paper."
   },
   "limits": [

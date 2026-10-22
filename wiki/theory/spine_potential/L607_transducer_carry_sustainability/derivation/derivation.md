@@ -5,7 +5,7 @@ desc: Candidate proofs D1-D6 and N1-N27.2 -- growth/scale laws and the L527 rest
 tags: []
 sources: []
 created: 2026-07-31T19:21:34Z
-updated: 2026-10-07T20:39:11Z
+updated: 2026-10-19T20:42:08Z
 ---
 
 # Carry sustainability on the AFS halving machine: candidate derivation
@@ -1802,7 +1802,7 @@ claim it as a new theorem. The new corpus contribution proposed here is the
 exact no-go verdict for the bridge instrument (N25.4), the all-height `m <= 2`
 boundary exclusion (N25.5–N25.6), and the exact rational bridge ratio with its
 all-height bounded-gap exclusion (N26). No external-literature novelty claim
-is made beyond the survey recorded on the lead's attribution section.
+is made beyond the survey recorded on the package's attribution section.
 
 ## N25.1. Exact bridge-congruence law
 

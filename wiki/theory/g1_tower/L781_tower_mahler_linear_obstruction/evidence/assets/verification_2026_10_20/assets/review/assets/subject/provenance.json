@@ -1,0 +1,101 @@
+{
+  "frozen_date_utc": "2026-10-20",
+  "source_map": [
+    {
+      "packet": "statement.md",
+      "source": "wiki/theory/g1_tower/L781_tower_mahler_linear_obstruction/_index.md",
+      "retained_line_ranges": [
+        [
+          12,
+          40
+        ],
+        [
+          58,
+          86
+        ],
+        [
+          99,
+          101
+        ]
+      ],
+      "source_sections": [
+        "statement field",
+        "Conventions and scope",
+        "scope-complement paragraph"
+      ]
+    },
+    {
+      "packet": "proof.md",
+      "source": "wiki/theory/g1_tower/L781_tower_mahler_linear_obstruction/_proof.md",
+      "retained_line_ranges": [
+        [
+          1,
+          16
+        ],
+        [
+          19,
+          228
+        ]
+      ],
+      "source_sections": [
+        "whole mathematical proof"
+      ]
+    },
+    {
+      "packet": "complement.md",
+      "source": "wiki/research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/tower_mahler_obstruction/_index.md",
+      "retained_line_ranges": [
+        [
+          258,
+          264
+        ]
+      ],
+      "source_sections": [
+        "exact-complement paragraph; whole source page fixed by subject pin"
+      ]
+    },
+    {
+      "packet": "evidence/README.md",
+      "source": "wiki/research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/tower_mahler_obstruction/evidence/_index.md",
+      "retained_line_ranges": [
+        [
+          22,
+          29
+        ],
+        [
+          32,
+          56
+        ]
+      ],
+      "retained_line_column_spans": [
+        {
+          "line": 30,
+          "first_column": 1,
+          "last_column": 51
+        },
+        {
+          "line": 31,
+          "first_column": 28,
+          "last_column": 62
+        },
+        {
+          "line": 57,
+          "first_column": 1,
+          "last_column": 18
+        }
+      ]
+    },
+    {
+      "packet": "evidence/main.py",
+      "source": "wiki/research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/tower_mahler_obstruction/evidence/main.py",
+      "retention": "whole exact bytes"
+    },
+    {
+      "packet": "evidence/assets/witnesses.json",
+      "source": "wiki/research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/tower_mahler_obstruction/evidence/assets/witnesses.json",
+      "retention": "whole exact bytes"
+    }
+  ],
+  "omission_marker": "[cut]",
+  "rule": "The retained extraction is the reviewed subject. Source paths identify provenance, not additional reviewed text."
+}

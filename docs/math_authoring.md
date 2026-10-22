@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-09-05T00:00:00Z
+updated: 2026-10-19T19:45:34Z
 ---
 
 # math_authoring
@@ -31,15 +31,14 @@ before exploring an idea. Shared provisional work and editable arguments follow
   `[[theory/<area>/_index|area chapter]]`,
   `[[theory/<area>/L<id>_<slug>/_index|L<id>]]`. A target that names the
   directory without `/_index` does not resolve, and `wiki lint` fails it; a
-  target whose page does not exist is only noted by `wiki lint`, and the
-  reference linter, where the repository has one, fails it too: its wikilink
-  sweep resolves every `[[target]]` under the wiki roots and reports the
-  dangling ones. Same-folder non-index pages can use plain relative markdown
-  links (`[_proof.md](_proof.md)`).
+  target whose page does not exist is only noted by `wiki lint` (a stale-link
+  note), and the repository gate fails on that note. Same-folder non-index pages
+  can use plain relative markdown links (`[_proof.md](_proof.md)`).
 - **Claim frontmatter.** Wiki fields (name, desc, tags, sources, created,
   updated) PLUS the anatomy fields (id, statement, status, tier, lean,
-  depends_on, and the optional standing) coexist in one block; `wiki update`
-  preserves the anatomy fields and maintains `updated:`.
+  depends_on, and the optional standing and assumes) coexist in one block;
+  `wiki update` preserves the anatomy fields and re-stamps `updated:` only on a
+  page it rewrites; a hand edit leaves the stamp as it was.
 - **Generated stubs.** `wiki update --path wiki` creates `_index.md` stubs for
   new directories (e.g. `evidence/`) with `desc: ...` placeholders and generates
   the link blocks in every `_index.md`. Fill the stub descs yourself -- lint
@@ -111,11 +110,11 @@ before exploring an idea. Shared provisional work and editable arguments follow
   quotation. Digests and hook sentences follow the same rule; the held PDF and a
   transcription beside it are the only files that carry the source's text.
 - **Evidence homes in practice.** Two facts to know when checking the anatomy's
-  evidence layout (main.py, util/, assets/, output/) mechanically: `wiki update`
-  generates a legal `_index.md` inside each `evidence/` directory (it is a wiki
-  node), and running `main.py` leaves `util/__pycache__/` behind -- so gate the
-  layout over tracked files (`git ls-files`), never a filesystem walk, or
-  runtime artifacts and the generated index read as violations.
+  evidence layout (main.py, util/, assets/, verify/, output/) mechanically:
+  `wiki update` generates a legal `_index.md` inside each `evidence/` directory
+  (it is a wiki node), and running `main.py` leaves `util/__pycache__/` behind
+  -- so gate the layout over tracked files (`git ls-files`), never a filesystem
+  walk, or runtime artifacts and the generated index read as violations.
 - **Generated descs propagate.** The link-row descriptions in an area
   `_index.md` are generated from each claim's own frontmatter `desc:`. Editing a
   link row by hand is silently overwritten on the next `wiki update` -- put the
@@ -279,8 +278,8 @@ governs here.
   `/_index` link forms are `[[theory/spine_potential/_index|area chapter]]` and
   `[[theory/spine_potential/L24_windowed_descent_schema/_index|L24]]` for the
   chapter and the claim.
-- **The reference linter is `collatz reflint`.** Its wikilink sweep is the check
-  the shared text names.
+- **The gate is `collatz gate`.** Each of its wiki legs reads `wiki lint --json`
+  and fails on the stale-link note the shared text names.
 - **Decimal displays: fix the direction AND the marker.** `collatz display-gate`
   classifies every parsed rational display by exact arithmetic; ROUND-UP always
   offends, and ROUND-DOWN offends too unless the display carries an ellipsis or
@@ -289,3 +288,8 @@ governs here.
   lines undercounts offenses. Check a proposed fix against the parser directly
   (`tools.core.display_extinction.scan_text('x.md', text)` -- read
   `hit.offending`) before recording or reporting it.
+- **Older drivers writing outside `output/`.** Some older evidence drivers here
+  still default to a folder beside themselves (for example `aggregate_output/`,
+  `instrument_output/` or `out/`); each moves under its owner's `output/` when
+  its claim is next edited, and until then run it with an explicit output folder
+  under the owner's `output/` and clear its residue before `wiki update`.

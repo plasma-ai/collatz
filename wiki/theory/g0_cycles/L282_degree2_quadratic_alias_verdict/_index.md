@@ -8,6 +8,8 @@ desc: |
   over Q(L3). Scope fence: the registered families are necessary
   rows, so death holds for the full degree-2 program at these sixteen
   instances, not beyond this grid and L281's atom set.
+tags: []
+sources: []
 id: L282
 statement: |
   On the T map with c = +1, gauge-fixed alpha >= 1: at every grid
@@ -28,7 +30,7 @@ tier: 0
 depends_on:
   - L281
 created: 2026-07-23T19:03:50Z
-updated: 2026-10-07T22:40:03Z
+updated: 2026-10-22T05:55:48Z
 ---
 
 # theory/g0_cycles/L282_degree2_quadratic_alias_verdict
@@ -46,8 +48,8 @@ dead-leaf counts pinned to the recorded verdict table.
 from scratch -- registered basis, lex branch tree, float-finder /
 exact-Motzkin-reconstruction split, independent certificate
 re-verification, and provenance pins to the recorded verdict table.
-Quick mode decides the four m = 0 instances K <= 4; full mode
-decides all sixteen.
+The default decides all sixteen instances; --quick decides the four
+m = 0 instances K <= 4.
 
 ***
 
@@ -89,11 +91,10 @@ constant the divergence face prices as a gap floor.
 
 ## How to verify
 
-Run `evidence/main.py` (`--quick`, the default, decides the four
-m = 0 instances K in {1,2,3,4}, roughly a minute and a half;
-`--full` decides all sixteen — the m = 2 instances carry branch trees
-2.4 to 5.3 times the m = 0 dead-leaf counts, expect half an hour to an
-hour). The
+Run `evidence/main.py` (by default it decides all sixteen — the m = 2
+instances carry branch trees 2.4 to 5.3 times the m = 0 dead-leaf
+counts, expect half an hour to an hour; `--quick` decides the four
+m = 0 instances K in {1,2,3,4}, roughly a minute and a half). The
 evidence re-implements the whole decision layer from scratch: the
 registered basis and its
 response tables from the symbolic window engine, a lex branch tree

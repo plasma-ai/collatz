@@ -41,8 +41,8 @@ What this checks
    adversely bounded by residue arithmetic, the log2 ratio is
    bounded by a monotone rational envelope, and the resulting
    per-class margin is certified nonpositive by one power
-   comparison); a brute-force sweep over (64, 10^5] (default;
-   (64, 10^6] with --full) finds zero violations; the alpha-only
+   comparison); a brute-force sweep over (64, 10^6] (default;
+   (64, 10^5] with --quick) finds zero violations; the alpha-only
    variant FAILS at the exact witness x0 = 71 and is infeasible
    uniformly in n0 by the two-window sign clash (the 7 mod 8 branch
    forces alpha < 0 via rho > 2, the 0 mod 4 branch forces
@@ -60,8 +60,9 @@ certified enclosure 84/53 < L3 < 485/306. No floats anywhere.
 Deterministic (fixed seeds and sample sets). Exit 0 iff all checks
 pass.
 
-Runtime: ~0.2 s default; --full extends the B7 brute force to 10^6,
-~0.7 s. Single-threaded.
+Runtime: ~0.7 s by default, with the B7 brute force to 10^6; --quick
+stops it at 10^5, ~0.2 s, reduced coverage. --full is accepted and runs
+the default. Single-threaded.
 """
 
 import os
@@ -80,6 +81,15 @@ from util.bench import (  # noqa: E402  (path shim above)
     increment_vector, jump_x1_start, jump_x_start, log2_cmp, nu2, s7_step,
     t_honest, t_twin, window, window_violates, zoo,
 )
+
+def require(condition, message):
+    """Raise ValueError unless ``condition`` holds.
+
+    Unlike assert, this survives ``python -O``.
+    """
+    if not condition:
+        raise ValueError(message)
+
 
 L3M1 = Qt.of(-1, 1)          # L3 - 1
 U_XX1 = ((1, 0), (1, 1))
@@ -319,7 +329,7 @@ def s7_rho_envelope(r, s, a, b, e):
     monotone in x (increasing for b < 0, decreasing for b > 0,
     constant for b = 0), so the envelope is a/2^e (b <= 0) or the
     value at the smallest member (b > 0). Returns (num, den) after
-    asserting the linear inequality's coefficient condition."""
+    requiring the linear inequality's coefficient condition."""
     xm = s7_class_min(r, s)
     if b > 0:
         num, den = a * xm + b, (1 << e) * xm
@@ -327,8 +337,10 @@ def s7_rho_envelope(r, s, a, b, e):
         num, den = a, 1 << e
     # (a*x + b) * den <= num * 2^e * x for all x >= xm:
     # coefficient (a*den - num*2^e) <= 0 and the inequality at xm.
-    assert a * den - num * (1 << e) <= 0
-    assert (a * xm + b) * den <= num * (1 << e) * xm
+    require(a * den - num * (1 << e) <= 0,
+            f's7 envelope, class {r} mod 2^{s}: coefficient condition fails')
+    require((a * xm + b) * den <= num * (1 << e) * xm,
+            f's7 envelope, class {r} mod 2^{s}: inequality fails at x = {xm}')
     return num, den
 
 
@@ -341,7 +353,8 @@ def s7_class_certified(r, s, a, b, e, samples):
     d_exact, d_adv, src, tgt = S7_CLASS_DATA[r]
     for x in samples:
         x1 = s7_step(x)
-        assert x1 == (a * x + b) >> e
+        if x1 != (a * x + b) >> e:
+            return False
         d = nu2(x1 + 1) - nu2(x + 1)
         if d_exact is not None:
             if d != d_exact or nu2(x + 1) != src or nu2(x1 + 1) != tgt:
@@ -392,10 +405,10 @@ def main():
         'verdicts re-derived by exact witnesses and certificates.')
     parser.add_argument(
         '--full', action='store_true',
-        help='extend the B7 brute-force sweep to 10^6 (else 10^5)')
+        help='the default full sweep (accepted for recorded commands)')
     args = parser.parse_args()
     chk = Checker()
-    b7_cap = 10 ** 6 if args.full else 10 ** 5
+    b7_cap = 10 ** 5 if args.quick else 10 ** 6
 
     # -- 1. verdict primitive -------------------------------------------
     chk.check('integer-power witnesses certify 84/53 < L3 < 485/306',

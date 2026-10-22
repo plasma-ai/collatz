@@ -1,0 +1,204 @@
+{
+  "frozen_utc_date": "2026-10-20",
+  "purpose": "Preserved selected subject and executable inputs. Runtime-only source remains execution-only for this examination.",
+  "files": [
+    {
+      "path": "subject/integral_cycle_bound.md",
+      "source": "wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/integral_cycle_bound.md",
+      "selection": "Statement and conventions through the mathematical proofs, source-version distinction, relaxation family and evidence description. Front matter, opening standing/comparative introduction, dependency-verdict sentences, method assessment and future-use advice omitted with [cut].",
+      "category": "read"
+    },
+    {
+      "path": "evidence/_index.md",
+      "source": "wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/evidence/_index.md",
+      "selection": "Complete evidence instructions and mathematical account; metadata/navigation and final standing/navigation omitted.",
+      "category": "read"
+    },
+    {
+      "path": "evidence/bounded_defect.py",
+      "source": "wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/evidence/bounded_defect.py",
+      "selection": "Whole frozen file, unmodified.",
+      "category": "read"
+    },
+    {
+      "path": "evidence/integral_cycle.py",
+      "source": "wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/evidence/integral_cycle.py",
+      "selection": "Whole frozen file, unmodified.",
+      "category": "read"
+    },
+    {
+      "path": "evidence/main.py",
+      "source": "wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/evidence/main.py",
+      "selection": "Whole frozen file, unmodified.",
+      "category": "read"
+    },
+    {
+      "path": "evidence/uniform_width.py",
+      "source": "wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/evidence/uniform_width.py",
+      "selection": "Whole frozen file, unmodified.",
+      "category": "read"
+    },
+    {
+      "path": "premises/L328.md",
+      "source": "wiki/theory/g1_tower/L328_rhin87_effective_measure/_index.md; wiki/standing.md; wiki/lemmas.md",
+      "selection": "Card lines 2 and 14-48: selected metadata and complete statement; exact frozen L328 rows from both generated tables. No Conventions or Scope paragraphs are present on this card.",
+      "category": "read"
+    },
+    {
+      "path": "runtime/tools/__init__.py",
+      "source": "tools/__init__.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/cli/__init__.py",
+      "source": "tools/cli/__init__.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/cli/cmd/__init__.py",
+      "source": "tools/cli/cmd/__init__.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/cli/cmd/tools.py",
+      "source": "tools/cli/cmd/tools.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/cli/main.py",
+      "source": "tools/cli/main.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/cli/utils.py",
+      "source": "tools/cli/utils.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/constants.py",
+      "source": "tools/constants.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/core/__init__.py",
+      "source": "tools/core/__init__.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/core/audits.py",
+      "source": "tools/core/audits.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/core/display_extinction.py",
+      "source": "tools/core/display_extinction.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/core/dyadic.py",
+      "source": "tools/core/dyadic.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/core/evidence.py",
+      "source": "tools/core/evidence.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/core/exactlog.py",
+      "source": "tools/core/exactlog.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/core/files.py",
+      "source": "tools/core/files.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/core/gate.py",
+      "source": "tools/core/gate.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/core/harness.py",
+      "source": "tools/core/harness.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/core/hooks.py",
+      "source": "tools/core/hooks.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/core/ledger.py",
+      "source": "tools/core/ledger.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/core/maps.py",
+      "source": "tools/core/maps.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/core/orbits.py",
+      "source": "tools/core/orbits.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/core/problem_claims.py",
+      "source": "tools/core/problem_claims.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/core/reflint.py",
+      "source": "tools/core/reflint.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/core/screen.py",
+      "source": "tools/core/screen.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/core/words.py",
+      "source": "tools/core/words.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "runtime/tools/typing.py",
+      "source": "tools/typing.py",
+      "selection": "Whole frozen runtime module; execute/import only, no source reading.",
+      "category": "runtime-only"
+    },
+    {
+      "path": "premises/L328_proof_interface.md",
+      "source": "wiki/theory/g1_tower/L328_rhin87_effective_measure/_proof.md",
+      "selection": "Line 25 from column 21 through line 27; lines 29-58 and line 59 columns 1-29; lines 72-159. Uniform [cut] markers.",
+      "category": "read"
+    }
+  ]
+}

@@ -8,9 +8,9 @@ desc: |
   every branch, window tail included; L163(c) now states it.
 tags: []
 sources: []
-status: closed
+status: complete
 created: 2026-07-23T21:40:00Z
-updated: 2026-10-07T23:04:58Z
+updated: 2026-10-19T07:39:49Z
 ---
 
 # research/g2_divergence/c1/affine_filtration_growth_l163/doors/all_even_k_uniformity
