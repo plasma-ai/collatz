@@ -133,7 +133,16 @@ with an ordinary-time bound. This is a positive **lower natural density** result
 not merely logarithmic density or descent below a growing target. It asserts
 neither density one nor existence of the natural density. Its explicit constants
 are extremely small and large, respectively; the paper claims no practical
-numerical range. The Collatz conjecture remains unresolved.
+numerical range.
+[[lau_2026_explicit_positive_lower_density/appendix_b|Lau's Appendix B]]
+puts both X0 and 1/c below a tower of seven 2s topped by 173. Later
+preprints keep the
+construction and improve the constants:
+[[lau_2026_explicit_positive_lower_density/corollary_1_2|Lau's Corollary
+1.2]] gives the density 1/D_A, D_A = 2^(2^(2^163)), at the clock 10.46, and
+[[shaik_2026_positive_density_every_rate/theorem_i_1|Shaik's Theorem I.1]]
+every clock above 3/log(4/3), with one constant for all of them. The Collatz
+conjecture remains unresolved.
 
 The theorem strengthens the target-1 sublinear counting conclusion of
 [[krasikov_lagarias_2003_bounds_difference_inequalities/theorem_6_1|Krasikov-Lagarias

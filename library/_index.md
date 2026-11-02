@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-22T05:32:59Z
+updated: 2026-11-02T19:58:02Z
 ---
 
 # library
@@ -3056,6 +3056,13 @@ implies that sum p_n/2^n is irrational, with the author's AI attribution
 and author-run Lean report. Context for the base-2 seed tails of L527's
 hop-cancellation lead and the generating-function line (L172).
 
+[[lau_2026_explicit_positive_lower_density/_index|lau_2026_explicit_positive_lower_density/]]: Hexagon preprint, version 2: for every N at least floor(N/D_A) odd n < N
+reach 1 within floor(10.46 log n) ordinary steps, D_A = 2^(2^(2^163)), and
+every target t with 3 not dividing t gets the effective constant
+t^(-25/11)/D_A; Appendix B bounds Mazur's constants by a seven-fold tower.
+Produced and formalized in Lean with AxiomProver. Statements checked
+against the print; proof not verified here.
+
 [[laurent_2008_two_logs_interpolation_ii/_index|laurent_2008_two_logs_interpolation_ii/]]: Michel Laurent, *Linear forms in two logarithms and interpolation
 determinants II*, Acta Arithmetica 133(4) (2008), 325-348
 (doi 10.4064/aa133-4-3). Publisher PDF held; title-page bibliographic
@@ -4240,6 +4247,13 @@ multiplicative subgroups mod p (BGK, L84, L85).
 [[serre_1973_arithmetic/_index|serre_1973_arithmetic/]]: Serre (1973): a compact p-adic prerequisite and local-global comparison source.
 
 [[serre_1979_local_fields/_index|serre_1979_local_fields/]]: Serre (1979): discrete valuations, completion, local measure, and ramification background.
+
+[[shaik_2026_positive_density_every_rate/_index|shaik_2026_positive_density_every_rate/]]: Hexagon preprint, revised draft of October 1, 2026: for every c above
+3/log(4/3), about 10.428, the starts reaching 1 within c log x ordinary
+steps have lower natural density at least one computable c_* independent
+of c, and each target y with 3 not dividing y gets an effective constant;
+its mixing coefficient C has log2 log2 log2 C < 176, against Mazur's
+> 2^172. Statements checked against the print; proof not verified here.
 
 [[shirandami_2023_dense_forests_constructed_grids/_index|shirandami_2023_dense_forests_constructed_grids/]]: Characterizes when finite unions of translated lattices are dense forests,
 and shows that, for almost all rotations, unions of enough rotated lattices

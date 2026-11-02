@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T05:20:48Z
-updated: 2026-10-20T12:59:25Z
+updated: 2026-11-02T20:10:27Z
 ---
 
 # Claims on the Collatz conjecture
@@ -55,6 +55,17 @@ and cutoff X0 at least cX starts below every X >= X0 reach 1 within
 not divisible by 3 has at least c_a X ordinary-map predecessors below every
 large X, so the starts not reaching 1, if any, have positive lower density.
 Unrefereed, unbuilt here; partial.
+
+[[problems/collatz/collatz_conjecture/claims/2026_09_21_shaik|2026_09_21_shaik]]: Shaik's Theorems I.1 and I.2 (Zenodo 1.0.0; Hexagon revised draft): for
+every c > 3/log(4/3) the starts reaching 1 within c log x ordinary steps
+have lower natural density at least one computable c_* > 0, and each target
+not divisible by 3 has an effective constant. Unrefereed, unbuilt here;
+partial.
+
+[[problems/collatz/collatz_conjecture/claims/2026_10_14_lau|2026_10_14_lau]]: Lau's Corollary 1.2 and Theorem 1.3 (Hexagon, version 2): for every N at
+least floor(N/D_A) odd n < N, D_A = 2^(2^(2^163)), reach 1 within
+floor(10.46 log n) ordinary steps, and each target t not divisible by 3 has
+the effective constant t^(-25/11)/D_A. Unrefereed, unbuilt here; partial.
 
 ***
 

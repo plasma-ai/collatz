@@ -57,7 +57,13 @@ density for the predecessors of every such target, without a clock or
 effective constants. Because failing to reach 1 is invariant along orbits, its
 corollary makes the nonconvergent starts empty or of positive lower density.
 It gives no access from an arbitrary start either: it counts the starts that
-reach a target, not where a given start goes.
+reach a target, not where a given start goes. For the constants of both
+papers, read
+[[lau_2026_explicit_positive_lower_density/_index|Lau's explicit-density
+paper]], which keeps Mazur's clock, gives the density 1/D_A with
+D_A = 2^(2^(2^163)) and makes every target's constant effective, and
+[[shaik_2026_positive_density_every_rate/_index|Shaik's paper]], which
+reaches every clock above 3/log(4/3); neither supplies the access either.
 
 A concrete bridge question is whether non-descending starts can be placed in
 arithmetic classes with a uniform conditional estimate, and whether recurrence

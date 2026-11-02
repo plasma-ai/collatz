@@ -53,7 +53,14 @@ with `C*` the mixing constant of the inherited input, and `H` is an integer
 at least that input's height `H(R, m)`. Remark 4.3 states that the choice of
 `R` is existential, because Lemma 2.1 bounds it by distinguishing whether a
 fixed endpoint is periodic; (4.3) and (4.6) therefore give no effective
-recipe from the target to the constants and no bound uniform in `a`.
+recipe from the target to the constants and no bound uniform in `a`. The
+ineffectivity is not intrinsic to the statement:
+[[lau_2026_explicit_positive_lower_density/theorem_1_3|Lau's Theorem 1.3]]
+and [[shaik_2026_positive_density_every_rate/theorem_i_2|Shaik's
+Theorem I.2]] give effective constants for every such target, with a
+logarithmic clock; Lau's seed is chosen between two candidates with the same
+Syracuse image, at most one of which is periodic, so it needs no case split
+on whether the target lies on a cycle.
 
 **The shortcut map.** For `T(n) = n/2` for even `n` and `(3n + 1)/2` for odd
 `n`, with predecessor set `P_T(a)`, the paper's display (1.3) is

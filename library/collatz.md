@@ -62,6 +62,17 @@ predecessor-density theorem]] (claims checked; proof not verified) carries
 the target 1 to every positive target a with 3 ∤ a: at least c_a X positive
 starts below every large X reach a, with c_a and the cutoff depending on a
 and not effective, and no clock.
+Two later preprints sharpen these constants (each claims checked; proof not
+verified). [[lau_2026_explicit_positive_lower_density/corollary_1_2|Lau's
+Corollary 1.2]], produced and formalized in Lean with AxiomProver, keeps the
+clock 10.46 log n and gives the explicit density 1/D_A,
+D_A = 2^(2^(2^163)), and
+[[lau_2026_explicit_positive_lower_density/theorem_1_3|its Theorem 1.3]]
+makes the predecessor density effective for every target t with 3 ∤ t,
+cycle members included, at t^(−25/11)/D_A.
+[[shaik_2026_positive_density_every_rate/theorem_i_1|Shaik's Theorem I.1]]
+lowers the clock to every c > 3/log(4/3) ≈ 10.428, the typical ordinary
+stopping time per log n, with one density constant for all such c.
 
 These conclusions alone do not exclude a nonempty set of nonconvergent starts,
 but by [[mazur_2026_positive_lower_density_predecessors/corollary_1_2|the

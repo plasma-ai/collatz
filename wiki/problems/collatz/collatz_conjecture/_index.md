@@ -37,7 +37,7 @@ problem, since T skips the halving that follows every odd step of C.
 [[problems/collatz/collatz_conjecture/claims/2025_10_27_cain|Cain's pending
 full-proof preprint]], whose primary metadata and abstract have been read
 but whose proof is unexamined. These values record a claim, not its
-acceptance. The other nine claim pages concern partial results.
+acceptance. The other eleven claim pages concern partial results.
 Accepted on refereed publication:
 [[problems/collatz/collatz_conjecture/claims/1976_01_01_terras|Terras 1976,
 the natural density of starts whose stopping time is at least k exists for
@@ -67,7 +67,15 @@ within C_Coll log N ordinary steps]];
 [[problems/collatz/collatz_conjecture/claims/2026_09_06_mazur|Mazur 2026, the
 predecessors of each positive target not divisible by 3 have positive lower
 natural density, so the starts that never reach 1 are either none or of
-positive lower density]]. Applegate–Lagarias 1995 part I, the
+positive lower density]];
+[[problems/collatz/collatz_conjecture/claims/2026_09_21_shaik|Shaik 2026, a
+positive lower density of starts reach 1 within c log x ordinary steps for
+every c > 3/log(4/3), with effective constants for every target not
+divisible by 3]];
+[[problems/collatz/collatz_conjecture/claims/2026_10_14_lau|Lau 2026, the
+starts reaching 1 within 10.46 log n ordinary steps have lower density at
+least 1/D_A with D_A = 2^{2^{2^{163}}}, and every target not divisible by 3
+has an effective constant]]. Applegate–Lagarias 1995 part I, the
 tree-search paper whose weaker exponent 0.65 part II supersedes, shares the
 Applegate–Lagarias page, which lists both papers. Without a page: the
 Lagarias surveys and the two annotated bibliographies, which claim no
@@ -121,7 +129,10 @@ positive-density paper]],
 [[../library/mazur_2026_positive_lower_density_predecessors/_index|its
 predecessor-density companion]] and
 [[../library/mazur_2026_natural_density_log_time/_index|the natural-density
-paper]]. Hardness fences on the generalized problem, which say nothing
+paper]], with the refinements of
+[[../library/shaik_2026_positive_density_every_rate/_index|Shaik 2026]] and
+[[../library/lau_2026_explicit_positive_lower_density/_index|Lau 2026]].
+Hardness fences on the generalized problem, which say nothing
 about the conjecture itself, are recorded on
 [[../library/kurtz_simon_2007_generalized_collatz_undecidability/_index|the
 Kurtz–Simon card]] and
