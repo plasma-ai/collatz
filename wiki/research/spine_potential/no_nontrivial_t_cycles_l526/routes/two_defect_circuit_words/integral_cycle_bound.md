@@ -24,8 +24,12 @@ fresh contexts. The [retained verification package](evidence/verify/integral_cyc
 records the exact scopes, proofs, inputs and independence limitations.
 The height bound and finite reduction use L328 and inherit its explicit
 published Rhin-source qualification. The seventeen-defect corollary is
-**conditional on Hercher's published all-cycle floor**; its underlying
-source computation and cited earlier proofs were not audited. There is
+**conditional on a published computation**. Its examined route uses
+Hercher's all-cycle floor, whose underlying source computation and cited
+earlier proofs were not audited. Its second route, through the `2^68`
+verification floor and L80(iii), is not part of the examined text and
+has no independent review; it adds an alternative input to the
+corollary and changes no other statement, proof, code or input. There is
 no unrestricted-defect or full-cycle exclusion and no claim ID is
 allocated. The mathematical result is credited to Plasma AI.
 
@@ -407,6 +411,21 @@ the published verification floor. It does not derive it from Theorem 21
 or Corollary 19. The present argument uses neither the conditional raised
 floor of L4, Corollary 29, nor a `2^71` verification premise. This source
 reliance is part of the candidate corollary, not part of (G).
+
+A second route reaches the same contradiction without Hercher's table.
+[[theory/g2_divergence/b1/L9_bad_set_structure/_index|L9 states the
+verified floor that every n<=2^68 reaches 1]], from the descent that
+Barina's 2020 computation reports below `2^68` and L9's own bridging
+steps. Every value on the quotient's nontrivial orbit therefore exceeds
+`2^68`. For the traversal itself,
+[[theory/g0_cycles/L3_cycle_product_identity/_index|L3's positive-cycle
+bound (ii)]] gives `0<A ln 2-K ln 3<K/(3*2^68)`, and
+[[theory/g0_cycles/L80_primitive_part_effectivity/_index|L80(iii)
+computes the least K for which some A satisfies it]]: `72057431991`,
+certified by L80's own evidence. Since `2^36<72057431991`, this is again
+a contradiction, with no minimal-period step and no use of Hercher's
+paper. The route rests on the cited, not rerun, `2^68` computation and
+on L3 and L80, both author-recorded at tier 0.
 
 ## Why magnitude refinement alone lost the entrance condition
 
