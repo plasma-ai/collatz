@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-11-03T17:49:52Z
 ---
 
 # research/g0_cycles
@@ -142,13 +142,11 @@ confinement of the live tower to K = a q_43 + b q_42 through band
 law, and Theta alone, saturating there.
 
 [[research/g0_cycles/hercher_thm21_repair_l183/_index|hercher_thm21_repair_l183/]]: Exploration around L183's repair of Hercher's Theorem 21. The one
-door asks whether the printed Theorem 21 statement is true despite
-its unjustified proof step: Theorem 21' gives an incomparable width
-(tighter at every measured calibration round, looser at m2 = 2), so
-the repair neither proves nor refutes the printed formula, and the
-question is dormant because every published consumer is covered by
-Theorem 21' (Corollary 24 row 3 at its certified 4.6403e18, not the
-JIS print's 4.68e18).
+door, complete: is the printed Theorem 21 statement true despite
+its unjustified proof step? Yes -- L183 part C proves it along the
+author's corrigendum (window of maximal sum log2(n_i+1), convex
+vertex bound), where Theorem 21' alone gives an incomparable width
+(tighter at every measured calibration round, looser at m2 = 2).
 
 [[research/g0_cycles/joint_local_blindness_l118/_index|joint_local_blindness_l118/]]: Where a profile constraint on realizable minima can still live after
 L118's blindness verdict: the Archimedean, identity, and

@@ -144,15 +144,16 @@ in Hercher's Def.-4 sense via falls-below-start semantics and
 strong induction; (2) Hercher's Theorem 21 + Lemma 22 as printed
 statements ([HJ] and arXiv v3 verbatim-identical), noting that
 Thm 21's printed PROOF has a gap -- the window-minima tail step is
-not derivable from its cited toolkit -- repaired as Theorem 21'
-([[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183, the Hercher Thm 21'
-repair]]), which proves a formally
-incomparable width bound that is strictly tighter at every
-calibration round and whose coverage of the Thm-21 consumers is
-machine-checked per consumer (Thm 23 and Cor 24 rows 1-3 only;
-row 3 covered at the certified 4.6403e18, not the printed 4.68e18;
-the by-product rows here are not among those consumers and rest on
-the printed statement);
+not derivable from its cited toolkit for the window it takes --
+which [[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183, the Hercher
+Thm 21 repair, closes for the printed statement itself in its part C
+(the author's corrigendum, re-derived)]], so the by-product rows'
+Thm 21 input is proved in-tree at printed strength; L183's Theorem
+21' (part B), a formally incomparable width bound strictly tighter at
+every calibration round, covers the Thm-21 consumers of the paper by
+per-consumer machine check (Thm 23 and Cor 24 rows 1-3 only; row 3
+at the certified 4.6403e18, not the printed 4.68e18), not these
+rows;
 and (3) printed SdW Theorem 3(d) (entry K > 7.5311e11 and ceiling
 K < 1.4784 m delta^m for 91 <= m <= 515619, consumed at its
 monotone floor hypothesis, valid a fortiori at any larger floor).
@@ -213,7 +214,8 @@ verification record (revision, scope, verdict) is retained under
 [[../library/hercher_2023_no_mcycles_91/_index|the cycles shelf's Hercher 2023 card
 grounds Theorem 21 + Lemma 22, consumed as printed statements at the
 conditionality stack's exact strength]] (the printed proof gap and its
-in-tree repair are L183's object, not this page's);
+in-tree repairs, including the proof of the printed statement, are
+L183's object, not this page's);
 [[../library/simons_de_weger_2010_mcycles_bounds/_index|the linear-forms shelf's
 Simons-de Weger 2010 card grounds printed Theorem 3(d) -- the entry
 bound and the ceiling K < 1.4784 m delta^m, consumed at its monotone

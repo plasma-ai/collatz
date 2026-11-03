@@ -33,7 +33,8 @@ The journal's two-page *Corrigendum to Article 23.3.5*, by the author, is linked
 from the [article
 page](https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.html) and
 served at `https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/corrigendum.pdf`;
-it prints no date. The copy read was
+it prints no date, and the article page, read on 2026-11-03, labels its link
+"Corrigendum, June 14 2026". The copy read was
 `hercher_2023_no_mcycles_91_corrigendum.pdf` (124,287 bytes), fetched on
 2026-10-22. It prints no copyright or license notice, and the article page names
 none; the journal's [copyright
@@ -91,13 +92,35 @@ bottom of the journal version's page 14), the step
 [[../wiki/theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]] (A) records
 as unjustified, and proves instead the aggregate bound
 T(n_{m−m2+1}) + Σ_{i=m−m2+2}^{m} T(n_i) < 3/(2^v − 1) + 3(m2 − 1)/(2^v − 1)^δ
-that the proof uses later, by maximizing a convex sum over the polytope that
-Lemmas 8 and 20 and the sum condition cut out for x_i = log_2(n_i + 1). The
-all-m row of Corollary 24's Table 1, the cycle floor the corpus consumes, comes
-in the print from the m-independent statement it cites, not from Theorem 21
-(proof of Corollary 24, page 16), so the corrigendum leaves it untouched.
+that the proof uses later. It takes the window of m2 consecutive local minima
+whose sum is maximal, so that, with Lemma 20 at the pair entering the window,
+the chain x_{i+1} < δ x_i closes around the window for x_i = log_2(n_i + 1),
+and then maximizes a convex sum over the region that Lemmas 8 and 20 and the
+sum condition cut out. Its text calls the maximized sum "this sum" right after
+displaying both the sum of the x_i and the sum of the k_i; the closing step
+needs the sum of the x_i, since a window maximal for the sum of the k_i does not
+support it, as
+[[../wiki/theory/g0_cycles/L183_hercher_thm21_repair/_index|L183's part-A
+witness, whose window is k-maximal, shows]]. With that reading the argument
+proves Theorem 21 as printed, and
+[[../wiki/theory/g0_cycles/L183_hercher_thm21_repair/_index|L183's part C
+re-derives it at proof level]]. The all-m row of Corollary 24's Table 1, the
+cycle floor the corpus consumes, comes in the print from the m-independent
+statement it cites, not from Theorem 21 (proof of Corollary 24, page 16), so
+the corrigendum leaves it untouched.
 
-Read status: claims checked — Theorem 21 read at proof level against both the arXiv v3 and the JIS version of record (its printed proof found broken at the window-minima step and repaired as Theorem 21' on L183, whose evidence re-runs the seven printed calibration rounds exactly), its inventory [H] Lemma 8, Lemma 20, Remark 7, Theorem 14, Theorem 16 and Lemma 22 each read at proof level there (Lemma 22 re-implemented in L183's evidence), and Definition 4, Corollary 19, Theorem 23, Corollary 24 Table 1, Corollary 29 and Remark 31 read against both texts on L4's proof page with the load-bearing constants cross-checked by two independent extractions; the computational corollaries (19, 24, 29) are consumed as printed statements with their computer proofs unverified (C++ programs for Corollaries 19 and 29, a Sagemath worksheet resting on Theorem 21, Corollary 19 and the cited m-independent bound for Corollary 24; the Corollary 29 program is recorded defective as a certifier), so the card stops short of proof verified. The printed m >= 68 is itself off by one under the paper's convention for the 2010 update, where m >= 76 means that m <= 75 is excluded: the published Simons-de Weger edition excludes m <= 68, as [[../wiki/problems/collatz/no_nontrivial_cycles/claims/2005_01_01_simons_de_weger|its claim page]] records. The journal's corrigendum was read clause by clause on its two page images on 2026-10-22; its argument is not verified.
+Two misprints in the proof text leave the results unchanged; both are in the
+arXiv v3 text (pages 14 and 15) and in the LaTeX source the JIS article page
+serves, read on 2026-11-03. The last display in the proof of Theorem 21 bounds
+the complement by (97(m − m2) + 1)/(54 X_0), where Theorem 14 and the statement
+give (97(m − m2) + 73)/(54 X_0). The last round in the proof of Theorem 23
+prints the width δ + 1.11 · 10^−43, while the printed formula at the sixth
+round's K = 205632218873398596256 gives 1.2297... · 10^−43; that width yields
+the same K > 7.94 · 10^21, as
+[[../wiki/theory/g0_cycles/L183_hercher_thm21_repair/_index|L183's evidence,
+which re-runs the round from the formula, shows]].
+
+Read status: claims checked — Theorem 21 read at proof level against both the arXiv v3 and the JIS version of record (its printed proof found broken at the window-minima step and repaired as Theorem 21' on L183, whose evidence re-runs the seven printed calibration rounds exactly, and its printed statement proved there in part C along the journal corrigendum), its inventory [H] Lemma 8, Lemma 20, Remark 7, Theorem 14, Theorem 16 and Lemma 22 each read at proof level there (Lemma 22 re-implemented in L183's evidence), and Definition 4, Corollary 19, Theorem 23, Corollary 24 Table 1, Corollary 29 and Remark 31 read against both texts on L4's proof page with the load-bearing constants cross-checked by two independent extractions; the computational corollaries (19, 24, 29) are consumed as printed statements with their computer proofs unverified (C++ programs for Corollaries 19 and 29, a Sagemath worksheet resting on Theorem 21, Corollary 19 and the cited m-independent bound for Corollary 24; the Corollary 29 program is recorded defective as a certifier), so the card stops short of proof verified. The printed m >= 68 is itself off by one under the paper's convention for the 2010 update, where m >= 76 means that m <= 75 is excluded: the published Simons-de Weger edition excludes m <= 68, as [[../wiki/problems/collatz/no_nontrivial_cycles/claims/2005_01_01_simons_de_weger|its claim page]] records. The journal's corrigendum was read clause by clause on its two page images on 2026-10-22; its argument is re-derived at proof level, author-recorded, as L183's part C.
 
 The JIS version of record is not held. As L4's proof page records, it differs
 from v3 in load-bearing constants: its Definition 4 gives X_0 = 695 * 2^60

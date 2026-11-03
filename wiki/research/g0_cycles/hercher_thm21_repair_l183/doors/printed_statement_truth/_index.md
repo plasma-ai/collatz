@@ -2,15 +2,15 @@
 name: research/g0_cycles/hercher_thm21_repair_l183/doors/printed_statement_truth
 desc: |
   Door: is the printed Theorem 21 STATEMENT true, its broken proof
-  notwithstanding? Theorem 21' proves an incomparable width (tighter
-  at large m2, looser at m2 = 2), so the repair neither proves nor
-  refutes the printed formula. Dormant: every consumer in Hercher's
-  paper is covered by Theorem 21' at its own parameters (Corollary 24
-  row 3 only at its certified 4.6403e18, not the printed 4.68e18);
-  L119's by-product rows still rest on the printed statement.
+  notwithstanding? Answered yes by L183 part C, after the author's
+  corrigendum: the window of m2 consecutive minima maximizing
+  sum log2(n_i+1) closes the Lemma 20 chain around the window, and a
+  convex vertex bound gives the printed width. Theorem 21' alone
+  cannot decide it (looser at m2 = 2). L119's by-product rows rest
+  on part C.
 tags: []
 sources: []
-status: dormant
+status: complete
 created: 2026-07-23T17:30:00Z
 updated: 2026-10-07T22:28:52Z
 ---
@@ -22,31 +22,39 @@ updated: 2026-10-07T22:28:52Z
 ***
 
 The parent claim shows the printed PROOF of Hercher's Theorem 21 is
-broken and not repairable from the ingredients it cites, and proves
-the incomparable Theorem 21' instead. That leaves a residual
-question: is the printed statement -- the width
+broken: for the window it takes, the step bounding the later window
+minima does not follow from the ingredients it cites. The question
+here: is the printed statement -- the width
 W = (97(m-m2)+73)/(54 X0) + 3/(2^v-1) + 3(m2-1)/(2^v-1)^delta --
 nevertheless TRUE?
 
-What is known cuts both ways. Theorem 21' is strictly tighter than
-the printed W at every measured calibration point (so the printed
-statement holds there a fortiori), but at m2 = 2 the repaired width
-is certifiably LARGER than the printed one, so Theorem 21' cannot
-decide the printed formula at small m2: a proof would need genuinely
-new leverage -- some lower bound on later window minima that the
-cited toolkit provably does not supply (the parent's
-counter-configuration shows the deduction fails from {Lemma 8,
-Lemma 20, floor, max-sum window} alone; any proof must use more of
-the cycle structure).
+It is: [[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183 part C
+proves the printed statement]], re-deriving the author's corrigendum
+to the JIS article. The leverage needed is a different choice of
+window, not a lower bound on each later minimum. For the m2
+consecutive minima of maximal sum x_i = log2(n_i + 1), maximality
+against the window shifted back by one, with Lemma 20 at the pair
+entering the window, closes the chain x_{i+1} < delta x_i around the
+window. The window's x-vector then lies in a polyhedron whose vertices
+are the rotations of v(1, delta, ..., delta^{m2-1}), and convexity
+bounds its sum of 3/(2^{x_i} - 1) by the vertex value, which is at
+most the printed window terms. The argument bounds only the window's
+sum, never an individual later minimum, which is why the per-term form
+of the printed step stays underivable.
 
-Dormant because no consumer in Hercher's paper needs the answer:
-every Theorem-21 consumer there is covered by Theorem 21' at its own
-parameters (the parent's consumer map; Corollary 24 row 3 at its
-certified 4.6403e18, not the JIS print's 4.68e18). In the corpus, the
+Theorem 21' alone does not decide the question: it is strictly
+tighter than the printed W at every measured calibration point, but
+at m2 = 2 its width is certifiably LARGER than the printed one. Nor
+can the printed proof's own window carry the step: the parent's
+whole-cycle witness meets Lemma 8, Lemma 20 on every cyclic pair, the
+floor and the total K, with a window that is even k-maximal, and
+violates the aggregate bound -- the window must be chosen by its
+x-sum.
+
+Every Theorem-21 consumer in Hercher's paper rests on part C as
+printed, and is also covered by Theorem 21' at its own parameters
+(the parent's consumer map; Corollary 24 row 3 at its certified
+4.6403e18, not the JIS print's 4.68e18). In the corpus, the
 by-product rows of
 [[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119, the Hercher
-ladder stall]] (m <= 100, 124, 186, 669) are not among the covered
-consumers and rest on the printed statement; a Theorem 21' re-run of
-those rows would retire that dependence without deciding this door.
-The door would matter on its own only to a consumer needing the
-printed formula at small m2 with tight margins.
+ladder stall]] (m <= 100, 124, 186, 669) rest on part C.

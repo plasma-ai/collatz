@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-10-22T05:35:35Z
+updated: 2026-11-03T17:49:52Z
 ---
 
 # theory/g0_cycles
@@ -115,13 +115,12 @@ only -- the L167 kill transported. B4 honest-T zoo refused
 maps A_J, 40/40 templates. Proved; map: honest T and twin.
 
 [[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183_hercher_thm21_repair/]]: L183 (Hercher Thm 21 repair): (A) the printed proof of Hercher's
-Theorem 21 has an unjustified step -- an upper bound on later
-window minima used where a lower bound is needed -- not derivable
-from the paper's own toolkit (counter-configuration). (B) Theorem
-21': same premise, cycle-lemma anchored window; width
-sum_l 3/(2^{v_l}-1), strictly tighter at every calibration round,
-reproducing Hercher's integer ladder exactly. Weakening flag: 21'
-does not imply printed 21. Proved.
+Theorem 21 uses upper bounds on later window minima where lower
+bounds are needed; for its window the bound does not follow from
+the cited lemmas (whole-cycle witness). (B) Theorem 21':
+cycle-lemma anchored window, width sum_l 3/(2^{v_l}-1), reproducing
+Hercher's integer ladder exactly. (C) The printed statement holds:
+the author's corrigendum, re-derived. Proved.
 
 [[theory/g0_cycles/L184_cycle_subsum_nondegeneracy/_index|L184_cycle_subsum_nondegeneracy/]]: L184 (cycle subsum nondegeneracy): every cycle solution of either
 twin's (k+2)-term vanishing sum is nondegenerate -- no proper
@@ -897,8 +896,9 @@ constructive refuters, BV hunter — carries its benchmark verdicts
 ([[theory/g0_cycles/L179_marf_checker_benchmarks/_index|L179]]).
 
 **The Hercher capstones.** The printed proof of Hercher's Theorem
-21 has an unjustified step; its repair, Theorem 21', is the
-load-bearing window bound of the whole endgame
+21 has an unjustified step; the author's corrigendum, re-derived
+in-tree, proves the printed statement, and the repair Theorem 21' is
+the load-bearing window bound of the whole endgame
 ([[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]]). Every
 solution of the cycle equation is nondegenerate — no proper subsum
 of the vanishing sum is zero, with a sharp boundary

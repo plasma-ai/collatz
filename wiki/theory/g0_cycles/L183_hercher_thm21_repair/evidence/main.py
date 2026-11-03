@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Evidence for L183 (the Hercher Theorem 21 gap and the Theorem 21' repair).
+"""Evidence for L183 (the Hercher Theorem 21 gap and its two repairs).
 
 Notation ([H] = Hercher arXiv:2201.00406v3 = JIS 26 (2023) art. 23.3.5):
 C(n) = n/2 (n even), (3n+1)/2 (n odd); an m-cycle has local minima
@@ -9,8 +9,10 @@ S(m2) * log2((162/97) X0) <= (m2/m) K with S(j) = (delta^j-1)/(delta-1).
 Printed width: W = (97(m-m2)+73)/(54 X0) + 3/(2^v-1) + 3(m2-1)/(2^v-1)^delta
 with v = (m2/m) K / S(m2). Repaired width (Theorem 21'):
 W_rep = (97(m-m2)+73)/(54 X0) + sum_{l=1}^{m2} 3/(2^{v_l}-1) with
-v_l = (l/m) K / S(l) (so v_{m2} = v). Window bound in both modes:
-delta < (K+L)/K < delta + W/(3 K ln 2).
+v_l = (l/m) K / S(l) (so v_{m2} = v). Vertex width (part C, the
+corrigendum's bound before its last relaxation):
+W_vtx = (97(m-m2)+73)/(54 X0) + sum_{j=0}^{m2-1} 3/(2^{delta^j v}-1).
+Window bound in every mode: delta < (K+L)/K < delta + W/(3 K ln 2).
 
 What this checks
 ----------------
@@ -23,33 +25,43 @@ What this checks
    l, certified as l S(l+1) > (l+1) S(l) for every l on the grid
    1..1999 (--quick: 1..299), covering every window length any consumer
    uses (m <= 276).
-3. Part A (the gap): (a) the printed step's middle inequality
-   n^{delta^l} <= n^delta is false for l >= 2 (delta^l > delta
-   certified, l = 2..12); (b) the counter-configuration to the
-   cited-lemma relaxation at Hercher's own calibration round (m = 91,
-   K = 7e11, m2 = 47, X0 = 704 2^60): the front-loaded k-vector
-   (k_first = ceil((m2/m)K) - (m2-1), all other window k_i = 1,
-   n_first = 2^{k_first} - 1, other window minima X0 + 1) satisfies
-   every ingredient the printed proof cites at the broken step --
-   window k-sum >= (m2/m)K, Lemma 8 at every window position, Lemma 20
-   consistency along the window, the floor -- while the printed
-   conclusion T(n) < 3/(2^v-1)^delta FAILS at those positions
-   (exact T = 1/(X0+1) exceeds the certified upper bound of
-   3/(2^v-1)^delta). So the step is not derivable from the cited
-   ingredients as assembled.
-4. Calibration re-derivation, BOTH width modes: the seven-round
+3. Part A (the gap), at Hercher's own first calibration round
+   (m = 91, K = 7e11, m2 = 47, X0 = 704 2^60): (a) the printed step's
+   middle inequality n^{delta^l} <= n^delta is false for l >= 2
+   (delta^l > delta certified, l = 2..12); (b) the whole-cycle
+   witness: minima n_t = 2^{e_t} - 1 for t = 1..49 (e_1 from the
+   floor, e_{t+1} = floor(delta_lo e_t) - 1) and n_t = X0 + 1 for
+   t = 50..91, with k_t = 1 except at t = 47, 48, 49, satisfies the
+   floor, Lemma 8 at every minimum, Lemma 20 on all 91 cyclic pairs
+   (n_92 := n_1) and sum k = K exactly; the window n_45..n_91 has
+   k-sum >= (m2/m)K and is k-maximal among the 91 cyclic windows, yet
+   x_44 > x_91 (x = log2(n+1)), and its exact reciprocal sum over the
+   42 minima at X0 + 1, 42/(X0+1), exceeds the certified upper bound
+   of the aggregate window bound 3/(2^v-1) + 3(m2-1)/(2^v-1)^delta
+   (and 1/(X0+1) exceeds 3/(2^v-1)^delta termwise), while the printed
+   proof's sound step log2(n_45 + 1) >= v holds there; (c) the
+   front-loaded configuration (k_first = ceil((m2/m)K) - (m2-1), all
+   other window k_i = 1, n_first = 2^{k_first} - 1, other window
+   minima X0 + 1) meets the cited constraints along the window but
+   has no whole-cycle completion: Lemma 20 around the complement
+   forces log2(n_first + 1) < delta^{m-m2+1} log2(X0 + 2), certified
+   below k_first.
+4. Calibration re-derivation, ALL THREE width modes: the seven-round
    m = 91 ladder (X0 = 704 2^60, entry 7e11, largest-valid-m2
    strategy) is re-run from scratch -- premise checks by enclosure
    separation, m2* re-derived by verified binary search, widths by the
    audited-direction formulas, the least-denominator step by classical
    simplest-fraction descent on a certified superset interval, the
    SdW Theorem 3(d) ceiling (printed band constant 1.4784) by upper
-   enclosure. Both modes must reproduce m2 = 47/67/77/82/86/88/91 and
+   enclosure. Every mode must reproduce m2 = 47/67/77/82/86/88/91 and
    the seven exact integers 5267319278509397 ...
-   7941964418702608664581, outcome EXCLUDED.
+   7941964418702608664581, outcome EXCLUDED. The printed formula's
+   width in the last round is certified in (1.2297e-43, 1.2298e-43),
+   above the 1.11e-43 that the proof of Theorem 23 prints.
 5. Strict tightening: in every calibration round, the certified UPPER
-   bound of W_rep lies strictly below the certified LOWER bound of
-   printed W at the same (m2, K).
+   bound of W_vtx lies strictly below the certified LOWER bound of
+   W_rep, and the certified UPPER bound of W_rep strictly below the
+   certified LOWER bound of printed W, at the same (m2, K).
 6. Weakening flag: at m2 = 2 the comparison REVERSES -- W_rep and
    printed W share the complement and leading window terms exactly
    (v_2 = v), and the repaired l = 1 term 3/(2^{v_1}-1) certifiably
@@ -82,8 +94,8 @@ claim-bearing path). Every strict inequality is decided by certified
 enclosure separation with outward rounding; every ladder integer is an
 exact match. Deterministic. Exit 0 iff all checks pass.
 
-Runtime: well under a second quick; ~3 s full (the 185-ladder
-coverage sweep dominates; single process, no parallelism).
+Runtime: well under a second quick; about four seconds full (the
+185-ladder coverage sweep dominates; single process, no parallelism).
 """
 
 import math
@@ -352,9 +364,41 @@ class Context:
             w_lo += F(3) / (p_hi - 1)
         return t1 + w_lo, t1 + w_hi
 
+    def width_vertex(self, m2, K):
+        """(lo, hi) enclosure of the VERTEX width W_vtx(m2, K) (part C).
+
+        The j-th window summand is 3/(2^{delta^j v} - 1); its upper
+        needs the exponent from below (delta_lo^j v_lo, via dpow), its
+        lower the exponent from above. Capped terms as in
+        width_repaired.
+        """
+        t1 = self._t1(m2)
+        cap = F(6, 1 << E_CAP)
+        v_lo, v_hi = self.v_enclosure(m2, K)
+        if v_lo < 2:
+            return None
+        w_lo, w_hi = F(0), F(0)
+        for j in range(m2):
+            if j == 0:
+                e_lo, e_hi = v_lo, v_hi
+            else:
+                d_lo, d_hi = self.dpow(j)
+                e_lo, e_hi = d_lo * v_lo, d_hi * v_hi
+            if int(e_lo) >= E_CAP:
+                w_hi += cap
+                continue
+            p_lo = self.pow2.enclose(e_lo)[0]
+            p_hi = self.pow2.enclose(e_hi)[1]
+            w_hi += F(3) / (p_lo - 1)
+            w_lo += F(3) / (p_hi - 1)
+        return t1 + w_lo, t1 + w_hi
+
     def width(self, m2, K, mode):
-        return (self.width_repaired(m2, K) if mode == 'repaired'
-                else self.width_printed(m2, K))
+        if mode == 'repaired':
+            return self.width_repaired(m2, K)
+        if mode == 'vertex':
+            return self.width_vertex(m2, K)
+        return self.width_printed(m2, K)
 
     def cor17_width_upper(self, K):
         """Corollary 17 fallback: sum T <= (97/54) m / X0."""
@@ -501,54 +545,124 @@ def check_lemma_c(checker, ctx, grid_top):
                   f'l = 1..{grid_top - 1} (v_l strictly decreasing)', ok)
 
 
+def whole_cycle_witness(ctx, K, m2):
+    """The part-A witness on positions 1..m (the window is m-m2+1..m).
+
+    n_t = 2^{e_t} - 1 for t = 1..m-m2+5, climbing from the floor at
+    the maximal safe rate e_{t+1} = floor(delta_lo e_t) - 1, and
+    n_t = X0 + 1 for the remaining window positions. Every k_t = 1
+    except at the last three exponent positions, which carry the rest
+    of K (the last two at full capacity k = e). Returns (e, k) as
+    dicts keyed by position.
+    """
+    m = ctx.m
+    lg_lo, _ = log2_enclosure(ctx.x0.numerator + 1, ctx.prec)
+    top = m - m2 + 5
+    e = {1: int(ctx.d_lo * lg_lo) - 1}
+    for t in range(2, top + 1):
+        e[t] = int(ctx.d_lo * e[t - 1]) - 1
+    k = {t: 1 for t in range(1, m + 1)}
+    k[top], k[top - 1] = e[top], e[top - 1]
+    k[top - 2] = K - (m - 3) - e[top] - e[top - 1]
+    return e, k
+
+
 def check_part_a(checker, ctx, K):
     # (a) the false middle inequality: delta^l > delta for l >= 2
     ok = all(ctx.dpow(l)[0] > ctx.d_hi for l in range(2, 13))
     checker.check('printed middle inequality n^{delta^l} <= n^delta '
                   'is false for l >= 2 (delta^l > delta certified)', ok)
-    # (b) the counter-configuration at the first calibration round
     m, x0 = ctx.m, ctx.x0
-    m2 = ctx.max_valid_m2(K)
-    checker.check('counter-configuration round: m2* = 47 at '
-                  '(m, K) = (91, 7e11)', m2 == 47)
-    k_first = -((-m2 * K) // m) - (m2 - 1)  # ceil((m2/m)K) - (m2-1)
-    window_sum = k_first + (m2 - 1)
-    checker.check('window k-sum >= (m2/m) K (max-sum window premise '
-                  'holds)', F(window_sum) >= F(m2, m) * K)
-    checker.check('Lemma 8 holds at the front position (equality: '
-                  'n_first = 2^{k_first} - 1)', k_first >= 1)
-    # Lemma 8 at the later positions: k_i = 1 <= log2(n_i + 1) iff
-    # n_i >= 1; the floor gives n_i = X0 + 1 > 1.
-    checker.check('Lemma 8 holds at the later positions (k_i = 1, '
-                  'n_i = X0 + 1)', x0 + 1 > 1)
-    # Lemma 20 consistency along the window: the first descent needs
-    # X0 + 1 < n_first^delta; since n_first = 2^{k_first} - 1 >=
-    # 2^{k_first - 1}, it suffices that X0 + 1 <= 2^{floor((k_first-1)
-    # delta_lo)}; the later descents need (X0+1) < (X0+1)^delta, i.e.
-    # delta > 1.
-    t = int((k_first - 1) * ctx.d_lo)
     x0_int = x0.numerator  # x0 is integral
-    checker.check('Lemma 20 holds first -> second (X0 + 1 < '
-                  'n_first^delta, via the dyadic floor)',
-                  t >= 1 and (x0_int + 1).bit_length() <= t)
-    checker.check('Lemma 20 holds along the tail (delta > 1)',
-                  ctx.d_lo > 1)
-    # the printed conclusion fails: exact T = 1/(X0+1) at each later
-    # window minimum, versus the printed bound 3/(2^v - 1)^delta.
+    m2 = ctx.max_valid_m2(K)
+    checker.check('witness round: m2* = 47 at (m, K) = (91, 7e11)',
+                  m2 == 47)
+    first = m - m2 + 1
     v_lo, v_hi = ctx.v_enclosure(m2, K)
+    # the printed per-term bound 3/(2^v - 1)^delta, from above
     fl = int(v_lo)
     corr = 1 - ctx.d_hi * F(1, 1 << fl)
     den_lo = ctx.pow2.enclose(v_lo * ctx.d_lo)[0] * corr
     printed_bound_hi = F(3) / den_lo
-    checker.check('printed conclusion FAILS on the configuration: '
-                  'T = 1/(X0+1) exceeds the certified upper bound of '
-                  '3/(2^v-1)^delta',
+
+    # (b) the whole-cycle witness
+    e, k = whole_cycle_witness(ctx, K, m2)
+    top = max(e)
+    floor_bits = (x0_int + 1).bit_length()  # X0 + 1 < 2^floor_bits
+    checker.check('witness: every minimum exceeds X0 (2^{e_t} - 1 > X0 '
+                  'at the exponent positions, X0 + 1 elsewhere)',
+                  all(e[t] >= floor_bits for t in e))
+    checker.check('witness: Lemma 8 at every minimum (1 <= k_t <= e_t; '
+                  'k = 1 at the odd minimum X0 + 1)',
+                  all(1 <= k[t] <= e[t] for t in e)
+                  and all(k[t] == 1 for t in range(top + 1, m + 1))
+                  and x0_int % 2 == 0)
+    # Lemma 20 on all m cyclic pairs. 2^{e'} - 1 < (2^e - 1)^delta
+    # follows from e' + 1 <= delta e with e >= 2 (Bernoulli:
+    # (2^e - 1)^delta >= 2^{delta e} (1 - delta 2^-e) >= 2^{delta e - 1});
+    # into the floor, X0 + 1 < 2^floor_bits <= n^delta once
+    # floor_bits <= delta (e - 1); along the floor, delta > 1; and the
+    # closing pair n_1 < (X0 + 1)^delta from e_1 + 1 <= delta_lo lg_lo.
+    lg_lo, _ = log2_enclosure(x0_int + 1, ctx.prec)
+    ok20 = (all(e[t + 1] + 1 <= ctx.d_lo * e[t] and e[t] >= 2
+                for t in range(1, top))
+            and floor_bits <= int(ctx.d_lo * (e[top] - 1))
+            and ctx.d_lo > 1
+            and e[1] + 1 <= ctx.d_lo * lg_lo)
+    checker.check(f'witness: Lemma 20 on all {m} cyclic pairs '
+                  f'(n_{m + 1} := n_1)', ok20)
+    checker.check('witness: sum k_t = K exactly', sum(k.values()) == K)
+    sums = [sum(k[(s + j - 1) % m + 1] for j in range(m2))
+            for s in range(1, m + 1)]
+    window_sum = sums[first - 1]
+    checker.check('witness: window n_45..n_91 has k-sum >= (m2/m) K',
+                  F(window_sum) >= F(m2, m) * K)
+    checker.check('witness: the window is k-maximal among the 91 cyclic '
+                  'windows', window_sum == max(sums))
+    checker.check('witness: x_{m-m2} > x_m (log2(n_44 + 1) = e_44 > '
+                  'log2(X0 + 2)), so maximality of the k-sum does not '
+                  'give the closing constraint',
+                  e[first - 1] >= (x0_int + 2).bit_length())
+    checker.check('witness: the printed proof\'s sound step '
+                  'log2(n_45 + 1) >= v holds', e[first] > v_hi)
+    n_floor = m - top
+    w_printed = ctx.width_printed(m2, K)
+    aggregate_hi = w_printed[1] - ctx._t1(m2)
+    checker.check(f'witness: the window reciprocal sum, at least '
+                  f'{n_floor}/(X0+1) from its minima at X0 + 1, exceeds '
+                  f'the certified upper bound of 3/(2^v-1) + '
+                  f'3(m2-1)/(2^v-1)^delta',
+                  F(n_floor) / (x0 + 1) > aggregate_hi)
+    checker.check('witness: termwise, T = 1/(X0+1) exceeds the '
+                  'certified upper bound of 3/(2^v-1)^delta',
                   F(1) / (x0 + 1) > printed_bound_hi)
+
+    # (c) the front-loaded configuration: window-local only
+    k_first = -((-m2 * K) // m) - (m2 - 1)  # ceil((m2/m)K) - (m2-1)
+    checker.check('front-loaded: window k-sum >= (m2/m) K',
+                  F(k_first + (m2 - 1)) >= F(m2, m) * K)
+    # Lemma 20 along the window: the first descent needs
+    # X0 + 1 < n_first^delta; since n_first = 2^{k_first} - 1 >=
+    # 2^{k_first - 1}, it suffices that X0 + 1 <= 2^{floor((k_first-1)
+    # delta_lo)}; the later descents need (X0+1) < (X0+1)^delta, i.e.
+    # delta > 1. Lemma 8 holds with equality at the front and with
+    # k = 1 at the minima X0 + 1.
+    t = int((k_first - 1) * ctx.d_lo)
+    checker.check('front-loaded: Lemma 8 and Lemma 20 hold along the '
+                  'window', k_first >= 1 and t >= 1
+                  and floor_bits <= t and ctx.d_lo > 1)
+    # no completion: Lemma 20 on the m - m2 + 1 pairs from n_m = X0 + 1
+    # through the complement to n_first gives log2(n_first + 1) <
+    # delta^{m-m2+1} log2(X0 + 2), while log2(n_first + 1) = k_first.
+    reach_hi = ctx.dpow(m - m2 + 1)[1] * (x0_int + 2).bit_length()
+    checker.check('front-loaded: no whole-cycle completion (k_first > '
+                  'delta^{m-m2+1} log2(X0+2), certified)',
+                  reach_hi < k_first)
 
 
 def check_calibration(checker, ctx, entry):
     runs = {}
-    for mode in ('printed', 'repaired'):
+    for mode in ('printed', 'repaired', 'vertex'):
         rounds, outcome, final_k = run_ladder(ctx, entry, mode)
         runs[mode] = rounds
         m2_seq = [r[1] for r in rounds]
@@ -577,6 +691,27 @@ def check_calibration(checker, ctx, entry):
                   ok and F(1, 10 ** 31) < min(rels) < F(2, 10 ** 30)
                   and F(4, 10 ** 12) < max(rels) < F(5, 10 ** 12)
                   and min(rels) == rels[5] and max(rels) == rels[6])
+    # the vertex width sits strictly below W_rep at every round's (m2, K)
+    ok = True
+    for (K, m2, _q) in runs['vertex']:
+        w_vtx = ctx.width_vertex(m2, K)
+        w_rep = ctx.width_repaired(m2, K)
+        if w_vtx is None or w_rep is None or not w_vtx[1] < w_rep[0]:
+            ok = False
+            break
+    checker.check('W_vtx < W_rep certified strictly in all seven rounds '
+                  '(upper of vertex below lower of repaired)', ok)
+    # the printed proof's last round states the width 1.11e-43; the
+    # printed formula at the round's own (m2, K) gives more, and the
+    # ladder above already lands that width on the printed integer.
+    K, m2, _q = runs['printed'][6]
+    w_lo, w_hi = ctx.width_printed(m2, K)
+    eps_lo = w_lo / (3 * K * ctx.ln2_hi)
+    eps_hi = w_hi / (3 * K * ctx.ln2_lo)
+    checker.check('printed round 7: the formula\'s width lies in '
+                  '(1.2297e-43, 1.2298e-43), above the printed 1.11e-43',
+                  F(12297, 10 ** 47) < eps_lo and eps_hi < F(12298, 10 ** 47)
+                  and F(111, 10 ** 45) < eps_lo)
 
 
 def check_weakening_flag(checker, ctx):
