@@ -113,6 +113,9 @@ repository root, in under a second:
 
     uv run --no-sync python wiki/theory/models_computation/L977_ct_cycle_finiteness_undecidable/evidence/main.py
 
+The fragment landing named under Standing builds with the corpus:
+`lake build` and `lake exe audit --check` from `lean/`.
+
 **Provenance.** No other claim is a premise. Two published theorems are:
 [[../library/kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_3|Kari-Ollinger's
 Theorem 3 supplies the source problem of (i): whether a complete reversible
@@ -136,7 +139,23 @@ read status, claims checked with proofs not verified, and
 ct_cycle_finiteness_fence lead records that Theorem 3's proof passes through
 Morita's conversion of counter machines, whose preservation of mortality the
 Morita card does not find stated]]. No independent review has examined the
-reductions, and no Lean declaration exists for this claim.
+reductions. The reductions are kernel-backed by a fragment landing in
+`namespace Collatz.CtCycleFiniteness` under
+`lean/Collatz/ModelsComputation/L977_CtCycleFinitenessUndecidable/`:
+`reduction_b` and `reduction_c` prove that, for every machine table meeting
+the promise (well-formed, complete and deterministic, injective step), the
+compiled word is a word in class transpositions with {2,3}- or
+{2,3,5,7}-smooth moduli whose permutation has only finite cycles, or a
+finite cycle, exactly when the machine is periodic, or has a periodic
+configuration; `primrec_compileB` and `primrec_compileC` prove both
+compilers primitive recursive; and `undecidable_onlyFinite` and
+`undecidable_noFinite` derive (i) and the first clause of (ii), with
+Mathlib's `Computable` as the notion of algorithm, from the hypotheses
+`KO3` and `KO6`, the Kari-Ollinger theorems stated over the landing's own
+machine encoding and not proved in the kernel. The non-r.e. clause of (ii)
+and the correspondence between that encoding and Kari-Ollinger's machine
+model are prose-side, and no fidelity audit has compared the landing's
+statements with this card.
 
 ## Roadmap
 
@@ -154,4 +173,9 @@ reductions, and no Lean declaration exists for this claim.
   for words whose moduli use fewer than four primes.
 - [ ] Tier 1: needs an independent fresh-context review of both reductions
   filed under `evidence/verify/`.
-- [ ] Kernel: no Lean declaration exists for this claim.
+- [x] Kernel: both reductions, the compilers' computability, and (i) and
+  the first clause of (ii) given `KO3` and `KO6` as hypotheses, in the
+  fragment landing named under Standing.
+- [ ] Kernel: the non-r.e. clause of (ii), which needs the word's action on
+  Z as a computable function, and Kari-Ollinger's Theorems 3 and 6
+  themselves.

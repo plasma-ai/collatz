@@ -99,13 +99,16 @@ folder is a view). One disclosed exception: fragment landings — proved cards
 whose kernel scope is narrower than their statements land their disclosed
 fragments outside any claim namespace, with no triple, no manifest claim
 surface, and an empty `lean:` cell on the card, whose standing prose names the
-fragment (the `lean:` rule in `docs/anatomy.md`). The tree holds four: L224 in
+fragment (the `lean:` rule in `docs/anatomy.md`). The tree holds five: L224 in
 the Wall area (plain `namespace Collatz`; see `docs/lean_wall_layout.md`), the
 L393 and L581 landings in G2Divergence (plain `namespace Collatz`; the L393 card
 describes the shape, and each module but `SharpHeadroom.lean` opens with a
 header stating its covered scope), and L690's `KeyholeRigidityCore.lean` in
 SpinePotential (`namespace Collatz.KeyholeRigidity`; described on the L690
-card). The triple:
+card), and L977's reductions in ModelsComputation
+(`namespace Collatz.CtCycleFiniteness`, in the L977 claim folder; each module
+opens with a header stating its part, and `Main.lean` states what is assumed).
+The triple:
 
 - `def Collatz.L<id>.statement : Prop` — always present; the one semantic
   anchor. Multi-part statements are conjunctions of *named* part defs, never
