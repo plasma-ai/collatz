@@ -27,6 +27,7 @@ statement: |
   with roots counted with multiplicity.
 status: proved
 tier: 0
+lean: Collatz.L858.claim
 depends_on: []
 created: 2026-10-21T00:00:00Z
 updated: 2026-10-21T05:14:21Z
@@ -67,10 +68,14 @@ with the formulas. The infinite conclusion rests on the proof.
 
 ## Current standing
 
-Proved, tier 0: an author-recorded construction by Plasma AI. No
-independent review or formal verification is asserted. This is not
-an asymptotic counterexample to the logarithmic-contact statement or
-a resolution of L527.
+Proved, tier 0: an author-recorded construction by Plasma AI. The
+declaration named in the `lean:` field, `Collatz.L858.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, and no independent review is retained, so the tier stays 0 as
+recorded. This is not an asymptotic counterexample to the
+logarithmic-contact statement or a resolution of L527.
 
 ## Roadmap
 

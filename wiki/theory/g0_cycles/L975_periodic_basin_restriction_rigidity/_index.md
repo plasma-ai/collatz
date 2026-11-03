@@ -22,6 +22,7 @@ statement: >-
   enter C.
 status: proved
 tier: 0
+lean: Collatz.L975.claim
 depends_on: []
 created: 2026-10-21T22:52:30Z
 updated: 2026-10-21T22:52:30Z
@@ -44,10 +45,16 @@ The equality of the two unit restrictions is a sufficient single state
 identification, but constructing that identity is also unproved.
 
 **Standing.** Proved by Plasma AI at author tier 0, with a self-contained
-[_proof.md](_proof.md). No external theorem, independent verification
-or Lean proof is consumed. The finite residue graphs in the research
+[_proof.md](_proof.md). No external theorem or independent
+verification is consumed. The finite residue graphs in the research
 evidence are supplementary checks of the displayed identities; the
-proof is uniform in the unknown eventual period.
+proof is uniform in the unknown eventual period. The declaration named
+in the `lean:` field, `Collatz.L975.claim`, exists in the Lean corpus
+and passes the axiom audit (propext, Classical.choice, Quot.sound; no
+sorry, no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit are retained (no report, grade or
+decision record naming its subject date, paths, scope and verdict), so
+the card is author-recorded (tier 0).
 
 **Conventions.** The shortcut map is `T(2n)=n`,
 `T(2n+1)=3n+2`. A basin consists of all positive integer starts that

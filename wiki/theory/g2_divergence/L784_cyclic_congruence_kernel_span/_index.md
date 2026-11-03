@@ -37,6 +37,7 @@ statement: |
   with T and S the maximum infinity norm and 1-norm of that family.
 status: proved
 tier: 0
+lean: Collatz.L784.claim
 depends_on: []
 created: 2026-10-20T20:15:55Z
 updated: 2026-10-20T20:15:55Z
@@ -69,7 +70,12 @@ No external height theorem or source claim is a premise.
 The proof is in [_proof.md](_proof.md). Exact finite applications
 must separately certify the pivot determinant, the covector
 identity, the unit congruence, the pair relations and the stated
-height inequalities. They confer no independent review.
+height inequalities. They confer no independent review. The
+declaration named in the `lean:` field, `Collatz.L784.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the card stays author-recorded (tier 0).
 
 ## Roadmap
 

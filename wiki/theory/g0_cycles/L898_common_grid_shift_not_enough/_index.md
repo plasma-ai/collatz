@@ -26,7 +26,8 @@ statement: |
   equality event unchanged. [map: shortcut T]
 status: proved
 tier: 0
-depends_on: []
+lean: Collatz.L898.claim
+depends_on: [L889]
 created: 2026-10-20T23:39:44Z
 updated: 2026-10-20T23:39:44Z
 ---
@@ -48,8 +49,14 @@ without enumerating all coarse pairs.
 **Standing.** Author-recorded by Plasma AI, tier 0. The complete finite
 proof in [_proof.md](_proof.md) uses two explicit word pairs for the
 full mixture and three for the central fiber. The exact witnesses and
-phase coverage are checked by `evidence/main.py`. No independent
-review or formalization is claimed.
+phase coverage are checked by `evidence/main.py`. The declaration
+named in the `lean:` field, `Collatz.L898.claim`, exists in the Lean
+corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). The Lean statement and proof reuse [[theory/g0_cycles/L889_central_balanced_carry_envelope/_index|L889]]'s word vocabulary (`Word`,
+`wt`, `S`, `half`) and its counting lemmas, so `depends_on` lists L889. No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, and no independent review is claimed, so the card stays
+author-recorded (tier 0).
 
 **Role.** This refutes choosing a single common grid origin as a
 universal repair of the nonincreasing coarse-overlap supplier in the

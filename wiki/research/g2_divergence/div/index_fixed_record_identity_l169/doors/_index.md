@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:37:38Z
-updated: 2026-10-07T22:32:50Z
+updated: 2026-11-03T22:15:53Z
 ---
 
 # research/g2_divergence/div/index_fixed_record_identity_l169/doors
@@ -23,11 +23,10 @@ its own stop-set/cycle semantics and an independent crosscheck
 lane. The deep-scan columns already cover the drivers at
 long-word scale and confirm the Syracuse verdict.
 
-[[research/g2_divergence/div/index_fixed_record_identity_l169/doors/lean_port/_index|lean_port/]]: Open door: formalize the record identity in Lean. The source
-author flags it straightforwardly mechanical -- induction over
-the orbit list plus ZMod (p^j) arithmetic -- and L170 can reuse
-the same scaffolding. A port alone raises no tier; this door
-records the route and its assessed difficulty.
+[[research/g2_divergence/div/index_fixed_record_identity_l169/doors/lean_port/_index|lean_port/]]: Closed door: the record identity is formalized in Lean as
+Collatz.L169.claim -- induction over the orbit list plus ZMod
+(p^j) arithmetic -- and L170 can reuse the same scaffolding. A
+port alone raises no tier; this door records the route.
 
 [[research/g2_divergence/div/index_fixed_record_identity_l169/doors/tail_kappa2_refinement/_index|tail_kappa2_refinement/]]: Dormant door: refine the long-orbit-tail decomposition with a
 (pair-collision x window-sum) matrix. The recorded residual --

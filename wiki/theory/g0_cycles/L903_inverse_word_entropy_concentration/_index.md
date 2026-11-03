@@ -27,6 +27,7 @@ statement: |
   for every fixed k the probability of a_1=...=a_k=1 tends to one.
 status: proved
 tier: 0
+lean: Collatz.L903.claim
 depends_on: []
 created: 2026-10-21T07:13:58Z
 updated: 2026-10-21T07:13:58Z
@@ -56,7 +57,12 @@ separate constant for each fixed root.
 **Standing.** Proved by Plasma AI at author tier 0, without independent
 verification. The proof uses the negative fixed point as a control and
 transfers its entire finite-horizon exponent law to positive integers.
-No negative point is asserted to lie in the positive domain.
+No negative point is asserted to lie in the positive domain. The
+declaration named in the `lean:` field, `Collatz.L903.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the card stays author-recorded (tier 0).
 
 **Significance.** The
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion/actual_phase/inverse_branching|inverse

@@ -37,6 +37,7 @@ statement: |
   [map: shortcut T; positive divergent orbit; time counts every step]
 status: proved
 tier: 0
+lean: Collatz.L876.claim
 depends_on: []
 created: 2026-10-21T01:24:01Z
 updated: 2026-10-21T01:24:32Z
@@ -111,8 +112,13 @@ in (c). The infinite assertions rest on the written proof.
 
 ## Current standing
 
-Proved, tier 0: author-recorded by Plasma AI. No independent review or
-formalization is asserted.
+Proved, tier 0: author-recorded by Plasma AI. The declaration named in
+the `lean:` field, `Collatz.L876.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, and no
+independent review is asserted, so the card stays author-recorded
+(tier 0).
 
 ## Roadmap
 

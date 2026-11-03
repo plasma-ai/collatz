@@ -33,6 +33,7 @@ statement: |
   restrictions remain external to the finite machine. [map: T]
 status: proved
 tier: 0
+lean: Collatz.L606.claim
 depends_on: []
 created: 2026-08-01T00:01:49Z
 updated: 2026-10-07T20:22:45Z
@@ -99,7 +100,12 @@ broken inversion, planted transition, removed delay).
 Tier 0, author-recorded: candidate proofs throughout, machine-verified
 with mutation controls, recorded by the authoring chain after its own
 adversarial audit. Independent verification beyond tier 0 belongs to
-the verify channel; nothing here asserts it.
+the verify channel; nothing here asserts it. The declaration named in
+the `lean:` field, `Collatz.L606.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+tier stays 0 as recorded.
 
 ## Roadmap
 

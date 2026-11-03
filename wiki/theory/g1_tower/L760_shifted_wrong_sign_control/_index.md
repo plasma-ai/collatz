@@ -25,6 +25,7 @@ statement: |
   logarithmic-window contact scale.
 status: proved
 tier: 0
+lean: Collatz.L760.claim
 depends_on: []
 created: 2026-10-20T20:19:31Z
 updated: 2026-10-20T20:19:31Z
@@ -67,7 +68,13 @@ No decimal approximation or cached sign result is used.
 Proved, tier 0: an author-recorded finite control by Plasma AI.
 The general algebra is on the proof page; its one explicit
 large-depth sign and size input is checked by the retained
-executable evidence. No independent verification is asserted.
+executable evidence. The declaration named in the `lean:` field,
+`Collatz.L760.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, and
+no independent verification is asserted, so the card stays
+author-recorded (tier 0).
 
 ## Roadmap
 

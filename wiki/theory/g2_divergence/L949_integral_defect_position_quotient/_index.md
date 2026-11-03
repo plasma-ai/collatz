@@ -40,6 +40,7 @@ statement: |
   bound is asserted for an arbitrary sign window.
 status: proved
 tier: 0
+lean: Collatz.L949.claim
 depends_on: []
 created: 2026-10-21T13:44:56Z
 updated: 2026-10-21T13:44:56Z
@@ -56,6 +57,11 @@ and the reciprocal weight pays a transported selector.
 ***
 
 **Standing.** Elementary author proof by Plasma AI, tier 0.
+The declaration named in the `lean:` field, `Collatz.L949.claim`,
+exists in the Lean corpus and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit
+of that declaration are retained, so the tier stays as recorded.
 The [proof](_proof.md) identifies the entire integer lattice and
 pays the reconstruction. It does not infer height from dimension
 or from the lattice index.

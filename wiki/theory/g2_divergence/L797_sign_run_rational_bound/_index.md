@@ -33,6 +33,7 @@ statement: |
   then F_2 is irrational.
 status: proved
 tier: 1
+lean: Collatz.L797.claim
 depends_on: []
 created: 2026-10-20T03:30:00Z
 updated: 2026-10-20T07:29:29Z
@@ -100,7 +101,12 @@ difference of bit lengths, not an exact logarithm.
 used gpt-6-astra in distinct fresh contexts. The
 [complete verification package](evidence/verify/_index.md) retains the
 exact frozen subject, full reports, independent evidence and record-based
-independence qualifications. No project claim is consumed. The mathematical
+independence qualifications. The declaration named in the `lean:` field,
+`Collatz.L797.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of
+that declaration are retained, so the tier stays as recorded: it rests on
+the review and grade above. No project claim is consumed. The mathematical
 result is credited to Plasma AI.
 
 The frozen finite scanner-exhaustiveness and copied-flip coverage

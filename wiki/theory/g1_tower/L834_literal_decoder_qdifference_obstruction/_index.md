@@ -24,7 +24,7 @@ statement: |
   different variable representing the same specialized value. [map: T tape]
 status: proved
 tier: 0
-lean:
+lean: Collatz.L834.claim
 depends_on: []
 created: 2026-10-21T20:00:00Z
 updated: 2026-10-21T20:21:14Z
@@ -73,8 +73,15 @@ finite census. No computational premise or evidence driver is needed.
 
 ## Current standing
 
-Proved, tier 0: author-recorded by Plasma AI. No independent review or
-formalization is asserted. No Collatz kill follows from this result.
+Proved, tier 0: author-recorded by Plasma AI. The declaration named in
+the `lean:` field, `Collatz.L834.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained (no
+report, grade or decision record naming its subject date, paths, scope
+and verdict), and no other independent review is retained, so the card
+stays author-recorded (tier 0). No Collatz kill follows from this
+result.
 
 ## Roadmap
 

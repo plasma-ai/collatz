@@ -26,6 +26,7 @@ statement: |
   exceeding the logarithmic-window correction price.
 status: proved
 tier: 0
+lean: Collatz.L762.claim
 depends_on: []
 created: 2026-10-20T21:31:09Z
 updated: 2026-10-20T21:31:09Z
@@ -67,7 +68,13 @@ routine's output.
 
 Proved, tier 0: an author-recorded finite result by Plasma AI.
 The exact finite linear algebra and evaluations are the
-computational part of the proof. No independent tier is claimed.
+computational part of the proof. The declaration named in the
+`lean:` field, `Collatz.L762.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no
+sorry, no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so
+the card stays author-recorded (tier 0). No independent tier is
+claimed.
 
 ## Roadmap
 

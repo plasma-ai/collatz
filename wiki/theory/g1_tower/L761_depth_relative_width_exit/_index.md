@@ -28,6 +28,7 @@ statement: |
   is at least 2^d/V.
 status: proved
 tier: 0
+lean: Collatz.L761.claim
 depends_on: []
 created: 2026-10-20T21:31:09Z
 updated: 2026-10-20T21:31:09Z
@@ -70,7 +71,12 @@ to a retained wrong-sign row.
 ## Current standing
 
 Proved, tier 0: an author-recorded conditional result by Plasma AI.
-No independent verification is asserted.
+No independent verification is asserted. The declaration named in
+the `lean:` field, `Collatz.L761.claim`, exists in the Lean corpus
+and passes the axiom audit (propext, Classical.choice, Quot.sound;
+no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the card stays author-recorded (tier 0).
 
 ## Roadmap
 

@@ -27,6 +27,7 @@ statement: |
   or history-dependent energies, is asserted. [map: shortcut T]
 status: proved
 tier: 0
+lean: Collatz.L786.claim
 depends_on: []
 created: 2026-10-21T00:45:00Z
 updated: 2026-10-21T00:46:17Z
@@ -86,9 +87,14 @@ enumeration; those are proved in the text.
 
 ## Current standing
 
-Proved, tier 0: author-recorded by Plasma AI. No independent review or
-formalization is asserted. No outside theorem or other claim is used
-as a premise.
+Proved, tier 0: author-recorded by Plasma AI. The declaration named in
+the `lean:` field, `Collatz.L786.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide); no `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained (no
+report, grade or decision record naming its subject date, paths, scope
+and verdict), so the tier stays as recorded. No outside theorem or other
+claim is used as a premise.
 
 ## Roadmap
 

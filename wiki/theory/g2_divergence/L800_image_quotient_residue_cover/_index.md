@@ -33,6 +33,7 @@ statement: |
   entire family has height at most 2^((9/2)r).
 status: proved
 tier: 0
+lean: Collatz.L800.claim
 depends_on: []
 created: 2026-10-20T21:36:16Z
 updated: 2026-10-20T21:36:16Z
@@ -58,7 +59,12 @@ then filled by exact integer representatives.
 is a premise. The finite applications and small arithmetic controls are
 checked by
 [[theory/g2_divergence/L801_residue_cover_height_separation/_index|L801's
-literal-window comparison]].
+literal-window comparison]]. The declaration named in the `lean:` field,
+`Collatz.L800.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+tier stays as recorded (tier 0).
 
 The arithmetic hypotheses are substantive. A Z-basis of K_0 can be
 certified by its congruences and absolute determinant d, because the

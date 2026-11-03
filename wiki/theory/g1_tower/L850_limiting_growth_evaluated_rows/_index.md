@@ -29,6 +29,7 @@ statement: |
   cP(2)+aQ(2) for a fixed rational literal seed a/c is asserted.
 status: proved
 tier: 0
+lean: Collatz.L850.claim
 depends_on: []
 created: 2026-10-21T00:00:00Z
 updated: 2026-10-21T02:58:03Z
@@ -98,8 +99,12 @@ replace the asymptotic argument.
 ## Current standing
 
 Proved, tier 0: an author-recorded elementary argument by Plasma AI.
-The retained checks are author evidence. No independent tier, Lean
-proof or whole-target conclusion is asserted.
+The retained checks are author evidence. The declaration named in the
+`lean:` field, `Collatz.L850.claim`, exists in the Lean corpus and passes
+the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit are retained, so the tier stays as
+recorded (tier 0). No whole-target conclusion is asserted.
 
 ## Roadmap
 

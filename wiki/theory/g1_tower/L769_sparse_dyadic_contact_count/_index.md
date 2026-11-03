@@ -28,6 +28,7 @@ statement: |
   even with unrestricted real coefficients and no height bound.
 status: proved
 tier: 0
+lean: Collatz.L769.claim
 depends_on: []
 created: 2026-10-20T21:17:59Z
 updated: 2026-10-20T21:17:59Z
@@ -81,8 +82,15 @@ evidence]].
 
 ## Current standing
 
-Complete author-recorded argument by Plasma AI, tier 0.
-No independent verification or formal proof is retained.
+Complete author-recorded argument by Plasma AI. The
+declaration named in the `lean:` field,
+`Collatz.L769.claim`, exists in the Lean corpus and passes
+the axiom audit (propext, Classical.choice, Quot.sound; no
+sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that
+declaration are retained, and no other independent
+verification record is retained, so the card stays
+author-recorded (tier 0).
 
 ## Roadmap
 

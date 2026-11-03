@@ -22,7 +22,7 @@ statement: |
   reduction. [map: T]
 status: proved
 tier: 0
-lean:
+lean: Collatz.L685.claim
 depends_on: [L529, L601]
 created: 2026-07-31T03:30:00Z
 updated: 2026-10-07T20:12:25Z
@@ -44,8 +44,10 @@ coordinates: the tape form of L529 has no orbit quantifier.
 
 ## Proof
 
-The proof is the Lean theorem `Collatz.L601.l529_iff_divStarTapeForm` (the
-card's own `lean:` field is empty; see Current standing). If
+The proof is the Lean theorem `Collatz.L685.claim`, which runs through
+L601's tape lemmas; L601's interior theorem
+`Collatz.L601.l529_iff_divStarTapeForm` states the same equivalence in L601's
+`divScale` and finite-support vocabulary. If
 [[theory/spine_potential/L529_no_divergent_orbit/_index|L529]] holds and a
 word satisfies DIV* while \(\nu(w)\) has finite binary support, the
 localization theorem realizes the word by a natural number \(n\). DIV* excludes
@@ -68,7 +70,8 @@ spend the sign-site and supplies no divergence kill; a future consumer must.
 ## How to verify
 
 The universal proof is
-`Collatz.L601.l529_iff_divStarTapeForm` in the L601 minimal-form module.
+`Collatz.L685.claim` in the module
+`Collatz.SpinePotential.L685_TapeFormDivergenceShell.Proof`.
 Finite content corroboration is:
 
 ```sh
@@ -77,12 +80,15 @@ python3 evidence/main.py
 
 ## Current standing
 
-Proved, tier 0 — author-recorded. The statement is kernel-held as
-`Collatz.L601.l529_iff_divStarTapeForm`, an interior theorem of
-[[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]'s namespace — no claim-surface declaration of this card's own exists,
-so the ledger row's lean cell is deliberately empty (a lean cell certifies
-a claim triple, never a pointer into another claim's namespace). The card/declaration pairing awaits a
-non-author whole-statement fidelity audit.
+Proved, tier 0 — author-recorded. The declaration named in the `lean:`
+field, `Collatz.L685.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide); it
+states the equivalence on this card's own surface, with DIV* written as
+\(P_N(1+S_N)\to\infty\) and the conclusion as infinitely many nonzero
+binary digits, and its proof composes the tape lemmas of
+[[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]. No `Fidelity.lean`
+pins and no independent whole-statement fidelity audit of that declaration are
+retained, so the tier stays 0 (author-recorded).
 
 ## Roadmap
 

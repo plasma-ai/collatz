@@ -32,6 +32,7 @@ statement: |
   consumed against (ii).
 status: proved
 tier: 0
+lean: Collatz.L77.claim
 depends_on: [L3]
 created: 2026-07-23T16:35:00Z
 updated: 2026-10-07T20:15:27Z
@@ -101,10 +102,15 @@ future imbalance input consumed against (ii) must therefore be sign-explicit --
 a candidate indifferent to the sign of y is dead on sight. No positivity,
 minimality, density, or finite-check upgrade enters anywhere: (i)-(iii) are
 exact identities over all T-cycles on Z \ {0}, hypothetical positive ones
-included. No Lean declaration for this claim exists in this tree.
-Author-recorded (tier 0): no independent verification record (subject paths,
-date, scope, verdict) is retained under `evidence/verify/`; the standing rests
-on the proof and evidence named here.
+included. The declaration named in the `lean:` field, `Collatz.L77.claim`,
+exists in the Lean corpus and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide). No `Fidelity.lean`
+pins are retained for its module, and no independent whole-statement fidelity
+audit of that declaration is retained (no report, grade or decision record
+naming its subject date, paths, scope and verdict). Author-recorded (tier 0):
+no independent verification record (subject paths, date, scope, verdict) is
+retained under `evidence/verify/`; the standing rests on the proof and
+evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the divisor-lattice wall's cycle side: exact per-prime

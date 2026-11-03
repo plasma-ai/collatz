@@ -21,8 +21,8 @@ statement: |
   equivalent to `L528TapeForm`. An equivalence, never a reduction. [map: T]
 status: proved
 tier: 0
-lean:
-depends_on: [L527, L528, L601]
+lean: Collatz.L686.claim
+depends_on: [L527, L528, L529, L601]
 created: 2026-07-31T03:30:00Z
 updated: 2026-10-07T20:13:10Z
 ---
@@ -44,8 +44,8 @@ the realizer condition.
 
 ## Proof
 
-The proof is the Lean theorem `Collatz.L601.l528_iff_l528TapeForm` (the
-card's own `lean:` field is empty; see Current standing). Suppose [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] and let
+The proof is the Lean theorem `Collatz.L686.claim` (see Current
+standing). Suppose [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] and let
 \(w\) satisfy DIV* with finitely supported seed. L601's finite-support
 criterion (a 2-adic seed with finitely many nonzero bits is a non-negative
 integer) realizes \(w\) by a natural \(n\); DIV* excludes \(n=0\), and the cylinder
@@ -68,7 +68,7 @@ no G2-prime kill by itself. Any consumer must spend at the carry sign-site.
 ## How to verify
 
 The universal proof is
-`Collatz.L601.l528_iff_l528TapeForm`. Finite statement-content checks are:
+`Collatz.L686.claim`. Finite statement-content checks are:
 
 ```sh
 python3 evidence/main.py
@@ -76,12 +76,18 @@ python3 evidence/main.py
 
 ## Current standing
 
-Proved, tier 0 — author-recorded. The statement is kernel-held as
-`Collatz.L601.l528_iff_l528TapeForm`, an interior theorem of
-[[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]'s namespace — no claim-surface declaration of this card's own exists,
-so the ledger row's lean cell is deliberately empty (a lean cell certifies
-a claim triple, never a pointer into another claim's namespace). Whole-statement fidelity against the Lean
-declaration has not yet survived non-author audit.
+Proved, tier 0 — author-recorded. The declaration named in the `lean:`
+field, `Collatz.L686.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide);
+it reuses [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]'s tape
+vocabulary and realization bridges and
+[[theory/spine_potential/L529_no_divergent_orbit/_index|L529]]'s divergence
+predicate `L529.DivergentOrbit` (so `depends_on` lists L529), and the same equivalence is also held
+as L601's interior theorem `Collatz.L601.l528_iff_l528TapeForm`. No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of
+that declaration are retained (no report, grade or decision record naming
+its subject date, paths, scope and verdict), so the card stays
+author-recorded (tier 0).
 
 ## Roadmap
 

@@ -30,6 +30,7 @@ statement: |
   to an actual residue coincidence. [map: shortcut T application]
 status: proved
 tier: 0
+lean: Collatz.L900.claim
 depends_on: []
 created: 2026-10-21T02:00:45Z
 updated: 2026-10-21T02:00:45Z
@@ -52,7 +53,13 @@ The infinite moment obstruction rests on the reflection proof.
 **Standing.** Author-recorded proof by Plasma AI, tier 0. The
 reflection argument in [_proof.md](_proof.md) proves the formulas
 and infinite-family conclusion. The evidence checks the finite
-counting interfaces; it supplies no independent review.
+counting interfaces; it supplies no independent review. The
+declaration named in the `lean:` field, `Collatz.L900.claim`, exists
+in the Lean corpus and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity
+audit of that declaration are retained, so the card stays
+author-recorded (tier 0).
 
 **Role.** The
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion/actual_phase/return_precision|actual-phase

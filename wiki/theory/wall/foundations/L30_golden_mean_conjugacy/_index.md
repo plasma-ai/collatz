@@ -49,6 +49,7 @@ statement: |
   named in the conjugacy factorization]
 status: proved
 tier: 1
+lean: Collatz.L30.claim
 depends_on: []
 created: 2026-07-23T20:30:00Z
 updated: 2026-10-07T20:25:21Z
@@ -140,6 +141,12 @@ pi = psi o Q on exhaustive and large starters, the preimage-count
 shadow mod 2^k, the exact Markov-measure ledger (stationarity, total
 mass, shift invariance, odd mass 1/3, the nonatomicity bound), and
 the Haar defect counts, all in exact integer and Fraction arithmetic.
+The declaration named in the `lean:` field, `Collatz.L30.claim`, exists
+in the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the tier stays as recorded: tier 1, resting on the
+refutation review and grade recorded below.
 
 The whole statement survived an independent fresh-context refutation-charge
 review as of 2026-09-18 (reviewer: fresh-context session, Claude

@@ -36,6 +36,7 @@ statement: |
   1 + R(sigma) law at sigma = 6 (D(6) = 6).
 status: proved
 tier: 0
+lean: Collatz.L396.claim
 depends_on:
   - L325
 created: 2026-07-24T12:10:00Z
@@ -86,7 +87,13 @@ was a reduction proposal that survived one repair round (telescope
 boundary term patched, survivor-uniqueness refuted and restated,
 census corrected at sigma = 6); (F2), (F3), the survivor-class
 reading and D(6) = 6 have no argument in this tree and stand in the
-statement's OPEN part, never as conclusions.
+statement's OPEN part, never as conclusions. The declaration named in
+the `lean:` field, `Collatz.L396.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide); no `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained (no
+report, grade or decision record naming its subject date, paths, scope
+and verdict), so the tier stays as recorded.
 
 **Doors.**
 [[research/g2_divergence/carry_deep_sat_reduction_l396/doors/forced_structure_pass/_index|forced_structure_pass]]

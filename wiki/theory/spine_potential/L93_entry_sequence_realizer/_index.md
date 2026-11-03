@@ -51,6 +51,7 @@ statement: |
   from nonexistence). Stage 2 (mixed words) open [map: Syr]
 status: proved
 tier: 1
+lean: Collatz.L93.claim
 depends_on: [L26]
 created: 2026-07-23T12:30:00Z
 updated: 2026-10-07T19:33:29Z
@@ -317,8 +318,13 @@ without declaration and consumed by no step, tier 0. Consumers: nothing was
 refuted, so [[theory/spine_potential/L112_germ_channel_lockin/_index|L112]] (the
 one `depends_on` dependent, consuming Lemma V (V1)-(V3) and x_W's unit property
 and exact word), L329 and L335 (context citations of Lemma V's nonemptiness,
-L329 also of the dual contract) need no stale mark (condition 6). No Lean
-declaration exists for this claim; tier 2 is not in question.
+L329 also of the dual contract) need no stale mark (condition 6). The
+declaration named in the `lean:` field, `Collatz.L93.claim`, exists in the
+Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are retained,
+so the tier stays at 1 as recorded, resting on the `refutation_review_3/`
+review and grade this card records.
 
 The statement as it stood on 2026-09-18T14:25:53Z was **refuted-as-stated** on
 two side clauses by an independent fresh-context refutation-charge whole-claim
@@ -406,9 +412,8 @@ engineered transport pairs; a realizer replay on V = (1, 1, 2) with a
 blindness control; an x_W sign audit on positive-a maps only) left no
 retained record and conferred no tier; the text it described is part of
 what this record reviewed, and its sign audit could not see the a < 0
-failure. No kernel formalization is named for this claim; no Lean
-declaration for it exists in this tree, and no tier is asserted on any
-such account.
+failure. The Lean declaration named in the `lean:` field is described in
+Standing above, and no tier is asserted on its account.
 
 The statement as it stood on 2026-09-18T23:06:10Z -- the text repaired after
 2026-09-18T14:25:53Z, unchanged between the two revisions apart from that repair

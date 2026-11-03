@@ -39,6 +39,7 @@ statement: |
   shortcut T]
 status: proved
 tier: 1
+lean: Collatz.L20.claim
 depends_on: []
 created: 2026-07-23T16:30:00Z
 updated: 2026-10-07T22:41:48Z
@@ -255,7 +256,13 @@ A refutation program against exactness — independent comparator semantics,
 independent minimization with a distinguishability certificate, boundary
 sweeps — is recorded walled at the
 [[research/models_computation/dk_exactly_regular_l20/doors/refute_exact_regularity/_index|refute_exact_regularity]]
-door. No Lean declaration exists for this claim in this tree.
+door. The declaration named in the `lean:` field, `Collatz.L20.claim`, exists
+in the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are retained,
+so the tier stays as recorded: tier 1, resting on the refutation-charge review
+and the grade PASS filed under
+[[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]].
 
 ## Roadmap
 
@@ -301,7 +308,11 @@ door. No Lean declaration exists for this claim in this tree.
   [[research/models_computation/dk_exactly_regular_l20/doors/state_complexity_growth/_index|state_complexity_growth]].
 - [ ] Cousin step data (m, b) beyond (3, +1) out of scope; extension tracked at
   [[research/models_computation/dk_exactly_regular_l20/doors/cousin_rig_extension/_index|cousin_rig_extension]].
-- [ ] No Lean declaration exists for this claim in this tree.
+- [x] Lean: `Collatz.L20.claim` states and proves the whole statement and
+  passes the axiom audit.
+- [ ] Tier 2: an independent whole-statement fidelity audit of
+  `Collatz.L20.claim`; no `Fidelity.lean` pins and no such audit are
+  retained.
 
 **Next:**
 1. File the odd-k minimal-count table as a claim — the verification

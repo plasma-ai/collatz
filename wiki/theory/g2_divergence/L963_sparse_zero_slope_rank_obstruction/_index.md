@@ -27,6 +27,7 @@ statement: |
   [map: shortcut T; arithmetic: max-plus]
 status: proved
 tier: 0
+lean: Collatz.L963.claim
 depends_on: []
 created: 2026-10-21T16:02:37Z
 updated: 2026-10-21T16:02:37Z
@@ -65,7 +66,12 @@ Proved, tier 0: author-recorded by Plasma AI. The proof is elementary
 integer arithmetic and finite weighted-path reasoning. It consumes no
 outside theorem or project-claim premise. The local evidence supplies
 finite exact controls, not an exhaustive coefficient search or an
-independent warrant. No divergent positive orbit is excluded.
+independent warrant. No divergent positive orbit is excluded. The
+declaration named in the `lean:` field, `Collatz.L963.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the tier stays as recorded.
 
 ## How to verify
 

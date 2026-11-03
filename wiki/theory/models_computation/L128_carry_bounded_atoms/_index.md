@@ -54,6 +54,7 @@ statement: |
   [map: shortcut T]
 status: proved
 tier: 0
+lean: Collatz.L128.claim
 depends_on: []
 created: 2026-07-23T18:30:00Z
 updated: 2026-10-07T22:41:53Z
@@ -195,8 +196,11 @@ part (D) bounds; it names L114 as its subject and is not a record for this
 claim. The
 coverage-DP deepening over a fixed-C automaton is walled by L114 (no such
 automaton exists at any fixed C); per-level exact DP and budgets growing with
-depth remain the live route (L114's open door). No Lean declaration exists for
-this claim in this tree.
+depth remain the live route (L114's open door). The declaration named in the
+`lean:` field, `Collatz.L128.claim`, exists in the Lean corpus and passes the
+axiom audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide);
+no `Fidelity.lean` pins and no independent whole-statement fidelity audit of
+that declaration are retained, so the tier stays as recorded.
 
 ## Roadmap
 

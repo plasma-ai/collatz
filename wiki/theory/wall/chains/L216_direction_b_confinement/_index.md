@@ -71,6 +71,7 @@ statement: |
   ORBIT words]
 status: proved
 tier: 0
+lean: Collatz.L216.claim
 depends_on: [L212, L213]
 created: 2026-07-23T20:50:00Z
 updated: 2026-09-05T00:54:50Z
@@ -133,9 +134,14 @@ confinement as the wr2 family's narrowing brick: C2'b's possible
 failure locus confined to very-high non-bar classes at r >= 3]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); recorded by its
-author at tier 0. The residual face-B terrain (very-high non-bar
-classes at r >= 3) is closed at r <= 5 and at r = 6 by the
-successor claims
+author at tier 0. The declaration named in the `lean:` field,
+`Collatz.L216.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+tier stays as recorded (tier 0). The residual face-B terrain
+(very-high non-bar classes at r >= 3) is closed at r <= 5 and at
+r = 6 by the successor claims
 [[theory/wall/chains/L245_direction_b_closure_r5/_index|L245]] and
 [[theory/wall/chains/L224_c2b_theorem_r6/_index|L224]]; the door page
 records the state. The per-residue grade stays as

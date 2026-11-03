@@ -39,6 +39,7 @@ statement: |
   are read]
 status: proved
 tier: 0
+lean: Collatz.L182.claim
 depends_on: []
 created: 2026-07-23T21:40:00Z
 updated: 2026-10-07T20:15:17Z
@@ -122,7 +123,12 @@ under nu; exact bit-identical transport of the Collatz-Wielandt
 functional at deterministic rational test vectors; and an explicit
 certified feasibility pair transported across the gauge at the pinned
 level-3 rate. Evidence green in quick and default modes, exact
-arithmetic in every check.
+arithmetic in every check. The declaration named in the `lean:` field,
+`Collatz.L182.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so
+the card stays author-recorded (tier 0).
 
 ## Roadmap
 

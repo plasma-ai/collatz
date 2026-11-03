@@ -30,6 +30,7 @@ statement: |
   exclusion of a divergent orbit is asserted. [map: shortcut T]
 status: proved
 tier: 0
+lean: Collatz.L785.claim
 depends_on: []
 created: 2026-10-20T19:53:00Z
 updated: 2026-10-20T20:03:35Z
@@ -99,8 +100,13 @@ The universal assertions rest on the written proof, not the finite checks.
 
 ## Current standing
 
-Proved, tier 0: author-recorded by Plasma AI. No independent review,
-formalization, or failure-mode exclusion is asserted.
+Proved, tier 0: author-recorded by Plasma AI. The declaration named in
+the `lean:` field, `Collatz.L785.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, and no
+independent review or failure-mode exclusion is asserted, so the card
+stays author-recorded (tier 0).
 
 ## Roadmap
 

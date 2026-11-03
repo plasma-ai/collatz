@@ -32,6 +32,7 @@ statement: |
   a rational divisor of any finite product of those binomials.
 status: proved
 tier: 0
+lean: Collatz.L754.claim
 depends_on: []
 created: 2026-10-21T00:16:15Z
 updated: 2026-10-21T00:26:15Z
@@ -92,7 +93,11 @@ identities; the written argument establishes the unbounded family.
 ## Current standing
 
 Proved, tier 0: an author-recorded argument by Plasma AI.
-No independent review or Lean verification is asserted.
+The declaration named in the `lean:` field, `Collatz.L754.claim`,
+exists in the Lean corpus and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit
+of that declaration are retained, so the tier stays as recorded.
 The uniform relative supplier and L527 remain open.
 
 ## Roadmap

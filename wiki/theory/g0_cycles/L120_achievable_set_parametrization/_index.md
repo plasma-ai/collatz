@@ -43,6 +43,7 @@ statement: |
   (cycle-equation side)]
 status: proved
 tier: 0
+lean: Collatz.L120.claim
 depends_on: []
 created: 2026-07-23T16:30:00Z
 updated: 2026-10-07T19:54:41Z
@@ -122,10 +123,15 @@ area (certified ladder tables, window sweeps, and the rung-lattice
 anatomy around
 [[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]]'s floor
 arithmetic) as the layer that makes their searches searches over real
-cycles. Author-recorded (tier 0): no independent verification record
-(subject paths and date, scope, verdict) is retained under
-`evidence/verify/`; the standing rests on the proof and evidence named
-here.
+cycles. The declaration named in the `lean:` field,
+`Collatz.L120.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, and no
+other independent verification record (subject paths and date, scope,
+verdict) is retained under `evidence/verify/`, so the card is
+author-recorded (tier 0); the standing rests on the proof, the evidence
+and the Lean declaration named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the ladder-anatomy stratum: the exact parametrization of a

@@ -40,6 +40,7 @@ statement: |
   windowed-minimum bound or orbit inventory is asserted.
 status: proved
 tier: 0
+lean: Collatz.L789.claim
 depends_on: []
 created: 2026-10-20T23:44:35Z
 updated: 2026-10-20T23:44:35Z
@@ -61,7 +62,12 @@ decoder. Universal coverage rests on the accompanying proof.
 **Standing.** Author-recorded proof by Plasma AI, tier 0; no independent
 review. The [proof](_proof.md) proves the cell rules and the bounded-height
 decoder uniformly. The executable checks are finite controls of that proof,
-including the prescribed first collision and both signs.
+including the prescribed first collision and both signs. The declaration
+named in the `lean:` field, `Collatz.L789.claim`, exists in the Lean corpus
+and passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+card stays author-recorded (tier 0).
 
 This supplies additional arithmetic data to the
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/number_wall_certificates/first_pair|identical-source-patch collision]].

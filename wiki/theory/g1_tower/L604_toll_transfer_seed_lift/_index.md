@@ -53,6 +53,7 @@ statement: |
   positive residue of `−3^{−(d+b)} K_0(v)` modulo `2^A`. [map: T]
 status: proved
 tier: 0
+lean: Collatz.L604.claim
 depends_on: []
 created: 2026-07-31T23:20:00Z
 updated: 2026-10-07T20:12:43Z
@@ -241,7 +242,12 @@ see.
 
 Proved, tier 0 — Candidate proof (tier 0, author-recorded; survived
 two independent detached verification passes within the authoring
-chain — no external tier asserted). The first independent
+chain — no external tier asserted). The declaration named in the
+`lean:` field, `Collatz.L604.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+tier stays as recorded. The first independent
 fresh-context cycle, on the card as it stood on 2026-08-01, returned
 refuted-as-stated on the evidence surface alone; the mathematics
 survived (see the verification record). A fresh-context adversarial

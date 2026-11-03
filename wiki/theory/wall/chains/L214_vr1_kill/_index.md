@@ -96,6 +96,7 @@ statement: |
   INTO-1 odd domain, full extraction, ORBIT words]
 status: proved
 tier: 0
+lean: Collatz.L214.claim
 depends_on: [L212, L213]
 created: 2026-07-23T20:30:00Z
 updated: 2026-10-07T22:50:27Z
@@ -170,8 +171,13 @@ dormant).
 the wr2 family's 2-adic grading brick: residue-reading floors
 reduced to anchors, a relabeling, and one real blocked corner]].
 
-**Standing.** Proved (see [_proof.md](_proof.md)); recorded by its
-author at tier 0. Sharp both ways: K1 caps what VR1 floors can
+**Standing.** Proved (see [_proof.md](_proof.md)). The declaration
+named in the `lean:` field, `Collatz.L214.claim`, exists in the Lean
+corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the tier stays as recorded: the grade is the author's
+(tier 0). Sharp both ways: K1 caps what VR1 floors can
 express (relabeling + anchors, away from the corner), K2 certifies
 the corner is nonempty at the per-residue grade. The class-min
 question -- C2'b Direction B proper -- is untouched here and is taken

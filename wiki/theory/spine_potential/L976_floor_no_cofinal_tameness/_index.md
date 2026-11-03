@@ -17,6 +17,7 @@ statement: |
   k: no divergent positive T-orbit is cofinally tame. [map: T]
 status: proved
 tier: 0
+lean: Collatz.L976.claim
 depends_on: [L325, L683]
 created: 2026-10-22T05:36:31Z
 updated: 2026-10-22T05:36:31Z
@@ -62,7 +63,12 @@ has a convergent reciprocal sum.
 
 Proved, tier 0, author-recorded: a one-step composition of L683 (proved,
 tier 0) and L325(e) (proved, tier 1), whose standing is bounded by L683's
-tier 0. No independent review has examined it.
+tier 0. No independent review has examined it. The declaration named in
+the `lean:` field, `Collatz.L976.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+card stays author-recorded (tier 0).
 
 ## Roadmap
 

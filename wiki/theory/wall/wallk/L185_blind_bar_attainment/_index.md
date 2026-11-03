@@ -66,6 +66,7 @@ statement: |
   form; the shared tools package fixes the definitions].
 status: proved
 tier: 0
+lean: Collatz.L185.claim
 depends_on: []
 created: 2026-07-23T20:50:00Z
 updated: 2026-10-07T22:45:16Z
@@ -144,7 +145,12 @@ identically zero at both signs]].
 (`evidence/main.py`): full replays the witness family through
 r = 6 (numbers at the 2^249 scale) and an exhaustive both-sign
 INTO-1 census; `--quick` stops the family at r = 5 and shrinks the
-census. The grade is the author's (tier 0).
+census. The declaration named in the `lean:` field,
+`Collatz.L185.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+tier stays as recorded: the grade is the author's (tier 0).
 
 ## Roadmap
 

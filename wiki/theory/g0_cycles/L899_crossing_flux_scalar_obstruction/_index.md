@@ -26,7 +26,8 @@ statement: |
   satisfies 4/7<K/A<log_3(2) and D>=2^23. [map: shortcut T]
 status: proved
 tier: 0
-depends_on: []
+lean: Collatz.L899.claim
+depends_on: [L889]
 created: 2026-10-21T00:31:17Z
 updated: 2026-10-21T00:31:17Z
 ---
@@ -47,7 +48,13 @@ all four tables and incompatible rational bounds are checked.
 **Standing.** Author-recorded proof by Plasma AI, tier 0.
 The finite calculation is in [_proof.md](_proof.md), reproduced
 from the complete half-word domains by `evidence/main.py`.
-There is no independent review or formalization.
+The declaration named in the `lean:` field, `Collatz.L899.claim`,
+exists in the Lean corpus and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide). The Lean statement and proof reuse [[theory/g0_cycles/L889_central_balanced_carry_envelope/_index|L889]]'s word vocabulary (`Word`,
+`wt`, `S`, `half`) and its counting lemmas, so `depends_on` lists L889. No
+`Fidelity.lean` pins and no independent whole-statement fidelity
+audit of that declaration are retained, and there is no independent
+review, so the card stays author-recorded (tier 0).
 
 **Role.** The
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion/actual_phase/crossing_flux|crossing

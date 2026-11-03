@@ -29,6 +29,7 @@ statement: |
   [map: shortcut T]
 status: proved
 tier: 0
+lean: Collatz.L829.claim
 depends_on: []
 created: 2026-10-20T17:10:00Z
 updated: 2026-10-20T17:19:04Z
@@ -91,8 +92,13 @@ universal quantifiers are justified by the written proof.
 
 ## Current standing
 
-Proved, tier 0: author-recorded by Plasma AI. No independent
-verification or formalization is asserted.
+Proved, tier 0: author-recorded by Plasma AI. The declaration named
+in the `lean:` field, `Collatz.L829.claim`, exists in the Lean corpus
+and passes the axiom audit (propext, Classical.choice, Quot.sound; no
+sorry, no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, and
+no other independent verification record is retained, so the card
+stays author-recorded (tier 0).
 
 ## Roadmap
 

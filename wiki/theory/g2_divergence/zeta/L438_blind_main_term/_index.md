@@ -26,6 +26,7 @@ statement: |
   words are parity words]
 status: proved
 tier: 0
+lean: Collatz.L438.claim
 depends_on: []
 created: 2026-07-23T22:40:00Z
 updated: 2026-10-07T20:18:05Z
@@ -114,7 +115,12 @@ two lemmas the anticollision and explicit-formula siblings consume]].
 
 **Standing.** Proved for all (d, y, A, j) by the self-contained
 argument in [_proof.md](_proof.md); machine-checked exhaustively at
-the stated depths. Author-recorded (tier 0): that proof and the
+the stated depths. The declaration named in the `lean:` field,
+`Collatz.L438.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so
+the tier stays as recorded. Author-recorded (tier 0): that proof and the
 machine evidence under `evidence/` are the warrant on this page.
 This card describes a fresh-context refutation review that checked
 display-fidelity to the earlier record quantifier for quantifier;

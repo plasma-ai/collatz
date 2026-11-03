@@ -25,6 +25,7 @@ statement: |
   divides one fixed integer b. There is no sign restriction on y.
 status: proved
 tier: 0
+lean: Collatz.L759.claim
 depends_on: []
 created: 2026-10-20T20:19:31Z
 updated: 2026-10-20T20:19:31Z
@@ -73,7 +74,12 @@ control that passes the preceding-run congruence.
 Proved, tier 0: an author-recorded argument by Plasma AI.
 The existence of a useful certificate and the growth condition
 are explicit hypotheses. No uniform selection theorem or
-independent verification is asserted.
+independent verification is asserted. The declaration named in
+the `lean:` field, `Collatz.L759.claim`, exists in the Lean corpus
+and passes the axiom audit (propext, Classical.choice, Quot.sound;
+no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the card stays author-recorded (tier 0).
 
 ## Roadmap
 

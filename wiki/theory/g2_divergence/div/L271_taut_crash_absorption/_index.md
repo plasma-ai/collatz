@@ -41,6 +41,7 @@ statement: |
   V >= 5 fails).
 status: proved
 tier: 0
+lean: Collatz.L271.claim
 depends_on: []
 created: 2026-07-23T22:30:00Z
 updated: 2026-10-07T22:41:42Z
@@ -189,7 +190,12 @@ tables, the depth-uniform slack floor every avoiding orbit pays, and
 the twin falsifier that keeps each row honest]].
 
 **Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md). The
+[_proof.md](_proof.md). The declaration named in the `lean:` field,
+`Collatz.L271.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+tier stays as recorded (tier 0). The
 statement is parametric in V throughout -- nothing is claimed past
 the certified watermarks quoted above, and the c = -1 parameter
 V_- = 3 keeps the statement sign-honest.

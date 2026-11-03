@@ -33,6 +33,7 @@ statement: |
   [map: shortcut T]
 status: proved
 tier: 0
+lean: Collatz.L840.claim
 depends_on: []
 created: 2026-10-20T18:53:41Z
 updated: 2026-10-20T18:53:41Z
@@ -109,8 +110,12 @@ The universal quantifiers follow from the written proof.
 ## Current standing
 
 Proved, tier 0: author-recorded by Plasma AI. The checks are
-author checks. No independent verification or formal proof
-is asserted.
+author checks, not an independent verification. The declaration
+named in the `lean:` field, `Collatz.L840.claim`, exists in the
+Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins
+and no independent whole-statement fidelity audit of that
+declaration are retained, so the tier stays as recorded (tier 0).
 
 ## Roadmap
 
