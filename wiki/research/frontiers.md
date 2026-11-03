@@ -536,6 +536,17 @@ refutation-failed cycles and carry no tier; the whole L393 row is tier 0, and
 also yields `kill(FD)`: the divergent-reciprocal-sum cell is excluded. No tier
 is inferred from that fragment.
 
+[[theory/g2_divergence/L980_divergent_occupation_exponent/_index|L980 (tier 0)
+gives FLOOR an explicit form by an independent route]]: every divergent orbit
+has at most `9.03 V^(1-eta*)` values at most `V`, for every `V`, with
+`eta* = 1 - H(log_3 2) = 0.0500444...`. So `sum_t 1/x_t < 171`, and the running
+maximum exceeds `((T+1)/10)^(20/19)` from time zero. This dominates the
+occupancy bound of L609 at every scale. Counts of parity classes of a single
+length stop at `eta*`. The
+[[research/g2_divergence/occupation_exponent_l980/_index|occupation-exponent
+page]] records that barrier and the multi-window non-descent link `(K_k)` that
+would pass it.
+
 The residual consists of never-cofinally-tame orbits with cofinal bounded-depth
 pd times. The
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/carry_four_gaps/_index|four CARRY gaps]],

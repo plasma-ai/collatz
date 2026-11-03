@@ -135,8 +135,13 @@ asserts it.
       thresholds
 - [x] Superlinear running maximum with explicit constants (N24.2)
 - [ ] Independent fresh-context adversarial verification (tier 1 gate)
-- [ ] Any effective-threshold improvement (the `n_4078` regime onset)
-      or a below-threshold companion bound
+- [x] A below-threshold companion bound:
+      [[theory/g2_divergence/L980_divergent_occupation_exponent/_index|L980
+      bounds the lifetime occupation below V by 9.03 V^(1-eta*) for every V,
+      with eta* = 1 - H(log_3 2) = 0.0500444...]], by an iterated collision
+      step rather than this bootstrap; its exponent exceeds the 1/58 of the
+      pushed lambda and it needs no n_4078 onset, so N24.1-N24.2 are
+      dominated at every scale
 
 **Next**
 

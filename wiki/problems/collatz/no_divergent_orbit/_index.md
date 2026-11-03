@@ -63,6 +63,13 @@ present-dominated times]] and
 [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528, the
 bounded-depth horn: no divergent orbit has a bounded-depth present-dominated
 subsequence]]. All three are claim cards, never claim pages.
+[[theory/g2_divergence/L980_divergent_occupation_exponent/_index|L980, proved
+at tier 0, is a necessary condition on any divergent orbit: at most
+9.03 V^{1-eta*} of its values lie at or below V, with
+eta* = 1 - H(log_3 2) = 0.0500444..., so its running maximum outgrows
+((T+1)/10)^{20/19}]]; it constrains a divergent orbit and excludes none. The
+[[research/g2_divergence/occupation_exponent_l980/_index|occupation-exponent
+page]] holds the sketch toward a larger exponent.
 [[research/frontiers|The frontiers page's G1 and G2 prime sections]] map the
 approaches and obstructions, and the research areas
 [[research/g1_tower/_index|g1_tower]] and

@@ -112,6 +112,14 @@ no claim card's statement: the DIV-face composition it names has no claim
 card of its own and is recorded on the research side
 ([[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]).
 
+**Quantitative form.**
+[[theory/g2_divergence/L980_divergent_occupation_exponent/_index|L980 implies
+this statement with explicit constants]]: on every divergent orbit
+`sum_t 1/x_t < 171`, and `sum_t x_t^(-s)` converges for every
+`s > 1 - eta*`, `eta* = 1 - H(log_3 2)`. Its route iterates the Garcia–Tal
+collision step on `[1, V]` with an exact parity-class count, and it consumes
+no part of this card.
+
 ## Consumers
 
 - The FLOOR-consumption package

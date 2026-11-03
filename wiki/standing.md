@@ -662,3 +662,4 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L974 | [binary unit ternary kernel](theory/g0_cycles/L974_binary_unit_ternary_kernel/_index.md) | g0_cycles | proved | 0 |  |
 | L975 | [periodic basin restriction rigidity](theory/g0_cycles/L975_periodic_basin_restriction_rigidity/_index.md) | g0_cycles | proved | 0 |  |
 | L976 | [floor no cofinal tameness](theory/spine_potential/L976_floor_no_cofinal_tameness/_index.md) | spine_potential | proved | 0 |  |
+| L980 | [divergent occupation exponent](theory/g2_divergence/L980_divergent_occupation_exponent/_index.md) | g2_divergence | proved | 0 |  |

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-10-21T22:35:19Z
+updated: 2026-11-03T17:53:12Z
 ---
 
 # theory/g2_divergence
@@ -539,6 +539,14 @@ integral class remains an additional requirement.
 actual-degree allowance, while a larger slice of the same literal
 source has a short full span. A second prefix admits directly paid
 normal-degree outputs. These are finite controls, not forced-line cases.
+
+[[theory/g2_divergence/L980_divergent_occupation_exponent/_index|L980_divergent_occupation_exponent/]]: L980 (divergent occupation exponent): a divergent positive shortcut
+orbit has at most C* V^(1-eta*) values at most V, for every V, where
+eta* = 1 - H(log_3 2) = 0.0500444... and C* = 9.0222...; hence at
+most 10 V^(19/20), every L+1 consecutive values reach
+((L+1)/10)^(20/19), and sum_t 1/x_t < 171. An iterated Garcia-Tal
+collision step with an exact parity-class count; no threshold.
+Proved; map: T.
 
 [[theory/g2_divergence/b1/_index|b1/]]: Structural foundations of the bad set and the predecessor-pressure
 ladder: B's skeleton and floor, the parity-word calculus above it,

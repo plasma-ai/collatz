@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-11-03T18:05:12Z
 ---
 
 # research/g2_divergence
@@ -217,6 +217,14 @@ threshold pin. Routes attack the ST-free charge (three-way chain split
 with graved census leg, (DECAY) via carry flatness, within-budget walk
 bound) or reformulate the strip face (plus-side cone occupancy); all
 author-recorded, tier 0.
+
+[[research/g2_divergence/occupation_exponent_l980/_index|occupation_exponent_l980/]]: The attack on the occupation exponent of a divergent orbit, the
+largest eta with #{t : x_t <= V} = O(V^(1-eta)): L980 holds
+eta* = 1 - H(log_3 2) = 0.0500444... for every V, and single-length
+parity-class counts stop there. The open link is a power saving for
+starts that fail to descend over kappa log_2 V steps, worth
+kappa eta*; flatness of Syracuse values mod 2^(eps N) would give
+(1 + eps) eta*. Author-recorded sketch with finite counts; no tier.
 
 [[research/g2_divergence/realization/_index|realization/]]: The realization family: synthetic models and exact subsystems that
 bound what congruence-counting data can certify -- the full-window
