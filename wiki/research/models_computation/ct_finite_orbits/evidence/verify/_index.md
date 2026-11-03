@@ -1,0 +1,26 @@
+---
+name: research/models_computation/ct_finite_orbits/evidence/verify
+title: Independent examinations of the finite-orbit arguments
+desc: |
+  Scoped independent mathematical examinations, with exact subjects, dates,
+  assumptions, attack accounts and reproducible checks. These reports do not
+  assert a claim tier or independently establish imported universality results.
+tags: []
+sources: []
+created: 2026-11-03T00:00:00Z
+updated: 2026-11-03T22:20:22Z
+---
+
+# Independent examinations of the finite-orbit arguments
+
+[[research/models_computation/ct_finite_orbits/evidence/_index|..]]
+
+[[research/models_computation/ct_finite_orbits/evidence/verify/two_generators/_index|two_generators/]]: Independent review of the whole two-generator finite-orbit theorem, with
+separate complete-period routing, symbolic affine composition, direct graph
+searches, signed checks and explicit witnesses. The proof is self-contained.
+
+***
+
+Each report names the frozen mathematical subject and the precise scope of its
+examination. A favorable report on a stated implication does not validate
+unstated premises or imply a tier judgment.

@@ -98,3 +98,8 @@ it here]].
 [[../wiki/research/models_computation/threshold_boundary_resolved_l141/leads/tame_wild_dichotomy/_index|L141's
 tame_wild_dichotomy lead rests the existence half of its note, an element of
 infinite order with only finite cycles, on the (1,3,3,4) row read here]].
+[[../wiki/research/models_computation/ct_finite_orbits/two_generators|The
+two-generator finite-orbit argument]] uses these intersection types and examples
+to compare an arithmetic decision procedure with the table. Its proof is
+self-contained; the table comparison is a finite consistency check, not an
+assumed classification theorem.

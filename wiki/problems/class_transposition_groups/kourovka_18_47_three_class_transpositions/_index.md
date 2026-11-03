@@ -59,11 +59,16 @@ its spectral side]], and
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|gt_tarski_side]]
 with
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/banach_tarski_gating_protocol/_index|banach_tarski_gating_protocol]]
-record the amenability questions beside it. The decidability question itself
-is treated by no lead; the
+record the amenability questions beside it. The
 [[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|ct_cycle_finiteness_fence
 lead]] names 18.47's three-generator form as the cousin of its own
 two-involution reduction target.
+
+[[research/models_computation/ct_finite_orbits/_index|The bounded-generator
+finite-orbit research]] develops a complete arithmetic decision procedure for
+two individual class transpositions. The mathematical argument and its review
+scope are recorded there. This result does not settle the three-generator
+question on this page.
 
 ## Sources
 
