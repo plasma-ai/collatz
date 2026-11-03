@@ -8,12 +8,16 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-03T22:20:22Z
+updated: 2026-11-03T22:11:44Z
 ---
 
 # Independent examinations of the finite-orbit arguments
 
 [[research/models_computation/ct_finite_orbits/evidence/_index|..]]
+
+[[research/models_computation/ct_finite_orbits/evidence/verify/fixed_generators/_index|fixed_generators/]]: Independent adversarial review of the 960-generator reduction, under the
+explicit U32 universality premise, with an independently implemented graph
+compiler and exact finite checks of the retained instruction table.
 
 [[research/models_computation/ct_finite_orbits/evidence/verify/two_generators/_index|two_generators/]]: Independent review of the whole two-generator finite-orbit theorem, with
 separate complete-period routing, symbolic affine composition, direct graph

@@ -2,22 +2,28 @@
 name: research/models_computation/ct_finite_orbits
 title: Finite orbits of a bounded number of class transpositions
 desc: |
-  A complete arithmetic decision procedure for the two-generator variant
-  of finite group orbits. Internal endpoint-routing patterns reduce the
-  question to canonical partial affine maps.
+  Two complementary attacks on finite group orbits: arithmetic criteria for
+  two individual class transpositions, and a fixed-generator computation-graph
+  reduction using bounded simulation rounds and an increasing clock.
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-03T22:20:22Z
+updated: 2026-11-03T22:01:37Z
 ---
 
 # Finite orbits of a bounded number of class transpositions
 
 [[research/models_computation/_index|..]]
 
-[[research/models_computation/ct_finite_orbits/evidence/_index|evidence/]]: Exact arithmetic checks of the complete two-generator finite-orbit decision
-procedure, with a small-modulus census, explicit infinite-orbit witnesses
-and independent reconstruction of the routing and four-step maps.
+[[research/models_computation/ct_finite_orbits/evidence/_index|evidence/]]: Finite exact checks of the bounded-simulation wrapper, the class-transposition
+graph compiler, exceptional payloads, the 960-generator count, and the
+two-generator arithmetic criterion on small moduli. These checks supplement
+the proofs and make no universal termination assertion.
+
+[[research/models_computation/ct_finite_orbits/fixed_generators|fixed_generators]]: A candidate reduction from halting to finite orbits for 960 individual
+class transpositions: bounded simulation rounds control every configuration,
+an increasing clock makes backward cones finite, and affine residue-class
+edges encode the resulting computation graph.
 
 [[research/models_computation/ct_finite_orbits/two_generators|two_generators]]: A complete arithmetic decision procedure for two individual class
 transpositions. At most two internal routing patterns reduce the orbit
@@ -31,6 +37,13 @@ group all of whose integer orbits are finite]]. The number of individual
 transpositions is essential: two involutions expressed by arbitrarily long
 words do not meet the restriction.
 
+[[research/models_computation/ct_finite_orbits/fixed_generators|The fixed-generator
+argument]] encodes computation graphs directly, allowing multiple predecessors.
+A clock makes each backward cone finite, and a restart program controls every
+configuration. Its proposed upper bound is 960 generators. The construction
+does not settle the three-generator problem and does not use a reversible
+simulation theorem.
+
 [[research/models_computation/ct_finite_orbits/two_generators|The two-generator
 argument]] gives a complete decision procedure. There are at most two internal
 endpoint-routing patterns for either matching. Adjacent patterns reduce to
@@ -43,5 +56,19 @@ all cycles of ab are finite. Finite order of ab is a stronger condition: the
 finite cycle lengths may be unbounded. The decision procedure uses the
 arithmetic of the residue classes to distinguish these possibilities.
 
-The mathematical and verification scope is recorded on the argument page.
-No claim tier or problem standing is changed by this page.
+Together the arguments put the least undecidable fixed input-list length
+between 3 and 960. One generator has orbits of size at most two, and the
+two-generator procedure supplies the other lower case. The bridge-splitting
+construction in the upper-bound proof supplies every fixed length greater
+than 960 as well. The arguments give no decision or undecidability result for
+three through 959 generators.
+
+The orbit formulation differs from
+[[problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka
+21.74's questions about cycles of a permutation given by a word]]. Here the
+construction encodes an undirected transition graph directly, because the
+generator orbits are its connected components.
+
+These are research arguments, with their mathematical and verification limits
+recorded on the individual pages. No claim tier or problem standing is changed
+by this page.

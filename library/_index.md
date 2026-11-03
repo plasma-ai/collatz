@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-22T05:32:59Z
+updated: 2026-11-03T22:23:40Z
 ---
 
 # library
@@ -2900,6 +2900,11 @@ models and for the Hall-type step behind the Tarski alternative on G_T.
 
 [[korec_1994_density_estimate/_index|korec_1994_density_estimate/]]: Korec (1994): the set of n whose trajectory dips below n^theta has density
 1, for every theta > log 3 / log 4.
+
+[[korec_1996_small_universal_register_machines/_index|korec_1996_small_universal_register_machines/]]: Main Theorem (a1) supplies the strongly universal U32: 32 nonhalting
+instructions, eight registers and one Stop state. Its statement and Figure 1
+support a numerical fixed-generator bound for class-transposition orbit
+undecidability; the universality proof is an external premise.
 
 [[korec_znam_1977_disjoint_covering_groups_cosets/_index|korec_znam_1977_disjoint_covering_groups_cosets/]]: Proves that a partition of a group into finitely many cosets uses only
 finite-index subgroups, whose reciprocal indices sum to 1 and pairwise share

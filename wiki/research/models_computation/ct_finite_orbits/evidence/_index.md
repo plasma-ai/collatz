@@ -2,18 +2,21 @@
 name: research/models_computation/ct_finite_orbits/evidence
 title: Evidence for class-transposition finite-orbit arguments
 desc: |
-  Exact arithmetic checks of the complete two-generator finite-orbit decision
-  procedure, with a small-modulus census, explicit infinite-orbit witnesses
-  and independent reconstruction of the routing and four-step maps.
+  Finite exact checks of the bounded-simulation wrapper, the class-transposition
+  graph compiler, exceptional payloads, the 960-generator count, and the
+  two-generator arithmetic criterion on small moduli. These checks supplement
+  the proofs and make no universal termination assertion.
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-03T22:20:22Z
+updated: 2026-11-03T22:01:37Z
 ---
 
 # Evidence for class-transposition finite-orbit arguments
 
 [[research/models_computation/ct_finite_orbits/_index|..]]
+
+[[research/models_computation/ct_finite_orbits/evidence/fixed_generators.py|fixed_generators.py]]: ...
 
 [[research/models_computation/ct_finite_orbits/evidence/main.py|main.py]]: ...
 
@@ -36,6 +39,15 @@ individual check modules also run standalone with Python 3.10+ and its standard
 library. The run takes seconds and exits nonzero on failure. Running with
 assertions disabled is rejected.
 
+`fixed_generators.py` independently implements direct register steps and their
+residue-class compilation. Its finite checks cover arbitrary initial control
+phases and small register values for a halting toy program, a nonhalting toy
+prefix, signed cofactor labels, positive and zero clock values, zero payloads,
+unused state codes, and large loading parameters. An eight-register toy table
+with 32 maximum-cost instructions attains the bound of 960 generators. This
+table checks the counting formula; it is not a transcription of U32 and does
+not establish universality.
+
 `two_generators.py` implements the complete decision procedure with exact gcd
 and Chinese remainder arithmetic. It checks all 2415 unordered pairs of class
 transpositions whose moduli are at most six, including repeated generators:
@@ -47,6 +59,8 @@ the script checks 100 distinct iterates of its word. The cutoffs are finite
 consistency tests, not bounds asserted by the theorem. The examples include
 unbounded finite orbits, a four-step infinite ray, and a product of order 840.
 
-The universal conclusion rests on
+The universal conclusions rest on the mathematical arguments in
+[[research/models_computation/ct_finite_orbits/fixed_generators|the fixed-generator
+reduction]] and
 [[research/models_computation/ct_finite_orbits/two_generators|the two-generator
-argument]]. The bounded trajectory checks supplement that proof.
+criterion]], with the external source assumptions and limits recorded there.

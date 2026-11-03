@@ -1,14 +1,16 @@
-"""Check the two-generator finite-orbit classifier on small moduli.
+"""Run the finite exact checks for the two class-transposition arguments.
 
-Run from the repository root:
+Command from the repository root:
     uv run --no-sync python wiki/research/models_computation/ct_finite_orbits/evidence/main.py
 
 The repository Python environment supplies the shared evidence harness. The
-finite census uses exact integers and takes seconds. Bounded trajectories
-check consistency, not the universal mathematical argument. Failure gives a
-nonzero exit; assertion-disabled execution is rejected by the check module.
+checks take seconds and exit nonzero on failure. They check finite wrapper
+configurations, exact compiler arithmetic and an exhaustive small-modulus
+classifier census. They
+do not prove universality or replace the universal mathematical arguments.
 """
 
+from fixed_generators import main as check_fixed_generators
 from two_generators import main as check_two_generators
 from tools import Checker, evidence_parser
 
@@ -16,13 +18,19 @@ from tools import Checker, evidence_parser
 def main():
     evidence_parser(__doc__, quick=False).parse_args()
     checker = Checker()
-    name = 'complete two-generator classifier on all small-modulus pairs'
-    try:
-        check_two_generators()
-    except AssertionError as exc:
-        checker.check(name, False, repr(exc))
-    else:
-        checker.check(name, True)
+    for name, run in (
+        ('bounded restart wrapper and exact graph compiler', check_fixed_generators),
+        (
+            'complete two-generator classifier on all small-modulus pairs',
+            check_two_generators,
+        ),
+    ):
+        try:
+            run()
+        except AssertionError as exc:
+            checker.check(name, False, repr(exc))
+        else:
+            checker.check(name, True)
     return checker.finish()
 
 

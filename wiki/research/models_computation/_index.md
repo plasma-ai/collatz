@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-11-03T22:20:22Z
+updated: 2026-11-03T22:23:37Z
 ---
 
 # research/models_computation
@@ -131,9 +131,9 @@ passes through encodings in a*). Also kept: the executed adversarial
 re-verification program (independent inventories, both cycles, the
 bridge-identity sweep).
 
-[[research/models_computation/ct_finite_orbits/_index|ct_finite_orbits/]]: A complete arithmetic decision procedure for the two-generator variant
-of finite group orbits. Internal endpoint-routing patterns reduce the
-question to canonical partial affine maps.
+[[research/models_computation/ct_finite_orbits/_index|ct_finite_orbits/]]: Two complementary attacks on finite group orbits: arithmetic criteria for
+two individual class transpositions, and a fixed-generator computation-graph
+reduction using bounded simulation rounds and an increasing clock.
 
 [[research/models_computation/denominator_realization_l108/_index|denominator_realization_l108/]]: Approaches around L108's realization of denominator residues
 d(j, a) = 2^j - 3^a mod M by infinitely many valid certificate pairs
