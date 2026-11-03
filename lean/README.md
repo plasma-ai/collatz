@@ -64,11 +64,12 @@ model and the operating instructions.
    our modules — `axiom` declarations other than admitted compiler axioms,
    `unsafe` constants, `opaque` constants, `partial def`s, `@[implemented_by]`,
    `@[extern]`, `@[csimp]`, and any reference to the `Lean.*` compiler API
-   (metaprogramming) — refuses a corpus module that imports a non-corpus module
-   of this repository (the audit library under `Audit/`), whose constants a
-   statement's surface would record by name and type only, never expanded — and
-   checks the claim surface (below), and verifies the committed `Manifest.json`
-   is fresh.
+   (metaprogramming) other than the parser descriptions and expanders of syntax
+   macros (`syntax`, `notation`, `macro`, `macro_rules`) — refuses a corpus
+   module that imports a non-corpus module of this repository (the audit library
+   under `Audit/`), whose constants a statement's surface would record by name
+   and type only, never expanded — and checks the claim surface (below), and
+   verifies the committed `Manifest.json` is fresh.
 
 3. The self-test stamp matches the audit source, toolchain and dependency pins,
    self-test harness, and refusal fixtures. The in-place gate checks only that
@@ -89,7 +90,9 @@ which sits atop the compiler's own `collectAxioms`; the kernel guarantee itself
 comes from `lake build`. A compiler-assumed proof also takes as given the Lean
 compiler, interpreter and runtime that evaluated each admitted `e`, and the
 toolchain and Mathlib binaries as distributed; `docs/compiler_trust.md` lists
-them. The math library (`Collatz/`) contains zero metaprogramming.
+them. The math library (`Collatz/`) contains no metaprogramming beyond syntax
+macros: tactic shorthands that rewrite syntax into tactics the kernel then
+checks, and never touch the environment or run elaboration code.
 
 ## The claim surface
 
@@ -293,9 +296,10 @@ compile, `@[csimp]`, unsafe constant, opaque constant, partial def,
 `@[implemented_by]`, `@[extern]`, metaprogramming, four malformed claim triples,
 stale manifest, a corpus module importing the audit library
 (`audit_import.lean`) — each of which the audit must fail with its expected
-message; one admit fixture (`-- MODE: admit`, a `native_decide` proof) that the
+message; two admit fixtures (`-- MODE: admit`): a `native_decide` proof that the
 audit must pass with its expected NOTE line
-(`... 1 compiler axiom evaluated true`); one print fixture (`-- MODE: print`,
+(`... 1 compiler axiom evaluated true`), and a proof by a tactic macro
+(`macro_admitted.lean`) that it must pass; one print fixture (`-- MODE: print`,
 `compiler_record.lean`, a `native_decide` claim and a claim that uses it) that
 the audit must pass under `--print` with its expected lines, and whose printed
 manifest must hold the minted axiom's compiler record, naming the declaration

@@ -9,10 +9,11 @@ set -euo pipefail
 # The audit's value is its refusals: sorried proofs, custom axioms,
 # compiler-shaped axioms that evaluate to false, compiler-shaped axioms
 # that do not compile, @[csimp], unsafe constants, opaque constants,
-# partial defs, @[implemented_by], @[extern], metaprogramming,
-# malformed claim triples, a stale manifest, and a corpus module
-# importing the audit library must all fail it; a native_decide proof
-# must pass it with its NOTE line, and the manifest must record its
+# partial defs, @[implemented_by], @[extern], metaprogramming beyond
+# syntax macros, malformed claim triples, a stale manifest, and a corpus
+# module importing the audit library must all fail it; a native_decide
+# proof must pass it with its NOTE line, a proof by a tactic macro must
+# pass it, and the manifest must record its
 # compiler axiom where each row should. This harness re-proves each
 # verdict against the live toolchain: for every fixture in
 # scripts/selftest/ (one class per file), it copies the fixture to

@@ -34,9 +34,12 @@ silence), imports them into a fresh environment, and checks:
    `@[csimp]` theorem changes what compiled code computes without
    appearing in the kernel's dependency graph, so it could make a
    compiler axiom's re-evaluation circular. And no
-   metaprogramming: no constant in `Collatz/` may reference the
-   `Lean.*` compiler API in its signature or body (the math library
-   contains zero metaprogramming; the README's law, enforced here).
+   metaprogramming beyond syntax macros: no constant in `Collatz/`
+   may reference the `Lean.*` compiler API in its signature or body,
+   except the parser descriptions and macro expanders that `syntax`,
+   `notation`, `macro` and `macro_rules` generate, which rewrite
+   syntax and never reach the environment (the README's law,
+   enforced here).
 3. Claim-surface shape: every `Collatz.L<id>.*` namespace has a
    `statement : Prop`; a `claim` must have type syntactically
    `Collatz.L<id>.statement`; a `refutation` must have type
@@ -94,6 +97,15 @@ terms referencing these namespaces, and every structure's generated
 `Lean.*` is metaprogramming and refused in `Collatz/`. -/
 def metaExemptPrefixes : List Name :=
   [`Lean.Omega, `Lean.Grind, `Lean.RArray, `Lean.Data.AC, `Lean.injEq_helper]
+
+/-- The types of the constants that syntax macros generate: parser
+descriptions (`syntax`, `notation`, `macro`) and macro expanders
+(`macro`, `macro_rules`). A macro maps syntax to syntax in `MacroM`,
+which reads no environment and runs no code at elaboration time beyond
+the rewrite, and every proof term it leads to is still kernel-checked;
+so these constants are admitted, while elaborators, attributes,
+initializers and every other use of the `Lean.*` API stay refused. -/
+def macroTypes : List Name := [``Lean.ParserDescr, ``Lean.TrailingParserDescr, ``Lean.Macro]
 
 /-- Pinned pretty-printer options for the manifest's statement
 rendering (recorded in the manifest itself; churn at toolchain bumps
@@ -373,14 +385,17 @@ unsafe def runAudit (ourModules : Array Name) : CoreM AuditResult := do
     -- compiler axiom's re-evaluation circular
     if Compiler.hasCSimpAttribute env constName then
       failures := failures.push s!"{constName} ({modName}): has @[csimp]"
-    -- no metaprogramming in the math library: a constant whose
-    -- signature or body reaches the `Lean.*` compiler API is a
-    -- syntax/elaboration extension, never mathematics. Tactic-support
-    -- namespaces under `Lean.*` whose contents are proved lemmas and
-    -- data (referenced by `omega`/`grind` proof terms) are exempt.
+    -- no metaprogramming in the math library beyond syntax macros: a
+    -- constant whose signature or body reaches the `Lean.*` compiler
+    -- API is a syntax/elaboration extension, never mathematics. The
+    -- parser descriptions and expanders of syntax macros are admitted
+    -- (`macroTypes`), and tactic-support namespaces under `Lean.*`
+    -- whose contents are proved lemmas and data (referenced by
+    -- `omega`/`grind` proof terms) are exempt.
+    let isMacro := macroTypes.any cinfo.type.isConstOf
     let metaRefs := cinfo.getUsedConstantsAsSet.toArray.filter fun n =>
       n.getRoot == `Lean && !metaExemptPrefixes.any (·.isPrefixOf n)
-    unless metaRefs.isEmpty do
+    unless isMacro || metaRefs.isEmpty do
       failures := failures.push
         s!"{constName} ({modName}): metaprogramming (references \
           {metaRefs.toList} in the Lean.* compiler API)"
