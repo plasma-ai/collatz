@@ -457,9 +457,9 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L604 | [toll transfer seed lift](theory/g1_tower/L604_toll_transfer_seed_lift/_index.md) | g1_tower | proved | 0 |  |
 | L605 | [toll selected subcritical family](theory/g1_tower/L605_toll_selected_subcritical_family/_index.md) | g1_tower | proved | 0 |  |
 | L606 | [halving realizer correctness](theory/spine_potential/L606_halving_realizer_correctness/_index.md) | spine_potential | proved | 0 |  |
-| L607 | [transducer carry sustainability](theory/spine_potential/L607_transducer_carry_sustainability/_index.md) | spine_potential | proved | 0 |  |
-| L608 | [occupancy residue pincer](theory/spine_potential/L608_occupancy_residue_pincer/_index.md) | spine_potential | proved | 0 |  |
-| L609 | [lifetime occupancy density](theory/spine_potential/L609_lifetime_occupancy_density/_index.md) | spine_potential | proved | 0 |  |
+| L607 | [transducer carry sustainability](theory/spine_potential/L607_transducer_carry_sustainability/_index.md) | spine_potential | proved | 0 | `Collatz.L607.claim` |
+| L608 | [occupancy residue pincer](theory/spine_potential/L608_occupancy_residue_pincer/_index.md) | spine_potential | proved | 0 | `Collatz.L608.claim` |
+| L609 | [lifetime occupancy density](theory/spine_potential/L609_lifetime_occupancy_density/_index.md) | spine_potential | proved | 0 | `Collatz.L609.claim` |
 | L610 | [two run hop ceiling](theory/g1_tower/L610_two_run_hop_ceiling/_index.md) | g1_tower | proved | 1 |  |
 | L611 | [ess uniform count import row](theory/g1_tower/L611_ess_uniform_count_import_row/_index.md) | g1_tower | proved | 1 |  |
 | L612 | [low low hop census](theory/g1_tower/L612_low_low_hop_census/_index.md) | g1_tower | proved | 0 |  |

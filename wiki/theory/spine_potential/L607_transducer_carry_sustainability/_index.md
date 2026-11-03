@@ -49,7 +49,8 @@ statement: |
   fence and rung. [map: T]
 status: proved
 tier: 0
-depends_on: [L577, L606]
+lean: Collatz.L607.claim
+depends_on: [L527, L529, L577, L606]
 created: 2026-08-01T00:01:49Z
 updated: 2026-10-07T20:39:11Z
 ---
@@ -76,6 +77,12 @@ with L527.
 [[theory/spine_potential/L606_halving_realizer_correctness/_index|L606]]
 supplies the realizer for the base-3/2 halving machine on canonical AFS
 tape, least-significant digit first, in the stated setting of a positive shortcut orbit.
+[[theory/spine_potential/L527_g1_tower_kill/_index|L527]]'s statement is
+the other side of the equivalence, and its H1 horn (checkpoint depths
+tending to infinity along pd times) is the form the Lean statement pairs
+with L577(E)'s anchor form;
+[[theory/spine_potential/L529_no_divergent_orbit/_index|L529's shared
+divergence notion]] is the kernel sense of "diverges".
 
 ## Significance
 
@@ -140,6 +147,22 @@ Tier 1 needs an independent fresh-context adversarial verification
 (`docs/anatomy.md` "Tiers"); none is recorded, and nothing here asserts
 it.
 
+**Kernel proof.** `Collatz.L607.claim` (in
+`lean/Collatz/SpinePotential/L607_TransducerCarrySustainability/`)
+proves the Lean rendering of the statement and passes the universal
+axiom audit on the standard trio, with no `sorry` and no
+`native_decide`. The rendering states every result D1–D6 and N1–N21.1
+give at proof rung, one named part per section, including D5/D6's
+automata at `k = 3..8`, N3's exact relation through height 300, N14's
+computed table, and the L527 equivalence with H1 in both L527's and
+L577(E)'s forms (the proof carries L577(E)'s equivalence on every
+positive orbit). Outside it, as `Statement.lean`'s header records, are
+the items the derivation labels computational evidence or conditional:
+N3's tightness on the evidence corpus, N4's forced block density, N5's
+measured deviation counts, N7, N17.C, and the rate remarks of N14 and
+N20. No independent whole-statement fidelity audit of that rendering is
+recorded, so the kernel proof moves no tier.
+
 ## Roadmap
 
 - [x] Exact growth/deficit law and the L527 equivalence in L577(E) form
@@ -148,7 +171,10 @@ it.
 - [x] Realized-side laws N1–N21.1 filed at stated fences (thin-set
       (G3) structure; conservation law; return-set reduction;
       occupancy forcing; intercept pinning; deficit = height gain)
+- [x] Kernel proof of the whole statement's Lean rendering
+      (`Collatz.L607.claim`)
 - [ ] Independent fresh-context adversarial verification (tier 1 gate)
+- [ ] Independent whole-statement fidelity audit of the Lean rendering
 - [ ] Either closing instrument on the (G3) arms: an upper bound on
       consecutive boundary-hit pass-gaps, or an exclusion of
       critically slow divergent orbits (L608, proved at tier 0, empties

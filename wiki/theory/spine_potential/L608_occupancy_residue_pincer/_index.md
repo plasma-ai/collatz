@@ -51,7 +51,8 @@ statement: |
   boundary-hit arm is untouched. [map: T]
 status: proved
 tier: 0
-depends_on: [L577, L607]
+lean: Collatz.L608.claim
+depends_on: [L527, L529, L577, L607]
 created: 2026-08-01T06:40:00Z
 updated: 2026-10-07T22:51:30Z
 ---
@@ -121,13 +122,29 @@ an in-chain independent re-verification pass. Independent
 verification beyond tier 0 belongs to the verify channel; nothing
 here asserts it.
 
+**Kernel proof.** `Collatz.L608.claim` (in
+`lean/Collatz/SpinePotential/L608_OccupancyResiduePincer/`) proves the
+Lean rendering of the statement and passes the universal axiom audit on
+the standard trio, with no `sorry` and no `native_decide`. The
+rendering takes its vocabulary, divergence notion and H1 form from L607
+([[theory/spine_potential/L529_no_divergent_orbit/_index|L529]]'s
+divergence, [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]'s
+H1 in N23.1), states N22, N22.C (C1)–(C6) for every `k ≥ 4000`, N23,
+N23\*, N23\*\* with the `6001`, `6003` and `6033` constants, and N23.1,
+and proves the residue transfer itself rather than citing L601. No
+independent whole-statement fidelity audit is recorded, so the kernel
+proof moves no tier.
+
 ## Roadmap
 
 - [x] Entropy/residue pincer with exact constant certificates
       (N22/N22.C), the drift-arm kill (N23), the all-visit
       unconditional form (N23*), absolute uniform constants (N23**),
       and the consequence cascade (N23.1)
+- [x] Kernel proof of the whole statement's Lean rendering
+      (`Collatz.L608.claim`)
 - [ ] Independent fresh-context adversarial verification (tier 1 gate)
+- [ ] Independent whole-statement fidelity audit of the Lean rendering
 - [ ] The surviving arms: a pass-gap upper bound on arm 2 (against
       `alpha`'s ladder), or a critical-slowness exclusion — neither
       claimed here
