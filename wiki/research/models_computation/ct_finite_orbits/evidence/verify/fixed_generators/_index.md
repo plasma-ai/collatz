@@ -39,3 +39,9 @@ supplement the proof review and do not establish universality.
 
 The execution guard rejects `python -O`; the independent mathematical checks
 are preserved.
+
+The report concerns the 960-generator construction reproduced in the
+[preserved subject](assets/fixed_generators.md). The canonical
+`fixed_generators.md` contains a different construction; this report does not
+examine that text. The independent checker remains self-contained and tests
+the construction stated in the preserved subject.

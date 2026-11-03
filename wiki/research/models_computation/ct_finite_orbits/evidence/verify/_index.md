@@ -8,12 +8,16 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-03T22:11:44Z
+updated: 2026-11-03T23:16:41Z
 ---
 
 # Independent examinations of the finite-orbit arguments
 
 [[research/models_computation/ct_finite_orbits/evidence/_index|..]]
+
+[[research/models_computation/ct_finite_orbits/evidence/verify/fixed_26/_index|fixed_26/]]: Independent review of the complete 26-generator reduction under Korec's
+U19 universality premise. An independent symbolic checker derives all
+seventeen computation branches and verifies the arithmetic bases.
 
 [[research/models_computation/ct_finite_orbits/evidence/verify/fixed_generators/_index|fixed_generators/]]: Independent adversarial review of the 960-generator reduction, under the
 explicit U32 universality premise, with an independently implemented graph

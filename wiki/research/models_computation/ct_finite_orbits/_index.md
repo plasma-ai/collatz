@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-03T22:01:37Z
+updated: 2026-11-03T23:05:09Z
 ---
 
 # Finite orbits of a bounded number of class transpositions
@@ -16,14 +16,14 @@ updated: 2026-11-03T22:01:37Z
 [[research/models_computation/_index|..]]
 
 [[research/models_computation/ct_finite_orbits/evidence/_index|evidence/]]: Finite exact checks of the bounded-simulation wrapper, the class-transposition
-graph compiler, exceptional payloads, the 960-generator count, and the
+graph compiler, exceptional payloads, the 26-generator count, and the
 two-generator arithmetic criterion on small moduli. These checks supplement
 the proofs and make no universal termination assertion.
 
-[[research/models_computation/ct_finite_orbits/fixed_generators|fixed_generators]]: A candidate reduction from halting to finite orbits for 960 individual
-class transpositions: bounded simulation rounds control every configuration,
-an increasing clock makes backward cones finite, and affine residue-class
-edges encode the resulting computation graph.
+[[research/models_computation/ct_finite_orbits/fixed_generators|fixed_generators]]: A reduction from halting to finite orbits for 26 individual class
+transpositions. Sparse residue guards, four computation states and a single
+restart state encode a clocked machine whose arbitrary configurations halt
+exactly when its prescribed input halts.
 
 [[research/models_computation/ct_finite_orbits/two_generators|two_generators]]: A complete arithmetic decision procedure for two individual class
 transpositions. At most two internal routing patterns reduce the orbit
@@ -40,7 +40,9 @@ words do not meet the restriction.
 [[research/models_computation/ct_finite_orbits/fixed_generators|The fixed-generator
 argument]] encodes computation graphs directly, allowing multiple predecessors.
 A clock makes each backward cone finite, and a restart program controls every
-configuration. Its proposed upper bound is 960 generators. The construction
+configuration. Its upper bound is 26 generators. Sparse residue guards preserve
+every transition in the prescribed simulation while allowing other integer
+encodings to stop early. The construction
 does not settle the three-generator problem and does not use a reversible
 simulation theorem.
 
@@ -57,11 +59,11 @@ finite cycle lengths may be unbounded. The decision procedure uses the
 arithmetic of the residue classes to distinguish these possibilities.
 
 Together the arguments put the least undecidable fixed input-list length
-between 3 and 960. One generator has orbits of size at most two, and the
+between 3 and 26. One generator has orbits of size at most two, and the
 two-generator procedure supplies the other lower case. The bridge-splitting
 construction in the upper-bound proof supplies every fixed length greater
-than 960 as well. The arguments give no decision or undecidability result for
-three through 959 generators.
+than 26 as well. The arguments give no decision or undecidability result for
+three through 25 generators.
 
 The orbit formulation differs from
 [[problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka

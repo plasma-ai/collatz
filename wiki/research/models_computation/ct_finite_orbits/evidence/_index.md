@@ -3,7 +3,7 @@ name: research/models_computation/ct_finite_orbits/evidence
 title: Evidence for class-transposition finite-orbit arguments
 desc: |
   Finite exact checks of the bounded-simulation wrapper, the class-transposition
-  graph compiler, exceptional payloads, the 960-generator count, and the
+  graph compiler, exceptional payloads, the 26-generator count, and the
   two-generator arithmetic criterion on small moduli. These checks supplement
   the proofs and make no universal termination assertion.
 tags: []
@@ -35,18 +35,25 @@ uv run --no-sync python wiki/research/models_computation/ct_finite_orbits/eviden
 ```
 
 Use the repository Python environment for the shared evidence harness. The
-individual check modules also run standalone with Python 3.10+ and its standard
+individual check modules also run standalone with Python 3.11+ and its standard
 library. The run takes seconds and exits nonzero on failure. Running with
 assertions disabled is rejected.
 
-`fixed_generators.py` independently implements direct register steps and their
-residue-class compilation. Its finite checks cover arbitrary initial control
-phases and small register values for a halting toy program, a nonhalting toy
-prefix, signed cofactor labels, positive and zero clock values, zero payloads,
-unused state codes, and large loading parameters. An eight-register toy table
-with 32 maximum-cost instructions attains the bound of 960 generators. This
-table checks the counting formula; it is not a transcription of U32 and does
-not establish universality.
+`fixed_generators.py` implements direct U19 instructions, their seventeen
+compressed branches, the restart wrapper and the sparse residue-class compiler.
+It checks the compressed branches on all 65,536 combinations of four control
+states and seven register values in {0,1,2,3}, together with the register
+invariant and the strict rank between monitored transitions. The raw
+instruction graph outside those four states is also checked to be acyclic.
+
+The wrapper check covers 98,415 arbitrary initial configurations for the
+halting input (0,1), with all nine register values in {0,1,2} and each of the
+five nonterminal states. A 10,000-step run for input (0,0) checks successive
+restart budgets. The compiler checks the arithmetic bases, exactly 26 distinct
+letters, canonical class pairs, parameter-dependent guards, signed residual
+integers, omitted guard cases, zero payloads and unused state codes for four
+parameter pairs. These finite checks do not establish the imported
+universality theorem or replace the argument for arbitrary configurations.
 
 `two_generators.py` implements the complete decision procedure with exact gcd
 and Chinese remainder arithmetic. It checks all 2415 unordered pairs of class
