@@ -1,18 +1,16 @@
 ---
 name: research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence
 desc: |
-  Open lead (candidate): Kourovka 21.74 (b) and (c), whether it is decidable
-  if an element of Kohl's class-transposition group CT(Z) has only finite
-  cycles or none, as the bijective analogue of the Conway and Kurtz-Simon
-  fences. Route for (b): reversible two-counter machine periodicity
-  (Kari-Ollinger 2008, Theorem 3, carded and pinned) through a base-point
-  residue encoding and a doubling lemma into CT_{2,3}(Z), the group holding
-  G_T and Collatz's 1932 permutation; (c) only through an unbuilt
-  construction in CT_{2,3,7}(Z). Prior art checked; two premises unproved;
-  no progress on 3n+1 itself.
+  Closed (resolved): Kourovka 21.74 (b) and (c), whether it is decidable if
+  an element of CT(Z) has only finite cycles or none, are answered no by
+  L977. Its prime-exponent payloads and two interleaved copies replace this
+  route's doubling lemma and base-point encoding (P1 and P2, unproved; P1
+  still reads Collatz's 1932 permutation as a dihedral orbit question in
+  CT_{2,3}(Z)). Kept: the prior-art check, the pinned source theorems and
+  gap G3 on (a). No progress on 3n+1 itself.
 tags: []
 sources: []
-research_state: candidate
+research_state: closed
 review_status: unreviewed
 created: 2026-10-07T00:43:40Z
 updated: 2026-10-19T01:45:17Z
@@ -31,27 +29,29 @@ proved.
 
 ***
 
-**Status: open lead (tier 0, author-recorded); candidate.** A hardness-fence
-route one level above the Conway-programmable family: the generalized Collatz
-functions are many-to-one maps, and the published fences for them
+**Status: closed lead (resolved).** A hardness-fence route one level above
+the Conway-programmable family: the generalized Collatz functions are
+many-to-one maps, and the published fences for them
 ([[../library/kurtz_simon_2007_generalized_collatz_undecidability/_index|Conway
 1972 with Kurtz-Simon 2007, read in the authors' draft, claims checked, the
 Π^0_2-completeness of "every input reaches 1" for the affine residue-branch
 family]]) say nothing about permutations. Kourovka Notebook problem 21.74 asks
-the permutation question for Kohl's class-transposition group CT(Z); the
-route below would answer its part (b) by reduction from reversible
-counter-machine periodicity, and its part (c) only through the unbuilt
-halting construction of gap G2, which as planned lands in CT_{2,3,7}(Z).
-Everything here is author-recorded: the
-doubling lemma and the encoding are provisional premises checked on finite
-windows and not proved, the source theorem is carded and claims checked but
-its proof is not verified, and nothing moves the standing of any claim. Its two
-prerequisites are met: the exact statement of the Kari-Ollinger counter-machine
-periodicity theorem is carded and pinned on its card (G1 below), and the
-prior-art check that must precede any write-up (first step 1) found
-nothing that settles 21.74 (b) or (c). It is a candidate, not ready:
-its next investigations, proving P1 and P2, have their inputs, but neither
-premise is proved.
+the permutation question for Kohl's class-transposition group CT(Z), and
+[[theory/models_computation/L977_ct_cycle_finiteness_undecidable/_index|L977
+(tier 0, author-recorded) answers its parts (b) and (c) in the negative, (b)
+on words with {2,3}-smooth moduli and (c) on words with {2,3,5,7}-smooth
+moduli]]. L977 reaches both by another encoding than the route below: the
+counters are prime exponents of a payload, every payload decodes to a
+configuration with an inert label so that no integer is degenerate, and two
+interleaved copies run the machine forwards and backwards, which needs neither
+the doubling lemma P1 nor a bijective machine, so P2's surjectivity check and
+gap G2's completion are not used. P1 and P2 stay unproved provisional premises
+checked on finite windows; P1 keeps its own interest as the reading of
+Collatz's 1932 permutation as an orbit question for a dihedral subgroup of
+CT_{2,3}(Z). What this page holds that L977 consumes or keeps open is the
+prior-art check (first step 1), the pinning of the source theorems (G1), the
+weak point of their proofs (item 1 of "Where it can fail") and gap G3 on
+(a).
 
 ## Target
 
@@ -250,7 +250,10 @@ that is a stretch goal. Belk-Bleak's Section 6
 completion (sink and source regions) is not usable for periodicity: it serves
 reachability questions, and Hilbert-hotel streams on fixed residue classes
 would add infinite orbits even when M is periodic, breaking the forward
-direction.
+direction. L977 (i) proves the conclusion of this composition without P1 and
+P2, and without the syntactic exclusion: its word compiles every complete
+reversible two-counter machine, surjective or not, and the source theorem's
+instances are complete.
 
 **G1 (the source theorem), pinned.** The source theorem is
 [[../library/kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_3|Kari-Ollinger's
@@ -306,7 +309,13 @@ counters (primes 2, 3, 7). The burden is that every configuration not on the
 genuine round trip, including mid-subroutine configurations with arbitrary
 counters, must lie on an infinite orbit, and the equality test against the
 start must be a loop-free reversible subroutine. Then T has no finite cycle
-iff the machine never halts, and (c) would be Π^0_1-complete.
+iff the machine never halts, and (c) would be Π^0_1-complete. L977 (ii) closes
+this gap without the construction: Theorem 6's complete three-counter
+machines need not be surjective, because the two interleaved copies send a
+negative-copy point without a predecessor into the positive copy for good,
+and the odd payload 2x + 1 with counter primes 3, 5 and 7 leaves no
+degenerate integer, so its word, in CT_{2,3,5,7}(Z), has a finite cycle
+exactly when the machine has a periodic configuration.
 
 **Gap G3 (problem (a)).** No route. (a) is Σ^0_1 under the finite reading and
 independent of (b) and (c) by P1. A reduction would need halting to create a
@@ -337,11 +346,12 @@ problem page records the caveat).
    itself (completeness and determinism of the table and of its reverse,
    then the predecessor check over S × {0, 1, ≥2}^k, equivalently a
    complete reverse with every increment (s, u, i, +, t) paired with
-   (s, u′, i, +, t), u′ differing from u only at i) and the proof that it is
-   one must still be written out.
+   (s, u′, i, +, t), u′ differing from u only at i) was never written out;
+   L977 needs no such check.
 3. Problem (c) has a published undecidability source, Σ^0_1-hard as its
-   proof reads, only up to bijectivity (Theorem 6) and rests on the G2
-   construction for the rest.
+   proof reads, only up to bijectivity (Theorem 6); this route rested on
+   the G2 construction for the rest, which L977's two copies make
+   unnecessary.
 4. Nothing here touches 18.47 or any fixed small word length: b_G has
    thousands of class transpositions (5184 for the toy machine; 5185 letters
    with ν).
@@ -390,21 +400,22 @@ did not reach, so the check is repeated before any write-up.
    Kari-Ollinger acquisition row on
    [[research/models_computation/immortal_tag_configurations_l19/leads/immortality_tradition_citations/_index|the
    immortality_tradition_citations lead]] is discharged.
-3. Prove P1 and file it as a claim card in corpus conventions (an id grant is
-   needed), recording the α instance and the dihedral reading.
-4. Write the base-point offset compiler for complete bijective reversible
-   two-counter machines and prove the cycle correspondence of P2, with the
-   syntactic completeness and surjectivity check on the rule table.
-5. Compose (b) with the carded context, P1 and P2 proved and the pinned source
-   theorem; then attempt (c) through G2, with P3 proved for the filler.
+3. P1 is unproved and no longer needed for (b); proving it and filing it as
+   a claim card (an id grant is needed) would still record the α instance
+   and the dihedral reading.
+4. P2's base-point compiler is superseded for 21.74 by L977's prime-exponent
+   payload with inert labels, which compiles every complete reversible
+   machine without a surjectivity check.
+5. (b) and (c) are composed in
+   [[theory/models_computation/L977_ct_cycle_finiteness_undecidable/_index|L977]],
+   whose second reduction needs neither G2's construction nor the filler
+   P3.
 6. Neighbour pages. Three carry notes that point here, and
    two are untouched.
    [[research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|hardness_frontier_register]]
-   carries row (iv), a prospective bijective-fence row beside the Conway and
-   Kurtz-Simon rows, recording 21.74 and this route as a candidate with
-   nothing verified, and a Lehtonen row for the recursive-set and pointwise
-   variants; what remains is to turn row (iv) into a fence once (b) is
-   proved.
+   carries row (iv), the bijective fence L977 beside the Conway and
+   Kurtz-Simon rows, and a Lehtonen row for the recursive-set and pointwise
+   variants.
    [[research/models_computation/threshold_boundary_resolved_l141/leads/tame_wild_dichotomy/_index|L141's
    tame_wild_dichotomy lead]] carries a note deducing that an element of
    infinite order with only finite cycles is wild, so that, on the (1,3,3,4)
@@ -429,17 +440,17 @@ did not reach, so the check is repeated before any write-up.
 
 ## Payoff and non-payoff
 
-A theorem-grade fence: no uniform test settles cycle finiteness on
-CT_{2,3}(Z); the fence constrains algorithms, not proofs about α, mirroring
-Conway and Kurtz-Simon one level up, for permutations; a possible answer to
-Kourovka 21.74 (b) and
-perhaps (c); and two reusable tools, the doubling lemma and the base-point
-encoding that avoids degenerate fixed points. No progress on the 3n+1
-conjecture itself: the lead only places the problem, and
+The fence this lead aimed at is L977: no uniform test settles cycle
+finiteness on CT_{2,3}(Z), nor the absence of finite cycles on
+CT_{2,3,5,7}(Z); it constrains algorithms, not proofs about α, mirroring
+Conway and Kurtz-Simon one level up, for permutations, and it answers
+Kourovka 21.74 (b) and (c). The doubling lemma remains a reusable tool if
+proved. No progress on the 3n+1 conjecture itself: the result only places
+the problem, and
 [[theory/models_computation/L19_immortal_tag_configurations/_index|L19, the
 claim this shelf stands on, already says in-corpus that global termination
-technology is the wrong tool]]. The fence, if proved, would be filed on the
-register, not on a claim card of this shell.
+technology is the wrong tool]]. The fence is filed on the register, row (iv),
+and as its own card L977, not on a claim card of this shell.
 
 ## Evidence
 

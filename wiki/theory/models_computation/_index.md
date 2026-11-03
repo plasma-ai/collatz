@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:12:20Z
-updated: 2026-10-13T18:09:42Z
+updated: 2026-11-03T18:20:19Z
 ---
 
 # theory/models_computation
@@ -388,6 +388,14 @@ language and its complement are both non-regular, so no closure
 one-liner exists. Validity is b-blind (m-only); annotation
 components and certificate semantics are out of scope. Proved;
 map: certificate words over cousin rigs T_{m, b}.
+
+[[theory/models_computation/L977_ct_cycle_finiteness_undecidable/_index|L977_ct_cycle_finiteness_undecidable/]]: L977 (cycle finiteness in CT(Z) undecidable): for words in class
+transpositions, no algorithm decides whether the permutation of Z has
+only finite cycles ({2,3}-smooth moduli) or has no finite cycle
+({2,3,5,7}-smooth moduli), answering Kourovka 21.74 (b) and (c) in the
+negative by compiling complete reversible counter machines
+(Kari-Ollinger 2008, Theorems 3 and 6) into class transpositions.
+Proved; tier 0.
 
 ***
 

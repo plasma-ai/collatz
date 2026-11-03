@@ -230,12 +230,15 @@ the third counter has no predecessor when that counter is zero), so it is not a
 bijection of its configuration space.
 
 **Bears on.**
+[[../wiki/theory/models_computation/L977_ct_cycle_finiteness_undecidable/_index|L977
+consumes Theorem 3 for Kourovka 21.74 (b), whether an element of Kohl's
+class-transposition group has only finite cycles, and Theorem 6 for 21.74
+(c), whether it has none, both answered no by compiling the machines into
+class transpositions]].
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|The
-ct_cycle_finiteness_fence lead proposes to reduce reversible counter-machine
-periodicity to Kourovka 21.74 (b), the question whether an element of Kohl's
-class-transposition group has only finite cycles; Theorem 3 is its source
-theorem, pinned here against its gap G1, and Theorem 6 is the source its gap
-G2 lacked, up to the bijectivity its encoding needs]].
+closed ct_cycle_finiteness_fence lead pinned Theorem 3 here against its gap
+G1, and Theorem 6 was the source its gap G2 lacked, up to the bijectivity
+its encoding needed]].
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/immortality_tradition_citations/_index|The
 immortality_tradition_citations lead cites this paper as the modern edge of
 the mortality tradition, undecidability of immortality pushed into

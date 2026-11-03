@@ -110,11 +110,14 @@ consumer of that paper's Turing-machine periodicity theorem (its
 Theorem 8), is carded as the arXiv v1 preprint; it is not one of the
 three lineages but the place where the Kari-Ollinger line is consumed.
 The same body supplies
-[[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the
-ct_cycle_finiteness_fence lead, which would reduce reversible
-counter-machine periodicity (Theorem 3 there) to Kourovka 21.74 (b),
-the question whether an element of Kohl's class-transposition group has
-only finite cycles]], its source theorem, pinned on the card. Hooper
+[[theory/models_computation/L977_ct_cycle_finiteness_undecidable/_index|L977,
+which reduces reversible counter-machine periodicity (Theorem 3 there) to
+Kourovka 21.74 (b), the question whether an element of Kohl's
+class-transposition group has only finite cycles, and the existence of a
+periodic configuration (Theorem 6) to 21.74 (c)]], its source theorems,
+pinned on the card for the
+[[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|closed
+ct_cycle_finiteness_fence lead]]. Hooper
 1966 and Wang 1963 remain uncarded. None of this executes the door's charged search,
 and nothing here moves standing.
 

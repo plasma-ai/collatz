@@ -2354,9 +2354,8 @@ its shelf folder is
 [[research/models_computation/immortal_tag_configurations_l19/leads/_index|leads/]].
 
 - [[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|ct_cycle_finiteness_fence]]:
-  Open lead (candidate): Kourovka 21.74 (b) and (c), whether it is decidable if
-  an element of Kohl's class-transposition group CT(Z) has only finite cycles or
-  none, as the bijective analogue of the Conway and Kurtz-Simon fences.
+  Closed (resolved): Kourovka 21.74 (b) and (c), whether it is decidable if an
+  element of CT(Z) has only finite cycles or none, are answered no by L977.
 - [[research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|hardness_frontier_register]]:
   Open lead (fence register): hardness-frontier verdicts and mapped print
   absences -- no complexity-class bridge in print (structural reason mapped);

@@ -74,13 +74,16 @@ observations, not the source's, which says only "a given element g ∈ CT(Z)".
 Role in the corpus: tracked at
 [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|its
 problem page, whose standing is derived from the claim pages recorded about
-it]], and the target of
+it]];
+[[../wiki/theory/models_computation/L977_ct_cycle_finiteness_undecidable/_index|L977
+answers (b) in the negative already for words with {2,3}-smooth moduli and
+(c) for words with {2,3,5,7}-smooth moduli, by reducing from reversible
+counter-machine periodicity and from the existence of a periodic
+configuration]], and nothing in the corpus has a route to (a). It was the
+target of
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the
-ct_cycle_finiteness_fence lead, which aims to show (b) undecidable already
-inside CT_{2,3}(Z) by reducing from reversible counter-machine periodicity
-through a doubling lemma, and (c) only through an unbuilt halting
-construction that as planned lands in CT_{2,3,7}(Z), and which has no route
-to (a)]]. The lead records, on the computed table of
+ct_cycle_finiteness_fence lead, closed by L977]], which records, on the
+computed table of
 [[kohl_2011_cycle_structure_products_two_class_transpositions/_index|Kohl's preprint on products of two class transpositions]] and on window
 checks, that both answers to (b) and (c) occur among products
 of two class transpositions, so (b) is not the torsion problem and (c) has

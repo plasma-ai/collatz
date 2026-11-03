@@ -4,7 +4,8 @@ title: "Kourovka 21.74: decidability of block systems and finite cycles in CT(Z)
 desc: |
   Kohl's problem 21.74 (Kourovka Notebook, 2026): is it decidable whether an
   element of CT(Z) permutes a nontrivial residue-class partition, has only
-  finite cycles, or has none? Open; a candidate lead proposes a route to (b).
+  finite cycles, or has none? Open; Plasma AI's card L977 claims (b) and (c)
+  undecidable, and (a) has no route.
 tags:
 - collatz_computation
 status: open
@@ -14,12 +15,15 @@ parts:
 - finite_cycles
 - no_finite_cycles
 created: 2026-10-07T04:31:28Z
-updated: 2026-10-07T19:45:23Z
+updated: 2026-11-03T17:57:24Z
 ---
 
 # Kourovka 21.74: decidability of block systems and finite cycles in CT(Z)
 
 [[problems/class_transposition_groups/_index|..]]
+
+[[problems/class_transposition_groups/kourovka_21_74_ct_decidability/claims/_index|claims/]]: The claim page of Kourovka 21.74: Plasma AI's card L977, answering parts
+(b) and (c) in the negative, pending, a partial claim on an open problem.
 
 ***
 
@@ -39,32 +43,38 @@ print does not say the partition in (a) is finite]]. The three questions are
 the page's parts `partition`, `finite_cycles` and `no_finite_cycles`, which a
 partial claim names under `settles`.
 
-**Standing.** Open. No claim page is recorded, so the frontmatter carries
-`status: open`, `claim: none`, the standing zero claims derive. The entry
-carries no comment or solution in the notebook's v47 (the copy read) or v48
-(dated 2026-10-06, read in its source), and the corpus holds no prior work
-that settles (b) or (c). Under the finite-partition reading, (a) is Σ^0_1,
-(b) is Π^0_2 and (c) is Π^0_1, the corpus's own analysis. Both answers to (b)
-and (c) occur among products of two class transpositions (Kohl's computed
-table), so (b) is not the torsion problem.
+**Standing.** Open.
+[[problems/class_transposition_groups/kourovka_21_74_ct_decidability/claims/2026_11_03_plasma_ai|Plasma
+AI's claim page, pending]], settles the parts `finite_cycles` and
+`no_finite_cycles` in the negative through the card L977; no claim touches
+`partition`, so the frontmatter carries `status: open`, `claim: none`. The
+entry carries no comment or solution in the notebook's v47 (the copy read) or
+v48 (dated 2026-10-06, read in its source), and the prior-art check of the
+lead below found nothing in print that settles (b) or (c). Under the
+finite-partition reading, (a) is Σ^0_1, (b) is Π^0_2 and (c) is Π^0_1, the
+corpus's own analysis. Both answers to (b) and (c) occur among products of
+two class transpositions (Kohl's computed table), so (b) is not the torsion
+problem.
 
 ## Project claims and leads
 
+[[theory/models_computation/L977_ct_cycle_finiteness_undecidable/_index|L977
+(tier 0) proves (b) undecidable for words with {2,3}-smooth moduli and (c)
+undecidable, its negative not even recursively enumerable, for words with
+{2,3,5,7}-smooth moduli]], by compiling complete reversible counter machines
+into class transpositions through prime-exponent payloads and two interleaved
+copies, from Kari–Ollinger's Theorems 3 and 6.
 [[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|The
-ct_cycle_finiteness_fence lead (candidate) proposes to make (b) undecidable
-already on CT_{2,3}(Z) by compiling complete bijective reversible two-counter
-machines into permutations of Z whose cycles copy the machine's orbits, with
-Kari–Ollinger's Theorem 3 as the source theorem, and to reach (c) only through
-an unbuilt construction in CT_{2,3,7}(Z); two provisional premises are
-unproved and nothing is verified]].
+ct_cycle_finiteness_fence lead holds the prior-art check, the source-theorem
+pinning and the logical shape of (a), whose gap G3 has no route]].
 [[research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|The
-hardness_frontier_register records the route as its prospective bijective
-fence, row (iv), beside the Conway and Kurtz–Simon fences on the non-injective
-family]]. [[problems/collatz/collatz_1932_permutation/_index|Collatz's 1932
-permutation]] is the instance of (b) Collatz posed, and
+hardness_frontier_register records L977 as its bijective fence, row (iv),
+beside the Conway and Kurtz–Simon fences on the non-injective family]].
+[[problems/collatz/collatz_1932_permutation/_index|Collatz's 1932
+permutation]] is the instance of (b) Collatz posed, which L977 leaves open,
+and
 [[problems/class_transposition_groups/kourovka_18_47_three_class_transpositions/_index|Kourovka
 18.47]] is the notebook's neighbouring question on three-generator subgroups.
-No project claim card concerns the problem.
 
 ## Sources
 
@@ -76,7 +86,9 @@ generated for finite P; the Collatz group G_T)]];
 [[../library/kohl_2011_cycle_structure_products_two_class_transpositions/_index|Kohl's
 preprint on products of two class transpositions]];
 [[../library/kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_3|Kari–Ollinger
-2008, Theorem 3, the source theorem]] with
+2008, Theorem 3, the source theorem of L977 (i)]] and
+[[../library/kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_6|Theorem
+6, that of L977 (ii)]], with
 [[../library/belk_bleak_2017_undecidability_torsion_brin_thompson_2v/theorem_1_1|Belk–Bleak
 2017, Theorem 1.1, the compact model]]; and the nearest print on permutations,
 [[../library/lehtonen_2009_undecidable_permutation_natural_numbers/theorem_1|Lehtonen

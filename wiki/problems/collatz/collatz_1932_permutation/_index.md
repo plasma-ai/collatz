@@ -56,6 +56,11 @@ provisional doubling lemma P1, checked on windows and not proved)]]; the lead's
 target is the uniform question on all elements of CT(Z),
 [[problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka
 21.74]], of which this problem is the instance Collatz posed.
+[[theory/models_computation/L977_ct_cycle_finiteness_undecidable/_index|L977
+(tier 0) shows that no algorithm decides whether a word in class
+transpositions with {2,3}-smooth moduli has only finite cycles]], so no
+uniform test settles the wider question on the subgroup that holds α; it
+fences algorithms and says nothing about α's own cycles.
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/signed_schreier_geometry/_index|L526's
 signed_schreier_geometry lead]] and
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|its

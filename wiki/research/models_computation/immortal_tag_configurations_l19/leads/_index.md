@@ -13,22 +13,20 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-13T07:26:33Z
+updated: 2026-11-03T18:20:19Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/leads
 
 [[research/models_computation/immortal_tag_configurations_l19/_index|..]]
 
-[[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|ct_cycle_finiteness_fence/]]: Open lead (candidate): Kourovka 21.74 (b) and (c), whether it is decidable
-if an element of Kohl's class-transposition group CT(Z) has only finite
-cycles or none, as the bijective analogue of the Conway and Kurtz-Simon
-fences. Route for (b): reversible two-counter machine periodicity
-(Kari-Ollinger 2008, Theorem 3, carded and pinned) through a base-point
-residue encoding and a doubling lemma into CT_{2,3}(Z), the group holding
-G_T and Collatz's 1932 permutation; (c) only through an unbuilt
-construction in CT_{2,3,7}(Z). Prior art checked; two premises unproved;
-no progress on 3n+1 itself.
+[[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|ct_cycle_finiteness_fence/]]: Closed (resolved): Kourovka 21.74 (b) and (c), whether it is decidable if
+an element of CT(Z) has only finite cycles or none, are answered no by
+L977. Its prime-exponent payloads and two interleaved copies replace this
+route's doubling lemma and base-point encoding (P1 and P2, unproved; P1
+still reads Collatz's 1932 permutation as a dihedral orbit question in
+CT_{2,3}(Z)). Kept: the prior-art check, the pinned source theorems and
+gap G3 on (a). No progress on 3n+1 itself.
 
 [[research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|hardness_frontier_register/]]: Open lead (fence register): hardness-frontier verdicts and mapped
 print absences -- no complexity-class bridge in print (structural

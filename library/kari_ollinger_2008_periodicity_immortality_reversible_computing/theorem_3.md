@@ -90,13 +90,17 @@ machine failing the check is not periodic, and the rest are the restricted
 instances.
 
 Role in the corpus: the source theorem of
+[[../wiki/theory/models_computation/L977_ct_cycle_finiteness_undecidable/_index|L977
+(i), which compiles every complete reversible two-counter machine into a word
+in class transpositions with {2,3}-smooth moduli that has only finite cycles
+exactly when the machine is periodic, so that Kourovka 21.74 (b), "only
+finite cycles", is undecidable]]; L977 consumes the theorem at this page's
+grade, claims checked. It was first pinned for
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the
-ct_cycle_finiteness_fence lead, which proposes to compile a complete
-bijective reversible two-counter machine into a permutation of Z inside
-Kohl's group CT_{2,3}(Z) whose cycles are copies of the machine's orbits, so
-that this theorem would make Kourovka 21.74 (b), "only finite cycles",
-undecidable there]]; the lead's gap G1 asked for the pointwise reading, the
-model and the hardness, which are the three paragraphs above. The
+ct_cycle_finiteness_fence lead, closed by L977, whose route needed the
+complete bijective restriction above]]; the lead's gap G1 asked for the
+pointwise reading, the model and the hardness, which are the three paragraphs
+above. The
 Turing-machine form, Theorem 8, is on
 [[kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_8|its
 own page]].

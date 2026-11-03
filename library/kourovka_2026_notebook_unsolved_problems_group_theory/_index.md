@@ -60,9 +60,9 @@ its editors, whom the citation names.
 The notebook is a problem collection, not a paper: an entry is a question
 posed by a named contributor, sometimes with a short comment, and a solved
 problem carries a star and a footnote naming the solution. This card reads
-ten entries, all contributed by S. Kohl, from three issues; the
-ct_cycle_finiteness_fence lead consumes 21.74 with the definitions of 17.57
-and 17.59 and names 18.47 and 18.48 (the latter only through the
+ten entries, all contributed by S. Kohl, from three issues; L977 and the
+ct_cycle_finiteness_fence lead consume 21.74 with the definitions of 17.57
+and 17.59, the lead names 18.47 and 18.48 (the latter only through the
 Bardakov–Iskra and Pan preprints), and no page consumes the rest.
 
 **17th issue (2010), page 118.** 17.57 defines, for integers 0 ≤ r < m, the
@@ -131,19 +131,20 @@ No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
 
 **Bears on.**
+[[../wiki/theory/models_computation/L977_ct_cycle_finiteness_undecidable/_index|L977
+answers 21.74 (b) and (c) in the negative with the definitions of 17.57, for
+elements given as words in class transpositions]].
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|The
-ct_cycle_finiteness_fence lead takes 21.74 (b) and (c) as its target and reads
-the definitions of 17.57 and 17.59; it is a candidate: its source theorem,
-Kari–Ollinger's Theorem 3, is pinned on its card, and its prior-art
-check read the notebook's arXiv version 48 for a comment on 21.74 and found
-the entry unchanged]]. The same lead names 18.47 as the
-three-generator cousin of the two-involution question its route would decide,
-and 18.48 only through the Bardakov–Iskra and Pan preprints that its prior-art
-check lists.
+ct_cycle_finiteness_fence lead, closed by L977, took 21.74 (b) and (c) as its
+target and read the definitions of 17.57 and 17.59; its prior-art check read
+the notebook's arXiv version 48 for a comment on 21.74 and found the entry
+unchanged]]. The same lead names 18.47 as the three-generator cousin of the
+two-involution question its route would have decided, and 18.48 only through
+the Bardakov–Iskra and Pan preprints that its prior-art check lists.
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|The
-hardness_frontier_register]] carries a prospective
-bijective-fence row, its row (iv), that records 21.74 through that lead and
-consumes nothing from this card; it has no row for 21.73 or 18.47. A
+hardness_frontier_register]] carries the bijective-fence row, its row (iv),
+that records L977 and consumes nothing from this card; it has no row for
+21.73 or 18.47. A
 prospective hook, consumed by no page yet:
 [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's
 ambient_class_transposition_sandwich lead]] places G_T in CT_{2,3}(Z) through

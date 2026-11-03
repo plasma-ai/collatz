@@ -153,9 +153,11 @@ Kari–Ollinger Theorem 6]] rest on properties of Morita's constructions that
 the print does not record.
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|L19's
 ct_cycle_finiteness_fence lead]], whose first failure point is Theorem 3's
-reliance on this conversion, is therefore not discharged by holding the paper:
-the mortality-preservation step still needs a check against the constructions
-or a proof of its own.
+reliance on this conversion, is therefore not discharged by holding the paper,
+and neither is
+[[../wiki/theory/models_computation/L977_ct_cycle_finiteness_undecidable/_index|L977,
+which consumes Kari–Ollinger's Theorem 3]]: the mortality-preservation step
+still needs a check against the constructions or a proof of its own.
 
 **Read status: claims checked.** Definitions 2.1–2.3 (pages 304–306), Lemma
 3.1 (page 306), Theorems 3.1 (page 308), 3.2 (page 311), 4.1 (page 313) and
