@@ -8,12 +8,16 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-03T23:16:41Z
+updated: 2026-11-03T23:55:21Z
 ---
 
 # Independent examinations of the finite-orbit arguments
 
 [[research/models_computation/ct_finite_orbits/evidence/_index|..]]
+
+[[research/models_computation/ct_finite_orbits/evidence/verify/fixed_16/_index|fixed_16/]]: Independent examination of the source contraction, finite-budget graph,
+sparse integer encoding and exact sixteen-generator count, with symbolic
+checks and a separate read-set materiality ruling.
 
 [[research/models_computation/ct_finite_orbits/evidence/verify/fixed_26/_index|fixed_26/]]: Independent review of the complete 26-generator reduction under Korec's
 U19 universality premise. An independent symbolic checker derives all

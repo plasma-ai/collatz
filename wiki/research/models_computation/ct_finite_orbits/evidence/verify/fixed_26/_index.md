@@ -29,6 +29,11 @@ initial configurations, partial arithmetic encodings, all integer codes and
 exact generator counts. Its external premise is Korec's published U19
 universality theorem. No tier is asserted.
 
+The examined mathematical sections are preserved in
+[the subject snapshot](assets/fixed_generators.md). The canonical proof has
+a different statement, construction and arithmetic bases; this report applies
+to the preserved twenty-six-generator argument, not the current reduction.
+
 Run the independent finite leg from the repository root:
 
 ```sh
@@ -42,5 +47,6 @@ that must fail even in optimized execution. Its mathematical scope is the
 exact symbolic source paths and the displayed arithmetic bases; the global
 orbit argument is examined in the report.
 
-The report's metadata name and page separator were normalized for the wiki.
-Its mathematical text and the independent check are preserved.
+The report's metadata name and page separator were normalized for the wiki,
+and its subject citation names the preserved snapshot. Its mathematical
+findings and the independent check are preserved.

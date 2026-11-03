@@ -4,8 +4,8 @@ Command from the repository root:
     uv run --no-sync python wiki/research/models_computation/ct_finite_orbits/evidence/main.py
 
 The repository Python environment supplies the shared evidence harness. The
-checks take seconds and exit nonzero on failure. They check finite wrapper
-configurations, exact compiler arithmetic and an exhaustive small-modulus
+checks take seconds and exit nonzero on failure. They check finite computation
+components, exact compiler arithmetic and an exhaustive small-modulus
 classifier census. They
 do not prove universality or replace the universal mathematical arguments.
 """
@@ -19,7 +19,7 @@ def main():
     evidence_parser(__doc__, quick=False).parse_args()
     checker = Checker()
     for name, run in (
-        ('bounded restart wrapper and exact graph compiler', check_fixed_generators),
+        ('finite-budget components and exact graph compiler', check_fixed_generators),
         (
             'complete two-generator classifier on all small-modulus pairs',
             check_two_generators,

@@ -47,10 +47,11 @@ halting problem even when its second input is fixed. The reduction can also
 take both input coordinates as parameters, avoiding the need to compute h(0).
 
 The
-[[../wiki/research/models_computation/ct_finite_orbits/fixed_generators|26-generator
-reduction]] contracts finite instruction paths between four states of U19.
-Its own argument handles arbitrary configurations and sparse arithmetic
-encodings; neither property is imported from the source.
+[[../wiki/research/models_computation/ct_finite_orbits/fixed_generators|16-generator
+reduction]] contracts finite instruction paths, eliminates a predictable
+input-transfer loop and omits terminal edges to obtain thirteen computation
+branches. Its own finite-budget argument handles arbitrary configurations and
+sparse arithmetic encodings; neither property is imported from the source.
 
 ## The stronger input convention for U32
 

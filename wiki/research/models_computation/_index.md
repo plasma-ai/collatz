@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-11-03T22:23:37Z
+updated: 2026-11-03T23:55:21Z
 ---
 
 # research/models_computation
@@ -133,7 +133,7 @@ bridge-identity sweep).
 
 [[research/models_computation/ct_finite_orbits/_index|ct_finite_orbits/]]: Two complementary attacks on finite group orbits: arithmetic criteria for
 two individual class transpositions, and a fixed-generator computation-graph
-reduction using bounded simulation rounds and an increasing clock.
+reduction joining finite computation components across successive budgets.
 
 [[research/models_computation/denominator_realization_l108/_index|denominator_realization_l108/]]: Approaches around L108's realization of denominator residues
 d(j, a) = 2^j - 3^a mod M by infinitely many valid certificate pairs

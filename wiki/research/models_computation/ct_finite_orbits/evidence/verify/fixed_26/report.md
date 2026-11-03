@@ -29,7 +29,8 @@ The subject is
 represented by the supplied mathematical extraction frozen on 2026-11-03. Its
 standing and trailing checks were excluded. The examination took place on
 2026-11-03. This report concerns that frozen text, not subsequent revisions of
-the canonical page.
+the canonical page. Its examined mathematical sections are preserved in
+`wiki/research/models_computation/ct_finite_orbits/evidence/verify/fixed_26/assets/fixed_generators.md`.
 
 The conclusion is that no algorithm, on input exactly 26 distinct individual
 canonical class transpositions of the integers, decides whether every orbit of
