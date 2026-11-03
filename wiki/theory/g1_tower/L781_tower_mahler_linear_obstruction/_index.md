@@ -40,6 +40,7 @@ statement: |
   2-adic number H_*(2/3) or the tower seed is irrational or nonintegral.
 status: proved
 tier: 1
+lean: Collatz.L781.claim
 depends_on: []
 created: 2026-10-20T01:14:12Z
 updated: 2026-10-20T17:48:44Z
@@ -126,8 +127,14 @@ qualifications. No external project claim is consumed.
 Acceptance includes the general support criterion, finite common-base
 rational-affine systems, signed consecutive-block groupings and literal
 carry identity. This supplies no arithmetic-value theorem for the seed
-or evaluated series, and no Lean proof. No novelty or priority claim is
-made. The mathematical result is credited to Plasma AI.
+or evaluated series. No novelty or priority claim is made. The
+mathematical result is credited to Plasma AI.
+
+The declaration named in the `lean:` field, `Collatz.L781.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the tier rests on the review and grade recorded above.
 
 ## Roadmap
 

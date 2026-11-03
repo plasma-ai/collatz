@@ -34,6 +34,7 @@ statement: |
   degree and the difference complexity is required.
 status: proved
 tier: 0
+lean: Collatz.L805.claim
 depends_on: []
 created: 2026-10-21T01:10:15Z
 updated: 2026-10-21T01:10:15Z
@@ -56,7 +57,12 @@ later actual integral selector of height383 at r=12288.
 **Standing.** Elementary author proof and exact finite controls by
 Plasma AI, tier 0. No independent verification is recorded. The proof
 is self-contained; it uses no external recurrence-update theorem or
-geometry-of-numbers estimate.
+geometry-of-numbers estimate. The declaration named in the `lean:`
+field, `Collatz.L805.claim`, exists in the Lean corpus and passes the
+axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit are retained, so the tier stays as
+recorded.
 
 The first-failure construction in
 [[theory/g2_divergence/L804_first_failure_modular_selector/_index|L804]]

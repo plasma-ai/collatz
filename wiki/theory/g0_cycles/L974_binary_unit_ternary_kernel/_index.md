@@ -26,6 +26,7 @@ statement: >-
   K_2(f). No finiteness is asserted.
 status: proved
 tier: 0
+lean: Collatz.L974.claim
 depends_on: []
 created: 2026-10-21T22:52:30Z
 updated: 2026-10-21T22:52:30Z
@@ -62,7 +63,13 @@ not counts of affine expressions.
 [_proof.md](_proof.md) gives the uniform argument; the
 [[theory/g0_cycles/L974_binary_unit_ternary_kernel/evidence/_index|local evidence]]
 checks literal parities, endpoint coefficients and finite controls.
-No independent review or Lean proof is asserted.
+The declaration named in the `lean:` field, `Collatz.L974.claim`,
+exists in the Lean corpus and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit
+are retained (no report, grade or decision record naming its subject
+date, paths, scope and verdict), and no independent review is
+asserted, so the card is author-recorded (tier 0).
 
 ## Roadmap
 

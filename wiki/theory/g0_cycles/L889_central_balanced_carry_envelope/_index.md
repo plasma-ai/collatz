@@ -12,7 +12,8 @@ statement: |
   Let A=2a>=2, 1<=K<=A, j=floor(K/2), N=binom(A,K),
   Nu=binom(a,j), Nv=binom(a,K-j), p=Nu*Nv/N. Every binary length-A,
   weight-K rotation orbit meets the fiber whose first a bits have weight j.
-  Consequently any rotation-invariant family C satisfies
+  Consequently any rotation-invariant family C of binary length-A,
+  weight-K words satisfies
   |C intersect fiber|<=|C|<=A*|C intersect fiber|, and p>=1/(a+1).
   For S(w)=sum_(i:b_i=1) 2^i*3^(sum_(h>i)b_h), D=2^A-3^K>0,
   H=#(D divides S(w)), Hc the central-fiber count, Q=D*H/N and
@@ -33,6 +34,7 @@ statement: |
   No source inverse theorem or signed closing estimate is asserted.
 status: proved
 tier: 0
+lean: Collatz.L889.claim
 depends_on: []
 created: 2026-10-20T23:19:32Z
 updated: 2026-10-20T23:19:32Z
@@ -50,7 +52,12 @@ entropy bound, with all dilations and no-wrap intervals specified.
 
 **Standing.** Author-recorded proof by Plasma AI, tier 0. The count
 reduction, coarse envelope and entropy bounds are proved in
-[the proof](_proof.md). There is no independent review or formalization.
+[the proof](_proof.md). The declaration named in the
+`lean:` field, `Collatz.L889.claim`, exists in the Lean corpus and passes the
+axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit are retained, and no independent review is retained, so the
+card stays author-recorded (tier 0).
 The norms use counting measure, with no grid-volume factor.
 
 **Role.** The

@@ -20,6 +20,7 @@ statement: |
   No equal-odd-count restriction is imposed on m. [map: T]
 status: proved
 tier: 0
+lean: Collatz.L888.claim
 depends_on: []
 created: 2026-10-21T12:39:23Z
 updated: 2026-10-21T12:39:23Z
@@ -42,7 +43,12 @@ and literal long-run tests of the two permitted smaller predecessors.
 [proof](_proof.md) is elementary. Its auxiliary rational trajectories
 are stopped either at `-1` or after a prescribed number of even steps;
 no convergence theorem for negative or rational orbits is assumed.
-Author checks supply no independent verification.
+The declaration named in the `lean:` field, `Collatz.L888.claim`,
+exists in the Lean corpus and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit
+are retained, so the tier stays as recorded. Author checks supply no
+independent verification.
 
 **Conventions.** The shortcut map is `T(x)=(3x+1)/2` for odd positive
 integers and `T(x)=x/2` for even positive integers. A word lists

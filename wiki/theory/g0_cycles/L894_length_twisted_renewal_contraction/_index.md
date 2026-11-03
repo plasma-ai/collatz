@@ -24,6 +24,7 @@ statement: |
   two-step squared norms for all such D, even at fixed p in the range.
 status: proved
 tier: 0
+lean: Collatz.L894.claim
 depends_on: []
 created: 2026-10-21T02:37:57Z
 updated: 2026-10-21T02:37:57Z
@@ -42,7 +43,12 @@ matching logarithmic order of the worst-input norm defect.
 **Standing.** Plasma AI's author-recorded proof, tier 0. The
 [_proof.md](_proof.md) uses elementary finite Fourier orthogonality,
 permutation operators and a finite monomial packet. No external mixing
-theorem or independent verification is claimed.
+theorem or independent verification is claimed. The declaration named
+in the `lean:` field, `Collatz.L894.claim`, exists in the Lean corpus
+and passes the axiom audit (propext, Classical.choice, Quot.sound; no
+sorry, no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit are retained, so the card stays
+author-recorded (tier 0).
 
 The
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion/conditional_flattening/renewal_operator|exact

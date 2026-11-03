@@ -49,6 +49,7 @@ statement: |
   exact (3x+1)/2^e steps]
 status: proved
 tier: 0
+lean: Collatz.L337.claim
 depends_on: [L375]
 created: 2026-07-24T12:40:00Z
 updated: 2026-10-07T20:23:11Z
@@ -153,7 +154,13 @@ either mode.
 
 **Standing.** Recorded by its author (tier 0): proofs self-contained
 in [_proof.md](_proof.md) modulo the cited L375 inputs, evidence green
-in both modes, awaiting an independent adversarial pass.
+in both modes. The declaration named in the `lean:` field,
+`Collatz.L337.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins are retained, and no independent whole-statement
+fidelity audit is retained (no report, grade or decision record naming its
+subject date, paths, scope and verdict), so the card stays author-recorded
+(tier 0), awaiting an independent adversarial pass.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as an RC-0 dependency bundle converted to a claim: the

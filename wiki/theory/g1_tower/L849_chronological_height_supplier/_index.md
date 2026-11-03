@@ -24,6 +24,7 @@ statement: |
   No nonvanishing of P(2), Q(2), or of a literal seed form is asserted.
 status: proved
 tier: 0
+lean: Collatz.L849.claim
 depends_on: []
 created: 2026-10-20T00:00:00Z
 updated: 2026-10-20T23:28:11Z
@@ -94,7 +95,12 @@ row. They do not replace the proof of cofinal existence.
 
 Proved, tier 0: an author-recorded elementary argument by Plasma AI.
 The exact finite checks are author evidence, not an independent
-verification. No Lean proof or higher tier is asserted.
+verification. The declaration named in the `lean:` field,
+`Collatz.L849.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit are retained, so the tier stays as
+recorded (tier 0).
 
 ## Roadmap
 

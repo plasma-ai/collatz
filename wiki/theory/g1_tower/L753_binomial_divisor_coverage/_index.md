@@ -25,6 +25,7 @@ statement: |
   word missed at every sufficiently late window.
 status: proved
 tier: 0
+lean: Collatz.L753.claim
 depends_on: []
 created: 2026-10-20T22:22:04Z
 updated: 2026-10-20T22:22:04Z
@@ -83,7 +84,12 @@ finite sample proves the asymptotic coverage obstruction.
 ## Current standing
 
 Proved, tier 0: an author-recorded argument by Plasma AI.
-No independent review or formal verification is asserted.
+The declaration named in the `lean:` field, `Collatz.L753.claim`,
+exists in the Lean corpus and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins are retained, and no independent whole-statement
+fidelity audit or other independent review is retained, so the card
+stays author-recorded (tier 0).
 The full relative-width supplier and L527 remain open.
 
 ## Roadmap

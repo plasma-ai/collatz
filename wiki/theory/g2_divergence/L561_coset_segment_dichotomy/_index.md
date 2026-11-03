@@ -71,6 +71,7 @@ statement: |
   coset object is identified, not asserted, by L548 and L557]
 status: proved
 tier: 0
+lean: Collatz.L561.claim
 depends_on: []
 created: 2026-07-27T00:00:00Z
 updated: 2026-10-07T20:25:31Z
@@ -156,10 +157,14 @@ check bounded finite shadows and do not themselves promote the claim.  The
 derivation is in-tree from the displayed unit-group conventions — the
 primitive-root lift and the order-of-a-power formula are proved inline rather
 than cited, so `depends_on` is empty as a fact about the proof and not only as
-a frontmatter convention.  The next paragraph describes an independent
-fresh-context adversarial pass on the whole row as frozen at a pin; neither
-that pass's report nor its grade is retained, so the description is a card
-sentence and confers no tier.
+a frontmatter convention.  The declaration named in the `lean:` field,
+`Collatz.L561.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide).  No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit are
+retained, so the tier stays as recorded.  The next paragraph describes an
+independent fresh-context adversarial pass on the whole row as frozen at a pin;
+neither that pass's report nor its grade is retained, so the description is a
+card sentence and confers no tier.
 
 **Described verification pass.**  The commissioning manager graded the
 contract-complete report of the isolated fresh-context verifier against the

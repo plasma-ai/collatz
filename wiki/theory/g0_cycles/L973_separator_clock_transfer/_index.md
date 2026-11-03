@@ -33,6 +33,7 @@ statement: |
   respectively. None of these assertions supplies a periodic origin.
 status: proved
 tier: 0
+lean: Collatz.L973.claim
 depends_on: []
 created: 2026-10-21T21:00:42Z
 updated: 2026-10-22T17:47:41Z
@@ -54,8 +55,12 @@ explicit positive family.
 This is a finite boundary-transport theorem for the literal shortcut map,
 proved by Plasma AI at author tier 0. The [_proof.md](_proof.md) derives
 the new word at its displaced endpoint, checks all integer parities, and
-proves the statement for unbounded parameters. There is no independent
-review or formal proof warrant.
+proves the statement for unbounded parameters. The declaration named in
+the `lean:` field, `Collatz.L973.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit are retained, and there is no independent
+review, so the card stays author-recorded (tier 0).
 
 The operation transfers `t` shortcut steps across an earlier separator.
 It preserves the block's total shortcut time and number of odd steps,
