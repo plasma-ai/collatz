@@ -101,7 +101,7 @@ periodic configurations.
 
 **How to verify.** [_proof.md](_proof.md) gives both reductions with the
 residue-class arithmetic in full; their undecidability inputs are the two
-Kari-Ollinger theorems as carded. `evidence/main.py` compiles small machines
+Kari-Ollinger theorems as carded, which the kernel also proves (Standing). `evidence/main.py` compiles small machines
 with the formulas of the proof and checks, exactly on whole residue classes,
 the structural facts the proof uses: canonical representatives, the source
 classes of each state partitioning Z (pairwise disjoint, total density one),
@@ -123,9 +123,10 @@ two-counter machine is periodic is undecidable]], and
 [[../library/kari_ollinger_2008_periodicity_immortality_reversible_computing/theorem_6|their
 Theorem 6 supplies that of (ii): whether a complete reversible three-counter
 machine has a periodic configuration is undecidable]]. Both are carded at
-claims checked, proofs not verified. The compilation into class
-transpositions, the inert-label encoding and the two-copy word are the
-proof's own.
+claims checked, proofs not verified; the kernel proves both statements for
+complete machines from Mathlib's halting problem, by constructions of its own
+(Standing). The compilation into class transpositions, the inert-label
+encoding and the two-copy word are the proof's own.
 
 **Area frame.** [[theory/models_computation/_index|The models_computation
 chapter frames the machine view of the Collatz family, with L17-L19's tag
@@ -133,37 +134,40 @@ system D; this claim adds the computability fence for the bijective
 residue-class family]].
 
 **Standing.** Proved, author-recorded at tier 0; the result is credited to
-Plasma AI. The proof consumes the two Kari-Ollinger theorems at their cards'
-read status, claims checked with proofs not verified, and
-[[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the
-ct_cycle_finiteness_fence lead records that Theorem 3's proof passes through
-Morita's conversion of counter machines, whose preservation of mortality the
-Morita card does not find stated]]. No independent review has examined the
-reductions. The reductions are kernel-backed by a fragment landing in
+Plasma AI. No independent review has examined the reductions. (i) and the
+first clause of (ii) are kernel-proved, with Mathlib's `Computable` as the
+notion of algorithm, by a fragment landing in
 `namespace Collatz.CtCycleFiniteness` under
 `lean/Collatz/ModelsComputation/L977_CtCycleFinitenessUndecidable/`:
+`undecidable_onlyFinite` and `undecidable_noFinite` in `Main.lean`.
 `reduction_b` and `reduction_c` prove that, for every machine table meeting
 the promise (well-formed, complete and deterministic, injective step), the
 compiled word is a word in class transpositions with {2,3}- or
 {2,3,5,7}-smooth moduli whose permutation has only finite cycles, or a
 finite cycle, exactly when the machine is periodic, or has a periodic
-configuration; `primrec_compileB` and `primrec_compileC` prove both
-compilers primitive recursive; and `undecidable_onlyFinite` and
-`undecidable_noFinite` derive (i) and the first clause of (ii), with
-Mathlib's `Computable` as the notion of algorithm, from the hypotheses
-`KO3` and `KO6`, the Kari-Ollinger theorems stated over the landing's own
-machine encoding and not proved in the kernel. The non-r.e. clause of (ii)
-and the correspondence between that encoding and Kari-Ollinger's machine
-model are prose-side, and no fidelity audit has compared the landing's
-statements with this card.
+configuration, and `primrec_compileB` and `primrec_compileC` prove both
+compilers primitive recursive. `ko3` and `ko6` (`KariOllinger.lean`) prove
+the two Kari-Ollinger statements over that promise class from
+`ComputablePred.halting_problem`, without the conversions their published
+proofs cite from Morita
+([[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the
+ct_cycle_finiteness_fence lead records that those conversions are not
+stated by Morita]]): one register machine that halts exactly when a code's
+evaluation is defined (`exists_halting_rm`) runs inside a reversible
+simulation with a growing budget (`bennett`), which is compiled into two
+counters by prime-exponent coding (`toTwo`) and swept forwards and backwards
+into a complete machine (`sweep2`, `sweep3`); every configuration of each
+intermediate machine is accounted for. The non-r.e. clause of (ii) is
+prose-side, and no fidelity audit has compared the landing's statements with
+this card.
 
 ## Roadmap
 
 - [x] (i) and (ii) proved by the reductions on [_proof.md](_proof.md),
   author-recorded; the evidence checks the compiler's structural facts.
-- [ ] Source chain: Kari-Ollinger's Theorems 3 and 6 are consumed at claims
-  checked, proofs not verified, and the Morita step of Theorem 3's proof is
-  unchecked.
+- [x] Source chain: Kari-Ollinger's Theorems 3 and 6, for complete
+  machines, kernel-proved from Mathlib's halting problem without the Morita
+  step their published proofs rely on.
 - [ ] Problem 21.74 (a), whether g permutes a nontrivial partition of Z into
   residue classes, is not touched;
   [[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the
@@ -173,9 +177,8 @@ statements with this card.
   for words whose moduli use fewer than four primes.
 - [ ] Tier 1: needs an independent fresh-context review of both reductions
   filed under `evidence/verify/`.
-- [x] Kernel: both reductions, the compilers' computability, and (i) and
-  the first clause of (ii) given `KO3` and `KO6` as hypotheses, in the
-  fragment landing named under Standing.
+- [x] Kernel: both reductions, the compilers' computability, Kari-Ollinger's
+  two statements, and (i) and the first clause of (ii), in the fragment
+  landing named under Standing.
 - [ ] Kernel: the non-r.e. clause of (ii), which needs the word's action on
-  Z as a computable function, and Kari-Ollinger's Theorems 3 and 6
-  themselves.
+  Z as a computable function.

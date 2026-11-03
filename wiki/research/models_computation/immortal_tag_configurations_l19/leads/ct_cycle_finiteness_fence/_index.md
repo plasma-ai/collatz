@@ -338,7 +338,11 @@ problem page records the caveat).
    Theorem 1, page 4, also rests on Hooper's theorem, not held, which the
    appendix proof, page 14, replaces by a direct four-counter argument from
    Minsky's halting result, based on an idea from Blondel-Cassaigne-Nichitiu,
-   not held), and that the proofs are read, not verified.
+   not held), and that the proofs are read, not verified. For complete
+   machines the kernel now proves both statements without that step:
+   [[theory/models_computation/L977_ct_cycle_finiteness_undecidable/_index|L977's
+   fragment landing derives Theorems 3 and 6 from Mathlib's halting problem
+   through a budgeted reversible simulation of its own]].
 2. The syntactic exclusion of incomplete or non-surjective machines is
    consistent with the source, which defines periodicity for complete
    machines: a machine failing the check is not periodic, so sending it to a

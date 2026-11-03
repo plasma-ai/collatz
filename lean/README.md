@@ -108,10 +108,10 @@ L393 and L581 landings in G2Divergence (plain `namespace Collatz`; the L393 card
 describes the shape, and each module but `SharpHeadroom.lean` opens with a
 header stating its covered scope), and L690's `KeyholeRigidityCore.lean` in
 SpinePotential (`namespace Collatz.KeyholeRigidity`; described on the L690
-card), and L977's reductions in ModelsComputation
+card), and L977's reductions and source theorems in ModelsComputation
 (`namespace Collatz.CtCycleFiniteness`, in the L977 claim folder; each module
-opens with a header stating its part, and `Main.lean` states what is assumed).
-The triple:
+opens with a header stating its part, and `Main.lean` states what is left
+prose-side). The triple:
 
 - `def Collatz.L<id>.statement : Prop` — always present; the one semantic
   anchor. Multi-part statements are conjunctions of *named* part defs, never

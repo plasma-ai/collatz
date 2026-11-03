@@ -14,10 +14,9 @@ of `c` is `u`, changes counter `i` by `φ - 1` (`φ = 0, 1, 2` for
 `-1, 0, +1`) and moves to state `t`. `Promise k` is the class of machines the
 reductions take: well-formed tables whose step is total, deterministic and
 injective. Every complete reversible machine of Kari and Ollinger is in this
-class, its reverse machine being deterministic; so `KO3` and `KO6` below, the
-undecidability of periodicity and of a periodic configuration over this
-class, follow from their Theorems 3 and 6, which are not formalized here and
-enter the final theorems as hypotheses.
+class, its reverse machine being deterministic. `KO3` and `KO6` below state
+their Theorems 3 and 6 over this class, the undecidability of periodicity and
+of a periodic configuration; `KariOllinger.lean` proves them (`ko3`, `ko6`).
 -/
 
 namespace Collatz.CtCycleFiniteness
