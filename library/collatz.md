@@ -125,6 +125,12 @@ comparison when separating typical descent from global orbit behavior.
 Transferring a conclusion to ordinary Collatz requires matching the map and
 the additional arithmetic hypotheses, including the dimension.
 
+[[siegel_2026_hydra_map_numen_formalisms/_index|Siegel's Hydra preprint]]
+allows ideal-indexed affine branches with general rational-linear parts.
+Its digest flags a conflict between Definitions 5.3 and 5.4, exposed by
+the shortened Collatz example. The paper is retained for context; its
+later analytic results remain unverified and are not used by corpus claims.
+
 **Analytic encodings.**
 [[bell_lagarias_2014_genfun_natural_boundaries/_index|Generating
 functions]] and

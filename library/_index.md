@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-11-04T00:22:18Z
+updated: 2026-11-04T00:27:38Z
 ---
 
 # library
@@ -4308,6 +4308,11 @@ MN < q^{3/2} (Theorem 1, page 226) and M^{1−γ/(4η²)} log N, M^η = N
 pseudorandom generator; reconstructed by L528's
 korobov_repetend_reformulation route. PDF read; Theorems 1–4 and
 Corollary 5 claims checked; proofs unread.
+
+[[siegel_2026_hydra_map_numen_formalisms/_index|siegel_2026_hydra_map_numen_formalisms/]]: Preprint framework for affine branches indexed by ideal residue classes,
+their composition functions and non-Archimedean analysis. Definitions
+5.3 and 5.4 conflict literally; the Collatz example exposes the issue.
+Retained for context, with no analytic theorem imported or proof verified.
 
 [[simons_2005_no_two_cycles/_index|simons_2005_no_two_cycles/]]: Historical two-cycle exclusion preceding the general m-cycle literature.
 
