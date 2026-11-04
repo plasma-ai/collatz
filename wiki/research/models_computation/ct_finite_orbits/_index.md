@@ -3,12 +3,12 @@ name: research/models_computation/ct_finite_orbits
 title: Finite orbits of a bounded number of class transpositions
 desc: |
   Arithmetic decidability for two individual class transpositions and
-  Pi^0_2-completeness for every fixed count at least ten. Smaller-generator
+  Pi^0_2-completeness for every fixed count at least nine. Smaller-generator
   arithmetic families retain an unresolved universal-simulation step.
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-04T21:18:12Z
+updated: 2026-11-04T22:35:20Z
 ---
 
 # Finite orbits of a bounded number of class transpositions
@@ -20,7 +20,7 @@ instruction that retains a consumed run as digit history. Signed growth
 reduces orbit finiteness to uniform halting; a universal scanner is missing.
 
 [[research/models_computation/ct_finite_orbits/evidence/_index|evidence/]]: Finite exact checks of finite computation components, the class-transposition
-graph compilers, exceptional payloads, the ten- and twelve-generator counts,
+graph compilers, exceptional payloads, the nine-, ten- and twelve-generator counts,
 arbitrary-state synchronization, the two-generator criterion on small moduli,
 the three-generator 4/3 reformulation, and arithmetic families with three or
 four generators. No universal termination or undecidability at those smaller
@@ -42,6 +42,10 @@ opposite corners of finite rectangles. Their universal simulation is open.
 Dubickas--Mossinghoff 4/3 map terminates on every positive integer.
 The equivalence includes the negative half-line and the exceptional points.
 
+[[research/models_computation/ct_finite_orbits/nine_generators|nine_generators]]: Eight interpreter branches and one parity bridge give Pi^0_2-completeness
+for every fixed generator count at least nine. A reserve counter bounds
+malformed components while ceiling division removes the failed-bit branch.
+
 [[research/models_computation/ct_finite_orbits/two_generators|two_generators]]: A complete arithmetic decision procedure for two individual class
 transpositions. At most two internal routing patterns reduce the orbit
 question to one partial affine map or four restricted four-step maps.
@@ -62,14 +66,19 @@ group all of whose integer orbits are finite]]. The number of individual
 transpositions is essential: two involutions expressed by arbitrarily long
 words do not meet the restriction.
 
+[[research/models_computation/ct_finite_orbits/nine_generators|The nine-generator
+argument]] uses eight arithmetic branches and a parity bridge. Ceiling
+division of the program mask combines failed one-bit tests with zero-bit
+tests. Redundant counters make the combined guard a single arithmetic
+progression. A reserve counter confines malformed invariant sectors to finite
+components, while a clock bounds predecessors in the valid sector. The
+reduction proves Pi^0_2-completeness for every fixed count at least nine.
+
 [[research/models_computation/ct_finite_orbits/uniform_generators|The ten-generator
-argument]] uses a nine-branch arithmetic interpreter for finite FRACTRAN
-programs. Every arbitrary work configuration either halts or reaches a valid
-simulation. Uniform FRACTRAN halting therefore gives termination of the whole
-interpreter. A nonnegative clock bounds all predecessors of every terminal
-vertex, making every weak component finite. Sparse residue guards preserve a
-complete simulation and delete edges in the other signed residual sectors.
-The reduction proves Pi^0_2-completeness for every fixed count at least ten.
+argument]] gives a separate construction with globally disjoint guards.
+Every work configuration halts or reaches a valid simulation, and the clock
+alone bounds all predecessor components. It does not require a reserve or
+the division into consistent and inconsistent invariant sectors.
 
 [[research/models_computation/ct_finite_orbits/fixed_generators|The prescribed-input
 construction]] uses the same nine-branch interpreter with fuel, a turnaround
@@ -90,11 +99,11 @@ finite cycle lengths may be unbounded. The decision procedure uses the
 arithmetic of the residue classes to distinguish these possibilities.
 
 Together the arguments put the least undecidable fixed input-list length
-between 3 and 10. One generator has orbits of size at most two, and the
+between 3 and 9. One generator has orbits of size at most two, and the
 two-generator procedure supplies the other lower case. The bridge-splitting
 construction in the upper-bound proof supplies every fixed length greater
-than 10 as well. The arguments give no decision or undecidability result for
-three through nine generators.
+than 9 as well. The arguments give no decision or undecidability result for
+three through eight generators.
 
 The [[research/models_computation/ct_finite_orbits/coupled_headers|four-generator
 coupled-header instruction]] and

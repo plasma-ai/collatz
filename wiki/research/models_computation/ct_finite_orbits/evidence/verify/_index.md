@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-04T21:13:07Z
+updated: 2026-11-04T22:35:20Z
 ---
 
 # Independent examinations of the finite-orbit arguments
@@ -40,6 +40,10 @@ searches, signed checks and explicit witnesses. The proof is self-contained.
 [[research/models_computation/ct_finite_orbits/evidence/verify/uniform_10/_index|uniform_10/]]: Whole-conclusion examination of uniform FRACTRAN preprocessing, arbitrary
 interpreter states, clocked components, the ten-CT compiler and
 Pi^0_2-completeness, with an independently implemented checker.
+
+[[research/models_computation/ct_finite_orbits/evidence/verify/uniform_9/_index|uniform_9/]]: Whole-conclusion examination of the ceiling-mask interpreter, reserve
+conservation, arbitrary invariant sectors, sparse arithmetic compiler
+and fixed-count Pi^0_2-completeness.
 
 ***
 

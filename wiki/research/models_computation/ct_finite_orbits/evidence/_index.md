@@ -3,7 +3,7 @@ name: research/models_computation/ct_finite_orbits/evidence
 title: Evidence for class-transposition finite-orbit arguments
 desc: |
   Finite exact checks of finite computation components, the class-transposition
-  graph compilers, exceptional payloads, the ten- and twelve-generator counts,
+  graph compilers, exceptional payloads, the nine-, ten- and twelve-generator counts,
   arbitrary-state synchronization, the two-generator criterion on small moduli,
   the three-generator 4/3 reformulation, and arithmetic families with three or
   four generators. No universal termination or undecidability at those smaller
@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-04T21:18:12Z
+updated: 2026-11-04T22:35:20Z
 ---
 
 # Evidence for class-transposition finite-orbit arguments
@@ -29,6 +29,8 @@ updated: 2026-11-04T21:18:12Z
 [[research/models_computation/ct_finite_orbits/evidence/four_thirds.py|four_thirds.py]]: ...
 
 [[research/models_computation/ct_finite_orbits/evidence/main.py|main.py]]: ...
+
+[[research/models_computation/ct_finite_orbits/evidence/nine_generators.py|nine_generators.py]]: ...
 
 [[research/models_computation/ct_finite_orbits/evidence/two_generators.py|two_generators.py]]: ...
 
@@ -54,6 +56,16 @@ nonzero on failure. The older
 `fixed_generators.py` module rejects execution with assertions disabled;
 the clock-only and four-generator modules use explicit guards that remain
 active under optimization.
+
+`nine_generators.py` checks the ceiling-mask interpreter against direct
+FRACTRAN semantics on 1,540 source/list macro cases, the reserve on a
+nonhalting doubling prefix, correct-sector guard disjointness and arbitrary
+starts, and the conserved total in a complete malformed component with
+overlapping guards. It checks 56,056 literal compiler cases with signed
+residual labels and guard-boundary mutations, and the exact nine-generator
+count. These finite checks support
+[[research/models_computation/ct_finite_orbits/nine_generators|the eight-branch
+reduction]]; they do not establish its universal conclusions on their own.
 
 `uniform_generators.py` checks the clock-only construction on 30,244 arbitrary
 work configurations, including first-restart normalization, and checks 2,119

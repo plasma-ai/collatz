@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-11-04T21:13:07Z
+updated: 2026-11-04T22:35:20Z
 ---
 
 # research/models_computation
@@ -132,7 +132,7 @@ re-verification program (independent inventories, both cycles, the
 bridge-identity sweep).
 
 [[research/models_computation/ct_finite_orbits/_index|ct_finite_orbits/]]: Arithmetic decidability for two individual class transpositions and
-Pi^0_2-completeness for every fixed count at least ten. Smaller-generator
+Pi^0_2-completeness for every fixed count at least nine. Smaller-generator
 arithmetic families retain an unresolved universal-simulation step.
 
 [[research/models_computation/denominator_realization_l108/_index|denominator_realization_l108/]]: Approaches around L108's realization of denominator residues

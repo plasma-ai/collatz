@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-11-04T21:05:13Z
+updated: 2026-11-04T22:35:33Z
 ---
 
 # library
@@ -1452,7 +1452,7 @@ numbers among them, have no binary one, by Tijdeman's gap theorem. Sumset
 context for the S-unit shelf and the cycle question.
 
 [[endrullis_grabmayer_hendriks_2009_fractran_productivity/_index|endrullis_grabmayer_hendriks_2009_fractran_productivity/]]: Theorem 2.2 proves Pi^0_2-completeness of FRACTRAN halting on every
-positive integer. This supplies the uniform source for the ten-generator
+positive integer. This supplies the uniform source for the nine-generator
 class-transposition orbit reduction.
 
 [[erdos_1934_problem_elementary_theory_numbers/_index|erdos_1934_problem_elementary_theory_numbers/]]: Proves elementarily that, for any k primes, every set of 3 times 2 to the

@@ -154,5 +154,5 @@ is claimed for the reformulation.
 For the broader problem, the
 [[research/models_computation/ct_finite_orbits/few_generators|few-generator
 sketch]] isolates the missing computational construction. The
-[[research/models_computation/ct_finite_orbits/uniform_generators|ten-generator
+[[research/models_computation/ct_finite_orbits/nine_generators|nine-generator
 reduction]] does not resolve this explicit triple.
