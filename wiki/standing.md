@@ -25,7 +25,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L9 | [bad set structure](theory/g2_divergence/b1/L9_bad_set_structure/_index.md) | g2_divergence | proved | 1 |  |
 | L10 | [parity words above floor](theory/g2_divergence/b1/L10_parity_words_above_floor/_index.md) | g2_divergence | proved | 1 |  |
 | L11 | [divergent aperiodic parity](theory/g2_divergence/b1/L11_divergent_aperiodic_parity/_index.md) | g2_divergence | proved | 0 |  |
-| L12 | [preimage characterization](theory/g2_divergence/c1/L12_preimage_characterization/_index.md) | g2_divergence | proved | 1 | `Collatz.L12.claim` |
+| L12 | [preimage characterization](theory/g2_divergence/c1/L12_preimage_characterization/_index.md) | g2_divergence | proved | 2 | `Collatz.L12.claim` |
 | L13 | [ancestry graph structure](theory/g2_divergence/c1/L13_ancestry_graph_structure/_index.md) | g2_divergence | proved | 1 |  |
 | L14 | [odd children rotation](theory/g2_divergence/c1/L14_odd_children_rotation/_index.md) | g2_divergence | proved | 1 |  |
 | L15 | [congruence counting class](theory/g2_divergence/c2/L15_congruence_counting_class/_index.md) | g2_divergence | proved | 0 |  |
@@ -513,7 +513,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L757 | [first discrepancy collision](theory/g1_tower/L757_first_discrepancy_collision/_index.md) | g1_tower | proved | 0 | `Collatz.L757.claim` |
 | L758 | [small model literal exit](theory/g1_tower/L758_small_model_literal_exit/_index.md) | g1_tower | proved | 0 |  |
 | L759 | [denominator exit certificate](theory/g1_tower/L759_denominator_exit_certificate/_index.md) | g1_tower | proved | 0 | `Collatz.L759.claim` |
-| L760 | [shifted wrong sign control](theory/g1_tower/L760_shifted_wrong_sign_control/_index.md) | g1_tower | proved | 0 | `Collatz.L760.claim` |
+| L760 | [shifted wrong sign control](theory/g1_tower/L760_shifted_wrong_sign_control/_index.md) | g1_tower | proved | 2 | `Collatz.L760.claim` |
 | L761 | [depth relative width exit](theory/g1_tower/L761_depth_relative_width_exit/_index.md) | g1_tower | proved | 0 | `Collatz.L761.claim` |
 | L762 | [binary nonzero root control](theory/g1_tower/L762_binary_nonzero_root_control/_index.md) | g1_tower | proved | 0 | `Collatz.L762.claim` |
 | L763 | [single defect window exit](theory/g1_tower/L763_single_defect_window_exit/_index.md) | g1_tower | proved | 0 | `Collatz.L763.claim` |
@@ -539,7 +539,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L783 | [weighted root division](theory/g2_divergence/L783_weighted_root_division/_index.md) | g2_divergence | proved | 0 |  |
 | L784 | [cyclic congruence kernel span](theory/g2_divergence/L784_cyclic_congruence_kernel_span/_index.md) | g2_divergence | proved | 0 | `Collatz.L784.claim` |
 | L785 | [bounded depth survivor bounds](theory/g2_divergence/L785_bounded_depth_survivor_bounds/_index.md) | g2_divergence | proved | 0 | `Collatz.L785.claim` |
-| L786 | [local row storage rigidity](theory/g2_divergence/L786_local_row_storage_rigidity/_index.md) | g2_divergence | proved | 0 | `Collatz.L786.claim` |
+| L786 | [local row storage rigidity](theory/g2_divergence/L786_local_row_storage_rigidity/_index.md) | g2_divergence | proved | 2 | `Collatz.L786.claim` |
 | L789 | [reciprocal carry strip](theory/g2_divergence/L789_reciprocal_carry_strip/_index.md) | g2_divergence | proved | 0 | `Collatz.L789.claim` |
 | L790 | [unit skip wall identity](theory/g2_divergence/L790_unit_skip_wall_identity/_index.md) | g2_divergence | proved | 0 | `Collatz.L790.claim` |
 | L791 | [wall window rank profile](theory/g2_divergence/L791_wall_window_rank_profile/_index.md) | g2_divergence | proved | 0 |  |

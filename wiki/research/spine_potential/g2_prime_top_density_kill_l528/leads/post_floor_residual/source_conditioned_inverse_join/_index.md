@@ -286,7 +286,7 @@ integer rounding events have only summable reciprocal-size charge. The
 attempt]] has positive joins but bounded nondegenerate copied-block access
 for fixed `n`. The isolated-zero `D=2` and single-insertion obstructions
 cover their stated shift operations, not all inverse words.
-[[theory/g2_divergence/L786_local_row_storage_rigidity/_index|L786 at tier 0]]
+[[theory/g2_divergence/L786_local_row_storage_rigidity/_index|L786 at tier 2]]
 proves bounded local-row energy under `(Z)`; it does not refute `(CB)`.
 The negative plus cycle `110`, its positive minus counterpart, and the
 quadratic formal word are not positive divergent plus-map realizers.

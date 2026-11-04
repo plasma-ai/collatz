@@ -22,11 +22,11 @@ statement: |
   is determined by m mod 18: m == 4, 10, 16 (mod 18) give
   n == 1, 3, 5 (mod 6) respectively. [map: C]
 status: proved
-tier: 1
+tier: 2
 lean: Collatz.L12.claim
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-10-07T19:33:41Z
+updated: 2026-11-04T23:07:08Z
 ---
 
 # theory/g2_divergence/c1/L12_preimage_characterization
@@ -88,16 +88,61 @@ L12 as the root fact of its backward-tree lane: the exact preimage law
 whose branching classification every ancestry, rotation, and
 child-count claim above it consumes]].
 
-**Standing.** Proved at tier 1 by the self-contained argument in
-[_proof.md](_proof.md). The declaration named in the `lean:` field,
-`Collatz.L12.claim`, exists in the Lean corpus and passes the axiom
-audit (propext, Classical.choice, Quot.sound; no sorry, no
-native_decide); it states the preimage set equality, the branching
-classification (A) and the mod-18 residue transition (B) as the parts
-of one statement. No `Fidelity.lean` pins and no independent
-whole-statement fidelity audit of that declaration are retained, so
-the Lean proof warrants no tier of its own, and the tier stays as
-recorded: tier 1, resting on the review and grade below. The whole statement survived an independent
+**Standing.** Proved, holding at tier 2: the declaration named in the
+`lean:` field, `Collatz.L12.claim`, is kernel-proved, has type
+`Collatz.L12.statement`, and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide; the card
+records no `assumes: compiler`); it states the preimage set equality,
+the branching classification (A) and the mod-18 residue transition (B)
+as the parts of one statement. The independent whole-statement fidelity
+audit of that declaration is retained under
+[[theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/statement_fidelity/_index|evidence/verify/statement_fidelity/]]:
+on the subject frozen at 2026-11-04T22:23:03Z (the `statement:` field
+above with its `[map: C]` convention,
+`lean/Collatz/G2Divergence/L12_PreimageCharacterization/Statement.lean`,
+the `claim` declaration of its `Proof.lean`, the Core modules, the L12
+row of `lean/Manifest.json` and the toolchain files), the reviewer
+(fresh-context reviewer, Claude Opus 5.5;
+`wiki/theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/statement_fidelity/report.md`,
+examined 2026-11-04) returned **refutation-failed** -- "The Lean
+statement is logically equivalent to the whole statement field", with
+"branching in the backward C-tree" read as two preimages, the reading
+the rendering notes of `Statement.lean` disclose -- and the grader
+(separately spawned fresh-context grader, Claude Opus 5.5, distinct from
+author and reviewer; `grade.md` beside the report, graded 2026-11-04)
+graded the report **PASS** and asserted tier 2 for L12 as of
+2026-11-04T22:23:03Z; the reviewer's assignment is filed beside them.
+The audit covered declaration types only; proof bodies rest on the
+kernel and the axiom audit. The report discloses two displays of
+subject material, the proof term printed by `#print Collatz.L12.claim`
+and the first tactic lines of some proof bodies shown through a grep
+context window; the grader ruled them immaterial by the content test,
+and the record's filing page states the ruling. The warrant is bound to
+the non-author clean gate of 2026-11-04, filed under L786 (receipt
+`wiki/theory/g2_divergence/L786_local_row_storage_rigidity/evidence/verify/clean_gate/clean_gate.json`,
+with the captured log `clean_gate_log.txt` beside it), run from
+2026-11-04T22:30:17Z to 22:58:21Z over a fresh archive of the whole
+`lean/` tree of the commit of 2026-11-04T22:23:03Z, the reviewed tree,
+exit 0, which built the claim's modules, reported `AUDIT PASS` with 0
+compiler axioms over 139 claims and matched the committed self-test
+stamp. The warrant is keyed to the build inputs under `lean/`. Under the
+carry-forward rule (`docs/verification.md` "Exact subjects and durable
+evidence"), which overrides the grade's own wording about later changes
+to them, the warrant carries forward over every later change to the
+build inputs while (a) the ordinary gate passes and (b) the claim's
+statement is unchanged in meaning: its declaration
+`Collatz.L12.statement`, every definition it reaches, `Collatz.collatzC`
+included, its manifest row over every field both rows carry except
+`module`, and the `statement:` field above, which the grade binds
+against any rewording of "branching in the backward C-tree" toward a
+tree-rooted reading. A later change under `lean/` does not lower this
+card; only a change that ends coverage is listed here, with what it
+touched, until the claim is re-graded, and none is listed. The
+carry-forward check last ran on 2026-11-04, from the bound tree to that
+day's tree, and found the statement unchanged in meaning. The tier rests
+on the kernel proof and the fidelity audit; the self-contained argument
+in [_proof.md](_proof.md) carries the tier-1 acceptance below, whose
+record stays filed. The whole statement survived an independent
 fresh-context refutation-charge review as of 2026-09-18
 (reviewer: fresh-context session, Claude Fable 5.1; verdict
 **refutation-failed**), graded **PASS** by a separately spawned
@@ -150,7 +195,7 @@ own. It applies to the statement field, [_proof.md](_proof.md),
 2026-09-18, which are the current text: since that date this folder has
 changed only in this card's tier and `lean:` lines, `updated:` stamp and body,
 the `verify/` row and `updated:` stamp in `evidence/_index.md` and the
-added `evidence/verify/` record. The evidence tightening the review
+added `evidence/verify/` records. The evidence tightening the review
 suggests is an open Roadmap item, an edit to a reviewed byte disclosed
 here and in `evidence/_index.md` when made; the acceptance stays in
 force while the statement and proof are unchanged. Dependency reading:
@@ -162,10 +207,12 @@ the Remark points forward to later bookkeeping.
 - [x] Kernel formalization: `Collatz.L12.claim` states the preimage
   set equality, the branching classification and the residue
   transition, and passes the axiom audit.
-- [ ] Tier 2: an independent whole-statement fidelity audit of
-  `Collatz.L12.claim` under the verification contract, with its report,
-  a distinct grader's accepted grade and the non-author clean gate
-  retained under `evidence/verify/`.
+- [x] Tier 2: the independent whole-statement fidelity audit of
+  `Collatz.L12.claim` as of 2026-11-04T22:23:03Z -- the reviewer's
+  report (refutation-failed), the separate grader's grade (PASS, tier 2
+  asserted) and their assignments -- is filed under
+  `evidence/verify/statement_fidelity/`, with the non-author clean gate
+  of 2026-11-04 filed under L786's `evidence/verify/clean_gate/`.
 - [x] Tier 1: filed at `evidence/verify/refutation_review/` --
   the subject date and paths, the fresh-context reviewer's report
   with its restatement, attacks and verdict refutation-failed, the
@@ -178,9 +225,3 @@ the Remark points forward to later bookkeeping.
   scanned relation (`scanned[m]`) rather than the closed form, removing
   the clause with no failing input (Finding 1). Not required for the
   tier; the statement and proof are unchanged either way.
-
-**Next:**
-
-1. Commission the whole-statement fidelity audit of
-   `Collatz.L12.claim` -- the root fact the backward-tree structure
-   theory consumes everywhere.

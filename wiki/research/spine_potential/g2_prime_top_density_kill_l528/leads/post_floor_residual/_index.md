@@ -400,7 +400,7 @@ The [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_r
 sketch]] keeps one fixed integer, absolute pd positions and a finite
 initial reserve. Its proposed reciprocal payment law would exclude
 Div+H2_V+(F). [[theory/g2_divergence/L786_local_row_storage_rigidity/_index|L786]]
-(tier 0) forces the specified local affine row storage to be bounded;
+(tier 2) forces the specified local affine row storage to be bounded;
 exact dynamic expiry and disjoint selection supply certificate timing,
 not payment. The fixed-horizon balance remains open. This construction
 changes none of the equivalence or verification conclusions above.

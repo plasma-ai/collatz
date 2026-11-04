@@ -24,11 +24,11 @@ statement: |
   an integer realizer or a counterexample at the required
   logarithmic-window contact scale.
 status: proved
-tier: 0
+tier: 2
 lean: Collatz.L760.claim
 depends_on: []
 created: 2026-10-20T20:19:31Z
-updated: 2026-10-20T20:19:31Z
+updated: 2026-11-04T23:12:29Z
 ---
 
 # theory/g1_tower/L760_shifted_wrong_sign_control
@@ -38,6 +38,11 @@ updated: 2026-10-20T20:19:31Z
 [[theory/g1_tower/L760_shifted_wrong_sign_control/_proof|_proof]]: Shifting a known proper rational model preserves its wrong
 sign while making its leading coefficients satisfy the
 preceding-run congruence exactly.
+
+[[theory/g1_tower/L760_shifted_wrong_sign_control/evidence/_index|evidence/]]: Evidence lane for L760, which holds only its verification records:
+verify/ holds the independent whole-statement fidelity audit record that,
+with the kernel proof `Collatz.L760.claim` and the non-author clean gate,
+warrants the card's tier 2.
 
 ***
 
@@ -65,18 +70,69 @@ No decimal approximation or cached sign result is used.
 
 ## Current standing
 
-Proved, tier 0: an author-recorded finite control by Plasma AI.
-The general algebra is on the proof page; its one explicit
-large-depth sign and size input is checked by the retained
-executable evidence. The declaration named in the `lean:` field,
-`Collatz.L760.claim`, exists in the Lean corpus and passes the axiom
-audit (propext, Classical.choice, Quot.sound; no sorry, no
-native_decide). No `Fidelity.lean` pins and no independent
-whole-statement fidelity audit of that declaration are retained, and
-no independent verification is asserted, so the card stays
-author-recorded (tier 0).
+Proved, holding at tier 2: the declaration named in the `lean:`
+field, `Collatz.L760.claim`, is kernel-proved, has type
+`Collatz.L760.statement`, and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide; its
+large-number facts are checked by `decide +kernel`, and the card
+records no `assumes: compiler`). Its statement renders the whole
+field: "The polynomials are coprime" is read for P and Q, as
+coprimality of their images over the rationals; "not an integer
+realizer" is the reduced-denominator conjunct; and the closing clause
+about the required logarithmic-window contact scale, a scale the field
+does not define, is an interpretive disclaimer that is not rendered.
+The independent whole-statement fidelity audit of that declaration is
+retained under
+[[theory/g1_tower/L760_shifted_wrong_sign_control/evidence/verify/statement_fidelity/_index|evidence/verify/statement_fidelity/]]:
+on the subject frozen at 2026-11-04T22:23:03Z (the `statement:` field
+above,
+`lean/Collatz/G1Tower/L760_ShiftedWrongSignControl/Statement.lean`,
+the `claim` declaration of its `Proof.lean`, the L760 row of
+`lean/Manifest.json` and the toolchain files), the reviewer
+(fresh-context reviewer, Claude Opus 5.5;
+`wiki/theory/g1_tower/L760_shifted_wrong_sign_control/evidence/verify/statement_fidelity/report.md`,
+examined 2026-11-04) returned **refutation-failed** -- "There is no
+fidelity defect" -- and the grader (fresh-context grader, Claude Opus
+5.5, separately spawned and distinct from author and reviewer;
+`grade.md` beside the report, graded 2026-11-04) graded the report
+**PASS**, ruled the readings above faithful, and asserted tier 2 for
+L760 as of 2026-11-04T22:23:03Z. The grader also found P, Q and H
+pairwise coprime over the rationals, so every reading of the
+coprimality clause is true. The audit covered declaration types only;
+proof bodies rest on the kernel and the axiom audit. No exposure is
+disclosed, and the grader found none. The warrant is bound to the
+non-author clean gate of 2026-11-04, filed under L786 (receipt
+`wiki/theory/g2_divergence/L786_local_row_storage_rigidity/evidence/verify/clean_gate/clean_gate.json`,
+with the captured log `clean_gate_log.txt` beside it), run from
+2026-11-04T22:30:17Z to 22:58:21Z over a fresh archive of the whole
+`lean/` tree of the commit of 2026-11-04T22:23:03Z, the reviewed tree,
+exit 0, which built the claim's modules, reported `AUDIT PASS` with 0
+compiler axioms over 139 claims and matched the committed self-test
+stamp. The warrant is keyed to the build inputs under `lean/`. Under
+the carry-forward rule (`docs/verification.md` "Exact subjects and
+durable evidence"), which overrides the grade's own wording about
+later changes to them, the warrant carries forward over every later
+change to the build inputs while (a) the ordinary gate passes and (b)
+the claim's statement is unchanged in meaning: its declaration
+`Collatz.L760.statement`, every definition it reaches, its manifest
+row over every field both rows carry except `module`, and the
+`statement:` field above. A later change under `lean/` does not lower
+this card; only a change that ends coverage is listed here, with what
+it touched, until the claim is re-graded, and none is listed. The
+carry-forward check last ran on 2026-11-04, from the bound tree to
+that day's tree, and found the statement unchanged in meaning. The
+general algebra is on the proof page; its one explicit large-depth
+sign and size input is also checked by the retained executable
+evidence.
 
 ## Roadmap
 
+- [x] Tier 2: the independent whole-statement fidelity audit of
+      `Collatz.L760.claim` as of 2026-11-04T22:23:03Z -- the
+      reviewer's report (refutation-failed), the separate grader's
+      grade (PASS, tier 2 asserted) and their assignments -- is filed
+      under `evidence/verify/statement_fidelity/`, with the non-author
+      clean gate of 2026-11-04 filed under L786's
+      `evidence/verify/clean_gate/`.
 - [ ] Keep both this control and the target-scale hypotheses
       in any proposed arithmetic-or-sign selector.
