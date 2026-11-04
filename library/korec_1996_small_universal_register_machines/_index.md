@@ -56,9 +56,9 @@ configurations separately from the source theorem.
 ## Two-counter programs and arithmetic instruction coding
 
 The
-[[../wiki/research/models_computation/ct_finite_orbits/fixed_generators|fifteen-generator
-reduction]] consumes two different source interfaces. Section 2.2.12, printed
-page 274, recalls universality of the R2 instruction model, using two
+[[../wiki/research/models_computation/ct_finite_orbits/evidence/verify/fixed_15/report|fifteen-generator
+reduction and its examined subject]] consumes two different source interfaces.
+Section 2.2.12, printed page 274, recalls universality of the R2 instruction model, using two
 decrement-test instructions and simultaneous increment, with powers-of-two
 input/output coding. The reduction also gives explicit macros from ordinary
 two-counter instructions and loads finite inputs by a prefix.

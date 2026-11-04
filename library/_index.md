@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-11-04T00:25:48Z
+updated: 2026-11-04T01:47:42Z
 ---
 
 # library
@@ -993,6 +993,10 @@ homogeneous generalized arithmetic progression of dimension d <= k-1 and
 size at least cm^(d+1); non-averaging subsets of [n] have at most
 Cn^(sqrt 2 - 1)(log n)^2 elements. A possible technique for subset-sum
 covering at L526's corner window.
+
+[[conway_1987_fractran/_index|conway_1987_fractran/]]: Effective universal computation by finite ordered lists of positive
+fractions. Sections 6--8 supply prescribed-input halting undecidability;
+Section 10 supplies the monotone-program transformation and bit reader.
 
 [[conway_jones_1976_trigonometric_diophantine_equations_vanishing_sums_roots_unity/_index|conway_jones_1976_trigonometric_diophantine_equations_vanishing_sums_roots_unity/]]: Classifies the rational linear relations among roots of unity: a minimal
 vanishing sum of length l and reduced exponent r has

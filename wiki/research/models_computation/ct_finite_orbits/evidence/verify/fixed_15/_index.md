@@ -23,8 +23,12 @@ its interpreter, source interfaces, connector, and sparse arithmetic encoding.
 
 The [report](report.md) examines the complete mathematical reduction, assuming
 ordinary two-counter universality and Korec's prime-existence assertion. It
-found no refutation and asserts no tier. Its read set was isolated, with no
-excluded exposure. The numerical source example discussed in the report is
+found no refutation and asserts no tier. Its examined mathematics is retained
+in the [subject snapshot](assets/fixed_generators.md). The canonical proof
+uses a different interpreter and halting equivalence; this record covers the
+snapshot. A relative link outside the examined sections was adjusted for the
+snapshot location, and the report identifies that preserved subject. Its read
+set was isolated, with no excluded exposure. The numerical source example discussed in the report is
 not a premise of the reduction.
 
 The [standalone checker](check.py) uses embedded exact inputs and no author

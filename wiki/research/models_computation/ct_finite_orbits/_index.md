@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-04T00:25:44Z
+updated: 2026-11-04T01:47:15Z
 ---
 
 # Finite orbits of a bounded number of class transpositions
@@ -16,13 +16,13 @@ updated: 2026-11-04T00:25:44Z
 [[research/models_computation/_index|..]]
 
 [[research/models_computation/ct_finite_orbits/evidence/_index|evidence/]]: Finite exact checks of finite computation components, the class-transposition
-graph compiler, exceptional payloads, the 15-generator count, and the
+graph compiler, exceptional payloads, the 12-generator count, and the
 two-generator arithmetic criterion on small moduli. These checks supplement
 the proofs and make no universal termination assertion.
 
-[[research/models_computation/ct_finite_orbits/fixed_generators|fixed_generators]]: A reduction from two-counter halting to finite orbits for fifteen individual
-class transpositions. Thirteen interpreter branches, one connector and one
-parity bridge create an infinite component exactly when the source halts.
+[[research/models_computation/ct_finite_orbits/fixed_generators|fixed_generators]]: A reduction from FRACTRAN halting to finite orbits for twelve individual
+class transpositions. Nine interpreter branches and three graph letters
+give finite orbits exactly when the prescribed computation halts.
 
 [[research/models_computation/ct_finite_orbits/two_generators|two_generators]]: A complete arithmetic decision procedure for two individual class
 transpositions. At most two internal routing patterns reduce the orbit
@@ -37,16 +37,14 @@ transpositions is essential: two involutions expressed by arbitrarily long
 words do not meet the restriction.
 
 [[research/models_computation/ct_finite_orbits/fixed_generators|The fixed-generator
-argument]] encodes computation graphs directly, allowing multiple predecessors.
-Elapsed time and remaining fuel give finite components at each fixed budget.
-One connector joins those components into an infinite chain exactly when
-the prescribed computation reaches a designated two-cycle. Explicit arithmetic
-program coding makes that event equivalent to source halting. The upper bound
-is 15 generators.
-Sparse residue guards preserve every edge in one complete copy of the counter
-graph while allowing other integer encodings to omit edges. The construction
-does not settle the three-generator problem and does not use a reversible
-simulation theorem.
+argument]] uses a nine-branch arithmetic interpreter for finite FRACTRAN
+programs. Elapsed time and remaining fuel give finite components at each fixed
+budget, including arbitrary source configurations. A turnaround and an input
+connector join these components into an infinite chain exactly when the
+prescribed computation never halts. Sparse residue guards preserve a complete
+copy of the counter graph and only delete edges in the other signed copies.
+The upper bound is twelve individual generators. No reversible simulation
+theorem is needed.
 
 [[research/models_computation/ct_finite_orbits/two_generators|The two-generator
 argument]] gives a complete decision procedure. There are at most two internal
@@ -61,11 +59,11 @@ finite cycle lengths may be unbounded. The decision procedure uses the
 arithmetic of the residue classes to distinguish these possibilities.
 
 Together the arguments put the least undecidable fixed input-list length
-between 3 and 15. One generator has orbits of size at most two, and the
+between 3 and 12. One generator has orbits of size at most two, and the
 two-generator procedure supplies the other lower case. The bridge-splitting
 construction in the upper-bound proof supplies every fixed length greater
-than 15 as well. The arguments give no decision or undecidability result for
-three through 14 generators.
+than 12 as well. The arguments give no decision or undecidability result for
+three through 11 generators.
 
 The orbit formulation differs from
 [[problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka

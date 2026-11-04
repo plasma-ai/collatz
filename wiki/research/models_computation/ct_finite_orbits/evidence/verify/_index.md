@@ -8,12 +8,15 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-04T00:25:44Z
+updated: 2026-11-04T01:47:15Z
 ---
 
 # Independent examinations of the finite-orbit arguments
 
 [[research/models_computation/ct_finite_orbits/evidence/_index|..]]
+
+[[research/models_computation/ct_finite_orbits/evidence/verify/fixed_12/_index|fixed_12/]]: Independent whole-conclusion examination of the FRACTRAN preprocessing,
+nine-branch interpreter, finite-budget graph and twelve individual CTs.
 
 [[research/models_computation/ct_finite_orbits/evidence/verify/fixed_15/_index|fixed_15/]]: Independent examination of the arithmetic source code, modified interpreter,
 one-connector finite-budget graph and fifteen individual generators.

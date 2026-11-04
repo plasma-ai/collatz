@@ -3,7 +3,7 @@ name: research/models_computation/ct_finite_orbits/evidence
 title: Evidence for class-transposition finite-orbit arguments
 desc: |
   Finite exact checks of finite computation components, the class-transposition
-  graph compiler, exceptional payloads, the 15-generator count, and the
+  graph compiler, exceptional payloads, the 12-generator count, and the
   two-generator arithmetic criterion on small moduli. These checks supplement
   the proofs and make no universal termination assertion.
 tags: []
@@ -39,32 +39,30 @@ individual check modules also run standalone with Python 3.11+ and its standard
 library. The run takes seconds and exits nonzero on failure. Running with
 assertions disabled is rejected.
 
-`fixed_generators.py` contains the thirteen modified interpreter branches,
-one budget connector, the arithmetic program encoder and the sparse
-residue-class compiler. It compares the branch table with separately written
-sequential semantics on 98,304 configurations, checks 654 literal reader
-starts and 1,296 decoder cases, and exercises 605 source-program gadget cases.
+`fixed_generators.py` contains the nine interpreter branches, two budget
+interfaces and the sparse residue-class compiler. Its preprocessing checks
+compare fourteen rational FRACTRAN examples with the transformed programs:
+eight complete halting computations and six bounded nonhalting prefixes.
+The 265 original steps correspond to 618 clearing-program steps, and 626
+bitmask tests check instruction priority and the final sentinel. The largest
+program mask has 51,811 bits; its full class-transposition moduli are not
+expanded. It compares the table with
+sequential semantics on 49,152 configurations and checks 3,246 complete
+arithmetic macro interfaces, including the final sentinel. These are finite
+defect searches; the mathematical argument proves simulation for all inputs.
 
-Two complete CRT program codes have 272 and 270 decimal digits. The checks
-verify 1,238 nondivisor identities, 708 reader starts and 92 decoder boundary
-cases, including cleanup and marker entry. These checks use exact divisibility
-and accelerated arithmetic; they do not expand the enormous compiled integer
-powers for those program codes. Literal transposition tests use small parameter
-tuples. This distinction is necessary for interpreting the computational scope.
+The graph checks explore 73 complete predecessor components with 539 vertices.
+They include budgets immediately below, at and above three halting times,
+arbitrary work configurations, and inactive higher layers. A separate
+nonhalting example checks seven successive doublings of the source integer.
 
-The graph checks explore 128 complete small-budget predecessor components,
-with 912 vertices and 144 endpoint tests. They include source trajectories
-that reach the marker cycle, a periodic trajectory avoiding it, and a trajectory
-that halts without reaching it. These examples test the terminal and connector
-arguments; they do not prove them for every component.
-
-The compiler checks the arithmetic bases, all 105 pairwise multiplier
-distinctions and exactly fifteen distinct canonical transpositions. Five
-parameter tuples each exercise 70 signed progression families, 484 semantic
-source configurations and 6,776 sparse-guard checks. The cases include invalid
-control pairs, partial composite base factors, negative residuals and the
-zero-payload pair. The finite checks do not establish two-counter universality
-or Korec's prime-existence lemma and do not replace the proof for all integers.
+The compiler verifies the coprime bases, all 66 pairwise multiplier distinctions
+for the entire parameter range, and exactly twelve distinct canonical
+transpositions. Each of four small parameter triples exercises 55 signed
+progression points, 406 semantic sources, 4,466 sparse-guard checks and the
+zero-payload pair. Partial composite base factors and negative residuals are
+included. Literal integer powers are constructed only for these small inputs;
+effectiveness for arbitrarily large program codes rests on the proof.
 
 `two_generators.py` implements the complete decision procedure with exact gcd
 and Chinese remainder arithmetic. It checks all 2415 unordered pairs of class

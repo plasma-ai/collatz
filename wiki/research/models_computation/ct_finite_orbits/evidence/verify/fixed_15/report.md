@@ -21,7 +21,9 @@ the mathematical sections **Target and conventions** through **Fifteen individua
 generators**, represented by the supplied frozen extraction dated
 2026-11-04 at 00:03 UTC. The entire extraction was examined, including every
 displayed branch and every consequence sentence. This record concerns that
-mathematics, rather than any subsequently revised text.
+mathematics, rather than any subsequently revised text. The examined sections
+are preserved in
+`wiki/research/models_computation/ct_finite_orbits/evidence/verify/fixed_15/assets/fixed_generators.md`.
 
 The reviewer acted as an isolated adversarial examiner, had no part in the
 construction, and was charged to find a counterexample, invalid inference,
