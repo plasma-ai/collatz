@@ -18,7 +18,7 @@ updated: 2026-11-04T00:00:00Z
 The target is the three-generator finite-orbit question in
 [[problems/class_transposition_groups/kourovka_18_47_three_class_transpositions/_index|Kourovka
 18.47(a)]]. The
-[[research/models_computation/ct_finite_orbits/fixed_generators|twelve-generator
+[[research/models_computation/ct_finite_orbits/uniform_generators|ten-generator
 construction]] supplies an upper bound; the
 [[research/models_computation/ct_finite_orbits/two_generators|two-generator
 procedure]] supplies the lower cases. The constructions and limitations below
@@ -200,7 +200,7 @@ CT would lose the required generator unit.
 Reset and restoration admit coordinates that merge their update vectors,
 but their phase boundaries become equalities between variable counters.
 No single-progression realization of those equality guards is supplied.
-The attempted savings therefore do not lower twelve.
+These attempted identifications do not reduce the nine interpreter letters.
 
 The next construction must preserve guards as well as updates. The
 [[research/models_computation/ct_finite_orbits/four_generators|four-generator
@@ -209,4 +209,5 @@ the endpoints of finite chains, or one map joins opposite corners of
 finite rectangles. Their exact quotient formulas and growth argument
 remove several graph-interface obligations. The attempted word encodings
 fail at explicit offset or marker equations, and the universal forward
-simulation remains open. None of these constructions lowers twelve.
+simulation remains open. These small-generator constructions do not improve
+the ten-generator uniform-halting bound.

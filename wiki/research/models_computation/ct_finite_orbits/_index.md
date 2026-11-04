@@ -2,13 +2,13 @@
 name: research/models_computation/ct_finite_orbits
 title: Finite orbits of a bounded number of class transpositions
 desc: |
-  Two complementary attacks on finite group orbits: arithmetic criteria for
-  two individual class transpositions, and a fixed-generator computation-graph
-  reduction joining finite computation components across successive budgets.
+  Arithmetic decidability for two individual class transpositions and
+  Pi^0_2-completeness for every fixed count at least ten. Smaller-generator
+  arithmetic families retain an unresolved universal-simulation step.
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-04T16:01:51Z
+updated: 2026-11-04T21:13:07Z
 ---
 
 # Finite orbits of a bounded number of class transpositions
@@ -16,10 +16,10 @@ updated: 2026-11-04T16:01:51Z
 [[research/models_computation/_index|..]]
 
 [[research/models_computation/ct_finite_orbits/evidence/_index|evidence/]]: Finite exact checks of finite computation components, the class-transposition
-graph compiler, exceptional payloads, the 12-generator count, and the
-two-generator arithmetic criterion on small moduli, the three-generator
-4/3 reformulation, and two four-generator arithmetic families. No universal
-termination or four-generator undecidability is asserted.
+graph compilers, exceptional payloads, the ten- and twelve-generator counts,
+arbitrary-state synchronization, the two-generator criterion on small moduli,
+the three-generator 4/3 reformulation, and two four-generator arithmetic
+families. No universal termination or four-generator undecidability is asserted.
 
 [[research/models_computation/ct_finite_orbits/few_generators|few_generators]]: A three-generator graph family, restrictions on arithmetic ports, and a
 finite-space construction. Two fixed oriented translations cannot provide
@@ -41,6 +41,10 @@ The equivalence includes the negative half-line and the exceptional points.
 transpositions. At most two internal routing patterns reduce the orbit
 question to one partial affine map or four restricted four-step maps.
 
+[[research/models_computation/ct_finite_orbits/uniform_generators|uniform_generators]]: A uniform-halting reduction uses nine interpreter branches and one parity
+bridge. A nonnegative clock bounds all predecessors of a terminal vertex,
+giving Pi^0_2-completeness for every fixed generator count at least ten.
+
 ***
 
 [[problems/class_transposition_groups/kourovka_18_47_three_class_transpositions/_index|Kourovka
@@ -49,15 +53,20 @@ group all of whose integer orbits are finite]]. The number of individual
 transpositions is essential: two involutions expressed by arbitrarily long
 words do not meet the restriction.
 
-[[research/models_computation/ct_finite_orbits/fixed_generators|The fixed-generator
+[[research/models_computation/ct_finite_orbits/uniform_generators|The ten-generator
 argument]] uses a nine-branch arithmetic interpreter for finite FRACTRAN
-programs. Elapsed time and remaining fuel give finite components at each fixed
-budget, including arbitrary source configurations. A turnaround and an input
-connector join these components into an infinite chain exactly when the
-prescribed computation never halts. Sparse residue guards preserve a complete
-copy of the counter graph and only delete edges in the other signed copies.
-The upper bound is twelve individual generators. No reversible simulation
-theorem is needed.
+programs. Every arbitrary work configuration either halts or reaches a valid
+simulation. Uniform FRACTRAN halting therefore gives termination of the whole
+interpreter. A nonnegative clock bounds all predecessors of every terminal
+vertex, making every weak component finite. Sparse residue guards preserve a
+complete simulation and delete edges in the other signed residual sectors.
+The reduction proves Pi^0_2-completeness for every fixed count at least ten.
+
+[[research/models_computation/ct_finite_orbits/fixed_generators|The prescribed-input
+construction]] uses the same nine-branch interpreter with fuel, a turnaround
+and an input connector. Its twelve individual transpositions have only finite
+orbits exactly when one specified FRACTRAN computation halts. It requires no
+assumption about the other source computations.
 
 [[research/models_computation/ct_finite_orbits/two_generators|The two-generator
 argument]] gives a complete decision procedure. There are at most two internal
@@ -72,11 +81,11 @@ finite cycle lengths may be unbounded. The decision procedure uses the
 arithmetic of the residue classes to distinguish these possibilities.
 
 Together the arguments put the least undecidable fixed input-list length
-between 3 and 12. One generator has orbits of size at most two, and the
+between 3 and 10. One generator has orbits of size at most two, and the
 two-generator procedure supplies the other lower case. The bridge-splitting
 construction in the upper-bound proof supplies every fixed length greater
-than 12 as well. The arguments give no decision or undecidability result for
-three through 11 generators.
+than 10 as well. The arguments give no decision or undecidability result for
+three through nine generators.
 
 At exactly three generators, the
 [[research/models_computation/ct_finite_orbits/four_thirds|explicit 4/3 triple]]

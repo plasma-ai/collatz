@@ -1,0 +1,42 @@
+---
+name: endrullis_grabmayer_hendriks_2009_fractran_productivity
+title: "Endrullis--Grabmayer--Hendriks (2009): uniform FRACTRAN halting"
+desc: |
+  Theorem 2.2 proves Pi^0_2-completeness of FRACTRAN halting on every
+  positive integer. This supplies the uniform source for the ten-generator
+  class-transposition orbit reduction.
+tags:
+- collatz_computation
+sources: []
+license: reserved
+created: 2026-11-04T00:00:00Z
+updated: 2026-11-04T21:05:13Z
+---
+
+# Endrullis--Grabmayer--Hendriks (2009): uniform FRACTRAN halting
+
+[[_index|..]]
+
+***
+
+Jörg Endrullis, Clemens Grabmayer and Dimitri Hendriks, *Complexity of
+Fractran and Productivity*, CADE 2009, LNCS 5663, 371--387.
+[DOI](https://doi.org/10.1007/978-3-642-02959-2_28);
+[extended version arXiv:0903.4366v3](https://arxiv.org/pdf/0903.4366v3),
+31 July 2009. The arXiv record has its nonexclusive distribution license;
+no repository redistribution permission is established and no PDF is retained.
+
+Theorem 2.2, page 5, states that uniform FRACTRAN halting is Pi^0_2-complete.
+The quantifier ranges over every positive integer, including inputs outside
+the intended simulation encodings. Definition 2.1 uses the first fraction
+whose product is integral and halts when none applies. The hard instances
+use strictly positive fractions; their list length is unrestricted.
+
+The [[../wiki/research/models_computation/ct_finite_orbits/uniform_generators|ten-generator
+reduction]] imports this theorem, and proves its own increasing-program
+preprocessing, interpreter synchronization and clocked orbit construction.
+
+**Read scope.** Section 2 of v3, pages 5--10, was read as text, including
+Definition 2.5, Lemma 2.8 and the proof of Theorem 2.2. Page 5 was also
+inspected visually. The theorem remains an external premise; its complete
+computability-theoretic dependency chain is not independently reconstructed.

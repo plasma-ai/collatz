@@ -3,14 +3,14 @@ name: research/models_computation/ct_finite_orbits/evidence
 title: Evidence for class-transposition finite-orbit arguments
 desc: |
   Finite exact checks of finite computation components, the class-transposition
-  graph compiler, exceptional payloads, the 12-generator count, and the
-  two-generator arithmetic criterion on small moduli, the three-generator
-  4/3 reformulation, and two four-generator arithmetic families. No universal
-  termination or four-generator undecidability is asserted.
+  graph compilers, exceptional payloads, the ten- and twelve-generator counts,
+  arbitrary-state synchronization, the two-generator criterion on small moduli,
+  the three-generator 4/3 reformulation, and two four-generator arithmetic
+  families. No universal termination or four-generator undecidability is asserted.
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-04T16:01:51Z
+updated: 2026-11-04T21:13:07Z
 ---
 
 # Evidence for class-transposition finite-orbit arguments
@@ -29,6 +29,8 @@ updated: 2026-11-04T16:01:51Z
 
 [[research/models_computation/ct_finite_orbits/evidence/two_generators.py|two_generators.py]]: ...
 
+[[research/models_computation/ct_finite_orbits/evidence/uniform_generators.py|uniform_generators.py]]: ...
+
 [[research/models_computation/ct_finite_orbits/evidence/verify/_index|verify/]]: Scoped independent mathematical examinations, with exact subjects, dates,
 assumptions, attack accounts and reproducible checks. These reports do not
 assert a claim tier or independently establish imported universality results.
@@ -43,8 +45,21 @@ uv run --no-sync python wiki/research/models_computation/ct_finite_orbits/eviden
 
 Use the repository Python environment for the shared evidence harness. The
 individual check modules also run standalone with Python 3.11+ and its standard
-library. The run takes seconds and exits nonzero on failure. Running with
-assertions disabled is rejected.
+library. The run takes seconds and exits nonzero on failure. The older
+`fixed_generators.py` module rejects execution with assertions disabled;
+the clock-only and four-generator modules use explicit guards that remain
+active under optimization.
+
+`uniform_generators.py` checks the clock-only construction on 30,244 arbitrary
+work configurations, including first-restart normalization, and checks 2,119
+arithmetic macro interfaces at the boundary N=M. Its eight-counter compiler
+checks exactly ten distinct individual transpositions, 76,410 sparse-guard
+cases, 243 signed progression parameters, partial composite-base factors and
+zero. Eight complete predecessor components are compared with their literal
+integer orbits, including a component with 517 counter vertices. These finite
+checks supplement the universal synchronization and clock arguments in
+[[research/models_computation/ct_finite_orbits/uniform_generators|the
+uniform-halting reduction]].
 
 `fixed_generators.py` contains the nine interpreter branches, two budget
 interfaces and the sparse residue-class compiler. Its preprocessing checks
@@ -108,7 +123,9 @@ Their owning
 page]] proves the graph correspondences and identifies the missing simulation.
 
 The universal conclusions rest on the mathematical arguments in
-[[research/models_computation/ct_finite_orbits/fixed_generators|the fixed-generator
+[[research/models_computation/ct_finite_orbits/uniform_generators|the
+uniform-halting reduction]],
+[[research/models_computation/ct_finite_orbits/fixed_generators|the prescribed-input
 reduction]] and
 [[research/models_computation/ct_finite_orbits/two_generators|the two-generator
 criterion]], with the external source assumptions and limits recorded there.

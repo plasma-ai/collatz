@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-11-03T23:55:21Z
+updated: 2026-11-04T21:13:07Z
 ---
 
 # research/models_computation
@@ -131,9 +131,9 @@ passes through encodings in a*). Also kept: the executed adversarial
 re-verification program (independent inventories, both cycles, the
 bridge-identity sweep).
 
-[[research/models_computation/ct_finite_orbits/_index|ct_finite_orbits/]]: Two complementary attacks on finite group orbits: arithmetic criteria for
-two individual class transpositions, and a fixed-generator computation-graph
-reduction joining finite computation components across successive budgets.
+[[research/models_computation/ct_finite_orbits/_index|ct_finite_orbits/]]: Arithmetic decidability for two individual class transpositions and
+Pi^0_2-completeness for every fixed count at least ten. Smaller-generator
+arithmetic families retain an unresolved universal-simulation step.
 
 [[research/models_computation/denominator_realization_l108/_index|denominator_realization_l108/]]: Approaches around L108's realization of denominator residues
 d(j, a) = 2^j - 3^a mod M by infinitely many valid certificate pairs

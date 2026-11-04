@@ -420,8 +420,9 @@ examination]] applies to its
 The present interpreter, source preprocessing and halting equivalence differ,
 so that examination does not cover this reduction.
 
-Together with the
-[[research/models_computation/ct_finite_orbits/two_generators|two-generator
-decision procedure]], this argument places the least undecidable fixed input
-length between three and twelve. It leaves lengths three through eleven
-unresolved and makes no optimality or publication-novelty claim.
+This prescribed-input reduction uses twelve generators. The separate
+[[research/models_computation/ct_finite_orbits/uniform_generators|uniform-halting
+argument]] proves that the same core interpreter terminates from every
+configuration in its yes case, allowing a clock-only construction with ten
+generators. Its source premise and synchronization proof are additional
+arguments, outside the examination of the prescribed-input construction.

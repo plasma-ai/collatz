@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-04T01:47:15Z
+updated: 2026-11-04T21:13:07Z
 ---
 
 # Independent examinations of the finite-orbit arguments
@@ -36,6 +36,10 @@ compiler and exact finite checks of the retained instruction table.
 [[research/models_computation/ct_finite_orbits/evidence/verify/two_generators/_index|two_generators/]]: Independent review of the whole two-generator finite-orbit theorem, with
 separate complete-period routing, symbolic affine composition, direct graph
 searches, signed checks and explicit witnesses. The proof is self-contained.
+
+[[research/models_computation/ct_finite_orbits/evidence/verify/uniform_10/_index|uniform_10/]]: Whole-conclusion examination of uniform FRACTRAN preprocessing, arbitrary
+interpreter states, clocked components, the ten-CT compiler and
+Pi^0_2-completeness, with an independently implemented checker.
 
 ***
 

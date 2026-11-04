@@ -19,8 +19,8 @@ The target is an undecidability reduction using four individual canonical
 class transpositions. The constructions below give exact arithmetic families
 in which to seek that reduction. They account for every integer orbit, but
 neither supplies a universal interpreter. The
-[[research/models_computation/ct_finite_orbits/fixed_generators|proved upper
-bound remains twelve]]. These are author-recorded arguments, with finite
+[[research/models_computation/ct_finite_orbits/uniform_generators|uniform-halting
+upper bound is ten]]. These are author-recorded arguments, with finite
 checks of their formulas and no independent examination of this page.
 
 Write tau_{a(d),b(e)} for the transposition swapping a+dt with b+et for every
