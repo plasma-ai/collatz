@@ -6,16 +6,18 @@ Command from the repository root:
 The repository Python environment supplies the shared evidence harness. The
 checks take seconds and exit nonzero on failure. They check finite computation
 components, exact compiler arithmetic, clock-only synchronization, an exhaustive
-small-modulus classifier census, the three-generator 4/3 equivalence, and two
-exact four-generator arithmetic families. They do not prove universality or
-replace the universal mathematical arguments.
+small-modulus classifier census, the three-generator 4/3 equivalence, and exact
+arithmetic families with three or four generators. They do not prove
+universality or replace the universal mathematical arguments.
 """
 
 from corner_families import main as check_corner_families
+from coupled_headers import main as check_coupled_headers
 from endpoint_families import main as check_endpoint_families
 from fixed_generators import main as check_fixed_generators
 from four_thirds import main as check_four_thirds
 from two_generators import main as check_two_generators
+from two_sheet_program import main as check_two_sheet_program
 from uniform_generators import main as check_uniform_generators
 from tools import Checker, evidence_parser
 
@@ -45,13 +47,21 @@ def main():
             'four-transposition corner families and finite itineraries',
             check_corner_families,
         ),
+        (
+            'four-transposition coupled headers and signed digit instructions',
+            check_coupled_headers,
+        ),
+        (
+            'three-transposition two-sheet program and delimiter counterexample',
+            check_two_sheet_program,
+        ),
     ):
         try:
-            run()
+            result = run()
         except AssertionError as exc:
             checker.check(name, False, repr(exc))
         else:
-            checker.check(name, True)
+            checker.check(name, result in (None, 0), f'check returned {result!r}')
     return checker.finish()
 
 

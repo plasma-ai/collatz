@@ -78,6 +78,13 @@ whose all-orbits-finite assertion is equivalent to the published 4/3
 termination conjecture. That equivalence does not decide the instance or
 supply an undecidability reduction for arbitrary triples.
 
+An additional
+[[research/models_computation/ct_finite_orbits/two_sheet_program|three-transposition
+family]] contracts finite helper components to four guarded arithmetic
+instructions on two states. Its exact all-integer correspondence and the
+failure of one proposed source instruction are recorded at author standing;
+a universal simulation remains open.
+
 ## Sources
 
 [[../library/kourovka_2026_notebook_unsolved_problems_group_theory/_index|The

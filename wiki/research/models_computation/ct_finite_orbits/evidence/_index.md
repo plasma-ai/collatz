@@ -5,12 +5,13 @@ desc: |
   Finite exact checks of finite computation components, the class-transposition
   graph compilers, exceptional payloads, the ten- and twelve-generator counts,
   arbitrary-state synchronization, the two-generator criterion on small moduli,
-  the three-generator 4/3 reformulation, and two four-generator arithmetic
-  families. No universal termination or four-generator undecidability is asserted.
+  the three-generator 4/3 reformulation, and arithmetic families with three or
+  four generators. No universal termination or undecidability at those smaller
+  counts is inferred from the finite checks.
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-04T21:13:07Z
+updated: 2026-11-04T21:18:12Z
 ---
 
 # Evidence for class-transposition finite-orbit arguments
@@ -18,6 +19,8 @@ updated: 2026-11-04T21:13:07Z
 [[research/models_computation/ct_finite_orbits/_index|..]]
 
 [[research/models_computation/ct_finite_orbits/evidence/corner_families.py|corner_families.py]]: ...
+
+[[research/models_computation/ct_finite_orbits/evidence/coupled_headers.py|coupled_headers.py]]: ...
 
 [[research/models_computation/ct_finite_orbits/evidence/endpoint_families.py|endpoint_families.py]]: ...
 
@@ -28,6 +31,8 @@ updated: 2026-11-04T21:13:07Z
 [[research/models_computation/ct_finite_orbits/evidence/main.py|main.py]]: ...
 
 [[research/models_computation/ct_finite_orbits/evidence/two_generators.py|two_generators.py]]: ...
+
+[[research/models_computation/ct_finite_orbits/evidence/two_sheet_program.py|two_sheet_program.py]]: ...
 
 [[research/models_computation/ct_finite_orbits/evidence/uniform_generators.py|uniform_generators.py]]: ...
 
@@ -43,9 +48,9 @@ Run from the repository root:
 uv run --no-sync python wiki/research/models_computation/ct_finite_orbits/evidence/main.py
 ```
 
-Use the repository Python environment for the shared evidence harness. The
-individual check modules also run standalone with Python 3.11+ and its standard
-library. The run takes seconds and exits nonzero on failure. The older
+Use the repository Python environment for the shared evidence harness. Each
+module documents its individual dependencies. The run takes seconds and exits
+nonzero on failure. The older
 `fixed_generators.py` module rejects execution with assertions disabled;
 the clock-only and four-generator modules use explicit guards that remain
 active under optimization.
@@ -121,6 +126,22 @@ These modules use explicit guards that remain active under optimization.
 Their owning
 [[research/models_computation/ct_finite_orbits/four_generators|four-generator
 page]] proves the graph correspondences and identifies the missing simulation.
+
+`coupled_headers.py` compares the exact mixed-base digit instruction with
+literal CT paths on twelve parameter families. It includes signed tails,
+terminal headers, coincident output digits, partial factors of composite
+bases, reflection and the displayed two-step example. Its
+[[research/models_computation/ct_finite_orbits/coupled_headers|owning argument]]
+proves strict growth and identifies the missing source scanner.
+
+`two_sheet_program.py` checks the four branches obtained by contracting the
+displayed three-transposition prototype. It compares complete signed helper
+components, gate edges, complement components and continuation witnesses,
+and reproduces the failed delimiter instruction on valid tail codes. The
+[[research/models_computation/ct_finite_orbits/two_sheet_program|proof and
+post-mortem]] distinguish this exact program from a universal simulation.
+Both modules use the shared evidence harness and remain effective under
+Python optimization.
 
 The universal conclusions rest on the mathematical arguments in
 [[research/models_computation/ct_finite_orbits/uniform_generators|the

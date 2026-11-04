@@ -8,18 +8,23 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-04T21:13:07Z
+updated: 2026-11-04T21:18:12Z
 ---
 
 # Finite orbits of a bounded number of class transpositions
 
 [[research/models_computation/_index|..]]
 
+[[research/models_computation/ct_finite_orbits/coupled_headers|coupled_headers]]: Four individual class transpositions implement an exact mixed-base
+instruction that retains a consumed run as digit history. Signed growth
+reduces orbit finiteness to uniform halting; a universal scanner is missing.
+
 [[research/models_computation/ct_finite_orbits/evidence/_index|evidence/]]: Finite exact checks of finite computation components, the class-transposition
 graph compilers, exceptional payloads, the ten- and twelve-generator counts,
 arbitrary-state synchronization, the two-generator criterion on small moduli,
-the three-generator 4/3 reformulation, and two four-generator arithmetic
-families. No universal termination or four-generator undecidability is asserted.
+the three-generator 4/3 reformulation, and arithmetic families with three or
+four generators. No universal termination or undecidability at those smaller
+counts is inferred from the finite checks.
 
 [[research/models_computation/ct_finite_orbits/few_generators|few_generators]]: A three-generator graph family, restrictions on arithmetic ports, and a
 finite-space construction. Two fixed oriented translations cannot provide
@@ -40,6 +45,10 @@ The equivalence includes the negative half-line and the exceptional points.
 [[research/models_computation/ct_finite_orbits/two_generators|two_generators]]: A complete arithmetic decision procedure for two individual class
 transpositions. At most two internal routing patterns reduce the orbit
 question to one partial affine map or four restricted four-step maps.
+
+[[research/models_computation/ct_finite_orbits/two_sheet_program|two_sheet_program]]: An exact three-transposition family contracts finite helper components
+to four guarded arithmetic instructions on two states. The all-integer
+correspondence and growth are proved; a universal source encoding is open.
 
 [[research/models_computation/ct_finite_orbits/uniform_generators|uniform_generators]]: A uniform-halting reduction uses nine interpreter branches and one parity
 bridge. A nonnegative clock bounds all predecessors of a terminal vertex,
@@ -86,6 +95,13 @@ two-generator procedure supplies the other lower case. The bridge-splitting
 construction in the upper-bound proof supplies every fixed length greater
 than 10 as well. The arguments give no decision or undecidability result for
 three through nine generators.
+
+The [[research/models_computation/ct_finite_orbits/coupled_headers|four-generator
+coupled-header instruction]] and
+[[research/models_computation/ct_finite_orbits/two_sheet_program|three-generator
+two-sheet program]] give exact word and control operations. Their all-integer
+graph correspondences are proved at author standing. Neither yet supplies
+the universal source simulation needed to lower the undecidability bound.
 
 At exactly three generators, the
 [[research/models_computation/ct_finite_orbits/four_thirds|explicit 4/3 triple]]

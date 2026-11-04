@@ -211,3 +211,15 @@ remove several graph-interface obligations. The attempted word encodings
 fail at explicit offset or marker equations, and the universal forward
 simulation remains open. These small-generator constructions do not improve
 the ten-generator uniform-halting bound.
+
+Two further constructions attack that word-encoding step. The
+[[research/models_computation/ct_finite_orbits/coupled_headers|four-generator
+coupled headers]] retain the geometric offset as digit history and give a
+closed mixed-base instruction. The
+[[research/models_computation/ct_finite_orbits/two_sheet_program|three-generator
+two-sheet program]] uses finite helper components of unbounded sizes to
+produce four guarded instructions, including data-dependent state changes.
+Its proposed delimiter deletion fails by a fixed nonzero discrepancy on
+valid source words. A source compiler must therefore interpret the retained
+history or change it through proved microsteps; treating the converted
+digits as an ordinary binary appendant does not implement that compiler.

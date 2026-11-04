@@ -126,6 +126,13 @@ It does not supply that machine or its encoding. A growing encoding must
 also allow unbounded terminal codes: only finitely many integers can flow
 to a fixed finite set of terminal values.
 
+The [[research/models_computation/ct_finite_orbits/coupled_headers|coupled-header
+construction]] specializes this endpoint family and extends the transfer
+from 2 to a divisor p of q-1. Its exact instruction retains a consumed
+run as q-ary digit history and writes a selected output digit. It closes
+the arithmetic operation on all signed codes; implementing a universal
+source scanner through the next reparse remains open.
+
 ## Two finite transfers and one opposite-corner map
 
 Let p,q,r,s be four distinct primes. The three helpers
