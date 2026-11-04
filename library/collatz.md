@@ -115,6 +115,16 @@ control them individually. The useful task is to characterize integer origins
 under these transformations or construct an invariant with arithmetic content;
 Haar theory itself remains a source of tools and comparison models.
 
+**Number rings and lattices.**
+[[kionke_2017_higher_dimensional_collatz/_index|Kionke]] develops geometric
+regions of divergent orbits for residue-class affine maps on lattices.
+His [[kionke_2017_higher_dimensional_collatz/proposition_3|explicit family]]
+has density-one finite stopping time and lower divergent density arbitrarily
+close to one (claims checked; proofs not verified). This supplies a concrete
+comparison when separating typical descent from global orbit behavior.
+Transferring a conclusion to ordinary Collatz requires matching the map and
+the additional arithmetic hypotheses, including the dimension.
+
 **Analytic encodings.**
 [[bell_lagarias_2014_genfun_natural_boundaries/_index|Generating
 functions]] and

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-22T05:32:59Z
+updated: 2026-11-04T00:22:18Z
 ---
 
 # library
@@ -2780,6 +2780,11 @@ strengthenings of convex relaxations, 0.37912 for minimum overlap, made
 rigorous by a directed-rounding weak-duality certificate (Theorem C.1); a
 possible technique for the exact certification of L83's Krasikov-Lagarias
 linear program.
+
+[[kionke_2017_higher_dimensional_collatz/_index|kionke_2017_higher_dimensional_collatz/]]: Geometric cones of divergent lattice orbits and a density-one stopping
+theorem. An explicit rank-two family has finite stopping time for density
+one of its starts while the lower density of divergent starts approaches
+one. Statements checked against arXiv v1; proofs not verified.
 
 [[kitamura_2026_lean_proof_erdos_problem_354_ii/_index|kitamura_2026_lean_proof_erdos_problem_354_ii/]]: A Lean 4 proof, published on GitHub in September 2026 and not reviewed,
 that for gamma = sqrt(phi), phi the golden ratio, every floor sequence
