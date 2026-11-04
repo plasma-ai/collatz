@@ -72,6 +72,12 @@ interpreter. The mathematical arguments and their review scope are recorded
 there.
 Neither result settles the three-generator question on this page.
 
+The same research contains an
+[[research/models_computation/ct_finite_orbits/four_thirds|explicit triple]]
+whose all-orbits-finite assertion is equivalent to the published 4/3
+termination conjecture. That equivalence does not decide the instance or
+supply an undecidability reduction for arbitrary triples.
+
 ## Sources
 
 [[../library/kourovka_2026_notebook_unsolved_problems_group_theory/_index|The

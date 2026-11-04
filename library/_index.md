@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-11-04T01:47:42Z
+updated: 2026-11-04T01:55:22Z
 ---
 
 # library
@@ -1289,6 +1289,9 @@ floor liminf P(w, n)/n ≥ log q/log(p/q) for x_n = ⌈px_{n−1}/q⌉
 ⌈3x/2⌉ (Corollary 4) and of a divergent 3x+1 orbit (Theorem 5, page
 246). The published slope-κ floor L527's sub_kappa_stratum_kill lead
 re-derives. PDF read; claims checked, proofs not verified.
+
+[[dubickas_mossinghoff_2009_z_numbers/_index|dubickas_mossinghoff_2009_z_numbers/]]: Section 1 poses the 4/3 termination problem and its rational-multiplication
+generalization. An explicit three-CT instance is equivalent to the 4/3 case.
 
 [[dubroff_2021_note_erdos_distinct_subset_sums_problem/_index|dubroff_2021_note_erdos_distinct_subset_sums_problem/]]: Proves that a set of n positive integers with distinct subset sums has
 largest element at least binom(n, floor(n/2)), asymptotically

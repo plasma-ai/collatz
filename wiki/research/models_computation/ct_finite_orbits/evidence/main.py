@@ -1,16 +1,17 @@
-"""Run the finite exact checks for the two class-transposition arguments.
+"""Run finite exact checks for the class-transposition finite-orbit arguments.
 
 Command from the repository root:
     uv run --no-sync python wiki/research/models_computation/ct_finite_orbits/evidence/main.py
 
 The repository Python environment supplies the shared evidence harness. The
 checks take seconds and exit nonzero on failure. They check finite computation
-components, exact compiler arithmetic and an exhaustive small-modulus
-classifier census. They
+components, exact compiler arithmetic, an exhaustive small-modulus
+classifier census and the three-generator 4/3 equivalence. They
 do not prove universality or replace the universal mathematical arguments.
 """
 
 from fixed_generators import main as check_fixed_generators
+from four_thirds import main as check_four_thirds
 from two_generators import main as check_two_generators
 from tools import Checker, evidence_parser
 
@@ -24,6 +25,7 @@ def main():
             'complete two-generator classifier on all small-modulus pairs',
             check_two_generators,
         ),
+        ('signed 4/3 graph and three-transposition orbit equivalence', check_four_thirds),
     ):
         try:
             run()

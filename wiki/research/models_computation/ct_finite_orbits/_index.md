@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-04T01:47:15Z
+updated: 2026-11-04T01:55:19Z
 ---
 
 # Finite orbits of a bounded number of class transpositions
@@ -17,12 +17,20 @@ updated: 2026-11-04T01:47:15Z
 
 [[research/models_computation/ct_finite_orbits/evidence/_index|evidence/]]: Finite exact checks of finite computation components, the class-transposition
 graph compiler, exceptional payloads, the 12-generator count, and the
-two-generator arithmetic criterion on small moduli. These checks supplement
-the proofs and make no universal termination assertion.
+two-generator arithmetic criterion on small moduli. Also checks the exact
+three-generator 4/3 reformulation without asserting universal termination.
+
+[[research/models_computation/ct_finite_orbits/few_generators|few_generators]]: A two-progression graph family, restrictions on arithmetic ports along its
+finite helper chains, and a one-connector finite-space construction.
+Universal computation with sufficiently few arithmetic moves remains open.
 
 [[research/models_computation/ct_finite_orbits/fixed_generators|fixed_generators]]: A reduction from FRACTRAN halting to finite orbits for twelve individual
 class transpositions. Nine interpreter branches and three graph letters
 give finite orbits exactly when the prescribed computation halts.
+
+[[research/models_computation/ct_finite_orbits/four_thirds|four_thirds]]: An explicit triple has only finite integer orbits exactly when the
+Dubickas--Mossinghoff 4/3 map terminates on every positive integer.
+The equivalence includes the negative half-line and the exceptional points.
 
 [[research/models_computation/ct_finite_orbits/two_generators|two_generators]]: A complete arithmetic decision procedure for two individual class
 transpositions. At most two internal routing patterns reduce the orbit
@@ -64,6 +72,16 @@ two-generator procedure supplies the other lower case. The bridge-splitting
 construction in the upper-bound proof supplies every fixed length greater
 than 12 as well. The arguments give no decision or undecidability result for
 three through 11 generators.
+
+At exactly three generators, the
+[[research/models_computation/ct_finite_orbits/four_thirds|explicit 4/3 triple]]
+has only finite integer orbits if and only if the Dubickas--Mossinghoff
+termination conjecture holds. This author-recorded equivalence includes
+negative integers and both exceptional payloads. It gives a concrete open
+instance, with no undecidability conclusion for the family of all triples.
+The [[research/models_computation/ct_finite_orbits/few_generators|few-generator
+sketch]] develops a two-progression graph family, its restrictions on
+arithmetic selectors, and a finite-space alternative to the budget interface.
 
 The orbit formulation differs from
 [[problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka
