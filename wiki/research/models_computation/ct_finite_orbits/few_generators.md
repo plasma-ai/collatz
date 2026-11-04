@@ -2,9 +2,9 @@
 name: research/models_computation/ct_finite_orbits/few_generators
 title: Routes toward three class transpositions
 desc: |
-  A two-progression graph family, restrictions on arithmetic ports along its
-  finite helper chains, and a one-connector finite-space construction.
-  Universal computation with sufficiently few arithmetic moves remains open.
+  A three-generator graph family, restrictions on arithmetic ports, and a
+  finite-space construction. Two fixed oriented translations cannot provide
+  its undecidable endpoint event; four-generator affine alternatives remain.
 tags: []
 sources: []
 created: 2026-11-04T00:00:00Z
@@ -129,6 +129,35 @@ branches need m+2 CTs: one per branch, the connector and the parity bridge.
 This removes one interface letter and avoids an independent elapsed-time
 coordinate. It does not by itself reduce the number of interpreter branches.
 
+### Why two fixed oriented updates are insufficient
+
+Suppose the core has just two fixed counter-update vectors v,w, with
+finite control and guards built from exact values, linear inequalities
+and congruences. It uses v and w only in their specified orientations.
+Reachability between fixed configurations a,b is decidable.
+
+If v,w are linearly independent over Q, the occurrence counts i,j must
+satisfy b-a=iv+jw. Compute the unique rational solution. If it is not
+nonnegative integral, reject; otherwise enumerate the finitely many
+words of length i+j and their finite-control choices, checking every
+guard. This case even allows arbitrary computable guards.
+
+If the span has dimension one, write configurations on the reachable
+line as a+tu for a primitive integer vector u. Both updates change t
+by fixed amounts. Each guard becomes a Boolean combination of linear
+inequalities and congruences in t, so is periodic on each tail outside
+an effectively computable finite interval. Store the sign, residue and
+finite middle interval in finite control, and represent distance along
+a tail by a unary stack. Fixed jumps become finitely many unit steps
+through private control states. The result is a pushdown reachability
+problem, decidable by finite context-free grammar saturation. The
+zero-dimensional case has only finite control.
+
+Thus the proposed m+2=4 construction cannot get its undecidable source
+event from this particular two-update core. This conclusion does not
+cover state-dependent reversal of the same letter, nonzero affine
+offsets in the integer encoding, or other source interfaces.
+
 ## Exponent congruences and the remaining controller
 
 One possible finite-control encoding is
@@ -173,7 +202,11 @@ but their phase boundaries become equalities between variable counters.
 No single-progression realization of those equality guards is supplied.
 The attempted savings therefore do not lower twelve.
 
-The next construction must preserve guards as well as updates. The explicit
-finite-space interface and transfer-chain geometry give two narrower settings
-in which to attempt that construction; neither currently provides universal
-computation with three to six individual CTs.
+The next construction must preserve guards as well as updates. The
+[[research/models_computation/ct_finite_orbits/four_generators|four-generator
+affine families]] use offsets to change the residual data: two maps join
+the endpoints of finite chains, or one map joins opposite corners of
+finite rectangles. Their exact quotient formulas and growth argument
+remove several graph-interface obligations. The attempted word encodings
+fail at explicit offset or marker equations, and the universal forward
+simulation remains open. None of these constructions lowers twelve.

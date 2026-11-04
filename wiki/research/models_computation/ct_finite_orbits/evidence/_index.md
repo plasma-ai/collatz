@@ -4,17 +4,22 @@ title: Evidence for class-transposition finite-orbit arguments
 desc: |
   Finite exact checks of finite computation components, the class-transposition
   graph compiler, exceptional payloads, the 12-generator count, and the
-  two-generator arithmetic criterion on small moduli. Also checks the exact
-  three-generator 4/3 reformulation without asserting universal termination.
+  two-generator arithmetic criterion on small moduli, the three-generator
+  4/3 reformulation, and two four-generator arithmetic families. No universal
+  termination or four-generator undecidability is asserted.
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-04T01:55:19Z
+updated: 2026-11-04T16:01:51Z
 ---
 
 # Evidence for class-transposition finite-orbit arguments
 
 [[research/models_computation/ct_finite_orbits/_index|..]]
+
+[[research/models_computation/ct_finite_orbits/evidence/corner_families.py|corner_families.py]]: ...
+
+[[research/models_computation/ct_finite_orbits/evidence/endpoint_families.py|endpoint_families.py]]: ...
 
 [[research/models_computation/ct_finite_orbits/evidence/fixed_generators.py|fixed_generators.py]]: ...
 
@@ -83,6 +88,24 @@ negative answer supplies an infinite-orbit witness certified by the theorem;
 the script checks 100 distinct iterates of its word. The cutoffs are finite
 consistency tests, not bounds asserted by the theorem. The examples include
 unbounded finite orbits, a four-step infinite ray, and a product of order 840.
+
+`endpoint_families.py` checks five four-transposition endpoint families on
+signed payloads -200,...,200, including composite q=9 and overlapping image
+progressions. It checks every vertex of the associated finite helper chains,
+the literal CT edges and their quotient formula, and the zero pair. Complete
+predecessor components exercise the proper-growth bound with merging paths;
+three short cycles check the displayed q=3 permutation. No long finite
+trajectory is used as a certificate of infinitude.
+
+`corner_families.py` checks 540 entire rectangular helper components and
+7,218 signed connector edges for the opposite-corner construction. It also
+checks the source/target normalization, signed reflection, growth inequality
+and the finite-itinerary congruence, including signed examples for each
+length through 24 and an exhaustive residue check through length three.
+These modules use explicit guards that remain active under optimization.
+Their owning
+[[research/models_computation/ct_finite_orbits/four_generators|four-generator
+page]] proves the graph correspondences and identifies the missing simulation.
 
 The universal conclusions rest on the mathematical arguments in
 [[research/models_computation/ct_finite_orbits/fixed_generators|the fixed-generator

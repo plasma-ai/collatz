@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-04T01:55:19Z
+updated: 2026-11-04T16:01:51Z
 ---
 
 # Finite orbits of a bounded number of class transpositions
@@ -17,16 +17,21 @@ updated: 2026-11-04T01:55:19Z
 
 [[research/models_computation/ct_finite_orbits/evidence/_index|evidence/]]: Finite exact checks of finite computation components, the class-transposition
 graph compiler, exceptional payloads, the 12-generator count, and the
-two-generator arithmetic criterion on small moduli. Also checks the exact
-three-generator 4/3 reformulation without asserting universal termination.
+two-generator arithmetic criterion on small moduli, the three-generator
+4/3 reformulation, and two four-generator arithmetic families. No universal
+termination or four-generator undecidability is asserted.
 
-[[research/models_computation/ct_finite_orbits/few_generators|few_generators]]: A two-progression graph family, restrictions on arithmetic ports along its
-finite helper chains, and a one-connector finite-space construction.
-Universal computation with sufficiently few arithmetic moves remains open.
+[[research/models_computation/ct_finite_orbits/few_generators|few_generators]]: A three-generator graph family, restrictions on arithmetic ports, and a
+finite-space construction. Two fixed oriented translations cannot provide
+its undecidable endpoint event; four-generator affine alternatives remain.
 
 [[research/models_computation/ct_finite_orbits/fixed_generators|fixed_generators]]: A reduction from FRACTRAN halting to finite orbits for twelve individual
 class transpositions. Nine interpreter branches and three graph letters
 give finite orbits exactly when the prescribed computation halts.
+
+[[research/models_computation/ct_finite_orbits/four_generators|four_generators]]: Two exact four-generator families reduce orbit finiteness to arithmetic
+iteration: two endpoint maps on finite chains, or one affine map between
+opposite corners of finite rectangles. Their universal simulation is open.
 
 [[research/models_computation/ct_finite_orbits/four_thirds|four_thirds]]: An explicit triple has only finite integer orbits exactly when the
 Dubickas--Mossinghoff 4/3 map terminates on every positive integer.
@@ -82,6 +87,11 @@ instance, with no undecidability conclusion for the family of all triples.
 The [[research/models_computation/ct_finite_orbits/few_generators|few-generator
 sketch]] develops a two-progression graph family, its restrictions on
 arithmetic selectors, and a finite-space alternative to the budget interface.
+The [[research/models_computation/ct_finite_orbits/four_generators|four-generator
+families]] have explicit finite chain or rectangular helper components.
+Their arithmetic quotient maps account for all signed inputs, and growth
+reduces whole-component finiteness to forward finiteness. No universal
+simulation in either family has been constructed.
 
 The orbit formulation differs from
 [[problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|Kourovka
