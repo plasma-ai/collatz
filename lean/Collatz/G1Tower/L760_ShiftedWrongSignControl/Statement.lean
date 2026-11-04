@@ -30,9 +30,10 @@ Rendering notes:
 * "QH-P is divisible by z^9" is `X ^ 9 ∣ Q * H - P` in `ℤ[X]`.
 * "The polynomials are coprime" is read for `P` and `Q`, as polynomials
   over `ℚ`: `IsCoprime` of their images in `ℚ[X]` (no common
-  nonconstant factor). Over `ℤ[X]` the Bezout combination of `P` and `Q`
-  reaches their resultant 512 but not 1, so `IsCoprime` in `ℤ[X]` is not
-  the reading.
+  nonconstant factor). `P` and `Q` are also coprime in `ℤ[X]`
+  (`u * P + v * Q = 1` with `u = -170004 + 552064X - 351976X^2 +
+  343152X^3 - 402784X^4` and `v = 170005 - 212046X - 412068X^2 -
+  402784X^3`); the field-coefficient reading is the weaker of the two.
 * `xi = -(N/D) P(q)/Q(q)` is the rational `xi`. "Is a unit at 3" is
   `padicValRat 3 xi = 0`. "2^g xi + 1 = 0 modulo 3^d in Z_(3)" is
   `ZeroModThreePow d (2^g xi + 1)`: the rational is `0` or has 3-adic

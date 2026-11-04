@@ -37,9 +37,11 @@ updated: 2026-10-21T00:46:17Z
 
 [[theory/g2_divergence/_index|..]]
 
-[[theory/g2_divergence/L786_local_row_storage_rigidity/_proof|_proof]]: Synchronizing carry graphs, exact reciprocal-power and long-odd
-families, and finite-top equalization prove boundedness of local
-row energies satisfying a uniform reciprocal almost-decrease law.
+[[theory/g2_divergence/L786_local_row_storage_rigidity/_proof|_proof]]: On inputs with a long low zero block the two-row energy is a
+one-row bit-window energy; exact odd-run segments, residues of
+repunits modulo powers of 3 and maximal cyclic means make its slope
+weight a coboundary and its linear growth rate nonpositive, which
+bounds every admissible local energy.
 
 [[theory/g2_divergence/L786_local_row_storage_rigidity/evidence/_index|evidence/]]: Exact finite checks of the synchronizing two-row carry graph,
 its literal integer alignment, and the two orbit families in
@@ -66,11 +68,15 @@ orbits are outside the claim.
 ## Proof
 
 The [[theory/g2_divergence/L786_local_row_storage_rigidity/_proof|proof]]
-defines the local class exactly. Two families of high positive integer
-segments compare the costs of a long all-one block and of a free binary
-block. Nonnegativity then makes the local weights coboundaries. Affine
-weights first reduce to constant weights and a finite top-state term;
-the actual top markers allow that term to be absorbed.
+defines the local class exactly. On inputs with a long block of low
+zeros the carries vanish and the energy is a one-row energy of bit
+windows. A halving segment bounds the energy of every input above by
+such a value. Exact segments of halvings and odd steps, ending at
+repetend families whose low bits are chosen through residues of
+repunits modulo powers of 3, compare a long family with a shorter
+input. The lower bound and these comparisons make the slope weights a
+coboundary and then force the maximal linear growth rate of the
+remaining weights to be nonpositive, which bounds the one-row energy.
 
 ## How to verify
 
@@ -82,8 +88,8 @@ uv run --no-sync python wiki/theory/g2_divergence/L786_local_row_storage_rigidit
 
 The finite checks verify the two-row transducer, its synchronizing
 states, and the exact orbit families. They do not establish the
-averaging limits, the arbitrary-radius conclusion or the theorem by
-enumeration; those are proved in the text.
+arbitrary-radius conclusion or the theorem by enumeration; those are
+proved in the text.
 
 ## Current standing
 
