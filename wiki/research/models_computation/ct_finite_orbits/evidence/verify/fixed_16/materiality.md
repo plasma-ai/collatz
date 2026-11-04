@@ -29,6 +29,8 @@ The mathematical subject is
 `wiki/research/models_computation/ct_finite_orbits/fixed_generators.md`, sections
 "Target and conventions" through "Sixteen individual generators", frozen on
 2026-11-03 at 23:38:57 UTC. Its opening standing and review prose was excluded.
+The examined mathematical sections are preserved in
+`wiki/research/models_computation/ct_finite_orbits/evidence/verify/fixed_16/assets/fixed_generators.md`.
 The grader read the supplied frozen extraction solely to determine relevance,
 without checking the proof. The commissioner reports that these mathematical
 sections remain unchanged during review.

@@ -1,14 +1,15 @@
-"""Exact finite author checks for the sixteen-generator slab construction.
+"""Exact finite author checks for the proposed fifteen-generator construction.
 
 Run from the repository root with Python 3.11+:
     python wiki/research/models_computation/ct_finite_orbits/evidence/fixed_generators.py
 
-Only the standard library is used; the checks normally take a few seconds.
-They compare trajectories with the original U19 instruction table, compare
-independent core semantics with the thirteen boxed branches, explore finite slab components,
-and check the sparse compiler on signed arithmetic-progression families and
-residual labels. They do not establish the external universality theorem or
-replace the infinite-component proof. Assertions must remain enabled.
+Only the standard library is used. The modified interpreter, reader arithmetic,
+one-connector graph, and sparse CT compiler are checked separately. Literal CTs
+are formed only for small parameters; CRT program codes are checked using exact
+integer divisibility and accelerated decoder arithmetic. These are author
+checks, not independent mathematical verification. The prime-tuple lemma and
+two-counter-machine undecidability remain external premises. Assertions must
+be enabled.
 """
 
 from __future__ import annotations
@@ -16,16 +17,15 @@ from __future__ import annotations
 import json
 from collections import deque
 from dataclasses import dataclass
-from fractions import Fraction
-from itertools import combinations, product
-from math import gcd, prod
+from itertools import combinations, count, product
+from math import gcd, isqrt, prod
 
 if not __debug__:
     raise RuntimeError('Run these checks without assertion disabling.')
 
 WORK = (0, 2, 4, 5, 6, 7)
-T, F, D, S = 8, 9, 10, 11  # D is the layer counter denoted L in the proof.
-REGS = (*WORK, T, F, D, S)
+T, F, FLAG, PHASE = 8, 9, 10, 11
+REGS = (*WORK, T, F, FLAG, PHASE)
 PRIMES = (2, 3, 5, 7, 11, 13, 17, 19, 23, 29)
 BASE_VALUES = (
     3234846616,
@@ -42,36 +42,11 @@ BASE_VALUES = (
 BASE = dict(zip(REGS, BASE_VALUES))
 PRIME = dict(zip(REGS, PRIMES))
 STATES = (4, 7, 18)
-STATE_CODE = {state: i for i, state in enumerate(STATES)}
-CODE_STATE = {i: state for state, i in STATE_CODE.items()}
+STATE_CODE = {4: (0, 0), 7: (0, 1), 18: (1, 0)}
+CODE_STATE = {pair: state for state, pair in STATE_CODE.items()}
 
-
-# Figure 6 of Korec's U19, with its original state labels.
-# D: zero/positive targets, decrement on the positive branch; T: test only.
-RAW_STOP = 0
-RAW_U19 = {
-    1: ('D', 1, 6, 3),
-    3: ('I', 7, 1),
-    4: ('D', 5, 7, 6),
-    6: ('I', 6, 4),
-    7: ('D', 6, 4, 9),
-    9: ('I', 5, 10),
-    10: ('D', 7, 13, 12),
-    12: ('I', 1, 7),
-    13: ('T', 6, 1, 14),
-    14: ('D', 4, 16, 1),
-    16: ('D', 5, 23, 18),
-    18: ('D', 5, 27, 20),
-    20: ('D', 5, 30, 22),
-    22: ('I', 4, 16),
-    23: ('D', 0, 1, 32),
-    27: ('D', 2, 1, 32),
-    30: ('I', 0, 31),
-    31: ('I', 2, 32),
-    32: ('D', 4, RAW_STOP, 1),
-}
-
-# Original source/target labels; lower, exact, constant change, coefficient of n.
+# Unmodified contracted U19 table. The single changed D branch is replaced
+# explicitly in branch_boxes below, independently of core_step's code.
 CORE_TABLE = [
     (4, 7, {}, {5: 0}, {}, {}),
     (4, 4, {5: 1}, {}, {5: -1, 6: 1}, {}),
@@ -117,19 +92,12 @@ class Box:
         return out
 
 
-def input_configuration(n, m, budget=0, layer=0):
-    out = dict.fromkeys(REGS, 0)
-    out[2], out[6], out[7] = m, 1, n
-    out[S], out[F], out[D] = STATE_CODE[4], budget, layer
-    return out
-
-
-def core_step(state, c, n):
+def core_step(state, c, n, r_star):
     """Execute the accelerated source, independently of the boxed table.
 
     This follows the original tests and updates in their instruction order;
-    a return through the eliminated q1 immediately loads n into R7 and adds
-    one to R6. Halt edges and failed R7=0 return guards give no successor.
+    ordinary returns load n into R7 and add one to R6. The zero-R2 decoder
+    return instead subtracts r_star from R6. Failed guards give no successor.
     """
     out = c.copy()
     if state == 4:
@@ -155,6 +123,12 @@ def core_step(state, c, n):
         out[6] += 1
         return 4, out
     if state == 18:
+        if out[5] == 0 and out[2] == 0:
+            if out[7] != 0 or out[6] < r_star:
+                return None
+            out[6] -= r_star
+            out[7] += n
+            return 4, out
         if out[5] == 0:
             if out[2] > 0:
                 out[2] -= 1
@@ -185,52 +159,6 @@ def core_step(state, c, n):
         out[6] += 1
         return 4, out
     return None
-
-
-def semantic_edges(c, n, m):
-    """All oriented edges of the intended counter graph at one configuration."""
-    out = {}
-    if c[F] > 0 and c[S] in CODE_STATE:
-        target = core_step(CODE_STATE[c[S]], c, n)
-        if target is not None:
-            state, counters = target
-            counters[S] = STATE_CODE[state]
-            counters[T] += 1
-            counters[F] -= 1
-            out['core'] = counters
-    if c[F] == c[D] == 0:
-        counters = c.copy()
-        counters[D] += 1
-        out['turnaround'] = counters
-    initial = input_configuration(n, m)
-    if c[D] == 1 and c[T] == 0 and all(c[r] == initial[r] for r in (*WORK, S)):
-        counters = c.copy()
-        counters[D] -= 1
-        counters[F] += 1
-        out['input'] = counters
-    return out
-
-
-def branch_boxes(n, m):
-    """The thirteen core translations and two interface translations."""
-    assert n >= 0 and m >= 0
-    boxes = []
-    for i, (source, target, lower, exact, delta, delta_n) in enumerate(CORE_TABLE):
-        change = dict(delta)
-        for r, coefficient in delta_n.items():
-            change[r] = change.get(r, 0) + coefficient * n
-        change[T] = 1
-        change[F] = -1
-        change[S] = STATE_CODE[target] - STATE_CODE[source]
-        boxes.append(
-            Box(f'core{i}', lower | {F: 1}, exact | {S: STATE_CODE[source]}, change)
-        )
-    boxes.append(Box('turnaround', {}, {F: 0, D: 0}, {D: 1}))
-    initial = input_configuration(n, m)
-    exact = {r: initial[r] for r in (*WORK, T, S)} | {D: 1}
-    boxes.append(Box('input', {}, exact, {D: -1, F: 1}))
-    assert len(boxes) == 15
-    return boxes
 
 
 def crt(pairs):
@@ -297,10 +225,6 @@ def compile_box(box):
     return CT(2 * r, 2 * d, 1 + 2 * r2, 2 * d2)
 
 
-def generators(n, m):
-    return [compile_box(box) for box in branch_boxes(n, m)] + [BRIDGE]
-
-
 def encode(c, label=1):
     assert label and all(label % b for b in BASE_VALUES)
     assert all(c[r] >= 0 for r in REGS)
@@ -336,158 +260,248 @@ def validate_bases():
     return {'bases': len(chosen), 'coprime_pairs': 45, 'cross_residues': 90}
 
 
-def check_all_parameter_slopes():
-    """Prove distinct slopes by exact linear equations in the parameter n."""
-    at_zero = branch_boxes(0, 0)
-    at_one = branch_boxes(1, 0)
-    affine = []
-    for a, b in zip(at_zero, at_one):
-        constant = tuple(a.delta.get(r, 0) for r in REGS)
-        coefficient = tuple(b.delta.get(r, 0) - a.delta.get(r, 0) for r in REGS)
-        affine.append((constant, coefficient))
-    affine.append(((0,) * len(REGS), (0,) * len(REGS)))  # bridge
-    for (a, b), (c, d) in combinations(affine, 2):
-        proposed = None
-        impossible = False
-        for ai, bi, ci, di in zip(a, b, c, d):
-            constant, coefficient = ai - ci, bi - di
-            if coefficient == 0:
-                if constant != 0:
-                    impossible = True
-                    break
-            else:
-                value = Fraction(-constant, coefficient)
-                if proposed is None:
-                    proposed = value
-                elif proposed != value:
-                    impossible = True
-                    break
-        assert impossible or (
-            proposed is not None and (proposed < 0 or proposed.denominator != 1)
+def witness(box):
+    c = {r: box.lower.get(r, 0) for r in REGS}
+    c.update(box.exact)
+    assert box.matches(c)
+    return c
+
+
+def endpoint(n, d, j_star, which='a', phase=0, budget=0):
+    """One of the designated input/cycle vertices, including invalid phases."""
+    assert which in ('a', 'b')
+    c = dict.fromkeys(REGS, 0)
+    c[4] = d if which == 'a' else j_star
+    c[6] = int(which == 'a')
+    c[7], c[F], c[PHASE] = n, budget, phase
+    return c
+
+
+def branch_boxes(n, d, j_star, r_star):
+    """Thirteen modified core families and one phase-unrestricted connector."""
+    assert min(n, d, j_star, r_star) >= 0
+    boxes = []
+    for i, (source, target, lower, exact, delta, delta_n) in enumerate(CORE_TABLE):
+        lower, exact, change = lower.copy(), exact.copy(), delta.copy()
+        for r, coefficient in delta_n.items():
+            change[r] = change.get(r, 0) + coefficient * n
+        if i == 7:
+            assert source == 18 and target == 4 and exact == {2: 0, 5: 0, 7: 0}
+            lower[6] = r_star
+            change[6] = -r_star
+        source_flag, source_phase = STATE_CODE[source]
+        target_flag, target_phase = STATE_CODE[target]
+        lower[F] = 1
+        exact.update({FLAG: source_flag, PHASE: source_phase})
+        change.update(
+            {
+                T: 1,
+                F: -1,
+                FLAG: target_flag - source_flag,
+                PHASE: target_phase - source_phase,
+            }
         )
-    return 120
+        boxes.append(Box(f'core{i}', lower, exact, change))
+    b = endpoint(n, d, j_star, 'b')
+    exact = {r: b[r] for r in (*WORK, T, FLAG)}
+    boxes.append(Box('connector', {}, exact, {4: d - j_star, 6: 1, F: 1}))
+    assert len(boxes) == 14
+    return boxes
+
+
+def generators(n, d, j_star, r_star):
+    """Form literal individual CTs; very large CRT n should remain symbolic."""
+    return [compile_box(box) for box in branch_boxes(n, d, j_star, r_star)] + [BRIDGE]
+
+
+def semantic_edges(c, n, d, j_star, r_star):
+    """All oriented core/connector edges, independently of the box table."""
+    out = {}
+    pair = c[FLAG], c[PHASE]
+    if c[F] > 0 and pair in CODE_STATE:
+        target = core_step(CODE_STATE[pair], c, n, r_star)
+        if target is not None:
+            state, counters = target
+            counters[FLAG], counters[PHASE] = STATE_CODE[state]
+            counters[T] += 1
+            counters[F] -= 1
+            out['core'] = counters
+    b = endpoint(n, d, j_star, 'b')
+    if c[FLAG] == c[T] == 0 and all(c[r] == b[r] for r in WORK):
+        counters = c.copy()
+        counters[4] += d - j_star
+        counters[6] += 1
+        counters[F] += 1
+        out['connector'] = counters
+    return out
+
+
+def check_all_parameter_slopes():
+    """Every pair has an unequal exponent independent of all four parameters."""
+    zero = (0, 0, 0, 0)
+    origin = branch_boxes(*zero)
+    samples = [branch_boxes(*(int(j == i) for j in range(4))) for i in range(4)]
+    coefficients = []
+    for index, box in enumerate(origin):
+        constant = tuple(box.delta.get(r, 0) for r in REGS)
+        linear = tuple(
+            tuple(
+                sample[index].delta.get(r, 0) - constant[j] for j, r in enumerate(REGS)
+            )
+            for sample in samples
+        )
+        coefficients.append((constant, linear))
+    coefficients.append(((0,) * len(REGS), ((0,) * len(REGS),) * 4))
+    for (a, b), (c, e) in combinations(coefficients, 2):
+        assert any(
+            a[j] != c[j] and all(b[i][j] == e[i][j] for i in range(4))
+            for j in range(len(REGS))
+        )
+    return 105
 
 
 def check_core_table():
     checks = 0
-    for n in (0, 1, 3, 8):
-        boxes = branch_boxes(n, 0)[:13]
+    for n, r_star in product((0, 1, 3, 8), (1, 3)):
+        boxes = branch_boxes(n, 0, 0, r_star)[:13]
         for values in product(range(4), repeat=len(WORK)):
             c = dict.fromkeys(REGS, 0) | dict(zip(WORK, values)) | {F: 1}
             for state in STATES:
-                c[S] = STATE_CODE[state]
-                expected = semantic_edges(c, n, 0).get('core')
+                c[FLAG], c[PHASE] = STATE_CODE[state]
+                expected = semantic_edges(c, n, 0, 0, r_star).get('core')
                 selected = [box.forward(c) for box in boxes if box.matches(c)]
-                assert len(selected) <= 1
                 assert selected == ([] if expected is None else [expected])
                 checks += 1
     return checks
 
 
-def source_analysis(n, m, limit=10000):
-    """Find an exact halt or repeated source configuration in the examples."""
-    c = input_configuration(n, m)
-    state = 4
-    seen = {}
+def arithmetic_reader(n, ell, start):
+    """Decode the ell-th nondivisor from start using exact divisibility only."""
+    assert n >= 0 and ell >= 1 and start >= 1
+    candidate, remaining = start, ell
+    while True:
+        value = (n + 1) % candidate
+        if value:
+            remaining -= 1
+            if remaining == 0:
+                return candidate, value, candidate - value
+        candidate += 1
+
+
+def arithmetic_decoder(n, value, residual, x, y, r_star):
+    """Return the next reader data using division by three, not literal loops."""
+    quotient, remainder = divmod(value - 1, 3)
+    c = dict.fromkeys(REGS, 0) | {0: x, 2: y, 4: quotient, 5: remainder, 6: residual}
+    if remainder == 0:
+        if y == 0:
+            if residual < r_star:
+                return None
+            c[6] -= r_star
+        else:
+            if quotient == 0:
+                return None
+            c[2] -= 1
+            c[4] -= 1
+            c[6] += 1
+    elif remainder == 1:
+        if quotient == 0:
+            return None
+        c[0] += 1
+        c[2] += 1
+        c[4] -= 1
+        c[5] = 0
+        c[6] += 1
+    else:
+        if x == 0:
+            c[4] += 1
+        else:
+            c[0] -= 1
+        c[5] = 0
+        c[6] += 1
+    c[7] = n
+    return c
+
+
+def check_readers():
+    """Compare small literal B/C paths to the nondivisor formula."""
+    checks = steps_total = max_steps = 0
+    for n in range(1, 41):
+        first = next(q for q in range(2, n + 3) if (n + 1) % q)
+        for ell in range(1, 7):
+            expected = arithmetic_reader(n, ell, 1)
+            for start in range(1, first + 1):
+                assert arithmetic_reader(n, ell, start) == expected
+                q, value, residual = expected
+                c = dict.fromkeys(REGS, 0) | {0: 2, 2: 3, 4: ell - 1, 6: start, 7: n}
+                state = 4
+                for steps in range(100000):
+                    if state == 18:
+                        break
+                    state, c = core_step(state, c, n, 1)
+                else:
+                    raise AssertionError(
+                        ('literal reader did not finish', n, ell, start)
+                    )
+                assert (c[0], c[2], c[4], c[5], c[6], c[7]) == (
+                    2,
+                    3,
+                    0,
+                    value - 1,
+                    residual,
+                    0,
+                )
+                checks += 1
+                steps_total += steps
+                max_steps = max(max_steps, steps)
+    decoders = 0
+    for n, value, residual, x, y, r_star in product(
+        (1, 5), (1, 2, 3, 4, 5, 6, 7, 9, 16), (1, 2, 3, 7), (0, 1, 3), (0, 1, 3), (1, 3)
+    ):
+        expected = arithmetic_decoder(n, value, residual, x, y, r_star)
+        c = dict.fromkeys(REGS, 0) | {0: x, 2: y, 5: value - 1, 6: residual}
+        state = 18
+        for _ in range(value + 3):
+            actual = core_step(state, c, n, r_star)
+            if actual is None or actual[0] != 18:
+                break
+            state, c = actual
+        else:
+            raise AssertionError('decoder did not finish')
+        assert (None if actual is None else actual[1]) == expected
+        decoders += 1
+    return {
+        'reader_cases': checks,
+        'literal_reader_steps': steps_total,
+        'maximum_reader_steps': max_steps,
+        'decoder_cases': decoders,
+    }
+
+
+def endpoint_analysis(parameters, limit=10000):
+    n, d, j_star, r_star = parameters
+    c = endpoint(n, d, j_star, 'a')
+    target = endpoint(n, d, j_star, 'b')
+    state, seen = 4, {}
     for steps in range(limit):
+        if state in (4, 7) and all(c[r] == target[r] for r in WORK):
+            return {'hit': steps, 'phase': STATE_CODE[state][1]}
         key = state, tuple(c[r] for r in WORK)
         if key in seen:
             return {
-                'halt_steps': None,
+                'hit': None,
                 'cycle_start': seen[key],
                 'cycle_length': steps - seen[key],
             }
         seen[key] = steps
-        nxt = core_step(state, c, n)
+        nxt = core_step(state, c, n, r_star)
         if nxt is None:
-            return {'halt_steps': steps}
+            return {'hit': None, 'halt': steps}
         state, c = nxt
-    raise AssertionError(('source example exceeded its search bound', n, m))
+    raise AssertionError(('endpoint example exceeded search bound', parameters))
 
 
-def raw_step(state, c):
-    """One original instruction, without any contracted control paths."""
-    assert state != RAW_STOP
-    out = c.copy()
-    operation, register, *targets = RAW_U19[state]
-    if operation == 'I':
-        out[register] += 1
-        target = targets[0]
-    elif out[register] == 0:
-        target = targets[0]
-    else:
-        target = targets[1]
-        if operation == 'D':
-            out[register] -= 1
-    return target, out
-
-
-def raw_segment(state, c, n):
-    """Run a finite original path through eliminated states, including q1."""
-    steps = arrivals = 0
-    previous = None
-    while True:
-        if state == 1 and previous != 3:
-            # Every entry into q1 starts its eliminated n-unit transfer loop.
-            assert c[1] == n and c[7] == 0
-            arrivals += 1
-        previous = state
-        state, c = raw_step(state, c)
-        steps += 1
-        assert steps <= 2 * n + 20
-        if state in STATES or state == RAW_STOP:
-            return state, c, steps, arrivals
-
-
-def check_source_trajectories():
-    """Compare prescribed source trajectories, including R1 and omitted halts."""
-    comparisons = halts = raw_steps = arrivals = max_segment = 0
-    for n in range(31):
-        for m in range(7):
-            original = dict.fromkeys(range(8), 0)
-            original[1], original[2] = n, m
-            state, original, steps, visits = raw_segment(1, original, n)
-            reduced = input_configuration(n, m)
-            assert state == 4
-            assert all(original[r] == reduced[r] for r in WORK)
-            assert original[1] == 0 and original[7] == n
-            raw_steps += steps
-            arrivals += visits
-            max_segment = max(max_segment, steps)
-            for _ in range(300):
-                assert original[1] + original[7] == n
-                accelerated = core_step(state, reduced, n)
-                target, result, steps, visits = raw_segment(state, original, n)
-                comparisons += 1
-                raw_steps += steps
-                arrivals += visits
-                max_segment = max(max_segment, steps)
-                if target == RAW_STOP:
-                    # Omitting the last edge changes the terminal data only.
-                    assert accelerated is None
-                    halts += 1
-                    break
-                assert accelerated is not None
-                reduced_state, reduced = accelerated
-                assert reduced_state == target
-                assert all(result[r] == reduced[r] for r in WORK)
-                assert result[1] + result[7] == n
-                state, original = target, result
-    assert comparisons == 33544 and halts == 182
-    return {
-        'input_pairs': 217,
-        'maximum_accelerated_steps_per_input': 300,
-        'comparisons': comparisons,
-        'halting_samples': halts,
-        'original_instruction_steps': raw_steps,
-        'q1_entries_with_R1_n_R7_zero': arrivals,
-        'maximum_original_segment': max_segment,
-    }
-
-
-def core_component(initial, n, m):
-    """Explore a core component including reverse edges, with budget fixed."""
-    boxes = branch_boxes(n, m)[:13]
+def core_component(initial, parameters):
+    boxes = branch_boxes(*parameters)[:13]
 
     def key(c):
         return tuple(c[r] for r in REGS)
@@ -497,71 +511,89 @@ def core_component(initial, n, m):
     terminals = []
     while pending:
         c = pending.popleft()
-        direct = semantic_edges(c, n, m).get('core')
+        direct = semantic_edges(c, *parameters).get('core')
         if direct is None:
             terminals.append(c)
         neighbors = [] if direct is None else [direct]
         for box in boxes:
             earlier = box.backward(c)
             if earlier is not None:
-                assert semantic_edges(earlier, n, m).get('core') == c
+                assert semantic_edges(earlier, *parameters).get('core') == c
                 neighbors.append(earlier)
         for nxt in neighbors:
             assert nxt[T] + nxt[F] == initial[T] + initial[F]
-            assert nxt[D] == initial[D]
             ident = key(nxt)
             if ident not in seen:
                 seen.add(ident)
                 pending.append(nxt)
         assert len(seen) < 200000
     assert len(terminals) == 1
-    fuel_zero = [v for v in seen if v[REGS.index(F)] == 0]
-    assert len(fuel_zero) <= 1
-    if fuel_zero:
-        assert fuel_zero[0] == key(terminals[0])
-    return len(seen), terminals[0]
+    return seen, terminals[0]
 
 
 def check_slabs():
-    """Check actual predecessor components and the boundary cutoff in examples."""
-    totals = {'components': 0, 'vertices': 0, 'max_component': 0}
-    runtimes = {}
-    for n, m in ((0, 0), (0, 1), (1, 1), (3, 2)):
-        analysis = source_analysis(n, m)
-        runtime = analysis['halt_steps']
-        runtimes[f'{n},{m}'] = analysis
-        budgets = set(range(13))
-        if runtime is not None:
-            budgets.update((max(0, runtime - 1), runtime, runtime + 1, runtime + 2))
-        for budget in sorted(budgets):
-            initial = input_configuration(n, m, budget)
-            size, terminal = core_component(initial, n, m)
-            assert (terminal[F] == 0) == (runtime is None or budget <= runtime)
-            totals['components'] += 1
-            totals['vertices'] += size
-            totals['max_component'] = max(totals['max_component'], size)
-    assert runtimes['0,1']['halt_steps'] == 5
-    assert runtimes['0,0'] == {'halt_steps': None, 'cycle_start': 3, 'cycle_length': 3}
-    totals['source_halts_or_exact_cycles'] = runtimes
+    totals = {'components': 0, 'vertices': 0, 'max_component': 0, 'endpoint_tests': 0}
+    examples = {}
+    for parameters in ((3, 1, 1, 1), (3, 0, 1, 1), (3, 3, 1, 3), (3, 0, 1, 3)):
+        n, d, j_star, r_star = parameters
+        analysis = endpoint_analysis(parameters)
+        examples[str(parameters)] = analysis
+        budgets = set(range(8))
+        for phase in (0, 1):
+            a = endpoint(n, d, j_star, 'a', phase)
+            b = endpoint(n, d, j_star, 'b', phase)
+            a_next = core_step(4, a, n, r_star) if phase == 0 else None
+            if phase == 0:
+                assert a_next == (7, a)
+            assert core_step(STATES[phase], b, n, r_star) == (STATES[1 - phase], b)
+            for budget in sorted(budgets):
+                a = endpoint(n, d, j_star, 'a', phase, budget)
+                seen, terminal = core_component(a, parameters)
+                for other_phase in (0, 1):
+                    b = endpoint(n, d, j_star, 'b', other_phase, budget)
+                    present = tuple(b[r] for r in REGS) in seen
+                    b_terminal = endpoint(
+                        n, d, j_star, 'b', (other_phase + budget) % 2, 0
+                    ) | {T: budget}
+                    assert present == (terminal == b_terminal)
+                    if analysis['hit'] is None:
+                        assert not present
+                    totals['endpoint_tests'] += 1
+                totals['components'] += 1
+                totals['vertices'] += len(seen)
+                totals['max_component'] = max(totals['max_component'], len(seen))
+                # The b component includes reverse decoder branches even at small budgets.
+                b = endpoint(n, d, j_star, 'b', phase, budget)
+                seen, terminal = core_component(b, parameters)
+                expected_terminal = endpoint(
+                    n, d, j_star, 'b', (phase + budget) % 2
+                ) | {T: budget}
+                assert terminal == expected_terminal
+                totals['components'] += 1
+                totals['vertices'] += len(seen)
+                totals['max_component'] = max(totals['max_component'], len(seen))
+        if analysis['hit'] is not None:
+            epsilon = (analysis['phase'] - analysis['hit']) % 2
+            for phase, budget in product(
+                (0, 1), range(analysis['hit'], analysis['hit'] + 4)
+            ):
+                state, c = STATES[phase], endpoint(n, d, j_star, 'a', phase)
+                for _ in range(budget):
+                    state, c = core_step(state, c, n, r_star)
+                expected_phase = (phase + epsilon + budget) % 2
+                b = endpoint(n, d, j_star, 'b', expected_phase)
+                assert state == STATES[expected_phase]
+                assert all(c[r] == b[r] for r in WORK)
+                totals['endpoint_tests'] += 1
+    assert sum(example['hit'] is not None for example in examples.values()) == 2
+    totals['source_examples'] = examples
     return totals
 
 
-def witness(box):
-    c = {r: box.lower.get(r, 0) for r in REGS}
-    c.update(box.exact)
-    assert box.matches(c)
-    return c
-
-
-def edge_kind(box):
-    return 'core' if box.name.startswith('core') else box.name
-
-
-def check_compiler(n, m):
-    boxes = branch_boxes(n, m)
+def check_compiler(parameters):
+    boxes = branch_boxes(*parameters)
     letters = [compile_box(box) for box in boxes]
-    assert len(set(letters + [BRIDGE])) == 16
-    assert all(t.d != t.e for t in letters)
+    assert len(set(letters + [BRIDGE])) == 15
     counts = {
         'class_pairs': 0,
         'semantic_sources': 0,
@@ -573,39 +605,36 @@ def check_compiler(n, m):
         for k in (-2, -1, 0, 1, 2):
             x = r + d * k
             assert x != 0
-            image = letter.apply(2 * x)
-            assert letter.apply(image) == 2 * x
             c, label = decode(x)
-            target = semantic_edges(c, n, m)[edge_kind(box)]
+            kind = 'core' if box.name.startswith('core') else 'connector'
+            target = semantic_edges(c, *parameters)[kind]
+            image = letter.apply(2 * x)
             assert image == 1 + 2 * encode(target, label)
+            assert letter.apply(image) == 2 * x
             counts['class_pairs'] += 1
     labels = (1, -1, 2, -3, 5, -7, 11, -13, prod(PRIMES), 1 + 2 * prod(BASE_VALUES))
-    samples = []
-    for box in boxes:
-        c = witness(box)
-        for label in labels:
-            x = encode(c, label)
-            assert decode(x) == (c, label)
-            samples.append(x)
+    samples = [encode(witness(box), label) for box in boxes for label in labels]
     samples += [x for x in range(-100, 101) if x]
-    # Exercise illegal state codes and inert high layers, independently of witnesses.
-    for state_code, layer, fuel in product((0, 1, 2, 3, 7), (0, 1, 2, 5), (0, 1, 3)):
-        c = input_configuration(n, m, fuel, layer) | {S: state_code, T: 2}
+    n, d, j_star, r_star = parameters
+    for flag, phase, fuel, which in product(
+        (0, 1, 2), (0, 1, 2, 5), (0, 1, 3), ('a', 'b')
+    ):
+        c = endpoint(n, d, j_star, which, phase, fuel) | {FLAG: flag}
         samples += [encode(c, 1), encode(c, -3)]
     for x in samples:
         c, label = decode(x)
         assert encode(c, label) == x
-        expected = semantic_edges(c, n, m)
+        expected = semantic_edges(c, *parameters)
         selected = []
         for box, letter in zip(boxes, letters):
-            r, d = sparse_class(box)
+            r, d0 = sparse_class(box)
             sparse_expected = box.matches(c) and all(
                 label % PRIME[reg] == 1 for reg in box.exact
             )
-            assert ((x - r) % d == 0) == sparse_expected
+            assert ((x - r) % d0 == 0) == sparse_expected
             counts['sparse_guards'] += 1
             if letter.apply(2 * x) != 2 * x:
-                kind = edge_kind(box)
+                kind = 'core' if box.name.startswith('core') else 'connector'
                 assert kind in expected
                 assert BRIDGE.apply(letter.apply(2 * x)) == 2 * encode(
                     expected[kind], label
@@ -620,7 +649,300 @@ def check_compiler(n, m):
         assert all(letter.apply(z) == z for letter in letters)
         assert BRIDGE.apply(z) == 1 - z
         counts['exceptional'] += 1
+    # Invalid phases have no core edges; the connector cannot chain with itself.
+    for phase in (2, 5):
+        c = endpoint(n, d, j_star, 'b', phase, 3)
+        first = semantic_edges(c, *parameters)
+        assert set(first) == {'connector'}
+        assert semantic_edges(first['connector'], *parameters) == {}
     return counts
+
+
+# Explicit CRT program encoding and two small source-program fixtures.
+
+
+def primes_up_to(bound):
+    flags = bytearray(b'\1') * (bound + 1)
+    flags[:2] = b'\0\0'
+    for p in range(2, isqrt(bound) + 1):
+        if flags[p]:
+            flags[p * p :: p] = b'\0' * ((bound - p * p) // p + 1)
+    return [p for p in range(2, bound + 1) if flags[p]]
+
+
+def lemma_conditions(rs, ps):
+    """All conditions of Korec Lemma6.1 for c=3, with the h-sum typo corrected."""
+    if len(rs) <= 3 or len(ps) <= 1:
+        return False
+    values = list(rs) + list(ps)
+    if values != sorted(set(values)):
+        return False
+    primes = set(primes_up_to(values[-1]))
+    if not set(values) <= primes:
+        return False
+    r1, p0, pk = rs[0], rs[-1], ps[-1]
+
+    def h(t):
+        return sum(t // q for q in values)
+
+    return (
+        r1 * r1 > pk
+        and h(pk) == h(p0) + len(ps)
+        and 3 * h(pk) < p0 - 3
+        and pk - r1 < 3 * h(p0)
+        and all(b - a < r1 - 3 for a, b in zip(rs, rs[1:]))
+        and all(3 * h(b) < a - 3 for a, b in zip(rs, rs[1:]))
+    )
+
+
+def exhaustive_prime_tuple(k):
+    """Unbounded exhaustive search; termination is the external Lemma6.1 premise."""
+    assert k > 1
+    for bound in count(3):
+        primes = primes_up_to(bound)
+        if primes[-1] != bound:
+            continue
+        # Every listed prime is >=r1 and r1^2>pk, so this pruning is exact.
+        candidates = [p for p in primes if p * p > bound]
+        for length in range(k + 4, len(candidates) + 1):
+            for prefix in combinations(candidates[:-1], length - 1):
+                selected = prefix + (bound,)
+                rs, ps = selected[:-k], selected[-k:]
+                if lemma_conditions(rs, ps):
+                    return list(rs), list(ps)
+
+
+def encode_program(program, rs, ps):
+    """Rows are (z,j), or None for the unique marker; labels are one-based."""
+    k = len(program)
+    assert k == len(ps) and lemma_conditions(rs, ps)
+    markers = [i for i, row in enumerate(program) if row is None]
+    assert len(markers) == 1
+    marker = markers[0]
+    for row in program:
+        if row is not None:
+            z, target = row
+            assert z in (0, 1, 2) and 1 <= target <= k
+            assert z == 2 or target + 1 <= k
+    d = sum(rs[-1] // p for p in list(rs) + list(ps))
+    r_star = 1 if ps[marker] % 3 == 2 else 3
+    codes = [
+        p - r_star if row is None else 3 * (d + row[1]) + row[0]
+        for row, p in zip(program, ps)
+    ]
+    assert all(0 < a < p for a, p in zip(codes, ps))
+    assert codes[marker] % 3 == 1
+    special_primes = set(rs) | set(ps)
+    congruences = [(2, p) for p in rs] + list(zip(codes, ps))
+    for p in primes_up_to(ps[-1]):
+        if p in special_primes:
+            continue
+        modulus = p
+        while modulus * p <= ps[-1]:
+            modulus *= p
+        congruences.append((0, modulus))
+    n_plus_one, crt_modulus = crt(congruences)
+    if n_plus_one <= 1:
+        n_plus_one += crt_modulus
+    n = n_plus_one - 1
+    nondivisors = [i for i in range(1, ps[-1] + 1) if n_plus_one % i]
+    assert nondivisors[0] == rs[0]
+    assert nondivisors[d : d + k] == list(ps)
+    assert [n_plus_one % p for p in ps] == codes
+    for i, (p, code, row) in enumerate(zip(ps, codes, program)):
+        if i != marker:
+            assert 0 < p - code < rs[0]
+            if row[0] == 1:
+                assert p - code >= 5 and p - code - r_star > 0
+    return {
+        'n': n,
+        'd': d,
+        'r_star': r_star,
+        'j_star': (codes[marker] - 1) // 3,
+        'marker': marker + 1,
+        'rs': list(rs),
+        'ps': list(ps),
+        'codes': codes,
+        'program': program,
+        'modulus': prod(m for _, m in congruences),
+    }
+
+
+def fixture_tuples():
+    ps = [599, 601, 607, 613, 617, 619]
+    rs = [p for p in primes_up_to(593) if p >= 59 and 619 // p == 593 // p]
+    assert lemma_conditions(rs, ps)
+    return rs, ps
+
+
+def fixtures():
+    rs, ps = fixture_tuples()
+    return [
+        encode_program([(2, 2), (0, 2), (1, 3), None, (2, 5), (2, 6)], rs, ps),
+        encode_program([(2, 3), (2, 2), (0, 3), (1, 4), None, (2, 6)], rs, ps),
+    ]
+
+
+def target_trace(program):
+    state, x, y = 1, 0, 0
+    trace = [(state, x, y)]
+    while program[state - 1] is not None:
+        z, target = program[state - 1]
+        if z == 2:
+            x, y, state = x + 1, y + 1, target
+        elif z == 0:
+            x, state = (x - 1, target) if x else (0, target + 1)
+        else:
+            y, state = (y - 1, target) if y else (0, target + 1)
+        trace.append((state, x, y))
+        assert len(trace) < 20, 'This finite diagnostic only runs the tiny fixtures.'
+    return trace
+
+
+def source_instruction(row, x, y):
+    """One instruction in the normalized two-counter source language."""
+    z, target = row
+    if z == 2:
+        return target, x + 1, y + 1
+    if z == 0:
+        return (target, x - 1, y) if x else (target + 1, 0, y)
+    return (target, x, y - 1) if y else (target + 1, x, 0)
+
+
+def literal_decoder(n, value, residual, x, y, r_star):
+    """Execute only D instructions; this is short even when n is enormous."""
+    c = dict.fromkeys(REGS, 0) | {0: x, 2: y, 5: value - 1, 6: residual}
+    state = 18
+    for _ in range(value + 3):
+        nxt = core_step(state, c, n, r_star)
+        if nxt is None:
+            return None
+        state, c = nxt
+        if state != 18:
+            assert state == 4
+            return c
+    raise AssertionError('literal decoder exceeded its decreasing-R5 bound')
+
+
+def check_coded_programs():
+    """Check real CRT codes without running n-step loops or expanding base**n."""
+    rows = []
+    reader_cases = decoder_cases = prefix_counts = 0
+    for data in fixtures():
+        n, d, r_star, j_star = (data[key] for key in ('n', 'd', 'r_star', 'j_star'))
+        rs, ps, program = data['rs'], data['ps'], data['program']
+        all_special = rs + ps
+        count_nondivisors = 0
+        for t in range(1, ps[-1] + 1):
+            count_nondivisors += int((n + 1) % t != 0)
+            assert count_nondivisors == sum(t // p for p in all_special)
+            prefix_counts += 1
+        for i, (prime, value, row) in enumerate(zip(ps, data['codes'], program), 1):
+            residual = prime - value
+            for start in range(1, rs[0] + 1):
+                assert arithmetic_reader(n, d + i, start) == (prime, value, residual)
+                reader_cases += 1
+            counter_cases = [(0, 0)] if row is None else product((0, 1, 4), repeat=2)
+            for x, y in counter_cases:
+                decoded = arithmetic_decoder(n, value, residual, x, y, r_star)
+                assert decoded == literal_decoder(n, value, residual, x, y, r_star)
+                assert decoded is not None
+                assert decoded[5] == 0 and decoded[7] == n
+                if row is None:
+                    b = endpoint(n, d, j_star, 'b')
+                    assert all(decoded[r] == b[r] for r in WORK)
+                else:
+                    target, xx, yy = source_instruction(row, x, y)
+                    assert (decoded[0], decoded[2], decoded[4] + 1) == (
+                        xx,
+                        yy,
+                        d + target,
+                    )
+                    assert 1 <= decoded[6] <= rs[0]
+                decoder_cases += 1
+        # Follow the complete halting fixture through instruction boundaries.
+        expected = target_trace(program)
+        state, x, y, start = 1, 0, 0, 1
+        visited = []
+        for _ in range(20):
+            visited.append((state, x, y))
+            prime, value, residual = arithmetic_reader(n, d + state, start)
+            assert prime == ps[state - 1]
+            decoded = arithmetic_decoder(n, value, residual, x, y, r_star)
+            assert decoded is not None
+            if program[state - 1] is None:
+                b = endpoint(n, d, j_star, 'b')
+                assert all(decoded[r] == b[r] for r in WORK)
+                break
+            x, y, start, state = decoded[0], decoded[2], decoded[6], decoded[4] + 1 - d
+        else:
+            raise AssertionError('halting fixture did not reach its marker')
+        assert visited == expected
+        rows.append(
+            {
+                'n_decimal_digits': len(str(n)),
+                'n_bits': n.bit_length(),
+                'd': d,
+                'j_star': j_star,
+                'r_star': r_star,
+                'ordinary_source_steps': len(visited) - 1,
+            }
+        )
+    # An explicit nonhalting source loop still satisfies the same CRT conditions.
+    rs, ps = fixture_tuples()
+    nonhalting = encode_program([(2, 1), (0, 2), (1, 3), None, (2, 5), (2, 6)], rs, ps)
+    n, d, r_star = (nonhalting[key] for key in ('n', 'd', 'r_star'))
+    start = 1
+    for value in range(20):
+        _, code, residual = arithmetic_reader(n, d + 1, start)
+        decoded = arithmetic_decoder(n, code, residual, value, value, r_star)
+        assert decoded is not None
+        assert (decoded[0], decoded[2], decoded[4]) == (value + 1, value + 1, d)
+        start = decoded[6]
+        assert 1 <= start <= rs[0]
+    return {
+        'fixtures': rows,
+        'all_prefix_nondivisor_counts': prefix_counts,
+        'arbitrary_start_reader_cases': reader_cases,
+        'decoder_boundary_cases': decoder_cases,
+        'nonhalting_source_loop_steps': 20,
+    }
+
+
+def check_source_gadgets():
+    """Check normalized increment, GOTO, conditional routing and cleanup gadgets."""
+
+    def run(x, y, program, terminals):
+        state = 1
+        for steps in range(1000):
+            if state in terminals:
+                return state, x, y, steps
+            state, x, y = source_instruction(program[state], x, y)
+        raise AssertionError('source gadget did not finish')
+
+    cases = 0
+    for x, y in product(range(11), repeat=2):
+        assert run(x, y, {1: (2, 2), 2: (1, 10)}, {10}) == (10, x + 1, y, 2)
+        assert run(x, y, {1: (2, 2), 2: (0, 10)}, {10}) == (10, x, y + 1, 2)
+        assert run(x, y, {1: (2, 2), 2: (0, 3), 3: (1, 10)}, {10}) == (10, x, y, 3)
+        conditional = {
+            1: (0, 2),
+            2: (2, 4),
+            4: (0, 5),
+            5: (1, 10),
+            3: (2, 7),
+            7: (0, 8),
+            8: (1, 20),
+        }
+        assert run(x, y, conditional, {10, 20}) == (
+            10 if x else 20,
+            max(x - 1, 0),
+            y,
+            4,
+        )
+        assert run(x, y, {1: (0, 1), 2: (1, 2)}, {3}) == (3, 0, 0, x + y + 2)
+        cases += 5
+    return cases
 
 
 def main():
@@ -628,13 +950,21 @@ def main():
         'bases': validate_bases(),
         'all_parameter_distinct_slope_pairs': check_all_parameter_slopes(),
         'core_semantic_cases': check_core_table(),
-        'source_trajectories': check_source_trajectories(),
+        'readers': check_readers(),
+        'coded_programs': check_coded_programs(),
+        'source_gadget_cases': check_source_gadgets(),
         'slabs': check_slabs(),
         'compiler': {
-            f'{n},{m}': check_compiler(n, m)
-            for n, m in ((0, 0), (0, 1), (1, 1), (3, 2))
+            str(p): check_compiler(p)
+            for p in (
+                (0, 0, 0, 1),
+                (3, 1, 1, 1),
+                (3, 0, 1, 1),
+                (3, 3, 1, 3),
+                (3, 0, 1, 3),
+            )
         },
-        'letter_count': 16,
+        'letter_count': 15,
     }
     print(json.dumps(results, indent=2))
 

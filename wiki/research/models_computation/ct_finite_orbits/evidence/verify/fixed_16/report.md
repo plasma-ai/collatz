@@ -27,6 +27,8 @@ The subject is
 mathematical sections **Target and conventions** through **Sixteen individual
 generators**, represented by the supplied frozen extraction dated 2026-11-03.
 The mathematical examination ran from 23:39:36 to 23:51:50 UTC on 2026-11-03.
+The examined sections are preserved in
+`wiki/research/models_computation/ct_finite_orbits/evidence/verify/fixed_16/assets/fixed_generators.md`.
 The complete extraction
 was read; its bytes were not edited. The canonical page, its standing, and
 earlier reviews were not consulted.

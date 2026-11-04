@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-11-03T23:01:33Z
+updated: 2026-11-04T00:25:48Z
 ---
 
 # library
@@ -2901,10 +2901,10 @@ models and for the Hall-type step behind the Tarski alternative on G_T.
 [[korec_1994_density_estimate/_index|korec_1994_density_estimate/]]: Korec (1994): the set of n whose trajectory dips below n^theta has density
 1, for every theta > log 3 / log 4.
 
-[[korec_1996_small_universal_register_machines/_index|korec_1996_small_universal_register_machines/]]: Main Theorem supplies the strongly universal U32 and the universal U19.
-U19's seven registers and explicit instruction graph support a small fixed
-bound for class-transposition orbit undecidability. Universality is consumed
-as a published external premise.
+[[korec_1996_small_universal_register_machines/_index|korec_1996_small_universal_register_machines/]]: Two-counter universality and the prime-existence lemma supply the source
+and arithmetic program code for a fixed class-transposition bound. The
+explicit universal machines U32 and U19 support related constructions.
+Imported universality and prime existence remain external premises.
 
 [[korec_znam_1977_disjoint_covering_groups_cosets/_index|korec_znam_1977_disjoint_covering_groups_cosets/]]: Proves that a partition of a group into finitely many cosets uses only
 finite-index subgroups, whose reciprocal indices sum to 1 and pairwise share

@@ -2,10 +2,10 @@
 name: korec_1996_small_universal_register_machines
 title: "Korec (1996): small universal register machines"
 desc: |
-  Main Theorem supplies the strongly universal U32 and the universal U19.
-  U19's seven registers and explicit instruction graph support a small fixed
-  bound for class-transposition orbit undecidability. Universality is consumed
-  as a published external premise.
+  Two-counter universality and the prime-existence lemma supply the source
+  and arithmetic program code for a fixed class-transposition bound. The
+  explicit universal machines U32 and U19 support related constructions.
+  Imported universality and prime existence remain external premises.
 tags:
 - collatz_computation
 sources: []
@@ -47,11 +47,43 @@ halting problem even when its second input is fixed. The reduction can also
 take both input coordinates as parameters, avoiding the need to compute h(0).
 
 The
-[[../wiki/research/models_computation/ct_finite_orbits/fixed_generators|16-generator
-reduction]] contracts finite instruction paths, eliminates a predictable
-input-transfer loop and omits terminal edges to obtain thirteen computation
-branches. Its own finite-budget argument handles arbitrary configurations and
-sparse arithmetic encodings; neither property is imported from the source.
+[[../wiki/research/models_computation/ct_finite_orbits/evidence/verify/fixed_16/report|sixteen-generator
+examination]] records a reduction that consumes U19 universality, contracts
+finite instruction paths, eliminates a predictable input-transfer loop and
+omits terminal edges. Its finite-budget argument handles arbitrary source
+configurations separately from the source theorem.
+
+## Two-counter programs and arithmetic instruction coding
+
+The
+[[../wiki/research/models_computation/ct_finite_orbits/fixed_generators|fifteen-generator
+reduction]] consumes two different source interfaces. Section 2.2.12, printed
+page 274, recalls universality of the R2 instruction model, using two
+decrement-test instructions and simultaneous increment, with powers-of-two
+input/output coding. The reduction also gives explicit macros from ordinary
+two-counter instructions and loads finite inputs by a prefix.
+
+Lemma 6.1, printed page 288, supplies separated primes whose multiples count
+selected nondivisors. The reduction uses its prime-existence assertion with
+c=3 and program length K>1. It searches for a tuple satisfying the four
+required inequalities and forms a CRT integer whose selected nondivisor
+remainders store instructions. The last two inequalities in the source serve
+an initial jump prefix that this reduction does not need. The displayed
+second sum in the lemma has upper index s although only p1,...,pK are defined;
+the reduction explicitly uses K, as required by the subsequent counting
+argument on page 289. This is a local transcription correction, not a
+published erratum.
+
+The modified thirteen-branch interpreter is defined and proved directly in
+the consuming argument. Its universality is not inferred from the source's
+unmodified U19. Its
+[[../wiki/research/models_computation/ct_finite_orbits/evidence/verify/fixed_15/report|independent
+examination]] checked these interfaces against the primary PDF, including
+visual inspection of printed pages 274, 288 and 289. The examination also
+found a numerical discrepancy in the unused Example 6.3 on page 292; its
+report records the exact prime prescription and counts. That example is not
+an input to the reduction. The general existence assertion is imported, and
+its proof has not been independently reconstructed here.
 
 ## The stronger input convention for U32
 

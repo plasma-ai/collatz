@@ -67,8 +67,8 @@ two-involution reduction target.
 [[research/models_computation/ct_finite_orbits/_index|The bounded-generator
 finite-orbit research]] develops two neighboring results: a complete arithmetic
 decision procedure for two individual class transpositions, and an undecidability
-reduction for exactly 16 such generators using Korec's fixed universal register
-machine. The mathematical arguments and their review scope are recorded there.
+reduction for exactly 15 such generators using a small arithmetic interpreter
+and Korec's program-coding lemma. The mathematical arguments and their review scope are recorded there.
 Neither result settles the three-generator question on this page.
 
 ## Sources

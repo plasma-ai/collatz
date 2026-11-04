@@ -29,7 +29,10 @@ class transpositions, with exact symbolic and arithmetic checks.
 
 The [report](report.md) examines the complete mathematical reduction, taking
 Korec's U19 universality theorem as an explicit external premise. It asserts
-no tier. The [independent checker](check.py) reconstructs the source paths and
+no tier. Its examined sections are preserved in the
+[subject snapshot](assets/fixed_generators.md). The canonical statement, source
+coding and graph construction differ; this record covers the snapshot.
+The [independent checker](check.py) reconstructs the source paths and
 parameterized contraction, verifies the arithmetic bases and sparse compiler,
 and tests the budget interfaces on all 64 partial maps on three objects.
 
@@ -48,5 +51,6 @@ The review disclosed accidental exposure to adjacent tooling prose and a
 continued-fraction recipe. A separate fresh-context grader found that exposure
 immaterial after examining the completed report and checker; the
 [materiality ruling](materiality.md) records the full scope. The report's metadata
-name was normalized for the wiki; its mathematical text and checker are
-preserved.
+name was normalized for the wiki, and the report and materiality record
+identify the preserved subject. Their findings and the checker are preserved. One relative link outside the
+examined mathematical sections was adjusted for the snapshot's location.
