@@ -3,7 +3,7 @@ name: research/models_computation/ct_finite_orbits/evidence
 title: Evidence for class-transposition finite-orbit arguments
 desc: |
   Finite exact checks of finite computation components, the class-transposition
-  graph compilers, exceptional payloads, the nine-, ten- and twelve-generator counts,
+  graph compilers, exceptional payloads, the eight-, nine-, ten- and twelve-generator counts,
   arbitrary-state synchronization, the two-generator criterion on small moduli,
   the three-generator 4/3 reformulation, and arithmetic families with three or
   four generators. No universal termination or undecidability at those smaller
@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-04T22:35:20Z
+updated: 2026-11-05T15:36:38Z
 ---
 
 # Evidence for class-transposition finite-orbit arguments
@@ -21,6 +21,10 @@ updated: 2026-11-04T22:35:20Z
 [[research/models_computation/ct_finite_orbits/evidence/corner_families.py|corner_families.py]]: ...
 
 [[research/models_computation/ct_finite_orbits/evidence/coupled_headers.py|coupled_headers.py]]: ...
+
+[[research/models_computation/ct_finite_orbits/evidence/eight_generators.py|eight_generators.py]]: ...
+
+[[research/models_computation/ct_finite_orbits/evidence/eight_source.py|eight_source.py]]: ...
 
 [[research/models_computation/ct_finite_orbits/evidence/endpoint_families.py|endpoint_families.py]]: ...
 
@@ -56,6 +60,17 @@ nonzero on failure. The older
 `fixed_generators.py` module rejects execution with assertions disabled;
 the clock-only and four-generator modules use explicit guards that remain
 active under optimization.
+
+`eight_source.py` checks the two-phase source and suffix-mask argument with
+exact interval representations of binary masks. Its two parameter fixtures
+include instruction positions with 56 decimal digits; it checks source
+prefixes, proper nonhalting prefixes, short additive decompositions and
+adversarial shadow sequences. `eight_generators.py` checks the seven-row
+interpreter, complete mask updates, malformed states, the reserve and clock,
+and literal signed CT edges. These supplement
+[[research/models_computation/ct_finite_orbits/eight_generators|the eight-generator
+proof]]; finite samples do not prove the universal claims. Both run under
+ordinary and optimized Python.
 
 `nine_generators.py` checks the ceiling-mask interpreter against direct
 FRACTRAN semantics on 1,540 source/list macro cases, the reserve on a

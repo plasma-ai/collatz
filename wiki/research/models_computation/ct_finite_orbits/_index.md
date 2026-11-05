@@ -3,12 +3,12 @@ name: research/models_computation/ct_finite_orbits
 title: Finite orbits of a bounded number of class transpositions
 desc: |
   Arithmetic decidability for two individual class transpositions and
-  Pi^0_2-completeness for every fixed count at least nine. Smaller-generator
+  Pi^0_2-completeness for every fixed count at least eight. Smaller-generator
   arithmetic families retain an unresolved universal-simulation step.
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-04T22:35:20Z
+updated: 2026-11-05T16:01:16Z
 ---
 
 # Finite orbits of a bounded number of class transpositions
@@ -19,8 +19,12 @@ updated: 2026-11-04T22:35:20Z
 instruction that retains a consumed run as digit history. Signed growth
 reduces orbit finiteness to uniform halting; a universal scanner is missing.
 
+[[research/models_computation/ct_finite_orbits/eight_generators|eight_generators]]: A two-phase FRACTRAN source controls the suffixes retained by a seven-row
+floor-mask interpreter. Seven branch transpositions and a parity bridge
+give Pi^0_2-completeness for every fixed count at least eight.
+
 [[research/models_computation/ct_finite_orbits/evidence/_index|evidence/]]: Finite exact checks of finite computation components, the class-transposition
-graph compilers, exceptional payloads, the nine-, ten- and twelve-generator counts,
+graph compilers, exceptional payloads, the eight-, nine-, ten- and twelve-generator counts,
 arbitrary-state synchronization, the two-generator criterion on small moduli,
 the three-generator 4/3 reformulation, and arithmetic families with three or
 four generators. No universal termination or undecidability at those smaller
@@ -66,6 +70,14 @@ group all of whose integer orbits are finite]]. The number of individual
 transpositions is essential: two involutions expressed by arbitrarily long
 words do not meet the restriction.
 
+[[research/models_computation/ct_finite_orbits/eight_generators|The eight-generator
+argument]] uses seven arithmetic branches and a parity bridge. Two phase
+primes make the retained mask suffix safe: after a finite prefix, every
+infinite run would follow the original first-applicable instruction sequence.
+A positive floor mask permits the interpreter to omit suffix clearing. The
+argument includes all malformed counter states, signed payloads and zero,
+and proves Pi^0_2-completeness for every fixed count at least eight.
+
 [[research/models_computation/ct_finite_orbits/nine_generators|The nine-generator
 argument]] uses eight arithmetic branches and a parity bridge. Ceiling
 division of the program mask combines failed one-bit tests with zero-bit
@@ -99,11 +111,11 @@ finite cycle lengths may be unbounded. The decision procedure uses the
 arithmetic of the residue classes to distinguish these possibilities.
 
 Together the arguments put the least undecidable fixed input-list length
-between 3 and 9. One generator has orbits of size at most two, and the
+between 3 and 8. One generator has orbits of size at most two, and the
 two-generator procedure supplies the other lower case. The bridge-splitting
 construction in the upper-bound proof supplies every fixed length greater
-than 9 as well. The arguments give no decision or undecidability result for
-three through eight generators.
+than 8 as well. The arguments give no decision or undecidability result for
+three through seven generators.
 
 The [[research/models_computation/ct_finite_orbits/coupled_headers|four-generator
 coupled-header instruction]] and

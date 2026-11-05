@@ -3,7 +3,7 @@ name: endrullis_grabmayer_hendriks_2009_fractran_productivity
 title: "Endrullis--Grabmayer--Hendriks (2009): uniform FRACTRAN halting"
 desc: |
   Theorem 2.2 proves Pi^0_2-completeness of FRACTRAN halting on every
-  positive integer. This supplies the uniform source for the nine-generator
+  positive integer. This supplies the uniform source for the eight-generator
   class-transposition orbit reduction.
 tags:
 - collatz_computation
@@ -32,8 +32,11 @@ the intended simulation encodings. Definition 2.1 uses the first fraction
 whose product is integral and halts when none applies. The hard instances
 use strictly positive fractions; their list length is unrestricted.
 
+The [[../wiki/research/models_computation/ct_finite_orbits/eight_generators|eight-generator
+reduction]] imports this theorem and proves its two-phase preprocessing,
+suffix-mask synchronization and seven-row counter interpreter.
 The [[../wiki/research/models_computation/ct_finite_orbits/nine_generators|nine-generator
-reduction]] imports this theorem, and proves its own increasing-program
+reduction]] proves a separate increasing-program
 preprocessing, ceiling-mask interpreter and finite-component construction.
 The [[../wiki/research/models_computation/ct_finite_orbits/uniform_generators|ten-generator
 reduction]] supplies a separate clock-only construction with globally

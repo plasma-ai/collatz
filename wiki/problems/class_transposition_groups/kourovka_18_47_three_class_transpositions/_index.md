@@ -67,8 +67,8 @@ two-involution reduction target.
 [[research/models_computation/ct_finite_orbits/_index|The bounded-generator
 finite-orbit research]] develops two neighboring results: a complete arithmetic
 decision procedure for two individual class transpositions, and an undecidability
-reduction for exactly 9 such generators using uniform FRACTRAN halting,
-an eight-branch interpreter, a reserve and a clock. The mathematical arguments
+reduction for exactly 8 such generators using uniform FRACTRAN halting,
+a two-phase source, a seven-branch interpreter, a reserve and a clock. The mathematical arguments
 and their review scope are recorded there.
 Neither result settles the three-generator question on this page.
 

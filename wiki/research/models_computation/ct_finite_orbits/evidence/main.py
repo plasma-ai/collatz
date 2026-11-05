@@ -13,6 +13,8 @@ universality or replace the universal mathematical arguments.
 
 from corner_families import main as check_corner_families
 from coupled_headers import main as check_coupled_headers
+from eight_generators import main as check_eight_generators
+from eight_source import main as check_eight_source
 from endpoint_families import main as check_endpoint_families
 from fixed_generators import main as check_fixed_generators
 from four_thirds import main as check_four_thirds
@@ -27,6 +29,11 @@ def main():
     evidence_parser(__doc__, quick=False).parse_args()
     checker = Checker()
     for name, run in (
+        ('two-phase source and positive-mask synchronization', check_eight_source),
+        (
+            'seven-row floor interpreter and eight-generator compiler',
+            check_eight_generators,
+        ),
         (
             'eight-branch ceiling interpreter and nine-generator reserve compiler',
             check_nine_generators,
