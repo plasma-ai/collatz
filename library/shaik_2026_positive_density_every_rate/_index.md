@@ -91,9 +91,14 @@ vanishing-clock consequence and the constants (I.constants)–(I.rootdensity)
 (pages 2–3); the coefficient comparison and Proposition 11.4 (page 61) with
 the factors stated after it (page 62); the endpoint remark (page 63); and the
 scope of the Lean formalization (page 98). The relation to previous work and
-the proof architecture (pages 3–4) were read for orientation. The proofs, the
-Fourier bound of Appendix E, the moment certificates and the refinements of
-Section 12 were not checked or replayed here.
+the proof architecture (pages 3–4) were read for orientation. For the
+explicit-constant ledger, the definitions and sizes in the constant recipes
+were also read against the page images. These are (M.envelope) (page 29),
+(R.pool) and (R.score) (pages 40–41), (F.ceilings) (page 47), (D.capacity)
+(pages 49–50), (D.densityrecipe) (page 53), Theorem E.1 with (E.recipe)
+(page 93), and (E.budget) (page 98). The proofs, the Fourier bound of
+Appendix E, the moment certificates and the refinements of Section 12 were not
+checked or replayed here.
 
 **Results.**
 
@@ -143,8 +148,11 @@ substantially larger absolute bound needs a better root score or further
 constraints on the actual sources, besides better concentration estimates
 (page 63).
 
-**Bearing on the corpus.** No corpus page consumes this source yet; its hooks
-are prospective.
+**Bearing on the corpus.** The
+[[../wiki/research/g2_divergence/positive_density_constant/loss_ledger|loss
+ledger of the explicit-constant attack]] sizes c_* from the paper's recipes and
+places it near a tower of six 2s, a derivation of the ledger's, not a statement
+of the paper. The other hooks are prospective.
 [[../wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715,
 the corpus's adaptation of Mazur's Theorem 1.1]], has the clock 523/50;
 Theorem I.1 states every clock above c_0, with a constant independent of the

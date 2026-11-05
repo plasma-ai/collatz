@@ -1,0 +1,180 @@
+---
+name: research/g2_divergence/positive_density_constant
+desc: |
+  Attack on the explicit constant of positive-density convergence to 1
+  in logarithmic time. Lau's record D_A = 2^(2^(2^163)) spends two of
+  its three exponential levels on a seed search over 3^d0 residue
+  classes. The sketch replaces that search with a short seed for the
+  target 1, which follows from an averaged coverage bound ACB for the
+  bounded-letter backward tree and would leave a double tower near
+  2^(2^352). ACB is open; it is weaker than full coverage, which is
+  checked for K <= 4.
+tags: []
+sources: []
+created: 2026-11-03T17:44:56Z
+updated: 2026-11-03T19:11:58Z
+---
+
+# research/g2_divergence/positive_density_constant
+
+[[research/g2_divergence/_index|..]]
+
+[[research/g2_divergence/positive_density_constant/evidence/_index|evidence/]]: Three programs. The entry point checks exhaustively that the backward
+tree with letters at most 6 reaches every unit class mod 3^K at the
+minimal depths 1, 7, 8 and 11 for K = 1 to 4, plus the target-side
+growth identity. One probe tabulates the offset law's Fourier decay
+and pointwise minima up to level 15. The other checks the partner
+cycle and its singular values and measures the coverage recursion
+against the independent model and against dilated intervals.
+
+[[research/g2_divergence/positive_density_constant/loss_ledger|loss_ledger]]: Loss ledger for the explicit density constants of Lau, Shaik and
+Mazur. It traces each exponential level to the estimate or
+construction that costs it. Lau's D_A = 2^(2^(2^163)): two levels come
+from the seed search and the top number from the mixing and histogram
+constants. Shaik's c_* comes out near a six-fold tower (derived), and
+Mazur's is seven-fold.
+
+[[research/g2_divergence/positive_density_constant/seed_coverage|seed_coverage]]: The hardest link of the explicit-constant sketch: a short seed. For the
+target 1 an averaged coverage bound ACB suffices, through L40's binary
+subtree and a density bound for Lau's good residues; for every target
+the uniform coverage statement UCC does (both proved here). In the
+coordinate w = 3y + 1 coverage is a set recursion whose defect counts
+pairs under multiplication by 4 and 16 (exact). UCC is checked for
+K <= 4. Five attempts carry post-mortems; no bound over all sets holds,
+since dilated archimedean intervals nearly close under the recursion.
+The live link is the endgame decay that ACB needs.
+
+***
+
+**Target.** Use the ordinary map C (n/2 for even n, 3n + 1 for odd n), natural
+logarithms, and a clock c > 3/log(4/3) ≈ 10.428. Find an explicit δ > 0 and
+cutoff X0 such that for every X ≥ X0 at least δX starts n < X satisfy
+C^k(n) = 1 for some k ≤ c log n. The cutoff-free form of
+[[../library/lau_2026_explicit_positive_lower_density/corollary_1_2|Lau's
+Corollary 1.2]] is equally good: for every N, at least ⌊N/D⌋ odd n < N reach 1
+within ⌊c log n⌋ steps. The aim is fewer exponential levels in D, or in 1/δ and
+X0. The minimum is a double tower 2^(2^k) with a moderate explicit k, and the
+ideal is a constant and cutoff small enough to write down. Lowering the top
+exponent of a triple tower does not count. The fixed-target form, targets t
+with 3 ∤ t, is secondary.
+
+**Current status.** No corpus claim states a better constant than
+[[theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]],
+which keeps Mazur's Section 8 recipe. Lau's Appendix B puts that recipe's
+constants below a tower of seven 2s topped by 173. The record in the literature
+read is Lau's Corollary 1.2: D_A = 2^(2^(2^163)) at the clock 523/50 = 10.46.
+Its card records the statement as checked against the print, with the proof not
+verified here.
+[[../library/shaik_2026_positive_density_every_rate/theorem_i_1|Shaik's
+Theorem I.1]] reaches every clock above 3/log(4/3) with one constant c_*, which
+the paper never evaluates. Its recipe puts c_* near a tower of six 2s; this is
+derived on the [[research/g2_divergence/positive_density_constant/loss_ledger|loss
+ledger]], not stated by the paper. Lau's three-fold tower is the record.
+
+**Where the levels come from.** The
+[[research/g2_divergence/positive_density_constant/loss_ledger|loss ledger]]
+traces each level to the estimate that costs it, with page references. In Lau's
+proof, lg D_A must exceed both 212 + (125/11)·3^d0 and 5 + 2^352 + 5·3^d0, with
+d0 = 5·2^160.
+
+- **The outer two levels are the seed search.** The main term is bounded only
+  on average over the residues t ≡ 6275 (mod 3^8), so a residue y0 mod 3^d0
+  with Z_j0(y0) > 13/15 exists but is never identified. One inverse Syracuse
+  step reaches a prescribed class mod 3^d0 only through a letter near
+  4·3^d0 (Lemma 7.2), so the seed obeys t1 < 2^(5·3^d0) t.
+- **The innermost number d0 ≈ 2^162.3 is not an exponential construction.**
+  It is about 401 times the level k_j0, and k_j0 is a power of the mixing and
+  histogram constants.
+- **The reachability threshold 2^(2^352) is a separate double tower.** It is
+  dominated today and becomes the floor of the cutoff-free form once the seed
+  levels go.
+
+Sharpening the analytic constants moves only the top exponent 163: about
+1.1 bits per bit of the mixing coefficient, by the ledger's sensitivity table.
+The levels themselves sit in the seed.
+
+## Proof sketch
+
+The sketch keeps Lau's construction and clock and replaces his seed. The main
+form of the target needs a seed for the target 1 only. The links and their
+standing:
+
+1. **Held from the source (claims checked, proof not verified here).** Lau's
+   Proposition 7.1 (p. 22) applies to a target t1 that is odd, at least
+   16^16544, not S-periodic, and has Z_j0(t1) > 6/7 + 2^−28. For every
+   X ≥ 2^(2^352) t1 it gives more than 2^−207 t1^(−25/11) X sources in
+   [X, 32X), within the step bounds of his Section 8.
+2. **Held from the source, same standing, with one bound derived here.**
+   Proposition 6.7 and Lemma 6.4 (pp. 18–19): Z_j0 depends only on t mod 3^d0,
+   and some unit residue y0 mod 3^d0 has Z_j0(y0) > 13/15. With the histogram
+   estimate (5.8) they give more (Lemma C of the coverage page): the residues
+   with Z_j0 > 6/7 + 2^−28 have density above 2^−131.13 among the unit
+   residues mod 3^d0.
+3. **Short seed for the target 1: open, the hardest link.** Some odd
+   t1 ≥ 2^66176 reaching 1 within O(d0) steps has t1 mod 3^d0 among those
+   residues and lg t1 ≤ λ d0, for an explicit λ. Such a t1 is not S-periodic,
+   since the only cycle through 1 is {1}. The fixed-target form needs the same
+   for every t with 3 ∤ t, with t1 not S-periodic and lg(t1/t) ≤ λ d0.
+4. **Proved here, from links 1–3.** Carrying the count back as in Lau's
+   Proposition 7.4 gives, for every X ≥ 32·2^(2^352) t1, at least
+   2^−212 t1^(−25/11) X odd starts below X reaching t. For t = 1 this is a
+   double tower in both forms: δ = 2^−(212 + (25/11) lg t1) and
+   X0 = 2^(2^352 + O(d0)), or D = 2^(2^353) in the cutoff-free form.
+5. **Proved here: the seed from coverage.** Link 3 for the target 1 follows
+   from the averaged coverage bound ACB(d0, L), with lg t1 < 4.42(L + L')
+   where L' is the largest integer with (64/3)^(L') < 3^(d0+L). The proof
+   starts the coverage from the binary subtree of
+   [[theory/g2_divergence/b1/L40_root_uniform_predecessor_pressure/_index|L40]]
+   and uses the density bound of link 2. Link 3 for every target follows from
+   the stronger uniform statement UCC(d0, L), with lg(t1/t) < 66188 + 5.42 L.
+   The [[research/g2_divergence/positive_density_constant/seed_coverage|seed
+   and coverage page]] holds both constructions, the statements, their exact
+   recursion and the checked cases. One clause stays to recheck against Lau's
+   Section 8: the step count along a seed path of length O(d0).
+
+Why the hard link is more tractable than the target: ACB is a finite statement
+for each K and L about one explicit affine iterated function system on
+1 + 3Z_3. It involves no clocks or analytic constants, and it asks less than
+full coverage: the uncovered fraction, averaged over source classes, must fall
+to about 3^(−0.773(K+L)), not to 0. Full coverage holds for K ≤ 4 by
+exhaustive computation. The growth defect is an exact count of coincidences
+under multiplication by 4 and 16, so the question is a correlation bound for a
+set recursion that runs over all targets at once. No such bound holds for all
+sets: dilated intervals of integers nearly close under the recursion. The sets
+the recursion actually produces show little of that structure in the
+numerics.
+Under ACB with depth L ≈ K log_2 3 + log_2 K, the independent model's depth,
+the sketch gives lg(1/δ) ≈ 2^167.0 at Lau's d0.
+
+**What the sketch establishes and owes.** Links 4 and 5 are proved from their
+premises. The sketch owes link 3 for the target 1 through ACB at K = d0 with
+depth polynomial in d0, and the Section 8 recheck. It also owes the standing of
+links 1 and 2, which rest on Lau's paper as read, not on a verified proof;
+claiming the result would need that verification. The analytic route alone
+cannot meet the target, and the seed route alone stops at a double tower,
+because the cutoff 2^(2^352) and d0 both come from the analytic constants. The
+ideal goal needs both: a short seed through ACB, plus analytic constants near
+their true values. The exploratory probe on the
+coverage page puts the true Fourier decay near (1.9/n)^2, against the proved
+(2^49/n)^1.7. With both, δ and X0 would be single exponentials in moderate
+scales.
+
+**Consequences elsewhere.** Even with a short seed the linear floor begins
+near X = 2^(2^352) t. So the
+[[research/g2_divergence/b1/root_uniform_predecessor_pressure_l40/doors/literature_transfer/_index|literature-transfer
+door of L40]], which needs predecessor counts at small scales, gains nothing
+until the analytic constants also fall. In the other direction the
+predecessor-floor ladder feeds the seed directly: L40's subtree starts the
+coverage in link 5, and a sharper rung would relax ACB's threshold from about
+3^(−0.773(K+L)) to 3^(−0.359(K+L)), once its count is restricted to odd
+predecessors prime to 3 with bounded paths. The fixed-target form follows from
+the UCC construction with c(t) = t^(−25/11) times the same double tower.
+
+**Next attacks.** The coverage page lists them with what each would establish.
+The live one is the endgame of ACB: the averaged uncovered fraction must fall
+by a factor below 3^−0.773 ≈ 0.43 per step. No bound of that kind holds for
+all sets, so the attack splits it in two. An inverse step would show that
+sets which fail to decorrelate carry dilated-interval structure, a sum-product
+statement in Z/3^m. A direct step would show that the recursion's uncovered
+sets carry none. The others are larger exhaustive K, to test the linear
+depth, and the step counts of the sharper predecessor floors.

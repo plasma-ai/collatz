@@ -83,13 +83,19 @@ replayed it.
 **Read status: claims checked.** Read clause by clause against the PDF's page
 images: Corollary 1.2, Theorem 1.3, Remarks 1.4 and 1.5 and Corollary 1.6
 (pages 1–2); the restatement of Mazur's theorem as Theorem 1.7 with display
-(1.1) (page 2); the mixing bounds of Section 2.3.3 (page 5); Lemma 7.2,
-Propositions 7.3 and 7.4 and the proof of Theorem 1.3 (pages 23–24); and
-Appendix B (pages 69–71), whose transcription of Mazur's Section 8 quantities
-agrees with [[mazur_2026_positive_density_log_time/section_8|the recipe
-recorded on Mazur's card]]. Appendix B's inequalities were read, not
-recomputed. Section 2 was read for the architecture of the proof. The Fourier
-bound of Sections 9–14, the estimates of Sections 4–6, 8, 15 and 16, the
+(1.1) (page 2); the mixing bounds of Section 2.3.3 (page 5); the residue
+density and the averages ⟨·⟩_d of Section 3.2 (page 9); the weighted density
+Z_j and the histogram estimate (5.8) (page 16), with the statement of
+Proposition 16.5 and its deduction of (5.8) (page 65); the propagation
+bound of Proposition 6.1 with Corollary 6.2 and Lemma 6.3, the period
+Lemma 6.4, the class average of Proposition 6.7, and Proposition 7.1
+(pages 17–22); Lemma 7.2, Propositions 7.3 and 7.4 and the proof of
+Theorem 1.3 (pages 23–24); and Appendix B (pages 69–71), whose transcription
+of Mazur's Section 8 quantities agrees with
+[[mazur_2026_positive_density_log_time/section_8|the recipe recorded on
+Mazur's card]]. Appendix B's inequalities were read, not recomputed. Section 2
+was read for the architecture of the proof. The Fourier bound of
+Sections 9–14, the proofs of the estimates of Sections 4–6, 8, 15 and 16, the
 finite computations of Appendix A and the Lean development were not checked
 or replayed here.
 
@@ -166,8 +172,16 @@ the density constant, not the clock; the clock threshold 3/log(4/3) is
 reached in [[shaik_2026_positive_density_every_rate/_index|Shaik's paper]],
 which Lau cites.
 
-**Bearing on the corpus.** No corpus page consumes this source yet; its hooks
-are prospective.
+**Bearing on the corpus.**
+[[../wiki/research/g2_divergence/positive_density_constant/_index|The
+explicit-constant attack]] takes Corollary 1.2 as the record to beat. It takes
+Propositions 6.7, 7.1 and 7.4 as held links of its sketch, at this card's read
+status. From (5.8) and Proposition 6.7 it derives that the residues with
+Z_j0 > 6/7 + 2^−28 have density above 2^−131 among the unit residues mod 3^d0,
+and its
+[[../wiki/research/g2_divergence/positive_density_constant/loss_ledger|loss
+ledger]] traces each level of D_A to the estimate that costs it. The other
+hooks are prospective.
 [[../wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715,
 the corpus's adaptation of Mazur's Theorem 1.1]], keeps Mazur's constants, and
 Corollary 1.2 states the same clock with a far larger constant, as the

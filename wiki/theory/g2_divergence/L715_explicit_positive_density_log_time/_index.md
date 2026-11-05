@@ -169,6 +169,10 @@ separate, unrefereed claim of
 [[../library/mazur_2026_positive_lower_density_predecessors/theorem_1_1|the
 same author's predecessor-density note]], which reuses this construction's
 estimates without the clock; no corpus claim states it.
+[[research/g2_divergence/positive_density_constant/_index|The explicit-constant
+attack]] seeks a constant with fewer exponential levels than these recipe
+values and than Lau's later record; it reduces the needed seed to an open
+averaged coverage bound and claims no improved constant.
 
 - [x] Re-bound to the Lean v4.34.1 tree: the non-author clean gate of
   2026-10-13, under `evidence/verify/clean_gate/`, ran from

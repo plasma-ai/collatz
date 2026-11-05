@@ -106,6 +106,9 @@ claim pages.
 (tier 2) is the project's native adaptation of Mazur's positive-density
 logarithmic-time convergence, a kernel proof of its declared statement]]; it
 settles a positive-density part of the problem and nothing more.
+[[research/g2_divergence/positive_density_constant/_index|The explicit-constant
+attack works on the size of that density constant]], where the literature's
+record is still a triple tower.
 [[research/frontiers|The research frontiers page maps the three open kills,
 their held reductions, approaches and obstructions]], and
 [[research/wall/_index|the wall collection records the methods that cannot

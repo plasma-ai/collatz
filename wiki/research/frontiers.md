@@ -80,6 +80,15 @@ one for descent below any f(N) -> infinity within C_Coll log N raw steps,
 C_Coll < 436; it does not reach the fixed target 1, and neither bridge above
 follows from it.
 
+The size of the constant is a separate question.
+[[research/g2_divergence/positive_density_constant/_index|The explicit-constant attack traces each exponential level of the known constants]].
+Lau's record D_A = 2^(2^(2^163)) (claims checked; proof not verified) spends
+two of its three levels on a full residue period of seeds, a cost that Shaik's
+root pool also pays. The attack reduces the seed for the target 1 to an
+averaged coverage bound for the backward tree with letters at most 6. That
+bound is weaker than full coverage, which is checked for residues mod 3^K with
+K <= 4; with it, a double tower would remain.
+
 ## Sharp prefix survival and arithmetic descent
 
 The

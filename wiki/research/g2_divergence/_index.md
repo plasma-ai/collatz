@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-11-03T19:11:58Z
 ---
 
 # research/g2_divergence
@@ -217,6 +217,15 @@ threshold pin. Routes attack the ST-free charge (three-way chain split
 with graved census leg, (DECAY) via carry flatness, within-budget walk
 bound) or reformulate the strip face (plus-side cone occupancy); all
 author-recorded, tier 0.
+
+[[research/g2_divergence/positive_density_constant/_index|positive_density_constant/]]: Attack on the explicit constant of positive-density convergence to 1
+in logarithmic time. Lau's record D_A = 2^(2^(2^163)) spends two of
+its three exponential levels on a seed search over 3^d0 residue
+classes. The sketch replaces that search with a short seed for the
+target 1, which follows from an averaged coverage bound ACB for the
+bounded-letter backward tree and would leave a double tower near
+2^(2^352). ACB is open; it is weaker than full coverage, which is
+checked for K <= 4.
 
 [[research/g2_divergence/realization/_index|realization/]]: The realization family: synthetic models and exact subsystems that
 bound what congruence-counting data can certify -- the full-window
