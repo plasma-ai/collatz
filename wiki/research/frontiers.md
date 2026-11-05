@@ -756,6 +756,27 @@ problems, conditional implications, a precise universality boundary, and
 unification of the corpus's barrier theorems; merely naming another hard
 problem supplies no implication.
 
+## The growth ceiling: no orbit of odd density one
+
+[[theory/g2_divergence/L984_no_odd_density_one_orbit/_index|L984]] (open)
+asks that every positive orbit have upper odd density below one; by
+[[theory/g2_divergence/L982_growth_exponent_odd_density/_index|L982]]
+(tier 0) this is the first improvement on the trivial ceiling
+`x_t + 1 <= (3/2)^t (x_0 + 1)`, and such orbits form the fast end of
+L529's divergent orbits.
+[[theory/g2_divergence/L983_superlogarithmic_even_step_floor/_index|L983]]
+(tier 0, from L823) gives the best unconditional even-step floor,
+`E_t / log t -> infinity`. The
+[[research/g2_divergence/growth_ceiling_l984/_index|growth-ceiling attack]]
+records the surviving density-one words, with unboundedly many runs in
+every window of a fixed multiple of the bit length. Every method tried stops
+at one base mismatch: precision grows like `2^t` while heights grow like
+`3^(O_t)`. That mismatch fixes L823's cluster threshold `log_2 3` and the
+density threshold `3/(2 log_2 3) = 0.9463...` of the Tschakaloff–Padé
+pairs of L774–L779. The attack also records conditional reformulations
+through Rozier's Lower Bound Hypothesis and Mazur's predecessor theorem.
+No link toward L984 has moved.
+
 ## Scope barriers and kernel work
 
 **The sign test.** The `3n - 1` twin's cycles refute sign-blind conclusions

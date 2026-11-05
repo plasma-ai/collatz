@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-11-03T19:58:02Z
 ---
 
 # research/g2_divergence
@@ -188,6 +188,14 @@ to transcendence-grade exclusions stalls at the level of convergence
 radii; the research places L172 against the literature and carries
 L180's open doors. Open: an analytic input distinguishing divergent
 from convergent orbit series.
+
+[[research/g2_divergence/growth_ceiling_l984/_index|growth_ceiling_l984/]]: Attack on L984 (no positive shortcut orbit has upper odd density one,
+the growth ceiling below log(3/2)): held links L982 and L983, the
+words the corpus excludes, the surviving density-one words with
+unboundedly many runs per bit-length window, six methods with
+post-mortems, the base mismatch behind the log_2 3 and 0.9463...
+thresholds, and reformulations through Rozier's hypothesis and
+Mazur's predecessor theorem. No link toward the target moved.
 
 [[research/g2_divergence/kl/_index|kl/]]: The kl family, the interlock between the S_W witness families and the
 KL counting machinery of density exponents: the KL-Count interlock,

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-10-21T22:35:19Z
+updated: 2026-11-03T19:56:24Z
 ---
 
 # theory/g2_divergence
@@ -539,6 +539,26 @@ integral class remains an additional requirement.
 actual-degree allowance, while a larger slice of the same literal
 source has a short full span. A second prefix admits directly paid
 normal-degree outputs. These are finite controls, not forced-line cases.
+
+[[theory/g2_divergence/L982_growth_exponent_odd_density/_index|L982_growth_exponent_odd_density/]]: L982 (growth exponent and odd density): on every positive shortcut
+orbit the growth exponent gamma = limsup (log x_t)/t and the upper odd
+density delta-bar satisfy delta-bar log 3 - log 2 <= gamma <=
+delta-bar log(3/2). Hence gamma = log(3/2) exactly when delta-bar = 1,
+an explicit ceiling on either is an explicit ceiling on the other, and
+delta-bar > log_3 2 forces divergence. Elementary; proved; map: T.
+
+[[theory/g2_divergence/L983_superlogarithmic_even_step_floor/_index|L983_superlogarithmic_even_step_floor/]]: L983 (superlogarithmic even-step floor): on every positive shortcut
+orbit, for every J and eta > 0, every late interval
+(t/(log_2 3 + eta), t] contains at least J starts of maximal odd runs,
+so the number E_t of even steps before time t satisfies
+E_t / log t -> infinity. L823's cluster law applied to an integer
+seed; ineffective. Proved; map: T.
+
+[[theory/g2_divergence/L984_no_odd_density_one_orbit/_index|L984_no_odd_density_one_orbit/]]: L984 (no odd-density-one orbit): every positive shortcut orbit has
+upper odd density below one; by L982 this is the growth ceiling
+limsup (log x_t)/t < log(3/2), the first improvement on the trivial
+(3/2)^t ceiling. Its explicit form asks for one delta' > 0 for all
+orbits. Known: L983's superlogarithmic even-step floor. Open; map: T.
 
 [[theory/g2_divergence/b1/_index|b1/]]: Structural foundations of the bad set and the predecessor-pressure
 ladder: B's skeleton and floor, the parity-word calculus above it,
