@@ -11,6 +11,8 @@ and exact arithmetic families with three or four generators. They do not prove
 universality or replace the universal mathematical arguments.
 """
 
+from __future__ import annotations
+
 from corner_families import main as check_corner_families
 from coupled_headers import main as check_coupled_headers
 from eight_generators import main as check_eight_generators
@@ -19,16 +21,29 @@ from endpoint_families import main as check_endpoint_families
 from fixed_generators import main as check_fixed_generators
 from four_thirds import main as check_four_thirds
 from nine_generators import main as check_nine_generators
+from seven_carry import main as check_seven_carry
+from seven_guards import main as check_seven_guards
+from seven_mask import main as check_seven_mask
+from seven_restoration import main as check_seven_restoration
 from two_generators import main as check_two_generators
 from two_sheet_program import main as check_two_sheet_program
 from uniform_generators import main as check_uniform_generators
+
 from tools import Checker, evidence_parser
 
 
-def main():
+def main() -> int:
+    """Run the complete finite evidence suite for this research family."""
     evidence_parser(__doc__, quick=False).parse_args()
     checker = Checker()
     for name, run in (
+        ('plus-one mask identities and shadow carries', check_seven_mask),
+        (
+            'finite carry quotient and its exact coordinate identities',
+            check_seven_carry,
+        ),
+        ('premature-reset guard counterexamples', check_seven_guards),
+        ('restoration-quotient counterexamples', check_seven_restoration),
         ('two-phase source and positive-mask synchronization', check_eight_source),
         (
             'seven-row floor interpreter and eight-generator compiler',

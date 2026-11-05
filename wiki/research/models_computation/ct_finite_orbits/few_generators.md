@@ -24,6 +24,12 @@ construction]] supplies an upper bound; the
 procedure]] supplies the lower cases. The constructions and limitations below
 are author-recorded. They do not decide any intervening generator count.
 
+The nearer
+[[research/models_computation/ct_finite_orbits/seven_generators|seven-generator
+attack]] changes the floor-mask interpreter itself. Its finite carry quotient
+and modified reset retain precise guard obligations; explicit counterexamples
+show why forgetting those guards does not save a generator.
+
 ## A sufficient three-generator family
 
 Fix coprime p,q>1 and canonical residue classes r(d),s(e). On Z put the

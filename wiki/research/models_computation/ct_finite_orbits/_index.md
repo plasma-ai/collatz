@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-05T16:01:16Z
+updated: 2026-11-05T17:09:01Z
 ---
 
 # Finite orbits of a bounded number of class transpositions
@@ -23,12 +23,10 @@ reduces orbit finiteness to uniform halting; a universal scanner is missing.
 floor-mask interpreter. Seven branch transpositions and a parity bridge
 give Pi^0_2-completeness for every fixed count at least eight.
 
-[[research/models_computation/ct_finite_orbits/evidence/_index|evidence/]]: Finite exact checks of finite computation components, the class-transposition
-graph compilers, exceptional payloads, the eight-, nine-, ten- and twelve-generator counts,
-arbitrary-state synchronization, the two-generator criterion on small moduli,
-the three-generator 4/3 reformulation, and arithmetic families with three or
-four generators. No universal termination or undecidability at those smaller
-counts is inferred from the finite checks.
+[[research/models_computation/ct_finite_orbits/evidence/_index|evidence/]]: Exact checks of the fixed-generator compilers, malformed states and signed
+payloads; counterexamples to proposed seven-generator shortcuts; the
+two-generator decision procedure; and smaller arithmetic families.
+Finite checks supplement the proofs and do not establish undecidability.
 
 [[research/models_computation/ct_finite_orbits/few_generators|few_generators]]: A three-generator graph family, restrictions on arithmetic ports, and a
 finite-space construction. Two fixed oriented translations cannot provide
@@ -49,6 +47,10 @@ The equivalence includes the negative half-line and the exceptional points.
 [[research/models_computation/ct_finite_orbits/nine_generators|nine_generators]]: Eight interpreter branches and one parity bridge give Pi^0_2-completeness
 for every fixed generator count at least nine. A reserve counter bounds
 malformed components while ceiling division removes the failed-bit branch.
+
+[[research/models_computation/ct_finite_orbits/seven_generators|seven_generators]]: A finite carry quotient and a modified mask reset isolate possible
+seven-generator reductions. Exact counterexamples show why the remaining
+phase guards cannot simply be discarded.
 
 [[research/models_computation/ct_finite_orbits/two_generators|two_generators]]: A complete arithmetic decision procedure for two individual class
 transpositions. At most two internal routing patterns reduce the orbit
@@ -77,6 +79,12 @@ infinite run would follow the original first-applicable instruction sequence.
 A positive floor mask permits the interpreter to omit suffix clearing. The
 argument includes all malformed counter states, signed payloads and zero,
 and proves Pi^0_2-completeness for every fixed count at least eight.
+
+[[research/models_computation/ct_finite_orbits/seven_generators|The seven-generator
+attack]] retains a finite carry quotient and a plus-one mask reset. The
+quotient still needs a single-progression guard, while reset and restoration
+shortcuts admit explicit growing paths for halting sources. These results
+identify the remaining compiler obligations; they do not lower the bound.
 
 [[research/models_computation/ct_finite_orbits/nine_generators|The nine-generator
 argument]] uses eight arithmetic branches and a parity bridge. Ceiling

@@ -2,16 +2,14 @@
 name: research/models_computation/ct_finite_orbits/evidence
 title: Evidence for class-transposition finite-orbit arguments
 desc: |
-  Finite exact checks of finite computation components, the class-transposition
-  graph compilers, exceptional payloads, the eight-, nine-, ten- and twelve-generator counts,
-  arbitrary-state synchronization, the two-generator criterion on small moduli,
-  the three-generator 4/3 reformulation, and arithmetic families with three or
-  four generators. No universal termination or undecidability at those smaller
-  counts is inferred from the finite checks.
+  Exact checks of the fixed-generator compilers, malformed states and signed
+  payloads; counterexamples to proposed seven-generator shortcuts; the
+  two-generator decision procedure; and smaller arithmetic families.
+  Finite checks supplement the proofs and do not establish undecidability.
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-05T15:36:38Z
+updated: 2026-11-05T17:09:01Z
 ---
 
 # Evidence for class-transposition finite-orbit arguments
@@ -35,6 +33,14 @@ updated: 2026-11-05T15:36:38Z
 [[research/models_computation/ct_finite_orbits/evidence/main.py|main.py]]: ...
 
 [[research/models_computation/ct_finite_orbits/evidence/nine_generators.py|nine_generators.py]]: ...
+
+[[research/models_computation/ct_finite_orbits/evidence/seven_carry.py|seven_carry.py]]: ...
+
+[[research/models_computation/ct_finite_orbits/evidence/seven_guards.py|seven_guards.py]]: ...
+
+[[research/models_computation/ct_finite_orbits/evidence/seven_mask.py|seven_mask.py]]: ...
+
+[[research/models_computation/ct_finite_orbits/evidence/seven_restoration.py|seven_restoration.py]]: ...
 
 [[research/models_computation/ct_finite_orbits/evidence/two_generators.py|two_generators.py]]: ...
 
@@ -60,6 +66,17 @@ nonzero on failure. The older
 `fixed_generators.py` module rejects execution with assertions disabled;
 the clock-only and four-generator modules use explicit guards that remain
 active under optimization.
+
+Four modules support the
+[[research/models_computation/ct_finite_orbits/seven_generators|seven-generator
+attack and its precise remaining gaps]]. `seven_mask.py` checks the plus-one
+reset, bounded-mask closure, sparse shadow carries and error contraction.
+`seven_carry.py` checks the finite carry fibers, their integer kernel and
+the scan/carry identity. `seven_guards.py` executes a small premature-reset
+witness and checks a source-compatible growing cycle with exact sparse masks
+and symbolic reserve coefficients. `seven_restoration.py` checks the two
+restoration quotients and their unwanted paths. Each runs with and without
+Python optimization. None supplies an individual-CT compiler for seven.
 
 `eight_source.py` checks the two-phase source and suffix-mask argument with
 exact interval representations of binary masks. Its two parameter fixtures
