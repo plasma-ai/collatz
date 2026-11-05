@@ -6,22 +6,25 @@ desc: |
   eta* = 1 - H(log_3 2) = 0.0500444... for every V, and single-length
   parity-class counts stop there. The open link is a power saving for
   starts that fail to descend over kappa log_2 V steps, worth
-  kappa eta*; flatness of Syracuse values mod 2^(eps N) would give
-  (1 + eps) eta*. Author-recorded sketch with finite counts; no tier.
+  kappa eta*. Its first step, worth (1 + eps) eta*, is the tilted mass of
+  one interval, which reduces to exponential Fourier decay of one
+  self-similar measure at small numerators, dual to Syracuse characters.
+  Author-recorded sketch with finite counts; no tier.
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-03T18:05:12Z
+updated: 2026-11-03T20:16:58Z
 ---
 
 # research/g2_divergence/occupation_exponent_l980
 
 [[research/g2_divergence/_index|..]]
 
-[[research/g2_divergence/occupation_exponent_l980/evidence/_index|evidence/]]: The multi-window probe: exact counts of the starts in [2^(N-1), 2^N)
-whose iterate after k windows of N steps is at least 2^N/3, for
-k <= 4 and N <= 24, with a plain-integer recount, an overflow guard and
-pinned witness rows. Calibration for the open link, not a proof.
+[[research/g2_divergence/occupation_exponent_l980/evidence/_index|evidence/]]: The probe for the open links: multi-window non-descent counts for
+N <= 24, the flatness ratios of (E), the tilted interval mass Psi with
+a check of Step 3a's bound, and the Fourier coefficients of mu_theta
+with Parseval, duality and recursion checks and the slow family at
+powers of 3. Calibration for the open links, not a proof.
 
 ***
 
@@ -156,6 +159,170 @@ additive term, and it is read mod `2^j` with `j` linear in `N`. The Syracuse
 mixing estimates of the literature work in the 3-adic direction and decay
 only polynomially.
 
+**Step 3a (held, the quantity the count consumes).** Let `mu_theta` be the
+law of the 2-adic integer whose parity bits are independent, each odd with
+probability `theta`: the image of the `theta`-Bernoulli measure under the
+inverse of the parity-vector map. For integers `1 <= L <= M` put
+
+\[
+ \Psi(L, M)
+ = \sum_{0 \le x < 2^L} \theta^{O_M(x)}\,(1-\theta)^{M - O_M(x)}
+ = \mu_\theta\{\, x \in \mathbb{Z}_2 : (x \bmod 2^M) < 2^L \,\},
+\]
+
+where `O_M(x)` is the weight of the parity vector of length `M` of `x`.
+Terras's bijection gives `Psi(L, L) = 1`. For `M > L` the sum weighs the
+parity continuations of the integers below `2^L` past their horizon, and
+`2^(L-M)` is its fair value. Under the hypotheses of Step 3, for every `V` in
+`[2^N, 2^(N+1))`,
+
+\[
+ \#G_{N+j}(V, V/3) \le z^2\, 2^{h(N+j)}\, \Psi(N+1, N+j).
+\]
+
+*Proof (author-recorded).* By Step 3's proof, every `x` in
+`G_(N+j)(V, V/3)` has `O = O_(N+j)(x) > theta (N+j) - 2`, so
+`1 < z^(O - theta (N+j) + 2)` because `z > 1`. With `M = N + j`,
+`z^O = (1+z)^M theta^O (1-theta)^(M-O)` since `1 + z = 1/(1 - theta)`, and
+`(1+z) z^(-theta) = 2^h` by L980's Lemma 3. So each such `x` counts less than
+`z^2 2^(hM) theta^O (1-theta)^(M-O)`; sum over `x` in `[1, V]`, a subset of
+`[0, 2^(N+1))`. ∎
+
+Hence the scalar condition
+
+\[
+ (E_\theta)\qquad \Psi(N+1, N+j) \le K\, 2^{1-j}
+\]
+
+gives `#G_(N+j)(V, V/3) <= 2 K z^2 V^h 2^(-j eta*)`, Step 3's bound without
+its second term, and with `j = floor(epsilon N)` Steps 0 and 1 give every
+exponent below `(1 + epsilon) eta*`. `(E_theta)` is a fixed-time statement
+about the same random variable as (E): `Psi(N+1, N+j)` sums, over `e` in
+`{0, 1}` and words `v` of length `N`, the weight
+`theta^|v| (1-theta)^(N-|v|)` times the tilted mass of the parity vector of
+length `j` of `y_v + e 3^|v|`. It asks only that the tilted law of
+`y_v mod 2^j` not favour residues with heavy continuations, and it is exactly
+what the Chernoff step consumes. The proof sums only over the `x` with
+`O > theta (N+j) - 2`, whose first `N` bits have weight above
+`theta (N+j) - j - 2`, the weights (E) quantifies; on them (E) bounds the sum
+by `2K (2^(-j) + (N+1) theta^N)`, so (E) also bounds the count through this
+step.
+
+**Step 3b (held: the Fourier form and a duality with Syracuse characters).**
+Write `e(t) = exp(2 pi i t)` and, for `l >= 1` and an integer `u`, let
+
+\[
+ m_l(u) = \sum_{x \bmod 2^l} \mu_\theta(x + 2^l \mathbb{Z}_2)\; e(u x / 2^l)
+\]
+
+be the Fourier coefficient of `mu_theta` at the frequency `u/2^l`. The
+following are author-recorded.
+
+*(i) Duality.* For a word `v` of length `l` with least residue `x_v`, L980's
+Lemma 2 gives `3^|v| x_v = 2^l y_v - c_v` with
+`0 <= c_v <= 2^(l-|v|) (3^|v| - 2^|v|)`. Hence
+
+\[
+ m_l(u) = \sum_{v \in \{0,1\}^l} \theta^{|v|}(1-\theta)^{l-|v|}\;
+   e\Bigl(\frac{u\, y_v}{3^{|v|}}\Bigr)\,
+   e\Bigl(-\frac{u\, c_v}{3^{|v|}\, 2^l}\Bigr),
+ \qquad
+ 0 \le \frac{c_v}{3^{|v|}\, 2^l} < 2^{-|v|}.
+\]
+
+Since `y_v == c_v 2^(-l) (mod 3^|v|)`, the first factor is the additive
+character at `u` of the Syracuse residue of `v`. In the notation of
+[[../library/tao_2019_almost_all_orbits/proposition_1_17|Tao's
+Proposition 1.17]] that residue is `F_K(a_1, ..., a_K) mod 3^K`, with
+`K = |v|`, `a_m` the gap from the `m`-th odd step to the next and `a_K` the
+gap from the last odd step to the end of the word. Under the tilt the gaps are
+independent with `P(a) = theta (1-theta)^(a-1)` until the word ends. This is
+Tao's `Geom(log_2 3)`, of mean `log_2 3`, the law at which the maps
+`x -> (3x+1)/2^a` have zero logarithmic drift; his proposition concerns
+`Geom(2)`. So at a small numerator `u`, `m_l(u)` is, up to a factor within
+`2 pi |u| 2^(-|v|)` of `1` in each term, the characteristic function of a
+Syracuse residue at the integer frequency `u`.
+
+*(ii) Fourier bound.* For integers `1 <= L < M` and reals `U_l >= 1`,
+
+\[
+ \bigl|\Psi(L, M) - 2^{L-M}\bigr|
+ \le \sum_{l=L+1}^{M} 2^{l-M} \Bigl( \bigl(1 + \tfrac12 \ln U_l\bigr) F_l(U_l) +
+   \tfrac{|2\theta-1|}{\sqrt 2}\,
+     \bigl(1 + (2\theta-1)^2\bigr)^{(l-1)/2}\, U_l^{-1/2} \Bigr),
+\]
+
+where `F_l(U)` is the largest `|m_l(u)|` over odd `u` with `|u| <= U`.
+*Proof.* Expand the indicator of the residues below `2^L` in the characters of
+`Z/2^M`. The trivial character gives `2^(L-M)`. A character of exact level `l`,
+at the frequency `2^(M-l) u` with `u` odd, has coefficient `0` when `l <= L`
+and of modulus at most `2^(-M) min(2^L, 2^(l-1)/|u|)` when `l > L`, and it
+pairs with `mu_theta` to give `m_l(u)`. Bound the numerators `|u| <= U_l` by
+`F_l(U_l)` and the sum of `1/u` over odd `u` in `[1, U]` by
+`1 + (ln U)/2`. Bound the rest by Cauchy–Schwarz, with the sum of `1/u^2` over
+odd `u > U` at most `1/U` for each sign, and Parseval's identity: the sum of
+`|m_l(u)|^2` over odd `u mod 2^l` is `2^(l-1) s^(l-1) (2 theta - 1)^2`, where
+`s = theta^2 + (1-theta)^2` and `2 s = 1 + (2 theta - 1)^2`. ∎
+
+*(iii) Conditional.* Suppose that for some `a` in `(0, 1]`, `c > 0` and `C`,
+at every level `l >= 1`,
+
+\[
+ (D_{a,c})\qquad |m_l(u)| \le C\, 2^{-c l}
+ \quad \text{for every odd } u \text{ with } |u| \le 2^{a l},
+\]
+
+and put `c' = min(c, a/2 - lambda)`, where
+`lambda = log_2 sqrt(1 + (2 theta - 1)^2) = 0.0478...`, assumed positive.
+Taking `U_l = 2^(a l)` in (ii) gives
+`|Psi(L, M) - 2^(L-M)| <= C'' (M+1) 2^(-c' M)` with
+`C'' = (C + 1)/(1 - 2^(c'-1))`. So for each
+`epsilon < min(c'/(1 - c'), 1/2)`, `(E_theta)` holds with `K = 2` and
+`j = floor(epsilon N)` once `N` is large, and Steps 3a, 0 and 1 give every
+exponent below `min(eta*/(1 - c'), 1.5 eta*)`. A bound of polylogarithmic
+strength, `F_l(2^(a l)) <= C_B l^(-B)`, gives `(E_theta)` only for `j` up to
+about `(B - 1) log_2 N`: a saving of a power of `log V` in `A(V)`, not of a
+power of `V`.
+
+*(iv) A slow family of frequencies.* `(D_(a,c))` cannot be asked of every
+numerator. At the computed levels `8 <= l <= 20` the largest `|m_l(u)|` over
+odd `u` sits at `u = +-3^k`, with `k` between `l/4` and `0.45 l`, and `l`
+times it stays between `0.59` and `0.70` (Finite counts), while the root mean
+square over odd
+`u`, which by Parseval is `|2 theta - 1| s^((l-1)/2)`, decays like `0.731^l`.
+For `k >= 1` the self-similarity
+`mu_theta = (1 - theta) (x -> 2x)_* mu_theta + theta (x -> (2x-1)/3)_* mu_theta`,
+which splits on the first parity bit, gives the exact recursion
+
+\[
+ m_l(3^k) = (1-\theta)\, m_{l-1}(3^k) +
+   \theta\, e\bigl(-3^{k-1}/2^l\bigr)\, m_{l-1}(3^{k-1}),
+\]
+
+so the frequencies `3^k/2^l` feed only on each other. Expanded, `m_l(3^k)` is
+an average over lattice paths that lower `l` by one at each step and `k` by
+one with probability `theta`. Along them `log_2(3^k/2^l)` moves by `+1` or by
+`1 - log_2 3`, a walk with zero drift because `theta log_2 3 = 1`, and the
+phase factors stay within `2 pi 3^(k-1)/2^l` of `1` while `3^(k-1)` is small
+against `2^l`. Cancellation enters only where a path reaches `k = 0`, where
+division by `3` moves the frequency to a numerator of the order of `2^l`, or
+where `3^(k-1)` grows comparable with `2^l`. This is a reading of the exact
+recursion, not a proof of the observed `1/l`. The critical tilt that the
+Chernoff step needs is what makes the drift zero, so the slow family is
+intrinsic to the method. The interval's transform weighs `u = +-3^k` at level
+`l` by at most `2^(l-1-M) 3^(-k)`. `(D_(a,c))` with `a` below about `0.7` asks
+for decay only beneath the family's peak once `l` is large, and the computed
+maxima over `|u| <= 2^(l/2)` fall from `0.075` at `l = 8` to `0.012` at
+`l = 20`.
+
+So the open link of Step 3 takes the form `(D_(a,c))` with `c' > 0`:
+exponential decay, at numerators below `2^(a l)`, of the Fourier coefficients
+of one self-similar measure; by (i), exponential decay of Syracuse
+characteristic functions under `Geom(log_2 3)` at integer frequencies up to a
+power of the modulus. Tao's Proposition 1.17 gives `n^(-A)` for `Geom(2)` at
+the frequencies prime to `3`; the corpus holds no estimate with an exponential
+rate.
+
 **Step 4 (what `(K_kappa)` asks).** The integers below `2^N` fill the parity
 classes of length `N` exactly once each, but only one class in
 `2^((kappa-1)N)` of length `kappa N`. For a near-critical word `v`, with
@@ -173,8 +340,10 @@ residues mod `3^n` in
 [[../library/mazur_2026_natural_density_log_time/theorem_1_2|Mazur's
 fixed-target rate, whose saving is a power of log N_0]] save only powers of
 `log V`, and they average over starts rather than bounding one orbit's
-starts. The L609 bootstrap and L980 both count parity classes of a single
-length, and their ceiling is `eta*` (Barrier below).
+starts. By Step 3b(i) the first open link is itself a statement of their
+kind, a characteristic function of a Syracuse residue at a fixed time, so what
+they lack there is the rate. The L609 bootstrap and L980 both count parity
+classes of a single length, and their ceiling is `eta*` (Barrier below).
 [[../library/rozier_2017_lower_bound_hypothesis/hypothesis_2_3|Rozier's
 Lower Bound Hypothesis]], a conjecture, is the extreme form of the gap: it
 would put every start whose parity vector of length `M` has ones-ratio near
@@ -226,13 +395,44 @@ two values of `e` and the residues that (E) quantifies. The exact ratios are
 `3/2`, `152/103` and `88/73` at `j = 4` and `N = 16, 20, 24`, and `112/51`,
 `512/223` and `320/133` at `j = 8`, all below `2.41`, consistent with the
 fluctuations of classes of these sizes rather than a bias of one residue
-class. The counts are calibration: they prove neither `(K_kappa)` nor (E) at
-any length.
+class.
+
+For Step 3a the probe computes `Psi` in interval arithmetic from exact weight
+counts of the starts below `2^(N+1)`, for `N` in `{12, 16, 20, 22}`, and
+checks Step 3a's bound against exact counts of `G_(N+j)(V, V/3)` at
+`V = 2^N`, `3 * 2^(N-1)` and `2^(N+1) - 1`. Every computed
+`2^(j-1) Psi(N+1, N+j)` with `2 <= j <= N/2` lies strictly between `0.98` and
+`1`. The least is above `0.986`, at `N = 16` and `j = 8`, and the least at
+`N = 22` is above `0.994`. So `(E_theta)` holds with `K = 1` at every computed
+size, where (E)'s flatness ratios reach `2.41`. The deficit below the fair
+value is not a law: at longer horizons `2^(M-L) Psi(L, M)` exceeds `1`, and
+the probe pins `L = 9`, `M = 36`, where it is above `2.2`.
+
+For Step 3b the probe computes `m_l(u)` at levels `l <= 20`, checks Parseval's
+identity at every level, the duality (i) at levels `8` and `12`, and the
+recursion of (iv) for `3^k < 2^(l-1)`, and prints the level maxima. Four rows:
+
+| l | largest over odd u | at u | l times it | largest over odd u, at most 2^(l/2) in size |
+| --- | --- | --- | --- | --- |
+| 8 | 0.0746 | 9 | 0.597 | 0.0746 |
+| 12 | 0.0572 | 81 | 0.686 | 0.0422 |
+| 16 | 0.0409 | 2187 | 0.654 | 0.0282 |
+| 20 | 0.0327 | -19683 | 0.655 | 0.0120 |
+
+At every level from `8` to `20` the largest coefficient sits at a power of `3`
+up to sign. The counts are calibration: they prove neither `(K_kappa)`, (E),
+`(E_theta)` nor `(D_(a,c))` at any length.
 
 ## Attempts and post-mortem
 
-**This round's progress.** Step 3 narrows the weak form of the gap to
+**Progress on the sketch.** Step 3 narrows the weak form of the gap to
 condition (E), a fixed-time flatness statement, with the implication proved.
+Step 3a replaces (E) by `(E_theta)`, which (E) implies and which is exactly
+the quantity the count consumes. Step 3b reduces `(E_theta)` to
+`(D_(a,c))`, exponential Fourier decay of one self-similar measure at small
+numerators, and identifies those coefficients with Syracuse characters under
+the critical gap law. The implications are proved; none of the premises is.
+No exponent beyond `eta*` is held.
 
 **Attempt on `(K_2)`: partial windows.** Fix the first `N - j` parity bits.
 The starts of that class below `2^N` form an arithmetic progression of
@@ -255,23 +455,66 @@ and then read mod `2^j`, a mixed-radix analog of the Syracuse characteristic
 functions. With one moved step the families have geometric size and are far
 too small; no bound was obtained for growing `r`.
 
-**What the attempts taught.** Both reduce the gap to digit equidistribution
-of 3-adically defined integers read 2-adically, at full scale, and Step 3
-shows that the first increment past `eta*` needs only the fixed-time form (E).
-The moved-steps attack is the nearest retry, with `r` growing like a small
-multiple of `N` and Fourier analysis mod `2^j` of the translates. A wholly
-different angle would bring in entropy-increase theorems for `x -> 3x` on
+**Attempt on (E): the Fourier route through Step 3a.** The bet targeted
+`(E_theta)` with `j` a positive fraction of `N`, worth every exponent below
+`(1 + epsilon) eta*`, by Fourier analysis of `mu_theta`. It produced Steps 3a
+and 3b and stopped at `(D_(a,c))`, for two reasons. First, decay uniform in
+the numerator is false at the computed levels: on the family `u = +-3^k` the
+coefficients fall only like `1/l`, through the zero-drift recursion of
+Step 3b(iv). A proof has to separate the small numerators from that family,
+as `(D_(a,c))` does. Second, at the small numerators Step 3b(i) turns the
+needed decay into exponential decay of Syracuse characteristic functions at
+integer frequencies. The pairing device tried here fixes the sums of
+consecutive gaps, so that the intermediate odd steps move independently, and
+bounds the character by a product over the pairs of averages of
+`e(u 2^(-b)/3^s)` over a short range of `b`. Each average is far from `1` only
+where `u 2^(-b) mod 3^s` is not close to `0` at the scale of that range. An
+exponential rate needs that at a positive proportion of the pairs along a
+random path of `(s, b)`. That is an equidistribution statement for `u 2^(-b)`
+modulo powers of `3` which the corpus does not hold; Proposition 1.17's rate
+is `n^(-A)`. The moved-steps family above is the case of Step 3b(i) in which
+only the last odd steps move, and it meets the same statement.
+
+**What the attempts taught.** All three reduce the gap to equidistribution of
+3-adically defined quantities read 2-adically, at full scale. Step 3b makes
+this exact: past L980, the content of (E) is the decay of `m_l(u)` at small
+`u`, and the duality identifies those coefficients with Syracuse characters.
+Two findings bear on the next round. The critical tilt carries a slow family
+of frequencies, `+-3^k/2^l`, intrinsic to the method and suppressed in `Psi`
+by the interval's transform.
+And `(E_theta)` holds with `K = 1` at every computed size, so the premise is
+true where it can be computed; the obstacle is proof, not truth at small
+scales. Retrying this angle needs no new arrangement of known estimates but a
+new estimate: an exponential-rate form of Proposition 1.17 for
+`Geom(log_2 3)`, at integer frequencies below a power of the modulus. A
+polylogarithmic form, the strength of Proposition 1.17, would save only powers
+of `log V` (Step 3b(iii)). The same carry family, the 2-adic numbers
+`-c_v/3^|v|` read at an archimedean scale, carries
+[[research/g2_divergence/ks_mass_closing_composite_l565/routes/carry_flatness_instrument/_index|the
+carry-flatness instrument's (DECAY) count, whose probes found uniform 2-adic
+depth flatness false at near-critical fibers and whose Fourier leg also stops
+at an exponential upgrade of Proposition 1.17]]; the two lines meet at that
+estimate. A wholly different angle would bound `Psi` without Fourier
+analysis, through the exact self-similar recursion of the interval masses,
+whose sets become intervals cut by residue classes mod `3^k`; like the partial
+windows, that recursion is self-similar and needs a contraction estimate the
+corpus does not hold. Entropy-increase theorems for `x -> 3x` on
 2-adically structured sets, the finite-scale relatives of Host's and
-Hochman–Shmerkin's normality theorems; that needs quantitative versions with
-power savings, which the corpus does not hold.
+Hochman–Shmerkin's normality theorems, remain the other angle; they need
+quantitative versions with power savings, which the corpus does not hold.
 
 ## Standing of the sketch
 
 Held, author-recorded: Steps 0 and 1 (the arguments of L980(a)-(b)), the case
-`kappa = 1`, which with them gives `eta*`, and the implication of Step 3.
-Open: `(K_kappa)` for every `kappa > 1`, any power saving beyond `eta*`, and
-condition (E) for `j` linear in `N`. Conditional: (E) with `j = floor(eps N)`
-gives every exponent below `(1 + eps) eta*`, and `(K_kappa)` gives every
-exponent below `kappa eta*`. Not attempted here: the window-uniform version for
-windows `[a, a + k)`, where Garcia–Tal's translation step blocks the
-iteration.
+`kappa = 1`, which with them gives `eta*`, the implication of Step 3, the
+bound of Step 3a, and the duality, Fourier bound and conditional of
+Step 3b(i)-(iii). Open: `(K_kappa)` for every `kappa > 1`, any power saving
+beyond `eta*`, condition (E) for `j` linear in `N`, `(E_theta)` for `j`
+linear in `N`, and `(D_(a,c))` for any `a` and `c` with `c' > 0`.
+Conditional: (E) or `(E_theta)` with `j = floor(eps N)` gives every exponent
+below `(1 + eps) eta*`; `(D_(a,c))` gives every exponent below
+`min(eta*/(1 - c'), 1.5 eta*)`; `(K_kappa)` gives every exponent below
+`kappa eta*`. Observed only: `(E_theta)` with `K = 1` at the computed sizes,
+and the slow family of Step 3b(iv). Not attempted here: the window-uniform
+version for windows `[a, a + k)`, where Garcia–Tal's translation step blocks
+the iteration.

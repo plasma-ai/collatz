@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-11-03T18:05:12Z
+updated: 2026-11-03T20:16:58Z
 ---
 
 # research/g2_divergence
@@ -223,8 +223,10 @@ largest eta with #{t : x_t <= V} = O(V^(1-eta)): L980 holds
 eta* = 1 - H(log_3 2) = 0.0500444... for every V, and single-length
 parity-class counts stop there. The open link is a power saving for
 starts that fail to descend over kappa log_2 V steps, worth
-kappa eta*; flatness of Syracuse values mod 2^(eps N) would give
-(1 + eps) eta*. Author-recorded sketch with finite counts; no tier.
+kappa eta*. Its first step, worth (1 + eps) eta*, is the tilted mass of
+one interval, which reduces to exponential Fourier decay of one
+self-similar measure at small numerators, dual to Syracuse characters.
+Author-recorded sketch with finite counts; no tier.
 
 [[research/g2_divergence/realization/_index|realization/]]: The realization family: synthetic models and exact subsystems that
 bound what congruence-counting data can certify -- the full-window
