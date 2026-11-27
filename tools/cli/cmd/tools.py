@@ -238,8 +238,9 @@ def gate(app: typer.Typer) -> typer.Typer:
     # lean-if-changed flag
     lean_if_changed_help = (
         'Run lean/scripts/gate.sh only when the prospective lean/ tree differs'
-        ' from the validated-tree receipt lean/.lake/validated.json (mutually'
-        ' exclusive with --lean).'
+        ' from the validated-tree receipt lean/.lake/validated.json or a file'
+        ' under lean/ outside the build folder is one Git does not track'
+        ' (mutually exclusive with --lean).'
     )
     lean_if_changed = typer.Option(
         False,
@@ -320,8 +321,9 @@ def gate(app: typer.Typer) -> typer.Typer:
         Mathematical evidence is not run. Lean validation is opt-in and a skip
         is reported visibly: ``--lean`` always runs it and refreshes the
         validated-tree receipt (lean/.lake/validated.json); ``--lean-if-changed``
-        skips it while the receipt names the prospective lean/ tree and runs it
-        otherwise. The receipt is a gate convenience, never an acceptance
+        skips it while the receipt names the prospective lean/ tree and no file
+        under lean/ outside the build folder is one Git does not track, and runs
+        it otherwise. The receipt is a gate convenience, never an acceptance
         record. With ``--lean-partial`` beside ``--lean-if-changed``, a leg that
         runs replays only the modules whose source differs from the receipt's
         tree: a check of work in progress, which leaves no receipt and is never

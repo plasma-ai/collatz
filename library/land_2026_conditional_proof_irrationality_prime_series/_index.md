@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-17T07:45:00Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-27T00:33:58Z
 ---
 
 # Land (2026): A conditional proof of the irrationality of sum p_n/2^n
@@ -88,8 +88,8 @@ theorem Erdos251.erdos251_conditional
     Irrational Erdos251.realSeries
 ```
 
-with `p n = Nat.nth Nat.Prime n` (zero-based, `p 0 = 2`) and
-`realSeries = ∑' n : ℕ, (p n : ℝ) / (2 : ℝ) ^ (n + 1)` in
+with `p n` the $n$-th prime counted from zero, so that `p 0` is 2, and
+`realSeries` the sum of $p_n/2^{n+1}$ over $n\ge0$, both defined in
 `Erdos251/Basic.lean`, so the formal target is the series
 $2/2+3/4+5/8+\cdots$ exactly. `Erdos251/Conjectures.lean` defines the
 hypothesis as a `Prop` quantifying $\varepsilon$, $C$ and a threshold $x_0$

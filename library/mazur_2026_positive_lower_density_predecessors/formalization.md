@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-13T12:01:07Z
-updated: 2026-11-25T14:39:13Z
+updated: 2026-11-27T00:34:15Z
 ---
 
 # Formalization: positive lower density of Collatz predecessors
@@ -40,9 +40,10 @@ theorem universal_reaches_one_of_arbitrarily_dense_convergence
 
 The definitions they unfold to are direct. The step is
 `if Even n then n / 2 else 3 * n + 1`, the ordinary map, one application per
-step. `Reaches n a` is `∃ m, collatzStep^[m] n = a`, so zero steps are
-allowed. `predecessors a` is `{n | 0 < n ∧ Reaches n a}` and
-`nonconvergentStarts` is `{n | 0 < n ∧ ¬ Reaches n 1}`. The count below `X`
+step. `Reaches a b` is `∃ m, collatzStep^[m] a = b`, so zero steps are
+allowed. `predecessors a` is `{n | 0 < n ∧ Erdos1135.Reaches n a}` and
+`nonconvergentStarts` is `{n : ℕ | 0 < n ∧ ¬ Erdos1135.Reaches n 1}`. The
+count below `X`
 is mathlib's `Nat.count` of the set, so it counts distinct positive integers
 strictly below `X`. `HasPositiveLowerDensity s` is
 

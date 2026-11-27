@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-11-25T05:30:46Z
 ---
 
 # diophantine_linear_forms
@@ -61,3 +61,4 @@ Sources in this subject are cataloged individually:
 - [[mignotte_voutier_2022_three_logs_kit/_index|mignotte_voutier_2022_three_logs_kit]]
 - [[laurent_2008_two_logs_interpolation_ii/_index|laurent_2008_two_logs_interpolation_ii]]
 - [[stewart_1980_two_bases/_index|stewart_1980_two_bases]]
+- [[chudnovsky_2026_linear_forms_logarithms_rationals/_index|Chudnovsky (2026): the lower bound C H^(-n-eps) on the absolute value of every nonzero integer linear form h_0 + h_1 log a_1 + ... + h_n log a_n in logarithms of positive rationals without a power relation, the best possible exponent, with C stated not effective; at n = 2 an ineffective counterpart of Rhin's measure]] (unrefereed arXiv v1; claims checked for Theorem 1.1 and Corollary 1.2; the author's Lean proof not built).

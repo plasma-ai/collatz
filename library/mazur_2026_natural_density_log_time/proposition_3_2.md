@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T23:13:06Z
-updated: 2026-10-07T12:21:20Z
+updated: 2026-11-27T00:34:15Z
 ---
 
 # Proposition 3.2: Rhin phase gap
@@ -81,9 +81,10 @@ frequency range symbolically by nonvanishing, and exports the existential
 witness `existsPhaseGapRhin : ∃ c : ℝ, PhaseGap c (143 / 10 : ℝ)` in
 `Erdos1135/ND/RhinPhaseGap.lean`, where `PhaseGap c kappa` bundles
 `0 < c`, `c ≤ 1`, `2 < kappa` and
-`c * q^(1 - kappa) ≤ nearestIntegerNorm (q * logTwoThree)` for every natural
-q > 0, with `logTwoThree = Real.log 3 / Real.log 2` and
-`nearestIntegerNorm x = |x - round x|`. The paper states that this formal
+`c * Real.rpow (q : ℝ) (1 - kappa) ≤ nearestIntegerNorm ((q : ℝ) *
+logTwoThree)` for every natural q > 0, where `logTwoThree` is `Real.log 3 /
+Real.log 2` and `nearestIntegerNorm x` is `|x - (round x : ℝ)|`. The paper
+states that this formal
 milestone claims no explicit phase constant, no printed crossover, not Rhin's
 full constant-one all-height theorem, and not the sharper exponent 7.616
 (page 25), and that Rhin's 7.616 line is not used because its effective

@@ -6,14 +6,15 @@ desc: |
   with its answer instantiated to true, through the completeness of a single
   floor sequence at the square root of the golden ratio; unreviewed.
 created: 2026-09-28T03:20:00Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-11-27T00:32:21Z
 ---
 
 ***
 
 **Source.** `theorem erdos_354_part_ii_solved`, lines 362--380 of
-`lean/Erdos354PartIIFC.lean` in `KitaKen1/erdos-354-part-ii` at commit
-`5536b187`, with `single_complete` (line 316) and the lemmas named below;
+`lean/Erdos354PartIIFC.lean` in `KitaKen1/erdos-354-part-ii` (Apache
+License 2.0) at commit `5536b187`, with `single_complete` (line 316) and
+the lemmas named below;
 the repository is identified on the
 [[kitamura_2026_lean_proof_erdos_problem_354_ii/_index|source card]].
 

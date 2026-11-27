@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T23:13:06Z
-updated: 2026-11-25T14:39:13Z
+updated: 2026-11-27T00:34:15Z
 ---
 
 # Formalization: the ProofAtlas Lean package
@@ -217,17 +217,19 @@ odd-to-odd map, and every consumed statement carries an odd guard. `f^[m]` is
 m-fold iteration, natural division is floor division, and the casts
 `(… : ℝ)` compare iterates with real thresholds.
 
-Density and growth. `Terras.HasNatDensity (s : Set ℕ) (d : ℝ) : Prop` is
+Density and growth. `Terras.HasNatDensity s d` is
 `Tendsto (fun N : ℕ => natCountingRatio s N) atTop (nhds d)`, with
-`natCountingRatio s N = (natCount s N : ℝ) / (N : ℝ)` and `natCount s N` the
+`natCountingRatio s N` being `(natCount s N : ℝ) / (N : ℝ)` and `natCount s
+N` the
 number of n < N in s (`Nat.count` under classical decidability): the
 half-open count of display (7). `HasOddRelativeNatDensityOne (S : Set ℕ)` is
 `Terras.HasNatDensity {N : ℕ | Odd N ∧ N ∈ S} (1 / 2 : ℝ)`: display (8).
-`Tao.GrowsToInfinity (f : ℕ → ℝ)` is `Tendsto f atTop atTop`, and
+`Tao.GrowsToInfinity f` is `Tendsto f atTop atTop`, and
 `Tao.GrowsOnOddsToInfinity f` is `Tendsto (fun m : ℕ => f (2 * m + 1)) atTop
-atTop`. The fixed-target count uses `natCountLE S X := Terras.natCount S (X +
-1)`, the inclusive count on [0, X], and `natCountLEReal S x := natCountLE S
-(Nat.floor x)` (`Erdos1135/ND/Conventions.lean`): the inclusive count through
+atTop`. The fixed-target count uses `natCountLE S X`, which is
+`Terras.natCount S (X + 1)`, the inclusive count on [0, X], and
+`natCountLEReal S x`, which is `natCountLE S (Nat.floor x)`
+(`Erdos1135/ND/Conventions.lean`): the inclusive count through
 ⌊x⌋ of display (4).
 
 Timed statements, from `Erdos1135/ND/LogTime/Statement.lean`:
@@ -310,13 +312,15 @@ some iterate strictly below f N.
 Clocks, from `Erdos1135/ND/LogTime/Clock.lean`,
 `Erdos1135/ND/LogTime/ND13.lean`, `Erdos1135/Tao/Section3/TimeBudget.lean`
 and `Erdos1135/Tao/Probability/LogWindowEndpoints.lean`:
-`ndSyracuseLogTimeConstant := Tao.taoAlpha * ndSyracuseAmbientTimeConstant`,
+`ndSyracuseLogTimeConstant` is `Tao.taoAlpha *
+ndSyracuseAmbientTimeConstant`,
 `ndSyracuseAmbientTimeConstant` is
 `Tao.taoSection3ForwardTimeConstant + 1 / (10 * Real.log 2)`,
-`Tao.taoSection3ForwardTimeConstant := 1001 / (10 * Real.log 2)` and
-`Tao.taoAlpha := (1001 : ℝ) / 1000`; `ndCollatzLogTimeConstant :=
-collatzLogTimeConstant ndSyracuseLogTimeConstant` with
-`collatzLogTimeConstant Csyr := 3 * Csyr + 1 / Real.log 2`. Unfolding, the
+`Tao.taoSection3ForwardTimeConstant` is `1001 / (10 * Real.log 2)` and
+`Tao.taoAlpha` is `(1001 : ℝ) / 1000`; `ndCollatzLogTimeConstant` is
+`collatzLogTimeConstant ndSyracuseLogTimeConstant`, where
+`collatzLogTimeConstant Csyr` is `3 * Csyr + 1 / Real.log 2`. Unfolding,
+the
 Syracuse clock is (1001/1000) · 1002/(10 log 2) = 501501/(5000 log 2) and
 the raw clock is 3 · 501501/(5000 log 2) + 5000/(5000 log 2) =
 1509503/(5000 log 2), the paper's display (3); these are the theorems

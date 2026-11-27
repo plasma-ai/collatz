@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-09-17T07:45:00Z
-updated: 2026-10-16T00:44:01Z
+updated: 2026-11-27T00:32:21Z
 ---
 
 # Ringer (2026): Local gap statistics, telescoping, and normality
@@ -139,6 +139,9 @@ example `corePrime_local_classification_of_kuperberg` with hypothesis
 ```lean
 Irrational (CoreCyclic.coreCyclicFullSeries B hk phase (fun n ↦ ↑(primeGap n)) F)
 ```
+
+The quoted Lean is under the repository's root license, the Apache License 2.0;
+this card's term, CC BY 4.0, is the paper's.
 
 ## Reported verification
 

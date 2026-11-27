@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-25T05:12:37Z
-updated: 2026-11-25T05:12:37Z
+updated: 2026-11-27T00:34:15Z
 ---
 
 # Formalization: Conjecture A, the growth exponent and the 3x − 1 theorem in Lean
@@ -20,8 +20,11 @@ updated: 2026-11-25T05:12:37Z
 
 ## Public statements and interpretation
 
-The repository https://github.com/neljaouh/ConjectureA was read on
-2026-11-25 at its head of 2026-09-29; the GitHub API's comparison shows that
+The repository https://github.com/neljaouh/ConjectureA, whose own files are
+under the Apache License 2.0 (this card's term, CC BY 4.0, is the paper's),
+was read on 2026-11-25 at its head of 2026-09-29, commit
+`afe7f873d648e6f69e073526684279af4c93831f`; the GitHub API's comparison
+shows that
 the commits after the one of 2026-09-28 that the paper names change only
 the README and the paper's files, so the Lean files read are those the
 paper describes. Read: the README, `lean-toolchain`, `lakefile.toml`,
@@ -31,7 +34,8 @@ and the statement and map files of `ThreeXMinusOne/`, with the repository's
 file list.
 
 The audit file restates Conjecture A with the map, reachability and count
-written inline and closes it with `ALConjectureAZ.conjectureA_AL`:
+written inline and closes it with `ALConjectureAZ.conjectureA_AL`; the
+block is the same in each of the repository's fourteen commits:
 
 ```lean
 example :

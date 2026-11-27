@@ -143,16 +143,17 @@ Without `--lean`, the Lean checks are visibly skipped; `--lean-if-changed` runs
 them only when the `lean/` tree differs from the validated-tree receipt
 (`lean/.lake/validated.json`), a gate convenience and never an acceptance
 record, written only for a pass on the tracked text and never trusted beside a
-file under `lean/` that Git does not track, and fails, trusting no receipt,
-while `lean/` tracks a path whose name `lean/scripts/gate.sh` refuses;
-`--strict` fails a leg whose required tool is unavailable instead of skipping
-it. The gate never runs mathematical evidence and awards no verification tier.
-Run expensive claim evidence separately when the change affects it; passing the
-repository battery does not certify every mathematical computation.
-`docs/tools.md` "Gate battery contract" states the battery's rules.
-`collatz evidence` runs every evidence entry point (or `--select <owner path>`
-for one owner's) and writes a private report under ignored `tmp/evidence/`; it
-gates nothing, and `docs/tools.md` "Evidence command contract" states its rules.
+file under `lean/` outside the build folder that Git does not track, and fails,
+trusting no receipt, while `lean/` tracks a path whose name
+`lean/scripts/gate.sh` refuses; `--strict` fails a leg whose required tool is
+unavailable instead of skipping it. The gate never runs mathematical evidence
+and awards no verification tier. Run expensive claim evidence separately when
+the change affects it; passing the repository battery does not certify every
+mathematical computation. `docs/tools.md` "Gate battery contract" states the
+battery's rules. `collatz evidence` runs every evidence entry point (or
+`--select <owner path>` for one owner's) and writes a private report under
+ignored `tmp/evidence/`; it gates nothing, and `docs/tools.md` "Evidence command
+contract" states its rules.
 
 ## Binding conventions
 

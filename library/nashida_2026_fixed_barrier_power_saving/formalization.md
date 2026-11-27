@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-25T05:12:37Z
-updated: 2026-11-25T14:39:13Z
+updated: 2026-11-27T00:36:53Z
 ---
 
 # Formalization: the fixed-barrier power saving in Lean
@@ -45,16 +45,18 @@ E(X, N_0) of [[nashida_2026_fixed_barrier_power_saving/theorem_1_1|Theorem
 X.
 
 The exponent is pinned by definitions, not by a decimal:
-`tstarExponent = cB * min (1/80) ((1/40)/2) / (2 * Real.log 2)`, with
+`tstarExponent` is `cB * min (1 / 80) ((1 / 40 : ℝ) / 2) / (2 * Real.log 2)`,
+with
 `tstarExponent_eq` stating it equal to `cB / (160 * Real.log 2)` and
-`tstarExponent_pos` stating it positive, and `cB = min (fbRate/2) (log 2/2)`.
-`FixedBarrier.fbRate` is `binaryBarrierRate (adjustableBarrierDisplacement
-(1/2) fbEta)` with `fbEta = 1/16`, defined in the file `FixedBarrier.lean`
+`tstarExponent_pos` stating it positive, and `cB` is `min (fbRate / 2)
+(Real.log 2 / 2)`. `FixedBarrier.fbRate` is `binaryBarrierRate
+(adjustableBarrierDisplacement (1 / 2) fbEta)` and `fbEta` is `1 / 16`,
+defined in the file `FixedBarrier.lean`
 that the repository's patch adds to Shaik's formalization. In that
 formalization, read at the commit the fetch script names,
-`binaryBarrierRate t` is `Real.log 2 - Real.binEntropy (1/2 + t)` and
-`adjustableBarrierDisplacement λ t` is `λ * t / logTwoThree` with
-`logTwoThree = Real.log 3 / Real.log 2`; Mathlib's `Real.binEntropy` is the
+`binaryBarrierRate t` is `Real.log 2 - Real.binEntropy (1 / 2 + t)` and
+`adjustableBarrierDisplacement lambda t` is `lambda * t / logTwoThree`, where
+`logTwoThree` is `Real.log 3 / Real.log 2`; Mathlib's `Real.binEntropy` is the
 binary entropy in natural logarithms. So `fbRate` is ln 2 − H(1/2 + t) with
 t = 1/(32 log_2 3), the paper's closed form. The decimals c' ≈ 3.506 · 10^{−6}
 are computed outside Lean (page 12).

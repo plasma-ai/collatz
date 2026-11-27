@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-11-25T05:30:46Z
 ---
 
 # diophantine_rational_approximation
@@ -39,9 +39,12 @@ Sources in this subject are cataloged individually:
 - [[zudilin_2007_three_halves_power_bound/_index|zudilin_2007_three_halves_power_bound]]
 - [[calegari_dimitrov_tang_2025_holonomy_bounds/_index|calegari_dimitrov_tang_2025_holonomy_bounds]]
 - [[mahler_1968_powers_three_halves/_index|mahler_1968_powers_three_halves]]
+- [[stephan_2026_confinement_certificates/_index|Stephan (2026): confinement certificates, kernel-checked emptiness of generalized Z-number windows and unions at base 3/2 beyond length 1/3]] (unrefereed repository preprint; claims checked; proofs unverified here, Lean development registry-checked and reported only).
+- [[stephan_2026_confinement_schemas/_index|Stephan (2026): confinement schemas, a depth criterion for windows of length 1/p and Z_{3/2}(2/7, 5/7) = ∅, implied by Dubickas (2006)]] (unrefereed repository preprint; claims checked; proofs unverified here, Lean development registry-checked and reported only).
 - [[calegari_dimitrov_tang_2024_holonomy_bounds/_index|calegari_dimitrov_tang_2024_holonomy_bounds]]
 - [[khinchin_continued_fractions/_index|Khinchin (1964): Continued Fractions; the elementary convergent theory five corpus proofs cite (Theorems 2, 8, 9, 12, 13, 17 and 19)]] (claims checked on the page images of the 1964 copy read; no proof verified).
 - [[openai_2026_irrationality_exponent_of_pi_is_2/_index|OpenAI (2026): the irrationality exponent of pi is 2, by an interpolation determinant on logarithmic curves; release preprint, Theorem 1.1 claims checked and formally verified by a Lean build; the threshold is stated to be ineffective and nothing is said about log 2 and log 3]]
+- [[chudnovsky_2026_irrationality_exponents_logarithmic_numbers/_index|Chudnovsky (2026): irrationality exponents of logarithms; Theorem 11.1 gives mu(log a / log b) <= 3 for multiplicatively independent positive rationals, so mu(log2(3)) <= 3, by a two-torus version of the pi paper's interpolation determinant, with no constant or threshold computed]] (unrefereed arXiv v1; claims checked for Theorem 11.1 and Corollary 11.5; the author's Lean supplement not built).
 
 ## Lacunary avoidance
 

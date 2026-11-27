@@ -5,8 +5,8 @@ tests and package doctests, and working files. Mathematical evidence is never
 discovered or executed. Native Lean validation is expensive and therefore opt-in,
 with an explicit visible skip otherwise: ``--lean`` runs it, ``--lean-if-changed``
 runs it unless the validated-tree receipt (``lean/.lake/validated.json``) already
-names the prospective ``lean/`` tree and no file under ``lean/`` is one Git does
-not track, ``--lean-wrapper`` runs its launcher through
+names the prospective ``lean/`` tree and no file under ``lean/`` outside the
+build folder is one Git does not track, ``--lean-wrapper`` runs its launcher through
 a caller's command such as a lock wrapper, ``--intake`` skips the repository tests
 for a merge whose later full battery runs them, ``--light`` runs a light battery
 for a hook run before every commit, and ``--strict`` fails a leg whose required tool is unavailable instead of skipping
@@ -138,7 +138,8 @@ def run_gate(
 
     ``lean`` runs the Lean leg unconditionally and refreshes its validated-tree
     receipt; ``lean_if_changed`` runs it only when the prospective ``lean/``
-    tree differs from the receipt's; ``lean_partial``, with ``lean_if_changed``,
+    tree differs from the receipt's or a file under ``lean/`` outside the build
+    folder is one Git does not track; ``lean_partial``, with ``lean_if_changed``,
     has that run replay only the modules whose source differs from the
     receipt's tree, for work in progress; ``lean_wrapper``, the words of a command
     such as a lock wrapper, runs the Lean launcher through that command, only

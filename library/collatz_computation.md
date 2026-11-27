@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:33:00Z
-updated: 2026-10-07T22:28:38Z
+updated: 2026-10-08T13:43:07Z
 ---
 
 # collatz_computation
@@ -37,6 +37,7 @@ Sources in this subject are cataloged individually:
 - [[kohl_2017_collatz_groups/_index|Kohl (2017): G_T acts transitively on N_0 if and only if the Collatz conjecture holds; CT_P(Z) is finitely generated for finite P, with six generators for CT_{2,3}(Z)]] (claims checked in the author's preprint; journal numbering not verified; proofs not verified).
 - [[kohl_2007_wildness_residue_class_wise_affine/_index|Kohl (2007): a residue-class-wise affine mapping is tame when the moduli of its powers stay bounded and wild otherwise; a surjective, non-injective one is always wild (Theorem 2.9), the Collatz mapping the example, and the other three combinations decide nothing (Table 1); the wildness paper L141's tame_wild_dichotomy lead cites]] (claims checked in the publisher's PDF; proofs not verified).
 - [[kurtz_simon_2007_generalized_collatz_undecidability/_index|Kurtz–Simon (2007): a natural generalization of the Collatz problem is recursively undecidable; the problem-side hardness fence the L19, L566, L417 and L527 pages cite with Conway 1972]] (claims checked in the author's copy; LNCS print not held).
+- [[margenstern_matiyasevich_1999_binomial_representation_3x1/_index|Margenstern–Matiyasevich (1999): reachability under the 3x+1 map, and the conjecture as a for-all-exists sentence, by the oddness of a product of seven binomial coefficients; the authors' copy prints a misprinted term that makes Theorem 1 false as printed]] (claims checked in the authors' copy; the Acta print not read; proofs not verified).
 - [[lehtonen_2008_two_undecidable_variants_collatz_problems/_index|Lehtonen (2008): "some iterate reaches 1" is undecidable for 3n + t on recursive sets partitioning the odd numbers with n/2 on even n, and a recursive bijection of N has an undecidable finite-cycle question, posed after Collatz's 1932 permutation]] (claims checked in the publisher's PDF; proofs not verified).
 - [[lehtonen_2009_undecidable_permutation_natural_numbers/_index|Lehtonen (2009): five affine pieces of slopes 1/2 and 2 on recursive sets give a permutation of N for which "does n lie on a finite cycle" is undecidable; the nearest print to Kourovka 21.74 (b), which it does not reach]] (claims checked on page captures of the chapter; proof not verified).
 - [[kari_ollinger_2008_periodicity_immortality_reversible_computing/_index|Kari–Ollinger (2008): immortality and pointwise periodicity are undecidable for reversible two-counter machines while their uniform variants are decidable, a periodic configuration is undecidable for complete reversible three-counter machines, and the Turing-machine and cellular-automaton analogues follow; the source theorem of the class-transposition cycle-finiteness route]] (claims checked in the HAL preprint; proofs not verified).
