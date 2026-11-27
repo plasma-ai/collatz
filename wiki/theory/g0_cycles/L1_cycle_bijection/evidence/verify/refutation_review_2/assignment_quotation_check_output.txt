@@ -1,0 +1,12 @@
+  [ok] docs/verification.md lines 425-490 (66 quoted lines)
+  [ok] docs/verification.md lines 586-681 (96 quoted lines)
+  [ok] docs/verification.md lines 878-884 (7 quoted lines)
+  [ok] docs/verification.md lines 541-567 (27 quoted lines)
+  [ok] docs/verification.md lines 582-584 (3 quoted lines)
+  [ok] docs/verification.md lines 100-144 (45 quoted lines)
+  [ok] docs/verification.md lines 174-196 (23 quoted lines)
+  [ok] docs/verification.md lines 405-423 (19 quoted lines)
+  [ok] docs/anatomy.md lines 253-332 (80 quoted lines)
+  [ok] docs/approach_vetting.md lines 164-169 (6 quoted lines)
+  [ok] docs/verification.md lines 146-170 (25 quoted lines)
+11 quotations, 0 mismatches

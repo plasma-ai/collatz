@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T04:13:00Z
-updated: 2026-10-07T22:39:51Z
+updated: 2026-10-31T20:50:13Z
 ---
 
 # theory/g2_divergence/b1/L10_parity_words_above_floor/evidence/verify/refutation_review
@@ -110,16 +110,17 @@ filed both records; L10's tier 1 takes effect second, as the grade directs.
 **Standing.** The card reads `tier: 1` on this record, cites the grade and
 asserts no tier of its own. The grade's condition governs: the tier lapses if
 L9 is lowered or marked stale. The `statement:` field, `_proof.md` and
-`evidence/main.py` are the reviewed text, byte-identical to their text of
-2026-09-18 (no diff against it at filing, and still none on 2026-10-03); the
-card and `evidence/_index.md` differ from that text only in the prose, fields
-and generated rows that record this filing. On 2026-10-07 `_proof.md` took two
-mechanical corrections that change no step, as the card's Standing records:
-the citation "L9(0)(i)" reads "L9(0)", the grade's citation-label repair, and
-Remark 2's integer inequality reads "105 > 102". The grade's other
-non-blocking author repairs (its fourth condition) are unmade: `main.py`'s
-docstring item 3 still reads "nothing else", and clause (d) still takes its
-domain from the page conventions; the card's Roadmap lists them.
+`evidence/main.py` were the reviewed text at filing, byte-identical to their
+text of 2026-09-18; the card and `evidence/_index.md` differed from that text
+only in the prose, fields and generated rows that record this filing. The
+subject has since changed in two places, as the card's Standing records.
+`_proof.md` took two mechanical corrections that change no step: the citation
+"L9(0)(i)" reads "L9(0)", the grade's citation-label repair, and Remark 2's
+integer inequality reads "105 > 102". Docstring item 3 of `main.py` carries
+the grade's docstring repair: it states what leg 3 computes, with no check
+changed. Clause (d) still takes its domain from the page conventions, the one
+repair of the grade's fourth condition left unmade; the card's Roadmap lists
+it.
 
 **Leg.** `attacks.py` is the reviewer's independent implementation: standard
 library only, no import from the repository's `tools` package, exact integer

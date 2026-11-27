@@ -33,9 +33,10 @@ statement: |
   conversely; the bar is exactly sharp.
 status: proved
 tier: 0
+lean: Collatz.L188.claim
 depends_on: []
 created: 2026-07-23T16:21:07Z
-updated: 2026-10-07T21:09:47Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g0_cycles/L188_ostrowski_anchor_dichotomy
@@ -150,10 +151,17 @@ m = 3 survival floor's dormant frequency-weighting route asks for
 certified rational cell-length bounds via three-distance structure,
 whose cell lengths are integer combinations of this ladder's convergent
 errors after the elementary mirror to the reciprocal slope log_3 2]] --
-a hook, not a dependency in either direction. Author-recorded (tier 0):
-no independent verification record (revision, scope, verdict) is
-retained under `evidence/verify/`; the standing rests on the proof and
-evidence named here.
+a hook, not a dependency in either direction. The declaration named in
+the `lean:` field, `Collatz.L188.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide); its statement quantifies over every cap Mc >= 2, not
+only caps within the certified ladder. No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained (no report, grade or decision record naming its subject date,
+paths, scope and verdict), and no other independent verification record
+(revision, scope, verdict) is retained under `evidence/verify/`, so the
+card stays author-recorded (tier 0); the standing rests on the proof,
+the evidence and the Lean declaration named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the Hercher-capstone stratum's scale law: what forcing

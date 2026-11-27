@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-10-07T20:03:13Z
+updated: 2026-10-31T20:25:41Z
 ---
 
 # theory/wall/foundations/L586_recorded_transport_pair_form/_proof
@@ -78,8 +78,9 @@ where \(k=\sum b_j\), \(\rho_\varnothing=0\), and at position \(j\)
 \end{cases}
 \]
 
-This is the orbit-affine presentation carried by L146(P3); the cycle-side
-sign law is L147(c).  In particular \(\rho_w=0\) iff \(k=0\), and
+Its positive-integer, charter-form instance is L146(P3), and the
+cycle-side law derived below restricts on positive cycles to L147(c);
+neither is consumed.  In particular \(\rho_w=0\) iff \(k=0\), and
 \(\rho_w>0\) if \(k\ge1\).
 
 If \(n\) realizes a cycle with word \(w\), closing the iterate gives
@@ -421,14 +422,17 @@ license any walling sentence.
 
 ## Dependencies and standing
 
-- L16 (tier 0, author-recorded): negation-transfer dictionary; its integer
-  conjugacy instance is used in Lemma 3 and clause (iv).
+- L16 (tier 0, author-recorded): negation-transfer dictionary; Lemma 3 and
+  clause (iv) verify its integer conjugacy instance directly, so it is
+  kinship recorded there, not consumed.
 - L30(ii) (tier 1): the parity-itinerary homeomorphism on \(\mathbb Z_2\);
   restricted set-theoretically in Lemma 3.  The self-contained \(\nu_2\)
   route makes the claim independent of L30, but the citation is cheaper and
   honest.
-- L146 and L147 (tier 0, author-recorded): orbit-affine sign datum and
-  cycle-side law; used in the cyclic engine.
+- L146 and L147 (tier 0, author-recorded): their orbit-affine identity (P3)
+  and cycle-side law (c) are the positive-integer, charter-form instances of
+  what the cyclic engine derives on all of \(\mathbb Z\); kinship recorded
+  there, not consumed.
 - L11(1) (tier 0, author-recorded): the eventual-periodicity dictionary for
   the charter map on \(\mathbb Z_{\ge1}\); kinship recorded at Lemma 4, not
   consumed.
@@ -437,6 +441,6 @@ license any walling sentence.
   component claims and `refuted-as-stated` for the deletion-form assembly
   they were first packaged under.  Those verdicts make no tier move and do
   not cover this whole statement; the whole statement's own charged pass
-  and its non-author countersign are recorded there too, and the card's
-  Dependency standing paragraph reads the premise tiers glossed above
-  against that record.
+  and its non-author countersign, which warrants no tier, are recorded
+  there too, and the card's Dependency standing paragraph reads the premise
+  tier glossed above against that record.

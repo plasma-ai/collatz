@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import pathlib
+import shlex
 from typing import Optional
 
 import typer
@@ -229,8 +230,9 @@ def gate(app: typer.Typer) -> typer.Typer:
     path = typer.Option(None, '--path', help=path_help)
     # lean flag
     lean_help = (
-        'Run lean/scripts/gate.sh (build, audit, and self-test stamp) and refresh'
-        ' its validated-tree receipt (mutually exclusive with --lean-if-changed).'
+        'Run lean/scripts/gate.sh (build, audit, self-test stamp, and kernel'
+        ' replay) and refresh its validated-tree receipt (mutually exclusive with'
+        ' --lean-if-changed).'
     )
     lean = typer.Option(False, '--lean', help=lean_help)
     # lean-if-changed flag
@@ -244,6 +246,24 @@ def gate(app: typer.Typer) -> typer.Typer:
         '--lean-if-changed',
         help=lean_if_changed_help,
     )
+    # lean-partial flag
+    lean_partial_help = (
+        'With --lean-if-changed, for work in progress: when the Lean leg runs,'
+        ' replay only the modules whose source differs from the tree the receipt'
+        ' names. Such a run leaves no receipt and is never the gate of a commit;'
+        ' it leaves a note lean/.lake/partial.json, on which a later run with this'
+        ' flag skips.'
+    )
+    lean_partial = typer.Option(False, '--lean-partial', help=lean_partial_help)
+    # lean-wrapper option
+    lean_wrapper_help = (
+        'Run lean/scripts/gate.sh, when the Lean leg runs it, through this'
+        ' command, such as a lock wrapper, its words split as a shell splits'
+        ' them and run from the repository root with the launcher as its'
+        ' arguments; it needs --lean or --lean-if-changed and a command'
+        ' (default: the launcher runs directly).'
+    )
+    lean_wrapper = typer.Option(None, '--lean-wrapper', help=lean_wrapper_help)
     # precommit flag
     precommit_help = 'Run pre-commit on working files (on by default).'
     precommit = typer.Option(
@@ -257,6 +277,17 @@ def gate(app: typer.Typer) -> typer.Typer:
         ' full battery runs them.'
     )
     intake = typer.Option(False, '--intake', help=intake_help)
+    # light flag
+    light_help = (
+        'Run a light battery for a hook run before every commit: the wiki roots'
+        ' holding a changed path (every root when a path is gone from one) and'
+        ' pre-commit on the changed working files (every one when the'
+        ' pre-commit configuration changed), beside the structural and'
+        ' reference legs, and the repository tests'
+        ' when a changed path is tooling; the library licenses, display gate'
+        ' and otherwise the repository tests are reported SKIPPED.'
+    )
+    light = typer.Option(False, '--light', help=light_help)
     # strict flag
     strict_help = (
         'Fail a leg whose required tool (wiki, pre-commit) is unavailable'
@@ -276,8 +307,11 @@ def gate(app: typer.Typer) -> typer.Typer:
         path: Optional[str] = path,
         lean: bool = lean,
         lean_if_changed: bool = lean_if_changed,
+        lean_partial: bool = lean_partial,
+        lean_wrapper: Optional[str] = lean_wrapper,
         precommit: bool = precommit,
         intake: bool = intake,
+        light: bool = light,
         strict: bool = strict,
         settled: bool = settled,
     ) -> None:
@@ -288,8 +322,23 @@ def gate(app: typer.Typer) -> typer.Typer:
         validated-tree receipt (lean/.lake/validated.json); ``--lean-if-changed``
         skips it while the receipt names the prospective lean/ tree and runs it
         otherwise. The receipt is a gate convenience, never an acceptance
-        record. With ``--intake``, the repository tests are skipped visibly, for
-        a merge whose later full battery runs them. With ``--strict``, a leg
+        record. With ``--lean-partial`` beside ``--lean-if-changed``, a leg that
+        runs replays only the modules whose source differs from the receipt's
+        tree: a check of work in progress, which leaves no receipt and is never
+        the gate of a commit. With ``--lean-wrapper``, the Lean launcher runs through the
+        command it names, such as a lock wrapper, and only when the leg runs
+        it, so a lock the wrapper takes is held exactly while the launcher runs.
+        With ``--intake``, the repository tests are skipped visibly, for
+        a merge whose later full battery runs them. With ``--light``, a light
+        battery runs, for a hook run before every commit: the wiki roots
+        holding a path a commit made now would change (every root when a path
+        is gone from one), and pre-commit on the changed working files (every
+        one when the pre-commit configuration changed), beside the structural
+        and reference legs, and the repository tests when a changed path is
+        tooling (tools/, tests/, scripts/, the pre-commit configuration,
+        pyproject.toml or uv.lock); the library licenses, the display gate and
+        otherwise the repository tests are skipped visibly. With ``--strict``,
+        a leg
         whose required tool (wiki, pre-commit) is unavailable fails instead of
         skipping. With ``--settled``, the problem claims leg fails on a problem
         whose provisional standing rests on no claim page; without it such
@@ -305,6 +354,30 @@ def gate(app: typer.Typer) -> typer.Typer:
             raise typer.BadParameter(
                 '--lean and --lean-if-changed are mutually exclusive.'
             )
+        # a partial replay starts from a receipt, which only the conditional
+        # leg reads
+        if lean_partial and not lean_if_changed:
+            raise typer.BadParameter(
+                '--lean-partial needs --lean-if-changed: the partial replay starts'
+                ' from the tree the receipt names.'
+            )
+        # split the launcher's wrapper as a shell would; a wrapper with no Lean
+        # leg to wrap, or one naming no command, would leave the caller believing
+        # the launcher runs through it
+        if lean_wrapper is not None and not (lean or lean_if_changed):
+            raise typer.BadParameter(
+                '--lean-wrapper needs --lean or --lean-if-changed: without a Lean'
+                ' leg nothing would run through the wrapper.'
+            )
+        try:
+            wrapper = tuple(shlex.split(lean_wrapper or ''))
+        except ValueError as e:
+            raise typer.BadParameter(f'--lean-wrapper: {e}.') from None
+        if lean_wrapper is not None and not wrapper:
+            raise typer.BadParameter(
+                '--lean-wrapper names no command: the launcher would run without'
+                ' a wrapper.'
+            )
         # resolve the repository root
         root = resolve_root(path)
         # run the selected gate legs
@@ -312,8 +385,11 @@ def gate(app: typer.Typer) -> typer.Typer:
             root,
             lean=lean,
             lean_if_changed=lean_if_changed,
+            lean_partial=lean_partial,
+            lean_wrapper=wrapper,
             precommit=precommit,
             intake=intake,
+            light=light,
             strict=strict,
             settled=settled,
         )

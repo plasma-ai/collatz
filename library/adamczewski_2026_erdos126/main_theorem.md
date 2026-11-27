@@ -2,10 +2,10 @@
 name: adamczewski_2026_erdos126/main_theorem
 title: The quadratic prime-support bound
 desc: |
-  Proves a square-root lower bound for the number of primes dividing
+  States a square-root lower bound for the number of primes dividing
   off-diagonal pair sums.
 created: 2026-09-05T05:03:38Z
-updated: 2026-10-08T14:42:33Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***

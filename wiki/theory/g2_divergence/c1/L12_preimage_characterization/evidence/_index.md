@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:06:40Z
-updated: 2026-10-08T00:02:50Z
+updated: 2026-11-11T18:08:17Z
 ---
 
 # theory/g2_divergence/c1/L12_preimage_characterization/evidence
@@ -17,12 +17,13 @@ updated: 2026-10-08T00:02:50Z
 
 [[theory/g2_divergence/c1/L12_preimage_characterization/evidence/main.py|main.py]]: ...
 
-[[theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/_index|verify/]]: Independent verification records for L12: refutation_review/
-holds the fresh-context refutation-charge whole-claim review as of
-2026-09-18 -- the reviewer's report (verdict refutation-failed on
-the whole statement) with its two runnable legs and six planted controls,
-and the grade (PASS; the tier-1 acceptance in force from its filing) with
-the grader's check -- the record the card's tier 1 cites.
+[[theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/_index|verify/]]: Independent verification records for L12: statement_fidelity/ holds the
+whole-statement fidelity audit of `Collatz.L12.claim` as of
+2026-11-04T22:23:03Z (report refutation-failed; grade PASS, tier 2
+asserted); refutation_review/ holds
+the refutation-charge whole-claim review as of 2026-09-18 (report
+refutation-failed, with two legs and six planted controls; grade PASS,
+the tier-1 acceptance).
 
 ***
 

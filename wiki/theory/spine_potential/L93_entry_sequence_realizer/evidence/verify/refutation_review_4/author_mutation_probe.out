@@ -1,0 +1,5 @@
+  [ok] baseline: exit 0, ALL CHECKS PASS (19 checks)
+  [ok] baseline -O: exit 0, ALL CHECKS PASS (19 checks)
+  [ok] mutant (connector c = v_1) must fail: exit 1, FAILURES (5 of 19 checks): realizer minus5: entries exactly [13, 22, 43], exits all 1, realizer minus17: entries exactly [23, 34, 56, 101], realizer interior entries exactly m_i sigma + v_1, 4 constructions, realizer exits exactly v_1, 4 constructions, realizer sigma-divisible edge (depths 6/12): ENTRY >= m_i sigma + 1 > d_i, exit exactly v_1
+  [ok] mutant (interior formula m sigma + v_1 + 1) must fail: exit 1, FAILURES (1 of 19 checks): realizer interior entries exactly m_i sigma + v_1, 4 constructions
+ALL PROBES AS EXPECTED

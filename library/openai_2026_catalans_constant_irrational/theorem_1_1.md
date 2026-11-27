@@ -6,7 +6,7 @@ desc: |
   (-1)^j/(2j+1)^2 over j >= 0, is irrational; a qualitative statement with no
   irrationality measure. Claims checked only.
 created: 2026-10-12T23:13:55Z
-updated: 2026-10-12T23:13:55Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -90,8 +90,9 @@ exceeds $-2.29084$. Nonzero determinants exist along the primes: for $N=p$
 a large prime, Proposition 4.1 uses Frobenius and two palindromic bases over
 $\mathbb F_p$ to reduce the scaled matrix to a block form. Its determinant
 is a power of $2$ times powers of the determinants of three fixed rational
-$48\times48$ matrices. Gaussian elimination modulo $101$ shows these three
-determinants are nonzero, so $v_p(\Delta_p)=-96p$ exactly.
+$48\times48$ matrices. The manuscript reports that Gaussian elimination
+modulo $101$ shows these three determinants are nonzero, so
+$v_p(\Delta_p)=-96p$ exactly.
 
 The upper bound is analytic and needs no hypothesis on $G$. Andréief's
 identity turns $\Delta_N$ into a multiple integral. Cauchy's double

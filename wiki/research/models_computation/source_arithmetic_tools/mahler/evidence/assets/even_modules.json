@@ -1,0 +1,97 @@
+[
+  {
+    "name": "even_free21",
+    "parts": [
+      "even_free21_0.json",
+      "even_free21_1.json",
+      "even_free21_2.json",
+      "even_free21_3.json",
+      "even_free21_4.json",
+      "even_free21_5.json"
+    ],
+    "summary": {
+      "n": 5,
+      "d": 8,
+      "J": 13,
+      "D_free": 21,
+      "rank": 52,
+      "evaluated_rank": 4,
+      "min_free_bits": 403,
+      "min_lift_bits": 437,
+      "max_degree": 36,
+      "useful": 0,
+      "best_margin": -349,
+      "max_denominator_bits": 34
+    }
+  },
+  {
+    "name": "even_flag21",
+    "parts": [
+      "even_flag21_0.json",
+      "even_flag21_1.json",
+      "even_flag21_2.json",
+      "even_flag21_3.json",
+      "even_flag21_4.json",
+      "even_flag21_5.json"
+    ],
+    "summary": {
+      "label": "free21",
+      "rank": 52,
+      "first_grade": 2,
+      "index_bits": 2,
+      "selected_useful": 3,
+      "min_free_bits": 457,
+      "min_whole_bits": 491,
+      "best_margin": -415,
+      "max_degree": 36
+    },
+    "levels": [
+      {
+        "grade": 1,
+        "odd": 0,
+        "index": 0
+      },
+      {
+        "grade": 2,
+        "odd": 3,
+        "index": 2
+      }
+    ]
+  },
+  {
+    "name": "even_whole21",
+    "parts": [
+      "even_whole21_0.json",
+      "even_whole21_1.json",
+      "even_whole21_2.json"
+    ],
+    "summary": {
+      "label": "whole21",
+      "rank": 28,
+      "first_grade": 3,
+      "index_bits": 5,
+      "selected_useful": 12,
+      "min_free_bits": 585,
+      "min_whole_bits": 614,
+      "best_margin": -379,
+      "max_degree": 21
+    },
+    "levels": [
+      {
+        "grade": 1,
+        "odd": 0,
+        "index": 0
+      },
+      {
+        "grade": 2,
+        "odd": 0,
+        "index": 2
+      },
+      {
+        "grade": 3,
+        "odd": 13,
+        "index": 5
+      }
+    ]
+  }
+]

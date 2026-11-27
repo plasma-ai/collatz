@@ -136,6 +136,13 @@ establish complete Git publication coverage. A missing `wiki` or `pre-commit`
 binary skips its leg visibly and marks it unavailable; `--strict` fails it
 instead. `--no-precommit` is an explicit visible skip. `--intake` skips the
 repository tests visibly, for a merge whose later full battery runs them.
+`--light` runs a light battery for a hook run before every commit: the wiki
+roots holding a changed path, or every root when a path is gone from one, and
+pre-commit on the changed working files, or on every one when the pre-commit
+configuration changed, beside the structural and reference legs, and the
+repository tests when a changed path is tooling; the library licenses, the
+display gate and otherwise the repository tests are skipped visibly, for the
+full battery to run.
 
 The gate exits 0 when its requested checks pass, 1 when a check fails, and 2
 when the command itself cannot run (for example, an invalid repository path).
@@ -166,17 +173,25 @@ derived values first, and repeatable `--problem <slug>` options scope both to
 the named folders. Exit 0 means no findings, 1 findings, 2 a command or usage
 error.
 
-Lean's build, universal audit, and self-test stamp validation are visibly
-skipped by default. `--lean` runs `lean/scripts/gate.sh` and, when it passes,
-refreshes the validated-tree receipt `lean/.lake/validated.json`; a missing
-launcher, a failed stamp check, or the launcher's refusal of a cold `lean/.lake`
-cache (no compiled Mathlib objects) before any build fails the requested leg.
-`--lean-if-changed` runs the launcher only when the prospective `lean/` tree
-differs from the receipt's, written after a passing run whose inputs held still;
-inputs that change while the launcher runs fail the leg. The validated-tree
-receipt is a gate convenience and never an acceptance record. `--strict` fails
-any leg whose required tool (`wiki`, `pre-commit`) is unavailable instead of
-skipping it.
+Lean's build, universal audit, self-test stamp validation, and kernel replay are
+visibly skipped by default. `--lean` runs `lean/scripts/gate.sh` and, when it
+passes on the tracked text, refreshes the validated-tree receipt
+`lean/.lake/validated.json`; a missing launcher, a failed stamp check, or the
+launcher's refusal of a cold `lean/.lake` cache (no compiled Mathlib objects)
+before any build fails the requested leg. `--lean-if-changed` runs the launcher
+only when the prospective `lean/` tree differs from the receipt's, written after
+a passing run whose inputs held still and whose launcher named that tree as the
+one it judged, or while a file under `lean/` outside the build folder is one Git
+does not track, ignored ones included; with an unstaged edit or an untracked
+file under `lean/` the launcher passes with two counts in place of a tree, and
+no receipt is written. Inputs that change while the launcher runs fail the leg.
+`--lean-partial`, beside `--lean-if-changed`, has a leg that runs replay only
+the modules whose source differs from the receipt's tree: a check of work in
+progress, which leaves no receipt. `--lean-wrapper <command>` runs the launcher
+through a command such as a lock wrapper, and only when the leg runs it. The
+validated-tree receipt is a gate convenience and never an acceptance record.
+`--strict` fails any leg whose required tool (`wiki`, `pre-commit`) is
+unavailable instead of skipping it.
 
 ## Evidence command
 

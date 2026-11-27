@@ -1,0 +1,38 @@
+{
+  "authors": [
+    "Maxwell C. Siegel"
+  ],
+  "category": "math.DS",
+  "date": "2026-09-02",
+  "fetched": "2026-11-04",
+  "html": {
+    "bytes": 855629,
+    "files": 1,
+    "sha256": "f0b1f88f915d1d776dc308bb5300888bd7b3813941dc89172dde47a4ab6238f5",
+    "skipped": [],
+    "url": "https://arxiv.org/html/2601.17030v4"
+  },
+  "id": "2601.17030",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "pdf": {
+    "bytes": 592541,
+    "previous": [],
+    "sha256": "1e14ba45db1e5f55b8f6b29ca9cbca9449ddd62e09a456930880fcca4b3234d5",
+    "url": "https://arxiv.org/pdf/2601.17030v4"
+  },
+  "schema": 1,
+  "stamp": "arXiv:2601.17030v4 [math.DS] 2 Sep 2026",
+  "tex": {
+    "archive": {
+      "bytes": 31410,
+      "name": "arXiv-2601.17030v4.tar.gz",
+      "sha256": "2d6ce948cbc2806fc726a9f27ba201b87da474ba567283722dde030434e97b5b"
+    },
+    "bytes": 119503,
+    "files": 2,
+    "sha256": "12fbe8c857a390a2226343e30e55307675240d6e98911d003b24727ead30c5cd",
+    "url": "https://arxiv.org/src/2601.17030v4"
+  },
+  "title": "The Hydra Map and Numen Formalisms for Collatz-Type Problems",
+  "version": 4
+}

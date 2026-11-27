@@ -42,7 +42,7 @@ status: proved
 tier: 1
 depends_on: [L47, L48]
 created: 2026-07-23T16:40:00Z
-updated: 2026-10-07T22:42:46Z
+updated: 2026-10-31T22:10:48Z
 ---
 
 # theory/models_computation/L498_m3_survival_upper_bound
@@ -79,6 +79,26 @@ the port of the m = 5 positive-fraction survival mechanism to m = 3 (see
 [[research/models_computation/m3_survival_growth_floor_l497/doors/port_the_death_ledger/_index|L497's
 port_the_death_ledger door]], brick on this claim).
 
+**Literature.** Prior art, compared and not consumed:
+[[../library/lagarias_1985_generalizations/_index|Lagarias 1985 Theorem D
+bounds the same survivor count by the same route, at the entropy-floor rate]].
+Its proof (pages 9-10) writes the density of integers with stopping time above
+k as 2^(-k) |C_2|. Its C_2 is the length-k words with no admissible initial
+segment, which are this page's survivor words, so |C_2| = N3(k). It bounds
+|C_2| by the binomial tail over ones-counts above k log_3 2 (its (2.19), which
+is (a)), then applies Ash's tail estimate to reach
+N3(k) <= 2^{H(log_3 2) k} for every k >= 1, H the binary entropy. That rate is
+strictly below r3: this page's tilt gives the same bound with log_3 2 replaced
+by its convergent 41/65, R being 2^{65 H(41/65)}. The endpoint relaxation
+itself is older:
+[[../library/terras_1976_stopping_time_problem/_index|Terras 1976 bounds his
+tail P[tau >= k] by the same ones-count relaxation in his (12) (p. 246)]],
+with a central-limit estimate in place of an exponential rate. This page's own
+contribution is the exact rational certificate: the integer inequalities
+3^41 < 2^65 and 65^65 < 2^65 * 24^24 * 41^41, and the isolating interval for
+r3. The cited statements are claims checked on the two source cards; their
+proofs are not verified there.
+
 **Conventions.** T-form shortcut map throughout; survival and the
 excess vocabulary are
 [[theory/models_computation/L47_survival_sturmian_cocycle/_index|L47's (the
@@ -97,10 +117,10 @@ about any individual integer's orbit, nothing about cycles, and
 nothing about divergence. The relaxation direction is one-sided by
 construction; the lower-bound direction is
 [[theory/models_computation/L497_m3_survival_growth_floor/_index|L497]]'s.
-The exact growth rate is expected strictly below r3 (the relaxation
-discards every prefix constraint), and no limit existence is claimed --
-see the doors for what tightening or a limit statement would have to
-supply.
+The upper growth rate is strictly below r3 -- Theorem D (Literature
+above) bounds N3(k)^(1/k) by the entropy floor 2^{H(log_3 2)} -- and no
+limit existence is claimed here; see the doors for what a bound below
+that floor or a limit statement would have to supply.
 
 **Area frame.** [[theory/models_computation/_index|The models_computation
 chapter frames the survival-spectra lane this claim caps from above:
@@ -170,19 +190,22 @@ tier lapses if L47 is refuted, returns to open or is marked stale; should
 L47 later fall to tier 0 only for want of a retained record, the acceptance
 stays in force and this card discloses the premise's live standing.
 
-The reviewed text is the current text except for one paragraph: the
+The reviewed text is the current text except in one paragraph: the
 `statement:` field and `evidence/main.py` are byte-identical to their text
-of 2026-09-18T04:19:12Z, `evidence/_index.md`
-differs only by the generated link row for `verify/` and its `updated:`
-stamp, and [_proof.md](_proof.md) differs only by the gloss appended at
-this filing after "Where the slack lives", which the grade's fourth
-condition asks for: the review showed (Finding 1) that the commentary
-sentence "any strict improvement of the rate bound must
-re-consume prefix structure" is false as literally written -- the same five
-steps with the finer convergent 306/485 of log_3 2 give
-N3(k)^485 <= R'^k for every k >= 1 with R'^(1/485) < r3 -- while the
-Roadmap's entropy-floor sentence is the correct version; Steps 1-5 and the
-statement are unchanged. This filing changed this card's `tier:` line, its
+of 2026-09-18T04:19:12Z, `evidence/_index.md` differs only by the generated
+link row for `verify/` and its `updated:` stamp, and [_proof.md](_proof.md)
+differs only in the closing sentences of its "Where the slack lives"
+commentary, corrected as the grade's fourth condition specifies. The review
+showed (Finding 1) that the reviewed text's account of the slack is false as
+literally written. That account said Steps 2 and 3 leave no rate slack, so
+any strict improvement of the rate bound must re-consume prefix structure.
+In fact the same five steps with the finer convergent 306/485 of log_3 2 give
+N3(k)^485 <= R'^k for every k >= 1, where R' = 485^485 / (179^179 * 306^306)
+(the tilt at t' = 306/179), and R'^(1/485) < r3. The current text
+names the slack as the rational approximation 41/65 < log_3 2 and states the
+entropy-floor form. Steps 1-5 and the statement are unchanged, so the
+acceptance stays in force (`docs/verification.md`, Grading and claim
+standing). This filing changed this card's `tier:` line, its
 `updated:` stamp and its body, and added the record under
 `evidence/verify/`. The grade's flagged items, not required for the tier,
 are unmade: two evidence checks have no failing input (Finding 2: the
@@ -218,10 +241,14 @@ nothing; the review of record is the one filed above.
   rebuilt count beyond its 14-term prefix (Finding 3); each moves
   `evidence/main.py` off the reviewed revision, and Standing must then say
   so.
-- [ ] A strictly better certified upper rate --
+- [ ] A certified upper rate below the entropy floor 2^{H(log_3 2)} --
   [[research/models_computation/m3_survival_upper_bound_l498/doors/tighten_the_relaxation/_index|tighten_the_relaxation]]
-  (dormant; the endpoint mechanism saturates at the entropy floor 2^{H(log_3
-  2)}).
+  (dormant). Rates strictly below r3 down to that floor are known: the same
+  five steps at a deeper convergent of log_3 2 lower the bound toward it
+  ([_proof.md](_proof.md), "Where the slack lives"), and Lagarias 1985
+  Theorem D reaches it (Literature above). A bound below the floor must
+  re-consume prefix structure, and the sharp-survival author argument, if it
+  stands, leaves only a polynomial saving there.
 - [ ] Existence of lim N3(k)^(1/k) by the ergodic route --
   [[research/models_computation/m3_survival_upper_bound_l498/doors/limit_existence/_index|limit_existence]]
   (dormant); the
@@ -237,9 +264,9 @@ nothing; the review of record is the one filed above.
 
 **Next:**
 
-1. The two-constraint relaxation (endpoint plus one interior level, a
-   doubly-tilted tail bound) -- the first mechanism the tightening door
-   names.
+1. For a bound below the entropy floor, the two-constraint relaxation
+   (endpoint plus one interior level, a doubly-tilted tail bound) -- the
+   first mechanism the tightening door names.
 2. For the limit, patch the uniform-convergence gap with
    Sturmian-specific arguments (bounded discrepancy, three-distance),
    the door's recorded failure point.

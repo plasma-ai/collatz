@@ -43,9 +43,10 @@ statement: |
   shortcut T_{m,b}; LSB-first residue words mod 2^l]
 status: proved
 tier: 0
+lean: Collatz.L491.claim
 depends_on: []
 created: 2026-07-23T18:05:00Z
-updated: 2026-10-07T19:56:18Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/models_computation/L491_negation_conjugation_transducer
@@ -161,7 +162,12 @@ warrants no tier, and the claim stands as author-recorded until a record is
 filed under `evidence/verify/`. The
 [[research/models_computation/negation_conjugation_transducer_l491/doors/probe_the_transducer_argument/_index|probe_the_transducer_argument]]
 door catalogs where an attacker should start; the review executed its
-opening moves. No Lean declaration exists for this claim in this tree.
+opening moves. The declaration named in the `lean:` field,
+`Collatz.L491.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+tier stays as recorded (tier 0).
 
 ## Roadmap
 
@@ -181,7 +187,9 @@ opening moves. No Lean declaration exists for this claim in this tree.
 - [ ] The remaining entries of the attack catalog (its opening moves were
   executed by the verification pass):
   [[research/models_computation/negation_conjugation_transducer_l491/doors/probe_the_transducer_argument/_index|probe_the_transducer_argument]].
-- [ ] No Lean declaration exists for this claim in this tree.
+- [ ] Tier 2: the Lean declaration `Collatz.L491.claim` and its axiom
+  audit are in place; what is missing is an independent whole-statement
+  fidelity audit of it, with its record retained under `evidence/verify/`.
 
 **Next:**
 1. Find a class-functional state notion with no fixed-point boundary

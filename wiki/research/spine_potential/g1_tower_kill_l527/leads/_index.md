@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-10-19T07:40:08Z
+updated: 2026-10-27T00:03:55Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads
@@ -421,6 +421,9 @@ cannot see — and its certified family sits inside the region yet
 dies to E'. On the U-slice the open boundary sharpens to
 sub-critical AND limsup E' finite; the named survivors are
 untouched. Tier 0.
+
+[[research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/_index|short_coset_transfer/]]: Original-bank geometry reduces the supplier to arithmetic; Gaussian and
+parameter families have size bounds with cofinal root escape still open.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/signed_presentation_inequality/_index|signed_presentation_inequality/]]: Closed (refuted): the Signed Presentation Inequality (factor complexity vs.
 K^A x log positional height at the appearance horizon x plus-lift

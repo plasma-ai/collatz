@@ -27,23 +27,28 @@ statement: |
   or history-dependent energies, is asserted. [map: shortcut T]
 status: proved
 tier: 0
+lean: Collatz.L786.claim
 depends_on: []
 created: 2026-10-21T00:45:00Z
-updated: 2026-10-21T00:46:17Z
+updated: 2026-11-11T19:42:53Z
 ---
 
 # theory/g2_divergence/L786_local_row_storage_rigidity
 
 [[theory/g2_divergence/_index|..]]
 
-[[theory/g2_divergence/L786_local_row_storage_rigidity/_proof|_proof]]: Synchronizing carry graphs, exact reciprocal-power and long-odd
-families, and finite-top equalization prove boundedness of local
-row energies satisfying a uniform reciprocal almost-decrease law.
+[[theory/g2_divergence/L786_local_row_storage_rigidity/_proof|_proof]]: On inputs with a long low zero block the two-row energy is a
+one-row bit-window energy; exact odd-run segments, residues of
+repunits modulo powers of 3 and maximal cyclic means make its slope
+weight a coboundary and its linear growth rate nonpositive, which
+bounds every admissible local energy.
 
-[[theory/g2_divergence/L786_local_row_storage_rigidity/evidence/_index|evidence/]]: Exact finite checks of the synchronizing two-row carry graph,
-its literal integer alignment, and the two orbit families in
-L786. Averaging limits and arbitrary-radius rigidity remain
-the written proof's obligations, not enumeration claims.
+[[theory/g2_divergence/L786_local_row_storage_rigidity/evidence/_index|evidence/]]: Exact finite controls for L786: the carry automaton of the rows x and
+T(x) at the four parity pairs and its six-zero reset, its alignment
+with the bits of T(x) and T(T(x)) for x up to 4096, exact odd segments
+of repunit blocks at k=5, 7, 9 and odd runs of 2^(m+2)z-1 for m up to
+16; controls, not the written proof's argument or the theorem.
+verify/ holds the whole-statement fidelity audit and a clean gate.
 
 ***
 
@@ -65,11 +70,15 @@ orbits are outside the claim.
 ## Proof
 
 The [[theory/g2_divergence/L786_local_row_storage_rigidity/_proof|proof]]
-defines the local class exactly. Two families of high positive integer
-segments compare the costs of a long all-one block and of a free binary
-block. Nonnegativity then makes the local weights coboundaries. Affine
-weights first reduce to constant weights and a finite top-state term;
-the actual top markers allow that term to be absorbed.
+defines the local class exactly. On inputs with a long block of low
+zeros the carries vanish and the energy is a one-row energy of bit
+windows. A halving segment bounds the energy of every input above by
+such a value. Exact segments of halvings and odd steps, ending at
+repetend families whose low bits are chosen through residues of
+repunits modulo powers of 3, compare a long family with a shorter
+input. The lower bound and these comparisons make the slope weights a
+coboundary and then force the maximal linear growth rate of the
+remaining weights to be nonpositive, which bounds the one-row energy.
 
 ## How to verify
 
@@ -81,14 +90,23 @@ uv run --no-sync python wiki/theory/g2_divergence/L786_local_row_storage_rigidit
 
 The finite checks verify the two-row transducer, its synchronizing
 states, and the exact orbit families. They do not establish the
-averaging limits, the arbitrary-radius conclusion or the theorem by
-enumeration; those are proved in the text.
+arbitrary-radius conclusion or the theorem by enumeration; those are
+proved in the text.
 
 ## Current standing
 
-Proved, tier 0: author-recorded by Plasma AI. No independent review or
-formalization is asserted. No outside theorem or other claim is used
-as a premise.
+Proved, tier 0: author-recorded by Plasma AI. The declaration named in
+the `lean:` field, `Collatz.L786.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide); no `Fidelity.lean` pins are retained. An independent
+whole-statement fidelity audit of that declaration as of
+2026-11-04T22:23:03Z is filed under `evidence/verify/statement_fidelity/`
+(report refutation-failed; grade PASS, tier 2 asserted). The grade's
+tier-2 assertion is not taken here: the clean gate of 2026-11-04 checked
+that tree before it landed, and promotion waits for a non-author clean
+gate (`lean/scripts/gate.sh --clean`) of the tree as landed. The
+tier stays as recorded. No outside theorem or other claim is used as a
+premise.
 
 ## Roadmap
 

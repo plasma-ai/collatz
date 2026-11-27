@@ -1,0 +1,1 @@
+{"certificate":{"positive_bound":"1","sum":{"f":"-1"},"terms":[{"context":["2","ft"],"difference":{"2":1,"f":-1,"t":-1},"multiplier":"1","rule_id":8},{"context":["t","2"],"difference":{"2":-1,"t":1},"multiplier":"1","rule_id":10}]},"constraints":11,"label":"rank_window_1_rule_8","strict_ids":[8],"support_size":2,"variables":5}

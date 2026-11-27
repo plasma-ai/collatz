@@ -40,9 +40,10 @@ statement: |
   positive integers, q = p an odd prime, d = +-1]
 status: proved
 tier: 0
+lean: Collatz.L169.claim
 depends_on: []
 created: 2026-07-24T01:45:00Z
-updated: 2026-10-18T10:04:43Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g2_divergence/div/L169_index_fixed_record_identity
@@ -137,7 +138,12 @@ dependence that turns per-position residue measurements into a cocycle
 over the letter process, p-generically across three drivers]].
 
 **Standing addendum (verification pass).** The claim is recorded by its author
-(tier 0). This card describes a fresh-context refutation review that verified
+(tier 0). The declaration named in the `lean:` field, `Collatz.L169.claim`,
+exists in the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide); no `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are retained (no
+report, grade or decision record naming its subject date, paths, scope and
+verdict), so the tier stays as recorded. This card describes a fresh-context refutation review that verified
 the statement against the row of record; re-derived the proof by hand BEFORE
 reading the filed pages (the telescoped identity induction, the mod-p^j
 truncation, the unit division, the recursion as reduced defining relation, the
@@ -163,10 +169,11 @@ as a reviewer leg, without a report or grade, so it confers no tier.
   independent fresh-context refutation review (subject date, paths,
   verdict) graded by a separate grader; the retained reviewer harness under
   `evidence/verify/` is a leg, not a report.
-- [ ]
+- [x]
   [[research/g2_divergence/div/index_fixed_record_identity_l169/doors/lean_port/_index|lean_port]]
-  (open): mechanical ZMod (p^j) induction; L170's port can reuse the
-  scaffolding, though its support count and TV bound need their own proofs.
+  (complete): `Collatz.L169.claim` states and proves the record identity and
+  passes the axiom audit; L170's port can reuse the scaffolding, though its
+  support count and TV bound need their own proofs.
 - [ ]
   [[research/g2_divergence/div/index_fixed_record_identity_l169/doors/tail_kappa2_refinement/_index|tail_kappa2_refinement]]
   (dormant) and
@@ -174,12 +181,10 @@ as a reviewer leg, without a report or grade, so it confers no tier.
   (dormant): instrument extensions.
 
 **Next:**
-1. Walk
-   [[research/g2_divergence/div/index_fixed_record_identity_l169/doors/lean_port/_index|lean_port]]:
-   assessed straightforwardly mechanical, and L170's port can reuse the same
-   scaffolding (its support count and TV bound still need their own formal
-   proofs) -- the cheapest kernel step the card names; a tier follows only
-   with the independent whole-statement fidelity audit.
+1. Commission the independent whole-statement fidelity audit of
+   `Collatz.L169.claim`, the step a tier-2 grade needs; L170's port can reuse
+   the same scaffolding (its support count and TV bound still need their own
+   formal proofs).
 2. [[research/g2_divergence/div/index_fixed_record_identity_l169/doors/tail_kappa2_refinement/_index|tail_kappa2_refinement]]:
    the (pair-collision x window-sum) matrix that would test the
    block-length >= 2 correlation mechanism behind the recorded ~0.30 conditional

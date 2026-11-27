@@ -1,0 +1,29 @@
+statement: |
+  Let (x_p) be the odd points of a positive T-orbit (T(x) = (3x+1)/2
+  for odd x, x/2 for even x; Syracuse form and the occupancy counts
+  V_j = #{p : x_p in [2^j, 2^{j+1})} as in L325). (a) PARTIAL-FLOOR
+  CRITERION: if the orbit has pairwise distinct odd values and
+  V_j <= 2^j a_j for all j >= j0 with sum_j a_j < infinity, then
+  sum_p 1/x_p <= sum_{j<j0} V_j 2^{-j} + sum_{j>=j0} a_j < infinity:
+  the reciprocal-sum floor holds on that orbit; any occupancy bound
+  of summable-density shape slots in. (b) CAPACITY: the odd integers
+  coprime to 3 in [2^j, 2^{j+1}) number at most 2^j/3 + 2, so on any
+  positive orbit with pairwise distinct odd values V_j <= 2^j/3 + 3
+  always, and V_j <= 2^j/3 + 2 for every block except the (at most
+  one) block containing the orbit's first odd point. (c) EXACT
+  RESIDUAL: the DIV floor is exactly the statement "no divergent
+  positive T-orbit has non-summable dyadic occupancy
+  sum_j V_j/2^j = infinity"; a DIV-face realization requires
+  non-summable occupancy under the capacity of (b) -- occupancy
+  within the constant factor 3 of full capacity is not needed
+  anywhere; non-summability suffices, e.g. V_j ~ 2^j/j on average,
+  or bounded-fraction occupancy on an infinite sparse set of scales.
+  STRUCTURAL LOCALIZATION: a value-multiset packing or
+  congruence-sieve argument at ANY fixed modulus caps per-block
+  density at a CONSTANT (each nonempty allowed residue set has
+  Theta(2^j) members per dyadic block), and a constant per-block
+  density bound can never imply summability of sum_j V_j/2^j; hence
+  sieve improvements sharpen constants and prices but cannot close
+  the floor -- the closer must couple occupancy across scales.
+  [map: T; odd points in Syracuse form; V_j counts distinct values
+  automatically under the ambient distinct-values hypothesis]

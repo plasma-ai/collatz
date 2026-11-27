@@ -60,7 +60,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-10-08T01:49:14Z
+updated: 2026-10-31T20:50:13Z
 ---
 
 # theory/g2_divergence/L585_regular_variation_capacity_package
@@ -159,6 +159,14 @@ oscillate.  Section 3 gained the
 sentence that a regularly varying weight of positive index is not summable,
 which 2c's appeal to 2a needs, since 2a covers only rho >= 0.
 
+The current `evidence/util/feasibility_check.py` differs from the examined
+code: it asserts the finite values clause 2d pins -- the level counts 1, 1,
+2, 3, 5, 6, the violating antichain mass 316/243, the proxy's infeasibility
+with its 46-node antichain of mass 5344744/4782969, and the caterpillar's
+indicator failure from j = 11 -- as the grade's Finding 5 recommends.  The
+change touches the examined code, not the statement or the proof; the grade
+records it as a recommendation, not a condition.
+
 The earlier record warranted tier 1 for clauses 2a to 2d and their proof as
 they stood on 2026-07-29: an isolated fresh-context refutation-charge review
 (verdict **refutation-failed** on each clause), its contract grade
@@ -198,6 +206,8 @@ subject; the omission is recorded here.
 - [x] Prove the resolvent corollary and add a mutation-sensitive evidence leg.
 - [x] Prove the finite-antichain feasibility theorem and its exact strictness
   witnesses.
+- [x] Make `evidence/util/feasibility_check.py` assert the finite values
+  clause 2d pins (the grade's Finding 5); Standing records the change.
 
 **Next**
 
@@ -206,9 +216,3 @@ subject; the omission is recorded here.
    exponent.
 2. Pin the height-to-tube and root-ensemble bridge before using any
    difference-inequality certificate.
-3. Make `evidence/util/feasibility_check.py` assert the pinned values
-   316/243 and 5344744/4782969 and the 46-node antichain size, and make its
-   proxy antichain check fail when the proxy is feasible; the second
-   review's grade (Finding 5) recommends this and the review's own legs
-   already assert the three values.  Disclose the change here; it does not
-   touch the statement.

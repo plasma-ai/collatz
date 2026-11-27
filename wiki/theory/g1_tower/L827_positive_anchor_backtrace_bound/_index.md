@@ -25,9 +25,10 @@ statement: |
   partner 2n+1 the sharper bound is z>=2n+1. [map: shortcut T]
 status: proved
 tier: 0
+lean: Collatz.L827.claim
 depends_on: []
 created: 2026-10-20T15:15:00Z
-updated: 2026-10-20T15:35:15Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g1_tower/L827_positive_anchor_backtrace_bound
@@ -99,8 +100,13 @@ universal statement rests on the written proof.
 ## Current standing
 
 Proved, tier 0: author-recorded by Plasma AI. The checks are author
-checks. No independent verification, formalization or horn exclusion
-is asserted.
+checks. The declaration named in the `lean:` field,
+`Collatz.L827.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so
+the tier stays as recorded (tier 0). No independent verification or
+horn exclusion is asserted.
 
 ## Roadmap
 

@@ -6,7 +6,7 @@ desc: |
   strictly between 0 and 25/144, the count C(x) of Carmichael numbers up to x
   is at least x to the alpha from a computable point x(alpha) on.
 created: 2026-10-08T14:26:20Z
-updated: 2026-10-08T14:26:20Z
+updated: 2026-11-25T09:15:18Z
 ---
 
 ***
@@ -41,7 +41,12 @@ effective, and through the proof of
 [[alford_1994_infinitely_many_carmichael_numbers/theorem_3|Theorem 3]]
 so are $\gamma_1(E)$ and $x_1(E)$ for every $0<E<5/12$. Friedlander's larger
 members of $\mathcal E$ rest on the ineffective Bombieri--Vinogradov
-theorem, so the effective exponent is $EB$ with $E,B<5/12$.
+theorem, so the paper's effective exponent is $EB$ with $E,B<5/12$. With the
+Riemann hypothesis for Dirichlet $L$-functions, a theorem, the
+[[alford_1994_infinitely_many_carmichael_numbers/_index|source card]] reads
+the same argument as giving a computable $x(\alpha)$ for every
+$0<\alpha<1/4$; that reading is the corpus's own and is not independently
+reviewed.
 
 ## Dependencies
 

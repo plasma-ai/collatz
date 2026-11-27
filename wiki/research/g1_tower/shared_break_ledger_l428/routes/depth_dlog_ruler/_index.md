@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T17:20:00Z
-updated: 2026-10-07T20:48:06Z
+updated: 2026-11-25T08:44:18Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/depth_dlog_ruler
@@ -200,3 +200,47 @@ the conjugacy-classics half remains owed. The dlog reading at 2-power
 conductors is a THIRD conductor family beside L568's S-unit conductors
 and the `3^{2k_1}` stratum — the conductor-transport question recurs here
 and is not discharged by this route.
+
+## Formal counterparts (references, not imports)
+
+The dictionary form of (R2) is one case of a general identity. Let
+`plog` be the 2-adic discrete logarithm on `Z_2^×` with `plog(3) = 1`
+and `plog(−1) = 0`; for live `m`, `s(m) = plog(−1/m)`. For odd 2-adic
+units `X ≡ Y (mod 4)`,
+`v_2(X − Y) = 2 + v_2(plog X − plog Y)`: the quotient `X/Y` lies in
+`1 + 4Z_2`, which `−3` generates topologically, so `X/Y = (−3)^t` with
+`t = plog X − plog Y`, and `v_2((−3)^t − 1) = 2 + v_2(t)` by lifting
+the exponent. The case `X = 3^d`, `Y = −1/m` is the dictionary, and
+`X ≡ Y (mod 4)` is its parity clause. This derivation is the corpus's
+own, elementary and not independently reviewed.
+
+The
+[[../library/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|Lean
+development that proves the Riemann hypothesis and the Riemann
+hypothesis for Dirichlet L-functions, whose source also defines this
+logarithm]] holds formal counterparts of the objects, not of the
+identity. Every theorem named below is stated and proved in the
+development at the cleanup commit its card names (statements read,
+proofs not read, nothing built here; they lie outside the five
+theorems the card accepts, and no record cited there covers them);
+those named in parentheses lie in the namespace
+`GroundTheory.Global.Cyclotomic`.
+`GroundTheory.Global.Cyclotomic.padicUnitsLog` is a
+continuous homomorphism from `Z_l^×` onto `Z_l`
+(`continuous_padicUnitsLog`, `padicUnitsLog_surjective`) whose kernel
+is the torsion subgroup (`ker_padicUnitsLog`), which at `l = 2` is `{±1}`
+(`mem_torsion_two_iff`); at `l = 2` it sends 3 to 1
+(`padicUnitsLog_genPadicUnit`), so there it is `plog`. Its reduction
+mod `2^n` is the exponent `a` with `9^a = x^2` in `(Z/2^{n+3})^×`
+(`toZModPow_padicUnitsLog` with `logMod_eq_iff`). The ladder's limit
+has a counterpart: `GroundTheory.LocalField.tendsto_logSeries` states
+that in a characteristic-zero nonarchimedean local field of residue
+characteristic `p`, `((1 + x)^{p^n} − 1)/p^n` tends to the logarithm
+series of `x` for every `x` of positive valuation; at `Q_2` with
+`x = −4` it gives `((−3)^{2^n} − 1)/2^n → log_2adic(−3)`, and
+`(−3)^{2^n} = 3^{2^n}` for `n >= 1` turns this into `u_ν → Λ_3`. A
+search of the development's source by name found no counterpart of
+the exact rate `v_2(u_ν − Λ_3) = ν + 1`; a search by name is not a
+proof of absence. Nothing is imported: Mathlib at the version this
+corpus's Lean project pins has no p-adic logarithm (a search by name),
+and the development builds on a different Mathlib. The dictionary mint stays owed.

@@ -1,0 +1,20 @@
+# Supporting premise
+
+L1201 statement:
+
+Use the prefix-mod-16 T7 system of L1200. Each stage uses a finite-dimensional
+affine arctic interpretation over {-infinity,0,1,...}, with homogeneous last
+row (-infinity,...,-infinity,0) and, for each symbol, finite M00 or finite
+first affine constant. All remaining rules compare weakly entrywise on the
+nonhomogeneous rows. A strict rule has, in every column of row 0, x>y or
+x=y=-infinity, with other rows weak. A stage removes only B rules in the
+forward top form or only D rules in the reversed top form, while retaining A.
+No finite sequence of such stages removes all B or all D. In every stage,
+all three B rules and the seven D copies fR at prefix labels 9,11;
+fftR at labels 4,7,15; and fttR at labels 13,15 remain. Dimensions and
+nonnegative coefficients may vary without bound between stages.
+[arithmetic: max-plus; input: all finite canonical positive numerals]
+
+| L1201 | [sparse arctic rule removal obstruction](theory/models_computation/guarded_mod8/L1201_sparse_arctic_rule_removal_obstruction/_index.md) | models_computation | proved | 0 |  |
+
+L5354 is itself a subject, not an assumed premise. L1201 C--E is to be checked to the scope consumed; a missing upstream step must remain an explicit condition. No other claim is assumed.

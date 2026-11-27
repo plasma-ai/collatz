@@ -15,7 +15,7 @@ license:
   yolcu_aaronson_heule_2021_automated_collatz_arxiv_v3.pdf: CC-BY-4.0
   yolcu_aaronson_heule_2021_automated_collatz_cade.pdf: CC-BY-4.0
 created: 2026-09-09T17:59:59Z
-updated: 2026-10-08T03:40:38Z
+updated: 2026-10-24T11:27:49Z
 ---
 
 # Yolcu–Aaronson–Heule (2021): an automated approach to Collatz
@@ -148,8 +148,14 @@ Kari and Kauffman, and the future-work section (CADE copy page 15)
 records as open whether matrix or arctic interpretations can exist at
 all for the Collatz system T.
 
-The corpus consumes the paper at research standing only; no theory
-claim cites it.
+The paper supplies the encoding conventions and target statements for
+[[../wiki/theory/models_computation/guarded_mod8/L1200_guarded_mod8_rewriting_equivalence/_index|L1200's
+direct mod-8 equivalence proof]]. The
+[[../wiki/research/models_computation/guarded_mod8_termination/_index|guarded
+termination sketch]] retains exact interpretation witnesses for the four
+mod-4 calibration systems, the class-3 mod-8 system and the natural
+{1,5} and {1,7} variants, together with the remaining proof gap. These
+replays concern the specified variants; they do not establish Conjecture 4.13.
 [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/_index|L568's yah_termination_certificates route]]
 docks its windowed-minimum door bar onto SAT-searched exact-string
 rewriting termination certificates of this genre; its "Theorem 6" is the
@@ -184,6 +190,13 @@ Theorem 4.2 (arXiv page 26) in its text layer; CADE Theorems 3 and 6 on
 the page images of CADE copy pages 8 and 13, and CADE Theorems 2 and 5 in
 its text layer. No proof, SAT-found interpretation or automated
 certificate is verified here, and the JAR file was not opened.
+
+The guarded termination construction also reads Lemmas 3.15 and 3.18,
+Proposition 4.8 and Section 4.5, including Theorems 4.9--4.10 and
+Conjectures 4.11--4.14, from the arXiv v3 transcription. Its
+[[../wiki/research/models_computation/guarded_mod8_termination/evidence/_index|local
+evidence]] checks newly retained calibration witnesses directly; this is
+separate from verification of an original source-supplied SAT certificate.
 
 ## Extracted results
 

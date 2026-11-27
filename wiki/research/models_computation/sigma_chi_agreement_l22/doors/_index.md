@@ -5,12 +5,13 @@ desc: |
   the class audit (re-enumeration pinned to the DP identity, full
   margin recomputation, second-tight-point hunt, whole-number
   scan), and the dormant beyond-level-30 door covering both the
-  pure-compute bound extension and the open full coefficient
+  larger bounded range (published to chi <= 2592, proved to 5754
+  at author standing by L6003) and Terras's open coefficient
   stopping conjecture.
 tags: []
 sources: []
 created: 2026-07-23T16:49:26Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-31T21:28:12Z
 ---
 
 # research/models_computation/sigma_chi_agreement_l22/doors
@@ -18,11 +19,13 @@ updated: 2026-10-07T21:23:57Z
 [[research/models_computation/sigma_chi_agreement_l22/_index|..]]
 
 [[research/models_computation/sigma_chi_agreement_l22/doors/beyond_level_30/_index|beyond_level_30/]]: Dormant door: past the chi <= 30 boundary. Two distinct
-continuations — raising the bound K (pure compute, about x2.5
-classes per dip level, the audit re-runs at any K) and the full
-coefficient stopping conjecture (open; per-class audits cannot
-reach it — infinitely many classes — and it would imply no
-nontrivial positive cycles but is not known to imply convergence).
+continuations — a larger bounded range (published to chi <= 2592
+by Terras 1976, proved to 5754 at author standing by L6003;
+raising this audit's K adds a per-class certificate, not range)
+and Terras's coefficient stopping conjecture (open; per-class
+audits cannot reach it — infinitely many classes — and it would
+imply no nontrivial positive cycles but is not known to imply
+convergence).
 
 [[research/models_computation/sigma_chi_agreement_l22/doors/refute_class_audit/_index|refute_class_audit/]]: Walled door: the four-prong refutation program against the audit
 — re-enumerate everything from scratch and pin the total to the

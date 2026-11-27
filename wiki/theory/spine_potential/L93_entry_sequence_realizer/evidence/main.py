@@ -37,15 +37,22 @@ What this checks
    so no genuine exit occurs) -- proving the harness can detect a
    false claim.
 
+Every check is recorded through the shared Checker of tools, so a
+failed check exits nonzero, under python -O as well; --quick is
+parsed by evidence_parser. From the repository root:
+uv run --no-sync python wiki/theory/spine_potential/L93_entry_sequence_realizer/evidence/main.py [--quick]
+
 Exact integer arithmetic only (periodic points as integer pairs
 num/den with den odd; depths via v2(n den - num)). Deterministic.
 Exit 0 iff all checks pass.
 
-Runtime: ~0.02 s (--quick), ~0.05 s (default = full).
+Runtime: under a second (--quick and default = full alike).
 """
 
 import sys
 from itertools import product
+
+from tools import Checker, evidence_parser
 
 # ---------------------------------------------------------------- maps
 
@@ -96,8 +103,10 @@ def exact_v_class(word, ab=COLLATZ):
     Built by brute-force lifting one letter at a time: refining the
     exact-prefix class mod 2^{e'+1} by the next letter v means testing
     the 2^v candidate subclasses mod 2^{e'+v+1}; Lemma V (V1) says
-    exactly one survives, and this constructor ASSERTS that count at
-    every step (so every call re-verifies V1 along its word).
+    exactly one survives, and this constructor CHECKS that count at
+    every step (so every call re-verifies V1 along its word). Returns
+    (residue, modulus, unique); at the first step that does not leave
+    exactly one survivor it stops with unique False.
     """
     r, e = 1, 0
     for v in word:
@@ -107,9 +116,10 @@ def exact_v_class(word, ab=COLLATZ):
             for k in range(2 ** v)
             if realizes_exactly(r + k * 2 ** (e + 1), _prefix_for(word, e_new), ab)
         ]
-        assert len(survivors) == 1, (word, v, survivors)
+        if len(survivors) != 1:
+            return r, 2 ** (e + 1), False
         r, e = survivors[0] % 2 ** (e_new + 1), e_new
-    return r, 2 ** (e + 1)
+    return r, 2 ** (e + 1), True
 
 
 def _prefix_for(word, evens):
@@ -125,25 +135,25 @@ def _prefix_for(word, evens):
 
 def v1_by_enumeration(word, ab=COLLATZ):
     """Raw (V1) check: enumerate odd n < 2^{e+2}, collect exact
-    realizers, and verify they are exactly one nonempty class mod
-    2^{e+1} (two representatives in the range, same residue)."""
+    realizers, and report whether they are exactly one nonempty class
+    mod 2^{e+1} (two representatives in the range, same residue).
+    Returns (residue or None, ok)."""
     e = sum(word)
     mod = 2 ** (e + 1)
     hits = [n for n in range(1, 2 * mod, 2) if realizes_exactly(n, word, ab)]
-    assert hits, (word, "empty class")
-    assert len({n % mod for n in hits}) == 1, (word, "two classes")
-    assert len(hits) == 2, (word, "wrong count in range")
-    return hits[0] % mod
+    ok = bool(hits) and len({n % mod for n in hits}) == 1 and len(hits) == 2
+    return (hits[0] % mod if hits else None), ok
 
 
 # ------------------------------------------------- periodic points
 
 
 def periodic_point(V, ab=COLLATZ):
-    """x_W = rho/(2^sigma - a^P) as (num, den), den > 0 odd."""
+    """x_W = rho/(2^sigma - a^P) as (num, den, ok), den > 0, with ok
+    whether the word is expanding and den odd."""
     a, b = ab
     P, sigma = len(V), sum(V)
-    assert a ** P > 2 ** sigma, "word not expanding"
+    expanding = a ** P > 2 ** sigma
     e, rho = 0, 0
     for j in range(P):
         rho += b * a ** (P - 1 - j) * 2 ** e
@@ -151,8 +161,7 @@ def periodic_point(V, ab=COLLATZ):
     num, den = rho, 2 ** sigma - a ** P
     if den < 0:
         num, den = -num, -den
-    assert den % 2 == 1
-    return num, den
+    return num, den, expanding and den % 2 == 1
 
 
 def rational_vword(num, den, length, ab=COLLATZ):
@@ -198,13 +207,17 @@ def build_schedule_word(V, depths, connector=None):
 
 
 def run_realizer(V, depths, ab=COLLATZ, connector=None):
-    """Construct n_0 and measure entry/exit depths; return the report."""
+    """Construct n_0 and measure entry/exit depths; return the report,
+    whose `run_ok` records the construction's own checks: x_W expanding
+    with odd denominator, the exact-U class unique, n_0 its least
+    positive odd member, and every orbit value positive."""
     P, sigma = len(V), sum(V)
-    xw = periodic_point(V, ab)
+    num, den, point_ok = periodic_point(V, ab)
+    xw = (num, den)
     U, ms = build_schedule_word(V, depths, connector)
-    r, mod = exact_v_class(U, ab)
+    r, mod, unique = exact_v_class(U, ab)
     n0 = r  # least positive member
-    assert 0 < n0 < mod and n0 % 2 == 1
+    member_ok = 0 < n0 < mod and n0 % 2 == 1
     # walk the orbit once, recording values at block indexes
     a, b = ab
     orbit = [n0]
@@ -213,7 +226,7 @@ def run_realizer(V, depths, ab=COLLATZ, connector=None):
         v = v2(a * n + b)
         n = (a * n + b) >> v
         orbit.append(n)
-    assert all(x > 0 for x in orbit), "positivity"
+    positive = all(x > 0 for x in orbit)
     entries, exits = [], []
     p = 0
     for i, m in enumerate(ms):
@@ -232,69 +245,98 @@ def run_realizer(V, depths, ab=COLLATZ, connector=None):
         "sigma": sigma,
         "v1": V[0],
         "post_letter": post_letter,
+        "run_ok": point_ok and unique and member_ok and positive,
     }
 
 
 def check_realizer(V, depths, ab=COLLATZ):
-    """Assert the theorem's exact formulas on a construction."""
+    """The theorem's exact formulas on a construction: the report with
+    one flag per clause."""
     rep = run_realizer(V, depths, ab)
     sigma, v1 = rep["sigma"], rep["v1"]
     N = len(depths)
+    entry_ok = interior_ok = last_ok = True
     for i, (d, m, ent) in enumerate(zip(depths, rep["ms"], rep["entries"])):
-        assert ent >= m * sigma + 1 > d, (V, depths, i, ent)
+        entry_ok &= ent >= m * sigma + 1 > d
         if i < N - 1:
-            assert ent == m * sigma + v1, (V, depths, i, ent)  # interior exact
+            interior_ok &= ent == m * sigma + v1  # interior exact
         elif rep["post_letter"] != v1:
-            assert ent == m * sigma + min(rep["post_letter"], v1)
-    for x in rep["exits"]:
-        assert x == v1, (V, depths, "exit", x)  # genuine exits (d_1 > v_1)
+            last_ok &= ent == m * sigma + min(rep["post_letter"], v1)
+    rep["entry_ok"] = entry_ok
+    rep["interior_ok"] = interior_ok
+    rep["last_ok"] = last_ok
+    rep["exits_ok"] = all(x == v1 for x in rep["exits"])  # genuine exits (d_1 > v_1)
     return rep
 
 
 # ------------------------------------------------------------- legs
 
 
-def leg_v1(quick):
+def leg_v1(checker, quick):
     """(V1) by enumeration + constructor agreement, incl. cousins."""
     words = [list(w) for L in (1, 2, 3) for w in product((1, 2, 3), repeat=L)]
     lopsided = [[5, 1, 1], [1, 7], [4, 4], [2, 3, 1, 2]]
     battery = (words[:12] if quick else words) + lopsided
+    enum_ok = agree_ok = True
     for w in battery:
-        r = v1_by_enumeration(w, COLLATZ)
-        rc, _ = exact_v_class(w, COLLATZ)
-        assert r == rc, (w, r, rc)
+        r, ok = v1_by_enumeration(w, COLLATZ)
+        rc, _, unique = exact_v_class(w, COLLATZ)
+        enum_ok &= ok
+        agree_ok &= unique and r == rc
     cousin_words = [[1], [2, 1], [1, 1, 2]] if quick else [
         [1], [2], [2, 1], [1, 1, 2], [3, 1], [1, 2, 2]
     ]
+    cousin_ok = True
     for ab in (COUSIN_3N_MINUS_1, COUSIN_5N_PLUS_1):
         for w in cousin_words:
-            v1_by_enumeration(w, ab)
-    return len(battery)
+            cousin_ok &= v1_by_enumeration(w, ab)[1]
+    n = len(battery)
+    checker.check(
+        f"(V1) one nonempty class mod 2^(e+1) by enumeration, {n} (3,1)-words",
+        enum_ok)
+    checker.check(
+        f"(V1) lifting constructor: one survivor per letter, agreeing with "
+        f"the enumeration, {n} (3,1)-words",
+        agree_ok)
+    checker.check(
+        f"(V1) one nonempty class by enumeration, {len(cousin_words)} words "
+        f"on each cousin map (3,-1), (5,1)",
+        cousin_ok)
 
 
-def leg_v2_v3(quick):
+def leg_v2_v3(checker, quick):
     """(V2)/(V3) on engineered pairs sharing an exact prefix."""
     a, b = COLLATZ
     prefixes = [[], [1], [2, 1], [1, 1, 2]] if quick else [
         [], [1], [2], [2, 1], [1, 1, 2], [3, 1, 2], [1, 2, 2, 1]
     ]
+    pairs = 0
+    v3_ok = v2_ok = True
     for prefix in prefixes:
         e = sum(prefix)
         for A, B in ((1, 2), (2, 5), (3, 1), (4, 2)):
             if A == B:
                 continue
-            x, _ = exact_v_class(prefix + [A], COLLATZ)
-            y, _ = exact_v_class(prefix + [B], COLLATZ)
+            x, _, unique_x = exact_v_class(prefix + [A], COLLATZ)
+            y, _, unique_y = exact_v_class(prefix + [B], COLLATZ)
             # (V3) exact divergence
-            assert v2(y - x) == e + min(A, B), (prefix, A, B)
+            v3_ok &= unique_x and unique_y and v2(y - x) == e + min(A, B)
             # (V2) transport through the shared prefix
             xa, ya = x, y
             for _ in range(len(prefix)):
                 xa = (a * xa + b) >> v2(a * xa + b)
                 ya = (a * ya + b) >> v2(a * ya + b)
             j = len(prefix)
-            assert (ya - xa) * 2 ** e == a ** j * (y - x), (prefix, A, B)
-            assert v2(ya - xa) == v2(y - x) - e
+            v2_ok &= (ya - xa) * 2 ** e == a ** j * (y - x)
+            v2_ok &= v2(ya - xa) == v2(y - x) - e
+            pairs += 1
+    checker.check(
+        f"(V3) exact divergence v2(y - x) = e + min(A, B), {pairs} engineered "
+        f"pairs",
+        v3_ok)
+    checker.check(
+        f"(V2) transport Syr^j(y) - Syr^j(x) = a^j (y - x)/2^e, {pairs} pairs",
+        v2_ok)
 
 
 DEMO_WORDS = {
@@ -304,85 +346,137 @@ DEMO_WORDS = {
 }
 
 
-def leg_grounding():
+def leg_grounding(checker):
     """x_W a 2-adic unit; v-word = V repeated; P = 1 collapse."""
+    units_ok = True
     for V in DEMO_WORDS.values():
-        num, den = periodic_point(V)
-        assert num % 2 == 1 and den % 2 == 1  # odd unit
-        assert rational_vword(num, den, 2 * len(V)) == list(V) * 2
+        num, den, ok = periodic_point(V)
+        units_ok &= ok and num % 2 == 1 and den % 2 == 1  # odd unit
+        units_ok &= rational_vword(num, den, 2 * len(V)) == list(V) * 2
+    checker.check(
+        "grounding: each demo x_W expanding, an odd unit, its v-word V "
+        "repeated",
+        units_ok)
     # known germs: the words of -5 and -17 have those fixed points
-    assert periodic_point(DEMO_WORDS["minus5"]) == (5, -1) or \
-        periodic_point(DEMO_WORDS["minus5"]) == (-5, 1)
-    n17 = periodic_point(DEMO_WORDS["minus17"])
-    assert n17[0] == -17 * n17[1]
+    num5, den5, ok5 = periodic_point(DEMO_WORDS["minus5"])
+    num17, den17, ok17 = periodic_point(DEMO_WORDS["minus17"])
+    checker.check(
+        "grounding: the words of the germs -5 and -17 have those points",
+        ok5 and ok17 and ((num5, den5) == (5, -1) or (num5, den5) == (-5, 1))
+        and num17 == -17 * den17)
     # planted word sits in the prescribed class 107 mod 128
-    num, den = periodic_point(DEMO_WORDS["planted"])
-    assert (num, den) == (-101, 17)
-    assert num * pow(den, -1, 128) % 128 == 107
+    num, den, ok = periodic_point(DEMO_WORDS["planted"])
+    checker.check(
+        "grounding: planted x_W = -101/17 lies in the class 107 mod 128",
+        ok and (num, den) == (-101, 17)
+        and num * pow(den, -1, 128) % 128 == 107)
     # P = 1 collapse: x_W = b/(2^{v_1} - a); the only expanding
     # period-1 (3,1)-word is v_1 = 1, whose point is the germ -1
     a, b = COLLATZ
-    assert periodic_point((1,)) == (-b, a - 2)
-    assert rational_vword(-b, a - 2, 3) == [1, 1, 1]
+    num, den, ok = periodic_point((1,))
+    checker.check(
+        "grounding: P = 1 collapse x_W = b/(2^(v_1) - a) = -1, v-word "
+        "(1, 1, 1)",
+        ok and (num, den) == (-b, a - 2)
+        and rational_vword(-b, a - 2, 3) == [1, 1, 1])
 
 
-def leg_realizer(quick):
+def leg_realizer(checker, quick):
     """The four demo constructions with exact measured depths."""
+    reps = []
     rep = check_realizer(DEMO_WORDS["minus5"], (10, 20) if quick else (10, 20, 40))
     expect = [13, 22] if quick else [13, 22, 43]
-    assert rep["entries"] == expect, rep["entries"]
-    assert all(x == 1 for x in rep["exits"])
+    checker.check(
+        f"realizer minus5: entries exactly {expect}, exits all 1",
+        rep["entries"] == expect and all(x == 1 for x in rep["exits"]),
+        f"entries {rep['entries']}, exits {rep['exits']}")
+    reps.append(rep)
     rep = check_realizer(DEMO_WORDS["minus17"], (12, 30) if quick else (12, 30, 55, 90))
     # final entry 101 > floor 100: the post-schedule letter equals
     # v_1 there, so the conditional exactness clause does not fire
     expect = [23, 34] if quick else [23, 34, 56, 101]
-    assert rep["entries"] == expect, rep["entries"]
+    checker.check(
+        f"realizer minus17: entries exactly {expect}",
+        rep["entries"] == expect,
+        f"entries {rep['entries']}")
+    reps.append(rep)
     if not quick:
-        check_realizer(DEMO_WORDS["planted"], (7, 15, 33, 60))
-        check_realizer(DEMO_WORDS["minus5"], (25,))  # single entry
+        reps.append(check_realizer(DEMO_WORDS["planted"], (7, 15, 33, 60)))
+        reps.append(check_realizer(DEMO_WORDS["minus5"], (25,)))  # single entry
+    n = len(reps)
+    checker.check(
+        f"realizer ENTRY >= m_i sigma + 1 > d_i at every entry, {n} "
+        f"constructions",
+        all(r["entry_ok"] for r in reps))
+    checker.check(
+        f"realizer interior entries exactly m_i sigma + v_1, {n} constructions",
+        all(r["interior_ok"] for r in reps))
+    checker.check(
+        f"realizer last entry exactly m_N sigma + min(post letter, v_1) when "
+        f"the post letter is not v_1, {n} constructions",
+        all(r["last_ok"] for r in reps))
+    checker.check(
+        f"realizer exits exactly v_1, {n} constructions",
+        all(r["exits_ok"] for r in reps))
     # sigma-divisible edge: d_2 = 12 = 4 sigma; final-entry exactness
     # is conditional on the post-schedule letter -- floor must hold
     rep = run_realizer(DEMO_WORDS["minus5"], (6, 12))
     sigma, v1 = rep["sigma"], rep["v1"]
-    for d, m, ent in zip((6, 12), rep["ms"], rep["entries"]):
-        assert ent >= m * sigma + 1 > d
-    assert rep["exits"] == [v1]
+    checker.check(
+        "realizer sigma-divisible edge (depths 6/12): ENTRY >= m_i sigma + 1 "
+        "> d_i, exit exactly v_1",
+        all(ent >= m * sigma + 1 > d
+            for d, m, ent in zip((6, 12), rep["ms"], rep["entries"]))
+        and rep["exits"] == [v1])
+    reps.append(rep)
+    checker.check(
+        f"realizer runs: x_W expanding with odd denominator, exact-U class "
+        f"unique, n_0 its least positive odd member, orbit positive, "
+        f"{len(reps)} runs",
+        all(r["run_ok"] for r in reps))
 
 
-def leg_mutations():
+def leg_mutations(checker):
     """The harness must detect a false claim."""
     # (a) mutated divergence formula e + max(A, B) must be rejected
     prefix, A, B = [2, 1], 1, 2
     e = sum(prefix)
-    x, _ = exact_v_class(prefix + [A])
-    y, _ = exact_v_class(prefix + [B])
-    assert v2(y - x) == e + min(A, B)
+    x, _, unique_x = exact_v_class(prefix + [A])
+    y, _, unique_y = exact_v_class(prefix + [B])
+    exact = unique_x and unique_y and v2(y - x) == e + min(A, B)
     caught = v2(y - x) != e + max(A, B)
-    assert caught, "mutated formula not detected"
+    checker.check(
+        "mutation (a): the formula e + max(A, B) is rejected",
+        exact and caught)
     # (b) broken connector c = v_1 must destroy the certified exits
     V = DEMO_WORDS["minus5"]
     rep = run_realizer(V, (10, 20), connector=V[0])
     caught = any(x != V[0] for x in rep["exits"])
-    assert caught, "broken connector not detected"
+    checker.check(
+        "mutation (b): the broken connector c = v_1 destroys the certified "
+        "exits",
+        rep["run_ok"] and caught,
+        f"exits {rep['exits']}")
 
 
 # ------------------------------------------------------------- main
 
 
 def main():
-    quick = "--quick" in sys.argv[1:]
-    n_words = leg_v1(quick)
-    print(f"V1 class battery: PASS ({n_words} (3,1)-words + cousin words)")
-    leg_v2_v3(quick)
-    print("V2/V3 transport + exact divergence: PASS")
-    leg_grounding()
-    print("grounding (odd units, periodic v-words, P=1 collapse): PASS")
-    leg_realizer(quick)
-    print("realizer demos (exact entries/exits, edge case): PASS")
-    leg_mutations()
-    print("mutation falsifiability: PASS")
-    print("L93 evidence: ALL CHECKS PASS")
-    return 0
+    args = evidence_parser("Verify L93 (entry sequence realizer, stage 1): "
+                           "Lemma V (V1) by enumeration including cousin "
+                           "maps, (V2)/(V3) on engineered pairs, the "
+                           "periodic-point grounding, the realizer's exact "
+                           "entry and exit depths on demo constructions, and "
+                           "the mutation self-tests.").parse_args()
+    quick = args.quick
+    checker = Checker()
+    leg_v1(checker, quick)
+    leg_v2_v3(checker, quick)
+    leg_grounding(checker)
+    leg_realizer(checker, quick)
+    leg_mutations(checker)
+    return checker.finish()
 
 
 if __name__ == "__main__":

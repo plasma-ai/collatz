@@ -24,9 +24,10 @@ statement: |
   obstruction applies to every larger cap as well. [map: shortcut T]
 status: proved
 tier: 0
+lean: Collatz.L959.claim
 depends_on: []
 created: 2026-10-21T11:55:37Z
-updated: 2026-10-21T11:55:37Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g2_divergence/L959_longest_binary_run_rank_obstruction
@@ -62,8 +63,13 @@ proved only for a hypothetical whole-future positive language.
 Proved, tier 0: author-recorded by Plasma AI. The
 [[theory/g2_divergence/L959_longest_binary_run_rank_obstruction/evidence/_index|exact
 controls]] check the blocks, all guards and selected finite families.
-The uniform proof is analytic. No independent review or bounded-depth
-divergence exclusion is asserted.
+The uniform proof is analytic. The declaration named in the `lean:` field,
+`Collatz.L959.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit are retained, so the tier stays as
+recorded. No independent review or bounded-depth divergence exclusion
+is asserted.
 
 ## Roadmap
 

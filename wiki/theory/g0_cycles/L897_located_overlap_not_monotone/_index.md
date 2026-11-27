@@ -29,9 +29,10 @@ statement: |
   offsets retained. [map: shortcut T]
 status: proved
 tier: 0
-depends_on: []
+lean: Collatz.L897.claim
+depends_on: [L889]
 created: 2026-10-20T23:39:44Z
-updated: 2026-10-20T23:39:44Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g0_cycles/L897_located_overlap_not_monotone
@@ -49,7 +50,14 @@ against the defining sum over positions; no floating arithmetic.
 
 **Standing.** Author-recorded by Plasma AI, tier 0. The proof is the
 exact finite calculation in [_proof.md](_proof.md), reproduced by
-`evidence/main.py`. There is no independent review or formalization.
+`evidence/main.py`. The declaration named in the `lean:` field,
+`Collatz.L897.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). The Lean statement and proof reuse [[theory/g0_cycles/L889_central_balanced_carry_envelope/_index|L889]]'s word vocabulary (`Word`,
+`wt`, `S`, `half`) and its counting lemmas, so `depends_on` lists L889. No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, and
+there is no independent review, so the card stays author-recorded
+(tier 0).
 
 **Role.** This refutes the proposed nonincreasing signed coarse-overlap
 supplier for the

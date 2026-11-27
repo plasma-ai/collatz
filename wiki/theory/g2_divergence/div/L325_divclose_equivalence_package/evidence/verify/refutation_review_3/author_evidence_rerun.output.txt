@@ -1,0 +1,29 @@
+== sealed rerun, --quick
+sealed: removed 1 checkout root(s) from sys.path
+  [ok] (b) x_j == (-1)^(v_(j-1)) mod 3, all odd x_0 <= 20000
+  [ok] (b) congruence at every position, four full orbits
+  [ok] (I1) 2^(e_p) x_p = 3^p x_0 P_p, exact, four orbits
+  [ok] (I2) y_p = x_0 + (1/3) sum 1/R_j, increasing
+  [ok] (c) t - t^2/2 >= (5/6)t on [0, 1/3], exact grid
+  [ok] (c)(5) V_j 2^-(j+1) < sum 1/x <= V_j 2^-j, exact
+  [ok] (e) ledger x_k 2^N = x_(s0) 3^(O_k) P_win, exact
+  [ok] (e) W-tame k obeys x_k <= x_(s0) 2^W P_win (W=0,1,5)
+ALL CHECKS PASS (8 checks)
+sealed: tools from extraction: True
+sealed: modules outside extraction and interpreter paths: []
+exit status: 0
+
+== sealed rerun, full
+sealed: removed 1 checkout root(s) from sys.path
+  [ok] (b) x_j == (-1)^(v_(j-1)) mod 3, all odd x_0 <= 200000
+  [ok] (b) congruence at every position, four full orbits
+  [ok] (I1) 2^(e_p) x_p = 3^p x_0 P_p, exact, four orbits
+  [ok] (I2) y_p = x_0 + (1/3) sum 1/R_j, increasing
+  [ok] (c) t - t^2/2 >= (5/6)t on [0, 1/3], exact grid
+  [ok] (c)(5) V_j 2^-(j+1) < sum 1/x <= V_j 2^-j, exact
+  [ok] (e) ledger x_k 2^N = x_(s0) 3^(O_k) P_win, exact
+  [ok] (e) W-tame k obeys x_k <= x_(s0) 2^W P_win (W=0,1,5)
+ALL CHECKS PASS (8 checks)
+sealed: tools from extraction: True
+sealed: modules outside extraction and interpreter paths: []
+exit status: 0

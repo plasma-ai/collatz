@@ -36,7 +36,7 @@ tier: 1
 depends_on:
   - L1
 created: 2026-07-24T12:25:00Z
-updated: 2026-10-22T05:32:47Z
+updated: 2026-11-11T03:04:35Z
 ---
 
 # theory/g0_cycles/L411_theorem_tp_christoffel_exclusion
@@ -63,12 +63,13 @@ L411's statement calls w an integer cycle word iff D(w) | rho_c(w);
 the divergence-side kill of
 [[theory/g2_divergence/z/L346_balanced_word_kill/_index|L346]] closes
 the Sturmian stratum for divergent orbits. TP is the CYCLES analog one
-level above the periodic stratum: if true, it excludes, in one uniform
-statement, every two-block Christoffel concatenation u^m v^n (all
-rotations, both signs) from integer cyclehood -- so any new cycle word
-would have to be word-combinatorially FAR from the
-balanced/Christoffel family, not a perturbation of it. TP is proved at
-reviewed tier 1 (Standing), so every such concatenation is excluded.
+level above the periodic stratum: it excludes, in one uniform
+statement, every concatenation u^m v^n of a same-sign Farey-adjacent
+pair u, v of lower Christoffel words with |D(u) D(v)| >= 2 (all
+m, n >= 1, all rotations, both signs of c) from integer cyclehood, so
+no integer cycle word is a rotation of such a concatenation; words
+over opposite-sign pairs and perturbations of the family are not
+covered. TP is proved at reviewed tier 1 (Standing).
 The known cycles are outside the family by their words, not by the |D|
 = 1 fence: every two-Christoffel-block factorization of the words of
 {1, 2} and {5, 7, 10} pairs D = +1 with D = -1 (the same-sign clause);
@@ -196,7 +197,9 @@ COMPLEMENTARY COVERAGE and SOURCE-DECLARED CAVEATS paragraphs moved to
 the Statement notes, verbatim; and the word length written N. The
 later review examined the repaired text with its proof. The premise L1
 (declared, consumed by no clause: the statement is self-contained on
-T_c) reads proved, tier 1, as it did at the examination.
+T_c) read proved, tier 1, at the examination. L1's closing sentence was
+repaired after that examination, and L1 reads proved, tier 1, on the
+graded review of its repaired statement.
 
 **Literature.** The owed pass's two legs are carded, awaiting
 execution rather than consumed:
@@ -208,7 +211,8 @@ import, not coverage of record.
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the exclusion front: the uniform statement that
 pushes cycle exclusion a level above the periodic stratum, onto
-the two-block Christoffel concatenations]].
+the two-block concatenations u^m v^n of same-sign Farey-adjacent
+Christoffel pairs with |D(u) D(v)| >= 2]].
 
 ## Roadmap
 

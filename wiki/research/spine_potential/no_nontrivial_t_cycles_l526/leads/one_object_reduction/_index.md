@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T07:30:00Z
-updated: 2026-10-07T22:37:25Z
+updated: 2026-10-31T21:27:01Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/one_object_reduction
@@ -134,7 +134,7 @@ nothing on the other three.
   the interface's admitted global bit \(I=c\) separates the marked
   twins. The pair-form classification, filed as
   [[theory/wall/foundations/L586_recorded_transport_pair_form/_index|L586]]
-  at tier 1, retains that bit and proves on all of \(\mathbb Z\) that
+  at tier 0, retains that bit and proves on all of \(\mathbb Z\) that
   every interface-factoring invariant is a function of (realized
   tail-class partition, \(c\)) — on cycle-bearing components, of the
   primitive component-word partition and \(c\). At interpreted fixed

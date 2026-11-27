@@ -27,6 +27,8 @@ import subprocess
 import tempfile
 from pathlib import Path
 
+from wiki.core import format
+
 import tools.core.files
 from tools.constants import DOCS_DIR, LEDGER_FILE, MATH_DIR, STANDING_FILE, WIKI_ROOTS
 
@@ -292,6 +294,23 @@ def run_screen(
         c3_viol, c4_flags, c7_viol = [], [], []
         c5_fail = []
         fresh_mints = []
+        # a claim folder moved within the delta keeps its id: pair its deleted
+        # and added index pages by id, so the move is judged as an edit of the
+        # card, never as a mint and a deletion
+        sources: dict[str, str] = {}
+        destinations: set[str] = set()
+        for st, path in changed:
+            if not re.fullmatch(rf'{MATH_DIR}/theory/.*/_index\.md', path):
+                continue
+            if st == 'D':
+                cid = _frontmatter(blob(target_hash, path) or '').get('id')
+                if cid:
+                    sources[cid] = path
+            elif st == 'A':
+                cid = _frontmatter(blob(rehearsed_tree, path) or '').get('id')
+                if cid:
+                    destinations.add(cid)
+        moved = {cid: path for cid, path in sources.items() if cid in destinations}
         for st, path in changed:
             if not re.fullmatch(rf'{MATH_DIR}/theory/.*/_index\.md', path):
                 continue
@@ -299,6 +318,11 @@ def run_screen(
             old = blob(target_hash, path)
             fm_new = _frontmatter(new) if new else {}
             fm_old = _frontmatter(old) if old else {}
+            # a moved card reads its target fields from the page it left
+            source = moved.get(fm_new.get('id', '')) if st == 'A' else None
+            if source is not None:
+                fm_old = _frontmatter(blob(target_hash, source) or '')
+            edited = st == 'M' or source is not None
             cid = fm_new.get('id') or fm_old.get('id')
             n = None
             if 'id' in fm_new:
@@ -319,11 +343,12 @@ def run_screen(
                     tiers.append(None)
             t_old, t_new = tiers
             if st == 'A' and n is not None:
-                fresh_mints.append(fm_new['id'])
                 folder = Path(path).parent.name
                 if not folder.startswith(f'{fm_new["id"]}_'):
                     if not waived('C3', path):
                         c3_viol.append(f'{path}: folder/frontmatter id disagree')
+            if st == 'A' and n is not None and source is None:
+                fresh_mints.append(fm_new['id'])
                 if blob(target_hash, path) or blob(base, path):
                     if not waived('C3', path):
                         c3_viol.append(f'{fm_new["id"]}: collides with target/base')
@@ -338,21 +363,24 @@ def run_screen(
                         c4_flags.append(
                             f'{fm_new["id"]}: fresh mint born at tier {fm_new["tier"]}'
                         )
-            if st == 'M' and fm_old and fm_new:
+            if edited and fm_old and fm_new:
                 if t_old is not None and t_new is not None:
                     if t_new > t_old and not waived('C4', path):
                         c4_flags.append(
                             f'{cid}: tier {t_old} -> {t_new} (reader rules)'
                         )
-                if (
-                    fm_old.get('status') == 'refuted'
-                    and fm_new.get('status') != 'refuted'
-                ):
-                    if not waived('C7', path):
-                        c7_viol.append(
-                            f'{cid}: refuted standing removed by status flip'
-                        )
-            if st == 'D' and fm_old.get('status') == 'refuted':
+            if (
+                edited
+                and fm_old.get('status') == 'refuted'
+                and fm_new.get('status') != 'refuted'
+            ):
+                if not waived('C7', path):
+                    c7_viol.append(f'{cid}: refuted standing removed by status flip')
+            if (
+                st == 'D'
+                and fm_old.get('status') == 'refuted'
+                and fm_old.get('id') not in moved
+            ):
                 if not waived('C7', path):
                     c7_viol.append(f'{fm_old.get("id")}: refuted card deleted')
         if fresh_mints and bounds is None:
@@ -409,8 +437,8 @@ def run_screen(
         # pre-commit runs on any touch its configuration covers (the
         # converter's sidecars and canonicals, the evidence records and lean/
         # apart from its README and gate scripts stay out); a lean/ touch is
-        # flagged — the Lean build, audit, and self-test stamp checks are too
-        # heavy to run per-merge and never silently certified.
+        # flagged — the Lean build, audit, self-test stamp, and kernel replay
+        # checks are too heavy to run per-merge and never silently certified.
         c6_fail, c6_flags = [], []
         roots = [name for name in WIKI_ROOTS if (wt / name).is_dir()]
         for root_name in roots:
@@ -455,12 +483,17 @@ def run_screen(
             else:
                 # the configuration's own top-level filters decide what reaches
                 # a hook
-                covers = tools.core.files.precommit_coverage(wt)
-                outside = [
-                    p
-                    for status, p in changed
-                    if status != 'D' and wt / p in files and covers(p)
-                ]
+                try:
+                    covers = tools.core.files.precommit_coverage(wt)
+                except ValueError as e:
+                    detail = ' '.join(str(e)[-_FAILURE_DETAIL_LIMIT:].split())
+                    c6_fail.append(f'pre-commit configuration: {detail}')
+                else:
+                    outside = [
+                        p
+                        for status, p in changed
+                        if status != 'D' and wt / p in files and covers(p)
+                    ]
         for start in range(0, len(outside), _PRECOMMIT_BATCH_SIZE):
             r5 = _run_tool(
                 'pre-commit',
@@ -479,8 +512,8 @@ def run_screen(
                 c6_fail.append(f'pre-commit: {_failure_detail(r5)}')
         if any(p.startswith('lean/') for _, p in changed):
             c6_flags.append(
-                'lean/ touched: Lean build + audit + self-test stamp required,'
-                ' never silently certified'
+                'lean/ touched: Lean build + audit + self-test stamp + kernel replay'
+                ' required, never silently certified'
             )
         result.flags.extend(c6_flags)
         if c6_fail:
@@ -545,18 +578,15 @@ def _failure_detail(result: subprocess.CompletedProcess) -> str:
 
 
 def _frontmatter(blob_text: str) -> dict[str, str]:
-    """Parse the leading YAML-ish frontmatter block into a flat dict."""
-    fm = {}
-    lines = blob_text.splitlines()
-    if not lines or lines[0] != '---':
-        return fm
-    for ln in lines[1:]:
-        if ln == '---':
-            break
-        m = re.match(r'^(\w+):\s*(.*)$', ln)
-        if m:
-            fm[m.group(1)] = m.group(2).strip()
-    return fm
+    """Read a claim page's id, status and tier as the ledger reads them."""
+    frontmatter, _ = format.extract_frontmatter(blob_text.split('\n'))
+    if not frontmatter:
+        return {}
+    return {
+        key: value
+        for key in ('id', 'status', 'tier')
+        if (value := format.read_frontmatter_field(frontmatter, key)) is not None
+    }
 
 
 def _ledger_check(wt: Path) -> str:

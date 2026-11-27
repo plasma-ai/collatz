@@ -19,6 +19,7 @@ __all__ = [
     'test_prefix_affine_satisfies_the_terras_identity',
     'test_class_words_biject_with_residues',
     'test_realizer_solves_the_cycle_equation',
+    'test_realizer_solves_the_cousin_cycle',
     'test_words_reject_malformed_input',
 ]
 
@@ -70,6 +71,17 @@ def test_realizer_solves_the_cycle_equation() -> None:
     a, rho = word_affine(word)
     x = realizer(word)
     assert (3**a * x + rho) / 2 ** len(word) == x
+
+
+def test_realizer_solves_the_cousin_cycle() -> None:
+    """Test that the ``5n+1`` cousin's cycle word through 13 realizes 13."""
+    # follow the cousin's shortcut cycle 13 -> 33 -> 83 -> 208 -> 104 -> 52 -> 26
+    word = (1, 1, 1, 0, 0, 0, 0)
+    assert prefix_affine(13, 7, m=5) == (word, 3, 39)
+    assert parity_word(13, 7, m=5) == word
+    assert class_word(13, 7, m=5) == word
+    assert word_affine(word, m=5) == (3, 39)
+    assert realizer(word, m=5) == 13
 
 
 def test_words_reject_malformed_input() -> None:

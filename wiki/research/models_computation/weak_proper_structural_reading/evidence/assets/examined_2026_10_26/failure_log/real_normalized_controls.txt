@@ -1,0 +1,5 @@
+The signed tropical finite-control extension to algebraic weights is false:
+[[theory/models_computation/weak_proper_interpretations/L5308_algebraic_normalized_state_counterexample/_index|bounded normalized rows can remain infinite after a full-support marker]].
+A compact-control replacement would need an actual bounded word family
+without assuming exact recurrence. That replacement theorem remains unknown;
+the failed finiteness step is not treated as a surviving repair.

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-10-31T21:28:12Z
 ---
 
 # research/wall/drift
@@ -33,9 +33,9 @@ exclusion strictly below the liminf threshold -1/(6 log 6); words
 above it, or within a bounded offset of the threshold line, need
 an input this floor lacks (a value floor, a window-discrepancy
 statement, or an upper bound on D_p). Dormant:
-the packing cap is tight unconditionally (the orbit of 3 attains
-C(3) = 128/81) and improves to E_p <= (1/3) log(1 + k_p/V) only with
-a verified value floor V as a named conditional input.
+the packing cap is attained at k_p = 3 (the orbit of 3 attains
+C(3) = 128/81) and improves to E_p <= (1/3) log(1 + k_p/V) with a
+verified value floor V as a named conditional input.
 
 [[research/wall/drift/zero_state_carry_defect_l64/_index|zero_state_carry_defect_l64/]]: The deeper columns of L64's deviation table. The column support law
 puts the first possible j = 8 cell at l = 64 = ord_{256}(3), where

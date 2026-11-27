@@ -76,9 +76,9 @@ statement: |
   residue words, leading zeros included]
 status: proved
 tier: 1
-depends_on: [L20, L21]
+depends_on: [L21]
 created: 2026-07-23T17:30:00Z
-updated: 2026-09-19T01:07:47Z
+updated: 2026-10-31T20:25:08Z
 ---
 
 # theory/models_computation/L68_congruence_covering_partition
@@ -236,7 +236,9 @@ k = 10, 14, 18 and 8, 12, residual-set minimal sizes, a forward parity-word
 DP to k = 40, every layer-2 and sign-split figure), and re-derived by hand
 the affine identity and bijection, the piece bound U with the completeness of
 the inventory, the lo identity and the Finding 1 witness. Seven findings,
-none load-bearing, none applied; Findings 1 and 2 stand as reviewed: (1)
+none load-bearing; Finding 7's L20 over-declaration is applied in
+`depends_on` (the unused `STAIRCASE` constant it also names is unchanged), no
+other finding is applied, and Findings 1 and 2 stand as reviewed: (1)
 Minor, proof section 4's third bullet, "If d < 0 and rho_j >= 0, no member
 dips at level j", is false for negative members on Z (witness (3, +1), class
 3 mod 4 at level 2, whose member n = -5 has T^2(-5) = -10 < -5), true for
@@ -252,7 +254,7 @@ k = 10, the reviewer's route confirming the sets to k = 22; `tools` pulls
 in `typer` and `plasma-wiki`, undeclared on the evidence page); (6) an
 observation, no defect (R1 is a theorem by the conjugacy
 T_{3,-1}(n) = -T_{3,+1}(-n), so the finite-data label is conservative); (7)
-informational (L20 is over-declared and `STAIRCASE` unused). The grade adds
+informational (L20 was over-declared and `STAIRCASE` is unused). The grade adds
 two inert observations: proof section 5's "the survivor tables being the
 data of L21" covers the m = 5 table L21 does not supply, and the statement's
 CONFIRMATION parenthetical for N3(19), N3(21), N3(22) points at no card
@@ -281,9 +283,10 @@ stated order. No fresh reviewer is required." The current statement field,
 Conventions paragraph, [_proof.md](_proof.md), `evidence/_index.md` (outside
 its generated `verify/` row) and the three evidence files are the reviewed
 text as of 2026-09-19T01:16:09Z: since that date this folder has changed only
-in this card's `tier:` line, `updated:` stamp, Standing and Roadmap, the
-description and standing prose of `evidence/verify/_index.md`, the earlier
-record page's description, stamp and one pointer paragraph, the generated
+in this card's `tier:` and `depends_on:` lines, `updated:` stamp, Standing
+and Roadmap, the description and standing prose of
+`evidence/verify/_index.md`, the earlier record page's description, stamp and
+one pointer paragraph, the generated
 `verify/` row and stamp of `evidence/_index.md`, and the added record; any
 edit to the statement field is a new frozen subject under the
 frozen-statement rule (`docs/verification.md`, Grading and claim standing)
@@ -292,8 +295,10 @@ it, made as the grade specifies and disclosed here as the place where the
 current text differs from the reviewed text, leaves the acceptance in force.
 The premises: L21 is consumed for the anchors N3(20) = 27,328 and N3(40) =
 6,402,835,000 in its statement field (both recomputed) and cited, inexactly,
-for the bijection that section 1 proves (Finding 2); L20 is declared and not
-consumed (Finding 7). Both read proved, tier 1, no stale mark, as the record
+for the bijection that section 1 proves (Finding 2); L20 is context only,
+the Significance paragraph's comparison of this page's b = +1 threshold-slack
+datum with L20's M_c in {0, 1} boundary fact, and `depends_on` does not
+declare it (Finding 7). Both read proved, tier 1, no stale mark, as the record
 read them as of 2026-09-19T01:16:09Z, as the grader read them in the live
 ledger as of 2026-09-19T01:21:48Z, and in the live ledger at this landing
 (`wiki/standing.md` as of 2026-09-19T02:44:11Z, the tip
@@ -308,9 +313,10 @@ written conditional on the premise rows (its second condition); under
 later falls to tier 0 for want of a retained record rather than by
 refutation, the acceptance stays in force and this card discloses the
 premise's live standing, the grade being governed by its condition; a
-refutation of L21 would make L68 stale; L20's standing does not bear on the
-acceptance beyond its declaration. No Lean declaration exists for this claim;
-tier 2 is not in question.
+refutation of L21 would make L68 stale; L20's standing bore on the acceptance
+only through the grade's second condition, met at filing, and a refutation of
+L20 would reach this page only through L21. No Lean declaration exists for
+this claim; tier 2 is not in question.
 
 As of 2026-09-18 the statement was **refuted-as-stated** on
 its (3, -1) piece-inventory clause by an independent fresh-context

@@ -11,7 +11,7 @@ sources: []
 research_state: blocked
 review_status: unreviewed
 created: 2026-10-21T07:33:41Z
-updated: 2026-10-21T07:33:41Z
+updated: 2026-10-26T08:32:37Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_interface/run_end_reconstruction
@@ -329,3 +329,24 @@ The [[research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_i
 controls]] compare the formulas with literal iteration, enumerate the
 small odd-denominator minima, and retain the specified witnesses.
 They test no divergent orbit, cofinal inventory or infinite height gap.
+
+## Universal integer preservation has a separate obstruction
+
+[[theory/g2_divergence/L4280_finite_block_positive_integer_rigidity/_index|L4280]]
+proves at author standing that a finite block map sending every positive
+integer whose orbit reaches 1 to a positive integer must be a projection, hence
+a forward iterate of T. Thus a nonlinear finite-window rule cannot provide
+a globally positive-integer-preserving descent operation. Its proof uses
+complete positive inverse chains and a variable zero gap, not an extension
+of a finite rule census.
+
+[[theory/g2_divergence/L4281_continuous_positive_integer_commutant/_index|L4281's compactness corollary]]
+extends this obstruction to every continuous map on all of
+\(\mathbb Z_2\) that commutes with T and sends that basin to positive
+integers. A uniform finite window follows from continuity and commutation.
+
+That classification leaves the present rational-origin question open. The
+run-end marker already has the nonintegral rational value H(9)=271/3;
+rationality on one fixed CARRY orbit is a different preservation obligation.
+Neither that orbit-specific obligation nor L528 is refuted by the universal
+integer-preservation barrier.

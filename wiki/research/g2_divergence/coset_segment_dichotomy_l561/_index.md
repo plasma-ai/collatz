@@ -7,13 +7,13 @@ desc: |
   proper-segment question is where the inverse-cube orbit visits its
   small values, not which values occur; long-window character-sum
   bounds at q = 3^n (Korobov 1972; the lead cites the
-  Konyagin-Shparlinski tract, not held) confine any conductor-growing
-  floor to short windows. Author-recorded leads; the claim's warrants
-  live in theory.
+  Konyagin-Shparlinski tract, not held) cap the size of a floor on a
+  long window, not its growth. Author-recorded leads; the claim's
+  warrants live in theory.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-13T07:26:33Z
+updated: 2026-11-25T18:28:47Z
 ---
 
 # research/g2_divergence/coset_segment_dichotomy_l561
@@ -27,8 +27,8 @@ conductor-free, and what stays open for proper segments is the
 order of visitation, never which values occur; and the
 long-window character-sum law at q = 3^n (cited to the
 Konyagin-Shparlinski tract, not held; Korobov 1972 is the carded
-source), the literature cap on where a proper-segment floor can
-live.  Tier-0 by construction; one directory per idea.
+source), a literature cap on the size of a long-window floor, not
+on its growth.  Tier-0 by construction; one directory per idea.
 
 ***
 

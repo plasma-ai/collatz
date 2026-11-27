@@ -1,0 +1,30 @@
+{
+  "record": {
+    "test": "source_image_ordinary_escape",
+    "h": 10,
+    "a": 3,
+    "eta": 1,
+    "K": 2378,
+    "image_det_log": 3266.363534137687,
+    "bad_index_log": 871.7293753966359,
+    "bad_min_log": 2068.4904958498396,
+    "bad_deficit": 0.5559589173217319,
+    "conservative_bad_deficit": 0.5559589173217319,
+    "conservative_exact_separation": true,
+    "exact_separation": true,
+    "primitive_lower": 2375,
+    "primitive_value": 2375,
+    "primitive_norm_bits": 1631,
+    "primitive_margin": 744,
+    "primitive_leading_v3": 550,
+    "primitive_constant_v3": 0,
+    "integer_root": false,
+    "outside_leading_filter": true,
+    "raw_content_v2": 3,
+    "raw_content_odd_bits": 1
+  },
+  "primitive_hex": [
+    "0x36b8c788b9fcc49e78aad9e3229b0e193f7e084731a3397c8a7d9af663effff4a9d58c7b28f37d9e88af640a06fa6330b1c77b7c648959927c8f7daae88bd2d05db5f0e4f11165544f1df8a4c4a7a0e0c1dfc57d224e169463b1a42bf3a1ab327bb11ee63f155e03e685f4b67822a3e551fbb90fc05b1a4c14af3c709209faa9146d0103b0d41d7ba355ce646f2a3b36424641a4a6640d4cd851f566a3f2fcbc9c35a27d7148904e44b02f6a48a0b55438e75e0ff81ff0aa31c5e11c84b7fd8ff4a0add1a855c38b6ac1a4cb",
+    "-0x18b86c0a58c7c084c3144d6527e9075d6b7baa6a78bda01aeca610c1daa8f51222dcb5784bb6f115f0c2578ee44a9437855828ef931994e21078d4f2622312a2bd250b0659e8d0a489fb93ae5c0d554ffee3df04f445fc67a224c4da3c730c6f28eeae3c85aec3476a238ce99a92b410844e4f1ee7bed334d0be3cf7d84b49896f7cf1a230e42e228a724f439e158ed8e29903acf04ef5e053ee45d71b132e8984b5e65843e2ba672757844dcd9642da933cefe8699d32b5212bccc26257a84a6233f31f1a64c767411a3723"
+  ]
+}

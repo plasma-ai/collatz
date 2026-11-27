@@ -15,7 +15,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T11:37:31Z
-updated: 2026-10-22T05:35:57Z
+updated: 2026-11-25T14:15:46Z
 ---
 
 # The unrestricted whole-conductor gap
@@ -66,9 +66,12 @@ subsets of \(\Omega\):
   \(r\le17\). The complete argument has a
   [whole-conclusion independent review and separate passing grade](routes/two_defect_circuit_words/evidence/verify/integral_cycle_bound/_index.md)
   at the recorded qualified scopes. The height bound and finite
-  reduction inherit L328's published Rhin-source qualification;
-  the seventeen-defect corollary remains conditional on Hercher's
-  published all-cycle floor. The exponential dependence on \(r\) remains.
+  reduction inherit L328's qualification: its tier 1 covers the
+  derivation from Rhin's published Proposition, not Rhin's proof, and
+  its Lean proof, which does not use that Proposition, has no
+  whole-statement fidelity audit. The seventeen-defect corollary
+  remains conditional on Hercher's published all-cycle floor. The
+  exponential dependence on \(r\) remains.
 - The
   [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/parse_collapse/identity_and_cap|literal
   standard-block parse cap]] excludes every supplied parse, at any cyclic cut and
@@ -248,9 +251,11 @@ The primitive rational family \((1,2,\ldots,2)\), \(K\ge8\),
 has a one-bit quotient and carries \(\pm1\), while its remainder
 has denominator \(\Delta>2^{A-1}\). Any nonparallel relation
 modulo that full \(\Delta\) has determinant greater than
-\((A-1)^2/18\). Its original gcd is 1, so this is a failure
-of the relaxed normalized criterion, not a refutation of an
-integrality-specific extractor.
+\((A-1)^2/18\). Its original gcd is 1, so the family itself
+defeats only the relaxed normalized criterion. The determinant
+bound, however, concerns the cell and not the word: an integral
+word in one of these cells has original gcd \(\Delta\), and the
+same bound applies to it.
 
 The complete normalized object covers the whole original domain.
 It supplies no strict arithmetic decrease or new exclusion.
@@ -325,13 +330,17 @@ conductor factors. At \((K,A)=(6,10)\) it gives 25 instead of the
 full conductor 295. The retained algebra gives norm \(-295\).
 This extends the coprime carrier's coverage, not its arithmetic strength.
 
-A possible attack can now seek a short nonparallel relation between
-2 and 3 in the quotient by \((h,\beta_w)\), with all components
-retained. Neither a nonlinear ideal estimate nor a strict decrease
-has been proved. Linear elimination still supplies only the original
-divisibility, bare norm size remains insufficient, and the rank is
-still \(K\). A number-field or fixed-rank theorem cannot be applied
-without addressing these exact hypotheses.
+A short nonparallel relation between 2 and 3 in the quotient by
+\((h,\beta_w)\) does not carry an attack on \(\Omega\). On an
+integral word \((h,\beta_w)=(h)\), so such a relation is a property
+of the cell, and by the comparison of (9) and (10) below the margin
+(8) is absent on the range (11). The route's
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/post_mortem|post-mortem
+retires that relation as a link]]. Neither a nonlinear ideal estimate
+nor a strict decrease has been proved. Linear elimination supplies
+only the original divisibility, bare norm size remains insufficient,
+and the rank is \(K\). A number-field or fixed-rank theorem cannot be
+applied without addressing these exact hypotheses.
 
 ## Exact integrality and structured word exclusions
 
@@ -372,7 +381,12 @@ For \(n\ge16\),
 Consequently its original gcd cannot admit a signed relation with
 \(0<|Av+Ku|\le3AK/4\): the resulting upper bound
 \(\log_2g<7A/8+1\) would contradict this lower bound.
-Exact integrality is therefore essential even for that weaker target.
+The full conductor fails that margin for the same reason. By the
+comparison of (9) and (10) below, no such relation exists modulo
+\(\Delta\) itself at any positive cell with \(A\ge88+112\log_2K\).
+Exact integrality, which makes \(g=\Delta\), therefore excludes the
+margin on that range rather than supplying it; the margin is not a
+weaker target on the integral domain.
 
 The
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/ideal_relation/shifted_resultants|fixed unit-shift
@@ -698,13 +712,18 @@ obligation is \(r>M\), or an acyclic finite legal graph; neither follows
 from the general small real orbit box. Thus it supplies a different
 sufficient operation without contradicting the attained-phase obstruction.
 
-The compositional gap is now specific. An arithmetic attack can use the
-exact word lift to force a signed relation on the whole gcd. A structural
-attack can instead force a decomposition in \(\mathcal F\), or a new
-original prime-power deficit. The stated unequal-cell and overlapping-period
-cases are covered, including arbitrary switching when the positive-cone
+The compositional gap is specific. A structural attack can force a
+decomposition in \(\mathcal F\), or a new original prime-power deficit.
+An arithmetic attack has to end in a contradiction. A signed relation
+with the margin (8) on the whole gcd is not an intermediate result of
+such an attack: on a word of \(\Omega\) that gcd is \(\Delta\), and the
+relation is then a property of the cell that the section on the
+arithmetic acceptance direction proves absent at every cell holding a
+word of \(\Omega\). The stated unequal-cell and overlapping-period cases
+are covered, including arbitrary switching when the positive-cone
 certificate is present. Unrestricted switching alphabets, full-period
-nonbinary cancellation and uncontrolled residuals or state capacities are not.
+nonbinary cancellation and uncontrolled residuals or state capacities
+are not.
 A proper all-contracting partition is already impossible in cell
 \((17,27)\), by exact smaller-cell excess comparisons; this is an
 obstruction to that partition strategy, not an integral survivor.
@@ -1114,8 +1133,8 @@ positive-word numerator envelope, qualified L328, and the complete
 54038-cell remainder prove \(0<\rho/\Delta<M\) and
 \(|B|<\Delta\). The analytic tail starts at \(K=512\);
 this size theorem consumes no Hercher floor. Its evidence reruns the
-whole reduced finite domain, rather than sampling words. L328's source
-proof and computation qualifications remain unchanged.
+whole reduced finite domain, rather than sampling words. L328's tier 1
+does not verify Rhin's source proof or computation.
 
 The unsupplied step is nonvanishing:
 \[
@@ -1251,10 +1270,14 @@ The additive quotient supplies no binomial in the original torsion carrier.
 Formal split matrices at \(K=n,A=2n-1\), \(n\ge9\), have
 height-one integral splitting and full formal gcd, but
 \(\Delta>2^{A-1}>2^{7A/8+1}\). The fixed-margin consumer rules
-out its target relation for this family. These matrices are not marked
-unit-forcing word products; discarding that membership is precisely the
-failed relaxation. Keeping actual cut projectors \(P_i\) preserves
-order but gives \(P_iP_j=P_i\) and
+out its target relation for this family. That comparison concerns only
+the cell: modulo the same \(\Delta\), an actual survivor in these
+cells has no such relation either, so for that target the family does
+not separate the relaxation from the integral domain. These matrices
+are not marked unit-forcing word products; discarding that membership
+is precisely the failed relaxation of integral splitting. Keeping
+actual cut projectors \(P_i\) preserves order but gives
+\(P_iP_j=P_i\) and
 \((P_i-P_j)(P_k-P_l)=0\). Ordinary products stay affine-linear;
 their traces and determinants lose the orbit-coordinate information.
 A retry must retain marked-word membership and use another operation.
@@ -1322,9 +1345,11 @@ Together with the qualified L328 width estimate, these facts prove
 \]
 where \(g=\Delta\) and \(\gamma_{*,j}\) are the integer
 coordinates in that basis. This bound keeps all torsion components and
-assumes no bound on the number of runs. Its proof retains L328's tier-1
-derivation and Rhin source-proof and computation qualifications. It uses
-no Hercher floor, and does not exclude the range \(K<32768\).
+assumes no bound on the number of runs. Its proof uses L328 at tier 1,
+which covers the derivation from Rhin's published Proposition but not
+Rhin's proof or computation; L328's Lean proof does not use that
+Proposition but has no whole-statement fidelity audit. It uses no
+Hercher floor, and does not exclude the range \(K<32768\).
 
 For an integer polynomial \(F\) in these coordinates of degree at
 most \(d\), let \(B_F\) be its sum of absolute coefficients.
@@ -1794,6 +1819,11 @@ covering every smaller positive corridor cell. This particular
 consumer needs no Hercher floor. The stronger output \(g\mid h\)
 would give \(g\mid E\); it would suffice to transport \(g\) through
 two complementary carries across a complementary odd row.
+The output \(g\mid E\) is the relation \(3^{2K-A}\equiv1\pmod g\),
+of determinant \(A(2K-A)<3AK/4\), an instance of (8) below. On an
+integral source \(g=D\), and the same strict inequality gives
+\(D\nmid E\) at every positive corridor cell. That output is false
+there for a reason that does not involve the word.
 
 Alternatively, \(E\mid F_0\) would give a positive integer
 complementary cycle, by the full endpoint-integrality argument.
@@ -1833,13 +1863,15 @@ qualification, and no claim's standing.
 
 ## Arithmetic acceptance direction and what is still missing
 
-A concrete sufficient interface is to extract, modulo the original
-\(g=\gcd(\rho(w),\Delta)>1\), a signed relation
+Modulo the original \(g=\gcd(\rho(w),\Delta)>1\) of a single word,
+consider a signed relation
 \[
  2^u3^v\equiv\sigma\pmod g,\quad \sigma\in\{1,-1\},\qquad
  0<N=|Av+Ku|\le3AK/4.                                       \tag{8}
 \]
-The
+On the range (11) below it certifies that the word is not integral.
+This section shows that (8) is a test of that kind and not a link of
+the argument: no word of \(\Omega\) can supply it. The
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/integral_lattice/relation_margin|fixed-margin
 calculation]] reduces the supplied relation by the known vector
 \((A,-K)\), preserving its sign and original modulus. For any
@@ -1857,9 +1889,11 @@ effective measure supplies the conductor lower bound]]
 \[
  \log_2\Delta>A-10-14\log_2K.                                \tag{10}
 \]
-L328 is tier 1 for the recorded derivation and retains Rhin's
-source-proof qualification. Its published source proof and computation
-are not reverified here. The direction matters: (9) is an upper bound
+L328 is tier 1 for the recorded derivation from Rhin's published
+Proposition; that tier does not verify Rhin's proof or computation, and
+neither does this page. L328's Lean proof does not use the Proposition
+and passes the axiom audit, but no whole-statement fidelity audit of it
+is retained. The direction matters: (9) is an upper bound
 on the gcd; (10) is a lower bound on the full conductor. With (8),
 they contradict each other whenever
 \[
@@ -1867,11 +1901,55 @@ they contradict each other whenever
 \]
 The explicit threshold \(A\ge2048\) suffices, as the linked
 argument proves by dyadic intervals and \(K<A\). The remainder has
-\(K<2048\) and is covered by the already stated, qualified Hercher
-all-\(m\) odd-period floor. If that floor is not consumed, this
-finite range remains an explicit obligation. Thus (8) would close
-the cycle argument on its stated source premises, with no unspecified
-threshold left to match.
+\(K<2048\). The exact computation below closes it for this consumer
+without a source floor, so the qualified Hercher floor is not needed
+here.
+
+Neither (9) nor (10) uses a cycle: (9) needs only \(g\mid\Delta\),
+and (10) holds at every positive cell. Taking \(g=\Delta\), the
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/integral_lattice/relation_margin|full-conductor
+comparison]] proves that no relation (8) exists modulo \(\Delta\) at
+any positive cell satisfying (11), whether or not the cell carries a
+cycle. At \(g=\Delta\) the least determinant of a signed relation
+is \(c|H|\), where \(H\) is the image of the subgroup generated by
+2 and 3 in \((\mathbb Z/\Delta)^\times/\{\pm1\}\), and \(c=1\)
+except at \((K,A)=(2,4)\). So (8) at the full conductor is an upper
+bound on an order that the cell alone determines, and no property of
+a word can supply it. Below \(A=2048\) no L328 input is needed: (9)
+and exact arithmetic show that (8) holds modulo \(\Delta\) at exactly
+four positive cells with \(\Delta>1\),
+\((K,A)=(1,3),(2,4),(3,5),(5,8)\), and the 45 words of those cells,
+counting rotations separately (12 up to rotation), include no
+primitive integral word. These are Plasma AI's own deductions,
+author-recorded and not independently reviewed.
+
+Consequently (8) is not an easier link. On the range (11), the
+statement that every survivor supplies (8) holds exactly when there is
+no survivor there. The Hercher floor puts every actual nontrivial
+cycle in that range, so with the floor the requirement is equivalent
+to the emptiness of the remaining domain, which on the stated
+exclusions is L526. Without the floor the same holds, since the four
+cells below \(A=2048\) where (8) holds modulo \(\Delta\) carry no word
+of \(\Omega\). A proof that survivors supply (8) would have to
+derive a contradiction from the survivor itself.
+
+The route's
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/post_mortem|post-mortem
+draws the conclusion for this sketch]]. A relation (8) modulo the
+original gcd is retired as a link: on a word of \(\Omega\) the ideal
+\((h,\beta_w)\) is \((h)\), and the relation is then a property of
+the cell, absent at every cell that holds a word of \(\Omega\)
+(exactly below \(A=2048\), on qualified L328 beyond). A relation
+modulo a proper divisor of \(\Delta\) does not replace it, since (9)
+then bounds only that divisor. The post-mortem proposes nothing in
+its place. The last step of an argument on
+\(\Omega\setminus(\mathcal E\cup\mathcal F)\) can be a certificate
+that depends on the word, or a bound on a cell quantity that is still
+open, such as the trace bound in section E of the
+[proof map](whole_conductor_proof_map.md). Several classes of
+\(\mathcal F\) show one form a word certificate can take: a nonzero
+integer below \(\Delta\), divisible by \(g\), given by a formula on a
+class of words that is defined without integrality.
 
 A stronger alternative from the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/parse_collapse/source_comparison|whole-gcd
@@ -1882,12 +1960,23 @@ gives \(\log g<\log(6)\sqrt{2C}\,A^{1-\delta/2}\).
 Its finite threshold depends on those constants; it still needs a
 matched certificate or qualified floor. The least-row variant
 \(N\le CAh\) would yield \(\log g=O(\sqrt{A\log A})\).
-The dyadic normalization establishes neither variant. A power saving
-is sufficient, but the fixed fractional saving in (8) already suffices.
+The dyadic normalization establishes neither variant. Both fail at the
+full conductor for the same reason as (8). By (9) and (10), every
+signed relation modulo \(\Delta\) with \(0<N\le AK\) has
+\(N>AK-(22+28\log_2K)K\). On the strip \(K>A/2\), and on an actual
+cycle the least-row height obeys \(h<10+15\log_2K\), on the same
+qualified L328 input. So this lower bound exceeds both
+\(CA^{2-\delta}\) and \(CAh\) once \(A\) passes a threshold that
+depends only on \(C\) and \(\delta\). Beyond it, supplying either
+variant on survivors is again the exclusion itself.
 
-The missing link is an extractor such as (8), or a comparably strong
-whole-conductor estimate, on \(\Omega\setminus(\mathcal E\cup\mathcal F)\).
-Every exception must be classified and separately treated. Linear
+The missing link is an argument on
+\(\Omega\setminus(\mathcal E\cup\mathcal F)\) that ends in a
+contradiction. An extractor such as (8), or any upper bound on
+\(g\) below (10), could be its last step. On survivors
+\(g=\Delta\), so either one is the exclusion itself on the range
+where it contradicts (10), not an intermediate link. Every exception
+must be classified and separately treated. Linear
 cofactor elimination, subword gcds, an unspecified quadratic
 determinant, a decreased drawing size, or coefficients whose cost
 grows without control do not establish it. The
@@ -1947,7 +2036,7 @@ failure conditions without closing
 the arithmetic link. The structural classes \(\mathcal F\) have the
 stated exclusions, but no argument places
 every remaining integral word in them. An omitted original prime power
-would suffice without an additional binomial extraction; that alternative
+would suffice by itself; that alternative
 also lacks a uniform construction on the exact complement. L526 remains open.
 
 The integer-tail alternative likewise has no supplied full-domain

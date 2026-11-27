@@ -12,7 +12,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-31T16:20:00Z
-updated: 2026-10-07T20:53:14Z
+updated: 2026-10-24T17:30:20Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/w_r_rent_witness
@@ -59,6 +59,12 @@ kill the H1 composition. Reciprocal/occupancy pricing confirms the
 immunity from the value side: w_R's proxy reciprocal mass converges
 doubly-geometrically (0.0014109381... frozen by block 5, at most one
 anchor per dyadic block) — floor- and window-immune at the word level.
+
+[[theory/g1_tower/L1450_unequal_toll_pair_exclusion/_index|L1450 excludes integer realization of this fixed-gap word]]
+at author tier 0. Its unequal-toll determinant and positive-integer residue
+floor use arithmetic beyond the size-rent relaxation. The word remains a
+countermodel to that relaxation: the arithmetic exclusion does not alter
+its stated run-length and height properties.
 
 ## Reopen condition (exact)
 

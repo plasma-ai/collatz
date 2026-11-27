@@ -1,0 +1,382 @@
+{
+  "native_charts": [
+    [
+      "2297369/2519424",
+      "-1882883/2519424"
+    ],
+    [
+      "463655/472392",
+      "-470693/472392"
+    ],
+    [
+      "1828817/1679616",
+      "-3422699/1679616"
+    ],
+    [
+      "25003649/22674816",
+      "-53423867/22674816"
+    ],
+    [
+      "463655/419904",
+      "-208253/419904"
+    ],
+    [
+      "6295883/5668704",
+      "-5327465/5668704"
+    ],
+    [
+      "18776089/15116544",
+      "-27576451/15116544"
+    ],
+    [
+      "463655/373248",
+      "25027/373248"
+    ],
+    [
+      "53592331/45349632",
+      "-7886281/45349632"
+    ],
+    [
+      "1828817/1417176",
+      "-4629923/1417176"
+    ],
+    [
+      "6295883/5038848",
+      "-2178185/5038848"
+    ],
+    [
+      "126903185/90699264",
+      "-350672939/90699264"
+    ],
+    [
+      "15578281/11337408",
+      "-37304947/11337408"
+    ],
+    [
+      "15266905/11337408",
+      "-30161923/11337408"
+    ],
+    [
+      "2297369/1679616",
+      "-1043075/1679616"
+    ],
+    [
+      "60390343/45349632",
+      "23744483/45349632"
+    ],
+    [
+      "59659591/45349632",
+      "8294243/45349632"
+    ],
+    [
+      "14604895/11337408",
+      "-9270757/11337408"
+    ],
+    [
+      "13320469/11337408",
+      "20194217/11337408"
+    ],
+    [
+      "61101283/45349632",
+      "-12698257/45349632"
+    ],
+    [
+      "18496951/15116544",
+      "14564243/15116544"
+    ],
+    [
+      "2297369/1889568",
+      "-2512739/1889568"
+    ],
+    [
+      "109046969/90699264",
+      "100813213/90699264"
+    ],
+    [
+      "463655/354294",
+      "-588791/354294"
+    ],
+    [
+      "1828817/1259712",
+      "-3842603/1259712"
+    ],
+    [
+      "463655/314928",
+      "-313229/314928"
+    ],
+    [
+      "15578281/10077696",
+      "-31006387/10077696"
+    ],
+    [
+      "15266905/10077696",
+      "-23863363/10077696"
+    ],
+    [
+      "1828817/1119744",
+      "-2862827/1119744"
+    ],
+    [
+      "25003649/15116544",
+      "-45865595/15116544"
+    ],
+    [
+      "18776089/11337408",
+      "-31355587/11337408"
+    ],
+    [
+      "144779093/90699264",
+      "-126288215/90699264"
+    ],
+    [
+      "463655/279936",
+      "-68285/279936"
+    ],
+    [
+      "6295883/3779136",
+      "-3437897/3779136"
+    ],
+    [
+      "18776089/10077696",
+      "-22537603/10077696"
+    ],
+    [
+      "18496951/11337408",
+      "10785107/11337408"
+    ],
+    [
+      "53592331/30233088",
+      "7230263/30233088"
+    ],
+    [
+      "14604895/10077696",
+      "-2972197/10077696"
+    ],
+    [
+      "13320469/10077696",
+      "26492777/10077696"
+    ],
+    [
+      "2297369/1417176",
+      "-2985131/1417176"
+    ],
+    [
+      "136036151/90699264",
+      "61189651/90699264"
+    ],
+    [
+      "1828817/944784",
+      "-4157531/944784"
+    ],
+    [
+      "6295883/3359232",
+      "-498569/3359232"
+    ],
+    [
+      "15578281/7558272",
+      "-33525811/7558272"
+    ],
+    [
+      "15266905/7558272",
+      "-26382787/7558272"
+    ],
+    [
+      "2297369/1119744",
+      "-483203/1119744"
+    ],
+    [
+      "60390343/30233088",
+      "38861027/30233088"
+    ],
+    [
+      "59659591/30233088",
+      "23410787/30233088"
+    ],
+    [
+      "14604895/7558272",
+      "-5491621/7558272"
+    ],
+    [
+      "13320469/7558272",
+      "23973353/7558272"
+    ],
+    [
+      "61101283/30233088",
+      "2418287/30233088"
+    ],
+    [
+      "18496951/10077696",
+      "19603091/10077696"
+    ]
+  ],
+  "global": [
+    {
+      "source": "PuPuPuPPuPPPPuuuPuPPPPuuuPuPPuPPuPPuu",
+      "stats": {
+        "candidates": 1092,
+        "integer_carry": 1092,
+        "literal": 234,
+        "lower": 0,
+        "equal": 0,
+        "higher": 234
+      }
+    },
+    {
+      "source": "uuuuPPPPPPPuPPPuPuPPuuPuuuPuuPPPPuPuP",
+      "stats": {
+        "candidates": 1092,
+        "integer_carry": 1092,
+        "literal": 112,
+        "lower": 0,
+        "equal": 0,
+        "higher": 112
+      }
+    },
+    {
+      "source": "PuPPuPuuPPuuPuuPuPPPPPPPuPPuPuuuPuPPu",
+      "stats": {
+        "candidates": 1092,
+        "integer_carry": 1092,
+        "literal": 232,
+        "lower": 0,
+        "equal": 0,
+        "higher": 232
+      }
+    },
+    {
+      "source": "PPPuPuPuPuPuPuPuPPuPPuuPuPPuPPuuPPuPu",
+      "stats": {
+        "candidates": 1092,
+        "integer_carry": 1092,
+        "literal": 329,
+        "lower": 0,
+        "equal": 0,
+        "higher": 329
+      }
+    },
+    {
+      "source": "uuuuuuuPPPPPPPPPPPPPPPPPPPPuuuuuuuPP",
+      "stats": {
+        "candidates": 1144,
+        "integer_carry": 1144,
+        "literal": 1144,
+        "lower": 0,
+        "equal": 0,
+        "higher": 1144
+      }
+    }
+  ],
+  "convex": [
+    {
+      "source": "PuPuPuPPuPPPPuuuPuPPPPuuuPuPPuPPuPPuu",
+      "stats": {
+        "candidates": 64491,
+        "integer": 64491,
+        "literal": 31,
+        "lower": 0,
+        "equal": 0,
+        "higher": 31
+      }
+    },
+    {
+      "source": "uuuuPPPPPPPuPPPuPuPPuuPuuuPuuPPPPuPuP",
+      "stats": {
+        "candidates": 64491,
+        "integer": 64491,
+        "literal": 0,
+        "lower": 0,
+        "equal": 0,
+        "higher": 0
+      }
+    },
+    {
+      "source": "PuPPuPuuPPuuPuuPuPPPPPPPuPPuPuuuPuPPu",
+      "stats": {
+        "candidates": 64491,
+        "integer": 64491,
+        "literal": 18,
+        "lower": 0,
+        "equal": 0,
+        "higher": 18
+      }
+    },
+    {
+      "source": "PPPuPuPuPuPuPuPuPPuPPuuPuPPuPPuuPPuPu",
+      "stats": {
+        "candidates": 64491,
+        "integer": 64491,
+        "literal": 77,
+        "lower": 0,
+        "equal": 0,
+        "higher": 77
+      }
+    },
+    {
+      "source": "uuuuuuuPPPPPPPPPPPPPPPPPPPPuuuuuuuPP",
+      "stats": {
+        "candidates": 67562,
+        "integer": 67562,
+        "literal": 208,
+        "lower": 0,
+        "equal": 0,
+        "higher": 208
+      }
+    }
+  ],
+  "residue": [
+    {
+      "source": "PuPuPuPPuPPPPuuuPuPPPPuuuPuPPuPPuPPuu",
+      "stats": {
+        "seeds": 8254,
+        "strict_packet_paths": 0,
+        "closed_lower": 0,
+        "global_closed_lower": 0
+      }
+    },
+    {
+      "source": "uuuuPPPPPPPuPPPuPuPPuuPuuuPuuPPPPuPuP",
+      "stats": {
+        "seeds": 11246,
+        "strict_packet_paths": 0,
+        "closed_lower": 0,
+        "global_closed_lower": 0
+      }
+    },
+    {
+      "source": "PuPPuPuuPPuuPuuPuPPPPPPPuPPuPuuuPuPPu",
+      "stats": {
+        "seeds": 10160,
+        "strict_packet_paths": 0,
+        "closed_lower": 0,
+        "global_closed_lower": 0
+      }
+    },
+    {
+      "source": "PPPuPuPuPuPuPuPuPPuPPuuPuPPuPPuuPPuPu",
+      "stats": {
+        "seeds": 8018,
+        "strict_packet_paths": 0,
+        "closed_lower": 0,
+        "global_closed_lower": 0
+      }
+    },
+    {
+      "source": "uuuuuuuPPPPPPPPPPPPPPPPPPPPuuuuuuuPP",
+      "stats": {
+        "seeds": 8170,
+        "strict_packet_paths": 0,
+        "closed_lower": 0,
+        "global_closed_lower": 0
+      }
+    },
+    {
+      "source": "PPPPPPPPPPPPPPPPPPPPPuuuuuuuuuuuuuuuu",
+      "stats": {
+        "seeds": 21733,
+        "strict_packet_paths": 0,
+        "closed_lower": 0,
+        "global_closed_lower": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "guards": {
+    "native19": {
+      "word": [
+        1,
+        1,
+        3
+      ],
+      "c": 5
+    },
+    "native187": {
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        2,
+        3,
+        2,
+        1,
+        1,
+        1,
+        5
+      ],
+      "c": 5
+    },
+    "pole17": {
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "c": 71515
+    },
+    "failed_diagonal": {
+      "word": [
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "c": 14303
+    }
+  },
+  "guard_counts": {
+    "native19": {
+      "allocation_tests": 48,
+      "forced_dyadic_weights": 2,
+      "determinant_unit_weights": 4,
+      "literal_returns": 0,
+      "convex_returns": 0,
+      "strict_returns": 0,
+      "unit_literal_returns": 0,
+      "content_admitted_returns": 0,
+      "content_admitted_strict_returns": 0
+    },
+    "native187": {
+      "allocation_tests": 48416,
+      "forced_dyadic_weights": 1824,
+      "determinant_unit_weights": 25944,
+      "literal_returns": 0,
+      "convex_returns": 0,
+      "strict_returns": 0,
+      "unit_literal_returns": 0,
+      "content_admitted_returns": 0,
+      "content_admitted_strict_returns": 0
+    },
+    "pole17": {
+      "allocation_tests": 48416,
+      "forced_dyadic_weights": 802,
+      "determinant_unit_weights": 24768,
+      "literal_returns": 96,
+      "convex_returns": 72,
+      "strict_returns": 24,
+      "unit_literal_returns": 0,
+      "content_admitted_returns": 96,
+      "content_admitted_strict_returns": 24
+    },
+    "failed_diagonal": {
+      "allocation_tests": 48416,
+      "forced_dyadic_weights": 948,
+      "determinant_unit_weights": 27156,
+      "literal_returns": 0,
+      "convex_returns": 0,
+      "strict_returns": 0,
+      "unit_literal_returns": 0,
+      "content_admitted_returns": 0,
+      "content_admitted_strict_returns": 0
+    }
+  },
+  "parameter_bounds": {
+    "even_odd": [
+      1,
+      6,
+      1,
+      6
+    ],
+    "odd_odd": [
+      2,
+      7,
+      2,
+      7
+    ],
+    "odd_even": [
+      2,
+      7,
+      1,
+      6
+    ],
+    "even_even": [
+      1,
+      6,
+      1,
+      6
+    ]
+  },
+  "free_words": [
+    [],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      3
+    ],
+    [
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    [
+      1,
+      1,
+      2,
+      2,
+      2
+    ]
+  ],
+  "binary_sum_counterexample": {
+    "source": [
+      1,
+      1,
+      2,
+      1,
+      2,
+      2,
+      2,
+      1,
+      1,
+      2,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    "target": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      1
+    ],
+    "phases": [
+      4,
+      13
+    ],
+    "c": 149450423
+  },
+  "mixed_carry_target": {
+    "phases": [
+      9,
+      14
+    ],
+    "states": [
+      2840953,
+      4268581,
+      6410023,
+      4811093,
+      7223791,
+      5421419,
+      508705,
+      770209,
+      1162465,
+      1750849,
+      2633425,
+      3957289,
+      5943085,
+      8921779,
+      3347455,
+      2514167,
+      1889201
+    ],
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      2,
+      5,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      2,
+      2,
+      1
+    ]
+  },
+  "rank_separation": {
+    "ones": 6,
+    "twos": 8,
+    "order": "21",
+    "source_min": 32386146223395842675705,
+    "target_min": 36854718777604885287161,
+    "c": 581794846086789331463
+  },
+  "pole_certificate": {
+    "phase": 8,
+    "cut": 5,
+    "r": "-128/6177",
+    "P": [
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "Q": [
+      2,
+      2,
+      2,
+      3
+    ],
+    "decrement": 1,
+    "denominator_gcd": 71,
+    "native_integral": true,
+    "source_content": 781,
+    "content_admission": true
+  },
+  "high_calibrations": {
+    "even_odd": [
+      {
+        "ones": 1,
+        "twos": 1,
+        "order": "12"
+      }
+    ],
+    "odd_odd": [
+      {
+        "ones": 1,
+        "twos": 0,
+        "order": "12"
+      }
+    ],
+    "odd_even": [
+      {
+        "ones": 6,
+        "twos": 6,
+        "order": "12"
+      }
+    ],
+    "even_even": [
+      {
+        "ones": 3,
+        "twos": 5,
+        "order": "12"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+{"certificate":{"positive_bound":"1","sum":{},"terms":[{"context":["tt22","t2t2"],"difference":{"22":1,"2t":-1,"t2":-1,"tt":1},"multiplier":"1/2","rule_id":5},{"context":["2t2t","22tt"],"difference":{"22":-1,"2t":1,"t2":1,"tt":-1},"multiplier":"1/2","rule_id":5}]},"constraints":240,"label":"rank_window_2_rule_5","strict_ids":[5],"support_size":2,"variables":36}

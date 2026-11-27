@@ -31,9 +31,10 @@ statement: |
   or for an arbitrary capped divergent orbit. [map: shortcut T]
 status: proved
 tier: 0
+lean: Collatz.L964.claim
 depends_on: []
 created: 2026-10-21T20:38:45Z
-updated: 2026-10-21T20:38:45Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g2_divergence/L964_capped_unequal_horizon_coalescence
@@ -64,7 +65,12 @@ a premise.
 
 ## Standing
 
-Proved, tier 0: author-recorded by Plasma AI. Exact finite controls
+Proved, tier 0: author-recorded by Plasma AI. The declaration named
+in the `lean:` field, `Collatz.L964.claim`, exists in the Lean corpus
+and passes the axiom audit (propext, Classical.choice, Quot.sound; no
+sorry, no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+card stays author-recorded (tier 0). Exact finite controls
 reconstruct both actual paths, including their endpoints. The uniform
 statement rests on the proof, not extrapolation of those controls.
 No bounded-depth divergent case, growth case, or nontrivial cycle is

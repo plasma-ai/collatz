@@ -11,12 +11,16 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-10-30T04:24:24Z
 ---
 
 # research
 
 [[_index|..]]
+
+[[research/basin_section_rigidity/_index|basin_section_rigidity/]]: An exact Boolean-section route to Collatz convergence, with its unresolved regularity supplier, proved consumers, control basins, and guarded-descent repairs.
+
+[[research/cofactor_approximation/_index|cofactor_approximation/]]: A conditional convergence sketch with exact cofactor arithmetic, Haar companion absorption and an open comparison for exceptional ordinary inputs.
 
 [[research/frontiers|frontiers]]: A mathematical map of the three open Collatz kills, their held
 reductions, approaches, obstructions, and kernel interfaces.
@@ -39,6 +43,8 @@ fences, the recycling and bounded-bank exclusions, and the
 tape-infinitude form. Open, among many doors: the divergent-side
 demand rate law and the recycling funnel's composition.
 
+[[research/g2_completed_coordinate_selection/_index|g2_completed_coordinate_selection/]]: A whole-L528 sketch separating ordinary output acquisition, completion matching, paired tail cancellation and full-envelope transfer, with a conditional pure-loop construction and exact failed repairs.
+
 [[research/g2_divergence/_index|g2_divergence/]]: Research on divergence and the floors it forces on the bad set B.
 Families: bad-set skeleton and predecessor floors (b1), the
 statistical no-go (b2), backward-tree growth and combinatorics (bx,
@@ -48,11 +54,17 @@ continued-fraction, and zeta lines (gf, z, zeta), and the KL counting
 interlock (kl). Other collections work the DIV/CARRY split of the G2'
 kill.
 
+[[research/g2_native_remainder/_index|g2_native_remainder/]]: A direct arbitrary-H2 terminal-shadow consumer, open original payment, binary carry and shadow alternatives, and exact native counterexamples.
+
+[[research/g2_original_source_carry/_index|g2_original_source_carry/]]: A fixed-J9 route to L528: conditional carry consumers, completed coordinates, exact finite failures, and an open charge for changing rational centers.
+
 [[research/leads|leads]]: A hand-kept index of every leads/ shelf under the research
 collections, grouped by research area, by collection, and by the
 shell or door folder that holds it, one line per shelf quoted from
 the shelf's own description, with the find command that checks the
 page against the tree.
+
+[[research/minimum_source_descent/_index|minimum_source_descent/]]: Minimum-restricted Z9 exclusion and H1 scaling descent, with exact head classifications and open source incidence.
 
 [[research/models_computation/_index|models_computation/]]: Approaches through machine models of the iteration: De Mol's tag
 system and transducer rederivations, exact regularity of the level-k
@@ -62,6 +74,10 @@ languages, sign-blindness falsifiers on the 3n-1 cousin rig, and the
 survival spectra of cousin-map families. Open: the carry-atom
 converse, the bounded-excess window frontier, exact non-regularity
 tools.
+
+[[research/record_depth_duality/_index|record_depth_duality/]]: An open bounded-orbit sketch through literal sub-record inverse depth
+and a complementary record-rate exclusion. Exact endpoint languages,
+narrow-strip pricing, wide-strip failures and guarded-block repairs.
 
 [[research/spine_potential/_index|spine_potential/]]: Research on potential certificates and the three kill fronts: the
 windowed-descent schemas and the impossibility theorems that closed

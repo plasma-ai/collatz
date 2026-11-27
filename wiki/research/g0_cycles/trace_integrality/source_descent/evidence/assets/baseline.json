@@ -1,0 +1,30 @@
+{
+  "full": {
+    "n": 2829202,
+    "hits": 0,
+    "prefix_expectation": "0",
+    "conditioned_expectation": "0",
+    "affected_windows": 119668
+  },
+  "partial_lo": {
+    "n": 91417,
+    "hits": 2261,
+    "prefix_expectation": "958313/420",
+    "conditioned_expectation": "191671/84",
+    "affected_windows": 3
+  },
+  "cheap": {
+    "n": 16705,
+    "hits": 16705,
+    "prefix_expectation": "16705",
+    "conditioned_expectation": "16705",
+    "affected_windows": 0
+  },
+  "partial_hi": {
+    "n": 211988,
+    "hits": 17,
+    "prefix_expectation": "59111/3465",
+    "conditioned_expectation": "59111/3465",
+    "affected_windows": 16752
+  }
+}

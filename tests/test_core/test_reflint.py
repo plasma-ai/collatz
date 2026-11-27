@@ -22,6 +22,7 @@ __all__ = [
     'test_indented_code_is_masked_outside_a_list_item',
     'test_bracketed_products_in_indented_formulas_are_not_links',
     'test_references_climbing_out_of_the_repository_are_findings',
+    'test_a_page_that_is_not_utf8_is_a_finding_and_the_rest_are_linted',
     'test_library_canonicals_are_outside_the_markdown_sweeps',
     'test_generated_views_must_regenerate_to_an_empty_diff',
     'test_research_has_no_required_ladder_taxonomy',
@@ -36,6 +37,7 @@ __all__ = [
     'test_generic_runtime_roots_are_portable_documentation',
     'test_depends_on_ids_must_name_existing_claims',
     'test_cited_standings_must_agree_with_the_ledger',
+    'test_a_list_of_cited_claims_must_agree_with_the_ledger',
     'test_retired_conventions_paths_are_findings_outside_listed_records',
     'test_swap_note_markers_belong_to_the_verification_guide_alone',
     'test_reserved_conventions_names_at_the_mathematics_root_are_findings',
@@ -285,6 +287,21 @@ def test_references_climbing_out_of_the_repository_are_findings(
     assert report.issues == (
         f'docs/guide.md:3: reference outside the repository {target!r}',
     )
+
+
+def test_a_page_that_is_not_utf8_is_a_finding_and_the_rest_are_linted(
+    repo: pathlib.Path,
+) -> None:
+    """Test an undecodable page is a finding in its place, not a lint abort."""
+    # a Latin-1 page holding a broken link, beside a UTF-8 page with one
+    (repo / 'docs' / 'latin.md').write_bytes(b'# caf\xe9\n\nSee [x](missing.md).\n')
+    write_page(repo / 'docs' / 'broken.md', 'See [gone](absent.md).')
+    report = lint_references(repo)
+    assert len(report.issues) == 2, report.issues
+    assert (
+        'docs/latin.md:1: not UTF-8 text (invalid continuation byte)' in report.issues
+    )
+    assert "docs/broken.md:1: broken reference 'absent.md'" in report.issues
 
 
 def test_library_canonicals_are_outside_the_markdown_sweeps(
@@ -1001,6 +1018,56 @@ def test_cited_standings_must_agree_with_the_ledger(repo: pathlib.Path) -> None:
         f'{page}:13: L4 cited at tier 1 without its stale mark; the ledger reads'
         ' proved (stale), tier 1',
     ]
+
+
+@pytest.mark.parametrize(
+    ('sentence', 'expected'),
+    [
+        (
+            'L2 and L4 are both rows tier 0.',
+            [
+                'L2 cited at tier 0; the ledger reads proved, tier 1',
+                'L4 cited at tier 0; the ledger reads proved (stale), tier 1',
+            ],
+        ),
+        (
+            'L2 and L4 are both rows tier 1.',
+            [
+                'L4 cited at tier 1 without its stale mark; the ledger reads'
+                ' proved (stale), tier 1',
+            ],
+        ),
+        ('The stale L4 and L2 are both rows tier 1.', []),
+    ],
+    ids=['wrong-tier', 'stale-without-mark', 'stale-marked'],
+)
+def test_a_list_of_cited_claims_must_agree_with_the_ledger(
+    repo: pathlib.Path, sentence: str, expected: list[str]
+) -> None:
+    """A list citation (``L2 and L4 are both rows tier 1``) writes each row's ledger standing."""
+    write_claim(repo / 'wiki', 'wall', 2, 'second', status='proved', tier=1)
+    write_claim(
+        repo / 'wiki', 'wall', 4, 'fourth', status='proved', standing='stale', tier=1
+    )
+    write_views(repo / 'wiki')
+    lead = repo / 'wiki' / 'research' / 'wall' / 'x_l2' / 'leads' / 'y' / '_index.md'
+    write_page(
+        lead,
+        '---',
+        'name: research/wall/x_l2/leads/y',
+        'desc: A lead.',
+        '---',
+        '',
+        '# y',
+        '',
+        '***',
+        '',
+        sentence,
+    )
+    report = lint_references(repo)
+    cited = sorted(issue for issue in report.issues if ' cited ' in issue)
+    page = 'wiki/research/wall/x_l2/leads/y/_index.md'
+    assert cited == [f'{page}:10: {message}' for message in expected]
 
 
 @pytest.mark.parametrize(

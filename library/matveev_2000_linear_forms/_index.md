@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-30T00:23:12Z
 ---
 
 # Matveev (2000): An explicit lower bound for a homogeneous rational linear form in the logarithms of algebraic numbers. II
@@ -127,10 +127,35 @@ not printed. The carrier card's minimal-polynomial expression
 same height; the identity between the two forms is standard and is not
 proved in either source.
 
-**Hooks.** Three kinds of corpus pages name this paper.
+**Hooks.** The corpus uses the following specializations and comparisons.
+
+[[../wiki/theory/models_computation/source_elimination/L10366_odd_power_three_odd_terminals/_index|The three-odd terminal classification]]
+and [[../wiki/theory/models_computation/source_elimination/L10367_fixed_odd_count_terminal_finiteness/_index|the fixed-odd-count finiteness theorem]]
+apply Corollary 2.3 directly to n log 2-K log 3 over Q. They take
+A_1=log 2, A_2=log 3, D=1, the B-star option and
+C_1(2,1)<=2^32. The positive terminal carry proves nonvanishing
+and the native numerator bound gives max(n,K)<2K. This is the
+additive logarithmic form in the printed corollary, not a carrier's
+multiplicative restatement. The statement and (2.4) were checked on
+printed page 1219; neither application reconstructs the source proof.
+
+[[../wiki/theory/models_computation/tao_power_rate/L1170_effective_entry_bound/_index|The two-entry depth inequality]]
+applies Corollary 2.3 over Q to D log 2-N log 3+log(q/h), omitting the
+third logarithm when q=h. It uses the B-star option and the bound
+C_1(3)<=2^38 to obtain an explicit inequality whose cumulative core-height
+term remains uncontrolled. This is a statement-level source use, not a
+reconstruction of Matveev's proof.
+
+[[../wiki/research/spine_potential/g1_tower_kill_l527/coupled_source_descent/occupied_source/cofactor_height|The adjacent-cofactor height comparison]]
+uses the same additive Corollary 2.3 and B-star bound for
+A ln2-B ln3+ln(m'/m). It retains the reduced rational height
+ln max(m/gcd(m,m'),m'/gcd(m,m')), giving only a small-cofactor
+exclusion on short-gap pairs. Binary saturation alone supplies
+no such height bound. This is another statement-level specialization;
+it does not reconstruct the source's proofs.
 
 [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/_index|L528's band_escape_entropy_pinch route]]
-is the one consumer that cites the print by label: link 2 of its chain (II)
+also cites the print by label: link 2 of its chain (II)
 takes from Corollary 2.3 that |A ln 2 + B ln 3| ≥ C_0 max(|A|, |B|)^{−κ} for
 some C_0, κ > 0 and all integers A, B not both zero. The print supports
 this: with K = Q, D = 1, the print's κ = 1, A_1 = ln 2 and A_2 = ln 3 (each
@@ -231,6 +256,15 @@ points to a general estimate of Matveev, and the
 [[diophantine_linear_forms|linear-forms subject guide]] lists the
 card with this read status.
 
+The ordinary sparse-order exclusion in
+[[../wiki/theory/g0_cycles/L12165_sparse_nonfour_exclusion/_index|L12165 consumes the additive Corollary 2.3, display (2.6), page 1219, with its B-star clause]].
+Its form is $a\log2-t\log3>0$ over $\mathbb Q$, with $n=2$,
+$A_1=1$, $A_2=2$, $\Omega=2$, and $B^*=a$. The second printed
+constant branch gives $\log\Lambda>-2^{33}(1+\log a)$.
+This is a specialization of the checked statement, not a new proof
+review of the source. The separate repeated-macro result L12166 uses
+no logarithmic bound.
+
 **Read status: claims checked** for the linear form (1.1) and strong
 independence (1.2) (page 1217), the parameters B (1.3) and B* (1.4)
 (page 1218), the conventions of Section 2 with displays (2.1) and (2.2),
@@ -264,3 +298,12 @@ grows. Nor does an Archimedean logarithmic estimate automatically give a p-adic
 valuation bound or the phase information needed for an orbit-level argument.
 This entry records the reference and its applicability questions without
 claiming a new effective Collatz estimate.
+
+[[../wiki/theory/g2_divergence/L12989_fixed_prime_exchange_price/_index|L12989 uses Corollary 2.3]]
+on a nonzero linear form in the logarithms of a fixed finite prime set, then
+converts its real bound to a complete exchange-price bound. The conventions
+and equation (2.6) on printed page 1219 were checked on the page image for
+this specialization on 2026-10-30; the imported proof remains unverified.
+The [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/source_divisor_exchange/price_constraints|source-exchange price discussion]]
+also uses Corollary 2.3 with one variable rational base to bound the necessary
+relative nonnative core. Neither application supplies an orbit recurrence.

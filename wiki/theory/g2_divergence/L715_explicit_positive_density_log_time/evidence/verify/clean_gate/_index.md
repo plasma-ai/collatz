@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-13T20:38:04Z
-updated: 2026-10-13T20:38:04Z
+updated: 2026-10-31T20:50:13Z
 ---
 
 # theory/g2_divergence/L715_explicit_positive_density_log_time/evidence/verify/clean_gate
@@ -75,12 +75,15 @@ audit line reports 0 compiler axioms.
 
 ## What the gate supports
 
-The card's tier-2 standing rests on the graded fidelity account filed beside
-this folder (`fidelity_v2_report.md` and `fidelity_v2_graded.md`), on a grade
-decision that applied that grade to this tree, and on this gate. The L715 row
-of `lean/Manifest.json` keeps its statement fingerprints; its surface differs
-only by the boundary entry `PProd`, which Lean v4.34.1 now records from
-projection nodes in three structural-recursion helpers whose bodies are
-unchanged, and no definition the statement reaches changed. A clean gate checks
-the committed environment independently; it does not replace the fidelity
-review and awards no standing by itself. The receipt asserts no tier.
+This gate is the non-author clean gate of the Lean v4.34.1 tree for L715. The
+card's tier-2 warrant rests on the graded fidelity account filed beside this
+folder (`fidelity_v2_report.md` and `fidelity_v2_graded.md`) and its filing
+gate over the tree of 2026-09-07T16:43:09Z. On this tree the L715 row of
+`lean/Manifest.json` keeps its statement fingerprints, but its surface gained
+the boundary entry `PProd`, which Lean v4.34.1 records from projection nodes in
+three structural-recursion helpers. So coverage of this tree waits until a
+fresh grade, or a filed decision applying that grade, re-binds the warrant; such
+a re-binding cites this gate. The gate meets the remedy for the toolchain and
+Mathlib pin change. A clean gate checks the committed environment
+independently; it does not replace the fidelity review and awards no standing
+by itself. The receipt asserts no tier.

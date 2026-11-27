@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T17:20:00Z
-updated: 2026-10-19T01:45:17Z
+updated: 2026-11-25T08:44:18Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy
@@ -361,6 +361,25 @@ pays visibly (`Δ_n ≈ (L3−1)·n ≈ 0.195·Q_n`), as only integrality kills 
    flagged, Target B) — claim-sized.
 4. The burst gap — the door-opening work, to be attacked together with
    the adaptive-coset lane.
+
+**No formal source for the caps.** A search by the names of the
+results and of their authors through the source of the
+[[../library/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|Lean
+development that proves the Riemann hypothesis and the Riemann
+hypothesis for Dirichlet L-functions, a large formal library with
+2-adic tools]], at the cleanup commit its card names, found no lower
+bound for linear forms in logarithms, archimedean or p-adic, no
+effective irrationality measure, no Padé construction and no
+finiteness theorem for S-unit equations; a search by name is not a
+proof of absence. Its five theorems concern the zeros of the Riemann
+zeta function and of Dirichlet L-functions and supply none of these.
+L591's three legs therefore keep their carded library sources, and so
+does every page that consumes the caps through L591. What the
+development does prove on the 2-adic side is the discrete logarithm
+behind the dictionary (outside the five accepted theorems, statements
+read only), recorded as a formal counterpart on
+[[research/g1_tower/shared_break_ledger_l428/routes/depth_dlog_ruler/_index|the
+depth–dlog ruler]]; it caps nothing.
 
 ## Lens
 

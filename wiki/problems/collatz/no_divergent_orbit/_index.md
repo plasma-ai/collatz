@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-10-07T19:45:44Z
+updated: 2026-11-25T07:24:21Z
 ---
 
 # No divergent orbit of the 3x+1 map
@@ -48,6 +48,13 @@ the starts whose orbits diverge would have positive lower natural density,
 with a constant that is not effective. The stochastic models of
 Lagarias–Weiss and Kontorovich–Lagarias predict that no orbit diverges, a
 heuristic and not a claim.
+[[../library/verger_gaugry_2026_divergent_trajectories_sunits/theorem_1_2|Verger-Gaugry's
+2026 note, whose refereeing the corpus has not confirmed]], describes a
+divergent orbit without excluding one: if one bound holds for the length of
+every run of two or more consecutive odd values in a divergent orbit, then
+the primes dividing the value just above each such run's first entry, a
+later value of the run or the even value that follows it are infinite in
+number. It has no claim page.
 
 ## Project claims and leads
 
@@ -63,6 +70,13 @@ present-dominated times]] and
 [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528, the
 bounded-depth horn: no divergent orbit has a bounded-depth present-dominated
 subsequence]]. All three are claim cards, never claim pages.
+[[theory/g2_divergence/L980_divergent_occupation_exponent/_index|L980, proved
+at tier 0, is a necessary condition on any divergent orbit: at most
+9.03 V^{1-eta*} of its values lie at or below V, with
+eta* = 1 - H(log_3 2) = 0.0500444..., so its running maximum outgrows
+((T+1)/10)^{20/19}]]; it constrains a divergent orbit and excludes none. The
+[[research/g2_divergence/occupation_exponent_l980/_index|occupation-exponent
+page]] holds the sketch toward a larger exponent.
 [[research/frontiers|The frontiers page's G1 and G2 prime sections]] map the
 approaches and obstructions, and the research areas
 [[research/g1_tower/_index|g1_tower]] and
@@ -81,3 +95,6 @@ predecessor-density companion]] are the partial results; [[../library/lagarias_w
 [[../library/kontorovich_lagarias_2009_stochastic_models/_index|Kontorovich–Lagarias
 2009]] are the stochastic models, collected on
 [[../library/collatz_stochastic_models|the stochastic-models shelf]].
+[[../library/verger_gaugry_2026_divergent_trajectories_sunits/_index|Verger-Gaugry
+2026]] is a conditional description of a divergent orbit's wave-minima; its
+card records why its journal venue's refereeing is unconfirmed.

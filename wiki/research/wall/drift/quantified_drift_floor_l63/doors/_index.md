@@ -4,13 +4,13 @@ desc: |
   Doors of L63: the open continuation of the crash-stratum
   squeeze (the full super-logarithmic exclusion graduated to
   L111; the threshold residual stays behind the door) and the
-  dormant value-floor sharpening of the packing cap (tight
-  unconditionally; improvable only with a verified floor as a
+  dormant value-floor sharpening of the packing cap (attained at
+  k_p = 3 unconditionally; sharpened by a verified floor as a
   named conditional input).
 tags: []
 sources: []
 created: 2026-07-23T20:15:02Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-10-31T21:28:12Z
 ---
 
 # research/wall/drift/quantified_drift_floor_l63/doors
@@ -28,9 +28,9 @@ threshold line, and words above it, are untouched by this
 mechanism.
 
 [[research/wall/drift/quantified_drift_floor_l63/doors/value_floor_cap/_index|value_floor_cap/]]: Dormant door: sharpen the packing cap (ii) by feeding it a value
-floor. The unconditional cap is tight (the orbit of 3 attains
-C(3) = 128/81 exactly), so no improvement exists without a
-floor; with a verified floor V as conditional input the cap
+floor. The unconditional cap is attained at k_p = 3 (the orbit of
+3 attains C(3) = 128/81 exactly), so it cannot be lowered there
+without a floor; with a verified floor V as conditional input the cap
 improves to E_p <= (1/3) log(1 + k_p/V). Nothing on the claim
 page consumes this; it waits for a consumer whose margin needs
 the conditional constant.
@@ -40,5 +40,5 @@ the conditional constant.
 Two doors: the squeeze continuation is OPEN and productive (its
 surplus is landed as L111; the threshold residual stays honestly
 behind the door); the value-floor sharpening is DORMANT (the cap is
-tight without a floor, and no consumer has yet demanded the
+attained at k_p = 3 without a floor, and no consumer has yet demanded the
 conditional constant).

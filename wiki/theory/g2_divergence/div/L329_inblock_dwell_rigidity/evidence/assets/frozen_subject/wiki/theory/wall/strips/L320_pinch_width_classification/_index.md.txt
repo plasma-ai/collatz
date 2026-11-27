@@ -1,0 +1,39 @@
+---
+statement: |
+  Map convention: for s in {+1, -1} let T_s act on positive integers
+  by T_s(x) = (3x + s)/2 for odd x, x/2 for even x (the shared tools
+  package fixes the definitions). Words are parity words w_k with
+  O_k = #{j < k : w_j = 1}; L3 = log2 3; delta_k = O_k L3 - k. The
+  B-strip at phase c is the set of words with delta_k in
+  [c - B, c + B] for all k, decided exactly for rational B = p/q and
+  c = 0 by the integer comparison 2^{qk-p} <= 3^{q O_k} <= 2^{qk+p};
+  width := 2B. GAMMA-REDUCTION (setting): for an infinite in-strip
+  word let gamma_i = delta at the i-th post-odd time and
+  beta = L3 - 1; then gamma_{i+1} = gamma_i + beta - e_i with
+  e_i in Z_{>=0} the interior even-run length, gamma_i ranges in a
+  window I of length width - beta, any such sequence conversely
+  yields an in-strip word, and gamma_i mod 1 = gamma_1 + (i-1) beta
+  (mod 1) is path-independent: the strip language is exactly the
+  symbolic dynamics of choosing representatives of one
+  beta-rotation orbit inside I. WIDTH CLASSIFICATION, for every
+  phase:
+  (a) BRANCHING exists if width > L3 and never if width < L3, by
+  the single integer certificate 3^q <= 2^{2p} (B = p/q); at
+  width = L3 (B irrational) only at the countably many phases whose
+  one-point two-child window c - B + 1 is met.
+  (b) WIDTH < L3: the language is FINITE — no infinite word exists
+  for any phase, so the sub-L3 shell of the pinch is closed at the
+  word level, for integers, 2-adics, and both signs.
+  (c) WIDTH = L3: the boundary stratum is exactly the mechanical
+  (Sturmian) words of slope 1/L3 — per phase a representative always
+  exists and is a.e. unique, giving one infinite word at all but
+  countably many phases and two (the lower and upper mechanical
+  words) at the others.
+  (d) WIDTH > L3: every position extends forever, and for rational
+  B in (L3/2, 1] the language has positive entropy with the exact
+  near-threshold rate h(B) >= (2B - L3)/L3 > 0 (Weyl
+  equidistribution of choice times). The scope on the entropy bound
+  is load-bearing: outside (L3/2, 1] the formula is false (at B = 2
+  it gives 1.524, above the trivial ceiling 1 and the exact DP value
+  h(2) = 0.750); every-position-extends-forever is scope-free.
+---

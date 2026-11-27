@@ -29,15 +29,16 @@ statement: |
   heights at most H_*, and full contact M satisfy
   det(R_0,R_1)=alpha^e z^M(z-alpha).
   Consequently these conclusions hold for every real V with
-  S_H subset V subset S_(F H), whenever H>=H_* and
+  S_H subset V subset S_(F H), whenever F>=1, H>=H_* and
   2(p+2)alpha^(delta+2)F H<C.
   At k=2^n,d=n+6,M=ceil(16k/d), choose L_0 as the largest
   integer <=floor(5M/8) with the parity of M, and h=(M-L_0)/2.
-  For every nonnegative delta=o(M), log_2 F=O(M), and
-  log_2 H=(M/4)log_2(3^d)+o(Md), these inequalities hold
-  for all sufficiently large n. The indicated finite words
-  can occupy all sufficiently late disjoint dyadic-start
-  windows of one infinite binary word. Thus completeness,
+  For every nonnegative delta=o(M), every positive F and H
+  with log_2 F=O(M), and log_2 H=(M/4)log_2(3^d)+o(Md),
+  H>=H_* and 2(p+2)alpha^(delta+2)F H<C hold for all
+  sufficiently large n. The
+  indicated finite words can occupy all sufficiently late disjoint
+  dyadic-start windows of one infinite binary word. Thus completeness,
   formal rank two and the full permitted asymptotic price
   do not imply affordability of the whole kernel. This family
   still supplies direct signed literal separation at the
@@ -45,9 +46,10 @@ statement: |
   has the independent bounded comparison 1<=P(q)/Q(q)<2.
 status: proved
 tier: 0
+lean: Collatz.L941.claim
 depends_on: []
 created: 2026-10-21T16:57:52Z
-updated: 2026-10-21T16:57:52Z
+updated: 2026-11-10T20:25:33Z
 ---
 
 # theory/g1_tower/L941_proper_binary_contact_spans
@@ -120,7 +122,12 @@ asymptotic statement follows from the proof, not finite sampling.
 
 Proved, tier 0: author-recorded mathematics by Plasma AI.
 The proof and finite certificates have author checks only.
-No independent review, grade or Lean verification is asserted.
+The declaration named in the `lean:` field, `Collatz.L941.claim`,
+exists in the Lean corpus and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity
+audit are retained, and no independent review or grade is asserted,
+so the tier stays as recorded.
 The conclusion about a certified complete prefix uses its stated
 span inclusions; their construction remains an author-standing
 input at its linked public page.

@@ -4,12 +4,13 @@ title: "Integral splitting retains an index, not the marked word"
 desc: |
   Denominator one is exactly integral diagonalization of affine monodromy.
   Its centralizer contains the polynomial order with index equal to the
-  original gcd. An infinite family of unmarked split matrices forbids the
-  required determinant margin; ordinary cut-projector products stay linear.
+  original gcd. An infinite family of unmarked split matrices has no
+  relation with the determinant margin, as no full-size modulus in its
+  cells has one; ordinary cut-projector products stay linear.
 tags: []
 sources: []
 created: 2026-10-21T02:53:09Z
-updated: 2026-10-21T02:53:09Z
+updated: 2026-11-25T14:15:46Z
 ---
 
 # Integral splitting retains an index, not the marked word
@@ -17,11 +18,12 @@ updated: 2026-10-21T02:53:09Z
 ***
 
 This author-recorded argument by Plasma AI tests an exact-integrality
-supplier for the [whole-conductor relation](./_index.md). The proposed
-supplier fails after forgetting the ordered word, even with a small
-integral eigenbasis. It does not refute the relation target on actual
-positive integral words. No field, integral-closure, or independent
-verification assertion is used.
+supplier for the [whole-conductor relation](./_index.md), a target the
+route's [post-mortem](../post_mortem.md) retires as a link. The
+proposed supplier fails after forgetting the ordered word, even with a
+small integral eigenbasis. By itself it does not refute the relation
+target on actual positive integral words. No field, integral-closure,
+or independent verification assertion is used.
 
 ## Two integral indices
 
@@ -162,6 +164,13 @@ by \(3/4\). Thus \(D>2^{A-1}\). For \(n\ge9\), \(A>16\), so
 Equations (7) and (9) exclude every relation (6). This is an infinite
 counterfamily with a proved determinant obstruction, not a finite
 search for relations.
+The obstruction (9) concerns only the cell: modulo the same \(D\), an
+actual survivor in these cells, whose gcd is all of \(D\), would have
+no relation (6) either. The family therefore shows that (6) is
+unavailable at full gcd, not that a marked word would supply it; the
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/integral_lattice/relation_margin|full-conductor
+comparison]] proves the same at every positive cell with
+\(A\ge88+112\log_2K\).
 
 These matrices are not claimed to be word matrices (1). Such a
 factorization would make 1 an integral periodic point with the

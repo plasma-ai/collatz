@@ -1,0 +1,11 @@
+     seed 27: 71 T-values, 28 runs, 9 blocks with j >= 2, max dwell 5
+     seed 26623: 195 T-values, 68 runs, 23 blocks with j >= 2, max dwell 5
+     seed 82411: 195 T-values, 65 runs, 23 blocks with j >= 2, max dwell 5
+     seed 1048575: 118 T-values, 40 runs, 25 blocks with j >= 2, max dwell 5
+  [ok] reference orbits have pairwise distinct values (to the first 1)
+     same-word classes with >= 2 entries: 37; with modulus >= 4: 0
+  [ok] same-word entries agree mod 2^{E(w)+1} >= 2^{E_min} on every class
+     worst R_j(L)/cap = 1/40 = 0.0250 at (seed, j, L, R, cap) = (27, 8, 5, 1, 40)
+  [ok] R_j(L) <= cap on every realized (orbit, j, L >= 2)
+     union of the four orbits (distinct entries): worst ratio 0.0312
+ALL CHECKS PASS

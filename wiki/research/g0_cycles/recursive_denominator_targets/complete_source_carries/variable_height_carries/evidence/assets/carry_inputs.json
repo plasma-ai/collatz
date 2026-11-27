@@ -1,0 +1,496 @@
+{
+  "original_failure": {
+    "word": "112111121212222222222",
+    "K": 21,
+    "A": 34,
+    "G": 200063,
+    "delta": 33587,
+    "source_minimum": 151685
+  },
+  "fixed_level_two_targets": [
+    {
+      "seed": 177888,
+      "initial_target": 107213,
+      "target": "111111112221132141232",
+      "target_list": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        3,
+        2,
+        1,
+        4,
+        1,
+        2,
+        3,
+        2
+      ],
+      "heights": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        2,
+        1,
+        0,
+        1,
+        1,
+        0,
+        2,
+        1,
+        1,
+        2,
+        2
+      ],
+      "carries": [
+        177888,
+        266832,
+        400248,
+        300186,
+        483866,
+        759386,
+        1172666,
+        1792586,
+        1361233,
+        2092230,
+        1585966,
+        2412536,
+        1809402,
+        1373845,
+        1055574,
+        808474,
+        623149,
+        492552,
+        369414,
+        293854,
+        237184,
+        177888
+      ],
+      "blocks": 9,
+      "minimum": 107213,
+      "exact_gcd": true,
+      "target_gcd": 200063
+    },
+    {
+      "seed": 151776,
+      "initial_target": 113741,
+      "target": "111111212111314113322",
+      "target_list": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        3,
+        1,
+        4,
+        1,
+        1,
+        3,
+        3,
+        2,
+        2
+      ],
+      "heights": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        1,
+        2,
+        2,
+        2
+      ],
+      "carries": [
+        151776,
+        227664,
+        341496,
+        256122,
+        417770,
+        660242,
+        1023950,
+        1569512,
+        1177134,
+        1799288,
+        1349466,
+        2057786,
+        1560133,
+        1195290,
+        913261,
+        710136,
+        532602,
+        416245,
+        337374,
+        269824,
+        202368,
+        151776
+      ],
+      "blocks": 8,
+      "minimum": 113741,
+      "exact_gcd": true,
+      "target_gcd": 200063
+    }
+  ],
+  "level_two_calibration": [
+    {
+      "word": "112111121212222222222",
+      "K": 21,
+      "A": 34,
+      "G": 200063,
+      "delta": 33587,
+      "seeds_or_height_patterns": "all legal height patterns, split at the original full gcd",
+      "hits": 2,
+      "exact_gcd": 2,
+      "strict_blocks": 2,
+      "minimum_blocks": 8
+    },
+    {
+      "word": "12122112211122222112222",
+      "K": 23,
+      "A": 37,
+      "G": 272927,
+      "delta": 158635,
+      "seeds_or_height_patterns": "all legal height patterns, split at the original full gcd",
+      "hits": 18,
+      "exact_gcd": 15,
+      "strict_blocks": 18,
+      "minimum_blocks": 9
+    },
+    {
+      "word": "1112121221222212211122222",
+      "K": 25,
+      "A": 40,
+      "G": 404701,
+      "delta": 623233,
+      "seeds_or_height_patterns": "all legal height patterns, split at the original full gcd",
+      "hits": 31,
+      "exact_gcd": 29,
+      "strict_blocks": 31,
+      "minimum_blocks": 9
+    },
+    {
+      "word": "122122112212212222",
+      "K": 18,
+      "A": 30,
+      "G": 91595,
+      "delta": 7493,
+      "seeds_or_height_patterns": "all legal height patterns, split at the original full gcd",
+      "hits": 5,
+      "exact_gcd": 5,
+      "strict_blocks": 5,
+      "minimum_blocks": 8
+    },
+    {
+      "word": "111112212212121122222221212222",
+      "K": 30,
+      "A": 48,
+      "G": 16998163,
+      "delta": 4446589,
+      "seeds_or_height_patterns": "all legal height patterns, split at the original full gcd",
+      "hits": 20,
+      "exact_gcd": 16,
+      "strict_blocks": 20,
+      "minimum_blocks": 10
+    },
+    {
+      "word": "112211211122121122122122222222",
+      "K": 30,
+      "A": 48,
+      "G": 2428309,
+      "delta": 31126123,
+      "seeds_or_height_patterns": "all legal height patterns, split at the original full gcd",
+      "hits": 383,
+      "exact_gcd": 300,
+      "strict_blocks": 383,
+      "minimum_blocks": 10
+    },
+    {
+      "word": "112221211112121221212222221222",
+      "K": 30,
+      "A": 48,
+      "G": 118987141,
+      "delta": 635227,
+      "seeds_or_height_patterns": "all legal height patterns, split at the original full gcd",
+      "hits": 3,
+      "exact_gcd": 3,
+      "strict_blocks": 3,
+      "minimum_blocks": 13
+    },
+    {
+      "word": "111122122222111221122222121112222222",
+      "K": 36,
+      "A": 58,
+      "G": 84026491,
+      "delta": 1643954653,
+      "seeds_or_height_patterns": "all legal height patterns, split at the original full gcd",
+      "hits": 627,
+      "exact_gcd": 544,
+      "strict_blocks": 627,
+      "minimum_blocks": 12
+    },
+    {
+      "word": "112212212121111122212122222222121122222",
+      "K": 39,
+      "A": 63,
+      "G": 7337783597,
+      "delta": 704683753,
+      "seeds_or_height_patterns": "all legal height patterns, split at the original full gcd",
+      "hits": 126,
+      "exact_gcd": 126,
+      "strict_blocks": 126,
+      "minimum_blocks": 13
+    }
+  ],
+  "cut_counterexample_and_repair": {
+    "source": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "target": [
+      1,
+      1,
+      2,
+      1,
+      1,
+      2,
+      2,
+      3
+    ],
+    "recovered_heights": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      0,
+      0,
+      0
+    ],
+    "seed": 25170,
+    "source_native_minimum": 10865,
+    "target_native_minimum": 9145
+  },
+  "complete_nonbinary_check": {
+    "source": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      2,
+      4
+    ],
+    "source_rank": [
+      "6",
+      "3",
+      "4423"
+    ],
+    "complete_level": 6,
+    "admitted_presentations": 504,
+    "classes": 56,
+    "globally_smallest_native_minimum": "4423",
+    "example_target": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      2,
+      4
+    ],
+    "example_primitive_rank": [
+      "6",
+      "3",
+      "4423"
+    ]
+  },
+  "repeated_presentations": {
+    "original_sources": 9,
+    "repetitions": [
+      2,
+      3,
+      5
+    ],
+    "checked_presentations": 27
+  },
+  "native_controls": [
+    {
+      "multiplier": 3,
+      "forcing": 1,
+      "start": 1,
+      "word": [
+        2
+      ],
+      "proper_targets": []
+    },
+    {
+      "multiplier": 3,
+      "forcing": -1,
+      "start": 1,
+      "word": [
+        1
+      ],
+      "proper_targets": []
+    },
+    {
+      "multiplier": 3,
+      "forcing": -1,
+      "start": 5,
+      "word": [
+        1,
+        2
+      ],
+      "proper_targets": []
+    },
+    {
+      "multiplier": 3,
+      "forcing": -1,
+      "start": 17,
+      "word": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        4
+      ],
+      "proper_targets": []
+    },
+    {
+      "multiplier": 3,
+      "forcing": 1,
+      "start": -1,
+      "word": [
+        1
+      ],
+      "proper_targets": []
+    },
+    {
+      "multiplier": 3,
+      "forcing": 1,
+      "start": -5,
+      "word": [
+        2,
+        1
+      ],
+      "proper_targets": [
+        {
+          "target": [
+            1,
+            2
+          ],
+          "positive": false,
+          "blocks": 1,
+          "minimum": "-7"
+        }
+      ]
+    },
+    {
+      "multiplier": 3,
+      "forcing": 1,
+      "start": -17,
+      "word": [
+        4,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "proper_targets": []
+    },
+    {
+      "multiplier": 5,
+      "forcing": 1,
+      "start": 1,
+      "word": [
+        1,
+        4
+      ],
+      "proper_targets": []
+    },
+    {
+      "multiplier": 5,
+      "forcing": 1,
+      "start": 13,
+      "word": [
+        1,
+        1,
+        5
+      ],
+      "proper_targets": []
+    },
+    {
+      "multiplier": 5,
+      "forcing": 1,
+      "start": 17,
+      "word": [
+        1,
+        3,
+        3
+      ],
+      "proper_targets": [
+        {
+          "target": [
+            1,
+            1,
+            5
+          ],
+          "positive": true,
+          "blocks": 1,
+          "minimum": "13"
+        }
+      ]
+    }
+  ]
+}

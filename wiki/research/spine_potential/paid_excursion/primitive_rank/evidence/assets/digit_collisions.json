@@ -1,0 +1,142 @@
+[
+  {
+    "binary": 1,
+    "ternary": 0,
+    "n": 43,
+    "z": 49,
+    "u": 3,
+    "o": 2,
+    "word": "110",
+    "shifted_height_ratio": "25/22"
+  },
+  {
+    "binary": 1,
+    "ternary": 1,
+    "n": 43,
+    "z": 49,
+    "u": 3,
+    "o": 2,
+    "word": "110",
+    "shifted_height_ratio": "25/22"
+  },
+  {
+    "binary": 2,
+    "ternary": 0,
+    "n": 43,
+    "z": 49,
+    "u": 3,
+    "o": 2,
+    "word": "110",
+    "shifted_height_ratio": "25/22"
+  },
+  {
+    "binary": 2,
+    "ternary": 1,
+    "n": 43,
+    "z": 49,
+    "u": 3,
+    "o": 2,
+    "word": "110",
+    "shifted_height_ratio": "25/22"
+  },
+  {
+    "binary": 3,
+    "ternary": 0,
+    "n": 891,
+    "z": 1003,
+    "u": 3,
+    "o": 2,
+    "word": "110",
+    "shifted_height_ratio": "251/223"
+  },
+  {
+    "binary": 3,
+    "ternary": 1,
+    "n": 3579,
+    "z": 4027,
+    "u": 3,
+    "o": 2,
+    "word": "110",
+    "shifted_height_ratio": "1007/895"
+  },
+  {
+    "binary": 1,
+    "ternary": 2,
+    "n": 17467,
+    "z": 19651,
+    "u": 3,
+    "o": 2,
+    "word": "110",
+    "shifted_height_ratio": "4913/4367"
+  },
+  {
+    "binary": 2,
+    "ternary": 2,
+    "n": 33499,
+    "z": 37687,
+    "u": 3,
+    "o": 2,
+    "word": "110",
+    "shifted_height_ratio": "9422/8375"
+  },
+  {
+    "binary": 4,
+    "ternary": 0,
+    "n": 71995,
+    "z": 80995,
+    "u": 3,
+    "o": 2,
+    "word": "110",
+    "shifted_height_ratio": "20249/17999"
+  },
+  {
+    "binary": 1,
+    "ternary": 3,
+    "n": 766795,
+    "z": 862645,
+    "u": 3,
+    "o": 2,
+    "word": "110",
+    "shifted_height_ratio": "431323/383398"
+  },
+  {
+    "binary": 5,
+    "ternary": 0,
+    "n": 1067071,
+    "z": 1081631,
+    "u": 19,
+    "o": 12,
+    "word": "1111110001111100100",
+    "shifted_height_ratio": "33801/33346"
+  },
+  {
+    "binary": 6,
+    "ternary": 0,
+    "n": 1067071,
+    "z": 1081631,
+    "u": 19,
+    "o": 12,
+    "word": "1111110001111100100",
+    "shifted_height_ratio": "33801/33346"
+  },
+  {
+    "binary": 2,
+    "ternary": 3,
+    "n": 1664203,
+    "z": 1872229,
+    "u": 3,
+    "o": 2,
+    "word": "110",
+    "shifted_height_ratio": "936115/832102"
+  },
+  {
+    "binary": 4,
+    "ternary": 1,
+    "n": 3302235,
+    "z": 3347291,
+    "u": 19,
+    "o": 12,
+    "word": "1101110101011011100",
+    "shifted_height_ratio": "836823/825559"
+  }
+]

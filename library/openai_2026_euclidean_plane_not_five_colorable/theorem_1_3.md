@@ -4,11 +4,11 @@ title: "Theorem 1.3: a proper k-coloring exists iff a weak measurable one does"
 desc: |
   The claimed transfer theorem: for every k, the plane has a proper
   k-coloring with arbitrary classes exactly when it has a Lebesgue measurable
-  k-coloring whose same-color unit pairs form a null set; proved by amenable
+  k-coloring whose same-color unit pairs form a null set; argued by amenable
   averaging on the algebraic plane and a Haar-rigidity theorem for character
   laws. Unverified here.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -66,7 +66,7 @@ which the countable amenable group $E\rtimes K$ acts, and Følner averaging of
 a point mass gives an invariant probability law $\mu$. The indicator $f_i$
 that the origin has label $i$ is rotation-fixed and, by properness, has zero
 correlation with its translate by every $u\in K$. Lemma 4.1 (pp. 22--24)
-shows that the vectors whose translation orbit is $L^2$-continuous form
+states that the vectors whose translation orbit is $L^2$-continuous form
 $L^2$ of a factor, the spectral subspace over the continuous characters $C$,
 so the orthogonal projection onto it is a conditional expectation: the
 projections $p_i$ of the $f_i$ are nonnegative and sum to one, and the
@@ -96,7 +96,7 @@ all algebraic radii in some interval $(0,\epsilon)$, through number-field
 general position (Lemmas 3.4 and 3.5), against the vanishing line average,
 and ergodic decomposition handles non-ergodic laws.
 
-*Converse* (pp. 25--26). Lemma 4.3 shows that no two points at distance
+*Converse* (pp. 25--26). Lemma 4.3 states that no two points at distance
 one both have density one in the same class of a weak measurable coloring,
 using a uniformly perturbed pair whose law is absolutely continuous for
 position times direction. Any finite configuration has a translate inside

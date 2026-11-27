@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-19T04:30:00Z
-updated: 2026-09-19T04:30:00Z
+updated: 2026-10-31T21:00:00Z
 ---
 
 # theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_3/mutants
@@ -53,11 +53,10 @@ is the `diff -u` of the frozen file against the reviewer's copy (headers
 `--- a/main.py`, `+++ b/main.py`), one hunk changing one line, so that the
 control is reconstructed rather than stored as a second copy of the harness. The
 patches' base is the frozen file, `main.py` as it stood on 2026-09-19 (retained
-under the card's `evidence/assets/frozen_subject_2/`), not the `main.py`
-corrected by the grade's condition 3 at this filing, whose docstring alone
-differs: the six hunks lie outside the docstring, and the driver
-substitutes strings, not line numbers, so the filed driver runs unaffected
-against the live file. The harness imports only `sys` and `itertools`, so no
+under the card's `evidence/assets/frozen_subject_2/`), not the live `main.py`,
+which differs from it as the card's Standing lists: the driver
+`planted_controls.py` reads that frozen file itself and substitutes strings, not
+line numbers. The frozen harness imports only `sys` and `itertools`, so no
 `PYTHONPATH` is needed. To reconstruct and run one control, in an empty scratch
 folder with the repository root as `$ROOT`:
 

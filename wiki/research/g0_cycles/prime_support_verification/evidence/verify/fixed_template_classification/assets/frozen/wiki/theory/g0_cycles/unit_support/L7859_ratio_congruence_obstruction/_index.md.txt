@@ -1,0 +1,4 @@
+# L7859 — frozen statement
+
+  Let q,m,a_1,...,a_k be positive integers with q>1, let p be a prime divisor of q, and let r_i=(m*a_i+q)/(m*a_i) be finitely many positive rational ratios with p not dividing m*a_i. For every h in Z^k with r=product r_i^h_i not equal to 1, one has v_p(1/(r-1)) <= -v_p(q). Hence no such signed product produces an integer unit-pair parameter.
+

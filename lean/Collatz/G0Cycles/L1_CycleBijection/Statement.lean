@@ -17,9 +17,10 @@ cycles have exactly the same odd elements; a C-cycle of length p with
 w odd elements corresponds to a T-cycle of length p - w with the same
 w odd elements; the trivial cycles correspond. Consequently there are
 no nontrivial T-cycles on Z+ iff there are no nontrivial C-cycles on
-Z+, and any lower bound on the number of odd elements of a nontrivial
-cycle transfers verbatim between the two conventions.
-[map: C <-> shortcut T]
+Z+, and for every constant B, every nontrivial T-cycle on Z+ has at
+least B odd elements iff every nontrivial C-cycle on Z+ does (a
+threshold that refers to anything other than the cycle's odd elements,
+such as its length, need not transfer). [map: C <-> shortcut T]
 
 Rendering notes (the fidelity file pins these):
 
@@ -143,8 +144,8 @@ def noNontrivialEquiv : Prop :=
   (∀ Γ : Finset ℕ, IsCycle collatzT Γ → Γ = {1, 2}) ↔
     ∀ Γ : Finset ℕ, IsCycle collatzC Γ → Γ = {1, 4, 2}
 
-/-- "... and any lower bound on the number of odd elements of a
-nontrivial cycle transfers verbatim between the two conventions." -/
+/-- "... and for every constant B, every nontrivial T-cycle on Z+ has
+at least B odd elements iff every nontrivial C-cycle on Z+ does." -/
 def oddBoundTransfer : Prop :=
   ∀ B : ℕ,
     (∀ Γ : Finset ℕ, IsCycle collatzT Γ → Γ ≠ {1, 2} →
@@ -159,9 +160,9 @@ corresponding cycles have exactly the same odd elements; a C-cycle of
 length `p` with `w` odd elements corresponds to a T-cycle of length
 `p − w` with the same `w`; the trivial cycles `{1,4,2} ↔ {1,2}`
 correspond. Consequently there are no nontrivial T-cycles on ℤ+ iff
-there are no nontrivial C-cycles on ℤ+, and any lower bound on the
-number of odd elements of a nontrivial cycle transfers verbatim
-between the two conventions. -/
+there are no nontrivial C-cycles on ℤ+, and for every constant `B`,
+every nontrivial T-cycle on ℤ+ has at least `B` odd elements iff every
+nontrivial C-cycle on ℤ+ does. -/
 def statement : Prop :=
   phiMapsCycles ∧ psiMapsCycles ∧ mutuallyInverse ∧
     oddElementsPreserved ∧ lengthArithmetic ∧ trivialCorrespondence ∧

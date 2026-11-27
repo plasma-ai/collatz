@@ -1,0 +1,185 @@
+[
+  {
+    "M": 7,
+    "multiplier": 3,
+    "eta": 1,
+    "normal_orders": [
+      6,
+      8,
+      10,
+      12
+    ],
+    "checks": [
+      {
+        "N": 6,
+        "H": 14,
+        "gain_floor": 2,
+        "selected": [
+          {
+            "pair": [
+              -1,
+              7
+            ],
+            "value": 0,
+            "content": 1,
+            "valuation": null
+          },
+          {
+            "pair": [
+              -2049,
+              -2041
+            ],
+            "value": -16384,
+            "content": 1,
+            "valuation": 14
+          }
+        ]
+      },
+      {
+        "N": 8,
+        "H": 18,
+        "gain_floor": 2,
+        "selected": [
+          {
+            "pair": [
+              -1,
+              7
+            ],
+            "value": 0,
+            "content": 61,
+            "valuation": null
+          },
+          {
+            "pair": [
+              -32753,
+              -32873
+            ],
+            "value": -262144,
+            "content": 61,
+            "valuation": 18
+          }
+        ]
+      },
+      {
+        "N": 10,
+        "H": 22,
+        "gain_floor": 2,
+        "selected": [
+          {
+            "pair": [
+              -1,
+              7
+            ],
+            "value": 0,
+            "content": 39151,
+            "valuation": null
+          },
+          {
+            "pair": [
+              -524135,
+              -525359
+            ],
+            "value": -4194304,
+            "content": 39151,
+            "valuation": 22
+          }
+        ]
+      },
+      {
+        "N": 12,
+        "H": 26,
+        "gain_floor": -1,
+        "selected": [
+          {
+            "pair": [
+              -1,
+              7
+            ],
+            "value": 0,
+            "content": 243,
+            "valuation": null
+          },
+          {
+            "pair": [
+              -37841337,
+              331998223
+            ],
+            "value": 67108864,
+            "content": 1,
+            "valuation": 26
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "M": 5,
+    "multiplier": 3,
+    "eta": -1,
+    "normal_orders": [
+      4
+    ],
+    "checks": [
+      {
+        "N": 4,
+        "H": 7,
+        "gain_floor": 1,
+        "selected": [
+          {
+            "pair": [
+              -1,
+              5
+            ],
+            "value": 0,
+            "content": 1,
+            "valuation": null
+          },
+          {
+            "pair": [
+              -33,
+              37
+            ],
+            "value": -128,
+            "content": 1,
+            "valuation": 7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "M": 13,
+    "multiplier": 5,
+    "eta": 1,
+    "normal_orders": [
+      6
+    ],
+    "checks": [
+      {
+        "N": 6,
+        "H": 15,
+        "gain_floor": 5,
+        "selected": [
+          {
+            "pair": [
+              -1,
+              13
+            ],
+            "value": 0,
+            "content": 9,
+            "valuation": null
+          },
+          {
+            "pair": [
+              -2401,
+              -1555
+            ],
+            "value": -32768,
+            "content": 45,
+            "valuation": 15
+          }
+        ]
+      }
+    ]
+  }
+]

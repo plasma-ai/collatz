@@ -1,0 +1,114 @@
+id: L579
+statement: |
+  THE BOUNDED-RECYCLING EXCLUSION (anchor-stream demand law, first
+  fragment). Setting: plus lane of the shortcut map T in L379's
+  anchor coordinates, carried verbatim — anchors are maximal-odd-run
+  starts, x_r + 1 = 2^d·m with depth d = v_2(x_r + 1) >= 1 and odd
+  mantissa m; consecutive anchors hop by THEOREM U (L379,
+  quantifier-free per hop): m'·2^{d'+g} = 3^d·m + (2^g − 1) with gap
+  g = v_2(3^d·m − 1) >= 1. The TYPE of a hop is the triple
+  (m', m, 2^g − 1). L3 = log2 3; certificates 3/2 < L3 < 8/5 are
+  2^3 < 3^2 and 3^5 < 2^8. (i) RECURRENCE SPARSITY FOR HOP TYPES
+  (self-contained arithmetic; no orbit input). Fix positive integers
+  mu, mu', c. Any two DISTINCT solutions (a_1, b_1) != (a_2, b_2) in
+  positive integers of 2^a·mu = 3^b·mu' + c have a_1 != a_2,
+  b_1 != b_2, (a_2 − a_1)(b_2 − b_1) > 0, and |a_2 − a_1| ·
+  3^{v_3(mu) + 1} >= 2·3^{min(b_1, b_2)}. Proof mechanism: subtract
+  the two instances, 2^{a_1}·mu·(2^{Δa} − 1) = 3^{b_1}·mu'·(3^{Δb} −
+  1) with v_3(3^{Δb} − 1) = 0, take v_3, and apply
+  lifting-the-exponent (v_3(2^t − 1) = 0 for odd t, = 1 + v_3(t/2)
+  for even t); equivalent order form: ord(2 mod 3^k) = 2·3^{k−1}.
+  The carry sign is irrelevant to the valuation step, so (i)
+  transports verbatim to the twin lane (c negated), same constants.
+  (ii) DEPTH PINCH ON A HOP (one line from THEOREM U): every hop has
+  2^{d'+g}·m' >= 3^d + 1; and if 2^g <= 3^d then
+  2^{d'+g}·m' < 3^d·(m + 1). Hence on a hop with g <= G and
+  m, m' <= M: d' > L3·d − G − log2 M and d' < L3·d + log2(M+1) − 1;
+  in particular with C := G + log2 M, d > C/(L3 − 1) forces d' > d.
+  (iii) THE WINDOWED EXCLUSION (every positive T-orbit — no
+  divergence, no distinct-values, no height hypothesis). Let
+  G, M >= 1 be integers, S = {odd positive integers <= M},
+  P = |S|^2·G, D_0 = (G + log2 M)/(L3 − 1). Suppose some P + 1
+  consecutive anchor hops n = N, …, N+P all have g_n <= G and
+  m_n, m_{n+1} <= M, with d_N > max(D_0, G). Then 2·3^{d_N − 1} <=
+  M·(L3^{P+1}·(d_N + 2·log2(M+1)) + G). Consequently, with d*(G, M)
+  the least D >= 1 violating this display (explicit, and certified
+  computable with L3 < 8/5), NO SUCH WINDOW EXISTS WITH
+  d_N > d*(G, M). Computed values (with the 8/5 upper certificate):
+  d*(1, 9) <= 17, d*(2, 9) <= 28, d*(3, 27) <= 261. Asymptotics,
+  INVENTORY-SCOPED: with P = ceil(M/2)^2·G and α = log_3(log_2 3)
+  (≈ 0.4192, certified brackets from 3/2 < L3 < 8/5),
+  d*(G, M) = α·P + o(P) as P → ∞ at fixed M; the THRESHOLD of
+  (iii)/(v) is max(D_0, G, d*), and the d* term dominates it only on
+  inventories where α·ceil(M/2)^2 > 1/(L3 − 1) — e.g. M >= 5 fixed,
+  G → ∞. NO inventory-free asymptotic holds for the threshold: at
+  M = 1 the threshold is D_0 = G/(L3 − 1) + O(1) ≈ 1.71·G,
+  approximately 4× the α·P slope (exact counterinventory: B = 1,
+  G → ∞). (iv) TAIL EXCLUSION (divergent
+  orbits). No divergent positive T-orbit has an infinite anchor tail
+  on which g_n <= G and m_n <= M. (Divergence gives values -> ∞,
+  consumed: L29(i); then x_{r_n} + 1 = 2^{d_n}·m_n <= 2^{d_n}·M
+  forces d_n -> ∞, and any far-enough window of P + 1 tail hops
+  contradicts (iii).) (v) THE BANK-CHURN LAW (demand-side reading,
+  the door's currency). On a divergent positive T-orbit, every
+  infinite anchor tail has limsup max(g_n, m_n) = ∞; quantitatively,
+  any stretch of more than ceil(B/2)^2·G consecutive hops with gaps
+  <= G whose FIRST depth exceeds max(D_0(G,B), G, d*(G,B)) contains
+  a mantissa > B — equivalently, a gap-bounded stretch of length
+  > ceil(B/2)^2·G with mantissas <= B forces its first depth
+  <= max(D_0(G,B), G, d*(G,B)) (the exact, effective threshold; its
+  inventory-scoped asymptotic is (iii)'s). Inverting on inventories
+  where the d* term dominates (per (iii)'s asymptotic — e.g. M >= 5
+  fixed, G → ∞): from d*(G, B) = α·⌈B/2⌉²·G + o(P), a stretch of
+  length > ⌈B/2⌉²·G with first depth d and bank <= B forces
+  ⌈B/2⌉ >= sqrt(d/(α·G))·(1 + o(1)), i.e.
+  B >= 2·sqrt(d/(α·G))·(1 + o(1)) − 1 — exactly B >= 2·⌈B/2⌉ − 1,
+  never B >= 2·⌈B/2⌉: at fixed odd B the lost unit is NOT an o(1)
+  relative error, and no uniform variable-B asymptotic is proved
+  here, so no constant-2 lower bound on B itself is carried; the
+  ⌈B/2⌉ display is the claim, and the o(1) is (iii)'s
+  inventory-scoped o(P) error, carried, never dropped (the
+  first-depth reading; nothing here bounds the depth a shorter
+  stretch can REACH, which grows geometrically by (ii)).
+  (vi) THE BANK TELESCOPE, EXACT (one line from THEOREM U per hop).
+  Over any N consecutive hops, log2 m_N − log2 m_0 =
+  Σ_{n<N}(L3·d_n − d_{n+1} − g_n) + Σ_{n<N} eps_n, with
+  eps_n = log2 f_n, f_n = 1 + (2^{g_n} − 1)/(3^{d_n}·m_n) THEOREM
+  U's telescope factor, 0 < eps_n < log2(1 + 1/x_{r_{n+1}}) (L379's
+  f-bracket). On any orbit with pairwise-distinct values (e.g.
+  divergent, L29(i)) the error is LOGARITHMIC IN THE COUNT,
+  unconditionally: Σ_{n<N} eps_n < log2(N + 1) — the N distinct
+  positive anchor values are majorized by the N smallest positive
+  integers, and Σ_{k<=N} log2(1 + 1/k) = log2(N+1) exactly.
+  READING: the mantissa bank is funded, up to a log-in-count error,
+  exactly by the accumulated depth-growth deficit against the
+  critical ratio L3 — a bank spike of size S at hop N certifies
+  accumulated deficit >= S − log2(N+1) − log2 m_0. ON DIVERGENT
+  ORBITS the error is an orbit CONSTANT and the certificate is
+  N-FREE: FLOOR (consumed: L683 — on a divergent positive T-orbit
+  the reciprocal sum over its odd points converges, Σ 1/x_p < ∞;
+  anchor values are odd orbit points) gives
+  Σ_n eps_n <= (Σ_n u_n)/ln 2 < ∞ with
+  u_n = (2^{g_n} − 1)/(3^{d_n}·m_n), via
+  eps_n = log2(1 + u_n) <= u_n/ln 2 and u_n < 1/x_{r_{n+1}} (L379's
+  f-bracket) — so a bank spike of size S at ANY hop certifies
+  accumulated deficit >= S − C − log2 m_0, with C = Σ_n eps_n the
+  orbit's telescope constant (orbit-dependent; no effective bound
+  claimed). NOT claimed (loud): no divergence of the deficit is
+  asserted anywhere — on general tails the log2(N+1) display is the
+  claim; on divergent orbits the N-free constant-C certificate is
+  the claim; nothing more. SCOPE, STATED LOUD. (iii) is windowed and
+  hypothesis-free; (iv)/(v)/(vi) consume divergence exactly where
+  named (L29(i); (vi)'s divergent-orbit constant additionally
+  consumes L683's FLOOR) and nothing else. The exclusion is on
+  CONSECUTIVE-anchor stretches: sparse recurrences of bounded hop
+  data separated by unbounded excursions are NOT excluded here —
+  that is L427(b)'s open territory. Nothing here touches H1's
+  surviving face (unbounded bank or unbounded gaps): this claim
+  prices exactly the bounded-(g, m) corner and is a demand-law
+  FRAGMENT, not the rate law, and not a kill of anything L527 needs
+  on its own. Everything is effective — sole exception: (vi)'s
+  divergent-orbit telescope constant C, orbit-dependent, no
+  effective bound claimed — and no height fence anywhere (the
+  contrast with L426/L427's kappa = 57 horizon and q_217 is part of
+  the point). [map: T]

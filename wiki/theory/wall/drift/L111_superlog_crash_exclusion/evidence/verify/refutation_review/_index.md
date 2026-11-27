@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T21:00:00Z
-updated: 2026-10-03T02:29:25Z
+updated: 2026-10-31T21:50:00Z
 ---
 
 # theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review
@@ -335,8 +335,8 @@ The five planted controls are filed under
 [[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review/planted/_index|planted/]]
 as the full mutated copies the reviewer ran, each the frozen
 `evidence/main.py` with one line changed (shown by `diff` against the
-committed `evidence/main.py`, byte-identical to its text of
-2026-09-18T14:25:53Z), run from the repository
+retained copy `evidence/assets/frozen_subject/collatz/theory/wall/drift/L111_superlog_crash_exclusion/evidence/main.py`,
+the text of 2026-09-18T14:25:53Z), run from the repository
 root with the same `PYTHONPATH=.` line and `--quick`; at this filing
 `c1_lb21.py`, `c2_repeat.py`, `c3_no_n0.py` and `c4_k0_branch.py` exited 1,
 each failing exactly the leg the report names, and `c5_no_p.py` exited 0
@@ -391,4 +391,8 @@ No mathematical sentence, count, finding, verdict or condition changed.
 `independent_checks.py`, `grader_spotcheck.py` and the five planted copies
 are filed unchanged. Not retained: the extraction folder (the subject is the
 named paths as they stood on 2026-09-18T14:25:53Z; no copy of that date is
-retained). Reviewer and grader are identified by role and model only.
+retained). Path maintenance after filing: the planted controls' `diff`
+reconstruction, here and on the `planted/` page, reads the retained copy of
+`evidence/main.py` under `evidence/assets/frozen_subject/` in place of the
+committed `evidence/main.py`, which drops leg 3; no control, check or verdict
+changed. Reviewer and grader are identified by role and model only.

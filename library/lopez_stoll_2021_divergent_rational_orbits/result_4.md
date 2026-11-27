@@ -3,13 +3,13 @@ name: lopez_stoll_2021_divergent_rational_orbits/result_4
 title: "Result 4: existence and irrationality of Φ_R(v) above criticality"
 desc: |
   For an aperiodic word v with liminf h/ℓ > ln 2/ln 3, the real limit
-  Φ_R(v) < −1 exists and Φ_R(v) ∉ Q_odd; page 15, proved by Lemmas 23 and
+  Φ_R(v) < −1 exists and Φ_R(v) ∉ Q_odd; page 15, argued by Lemmas 23 and
   26 (pages 27–29). The displayed statement the corpus refutes under the
   label "Result 1".
 tags: []
 sources: []
 created: 2026-09-09T18:01:13Z
-updated: 2026-10-07T08:23:04Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # Result 4: existence and irrationality of Φ_R(v) above criticality

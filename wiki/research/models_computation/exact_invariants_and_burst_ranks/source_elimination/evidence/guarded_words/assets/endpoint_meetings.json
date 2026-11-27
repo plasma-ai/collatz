@@ -1,0 +1,15 @@
+[
+  {"original":14,"payer":8,"source_word":"EEOEEEO","payer_word":"EOEEOEE","common_endpoint":2},
+  {"original":20,"payer":10,"source_word":"EE","payer_word":"EO","common_endpoint":11},
+  {"original":28,"payer":8,"source_word":"EOOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEE","payer_word":"EOEEOEEEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEO","common_endpoint":2},
+  {"original":44,"payer":8,"source_word":"EOEOEEEOOOEOEEOEE","payer_word":"EOEEOEEEOEOEOEOEO","common_endpoint":2},
+  {"original":76,"payer":2,"source_word":"EOEEEEEE","payer_word":"EOEOEOEO","common_endpoint":2},
+  {"original":112,"payer":2,"source_word":"EOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEE","payer_word":"EOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEO","common_endpoint":2},
+  {"original":124,"payer":2,"source_word":"EOOEOEEOOEOOEEEOOEEOOEOEEOEE","payer_word":"EOEOEOEOEOEOEOEOEOEOEOEOEOEO","common_endpoint":2},
+  {"original":128,"payer":8,"source_word":"EOEEEOEEOEEOEEOOEOEEOEE","payer_word":"EOEEOEEEOEOEOEOEOEOEOEO","common_endpoint":2},
+  {"original":160,"payer":2,"source_word":"EOOOOOEEEOEOEOEEEOEEOOOEEEEOEE","payer_word":"EOEOEOEOEOEOEOEOEOEOEOEOEOEOEO","common_endpoint":2},
+  {"original":200,"payer":146,"source_word":"EOEOEEOOOOOEE","payer_word":"EOEEOEOOOOOEO","common_endpoint":182},
+  {"original":232,"payer":8,"source_word":"EOOOEOEEEEEOOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEE","payer_word":"EOEEOEEEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEO","common_endpoint":2},
+  {"original":304,"payer":106,"source_word":"EOEOEOEOEEEOEEOOOEE","payer_word":"EOOOOEEOEEEOOEEOOEO","common_endpoint":20},
+  {"original":11548,"payer":5762,"source_word":"EOOOOOOEOEOOOEOEOEEOOEEEEEEEO","payer_word":"EOEOEOOOOOOOEEEEOEEEOOOEOOOEE","common_endpoint":695}
+]

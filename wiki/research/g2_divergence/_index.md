@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-11-25T18:28:47Z
 ---
 
 # research/g2_divergence
@@ -124,9 +124,9 @@ equality, so a full period's value set is conductor-free and the open
 proper-segment question is where the inverse-cube orbit visits its
 small values, not which values occur; long-window character-sum
 bounds at q = 3^n (Korobov 1972; the lead cites the
-Konyagin-Shparlinski tract, not held) confine any conductor-growing
-floor to short windows. Author-recorded leads; the claim's warrants
-live in theory.
+Konyagin-Shparlinski tract, not held) cap the size of a floor on a
+long window, not its growth. Author-recorded leads; the claim's
+warrants live in theory.
 
 [[research/g2_divergence/cyc/_index|cyc/]]: The cyc family, the cycle face B_cyc of the bad-set split B = B_div
 union B_cyc: the repaired best-approximation pin (Theorem BA) and its
@@ -189,6 +189,14 @@ radii; the research places L172 against the literature and carries
 L180's open doors. Open: an analytic input distinguishing divergent
 from convergent orbit series.
 
+[[research/g2_divergence/growth_ceiling_l984/_index|growth_ceiling_l984/]]: Attack on L984 (no positive shortcut orbit has upper odd density one,
+the growth ceiling below log(3/2)): held links L982 and L983, the
+words the corpus excludes, the surviving density-one words with
+unboundedly many runs per bit-length window, six methods with
+post-mortems, the base mismatch behind the log_2 3 and 0.9463...
+thresholds, and reformulations through Rozier's hypothesis and
+Mazur's predecessor theorem. No link toward the target moved.
+
 [[research/g2_divergence/kl/_index|kl/]]: The kl family, the interlock between the S_W witness families and the
 KL counting machinery of density exponents: the KL-Count interlock,
 the routing of the second-attractor question Q(KL) onto named objects,
@@ -217,6 +225,24 @@ threshold pin. Routes attack the ST-free charge (three-way chain split
 with graved census leg, (DECAY) via carry flatness, within-budget walk
 bound) or reformulate the strip face (plus-side cone occupancy); all
 author-recorded, tier 0.
+
+[[research/g2_divergence/occupation_exponent_l980/_index|occupation_exponent_l980/]]: The attack on the occupation exponent of a divergent orbit, the largest
+eta with #{t : x_t <= V} = O(V^(1-eta)): L980 holds
+eta* = 1 - H(log_3 2) for every V, and single-length parity-class counts
+stop there. The open link is a power saving for starts that fail to
+descend over kappa log_2 V steps, worth kappa eta*. Its first step,
+worth (1 + epsilon) eta*, reduces to exponential Fourier decay of one
+self-similar measure at small numerators. Author-recorded sketch with
+finite counts; no tier.
+
+[[research/g2_divergence/positive_density_constant/_index|positive_density_constant/]]: Attack on the explicit constant of positive-density convergence to 1
+in logarithmic time. Lau's record D_A = 2^(2^(2^163)) spends two of
+its three exponential levels on a seed search over 3^d0 residue
+classes. The sketch replaces that search with a short seed for the
+target 1, which follows from an averaged coverage bound ACB for the
+bounded-letter backward tree and would leave a double tower near
+2^(2^352). ACB is open; it is weaker than full coverage, which is
+checked for K <= 4.
 
 [[research/g2_divergence/realization/_index|realization/]]: The realization family: synthetic models and exact subsystems that
 bound what congruence-counting data can certify -- the full-window

@@ -1,0 +1,1226 @@
+{
+  "F1": [
+    {
+      "in_prime_radical_support": true,
+      "literal_characters": [
+        2,
+        2
+      ],
+      "literal_sum": 1,
+      "ordered_characters": [
+        2,
+        2
+      ],
+      "ordered_sum": 1,
+      "prime": 2,
+      "torsion_corrected_sum": 0
+    },
+    {
+      "in_prime_radical_support": true,
+      "literal_characters": [
+        0,
+        0
+      ],
+      "literal_sum": 0,
+      "ordered_characters": [
+        0,
+        0
+      ],
+      "ordered_sum": 0,
+      "prime": 5,
+      "torsion_corrected_sum": 1
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        1,
+        0
+      ],
+      "literal_sum": 1,
+      "ordered_characters": [
+        1,
+        0
+      ],
+      "ordered_sum": 1,
+      "prime": 11,
+      "torsion_corrected_sum": 0
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        1,
+        2
+      ],
+      "literal_sum": 0,
+      "ordered_characters": [
+        1,
+        2
+      ],
+      "ordered_sum": 0,
+      "prime": 23,
+      "torsion_corrected_sum": 1
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        1,
+        2
+      ],
+      "literal_sum": 0,
+      "ordered_characters": [
+        1,
+        2
+      ],
+      "ordered_sum": 0,
+      "prime": 29,
+      "torsion_corrected_sum": 2
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        1,
+        1
+      ],
+      "literal_sum": 2,
+      "ordered_characters": [
+        1,
+        1
+      ],
+      "ordered_sum": 2,
+      "prime": 41,
+      "torsion_corrected_sum": 0
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        1,
+        0
+      ],
+      "literal_sum": 1,
+      "ordered_characters": [
+        1,
+        0
+      ],
+      "ordered_sum": 1,
+      "prime": 47,
+      "torsion_corrected_sum": 0
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        0,
+        1
+      ],
+      "literal_sum": 1,
+      "ordered_characters": [
+        0,
+        1
+      ],
+      "ordered_sum": 1,
+      "prime": 59,
+      "torsion_corrected_sum": 2
+    }
+  ],
+  "F13": [
+    {
+      "in_prime_radical_support": true,
+      "literal_characters": [
+        2,
+        2,
+        2
+      ],
+      "literal_sum": 0,
+      "ordered_characters": [
+        2,
+        2,
+        2
+      ],
+      "ordered_sum": 0,
+      "prime": 2,
+      "torsion_corrected_sum": 0
+    },
+    {
+      "in_prime_radical_support": true,
+      "literal_characters": [
+        0,
+        0,
+        0
+      ],
+      "literal_sum": 0,
+      "ordered_characters": [
+        0,
+        0,
+        0
+      ],
+      "ordered_sum": 0,
+      "prime": 5,
+      "torsion_corrected_sum": 0
+    },
+    {
+      "in_prime_radical_support": true,
+      "literal_characters": [
+        2,
+        0,
+        0
+      ],
+      "literal_sum": 2,
+      "ordered_characters": [
+        2,
+        0,
+        0
+      ],
+      "ordered_sum": 2,
+      "prime": 11,
+      "torsion_corrected_sum": 2
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        2,
+        2,
+        1
+      ],
+      "literal_sum": 2,
+      "ordered_characters": [
+        2,
+        2,
+        1
+      ],
+      "ordered_sum": 2,
+      "prime": 23,
+      "torsion_corrected_sum": 2
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        0,
+        2,
+        1
+      ],
+      "literal_sum": 0,
+      "ordered_characters": [
+        0,
+        2,
+        1
+      ],
+      "ordered_sum": 0,
+      "prime": 29,
+      "torsion_corrected_sum": 0
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        1,
+        1,
+        1
+      ],
+      "literal_sum": 0,
+      "ordered_characters": [
+        1,
+        1,
+        1
+      ],
+      "ordered_sum": 0,
+      "prime": 41,
+      "torsion_corrected_sum": 0
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        2,
+        1,
+        0
+      ],
+      "literal_sum": 0,
+      "ordered_characters": [
+        2,
+        1,
+        0
+      ],
+      "ordered_sum": 0,
+      "prime": 47,
+      "torsion_corrected_sum": 0
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        2,
+        2,
+        1
+      ],
+      "literal_sum": 2,
+      "ordered_characters": [
+        2,
+        2,
+        1
+      ],
+      "ordered_sum": 2,
+      "prime": 59,
+      "torsion_corrected_sum": 2
+    }
+  ],
+  "F17": [
+    {
+      "in_prime_radical_support": true,
+      "literal_characters": [
+        2,
+        2,
+        2
+      ],
+      "literal_sum": 0,
+      "ordered_characters": [
+        2,
+        2,
+        2
+      ],
+      "ordered_sum": 0,
+      "prime": 2,
+      "torsion_corrected_sum": 0
+    },
+    {
+      "in_prime_radical_support": true,
+      "literal_characters": [
+        0,
+        0,
+        0
+      ],
+      "literal_sum": 0,
+      "ordered_characters": [
+        0,
+        0,
+        0
+      ],
+      "ordered_sum": 0,
+      "prime": 5,
+      "torsion_corrected_sum": 0
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        0,
+        2,
+        1
+      ],
+      "literal_sum": 0,
+      "ordered_characters": [
+        0,
+        2,
+        1
+      ],
+      "ordered_sum": 0,
+      "prime": 11,
+      "torsion_corrected_sum": 0
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        1,
+        0,
+        0
+      ],
+      "literal_sum": 1,
+      "ordered_characters": [
+        1,
+        0,
+        0
+      ],
+      "ordered_sum": 1,
+      "prime": 23,
+      "torsion_corrected_sum": 1
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        0,
+        0,
+        1
+      ],
+      "literal_sum": 1,
+      "ordered_characters": [
+        0,
+        0,
+        1
+      ],
+      "ordered_sum": 1,
+      "prime": 29,
+      "torsion_corrected_sum": 1
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        0,
+        1,
+        1
+      ],
+      "literal_sum": 2,
+      "ordered_characters": [
+        0,
+        1,
+        1
+      ],
+      "ordered_sum": 2,
+      "prime": 41,
+      "torsion_corrected_sum": 2
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        2,
+        2,
+        1
+      ],
+      "literal_sum": 2,
+      "ordered_characters": [
+        2,
+        2,
+        1
+      ],
+      "ordered_sum": 2,
+      "prime": 47,
+      "torsion_corrected_sum": 2
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        0,
+        1,
+        1
+      ],
+      "literal_sum": 2,
+      "ordered_characters": [
+        0,
+        1,
+        1
+      ],
+      "ordered_sum": 2,
+      "prime": 59,
+      "torsion_corrected_sum": 2
+    }
+  ],
+  "M17": [
+    {
+      "in_prime_radical_support": true,
+      "literal_characters": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "literal_sum": 2,
+      "ordered_characters": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ordered_sum": 0,
+      "prime": 2,
+      "torsion_corrected_sum": 0
+    },
+    {
+      "in_prime_radical_support": true,
+      "literal_characters": [
+        1,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2
+      ],
+      "literal_sum": 2,
+      "ordered_characters": [
+        0,
+        1,
+        0,
+        1,
+        2,
+        2,
+        2
+      ],
+      "ordered_sum": 2,
+      "prime": 5,
+      "torsion_corrected_sum": 1
+    },
+    {
+      "in_prime_radical_support": true,
+      "literal_characters": [
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        2
+      ],
+      "literal_sum": 0,
+      "ordered_characters": [
+        2,
+        0,
+        0,
+        2,
+        2,
+        2,
+        0
+      ],
+      "ordered_sum": 2,
+      "prime": 11,
+      "torsion_corrected_sum": 1
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        2,
+        0,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "literal_sum": 2,
+      "ordered_characters": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        0,
+        2
+      ],
+      "ordered_sum": 2,
+      "prime": 23,
+      "torsion_corrected_sum": 1
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "literal_sum": 1,
+      "ordered_characters": [
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "ordered_sum": 1,
+      "prime": 29,
+      "torsion_corrected_sum": 2
+    },
+    {
+      "in_prime_radical_support": true,
+      "literal_characters": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "literal_sum": 0,
+      "ordered_characters": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      "ordered_sum": 1,
+      "prime": 41,
+      "torsion_corrected_sum": 2
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "literal_sum": 1,
+      "ordered_characters": [
+        2,
+        2,
+        2,
+        1,
+        0,
+        1,
+        2
+      ],
+      "ordered_sum": 1,
+      "prime": 47,
+      "torsion_corrected_sum": 2
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "literal_sum": 0,
+      "ordered_characters": [
+        1,
+        1,
+        0,
+        2,
+        1,
+        0,
+        2
+      ],
+      "ordered_sum": 1,
+      "prime": 59,
+      "torsion_corrected_sum": 2
+    }
+  ],
+  "M5": [
+    {
+      "in_prime_radical_support": true,
+      "literal_characters": [
+        2,
+        2
+      ],
+      "literal_sum": 1,
+      "ordered_characters": [
+        0,
+        0
+      ],
+      "ordered_sum": 0,
+      "prime": 2,
+      "torsion_corrected_sum": 0
+    },
+    {
+      "in_prime_radical_support": true,
+      "literal_characters": [
+        0,
+        1
+      ],
+      "literal_sum": 1,
+      "ordered_characters": [
+        1,
+        0
+      ],
+      "ordered_sum": 1,
+      "prime": 5,
+      "torsion_corrected_sum": 2
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        1,
+        2
+      ],
+      "literal_sum": 0,
+      "ordered_characters": [
+        1,
+        0
+      ],
+      "ordered_sum": 1,
+      "prime": 11,
+      "torsion_corrected_sum": 2
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        0,
+        1
+      ],
+      "literal_sum": 1,
+      "ordered_characters": [
+        1,
+        0
+      ],
+      "ordered_sum": 1,
+      "prime": 23,
+      "torsion_corrected_sum": 2
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        1,
+        0
+      ],
+      "literal_sum": 1,
+      "ordered_characters": [
+        1,
+        2
+      ],
+      "ordered_sum": 0,
+      "prime": 29,
+      "torsion_corrected_sum": 0
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        2,
+        2
+      ],
+      "literal_sum": 1,
+      "ordered_characters": [
+        2,
+        2
+      ],
+      "ordered_sum": 1,
+      "prime": 41,
+      "torsion_corrected_sum": 2
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        0,
+        2
+      ],
+      "literal_sum": 2,
+      "ordered_characters": [
+        2,
+        0
+      ],
+      "ordered_sum": 2,
+      "prime": 47,
+      "torsion_corrected_sum": 1
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        0,
+        1
+      ],
+      "literal_sum": 1,
+      "ordered_characters": [
+        1,
+        0
+      ],
+      "ordered_sum": 1,
+      "prime": 59,
+      "torsion_corrected_sum": 2
+    }
+  ],
+  "Q47": [
+    {
+      "in_prime_radical_support": true,
+      "literal_characters": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "literal_sum": 2,
+      "ordered_characters": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "ordered_sum": 2,
+      "prime": 2,
+      "torsion_corrected_sum": 0
+    },
+    {
+      "in_prime_radical_support": true,
+      "literal_characters": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "literal_sum": 2,
+      "ordered_characters": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "ordered_sum": 2,
+      "prime": 5,
+      "torsion_corrected_sum": 1
+    },
+    {
+      "in_prime_radical_support": true,
+      "literal_characters": [
+        2,
+        0,
+        1,
+        2
+      ],
+      "literal_sum": 2,
+      "ordered_characters": [
+        2,
+        0,
+        1,
+        2
+      ],
+      "ordered_sum": 2,
+      "prime": 11,
+      "torsion_corrected_sum": 0
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        2,
+        2,
+        0,
+        2
+      ],
+      "literal_sum": 0,
+      "ordered_characters": [
+        2,
+        2,
+        0,
+        2
+      ],
+      "ordered_sum": 0,
+      "prime": 23,
+      "torsion_corrected_sum": 2
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "literal_sum": 0,
+      "ordered_characters": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "ordered_sum": 0,
+      "prime": 29,
+      "torsion_corrected_sum": 1
+    },
+    {
+      "in_prime_radical_support": true,
+      "literal_characters": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "literal_sum": 1,
+      "ordered_characters": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "ordered_sum": 1,
+      "prime": 41,
+      "torsion_corrected_sum": 0
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "literal_sum": null,
+      "ordered_characters": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "ordered_sum": null,
+      "prime": 47,
+      "torsion_corrected_sum": null
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "literal_sum": 1,
+      "ordered_characters": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "ordered_sum": 1,
+      "prime": 59,
+      "torsion_corrected_sum": 0
+    }
+  ],
+  "R47": [
+    {
+      "in_prime_radical_support": true,
+      "literal_characters": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "literal_sum": 2,
+      "ordered_characters": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "ordered_sum": 2,
+      "prime": 2,
+      "torsion_corrected_sum": 0
+    },
+    {
+      "in_prime_radical_support": true,
+      "literal_characters": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "literal_sum": 2,
+      "ordered_characters": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "ordered_sum": 2,
+      "prime": 5,
+      "torsion_corrected_sum": 1
+    },
+    {
+      "in_prime_radical_support": true,
+      "literal_characters": [
+        2,
+        0,
+        1,
+        2
+      ],
+      "literal_sum": 2,
+      "ordered_characters": [
+        2,
+        0,
+        1,
+        2
+      ],
+      "ordered_sum": 2,
+      "prime": 11,
+      "torsion_corrected_sum": 0
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        2,
+        2,
+        0,
+        2
+      ],
+      "literal_sum": 0,
+      "ordered_characters": [
+        2,
+        2,
+        0,
+        2
+      ],
+      "ordered_sum": 0,
+      "prime": 23,
+      "torsion_corrected_sum": 2
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "literal_sum": 0,
+      "ordered_characters": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "ordered_sum": 0,
+      "prime": 29,
+      "torsion_corrected_sum": 1
+    },
+    {
+      "in_prime_radical_support": true,
+      "literal_characters": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "literal_sum": 1,
+      "ordered_characters": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "ordered_sum": 1,
+      "prime": 41,
+      "torsion_corrected_sum": 0
+    },
+    {
+      "in_prime_radical_support": true,
+      "literal_characters": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "literal_sum": null,
+      "ordered_characters": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "ordered_sum": null,
+      "prime": 47,
+      "torsion_corrected_sum": null
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "literal_sum": 1,
+      "ordered_characters": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "ordered_sum": 1,
+      "prime": 59,
+      "torsion_corrected_sum": 0
+    }
+  ],
+  "T1": [
+    {
+      "in_prime_radical_support": true,
+      "literal_characters": [
+        2
+      ],
+      "literal_sum": 2,
+      "ordered_characters": [
+        2
+      ],
+      "ordered_sum": 2,
+      "prime": 2,
+      "torsion_corrected_sum": 0
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        0
+      ],
+      "literal_sum": 0,
+      "ordered_characters": [
+        0
+      ],
+      "ordered_sum": 0,
+      "prime": 5,
+      "torsion_corrected_sum": 2
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        1
+      ],
+      "literal_sum": 1,
+      "ordered_characters": [
+        1
+      ],
+      "ordered_sum": 1,
+      "prime": 11,
+      "torsion_corrected_sum": 2
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        2
+      ],
+      "literal_sum": 2,
+      "ordered_characters": [
+        2
+      ],
+      "ordered_sum": 2,
+      "prime": 23,
+      "torsion_corrected_sum": 1
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        1
+      ],
+      "literal_sum": 1,
+      "ordered_characters": [
+        1
+      ],
+      "ordered_sum": 1,
+      "prime": 29,
+      "torsion_corrected_sum": 2
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        0
+      ],
+      "literal_sum": 0,
+      "ordered_characters": [
+        0
+      ],
+      "ordered_sum": 0,
+      "prime": 41,
+      "torsion_corrected_sum": 2
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        2
+      ],
+      "literal_sum": 2,
+      "ordered_characters": [
+        2
+      ],
+      "ordered_sum": 2,
+      "prime": 47,
+      "torsion_corrected_sum": 0
+    },
+    {
+      "in_prime_radical_support": false,
+      "literal_characters": [
+        2
+      ],
+      "literal_sum": 2,
+      "ordered_characters": [
+        2
+      ],
+      "ordered_sum": 2,
+      "prime": 59,
+      "torsion_corrected_sum": 1
+    }
+  ],
+  "p5_coboundary_test": [
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      4,
+      2
+    ]
+  ],
+  "p5_ordinary_witnesses": [
+    [
+      11,
+      1,
+      17,
+      0
+    ],
+    [
+      41,
+      2,
+      31,
+      0
+    ],
+    [
+      61,
+      3,
+      23,
+      0
+    ],
+    [
+      101,
+      4,
+      19,
+      0
+    ],
+    [
+      7,
+      1,
+      11,
+      1
+    ],
+    [
+      17,
+      2,
+      13,
+      1
+    ],
+    [
+      77,
+      3,
+      29,
+      1
+    ],
+    [
+      37,
+      4,
+      7,
+      1
+    ],
+    [
+      19,
+      1,
+      29,
+      2
+    ],
+    [
+      49,
+      2,
+      37,
+      2
+    ],
+    [
+      29,
+      3,
+      11,
+      2
+    ],
+    [
+      229,
+      4,
+      43,
+      2
+    ]
+  ]
+}

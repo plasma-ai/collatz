@@ -97,7 +97,7 @@ where $\beta>1$. We call the properties (i)–(iii) above a “*decoupling condi
 
 More generally, we say that $Z_{p/q}(s,s+t)$ satisfies a “*decoupling condition*” if appropriate analogues of properties (i)–(iii) above hold, as given in Proposition 2.1 in Section 2. Flatto (1992) showed that a “*decoupling condition*” holds for $Z_{p/q}(0,t)$ whenever $0\leq t\leq 1/q$.
 
-This paper extends Mahler’s method to more general sets $Z_{p/q}(s,s+t)$ where $s>0$. Our first result gives conditions under which property (A) holds, and slightly stronger conditions under which property (B) holds. Let $[x]$ denote the smallest integer $n\geq x$.
+This paper extends Mahler’s method to more general sets $Z_{p/q}(s,s+t)$ where $s>0$. Our first result gives conditions under which property (A) holds, and slightly stronger conditions under which property (B) holds. Let $\lceil x\rceil$ denote the smallest integer $n\geq x$.
 
 **THEOREM 1.1.** *Suppose that $p>q\geq 2$ are relatively prime integers, and that the interval $[s,s+t)\subset[0,1]$ is such that*
 
@@ -115,7 +115,7 @@ $$
 (1.8)\quad \#\{\xi:0\leq\xi\leq x\text{ and }\xi\in Z_{p/q}(s,s+t)\}=O(x^\gamma)
 $$
 
-*where $\gamma=\min(\log_q(p/q),\log_q([pt+\{(p-q)s\}]))$ as $x\to\infty$.*
+*where $\gamma=\min(\log_q(p/q),\log_q(\lceil pt+\{(p-q)s\}\rceil))$ as $x\to\infty$.*
 
 This theorem is proved by establishing the “decoupling condition” for $Z_{p/q}(s,s+t)$ whenever conditions (C1) and (C2) hold. In particular, for any fixed rational $p/q>1$ the “decoupling condition” holds for all sufficiently short intervals, namely for all intervals $[s,s+t)$ with $0\leq t\leq 1/p$. The complicated conditions (C1) and (C2) are somewhat difficult to appreciate, but seem to be the natural limits of validity of the “decoupling condition”. Of importance for our later results is that the general version of property (ii) of the “decoupling condition” involves a linear mod one transformation
 
@@ -129,7 +129,7 @@ Theorem 1.1 usually verifies property (B), for it gives an exponent $\gamma<1$ u
 
 Our second result shows that property (A) holds for some $Z_{p/q}(s,s+t)$ not covered by Theorem 1.1. It was originally developed in the thesis of Pollington (1978).
 
-**THEOREM 1.2.** *Suppose that $p>q\geq 2$ are relatively prime integers, and that the interval $[s,s+t)\subset[0,1]$ is such that*
+**THEOREM 1.2.** *Suppose that $p>q\geq 2$ are relatively prime integers, and that the interval $[s,s+t]\subset[0,1]$ is such that*
 
 $$
 (1.9)\qquad (\mathrm{C1}^*)\qquad t\geq 1/q,

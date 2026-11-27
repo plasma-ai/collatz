@@ -4,23 +4,28 @@ title: "No nontrivial cycle of the 3x+1 map"
 desc: |
   The only cycle of the shortcut map T on the positive integers is {1, 2}.
   Open; the exclusion ladder (Steiner, Simons, Simons–de Weger, Hercher) is
-  the literature, L526 the project's kill shell; the negative cycles a clause.
+  the literature, unrefereed Lean claims reach m ≤ 111, L526 is the project's
+  kill shell; the negative cycles a clause.
 tags:
 - collatz
 - collatz_cycles
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-10-19T01:45:17Z
+updated: 2026-11-25T08:37:20Z
 ---
 
 # No nontrivial cycle of the 3x+1 map
 
 [[problems/collatz/_index|..]]
 
-[[problems/collatz/no_nontrivial_cycles/claims/_index|claims/]]: The 3 claim pages of the no-nontrivial-cycles problem, one per claimant's
+[[problems/collatz/no_nontrivial_cycles/claims/_index|claims/]]: The 10 claim pages of the no-nontrivial-cycles problem, one per claimant's
 result from outside the project: the exclusion ladder of Simons, Simons and
-de Weger, and Hercher, every one a partial claim on an open problem.
+de Weger, and Hercher, accepted; pending, Sadeghi, Firsching and Žužić's
+Lean reproof of Hercher's rung, the higher rungs of Wang's preprint and of
+the Lean claims of Alick, Azad and Nimmagadda, Palmqvist and Marshall, and
+Cochin's claim on the negative integers; every one a partial claim on an
+open problem.
 
 ***
 
@@ -33,17 +38,45 @@ integers the same map has the three known cycles through −1, −5 and −17, a
 the question is whether these are all.
 
 **Standing.** Open: `status: open`, `claim: none`, derived from three
-accepted partial claims and no full claim. The claim pages record the
-exclusion ladder by the number m of local minima, the descent blocks of a
-cycle: [[problems/collatz/no_nontrivial_cycles/claims/2004_12_08_simons|Simons
+accepted partial claims, seven pending partial claims and no full claim.
+The claim pages record the exclusion ladder by the number m of local
+minima, the descent blocks of a cycle:
+[[problems/collatz/no_nontrivial_cycles/claims/2004_12_08_simons|Simons
 2005 excludes every nontrivial 2-cycle]],
 [[problems/collatz/no_nontrivial_cycles/claims/2005_01_01_simons_de_weger|no
 nontrivial m-cycle with m ≤ 68 exists by Simons and de Weger 2005 as the
 refereed edition is reported, m ≤ 75 in the 2010 revision read, which also
 bounds K, L and the least element beyond]] and
 [[problems/collatz/no_nontrivial_cycles/claims/2022_01_02_hercher|Hercher
-2023 excludes every m-cycle with m ≤ 91, the highest rung the corpus
-holds]]. Without a page: Steiner 1977, the ladder's first rung, is not held;
+2023 excludes every m-cycle with m ≤ 91, the highest accepted rung]];
+[[problems/collatz/no_nontrivial_cycles/claims/2026_11_15_sadeghi_firsching_zuzic|Sadeghi,
+Firsching and Žužić's unrefereed Lean development, registered on Palomar,
+claims the same rung by another route from the verified range below
+2^71]]. Five unrefereed claims reach higher rungs, each taking Barina's
+verification below 2^71 as an input, and none is built here:
+[[problems/collatz/no_nontrivial_cycles/claims/2026_06_18_wang|Wang's
+preprint claims m ≤ 95, taking also Simons and de Weger's bounds on K and
+closing m = 92 to 95 by exact integer searches]],
+[[problems/collatz/no_nontrivial_cycles/claims/2026_09_28_alick|Alick
+claims m ≤ 101 in Lean, assuming also Simons and de Weger's Lemma 12 on
+every nontrivial cycle]],
+[[problems/collatz/no_nontrivial_cycles/claims/2026_10_03_azad_nimmagadda|Azad
+and Nimmagadda claim m ≤ 92 in Lean, assuming also Simons and de Weger's
+Theorem 3]],
+[[problems/collatz/no_nontrivial_cycles/claims/2026_10_10_palmqvist|Palmqvist's
+note claims m ≤ 104 in Lean on Alick's development, with Alick's two
+hypotheses, its Lean modules unpublished]], and
+[[problems/collatz/no_nontrivial_cycles/claims/2026_10_24_marshall|Marshall
+claims m ≤ 111 in Lean, the highest of the five, with no further
+hypothesis]]. On the negative-integer clause, which no held source
+addresses,
+[[problems/collatz/no_nontrivial_cycles/claims/2026_09_21_cochin|Cochin's
+unrefereed preprint claims that the 3n − 1 map, the shortcut map on the
+negative integers with signs reversed, has no m-cycle with m ≤ 61 other
+than its known cycles, an m-cycle there having m maximal runs of odd
+members, from Rhin's bound and its own computation that every start below
+2^51 reaches a known cycle]].
+Without a page: Steiner 1977, the ladder's first rung, is not held;
 Eliahou 1993's cycle-length lower bound is carded, its Theorem 1.1 (page 46)
 giving every nontrivial cycle whose least element exceeds 2^40 at least
 17,087,915 elements, and the held Eliahou–Verger-Gaugry 2025 note is a
@@ -52,13 +85,12 @@ place the problem among the 3x + d maps and settle nothing about the 3x + 1
 cycles themselves, nor do two 2026 Zenodo works on other maps of the family,
 read only at their abstracts, Shimizu's computation that
 for each prime q from 5 to 97 every start below 2^48 reaches a known
-cycle of the 3x + q map, and Smarandache and Leyva Vázquez's corrected
+cycle of the 3x + q map, and Smarandache and Leyva-Vázquez's corrected
 cycle table for the 3n ± p maps with a Lean formalization of their
 elementary structure; Cerdá Bennassar's 2026 Zenodo note, unrefereed and
 read only at its abstract, claims that every nontrivial cycle of the
 odd-only map has at least four maximal runs of steps with a single
-halving, a count other than the ladder's local minima; the
-negative-integer clause has no held source claiming a result on it; L526
+halving, a count other than the ladder's local minima; L526
 and the corner-window program are the project's own claim card and leads,
 named under Project claims and leads. A nontrivial cycle would refute the
 conjecture, so this problem is the first of the two weak forms the
@@ -93,7 +125,22 @@ read the problem inside Kohl's group G_T. The conjecture itself is
 carded;
 [[../library/hercher_2023_no_mcycles_91/_index|Hercher 2023]] and
 [[../library/lagarias_1990_rational_cycles/_index|Lagarias 1990]] are held;
+the pending Lean claims all take as a hypothesis
+[[../library/barina_2025_improved_verification_limit/_index|Barina 2025, the
+verified range below 2^71]], Alick's and Palmqvist's also Simons and de
+Weger's Lemma 12, which those authors derive from
+[[../library/rhin_1987_pade_effective_measures/_index|Rhin 1987]], and Azad
+and Nimmagadda's their Theorem 3;
 [[../library/collatz_cycles|the cycles shelf]] lists the rest of the cycle
 literature carded in the corpus, and
 [[../library/eliahou_verger_gaugry_2025_cras/_index|Eliahou–Verger-Gaugry
 2025]] reformulates the problem in base 3/2.
+Two unrefereed 2026 preprints of Chudnovsky bound the form
+(K + L) log 2 − K log 3, which Simons and de Weger's Lemma 12 bounds through
+Rhin's measure, with exponent 2 + ε in place of Rhin's 13.3 but with no
+constant:
+[[../library/chudnovsky_2026_irrationality_exponents_logarithmic_numbers/corollary_11_5|Corollary
+11.5 of arXiv:2610.28079]] gives none, and
+[[../library/chudnovsky_2026_linear_forms_logarithms_rationals/corollary_1_2|Corollary
+1.2 of arXiv:2611.30820]] states that its constant is not effective, so they
+yield no ceiling on K and move no rung.

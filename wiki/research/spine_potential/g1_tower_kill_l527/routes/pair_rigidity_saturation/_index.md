@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T02:05:00Z
-updated: 2026-09-07T11:02:20Z
+updated: 2026-10-24T17:30:20Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation
@@ -32,8 +32,10 @@ carry in the deficit and gives the explicit subsequence onset `i ≥ 11`.
 
 This is a restricted designed-word result under
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601's tier-0 tape-infinitude formulation of L527]].
-It excludes neither the fixed-gap word `w_R` nor `w*`; L527 and the universal
-rate-law gap remain open. No map entry moves. The argument is elementary and
+Its selector does not cover the fixed-gap word `w_R` or `w*`.
+[[theory/g1_tower/L1450_unequal_toll_pair_exclusion/_index|L1450 separately excludes fixed-gap `w_R`]]
+by comparing the actual unequal tolls, at author tier 0. L527 and the
+universal rate-law gap remain open. The argument here is elementary and
 assembled in the toll frame; the recorded novelty caution below remains in
 force. No independent verification tier is asserted.
 
@@ -351,9 +353,11 @@ saturation bound or L328-shaped Diophantine input. The short-spacing tower
 regime and the single-event pricing wall remain open at their stated scope.
 
 The gap selector is essential to this proof: a failure at a fixed chosen gap
-does not imply failure at its unused adjacent completion. Nothing here proves
-saturation at infinitely many blocks of the fixed-gap `w_R`; `w*` also lies
-outside the hypotheses. The effective threshold, ceiling bookkeeping,
+does not imply failure at its unused adjacent completion. The separate
+[[theory/g1_tower/L1450_unequal_toll_pair_exclusion/_index|unequal-toll theorem]]
+proves adjacent-pair saturation and integer-realizer exclusion for fixed-gap
+`w_R` without that completion inference. The word `w*` remains outside both
+results. The effective threshold, ceiling bookkeeping,
 carry-corrected subsequence, and early-block DIV* are discharged only for the
 family stated here.
 

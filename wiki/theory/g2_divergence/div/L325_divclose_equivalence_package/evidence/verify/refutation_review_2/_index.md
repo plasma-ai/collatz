@@ -5,12 +5,12 @@ desc: |
   corrected on 2026-10-07: the reviewer's report (Opus 5.5; verdict
   refutation-failed, four wording findings) and the separate grader's grade
   (Opus 5.5; PASS, the tier-1 acceptance with s_0 of (e) read as fixed, tier
-  2 declined), with the reviewer's legs and the grader's spot-check; the
-  record L325's tier 1 cites.
+  2 declined), with the reviewer's legs and the grader's spot-check; it
+  does not warrant the statement as repaired after it.
 tags: []
 sources: []
 created: 2026-10-07T22:02:39Z
-updated: 2026-10-07T22:08:35Z
+updated: 2026-11-11T02:56:00Z
 ---
 
 # theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review_2
@@ -70,20 +70,21 @@ cycle on a repaired statement) returned **refutation-failed**: clauses (a),
 fixed. Four findings, all wording: the base time s_0 in (e) is fixed only
 implicitly, and with s_0 free every orbit would have infinitely many 0-tame
 times (Finding 1); the "exact" constants 3 and 18/5 are explicit and valid but
-not sharp, the optimal upper constant being 1/ln(4/3) = 3.4761...
-(Finding 2); the strict "below" in (e) is true (P_win < P_inf) but the proof
-does not say why (Finding 3); x indexes odd points in (a)-(c) and T-clock
-values in (e), and every reading is true (Finding 4). The grader (separately
-spawned fresh-context session, Opus 5.5, distinct from the author and the
-reviewer) graded the report **PASS**, confirmed the verdict and asserted
+not sharp, the per-term ratio lying in (3, 1/ln(4/3)] with
+1/ln(4/3) = 3.4761... (Finding 2); the strict "below" in (e) is true
+(P_win < P_inf) but the proof does not say why (Finding 3); x indexes odd
+points in (a)-(c) and T-clock values in (e), and every reading the review
+checked is true (Finding 4). The grader (separately spawned fresh-context
+session, Opus 5.5, distinct from the author and the reviewer) graded the
+report **PASS**, confirmed the verdict and asserted
 tier 1 for the statement as frozen on 2026-10-07, read with s_0 of (e) fixed,
 for every s_0 and every W. It declined tier 2: the review is not a
 whole-statement fidelity audit of `Collatz.L325.claim`, and no non-author
-clean-checkout Lean gate was run. The grader also found that the proof's
-(1) <=> (5) display keeps a strict "<" on the left, "strict once the orbit is
-nonempty", which fails for a divergent full series; the statement no longer
-asserts it and no step uses it, so it is a proof-text overstatement, not a
-gap.
+clean-checkout Lean gate was run. The reviewer observed, and the grader
+confirmed, that the proof's (1) <=> (5) display keeps a strict "<" on the left,
+"strict once the orbit is nonempty", which fails for a divergent full series;
+the statement does not assert it and no step uses it, so it is a proof-text
+overstatement, not a gap.
 
 **Exposures.** The reviewer disclosed three, and the grade rules each
 immaterial under the content test. (1) The proof's "Gloss at filing", which
@@ -137,6 +138,8 @@ acceptance of the whole statement as frozen on 2026-10-07, with (e) read with
 s_0 fixed. Adding "fix a base time s_0" to the statement field would make a
 new frozen subject that this record does not cover. Clause (e) stays
 conditional on its floor hypothesis; the Scope paragraph's composition with
-L683 lies outside the statement and outside this warrant. The record does not
-speak to the Lean declaration `Collatz.L325.claim` or its fidelity. Reviewer
-and grader are identified by role and model only.
+L683 lies outside the statement and outside this warrant. The statement as
+repaired with that phrase is the subject of the record at
+`../refutation_review_3/`. The record does not speak to the Lean declaration
+`Collatz.L325.claim` or its fidelity. Reviewer and grader are identified by
+role and model only.

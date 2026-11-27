@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T21:05:00Z
-updated: 2026-09-18T22:10:39Z
+updated: 2026-10-31T22:00:00Z
 ---
 
 # theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review/planted
@@ -72,16 +72,15 @@ section 3): one-line edits of the author evidence `evidence/main.py` as
 frozen on 2026-09-18, each run in quick mode. Each `.py` is the reviewer's
 full copy of the frozen file with its one line changed, filed unchanged,
 and the `.out` beside it is the reviewer's recorded quick-mode transcript.
-The frozen `evidence/main.py` is unchanged at this filing (and still
-byte-identical to its text of 2026-09-18 on 2026-10-03), so the plant is
-reconstructed by `diff` of the control against the committed file three
-folders up, each diff being one changed line. To rerun one control, from
+The frozen `evidence/main.py` is retained at `evidence/assets/frozen_subject/collatz/theory/wall/drift/L259_packing_consumption_cadence/evidence/main.py`,
+so the plant is reconstructed by `diff` of the control against that copy,
+each diff being one changed line. To rerun one control, from
 the repository root (the harness imports the shared `tools` package, which
 the repository's environment supplies):
 
 ```sh
-W=collatz/theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review/planted
-diff collatz/theory/wall/drift/L259_packing_consumption_cadence/evidence/main.py $W/p1_pstar74.py
+W=wiki/theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review/planted
+diff wiki/theory/wall/drift/L259_packing_consumption_cadence/evidence/assets/frozen_subject/collatz/theory/wall/drift/L259_packing_consumption_cadence/evidence/main.py $W/p1_pstar74.py
 uv run --no-sync python $W/p1_pstar74.py --quick; echo "exit $?"
 ```
 

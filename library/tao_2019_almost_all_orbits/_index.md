@@ -9,12 +9,14 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-13T07:26:35Z
+updated: 2026-11-25T08:37:39Z
 ---
 
 # Tao (2019): Almost All Orbits of the Collatz Map Attain Almost Bounded Values
 
 [[_index|..]]
+
+[[tao_2019_almost_all_orbits/black_triangle_geometry|black_triangle_geometry]]: The black-set decomposition and many-triangle white-point discount in Section 7, with the marked holding-walk conventions used by the power-rate argument.
 
 [[tao_2019_almost_all_orbits/character_sum_scope|character_sum_scope]]: Scope of Tao's primitive-frequency character bound and fine-scale mixing,
 separated from the corpus's class variables and unresolved imports.
@@ -26,6 +28,10 @@ separated from the corpus's class variables and unresolved imports.
 [[tao_2019_almost_all_orbits/proposition_1_14|proposition_1_14]]: Tao Proposition 1.14: fine-scale oscillation of Syracuse offsets, with the source total-variation convention.
 
 [[tao_2019_almost_all_orbits/proposition_1_17|proposition_1_17]]: Tao Proposition 1.17: characteristic-function decay at primitive frequencies, uniform in depth and frequency.
+
+[[tao_2019_almost_all_orbits/proposition_7_3|proposition_7_3]]: Tao Proposition 7.3 bounds the positive white-point expectation by every inverse power, uniformly in depth and primitive frequency.
+
+[[tao_2019_almost_all_orbits/published_white_point_estimate|published_white_point_estimate]]: Scoped comparison of Proposition 7.3 and its definitions with the published 2022 edition.
 
 [[tao_2019_almost_all_orbits/remark_1_18|remark_1_18]]: Tao Remark 1.18: the stated relation between primitive character decay and fine-scale oscillation.
 
@@ -159,10 +165,59 @@ verified here; no claim tier or L302 fence is changed.
 
 ## Scoped independent source-fidelity reading
 
+The [positive white-point bound in Proposition 7.3](proposition_7_3.md)
+has a separate author statement reading on pages 33-35.
+[[../wiki/theory/models_computation/tao_power_rate/L1174_exact_size_entropy/_index|L1174 consumes that bound and proves its total-size-twist extension]].
+Its source proof is not reconstructed here, and this additional
+consumption is outside the independent assessment below.
+
 A separate [[tao_2019_almost_all_orbits/evidence/verify/source_statements/_index|source-fidelity record with exact inputs and clause boundaries]]
 reports PASS — refutation-failed for the selected literal Tao statements,
-necessary explicit definitions and source-versus-class qualifications. The earlier author reading records above remain historical. This
-filing paragraph and generated navigation are outside that reviewed subject. No
+necessary explicit definitions and source-versus-class qualifications. The
+author reading records above are the author's own: that record preserves the
+card that carries them but gives them no independent acceptance. This filing paragraph and generated navigation are outside that reviewed subject. No
 source or consumer proof, class identification, import, application, transfer,
 dependency standing or tier is verified; the existing source fences and
 unresolved uses remain.
+
+## Outside formalizations
+
+Two Lean developments state Theorem 1.3; both are outside the corpus, and
+neither has been built, replayed or audited here. Their statement files
+were read as text on 2026-11-25 against the definitions recorded on
+[the Theorem 1.3 page](theorem_1_3.md), and each states the ordinary map,
+the orbit minimum with time zero, the strict inequality and the harmonic
+normalization over [1, x], for every f : ℕ → ℝ tending to infinity; that is
+an author reading, outside the source-fidelity record above, not a fidelity
+audit.
+
+- ProofAtlas's release, on its [formalization
+  page](https://www.proofatlas.ai/formalizations/tao-almost-bounded-orbits/), names
+  no formalizer and publishes `Erdos1135.Tao.taoAlmostBoundedColMin_checked`, in
+  `Erdos1135/Tao/AlmostBounded.lean`, under Apache-2.0. Its evidence record,
+  collected 2026-07-15, reports a passing build, no unfinished proof steps,
+  only the axioms `propext`, `Classical.choice` and `Quot.sound`, and four
+  accepted reviews of the publisher's own; it gives the toolchain
+  `leanprover/lean4:v4.30.0-rc2`, and the release ships no `lean-toolchain`
+  file. The same Tao lane underlies
+  [[mazur_2026_natural_density_log_time/formalization|Mazur's natural-density
+  development, whose distribution lacks this endpoint]].
+- Trevor Morris's
+  [TaoCollatz](https://github.com/gotrevor/tao-collatz), under Apache-2.0,
+  states the theorem as `TaoCollatz.tao_collatz`, with forms of Theorem 3.1
+  that this card has not read against the paper; its README says that
+  autonomous Claude agent runs wrote the proofs. Its `lean-toolchain` pins
+  `leanprover/lean4:v4.33.1` (the README still names v4.31.0), and its
+  comparator workflow, which replays the proofs through the Lean kernel and
+  the independent nanoda checker against a statement file that imports only
+  Mathlib, is recorded on GitHub as passing at the latest commit of the
+  repository's default line, dated 2026-09-29 and read 2026-11-25.
+
+The advisory of 2026-08-02 on a Lean 4 kernel soundness defect
+(https://openwall.com/lists/oss-security/2026/08/02/1) states the affected
+range as all Lean 4 versions up to and including v4.31.0, with nightlies
+through 2026-07-27, and the fix as nightly-2026-07-29. The ProofAtlas pin
+lies in that range and the TaoCollatz pin does not. These are the
+publishers' and the author's checks, reported here and not counted: the
+read status above is unchanged, and no corpus page consumes either
+development.

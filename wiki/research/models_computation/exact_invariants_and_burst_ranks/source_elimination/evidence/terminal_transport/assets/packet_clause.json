@@ -1,0 +1,459 @@
+{
+  "source_chart_word": "EEEEEOEEEO",
+  "companion_chart_word": "EOOOOEEOEE",
+  "source_full_word": "EOEOOEEEEEOEEEO",
+  "quarter_full_word": "EOEEOEOOOOEEOEE",
+  "guards": [
+    {
+      "U_residue": 5043,
+      "bits": 15,
+      "exponent_residue": 5589,
+      "exponent_period": 8192,
+      "family_classes": [
+        13781,
+        62933
+      ],
+      "joint_period": 73728
+    },
+    {
+      "U_residue": 37811,
+      "bits": 16,
+      "exponent_residue": 5589,
+      "exponent_period": 16384,
+      "family_classes": [
+        87509,
+        136661
+      ],
+      "joint_period": 147456
+    }
+  ],
+  "price_rows": [
+    {
+      "clock": 0,
+      "mode": "forward",
+      "p": 0,
+      "ternary": 0,
+      "alpha": [
+        1,
+        2
+      ],
+      "beta": [
+        1,
+        2
+      ]
+    },
+    {
+      "clock": 0,
+      "mode": "direct",
+      "price": "K=2^k"
+    },
+    {
+      "clock": 1,
+      "mode": "forward",
+      "p": 0,
+      "ternary": 0,
+      "alpha": [
+        1,
+        2
+      ],
+      "beta": [
+        1,
+        2
+      ]
+    },
+    {
+      "clock": 1,
+      "mode": "direct",
+      "p": 0,
+      "ternary": 0,
+      "alpha": [
+        1,
+        2
+      ],
+      "beta": [
+        1,
+        2
+      ]
+    },
+    {
+      "clock": 2,
+      "mode": "forward",
+      "p": 1,
+      "ternary": 0,
+      "alpha": [
+        3,
+        8
+      ],
+      "beta": [
+        7,
+        8
+      ]
+    },
+    {
+      "clock": 2,
+      "mode": "direct",
+      "p": 1,
+      "ternary": 1,
+      "alpha": [
+        1,
+        2
+      ],
+      "beta": [
+        1,
+        2
+      ]
+    },
+    {
+      "clock": 3,
+      "mode": "forward",
+      "p": 1,
+      "ternary": 0,
+      "alpha": [
+        3,
+        8
+      ],
+      "beta": [
+        7,
+        8
+      ]
+    },
+    {
+      "clock": 3,
+      "mode": "direct",
+      "p": 1,
+      "ternary": 0,
+      "alpha": [
+        3,
+        8
+      ],
+      "beta": [
+        7,
+        8
+      ]
+    },
+    {
+      "clock": 4,
+      "mode": "forward",
+      "p": 2,
+      "ternary": 1,
+      "alpha": [
+        3,
+        8
+      ],
+      "beta": [
+        7,
+        8
+      ]
+    },
+    {
+      "clock": 4,
+      "mode": "direct",
+      "p": 2,
+      "ternary": 1,
+      "alpha": [
+        3,
+        8
+      ],
+      "beta": [
+        7,
+        8
+      ]
+    },
+    {
+      "clock": 5,
+      "mode": "forward",
+      "p": 3,
+      "ternary": 0,
+      "alpha": [
+        27,
+        1024
+      ],
+      "beta": [
+        1055,
+        1024
+      ]
+    },
+    {
+      "clock": 5,
+      "mode": "direct",
+      "p": 3,
+      "ternary": 2,
+      "alpha": [
+        3,
+        8
+      ],
+      "beta": [
+        7,
+        8
+      ]
+    },
+    {
+      "clock": 6,
+      "mode": "forward",
+      "p": 3,
+      "ternary": 0,
+      "alpha": [
+        27,
+        1024
+      ],
+      "beta": [
+        1055,
+        1024
+      ]
+    },
+    {
+      "clock": 7,
+      "mode": "forward",
+      "p": 3,
+      "ternary": 0,
+      "alpha": [
+        27,
+        1024
+      ],
+      "beta": [
+        1055,
+        1024
+      ]
+    },
+    {
+      "clock": 7,
+      "mode": "direct",
+      "p": 3,
+      "ternary": 1,
+      "alpha": [
+        9,
+        64
+      ],
+      "beta": [
+        53,
+        64
+      ]
+    },
+    {
+      "clock": 8,
+      "mode": "forward",
+      "p": 3,
+      "ternary": 0,
+      "alpha": [
+        27,
+        1024
+      ],
+      "beta": [
+        1055,
+        1024
+      ]
+    },
+    {
+      "clock": 9,
+      "mode": "forward",
+      "p": 3,
+      "ternary": 0,
+      "alpha": [
+        27,
+        1024
+      ],
+      "beta": [
+        1055,
+        1024
+      ]
+    },
+    {
+      "clock": 9,
+      "mode": "direct",
+      "p": 3,
+      "ternary": 1,
+      "alpha": [
+        9,
+        256
+      ],
+      "beta": [
+        181,
+        256
+      ]
+    },
+    {
+      "clock": 10,
+      "mode": "forward",
+      "p": 3,
+      "ternary": 0,
+      "alpha": [
+        27,
+        1024
+      ],
+      "beta": [
+        1055,
+        1024
+      ]
+    },
+    {
+      "clock": 10,
+      "mode": "direct",
+      "p": 3,
+      "ternary": 0,
+      "alpha": [
+        27,
+        1024
+      ],
+      "beta": [
+        1055,
+        1024
+      ]
+    },
+    {
+      "clock": 11,
+      "mode": "forward",
+      "p": 4,
+      "ternary": 0,
+      "alpha": [
+        81,
+        16384
+      ],
+      "beta": [
+        17501,
+        16384
+      ]
+    },
+    {
+      "clock": 11,
+      "mode": "direct",
+      "p": 4,
+      "ternary": 1,
+      "alpha": [
+        27,
+        1024
+      ],
+      "beta": [
+        1055,
+        1024
+      ]
+    },
+    {
+      "clock": 12,
+      "mode": "forward",
+      "p": 4,
+      "ternary": 0,
+      "alpha": [
+        81,
+        16384
+      ],
+      "beta": [
+        17501,
+        16384
+      ]
+    },
+    {
+      "clock": 13,
+      "mode": "forward",
+      "p": 4,
+      "ternary": 0,
+      "alpha": [
+        81,
+        16384
+      ],
+      "beta": [
+        17501,
+        16384
+      ]
+    },
+    {
+      "clock": 13,
+      "mode": "direct",
+      "p": 4,
+      "ternary": 1,
+      "alpha": [
+        27,
+        4096
+      ],
+      "beta": [
+        3103,
+        4096
+      ]
+    },
+    {
+      "clock": 14,
+      "mode": "forward",
+      "p": 4,
+      "ternary": 0,
+      "alpha": [
+        81,
+        16384
+      ],
+      "beta": [
+        17501,
+        16384
+      ]
+    },
+    {
+      "clock": 14,
+      "mode": "direct",
+      "p": 4,
+      "ternary": 0,
+      "alpha": [
+        81,
+        16384
+      ],
+      "beta": [
+        17501,
+        16384
+      ]
+    },
+    {
+      "clock": 15,
+      "mode": "forward",
+      "p": 5,
+      "ternary": 1,
+      "alpha": [
+        81,
+        16384
+      ],
+      "beta": [
+        17501,
+        16384
+      ]
+    },
+    {
+      "clock": 15,
+      "mode": "direct",
+      "p": 5,
+      "ternary": 1,
+      "alpha": [
+        81,
+        16384
+      ],
+      "beta": [
+        17501,
+        16384
+      ]
+    }
+  ],
+  "minimum_alpha": [
+    81,
+    16384
+  ],
+  "auxiliary_reserve_threshold": 14,
+  "materialized_exponent": 87509,
+  "general_reserve_fixtures": [
+    {
+      "i": 3,
+      "w": 25673,
+      "R": 205384,
+      "Q": 51346,
+      "meeting": 5141
+    },
+    {
+      "i": 14,
+      "w": 70027,
+      "R": 1147322368,
+      "Q": 286830592,
+      "meeting": 2483816033
+    },
+    {
+      "i": 21,
+      "w": 80641,
+      "R": 169116434432,
+      "Q": 42279108608,
+      "meeting": 6255450508493
+    }
+  ],
+  "standing": "Author re-derivation of a supplied guarded clause; no universal coverage."
+}

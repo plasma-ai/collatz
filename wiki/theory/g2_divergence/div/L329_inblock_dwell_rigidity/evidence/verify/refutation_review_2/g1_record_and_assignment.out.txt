@@ -1,0 +1,53 @@
+  [ok] returned text holds the report title exactly once
+  [ok] report.md == returned report text + one final newline (byte-exact)
+  [ok] returned verdict field is 'refutation-failed'
+  [ok] report verdict section carries 'refutation-failed' in full
+     returned text before the title: 1929 characters (the reviewer's short summary and filing request)
+  [ok] report.md has no 40/64-hex identifier
+  [ok] report.md quotes no manifest id or id prefix (>= 7 hex)
+  [ok] report names subject path tools/core/dyadic.py
+  [ok] report names subject path tools/core/harness.py
+  [ok] report names subject path tools/core/maps.py
+  [ok] report names subject path wiki/standing.md
+  [ok] report names subject path wiki/theory/g2_divergence/div/L325_divclose_equivalence_package/_index.md
+  [ok] report names subject path wiki/theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index.md
+  [ok] report names subject path wiki/theory/g2_divergence/div/L329_inblock_dwell_rigidity/_proof.md
+  [ok] report names subject path wiki/theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/_index.md
+  [ok] report names subject path wiki/theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/main.py
+  [ok] report names subject path wiki/theory/wall/strips/L320_pinch_width_classification/_index.md
+  [ok] report names freeze date and UTC time 2026-11-11 00:27:37Z
+  [ok] report names the UTC date of examination
+  [ok] report section present: ## Subject
+  [ok] report section present: ## Independence
+  [ok] report section present: ## (a) Restatement
+  [ok] report section present: ## (b) Checklist verdicts
+  [ok] report section present: ## (c) Weakest steps, re-derived
+  [ok] report section present: ## (d) Strongest attack
+  [ok] report section present: ## (e) Dependencies
+  [ok] report section present: ## Verdict
+  [ok] part (b) has a verdict line for all 20 items
+  [ok] part (b) reports both neighboring disciplines
+  [ok] assignment quotes 8 verbatim blocks
+  [ok] assignment block 'report contract' == docs/verification.md lines [(425, 490)] at the pinned revision
+  [ok] assignment block 'audit checklist' == docs/verification.md lines [(586, 681)] at the pinned revision
+  [ok] assignment block 'Collatz checklist item' == docs/verification.md lines [(878, 884)] at the pinned revision
+  [ok] assignment block 'correlated samples' == docs/approach_vetting.md lines [(164, 169)] at the pinned revision
+  [ok] assignment block 'evidence contract' == docs/anatomy.md lines [(253, 332)] at the pinned revision
+  [ok] assignment block 'verdict words' == docs/verification.md lines [(559, 563), (582, 584)] at the pinned revision
+  [ok] assignment block 'subject naming and durable record' == docs/verification.md lines [(174, 196), (405, 423)] at the pinned revision
+  [ok] assignment block 'exclusions' == docs/verification.md lines [(146, 170)] at the pinned revision
+  [ok] excerpt wiki/theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index.md: equals kept lines 1,15-78,84-85,154-162 of the pinned file (76 of 288 lines)
+  [ok] verbatim wiki/theory/g2_divergence/div/L329_inblock_dwell_rigidity/_proof.md: blob id and bytes match the pinned revision
+  [ok] excerpt wiki/theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/_index.md: equals kept lines 1-20,29-33 of the pinned file (25 of 33 lines)
+  [ok] verbatim wiki/theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/main.py: blob id and bytes match the pinned revision
+  [ok] verbatim tools/core/harness.py: blob id and bytes match the pinned revision
+  [ok] verbatim tools/core/maps.py: blob id and bytes match the pinned revision
+  [ok] verbatim tools/core/dyadic.py: blob id and bytes match the pinned revision
+  [ok] excerpt wiki/theory/g2_divergence/div/L325_divclose_equivalence_package/_index.md: equals kept lines 1,15-47,54 of the pinned file (35 of 438 lines)
+  [ok] excerpt wiki/theory/wall/strips/L320_pinch_width_classification/_index.md: equals kept lines 1,16-52,58 of the pinned file (39 of 175 lines)
+  [ok] excerpt wiki/standing.md: equals kept lines 17-18,315,320 of the pinned file (4 of 5696 lines)
+     live rows read at 2026-11-11T02:23:53Z (UTC)
+     live: | L320 | [pinch width classification](theory/wall/strips/L320_pinch_width_classification/_index.md) | wall | proved | 0 |  |
+     live: | L325 | [divclose equivalence package](theory/g2_divergence/div/L325_divclose_equivalence_package/_index.md) | g2_divergence | proved | 1 | `Collatz.L325.claim` |
+  [ok] live standing rows of L320 and L325 found on <default branch>
+ALL CHECKS PASS

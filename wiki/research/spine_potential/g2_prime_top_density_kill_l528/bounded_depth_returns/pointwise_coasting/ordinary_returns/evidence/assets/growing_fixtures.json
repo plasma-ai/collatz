@@ -1,0 +1,35 @@
+{
+  "five": {
+    "source": "5*2^3091-1",
+    "prefix": "5*2^3090-1",
+    "entry_clocks": [3098, 3097],
+    "first_common_clocks": [3102, 3101],
+    "return_clocks": [3112, 3111],
+    "first_one": [26944, 26943],
+    "first_price_loss": [26940, 26939]
+  },
+  "one": {
+    "source": "2^28015-1",
+    "prefix": "2^28014-1",
+    "entry_clocks": [28021, 28020],
+    "first_aligned_merger": [28025, 28024],
+    "return_clocks": [28035, 28034],
+    "first_one": [242280, 242279],
+    "first_price_loss": [242213, 242212]
+  },
+  "delayed_lifts": [
+    [1, 28012, 0, 6],
+    [3, 28011, 0, 4],
+    [5, 3088, 0, 4],
+    [7, 279661, 0, 4],
+    [129, 539660, 3, 1],
+    [173, 1433198, 2, 1]
+  ],
+  "anchor_word": "111111000101000110100010001",
+  "shadow_boxes": {
+    "seed1_14": {"outside": 11, "inside": 1, "undecided": 2},
+    "alternating64": {"outside": 62, "undecided": 2},
+    "thue_morse128": {"outside": 126, "undecided": 2},
+    "overlap64": {"inside": 8, "outside": 54, "undecided": 2}
+  }
+}

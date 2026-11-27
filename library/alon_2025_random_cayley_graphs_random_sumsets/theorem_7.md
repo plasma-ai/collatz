@@ -2,12 +2,12 @@
 name: alon_2025_random_cayley_graphs_random_sumsets/theorem_7
 title: "Theorem 7 (p. 4): for each delta > 0 a family of at most exp(C(log n)^2) sets of size at least epsilon n meets every sumset A+A with |A| >= delta n by containment"
 desc: |
-  The Alon–Pham answer to Lovett's question: in an abelian group of order n,
-  for each delta > 0 there are epsilon, C > 0 and a family of at most
-  exp(C(log n)^2) sets of size at least epsilon n such that A+A contains one of
-  them whenever |A| >= delta n.
+  The answer Alon and Pham state to Lovett's question: in an abelian group of
+  order n, for each delta > 0 there are epsilon, C > 0 and a family of at most
+  exp(C(log n)^2) sets of size at least epsilon n such that A+A contains one
+  of them whenever |A| >= delta n.
 created: 2026-10-08T14:54:07Z
-updated: 2026-10-08T14:54:07Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -21,7 +21,7 @@ consisting of sets of size at least $\epsilon n$ with $\lvert\mathcal
 F_\delta\rvert\le\exp(C(\log n)^2)$ so that for every $\lvert A\rvert\ge\delta
 n$, $A+A$ fully contains a set $F\in\mathcal F_\delta$."
 
-The question it answers (p. 4): Lovett asked whether there is a small
+The question it addresses (p. 4): Lovett asked whether there is a small
 collection of dense sets such that, for every dense $A\subseteq G$, the sumset
 $A+A$ contains a member of the collection; the paper presents Theorem 7 as
 resolving it. As printed, $\epsilon$ and $C$ are chosen after $G$; the

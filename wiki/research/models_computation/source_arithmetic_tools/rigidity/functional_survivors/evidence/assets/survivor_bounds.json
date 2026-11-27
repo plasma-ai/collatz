@@ -1,0 +1,93 @@
+[
+  {
+    "p": 9,
+    "q": 8,
+    "bits": 36,
+    "longest": 18,
+    "final_count": 1,
+    "first_final_source": 891711488,
+    "first_exact_depth": 13,
+    "exact_tail_counts": [
+      1035,
+      255,
+      65,
+      16,
+      3,
+      1
+    ]
+  },
+  {
+    "p": 243,
+    "q": 128,
+    "bits": 120,
+    "longest": 20,
+    "final_count": 3,
+    "first_final_source": 463701921870944769123479700690173952,
+    "first_exact_depth": 18,
+    "exact_tail_counts": [
+      4096,
+      84,
+      3
+    ]
+  },
+  {
+    "p": 2187,
+    "q": 2048,
+    "bits": 160,
+    "longest": 15,
+    "final_count": 1048,
+    "first_final_source": 1506011945714550287410040606983318741603844095,
+    "first_exact_depth": 15,
+    "exact_tail_counts": [
+      1048
+    ]
+  },
+  {
+    "p": 9,
+    "q": 8,
+    "bits": 63,
+    "longest": 31,
+    "final_count": 3,
+    "first_final_source": 2108226761391319672,
+    "first_exact_depth": 22,
+    "exact_tail_counts": [
+      524162,
+      130956,
+      32676,
+      8005,
+      1989,
+      505,
+      136,
+      40,
+      10,
+      3
+    ]
+  },
+  {
+    "p": 243,
+    "q": 128,
+    "bits": 147,
+    "longest": 24,
+    "final_count": 7,
+    "first_final_source": 11249980958912419605098029413348029782556671,
+    "first_exact_depth": 22,
+    "exact_tail_counts": [
+      32781,
+      513,
+      7
+    ]
+  },
+  {
+    "p": 2187,
+    "q": 2048,
+    "bits": 231,
+    "longest": 23,
+    "final_count": 1,
+    "first_final_source": 3133770671753438872694690598781214808458633642965147595439559268702207,
+    "first_exact_depth": 22,
+    "exact_tail_counts": [
+      2071,
+      1
+    ]
+  }
+]

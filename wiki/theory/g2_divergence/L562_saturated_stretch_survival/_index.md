@@ -61,9 +61,10 @@ statement: |
   non-boundary means >1]
 status: proved
 tier: 0
+lean: Collatz.L562.claim
 depends_on: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-07T20:17:23Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g2_divergence/L562_saturated_stretch_survival
@@ -134,6 +135,12 @@ and the commissioner's disposition note, described below, with the reviewed
 pages preserved under `evidence/assets/frozen_subject/`.  The
 universal argument is elementary and self-contained; the executable grids are
 finite corroboration and have not been substituted for proof.
+
+The declaration named in the `lean:` field, `Collatz.L562.claim`, exists in the
+Lean corpus and passes the axiom audit (propext, Classical.choice, Quot.sound;
+no sorry, no native_decide).  No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the tier
+stays as recorded.
 
 **The described review.**  This card describes a review whose report and grade
 are retained nowhere in this repository or its history: the commissioning

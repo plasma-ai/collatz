@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T06:40:00Z
-updated: 2026-10-07T23:42:19Z
+updated: 2026-11-11T03:04:35Z
 ---
 
 # theory/g1_tower/L610_two_run_hop_ceiling/evidence
@@ -27,42 +27,51 @@ updated: 2026-10-07T23:42:19Z
 [[theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify/_index|verify/]]: Verification records for L610: the keeper harness of the batch review
 that adjudicated the pre-repair card refuted-as-stated (an upper
 enclosure of c_M used for lower-bound side conditions), whose Leg A
-certifies them with lower enclosures; and refutation_review/, the
-record of the statement frozen on 2026-10-07 (refutation-failed; PASS,
-tier 1, conditional on L591 (A.4) and (C.2)).
+certifies them with lower enclosures; refutation_review/, the record of
+the statement frozen on 2026-10-07 (refutation-failed; PASS, tier 1 for
+that text only, conditional on L591 (A.4) and (C.2)); and
+refutation_review_2/, the record of the statement frozen at
+2026-11-11T00:20:14Z (refutation-failed; PASS, the tier-1 acceptance:
+outright for (0.1)-(0.3), (1.2), (2.3) and the C->T lemma, otherwise
+only an implication from L591 (A.4), (C.2) and (C.3), with L591 at
+tier 0 and that antecedent unresolved).
 
 ***
 
 All three drivers use only Python's standard library and exact integers or
-`fractions.Fraction`; no float enters any decision except `main.py`'s two
-§3(c) refinement checks (finding F3 of the tier-1 record under
-`verify/refutation_review/`).  The imported theorems
+`fractions.Fraction`; no float enters any decision.  The imported theorems
 L591(A.4)/(C.2)/(C.3) and L328 are consumed, never verified here.  From this
 directory:
 
 ```sh
-python3 main.py              # 15 certificates + negative controls; exit 0 = green
+python3 main.py              # 17 checks, certificates and negative controls; exit 0 = green
 python3 two_run_sweep.py     # door-battery falsifier sweep (100,554 seeds); exit 0 = green
 python3 resolve_recheck.py   # third-implementation recheck, 36 certificates; exit 0 = green
 ```
 
-`main.py` certifies the claim's displayed constants (the envelope steps
-behind (3.1) and the fixpoint threshold inequalities, the linear point
-comparison at `9.5e13` for all `M <= 10^100` — it computes the least
-coefficient on a `5e11` grid, `9.4e13`, without gating it, and has no
-slope step — and the `eps < 2e-8` bound at `d = 10^100` behind (5.3)) and
-fires the negative controls (the `7.5e13` line fails, a `K/1000` mutation
-fails, every realized bounded-bank battery hop respects the ceiling).
-Certification scope, stated exactly: its `c_M >= e^11` and `v >= 21` legs
-evaluate the UPPER enclosure `c_hi_at_1`, so they certify only that the
-enclosure crosses those thresholds, not that the exact displayed `c_M`
-does; the displayed side conditions are certified with lower enclosures by
-`verify/main.py` (Leg A). Its (C.2) constant-branch leg compares
-`ln(cand)` against `10 - DELTA_LO`, the upper enclosure of `10 - delta`,
-so it does not certify the threshold. `two_run_sweep.py` regenerates the
+`main.py` certifies the claim's displayed constants (the `sqrt 3` bracket
+by exact squaring, the envelope steps behind (3.1) and the fixpoint
+threshold inequalities, the linear point comparison at `9.5e13` for all
+`M <= 10^100` — it computes the least coefficient on a `5e11` grid, `9.4e13`,
+without gating it, and has no slope step — and the `eps < 2e-8` bound at
+`d = 10^100` behind (5.3)) and fires the negative controls, each with a
+named failing input (the `7.5e13` line fails; the envelope's lower bracket
+exceeds `t log 3` just above that line at `M = 3`; the crossover of the
+envelope with `K/1000` is refuted by the unmutated envelope, a test that
+fails with `K` unchanged; every realized bounded-bank battery hop respects
+the ceiling, and a ceiling one below the largest realized `d` is reported as
+violated). Its fixpoint side conditions `c_M >= e^11` and `v >= 21` are
+decided on lower enclosures, and its §3(c) refinement checks in
+`fractions.Fraction`. `main.py`'s factor-2 gate for §3(c) compares with an
+upper bound on the crossover, so it does not certify that sentence; the
+legs under `verify/refutation_review_2/` certify it against a certified
+lower crossover. Its (C.2) constant-branch leg compares `ln(cand)`
+against `10 - DELTA_LO`, the upper enclosure of `10 - delta`, so it does
+not certify the threshold. `two_run_sweep.py` regenerates the
 rank-1 door's exact seed battery and checks the two-run displays, the bit
 identity (0.3), the run bound, the gcd/carry reduction, and the three
-degenerate faces on all 695,100 hops with `m' <= 31`, with carry-sign and
+degenerate faces on all 695,100 hops with `m' <= 31` (695,100 occurrences
+of 860 distinct hops), with carry-sign and
 planted-third-run mutation controls. `resolve_recheck.py` re-certifies the
 constants with independent logarithm brackets and adds the `9.4e13` point
 and §3(b) slope certificates behind (3.2), the §5 endpoint bridge
@@ -71,24 +80,24 @@ and §3(b) slope certificates behind (3.2), the §5 endpoint bridge
 certificate, plus the C→T lemma's brute-force indexing leg. The
 share-floor certificate holds only on `d <= 10^100`, although the script's
 docstring calls it universal: it uses `eps <= 1.4e-8`, which is certified
-only there, and `eps(d)` grows without bound in `log d`. Its
-`fixpoint_v_at_least_21` leg shares the upper-enclosure direction
-(`c1_hi`) and the same narrowed scope.
+only there, and `eps(d)` grows without bound in `log d`. Its comments write
+out the reduction of the share floor to the one inequality it checks, and
+its fixpoint and elementary-step legs are decided on lower brackets.
 
-The tier-1 record under `verify/refutation_review/` confirms further
-defects in these programs, none touching a claim of the statement
-(`report.md`, F2 to F4, confirmed in `grade.md`):
-`resolve_recheck.py`'s `env_step_ln2_times_3_minus_inv_ln3_ge_1` uses
-`1/LN3HI` where a lower bound needs `1/LN3LO`; `main.py`'s
-`realized_hop_control` cannot fail and its
-`mutation_K_over_1000_ceiling_refuted` does not change `K`; `main.py`
-brackets `sqrt 3` above by `266/153`, about 0.38% high, so its printed
-crossovers sit about 0.4% above the tight values; `main.py` and
-`two_run_sweep.py` share the default output path `output/results.json`;
-and `resolve_recheck.py` cites a `RESOLUTION.md` that is not in the tree.
-The exact certification of the §3(c) sub-claim and of the fixpoint side
-conditions on the correct side rests on that record's
-`independent_leg.py`, not on these programs.
+These programs differ from the text that the record under
+`verify/refutation_review/` examined on 2026-10-07: they carry the repairs
+that its grade lists in section 9, item 5, for the defects its report names
+F2 to F4 (`report.md`, confirmed in `grade.md`). That record's certification
+of the §3(c) sub-claim and of the fixpoint side conditions rests on its
+`independent_leg.py`. The programs are the text that the record under
+`verify/refutation_review_2/` examined as frozen at 2026-11-11T00:20:14Z.
+Of the text that record examined, this page changes only by the two
+insertions that its grade's section 7, item 4 gives in exact words (the
+count of 860 distinct hops and the sentence on `main.py`'s factor-2 gate)
+and by its `updated:` stamp; the `verify/` entry and this paragraph lie
+outside the examined text.
 
-Outputs land in `output/` beside each driver (zero evidentiary weight;
-regenerated on every run).
+Each driver writes its results under the ignored `output/` beside it, to
+`main_results.json`, `two_run_sweep_results.json` and
+`resolve_recheck_results.json`; these files carry no evidentiary weight and
+are regenerated on every run.

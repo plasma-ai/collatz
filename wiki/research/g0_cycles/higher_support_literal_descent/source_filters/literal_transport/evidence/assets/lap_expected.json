@@ -1,0 +1,36 @@
+[
+  {
+    "name": "G91 period29 joint source projection",
+    "row": 2,
+    "K": 174,
+    "A": 276,
+    "source_q": 185946477278348911718269123879332194236721388654003078325481800656803526607716037,
+    "target_q": 1738366812781,
+    "chosen_residue": 169,
+    "old_projection_bad": 1,
+    "new_projection_bad": 1,
+    "old_beta_bad": 7,
+    "new_beta_bad": 91,
+    "support": 175,
+    "max_shift": 343,
+    "target_primitive": 29,
+    "L_power": 278
+  },
+  {
+    "name": "G497 unrepaired projection obstruction",
+    "row": 4,
+    "K": 102,
+    "A": 162,
+    "source_q": 2429796504498007431562553647836097835623264535,
+    "target_q": 5,
+    "chosen_residue": 95,
+    "old_projection_bad": 79,
+    "new_projection_bad": 1,
+    "old_beta_bad": 79,
+    "new_beta_bad": 39263,
+    "support": 103,
+    "max_shift": 197,
+    "target_primitive": 17,
+    "L_power": 160
+  }
+]

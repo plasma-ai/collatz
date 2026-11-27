@@ -80,7 +80,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-31T23:25:09Z
-updated: 2026-10-22T05:04:45Z
+updated: 2026-11-26T21:53:56Z
 ---
 
 # theory/g1_tower/L699_mahler_genre_no_escape_strip
@@ -121,7 +121,7 @@ the quantified theorem rests on the proof.
 ## Current standing
 
 **Candidate proof awaiting adversarial audit**, author-recorded at tier 0 on
-the digit-forcing door's own chain. No novelty or priority claim is made. In
+the digit-forcing door's own chain. This page makes no claim of priority. In
 particular, the general-`L` construction and place bookkeeping remain explicit
 refutation targets rather than externally verified facts.
 

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:03:29Z
-updated: 2026-10-07T19:40:59Z
+updated: 2026-11-10T22:11:42Z
 ---
 
 # Hypothesis 2.3: the Lower Bound Hypothesis, with Hypothesis 2.2
@@ -89,7 +89,14 @@ the published form of a minima law;
 [[../wiki/research/spine_potential/g1_tower_kill_l527/leads/sustainable_class_residue_floor/_index|sustainable_class_residue_floor]]
 places LBH strictly above its proved sandwich; and
 [[../wiki/theory/spine_potential/L609_lifetime_occupancy_density/_index|L609]]
-names it as conjectural in its frontier survey. Cautions: the exponent
+names it as conjectural in its frontier survey;
+[[../wiki/theory/g2_divergence/L980_divergent_occupation_exponent/_index|L980]]
+names it as the conjectural statement that would carry its occupation exponent
+further; and
+[[../wiki/theory/g2_divergence/L984_no_odd_density_one_orbit/_index|L984's
+explicit form follows from any weak form of LBH at ones-ratios near one]], which
+[[../wiki/research/g2_divergence/growth_ceiling_l984/_index|the growth-ceiling
+research page]] derives, with nothing imported. Cautions: the exponent
 uses the ones-ratio of the first j iterates of n itself, not of a
 trajectory tail; the j = q case (n ≡ −1 mod 2^j) is included in
 Hypothesis 2.3 but excluded from Section 2.3's C = 0 verification and

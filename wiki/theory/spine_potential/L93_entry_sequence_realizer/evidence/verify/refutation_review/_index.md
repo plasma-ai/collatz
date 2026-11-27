@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T21:00:00Z
-updated: 2026-10-03T01:54:24Z
+updated: 2026-11-11T02:59:51Z
 ---
 
 # theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review
@@ -268,9 +268,12 @@ review, filed beside this folder at `refutation_review_2/`, whose grade ruled
 the repaired statement's explicitness side clause refuted-as-stated (the report
 having deferred the finding to the grader), led to a second repair, and the
 review of that text as of 2026-09-19, filed at `refutation_review_3/`
-(verdict refutation-failed; grade PASS with tier 1 asserted), is the acceptance
-the card's tier cites; the reviewer's closing sentence that such a statement
-"would be refutation-failed" is on this record and, per the grade, not
+(verdict refutation-failed; grade PASS with tier 1 asserted for that text), led
+to a third repair, whose fresh blind review as of 2026-11-11, filed at
+`refutation_review_4/` (verdict refutation-failed; grade PASS, tier 1
+accepted), is the acceptance the card's tier cites; the reviewer's closing
+sentence that such a statement "would be refutation-failed" is on this record
+and, per the grade, not
 pre-accepted; the card asserts no tier of its own.
 Condition 5, the consumer check, is made at this filing from the statement and
 proof sites as well as `depends_on`: L112 (the one `depends_on` dependent)
@@ -296,23 +299,24 @@ side-clause probes print witnesses and are not assertions. `probes2.py`
 member of an exact-U class whose window orbit leaves the positive integers,
 printing six with their depth clauses still holding (Probe 1: (3, -5), (3, -7)
 four times, (3, -11)), and replays five gap words in place of the connector on
-(3, 1), V = (1, 2), m = (2, 3) (Probe 2). `plants.py` reads the repository's
-`evidence/main.py` from its own location, writes each of seven one-line mutants
+(3, 1), V = (1, 2), m = (2, 3) (Probe 2). `plants.py` reads the frozen author
+evidence retained at `evidence/assets/frozen_subject/collatz/theory/spine_potential/L93_entry_sequence_realizer/evidence/main.py`
+(its text of 2026-09-18T14:25:53Z), writes each of seven one-line mutants
 to a temporary folder, runs it in both modes and prints one line per run; it
 exits 0 whenever it completes and is a report, not a gate: P1 to P6 print
 CAUGHT (exit 1) in both modes and P7, which weakens the checker's own `>= m
 sigma + 1` assertion, prints NOT CAUGHT, as the report's attack 10 explains.
-The leg reads the live `evidence/main.py`, which at this filing is the reviewed
-bytes (identical to the file as of 2026-09-18T14:25:53Z); a later change to
-`main.py` re-targets the plants or fails the leg's `src.count(old) == 1`
-assertion, and the frozen subject is the named paths as they stood on
-2026-09-18T14:25:53Z. `grader_check.py` is the grader's spot-check, filed
-unchanged (standard library only; no file read): the sign-remark witness solved
-from the two-block fixed-point equation and a sign-remark count over ten maps;
-the positivity witness with its class found by brute force and its depth
-clauses; (V1) by brute force on three maps; ENTRY and EXIT on every member in a
-window for five cases; and the positivity-preservation test. From the
-repository root, with `W` this folder:
+The leg reads the reviewed bytes themselves, so later changes to the live
+`evidence/main.py` leave it untouched; the frozen subject is the named paths as
+they stood on 2026-09-18T14:25:53Z. `grader_check.py` is the grader's
+spot-check, filed unchanged (standard library only; no file read): the
+sign-remark witness solved from the two-block fixed-point equation and a
+sign-remark count over ten maps; the positivity witness with its class found
+by brute force and its depth clauses; (V1) by brute force on three maps; ENTRY
+and EXIT on every member in a window for five cases; and the
+positivity-preservation test. From the repository root, with `W` this folder,
+under the repository `.venv`, which provides the shared `tools` package that the
+current `evidence/main.py` imports:
 
 ```sh
 W=wiki/theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review
@@ -392,11 +396,15 @@ and writes each mutant to a temporary folder instead of a `mutant.py` beside
 itself; the seven plants, the two modes and the printed line are as the
 reviewer wrote them. `probes2.py` and `grader_check.py` are filed unchanged.
 These edits were made at filing by an integrator who is neither the reviewer
-nor the grader, after the grade was written. The machine-local paths removed
-carried a scratch prefix and no name of a person; no other name of a person,
-seat, session or harness was present to remove. Not retained: the extraction
-folder (the subject is the named paths as they stood on 2026-09-18T14:25:53Z)
-and the review-time copy `author_main.py` (byte-identical to
-`evidence/main.py` as it stood on 2026-09-18T14:25:53Z, as the grade
+nor the grader, after the grade was written. Path maintenance after filing:
+`plants.py` reads the author evidence from the frozen copy retained under
+`evidence/assets/frozen_subject/` (byte-identical to `author_main.py`) in place
+of the committed `evidence/main.py`, so that its plants stay on the reviewed
+bytes; no plant, mode, check or printed line changed. The machine-local paths
+removed carried a scratch prefix and no name of a person; no other name of a
+person, seat, session or harness was present to remove. Not retained: the
+extraction folder (the subject is the named paths as they stood on
+2026-09-18T14:25:53Z) and the review-time copy `author_main.py` (byte-identical
+to `evidence/main.py` as it stood on 2026-09-18T14:25:53Z, as the grade
 confirmed for the extraction). Reviewer and grader are identified
 by role and model only.

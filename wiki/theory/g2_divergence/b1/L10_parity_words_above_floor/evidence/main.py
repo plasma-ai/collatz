@@ -11,11 +11,15 @@ What this checks
    inverts the substitution (every no-11 word decodes to a unique
    T-word whose image restores it -- the bijection at every checked
    length).
-3. Finite-prefix realization (a'), exhaustively: for EVERY no-11
-   word w of length l <= L, the set {n <= 4 * 2^t : C-prefix = w} is
-   exactly one residue class mod 2^t with t = l - a (+1 if w ends in
-   1) -- nonempty, correctly spaced, nothing else; cross-checked
-   against the Terras bijection (tools class_word).
+3. Finite-prefix realization (a'), for EVERY no-11 word w of length
+   l <= L: the Terras bijection (tools class_word: residue mod 2^t <->
+   first t T-parities) is verified exhaustively on all residues for
+   every width t <= L; w's class r mod 2^t, with t = l - a (+1 if w
+   ends in 1), is located through it; four members r + i * 2^t
+   (i = 1..4) are verified by direct C-orbit computation to have
+   C-prefix w, and one member, r + 1 + 2^t, of the neighboring class
+   is verified not to. That no other class realizes w follows from
+   the bijection; it is not a scan of the integers.
 4. Drift identity (b), exact in Q: on whole C-orbits (cut at 1),
    n_k = n_0 3^{a(k)} 2^{-e(k)} prod (1 + 1/(3 n_j)) at every k.
 5. Caps (b) in product form, exact in Q: Cap 1 and Cap 2 on real

@@ -1,0 +1,775 @@
+{
+  "folds": [
+    {
+      "w": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        7
+      ],
+      "counts": [
+        15,
+        24
+      ],
+      "reduced": [
+        5,
+        8
+      ],
+      "coefficients": [
+        "73/64",
+        "37/128",
+        "73/128",
+        "5/32",
+        "73/256"
+      ],
+      "odd_cores": [
+        73,
+        37,
+        73,
+        5,
+        73
+      ],
+      "name": "retained",
+      "m": 3,
+      "b": 1,
+      "source_q": 2428309
+    },
+    {
+      "w": [
+        1,
+        1,
+        3,
+        1,
+        1,
+        2,
+        1,
+        3
+      ],
+      "counts": [
+        8,
+        13
+      ],
+      "reduced": [
+        8,
+        13
+      ],
+      "coefficients": [
+        "1",
+        "1",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "odd_cores": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "target": [
+        1,
+        1,
+        3,
+        1,
+        1,
+        2,
+        1,
+        3
+      ],
+      "positive": true,
+      "core": 1,
+      "source_scale_two": 0,
+      "name": "eight",
+      "m": 3,
+      "b": 1,
+      "source_q": 233
+    },
+    {
+      "w": [
+        1,
+        1,
+        3,
+        1,
+        1,
+        2,
+        1,
+        3,
+        1,
+        1,
+        3,
+        1,
+        1,
+        2,
+        1,
+        3,
+        1,
+        1,
+        3,
+        1,
+        1,
+        2,
+        1,
+        3
+      ],
+      "counts": [
+        24,
+        39
+      ],
+      "reduced": [
+        8,
+        13
+      ],
+      "coefficients": [
+        "3",
+        "3",
+        "3/2",
+        "3/2",
+        "3/2",
+        "3/4",
+        "3/4",
+        "3/4"
+      ],
+      "odd_cores": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "target": [
+        1,
+        1,
+        3,
+        1,
+        1,
+        2,
+        1,
+        3
+      ],
+      "positive": true,
+      "core": 3,
+      "source_scale_two": 0,
+      "name": "eight_displayed_repeat",
+      "m": 3,
+      "b": 1,
+      "note": "same original primitive cycle; not a rank decrease"
+    },
+    {
+      "w": [
+        1,
+        2
+      ],
+      "counts": [
+        2,
+        3
+      ],
+      "reduced": [
+        2,
+        3
+      ],
+      "coefficients": [
+        "1",
+        "1/2"
+      ],
+      "odd_cores": [
+        1,
+        1
+      ],
+      "target": [
+        1,
+        2
+      ],
+      "positive": true,
+      "core": 1,
+      "source_scale_two": 0,
+      "name": "minus5",
+      "m": 3,
+      "b": -1,
+      "source_q": 1
+    },
+    {
+      "w": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "counts": [
+        6,
+        9
+      ],
+      "reduced": [
+        2,
+        3
+      ],
+      "coefficients": [
+        "3",
+        "3/2"
+      ],
+      "odd_cores": [
+        3,
+        3
+      ],
+      "target": [
+        1,
+        2
+      ],
+      "positive": true,
+      "core": 3,
+      "source_scale_two": 0,
+      "name": "minus5_displayed_repeat",
+      "m": 3,
+      "b": -1,
+      "note": "same original primitive cycle; not a rank decrease"
+    },
+    {
+      "w": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        4
+      ],
+      "counts": [
+        7,
+        11
+      ],
+      "reduced": [
+        7,
+        11
+      ],
+      "coefficients": [
+        "1",
+        "1/4",
+        "1/4",
+        "1/2",
+        "1/8",
+        "1/4",
+        "1/4"
+      ],
+      "odd_cores": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "target": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        4
+      ],
+      "positive": true,
+      "core": 1,
+      "source_scale_two": 0,
+      "name": "minus17",
+      "m": 3,
+      "b": -1,
+      "source_q": 1
+    },
+    {
+      "w": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        4
+      ],
+      "counts": [
+        21,
+        33
+      ],
+      "reduced": [
+        7,
+        11
+      ],
+      "coefficients": [
+        "3",
+        "3/4",
+        "3/4",
+        "3/2",
+        "3/8",
+        "3/4",
+        "3/4"
+      ],
+      "odd_cores": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "target": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        4
+      ],
+      "positive": true,
+      "core": 3,
+      "source_scale_two": 0,
+      "name": "minus17_displayed_repeat",
+      "m": 3,
+      "b": -1,
+      "note": "same original primitive cycle; not a rank decrease"
+    },
+    {
+      "w": [
+        1,
+        1,
+        5
+      ],
+      "counts": [
+        3,
+        7
+      ],
+      "reduced": [
+        3,
+        7
+      ],
+      "coefficients": [
+        "1",
+        "1/8",
+        "1/4"
+      ],
+      "odd_cores": [
+        1,
+        1,
+        1
+      ],
+      "target": [
+        1,
+        1,
+        5
+      ],
+      "positive": true,
+      "core": 1,
+      "source_scale_two": 0,
+      "name": "five13",
+      "m": 5,
+      "b": 1,
+      "source_q": 1
+    },
+    {
+      "w": [
+        1,
+        1,
+        5,
+        1,
+        1,
+        5,
+        1,
+        1,
+        5
+      ],
+      "counts": [
+        9,
+        21
+      ],
+      "reduced": [
+        3,
+        7
+      ],
+      "coefficients": [
+        "3",
+        "3/8",
+        "3/4"
+      ],
+      "odd_cores": [
+        3,
+        3,
+        3
+      ],
+      "target": [
+        1,
+        1,
+        5
+      ],
+      "positive": true,
+      "core": 3,
+      "source_scale_two": 0,
+      "name": "five13_displayed_repeat",
+      "m": 5,
+      "b": 1,
+      "note": "same original primitive cycle; not a rank decrease"
+    },
+    {
+      "w": [
+        1,
+        3,
+        3
+      ],
+      "counts": [
+        3,
+        7
+      ],
+      "reduced": [
+        3,
+        7
+      ],
+      "coefficients": [
+        "1",
+        "1/2",
+        "1/4"
+      ],
+      "odd_cores": [
+        1,
+        1,
+        1
+      ],
+      "target": [
+        1,
+        3,
+        3
+      ],
+      "positive": true,
+      "core": 1,
+      "source_scale_two": 0,
+      "name": "five17",
+      "m": 5,
+      "b": 1,
+      "source_q": 1
+    },
+    {
+      "w": [
+        1,
+        3,
+        3,
+        1,
+        3,
+        3,
+        1,
+        3,
+        3
+      ],
+      "counts": [
+        9,
+        21
+      ],
+      "reduced": [
+        3,
+        7
+      ],
+      "coefficients": [
+        "3",
+        "3/2",
+        "3/4"
+      ],
+      "odd_cores": [
+        3,
+        3,
+        3
+      ],
+      "target": [
+        1,
+        3,
+        3
+      ],
+      "positive": true,
+      "core": 3,
+      "source_scale_two": 0,
+      "name": "five17_displayed_repeat",
+      "m": 5,
+      "b": 1,
+      "note": "same original primitive cycle; not a rank decrease"
+    },
+    {
+      "w": [
+        1,
+        4
+      ],
+      "counts": [
+        2,
+        5
+      ],
+      "reduced": [
+        2,
+        5
+      ],
+      "coefficients": [
+        "1",
+        "1/4"
+      ],
+      "odd_cores": [
+        1,
+        1
+      ],
+      "target": [
+        1,
+        4
+      ],
+      "positive": true,
+      "core": 1,
+      "source_scale_two": 0,
+      "name": "five1",
+      "m": 5,
+      "b": 1,
+      "source_q": 1
+    },
+    {
+      "w": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4
+      ],
+      "counts": [
+        6,
+        15
+      ],
+      "reduced": [
+        2,
+        5
+      ],
+      "coefficients": [
+        "3",
+        "3/4"
+      ],
+      "odd_cores": [
+        3,
+        3
+      ],
+      "target": [
+        1,
+        4
+      ],
+      "positive": true,
+      "core": 3,
+      "source_scale_two": 0,
+      "name": "five1_displayed_repeat",
+      "m": 5,
+      "b": 1,
+      "note": "same original primitive cycle; not a rank decrease"
+    },
+    {
+      "w": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        3
+      ],
+      "counts": [
+        6,
+        10
+      ],
+      "reduced": [
+        3,
+        5
+      ],
+      "coefficients": [
+        "3/2",
+        "1",
+        "3/4"
+      ],
+      "odd_cores": [
+        3,
+        1,
+        3
+      ],
+      "name": "offset59",
+      "m": 3,
+      "b": 59,
+      "source_q": 1
+    }
+  ],
+  "eta_115_to_133": "5*T**2/2 + 25*T/8 + 4",
+  "balanced_checks": 102200,
+  "source_quotients": {
+    "retained": {
+      "degree": 5,
+      "beta": "2*T**3 - 3",
+      "pi": "73*T**4/256 + 5*T**3/32 + 73*T**2/128 + 37*T/128 + 73/64",
+      "eta": "36149*T**4/3328 + 2579*T**3/208 + 23783*T**2/1664 + 27349*T/1664 + 15539/832",
+      "eta_denominators": [
+        3328,
+        208,
+        1664,
+        1664,
+        832
+      ]
+    },
+    "eight": {
+      "degree": 8,
+      "beta": "2*T**5 - 3",
+      "pi": "T**7/4 + T**6/4 + T**5/4 + T**4/2 + T**3/2 + T**2/2 + T + 1",
+      "eta": "4033*T**7/932 + 4357*T**6/932 + 4741*T**5/932 + 2611*T**4/466 + 2827*T**3/466 + 3083*T**2/466 + 1663*T/233 + 1807/233",
+      "eta_denominators": [
+        932,
+        932,
+        932,
+        466,
+        466,
+        466,
+        233,
+        233
+      ]
+    },
+    "minus5": {
+      "degree": 2,
+      "beta": "2*T - 3",
+      "pi": "T/2 + 1",
+      "eta": "-7*T/2 - 5",
+      "eta_denominators": [
+        2,
+        1
+      ]
+    },
+    "minus17": {
+      "degree": 7,
+      "beta": "2*T**4 - 3",
+      "pi": "T**6/4 + T**5/4 + T**4/8 + T**3/2 + T**2/4 + T/4 + 1",
+      "eta": "-37*T**6/4 - 41*T**5/4 - 91*T**4/8 - 25*T**3/2 - 55*T**2/4 - 61*T/4 - 17",
+      "eta_denominators": [
+        4,
+        4,
+        8,
+        2,
+        4,
+        4,
+        1
+      ]
+    },
+    "five13": {
+      "degree": 3,
+      "beta": "4*T - 5",
+      "pi": "T**2/4 + T/8 + 1",
+      "eta": "33*T**2/4 + 83*T/8 + 13",
+      "eta_denominators": [
+        4,
+        8,
+        1
+      ]
+    },
+    "five17": {
+      "degree": 3,
+      "beta": "4*T - 5",
+      "pi": "T**2/4 + T/2 + 1",
+      "eta": "43*T**2/4 + 27*T/2 + 17",
+      "eta_denominators": [
+        4,
+        2,
+        1
+      ]
+    },
+    "five1": {
+      "degree": 2,
+      "beta": "4*T - 5",
+      "pi": "T/4 + 1",
+      "eta": "3*T/4 + 1",
+      "eta_denominators": [
+        4,
+        1
+      ]
+    },
+    "offset59": {
+      "degree": 3,
+      "beta": "2*T**2 - 3",
+      "pi": "3*T**2/4 + T + 3/2",
+      "eta": "19*T**2/4 + 6*T + 15/2",
+      "eta_denominators": [
+        4,
+        1,
+        2
+      ]
+    }
+  },
+  "m5_single_term": {
+    "source_word": [
+      4,
+      1,
+      2
+    ],
+    "before": "2*T**2 + T + 1",
+    "beta": "4*T - 5",
+    "eta": "3*T**2/8",
+    "after": "T**2/8 + T + 4",
+    "decoded_after_normalization": [
+      -2,
+      5,
+      4
+    ]
+  },
+  "same_count_unit_descent": {
+    "source": [
+      1,
+      1,
+      3,
+      1,
+      1,
+      2,
+      1,
+      3
+    ],
+    "target": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      2,
+      2
+    ],
+    "N_source": 12649,
+    "N_target": 13349,
+    "D": 1631,
+    "unit": 81,
+    "determinant_correction": -620
+  }
+}

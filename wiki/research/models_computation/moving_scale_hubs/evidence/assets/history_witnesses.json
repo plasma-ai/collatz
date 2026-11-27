@@ -1,0 +1,3391 @@
+{
+  "scope": "Exact finite source vectors, memberships and prescribed domains; no asymptotic conclusion.",
+  "path_panels": [
+    {
+      "q": 3,
+      "c": 1,
+      "x": 39,
+      "positive_history": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_zero": 1,
+      "first_empty": 1
+    },
+    {
+      "q": 3,
+      "c": 1,
+      "x": 111,
+      "positive_history": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_zero": 1,
+      "first_empty": 1
+    },
+    {
+      "q": 3,
+      "c": 1,
+      "x": 127,
+      "positive_history": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_zero": 1,
+      "first_empty": 1
+    },
+    {
+      "q": 3,
+      "c": 1,
+      "x": 511,
+      "positive_history": [
+        24,
+        3,
+        2,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_zero": 5,
+      "first_empty": 10
+    },
+    {
+      "q": 3,
+      "c": 1,
+      "x": 1023,
+      "positive_history": [
+        49,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_zero": 5,
+      "first_empty": 5
+    },
+    {
+      "q": 3,
+      "c": 1,
+      "x": 4095,
+      "positive_history": [
+        228,
+        52,
+        25,
+        8,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_zero": 5,
+      "first_empty": 8
+    },
+    {
+      "q": 3,
+      "c": 1,
+      "x": 8191,
+      "positive_history": [
+        482,
+        111,
+        57,
+        19,
+        19,
+        4,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_zero": 11,
+      "first_empty": 11
+    },
+    {
+      "q": 3,
+      "c": -1,
+      "x": 39,
+      "positive_history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_zero": 0,
+      "first_empty": 1
+    },
+    {
+      "q": 3,
+      "c": -1,
+      "x": 111,
+      "positive_history": [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_zero": 1,
+      "first_empty": 4
+    },
+    {
+      "q": 3,
+      "c": -1,
+      "x": 127,
+      "positive_history": [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_zero": 1,
+      "first_empty": 4
+    },
+    {
+      "q": 3,
+      "c": -1,
+      "x": 511,
+      "positive_history": [
+        27,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_zero": 2,
+      "first_empty": 3
+    },
+    {
+      "q": 3,
+      "c": -1,
+      "x": 1023,
+      "positive_history": [
+        49,
+        7,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_zero": 5,
+      "first_empty": 7
+    },
+    {
+      "q": 3,
+      "c": -1,
+      "x": 4095,
+      "positive_history": [
+        225,
+        42,
+        14,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_zero": 4,
+      "first_empty": 7
+    },
+    {
+      "q": 3,
+      "c": -1,
+      "x": 8191,
+      "positive_history": [
+        418,
+        91,
+        18,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_zero": 4,
+      "first_empty": 16
+    },
+    {
+      "q": 5,
+      "c": 1,
+      "x": 39,
+      "positive_history": [
+        16,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "first_zero": null,
+      "first_empty": null
+    },
+    {
+      "q": 5,
+      "c": 1,
+      "x": 111,
+      "positive_history": [
+        60,
+        43,
+        39,
+        36,
+        36,
+        36,
+        36,
+        35,
+        34,
+        34,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "first_zero": null,
+      "first_empty": null
+    },
+    {
+      "q": 5,
+      "c": 1,
+      "x": 127,
+      "positive_history": [
+        68,
+        39,
+        38,
+        32,
+        31,
+        30,
+        30,
+        29,
+        28,
+        28,
+        28,
+        28,
+        28,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "first_zero": null,
+      "first_empty": null
+    },
+    {
+      "q": 5,
+      "c": 1,
+      "x": 511,
+      "positive_history": [
+        285,
+        214,
+        174,
+        166,
+        148,
+        147,
+        142,
+        139,
+        137,
+        135,
+        135,
+        130,
+        130,
+        130,
+        126,
+        126,
+        126,
+        126,
+        126,
+        126,
+        126,
+        126,
+        126,
+        126,
+        126,
+        119,
+        119,
+        119,
+        119,
+        119,
+        119,
+        119,
+        119
+      ],
+      "first_zero": null,
+      "first_empty": null
+    },
+    {
+      "q": 5,
+      "c": 1,
+      "x": 1023,
+      "positive_history": [
+        579,
+        393,
+        352,
+        333,
+        317,
+        313,
+        309,
+        299,
+        298,
+        298,
+        286,
+        279,
+        279,
+        278,
+        275,
+        275,
+        275,
+        275,
+        275,
+        275,
+        275,
+        275,
+        275,
+        272,
+        270,
+        270,
+        270,
+        270,
+        270,
+        270,
+        270,
+        268,
+        268
+      ],
+      "first_zero": null,
+      "first_empty": null
+    },
+    {
+      "q": 5,
+      "c": 1,
+      "x": 4095,
+      "positive_history": [
+        2312,
+        1585,
+        1405,
+        1320,
+        1259,
+        1237,
+        1194,
+        1163,
+        1156,
+        1138,
+        1129,
+        1120,
+        1114,
+        1112,
+        1101,
+        1098,
+        1097,
+        1090,
+        1088,
+        1084,
+        1083,
+        1076,
+        1076,
+        1075,
+        1075,
+        1072,
+        1065,
+        1065,
+        1065,
+        1065,
+        1065,
+        1065,
+        1064
+      ],
+      "first_zero": null,
+      "first_empty": null
+    },
+    {
+      "q": 5,
+      "c": 1,
+      "x": 8191,
+      "positive_history": [
+        4592,
+        3090,
+        2763,
+        2546,
+        2417,
+        2332,
+        2306,
+        2283,
+        2245,
+        2220,
+        2195,
+        2189,
+        2180,
+        2161,
+        2152,
+        2147,
+        2141,
+        2127,
+        2117,
+        2115,
+        2107,
+        2103,
+        2103,
+        2093,
+        2091,
+        2091,
+        2091,
+        2091,
+        2091,
+        2088,
+        2088,
+        2088,
+        2088
+      ],
+      "first_zero": null,
+      "first_empty": null
+    },
+    {
+      "q": 3,
+      "c": 1,
+      "x": 315,
+      "positive_history": [
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_zero": 1,
+      "first_empty": 4
+    },
+    {
+      "q": 3,
+      "c": 1,
+      "x": 6651,
+      "positive_history": [
+        374,
+        74,
+        58,
+        37,
+        16,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_zero": 6,
+      "first_empty": 11
+    },
+    {
+      "q": 3,
+      "c": 1,
+      "x": 20475,
+      "positive_history": [
+        1202,
+        261,
+        138,
+        44,
+        18,
+        12,
+        3,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_zero": 8,
+      "first_empty": 11
+    }
+  ],
+  "isolated_families": [
+    {
+      "t": 3,
+      "m": 13,
+      "n": 6651,
+      "frontier": 7483,
+      "expanding_turns": 1,
+      "edges": 3,
+      "J": 14966
+    },
+    {
+      "t": 4,
+      "m": 5,
+      "n": 20475,
+      "frontier": 25915,
+      "expanding_turns": 2,
+      "edges": 6,
+      "J": 51830
+    },
+    {
+      "t": 5,
+      "m": 13,
+      "n": 425979,
+      "frontier": 606523,
+      "expanding_turns": 3,
+      "edges": 9,
+      "J": 1213046
+    },
+    {
+      "t": 8,
+      "m": 5,
+      "n": 83886075,
+      "frontier": 170061115,
+      "expanding_turns": 6,
+      "edges": 18,
+      "J": 340122230
+    },
+    {
+      "t": 16,
+      "m": 5,
+      "n": 1407374883553275,
+      "frontier": 7320573585587515,
+      "expanding_turns": 14,
+      "edges": 42,
+      "J": 14641147171175030
+    },
+    {
+      "t": 32,
+      "m": 5,
+      "n": 396140812571321687967719751675,
+      "frontier": 13565170648069185124574218624315,
+      "expanding_turns": 30,
+      "edges": 90,
+      "J": 27130341296138370249148437248630
+    },
+    {
+      "t": 64,
+      "m": 5,
+      "n": 31385508676933403819178947116038332080511777222320172564475,
+      "frontier": 46578506973782056973909621180888962629839848265781100677913915,
+      "expanding_turns": 62,
+      "edges": 186,
+      "J": 93157013947564113947819242361777925259679696531562201355827830
+    }
+  ],
+  "credit_witnesses": [
+    {
+      "x": 511,
+      "rows": [
+        {
+          "k": 0,
+          "positive": 24,
+          "negative": 23,
+          "J": 6560,
+          "credit": {
+            "opposite_match": 193,
+            "clock_cycle": 0,
+            "joined_bounded": 295
+          },
+          "target_component": {
+            "frontier": 767,
+            "charge": 0,
+            "bounded": false
+          }
+        },
+        {
+          "k": 1,
+          "positive": 3,
+          "negative": 9,
+          "J": 10934,
+          "credit": {
+            "opposite_match": 193,
+            "clock_cycle": 0,
+            "joined_bounded": 316
+          },
+          "target_component": {
+            "frontier": 767,
+            "charge": 0,
+            "bounded": false
+          },
+          "positive_components": [
+            {
+              "frontier": 1579,
+              "mass": 1,
+              "sources": [
+                [
+                  327,
+                  2
+                ],
+                [
+                  415,
+                  2
+                ],
+                [
+                  491,
+                  2
+                ],
+                [
+                  553,
+                  -1
+                ],
+                [
+                  623,
+                  -1
+                ],
+                [
+                  654,
+                  -1
+                ],
+                [
+                  655,
+                  -1
+                ],
+                [
+                  737,
+                  -1
+                ]
+              ]
+            },
+            {
+              "frontier": 2153,
+              "mass": 1,
+              "sources": [
+                [
+                  447,
+                  2
+                ],
+                [
+                  671,
+                  -1
+                ]
+              ]
+            },
+            {
+              "frontier": 1255,
+              "mass": 1,
+              "sources": [
+                [
+                  495,
+                  2
+                ],
+                [
+                  743,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "vector": {
+            "1579": 1,
+            "2153": 1,
+            "1255": 1,
+            "1147": -2,
+            "5467": -1,
+            "1903": -2,
+            "3007": -1,
+            "1063": -2,
+            "859": -1
+          }
+        },
+        {
+          "k": 2,
+          "positive": 2,
+          "negative": 7,
+          "J": 34262,
+          "credit": {
+            "opposite_match": 193,
+            "clock_cycle": 0,
+            "joined_bounded": 317
+          },
+          "target_component": {
+            "frontier": 767,
+            "charge": 0,
+            "bounded": false
+          },
+          "positive_components": [
+            {
+              "frontier": 2045,
+              "mass": 1,
+              "sources": [
+                [
+                  447,
+                  2
+                ],
+                [
+                  671,
+                  -1
+                ]
+              ]
+            },
+            {
+              "frontier": 2119,
+              "mass": 1,
+              "sources": [
+                [
+                  495,
+                  2
+                ],
+                [
+                  743,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "vector": {
+            "2045": 1,
+            "2119": 1,
+            "1291": -2,
+            "6151": -1,
+            "2288": -2,
+            "17131": -1,
+            "967": -1
+          }
+        },
+        {
+          "k": 3,
+          "positive": 2,
+          "negative": 1,
+          "J": 48788,
+          "credit": {
+            "opposite_match": 193,
+            "clock_cycle": 0,
+            "joined_bounded": 317
+          },
+          "target_component": {
+            "frontier": 767,
+            "charge": 1,
+            "bounded": false
+          },
+          "positive_components": [
+            {
+              "frontier": 767,
+              "mass": 1,
+              "sources": [
+                [
+                  447,
+                  2
+                ],
+                [
+                  511,
+                  2
+                ],
+                [
+                  671,
+                  -1
+                ],
+                [
+                  681,
+                  -1
+                ],
+                [
+                  767,
+                  -1
+                ]
+              ]
+            },
+            {
+              "frontier": 2683,
+              "mass": 1,
+              "sources": [
+                [
+                  495,
+                  2
+                ],
+                [
+                  743,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "vector": {
+            "767": 1,
+            "2683": 1,
+            "2287": -1
+          }
+        },
+        {
+          "k": 4,
+          "positive": 1,
+          "negative": 1,
+          "J": 48788,
+          "credit": {
+            "opposite_match": 193,
+            "clock_cycle": 0,
+            "joined_bounded": 318
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": 1,
+            "bounded": true
+          },
+          "positive_components": [
+            {
+              "frontier": 3019,
+              "mass": 1,
+              "sources": [
+                [
+                  495,
+                  2
+                ],
+                [
+                  743,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "vector": {
+            "3019": 1,
+            "5791": -1
+          }
+        },
+        {
+          "k": 5,
+          "positive": 0,
+          "negative": 1,
+          "J": 48788,
+          "credit": {
+            "opposite_match": 193,
+            "clock_cycle": 0,
+            "joined_bounded": 319
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": 2,
+            "bounded": true
+          },
+          "positive_components": [],
+          "vector": {
+            "21991": -1
+          }
+        }
+      ]
+    },
+    {
+      "x": 1023,
+      "rows": [
+        {
+          "k": 0,
+          "positive": 49,
+          "negative": 46,
+          "J": 59048,
+          "credit": {
+            "opposite_match": 380,
+            "clock_cycle": 0,
+            "joined_bounded": 595
+          },
+          "target_component": {
+            "frontier": 14762,
+            "charge": 2,
+            "bounded": false
+          }
+        },
+        {
+          "k": 1,
+          "positive": 1,
+          "negative": 15,
+          "J": 59048,
+          "credit": {
+            "opposite_match": 382,
+            "clock_cycle": 0,
+            "joined_bounded": 641
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": 15,
+            "bounded": true
+          },
+          "positive_components": [
+            {
+              "frontier": 1883,
+              "mass": 1,
+              "sources": [
+                [
+                  495,
+                  -1
+                ],
+                [
+                  743,
+                  2
+                ],
+                [
+                  927,
+                  2
+                ],
+                [
+                  990,
+                  2
+                ],
+                [
+                  991,
+                  2
+                ],
+                [
+                  1115,
+                  -1
+                ],
+                [
+                  1255,
+                  -1
+                ],
+                [
+                  1321,
+                  -1
+                ],
+                [
+                  1391,
+                  -1
+                ],
+                [
+                  1486,
+                  -1
+                ],
+                [
+                  1487,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "vector": {
+            "1883": 1,
+            "5690": -3,
+            "3098": -1,
+            "8383": -1,
+            "2011": -1,
+            "3199": -1,
+            "1711": -1,
+            "1543": -1,
+            "2335": -1,
+            "2443": -1,
+            "2875": -2,
+            "3847": -1,
+            "1723": -1
+          }
+        },
+        {
+          "k": 2,
+          "positive": 1,
+          "negative": 4,
+          "J": 95498,
+          "credit": {
+            "opposite_match": 382,
+            "clock_cycle": 0,
+            "joined_bounded": 641
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": 4,
+            "bounded": true
+          },
+          "positive_components": [
+            {
+              "frontier": 2119,
+              "mass": 1,
+              "sources": [
+                [
+                  495,
+                  -1
+                ],
+                [
+                  743,
+                  2
+                ],
+                [
+                  927,
+                  2
+                ],
+                [
+                  990,
+                  2
+                ],
+                [
+                  991,
+                  2
+                ],
+                [
+                  1115,
+                  -1
+                ],
+                [
+                  1255,
+                  -1
+                ],
+                [
+                  1321,
+                  -1
+                ],
+                [
+                  1391,
+                  -1
+                ],
+                [
+                  1486,
+                  -1
+                ],
+                [
+                  1487,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "vector": {
+            "2119": 1,
+            "6715": -1,
+            "955": -1,
+            "811": -1,
+            "1663": -1
+          }
+        },
+        {
+          "k": 3,
+          "positive": 1,
+          "negative": 1,
+          "J": 95498,
+          "credit": {
+            "opposite_match": 382,
+            "clock_cycle": 0,
+            "joined_bounded": 641
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": 1,
+            "bounded": true
+          },
+          "positive_components": [
+            {
+              "frontier": 2683,
+              "mass": 1,
+              "sources": [
+                [
+                  495,
+                  -1
+                ],
+                [
+                  743,
+                  2
+                ],
+                [
+                  927,
+                  2
+                ],
+                [
+                  990,
+                  2
+                ],
+                [
+                  991,
+                  2
+                ],
+                [
+                  1115,
+                  -1
+                ],
+                [
+                  1255,
+                  -1
+                ],
+                [
+                  1321,
+                  -1
+                ],
+                [
+                  1391,
+                  -1
+                ],
+                [
+                  1486,
+                  -1
+                ],
+                [
+                  1487,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "vector": {
+            "2683": 1,
+            "14215": -1
+          }
+        },
+        {
+          "k": 4,
+          "positive": 1,
+          "negative": 0,
+          "J": 95498,
+          "credit": {
+            "opposite_match": 382,
+            "clock_cycle": 0,
+            "joined_bounded": 641
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": 0,
+            "bounded": true
+          },
+          "positive_components": [
+            {
+              "frontier": 3019,
+              "mass": 1,
+              "sources": [
+                [
+                  495,
+                  -1
+                ],
+                [
+                  743,
+                  2
+                ],
+                [
+                  927,
+                  2
+                ],
+                [
+                  990,
+                  2
+                ],
+                [
+                  991,
+                  2
+                ],
+                [
+                  1115,
+                  -1
+                ],
+                [
+                  1255,
+                  -1
+                ],
+                [
+                  1321,
+                  -1
+                ],
+                [
+                  1391,
+                  -1
+                ],
+                [
+                  1486,
+                  -1
+                ],
+                [
+                  1487,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "vector": {
+            "3019": 1
+          }
+        },
+        {
+          "k": 5,
+          "positive": 0,
+          "negative": 0,
+          "J": 95498,
+          "credit": {
+            "opposite_match": 382,
+            "clock_cycle": 0,
+            "joined_bounded": 642
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": 1,
+            "bounded": true
+          },
+          "positive_components": [],
+          "vector": {}
+        }
+      ]
+    },
+    {
+      "x": 8191,
+      "rows": [
+        {
+          "k": 0,
+          "positive": 482,
+          "negative": 398,
+          "J": 531440,
+          "credit": {
+            "opposite_match": 3297,
+            "clock_cycle": 0,
+            "joined_bounded": 4413
+          },
+          "target_component": {
+            "frontier": 12287,
+            "charge": 1,
+            "bounded": false
+          }
+        },
+        {
+          "k": 1,
+          "positive": 111,
+          "negative": 112,
+          "J": 2657204,
+          "credit": {
+            "opposite_match": 3321,
+            "clock_cycle": 0,
+            "joined_bounded": 4760
+          },
+          "target_component": {
+            "frontier": 597871,
+            "charge": 2,
+            "bounded": false
+          }
+        },
+        {
+          "k": 2,
+          "positive": 57,
+          "negative": 58,
+          "J": 3405068,
+          "credit": {
+            "opposite_match": 3322,
+            "clock_cycle": 0,
+            "joined_bounded": 4813
+          },
+          "target_component": {
+            "frontier": 239419,
+            "charge": 2,
+            "bounded": false
+          }
+        },
+        {
+          "k": 3,
+          "positive": 19,
+          "negative": 26,
+          "J": 13557212,
+          "credit": {
+            "opposite_match": 3322,
+            "clock_cycle": 0,
+            "joined_bounded": 4851
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": 8,
+            "bounded": true
+          }
+        },
+        {
+          "k": 4,
+          "positive": 19,
+          "negative": 12,
+          "J": 13557212,
+          "credit": {
+            "opposite_match": 3322,
+            "clock_cycle": 0,
+            "joined_bounded": 4851
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": -6,
+            "bounded": true
+          }
+        },
+        {
+          "k": 5,
+          "positive": 4,
+          "negative": 5,
+          "J": 13557212,
+          "credit": {
+            "opposite_match": 3322,
+            "clock_cycle": 0,
+            "joined_bounded": 4866
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": 2,
+            "bounded": true
+          }
+        },
+        {
+          "k": 6,
+          "positive": 2,
+          "negative": 1,
+          "J": 13557212,
+          "credit": {
+            "opposite_match": 3322,
+            "clock_cycle": 0,
+            "joined_bounded": 4868
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": 0,
+            "bounded": true
+          },
+          "positive_components": [
+            {
+              "frontier": 286651,
+              "mass": 1,
+              "sources": [
+                [
+                  4591,
+                  2
+                ],
+                [
+                  6121,
+                  2
+                ],
+                [
+                  6887,
+                  2
+                ],
+                [
+                  8161,
+                  2
+                ],
+                [
+                  9182,
+                  -1
+                ],
+                [
+                  9183,
+                  -1
+                ],
+                [
+                  10331,
+                  -1
+                ],
+                [
+                  10881,
+                  -1
+                ],
+                [
+                  11623,
+                  -1
+                ],
+                [
+                  12242,
+                  -1
+                ],
+                [
+                  12243,
+                  -1
+                ]
+              ]
+            },
+            {
+              "frontier": 58745,
+              "mass": 1,
+              "sources": [
+                [
+                  7527,
+                  2
+                ],
+                [
+                  11291,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "vector": {
+            "286651": 1,
+            "58745": 1,
+            "88555": -1
+          }
+        },
+        {
+          "k": 7,
+          "positive": 1,
+          "negative": 1,
+          "J": 13557212,
+          "credit": {
+            "opposite_match": 3322,
+            "clock_cycle": 0,
+            "joined_bounded": 4869
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": 1,
+            "bounded": true
+          },
+          "positive_components": [
+            {
+              "frontier": 44059,
+              "mass": 1,
+              "sources": [
+                [
+                  7527,
+                  2
+                ],
+                [
+                  11291,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "vector": {
+            "44059": 1,
+            "141851": -1
+          }
+        },
+        {
+          "k": 8,
+          "positive": 1,
+          "negative": 1,
+          "J": 13557212,
+          "credit": {
+            "opposite_match": 3322,
+            "clock_cycle": 0,
+            "joined_bounded": 4869
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": 1,
+            "bounded": true
+          },
+          "positive_components": [
+            {
+              "frontier": 49567,
+              "mass": 1,
+              "sources": [
+                [
+                  7527,
+                  2
+                ],
+                [
+                  11291,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "vector": {
+            "49567": 1,
+            "302960": -1
+          }
+        },
+        {
+          "k": 9,
+          "positive": 1,
+          "negative": 0,
+          "J": 13557212,
+          "credit": {
+            "opposite_match": 3322,
+            "clock_cycle": 0,
+            "joined_bounded": 4869
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": 0,
+            "bounded": true
+          },
+          "positive_components": [
+            {
+              "frontier": 188203,
+              "mass": 1,
+              "sources": [
+                [
+                  7527,
+                  2
+                ],
+                [
+                  11291,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "vector": {
+            "188203": 1
+          }
+        },
+        {
+          "k": 10,
+          "positive": 1,
+          "negative": 0,
+          "J": 13557212,
+          "credit": {
+            "opposite_match": 3322,
+            "clock_cycle": 0,
+            "joined_bounded": 4869
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": 0,
+            "bounded": true
+          },
+          "positive_components": [
+            {
+              "frontier": 22331,
+              "mass": 1,
+              "sources": [
+                [
+                  7527,
+                  2
+                ],
+                [
+                  11291,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "vector": {
+            "22331": 1
+          }
+        },
+        {
+          "k": 11,
+          "positive": 0,
+          "negative": 0,
+          "J": 13557212,
+          "credit": {
+            "opposite_match": 3322,
+            "clock_cycle": 0,
+            "joined_bounded": 4870
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": 1,
+            "bounded": true
+          },
+          "positive_components": [],
+          "vector": {}
+        }
+      ]
+    },
+    {
+      "x": 315,
+      "rows": [
+        {
+          "k": 0,
+          "positive": 16,
+          "negative": 14,
+          "J": 6560,
+          "credit": {
+            "opposite_match": 112,
+            "clock_cycle": 0,
+            "joined_bounded": 188
+          },
+          "target_component": {
+            "frontier": 315,
+            "charge": 2,
+            "bounded": false
+          }
+        },
+        {
+          "k": 1,
+          "positive": 0,
+          "negative": 4,
+          "J": 8612,
+          "credit": {
+            "opposite_match": 112,
+            "clock_cycle": 0,
+            "joined_bounded": 204
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": 5,
+            "bounded": true
+          },
+          "positive_components": [],
+          "vector": {
+            "1579": -2,
+            "715": -1,
+            "2153": -1
+          }
+        }
+      ]
+    },
+    {
+      "x": 6651,
+      "rows": [
+        {
+          "k": 0,
+          "positive": 374,
+          "negative": 325,
+          "J": 531440,
+          "credit": {
+            "opposite_match": 2643,
+            "clock_cycle": 0,
+            "joined_bounded": 3635
+          },
+          "target_component": {
+            "frontier": 7483,
+            "charge": 0,
+            "bounded": false
+          }
+        },
+        {
+          "k": 1,
+          "positive": 74,
+          "negative": 99,
+          "J": 1158380,
+          "credit": {
+            "opposite_match": 2662,
+            "clock_cycle": 0,
+            "joined_bounded": 3916
+          },
+          "target_component": {
+            "frontier": 7483,
+            "charge": 0,
+            "bounded": false
+          }
+        },
+        {
+          "k": 2,
+          "positive": 58,
+          "negative": 51,
+          "J": 1594322,
+          "credit": {
+            "opposite_match": 2667,
+            "clock_cycle": 0,
+            "joined_bounded": 3927
+          },
+          "target_component": {
+            "frontier": 7483,
+            "charge": 0,
+            "bounded": false
+          }
+        },
+        {
+          "k": 3,
+          "positive": 37,
+          "negative": 18,
+          "J": 13557212,
+          "credit": {
+            "opposite_match": 2667,
+            "clock_cycle": 0,
+            "joined_bounded": 3948
+          },
+          "target_component": {
+            "frontier": 7483,
+            "charge": 0,
+            "bounded": false
+          }
+        },
+        {
+          "k": 4,
+          "positive": 16,
+          "negative": 10,
+          "J": 13557212,
+          "credit": {
+            "opposite_match": 2667,
+            "clock_cycle": 0,
+            "joined_bounded": 3969
+          },
+          "target_component": {
+            "frontier": 7483,
+            "charge": 0,
+            "bounded": false
+          }
+        },
+        {
+          "k": 5,
+          "positive": 1,
+          "negative": 8,
+          "J": 13557212,
+          "credit": {
+            "opposite_match": 2667,
+            "clock_cycle": 0,
+            "joined_bounded": 3984
+          },
+          "target_component": {
+            "frontier": 7483,
+            "charge": 0,
+            "bounded": false
+          },
+          "positive_components": [
+            {
+              "frontier": 121925,
+              "mass": 1,
+              "sources": [
+                [
+                  6591,
+                  2
+                ],
+                [
+                  9887,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "vector": {
+            "121925": 1,
+            "43463": -1,
+            "22123": -2,
+            "105067": -3,
+            "224167": -2
+          }
+        },
+        {
+          "k": 6,
+          "positive": 0,
+          "negative": 8,
+          "J": 13557212,
+          "credit": {
+            "opposite_match": 2667,
+            "clock_cycle": 0,
+            "joined_bounded": 3985
+          },
+          "target_component": {
+            "frontier": 7483,
+            "charge": 0,
+            "bounded": false
+          },
+          "positive_components": [],
+          "vector": {
+            "58745": -1,
+            "18667": -2,
+            "88651": -3,
+            "378283": -2
+          }
+        }
+      ]
+    },
+    {
+      "x": 20475,
+      "rows": [
+        {
+          "k": 0,
+          "positive": 1202,
+          "negative": 1014,
+          "J": 4782968,
+          "credit": {
+            "opposite_match": 8304,
+            "clock_cycle": 0,
+            "joined_bounded": 10970
+          },
+          "target_component": {
+            "frontier": 25915,
+            "charge": -1,
+            "bounded": false
+          }
+        },
+        {
+          "k": 1,
+          "positive": 261,
+          "negative": 272,
+          "J": 8912024,
+          "credit": {
+            "opposite_match": 8384,
+            "clock_cycle": 0,
+            "joined_bounded": 11831
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": 12,
+            "bounded": true
+          }
+        },
+        {
+          "k": 2,
+          "positive": 138,
+          "negative": 98,
+          "J": 31355018,
+          "credit": {
+            "opposite_match": 8389,
+            "clock_cycle": 0,
+            "joined_bounded": 11949
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": -39,
+            "bounded": true
+          }
+        },
+        {
+          "k": 3,
+          "positive": 44,
+          "negative": 64,
+          "J": 31355018,
+          "credit": {
+            "opposite_match": 8391,
+            "clock_cycle": 0,
+            "joined_bounded": 12041
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": 21,
+            "bounded": true
+          }
+        },
+        {
+          "k": 4,
+          "positive": 18,
+          "negative": 24,
+          "J": 53179010,
+          "credit": {
+            "opposite_match": 8391,
+            "clock_cycle": 0,
+            "joined_bounded": 12067
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": 7,
+            "bounded": true
+          }
+        },
+        {
+          "k": 5,
+          "positive": 12,
+          "negative": 16,
+          "J": 53179010,
+          "credit": {
+            "opposite_match": 8391,
+            "clock_cycle": 0,
+            "joined_bounded": 12073
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": 5,
+            "bounded": true
+          }
+        },
+        {
+          "k": 6,
+          "positive": 3,
+          "negative": 8,
+          "J": 53179010,
+          "credit": {
+            "opposite_match": 8391,
+            "clock_cycle": 0,
+            "joined_bounded": 12082
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": 6,
+            "bounded": true
+          },
+          "positive_components": [
+            {
+              "frontier": 141851,
+              "mass": 3,
+              "sources": [
+                [
+                  10087,
+                  -1
+                ],
+                [
+                  13449,
+                  2
+                ],
+                [
+                  15131,
+                  2
+                ],
+                [
+                  17023,
+                  2
+                ],
+                [
+                  20174,
+                  2
+                ],
+                [
+                  20175,
+                  2
+                ],
+                [
+                  22697,
+                  -1
+                ],
+                [
+                  25535,
+                  -1
+                ],
+                [
+                  26898,
+                  -1
+                ],
+                [
+                  26899,
+                  -1
+                ],
+                [
+                  30262,
+                  -1
+                ],
+                [
+                  30263,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "vector": {
+            "141851": 3,
+            "235879": -1,
+            "210863": -1,
+            "1429159": -1,
+            "224635": -1,
+            "1421995": -1,
+            "91955": -1,
+            "252667": -1,
+            "95215": -1
+          }
+        },
+        {
+          "k": 7,
+          "positive": 3,
+          "negative": 5,
+          "J": 53179010,
+          "credit": {
+            "opposite_match": 8391,
+            "clock_cycle": 0,
+            "joined_bounded": 12082
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": 3,
+            "bounded": true
+          },
+          "positive_components": [
+            {
+              "frontier": 302960,
+              "mass": 3,
+              "sources": [
+                [
+                  10087,
+                  -1
+                ],
+                [
+                  13449,
+                  2
+                ],
+                [
+                  15131,
+                  2
+                ],
+                [
+                  17023,
+                  2
+                ],
+                [
+                  20174,
+                  2
+                ],
+                [
+                  20175,
+                  2
+                ],
+                [
+                  22697,
+                  -1
+                ],
+                [
+                  25535,
+                  -1
+                ],
+                [
+                  26898,
+                  -1
+                ],
+                [
+                  26899,
+                  -1
+                ],
+                [
+                  30262,
+                  -1
+                ],
+                [
+                  30263,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "vector": {
+            "302960": 3,
+            "755669": -1,
+            "2411707": -1,
+            "252715": -1,
+            "94907": -1,
+            "284251": -1
+          }
+        },
+        {
+          "k": 8,
+          "positive": 0,
+          "negative": 3,
+          "J": 53179010,
+          "credit": {
+            "opposite_match": 8391,
+            "clock_cycle": 0,
+            "joined_bounded": 12085
+          },
+          "target_component": {
+            "frontier": 2,
+            "charge": 4,
+            "bounded": true
+          },
+          "positive_components": [],
+          "vector": {
+            "1931546": -1,
+            "60059": -1,
+            "319783": -1
+          }
+        }
+      ]
+    }
+  ],
+  "matching_counts": [
+    {
+      "c": 1,
+      "x": 315,
+      "matches": 5,
+      "positive_units_paid": 10
+    },
+    {
+      "c": 1,
+      "x": 511,
+      "matches": 7,
+      "positive_units_paid": 14
+    },
+    {
+      "c": 1,
+      "x": 1023,
+      "matches": 14,
+      "positive_units_paid": 28
+    },
+    {
+      "c": 1,
+      "x": 8191,
+      "matches": 114,
+      "positive_units_paid": 228
+    },
+    {
+      "c": 1,
+      "x": 20475,
+      "matches": 285,
+      "positive_units_paid": 570
+    },
+    {
+      "c": -1,
+      "x": 315,
+      "matches": 5,
+      "positive_units_paid": 10
+    },
+    {
+      "c": -1,
+      "x": 511,
+      "matches": 7,
+      "positive_units_paid": 14
+    },
+    {
+      "c": -1,
+      "x": 1023,
+      "matches": 14,
+      "positive_units_paid": 28
+    },
+    {
+      "c": -1,
+      "x": 8191,
+      "matches": 114,
+      "positive_units_paid": 228
+    },
+    {
+      "c": -1,
+      "x": 20475,
+      "matches": 285,
+      "positive_units_paid": 570
+    }
+  ],
+  "clock_families": [
+    {
+      "t": 0,
+      "n": 111,
+      "Y": 566,
+      "next": 167
+    },
+    {
+      "t": 1,
+      "n": 373359,
+      "Y": 1890134,
+      "next": 560039
+    },
+    {
+      "t": 2,
+      "n": 746607,
+      "Y": 3779702,
+      "next": 1119911
+    },
+    {
+      "t": 3,
+      "n": 1119855,
+      "Y": 5669270,
+      "next": 1679783
+    },
+    {
+      "t": 7,
+      "n": 2612847,
+      "Y": 13227542,
+      "next": 3919271
+    },
+    {
+      "t": 31,
+      "n": 11570799,
+      "Y": 58577174,
+      "next": 17356199
+    },
+    {
+      "t": 1000,
+      "n": 373248111,
+      "Y": 1889568566,
+      "next": 559872167
+    },
+    {
+      "t": 100000000000000000000,
+      "n": 37324800000000000000000111,
+      "Y": 188956800000000000000000566,
+      "next": 55987200000000000000000167
+    }
+  ],
+  "long_odd_runs": [
+    {
+      "k": 6,
+      "m": 271,
+      "n": 17343,
+      "ordinary_up_steps": 4,
+      "last_odd_root": 87803,
+      "post_turn_root": 98779
+    },
+    {
+      "k": 7,
+      "m": 5,
+      "n": 639,
+      "ordinary_up_steps": 5,
+      "last_odd_root": 4859,
+      "post_turn_root": 5467
+    },
+    {
+      "k": 8,
+      "m": 151,
+      "n": 38655,
+      "ordinary_up_steps": 6,
+      "last_odd_root": 440315,
+      "post_turn_root": 495355
+    },
+    {
+      "k": 12,
+      "m": 199,
+      "n": 815103,
+      "ordinary_up_steps": 10,
+      "last_odd_root": 47003003,
+      "post_turn_root": 52878379
+    },
+    {
+      "k": 16,
+      "m": 247,
+      "n": 16187391,
+      "ordinary_up_steps": 14,
+      "last_odd_root": 4725573371,
+      "post_turn_root": 5316270043
+    },
+    {
+      "k": 31,
+      "m": 5,
+      "n": 10737418239,
+      "ordinary_up_steps": 29,
+      "last_odd_root": 1372607547297659,
+      "post_turn_root": 1544183490709867
+    },
+    {
+      "k": 48,
+      "m": 55,
+      "n": 15481123719086079,
+      "ordinary_up_steps": 46,
+      "last_odd_root": 1949846386323550241104379,
+      "post_turn_root": 2193577184613994021242427
+    },
+    {
+      "k": 64,
+      "m": 247,
+      "n": 4556345786206259249151,
+      "ordinary_up_steps": 62,
+      "last_odd_root": 376942179383222481649106100023291,
+      "post_turn_root": 424059951806125291855244362526203
+    }
+  ],
+  "clock_packet": [
+    {
+      "k": 0,
+      "vector": {
+        "39": 3,
+        "43": 2,
+        "75": 1,
+        "111": 1,
+        "135": -1,
+        "159": -1,
+        "171": -1,
+        "187": -1
+      }
+    },
+    {
+      "k": 1,
+      "vector": {
+        "167": 1,
+        "43": -1,
+        "303": -1,
+        "39": -1
+      }
+    },
+    {
+      "k": 2,
+      "vector": {
+        "251": 1
+      }
+    },
+    {
+      "k": 3,
+      "vector": {
+        "283": 1
+      }
+    },
+    {
+      "k": 4,
+      "vector": {
+        "159": 1
+      }
+    },
+    {
+      "k": 5,
+      "vector": {
+        "303": 1
+      }
+    },
+    {
+      "k": 6,
+      "vector": {}
+    }
+  ],
+  "dip_census": [
+    {
+      "q": 3,
+      "c": 1,
+      "B": 8191,
+      "unresolved": 0,
+      "unresolved_starts": [],
+      "windows": [
+        {
+          "A": 256,
+          "argmax_lower": 488,
+          "E_lower": 168,
+          "E_upper": 168,
+          "horizon16": 5
+        },
+        {
+          "A": 512,
+          "argmax_lower": 911,
+          "E_lower": 331,
+          "E_upper": 331,
+          "horizon16": 33
+        },
+        {
+          "A": 1024,
+          "argmax_lower": 1822,
+          "E_lower": 662,
+          "E_upper": 662,
+          "horizon16": 44
+        },
+        {
+          "A": 2048,
+          "argmax_lower": 3644,
+          "E_lower": 1346,
+          "E_upper": 1346,
+          "horizon16": 77
+        },
+        {
+          "A": 4096,
+          "argmax_lower": 4616,
+          "E_lower": 1830,
+          "E_upper": 1830,
+          "horizon16": 82
+        }
+      ],
+      "dip": [
+        {
+          "a": 256,
+          "Y": 16,
+          "E_lower": 4,
+          "E_upper": 4,
+          "horizon16": 4,
+          "classes": {
+            "resolved_nonhit": 252,
+            "pre_dip": 4
+          }
+        },
+        {
+          "a": 488,
+          "Y": 16,
+          "E_lower": 168,
+          "E_upper": 168,
+          "horizon16": 5,
+          "classes": {
+            "resolved_nonhit": 320,
+            "pre_dip": 168
+          }
+        },
+        {
+          "a": 4616,
+          "Y": 28,
+          "E_lower": 1830,
+          "E_upper": 1830,
+          "horizon16": 82,
+          "classes": {
+            "resolved_nonhit": 2786,
+            "post_dip": 8,
+            "pre_dip": 1822
+          }
+        },
+        {
+          "a": 4616,
+          "Y": 56,
+          "E_lower": 1830,
+          "E_upper": 1830,
+          "horizon16": 82,
+          "classes": {
+            "resolved_nonhit": 2786,
+            "post_dip": 850,
+            "pre_dip": 980
+          }
+        }
+      ]
+    },
+    {
+      "q": 3,
+      "c": -1,
+      "B": 8191,
+      "unresolved": 0,
+      "unresolved_starts": [],
+      "windows": [
+        {
+          "A": 256,
+          "argmax_lower": 460,
+          "E_lower": 36,
+          "E_upper": 36,
+          "horizon16": 31
+        },
+        {
+          "A": 512,
+          "argmax_lower": 820,
+          "E_lower": 58,
+          "E_upper": 58,
+          "horizon16": 53
+        },
+        {
+          "A": 1024,
+          "argmax_lower": 1868,
+          "E_lower": 116,
+          "E_upper": 116,
+          "horizon16": 9
+        },
+        {
+          "A": 2048,
+          "argmax_lower": 3736,
+          "E_lower": 271,
+          "E_upper": 271,
+          "horizon16": 25
+        },
+        {
+          "A": 4096,
+          "argmax_lower": 7381,
+          "E_lower": 339,
+          "E_upper": 339,
+          "horizon16": 87
+        }
+      ],
+      "dip": [
+        {
+          "a": 256,
+          "Y": 16,
+          "E_lower": 2,
+          "E_upper": 2,
+          "horizon16": 2,
+          "classes": {
+            "resolved_nonhit": 254,
+            "pre_dip": 2
+          }
+        },
+        {
+          "a": 488,
+          "Y": 16,
+          "E_lower": 1,
+          "E_upper": 1,
+          "horizon16": 1,
+          "classes": {
+            "resolved_nonhit": 487,
+            "never_dip": 1
+          }
+        },
+        {
+          "a": 4616,
+          "Y": 28,
+          "E_lower": 1,
+          "E_upper": 1,
+          "horizon16": 1,
+          "classes": {
+            "resolved_nonhit": 4615,
+            "pre_dip": 1
+          }
+        },
+        {
+          "a": 4616,
+          "Y": 56,
+          "E_lower": 1,
+          "E_upper": 1,
+          "horizon16": 1,
+          "classes": {
+            "resolved_nonhit": 4615,
+            "pre_dip": 1
+          }
+        }
+      ]
+    },
+    {
+      "q": 5,
+      "c": 1,
+      "B": 512,
+      "unresolved": 400,
+      "unresolved_starts": [
+        7,
+        9,
+        11,
+        14,
+        18,
+        21,
+        22,
+        23,
+        25,
+        28,
+        29,
+        31,
+        35,
+        36,
+        37,
+        39,
+        41,
+        42,
+        44,
+        45,
+        46,
+        47,
+        49,
+        50,
+        53,
+        55,
+        56,
+        57,
+        58,
+        59,
+        61,
+        62,
+        63,
+        67,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        77,
+        78,
+        79,
+        81,
+        82,
+        84,
+        85,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        98,
+        99,
+        100,
+        101,
+        103,
+        106,
+        107,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        129,
+        131,
+        133,
+        134,
+        135,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        153,
+        154,
+        156,
+        157,
+        158,
+        159,
+        161,
+        162,
+        164,
+        165,
+        167,
+        168,
+        169,
+        170,
+        171,
+        173,
+        174,
+        176,
+        177,
+        178,
+        179,
+        180,
+        182,
+        183,
+        184,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        193,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        205,
+        206,
+        207,
+        209,
+        212,
+        213,
+        214,
+        217,
+        218,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        241,
+        242,
+        244,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        257,
+        258,
+        259,
+        261,
+        262,
+        265,
+        266,
+        267,
+        268,
+        270,
+        271,
+        273,
+        276,
+        277,
+        278,
+        279,
+        280,
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        305,
+        306,
+        308,
+        309,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319,
+        321,
+        322,
+        323,
+        324,
+        325,
+        327,
+        328,
+        330,
+        331,
+        333,
+        334,
+        335,
+        336,
+        337,
+        338,
+        339,
+        340,
+        341,
+        342,
+        345,
+        346,
+        347,
+        348,
+        349,
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361,
+        363,
+        364,
+        365,
+        366,
+        367,
+        368,
+        369,
+        371,
+        372,
+        373,
+        374,
+        375,
+        376,
+        377,
+        378,
+        379,
+        380,
+        381,
+        382,
+        383,
+        385,
+        386,
+        387,
+        389,
+        390,
+        391,
+        392,
+        393,
+        394,
+        395,
+        396,
+        398,
+        399,
+        400,
+        401,
+        402,
+        403,
+        404,
+        405,
+        406,
+        407,
+        409,
+        410,
+        411,
+        412,
+        413,
+        414,
+        415,
+        418,
+        419,
+        421,
+        423,
+        424,
+        425,
+        426,
+        427,
+        428,
+        431,
+        433,
+        434,
+        436,
+        437,
+        439,
+        440,
+        441,
+        442,
+        443,
+        444,
+        445,
+        446,
+        447,
+        448,
+        449,
+        450,
+        451,
+        452,
+        454,
+        455,
+        456,
+        458,
+        459,
+        460,
+        461,
+        462,
+        464,
+        465,
+        466,
+        467,
+        468,
+        469,
+        470,
+        471,
+        472,
+        473,
+        474,
+        475,
+        476,
+        477,
+        478,
+        479,
+        481,
+        482,
+        483,
+        484,
+        485,
+        487,
+        488,
+        489,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500,
+        501,
+        502,
+        503,
+        504,
+        505,
+        506,
+        507,
+        508,
+        509,
+        510,
+        511
+      ],
+      "windows": [
+        {
+          "A": 256,
+          "argmax_lower": 458,
+          "E_lower": 67,
+          "E_upper": 352,
+          "horizon16": 44
+        }
+      ],
+      "dip": [
+        {
+          "a": 256,
+          "Y": 16,
+          "E_lower": 4,
+          "E_upper": 188,
+          "horizon16": 1,
+          "classes": {
+            "resolved_nonhit": 68,
+            "unknown_hit": 184,
+            "pre_dip": 4
+          }
+        },
+        {
+          "a": 488,
+          "Y": 16,
+          "E_lower": 3,
+          "E_upper": 379,
+          "horizon16": 3,
+          "classes": {
+            "resolved_nonhit": 109,
+            "unknown_hit": 376,
+            "hit_dip_unresolved": 3
+          }
+        }
+      ]
+    }
+  ]
+}

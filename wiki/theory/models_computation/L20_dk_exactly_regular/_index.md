@@ -39,9 +39,10 @@ statement: |
   shortcut T]
 status: proved
 tier: 1
+lean: Collatz.L20.claim
 depends_on: []
 created: 2026-07-23T16:30:00Z
-updated: 2026-10-07T22:41:48Z
+updated: 2026-11-11T18:08:17Z
 ---
 
 # theory/models_computation/L20_dk_exactly_regular
@@ -175,15 +176,21 @@ disclosed one exposure: a directory listing of `evidence/` and
 immaterial by the content test. The report was returned as text and filed
 verbatim by the commissioner before the grade, which the grade rules meets
 the report contract. Two minor findings, neither touching the statement field
-nor a checklist failure, remain open as wording repairs in
-[_proof.md](_proof.md) that the grade recommends and does not require: Step
-2's parenthetical "(fix the low j bits, accept any canonical continuation)"
-misses a class member whose word is shorter than j letters (witness: j = 3,
-p = "010", s_p = 2, member 2 with word "01"), the conclusion standing (F1);
-and the Construction's "because two independent implementations of it agree"
-has no support inside the frozen evidence (F2). Each, made exactly as the
-grade words it and disclosed here, leaves the acceptance in force. After
-the freeze, the proof's Verification paragraph was corrected to stop
+nor a checklist failure, concern wording in [_proof.md](_proof.md), and both
+repairs are made exactly as the grade's third filing condition words them:
+Step 2's parenthetical, which as reviewed read "(fix the low j bits, accept
+any canonical continuation)" and missed a class member whose word is shorter
+than j letters (witness: j = 3, p = "010", s_p = 2, member 2 with word
+"01"), the conclusion standing, reads "(the canonical words of length >= j
+whose first j letters are the low j bits of s_p, together with the word of
+s_p when it is shorter than j letters)" (F1); and the Construction's
+"because two independent implementations of it agree", which had no support
+inside the frozen evidence, is deleted, so the sentence reads "worth
+recording:" (F2). These two places and the Verification paragraph named next
+are where the current proof text differs from the reviewed text; the two
+repairs change the proof's wording only, not the statement, code or inputs,
+and leave the acceptance in force. After the freeze, the proof's
+Verification paragraph was corrected to stop
 listing the M_c in {0, 1} census among facts "recorded as data, not
 claims", since the statement asserts it; the wording repair changes no
 mathematics and leaves the acceptance in force. The
@@ -255,7 +262,16 @@ A refutation program against exactness — independent comparator semantics,
 independent minimization with a distinguishability certificate, boundary
 sweeps — is recorded walled at the
 [[research/models_computation/dk_exactly_regular_l20/doors/refute_exact_regularity/_index|refute_exact_regularity]]
-door. No Lean declaration exists for this claim in this tree.
+door. The declaration named in the `lean:` field, `Collatz.L20.claim`, exists
+in the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). It renders "effectively
+constructible from k" as one function from k to a complete DFA, built in the
+proof from computable definitions; the proposition itself does not certify
+that effectiveness. No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the tier
+stays as recorded: tier 1, resting on the refutation-charge review
+and the grade PASS filed under
+[[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]].
 
 ## Roadmap
 
@@ -268,13 +284,13 @@ door. No Lean declaration exists for this claim in this tree.
   refutation-failed, the reviewer's leg with its recorded output, the
   grader's check, and the grade PASS by a grader distinct from author and
   reviewer.
-- [ ] The second review's recommended wording repairs in
-  [_proof.md](_proof.md), each to be made exactly as the grade words it and
-  disclosed on the standing line: Step 2's parenthetical should describe the
+- [x] The second review's recommended wording repairs in
+  [_proof.md](_proof.md), each made exactly as the grade words it and
+  disclosed on the standing line: Step 2's parenthetical describes the
   canonical words of length >= j whose first j letters are the low j bits of
-  s_p, together with the word of s_p when it is shorter than j letters (F1);
-  the Construction's "because two independent implementations of it agree"
-  should be deleted (F2). Neither affects the verdict or the acceptance.
+  s_p, together with the word of s_p when it is shorter than j letters (F1,
+  made); the Construction's sentence reads "worth recording:" (F2, made).
+  Neither affects the verdict or the acceptance.
 - [x] Tier 1 for the statement as it stood on 2026-09-18: filed at
   `evidence/verify/refutation_review/` — the subject by date and paths, the
   fresh-context reviewer's report with its restatement, attacks and verdict
@@ -301,7 +317,13 @@ door. No Lean declaration exists for this claim in this tree.
   [[research/models_computation/dk_exactly_regular_l20/doors/state_complexity_growth/_index|state_complexity_growth]].
 - [ ] Cousin step data (m, b) beyond (3, +1) out of scope; extension tracked at
   [[research/models_computation/dk_exactly_regular_l20/doors/cousin_rig_extension/_index|cousin_rig_extension]].
-- [ ] No Lean declaration exists for this claim in this tree.
+- [x] Lean: `Collatz.L20.claim` states and proves every part except the
+  effectiveness of the DFA construction, and passes the axiom audit;
+  "effectively constructible from k" is rendered as one function from k
+  to a complete DFA, which the proposition cannot certify as computable.
+- [ ] Tier 2: an independent whole-statement fidelity audit of
+  `Collatz.L20.claim`; no `Fidelity.lean` pins and no such audit are
+  retained.
 
 **Next:**
 1. File the odd-k minimal-count table as a claim — the verification

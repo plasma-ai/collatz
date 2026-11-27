@@ -1,0 +1,90 @@
+{
+  "kind": "x4098",
+  "m": 4,
+  "oldm": 2,
+  "C": 4099,
+  "rank": 4,
+  "head_image_rank": 4,
+  "tail_kernel_rank": 0,
+  "graph": true,
+  "image_type": "source",
+  "price": "20/9",
+  "correction_bound": "20/9",
+  "variance_bound": "20/9",
+  "log_price": 1.1520030934450505,
+  "log_correction": 1.1520030934450505,
+  "log_variance": 1.1520030934450505,
+  "theta_squared": "1",
+  "log_theta": 0.0,
+  "graph_GM_excess": 0.0,
+  "weak_lll_certified": true,
+  "primitive_source": "12288",
+  "source_multiple": 2,
+  "source_value": "24576",
+  "plateau": "-384",
+  "form": [
+    [
+      0,
+      -1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      -2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "point": [
+    "-2/3",
+    "2/9",
+    "0"
+  ],
+  "head": [
+    0,
+    1,
+    0,
+    0
+  ],
+  "coefficients": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "certificate": {
+    "lift": [
+      [
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        -2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "kernel": [],
+    "denominator": "1",
+    "numerators": [],
+    "rounded": []
+  }
+}

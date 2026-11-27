@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-26T11:30:19Z
 ---
 
 # Dubickas (2006): On the fractional parts of lacunary sequences
@@ -62,3 +62,12 @@ valuation increments do not supply that hypothesis merely by occurring in
 powers of two and three. A successful adaptation would need both conditions
 and a precise implication from fractional-part avoidance to the orbit
 property under study.
+
+The
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/rational_base_paths/sources|paired-path source comparison]]
+tests Theorem 1 at t_n=(243/128)^n and r=128/115. Its resulting bound
+is 563513/576738 and its multiplier is existential, so it cannot be
+identified with the shadow of one prescribed positive integer. Theorem 1
+on page 136 and the nested-interval argument for Theorem 4 were read
+for this application; no full Theorem 1 proof audit
+is asserted.

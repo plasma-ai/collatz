@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T18:25:18Z
+updated: 2026-11-25T09:55:16Z
 ---
 
 # Erdős (1947): Some remarks on polynomials
@@ -125,8 +125,11 @@ cross-checks it against
 pairs such measures with the integer transfinite diameter, and takes its
 sharpening bench from
 [[wu_2003_linear_independence_logs/_index|Wu (2003)]], whose measures come
-via integer polynomials of small norm on intervals. Theorems 3 to 5 here are
-classical results of that area:
+via integer polynomials of small norm on intervals, and from
+[[wu_wang_2014_irrationality_measure_log3/_index|Wu–Wang (2014)]], who apply
+that method, through a generalization of the integer transfinite diameter of
+a real interval, to Salikhov's integrals (pp. 265-266). Theorems 3 to 5 here
+are classical results of that area:
 [[erdos_1947_remarks_polynomials/theorem_3|Theorem 3]], the Schur–Erdős lower
 bound $2^{n/2}$ on the leading coefficient of an integer polynomial with roots
 in $[-1,1]$ (tacit in the print) and nonzero at $-1$, $0$, $1$;

@@ -1,0 +1,33 @@
+---
+name: theory/g0_cycles/L2462_finite_marker_anchor_obstruction/evidence
+desc: "Deterministic exact evidence for the stated domain, with no cached-success premise."
+tags: []
+sources: []
+created: 2026-10-28T00:00:00Z
+updated: 2026-10-28T03:14:42Z
+---
+
+# theory/g0_cycles/L2462_finite_marker_anchor_obstruction/evidence
+
+[[theory/g0_cycles/L2462_finite_marker_anchor_obstruction/_index|..]]
+
+[[theory/g0_cycles/L2462_finite_marker_anchor_obstruction/evidence/main.py|main.py]]: ...
+
+***
+
+Run from the repository root:
+
+```sh
+uv run --no-sync python -O wiki/theory/g0_cycles/L2462_finite_marker_anchor_obstruction/evidence/main.py
+```
+
+Default and `--quick` have identical declared scope. Checks the specified 299 rational states, the O-fixed and Z identities, all 510 phase words through length eight, the two reverse-shift normalizations, one high ordinary escaped prefix and all four native comparison cycles. These finite tests illustrate the exact escape proof; they do not replace it. Allow two seconds and 256 MiB.
+
+Required inputs are explicit integers, source words and ranges in the
+driver and its helpers. Arithmetic acceptance uses integers and
+Fractions. The shared calculus lives at
+`wiki/research/g0_cycles/integral_return_folding/evidence/util/closure_calculus.py`;
+the driver resolves every helper from the repository tree. It uses the
+shared Checker, remains active under optimized Python, and writes no
+cached evidence. The exact checks do not confer independent review of
+the mathematical reduction or of the stated dependencies.

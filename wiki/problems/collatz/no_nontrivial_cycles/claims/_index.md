@@ -2,13 +2,17 @@
 name: problems/collatz/no_nontrivial_cycles/claims
 title: Claims on the no-nontrivial-cycles problem
 desc: |
-  The 3 claim pages of the no-nontrivial-cycles problem, one per claimant's
+  The 10 claim pages of the no-nontrivial-cycles problem, one per claimant's
   result from outside the project: the exclusion ladder of Simons, Simons and
-  de Weger, and Hercher, every one a partial claim on an open problem.
+  de Weger, and Hercher, accepted; pending, Sadeghi, Firsching and Žužić's
+  Lean reproof of Hercher's rung, the higher rungs of Wang's preprint and of
+  the Lean claims of Alick, Azad and Nimmagadda, Palmqvist and Marshall, and
+  Cochin's claim on the negative integers; every one a partial claim on an
+  open problem.
 tags: []
 sources: []
 created: 2026-10-07T05:20:48Z
-updated: 2026-10-14T00:16:34Z
+updated: 2026-11-25T08:37:20Z
 ---
 
 # Claims on the no-nontrivial-cycles problem
@@ -26,6 +30,44 @@ the 2010 revision read, with bounds on K, L and the least element beyond.
 [[problems/collatz/no_nontrivial_cycles/claims/2022_01_02_hercher|2022_01_02_hercher]]: Hercher's Theorem 23 (J. Integer Seq. 2023; held as arXiv v3) that no
 nontrivial cycle of the shortcut map has at most 91 local minima,
 extending the Simons–de Weger ladder from 75 to 91. Refereed; held.
+
+[[problems/collatz/no_nontrivial_cycles/claims/2026_06_18_wang|2026_06_18_wang]]: Wang's Theorem 14 (Zenodo preprint) that no nontrivial m-cycle of the
+shortcut map exists for m ≤ 95, assuming Barina's verification below 2^71
+and Simons–de Weger's bounds on K, with exact integer searches for
+m = 92 to 95. Unrefereed; partial.
+
+[[problems/collatz/no_nontrivial_cycles/claims/2026_09_21_cochin|2026_09_21_cochin]]: Cochin's Theorem 8 (Zenodo version 1.1.4) that the 3n − 1 map, the
+shortcut map on the negative integers with signs reversed, has no m-cycle
+with m ≤ 61 other than its known cycles, from Rhin's measure and the
+author's own check below 2^51. Unrefereed; partial; the negative-integer
+clause.
+
+[[problems/collatz/no_nontrivial_cycles/claims/2026_09_28_alick|2026_09_28_alick]]: Alick's Lean theorem Collatz.no_101_cycle_2_71: if every 0 < n ≤ 2^71
+reaches 1 and Simons–de Weger's Lemma 12 holds on every nontrivial cycle,
+every nontrivial cycle of the shortcut map has at least 102 local minima.
+Unrefereed, unbuilt here; partial.
+
+[[problems/collatz/no_nontrivial_cycles/claims/2026_10_03_azad_nimmagadda|2026_10_03_azad_nimmagadda]]: Azad and Nimmagadda's Lean theorem Collatz.Hercher.collatz_m_ge_93: from
+Barina's verification below 2^71 and Simons–de Weger's Theorem 3 taken as
+hypotheses, every nontrivial cycle of the shortcut map has at least 93
+local minima. Unrefereed, unbuilt here; partial.
+
+[[problems/collatz/no_nontrivial_cycles/claims/2026_10_10_palmqvist|2026_10_10_palmqvist]]: Palmqvist's note claiming the Lean theorem Collatz.no_104_cycle_2_71 on
+Alick's development: if every 0 < n ≤ 2^71 reaches 1 and Simons–de
+Weger's Lemma 12 holds on every nontrivial cycle, every nontrivial cycle
+of the shortcut map has at least 105 local minima. Lean modules
+unpublished; unrefereed; partial.
+
+[[problems/collatz/no_nontrivial_cycles/claims/2026_10_24_marshall|2026_10_24_marshall]]: Marshall's Lean theorem Collatz.Gelfond.main_statement_111_barina_only,
+generated with Claude on Alick's development: if every 0 < n ≤ 2^71
+reaches 1, every nontrivial cycle of the shortcut map has at least 112
+local minima. Unrefereed, unbuilt here; partial.
+
+[[problems/collatz/no_nontrivial_cycles/claims/2026_11_15_sadeghi_firsching_zuzic|2026_11_15_sadeghi_firsching_zuzic]]: Sadeghi, Firsching and Žužić's Lean theorem
+CollatzMCycles.not_isMCycle_of_le_91_of_barina, registered on Palomar: if
+every 1 ≤ k ≤ 2^71 reaches 1, no cycle of the shortcut map through an
+n > 2 has m ≤ 91 local minima. Hercher's rung by another route.
+Unrefereed, unbuilt here; partial.
 
 ***
 

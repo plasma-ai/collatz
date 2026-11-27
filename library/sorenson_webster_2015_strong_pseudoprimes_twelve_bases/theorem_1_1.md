@@ -7,7 +7,7 @@ desc: |
   psi_12 = 318665857834031151167461 and
   psi_13 = 3317044064679887385961981.
 created: 2026-10-08T17:21:06Z
-updated: 2026-10-08T17:21:06Z
+updated: 2026-11-25T08:44:34Z
 ---
 
 ***
@@ -39,7 +39,30 @@ table, and Theorem 1.1 is unaffected.
 Jian and Deng's computation that $\psi_9=\psi_{10}=\psi_{11}$, and they
 recall that the Extended Riemann Hypothesis implies
 $\psi_m\ge\exp(\sqrt{m/2})$ whenever $\psi_m$ exists (the paper's
-reference [1]).
+reference [1], Bach's *Explicit bounds for primality testing and related
+problems*, Math. Comp. 55 (1990)).
+
+**That remark holds without the hypothesis.** Bach's paper was not read, so its
+own statement of the hypothesis was not checked. Lamzouri, Li and
+Soundararajan
+([[lamzouri_li_soundararajan_2015_conditional_bounds_least_quadratic_non_residue/_index|their paper, whose card records the version read and how far]])
+report Bach's bound in their introduction: on
+GRH, the least prime outside a
+proper subgroup $H$ of $(\mathbf Z/q\mathbf Z)^*$ is less than
+$2(\log q)^2$. Their GRH concerns Dirichlet $L$-functions, and a subgroup of
+$(\mathbf Z/q\mathbf Z)^*$ is cut out by Dirichlet characters modulo $q$, so
+the hypothesis this bound needs is the Riemann hypothesis for Dirichlet
+$L$-functions, which is
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|a theorem]].
+The remark then follows in two lines. The bases to which an odd composite
+$n$ is a strong pseudoprime lie in the proper subgroup of Euler liars, the
+$a$ with $a^{(n-1)/2}\equiv(a/n)\pmod n$. If $n$ is a strong pseudoprime to
+each of the first $m$ prime bases, all of which are prime to $n$, every prime
+up to the $m$-th lies in that subgroup, so the least prime outside it is at
+least the $(m+1)$-th prime, which exceeds $m$; hence $m<2(\log n)^2$ and
+$n>\exp(\sqrt{m/2})$. So $\psi_m\ge\exp(\sqrt{m/2})$ whenever $\psi_m$
+exists, on Bach's proof as that account reports it. The two-line deduction
+is made here and is not independently reviewed.
 
 **Source.** Jonathan Sorenson and Jonathan Webster, *Strong pseudoprimes to
 twelve prime bases*, arXiv:1509.00864v1 (2015); published in Math. Comp. 86

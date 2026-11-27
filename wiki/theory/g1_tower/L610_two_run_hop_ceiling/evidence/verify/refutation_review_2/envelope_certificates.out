@@ -1,0 +1,79 @@
+PASS  ln2_bracket_confirmed_by_rational_exp_route
+PASS  ln3_bracket_confirmed_by_rational_exp_route
+PASS  sqrt3_bracket_by_exact_squaring
+K = [2.616871e+12, 2.616871e+12]
+A_2 = [2.284462e+2, 2.284462e+2]
+delta = [3.348708e-2, 3.348708e-2]
+
+-- elementary steps behind (1.2) and (3.1), re-derived and certified
+PASS  log2_3_below_8_over_5_exact
+PASS  step_8tlam_corner
+PASS  step_8tlam_partials
+PASS  step_inner_le_e_t
+PASS  step_one_plus_lam_over_log3_le_3lam
+PASS  step_L328_face_le_20S
+PASS  step_K_lam_ge_20
+PASS  step_1_le_lam_W
+PASS  fixpoint_c_M_ge_e11_at_M_le_2
+PASS  fixpoint_A_ge_10
+PASS  fixpoint_v_ge_21
+PASS  fixpoint_21_ge_log4_plus_2log21
+
+-- (3.1): Psi_0(M) excludes, at sampled M (pinch fails at Psi_0, slope < log3)
+PASS  psi0_excludes_at_all_sampled_M
+
+-- (3.2): gamma = 9.4e13 on lambda in [log2, log 1e100], box subdivision
+PASS  boxes_tile_the_lambda_range
+PASS  point_step_gamma_9_4e13_all_boxes   [max R/lam = 1.029601e+14 vs gamma log3 = 1.032696e+14]
+PASS  slope_step_gamma_9_4e13_below_log3   [max slope bound = 2.786601e-02]
+
+-- the envelope's own linear coefficient (where (3.2)'s constant comes from)
+   crossover at lambda = log 1e100: t* in [21556329192416083, 21556329192416084]; t*/lambda in [9.3617948184e+13, 9.3617948184e+13]
+PASS  true_coefficient_at_top_below_9_4e13
+PASS  true_coefficient_at_top_above_9_35e13   [so no 5e11-grid point below 9.4e13 can be a valid line for this envelope]
+PASS  envelope_permits_t_above_7_5e13_line_at_M3   [certified permitted t = 88468071299607 > 7.5e13*log3]
+PASS  point_comparison_fails_at_7_5e13
+PASS  point_comparison_fails_at_9_35e13
+
+-- (3c): refinement Psi_{k+1} = R(Psi_k)/log3, 8 rounds, vs a CERTIFIED lower crossover
+   M=     1  rounds=8  first<2x at round 1  Psi_8/t*_lower - 1 = 3.587e-12
+   M=     2  rounds=8  first<2x at round 1  Psi_8/t*_lower - 1 = 3.587e-12
+   M=     3  rounds=8  first<2x at round 1  Psi_8/t*_lower - 1 = 3.217e-12
+   M=     5  rounds=8  first<2x at round 1  Psi_8/t*_lower - 1 = 2.945e-12
+   M=     7  rounds=8  first<2x at round 1  Psi_8/t*_lower - 1 = 2.819e-12
+   M=     9  rounds=8  first<2x at round 1  Psi_8/t*_lower - 1 = 2.742e-12
+   M=    15  rounds=8  first<2x at round 1  Psi_8/t*_lower - 1 = 2.612e-12
+   M=    31  rounds=8  first<2x at round 1  Psi_8/t*_lower - 1 = 2.476e-12
+   M=    63  rounds=8  first<2x at round 1  Psi_8/t*_lower - 1 = 2.377e-12
+   M=   127  rounds=8  first<2x at round 1  Psi_8/t*_lower - 1 = 2.294e-12
+   M=   255  rounds=8  first<2x at round 1  Psi_8/t*_lower - 1 = 2.228e-12
+   M=  1000  rounds=8  first<2x at round 1  Psi_8/t*_lower - 1 = 2.123e-12
+   M= 10000  rounds=8  first<2x at round 1  Psi_8/t*_lower - 1 = 1.993e-12
+   M=   1e6  rounds=8  first<2x at round 1  Psi_8/t*_lower - 1 = 1.826e-12
+   M=   1e9  rounds=8  first<2x at round 1  Psi_8/t*_lower - 1 = 1.675e-12
+   M=  1e12  rounds=8  first<2x at round 1  Psi_8/t*_lower - 1 = 1.576e-12
+   M=  1e20  rounds=8  first<2x at round 1  Psi_8/t*_lower - 1 = 1.416e-12
+   M=  1e30  rounds=8  first<2x at round 1  Psi_8/t*_lower - 1 = 1.302e-12
+   M=  1e50  rounds=8  first<2x at round 1  Psi_8/t*_lower - 1 = 1.173e-12
+   M=  1e75  rounds=8  first<2x at round 1  Psi_8/t*_lower - 1 = 1.081e-12
+   M= 1e100  rounds=8  first<2x at round 1  Psi_8/t*_lower - 1 = 1.021e-12
+PASS  refinement_within_factor_2_by_round_8_all_sampled_M
+PASS  refinement_ratio_below_1_plus_1e-11_all_sampled_M   [worst ratio - 1 = 3.587e-12]
+
+-- section 5: kappa = 1 constants
+PASS  K_over_A2log2_above_1_6e10
+PASS  eps_at_d1_below_1_4e-8   [[2.167449e-9, 2.167449e-9]]
+PASS  eps_at_1e100_below_1_4e-8   [[1.381390e-8, 1.381390e-8]]
+PASS  eps_log_branch_increasing_condition
+PASS  one_plus_1_4e-8_le_1_0000001
+PASS  coefficient_2_4e12
+PASS  tail_below_1e-12_all_d
+PASS  log2_plus_1e-12_le_1
+PASS  theta_exceeds_21301_exp_route   [theta ~ 21301.0771]
+PASS  regime_21300_plus_1_over_log3_le_21301
+PASS  cap_100_A2_below_22845   [100 A_2 <= 22844.6151]
+PASS  eps_exceeds_1_4e-8_from_decade_1e102   [first decade with eps > 1.4e-8: 1e102]
+PASS  share_floor_not_implied_by_5_2_at_d_10_pow_1e11   [(5.2) bits/d <= 1.761e-25 < share coefficient 2.616e-24]
+
+39/39 checks pass
+RESULT PASS

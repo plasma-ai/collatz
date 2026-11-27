@@ -184,10 +184,10 @@ hypothesis holds range-wide). For 92 <= m <= 100 this nearly
 triples the best printed Cor-19-free row ([HJ]'s m <= 98 ->
 7.76e19), and the 4.6403e18 rung reaches m = 669 against the
 printed 276 ([HJ]) / 369 (v3). Conditionality: exactly the stack in
-the claim statement -- the 2^71 floor, printed Thm 21 (repaired as
-Theorem 21', L183; coverage of the Thm-23/Cor-24 consumers
-machine-checked per consumer, these rows not among them), printed
-[SdW] Thm 3(d).
+the claim statement -- the 2^71 floor, printed Thm 21 (proved at
+printed strength by L183's part C, the author's corrigendum
+re-derived; L183's Theorem 21' covers only the Thm-23/Cor-24
+consumers, by per-consumer machine check), printed [SdW] Thm 3(d).
 
 ## E. Floor pricing: what would buy m = 92
 

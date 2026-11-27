@@ -2,8 +2,8 @@
 name: openai_2026_deterministic_quasipolynomial_mean_payoff_games
 title: "OpenAI (2026): Deterministic quasipolynomial-time mean-payoff games"
 desc: |
-  A deterministic algorithm computing the zero-threshold winning set of a
-  finite mean-payoff game with signed binary weights in 2^(O((log(L+2))^2))
+  Claims a deterministic algorithm computing the zero-threshold winning set of
+  a finite mean-payoff game with signed binary weights in 2^(O((log(L+2))^2))
   bit operations, L the explicit input length; exact rational values and
   globally optimal positional strategies, fixed and minimum energy credits,
   and tropical feasibility within the same bound. Unrefereed release
@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T14:10:25Z
+updated: 2026-11-25T15:23:08Z
 ---
 
 # OpenAI (2026): Deterministic quasipolynomial-time mean-payoff games
@@ -104,12 +104,12 @@ game reduction of Akian, Gaubert and Guterman.
 Method (Sections 2-6, followed for the architecture only). The finite-box
 comparison interface (Lemma 2.1, page 6) is imported from the companion, and
 the game reduction at the recursion's initial box width (Proposition 2.2, page
-6) is proved here; Theorem 2.4 (page 8) states that the labelling procedure of
-Section 4 terminates and returns a sign for every vertex, + at every vertex
-claimed by any Max witness and - at every vertex claimed by any Min witness,
-the witnesses being the mass-bounded subsolutions and supersolutions of
-Definition 2.3, and Sections 3-6 drive a recursion on box width and witness
-mass whose call count gives the bit bound.
+6) is argued in this paper; Theorem 2.4 (page 8) states that the labeling
+procedure of Section 4 terminates and returns a sign for every vertex, + at
+every vertex claimed by any Max witness and - at every vertex claimed by any
+Min witness, the witnesses being the mass-bounded subsolutions and
+supersolutions of Definition 2.3, and Sections 3-6 drive a recursion on box
+width and witness mass whose call count gives the bit bound.
 
 What the paper does not claim. No polynomial bound; nothing about one-player
 arenas, whose value is a maximum or minimum cycle mean and whose threshold

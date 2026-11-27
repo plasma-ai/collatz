@@ -5,10 +5,10 @@ desc: |
   The periodic hitting lemma that carries the manuscript's construction: for
   every p in (0,1) an open 1-periodic subset of the line of density at most
   6p that meets x+t{2^{-n}} for every real center x and every normalized
-  dilation t in [1,2]; proved in Sections 3-5 by random routing on a finite
+  dilation t in [1,2]; argued in Sections 3-5 by random routing on a finite
   tree, and rescaled dyadically in Section 6 to give Theorem 1.1.
 created: 2026-10-06T23:57:55Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -63,8 +63,8 @@ construction, and a repair.
   starting at $3$, with $g$ unused indices between blocks; $\mathcal N$ is
   their union. Periodic grid keys $J_b(z)=\lfloor2^{b+2}\{z\}\rfloor$ are
   nested. A center $x$ is stable when no translate indexed by a later
-  window crosses a boundary of the preceding window's grid; Lemma 3.1 shows
-  the stable set $G$ has $\rho(G^c)<p$ and that for $x\in G$ every
+  window crosses a boundary of the preceding window's grid; Lemma 3.1 states
+  that the stable set $G$ has $\rho(G^c)<p$ and that for $x\in G$ every
   translate $x+t2^{-n}$, $n\in W_e$, $t\in[1,2]$, keeps every earlier
   window's key.
 - Section 4 builds the random set. Each nondefault edge $e=(P,i)$,
@@ -75,7 +75,7 @@ construction, and a repair.
   default, and $B$ is the set of points whose terminal entry reads $1$;
   $\mathbb E\rho(B)=p$. Lemma 4.1: a fixed center's route never takes a
   default child with probability $(1-2^{1-M})^d<p$. For a stable center
-  whose route first defaults at node $U$ of height $h$, Lemma 4.2 shows
+  whose route first defaults at node $U$ of height $h$, Lemma 4.2 states
   that the translates indexed by the window of child $i$ of $U$ repeat the
   center's route to $U$ and its rejections of children $1,\dots,i-1$, so a
   local predicate $Q_i$ (selector on $(U,i)$ times the terminal entry
@@ -92,7 +92,8 @@ construction, and a repair.
   predicate values. Proposition 5.2 combines Lemmas 4.1--4.3 and 5.1 by a
   union bound over representatives:
   $\mathbb P(\exists t\in[1,2]\ \forall n\in\mathcal N:\ x+t2^{-n}\notin B)\le2p$
-  for every stable $x$. Subsection 5.1 completes the lemma: enlarge each
+  for every stable $x$. Subsection 5.1 completes the proof of the lemma:
+  enlarge each
   outcome's $B_\omega$ to an open periodic $B_\omega^+$ adding at most $p$
   to its density; the exceptional-center set $R_\omega$ (centers with some
   $t\in[1,2]$ missing $B_\omega^+$ at every $n\in\mathcal N$) is closed

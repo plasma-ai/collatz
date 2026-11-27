@@ -1,0 +1,19 @@
+  [ok] q^2 = (4/3)^2 / 8 = 2/9 = (sqrt2/3)^2
+  [ok] q < 1/2 (hence q/(1-q) < 1), as q^2 < 1/4
+  [ok] delta(10) = 1408/3^9 (squares equal)
+  [ok] delta(15)^2 = 2048^2 32 / 3^28
+  [ok] delta(20) = 86016/3^19 (squares equal)
+     delta(10) / 2/25 = sqrt(0.799545) = 0.8942
+  [ok] delta(10) < 2/25
+     delta(15) / 1/400 = sqrt(0.938717) = 0.9689
+  [ok] delta(15) < 1/400
+     delta(20) / 1/10000 = sqrt(0.547710) = 0.7401
+  [ok] delta(20) < 1/10000
+  [ok] (d) W(L-1) 2^(j+1-E_min(L)) <= 2^(j+5/2) q^(L-1), all sub-modulus (j, L), j <= 400
+  [ok] (d) Abel step: sum_{i=1}^{n} q^i <= 1 for every n = 0..399
+  [ok] (e) L*(j) - 1 <= (2/3)(j+1) + 2, j = 2..20000
+  [ok] (e) W(L*(j)-1)^25 < 6^25 2^(7(j+1)), j = 2..3000
+  [ok] (e) 2^79 < 3^50 and (4/3)^50 < 2^21 <=> 2^100 < 2^21 3^50
+     orbit of 27: block-2 odd points [5], dwell-1 runs 1; delta(-1)^2 = 0
+  [ok] witness: delta(-1) = 0 < 1/4 <= block-2 mass of the orbit of 27 (L*(2) = 3)
+ALL CHECKS PASS

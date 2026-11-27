@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T05:25:41Z
-updated: 2026-10-07T22:36:42Z
+updated: 2026-11-25T15:17:23Z
 ---
 
 # Priced bridge obligations for the live market rows
@@ -119,8 +119,17 @@ front transfer remains before L315.
 ## GRH-ARTIN — target: L568 `dlog_avoidance_count`
 
 **Label.**  The row keeps its original name for continuity with
-`market_table.md` and the lead page; the hypothesis the name recalls is
-confined to the density clause below.
+`market_table.md` and the lead page.  The hypothesis the name recalls is
+the generalized Riemann hypothesis that Hooley's theorem assumes: the Riemann hypothesis for the Dedekind
+zeta functions of the Kummer fields \(\mathbb Q(\zeta_n,2^{1/n})\), \(n\)
+squarefree, not the Riemann hypothesis for Dirichlet \(L\)-functions.  It
+is confined to the density clause below.  A reference Lean form of it is
+[[../library/mccorvie_2026_lean_formalization_masullo_music_primes/dedekind_zeta_zeros_on_line|the definition DedekindZetaZerosOnLine of a community Lean formalization of Masullo's manuscript]],
+a statement and not a proved result: Hooley's hypothesis is its restriction
+to the fields \(\mathbb Q(\zeta_n,2^{1/n})\), \(n\) squarefree, and the
+index-two variant below its restriction to
+\(\mathbb Q(\zeta_{2n},2^{1/(2n)})\), \(n\) squarefree (the corpus's
+reading, not independently reviewed).
 
 **Input actually supplied.**  Let \(\mathcal A_2\) be the set of primes
 \(p\) with \(\operatorname{ord}_p(2)=p-1\).  Unconditionally, by
@@ -130,13 +139,29 @@ prime construction takes a marked Type II estimate from a companion
 release preprint), there are constants \(c>0\) and \(x_0\) such that every
 open dyadic interval \((x,2x)\) with \(x\ge x_0\) contains at least
 \(c\,x/(\log x)^2\) primes of \(\mathcal A_2\); the paper states that the
-constants for base 2 are absolute but displays no value.  Dedekind-zeta
-GRH in Hooley's family is needed only for the stronger statement that
-\(\mathcal A_2\) has positive relative density among the primes (Artin's
-asymptotic).  None of the three bridges consumes density, so the row's
-premise is the thin supply the preprint claims unconditionally (claims
-checked, proof not verified).  Ordinary RH alone supplies no such
-statement and contributes nothing on this row.
+constants for base 2 are absolute but displays no value.  Hooley's
+hypothesis, the Riemann hypothesis for the Dedekind zeta functions of the
+Kummer fields \(\mathbb Q(\zeta_n,2^{1/n})\) with \(n\) squarefree, is
+needed only for the stronger statement that \(\mathcal A_2\) has positive
+relative density among the primes (Artin's asymptotic).  None of the three
+bridges consumes density, so the row's premise is the thin supply the
+preprint claims unconditionally (claims checked, proof not verified).
+Neither the Riemann Hypothesis nor the Riemann hypothesis for Dirichlet
+\(L\)-functions supplies Hooley's hypothesis, although both are theorems
+([[../library/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the Lean development whose theorems the corpus takes on the public verification record]]):
+they give it only for \(n=1,2\), since
+\(\zeta_{\mathbb Q(\sqrt2)}(s)=\zeta(s)L(s,\chi_8)\).  For \(n\) with an
+odd prime factor \(l\) the field contains
+\(K_l=\mathbb Q(\zeta_l,2^{1/l})\), and
+\(\zeta_{K_l}(s)=\zeta_{\mathbb Q(\zeta_l)}(s)L(s,\rho_l)^{l-1}\) with
+\(\rho_l\) irreducible of degree \(l-1\), a factor that is not a product
+of Dirichlet \(L\)-functions.  No residue-class count can stand in for
+it: the largest subfield of \(K_l\) abelian over \(\mathbb Q\) is
+\(\mathbb Q(\zeta_l)\), so within the classes \(p\equiv1\pmod l\) no
+congruence on \(p\) decides whether 2 is an \(l\)-th power residue
+(`source_notes.md`, Hooley, which also records what
+the theorems do reach on orders of 2 and 3).  They contribute nothing on
+this row.
 
 **Bridge 1: THIN-ARTIN.**  Prove that every sufficiently advanced
 wall-relevant conductor, or at least a specified infinite subsequence
@@ -225,9 +250,13 @@ root \(-2\) in every large dyadic interval; for \(p\equiv7\pmod 8\),
 primitive root exactly when \(\operatorname{ord}_p(2)=(p-1)/2\) (the
 corpus's own step; the paper states nothing about index-2 primes).  The
 supply covers the class \(7\pmod 8\) only, not index-2 primes
-\(\equiv1\pmod 8\) such as 17, and GRH, by Hooley's method (the index-2
-case has no held source), is needed only for a positive density, which
-no bridge uses.  The route owes three bridges: an index-2 THIN bridge on
+\(\equiv1\pmod 8\) such as 17.  A positive density of index-2 primes
+would need, by Hooley's method, a Riemann hypothesis for Kummer fields of
+the same kind, which no bridge uses (the index-2 case has no held source;
+on the corpus's own reading the fields are
+\(\mathbb Q(\zeta_{2n},2^{1/(2n)})\), \(n\) squarefree, which are not
+abelian once \(n>1\), already \(\mathbb Q(i,2^{1/4})\) at \(n=2\)).  The
+route owes three bridges: an index-2 THIN bridge on
 the \(E\)-odd, \(k\)-even rungs the target needs (Bridge 1's sentence
 holds here too: neither a dyadic count nor a density makes a rung's
 divisor a reservoir prime), CRT-ORDER and DL-POSITION.  It is not a row
@@ -241,10 +270,10 @@ the ladder's \(E\)-odd, \(k\)-even rungs.  The \(\mathcal A_2\) route
 would serve only a target that needs no such rung, and no page names one;
 the bounded-index variant above has a thin supply in the same preprint's
 \(a=-2\) construction (the theorem's claims checked, the class read in a
-proof not verified, the last step the corpus's own), needs GRH only for
-density, and owes three bridges.  Neither is a Collatz reduction.  The
-reservoir's source is unrefereed, and a consumer of it discloses that
-standing.
+proof not verified, the last step the corpus's own), needs a Kummer-field
+Riemann hypothesis only for density, and owes three bridges.  Neither is
+a Collatz reduction.  The reservoir's source is unrefereed, and a consumer
+of it discloses that standing.
 
 ## ESS-EFFECTIVE — target: L580's bounded-bank ladder
 

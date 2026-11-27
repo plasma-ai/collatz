@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-07T22:33:04Z
+updated: 2026-11-25T07:28:20Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound
@@ -117,8 +117,22 @@ measurement); the route's single surviving interface is the dominance form
 ("guarded minimizing carries ≥ the previous rung's pinned-window head
 minimum") — a lower bound on specific windowed-coset elements at O(log D)
 offsets, which even granted reaches only the guarded fragment, never the
-pinned-window minimum. The next pose at this door is NOT another transfer
-shape inside the probe family; it must supply position/anchor content or a
+pinned-window minimum. The Riemann hypothesis for Dirichlet
+L-functions, a theorem
+([[../library/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the
+Lean proof of the Riemann hypothesis for every Dirichlet L-function,
+the theorem weighed here against the dominance form]]), does not
+supply even that form through a character expansion of a window of
+O(log D) offsets that inserts one bound valid for every nonprincipal
+character: the resulting error bound is never below the main term for
+counts up to D/2, so it never certifies an empty window, which is what a lower
+bound on the window's elements needs (the corpus's own barrier,
+recorded on
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count/_index|dlog_avoidance_count,
+with the window lengths it covers]]). The barrier binds only arguments
+of that kind. The next pose at this door is NOT
+another transfer shape inside the probe family; it must supply
+position/anchor content or a
 different repulsion species. One new seam the probe surfaced, binding on
 any sign-economy use: at a sign-blind conductor (−1 ∈ ⟨2⟩), twin data are
 free for FULL cosets only — the fixed anchored windows see disjoint

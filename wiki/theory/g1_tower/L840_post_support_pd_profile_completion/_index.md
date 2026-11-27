@@ -33,9 +33,10 @@ statement: |
   [map: shortcut T]
 status: proved
 tier: 0
+lean: Collatz.L840.claim
 depends_on: []
 created: 2026-10-20T18:53:41Z
-updated: 2026-10-20T18:53:41Z
+updated: 2026-11-26T21:53:56Z
 ---
 
 # theory/g1_tower/L840_post_support_pd_profile_completion
@@ -67,7 +68,7 @@ with the coprime backward blocks and suffix transplantation in
 The extra padding permits a ternary-unit lift and also handles
 one-counts one and two. The complete elementary argument is
 included here; the wall's reviewed status is not imported.
-No literature novelty is claimed for the inverse blocks.
+No claim of priority is made for the inverse blocks.
 
 ## Proof
 
@@ -109,8 +110,12 @@ The universal quantifiers follow from the written proof.
 ## Current standing
 
 Proved, tier 0: author-recorded by Plasma AI. The checks are
-author checks. No independent verification or formal proof
-is asserted.
+author checks, not an independent verification. The declaration
+named in the `lean:` field, `Collatz.L840.claim`, exists in the
+Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins
+and no independent whole-statement fidelity audit of that
+declaration are retained, so the tier stays as recorded (tier 0).
 
 ## Roadmap
 

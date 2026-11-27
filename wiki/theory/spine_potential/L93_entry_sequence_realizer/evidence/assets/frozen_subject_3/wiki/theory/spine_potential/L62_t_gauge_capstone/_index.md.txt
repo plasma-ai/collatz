@@ -1,0 +1,39 @@
+---
+id: L62
+statement: |
+  t-gauge capstone. Let (P) be the schema-v2 potential family
+  Phi(n) = n^alpha g(t(n)), alpha > 0 rational, g any gauge with
+  inf g = g_min > 0. No valid schema-v2 certificate (in the sense of
+  L38) for (P) exists in either scope:
+  (I) GLOBAL RULES -- one symbol-reading rule S for all classes,
+  paired with (I.a) a partition into finitely many residue classes
+  of ANY moduli (2-power, odd, or mixed; Lemma B' + CRT), or (I.b)
+  any admitted partition scope (K) including parametric families,
+  whenever S is MEMORYLESS (its stop decision reads only the current
+  block, e.g. the give-back rule) or the certificate's family-side
+  firing data is uniform in the family parameter; and for
+  history-reading S over parametric families carrying per-member
+  firing bounds, the FIRING direction (case ii) still kills with no
+  partition hypothesis at all.
+  (II) CLASS-ADAPTIVE RULES -- per-class symbol-reading rules S_c
+  paired with a partition into finitely many residue classes of ANY
+  moduli (2-power moduli by the phase-cycle argument, arbitrary
+  moduli by Lemma B').
+  "No valid certificate" is two-pronged: every candidate either
+  violates (O2) outright on an explicitly realized window (case ii),
+  or carries a firing obligation (O1) whose finitely checkable
+  bounded form is false at every bound and whose unbounded form is
+  undischargeable from congruence or prefix-density data (case i,
+  the L39 phrasing; the density prong conditionally on L31).
+  Mechanism: every residue class hosts an in-class expanding word
+  (Lemma A) and the rule's phase behavior on it splits into the two
+  cases. This closes L39's route 1 (class-adaptive escape) for
+  finite residue partitions of any moduli. Residual gaps, stated and
+  not claimed: (1) class-adaptive rules over UNBOUNDED parametric
+  families; (2) history-reading rules over parametric families
+  carrying PER-MEMBER firing bounds (the never-firing direction;
+  under L38's settled (O1) convention -- per-member finiteness
+  discharged uniformly, no uniform bound demanded -- such bounds are
+  admissible certificate data and the gap is genuine, not
+  definitional). [map: Syr]
+---

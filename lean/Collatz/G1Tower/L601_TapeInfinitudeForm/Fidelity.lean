@@ -16,66 +16,66 @@ namespace Collatz.L601
 /-! ## Packaged statement and no-class-restriction pins -/
 
 /-- The kernel theorem delivers exactly the named statement. -/
-example : statement := claim
+private theorem pin_1 : statement := claim
 
 /-- `statement` is literally L527 iff TIF*, not a one-way reduction. -/
-example : statement ↔ (Collatz.L527.statement ↔ TIFStar) := Iff.rfl
+private theorem pin_2 : statement ↔ (Collatz.L527.statement ↔ TIFStar) := Iff.rfl
 
 /-- TIF* ranges over every Boolean stream; no realizability or eventuality
 predicate occurs in its binder. -/
-example : TIFStar ↔
+private theorem pin_3 : TIFStar ↔
     ∀ w : ℕ → Bool,
       DivStar w → WordH1 w → ¬ HasFiniteBinarySupport (nu w) := Iff.rfl
 
 /-! ## Definition pins -/
 
 /-- The sign-site is the literal `ω_N 2^N` carry injection. -/
-example (w : Word) (N : ℕ) :
+private theorem pin_4 (w : Word) (N : ℕ) :
     carry w (N + 1) =
       3 ^ bit w N * carry w N + bit w N * 2 ^ N := rfl
 
 /-- DIV* is filter divergence of the exact rational cylinder scale. -/
-example (w : Word) : DivStar w ↔
+private theorem pin_5 (w : Word) : DivStar w ↔
     Tendsto
       (fun N => ((3 ^ ones w N + carry w N : ℕ) : ℚ) / (2 ^ N : ℕ))
       atTop atTop := Iff.rfl
 
 /-- The auxiliary `S_N` and `P_N` are the card's displayed formulas. -/
-example (w : Word) (N : ℕ) :
+private theorem pin_6 (w : Word) (N : ℕ) :
     sValue w N = ∑ k ∈ Finset.range N,
       ((bit w k * 2 ^ k : ℕ) : ℚ) / ((3 ^ ones w (k + 1) : ℕ) : ℚ) := rfl
 
-example (w : Word) (N : ℕ) :
+private theorem pin_7 (w : Word) (N : ℕ) :
     pValue w N = ((3 ^ ones w N : ℕ) : ℚ) / ((2 ^ N : ℕ) : ℚ) := rfl
 
 /-- Kernel-checked exact algebra: `C_N = 3^O_N S_N` and
 `divScale = P_N(1+S_N)`. -/
-example (w : Word) (N : ℕ) :
+private theorem pin_8 (w : Word) (N : ℕ) :
     (carry w N : ℚ) = ((3 ^ ones w N : ℕ) : ℚ) * sValue w N :=
   carry_eq_three_pow_mul_sValue w N
 
-example (w : Word) (N : ℕ) :
+private theorem pin_9 (w : Word) (N : ℕ) :
     divScale w N = pValue w N * (1 + sValue w N) :=
   divScale_eq_pValue_mul_one_add_sValue w N
 
 /-- The repaired H1 quantifiers are eventual along every pd time, not merely
 an unbounded subsequence. -/
-example (w : Word) : WordH1 w ↔
+private theorem pin_10 (w : Word) : WordH1 w ↔
     ∀ V : ℕ, ∃ K : ℕ, ∀ k, K ≤ k → WordIsPd w k →
       (V : WithTop ℕ) < runDepth w k := Iff.rfl
 
 /-- The binary digit predicate is the nonzero successive-approximant
 difference, and finite support means eventual vanishing of those differences. -/
-example (z : ℤ_[2]) : HasFiniteBinarySupport z ↔
+private theorem pin_11 (z : ℤ_[2]) : HasFiniteBinarySupport z ↔
     ∃ N : ℕ, ∀ k, N ≤ k → z.appr (k + 1) = z.appr k := by
   simp only [HasFiniteBinarySupport, BinaryDigitNonzero, not_ne_iff]
 
 /-- The in-file honesty theorem pins the digit phrase to nonnegative integers. -/
-example (z : ℤ_[2]) : HasFiniteBinarySupport z ↔
+private theorem pin_12 (z : ℤ_[2]) : HasFiniteBinarySupport z ↔
     ∃ n : ℕ, z = (n : ℤ_[2]) := finiteBinarySupport_iff_exists_nat z
 
 /-- The constructed seed is the limit of the exact cylinder residues. -/
-example (w : Word) :
+private theorem pin_13 (w : Word) :
     Tendsto
       (fun N => -(carry w N : ℤ_[2]) *
         ((((threeUnit : ℤ_[2]ˣ)⁻¹ ^ ones w N : ℤ_[2]ˣ) : ℤ_[2])))
@@ -85,24 +85,24 @@ example (w : Word) :
 /-! ## Boundary probes -/
 
 /-- The all-even word has zero depth immediately. -/
-example (k : ℕ) : runDepth (fun _ => false) k = 0 := by
+private theorem pin_14 (k : ℕ) : runDepth (fun _ => false) k = 0 := by
   classical
   simp [runDepth, bit]
 
 /-- Its seed is zero and its cylinder scale is exactly `2^{-N}`. -/
-example : nu (fun _ => false) = 0 := by
+private theorem pin_15 : nu (fun _ => false) = 0 := by
   rw [nu]
   simp [nuTerm, bit]
 
-example (N : ℕ) :
+private theorem pin_16 (N : ℕ) :
     divScale (fun _ => false) N = (1 : ℚ) / (2 ^ N : ℕ) := by
   simp [divScale]
 
 /-- Consequently the all-even boundary does not satisfy DIV*. -/
-example : ¬ DivStar (fun _ => false) := not_divStar_zeroWord
+private theorem pin_17 : ¬ DivStar (fun _ => false) := not_divStar_zeroWord
 
 /-- An infinite ones-tail receives depth `⊤`, rather than a finite junk value. -/
-example (k : ℕ) : runDepth (fun _ => true) k = ⊤ := by
+private theorem pin_18 (k : ℕ) : runDepth (fun _ => true) k = ⊤ := by
   classical
   simp [runDepth, bit]
 
@@ -122,7 +122,7 @@ private lemma pValue_oneWord (N : ℕ) :
 
 /-- The infinite ones-tail is not merely a junk-value probe: it really
 satisfies DIV*, since its `P_N=(3/2)^N` already tends to infinity. -/
-example : DivStar (fun _ => true) := by
+private theorem pin_19 : DivStar (fun _ => true) := by
   have hp : Tendsto (fun N : ℕ => ((3 : ℚ) / 2) ^ N) atTop atTop :=
     tendsto_pow_atTop_atTop_of_one_lt (by norm_num)
   apply Filter.tendsto_atTop_mono _ hp
@@ -135,12 +135,12 @@ example : DivStar (fun _ => true) := by
 
 /-- The extended-depth convention makes every position of the all-ones word
 present-dominated and makes its depths tend to infinity in the repaired sense. -/
-example (k : ℕ) : WordIsPd (fun _ => true) k := by
+private theorem pin_20 (k : ℕ) : WordIsPd (fun _ => true) k := by
   intro j
   classical
   simp [runDepth, bit]
 
-example : WordH1 (fun _ => true) := by
+private theorem pin_21 : WordH1 (fun _ => true) := by
   intro V
   refine ⟨0, ?_⟩
   intro k _ _
@@ -161,26 +161,26 @@ boundary rigid — the `∃ K₀` below buys nothing (`eventually_not_wordIsPd_i
 — and harmless: no eventually-pd-free word is realized, so `TIFStar`'s
 conclusion already holds on the whole boundary
 (`not_hasFiniteBinarySupport_of_eventually_not_pd`). -/
-example (w : Word) (K₀ : ℕ) (h : ∀ k, K₀ ≤ k → ¬ WordIsPd w k) : WordH1 w :=
+private theorem pin_22 (w : Word) (K₀ : ℕ) (h : ∀ k, K₀ ≤ k → ¬ WordIsPd w k) : WordH1 w :=
   fun _ => ⟨K₀, fun k hk hpd => absurd hpd (h k hk)⟩
 
 /-! ## Durable materiality pins -/
 
 /-- Distinct Boolean parameter streams give distinct members of the family. -/
-example : Function.Injective vacuityWord := vacuityWord_injective
+private theorem pin_23 : Function.Injective vacuityWord := vacuityWord_injective
 
 /-- Every member is pd-free, at every position (not merely eventually). -/
-example (b : Word) (k : ℕ) : ¬ WordIsPd (vacuityWord b) k :=
+private theorem pin_24 (b : Word) (k : ℕ) : ¬ WordIsPd (vacuityWord b) k :=
   vacuityWord_not_wordIsPd b k
 
 /-- Literal implication-form H1 therefore holds vacuously for every member. -/
-example (b : Word) : WordH1 (vacuityWord b) := vacuityWord_wordH1 b
+private theorem pin_25 (b : Word) : WordH1 (vacuityWord b) := vacuityWord_wordH1 b
 
 /-- The same members all satisfy the actual DIV* divergence hypothesis. -/
-example (b : Word) : DivStar (vacuityWord b) := vacuityWord_divStar b
+private theorem pin_26 (b : Word) : DivStar (vacuityWord b) := vacuityWord_divStar b
 
 /-- Single named carrier for the complete continuum-materiality package. -/
-example :
+private theorem pin_27 :
     Function.Injective vacuityWord ∧
       (∀ b k, ¬ WordIsPd (vacuityWord b) k) ∧
       (∀ b, WordH1 (vacuityWord b) ∧ DivStar (vacuityWord b)) :=
@@ -195,7 +195,7 @@ private lemma nu_oneWord : nu (fun _ => true) = (-1 : ℤ_[2]) := by
     (2 : ℤ_[2]) * nu (fun _ => true) - 1 at h
   linear_combination h
 
-example : ¬ HasFiniteBinarySupport (nu (fun _ => true)) := by
+private theorem pin_28 : ¬ HasFiniteBinarySupport (nu (fun _ => true)) := by
   rw [nu_oneWord, finiteBinarySupport_iff_exists_nat]
   rintro ⟨n, h⟩
   have h' : ((-1 : ℤ) : ℤ_[2]) = ((n : ℤ) : ℤ_[2]) := by
@@ -203,15 +203,15 @@ example : ¬ HasFiniteBinarySupport (nu (fun _ => true)) := by
   norm_cast at h'
 
 /-- The first nontrivial carry is exactly the `+1` injected at an odd step. -/
-example (w : Word) (h : w 0 = true) : carry w 1 = 1 := by
+private theorem pin_29 (w : Word) (h : w 0 = true) : carry w 1 = 1 := by
   simp [carry, bit, h]
 
 /-- The canonical word of the even positive seed 6 starts even, realizes all
 of its parities, and reconstructs the natural 2-adic seed without a `w₀=1`
 restriction. -/
-example : wordOf 6 0 = false := by decide
-example : Realizes 6 (wordOf 6) := realizes_wordOf 6
-example : nu (wordOf 6) = (6 : ℤ_[2]) :=
+private theorem pin_30 : wordOf 6 0 = false := by decide
+private theorem pin_31 : Realizes 6 (wordOf 6) := realizes_wordOf 6
+private theorem pin_32 : nu (wordOf 6) = (6 : ℤ_[2]) :=
   nu_eq_nat_of_realizes (realizes_wordOf 6)
 
 end Collatz.L601

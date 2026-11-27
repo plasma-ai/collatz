@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-31T20:50:13Z
 ---
 
 # Applegate–Lagarias (1995): Density bounds for the 3x+1 problem. II. Krasikov inequalities
@@ -63,6 +63,12 @@ Table 4.1 supplies the primary historical rows, but its printed digits differ
 from that excerpt at $k=2,5,7,9$. The result page records both digit strings.
 Their discrepancy remains unresolved; an attribution to this source alone
 cannot certify every digit of the later numerical record.
+
+[[../wiki/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149's dependency-shape paragraph]]
+also credits section 2's splitting, $\mu$-truncation and Theorem 2.1 (the
+system (2.8) and the program (2.9)) as the shortcut-map original of its
+Lemmas G4 and H4. That is credit, not consumption, and Theorem 2.1 was
+inspected for context only, not extracted.
 
 The prospective ancestry hook is
 [[../wiki/theory/g2_divergence/c2/L15_congruence_counting_class/_index|L15's congruence-counting class]],

@@ -7,7 +7,7 @@ desc: |
   so f(n) is at least (1/12 - o(1)) n; an optimization of Erdős's 1943
   argument, improving the constants 1/400 (Erdős) and 1/480 (Zaharescu).
 created: 2026-09-18T16:05:00Z
-updated: 2026-10-08T15:19:14Z
+updated: 2026-10-31T21:29:19Z
 ---
 
 ***
@@ -65,8 +65,8 @@ $n\ge5$ inside the proof of Lemma 2 (not held).
 
 ## Bears on
 
-Weak Farey-sequence context for the open cycle statement
-[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]],
-as the
+Weak Farey-sequence context for the cycle statement
+[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]]
+(proved at reviewed tier 1), as the
 [[doorn_2025_improved_bounds_mayer_erdos_phenomenon_similarly/_index|source digest]]
 explains; no claim consumes it.

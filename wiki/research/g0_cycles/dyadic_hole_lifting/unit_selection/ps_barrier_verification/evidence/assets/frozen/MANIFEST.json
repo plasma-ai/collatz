@@ -1,0 +1,217 @@
+{
+  "frozen_utc_date": "2026-10-27",
+  "marker": "[cut]",
+  "target": "L2320, its complete statement and supplied argument",
+  "premises": [
+    "L2310",
+    "L2317",
+    "L2319"
+  ],
+  "read_contract": "Only listed files and repository verification/evidence mechanics. No live source, author notebooks, assessments, broader index, prior reviews, or external source reads. Cross-links do not expand this list. The source card excerpt is an imported premise. Installed tools.Checker and tools.evidence_parser are permitted mechanical runtime dependencies, not additional mathematical reading. The installed gmpy2 package is also a runtime dependency. No installation or external acquisition is authorized.",
+  "files": [
+    {
+      "path": "wiki/theory/g0_cycles/L2320_ps_strict_member_barrier/_index.md",
+      "scope": "statement field only; all remaining card text omitted"
+    },
+    {
+      "path": "wiki/theory/g0_cycles/L2310_cluster_content_reduction/_index.md",
+      "scope": "statement field only; all remaining card text omitted"
+    },
+    {
+      "path": "wiki/theory/g0_cycles/L2317_parity_separated_block_sources/_index.md",
+      "scope": "statement field only; all remaining card text omitted"
+    },
+    {
+      "path": "wiki/theory/g0_cycles/L2319_wide_height_scaled_margin/_index.md",
+      "scope": "statement field only; all remaining card text omitted"
+    },
+    {
+      "path": "wiki/theory/g0_cycles/L2320_ps_strict_member_barrier/_proof.md",
+      "scope": "complete mathematical proof, with standing sentences omitted"
+    },
+    {
+      "path": "PREMISES.md",
+      "scope": "standing rows for L2310, L2317 and L2319; link prefix mechanically adjusted for packet layout; premise conventions"
+    },
+    {
+      "path": "library/matveev_2000_linear_forms/_index.md",
+      "scope": "conventions, Theorem 2.2 height floors, Corollary 2.3, and height definition; other text omitted"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/.gitignore",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/gap_witnesses.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/strict_witnesses.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_1.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_10.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_11.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_12.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_13.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_14.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_15.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_16.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_17.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_18.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_19.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_2.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_20.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_21.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_22.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_23.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_24.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_25.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_26.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_27.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_28.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_29.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_3.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_30.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_4.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_5.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_6.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_7.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_8.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15601_9.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_15_1.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_190537_1.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_190537_5.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/assets/word_306_1.json",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/main.py",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/util/checks.py",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/util/forms.py",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/util/lemmas.py",
+      "scope": "nonexecuting assessment string replaced by [cut]; executable checks and inputs unchanged"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/util/low.py",
+      "scope": "unchanged executable evidence or required input; no prior reviews or outputs"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/util/narrow.py",
+      "scope": "nonexecuting assessment string replaced by [cut]; executable checks and inputs unchanged"
+    },
+    {
+      "path": "wiki/research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/evidence/util/structural.py",
+      "scope": "nonexecuting assessment string replaced by [cut]; executable checks and inputs unchanged"
+    }
+  ]
+}

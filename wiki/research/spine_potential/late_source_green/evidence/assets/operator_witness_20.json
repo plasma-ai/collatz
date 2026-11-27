@@ -1,0 +1,50 @@
+{
+  "depth": 20,
+  "endpoint": 2,
+  "denominator": 4294967296,
+  "summed_lower_numerator": 4566620363,
+  "sources": [
+    {
+      "m": 2,
+      "y": 2,
+      "o": 10,
+      "t": 20,
+      "lower_numerator": 2092247317
+    },
+    {
+      "m": 8,
+      "y": 2,
+      "o": 10,
+      "t": 22,
+      "lower_numerator": 749422019
+    },
+    {
+      "m": 3,
+      "y": 2,
+      "o": 11,
+      "t": 22,
+      "lower_numerator": 679477248
+    },
+    {
+      "m": 4,
+      "y": 2,
+      "o": 10,
+      "t": 21,
+      "lower_numerator": 464530878
+    },
+    {
+      "m": 26,
+      "y": 2,
+      "o": 11,
+      "t": 25,
+      "lower_numerator": 297072665
+    },
+    {
+      "m": 6,
+      "y": 2,
+      "o": 11,
+      "t": 23,
+      "lower_numerator": 283870236
+    }
+  ]
+}

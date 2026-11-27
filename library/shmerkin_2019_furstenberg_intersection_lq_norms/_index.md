@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-19T00:02:22Z
-updated: 2026-10-22T05:05:48Z
+updated: 2026-10-26T07:09:34Z
 ---
 
 # Shmerkin (2019): On Furstenberg's intersection conjecture, self-similar measures, and the L^q norms of convolutions
@@ -124,7 +124,7 @@ in p^N- and q^N-Cantor sets of nearly the same dimension. Corollary 7.4
 Section 8 (from page 60) treats projections and sections of planar
 self-similar sets. Sections 3, 4, 6 and 9 were not read.
 
-**How the consumers use it.** Both consumers are listed on the
+**How the consumers use it.** The slicing and flattening leads are listed on the
 [[../wiki/research/leads|research leads index]]. The
 [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/shmerkin_flattening_ceiling/_index|shmerkin_flattening_ceiling
 lead]] seeks an explicit coarse-scale L^q window-multiplicity bound,
@@ -161,6 +161,16 @@ standard form against that print's "min". Prospective: no page consumes
 a statement of this paper at a claim row; the
 shmerkin_flattening_ceiling lead has been probed, as above, and the
 ladder_slicing_two_base_repulsion lead has not.
+
+The
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/affine_translation_energy/_index|full P5 affine translation-energy test]]
+compares the conclusion currencies of Theorems 1.2 and 2.1 with an
+absolute count across dyadic scales. Its finite convolutions already
+attain the minimum energy allowed by their exact diagonals. Subtracting
+those diagonals after summing the translation counts yields a sufficient
+collision criterion, but neither source theorem supplies its all-scale
+arithmetic bound. This use imports no exclusion theorem or asymptotic
+estimate from the paper.
 
 **Read status: claims checked** — Theorem 1.2 (page 5), Theorems 1.3 and
 1.5 (page 6), Definitions 1.6, 1.9 and 1.10 and Theorem 1.11 (pages 8–12),

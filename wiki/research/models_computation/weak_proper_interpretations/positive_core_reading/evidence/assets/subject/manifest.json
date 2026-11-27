@@ -1,0 +1,872 @@
+{
+  "extracted_at_utc": "2026-10-26T22:34:27.803238+00:00",
+  "subject": "L5330 statement and full proof; selected consumed interfaces L5326-L5329; optional boundary control L5332",
+  "snapshot_rule": "Each named extract is retained byte-for-byte from the supplied extraction. The source paths and cuts below identify the inspected text; unlisted material was not reviewed.",
+  "retained_filenames": {
+    "supporting_standing_rows.md": "supporting_standing_rows.txt"
+  },
+  "byte_interval_convention": "Zero-based start inclusive, end exclusive; line ranges are one-based inclusive and may include a partial first or last line.",
+  "assembly_rule": "Verbatim segments are copied without normalization. Every nonempty omitted source interval receives a literal [cut] marker; surrounding blank lines are extraction delimiters.",
+  "files": [
+    {
+      "packet_file": "L5330_statement_conventions_scope.md",
+      "role": "subject statement, conventions and scope",
+      "source_path": "wiki/theory/models_computation/weak_proper_interpretations/L5330_positive_core_carry_obstruction/_index.md",
+      "source_length_bytes": 3444,
+      "segments_and_cuts": [
+        {
+          "kind": "cut",
+          "source_bytes": [
+            0,
+            248
+          ],
+          "source_lines": [
+            1,
+            6
+          ],
+          "reason": "Omitted card metadata, navigation and evidence-index link, or Standing and verification and Roadmap."
+        },
+        {
+          "kind": "verbatim",
+          "section": "statement field",
+          "source_bytes": [
+            248,
+            764
+          ],
+          "source_lines": [
+            7,
+            8
+          ],
+          "output_bytes": [
+            7,
+            523
+          ]
+        },
+        {
+          "kind": "cut",
+          "source_bytes": [
+            764,
+            1320
+          ],
+          "source_lines": [
+            9,
+            23
+          ],
+          "reason": "Omitted card metadata, navigation and evidence-index link, or Standing and verification and Roadmap."
+        },
+        {
+          "kind": "verbatim",
+          "section": "Hypotheses and proof organization; Scope and next boundary",
+          "source_bytes": [
+            1320,
+            3083
+          ],
+          "source_lines": [
+            24,
+            51
+          ],
+          "output_bytes": [
+            532,
+            2295
+          ]
+        },
+        {
+          "kind": "cut",
+          "source_bytes": [
+            3083,
+            3444
+          ],
+          "source_lines": [
+            52,
+            60
+          ],
+          "reason": "Omitted card metadata, navigation and evidence-index link, or Standing and verification and Roadmap."
+        }
+      ]
+    },
+    {
+      "packet_file": "L5330_full_proof.md",
+      "role": "full subject proof",
+      "source_path": "wiki/theory/models_computation/weak_proper_interpretations/L5330_positive_core_carry_obstruction/_proof.md",
+      "source_length_bytes": 9102,
+      "segments_and_cuts": [
+        {
+          "kind": "cut",
+          "source_bytes": [
+            0,
+            356
+          ],
+          "source_lines": [
+            1,
+            9
+          ],
+          "reason": "Omitted only YAML metadata before the full proof body."
+        },
+        {
+          "kind": "verbatim",
+          "section": "Full proof body, including Positive invertible core, Stable-image reductions, Rank-one digit reductions, Relation to other obstructions",
+          "source_bytes": [
+            356,
+            9102
+          ],
+          "source_lines": [
+            10,
+            185
+          ],
+          "output_bytes": [
+            7,
+            8753
+          ]
+        }
+      ]
+    },
+    {
+      "packet_file": "L5326_canonical_weakness_interface.md",
+      "role": "premise definitions and weakness interface only",
+      "source_path": "wiki/theory/models_computation/weak_proper_interpretations/L5326_reduced_joint_carry_system/_index.md",
+      "source_length_bytes": 4878,
+      "segments_and_cuts": [
+        {
+          "kind": "cut",
+          "source_bytes": [
+            0,
+            1400
+          ],
+          "source_lines": [
+            1,
+            25
+          ],
+          "reason": "Omitted metadata, complete claim statement, downstream boundedness consumer, converse, mixed-word extension, cone/lift discussion, rank examples, Standing and verification and Roadmap."
+        },
+        {
+          "kind": "verbatim",
+          "section": "Reduced consumer: only definitions of E(m), O(m)",
+          "source_bytes": [
+            1400,
+            1447
+          ],
+          "source_lines": [
+            26,
+            26
+          ],
+          "output_bytes": [
+            7,
+            54
+          ]
+        },
+        {
+          "kind": "cut",
+          "source_bytes": [
+            1447,
+            2250
+          ],
+          "source_lines": [
+            26,
+            39
+          ],
+          "reason": "Omitted metadata, complete claim statement, downstream boundedness consumer, converse, mixed-word extension, cone/lift discussion, rank examples, Standing and verification and Roadmap."
+        },
+        {
+          "kind": "verbatim",
+          "section": "Exact joint representation: canonical row states, initial state, bit transitions and difference functionals",
+          "source_bytes": [
+            2250,
+            2707
+          ],
+          "source_lines": [
+            40,
+            59
+          ],
+          "output_bytes": [
+            63,
+            520
+          ]
+        },
+        {
+          "kind": "cut",
+          "source_bytes": [
+            2707,
+            4878
+          ],
+          "source_lines": [
+            60,
+            101
+          ],
+          "reason": "Omitted metadata, complete claim statement, downstream boundedness consumer, converse, mixed-word extension, cone/lift discussion, rank examples, Standing and verification and Roadmap."
+        }
+      ]
+    },
+    {
+      "packet_file": "L5327_statement_consumed_proof.md",
+      "role": "premise statement and consumed weakness/properness proof, with control conventions",
+      "source_path": "wiki/theory/models_computation/weak_proper_interpretations/L5327_carry_comparison_criterion/_index.md",
+      "source_length_bytes": 4200,
+      "segments_and_cuts": [
+        {
+          "kind": "cut",
+          "source_bytes": [
+            0,
+            249
+          ],
+          "source_lines": [
+            1,
+            6
+          ],
+          "reason": "Omitted metadata and navigation, boundedness-consumer sentence, unconsumed mixed-rule proof paragraph and K/feasibility commentary, evidence-acceptance narrative, Standing and verification and Roadmap."
+        },
+        {
+          "kind": "verbatim",
+          "section": "statement field",
+          "source_bytes": [
+            249,
+            824
+          ],
+          "source_lines": [
+            7,
+            8
+          ],
+          "output_bytes": [
+            7,
+            582
+          ]
+        },
+        {
+          "kind": "cut",
+          "source_bytes": [
+            824,
+            1314
+          ],
+          "source_lines": [
+            9,
+            23
+          ],
+          "reason": "Omitted metadata and navigation, boundedness-consumer sentence, unconsumed mixed-rule proof paragraph and K/feasibility commentary, evidence-acceptance narrative, Standing and verification and Roadmap."
+        },
+        {
+          "kind": "verbatim",
+          "section": "Criterion and proof through uniform properness; excludes the following boundedness-consumer sentence and mixed-rule paragraph",
+          "source_bytes": [
+            1314,
+            2238
+          ],
+          "source_lines": [
+            24,
+            44
+          ],
+          "output_bytes": [
+            591,
+            1515
+          ]
+        },
+        {
+          "kind": "cut",
+          "source_bytes": [
+            2238,
+            2825
+          ],
+          "source_lines": [
+            44,
+            53
+          ],
+          "reason": "Omitted metadata and navigation, boundedness-consumer sentence, unconsumed mixed-rule proof paragraph and K/feasibility commentary, evidence-acceptance narrative, Standing and verification and Roadmap."
+        },
+        {
+          "kind": "verbatim",
+          "section": "General odd image and controls: carry comparison formulas and induction",
+          "source_bytes": [
+            2825,
+            3283
+          ],
+          "source_lines": [
+            54,
+            65
+          ],
+          "output_bytes": [
+            1524,
+            1982
+          ]
+        },
+        {
+          "kind": "cut",
+          "source_bytes": [
+            3283,
+            3448
+          ],
+          "source_lines": [
+            66,
+            69
+          ],
+          "reason": "Omitted metadata and navigation, boundedness-consumer sentence, unconsumed mixed-rule proof paragraph and K/feasibility commentary, evidence-acceptance narrative, Standing and verification and Roadmap."
+        },
+        {
+          "kind": "verbatim",
+          "section": "General odd image and controls: native parameter conventions and bounded-cycle scope",
+          "source_bytes": [
+            3448,
+            3638
+          ],
+          "source_lines": [
+            69,
+            71
+          ],
+          "output_bytes": [
+            1991,
+            2181
+          ]
+        },
+        {
+          "kind": "cut",
+          "source_bytes": [
+            3638,
+            4200
+          ],
+          "source_lines": [
+            71,
+            84
+          ],
+          "reason": "Omitted metadata and navigation, boundedness-consumer sentence, unconsumed mixed-rule proof paragraph and K/feasibility commentary, evidence-acceptance narrative, Standing and verification and Roadmap."
+        }
+      ]
+    },
+    {
+      "packet_file": "L5328_statement_proof_scope.md",
+      "role": "premise statement, slack-sum proof and boundary",
+      "source_path": "wiki/theory/models_computation/weak_proper_interpretations/L5328_carry_slack_rigidity/_index.md",
+      "source_length_bytes": 2574,
+      "segments_and_cuts": [
+        {
+          "kind": "cut",
+          "source_bytes": [
+            0,
+            241
+          ],
+          "source_lines": [
+            1,
+            6
+          ],
+          "reason": "Omitted metadata and navigation, Standing and verification and Roadmap."
+        },
+        {
+          "kind": "verbatim",
+          "section": "statement field",
+          "source_bytes": [
+            241,
+            650
+          ],
+          "source_lines": [
+            7,
+            8
+          ],
+          "output_bytes": [
+            7,
+            416
+          ]
+        },
+        {
+          "kind": "cut",
+          "source_bytes": [
+            650,
+            916
+          ],
+          "source_lines": [
+            9,
+            21
+          ],
+          "reason": "Omitted metadata and navigation, Standing and verification and Roadmap."
+        },
+        {
+          "kind": "verbatim",
+          "section": "Proof; Boundary of the conclusion",
+          "source_bytes": [
+            916,
+            2213
+          ],
+          "source_lines": [
+            22,
+            52
+          ],
+          "output_bytes": [
+            425,
+            1722
+          ]
+        },
+        {
+          "kind": "cut",
+          "source_bytes": [
+            2213,
+            2574
+          ],
+          "source_lines": [
+            53,
+            61
+          ],
+          "reason": "Omitted metadata and navigation, Standing and verification and Roadmap."
+        }
+      ]
+    },
+    {
+      "packet_file": "L5329_statement_consumed_proof.md",
+      "role": "premise statement and consumed normal-form proof",
+      "source_path": "wiki/theory/models_computation/weak_proper_interpretations/L5329_invertible_carry_normal_form/_index.md",
+      "source_length_bytes": 3765,
+      "segments_and_cuts": [
+        {
+          "kind": "cut",
+          "source_bytes": [
+            0,
+            227
+          ],
+          "source_lines": [
+            1,
+            6
+          ],
+          "reason": "Omitted metadata/navigation, downstream application paragraph, example-check narrative, Standing and verification and Roadmap."
+        },
+        {
+          "kind": "verbatim",
+          "section": "statement field",
+          "source_bytes": [
+            227,
+            664
+          ],
+          "source_lines": [
+            7,
+            8
+          ],
+          "output_bytes": [
+            7,
+            444
+          ]
+        },
+        {
+          "kind": "cut",
+          "source_bytes": [
+            664,
+            1158
+          ],
+          "source_lines": [
+            9,
+            23
+          ],
+          "reason": "Omitted metadata/navigation, downstream application paragraph, example-check narrative, Standing and verification and Roadmap."
+        },
+        {
+          "kind": "verbatim",
+          "section": "Proof: all normal-form, canonical-product and spectral-phase deductions",
+          "source_bytes": [
+            1158,
+            2493
+          ],
+          "source_lines": [
+            24,
+            58
+          ],
+          "output_bytes": [
+            453,
+            1788
+          ]
+        },
+        {
+          "kind": "cut",
+          "source_bytes": [
+            2493,
+            2946
+          ],
+          "source_lines": [
+            59,
+            66
+          ],
+          "reason": "Omitted metadata/navigation, downstream application paragraph, example-check narrative, Standing and verification and Roadmap."
+        },
+        {
+          "kind": "verbatim",
+          "section": "Exact examples: non-unipotent-phase and noncertificate scope only",
+          "source_bytes": [
+            2946,
+            3201
+          ],
+          "source_lines": [
+            66,
+            68
+          ],
+          "output_bytes": [
+            1797,
+            2052
+          ]
+        },
+        {
+          "kind": "cut",
+          "source_bytes": [
+            3201,
+            3765
+          ],
+          "source_lines": [
+            68,
+            81
+          ],
+          "reason": "Omitted metadata/navigation, downstream application paragraph, example-check narrative, Standing and verification and Roadmap."
+        }
+      ]
+    },
+    {
+      "packet_file": "L5332_optional_boundary_control.md",
+      "role": "optional boundary control only; not a premise and not an additional review target",
+      "source_path": "wiki/theory/models_computation/weak_proper_interpretations/L5332_no_core_carry_counterexample/_index.md",
+      "source_length_bytes": 4774,
+      "segments_and_cuts": [
+        {
+          "kind": "cut",
+          "source_bytes": [
+            0,
+            241
+          ],
+          "source_lines": [
+            1,
+            6
+          ],
+          "reason": "Omitted metadata/navigation, author evidence-evaluation sentence, continuation and profile-extension commentary, Standing and verification and Roadmap."
+        },
+        {
+          "kind": "verbatim",
+          "section": "statement field",
+          "source_bytes": [
+            241,
+            715
+          ],
+          "source_lines": [
+            7,
+            8
+          ],
+          "output_bytes": [
+            7,
+            481
+          ]
+        },
+        {
+          "kind": "cut",
+          "source_bytes": [
+            715,
+            1204
+          ],
+          "source_lines": [
+            9,
+            23
+          ],
+          "reason": "Omitted metadata/navigation, author evidence-evaluation sentence, continuation and profile-extension commentary, Standing and verification and Roadmap."
+        },
+        {
+          "kind": "verbatim",
+          "section": "Exact counterexample and its limits: common-core boundary statement",
+          "source_bytes": [
+            1204,
+            1376
+          ],
+          "source_lines": [
+            24,
+            27
+          ],
+          "output_bytes": [
+            490,
+            662
+          ]
+        },
+        {
+          "kind": "cut",
+          "source_bytes": [
+            1376,
+            1463
+          ],
+          "source_lines": [
+            27,
+            29
+          ],
+          "reason": "Omitted metadata/navigation, author evidence-evaluation sentence, continuation and profile-extension commentary, Standing and verification and Roadmap."
+        },
+        {
+          "kind": "verbatim",
+          "section": "Exact tuple, image calculation and noncertificate qualification with its argument",
+          "source_bytes": [
+            1463,
+            2875
+          ],
+          "source_lines": [
+            30,
+            59
+          ],
+          "output_bytes": [
+            671,
+            2083
+          ]
+        },
+        {
+          "kind": "cut",
+          "source_bytes": [
+            2875,
+            4774
+          ],
+          "source_lines": [
+            60,
+            89
+          ],
+          "reason": "Omitted metadata/navigation, author evidence-evaluation sentence, continuation and profile-extension commentary, Standing and verification and Roadmap."
+        }
+      ]
+    },
+    {
+      "packet_file": "L5329_phase_controls_inspection.txt",
+      "role": "optional code excerpt for inspection only; incomplete excerpt, not executable, not a live import and not a proof premise",
+      "source_path": "wiki/theory/models_computation/weak_proper_interpretations/L5329_invertible_carry_normal_form/evidence/main.py",
+      "source_length_bytes": 4040,
+      "segments_and_cuts": [
+        {
+          "kind": "cut",
+          "source_bytes": [
+            0,
+            232
+          ],
+          "source_lines": [
+            1,
+            6
+          ],
+          "reason": "Omitted docstring, tools imports, unrelated algebra examples, enclosing run function, reducible commutator check and executable harness."
+        },
+        {
+          "kind": "verbatim",
+          "section": "SymPy alias used in the displayed code",
+          "source_bytes": [
+            232,
+            250
+          ],
+          "source_lines": [
+            7,
+            7
+          ],
+          "output_bytes": [
+            7,
+            25
+          ]
+        },
+        {
+          "kind": "cut",
+          "source_bytes": [
+            250,
+            296
+          ],
+          "source_lines": [
+            8,
+            11
+          ],
+          "reason": "Omitted docstring, tools imports, unrelated algebra examples, enclosing run function, reducible commutator check and executable harness."
+        },
+        {
+          "kind": "verbatim",
+          "section": "Six carry-slack expressions",
+          "source_bytes": [
+            296,
+            490
+          ],
+          "source_lines": [
+            12,
+            21
+          ],
+          "output_bytes": [
+            34,
+            228
+          ]
+        },
+        {
+          "kind": "cut",
+          "source_bytes": [
+            490,
+            2148
+          ],
+          "source_lines": [
+            22,
+            67
+          ],
+          "reason": "Omitted docstring, tools imports, unrelated algebra examples, enclosing run function, reducible commutator check and executable harness."
+        },
+        {
+          "kind": "verbatim",
+          "section": "Order-five representation and forty residue/finite-odd-prefix cases",
+          "source_bytes": [
+            2148,
+            3557
+          ],
+          "source_lines": [
+            68,
+            104
+          ],
+          "output_bytes": [
+            237,
+            1646
+          ]
+        },
+        {
+          "kind": "cut",
+          "source_bytes": [
+            3557,
+            4040
+          ],
+          "source_lines": [
+            105,
+            120
+          ],
+          "reason": "Omitted docstring, tools imports, unrelated algebra examples, enclosing run function, reducible commutator check and executable harness."
+        }
+      ]
+    },
+    {
+      "packet_file": "supporting_standing_rows.md",
+      "role": "Exact supporting rows only; the subject L5330 standing row and L5331 are excluded",
+      "source_path": "wiki/standing.md",
+      "source_length_bytes": 129959,
+      "segments_and_cuts": [
+        {
+          "kind": "cut",
+          "source_bytes": [
+            0,
+            559
+          ],
+          "source_lines": [
+            1,
+            16
+          ],
+          "reason": "Omitted generated metadata/narrative and every unselected row, including the subject standing row and the out-of-scope L5331 row."
+        },
+        {
+          "kind": "verbatim",
+          "section": "Generated standing-table header",
+          "source_bytes": [
+            559,
+            642
+          ],
+          "source_lines": [
+            17,
+            18
+          ],
+          "output_bytes": [
+            7,
+            90
+          ]
+        },
+        {
+          "kind": "cut",
+          "source_bytes": [
+            642,
+            128529
+          ],
+          "source_lines": [
+            19,
+            948
+          ],
+          "reason": "Omitted generated metadata/narrative and every unselected row, including the subject standing row and the out-of-scope L5331 row."
+        },
+        {
+          "kind": "verbatim",
+          "section": "L5326 exact standing row; supporting premise/interface",
+          "source_bytes": [
+            128529,
+            128705
+          ],
+          "source_lines": [
+            949,
+            949
+          ],
+          "output_bytes": [
+            99,
+            275
+          ]
+        },
+        {
+          "kind": "verbatim",
+          "section": "L5327 exact standing row; supporting premise/interface",
+          "source_bytes": [
+            128705,
+            128881
+          ],
+          "source_lines": [
+            950,
+            950
+          ],
+          "output_bytes": [
+            275,
+            451
+          ]
+        },
+        {
+          "kind": "verbatim",
+          "section": "L5328 exact standing row; supporting premise/interface",
+          "source_bytes": [
+            128881,
+            129045
+          ],
+          "source_lines": [
+            951,
+            951
+          ],
+          "output_bytes": [
+            451,
+            615
+          ]
+        },
+        {
+          "kind": "verbatim",
+          "section": "L5329 exact standing row; supporting premise/interface",
+          "source_bytes": [
+            129045,
+            129225
+          ],
+          "source_lines": [
+            952,
+            952
+          ],
+          "output_bytes": [
+            615,
+            795
+          ]
+        },
+        {
+          "kind": "cut",
+          "source_bytes": [
+            129225,
+            129589
+          ],
+          "source_lines": [
+            953,
+            954
+          ],
+          "reason": "Omitted generated metadata/narrative and every unselected row, including the subject standing row and the out-of-scope L5331 row."
+        },
+        {
+          "kind": "verbatim",
+          "section": "L5332 exact standing row; optional boundary control only",
+          "source_bytes": [
+            129589,
+            129769
+          ],
+          "source_lines": [
+            955,
+            955
+          ],
+          "output_bytes": [
+            804,
+            984
+          ]
+        },
+        {
+          "kind": "cut",
+          "source_bytes": [
+            129769,
+            129959
+          ],
+          "source_lines": [
+            956,
+            956
+          ],
+          "reason": "Omitted generated metadata/narrative and every unselected row, including the subject standing row and the out-of-scope L5331 row."
+        }
+      ]
+    }
+  ]
+}

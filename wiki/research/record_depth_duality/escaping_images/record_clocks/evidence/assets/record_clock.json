@@ -1,0 +1,446 @@
+[
+  {
+    "label": "pair",
+    "fields": {
+      "source": 2754,
+      "root": 3644,
+      "depth": 71,
+      "delay": 6,
+      "next": 4616
+    }
+  },
+  {
+    "label": "pair",
+    "fields": {
+      "source": 2713,
+      "root": 4580,
+      "depth": 4,
+      "delay": 73,
+      "next": 4616
+    }
+  },
+  {
+    "label": "pair",
+    "fields": {
+      "source": 10387053,
+      "root": 15580580,
+      "depth": 1,
+      "delay": 147,
+      "next": 20581856
+    }
+  },
+  {
+    "label": "counts",
+    "fields": {
+      "Q": 24,
+      "starts": 16777215,
+      "edges": 11962229,
+      "record_type_edges": 3987437
+    }
+  },
+  {
+    "label": "H",
+    "fields": {
+      "q": 2,
+      "time": 1,
+      "source": 3,
+      "exit": 5
+    }
+  },
+  {
+    "label": "H",
+    "fields": {
+      "q": 3,
+      "time": 3,
+      "source": 6,
+      "exit": 8
+    }
+  },
+  {
+    "label": "H",
+    "fields": {
+      "q": 4,
+      "time": 4,
+      "source": 9,
+      "exit": 17
+    }
+  },
+  {
+    "label": "H",
+    "fields": {
+      "q": 5,
+      "time": 3,
+      "source": 30,
+      "exit": 35
+    }
+  },
+  {
+    "label": "H",
+    "fields": {
+      "q": 6,
+      "time": 6,
+      "source": 60,
+      "exit": 80
+    }
+  },
+  {
+    "label": "H",
+    "fields": {
+      "q": 7,
+      "time": 9,
+      "source": 108,
+      "exit": 161
+    }
+  },
+  {
+    "label": "H",
+    "fields": {
+      "q": 8,
+      "time": 24,
+      "source": 129,
+      "exit": 350
+    }
+  },
+  {
+    "label": "H",
+    "fields": {
+      "q": 9,
+      "time": 31,
+      "source": 342,
+      "exit": 593
+    }
+  },
+  {
+    "label": "H",
+    "fields": {
+      "q": 10,
+      "time": 52,
+      "source": 834,
+      "exit": 1079
+    }
+  },
+  {
+    "label": "H",
+    "fields": {
+      "q": 11,
+      "time": 56,
+      "source": 1081,
+      "exit": 2429
+    }
+  },
+  {
+    "label": "H",
+    "fields": {
+      "q": 12,
+      "time": 77,
+      "source": 2754,
+      "exit": 4616
+    }
+  },
+  {
+    "label": "H",
+    "fields": {
+      "q": 13,
+      "time": 26,
+      "source": 4993,
+      "exit": 9638
+    }
+  },
+  {
+    "label": "H",
+    "fields": {
+      "q": 14,
+      "time": 45,
+      "source": 10050,
+      "exit": 19682
+    }
+  },
+  {
+    "label": "H",
+    "fields": {
+      "q": 15,
+      "time": 54,
+      "source": 17238,
+      "exit": 47978
+    }
+  },
+  {
+    "label": "H",
+    "fields": {
+      "q": 16,
+      "time": 88,
+      "source": 43734,
+      "exit": 74222
+    }
+  },
+  {
+    "label": "H",
+    "fields": {
+      "q": 17,
+      "time": 56,
+      "source": 67153,
+      "exit": 139967
+    }
+  },
+  {
+    "label": "H",
+    "fields": {
+      "q": 18,
+      "time": 81,
+      "source": 141337,
+      "exit": 378350
+    }
+  },
+  {
+    "label": "H",
+    "fields": {
+      "q": 19,
+      "time": 90,
+      "source": 502530,
+      "exit": 638468
+    }
+  },
+  {
+    "label": "H",
+    "fields": {
+      "q": 20,
+      "time": 88,
+      "source": 733074,
+      "exit": 1240028
+    }
+  },
+  {
+    "label": "H",
+    "fields": {
+      "q": 21,
+      "time": 99,
+      "source": 1185564,
+      "exit": 2141315
+    }
+  },
+  {
+    "label": "H",
+    "fields": {
+      "q": 22,
+      "time": 118,
+      "source": 2631618,
+      "exit": 4817960
+    }
+  },
+  {
+    "label": "H",
+    "fields": {
+      "q": 23,
+      "time": 99,
+      "source": 5004444,
+      "exit": 9038141
+    }
+  },
+  {
+    "label": "H",
+    "fields": {
+      "q": 24,
+      "time": 153,
+      "source": 12310578,
+      "exit": 20581856
+    }
+  },
+  {
+    "label": "local_mod_0",
+    "fields": {
+      "source": 4068,
+      "record": 4068,
+      "time": 76,
+      "previous": 4616
+    }
+  },
+  {
+    "label": "local_mod_1",
+    "fields": {
+      "source": 4132,
+      "record": 4132,
+      "time": 76,
+      "previous": 4616
+    }
+  },
+  {
+    "label": "local_mod_2",
+    "fields": {
+      "source": 15580580,
+      "record": 15580580,
+      "time": 147,
+      "previous": 20581856
+    }
+  },
+  {
+    "label": "local_mod9_2",
+    "fields": {
+      "source": 16638068,
+      "record": 16638068,
+      "time": 136,
+      "previous": 20581856
+    }
+  },
+  {
+    "label": "local_mod9_5",
+    "fields": {
+      "source": 15580580,
+      "record": 15580580,
+      "time": 147,
+      "previous": 20581856
+    }
+  },
+  {
+    "label": "local_mod9_8",
+    "fields": {
+      "source": 4580,
+      "record": 4580,
+      "time": 73,
+      "previous": 4616
+    }
+  },
+  {
+    "label": "counts",
+    "fields": {
+      "slow_threshold": 1,
+      "count": 59485
+    }
+  },
+  {
+    "label": "slow_1_max_incoming",
+    "fields": {
+      "source": 5842716,
+      "record": 10015730,
+      "time": 107,
+      "previous": 36
+    }
+  },
+  {
+    "label": "slow_1_max_joint",
+    "fields": {
+      "source": 2713,
+      "record": 4616,
+      "time": 77,
+      "previous": 4580
+    }
+  },
+  {
+    "label": "counts",
+    "fields": {
+      "slow_threshold": 2,
+      "count": 11464
+    }
+  },
+  {
+    "label": "slow_2_max_incoming",
+    "fields": {
+      "source": 9171222,
+      "record": 11475188,
+      "time": 71,
+      "previous": 52
+    }
+  },
+  {
+    "label": "slow_2_max_joint",
+    "fields": {
+      "source": 2713,
+      "record": 4616,
+      "time": 77,
+      "previous": 4580
+    }
+  },
+  {
+    "label": "counts",
+    "fields": {
+      "slow_threshold": 4,
+      "count": 380
+    }
+  },
+  {
+    "label": "slow_4_max_incoming",
+    "fields": {
+      "source": 1537,
+      "record": 2780,
+      "time": 15,
+      "previous": 52
+    }
+  },
+  {
+    "label": "slow_4_max_joint",
+    "fields": {
+      "source": 2713,
+      "record": 4616,
+      "time": 77,
+      "previous": 4580
+    }
+  },
+  {
+    "label": "counts",
+    "fields": {
+      "slow_threshold": 6,
+      "count": 3
+    }
+  },
+  {
+    "label": "slow_6_max_incoming",
+    "fields": {
+      "source": 2713,
+      "record": 4580,
+      "time": 4,
+      "previous": 73
+    }
+  },
+  {
+    "label": "slow_6_max_joint",
+    "fields": {
+      "source": 2713,
+      "record": 4616,
+      "time": 77,
+      "previous": 4580
+    }
+  },
+  {
+    "label": "internal_record_max",
+    "fields": {
+      "source": 2754,
+      "record": 4616,
+      "time": 77,
+      "previous": 0
+    }
+  },
+  {
+    "label": "all_cutoff_max",
+    "fields": {
+      "source": 2754,
+      "record": 3645,
+      "time": 77,
+      "previous": 3644
+    }
+  },
+  {
+    "label": "exit_record_max",
+    "fields": {
+      "source": 2754,
+      "record": 4616,
+      "time": 77,
+      "previous": 3644
+    }
+  },
+  {
+    "label": "counts",
+    "fields": {
+      "complete_extensions": 2796203,
+      "max_total_steps": 441,
+      "raw_steps": 115274285
+    }
+  },
+  {
+    "label": "full_orbit_record_max",
+    "fields": {
+      "source": 10507503,
+      "record": 7604364104,
+      "time": 233,
+      "previous": 7121050604
+    }
+  }
+]

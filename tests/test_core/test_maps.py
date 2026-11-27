@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import itertools
+from collections.abc import Callable
 
 import pytest
 
@@ -12,6 +13,7 @@ __all__ = [
     'test_canonical_maps_agree_with_their_definitions',
     'test_maps_reject_values_outside_their_domain',
     'test_generalized_steps_cover_the_twin_map',
+    'test_generalized_steps_cover_the_5n_plus_1_cousin',
     'test_syr_step_returns_the_odd_part_with_its_valuation',
 ]
 
@@ -60,6 +62,31 @@ def test_generalized_steps_cover_the_twin_map() -> None:
     values = [5, 7, 10, 5]
     for current, following in itertools.pairwise(values):
         stepped = t_step(current, m=3, b=-1)
+        assert stepped == following, (current, stepped)
+
+
+@pytest.mark.parametrize(
+    argnames=('step', 'values'),
+    argvalues=[
+        # the charter step's cycle through 13
+        (
+            lambda n: c_step(n, m=5),
+            [13, 66, 33, 166, 83, 416, 208, 104, 52, 26, 13],
+        ),
+        # the shortcut step's cycle through 13
+        (lambda n: t_step(n, m=5), [13, 33, 83, 208, 104, 52, 26, 13]),
+        # the Syracuse step's cycle through 13
+        (lambda n: syr_step(n, m=5)[0], [13, 33, 83, 13]),
+    ],
+    ids=['c_step', 't_step', 'syr_step'],
+)
+def test_generalized_steps_cover_the_5n_plus_1_cousin(
+    step: Callable[[int], int],
+    values: list[int],
+) -> None:
+    """Test that ``m = 5`` steps follow the ``5n+1`` cousin's cycle through 13."""
+    for current, following in itertools.pairwise(values):
+        stepped = step(current)
         assert stepped == following, (current, stepped)
 
 

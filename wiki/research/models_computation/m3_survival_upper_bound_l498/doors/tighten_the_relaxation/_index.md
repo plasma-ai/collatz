@@ -1,19 +1,19 @@
 ---
 name: research/models_computation/m3_survival_upper_bound_l498/doors/tighten_the_relaxation
 desc: |
-  Dormant door: push the certified upper rate below r3. Deeper
-  convergents lower the endpoint-relaxation bound only to the floor
-  2^{H(log_3 2)}, H the binary entropy, so any bound below that
-  floor must re-consume prefix constraints of the survival
-  condition -- the cocycle layer itself. An author argument at L47's
-  sharp_survival door puts the true rate at that floor, so no
-  exponential rate below it exists if that argument stands.
-  Candidate mechanisms and the honesty constraint are recorded here.
+  Dormant door: a certified upper rate below the entropy floor
+  2^{H(log_3 2)}. Deeper convergents lower the endpoint-relaxation
+  bound from r3 only to that floor, the rate Lagarias 1985 Theorem D
+  proves, so a bound below it must re-consume prefix constraints of
+  the survival condition. An author argument at L47's sharp_survival
+  door puts the true rate at that floor, so no exponential rate below
+  it exists if that argument stands. Candidate mechanisms and the
+  honesty constraint are recorded here.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T16:40:00Z
-updated: 2026-10-07T22:34:08Z
+updated: 2026-10-31T20:25:08Z
 ---
 
 # research/models_computation/m3_survival_upper_bound_l498/doors/tighten_the_relaxation
@@ -24,7 +24,13 @@ updated: 2026-10-07T22:34:08Z
 
 **Dormant.** Nothing is wrong with the claim; this door is
 the program for a certified upper rate below the entropy floor
-2^{H(log_3 2)} that deeper convergents alone cannot pass. The
+2^{H(log_3 2)} that deeper convergents alone cannot pass. The floor
+rate itself is published:
+[[../library/lagarias_1985_generalizations/_index|Lagarias 1985
+Theorem D bounds the survivor count by 2^{H(log_3 2) k} for every
+k >= 1, by this endpoint relaxation and an entropy tail bound]], and a
+remark after its proof asserts, without proof, the matching lower
+bound for large k. The
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-survival author argument]]
 proves N3(k) = Theta(k^(-3/2) 2^{H(log_3 2) k}) at author standing,
 so the true rate equals the floor and the below-floor program is
@@ -39,8 +45,9 @@ R(p, q) = q^q / (p^p (q - p)^(q - p)); the envelope is exactly
 2^{H(p/q)} for the binary entropy H. As p/q -> log_3 2 the bound
 decreases to 2^{H(log_3 2)} and no further: the endpoint relaxation genuinely
 counts all words with the endpoint ones-count, and their number is
-entropy-many. The gap between r3 and 2^{H(log_3 2)} is convergent
-bookkeeping; the discarded prefix structure costs only the
+entropy-many. Theorem D takes the limit directly, applying the entropy
+tail bound at log_3 2 itself. The gap between r3 and 2^{H(log_3 2)} is
+convergent bookkeeping; the discarded prefix structure costs only the
 polynomial factor k^(-3/2) under the author argument, not an
 exponential gap.
 

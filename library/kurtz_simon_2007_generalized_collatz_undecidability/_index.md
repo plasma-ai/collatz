@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-22T05:58:28Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-13T21:44:54Z
 ---
 
 # Kurtz–Simon (2007): the undecidability of the generalized Collatz problem
@@ -127,7 +127,10 @@ family-level fence, undecidability rows from an unrefereed release
 (forced-flow particle machines, single-fold Diophantine representations,
 Hilbert's tenth problem over Q), each read as a stronger-family or
 non-descending result that reaches the 3n + 1 instance no more than
-Theorem 1.4 does.
+Theorem 1.4 does. Its row on settled programmed instances cites Theorem 1.5,
+stated but not proved in the copy read, for the Π^0_2-completeness of the
+family's question, against which one settled Π^0_1 instance of the family
+decides nothing.
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/doors/minimal_programmable_extension/_index|L19's minimal_programmable_extension door]]
 poses its boundary question against the published one, Conway 1972 with
 Kurtz–Simon 2007 for the programmable generalized family and De Mol 2008

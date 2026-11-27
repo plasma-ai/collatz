@@ -5,13 +5,14 @@ desc: |
   Explicit bounds x ± 0.15x/log^3 x for Chebyshev's theta function, derived
   upper and lower bounds for pi(x), and two results on primes in short
   intervals. A possible source of explicit prime-counting constants for a
-  computed validity threshold of Wu's 7.6155 measure for log2(3), the G1
-  depth law's sharpening bench.
+  computed validity threshold of an asymptotic joint measure for 1, ln 2,
+  ln 3 on the G1 depth law's sharpening bench (Wu–Wang's 4.1163051, Wu's
+  7.6155).
 tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-09-21T17:35:12Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-11-25T09:55:16Z
 ---
 
 # Axler (2018): New estimates for some functions defined over primes
@@ -86,20 +87,25 @@ for the note under Bears on, not checked against the PDF.
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|the sharpening bench of L328's source ledger]].
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328]], the G1
 tower's anchored depth law, rests on Rhin's measure
-$|\log_23-p/q|>1/(360q^{14.3})$. The bench records that the asymptotic record
+$|\log_23-p/q|>1/(360q^{14.3})$. The bench records two asymptotic measures:
 $\nu(1,\ln2,\ln3)\le7.6155$ of
-[[wu_2003_linear_independence_logs/_index|Wu (2003)]] would give an exponent
-near $8.62$ and lower the $u=1$ kill threshold from about $2^{295}$ to about
-$2^{173}$, but it holds only beyond a validity threshold that is effectively
-computable and not printed in any source the ledger located, so the bench
-reopens only with a computed $q_0$. Computing that threshold is new
+[[wu_2003_linear_independence_logs/_index|Wu (2003)]], which would give an
+exponent near $8.62$ and lower the $u=1$ kill threshold from about $2^{295}$
+to no less than about $2^{173}$, and the exponent $4.1163051$ of
+[[wu_wang_2014_irrationality_measure_log3/_index|Wu–Wang (2014)]], which
+would give an exponent near $5.12$ and no less than about $2^{103}$, both
+figures before the constant and the $\varepsilon$. Each holds only beyond a
+validity threshold that is effectively computable and not printed in any
+source the ledger located, so
+the bench reopens only with a computed $q_0$. Computing that threshold is new
 derivation work. Padé-type irrationality proofs for logarithms usually
 control their common denominators through
 $\operatorname{lcm}(1,\ldots,n)=e^{\psi(n)}$, and an explicit threshold then
 needs explicit Chebyshev bounds of the kind Theorem 1 (p. 2) gives:
 $\vartheta(x)<x+0.15x/\log^3x$ for every $x>1$ and
-$\vartheta(x)>x-0.15x/\log^3x$ for $x\ge19{,}035{,}709{,}163$. Neither Rhin's
-nor Wu's construction was read here for the arithmetic factors it needs, and
+$\vartheta(x)>x-0.15x/\log^3x$ for $x\ge19{,}035{,}709{,}163$. None of the
+constructions of Rhin, Wu, and Wu and Wang was read here for the arithmetic
+factors it needs, and
 $\psi$ exceeds $\vartheta$ by the prime-power terms, so whether these bounds
 are the ones a computation would use is open. No page consumes the paper, and
 no claim changes.

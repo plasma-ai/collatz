@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-09-28T03:00:00Z
-updated: 2026-10-08T01:50:18Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # Korsky (2026): An improved lower bound for the de Bruijn–Erdős consecutive gap problem
@@ -65,9 +65,9 @@ interval, so only the $r$-blocks near it change. $M_n$ is nonincreasing (Lemma
 2.1, p. 3) and $m_n\le r/n\le M_n$. If the ratio stays below a fixed $\rho$, a
 "slow" split, one that does not lower $M_n$ by the factor $1-\eta$, creates a
 protected block of $2r$ intervals none of which can be split again until $M_n$
-has fallen by the factor $\beta=(r-1)(\rho-1+\eta)$ (Lemma 3.1, p. 3). Counting
-protected blocks over one multiplicative epoch shows that the time $N^+$ at
-which $M$ first falls below $\beta M_N$ satisfies $N^+\le(1+1/r)N+C$
+has fallen by the factor $\beta=(r-1)(\rho-1+\eta)$ (Lemma 3.1, p. 3). The paper
+counts protected blocks over one multiplicative epoch to argue that the time
+$N^+$ at which $M$ first falls below $\beta M_N$ satisfies $N^+\le(1+1/r)N+C$
 (Proposition 4.1, p. 5). Iterating, $M_{N_j}\ge r/N_j$ decays no faster than
 $(r/(r+1))^j$ while by construction it decays at least like $\beta^j$; choosing
 $\rho<1+r/(r^2-1)$ and $\eta$ small makes $\beta<r/(r+1)$, a contradiction
@@ -91,10 +91,10 @@ sources,
 and [[slater_1967_pcps/_index|Slater (1967)]], whose return-time theorem
 [[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/slater_return_times/_index|L441's Slater return-time lead]]
 names as the timing instrument for L441's uniform-intercept clause on the
-continued-fraction ladder of $\log_23$. Theorem 1.1 holds for every sequence of distinct points, so it
-applies to the rotation orbit $\{n\log_23\}$, but there it gives only a
-lower bound on the upper limit of the largest-to-smallest $r$-span ratio,
-while the three-distance theorem describes the gap lengths of a rotation
-orbit directly. The note supplies no gap position, return time or
-discrepancy bound for any rotation; it is context, not a consumed result,
-and no lead or claim uses it.
+continued-fraction ladder of $\log_23$. Theorem 1.1 is stated for every
+sequence of distinct points, so it applies to the rotation orbit
+$\{n\log_23\}$, but there it gives only a lower bound on the upper limit of the
+largest-to-smallest $r$-span ratio, while the three-distance theorem describes
+the gap lengths of a rotation orbit directly. The note supplies no gap
+position, return time or discrepancy bound for any rotation; it is context,
+not a consumed result, and no lead or claim uses it.

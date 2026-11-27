@@ -1,0 +1,492 @@
+{
+  "paired": [
+    {
+      "N": 2,
+      "kind": "pair",
+      "start": 1,
+      "degree": 2,
+      "V": 491,
+      "norm_bits": 471
+    },
+    {
+      "N": 2,
+      "kind": "state",
+      "start": 1,
+      "degree": 2,
+      "V": 529,
+      "norm_bits": 501
+    },
+    {
+      "N": 2,
+      "kind": "norm",
+      "start": 1,
+      "degree": 4,
+      "V": 1314,
+      "norm_bits": 1704
+    },
+    {
+      "N": 2,
+      "kind": "cross",
+      "start": 1,
+      "degree": 4,
+      "V": 3702,
+      "norm_bits": 4766
+    },
+    {
+      "N": 4,
+      "kind": "pair",
+      "start": 1,
+      "degree": 4,
+      "V": 2796,
+      "norm_bits": 2880
+    },
+    {
+      "N": 4,
+      "kind": "state",
+      "start": 1,
+      "degree": 4,
+      "V": 3032,
+      "norm_bits": 3097
+    },
+    {
+      "N": 4,
+      "kind": "norm",
+      "start": 1,
+      "degree": 8,
+      "V": 6580,
+      "norm_bits": 8215
+    },
+    {
+      "N": 4,
+      "kind": "cross",
+      "start": 1,
+      "degree": 8,
+      "V": 21069,
+      "norm_bits": 26518
+    },
+    {
+      "N": 6,
+      "kind": "pair",
+      "start": 1,
+      "degree": 6,
+      "V": 8198,
+      "norm_bits": 8801
+    },
+    {
+      "N": 6,
+      "kind": "state",
+      "start": 1,
+      "degree": 6,
+      "V": 8792,
+      "norm_bits": 9407
+    },
+    {
+      "N": 6,
+      "kind": "norm",
+      "start": 1,
+      "degree": 12,
+      "V": 18358,
+      "norm_bits": 22668
+    },
+    {
+      "N": 6,
+      "kind": "cross",
+      "start": 1,
+      "degree": 12,
+      "V": 62338,
+      "norm_bits": 78008
+    },
+    {
+      "N": 8,
+      "kind": "pair",
+      "start": 1,
+      "degree": 8,
+      "V": 17977,
+      "norm_bits": 19858
+    },
+    {
+      "N": 8,
+      "kind": "state",
+      "start": 1,
+      "degree": 8,
+      "V": 19086,
+      "norm_bits": 21055
+    },
+    {
+      "N": 8,
+      "kind": "norm",
+      "start": 1,
+      "degree": 16,
+      "V": 39208,
+      "norm_bits": 48190
+    },
+    {
+      "N": 8,
+      "kind": "cross",
+      "start": 1,
+      "degree": 16,
+      "V": 137752,
+      "norm_bits": 171966
+    }
+  ],
+  "signed": [
+    {
+      "N": 2,
+      "contact": 657,
+      "degree": 2,
+      "V": 662,
+      "norm_bits": 556
+    },
+    {
+      "N": 2,
+      "contact": 1041,
+      "degree": 2,
+      "V": 1041,
+      "norm_bits": 746
+    },
+    {
+      "N": 2,
+      "contact": 2577,
+      "degree": 2,
+      "V": 2576,
+      "norm_bits": 1513
+    },
+    {
+      "N": 4,
+      "contact": 3160,
+      "degree": 4,
+      "V": 3160,
+      "norm_bits": 3155
+    },
+    {
+      "N": 4,
+      "contact": 3544,
+      "degree": 4,
+      "V": 3542,
+      "norm_bits": 3346
+    },
+    {
+      "N": 4,
+      "contact": 5080,
+      "degree": 4,
+      "V": 5083,
+      "norm_bits": 4119
+    },
+    {
+      "N": 6,
+      "contact": 8920,
+      "degree": 6,
+      "V": 8922,
+      "norm_bits": 9451
+    },
+    {
+      "N": 6,
+      "contact": 9304,
+      "degree": 6,
+      "V": 9305,
+      "norm_bits": 9639
+    },
+    {
+      "N": 6,
+      "contact": 10840,
+      "degree": 6,
+      "V": 10838,
+      "norm_bits": 10407
+    },
+    {
+      "N": 8,
+      "contact": 19214,
+      "degree": 8,
+      "V": 19214,
+      "norm_bits": 21062
+    },
+    {
+      "N": 8,
+      "contact": 19598,
+      "degree": 8,
+      "V": 19597,
+      "norm_bits": 21252
+    },
+    {
+      "N": 8,
+      "contact": 21134,
+      "degree": 8,
+      "V": 21138,
+      "norm_bits": 22019
+    },
+    {
+      "N": 8,
+      "contact": 27278,
+      "degree": 8,
+      "V": 27279,
+      "norm_bits": 25091
+    }
+  ],
+  "head_deflation": [
+    {
+      "N": 2,
+      "start": 1,
+      "stride": 1,
+      "V": 148,
+      "norm_bits": 136,
+      "content_other": "1",
+      "name": "thue"
+    },
+    {
+      "N": 4,
+      "start": 1,
+      "stride": 1,
+      "V": 433,
+      "norm_bits": 481,
+      "content_other": "1",
+      "name": "thue"
+    },
+    {
+      "N": 6,
+      "start": 1,
+      "stride": 1,
+      "V": 832,
+      "norm_bits": 1120,
+      "content_other": "1",
+      "name": "thue"
+    },
+    {
+      "N": 8,
+      "start": 1,
+      "stride": 1,
+      "V": 1363,
+      "norm_bits": 2154,
+      "content_other": "1",
+      "name": "thue"
+    },
+    {
+      "N": 12,
+      "start": 1,
+      "stride": 1,
+      "V": 2761,
+      "norm_bits": 5808,
+      "content_other": "5",
+      "name": "thue"
+    },
+    {
+      "N": 16,
+      "start": 1,
+      "stride": 1,
+      "V": 4663,
+      "norm_bits": 12270,
+      "content_other": "1",
+      "name": "thue"
+    },
+    {
+      "N": 2,
+      "start": 1,
+      "stride": 2,
+      "V": 353,
+      "norm_bits": 387,
+      "content_other": "1",
+      "name": "thue"
+    },
+    {
+      "N": 4,
+      "start": 1,
+      "stride": 2,
+      "V": 1224,
+      "norm_bits": 1705,
+      "content_other": "1",
+      "name": "thue"
+    },
+    {
+      "N": 6,
+      "start": 1,
+      "stride": 2,
+      "V": 2568,
+      "norm_bits": 4318,
+      "content_other": "1",
+      "name": "thue"
+    },
+    {
+      "N": 8,
+      "start": 1,
+      "stride": 2,
+      "V": 4397,
+      "norm_bits": 8624,
+      "content_other": "1",
+      "name": "thue"
+    },
+    {
+      "N": 12,
+      "start": 1,
+      "stride": 2,
+      "V": 9481,
+      "norm_bits": 23983,
+      "content_other": "1",
+      "name": "thue"
+    },
+    {
+      "N": 16,
+      "start": 1,
+      "stride": 2,
+      "V": 16524,
+      "norm_bits": 51046,
+      "content_other": "1",
+      "name": "thue"
+    }
+  ],
+  "rank_moments": [
+    {
+      "N": 2,
+      "start": 1,
+      "rank": 1,
+      "degree": 1,
+      "V": 353,
+      "norm_bits": 387,
+      "content_other": "1"
+    },
+    {
+      "N": 3,
+      "start": 1,
+      "rank": 1,
+      "degree": 1,
+      "V": 724,
+      "norm_bits": 907,
+      "content_other": "1"
+    },
+    {
+      "N": 3,
+      "start": 1,
+      "rank": 2,
+      "degree": 2,
+      "V": 997,
+      "norm_bits": 1321,
+      "content_other": "1"
+    },
+    {
+      "N": 4,
+      "start": 1,
+      "rank": 2,
+      "degree": 2,
+      "V": 1669,
+      "norm_bits": 2566,
+      "content_other": "1"
+    },
+    {
+      "N": 4,
+      "start": 1,
+      "rank": 3,
+      "degree": 3,
+      "V": 2337,
+      "norm_bits": 3102,
+      "content_other": "1"
+    },
+    {
+      "N": 6,
+      "start": 1,
+      "rank": 2,
+      "degree": 2,
+      "V": 3798,
+      "norm_bits": 6893,
+      "content_other": "1"
+    },
+    {
+      "N": 6,
+      "start": 1,
+      "rank": 3,
+      "degree": 3,
+      "V": 4582,
+      "norm_bits": 8031,
+      "content_other": "1"
+    },
+    {
+      "N": 6,
+      "start": 1,
+      "rank": 5,
+      "degree": 5,
+      "V": 7502,
+      "norm_bits": 9835,
+      "content_other": "1"
+    },
+    {
+      "N": 8,
+      "start": 1,
+      "rank": 4,
+      "degree": 4,
+      "V": 9748,
+      "norm_bits": 18139,
+      "content_other": "1"
+    },
+    {
+      "N": 8,
+      "start": 1,
+      "rank": 7,
+      "degree": 7,
+      "V": 17039,
+      "norm_bits": 22109,
+      "content_other": "1"
+    }
+  ],
+  "shift_controls": [
+    {
+      "N": 2,
+      "start": 2,
+      "stride": 2,
+      "name": "thue",
+      "V": 558,
+      "norm_bits": 602,
+      "content_other": "55"
+    },
+    {
+      "N": 3,
+      "start": 4,
+      "stride": 2,
+      "name": "thue",
+      "V": 1707,
+      "norm_bits": 1983,
+      "content_other": "1"
+    },
+    {
+      "N": 5,
+      "start": 2,
+      "stride": 2,
+      "name": "thue",
+      "V": 2281,
+      "norm_bits": 3303,
+      "content_other": "1"
+    },
+    {
+      "N": 8,
+      "start": 4,
+      "stride": 2,
+      "name": "thue",
+      "V": 6585,
+      "norm_bits": 10999,
+      "content_other": "1"
+    },
+    {
+      "N": 4,
+      "start": 1,
+      "stride": 2,
+      "name": "alternating",
+      "V": 1220,
+      "norm_bits": 1665,
+      "content_other": "1224455917475"
+    },
+    {
+      "N": 8,
+      "start": 1,
+      "stride": 2,
+      "name": "alternating",
+      "V": 4396,
+      "norm_bits": 8213,
+      "content_other": "7912069642546719426178717774951445264329628257021791364657848877675708685910901910224236962826206412625549781541347503662109375"
+    },
+    {
+      "N": 12,
+      "start": 1,
+      "stride": 2,
+      "name": "alternating",
+      "V": 9492,
+      "norm_bits": 22403,
+      "content_other": "4004328204220789992172887468255407976054761400427390594090689841258166378983189555508411182252726445329483181302908690638835952520446905957668959706586735764684032113866554465483289443021585660208321006120806964643619828888756332310375082250426667478401415662894688284756598838402403441956004331093984949043846953012504640997875868634575256030609975212120036405113819060037901354346933669026244025865704126265785624701080435565296349118760317609133636551632662303745746612548828125"
+    }
+  ]
+}

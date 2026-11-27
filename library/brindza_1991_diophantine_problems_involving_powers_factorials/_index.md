@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T17:04:21Z
+updated: 2026-11-25T18:57:10Z
 ---
 
 # Brindza–Erdős (1991): On some diophantine problems involving powers and factorials
@@ -47,9 +47,11 @@ observes that in this generality the question is hopeless. Theorem 1 proves the
 fixed-summand result: for every positive integer r there is n_0(r) such that no
 integer of the form n_1! + ... + n_r! with n_0 < n_1 < ... < n_r is powerful,
 that is, each such integer has a prime dividing it to the first power only; the
-proof combines an elementary product-of-primes inequality with a strong theorem
-on primes in short intervals that has no effective proof, so no explicit n_0(r)
-is given. Theorem 2 shows that all solutions of equation (6), (p-1)! + a^{p-1}
+proof combines an elementary product-of-primes inequality with a short-interval
+prime estimate, display (4), which the paper introduces as "a strong theorem on
+prime numbers for which there is no effective proof (though such a proof could
+be constructed in principle)" (p. 2), and the paper gives no explicit n_0(r).
+Theorem 2 shows that all solutions of equation (6), (p-1)! + a^{p-1}
 = p^k in positive integers a, k, p with p > 2 prime, satisfy max{p, a, k} < C
 for an effectively computable absolute constant C; the proof uses Baker's method
 for the lower and upper bounds on k in (7), the upper one C_2 p^3 and the lower

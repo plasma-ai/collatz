@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:37:38Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-26T11:30:19Z
 ---
 
 # Akiyama–Frougny–Sakarovitch (2008): rational base number systems
@@ -97,7 +97,7 @@ Section 3 (pages 61–70), the integers. For coprime p > q ≥ 1 the modified
 division (MD) algorithm writes N_0 = N and q N_i = p N_{i+1} + a_i with
 a_i ∈ A = {0, …, p − 1} (display (1), page 62), stops when N_{k+1} = 0,
 and yields N = Σ_{i=0}^{k} (a_i/q)(p/q)^i (2); the word a_k ⋯ a_0, written
-least significant digit first, is a p/q-representation of N, unique by
+most significant digit first, is a p/q-representation of N, unique by
 Theorem 1 and therefore called the p/q-expansion ⟨N⟩_{p/q} (⟨0⟩ is the
 empty word). The p/q number system is U = {(1/q)(p/q)^i : i ∈ Z} with the
 alphabet A (page 63); for q = 1 it is base p, and the paper stresses that
@@ -150,8 +150,8 @@ the words of 0*L_{p/q}.
 (page 75): for q > 1 no element of W_{p/q} but 0^ω is eventually periodic,
 a direct consequence of Lemma 8. Section 4.4 (pages 77–79), the Josephus
 problem: Proposition 30, Corollary 31 and Remark 32 (page 77: for
-p ≥ 2q − 1 the digits g_k of γ_{p/q} follow from G_{k+1} = ⌈(p/q) G_k⌉ and
-g_{k+1} = q G_{k+1} mod p, the ⌈αx⌉ iteration of Odlyzko–Wilf [17]);
+p ≥ 2q − 1 the digits g_k of γ_{p/q} are related to the recurrence
+G_{k+1} = ⌈(p/q) G_k⌉, the ⌈αx⌉ iteration of Odlyzko–Wilf [17]);
 Example 3: ω_{3/2} is the constant K(3). Section 5 (pages 79–86), the
 reals: Definition 33 (page 79) declares W_{p/q} the set of p/q-expansions
 of reals, an element a expanding x = π(.a); Theorem 2 (page 80): every
@@ -171,8 +171,8 @@ labeled h_0, it must contain no factor 11, and the nonexistence of
 Z-numbers is transferred to showing that no n has w(n) meeting those
 constraints.
 
-The corpus consumes the paper on one research route and attributes to it
-on three theory pages, none of which carries a tier for it.
+The corpus consumes the paper on research routes and attributes to it
+on theory pages, without assigning the source an independent verification tier.
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|L527's
 afs_tape_dichotomy route]] names the paper its "printed base" for three
 facts — unique finite expansions of integers (Theorem 1), L_{3/2} not
@@ -219,6 +219,30 @@ read only as far as needed to locate the statements. No proof is
 verified; Sections 4.2, 4.3 and 5.2 and the results not named above
 (Theorems 36 and 44, Propositions 35, 37, 42 and 45, Corollaries 38 and
 50) were not read beyond their statements or headings.
+
+## Paired-path applicability and print cautions
+
+The
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/rational_base_paths/_index|paired-path dictionary]]
+specializes the forward tree and bottom map to p=243, q=128. Its
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/rational_base_paths/sources|source comparison]]
+records the inspected Sections 3–4 statements, their exact scope and the
+finite applicability checks. Nonperiodicity permits a sparse aperiodic
+path; Corollary 31 and Theorem 3 require p>=255 at q=128, so p=243
+does not qualify.
+Page images 57, 65, 70–71, 75 and 77 were inspected for this application.
+This is an author reading, not an independent audit.
+
+Two printed formulas need mathematical care. In Lemma 27, page 75,
+the displayed definition of rho_k omits the floor of the tail value.
+Splitting the expansion into its integer prefix and tail shows that the
+floor identity requires rho_k=floor(pi(.tail)); the unfloored tail is
+not generally an integer. In Remark 32, page 77, the printed second
+congruence omits q. The edge identity instead gives
+g_(k+1)=qG_(k+1)-pG_k, hence g_(k+1)=qG_(k+1) mod p, with the digit
+chosen in the bottom alphabet. The transcription preserves the printed
+formulas; these corrected identities are derived from the definitions,
+not attributed to those printed displays as written.
 
 ## Extracted results
 

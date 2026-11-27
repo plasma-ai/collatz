@@ -1,0 +1,662 @@
+[
+  {
+    "code": "0",
+    "t": 7,
+    "O": 5,
+    "height_offset": "287/243",
+    "finite_nodes": 39,
+    "integer_boundary_nodes": 12,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "1",
+    "t": 7,
+    "O": 5,
+    "height_offset": "251/243",
+    "finite_nodes": 39,
+    "integer_boundary_nodes": 13,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "00",
+    "t": 14,
+    "O": 10,
+    "height_offset": "106477/59049",
+    "finite_nodes": 381,
+    "integer_boundary_nodes": 100,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "01",
+    "t": 14,
+    "O": 10,
+    "height_offset": "101869/59049",
+    "finite_nodes": 393,
+    "integer_boundary_nodes": 103,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "10",
+    "t": 14,
+    "O": 10,
+    "height_offset": "97729/59049",
+    "finite_nodes": 377,
+    "integer_boundary_nodes": 99,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "11",
+    "t": 14,
+    "O": 10,
+    "height_offset": "93121/59049",
+    "finite_nodes": 389,
+    "integer_boundary_nodes": 102,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "000",
+    "t": 21,
+    "O": 15,
+    "height_offset": "30576119/14348907",
+    "finite_nodes": 3034,
+    "integer_boundary_nodes": 770,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "001",
+    "t": 21,
+    "O": 15,
+    "height_offset": "29986295/14348907",
+    "finite_nodes": 3153,
+    "integer_boundary_nodes": 795,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "010",
+    "t": 21,
+    "O": 15,
+    "height_offset": "29456375/14348907",
+    "finite_nodes": 3002,
+    "integer_boundary_nodes": 766,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "011",
+    "t": 21,
+    "O": 15,
+    "height_offset": "28866551/14348907",
+    "finite_nodes": 3126,
+    "integer_boundary_nodes": 793,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "100",
+    "t": 21,
+    "O": 15,
+    "height_offset": "28450355/14348907",
+    "finite_nodes": 3030,
+    "integer_boundary_nodes": 769,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "101",
+    "t": 21,
+    "O": 15,
+    "height_offset": "27860531/14348907",
+    "finite_nodes": 3149,
+    "integer_boundary_nodes": 794,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "110",
+    "t": 21,
+    "O": 15,
+    "height_offset": "27330611/14348907",
+    "finite_nodes": 2998,
+    "integer_boundary_nodes": 765,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "111",
+    "t": 21,
+    "O": 15,
+    "height_offset": "26740787/14348907",
+    "finite_nodes": 3122,
+    "integer_boundary_nodes": 792,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "0000",
+    "t": 28,
+    "O": 20,
+    "height_offset": "8031879541/3486784401",
+    "finite_nodes": 23121,
+    "integer_boundary_nodes": 5801,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "0001",
+    "t": 28,
+    "O": 20,
+    "height_offset": "7956382069/3486784401",
+    "finite_nodes": 23845,
+    "integer_boundary_nodes": 5963,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "0010",
+    "t": 28,
+    "O": 20,
+    "height_offset": "7888552309/3486784401",
+    "finite_nodes": 22841,
+    "integer_boundary_nodes": 5732,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "0011",
+    "t": 28,
+    "O": 20,
+    "height_offset": "7813054837/3486784401",
+    "finite_nodes": 23752,
+    "integer_boundary_nodes": 5947,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "0100",
+    "t": 28,
+    "O": 20,
+    "height_offset": "7759781749/3486784401",
+    "finite_nodes": 23078,
+    "integer_boundary_nodes": 5794,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "0101",
+    "t": 28,
+    "O": 20,
+    "height_offset": "7684284277/3486784401",
+    "finite_nodes": 23809,
+    "integer_boundary_nodes": 5957,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "0110",
+    "t": 28,
+    "O": 20,
+    "height_offset": "7616454517/3486784401",
+    "finite_nodes": 22809,
+    "integer_boundary_nodes": 5726,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "0111",
+    "t": 28,
+    "O": 20,
+    "height_offset": "7540957045/3486784401",
+    "finite_nodes": 23723,
+    "integer_boundary_nodes": 5943,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "1000",
+    "t": 28,
+    "O": 20,
+    "height_offset": "7515318889/3486784401",
+    "finite_nodes": 23117,
+    "integer_boundary_nodes": 5800,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "1001",
+    "t": 28,
+    "O": 20,
+    "height_offset": "7439821417/3486784401",
+    "finite_nodes": 23841,
+    "integer_boundary_nodes": 5962,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "1010",
+    "t": 28,
+    "O": 20,
+    "height_offset": "7371991657/3486784401",
+    "finite_nodes": 22837,
+    "integer_boundary_nodes": 5731,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "1011",
+    "t": 28,
+    "O": 20,
+    "height_offset": "7296494185/3486784401",
+    "finite_nodes": 23748,
+    "integer_boundary_nodes": 5946,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "1100",
+    "t": 28,
+    "O": 20,
+    "height_offset": "7243221097/3486784401",
+    "finite_nodes": 23074,
+    "integer_boundary_nodes": 5793,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "1101",
+    "t": 28,
+    "O": 20,
+    "height_offset": "7167723625/3486784401",
+    "finite_nodes": 23805,
+    "integer_boundary_nodes": 5956,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "1110",
+    "t": 28,
+    "O": 20,
+    "height_offset": "7099893865/3486784401",
+    "finite_nodes": 22805,
+    "integer_boundary_nodes": 5725,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  },
+  {
+    "code": "1111",
+    "t": 28,
+    "O": 20,
+    "height_offset": "7024396393/3486784401",
+    "finite_nodes": 23719,
+    "integer_boundary_nodes": 5942,
+    "small_boundary": [
+      {
+        "b": 0,
+        "alpha": "1"
+      },
+      {
+        "b": 1,
+        "alpha": "3"
+      },
+      {
+        "b": 2,
+        "alpha": "3"
+      }
+    ]
+  }
+]

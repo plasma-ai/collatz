@@ -28,9 +28,10 @@ statement: |
   input. [map: C]
 status: proved
 tier: 0
+lean: Collatz.L149.claim
 depends_on: [L52, L40]
 created: 2026-07-23T21:50:00Z
-updated: 2026-10-07T20:25:31Z
+updated: 2026-11-06T20:43:05Z
 ---
 
 # theory/g2_divergence/b1/L149_kl_ladder_rung4
@@ -52,8 +53,8 @@ root orders 64/2048, tightness asserted), all 54 certificate
 inequalities and c_4 in exact rationals, frontier control (42/64
 must and does fail), D4 lift-image exactness on the real C-map,
 quarter-integer recursion control (s <= 21 coverage documented),
-cousin wiring identity, end-to-end floor; ground truth and
-untruncated Perron behind --full.
+cousin wiring identity, end-to-end floor; the full default run adds
+untruncated Perron and deep spots.
 
 ***
 
@@ -101,8 +102,27 @@ The THEOREMS of L52 and L40 are never consumed -- the rungs share
 substrate, not conclusions.
 [[theory/g2_divergence/b1/L148_kl_ladder_rung3/_index|L148]] is NOT a
 dependency: nothing from the k = 3 rung enters this proof; it
-appears only in comparisons. The mod-81 window lemma (D4) is new and
-proved on this page.
+appears only in comparisons. Lemma D4 is proved on this page; no rung
+supplies it (its (ii), and the residue sweep in (iii), are the n = 4
+case of Krasikov 1989 Lemma 1(i), carried to C's branch-node classes
+by z = 2a). The construction is credited, not consumed, and no
+shortcut-map statement enters the proof. The box-closure counts P*_w
+and the class infima H^m over non-cycle targets are the C-map
+counterparts of the counts |G(v, x)| and the functions phi_n^m of
+[[../library/krasikov_1989_how_many_numbers/_index|Krasikov 1989, printed pages 792-794 -- credit, not a proof
+dependency; Lemma 1, Lemma 4 and (2.4)-(2.5) claims checked, proofs unread]].
+The three-lift minimum M^{r27} corresponds to his (2.5), and the
+per-branch-node recursion to his Lemma 4 system (2.4). Both are
+restated as Proposition 2.1 and (2.6) of
+[[../library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|Krasikov-Lagarias 2003, page 3,
+location-inspected]]. Lemma G4's one-orbit, delta-truncated system
+and Lemma H4's feasible-certificate induction are the C-native form of
+the splitting, the mu-truncation and Theorem 2.1 (the system (2.8) and
+the program (2.9)) of
+[[../library/applegate_lagarias_1995_density_bounds_2/_index|Applegate-Lagarias 1995 II, section 2 -- Theorem 2.1
+inspected for context only, not extracted]]. Krasikov-Lagarias
+Theorem 2.2 is the untruncated counterpart, which this proof does not
+reproduce (the untruncated_advance door at L148).
 
 **Honesty: where the certified exponent sits.** 41/64 is a rationalized value
 under the k = 4 system's capacity, and the gap decomposes cleanly (floats,
@@ -161,9 +181,11 @@ boxes of size ~2^{22..54} w, which is infeasible (the count itself grows like
 box^theta). Unlike at k = 3, where a single check at y = 20 > smax = 18
 exercised the full six-term sum, the k = 4 full-sum case y > 54 has never
 been empirically exercised. What covers the deep-shift rows instead: the
-ground-truth leg verifies every table row at every shift <= 54 on the real C-map
-(child edges in both directions, lift-image exactness, forced descent), and
-Lemma F itself is shift-uniform (its proof never cases on s). This is a stated
+window check on the real C-map -- for every fertile odd w <= 1000, the
+twenty-seven branch nodes 2^{k0+2i} w (shifts <= 54) hit O81 once each, their
+children's mod-27 residues match the class table of w mod 81 row by row, and the
+three mod-243 lifts of w send each child to the three mod-81 lifts of its r27 --
+and Lemma F itself is shift-uniform (its proof never cases on s). This is a stated
 limitation of the CONTROL, not of the proof -- and it is recorded as one: the
 open door
 [[research/g2_divergence/b1/kl_ladder_rung4_l149/doors/deep_shift_control/_index|deep_shift_control]]
@@ -209,8 +231,11 @@ fail), checks Lemma D4 against real ray elements including the
 lift-image exactness, runs the quarter-integer-height recursion
 control with its coverage documented, checks the cousin wiring
 identity exactly, and checks the end-to-end floor at real-x
-resolution; the full-depth ground-truth enumeration and the
-untruncated-Perron measurement sit behind `--full`.
+resolution. The default run is the full check (window w <= 1000,
+Step A roots m <= 400, recursion w <= 25 with deep spots to y = 21,
+forward sweeps to 2^18, and the untruncated-Perron measurement);
+`--quick` reduces the ranges and skips the deep spots and the Perron
+measurement.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
 L149 as the ladder's deepest built rung: the mod-81 system certifying
@@ -218,7 +243,14 @@ L149 as the ladder's deepest built rung: the mod-81 system certifying
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); machine evidence green in quick and full
-modes. The claim is recorded by its author (tier 0). This card
+modes. The claim is recorded by its author (tier 0). The declaration
+named in the `lean:` field, `Collatz.L149.claim`, exists in the Lean
+corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide); the Lean proof uses claim
+L52's ray-block recursion and designated seed and claim L40's counting
+lemmas. No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, so the tier stays as
+recorded. This card
 describes a fresh-context refutation review -- the filed statement
 matched digit-exact to the registry row of record with the
 depends_on repair (L52 joins L40, since the proof consumes L52's

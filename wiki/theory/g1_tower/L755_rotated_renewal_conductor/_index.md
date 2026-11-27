@@ -35,9 +35,10 @@ statement: |
   content, common monomial and common polynomial cancellation.
 status: proved
 tier: 0
+lean: Collatz.L755.claim
 depends_on: []
 created: 2026-10-21T02:28:09Z
-updated: 2026-10-21T02:28:09Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g1_tower/L755_rotated_renewal_conductor
@@ -96,8 +97,13 @@ written argument, not extrapolation from these cases.
 ## Current standing
 
 Proved, tier 0: an author-recorded argument by Plasma AI.
-No independent verification or Lean proof is asserted.
-The uniform affordable relative supplier and L527 remain open.
+The declaration named in the `lean:` field, `Collatz.L755.claim`,
+exists in the Lean corpus and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit
+of that declaration are retained, so the tier stays as recorded
+(tier 0). The uniform affordable relative supplier and L527 remain
+open.
 
 ## Roadmap
 

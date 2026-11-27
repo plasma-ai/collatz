@@ -41,9 +41,10 @@ statement: |
   C(-1/3) = 0) [map: C on Z_2]
 status: proved
 tier: 1
+lean: Collatz.L29.claim
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-10-07T20:19:12Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/wall/foundations/L29_divergence_dichotomy
@@ -154,7 +155,12 @@ and `evidence/_index.md` (its `verify/` link row and `updated:` stamp
 only), and added the `evidence/verify/` pages; the tier attaches to the
 bytes of 2026-09-18. This standing rests on that graded review and the
 materiality ruling filed with it; no other record is retained under
-`evidence/verify/`.
+`evidence/verify/`. The declaration named in the `lean:` field,
+`Collatz.L29.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of
+that declaration are retained, so the tier stays as recorded: tier 1 rests
+on the refutation-charge review and its grade recorded above.
 
 ## Roadmap
 

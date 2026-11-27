@@ -1,0 +1,6 @@
+{
+  "ternary_exponents": [10, 12, 13, 15],
+  "quinary_population_exponents": [8, 10],
+  "plus_collapse": {"A": 1024, "Y": 181, "clock": 54, "weighted_energy": 3087, "unit_energy": 482, "max_packet": 6},
+  "slow_inverse_root": {"exponent": 320, "budget": 64, "root_to_one": 2813}
+}

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T17:50:00Z
-updated: 2026-10-20T17:59:41Z
+updated: 2026-11-25T12:15:20Z
 ---
 
 # A whole-conductor algebra with the torsion coordinate retained
@@ -201,6 +201,22 @@ the localization at 6, where those denominators are units.
 The representation makes the ideal and the coefficient constraints
 available for an attack; it does not prove (9), a strict decrease,
 or an easier substitute for (9).
+
+**Post-mortem.** Target (9) fails as a step toward excluding integral
+words. On an integral survivor \(J=(h,\beta_w)\) is the ideal
+\((h)\), the same for every such word of the cell, so a relation in
+the quotient by \(J\) is a property of \(h\) and not of the word. The
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/integral_lattice/relation_margin|relation-margin
+page]] proves, on qualified L328, that every signed relation modulo
+\(\Delta\) with \(0<N\le AK\) has \(N>AK-(22+28\log_2K)K\). Since
+\(K>A/2\) on a survivor, (9) is unmet once \(A\) passes a threshold
+that depends only on \(C\) and \(\delta\). The identities (1)--(8)
+stand; the failure does not affect them. What this page still offers
+an attack is the word element \(\beta_w\) and the coefficients of
+\(h^{-1}\beta_w\); a relation in the quotient by \(J\) is not. This
+is a proved obstruction to (9) as a link, at author-recorded
+standing; the
+[route's post-mortem](../post_mortem.md) gives the full account.
 
 Any use of a number-field unit theorem must handle the fact that
 \(\mathcal O\) may have zero divisors, its degree grows, and components

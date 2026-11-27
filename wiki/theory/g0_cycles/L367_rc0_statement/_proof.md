@@ -197,8 +197,9 @@ source claim at recorded standing with riders named.
   Every consumer says this class out loud.]
 - **(C2) Hercher fence.** m >= 92. [L119: the ladder at floor 2^71
   stalls at m = 92 (m* = 91 an honest negative); conditional on
-  (C1) plus the L183 Theorem-21' repair, whose weakening flag rides
-  every consuming clause: 21' does not formally imply printed 21.
+  (C1) plus L183, whose part C proves printed Theorem 21 and whose
+  Theorem-21' repair re-runs the ladder exactly; 21' alone does not
+  formally imply printed 21.
   Subsumption: (C2) kills every generalized-circuit class m <= 91,
   so the classical circuit exclusion is subsumed, not separately
   consumed.]
@@ -476,8 +477,8 @@ mapping is written here once.
 
 **(G1) The clause-list interface.** RC-0 subsumes the earlier
 eight-clause draft of the residual class: the external floor
-became (C1); the fence became (C2) with the weakening flag spelled
-out; the m = 92 window became (C3) with the lower end raised 3.0x
+became (C1); the fence became (C2) with its Theorem 21 conditionality
+spelled out; the m = 92 window became (C3) with the lower end raised 3.0x
 by the word-sum floor (2.2 bits to 0.617 bits); the census became
 (C4); the length floors merged into (C5); the shelved odd-count
 backstop became (C6); the circuit/Christoffel exclusions became

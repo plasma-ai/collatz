@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T21:00:00Z
-updated: 2026-09-18T21:00:00Z
+updated: 2026-10-31T21:50:00Z
 ---
 
 # theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review/planted
@@ -33,12 +33,11 @@ updated: 2026-09-18T21:00:00Z
 The five planted controls of the report's attack 10, filed as the mutated
 copies the reviewer ran: each `c<n>_<leg>.py` is the frozen `evidence/main.py`
 of 2026-09-18 with one line changed, and
-`diff collatz/theory/wall/drift/L111_superlog_crash_exclusion/evidence/main.py c<n>_<leg>.py`
-shows exactly that line (the committed `evidence/main.py` is byte-identical to
-its text of that date, checked on 2026-10-03). The copies carry the frozen
-program's own docstring, which describes the unmutated checks. Each copy
-imports `tools` from the repository root, as the evidence does. From the
-repository root:
+`diff wiki/theory/wall/drift/L111_superlog_crash_exclusion/evidence/assets/frozen_subject/collatz/theory/wall/drift/L111_superlog_crash_exclusion/evidence/main.py c<n>_<leg>.py`
+shows exactly that line (that retained copy is the text of that date). The
+copies carry the frozen program's own docstring, which describes the unmutated
+checks. Each copy imports `tools` from the repository root, as the evidence
+does. From the repository root:
 
 ```sh
 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=. python3 collatz/theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review/planted/c1_lb21.py --quick

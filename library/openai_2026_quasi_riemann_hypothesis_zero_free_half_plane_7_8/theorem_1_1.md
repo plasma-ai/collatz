@@ -4,9 +4,11 @@ title: "Theorem 1.1: no zero of any finite-order Hecke L-function over Q(sqrt(-3
 desc: |
   The manuscript's main claim: a zero-free half-plane Re s > 7/8, uniform in
   character, conductor and height, for finite-order Hecke L-functions over
-  Q(sqrt(-3)) and for all Dirichlet L-functions. Claims checked only.
+  Q(sqrt(-3)) and for all Dirichlet L-functions. Claims checked only. The
+  Dirichlet part and the Hecke characters chi o N hold at Re s > 1/2 by
+  the Riemann hypothesis for Dirichlet L-functions, a theorem.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-07T20:33:22Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -49,6 +51,60 @@ and the statements of Proposition 2.1 (continuation criterion), Theorem 3.1
 and Proposition 11.3 (transfer) were read clause by clause in the TeX source.
 The 190-page proof was read for its structure only, as summarized below; no
 step was checked. Nothing here is independently reviewed.
+
+## What the theorem gives
+
+The Riemann hypothesis for Dirichlet $L$-functions is a theorem:
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the 2026 Lean proof]]
+proves that $L(s,\chi)\ne0$ whenever $\operatorname{Re}s>1/2$, for every
+modulus and every Dirichlet character, primitive or not, except the trivial
+character at $s=1$, and the Riemann hypothesis for $\zeta$. The steps below
+are deduced here from that theorem and from statements of the manuscript
+read clause by clause; they are not independently reviewed.
+
+- **Dirichlet $L$-functions and $\zeta$.** Theorem 1.1's second sentence
+  holds with $\operatorname{Re}s>1/2$ in place of $\operatorname{Re}s>7/8$,
+  directly from the theorem.
+- **Hecke characters through the norm.** Let $\chi$ be a Dirichlet character
+  modulo $q$ and $\eta=\chi\circ N$. Proposition 11.3 writes
+  $L_F(s,\eta)$, with the Euler factors at the primes above $3q$ deleted, as
+  $L(s,\chi)L(s,\chi\chi_{-3})$ with the same primes deleted. Each deleted
+  Euler factor is $(1-a\,N\mathfrak p^{-s})^{-1}$ with $|a|\le1$, holomorphic
+  and nonzero on $\operatorname{Re}s>0$. So on $\operatorname{Re}s>1/2$ a
+  zero of $L_F(s,\eta)$ would be a zero of $L(s,\chi)$ or of
+  $L(s,\chi\chi_{-3})$, which the theorem excludes; at $s=1$ a principal
+  factor has a pole and the other factor is finite and nonzero there. Every
+  such $L_F(s,\chi\circ N)$ is therefore zero-free on
+  $\operatorname{Re}s>1/2$.
+- **Hecke characters not through the norm: not covered.** Let $\sigma$ be
+  complex conjugation on $F$. Since $N\circ\sigma=N$, a character
+  $\chi\circ N$ is fixed by $\sigma$. Conversely, a finite-order Hecke
+  character $\eta$ with $\eta\circ\sigma=\eta$ is trivial on the image of
+  $1-\sigma$ on the idele class group of $F$, which for the cyclic extension
+  $F/\mathbb Q$ is the kernel of the norm (the vanishing of the Tate
+  cohomology of the idele class group in degree $-1$); so $\eta$ factors
+  through the norm and extends to a Dirichlet character. If
+  $\eta\circ\sigma\ne\eta$, the representation induced from $\eta$ to
+  $\mathbb Q$ is irreducible of dimension two, $L_F(s,\eta)$ is its Artin
+  $L$-function up to finitely many Euler factors, and no product of
+  Dirichlet $L$-functions equals it, so the theorem says nothing about its
+  zeros. For these characters the half-plane $\operatorname{Re}s>7/8$
+  stays the manuscript's unreviewed claim. An example is a cubic character
+  $\eta$ cutting out $F(2^{1/3})=\mathbb Q(\zeta_3,2^{1/3})$, whose Galois
+  group over $\mathbb Q$ is $S_3$: $L_F(s,\eta)=L(s,\rho)$ for the
+  two-dimensional representation $\rho$ of $S_3$, and the Dedekind zeta
+  function of that field is $\zeta(s)L(s,\chi_{-3})L(s,\rho)^2$. The
+  manuscript's claim would give that Kummer field's zeta function a
+  zero-free half-plane $\operatorname{Re}s>7/8$, not the Riemann hypothesis
+  for it. The claim covers the zeta function of every field abelian over
+  $F$, a product of the $L_F(s,\eta)$ over the characters of its Galois
+  group over $F$; every $\mathbb Q(\zeta_3,a^{1/3})$ is one. Among Hooley's
+  fields $\mathbb Q(\zeta_n,2^{1/n})$ for base 2, it reaches only those with
+  $n$ dividing 6: $n=3$ and $n=6$, beyond $n=1,2$, whose fields are abelian
+  over $\mathbb Q$. For $n=6$, $F$ contains the sixth roots of unity and 2
+  is neither a square nor a cube in $F$, so $F(2^{1/6})/F$ is cyclic of
+  degree 6. The claim reaches no field with a prime factor of $n$ at least
+  5.
 
 ## Proof pointer
 
@@ -123,7 +179,7 @@ the Hecke functional equation as in Gao and Zhao (equation (1.1)); the
 Chebotarev density theorem in the form of Thorner and Zaman (Theorem 1.1) for
 primes in a fixed ray class; the ray-class description of finite-order Hecke
 characters (Milne's notes, Chapter VI). The planar additive large sieve
-(Lemma 6.1) is proved in the text and compared with Huxley and with Baier
+(Lemma 6.1) is argued in the text and compared with Huxley and with Baier
 and Bansal; the truncated-inverse zero detector is compared with Maynard and
 Pratt (Appendix C). A release manuscript on the first moment of cubic Gauss
 sums is cited and explicitly not used.
@@ -131,7 +187,8 @@ sums is cited and explicitly not used.
 ## Bears on
 
 - [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/import_triviality_frontier/_index|L568's import-triviality frontier]]:
-  context only; row 7 cites the manuscript as the unconditional Ankeny-type
-  row, and the lead's verdict does not change, as the
+  context only; row 7 cites the manuscript for its Dirichlet half-plane,
+  which the theorem gives at $\operatorname{Re}s>1/2$, and the lead's
+  verdict does not rest on it, as the
   [[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/_index|source card]]
   explains.

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T11:30:00Z
-updated: 2026-10-07T22:02:39Z
+updated: 2026-11-11T02:56:00Z
 ---
 
 # theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review
@@ -185,8 +185,10 @@ both cards. Tier 2 remains unwarranted until an independent whole-statement
 fidelity audit of `Collatz.L325.claim` is graded and the non-author
 clean-checkout Lean gate is run at that promotion. This acceptance covers
 the statement as it stood before 2026-10-07; the statement as corrected on
-2026-10-07 holds tier 1 on the second review under `../refutation_review_2/`,
-not on this record.
+2026-10-07 is the subject of the second review under `../refutation_review_2/`,
+and the statement as repaired after it the subject of the third under
+`../refutation_review_3/`, on which L325 stands at tier 1; this record warrants
+neither.
 
 **Reviewed bytes.** The `statement:` field with its Conventions and Scope
 paragraphs, `_proof.md`, `evidence/_index.md` (without its

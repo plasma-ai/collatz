@@ -81,9 +81,10 @@ statement: |
   fixes the definitions].
 status: proved
 tier: 0
+lean: Collatz.L262.claim
 depends_on: [L212]
 created: 2026-07-23T23:20:00Z
-updated: 2026-10-07T22:45:16Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/wall/wallk/L262_slack_frontier_law
@@ -178,7 +179,12 @@ open. Beyond r = 7 the spine entry min_u[e_u + B_u(r)] on defined
 landings is a lower bound for E_fail at both signs, exact wherever
 the strict undercut persists, which is certified only in-window
 (proof, Section 4); the statement's "reduces exactly" is read in
-that scope.
+that scope. The declaration named in the `lean:` field,
+`Collatz.L262.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so
+the card stays author-recorded (tier 0).
 
 ## Roadmap
 

@@ -1,0 +1,54 @@
+[
+  {
+    "m": 27,
+    "h": 5,
+    "K": 5,
+    "linear_rank": 5,
+    "linear_dimension": 1,
+    "monomials": 21,
+    "formal_constraints": 30,
+    "formal_rank": 20,
+    "formal_dimension": 1,
+    "source_image_linear": 5781848064,
+    "source_image_quadratic": 33429767035180548096
+  },
+  {
+    "m": 27,
+    "h": 5,
+    "K": 8,
+    "linear_rank": 5,
+    "linear_dimension": 4,
+    "monomials": 45,
+    "formal_constraints": 45,
+    "formal_rank": 35,
+    "formal_dimension": 10,
+    "source_image_linear": 1048576,
+    "source_image_quadratic": 1099511627776
+  },
+  {
+    "m": 27,
+    "h": 6,
+    "K": 6,
+    "linear_rank": 6,
+    "linear_dimension": 1,
+    "monomials": 28,
+    "formal_constraints": 42,
+    "formal_rank": 27,
+    "formal_dimension": 1,
+    "source_image_linear": 4638346575872,
+    "source_image_quadratic": 21514258957903507052560384
+  },
+  {
+    "m": 31,
+    "h": 5,
+    "K": 5,
+    "linear_rank": 5,
+    "linear_dimension": 1,
+    "monomials": 21,
+    "formal_constraints": 30,
+    "formal_rank": 20,
+    "formal_dimension": 1,
+    "source_image_linear": 14680064,
+    "source_image_quadratic": 215504279044096
+  }
+]

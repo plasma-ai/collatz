@@ -1,0 +1,57 @@
+id: L379
+statement: |
+  Anchor convention on the shortcut map T (T(x) = (3x+1)/2 for odd
+  x, x/2 for even), hop-boundary convention explicit: an anchor is
+  an odd orbit value arrived at from an even value (or the segment's
+  initial odd point) — the first odd value once the halvings end;
+  write x = 2^d m - 1 with depth d = v_2(x+1) >= 1 and odd mantissa
+  m (plus lane; twin lane 3x-1 has anchors x = 2^d m + 1). A hop
+  runs anchor to next anchor: d odd steps to the even value
+  3^d m - 1, then v = v_2(3^d m - 1) >= 1 even steps to
+  x' = 2^{d'} m' - 1; the hop is tight iff v = 1, a break iff
+  v >= 2. Over a W-hop chain: D = sum d_i, X = sum (v_i - 1) the
+  deficit, A = sum (d_{i+1} + v_i) = D - d_0 + d_W + W + X,
+  n_1 = #(depth-1 hops), L3 = log2(3). THEOREM U (unified hop
+  identity): every hop, tight or break alike, satisfies
+  m'*2^{d'+v} = 3^d*m + (2^v - 1), with carry 2^v - 1 always
+  positive on the plus lane (negated on the twin lane) and telescope
+  factor f = 1 + (2^v - 1)/(3^d m) in [1 + 1/(2x'+1), 1 + 1/x'),
+  left equality iff tight — the break rewrite (the predecessor
+  obstruction: "the geometric +1 carry sum is lost at breaks; a
+  two-lane alternating telescope is needed") is dissolved: the carry
+  compounds into 2^v - 1, one lane, one sign. Dagger promotions of
+  the all-tight kit, on the plus lane: LEMMA A-dagger (general
+  telescope over any W-hop chain of a positive T-orbit:
+  m_W 2^A = 3^D m_0 + C with C > 0, the index identity above, and
+  per-hop carry ratio (2^{v_i} - 1)/(3^{d_i} m_i) < 1/x_{i+1});
+  THEOREM S-dagger (every positive T-cycle satisfies exactly
+  (W + X) - D(L3 - 1) = log2 P with P in (1, prod(1 + 1/x_i)),
+  hence W + X > D(L3 - 1) and n_1 + 2X > (2 L3 - 3) D > (4/25) D;
+  all-deep cycles (n_1 = 0) need X > (L3 - 3/2) D > (2/25) D; if
+  x_min >= W/ln2 the integer X is forced: X = ceil(D(L3-1)) - W);
+  THEOREM K-dagger (every plus mantissa return m_W = m_0 with all
+  hop depths >= 2 satisfies (d_W - d_0) + X > D(L3 - 3/2) —
+  nonvacuous: break-funded all-deep returns exist, the sub-2*10^6
+  first-return witnesses being x_0 = 3, 23, 39, 5631, every one
+  paying with a negative spike covered by X); LEMMA L-dagger
+  (backward-CRT realization: every (depth, deficit) word with
+  d_i, v_i >= 1 is realized with exact valuations by exactly one odd
+  congruence class of m_W mod 2*3^D — the general strata are
+  inhabited and deficit supply is combinatorially free); LEMMA
+  R-dagger (the signed steering read survives breaks on full
+  T-orbits: log2(m_i/m_0) = D_i L3 - A_i + log2 P_i with strictly
+  one-sided error, per-hop budget 3^{-d_k}/m_k on tight hops and
+  1/x_{k+1} at breaks — sign, lattice, and side of the rotation
+  orbit are break-stable). Certified general deep-top cycle
+  thresholds (fenced, consuming the kappa = 57 fenced measure of
+  L376): no positive T-cycle with D <= Q has all anchor depths
+  >= d*_gen(Q), where d*_gen(10^12) = 80 and d*_gen(10^100) = 662
+  (criterion-exact minima for (2^d - 1) d ln2 >= 57 Q^2). EIM
+  SPLICE E1 (unfenced; consumes the L328 depth law
+  eim(14.3, 360, 1) — the first L328 consumption on the cycles
+  side): no positive T-cycle exists whose anchor depths all satisfy
+  d_i >= (143/10) log2 D + 9, for EVERY D, no fence; companions E2
+  (the fenced 80/662 rederived depth-floor-only, no height import)
+  and E3 (unfenced tight-stratum kill at d_min >= (143/10) log_3 D
+  + 6). All statements are cycle or mantissa-return statements;
+  nothing here claims anything about divergent orbits. [map: T]

@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T14:08:18Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-26T06:51:02Z
 ---
 
 # Berg–Meinardus (1994): functional equations for Collatz
@@ -250,6 +250,12 @@ displays. Everything else named above is **unread**. No proof grade is
 claimed, and no result page is extracted: the consumers take attribution and
 reformulations, and a page that later consumes a statement of the paper
 inherits this claims-checked standing and discloses it.
+
+The [[../wiki/research/basin_section_rigidity/section_span|exact basin-section
+sketch]] re-derives the coefficient interface of Lemma 6 and uses Theorem 5
+as the published generating-function reformulation. Its additional proposal
+of finite joint section dimension is an open supplier, not a consequence
+attributed to this paper.
 
 
 No file of this source is held: no license on record permits its redistribution,

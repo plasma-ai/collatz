@@ -7,7 +7,7 @@ desc: |
   shifts, the ordinary average of f_1(n+h_1)f_2(n+h_2) tends to zero, with no
   rate. Claims checked only.
 created: 2026-10-12T23:13:55Z
-updated: 2026-10-12T23:13:55Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -59,8 +59,8 @@ Elliott conjecture for ordinary averages. For $\lambda$, Lemma 18.5 (p. 85)
 gives (1.2) in quantitative form,
 $\inf_{|t|\le X}D(\lambda,\chi n^{it};X)\ge\frac14\sqrt{\log\log X}-O_\chi(1)$
 for $X\ge100$, and the closing paragraph of Section 18 (p. 86) observes that
-$\mu$ has the same distances as $\lambda$, so any pair drawn from
-$\{\lambda,\mu\}$ qualifies.
+$\mu$ has the same distances as $\lambda$ and concludes that any pair drawn
+from $\{\lambda,\mu\}$ qualifies.
 
 **Formalization.** The release's Lean page for the family describes a
 formalization of this statement, in two comparator theorems, each named

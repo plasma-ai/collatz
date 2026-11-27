@@ -7,7 +7,7 @@ desc: |
   bound U(n), which is m + 1, m + 2, m + 2, m + 4 for n = 4m + 0, 1, 2, 3; an
   AI-assisted preprint, compiled at statement depth only.
 created: 2026-09-18T16:10:00Z
-updated: 2026-10-08T15:17:51Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -71,7 +71,7 @@ Van Doorn's
 (the upper bound, the paper's Theorem 1.1); Dress's discrepancy bound (the
 paper's Theorem 2.5, not in the library); Dirichlet's approximation theorem
 (Theorem 2.4); the paper's Lemma 2.1, $\Phi(m)\ge\frac27m(m+1)$ for every
-$m\ge1$, whose cases $m<360$ the paper settles by the integer computation of
+$m\ge1$, whose cases $m<360$ the paper treats by the integer computation of
 Section 5 (p. 2); the framework of the
 [[cipollini_2026_optimality_van_doorn_upper_bound_mayer_erdos_farey/_index|Cipollini preprint]]
 (claims checked only).

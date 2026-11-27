@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-11-25T08:45:21Z
 ---
 
 # collatz
@@ -49,6 +49,33 @@ natural density one with one clock for every threshold tending to infinity,
 m <= C_Coll log N raw steps with C_Coll = 1509503/(5000 log 2) < 436; it is
 still descent below a growing threshold, not arrival at 1, and is a different
 paper from the positive-density theorem below.
+[[allikvere_2026_almost_bounded_natural_density/theorem_1_2|Allikvere's
+Theorem 1.2]] (claims checked; proof not verified), posted on July 13, 2026,
+states the same density-one conclusion with no clock; the preprint's
+version 2 adds
+[[allikvere_2026_almost_bounded_natural_density/corollary_1_4|Corollary
+1.4]], one clock for every threshold, m <= (3/ln(4/3) + 1/ln 2) ln N +
+O((ln N)^{0.8}) raw steps, below 12 ln N for large N, and
+[[allikvere_2026_almost_bounded_natural_density/theorem_1_3|Theorem 1.3]],
+which bounds the odd starts up to x with no Syracuse iterate at most N_0
+within ln N/ln(4/3) + C_K (ln(N + 2))^{0.8} steps by
+C_0((log N_0)^{−1/29} + x^{−1/2000}) x.
+Three later preprints give other natural-density descents (each claims
+checked; proof not verified).
+[[shaik_2026_polylogarithmic_descent_natural_density/theorem_1_1|Shaik's
+Theorem 1.1]] reaches only the polylogarithmic targets (log n)^{A_FP} U(n),
+A_FP ≈ 9.9911, U tending to infinity, but with both times two-sided, the
+ordinary one (3/log(4/3)) log n + O(√(log n log log n)), a value shared by the
+shortcut and ordinary orbits, and a prescribed relative height.
+[[al_jammas_kolpakov_luo_2026_ternary_residue_mixing/theorem_1_1|Al-Jammas,
+Kolpakov and Luo's Theorem 1.1]] reaches every threshold tending to infinity
+with no clock, and for a fixed threshold N_0 bounds the exceptional upper
+density by O_A((log N_0)^{−A}) for every A > 0.
+[[nashida_2026_fixed_barrier_power_saving/theorem_1_1|Nashida's Theorem
+1.1]] bounds the starts up to X whose orbit stays above N_0 by
+K N_0^{−c'} X for every X, c' ≈ 3.5 · 10^{−6}: a power of the barrier where
+Mazur's timed bound has a power of log N_0, but with no clock and an
+ineffective K.
 [[mazur_2026_positive_density_log_time/theorem_1_1|Mazur's Theorem 1.1]]
 instead gives explicit positive constants c and X0 such that, for every integer
 X >= X0, at least cX positive starts n < X reach 1 within (523/50) log n
@@ -62,6 +89,22 @@ predecessor-density theorem]] (claims checked; proof not verified) carries
 the target 1 to every positive target a with 3 ∤ a: at least c_a X positive
 starts below every large X reach a, with c_a and the cutoff depending on a
 and not effective, and no clock.
+Two later preprints sharpen these constants (each claims checked; proof not
+verified). [[lau_2026_explicit_positive_lower_density/corollary_1_2|Lau's
+Corollary 1.2]], produced and formalized in Lean with AxiomProver, keeps the
+clock 10.46 log n and gives the explicit density 1/D_A,
+D_A = 2^(2^(2^163)), and
+[[lau_2026_explicit_positive_lower_density/theorem_1_3|its Theorem 1.3]]
+makes the predecessor density effective for every target t with 3 ∤ t,
+cycle members included, at t^(−25/11)/D_A.
+[[shaik_2026_positive_density_every_rate/theorem_i_1|Shaik's Theorem I.1]]
+lowers the clock to every c > 3/log(4/3) ≈ 10.428, the typical ordinary
+stopping time per log n, with one density constant for all such c.
+[[el_jaouhari_2026_applegate_lagarias_conjecture_a/theorem_a|El Jaouhari's
+Theorem A]] (claims checked; proof not verified) carries the
+predecessor-density theorem to Applegate and Lagarias's signed count and,
+through a 3x − 1 analogue, to negative targets, claiming their Conjecture A
+with ineffective constants.
 
 These conclusions alone do not exclude a nonempty set of nonconvergent starts,
 but by [[mazur_2026_positive_lower_density_predecessors/corollary_1_2|the
@@ -114,6 +157,22 @@ Haar-null subset, so a measure-one conclusion needs an additional argument to
 control them individually. The useful task is to characterize integer origins
 under these transformations or construct an invariant with arithmetic content;
 Haar theory itself remains a source of tools and comparison models.
+
+**Number rings and lattices.**
+[[kionke_2017_higher_dimensional_collatz/_index|Kionke]] develops geometric
+regions of divergent orbits for residue-class affine maps on lattices.
+His [[kionke_2017_higher_dimensional_collatz/proposition_3|explicit family]]
+has density-one finite stopping time and lower divergent density arbitrarily
+close to one (claims checked; proofs not verified). This supplies a concrete
+comparison when separating typical descent from global orbit behavior.
+Transferring a conclusion to ordinary Collatz requires matching the map and
+the additional arithmetic hypotheses, including the dimension.
+
+[[siegel_2026_hydra_map_numen_formalisms/_index|Siegel's Hydra preprint]]
+allows ideal-indexed affine branches with general rational-linear parts.
+Its digest flags a conflict between Definitions 5.3 and 5.4, exposed by
+the shortened Collatz example. The paper is retained for context; its
+later analytic results remain unverified and are not used by corpus claims.
 
 **Analytic encodings.**
 [[bell_lagarias_2014_genfun_natural_boundaries/_index|Generating

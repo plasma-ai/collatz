@@ -1,0 +1,38 @@
+[
+  {
+    "n": 10459,
+    "source_word": "1101110",
+    "J_bound": 13,
+    "G_bound": 7,
+    "pivots": 48,
+    "nodes": 211,
+    "paid": []
+  },
+  {
+    "n": 60507,
+    "source_word": "1101110",
+    "J_bound": 15,
+    "G_bound": 8,
+    "pivots": 70,
+    "nodes": 279,
+    "paid": []
+  },
+  {
+    "n": 92583,
+    "source_word": "1110110",
+    "J_bound": 16,
+    "G_bound": 9,
+    "pivots": 104,
+    "nodes": 389,
+    "paid": []
+  },
+  {
+    "n": 247131,
+    "source_word": "1101110",
+    "J_bound": 17,
+    "G_bound": 9,
+    "pivots": 102,
+    "nodes": 366,
+    "paid": []
+  }
+]

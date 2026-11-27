@@ -1,0 +1,94 @@
+{
+  "counterwords": [
+    {
+      "name": "far",
+      "file": "far_word.txt",
+      "token_counts": [
+        16384,
+        8192
+      ],
+      "context_length": 14,
+      "totals": [
+        237568,
+        2408448,
+        3817472
+      ],
+      "gap_loss": 19,
+      "conductor_lower_exponent": 3817471,
+      "core_bounds": [
+        3637,
+        3813815
+      ],
+      "repair_pair": [
+        186758,
+        204036
+      ],
+      "seed_counts": [
+        175146,
+        2233302
+      ],
+      "repair_core_bits": 3817256,
+      "repair_valuations": [
+        5,
+        122
+      ],
+      "exact_three_pair": [
+        182,
+        196
+      ],
+      "exact_three_core_bits": 3814112
+    },
+    {
+      "name": "near",
+      "file": "near_word.txt",
+      "token_counts": [
+        32768,
+        14094
+      ],
+      "context_length": 31,
+      "totals": [
+        472846,
+        4793996,
+        7598304
+      ],
+      "gap_loss": 14,
+      "conductor_lower_exponent": 7598300,
+      "core_bounds": [
+        7772,
+        7590514
+      ],
+      "repair_pair": [
+        102277,
+        302163
+      ],
+      "seed_counts": [
+        2026564,
+        2767432
+      ],
+      "repair_core_bits": 7597848,
+      "repair_valuations": [
+        230,
+        132
+      ],
+      "exact_three_pair": [
+        102277,
+        302163
+      ],
+      "exact_three_core_bits": 7597848
+    }
+  ],
+  "calibrations": [
+    {
+      "word": "FFFFFFFGGFFFFGFGFGGFGFFGGFFGGGGG",
+      "core_bits": 5601
+    },
+    {
+      "word": "GFGFFFFFFFFFFGFGGGFFFFGGFFFFFFFFGGGGGFGGFGFFFFGGGGGFFGGFFFGGGGGF",
+      "core_bits": 12071
+    },
+    {
+      "word": "FFFFFFFFGFFGFGFFFGGGFFFGFFFFFFFFFFFFGFFGGFFFFFFGFFGFFFFFGGFFGFGFGGFGGFFGGFGGGFFFGFGGGGFGFGGGGGGGFGGGFFGFGFFFGFGFGGGGFGGGGFGFGFFG",
+      "core_bits": 26534
+    }
+  ]
+}

@@ -2,16 +2,17 @@
 name: tao_2025_quantitative_correlations_problems_prime_factors_consecutive
 title: "Tao–Teräväinen (2025): Quantitative correlations and some problems on prime factors of consecutive integers"
 desc: |
-  Infinitely many n have omega(n+k) <= Omega(n+k) <= Ck for every k, the sum
-  of 1/(2^p - 1) over primes is irrational, and the probability that
-  omega(n) = omega(n+1) has an asymptotic at almost all scales, through a
-  two-point correlation estimate with a power-of-log saving. Context for the
-  every-scale question on L534's entropy-decrement lead; not consumed.
+  States that infinitely many n have omega(n+k) <= Omega(n+k) <= Ck for every
+  k, that the sum of 1/(2^p - 1) over primes is irrational, and that the
+  probability that omega(n) = omega(n+1) has an asymptotic at almost all
+  scales, through a two-point correlation estimate with a power-of-log saving.
+  Context for the every-scale question on L534's entropy-decrement lead; not
+  consumed.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # Tao–Teräväinen (2025): Quantitative correlations and some problems on prime factors of consecutive integers
@@ -31,15 +32,15 @@ version. It is a preprint; no journal acceptance is claimed. The arXiv record
 names arXiv's non-exclusive distribution license (arXiv:2512.01739), every other
 right reserved.
 
-Theorem 1.1 proves a conjecture of Erdős and Straus: there is an absolute
-$C$ such that for infinitely many $n$,
+Theorem 1.1 claims a proof of a conjecture of Erdős and Straus: there is
+an absolute $C$ such that for infinitely many $n$,
 
 $$
 \omega(n+k)\leq\Omega(n+k)\leq Ck
 $$
 
 for every positive integer $k$, and hence $\tau(n+k)\leq2^{Ck}$. Theorem 1.3
-proves that $\sum_{n\geq1}\omega(n)/2^n=\sum_p1/(2^p-1)$ is irrational.
+states that $\sum_{n\geq1}\omega(n)/2^n=\sum_p1/(2^p-1)$ is irrational.
 
 Remark 1.4 on physical/printed p.5 states a separate exact consequence: if
 $a_1,a_2,\ldots$ are arbitrary natural numbers going to infinity, with no

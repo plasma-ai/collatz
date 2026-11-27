@@ -1,0 +1,51 @@
+id: L597
+statement: |
+  THE SATURATED FLAT FAMILY — the wall against clearance-priced exit
+  bars. For every `d >= 1` choose `g in {2,3,4}` with
+  `d + g = 0 (mod 3)`, and put
+
+      d' = (5d + 2g)/3,  A = d' + g = 5(d+g)/3,  s = 2^g - 1,
+      b = the odd representative of 2^{-A} mod 3^d in [1, 2·3^d),
+      a = (2^A b - 1)/3^d,  m = s·a,  m' = s·b.
+
+  Then `(m, d) -> (m', d')` with gap `g` is a genuine anchor hop of the
+  shortcut map (verified by replaying the actual orbit: exactly `d` odd
+  steps, then exactly `g` halvings, landing on `2^{d'} m' - 1`), and:
+
+  - `gcd(m, m') = s = 2^g - 1` (the cofactor law is SATURATED);
+  - `m'·2^{d'+g} = 3^d·m + (2^g - 1)` exactly, with source depth `d`,
+    gap `g` and landing depth `d'` all exact;
+  - the hop is flat: `5d + 2g - 3d' = 0` — the score `3·v_2(x+1) - 2k`
+    is preserved across it;
+  - its local reset entry is `3d' - 2g = 5d`, unbounded;
+  - `m' < m`, from `2^5 > 3^3`.
+
+  Consequently both factors of any cofactor-novelty-shaped payment are
+  exactly one: `(2^g - 1)/gcd(m,m') = 1` and `max(1, m'/m) = 1`.
+
+  WHAT IT WALLS — NARROWED TO WHAT THE CONSTRUCTION PROVES. The family
+  lives on the saturated coset `m = 0 (mod 2^g - 1)`, and on that coset
+  no bar on exit payments can be extracted from clearance size alone:
+  for every `d` there is a hop whose novelty is identically 1 at local
+  reset entry `5d`, so any pointwise payment lower bound in local reset
+  size, quantified over ALL local hops, dies on this family. NOTHING
+  WIDER IS WALLED. The former class-wide clause — that no counting or
+  equidistribution argument over finitely many adaptive cosets can force
+  the novelty factor above 1 — is FALSE, and the refuting counterfamily
+  is recorded here as the witness: for every `D >= 2` choose `t` with
+  `9t + 3 = 2^{D-1} (mod 2^D)` (9 is invertible mod `2^D`) and put
+  `d = 1`, `m = 24t + 7`; the genuine anchor hop from `(m, 1)` has gap
+  exactly `g = 2`, lands at depth exactly `D` with `m' = (18t + 6)/2^D`,
+  and `m = 1 (mod 3)` forces `gcd(m, m') = 1` (a common divisor divides
+  `2^g - 1 = 3`, by THEOREM U), so its novelty factor is
+  `(2^g - 1)/gcd(m, m') = 3` at unbounded local reset entry `3D - 4`;
+  at `D = 2` the tuple is `(t, m, m') = (3, 79, 15)`. One fixed source
+  coset `m = 7 (mod 24)` plus one finite adaptive landing-depth coset
+  per `D` forces novelty exactly 3 — any wall against the full
+  finite-adaptive-congruence class needs an additional global/transport
+  premise this card does not carry.
+
+  SCOPE, LOUD. This is a LOCAL anchor-hop family. It asserts neither
+  global pd nor divergence, and naive chaining is impossible: `m' < m`
+  strictly, so consecutive applications strictly decrease a positive
+  integer. [map: T]

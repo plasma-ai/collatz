@@ -1,0 +1,17 @@
+PASS one BEGIN marker
+PASS one END marker
+PASS report.md == returned text + final newline: filed 34143 bytes, expected 34143 bytes
+PASS report.md ends with exactly one newline
+PASS text after END marker is empty
+PASS listed file present: envelope_certificates.out
+PASS listed file present: envelope_certificates.py
+PASS listed file present: evidence_notes_check.out
+PASS listed file present: evidence_notes_check.py
+PASS listed file present: hop_bruteforce.out
+PASS listed file present: hop_bruteforce.py
+PASS no unlisted files in review/
+PASS return folder field names review/
+PASS verdict field opens with 'refutation-failed.'
+PASS report Verdict section carries 'refutation-failed.'
+PASS report never abbreviates the verdict
+0 failure(s)

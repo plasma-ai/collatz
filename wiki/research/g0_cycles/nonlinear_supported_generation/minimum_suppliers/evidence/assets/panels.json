@@ -1,0 +1,878 @@
+[
+  {
+    "name": "free11",
+    "engine": "finite_cover",
+    "parameters": {
+      "lam": "11/18",
+      "prime": 1,
+      "amax": 4,
+      "tmax": 2,
+      "ib": 2,
+      "jb": 3,
+      "s": 8,
+      "r": 4,
+      "mb": 8,
+      "check": true,
+      "output": null
+    },
+    "expected": {
+      "elimination_counts": [
+        16205,
+        556,
+        9,
+        0
+      ],
+      "survivors": 0
+    }
+  },
+  {
+    "name": "isolated11",
+    "engine": "finite_cover",
+    "parameters": {
+      "lam": "11/18",
+      "prime": 1,
+      "amax": 4,
+      "tmax": 1,
+      "ib": 2,
+      "jb": 3,
+      "s": 8,
+      "r": 4,
+      "mb": 8,
+      "check": true,
+      "output": null
+    },
+    "expected": {
+      "elimination_counts": [
+        16205,
+        2247,
+        104,
+        24
+      ],
+      "survivors": 24
+    }
+  },
+  {
+    "name": "identity",
+    "engine": "finite_cover",
+    "parameters": {
+      "lam": "1",
+      "prime": 1,
+      "amax": 4,
+      "tmax": 2,
+      "ib": 2,
+      "jb": 3,
+      "s": 8,
+      "r": 4,
+      "mb": 8,
+      "check": true,
+      "output": null
+    },
+    "expected": {
+      "elimination_counts": [
+        19445,
+        777,
+        54
+      ],
+      "survivors": 54
+    }
+  },
+  {
+    "name": "long_runs73",
+    "engine": "finite_cover",
+    "parameters": {
+      "lam": "73/216",
+      "prime": 1,
+      "amax": 5,
+      "amin": 3,
+      "tmax": 2,
+      "ib": 2,
+      "jb": 3,
+      "s": 8,
+      "r": 4,
+      "mb": 8,
+      "check": true,
+      "output": null
+    },
+    "expected": {
+      "elimination_counts": [
+        18148,
+        592,
+        0
+      ],
+      "survivors": 0
+    }
+  },
+  {
+    "name": "paid0",
+    "engine": "finite_cover",
+    "parameters": {
+      "lam": "277/810",
+      "prime": 5,
+      "amax": 4,
+      "tmax": 2,
+      "ib": 2,
+      "jb": 3,
+      "s": 8,
+      "r": 6,
+      "mb": 8,
+      "check": true,
+      "output": null
+    },
+    "expected": {
+      "elimination_counts": [
+        729005,
+        27143,
+        0
+      ],
+      "survivors": 0
+    }
+  },
+  {
+    "name": "paid1",
+    "engine": "finite_cover",
+    "parameters": {
+      "lam": "49/135",
+      "prime": 5,
+      "amax": 4,
+      "tmax": 2,
+      "ib": 2,
+      "jb": 3,
+      "s": 8,
+      "r": 6,
+      "mb": 8,
+      "check": true,
+      "output": null
+    },
+    "expected": {
+      "elimination_counts": [
+        874805,
+        47365,
+        0
+      ],
+      "survivors": 0
+    }
+  },
+  {
+    "name": "paid2",
+    "engine": "finite_cover",
+    "parameters": {
+      "lam": "164/405",
+      "prime": 5,
+      "amax": 4,
+      "tmax": 2,
+      "ib": 2,
+      "jb": 3,
+      "s": 8,
+      "r": 6,
+      "mb": 8,
+      "check": true,
+      "output": null
+    },
+    "expected": {
+      "elimination_counts": [
+        1020605,
+        97093,
+        9,
+        0
+      ],
+      "survivors": 0
+    }
+  },
+  {
+    "name": "paid3",
+    "engine": "finite_cover",
+    "parameters": {
+      "lam": "22/45",
+      "prime": 5,
+      "amax": 4,
+      "tmax": 2,
+      "ib": 2,
+      "jb": 3,
+      "s": 8,
+      "r": 6,
+      "mb": 8,
+      "check": true,
+      "output": null
+    },
+    "expected": {
+      "elimination_counts": [
+        1020605,
+        70468,
+        11,
+        0
+      ],
+      "survivors": 0
+    }
+  },
+  {
+    "name": "paid4",
+    "engine": "finite_cover",
+    "parameters": {
+      "lam": "71/180",
+      "prime": 5,
+      "amax": 4,
+      "tmax": 2,
+      "ib": 2,
+      "jb": 3,
+      "s": 8,
+      "r": 6,
+      "mb": 8,
+      "check": true,
+      "output": null
+    },
+    "expected": {
+      "elimination_counts": [
+        583205,
+        13412,
+        0
+      ],
+      "survivors": 0
+    }
+  },
+  {
+    "name": "paid5",
+    "engine": "finite_cover",
+    "parameters": {
+      "lam": "707/1620",
+      "prime": 5,
+      "amax": 4,
+      "tmax": 2,
+      "ib": 2,
+      "jb": 3,
+      "s": 8,
+      "r": 6,
+      "mb": 8,
+      "check": true,
+      "output": null
+    },
+    "expected": {
+      "elimination_counts": [
+        583205,
+        14610,
+        0
+      ],
+      "survivors": 0
+    }
+  },
+  {
+    "name": "paid6",
+    "engine": "finite_cover",
+    "parameters": {
+      "lam": "281/540",
+      "prime": 5,
+      "amax": 4,
+      "tmax": 2,
+      "ib": 2,
+      "jb": 3,
+      "s": 8,
+      "r": 6,
+      "mb": 8,
+      "check": true,
+      "output": null
+    },
+    "expected": {
+      "elimination_counts": [
+        583205,
+        13551,
+        0
+      ],
+      "survivors": 0
+    }
+  },
+  {
+    "name": "paid7",
+    "engine": "finite_cover",
+    "parameters": {
+      "lam": "809/1620",
+      "prime": 5,
+      "amax": 4,
+      "tmax": 2,
+      "ib": 2,
+      "jb": 3,
+      "s": 8,
+      "r": 6,
+      "mb": 8,
+      "check": true,
+      "output": null
+    },
+    "expected": {
+      "elimination_counts": [
+        583205,
+        14815,
+        0
+      ],
+      "survivors": 0
+    }
+  },
+  {
+    "name": "paid8",
+    "engine": "finite_cover",
+    "parameters": {
+      "lam": "383/540",
+      "prime": 5,
+      "amax": 4,
+      "tmax": 2,
+      "ib": 2,
+      "jb": 3,
+      "s": 8,
+      "r": 6,
+      "mb": 8,
+      "check": true,
+      "output": null
+    },
+    "expected": {
+      "elimination_counts": [
+        583205,
+        12097,
+        0
+      ],
+      "survivors": 0
+    }
+  },
+  {
+    "name": "paid9",
+    "engine": "finite_cover",
+    "parameters": {
+      "lam": "53/120",
+      "prime": 5,
+      "amax": 4,
+      "tmax": 2,
+      "ib": 2,
+      "jb": 3,
+      "s": 8,
+      "r": 6,
+      "mb": 8,
+      "check": true,
+      "output": null
+    },
+    "expected": {
+      "elimination_counts": [
+        437405,
+        4761,
+        0
+      ],
+      "survivors": 0
+    }
+  },
+  {
+    "name": "lookahead11",
+    "engine": "lookahead_cover",
+    "parameters": {
+      "lam": "11/18",
+      "prime": 1,
+      "amax": 4,
+      "tmax": 2,
+      "ib": 2,
+      "jb": 3,
+      "s": 10,
+      "r": 4,
+      "mb": 8,
+      "check": true,
+      "output": null
+    },
+    "expected": {
+      "elimination_counts": [
+        181480,
+        70327,
+        5944,
+        118,
+        0
+      ],
+      "survivors": 0
+    }
+  },
+  {
+    "name": "lookahead_paid22",
+    "engine": "lookahead_cover",
+    "parameters": {
+      "lam": "22/45",
+      "prime": 5,
+      "amax": 4,
+      "tmax": 2,
+      "ib": 2,
+      "jb": 3,
+      "s": 10,
+      "r": 4,
+      "mb": 8,
+      "check": true,
+      "output": null
+    },
+    "expected": {
+      "elimination_counts": [
+        907240,
+        456006,
+        66482,
+        1165,
+        0
+      ],
+      "survivors": 0
+    }
+  },
+  {
+    "name": "lookahead_identity_dips",
+    "engine": "lookahead_cover",
+    "parameters": {
+      "lam": "1",
+      "prime": 1,
+      "amax": 4,
+      "tmax": 2,
+      "ib": 2,
+      "jb": 3,
+      "s": 10,
+      "r": 4,
+      "mb": 8,
+      "check": true,
+      "analyze_dips": true,
+      "output": null
+    },
+    "expected": {
+      "elimination_counts": [
+        181480,
+        74738,
+        13018,
+        4604
+      ],
+      "survivors": 4604,
+      "minimum_block_dip_tests": [
+        {
+          "minimum_block": [
+            2,
+            1
+          ],
+          "counts": [
+            4604,
+            4389,
+            1775,
+            1633
+          ],
+          "survivors": 1633
+        },
+        {
+          "minimum_block": [
+            2,
+            1,
+            1
+          ],
+          "counts": [
+            4604,
+            4344,
+            1747,
+            1612
+          ],
+          "survivors": 1612
+        },
+        {
+          "minimum_block": [
+            2,
+            2,
+            1
+          ],
+          "counts": [
+            4604,
+            4256,
+            733,
+            0
+          ],
+          "survivors": 0
+        },
+        {
+          "minimum_block": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "counts": [
+            4604,
+            4251,
+            713,
+            0
+          ],
+          "survivors": 0
+        },
+        {
+          "minimum_block": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "counts": [
+            4604,
+            4145,
+            35,
+            0
+          ],
+          "survivors": 0
+        },
+        {
+          "minimum_block": [
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "counts": [
+            4604,
+            4120,
+            35,
+            0
+          ],
+          "survivors": 0
+        },
+        {
+          "minimum_block": [
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "counts": [
+            4604,
+            3984,
+            3,
+            0
+          ],
+          "survivors": 0
+        },
+        {
+          "minimum_block": [
+            2,
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "counts": [
+            4604,
+            3989,
+            3,
+            0
+          ],
+          "survivors": 0
+        }
+      ]
+    }
+  },
+  {
+    "name": "depth2_free11",
+    "engine": "context_cover",
+    "parameters": {
+      "lam": "11/18",
+      "prime": 1,
+      "depth": 2,
+      "amax": 3,
+      "tmax": 2,
+      "ib": 2,
+      "jb": 3,
+      "s": 10,
+      "r": 3,
+      "mb": 8,
+      "charge": 1,
+      "check": true,
+      "output": null
+    },
+    "expected": {
+      "counts": [
+        217872,
+        104397,
+        47434,
+        6551,
+        0
+      ],
+      "survivors": 0
+    }
+  },
+  {
+    "name": "depth2_paid22",
+    "engine": "context_cover",
+    "parameters": {
+      "lam": "22/45",
+      "prime": 5,
+      "depth": 2,
+      "amax": 3,
+      "tmax": 2,
+      "ib": 2,
+      "jb": 3,
+      "s": 10,
+      "r": 3,
+      "mb": 8,
+      "charge": 1,
+      "check": true,
+      "output": null
+    },
+    "expected": {
+      "counts": [
+        1088784,
+        536976,
+        319341,
+        65800,
+        163,
+        0
+      ],
+      "survivors": 0
+    }
+  },
+  {
+    "name": "pq_recurrence",
+    "engine": "word_cover",
+    "parameters": {
+      "blocks": "1,1,1,1,3;1,1,1,1,4",
+      "ib": 2,
+      "jb": 6,
+      "s": 8,
+      "r": 2,
+      "mb": 128,
+      "charge": 2,
+      "floor": 17,
+      "check": true,
+      "recurrence": true,
+      "output": null
+    },
+    "expected": {
+      "counts": [
+        74885,
+        40052,
+        17593,
+        5054,
+        1361,
+        860,
+        854
+      ],
+      "survivors": 854,
+      "dip_states": 20,
+      "universal_subgraph_recurrence": [
+        {
+          "source_symbols": [
+            1
+          ],
+          "good_recurrent": 0
+        },
+        {
+          "source_symbols": [
+            0
+          ],
+          "good_recurrent": 0
+        },
+        {
+          "source_symbols": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "good_recurrent": 0
+        },
+        {
+          "source_symbols": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "good_recurrent": 0
+        },
+        {
+          "source_symbols": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "good_recurrent": 0
+        },
+        {
+          "source_symbols": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "good_recurrent": 0
+        },
+        {
+          "source_symbols": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "good_recurrent": 0
+        },
+        {
+          "source_symbols": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "good_recurrent": 0
+        },
+        {
+          "source_symbols": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "good_recurrent": 0
+        },
+        {
+          "source_symbols": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "good_recurrent": 0
+        },
+        {
+          "source_symbols": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "good_recurrent": 0
+        }
+      ],
+      "seed_cyclic_on_Q_in_full_box": true
+    }
+  }
+]

@@ -524,8 +524,8 @@ theorem no_nontrivial_T_iff_no_nontrivial_C :
     rw [h1, cyclePhi_trivial] at h2
     exact h2.symm
 
-/-- **Consequence**: any lower bound on the number of odd elements of
-a nontrivial cycle transfers verbatim between the two conventions
+/-- **Consequence**: for every constant `B`, every nontrivial T-cycle has
+at least `B` odd elements iff every nontrivial C-cycle does
 (corresponding cycles have exactly the same odd elements, and
 triviality corresponds). -/
 theorem oddCard_bound_transfer (B : ℕ) :

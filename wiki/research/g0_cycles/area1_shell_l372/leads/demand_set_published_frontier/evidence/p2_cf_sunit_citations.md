@@ -3,14 +3,14 @@ name: research/g0_cycles/area1_shell_l372/leads/demand_set_published_frontier/ev
 title: P2 citation audit
 desc: |
   Primary-source citation audit for the continued-fraction growth,
-  S-unit, and mixed-exponent prime-factor rows (Rhin/L328, Wu,
+  S-unit, and mixed-exponent prime-factor rows (Rhin/L328, Wu, Wu-Wang,
   Jackson-Matthews, Evertse-Gyory kin, Bajpai-Bennett, Shorey,
   Bugeaud, Stewart) -- each row with hypotheses, quantifiers,
   effectivity, and verification status.
 tags: []
 sources: []
 created: 2026-07-30T23:06:40Z
-updated: 2026-07-30T23:06:40Z
+updated: 2026-11-25T09:54:56Z
 ---
 
 # P2 citation audit
@@ -36,10 +36,19 @@ reported as bounded-search results, never as proofs that no paper exists.
   numbers*, Math. Comp. 72 (2003), 901–911,
   S 0025-5718(02)01442-4; the primary is carded at
   `library/wu_2003_linear_independence_logs/`, its PDF not held.
-  Page 911 gives the asymptotic record
+  Page 911 gives the asymptotic measure
   \(\nu(1,\log2,\log3)\le7.6155\).  The source does not print a validity
   threshold, so this proved asymptotic row is not substituted for L328's
   explicit constants.
+- Q. Wu and L. Wang, *On the irrationality measure of \(\log 3\)*,
+  J. Number Theory 142 (2014), 264–273, DOI 10.1016/j.jnt.2014.03.007;
+  the primary is carded at `library/wu_wang_2014_irrationality_measure_log3/`,
+  its PDF not held (statement read on the page image; proof not checked).
+  Theorem 1 (page 266) gives the asymptotic measure
+  \(|p+q_1\log2+q_2\log3|\ge H^{-4.1163051-\varepsilon}\) for
+  \(H=\max(|q_1|,|q_2|)\ge H_0(\varepsilon)\), a smaller exponent than
+  Wu's, with \(H_0(\varepsilon)\) effectively computable and not printed,
+  so this row is not substituted for L328's explicit constants either.
 - T. Jackson and K. Matthews, *On Shanks' algorithm for computing the
   continued fraction of \(\log_b a\)*, Journal of Integer Sequences 5 (2002),
   Article 02.2.7, [primary HTML](https://cs.uwaterloo.ca/journals/JIS/VOL5/Jackson/matthews3.html).
@@ -120,4 +129,6 @@ Search snippets for single-log bounds on \(\log 3\), uncited claims about an
 irrationality measure of the ratio, and generic “Stewart-type” mixed-exponent
 claims are `UNVERIFIED` unless represented by a row above.  In particular a
 measure for \(\log 3\) alone is not transferred to
-\(\log 3/\log 2\).
+\(\log 3/\log 2\).  Wu and Wang's \(\mu(\log 3)\le5.1163051\) is read off the
+joint measure of their row above, and that joint measure, not the corollary,
+is what bears on \(\log 3/\log 2\).

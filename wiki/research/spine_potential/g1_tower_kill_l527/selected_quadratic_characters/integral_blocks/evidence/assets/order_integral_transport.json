@@ -1,0 +1,68 @@
+[
+  {
+    "name": "dense",
+    "m": 5,
+    "shifted_degrees": [
+      8,
+      7,
+      7
+    ],
+    "degree_sum_excess": 12,
+    "max_basis_log_norm": 7.016739517515132
+  },
+  {
+    "name": "dense",
+    "m": 14,
+    "shifted_degrees": [
+      26,
+      25,
+      25
+    ],
+    "degree_sum_excess": 48,
+    "max_basis_log_norm": 22.285895725759268
+  },
+  {
+    "name": "dense",
+    "m": 26,
+    "shifted_degrees": [
+      50,
+      49,
+      49
+    ],
+    "degree_sum_excess": 96,
+    "max_basis_log_norm": 43.6301774940809
+  },
+  {
+    "name": "x27",
+    "m": 5,
+    "shifted_degrees": [
+      8,
+      7,
+      4
+    ],
+    "degree_sum_excess": 9,
+    "max_basis_log_norm": 0.6429323581293609
+  },
+  {
+    "name": "x27",
+    "m": 14,
+    "shifted_degrees": [
+      26,
+      23,
+      25
+    ],
+    "degree_sum_excess": 46,
+    "max_basis_log_norm": 1.1360974984908836
+  },
+  {
+    "name": "x27",
+    "m": 26,
+    "shifted_degrees": [
+      50,
+      49,
+      49
+    ],
+    "degree_sum_excess": 96,
+    "max_basis_log_norm": 9.275305797271074
+  }
+]

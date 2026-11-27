@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-11-25T08:44:18Z
 ---
 
 # research/g2_divergence/zeta
@@ -55,7 +55,13 @@ quantitative bounds the exact identities leave: L270's sharp G-collapse and
 far-term bound and L440's middle-range decay, the first and last being one
 equidistribution question for the branch fixed points x_d(V) mod 2^j; L269's
 operator/Fredholm promotion is dormant, with L270's two bounds as two of its
-three revival conditions. None of these excludes a
-cycle: the one sign-consuming term of the truncated explicit formula is the
-atom side's positivity bit, every other term is sign-blind, and no recorded
-route turns that bit into an exclusion.
+three revival conditions. Landau-type pole location, of which the
+[[../library/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|Lean
+development that proves the Riemann hypothesis for Dirichlet L-functions]]
+contains a windowed criterion, used in its zero-free-region files, is
+recorded on
+[[research/g2_divergence/zeta/realized_zeta_atomicity_l269/doors/operator_fredholm_promotion/_index|that
+door as a closed channel, not a fourth revival condition]]. None of these
+excludes a cycle: the one sign-consuming term of the truncated explicit formula
+is the atom side's positivity bit, every other term is sign-blind, and no
+recorded route turns that bit into an exclusion.

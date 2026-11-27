@@ -1,0 +1,17 @@
+{
+  "scope": "Compressed original congruences and symbolic identities; local small exponents test formulas and are not original K witnesses.",
+  "adapters": [
+    {"h": 2, "c": 5, "shift": 0, "A_residue": 11, "A_modulus": 16, "source_word": "EEOEE", "companion_word": "OEOEE"},
+    {"h": 4, "c": 37, "shift": -2, "A_residue": 19, "A_modulus": 64, "source_word": "EEOEEEE", "companion_word": "OEOEOEO"}
+  ],
+  "lift_ell_max": 16,
+  "next_gap_max": 24,
+  "local_A_min": 131,
+  "local_A_max": 643,
+  "positive_offset": {"A_residue": 19, "A_modulus": 128, "source_word": "EEOEEEEO", "companion_word_from_v": "EOEEOEOO", "local_A": [147, 275, 403]},
+  "shift_plus_two": {"A_residue": 71, "A_modulus": 128, "source_word": "EEOEOEOO", "companion_word": "OEOEOEEEE", "local_A": [199, 327, 455]},
+  "macro_grid": {"u_max": 13, "v_max": 3, "z_max": 17},
+  "no_checkpoint_reset": {"A_residue": 187, "A_modulus": 256, "source_word": "EEOEEOEEO", "companion_word": "OEOEEOOEOO", "local_A": [187, 443, 699]},
+  "return_valuation_max": 24,
+  "return_local_Z_max": 511
+}

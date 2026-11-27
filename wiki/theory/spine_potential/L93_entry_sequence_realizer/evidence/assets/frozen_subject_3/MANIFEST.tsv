@@ -1,0 +1,10 @@
+repo_path	source_bytes	cut	subject_path	subject_bytes
+wiki/theory/spine_potential/L93_entry_sequence_realizer/_index.md	46328	lines 1,13-52,58-59,120-169	subject/wiki/theory/spine_potential/L93_entry_sequence_realizer/_index.md	5853
+wiki/theory/spine_potential/L93_entry_sequence_realizer/_proof.md	7154	whole	subject/wiki/theory/spine_potential/L93_entry_sequence_realizer/_proof.md	7154
+wiki/theory/spine_potential/L93_entry_sequence_realizer/evidence/_index.md	3290	lines 1-20,30-32,33(prefix)	subject/wiki/theory/spine_potential/L93_entry_sequence_realizer/evidence/_index.md	813
+wiki/theory/spine_potential/L93_entry_sequence_realizer/evidence/main.py	17787	whole	subject/wiki/theory/spine_potential/L93_entry_sequence_realizer/evidence/main.py	17787
+tools/core/harness.py	3382	whole	subject/tools/core/harness.py	3382
+wiki/theory/spine_potential/L26_schema_v1_reduction/_index.md	17936	lines 1,11-32,39	subject/wiki/theory/spine_potential/L26_schema_v1_reduction/_index.md	1211
+wiki/theory/spine_potential/L37_vt_transition_structure/_index.md	7813	lines 1,12-31,37	subject/wiki/theory/spine_potential/L37_vt_transition_structure/_index.md	1135
+wiki/theory/spine_potential/L62_t_gauge_capstone/_index.md	12909	lines 1,14-50,56	subject/wiki/theory/spine_potential/L62_t_gauge_capstone/_index.md	2176
+wiki/standing.md	825704	lines 17-18,41,52,75	subject/wiki/standing.md	476

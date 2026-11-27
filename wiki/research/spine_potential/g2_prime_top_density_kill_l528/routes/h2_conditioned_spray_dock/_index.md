@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T00:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-11-11T03:04:35Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/h2_conditioned_spray_dock
@@ -68,7 +68,7 @@ the H2 hypothesis must enter through a non-budget channel.
    (tier 0) firing
    [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335]](f)
    (tier 1, on the acceptance record under its card's
-   `evidence/verify/refutation_review_3/`): the hover channel is
+   `evidence/verify/refutation_review_4/`): the hover channel is
    closed and the floor reduces to the SPRAY residual — capping
    block-entry counts R_j at O(2^j/(j^2 (log j)^{1+eps})).
 6. GAP — the H2-conditioned spray cap (owner: this program, jointly with

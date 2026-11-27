@@ -2,7 +2,7 @@
 name: mazur_2026_natural_density_log_time
 title: "Mazur (2026): natural-density almost-bounded orbits in logarithmic time"
 desc: |
-  Version 2 proves, for every f tending to infinity, natural density one of
+  Version 2 claims, for every f tending to infinity, natural density one of
   positive starts with a raw Collatz iterate below f(N) within C_Coll log N
   steps, C_Coll = 1509503/(5000 log 2) < 436, and the odd-relative Syracuse
   analog with C_Syr < 145, through a fixed-target rate with exponent
@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-09-09T23:13:06Z
-updated: 2026-10-13T13:06:47Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # Mazur (2026): natural-density almost-bounded orbits in logarithmic time
@@ -109,7 +109,7 @@ This is a different paper from the same author's
 (13 pages, version 2 of September 5, 2026): that paper counts starts that
 reach 1 within (523/50) log n ordinary steps and proves a positive lower
 density; this one counts starts that fall below a threshold tending to
-infinity within C_Coll log N steps and proves density one. Neither is a
+infinity within C_Coll log N steps and claims density one. Neither is a
 special case of the other, and the two cards are kept apart.
 
 ## Digest and reading status

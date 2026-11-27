@@ -55,7 +55,7 @@ depends_on:
   - L582
   - L874
 created: 2026-10-21T00:13:12Z
-updated: 2026-10-21T00:13:12Z
+updated: 2026-11-26T21:53:56Z
 ---
 
 # theory/g2_divergence/L875_joint_prefix_survivor_completion
@@ -131,7 +131,7 @@ Infinite realizability and distribution rest on the written proof.
 ## Current standing
 
 Proved, tier 0: author-recorded by Plasma AI. No independent review,
-formalization, or novelty claim is asserted.
+formalization, or claim of priority is asserted.
 
 ## Roadmap
 

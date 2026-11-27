@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-11-25T09:55:16Z
 ---
 
 # Wu (2003): On the linear independence measure of logarithms of rational numbers
@@ -40,9 +40,10 @@ threshold the paper calls effectively computable and does not print.
 Consumed as a digit-level cross-check by
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
 source ledger (p. 902 credits Rhin's 7.616 measure under the same
-height convention; p. 911's 7.6155 asymptotic record is the ledger's
+height convention; p. 911's 7.6155 asymptotic measure is on the ledger's
 sharpening bench, with no printed validity threshold)]], which cites
-this card.
+this card; the bench's smallest exponent is the 4.1163051 of
+[[wu_wang_2014_irrationality_measure_log3/_index|Wu–Wang (2014)]].
 
 Read status: claims checked — the statements the corpus consumes are digit-level
 cross-checks, read against the print read by L328's source ledger and L372's

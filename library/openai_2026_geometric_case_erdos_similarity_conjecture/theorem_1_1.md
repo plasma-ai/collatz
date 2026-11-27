@@ -8,7 +8,7 @@ desc: |
   either sign of the dilation; the geometric-progression case of the Erdős
   similarity conjecture.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -69,7 +69,7 @@ $s=2^kt$ with $t\in[1,2)$ and apply the proposition to $H_k$ at the center
 $2^{-k}x$; for $s<0$ reflect. The dyadic factors normalize $s$ only and use
 no relation between $2$ and $q$.
 
-The manuscript proves Proposition 2.1 in Sections 3--5 by a random
+The manuscript argues Proposition 2.1 in Sections 3--5 by a random
 construction: nested dyadic grids of resolution comparable to $q^{-b}/(1-q)$
 at index $b$, a finite ordered $M$-ary tree whose edges carry consecutive
 index windows in preorder with gaps between them, random selector and

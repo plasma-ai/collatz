@@ -1,0 +1,7 @@
+{
+  "word": "(A B^13)^k (A B^14)^ell",
+  "k": "201902421051802294661310853261423480250242627916561287396234884",
+  "ell": "152369620295044907601362924804749854598173621498548844537652895",
+  "log_series_terms": 240,
+  "provenance": "A continued-fraction candidate accepted by exact rational logarithm enclosures; a positive primitive rational source with integral U, not an ordinary integer source."
+}

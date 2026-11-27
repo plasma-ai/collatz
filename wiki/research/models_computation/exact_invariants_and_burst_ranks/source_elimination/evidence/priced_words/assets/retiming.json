@@ -1,0 +1,63 @@
+{
+  "A": 14,
+  "clock": 36,
+  "Ocount": 18,
+  "K": 69220811135,
+  "previous_K": 11620357589,
+  "endpoint": 26966,
+  "source_word": "OOOOEOOEEOEOEOEOEOOEOEEOEOEEEEOEEOEO",
+  "donors": [
+    {
+      "F": 16,
+      "b": 16,
+      "j": 33,
+      "k0": 20210292181,
+      "indices": [
+        6,
+        9,
+        10,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        24,
+        25,
+        29,
+        32,
+        33
+      ],
+      "epsilon": 0,
+      "donor_word": "EEEEEEOEEOOEEEOOEOOOOOOEOOEEEOEEOOEE"
+    },
+    {
+      "F": 15,
+      "b": 17,
+      "j": 33,
+      "k0": 20210292181,
+      "indices": [
+        6,
+        9,
+        10,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        24,
+        25,
+        29,
+        32,
+        33
+      ],
+      "epsilon": 1,
+      "donor_word": "EOEEEEOEEOOEEEOOEOOOOOOEOOEEEOEEOOEE"
+    }
+  ]
+}

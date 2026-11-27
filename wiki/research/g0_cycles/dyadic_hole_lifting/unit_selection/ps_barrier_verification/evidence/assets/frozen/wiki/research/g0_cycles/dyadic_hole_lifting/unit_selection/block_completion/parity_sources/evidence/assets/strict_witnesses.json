@@ -1,0 +1,291 @@
+[
+  {
+    "seed": 1,
+    "kind": "pair",
+    "labels": [
+      16,
+      20
+    ]
+  },
+  {
+    "seed": 2,
+    "kind": "pair",
+    "labels": [
+      19,
+      34
+    ]
+  },
+  {
+    "seed": 3,
+    "kind": "pair",
+    "labels": [
+      97,
+      101
+    ]
+  },
+  {
+    "seed": 4,
+    "kind": "pair",
+    "labels": [
+      175,
+      190
+    ]
+  },
+  {
+    "seed": 5,
+    "kind": "bounded",
+    "triangle": [
+      119,
+      102,
+      118
+    ],
+    "pair": [
+      120,
+      119
+    ],
+    "p": -2,
+    "q": 1
+  },
+  {
+    "seed": 6,
+    "kind": "bounded",
+    "triangle": [
+      55,
+      105,
+      54
+    ],
+    "pair": [
+      72,
+      54
+    ],
+    "p": -3,
+    "q": 2
+  },
+  {
+    "seed": 7,
+    "kind": "bounded",
+    "triangle": [
+      41,
+      19,
+      15
+    ],
+    "pair": [
+      4,
+      19
+    ],
+    "p": 1,
+    "q": 2
+  },
+  {
+    "seed": 8,
+    "kind": "pair",
+    "labels": [
+      49,
+      53
+    ]
+  },
+  {
+    "seed": 9,
+    "kind": "pair",
+    "labels": [
+      0,
+      7
+    ]
+  },
+  {
+    "seed": 10,
+    "kind": "pair",
+    "labels": [
+      31,
+      34
+    ]
+  },
+  {
+    "seed": 11,
+    "kind": "pair",
+    "labels": [
+      0,
+      4
+    ]
+  },
+  {
+    "seed": 12,
+    "kind": "pair",
+    "labels": [
+      0,
+      7
+    ]
+  },
+  {
+    "seed": 13,
+    "kind": "pair",
+    "labels": [
+      0,
+      7
+    ]
+  },
+  {
+    "seed": 14,
+    "kind": "pair",
+    "labels": [
+      56,
+      60
+    ]
+  },
+  {
+    "seed": 15,
+    "kind": "pair",
+    "labels": [
+      11,
+      18
+    ]
+  },
+  {
+    "seed": 16,
+    "kind": "pair",
+    "labels": [
+      229,
+      237
+    ]
+  },
+  {
+    "seed": 17,
+    "kind": "pair",
+    "labels": [
+      0,
+      11
+    ]
+  },
+  {
+    "seed": 18,
+    "kind": "pair",
+    "labels": [
+      70,
+      74
+    ]
+  },
+  {
+    "seed": 19,
+    "kind": "pair",
+    "labels": [
+      12,
+      19
+    ]
+  },
+  {
+    "seed": 20,
+    "kind": "pair",
+    "labels": [
+      33,
+      38
+    ]
+  },
+  {
+    "seed": 21,
+    "kind": "pair",
+    "labels": [
+      8,
+      30
+    ]
+  },
+  {
+    "seed": 22,
+    "kind": "bounded",
+    "triangle": [
+      38,
+      16,
+      34
+    ],
+    "pair": [
+      45,
+      38
+    ],
+    "p": 2,
+    "q": 3
+  },
+  {
+    "seed": 23,
+    "kind": "bounded",
+    "triangle": [
+      4,
+      32,
+      25
+    ],
+    "pair": [
+      8,
+      4
+    ],
+    "p": -1,
+    "q": 1
+  },
+  {
+    "seed": 24,
+    "kind": "pair",
+    "labels": [
+      6,
+      10
+    ]
+  },
+  {
+    "seed": 25,
+    "kind": "pair",
+    "labels": [
+      136,
+      140
+    ]
+  },
+  {
+    "seed": 26,
+    "kind": "pair",
+    "labels": [
+      30,
+      38
+    ]
+  },
+  {
+    "seed": 27,
+    "kind": "pair",
+    "labels": [
+      0,
+      7
+    ]
+  },
+  {
+    "seed": 28,
+    "kind": "pair",
+    "labels": [
+      3,
+      7
+    ]
+  },
+  {
+    "seed": 29,
+    "kind": "bounded",
+    "triangle": [
+      35,
+      40,
+      9
+    ],
+    "pair": [
+      26,
+      40
+    ],
+    "p": -2,
+    "q": 1
+  },
+  {
+    "seed": 30,
+    "kind": "bounded",
+    "triangle": [
+      50,
+      54,
+      46
+    ],
+    "pair": [
+      21,
+      50
+    ],
+    "p": -1,
+    "q": 3
+  }
+]

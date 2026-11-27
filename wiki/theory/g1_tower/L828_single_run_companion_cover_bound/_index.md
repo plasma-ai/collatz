@@ -26,7 +26,7 @@ status: proved
 tier: 0
 depends_on: [L827]
 created: 2026-10-20T15:26:00Z
-updated: 2026-10-20T15:35:15Z
+updated: 2026-11-26T21:53:56Z
 ---
 
 # theory/g1_tower/L828_single_run_companion_cover_bound
@@ -100,7 +100,7 @@ the universal and asymptotic conclusions.
 ## Current standing
 
 Proved, tier 0: author-recorded by Plasma AI. No independent
-verification, formalization, novelty claim or horn exclusion is
+verification, formalization, claim of priority or horn exclusion is
 asserted.
 
 ## Roadmap

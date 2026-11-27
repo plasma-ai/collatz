@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-16T00:44:25Z
 ---
 
 # Maciejewski (2026): Bounded-box reductions in the Subbarao-Warren problem for unitary perfect numbers
@@ -77,7 +77,20 @@ Source: <https://arxiv.org/abs/2605.20475v2>.
 - Theorem 28 / Theorem 31: Conjectures 26 and 27 together imply that H_even is
   finite (Theorem 28); H_even is finite under two effective hypotheses on the
   prime divisors of Phi_{4p}(2), one of Chebotarev type and one on the growth
-  of their number (Theorem 31).
+  of their number (Theorem 31). Neither theorem rests on a Riemann-type
+  hypothesis: although Section 1's status list labels Theorem 28 as using
+  effective Chebotarev, its printed statement assumes only Conjectures 26
+  and 27. Conjecture 26 bounds the number of prime divisors of
+  Phi_{4p}(2) of a given shape and Conjecture 27 the growth of a semigroup
+  count. The paper stresses (Section 5.3, after Theorem 31, and Section 6)
+  that the Chebotarev-type hypothesis (H1), a mod 16 equidistribution of the
+  prime divisors of the single integer Phi_{4p}(2), is not a known
+  consequence of GRH or of effective Chebotarev theorems, which count
+  varying primes rather than the divisors of one fixed number. So the
+  Riemann hypothesis for Dirichlet L-functions, which
+  [[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the 2026 Lean proof]]
+  makes a theorem, gives no known route to it either, and both theorems stay
+  conditional.
 
 ## Bears on
 

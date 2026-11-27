@@ -7,7 +7,7 @@ desc: |
   1, 2, 2, 4 according to n modulo 4, by explicit badly ordered pairs around
   1/2; conjectured to be exact for all n >= 92 and checked up to 5000.
 created: 2026-09-18T16:05:00Z
-updated: 2026-10-08T15:19:16Z
+updated: 2026-10-31T21:29:19Z
 ---
 
 ***
@@ -61,8 +61,8 @@ otherwise self-contained.
 
 ## Bears on
 
-Weak Farey-sequence context for the open cycle statement
-[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]],
-as the
+Weak Farey-sequence context for the cycle statement
+[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]]
+(proved at reviewed tier 1), as the
 [[doorn_2025_improved_bounds_mayer_erdos_phenomenon_similarly/_index|source digest]]
 explains; no claim consumes it.

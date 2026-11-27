@@ -1,0 +1,18 @@
+---
+id: L683
+statement: |
+  Map convention T(x) = (3x+1)/2 for odd x, x/2 for even x, on
+  Z_{>=1}. Every divergent positive T-orbit has convergent
+  reciprocal sum over its odd points: sum_p 1/x_p < infinity — and
+  in fact the full actual-orbit reciprocal sum converges. This is
+  the statement the corpus's divergence chapters name FLOOR. No
+  further consequence is part of this claim: the downstream sentence
+  "hence kill(DIV) and kill(FD)" is dependency-held at L393(a) (the
+  L393 row is tier 0) and is asserted nowhere;
+  nothing here proves divergent orbits exist or decides
+  L526/L527/L528/L529. The 3n-1 twin has no counterpart claim: the
+  twin control in evidence is a finite computational control on the
+  method's machinery, not a proved twin statement. [map: T]
+---
+
+<!-- Preparer's extraction of wiki/theory/spine_potential/L683_garcia_tal_floor/_index.md at the pinned revision: the id and statement front-matter fields only. -->

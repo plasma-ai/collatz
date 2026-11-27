@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-16T00:44:01Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # OpenAI (2026): Quasipolynomial Bounds for Arithmetic Progressions
@@ -32,7 +32,7 @@ by summing the density bound over dyadic blocks.
 
 [[openai_2026_quasipolynomial_bounds_arithmetic_progressions/theorem_1_1|theorem_1_1]]: The claimed stretched-exponential density bound for k-term-progression-free
 subsets of the first N integers, for every fixed k, which the manuscript
-proves by iterating a density increment on triangular polynomial cells;
+argues by iterating a density increment on triangular polynomial cells;
 the quantitative source of its claimed reciprocal-sum theorem.
 
 ***
@@ -176,7 +176,7 @@ is independently reviewed.
   integer tuple is retained, and the width loss at a block depends on its own
   width only additively. Recovery estimates, the sharpened major statement,
   transfer of a failed relation through earlier layers, termination.
-- Section 5, Detection independent of the current width (pp. 36--39). Proves
+- Section 5, Detection independent of the current width (pp. 36--39). Argues
   the warm clause of the detection theorem with a pseudorandom chart weight
   and a cube form of the densification of Conlon, Fox and Zhao (their Sections
   6.2--6.3), so that the inverse theorem is applied to bounded conditional
@@ -207,7 +207,7 @@ is independently reviewed.
   Proposition 10.3 (Triangular width bounds, recurrence (10.2)), the
   completion of the proof of Theorem 2.1, Proposition 10.4 (Finite-horizon
   closure): a progression-free subset of $[N]$ of density $\alpha$ cannot have
-  $\log N\ge C_k(2+\log(1/\alpha))^{A_k}$, proved by $T=O_k(1+p)$ rounds with
+  $\log N\ge C_k(2+\log(1/\alpha))^{A_k}$, argued by $T=O_k(1+p)$ rounds with
   $p=C(2+\log(1/\alpha))$ until the target reaches one. The proof of
   Theorem 1.1 (pp. 81--82) inverts this, checks the threshold form at its
   endpoints and derives the coloring bound.
@@ -244,17 +244,17 @@ is independently reviewed.
   scalar transfer. F: constrained affine sampling (the coefficient tilt and
   the sampler's parameter order). G: cube comparison and pathwise detection.
   H: positive score recovery from constrained samples. I: relative lifting
-  with additive rank, whose Theorem I.15 proves Proposition D.7 from the
+  with additive rank, whose Theorem I.15 argues Proposition D.7 from the
   sampling assertions.
 - External inputs the proofs rest on, at statement level: the interval
   inverse theorem of Leng, Sah and Sawhney (arXiv:2402.17994v3, Theorem 1.2;
-  the box and product-cyclic forms are proved in Appendix A); Schoen--Sisask's
+  the box and product-cyclic forms are argued in Appendix A); Schoen--Sisask's
   Theorem 5.4 (Forum Math. Sigma 4, 2016) as the radius-sensitive
   almost-periodicity input; Green--Tao's quantitative orbit theory (Ann. of
   Math. 175, 2012; Proposition 7.2, Lemma 7.4 and Appendix A) and Leng's
   efficient equidistribution theorem (arXiv:2312.10772v5, Theorem 4) with
   Leng--Sah--Sawhney's Theorem 5.4 and Corollary 5.5 as antecedents of the
-  step-drop lemma, which the manuscript proves itself; Conlon--Fox--Zhao's
+  step-drop lemma, which the manuscript argues itself; Conlon--Fox--Zhao's
   densification method and Gowers's Hahn--Banach decompositions (Section 3.2)
   as methods; Bergelson--Leibman's Theorem A* and Keller--Lifshitz--Marcus's
   Theorem 5.4 cited as background or as a stronger bound for which a direct

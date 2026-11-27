@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-20T01:24:19Z
+updated: 2026-10-24T17:30:20Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate
@@ -2394,6 +2394,10 @@ are impossible from block 0, and the carry-corrected deficit criterion
 composes on saturated indices `i≥11` to a designed-word kill, with this
 shape's H1/TENDING and DIV* proved explicitly. The result stays tier 0 and
 passes the PRE-KILL through the explicit Archimedean least-residue floor.
-The fixed-gap `w_R`, `w*`, arbitrary orbit-selected schedules, and the
-short-spacing 3-power tower regime remain outside that conclusion; no map
-entry moves.
+The selector theorem leaves fixed-gap `w_R` outside its hypotheses.
+[[theory/g1_tower/L1450_unequal_toll_pair_exclusion/_index|L1450 supplies that word's saturation and integer-realizer exclusion]]
+at author tier 0, using the gcd of the two actual unequal Mersenne tolls.
+The half-depth residue floor in every adjacent pair from depth 500 yields
+`log_2(M+1)>(2/29)d_i-2` for a fixed realizing seed on saturated indices.
+The general supplier for `w*`, arbitrary orbit-selected schedules and the
+short-spacing 3-power tower regime remains open.

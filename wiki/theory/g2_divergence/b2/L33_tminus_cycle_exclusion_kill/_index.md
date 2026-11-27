@@ -40,10 +40,11 @@ statement: |
   genuine T (j = 1, b = +1) and T_minus (j = 1, b = -1) are members]
 status: proved
 tier: 1
+lean: Collatz.L33.claim
 depends_on:
   - L32
 created: 2026-07-23T20:40:00Z
-updated: 2026-10-07T22:39:57Z
+updated: 2026-11-23T20:33:20Z
 ---
 
 # theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill
@@ -167,18 +168,23 @@ since every cycle minimum has sigma = infinity (sigma(1) = sigma(5) =
 sigma(17) = infinity); only the non-minimal cycle elements have finite
 sigma, and the infinite family {5 2^m : m >= 1} has sigma = 1. Per the
 grade's second condition both sentences are corrected in place in this
-filing, so the current text differs from the reviewed text of 2026-09-18
-by exactly those two corrections -- this card's Honesty and
-scope paragraph (card body, not the statement field) and the consistency
-remark closing [_proof.md](_proof.md) (marked not needed for the proof)
--- and by nothing else: since that date this folder has changed only in
-those two edits, this card's `tier:` line, `updated:` stamp, Standing
-and Roadmap, the correction of this card's separating-datum
-paragraph (unreviewed card body: the N^(1/2) slack is consumed by L34's
-ghost ray, not by L49's members, and L35's rigidity proof uses (WD) and
-integrality, not the tight Ax3), the correction of its How to
-verify gloss of the degenerate control (unreviewed card body: the (Nd)
-images collide mod 4, not the offsets 1 and 3; the same wording in
+filing. The parenthetical that repeated the sentence on the leg-5 line
+of the `evidence/main.py` docstring, which the grade's conditions do not
+name and the filing left as reviewed, is also dropped (a docstring edit
+outside those conditions; no check changes). The current text therefore
+differs from the reviewed text of 2026-09-18 by exactly those three
+corrections of Finding 1's sentence -- this card's Honesty and scope
+paragraph (card body, not the statement field), the consistency remark
+closing [_proof.md](_proof.md) (marked not needed for the proof) and the
+leg-5 docstring line of `evidence/main.py` -- and by nothing else: since
+that date this folder
+has changed only in those three edits, this card's `tier:` line,
+`updated:` stamp, Standing and Roadmap, the correction of this card's
+separating-datum paragraph (unreviewed card body: the N^(1/2) slack is
+consumed by L34's ghost ray, not by L49's members, and L35's rigidity
+proof uses (WD) and integrality, not the tight Ax3), the correction of its
+How to verify gloss of the degenerate control (unreviewed card body: the
+(Nd) images collide mod 4, not the offsets 1 and 3; the same wording in
 `evidence/main.py` is a reviewed byte and stands), the `updated:` stamp
 and a separator line of `_proof.md`, the `verify/` row and `updated:`
 stamp in `evidence/_index.md`, and the added `evidence/verify/` record. The
@@ -186,9 +192,10 @@ grade's PASS is the tier-1 acceptance: this card cites the grade
 (`grade.md`) and the report (`report.md`) and asserts no tier of its
 own. It applies to the statement field with its scope paragraph,
 `_proof.md`, `evidence/_index.md` and `evidence/main.py` as they stood
-on 2026-09-18; the statement field, the prose of `evidence/_index.md`
-and `evidence/main.py` are the reviewed bytes, and `_proof.md` is the
-reviewed text except for the disclosed remark. Findings 2-4 (low, not
+on 2026-09-18; the statement field and the prose of `evidence/_index.md`
+are the reviewed bytes, `_proof.md` is the reviewed text except for the
+disclosed remark, and `evidence/main.py` is the reviewed text except
+for the disclosed docstring line. Findings 2-4 (low, not
 load-bearing, recommended and not applied: write T_b : Z_{>=1} ->
 Z_{>=1}; separate "B(T_minus) is infinite" from "three disjoint cycles"
 in (c); add one N not divisible by 2^(k+j) to evidence leg 4) and
@@ -210,7 +217,15 @@ control, and L32's finite-N counting display on T_minus at 10^6; its one
 precision finding, machine coverage of mixed systems stopping at j = 2,
 repaired in the evidence by the j = 3 sweep) left no retained record and
 conferred no tier; the text it described is part of what this record
-reviewed. No Lean declaration exists for this claim in this tree.
+reviewed. The declaration named in the `lean:` field,
+`Collatz.L33.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide); it
+states Lemma M, the 3n-1 witness and the no-go consequence in full and proves
+them by the steps of [_proof.md](_proof.md), and its proof uses
+[[theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]]'s Lean
+declaration for the statistics of the "in particular" sentence. No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of that
+declaration are retained, and the tier stays as recorded.
 
 ## Roadmap
 
@@ -232,11 +247,9 @@ walling of its lone recorded attack
   already force (Finding 2); separate "B(T_minus) is infinite" from
   "three disjoint cycles" in (c), since {1} is not in B (Finding 3); add
   one N not divisible by 2^(k+j) to evidence leg 4, whose N = 2^12 and
-  2^16 make the rounding term identically 0 (Finding 4); call Step 2's
-  odd branch a map between two sets of equal size, not a self-map
-  (Finding 5); and drop the parenthetical of the leg-5 line in the
-  `evidence/main.py` docstring, which repeats the corrected sentence.
-  None affects the verdict.
+  2^16 make the rounding term identically 0 (Finding 4); and call
+  Step 2's odd branch a map between two sets of equal size, not a
+  self-map (Finding 5). None affects the verdict.
 
 ## Research
 

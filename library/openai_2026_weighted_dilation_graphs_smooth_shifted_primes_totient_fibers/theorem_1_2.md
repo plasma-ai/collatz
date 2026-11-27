@@ -9,7 +9,7 @@ desc: |
   input to Theorem 1.1 and the claimed resolution of the smooth-predecessor
   conjecture, unverified here.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-25T18:19:54Z
 ---
 
 ***
@@ -124,6 +124,14 @@ Friedlander--Iwaniec 1998, Matomäki--Radziwiłł 2016, Matomäki--Radziwiłł--
 2016, Tao 2016, Helfgott--Radziwiłł 2021, Pilatte 2026, Soundararajan 2009,
 Montgomery--Vaughan 1974, Bharadwaj--Rodgers 2026, Granville 2008. None was
 checked here.
+
+The corpus reads the Siegel--Walfisz constants as effectively computable in
+principle, since no Dirichlet $L$-function has a real zero in $(1/2,1)$ (see
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the Lean proof's card]];
+the corpus's reading, not independently reviewed). The
+[[openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/_index|source card]]'s
+Effectivity paragraph names the steps that may still be ineffective; whether
+the theorem holds with effectively computable constants is not determined.
 
 ## Bears on
 

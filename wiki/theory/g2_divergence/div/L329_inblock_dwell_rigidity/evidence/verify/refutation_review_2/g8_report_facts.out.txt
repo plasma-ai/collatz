@@ -1,0 +1,8 @@
+     26623 meets 27 at 182; shared T-values from there: 61
+  [ok] 26623 joins the orbit of 27 at 182 with 61 shared T-values
+     82411 meets 26623 at 638
+  [ok] 82411 and 26623 meet at 638
+  [ok] all four reference orbits pass through 20
+  [ok] 481 -> 361 -> 271 is an in-block 22 in B_8
+  [ok] b_2 = 4, so B_2 has no odd x <= b_2
+ALL CHECKS PASS

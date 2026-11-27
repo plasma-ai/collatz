@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T20:09:20Z
+updated: 2026-11-11T03:04:35Z
 ---
 
 # theory/g2_divergence/div/L547_logarithmic_corset/_proof
@@ -30,7 +30,7 @@ exactly,
  {\rm dwell}_j(x)\;\le\;\delta'(L_0)+Q_j(L_0)2^{-j}.                 \tag{1}
 \]
 This is cited, not re-derived: L335 stands at tier 1 on the refutation review
-filed under its card at `evidence/verify/refutation_review_3/`. The
+filed under its card at `evidence/verify/refutation_review_4/`. The
 two quantifiers in (1) are independent — it holds for *every* admissible pair
 \((j,L_0)\) — so \(L_0\) may be chosen as any function of \(j\), which is the
 whole leverage used below. On an orbit with pairwise distinct values the

@@ -49,10 +49,11 @@ statement: |
   cheaper]
 status: proved
 tier: 0
+lean: Collatz.L326.claim
 depends_on:
   - L325
 created: 2026-07-23T23:20:00Z
-updated: 2026-10-07T20:21:41Z
+updated: 2026-11-11T03:04:35Z
 ---
 
 # theory/g2_divergence/div/L326_mod3_sieved_packing_cap
@@ -147,7 +148,11 @@ windows ninth-power expensive]].
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), with the doubling-price scope repair and the
 in-vivo corollary's relocation to evidence declared in the statement
-notes above. The claim is recorded by its author (tier 0). This card
+notes above. The declaration named in the `lean:` field,
+`Collatz.L326.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide); no
+`Fidelity.lean` pins and no independent whole-statement fidelity audit are
+retained. The claim is recorded by its author (tier 0). This card
 describes a fresh-context refutation review that matched the statement to the
 row of record including the repaired ">= 41" window scope, the free-packing/
 orbit-realizable separation, and the relocated sixth corollary; re-derived
@@ -176,7 +181,7 @@ premise
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](b)
 is consumed at the standing on its own card: it reads tier 1 on the
 refutation review and grade filed under its card at
-`evidence/verify/refutation_review_2/`, the record for its corrected
+`evidence/verify/refutation_review_3/`, the record for its repaired
 statement.
 
 **Sharp-constant note (tier 0, kernel-anchored).** The filed GLOBAL CAP

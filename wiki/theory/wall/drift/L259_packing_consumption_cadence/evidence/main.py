@@ -16,7 +16,7 @@ exact series before use.
    e^{1/2} < 1649/1000).
 1. Ledger (i) on data: the identity sum_{j<p} 1/R_j = 3 (y_p - x_0)
    at every prefix p of the Syracuse rides of 27 and 703 (full mode
-   adds the 2^181-scale anchor 2^180 * 5 - 1, 140 blocks); y_j
+   adds the anchor 2^180 * 5 - 1, of bit length 183, 140 blocks); y_j
    strictly increasing; the packing cap on data in the certified
    lower-enclosure form P_p^6 <= E_LO^3 p (distinct values checked);
    the dwell-count ledger at V in {0, 1, 2} at every p (upper
@@ -32,12 +32,16 @@ exact series before use.
    sixth roots.
 3. Band exclusion (iii): one-mark-ahead fires at M* = 2 exactly and
    at EVERY M in [2, 60] (exact rational stretch sums, endpoint
-   term dropped on the consumption side); two-marks-ahead does NOT
-   fire at any M <= 60, and the asymptotic margin brackets
-   6^{5/6} > 445/100 and g(6) < 326/100 hold per-term.
+   term dropped on the consumption side, against the upper
+   enclosure 1649/1000 -- the direction that certifies firing);
+   two-marks-ahead does NOT fire at any M <= 60 (the full
+   consumption against the lower enclosure 1648/1000 -- the
+   direction that certifies not firing), and the asymptotic margin
+   brackets 6^{5/6} > 445/100 and g(6) < 326/100 hold per-term.
 4. Overshoot norm (iv): the decade staircase's one-mark-ahead band
    also fires, at K* = 2 exactly, and at every k in [2, 55]; its
-   two-marks-ahead does not fire at any k <= 54; the certified
+   two-marks-ahead does not fire at any k <= 54 (each sweep in its
+   certifying direction, as in 3); the certified
    brackets g(6) > 3 (per-term lower brackets summing > 2) and
    g(10) < 3 (upper brackets summing < 2); the geometric identity
    (s^6 - 1) == (s - 1)(s^5 + ... + 1) at integer spot values.
@@ -165,6 +169,22 @@ def band_fire_marks(marks, depths, stretch_mult, ahead):
     return first, fired_after
 
 
+def band_never_fires(marks, depths, stretch_mult, ahead):
+    """Certified not-fired sweep over the same exact stretch sums as
+    band_fire_marks, with no endpoint term dropped: True iff at every
+    mark (consum/3 + 1)^6 < EH_LO^6 marks[M], i.e. the consumption
+    stays below 3(1648/1000 q^{1/6} - 1), under the true budget
+    3(e^{1/2} q^{1/6} - 1)."""
+    budget6 = EH_LO ** 6
+    consum = Fraction(0)
+    for M in range(1, len(depths) - ahead):
+        d = depths[M - 1 + ahead]
+        consum += Fraction(stretch_mult * marks[M - 1], 1 << d)
+        if (consum / 3 + 1) ** 6 >= budget6 * marks[M]:
+            return False
+    return True
+
+
 def main():
     args = evidence_parser("Verify L259 (packing consumption at the "
                            "corrected cadence): the reciprocal-R and "
@@ -194,7 +214,7 @@ def main():
         prefixes.append(((1 << 180) * 5 - 1, 140))
     xs703, rs703 = [], []
     for x0, pmax in prefixes:
-        tag = "2^181 anchor" if x0 > 10 ** 9 else str(x0)
+        tag = "183-bit anchor 2^180*5-1" if x0 > 10 ** 9 else str(x0)
         xs, S = syracuse_prefix(x0, pmax)
         p = len(xs) - 1
         Rs = [Fraction(3 ** j, 1 << S[j]) for j in range(p + 1)]
@@ -249,19 +269,21 @@ def main():
         "(iii) one-mark-ahead band fires at M* = 2 exactly and at "
         "every M in [2, 60]",
         mstar == 2 and fired_after)
-    m2, _ = band_fire_marks(qs, us, 5, 1)
+    # the two-ahead sweep reads one more schedule entry, so M runs
+    # through 60
+    q61, u61, _ = corrected_schedule(61)
     asym = (445 ** 6 < 6 ** 5 * 100 ** 6
             and 75 ** 6 * 6 > 100 ** 6
             and 56 ** 3 * 6 > 100 ** 3
             and 41 ** 2 * 6 > 100 ** 2
             and 31 ** 3 * 36 > 100 ** 3
             and 23 ** 6 * 6 ** 5 > 100 ** 6
-            and 75 + 56 + 41 + 31 + 23 < 245)
+            and 75 + 56 + 41 + 31 + 23 <= 226)
     checker.check(
         "(iii) two-marks-ahead does NOT fire at any M <= 60, with "
         "certified asymptotic margin 6^{5/6} > 445/100 > 326/100 > "
         "g(6)",
-        m2 is None and asym)
+        band_never_fires(q61, u61, 5, 1) and asym)
 
     # leg 4: the decade comparison and the overshoot brackets
     pks, vs = decade_staircase(55)
@@ -271,10 +293,9 @@ def main():
         "exactly and every k in [2, 55] (stretch-resolved, not a "
         "spacing threshold)",
         kstar == 2 and k_after)
-    k2, _ = band_fire_marks(pks, vs, 9, 1)
     checker.check(
         "(iv) decade two-marks-ahead does NOT fire at any k <= 54",
-        k2 is None)
+        band_never_fires(pks, vs, 9, 1))
     lo6 = (74 ** 6 * 6 < 100 ** 6
            and 55 ** 3 * 6 < 100 ** 3
            and 40 ** 2 * 6 < 100 ** 2

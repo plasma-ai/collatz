@@ -72,7 +72,7 @@ status: proved
 tier: 1
 depends_on: [L376, L328]
 created: 2026-07-23T21:10:00Z
-updated: 2026-10-19T05:34:28Z
+updated: 2026-10-31T21:28:12Z
 ---
 
 # theory/g1_tower/L379_break_rewrite_dissolved
@@ -221,7 +221,7 @@ certified). THEOREM U, A-dagger, S-dagger, K-dagger with its census,
 L-dagger and R-dagger consume nothing beyond elementary arithmetic.
 The reviewed text is the current text of the statement field, of
 [_proof.md](_proof.md), of [break_ledger.md](break_ledger.md) and of
-the evidence, except for two edits to the proof. Its section 0
+the evidence, except for four edits to the proof. Its section 0
 consumed-inequality item now also cites LEMMA PW in L376's `_proof.md`
 section 1 for the fenced measure (the regrade's fifth condition; no
 mathematics changed). Its closing scope note now limits the
@@ -230,7 +230,12 @@ unconditional full-stratum death to deep-top all-tight cycles
 trivial cycle among them, are not excluded; this narrows examined
 proof text. Section 9 of the proof no longer lists Eliahou under the
 irrationality-measure mechanism, since his bounds use the explicit continued
-fraction of log2 3 (attribution only; no mathematics changed). Apart from path moves and `updated:` stamps, since the
+fraction of log2 3 (attribution only; no mathematics changed). Section 7
+of the proof credits L-dagger to Everett's Theorem 1 and Terras's
+Theorem 1.2, with L93's Lemma V (V1) as the in-corpus forward form, and
+section 9 lists the realization constructor among the classical
+ingredients rather than the new content (attribution only; no
+mathematics changed). Apart from path moves and `updated:` stamps, since the
 review the folder has also changed in this card's tier line and body,
 the `verify/` index row in `evidence/_index.md` and the added
 `evidence/verify/` record. Earlier passes on this row left no retained

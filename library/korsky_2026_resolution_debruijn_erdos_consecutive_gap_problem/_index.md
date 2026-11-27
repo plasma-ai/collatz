@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-09-28T03:00:00Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # Korsky (2026): A resolution of the de Bruijn–Erdős consecutive-gap problem
@@ -87,7 +87,7 @@ $\limsup r(n\hat M_n^{(r)}-1)$ and $\limsup r(1-n\hat m_n^{(r)})$.
 integer $r\ge r_0$ and each sequence of distinct points satisfy
 $\limsup_n(nM_n^{(r)}-r)\ge c\sqrt{\log r}$,
 $\limsup_n(r-nm_n^{(r)})\ge c\sqrt{\log r}$ and
-$\limsup_nM_n^{(r)}/m_n^{(r)}\ge1+\log r/(100r)$; hence
+$\limsup_nM_n^{(r)}/m_n^{(r)}\ge1+\log r/(100r)$; it would follow that
 $\bar A_r-r\ge c\sqrt{\log r}$, $r-\underline A_r\ge c\sqrt{\log r}$ and
 $\mu_r-1\ge\log r/(100r)$ for all large $r$. With the upper bound
 $\mu_r\le1+C\log r/r$ of
@@ -114,10 +114,10 @@ discrepancy theorem, Theorem 4.1, $H_L\ge\frac1{16}\log L$ for every list
 of $L\ge L_0$ points in $[0,1)$, derived from Larcher's proof (J.
 Complexity 31 (2015)) rather than quoted from a published statement, and
 Lemma 4.2 transfers short-interval counting bounds to such a list. Section
-5 (p. 9) proves the ratio assertion by contradiction, taking
+5 (p. 9) argues the ratio assertion by contradiction, taking
 $A=(\log r)/100$ and comparing $\frac3{100}\log r$ with $\frac1{32}\log r$;
 Remark 5.1 says the constant $1/100$ is not optimized. Sections 6--8
-(pp. 10--15) prove the two one-sided assertions: under either one-sided
+(pp. 10--15) argue the two one-sided assertions: under either one-sided
 hypothesis (6.1) the mean-span identity gives $L^1$ control of all spans
 (Lemma 6.1), the averaged walk comparison gives $L^1$ control of
 short-interval counts (Lemmas 6.2--6.3, Proposition 6.4), and localizing
@@ -154,7 +154,7 @@ named by the
 [[../wiki/research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/slater_return_times/_index|slater_return_times lead]]
 and found off its hypotheses on the cycle side by
 [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/three_gap_rotation_port/_index|three_gap_rotation_port]].
-Theorem 1.1 holds for every sequence of distinct points on the circle, so
+Theorem 1.1 is stated for every sequence of distinct points on the circle, so
 it applies to the orbit of $n\log_2 3$ mod 1: what it could supply is a
 lower bound on how unevenly any such sequence spaces its $r$-spans, and
 its finite-prefix form of Schmidt's discrepancy theorem (Theorem 4.1) is a

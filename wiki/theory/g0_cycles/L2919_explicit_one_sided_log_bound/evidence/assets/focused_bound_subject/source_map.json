@@ -1,0 +1,29 @@
+{
+  "freeze_date": "2026-10-26",
+  "question": "Attempt to refute the explicit positive one-sided bound in L2919 and its supplied elementary proof, including its least-common-multiple estimate. No dependent cycle theorem or verification tier is commissioned.",
+  "marker": "[cut]",
+  "files": {
+    "statement.md": {
+      "source": "wiki/theory/g0_cycles/L2919_explicit_one_sided_log_bound/_index.md",
+      "selection": "statement field only; no Conventions or Scope paragraph exists"
+    },
+    "_proof.md": {
+      "source": "wiki/theory/g0_cycles/L2919_explicit_one_sided_log_bound/_proof.md",
+      "selection": "whole file, byte-exact"
+    },
+    "lcm.md": {
+      "source": "wiki/theory/g0_cycles/L2919_explicit_one_sided_log_bound/lcm.md",
+      "selection": "whole file, byte-exact"
+    },
+    "author_main.py": {
+      "source": "wiki/theory/g0_cycles/L2919_explicit_one_sided_log_bound/evidence/main.py",
+      "selection": "Whole file except original lines 97\u2013105, replaced with the single uniform marker # [cut]; those lines concern the dependent consumer excluded from the commissioned scope."
+    },
+    "author_lcm.py": {
+      "source": "wiki/theory/g0_cycles/L2919_explicit_one_sided_log_bound/evidence/lcm.py",
+      "selection": "whole file, byte-exact"
+    }
+  },
+  "runtime": "Authored code is a read-only mathematical input, not an authorized runtime. Independent checker must be standalone standard-library Python run with -S. No repository modules may be imported.",
+  "retention": "The five extraction files are retained unchanged. This source map preserves the supplied manifest's mathematical scope and cut selections; its administrative revision identifier is omitted."
+}

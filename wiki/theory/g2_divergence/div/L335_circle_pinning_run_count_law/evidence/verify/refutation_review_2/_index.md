@@ -5,14 +5,14 @@ desc: |
   2026-09-18T23:06:10Z, the statement as repaired: the reviewer's report
   (verdict refutation-failed; eight findings, none load-bearing) with two
   legs and five planted controls, and the separate grader's grade (PASS;
-  tier 1 asserted, the acceptance L335's tier 1 cites, covering (a)-(f),
+  tier 1 asserted for the statement as it then stood, covering (a)-(f),
   the GUARD and the FENCES, clause (g) uncertified); both by
   fresh-context sessions named by role and model; the disclosed exposure
   ruled immaterial.
 tags: []
 sources: []
 created: 2026-09-19T01:30:00Z
-updated: 2026-10-03T01:52:11Z
+updated: 2026-11-11T02:59:46Z
 ---
 
 # theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_2
@@ -507,10 +507,11 @@ refinement, which failed), the dependency reading and eight findings. The
 grade's PASS on a verdict of refutation-failed is the tier-1 acceptance of
 the statement field (clauses (a)-(f), the GUARD and the FENCES; clause (g)
 carried under its label, uncertified), `_proof.md`, `evidence/_index.md` and
-`evidence/main.py` as they stood on 2026-09-18T23:06:10Z, which are the
-current bytes. L335 has no Lean declaration; no fidelity judgment exists and
-tier 2 is not asserted. The computations are finite (the author evidence's
-arc census to j = 12, m <= 12 and dwell census to j = 12 in full mode; the
+`evidence/main.py` as they stood on 2026-09-18T23:06:10Z, which were the
+current bytes at this filing. L335 has no Lean declaration; no fidelity
+judgment exists and tier 2 is not asserted. The computations are finite
+(the author evidence's arc census to j = 12, m <= 12 and dwell census to
+j = 12 in full mode; the
 legs' census to j = 20, forward-refinement count to j = 16, m <= 20,
 periodicity scan to j = 60, L*(j) to 10^5 and grid to 400; the grader's arcs
 to j = 14); the all-j clauses rest on the re-derived proofs, not on these

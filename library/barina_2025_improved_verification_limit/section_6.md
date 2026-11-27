@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-07T19:20:22Z
+updated: 2026-11-25T05:30:46Z
 ---
 
 # Section 6: published coverage below 2^71
@@ -28,3 +28,5 @@ This is exhaustive coverage of the starting interval, not a sample of large inpu
 **Read status: claims checked; computational verification not rerun.** The statement and dated table entry were inspected in the [publisher PDF](barina_2025_improved_verification_limit.pdf), page 12 of 14; the map displays and the stopping rule were read on pages 1–3. The paper describes distributed algorithms and work accounting; neither implementation correctness nor completion of the underlying search has been independently audited here.
 
 The result can be cited as published computational coverage with this limitation. It is not a new proof of universal convergence, a current project-counter value, or an independently certified corpus computation. Section 6 also mentions a cycle-length consequence from another reference; that separate bound and its bridge are not imported by this page.
+
+Four outside Lean developments on cycles take this coverage as an explicit hypothesis and neither rerun nor certify it: the unrefereed claims of [[../wiki/problems/collatz/no_nontrivial_cycles/claims/2026_09_28_alick|Alick]], [[../wiki/problems/collatz/no_nontrivial_cycles/claims/2026_10_03_azad_nimmagadda|Azad and Nimmagadda]] and [[../wiki/problems/collatz/no_nontrivial_cycles/claims/2026_10_24_marshall|Marshall]] on the no-nontrivial-cycles problem, and the Palomar-registered proof of Hercher's bound that [[hercher_2023_no_mcycles_91/_index|Hercher's card]] records. Each supplies, at its own unrefereed standing, the bridge from coverage to a cycle bound that this page leaves to a separate argument.

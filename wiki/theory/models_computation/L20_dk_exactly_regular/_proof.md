@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:28:46Z
-updated: 2026-10-07T22:41:48Z
+updated: 2026-10-31T21:28:12Z
 ---
 
 # Proof of L20 (D_k exactly regular)
@@ -74,9 +74,11 @@ D_k = union over dip prefixes (p, |p| = j <= k) of
 This is an equality of sets — step 1 is an equivalence, not an
 estimate — and the union is finite (at most 2 + 4 + ... + 2^k
 prefixes). Each congruence class mod 2^j is regular over LSB-first
-encodings (fix the low j bits, accept any canonical continuation);
-each ray {n >= N_p} is cofinite in Z_{>=1}, hence regular; and
-regular languages are closed under intersection and finite union.
+encodings (the canonical words of length >= j whose first j letters
+are the low j bits of s_p, together with the word of s_p when it is
+shorter than j letters); each ray {n >= N_p} is cofinite in Z_{>=1},
+hence regular; and regular languages are closed under intersection
+and finite union.
 So the encoding language of D_k is regular, exactly. QED.
 
 ## Step 3: collapsed per-class form (used by the construction)
@@ -115,8 +117,7 @@ The complete DFA over LSB-first canonical encodings:
   orbit.
 
 The comparator semantics admit an equivalent formulation worth
-recording because two independent implementations of it agree: the
-clamped ceil-halving law, carrying the residual threshold
+recording: the clamped ceil-halving law, carrying the residual threshold
 t' = max(0, ceil((t - b)/2)) as letters b are consumed, accepting
 when the residual reaches 0. Both formulations recognize
 {m >= M_c}; the evidence uses the relation-state form and checks it

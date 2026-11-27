@@ -1,9 +1,10 @@
 """Planted controls: mutate a copy of the author harness and see whether it fails.
 
-The author harness is the repository's evidence/main.py two folders above this
-file; each mutant is written to a temporary folder and removed with it."""
+The author harness is the frozen copy of the card's evidence/main.py as it stood
+on 2026-09-18, retained under the evidence's assets/frozen_subject/; each mutant
+is written to a temporary folder and removed with it."""
 import subprocess, sys, pathlib, tempfile
-src = (pathlib.Path(__file__).resolve().parents[2] / "main.py").read_text()
+src = (pathlib.Path(__file__).resolve().parents[2] / "assets" / "frozen_subject" / "collatz" / "theory" / "spine_potential" / "L93_entry_sequence_realizer" / "evidence" / "main.py").read_text()
 plants = {
  "P1 connector default c=v_1": ("c = (V[0] + 1) if connector is None else connector", "c = V[0] if connector is None else connector"),
  "P2 floor instead of ceil for m_i": ("ms = [-(-d // sigma) for d in depths]  # ceil", "ms = [d // sigma for d in depths]"),

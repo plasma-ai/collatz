@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T23:02:38Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-11-25T09:54:56Z
 ---
 
 # research/g0_cycles/area1_shell_l372/leads/demand_set_published_frontier/evidence
@@ -31,7 +31,7 @@ quarantined 2026 order-support preprint -- each row with hypotheses,
 quantifiers, effectivity, and verification status.
 
 [[research/g0_cycles/area1_shell_l372/leads/demand_set_published_frontier/evidence/p2_cf_sunit_citations|p2_cf_sunit_citations]]: Primary-source citation audit for the continued-fraction growth,
-S-unit, and mixed-exponent prime-factor rows (Rhin/L328, Wu,
+S-unit, and mixed-exponent prime-factor rows (Rhin/L328, Wu, Wu-Wang,
 Jackson-Matthews, Evertse-Gyory kin, Bajpai-Bennett, Shorey,
 Bugeaud, Stewart) -- each row with hypotheses, quantifiers,
 effectivity, and verification status.

@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:48:21Z
+updated: 2026-11-25T13:40:52Z
 ---
 
 # research/g1_tower/rhin87_effective_measure_l328/leads/holonomy_icm_installment
@@ -79,8 +79,10 @@ depth law whose named constants set the u = 1 kill threshold at
 X_f >= 2^295]] only where it improves on (14.3, 360, 1) in L328's
 depth-reduction formula; mu < 14.3 alone does not decide this, since
 kappa and q0 enter the threshold too. The ledger's sharpening bench
-prices the payoff: at mu around 8.62 the u = 1 kill threshold drops
-from 2^295 to roughly 2^173. The lowered threshold would reach the
+prices the payoff as floors, before the constant and the eps: at mu
+around 8.62 the u = 1 kill threshold would drop from 2^295 to no less
+than roughly 2^173, and at Wu and Wang's 5.1163051 to no less than
+roughly 2^103. The lowered threshold would reach the
 claims that read the depth law beyond the fences:
 [[theory/g1_tower/L376_no_u1_return_pw/_index|L376's far clause, which
 consumes the depth law at (14.3, 360, 1) for every O, while its fenced
@@ -110,8 +112,17 @@ comparable as sources. The paper names no (mu, kappa, q0) for the
 exclusion of the holonomy program stands as written, the re-check
 charge is untouched, and
 [[theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|the
-ledger]] records the paper as a non-source with the open question
-whether its method gives any exponent for log2(3). Nothing here moves
+ledger]] records the paper as a non-source, with the question whether
+its method gives any exponent for log2(3).
+[[../library/chudnovsky_2026_irrationality_exponents_logarithmic_numbers/theorem_11_1|Chudnovsky's
+two-torus Theorem 11.1 (arXiv:2610.28079, unrefereed)]] claims one,
+mu(log2(3)) <= 3, and
+[[../library/chudnovsky_2026_linear_forms_logarithms_rationals/theorem_1_1|his
+Theorem 1.1 (arXiv:2611.30820, unrefereed)]] claims the best possible
+exponent 2 + eps for linear forms in 1, ln 2 and ln 3. Neither computes a
+constant, and the second states that its constant is not effective, so,
+like the release exponent, they are not figures of the kind this gauge
+counts, and the re-check charge is untouched. Nothing here moves
 standing.
 
 **Upgrade condition.** Discharge the ledger's re-check by reading

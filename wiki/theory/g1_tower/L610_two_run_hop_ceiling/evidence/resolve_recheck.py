@@ -29,6 +29,7 @@ Run:  python3 resolve_recheck.py [RESULTS_JSON]
 
 from fractions import Fraction
 import json
+from pathlib import Path
 import sys
 
 # ------------------------------------------------------------- ln machinery
@@ -249,10 +250,10 @@ check("psi0_3_consistent_with_printed_3_427e16",
       Fraction(340, 100) * 10**14 < psi0_3 / 100 <= Fraction(3428, 1000) * 10**14)
 check("bank_escape_cap_M3_consistent_6_85e16",
       Fraction(680, 100) * 10**15 < 2 * psi0_3 / 10 <= Fraction(6855, 1000) * 10**15)
-# fixpoint side conditions at the applied pair (a_hi, c_hi), worst at M = 1
-lam1_hi = LN2HI
-c1_hi = 2 * lam1_hi * W_HI / LN3LO
-v1_lo = (11 + ln_bounds(LN2LO)[0]) + ln_bounds(c1_hi)[0]
+# fixpoint side conditions on the lower bracket of c_M, worst at M = 1
+W_LO = A2_LO * LN2LO + K_LO
+c1_lo = 2 * LN2LO * W_LO / LN3HI
+v1_lo = (11 + ln_bounds(LN2LO)[0]) + ln_bounds(c1_lo)[0]
 check("fixpoint_v_at_least_21", v1_lo >= 21)
 check("fixpoint_v_ge_log4_plus_2logv_at_21",
       Fraction(21) >= ln_bounds(4)[1] + 2 * ln_bounds(21)[1])
@@ -261,17 +262,22 @@ check("fixpoint_A_at_least_10", 11 + ln_bounds(LN2LO)[0] >= 10)
 check("env_step_8ln2_gt_5", 8 * LN2LO > 5)
 check("env_step_inv_ln2_plus_inv_ln3_lt_e",
       1 / LN2LO + 1 / LN3LO < Fraction(271828, 100000))
-check("env_step_ln2_times_3_minus_inv_ln3_ge_1", LN2LO * (3 - 1 / LN3HI) >= 1)
+check("env_step_ln2_times_3_minus_inv_ln3_ge_1", LN2LO * (3 - 1 / LN3LO) >= 1)
 check("env_step_ln_360_over_ln2_le_200",
       ln_bounds(Fraction(360) / LN2LO)[1] <= 200)
 DATA["psi0_3"] = float(psi0_3)
 
 # ------------------------------------ 6. N3: share floor, universal threshold
 
-# symbolic reduction (proved in RESOLUTION.md): for all lambda' >= log2 and all
-# d >= 1e15 (lambda'+1) log(6ed), the bits floor holds iff
-#     s := 1/kappa_b - 1/1.66e12  >=  1/(ln2 * 1e15),
+# symbolic reduction: in bits, with L = log(6ed), the floor (5.3) reads
+#     log2 m >= d/(kappa_b L) - (lambda' + ln2 + 1e-12)/ln2,
 # where kappa_b = (1+eps) K ln2 / ln3 and eps <= 1.4e-8 (certified above).
+# So log2 m >= d/(1.66e12 L) follows once, with s := 1/kappa_b - 1/1.66e12,
+#     s d/L >= (lambda' + ln2 + 1e-12)/ln2.
+# For d >= 1e15 (lambda'+1) L the left side is at least 1e15 (lambda'+1) s,
+# and the right side is below (lambda'+1)/ln2, because ln2 + 1e-12 < 1.
+# Hence, for all lambda' >= log2 and all such d at once, it suffices that
+#     s >= 1/(ln2 * 1e15).
 KB_HI = (1 + Fraction(14, 10**9)) * K_HI * LN2HI / LN3LO
 S_LO = 1 / KB_HI - Fraction(1, 166 * 10**10)
 check("N3_share_floor_universal_threshold",
@@ -381,9 +387,10 @@ check("seam_T_orbit_is_C_subsequence_with_the_lemma_indexing", ok_seam)
 
 failed = [k for k, v in CHECKS.items() if not v]
 out = {"checks": CHECKS, "data": DATA, "failed": failed}
-with open(sys.argv[1] if len(sys.argv) > 1 else
-          __file__.replace("resolve_recheck.py", "resolve_recheck_results.json"),
-          "w") as fh:
+output = (Path(sys.argv[1]) if len(sys.argv) > 1 else
+          Path(__file__).with_name("output") / "resolve_recheck_results.json")
+output.parent.mkdir(parents=True, exist_ok=True)
+with open(output, "w") as fh:
     json.dump(out, fh, indent=1, default=str)
 print(f"{len(CHECKS) - len(failed)}/{len(CHECKS)} certificates hold")
 print("RESULT " + ("PASS" if not failed else "FAIL: " + ", ".join(failed)))

@@ -4,10 +4,10 @@ title: "Proposition 2.1: the Liouville two-point saving in every fixed residue c
 desc: |
   The progression form of the quantitative claim: lambda(n)lambda(n+h)
   restricted to any fixed class b mod l, unit or not, has ordinary average
-  O((log X)^(-c)) at every real cutoff, with one absolute c; Theorem 1.1
-  follows from it. Claims checked only.
+  O((log X)^(-c)) at every real cutoff, with one absolute c; the manuscript
+  deduces Theorem 1.1 from it. Claims checked only.
 created: 2026-10-12T23:13:55Z
-updated: 2026-10-12T23:13:55Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -75,7 +75,7 @@ rough integers (Lemma 4.2), so that the centering error over all bins is small
 (Lemma 4.1).
 
 The centered sums are then bounded by a graph argument. The manuscript first
-proves that integer averages of the residue tests it uses agree with an
+argues that integer averages of the residue tests it uses agree with an
 independent-residue model to within $e^{-L^{10}}$ (Lemma 3.1), by encoding
 residues as bits, correcting their law to exact bounded independence and
 applying Braverman's theorem on bounded independence for constant-depth

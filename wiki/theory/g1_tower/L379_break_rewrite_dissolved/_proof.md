@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:10:00Z
-updated: 2026-10-19T05:34:28Z
+updated: 2026-10-31T22:10:48Z
 ---
 
 # theory/g1_tower/L379_break_rewrite_dissolved/_proof
@@ -350,6 +350,26 @@ is automatic from 3^{d_i} m_i - 1 = 2^{v_i} (2^{d_{i+1}} m_{i+1} - 1)
 with odd second factor. Twin: carry sign flipped; break words
 realize off-pole automatically. QED
 
+**Attribution.** On the plus lane, L-dagger is the classical
+parity-vector realization theorem read in anchor coordinates. The word
+((d_i, v_i); d_W) is the shortcut-map parity vector
+1^{d_0} 0^{v_0} ... 1^{d_{W-1}} 0^{v_{W-1}} of x_0 = 2^{d_0} m_0 - 1,
+of length N = D + v_0 + ... + v_{W-1} with D ones.
+[[../library/everett_1977_iteration/_index|Everett (1977) Theorem 1
+realizes each such vector exactly on the starts a + 2^N Q, Q >= 0,
+whose N-th iterates are b + 3^D Q with 0 <= b < 3^D]]; fixing the
+endpoint depth d_W fixes Q mod 2^{d_W+1} and turns this into the one
+odd class of m_W mod 2·3^D, each positive member realized since
+b < 3^D.
+[[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976)
+Theorem 1.2 with Corollary 1.3 gives the residue coding mod 2^N]]. Both
+sources are recorded at read status claims checked. The proof above is
+self-contained and consumes neither source; they are cited for
+attribution only.
+[[theory/spine_potential/L93_entry_sequence_realizer/_index|L93's
+Lemma V (V1) is the corpus's forward form: one odd class mod 2^{e+1}
+per valuation word]], cited for comparison and not as a premise.
+
 **Consequence (deficit supply is combinatorially free).** Deep-top
 words with ANY prescribed deficit X are inhabited — the evidence
 realizes an all-depth-2 word with X = 18 on D = 20, against demand
@@ -385,15 +405,17 @@ QED
   classical positive-cycle constraint 2^E > 3^O in hop currency;
   the single-bin cap on cycles is the Eliahou-genre minimum-element
   bound; deficit pinning is the forced cycle exponent; the
-  telescope-plus-irrationality-measure mechanism of E1/E2/E3 is the
-  classical cycle-exclusion genre (Steiner; Simons–de Weger; Eliahou's
-  bounds use the explicit continued fraction of log2 3 over a finite
-  range instead of an irrationality measure), which stratifies by W — the depth-floor
+  realization constructor with prescribed deficits (L-dagger) is the
+  Terras–Everett parity-vector realization in anchor coordinates
+  (section 7); the telescope-plus-irrationality-measure mechanism
+  of E1/E2/E3 is the classical cycle-exclusion genre (Steiner;
+  Simons–de Weger; Eliahou's bounds use the explicit continued
+  fraction of log2 3 over a finite range instead of an
+  irrationality measure), which stratifies by W — the depth-floor
   (delta-)stratification in tower coordinates is the new-to-corpus
   content. New here besides it: the unified carry, the ledger split
-  (duty vs deficit, with certificates), the two-bin split, the
-  break-stable steering read, and the realization constructor with
-  prescribed deficits.
+  (duty vs deficit, with certificates), the two-bin split, and the
+  break-stable steering read.
 - E1/E3 are conditional on L328 at its recorded provenance grade
   (inherited verbatim); E2 and C1-dagger are conditional on L376's
   fenced measure. THEOREM U, A-dagger, S-dagger, K-dagger, L-dagger,

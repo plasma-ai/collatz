@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T12:52:06Z
-updated: 2026-10-19T09:16:01Z
+updated: 2026-11-26T03:05:47Z
 ---
 
 # integration_gate
@@ -24,9 +24,9 @@ need an ownership docket or a screen verdict before it can proceed.
 
 The required repository battery in [AGENTS.md](../AGENTS.md) still applies
 before committing contributions, including the complete Lean gate (build, axiom
-audit, and self-test stamp) when required. Using the screen does not replace
-those checks, and passing a mechanical check does not establish an independent
-mathematical verification tier.
+audit, self-test stamp, and kernel replay) when required. Using the screen does
+not replace those checks, and passing a mechanical check does not establish an
+independent mathematical verification tier.
 
 The same screen can review a contributor branch or a coordinated set of parallel
 changes. Ownership prefixes, allocated claim ids, and any custody constraints
@@ -78,9 +78,11 @@ cannot hide such drift merely by wrapping it in a cross-merge.
 
 Rename folding is disabled in either view, so a move presents both its source
 and its destination: without that, a diff that moves a forbidden file into an
-owned folder reports only the owned destination and passes. The authoritative
-mode also prints every scope violation; a truncated diagnostic is never a
-complete repair list.
+owned folder reports only the owned destination and passes. A claim folder moved
+within the delta keeps its id, so C3, C4 and C7 pair its deleted and added index
+pages by that id and judge the move as an edit of the card, not as a mint and a
+deletion. The authoritative mode also prints every scope violation; a truncated
+diagnostic is never a complete repair list.
 
 - **C1 scope containment.** Every changed path lies in a surface the candidate's
   scope owns. Shared admissions are the generated claim views, `lemmas.md` and
@@ -115,9 +117,9 @@ complete repair list.
   a stale cross-root link shows on the root that holds the linking page, and the
   reference linter and display gate run on the merged candidate. Conditional
   pytest and pre-commit legs follow the path coverage in [[tools]]. A `lean/`
-  touch is flagged as requiring the complete Lean gate: build, audit, and
-  self-test stamp validation. Project or lockfile changes require a fresh
-  environment, wheel/install, and entry-point check; the screen's Python
+  touch is flagged as requiring the complete Lean gate: build, audit, self-test
+  stamp validation, and kernel replay. Project or lockfile changes require a
+  fresh environment, wheel/install, and entry-point check; the screen's Python
   commands use its invoking environment. The screen does not perform these
   additional checks; complete them before integration instead of treating a flag
   as certification.

@@ -7,12 +7,12 @@ desc: |
   inequalities and c_4 in exact rationals, frontier control (42/64
   must and does fail), D4 lift-image exactness on the real C-map,
   quarter-integer recursion control (s <= 21 coverage documented),
-  cousin wiring identity, end-to-end floor; ground truth and
-  untruncated Perron behind --full.
+  cousin wiring identity, end-to-end floor; the full default run adds
+  untruncated Perron and deep spots.
 tags: []
 sources: []
 created: 2026-07-23T21:29:10Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-31T20:50:13Z
 ---
 
 # theory/g2_divergence/b1/L149_kl_ladder_rung4/evidence

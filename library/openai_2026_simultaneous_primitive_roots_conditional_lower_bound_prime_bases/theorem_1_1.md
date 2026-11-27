@@ -7,7 +7,7 @@ desc: |
   least c x/(log x)^2 primes p in (x,2x) have every q_i as a primitive root.
   Claims checked only.
 created: 2026-10-12T23:13:55Z
-updated: 2026-10-12T23:13:55Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -193,7 +193,7 @@ primes. Both losses are $o(x/L^2)$ for each of the finitely many bases, so at
 least $c_{M,a}x/(2L^2)$ of the primes from Proposition 2.1 have every index
 equal to $1$.
 
-Where the propositions come from. Proposition 2.2 is proved in Section 3
+Where the propositions come from. Proposition 2.2 is argued in Section 3
 (pp. 3--6) from Input 3.1 alone. The Kummer field
 $K=\mathbb Q(\mu_\ell,q^{1/\ell})$ has degree $\ell(\ell-1)$ (the polynomial
 $T^\ell-q$ is Eisenstein at the primes above $q$) and
@@ -208,7 +208,7 @@ A smoothed explicit formula with an error uniform in the field, using a
 uniform zero count of Hasanalizade, Shen and Wong, then bounds the smoothed
 prime-ideal sum by $\ll x+x^{1-\eta}(\log|d_K|+[K:\mathbb Q])$, and each
 completely split prime in $(x,2x)$ contributes at least $[K:\mathbb Q]L$ to
-it. Proposition 2.1 is proved in Sections 4--5 (pp. 6--20) from Inputs 4.1,
+it. Proposition 2.1 is argued in Sections 4--5 (pp. 6--20) from Inputs 4.1,
 5.1 and 5.2; its result page summarizes that argument.
 
 ## Dependencies
@@ -220,7 +220,13 @@ admissible integer base*
 Input 3.1 to its Theorem 1.2, Input 4.1 to the coefficient criterion of its
 Lemma 10.2 specialized to these marks and to the cancellation verified in the
 proof of its Proposition 10.3, Input 5.1 to its Lemma 11.1 and Input 5.2 to
-its Lemma 11.2. Proved in the manuscript from the Inputs: Propositions 2.1
+its Lemma 11.2. Of Input 3.1, only the part for Hecke characters whose
+field is abelian over $\mathbb Q$ follows from the Riemann hypothesis for
+Dirichlet $L$-functions, a theorem
+([[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the Lean development whose theorems the corpus takes on the public verification record]]);
+the Kummer characters that Proposition 2.2 needs are not covered, as
+[[openai_2026_simultaneous_primitive_roots_conditional_lower_bound_prime_bases/_index|the card's account of which part of Input 3.1 is a theorem]]
+explains. Argued in the manuscript from the Inputs: Propositions 2.1
 and 2.2. External results cited at statement level and not checked here:
 quadratic reciprocity, Euler's
 criterion and the Chinese remainder theorem (Section 2); abelian Artin

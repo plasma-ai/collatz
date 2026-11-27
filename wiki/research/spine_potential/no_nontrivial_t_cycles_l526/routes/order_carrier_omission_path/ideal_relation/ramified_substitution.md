@@ -340,9 +340,13 @@ domain remains the specified integral complement, with all existing
 source qualifications and finite-remainder obligations.
 
 The remaining implication is unchanged: global denominator one,
-positive unit forcing and the complete word must yield a relation
-modulo original \(g\) with \(0<|Av+Ku|\le3AK/4\), the stronger
-effective subquadratic bound, or an equally sufficient conductor upper
-bound. Neither (6) nor (9)--(14) supplies it. No controlled successor
-operation is selected by these calculations, and no exhaustion theorem
-about the wider link is claimed.
+positive unit forcing and the complete word must yield a contradiction.
+At global denominator one \(g=\Delta\), so by the
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/integral_lattice/relation_margin|full-conductor
+comparison]] a relation modulo \(g\) with \(0<|Av+Ku|\le3AK/4\) does
+not exist at cells with \(A\ge88+112\log_2K\), and the stronger
+effective subquadratic bound fails beyond a threshold set by its
+constants; either output, or an equally sufficient conductor upper
+bound, is the exclusion itself there. Neither (6) nor (9)--(14)
+supplies it. No controlled successor operation is selected by these
+calculations, and no exhaustion theorem about the wider link is claimed.

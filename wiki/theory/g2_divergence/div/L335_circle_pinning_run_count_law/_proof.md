@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:20:00Z
-updated: 2026-09-18T21:05:00Z
+updated: 2026-11-11T02:59:46Z
 ---
 
 # theory/g2_divergence/div/L335_circle_pinning_run_count_law/_proof
@@ -119,7 +119,12 @@ p_j(m) = m + 1 at m = L*(j) - 1 for j = 2..16 and at every (j, m)
 with 3 <= j <= 16, m <= 20; at j = 2 the chain dies in the image
 gap at level 1 (the level-1 point f^{-1}(gamma_2) = 19/3 lies in
 the gap [25/4, 13/2) and so has no further preimage), so
-p_2(m) = 3 for all m >= 2. This is a datum about
+S_m = {4, 5, 19/3} and p_2(m) <= 3 for all m >= 2. Conversely,
+p_j(m) is nondecreasing in m (f is total on C_j, so every realized
+length-m itinerary is the prefix of a realized length-(m+1) one),
+and the arcs [4, 5), [5, 19/3), [19/3, 8) carry the distinct
+length-2 words 12, 21, 22, so p_2(m) >= 3. Hence p_2(m) = 3 for
+all m >= 2. This is a datum about
 the scanned range, not part of the theorem. For calibration:
 W(m) ~ (4/3)^m counts the no-11/no-222 words (L329(b)-(c)), and
 m + 1 < W(m) from m = 5 on (W(5) = 7 > 6).
@@ -147,7 +152,10 @@ by (b), of total length at most |B_j| = 2^j -- gives
 = 2^{j-E_min(L)} + L.
 
 (The boundary exception gamma has dwell 1 < L and never enters the
-count.) This is a statement about the block's integers alone.
+count.) If the Syracuse orbit of x never left B_j, dwell_j(x) is read
+as infinite; every count here uses only the events dwell_j(x) >= L,
+which say that x, ..., Syr^{L-1}(x) lie in B_j, so nothing changes.
+This is a statement about the block's integers alone.
 
 **Orbit corollary.** On an orbit with pairwise distinct values
 (any divergent orbit, L325(a)), distinct j-runs have distinct
@@ -177,7 +185,7 @@ need t < L/(2W - 1) < 1. Hence the exactly seven small points
 (2,3), (2,4), (2,5), (3,4), (3,5), (4,5), (5,5), all in the hover
 regime E_min(L) >= j + 1, at which the multiplicative law's
 max(1, .) floor of W(L-1) copies beats 2^{j-E_min} + L. The
-comparison grid (evidence check 5, exact integers, j = 2..60,
+comparison grid (evidence check 5, exact rationals, j = 2..60,
 L = 2..40) confirms both statements on its range. Both laws stand;
 a consumer cites the minimum. QED (c)
 
@@ -261,7 +269,7 @@ terms are at most (2/3)/(j+1)^2 + 3/(j+1)^3 <= 1/(j+1)^2 for
 j + 1 >= 9 (equivalent to 3/(j+1) <= 1/3). The certificate is
 exact: the partial sum over j <= 300 plus the telescoping bracket
 sum_{n > 301} 1/n^2 < 1/301 bounds the total by 13/12 (evidence
-check 7, exact rationals).
+check 8, exact rationals).
 
 **Display 2 (any beta < 1).** D_j = 2^{beta j} gives terms
 L*(j) 2^{(beta-1) j}: linear times a decaying geometric, summable

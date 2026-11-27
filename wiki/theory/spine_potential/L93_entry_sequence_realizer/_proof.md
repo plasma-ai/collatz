@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T12:30:00Z
-updated: 2026-09-19T01:30:00Z
+updated: 2026-11-11T03:04:35Z
 ---
 
 # theory/spine_potential/L93_entry_sequence_realizer/_proof
@@ -78,7 +78,7 @@ For the shadow form take x = x_W, whose exact v-word is V repeated. QED.
 **Theorem (stage-1 realizer).** Let W be an expanding periodic word with
 v-labels V = (v_1, ..., v_P), sigma = sum v_i, periodic point x_W (an odd
 2-adic unit; for a > 0 negative exactly when b > 0, and nothing below
-reads the sign). Let d_1 < ... < d_N be any prescribed depths. Set
+reads the sign). Let 0 <= d_1 < ... < d_N be any prescribed depths. Set
 m_i = ceil(d_i/sigma), c = v_1 + 1, and
 
     U = V^{m_1} c V^{m_2} c ... c V^{m_N}
@@ -117,14 +117,16 @@ exact-value refinement is (V3) applied at the first post-run letter.
 EXIT: at block q_i the orbit's next valuation is the connector letter
 c = v_1 + 1 while x_W's stream (phase 0) has v_1; (V3) with empty shared
 prefix gives v2(x_{q_i} - x_W) = min(v_1 + 1, v_1) = v_1. Ordering:
-p_i < q_i < p_{i+1} = q_i + 1. Positivity: n_0 is odd and positive, and
+p_i <= q_i < p_{i+1} = q_i + 1, with p_1 = q_1 exactly when d_1 = 0.
+Positivity: n_0 is odd and positive, and
 for a > 0, a + b > 0 Syr preserves positivity on positive odd integers
 (a n + b >= a + b > 0 for odd n >= 1). QED.
 
 **Remark (dependency shape).** The affine-form fact used in (V1)'s
 induction step (one affine form per exact class, denominator exactly
-divided) is derived inline there for general odd (a, b); it is L26's (B2)
-with a, b in place of 3, 1, and L26 is the declared dependency for it.
+divided) is derived inline there for general odd (a, b); L26's (B2) is its
+(3, 1) instance, cited for attribution only: L26's statement field states no
+affine form, and no step here consumes a result of L26.
 (V2)-(V4) and the realizer are self-contained one-block algebra over (V1).
 The exact one-class statement (V1) generalizes the landing classes of L37
 (their L = 1 joint-(v, t) case) to arbitrary pure-v words by a different,

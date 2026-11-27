@@ -13,6 +13,7 @@ from tools.core.gate import run_gate
 
 __all__ = [
     'test_missing_precommit_config_is_a_named_failure',
+    'test_unreadable_precommit_config_is_a_named_failure',
 ]
 
 # seed ordinary repository surfaces
@@ -84,6 +85,33 @@ def test_missing_precommit_config_is_a_named_failure(
     assert leg.state == 'FAIL'
     assert leg.detail == 'missing .pre-commit-config.yaml'
     assert leg.unavailable is False
+    assert not any(name == 'pre-commit' for name, _, _ in commands)
+
+
+@pytest.mark.parametrize(
+    argnames='config',
+    argvalues=['repos: [', '- a', '[]', 'files:', 'exclude: 3', "files: '('"],
+    ids=[
+        'syntax',
+        'list',
+        'empty list',
+        'null files',
+        'integer exclude',
+        'invalid pattern',
+    ],
+)
+def test_unreadable_precommit_config_is_a_named_failure(
+    repository: pathlib.Path,
+    commands: list[tuple[str, tuple[str, ...], subprocess.CompletedProcess]],
+    config: str,
+) -> None:
+    """Test a malformed config fails by name before a formatter is invoked."""
+    _write(repository / '.pre-commit-config.yaml', f'{config}\n')
+    legs = run_gate(repository)
+    leg = next(leg for leg in legs if leg.name == 'pre-commit')
+    assert leg.state == 'FAIL'
+    assert leg.detail.startswith('configuration: unreadable .pre-commit-config.yaml: ')
+    assert '\n' not in leg.detail
     assert not any(name == 'pre-commit' for name, _, _ in commands)
 
 

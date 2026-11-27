@@ -1,0 +1,12 @@
+L335 independent leg 3; subject: wiki/theory/g2_divergence/div/L335_circle_pinning_run_count_law/{_index.md (statement field), _proof.md, evidence/main.py} as frozen at 2026-11-11T00:28:46Z; examined 2026-11-11 (UTC)
+  [ok] 1. W(m): enumeration = automaton; recurrence; W(m) vs m+1; W <= 2(4/3)^m
+  [ok] 2. L*(j) = 1 + ceil(2(j+1)/3); 2 <= L* <= (2/3)(j+1) + 5/3
+  [ok] 3. comparison grid j, L = 2..400: new < old for L >= 6; old < new exactly at the seven
+  [ok] 4. tail closed forms = parity-split exact sum; partial-sum bracket, L_0 = 2..300
+  [ok] 5. delta' displays exact; E_min(L+2) - E_min(L) = 3
+  [ok] 6. Q_j(L_0) <= L_0^2 + L*(j)^2/2, j = 2..2000
+  [ok] 7. sum_{j>=2} L*(j)/(j+1)^3 <= 13/12 (directed rounding + tail)
+     bracket: 0.354944 <= sum <= 0.355110  (13/12 = 1.083333)
+  [ok] 8. Lemma T: parity vector well defined mod 2^N and bijective, N = 1..16
+  [ok] 9. hand-derived delta'(5) = 5/56
+ALL CHECKS PASS

@@ -1,0 +1,79 @@
+[
+  {
+    "A": 5,
+    "K": 3,
+    "total": 2,
+    "original_pass": 0,
+    "tested_with_zero": 0,
+    "survivors": []
+  },
+  {
+    "A": 8,
+    "K": 5,
+    "total": 7,
+    "original_pass": 2,
+    "tested_with_zero": 0,
+    "survivors": []
+  },
+  {
+    "A": 10,
+    "K": 6,
+    "total": 20,
+    "original_pass": 0,
+    "tested_with_zero": 0,
+    "survivors": []
+  },
+  {
+    "A": 15,
+    "K": 9,
+    "total": 333,
+    "original_pass": 0,
+    "tested_with_zero": 0,
+    "survivors": []
+  },
+  {
+    "A": 16,
+    "K": 10,
+    "total": 497,
+    "original_pass": 0,
+    "tested_with_zero": 0,
+    "survivors": []
+  },
+  {
+    "A": 20,
+    "K": 12,
+    "total": 6288,
+    "original_pass": 0,
+    "tested_with_zero": 0,
+    "survivors": []
+  },
+  {
+    "A": 24,
+    "K": 15,
+    "total": 54477,
+    "original_pass": 0,
+    "tested_with_zero": 0,
+    "survivors": []
+  },
+  {
+    "A": 25,
+    "K": 15,
+    "total": 130750,
+    "original_pass": 0,
+    "tested_with_zero": 0,
+    "survivors": []
+  },
+  {
+    "A": 27,
+    "K": 17,
+    "total": 312455,
+    "original_pass": 7379,
+    "tested_with_zero": 0,
+    "survivors": [
+      {
+        "word": "111111100110000101100111110",
+        "zero_pairs": 0
+      }
+    ]
+  }
+]

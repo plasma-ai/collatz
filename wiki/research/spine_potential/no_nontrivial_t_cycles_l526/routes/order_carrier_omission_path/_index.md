@@ -1,37 +1,49 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path
 desc: |
-  Open route and candidate second end-to-end map: the whole-word
-  integrality demand Delta | S(w) at every gcd(K,A) = 1 cell is
-  exactly divisibility by the 2-sparse element h = 3 - 2 alpha^(A-K)
-  in the monogenic order Z[alpha], alpha = 2^(1/K), with
-  N(h) = -Delta — so g1's structural-omission sub-problem restates
-  as: the positive-2-power-coefficient manifold misses the ideal (h),
-  a carry-propagation statement that closes only at full period. Lead
-  language throughout.
+  Open route: the demand Delta | S(w) at every gcd(K,A) = 1 cell is
+  exactly divisibility by the 2-sparse h = 3 - 2 alpha^(A-K) in
+  Z[alpha], alpha = 2^(1/K), N(h) = -Delta. Its relation plan, a short
+  relation between 2 and 3 modulo the original gcd, is walled: on an
+  integral word it is a property of the cell, absent outside four
+  small cells with Delta > 1 (on qualified L328 for A >= 2048). Its
+  unit-defect and exponential-sum plans are not examined by the
+  post-mortem. Lead language throughout.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T13:25:00Z
-updated: 2026-10-21T08:27:13Z
+updated: 2026-11-25T14:15:46Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/_index|..]]
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/ideal_relation/_index|ideal_relation/]]: An open attempt to extract a short binomial from the complete carrier.
-Moment, cofactor, trace and polynomial tests expose degree, transfer
-and height costs. Coordinate saturation kills only zero values.
-Integral grids retain their conductor charge. Ramified substitutions
-lose multiplicity; two ordered cuts repair it but retain the full
-norm and height costs. The quantitative supplier remains open.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/ideal_relation/_index|ideal_relation/]]: An attempt to extract a short binomial from the complete carrier. On
+an integral word the binomial is a property of the cell; with the
+fixed margin no word of Omega has one (on qualified L328); the
+relation targets are retired. Moment, cofactor, trace and polynomial
+tests expose degree, transfer and height costs. Coordinate saturation
+kills only zero values. Integral grids keep their conductor charge.
+Ordered cuts repair ramified substitutions at full norm and height
+cost. No supplier is held.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/integral_lattice/_index|integral_lattice/]]: The positive-cell cycle matrix has a positive inverse and retains the
 original denominator. Integer firing gives an exact energy decrease,
 but superstability fails even for distinct odd subsolutions above
-every cutoff. A fixed determinant margin has an explicit arithmetic
-consumer; its extraction from exact unit carries remains open.
+every cutoff. A fixed determinant margin has an explicit consumer,
+but it is a test for single words, not a reduction: modulo the full
+conductor it holds at four small cells only, on L328 from A = 2048,
+so no primitive integral word supplies it.
+
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/post_mortem|post_mortem]]: The route's relation plan was to extract from an integral word a
+short relation between 2 and 3 modulo the original gcd. On an integral
+word the ideal (h, beta_w) is (h), so the relation is a property of
+the cell: it holds at four small cells with Delta > 1, none with a
+primitive integral word, exactly below A = 2048 and on qualified L328
+beyond. The extraction is retired as a link; the carrier stands. The
+route's other plans for the same link are not examined.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/torsion_carrier/_index|torsion_carrier/]]: An exact finite free algebra for every exponent cell, including
 gcd(K,A)>1. Its two-term element has norm -Delta, and the ideal
@@ -40,7 +52,18 @@ The algebra has rank K; no arithmetic bound follows yet.
 
 ***
 
-**Status: open.**
+**Status: open.** One plan for link 5 of the map below is walled:
+extracting, from an integral word, a short relation between 2 and 3
+modulo the original gcd, as developed on the three child pages. On an
+integral word the ideal (h, beta_w) is (h), so that relation is a
+property of the cell. It holds modulo Delta at four small cells with
+Delta > 1 and at no cell that could hold a nontrivial cycle, by exact
+arithmetic below A = 2048 and on qualified L328 beyond. The
+[post-mortem](post_mortem.md) gives the proof and what stands. The
+unit-defect invariant and the exponential-sum lane below are other
+plans for link 5; the post-mortem does not examine them. The carrier,
+the demand equivalence and the exact checks on this page stand; the
+failure does not affect them.
 
 The whole-word integrality demand, rehoused in a monogenic order where
 omission becomes carry propagation. Tier-0 throughout: everything here is
@@ -268,8 +291,13 @@ tiers read live; the map asserts navigation, never standing):
    complete-residue rigidity, (c) coefficient positivity. The gap's measured
    width is sharpened by the exhaustive spectrum probe (above): the first
    structured candidate family is falsified, so the invariant must
-   separate divisibility from attained unit-distance defects; the
-   witness-carry-pattern leg is the next construction step.
+   separate divisibility from attained unit-distance defects. Three
+   plans for this gap are on record. The relation plan of the child
+   pages is walled (post-mortem below). The unit-defect invariant is
+   recorded above: its witness-carry-pattern leg is dead as
+   instantiated, and a successor has to consume the K-step carry
+   recursion. The exponential-sum lane is described below. The
+   post-mortem examines neither of these two.
 6. GAP g3 -- uniformity in m (owner: the new_arithmetic door). The
    carrier is already uniform: g, h, N(h) = -Delta_j, the unit identity,
    and the sign law hold verbatim at every coprime cell (q_j, p_j). An
@@ -281,6 +309,21 @@ tiers read live; the map asserts navigation, never standing):
 The composed warrant covers the held prefix only (links 1-3, minimum
 tier 0, conditional as stated); the map entry itself is tier-0 and a
 chain with open gaps warrants nothing about the target.
+
+**Post-mortem.** One plan for link 5 fails as a reduction: the
+relation plan. It sought, on an integral word, a relation
+2^u 3^v == +-1 modulo gcd(Delta, S(w)) with 0 < |Av + Ku| <= 3AK/4,
+whose consumer contradicts the L328 width bound. On an integral word
+that gcd is Delta, and the relation does not mention the word: at
+the coprime cell of an integral word its least determinant is the
+order of alpha modulo h and +-1, which the cell fixes, and the bound
+the plan needs is proved false there. A sharper determinant bound or
+a proper divisor of Delta does not repair this; each is again a
+relation of the cell. This is a proved obstruction to that plan, at
+author-recorded standing and on qualified L328 for A >= 2048. It is
+not an obstruction to the omission theorem, nor to the other plans
+for link 5 recorded on this page, which the post-mortem does not
+examine. The full account is the [post-mortem page](post_mortem.md).
 
 ## Fences
 

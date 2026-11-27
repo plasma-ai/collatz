@@ -46,7 +46,7 @@ tier: 0
 depends_on:
   - L325
 created: 2026-07-23T23:40:00Z
-updated: 2026-10-07T22:41:51Z
+updated: 2026-11-11T03:04:35Z
 ---
 
 # theory/g2_divergence/div/L327_occupancy_criterion_capacity
@@ -159,7 +159,7 @@ as a reviewer leg, without a report or grade, so it confers no tier. The
 premise
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]] is
 consumed at the standing on its own card: it reads tier 1, on the graded
-refutation review retained under its own `evidence/verify/`.
+refutation review retained under its own `evidence/verify/refutation_review_3/`.
 
 ## Roadmap
 

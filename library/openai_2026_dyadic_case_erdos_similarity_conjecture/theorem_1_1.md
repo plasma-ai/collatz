@@ -7,7 +7,7 @@ desc: |
   copy of the dyadic sequence 2^{-n}, for either sign of the dilation,
   deduced from the periodic hitting lemma.
 created: 2026-10-06T23:57:55Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -69,7 +69,7 @@ $2^jx+t2^{-n}\in H_j$ rescales to $x+s2^{-(n+j-k)}\in C$ with
 $n+j-k\ge n\ge1$ because $j\ge k$. For $s<0$ apply the positive case to
 $(-x,-s)$ and use $-C=C$.
 
-The manuscript proves Lemma 2.1 in Sections 3--5 by a random construction;
+The manuscript argues Lemma 2.1 in Sections 3--5 by a random construction;
 its structure is summarized on the lemma's page. The hypothesis $\eta<1$
 only fixes the measure budget; the dyadic ratio enters through the
 normalization $t=2^ks\in[1,2)$ and through the dyadic grids

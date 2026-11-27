@@ -1,0 +1,51 @@
+[
+  {
+    "modulus": 1,
+    "slopes_tested": 127,
+    "contractions": [],
+    "identity": "pass",
+    "block_shift": "pass"
+  },
+  {
+    "modulus": 3,
+    "slopes_tested": 383,
+    "contractions": [],
+    "identity": "pass",
+    "block_shift": "pass"
+  },
+  {
+    "modulus": 5,
+    "slopes_tested": 639,
+    "contractions": [],
+    "identity": "pass",
+    "block_shift": "pass"
+  },
+  {
+    "modulus": 9,
+    "slopes_tested": 1151,
+    "contractions": [],
+    "identity": "pass",
+    "block_shift": "pass"
+  },
+  {
+    "modulus": 23,
+    "slopes_tested": 2943,
+    "contractions": [],
+    "identity": "pass",
+    "block_shift": "pass"
+  },
+  {
+    "modulus": 27,
+    "slopes_tested": 3455,
+    "contractions": [],
+    "identity": "pass",
+    "block_shift": "pass"
+  },
+  {
+    "modulus": 115,
+    "slopes_tested": 14719,
+    "contractions": [],
+    "identity": "pass",
+    "block_shift": "pass"
+  }
+]

@@ -1,0 +1,314 @@
+[
+  {
+    "bits": "00000",
+    "original": 35107884323420,
+    "endpoint": 408820437919764,
+    "denominator": 8,
+    "ceiling": 4388485540428,
+    "result": {
+      "status": "hit",
+      "visited": 1072,
+      "odd_budget": 33,
+      "source": 3108510591136,
+      "word": "1111101111110011111001111100111",
+      "odds": 24,
+      "length": 31
+    }
+  },
+  {
+    "bits": "00000",
+    "original": 35107884323420,
+    "endpoint": 408820437919764,
+    "denominator": 16,
+    "ceiling": 2194242770214,
+    "result": {
+      "status": "exhausted",
+      "visited": 738,
+      "odd_budget": 33
+    }
+  },
+  {
+    "bits": "00000",
+    "original": 35107884323420,
+    "endpoint": 408820437919764,
+    "denominator": 32,
+    "ceiling": 1097121385107,
+    "result": {
+      "status": "exhausted",
+      "visited": 499,
+      "odd_budget": 33
+    }
+  },
+  {
+    "bits": "11111",
+    "original": 18468209982632,
+    "endpoint": 215056584530708,
+    "denominator": 8,
+    "ceiling": 2308526247829,
+    "result": {
+      "status": "hit",
+      "visited": 797,
+      "odd_budget": 33,
+      "source": 2180274789616,
+      "word": "111101111110011111001111100111110",
+      "odds": 25,
+      "length": 33
+    }
+  },
+  {
+    "bits": "11111",
+    "original": 18468209982632,
+    "endpoint": 215056584530708,
+    "denominator": 16,
+    "ceiling": 1154263123915,
+    "result": {
+      "status": "exhausted",
+      "visited": 555,
+      "odd_budget": 33
+    }
+  },
+  {
+    "bits": "11111",
+    "original": 18468209982632,
+    "endpoint": 215056584530708,
+    "denominator": 32,
+    "ceiling": 577131561958,
+    "result": {
+      "status": "exhausted",
+      "visited": 368,
+      "odd_budget": 33
+    }
+  },
+  {
+    "bits": "010101",
+    "original": 2207360215815260,
+    "endpoint": 48797486784863060,
+    "denominator": 8,
+    "ceiling": 275920026976908,
+    "result": {
+      "status": "exhausted",
+      "visited": 1475,
+      "odd_budget": 38
+    }
+  },
+  {
+    "bits": "010101",
+    "original": 2207360215815260,
+    "endpoint": 48797486784863060,
+    "denominator": 16,
+    "ceiling": 137960013488454,
+    "result": {
+      "status": "exhausted",
+      "visited": 983,
+      "odd_budget": 38
+    }
+  },
+  {
+    "bits": "010101",
+    "original": 2207360215815260,
+    "endpoint": 48797486784863060,
+    "denominator": 32,
+    "ceiling": 68980006744227,
+    "result": {
+      "status": "exhausted",
+      "visited": 654,
+      "odd_budget": 38
+    }
+  },
+  {
+    "bits": "101010",
+    "original": 1657260619315880,
+    "endpoint": 36636590888393940,
+    "denominator": 8,
+    "ceiling": 207157577414485,
+    "result": {
+      "status": "exhausted",
+      "visited": 1653,
+      "odd_budget": 38
+    }
+  },
+  {
+    "bits": "101010",
+    "original": 1657260619315880,
+    "endpoint": 36636590888393940,
+    "denominator": 16,
+    "ceiling": 103578788707243,
+    "result": {
+      "status": "exhausted",
+      "visited": 1104,
+      "odd_budget": 38
+    }
+  },
+  {
+    "bits": "101010",
+    "original": 1657260619315880,
+    "endpoint": 36636590888393940,
+    "denominator": 32,
+    "ceiling": 51789394353622,
+    "result": {
+      "status": "exhausted",
+      "visited": 740,
+      "odd_budget": 38
+    }
+  },
+  {
+    "bits": "001100",
+    "original": 3528638457991772,
+    "endpoint": 78006610470152628,
+    "denominator": 8,
+    "ceiling": 441079807248972,
+    "result": {
+      "status": "hit",
+      "visited": 2167,
+      "odd_budget": 38,
+      "source": 312431530134688,
+      "word": "11111011110111110011111011001111100111",
+      "odds": 29,
+      "length": 38
+    }
+  },
+  {
+    "bits": "001100",
+    "original": 3528638457991772,
+    "endpoint": 78006610470152628,
+    "denominator": 16,
+    "ceiling": 220539903624486,
+    "result": {
+      "status": "exhausted",
+      "visited": 1463,
+      "odd_budget": 38
+    }
+  },
+  {
+    "bits": "001100",
+    "original": 3528638457991772,
+    "endpoint": 78006610470152628,
+    "denominator": 32,
+    "ceiling": 110269951812243,
+    "result": {
+      "status": "exhausted",
+      "visited": 983,
+      "odd_budget": 38
+    }
+  },
+  {
+    "bits": "110011",
+    "original": 335982377139368,
+    "endpoint": 7427467203104372,
+    "denominator": 8,
+    "ceiling": 41997797142421,
+    "result": {
+      "status": "hit",
+      "visited": 1662,
+      "odd_budget": 38,
+      "source": 39664586190064,
+      "word": "1111011111101100111110011101111100111110",
+      "odds": 30,
+      "length": 40
+    }
+  },
+  {
+    "bits": "110011",
+    "original": 335982377139368,
+    "endpoint": 7427467203104372,
+    "denominator": 16,
+    "ceiling": 20998898571211,
+    "result": {
+      "status": "exhausted",
+      "visited": 1119,
+      "odd_budget": 38
+    }
+  },
+  {
+    "bits": "110011",
+    "original": 335982377139368,
+    "endpoint": 7427467203104372,
+    "denominator": 32,
+    "ceiling": 10499449285606,
+    "result": {
+      "status": "exhausted",
+      "visited": 746,
+      "odd_budget": 38
+    }
+  },
+  {
+    "bits": "010110",
+    "original": 3524818885284956,
+    "endpoint": 77922172258686612,
+    "denominator": 8,
+    "ceiling": 440602360660620,
+    "result": {
+      "status": "hit",
+      "visited": 1726,
+      "odd_budget": 38,
+      "source": 369888401542248,
+      "word": "1110111101111101100111011111001111101100111",
+      "odds": 32,
+      "length": 43
+    }
+  },
+  {
+    "bits": "010110",
+    "original": 3524818885284956,
+    "endpoint": 77922172258686612,
+    "denominator": 16,
+    "ceiling": 220301180330310,
+    "result": {
+      "status": "hit",
+      "visited": 1170,
+      "odd_budget": 38,
+      "source": 164394845129888,
+      "word": "111110111101111101100111011111001111101100111",
+      "odds": 34,
+      "length": 45
+    }
+  },
+  {
+    "bits": "010110",
+    "original": 3524818885284956,
+    "endpoint": 77922172258686612,
+    "denominator": 32,
+    "ceiling": 110150590165155,
+    "result": {
+      "status": "exhausted",
+      "visited": 788,
+      "odd_budget": 38
+    }
+  },
+  {
+    "bits": "101001",
+    "original": 339801949846184,
+    "endpoint": 7511905414570388,
+    "denominator": 8,
+    "ceiling": 42475243730773,
+    "result": {
+      "status": "exhausted",
+      "visited": 1666,
+      "odd_budget": 38
+    }
+  },
+  {
+    "bits": "101001",
+    "original": 339801949846184,
+    "endpoint": 7511905414570388,
+    "denominator": 16,
+    "ceiling": 21237621865387,
+    "result": {
+      "status": "exhausted",
+      "visited": 1133,
+      "odd_budget": 38
+    }
+  },
+  {
+    "bits": "101001",
+    "original": 339801949846184,
+    "endpoint": 7511905414570388,
+    "denominator": 32,
+    "ceiling": 10618810932694,
+    "result": {
+      "status": "exhausted",
+      "visited": 754,
+      "odd_budget": 38
+    }
+  }
+]

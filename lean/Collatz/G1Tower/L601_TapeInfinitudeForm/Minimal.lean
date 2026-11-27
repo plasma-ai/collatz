@@ -496,16 +496,16 @@ theorem collatzConjectureC_iff_seed_forms :
 /-! ### Fidelity pins for the additions -/
 
 /-- The minimal form really has no divergence hypothesis in its binder. -/
-example : TIFStarMinimal ↔
+private theorem pin_1 : TIFStarMinimal ↔
     ∀ w : ℕ → Bool, WordH1 w → ¬ HasFiniteBinarySupport (nu w) := Iff.rfl
 
 /-- The collapse is stated on L527's own H1 and L529's own divergence. -/
-example (n : ℕ) (h : Collatz.L527.PdDepthsTendToInfinity n) :
+private theorem pin_2 (n : ℕ) (h : Collatz.L527.PdDepthsTendToInfinity n) :
     Filter.Tendsto (fun k => Collatz.collatzT^[k] n) Filter.atTop Filter.atTop :=
   divergentOrbit_of_pdDepths h
 
 /-- The minimal form is strictly a hypothesis-drop of TIF*, not a different
 predicate: TIF*'s own conclusion and word class are untouched. -/
-example (h : TIFStarMinimal) : TIFStar := fun w _ hH1 => h w hH1
+private theorem pin_3 (h : TIFStarMinimal) : TIFStar := fun w _ hH1 => h w hH1
 
 end Collatz.L601

@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T19:39:13Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # OpenAI (2026): Prefix Instructions and Incompressible Flows
@@ -97,10 +97,11 @@ uniformly bounded kinetic energy; its material trajectory from
 (1/8, 1/4, 1/4) enters {x : 1/2 < x_1 < 1} at some finite time exactly when
 the machine halts; the repeated template depends only on the table, and the
 input enters only the loading pulse. For an arbitrary fixed positive real ν
-the same formulas and conclusions hold, with numerical evaluation relative
-to that coefficient (page 2). "General" means that the force is not
-asserted solenoidal: the paper keeps the Helmholtz projection, which changes
-the pressure, apart from the companion's direct shear identity (page 3).
+the paper states the same formulas and conclusions, with numerical
+evaluation relative to that coefficient (page 2). "General" means that the
+force is not asserted solenoidal: the paper keeps the Helmholtz projection,
+which changes the pressure, apart from the companion's direct shear identity
+(page 3).
 
 **Route and remainder (pages 3–53).** The first application has four steps
 (Section 1.3, page 3): gapped radix intervals turn complete prefix
@@ -109,25 +110,25 @@ an affine volume-preserving motion on a neighborhood; private heights
 separate the instruction rectangles while a reciprocal normal strain
 corrects their planar area changes; a history invariant identifies the
 computation, a loading segment places the fixed particle at its initial
-code, and a horizontal interpolation proves the detector equivalence
-throughout every instruction period. Section 2 (pages 3–5) records the
-residual realization and the comparison classes: Lemma 2.1 (page 4), the
-L^2 pairing of a divergence-free field with a curl-free field vanishes
-without any pressure norm; Lemma 2.2 (page 4), a prescribed smooth
-divergence-free U on [0, ∞) × R^3 with U(0) = 0, U ∈ CH^2 ∩ C^1L^2 and
-bounded U, ∇U on finite intervals gives the solution (U, 0) of the equation
-with force F_ν[U] = U_t + (U·∇)U − νΔU, its velocity unique in each of five
-separately stated comparison classes and in the periodic classical class on
-a flat torus; Lemma 2.3 (page 5), the physical scaling identity. Sections 3–4
-prove Theorem 1.1, and Sections 5–14 give further realizations with full boxes,
-invariant-plane routing, processors organized by where they retain history,
-further history placements, boot instructions and fixed observers, two
-compact reciprocal realizations, and a spatial clock in place of a temporal
-program, each with its own comparison class, label, detector and temporal
-conclusion (pages 2–3). The paper states no undecidability corollary: the
-word occurs once, in the introduction's reference to Turing's
-symbol-printing problem (page 2; confirmed by a text search of the TeX
-sidecar). It cites the companion
+code, and a horizontal interpolation is the paper's argument for the
+detector equivalence throughout every instruction period. Section 2
+(pages 3–5) records the residual realization and the comparison classes:
+Lemma 2.1 (page 4), the L^2 pairing of a divergence-free field with a
+curl-free field vanishes without any pressure norm; Lemma 2.2 (page 4), a
+prescribed smooth divergence-free U on [0, ∞) × R^3 with U(0) = 0,
+U ∈ CH^2 ∩ C^1L^2 and bounded U, ∇U on finite intervals gives the solution
+(U, 0) of the equation with force F_ν[U] = U_t + (U·∇)U − νΔU, its velocity
+unique in each of five separately stated comparison classes and in the
+periodic classical class on a flat torus; Lemma 2.3 (page 5), the physical
+scaling identity. Sections 3–4 argue Theorem 1.1, and Sections 5–14 give
+further realizations with full boxes, invariant-plane routing, processors
+organized by where they retain history, further history placements, boot
+instructions and fixed observers, two compact reciprocal realizations, and a
+spatial clock in place of a temporal program, each with its own comparison
+class, label, detector and temporal conclusion (pages 2–3). The paper states
+no undecidability corollary: the word occurs once, in the introduction's
+reference to Turing's symbol-printing problem (page 2; confirmed by a text
+search of the TeX sidecar). It cites the companion
 [[openai_2026_finite_instructions_solenoidal_shear_flows/_index|Finite Instructions and Solenoidal Shear Flows]]
 for the complete initialized construction with a solenoidal force and uses
 its full-domain recorder in one later specialization (page 3). The exact

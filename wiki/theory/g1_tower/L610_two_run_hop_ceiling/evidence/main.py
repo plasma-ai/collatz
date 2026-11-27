@@ -115,8 +115,8 @@ LOG2_3_HI = LN3HI / LN2LO
 # ------------------------------------------------------- L591's own constants
 
 # C_A = 24 * (7/5) * 30^6 * 3^(9/2)  (L591:96, C_A log3 log2 = 24 K_3)
-SQRT3_LO = Fraction(265, 153)      # 265^2 = 70225 < 70227 = 3*153^2
-SQRT3_HI = Fraction(266, 153)      # 266^2 = 70756 > 70227
+SQRT3_LO = Fraction(17320508075688772, 10**16)   # both squares are compared
+SQRT3_HI = Fraction(17320508075688773, 10**16)   # with 3 exactly in main()
 C_A_LO = 24 * Fraction(7, 5) * 30**6 * 3**4 * SQRT3_LO
 C_A_HI = 24 * Fraction(7, 5) * 30**6 * 3**4 * SQRT3_HI
 K_LO = C_A_LO * LN3LO * LN2LO
@@ -153,13 +153,32 @@ def g_cap_hi(t: Fraction, lam_hi: Fraction) -> Fraction:
     return max(c2, c3)
 
 
-def envelope_hi(t: Fraction, lam_hi: Fraction) -> Fraction:
+def envelope_hi(t: Fraction, lam_hi: Fraction, k_hi: Fraction = K_HI) -> Fraction:
     """Upper bound on max{R_M^{!=}(t), R_M^{=}(t)} -- the two ratio faces."""
 
     g = g_cap_hi(t, lam_hi)
-    arch_ne = K_HI * lam_hi * (1 + ln_bounds(2 * t + 2 + lam_hi / LN2LO)[1])
+    arch_ne = k_hi * lam_hi * (1 + ln_bounds(2 * t + 2 + lam_hi / LN2LO)[1])
     arch_eq = ln_bounds(Fraction(L328_KAPPA) / LN2LO)[1] + L328_EXP * ln_bounds(t)[1]
     return g * LN2HI + max(arch_ne, arch_eq)
+
+
+def g_cap_lo(t: Fraction, lam_lo: Fraction) -> Fraction:
+    """Lower bound on G_M(t): the same two branches with every bracket reversed."""
+
+    inner_lo = ln_bounds(t / LN2HI + 1 / LN3HI)[0] + DELTA_LO
+    p_lo = max(inner_lo, Fraction(10))
+    c2 = A2_LO * lam_lo * p_lo**2
+    c3 = 2 + ln_bounds(t + lam_lo / LN3HI)[0] / LN2HI
+    return max(c2, c3)
+
+
+def envelope_lo(t: Fraction, lam_lo: Fraction) -> Fraction:
+    """Lower bound on max{R_M^{!=}(t), R_M^{=}(t)}: a t it exceeds is truly permitted."""
+
+    g = g_cap_lo(t, lam_lo)
+    arch_ne = K_LO * lam_lo * (1 + ln_bounds(2 * t + 2 + lam_lo / LN2HI)[0])
+    arch_eq = ln_bounds(Fraction(L328_KAPPA) / LN2HI)[0] + L328_EXP * ln_bounds(t)[0]
+    return g * LN2LO + max(arch_ne, arch_eq)
 
 
 def psi0(M: int) -> tuple[Fraction, dict[str, Any]]:
@@ -178,31 +197,31 @@ def psi0(M: int) -> tuple[Fraction, dict[str, Any]]:
     }
 
 
-def refine(M: int, rounds: int = 8) -> tuple[Fraction, list[float]]:
+def refine(M: int, rounds: int = 8) -> tuple[Fraction, list[Fraction]]:
     """Monotone refinement Psi_{k+1} = envelope(Psi_k)/log3; each stage a theorem."""
 
     _, lam_hi = lam_bounds(M)
     t, _ = psi0(M)
-    trace = [float(t)]
+    trace = [t]
     for _ in range(rounds):
         nxt = envelope_hi(t, lam_hi) / LN3LO
         if nxt >= t:
             break
         t = nxt
-        trace.append(float(t))
+        trace.append(t)
     return t, trace
 
 
-def true_crossover(M: int) -> int:
+def true_crossover(M: int, k_hi: Fraction = K_HI) -> int:
     """Largest integer t whose envelope still exceeds t log3 (the fixpoint itself)."""
 
     _, lam_hi = lam_bounds(M)
     lo, hi = 1, 1
-    while Fraction(hi) * LN3LO < envelope_hi(Fraction(hi), lam_hi):
+    while Fraction(hi) * LN3LO < envelope_hi(Fraction(hi), lam_hi, k_hi):
         lo, hi = hi, hi * 2
     while lo + 1 < hi:
         mid = (lo + hi) // 2
-        if Fraction(mid) * LN3LO < envelope_hi(Fraction(mid), lam_hi):
+        if Fraction(mid) * LN3LO < envelope_hi(Fraction(mid), lam_hi, k_hi):
             lo = mid
         else:
             hi = mid
@@ -230,9 +249,9 @@ def elementary_envelope_certificates() -> dict[str, bool]:
     #     c_M >= e^11; and v = A + log c_M >= 21; and v >= log4 + 2 log v at 21.
     step_v_a = 11 + ln_bounds(LN2LO)[0] >= 10
     step_v_b = K_LO * LN2LO >= 20
-    c_hi_at_1 = 2 * lam_bounds(1)[1] * (A2_HI * LN2HI + K_HI) / LN3LO
-    step_v_c = c_hi_at_1 >= 59874                    # e^11 < 59874.15
-    v_lo = (11 + ln_bounds(LN2LO)[0]) + ln_bounds(c_hi_at_1)[0]
+    c_lo_at_1 = 2 * lam_bounds(1)[0] * (A2_LO * LN2LO + K_LO) / LN3HI
+    step_v_c = ln_bounds(c_lo_at_1)[0] >= 11         # c_M is least at M = 1
+    v_lo = (11 + ln_bounds(LN2LO)[0]) + ln_bounds(c_lo_at_1)[0]
     step_v_d = v_lo >= 21
     step_v_e = Fraction(21) >= ln_bounds(4)[1] + 2 * ln_bounds(21)[1]
     # (vi) log2 3 < 8/5 (used for max(d,A) < B_M(d)).
@@ -414,11 +433,21 @@ def v2(n: int) -> int:
     return (n & -n).bit_length() - 1
 
 
+def ceiling_respected(realized: list[int], ceiling: Fraction) -> bool:
+    """Some hop was seen and every realized bank length is at most the ceiling."""
+
+    return bool(realized) and all(Fraction(d) <= ceiling for d in realized)
+
+
 def realized_hop_control(seed_max: int, bank_cap: int) -> dict[str, Any]:
-    """No realized bounded-bank hop may exceed the displayed ceiling."""
+    """No realized bounded-bank hop may exceed the displayed ceiling.
+
+    Its named failing input is the ceiling one below the largest realized d:
+    the same comparison must report that mutated ceiling as violated.
+    """
 
     bound, _ = refine(bank_cap)
-    worst = 0
+    realized: set[int] = set()
     checked = 0
     cache: dict[int, tuple[int, int, int, int, int]] = {}
     for seed in range(1, seed_max):
@@ -440,14 +469,18 @@ def realized_hop_control(seed_max: int, bank_cap: int) -> dict[str, Any]:
             d, m, xp, mp, _ = row
             if m <= bank_cap and mp <= bank_cap:
                 checked += 1
-                worst = max(worst, d)
+                realized.add(d)
             x = xp
+    lengths = sorted(realized)
+    worst = max(lengths, default=0)
     return {
         "bank_cap_M": bank_cap,
         "bounded_bank_hops_seen": checked,
         "largest_realized_d": worst,
         "displayed_ceiling": float(bound),
-        "ceiling_respected": bool(checked > 0 and Fraction(worst) <= bound),
+        "ceiling_respected": ceiling_respected(lengths, bound),
+        "mutated_ceiling": worst - 1,
+        "mutated_ceiling_detected": not ceiling_respected(lengths, Fraction(worst - 1)),
     }
 
 
@@ -456,19 +489,23 @@ def mutation_controls() -> dict[str, Any]:
 
     out: dict[str, Any] = {}
     # (1) the plan's strict line 7.5e13 * ln M is NOT a ceiling: the envelope
-    #     still exceeds t log3 at t just above it, at M = 3.
-    _, lam_hi = lam_bounds(3)
+    #     still exceeds t log3 at t just above it, at M = 3 (lower brackets).
+    lam_lo, _ = lam_bounds(3)
     plan_line = Fraction(75 * 10**12) * LN3HI
     t = Fraction(int(plan_line) + 1)
     out["plan_line_7_5e13_lnM_is_not_a_ceiling_at_M3"] = bool(
-        t * LN3LO < envelope_hi(t, lam_hi)
+        t * LN3HI < envelope_lo(t, lam_lo)
     )
     out["plan_line_value_at_M3"] = float(plan_line)
     out["envelope_crossover_at_M3"] = true_crossover(3)
-    # (2) shrinking K by 10^3 produces a "ceiling" the true envelope refutes.
-    shrunk = Fraction(int(true_crossover(3)), 1000)
+    # (2) shrinking K by 10^3 inside the envelope moves its crossover down; the
+    #     unmutated lower envelope must still permit the t just above it.  With
+    #     K unchanged the same test fails, since that t lies past the crossover.
+    shrunk_crossover = true_crossover(3, K_HI / 1000)
+    shrunk = Fraction(shrunk_crossover + 1)
+    out["mutation_K_over_1000_crossover_at_M3"] = shrunk_crossover
     out["mutation_K_over_1000_ceiling_refuted"] = bool(
-        shrunk * LN3LO < envelope_hi(shrunk, lam_hi)
+        shrunk * LN3HI < envelope_lo(shrunk, lam_lo)
     )
     # (3) the displayed seed must dominate the crossover at every tested M.
     dominates = []
@@ -486,15 +523,17 @@ def main() -> int:
     parser.add_argument("--seed-max", type=int, default=20_000)
     parser.add_argument("--bank-cap", type=int, default=31)
     parser.add_argument("--output", type=Path,
-                        default=Path(__file__).with_name("output") / "results.json")
+                        default=Path(__file__).with_name("output") / "main_results.json")
     args = parser.parse_args()
 
     rows = []
+    traces = []
     for M in (1, 3, 31, 10**3, 10**6, 10**12, 10**30, 10**100):
         seed, _ = psi0(M)
         refined, trace = refine(M)
         crossing = true_crossover(M)
         lam_lo, lam_hi = lam_bounds(M)
+        traces.append((trace, refined, crossing))
         rows.append({
             "M": f"1e{len(str(M)) - 1}" if M >= 10**6 else M,
             "lambda_M": float(lam_hi),
@@ -504,7 +543,7 @@ def main() -> int:
             "refined_over_crossover": float(Fraction(refined) / crossing),
             "Psi_0_over_crossover": float(Fraction(seed) / crossing),
             "refined_over_lambda": float(Fraction(refined) / lam_lo),
-            "refinement_trace": trace,
+            "refinement_trace": [float(x) for x in trace],
             "valid_upper_bound": bool(Fraction(crossing) <= refined <= seed),
         })
 
@@ -520,21 +559,22 @@ def main() -> int:
     mutations = mutation_controls()
 
     checks = {
+        "sqrt3_bracket_by_exact_squaring": SQRT3_LO**2 < 3 < SQRT3_HI**2,
         "elementary_envelope_steps_all_certified": all(elementary.values()),
         "displayed_seed_is_a_valid_upper_bound_everywhere":
             all(row["valid_upper_bound"] for row in rows),
         "refinement_is_monotone_and_converges":
-            all(len(row["refinement_trace"]) >= 2
-                and row["refinement_trace"] == sorted(row["refinement_trace"],
-                                                      reverse=True)
-                for row in rows),
+            all(len(trace) >= 2 and all(a >= b for a, b in zip(trace, trace[1:]))
+                for trace, _, _ in traces),
         "refinement_within_2x_of_crossover":
-            all(row["refined_over_crossover"] < 2 for row in rows),
+            all(refined < 2 * crossing for _, refined, crossing in traces),
         "kappa_1_epsilon_below_2e-8": kappa["eps_below_2e-8"],
         "kappa_1_tail_below_1e-12": kappa["tail_below_1e-12"],
         "C2_log_d_free_regime_coefficient_at_least_21300":
             c2["regime_coefficient_at_least_21300"],
         "realized_bounded_bank_hops_respect_ceiling": control["ceiling_respected"],
+        "mutation_ceiling_below_realized_d_detected":
+            control["mutated_ceiling_detected"],
         "mutation_plan_line_detected":
             mutations["plan_line_7_5e13_lnM_is_not_a_ceiling_at_M3"],
         "mutation_shrunk_K_detected": mutations["mutation_K_over_1000_ceiling_refuted"],

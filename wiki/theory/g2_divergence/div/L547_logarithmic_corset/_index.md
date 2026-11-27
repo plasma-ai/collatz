@@ -55,7 +55,7 @@ depends_on:
   - L335
   - L343
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T20:09:20Z
+updated: 2026-11-11T03:04:35Z
 ---
 
 # theory/g2_divergence/div/L547_logarithmic_corset
@@ -146,8 +146,9 @@ distinct from the author are not retained, so the description confers no
 tier. Freshly
 derived here from in-tree claims only — no external warrant is spent or
 inherited. L329, L330 and L335 read tier 1 in the live ledger on the
-refutation reviews filed under their `evidence/verify/` (L330 and L335
-on `refutation_review_3/`); L343 reads tier 0 for want of a retained
+refutation reviews filed under their `evidence/verify/` (L329 on
+`refutation_review_2/`, L330 on `refutation_review_3/`, L335 on
+`refutation_review_4/`); L343 reads tier 0 for want of a retained
 record of its own; the four are consumed at the standing on their own
 cards. Since the review described below, the proof's §7 per-group bound
 was corrected from \(k^{-(1+\varepsilon)}\) to \(Kk^{-(1+\varepsilon)}\),

@@ -7,7 +7,7 @@ desc: |
   similarly ordered whenever their index distance is at most
   (n + b + 1)/(2b).
 created: 2026-10-08T15:25:14Z
-updated: 2026-10-08T15:25:14Z
+updated: 2026-10-31T21:29:19Z
 ---
 
 ***
@@ -59,8 +59,8 @@ concerning Farey series*, Quart. J. Math. os-13 (1942), 48--57; not held).
 
 ## Bears on
 
-Weak Farey-sequence context for the open cycle statement
-[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]],
-as the
+Weak Farey-sequence context for the cycle statement
+[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]]
+(proved at reviewed tier 1), as the
 [[doorn_2025_improved_bounds_mayer_erdos_phenomenon_similarly/_index|source digest]]
 explains; no claim consumes it.

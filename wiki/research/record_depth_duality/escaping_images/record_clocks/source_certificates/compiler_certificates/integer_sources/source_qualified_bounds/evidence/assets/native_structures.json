@@ -1,0 +1,226 @@
+{
+  "cellular": {
+    "boundary_checks": 14402,
+    "pure_steps": 40,
+    "rotations": [
+      {
+        "t": 2,
+        "source": 12646520,
+        "target": 14227335,
+        "digits_lsd": [
+          8,
+          38,
+          63,
+          33
+        ]
+      },
+      {
+        "t": 6,
+        "source": 9133369393771926026360,
+        "target": 10275040567993416779655,
+        "digits_lsd": [
+          8,
+          38,
+          63,
+          33,
+          8,
+          38,
+          63,
+          33,
+          8,
+          38,
+          63,
+          33
+        ]
+      },
+      {
+        "t": 10,
+        "source": 6596157154617697550079146239404308600,
+        "target": 7420676798944909743839039519329847175,
+        "digits_lsd": [
+          8,
+          38,
+          63,
+          33,
+          8,
+          38,
+          63,
+          33,
+          8,
+          38,
+          63,
+          33,
+          8,
+          38,
+          63,
+          33,
+          8,
+          38,
+          63,
+          33
+        ]
+      },
+      {
+        "t": 14,
+        "source": 4763771980807363844752276012267873140848958989957240,
+        "target": 5359243478408284325346310513801357283455078863701895,
+        "digits_lsd": [
+          8,
+          38,
+          63,
+          33,
+          8,
+          38,
+          63,
+          33,
+          8,
+          38,
+          63,
+          33,
+          8,
+          38,
+          63,
+          33,
+          8,
+          38,
+          63,
+          33,
+          8,
+          38,
+          63,
+          33,
+          8,
+          38,
+          63,
+          33
+        ]
+      }
+    ]
+  },
+  "languages": [
+    {
+      "shape": "R",
+      "first_missing_length": 3,
+      "missing_word": "010",
+      "image_count": 7,
+      "preimage_count": 8
+    },
+    {
+      "shape": "P",
+      "first_missing_length": 5,
+      "missing_word": "00011",
+      "image_count": 28,
+      "preimage_count": 42
+    },
+    {
+      "shape": "T",
+      "first_missing_length": 5,
+      "missing_word": "01001",
+      "image_count": 28,
+      "preimage_count": 42
+    }
+  ],
+  "repetitions": {
+    "native_repeated_factors": 677,
+    "thue_morse_powers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "cyclic_ring": {
+    "period": 15,
+    "full_cyclic_modulus": 170706760005817,
+    "primitive_cyclotomic_modulus": 29932921,
+    "omitted_factor": 5702977,
+    "composite_family_period": 33554431
+  },
+  "controls": {
+    "complement_sources": 8193,
+    "full_digit_sources": [
+      1,
+      137
+    ],
+    "cycles": [
+      {
+        "multiplier": 3,
+        "constant": -1,
+        "values": [
+          1
+        ]
+      },
+      {
+        "multiplier": 3,
+        "constant": -1,
+        "values": [
+          5,
+          7,
+          10
+        ]
+      },
+      {
+        "multiplier": 3,
+        "constant": -1,
+        "values": [
+          17,
+          25,
+          37,
+          55,
+          82,
+          41,
+          61,
+          91,
+          136,
+          68,
+          34
+        ]
+      },
+      {
+        "multiplier": 5,
+        "constant": 1,
+        "values": [
+          1,
+          3,
+          8,
+          4,
+          2
+        ]
+      },
+      {
+        "multiplier": 5,
+        "constant": 1,
+        "values": [
+          13,
+          33,
+          83,
+          208,
+          104,
+          52,
+          26
+        ]
+      },
+      {
+        "multiplier": 5,
+        "constant": 1,
+        "values": [
+          17,
+          43,
+          108,
+          54,
+          27,
+          68,
+          34
+        ]
+      }
+    ]
+  }
+}

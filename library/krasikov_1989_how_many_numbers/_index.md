@@ -7,13 +7,13 @@ desc: |
   publisher's PDF is held; claims checked: Theorem 1 (theta(x) > c x^{3/7}
   under the shortcut map), the mod-9 split of the inverse map with U_1-U_4,
   Lemmas 1-4 and the system (2.4)-(2.5); proofs unread. Ancestor of the
-  Applegate-Lagarias II and Krasikov-Lagarias 2003 inequalities. Hooks: the
-  Wirsching (1996) card and L563's published re-base route.
+  Applegate-Lagarias II and Krasikov-Lagarias 2003 inequalities. Hooks:
+  Wirsching (1996), L563's re-base route, L40, L52 and L149.
 tags: []
 sources: []
 license: CC-BY-3.0
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-07T13:12:29Z
+updated: 2026-10-31T22:10:48Z
 ---
 
 # Krasikov (1989): How many numbers satisfy the 3x+1 conjecture?
@@ -157,9 +157,32 @@ with the print: the trichotomy is the split R_n^2 = Q_n^2 ∪ Q_n^5 ∪ Q_n^8
 with U_2, U_3, U_4 and Lemma 1 on page 793, and the local rule of the
 inverse map is display (2.1) on page 792, refined into the unnumbered
 operators U_1–U_4 on page 793 (the print numbers its displays (1.1) and
-(2.1)–(2.5) only). On
+(2.1)–(2.5) only).
+[[../wiki/theory/g2_divergence/b1/L40_root_uniform_predecessor_pressure/_index|L40's
+prior-art paragraph]] compares its explicit root-uniform floor with the
+page-792 general-target statement, read with v counted as the counts
+|G(v, x)| count it and transferred to the charter map through
+Pred_T(m) ⊂ Pred_C(m).
+[[../wiki/theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_index|L52's
+significance and honesty paragraphs]] credit the counts |G(v, x)|, the
+functions φ_n^m with Lemma 3's monotonicity, and Lemma 4's system (2.4)
+with the three-lift minimum (2.5) as the shortcut-map originals of the
+k = 2 class system L52 re-derives on the charter map C, and compare
+L52's exponent 27/64 and its threshold linear in the root with the
+page-792 general-target statement, read with v counted.
+[[../wiki/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149's
+dependency-shape paragraph]] credits the counts |G(v, x)|, the functions
+φ_n^m, Lemma 4's system (2.4) with (2.5), and Lemma 1(i) at n = 4 as the
+shortcut-map originals of its C-native class system and of Lemma D4(ii)
+with the residue sweep in D4(iii). All three are comparison or credit,
+not consumption, and all three disclose this card's claims-checked
+status. On
 [[collatz_analytic|the analytic shelf]] the card carries a digest
-row. No other page names the paper.
+row. The
+[[erdos_1964_arithmetical_tauberian_theorems/_index|Erdős–Ingham (1964)
+card, as context for the dilation inequalities]] and
+[[../wiki/problems/collatz/collatz_conjecture/claims/1988_12_12_krasikov|the
+conjecture's claim page for this paper's bound]] also name it.
 
 **Read status: claims checked** for the statements consumed or framed
 above — display (1.1) and the definition of θ (pages 791–792), the graph G,

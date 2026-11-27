@@ -7,7 +7,7 @@ desc: |
   meets every translate of t{q^n : n >= 1}, t in [1,2]; Theorem 1.1 follows
   by a summable union of its dyadic dilations and reflections.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -59,10 +59,10 @@ of a child subtree; the first index $n_0$ satisfies $2q^{n_0}\le1/4$. Lemma
 3.1 gives $b_e^*-a_e+1\le2r_h$ for the last endpoint $b_e^*$ in the block of
 $e$ and its child subtree. A center is stable when no point of the preceding
 window's grid lies in $(x,x+2q^{a_e}]$ for any noninitial window; Lemma 3.2
-bounds the density of unstable centers by $4Kcq^{g+1}$ and shows a stable
-center's earlier keys are unchanged by translations $tq^n$ from a later
-window. Lemma 3.3 shows the center and its translated points from one window
-have distinct keys at that edge's resolution and finer (the gap
+bounds the density of unstable centers by $4Kcq^{g+1}$ and states that a
+stable center's earlier keys are unchanged by translations $tq^n$ from a later
+window. Lemma 3.3 states that the center and its translated points from one
+window have distinct keys at that edge's resolution and finer (the gap
 $(1-q)q^b$ exceeds the cell width).
 
 Section 4 builds the random set. Each nondefault edge carries a table of
@@ -72,8 +72,8 @@ child whose selector reads one, defaulting to the last child, and lies in $B$
 when its leaf's terminal bit is one. Lemma 4.1: $\mathbb E\rho(B)=p$.
 Exposing a fixed center's entry in every selector table fixes its route; the
 route has no default with probability $(1-2^{1-M})^d$. At a stable center
-whose first default vertex is $U$, Lemma 4.2 shows the translated points from
-the windows of $U$'s nondefault edges reach $U$ and reject the earlier
+whose first default vertex is $U$, Lemma 4.2 states that the translated points
+from the windows of $U$'s nondefault edges reach $U$ and reject the earlier
 children, so a local test $Q_i$ (the selector on edge $i$ times the terminal
 bit after routing from child $i$) equal to one is a hit in $B$. Lemma 4.3:
 for a fixed $t$, conditional on the exposure atom, the $(M-1)r_h$ tests fail

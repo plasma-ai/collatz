@@ -1,0 +1,17 @@
+-- walking all seeds 1..999999
+   distinct hops: 571775, dependent face (m = 3^r): 130, equal face (m = m'): 3, bounded-bank with M = 31: 44 (largest d 6)
+PASS  all_exact_display_checks_on_distinct_hops   [{}]
+PASS  all_faces_present
+PASS  run_bound_attained_somewhere   [293 hops attain floor(log2 m') + 4 runs]
+PASS  negative_control_weakened_1_2_is_violated   [3 hops have A >= 1.5d + 1 + bitlen(m), violating the weakened bound]
+PASS  negative_control_twin_sign_rejected_everywhere
+PASS  negative_control_run_counter
+PASS  negative_control_false_L328_strengthening_fails
+-- random anchors below 2^256 (deterministic seed)
+PASS  random_large_hops_all_exact_checks   [{}]
+PASS  LTE_v2_3n_minus_1_for_n_le_4000
+-- C->T lemma by filtering the charter orbit
+PASS  T_orbit_equals_filtered_C_orbit
+
+10/10 checks pass
+RESULT PASS

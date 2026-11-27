@@ -53,9 +53,10 @@ statement: |
   words, per L206]
 status: proved
 tier: 0
-depends_on: []
+lean: Collatz.L209.claim
+depends_on: [L167]
 created: 2026-07-24T03:30:00Z
-updated: 2026-10-07T20:19:41Z
+updated: 2026-11-11T20:14:31Z
 ---
 
 # theory/wall/wallb/d4_d5/L209_word_only_kill
@@ -159,7 +160,16 @@ words from the family definitions on its own grids, censusing the
 E = 11 fiber, and checking the LP-closure logic given L167. Neither
 report is retained in this tree, and neither verdict transfers tier.
 The evaluator conventions are page surface here; the door evaluator
-itself is cross-checked in L206's artifact.
+itself is cross-checked in L206's artifact. The declaration named in
+the `lean:` field, `Collatz.L209.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no
+sorry, no native_decide); its wholesale kill consumes
+[[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167's Lean
+proof, whose fixed-window kill it applies to the MARF potential]] that
+absorbs a word-only term as a residue-class table, since a length-N
+parity word is a function of x mod 2^N. No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, and the tier stays as recorded.
 
 ## Roadmap
 

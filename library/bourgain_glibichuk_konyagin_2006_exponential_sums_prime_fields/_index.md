@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-07T19:24:22Z
+updated: 2026-11-25T19:19:44Z
 ---
 
 # Bourgain–Glibichuk–Konyagin (2006): Estimates for the number of sums and products and for exponential sums in fields of prime order
@@ -42,8 +42,11 @@ incomplete-window localization]],
 [[../wiki/theory/g0_cycles/L85_two_shift_normal_form/_index|L85's corner-vs-box
 coordinates]]); neither claim names this paper.
 
-Read status: unread — no file held and no statement consumed. The one
-corpus citation is L568's import-triviality frontier, which lists the
-paper among complete-sum subgroup bodies ruled dead below `D^{3/4}`;
-any future read runs against the Kowalski survey, which carries an
-account of the proof.
+Read status: unread — no file held, and no statement consumed from this
+paper. L568's import-triviality frontier lists the paper among complete-sum
+subgroup bodies ruled dead below `D^{3/4}`.
+[[../wiki/research/models_computation/guarded_mod8_termination/configuration_frontier|The
+configuration frontier's wall-supply paragraph]] uses the theorem only as
+Theorem 1.1 of the Kowalski survey states it, claims checked on that card. Any
+future read runs against the Kowalski survey, which carries an account of the
+proof.

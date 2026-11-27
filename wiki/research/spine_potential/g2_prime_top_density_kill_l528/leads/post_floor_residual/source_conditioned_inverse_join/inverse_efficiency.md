@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T15:12:42Z
-updated: 2026-10-21T15:12:42Z
+updated: 2026-10-26T08:06:28Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/inverse_efficiency
@@ -224,6 +224,12 @@ word has a strictly shorter representative. The small-sequence reduction
 is not a shortest-word algorithm and supplies no improvement on that
 family. A larger search over its period additions does not change this
 fact. This comparison imports no predecessor-density or averaging claim.
+
+The [source comparison](wirsching_optimality_comparison.md) matches the
+inverse coefficient and full conductor to Wirsching's counting notation.
+Its checked conditional density criterion concerns a different coefficient
+range from strict efficiency; the book's global-optimality definitions and
+proof remain uninspected and supply no imported exclusion.
 
 ## An all-order zero-saving control
 

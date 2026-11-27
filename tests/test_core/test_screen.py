@@ -29,10 +29,14 @@ __all__ = [
     'test_c6_emits_one_verdict_and_preserves_owed_legs',
     'test_precommit_screens_only_the_paths_its_configuration_covers',
     'test_c6_enumeration_failure_blocks_without_running_hooks',
+    'test_c6_unreadable_precommit_configuration_blocks_without_running_hooks',
     'test_c6_lints_every_present_wiki_root',
     'test_c6_blocks_on_a_stale_wikilink_note',
     'test_c6_blocks_a_stale_cross_root_link_in_an_untouched_root',
     'test_tier_increase_flags_and_refuted_deletion_blocks',
+    'test_a_refuted_status_flip_blocks_and_a_mint_above_tier_zero_flags',
+    'test_quoted_claim_fields_read_as_the_ledger_reads_them',
+    'test_a_moved_claim_folder_is_judged_as_an_edit_of_its_card',
     'test_custody_blocks_a_non_custodian_card_touch',
     'test_excluded_prefixes_are_explicit_and_never_admit_other_paths',
     'test_research_is_exempt_from_custody_but_theory_approaches_are_not',
@@ -402,7 +406,7 @@ def test_c6_emits_one_verdict_and_preserves_owed_legs(
         assert 'stdout context' in c6[0]
         assert 'stderr failure' in c6[0]
     if lean:
-        assert 'Lean build + audit + self-test stamp required' in c6[0]
+        assert 'Lean build + audit + self-test stamp + kernel replay required' in c6[0]
     if returncode == 127:
         assert 'pre-commit unavailable' in c6[0]
     assert (
@@ -491,6 +495,38 @@ def test_c6_enumeration_failure_blocks_without_running_hooks(
     assert (
         run_git(repo, 'worktree', 'list', '--porcelain').stdout.count('worktree ') == 1
     )
+
+
+def test_c6_unreadable_precommit_configuration_blocks_without_running_hooks(
+    repo: pathlib.Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Test a malformed pre-commit configuration becomes C6 BLOCK, not an abort."""
+    run_git(repo, 'checkout', '-q', 'lane')
+    write_page(repo / '.pre-commit-config.yaml', 'repos: [')
+    lane_commit(repo, 'malformed pre-commit configuration')
+    original = tools.core.screen._run_tool
+
+    def runner(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
+        assert name != 'pre-commit', 'Hooks require a readable configuration.'
+        return original(name, *args, cwd=cwd)
+
+    monkeypatch.setattr(tools.core.screen, '_run_tool', runner)
+    result = run_screen(
+        repo,
+        owner='wall',
+        docket='docs',
+        target='main',
+        candidate='lane',
+    )
+    assert result.exit_code == 1, result.lines
+    assert 'C6' in result.blocks
+    c6 = [line for line in result.lines if 'C6 gates:' in line]
+    assert len(c6) == 1, result.lines
+    assert c6[0].startswith(
+        '[BLOCK] C6 gates: pre-commit configuration: unreadable .pre-commit-config.yaml:'
+    )
+    assert '\n' not in c6[0]
+    assert result.lines[-1].startswith('FINAL: BLOCK')
 
 
 @pytest.mark.parametrize('wiki_root', [r for r in WIKI_ROOTS if r != MATH_DIR])
@@ -638,6 +674,169 @@ def test_tier_increase_flags_and_refuted_deletion_blocks(
         '[BLOCK] C7 refuted' in line and 'refuted card deleted' in line
         for line in result.lines
     )
+
+
+def test_a_refuted_status_flip_blocks_and_a_mint_above_tier_zero_flags(
+    repo: pathlib.Path,
+) -> None:
+    """Test C7 blocking a refuted card's status flip and C4 flagging a mint above tier 0."""
+    # land a refuted claim on main first
+    write_claim(repo / 'wiki', 'wall', 3, 'third', status='refuted', tier=0)
+    write_views(repo / 'wiki')
+    run_git(repo, 'add', '-A')
+    run_git(repo, 'commit', '-qm', 'refuted L3')
+    run_git(repo, 'checkout', '-q', 'lane')
+    run_git(repo, 'merge', '-q', 'main')
+    # the lane flips the refuted card to proved and mints L4 at tier 1
+    index = repo / 'wiki' / 'theory' / 'wall' / 'L3_third' / '_index.md'
+    index.write_text(
+        index.read_text(encoding='utf-8').replace('status: refuted', 'status: proved'),
+        encoding='utf-8',
+    )
+    write_claim(repo / 'wiki', 'wall', 4, 'fourth', status='proved', tier=1)
+    write_views(repo / 'wiki')
+    lane_commit(repo, 'status flip and a mint at tier 1')
+    result = run_screen(
+        repo,
+        owner='wall',
+        docket='wiki/theory/wall',
+        target='main',
+        candidate='lane',
+        id_block='4:5',
+        custody=('wiki/theory/wall=wall',),
+    )
+    assert result.exit_code == 1
+    assert any(
+        '[BLOCK] C7 refuted' in line
+        and 'L3: refuted standing removed by status flip' in line
+        for line in result.lines
+    )
+    assert any(
+        '[FLAG] C4 tiers' in line and 'L4: fresh mint born at tier 1' in line
+        for line in result.lines
+    )
+
+
+@pytest.mark.parametrize(
+    ('edit', 'c7'),
+    [
+        ('delete', 'refuted card deleted'),
+        ('flip', 'refuted standing removed by status flip'),
+        ('strip', 'refuted standing removed by status flip'),
+        ('prose', None),
+    ],
+)
+def test_quoted_claim_fields_read_as_the_ledger_reads_them(
+    repo: pathlib.Path, edit: str, c7: str | None
+) -> None:
+    """Test C3 and C7 read quoted id and status values as YAML resolves them."""
+    # land a refuted claim on main, its id and status written as quoted scalars
+    folder = write_claim(repo / 'wiki', 'wall', 3, 'third', status='refuted', tier=0)
+    index = folder / '_index.md'
+    index.write_text(
+        index.read_text(encoding='utf-8')
+        .replace('id: L3', 'id: "L3"')
+        .replace('status: refuted', 'status: "refuted"'),
+        encoding='utf-8',
+    )
+    write_views(repo / 'wiki')
+    run_git(repo, 'add', '-A')
+    run_git(repo, 'commit', '-qm', 'quoted refuted L3')
+    run_git(repo, 'checkout', '-q', 'lane')
+    run_git(repo, 'merge', '-q', 'main')
+    # the lane deletes the card, flips it open, strips its claim fields or edits prose
+    content = index.read_text(encoding='utf-8')
+    if edit == 'delete':
+        shutil.rmtree(folder)
+    elif edit == 'flip':
+        content = content.replace('status: "refuted"\ntier: 0', 'status: "open"')
+        index.write_text(content, encoding='utf-8')
+    elif edit == 'strip':
+        kept = [
+            line
+            for line in content.split('\n')
+            if not line.startswith(('id:', 'status:', 'tier:'))
+        ]
+        index.write_text('\n'.join(kept), encoding='utf-8')
+    else:
+        index.write_text(content + '\nEdited prose.\n', encoding='utf-8')
+    # a stripped card cannot regenerate the views; C5 reports that drift
+    if edit != 'strip':
+        write_views(repo / 'wiki')
+    lane_commit(repo, f'{edit} quoted refuted L3')
+    result = run_screen(
+        repo,
+        owner='wall',
+        docket='wiki/theory/wall',
+        target='main',
+        candidate='lane',
+        custody=('wiki/theory/wall=wall',),
+    )
+    assert any('[PASS] C3 ids' in line for line in result.lines), result.lines
+    if c7 is None:
+        assert result.exit_code == 0, result.lines
+        assert any('[PASS] C7 refuted' in line for line in result.lines)
+    else:
+        assert any(
+            '[BLOCK] C7 refuted' in line and f'L3: {c7}' in line
+            for line in result.lines
+        ), result.lines
+
+
+@pytest.mark.parametrize(
+    ('edit', 'id_block', 'verdict'),
+    [
+        (None, None, None),
+        (None, '2:5', None),
+        (
+            'flip',
+            '2:5',
+            '[BLOCK] C7 refuted: L3: refuted standing removed by status flip',
+        ),
+        ('raise', '2:5', '[FLAG] C4 tiers: L3: tier 1 -> 2'),
+    ],
+)
+def test_a_moved_claim_folder_is_judged_as_an_edit_of_its_card(
+    repo: pathlib.Path, edit: str | None, id_block: str | None, verdict: str | None
+) -> None:
+    """Test a claim folder moved within the delta is an edit, not a mint and a deletion."""
+    # land a refuted tier-1 claim on main
+    write_claim(repo / 'wiki', 'wall', 3, 'third', status='refuted', tier=1)
+    write_views(repo / 'wiki')
+    run_git(repo, 'add', '-A')
+    run_git(repo, 'commit', '-qm', 'refuted L3')
+    run_git(repo, 'checkout', '-q', 'lane')
+    run_git(repo, 'merge', '-q', 'main')
+    # the lane moves the claim folder into a subfolder of its area
+    (repo / 'wiki' / 'theory' / 'wall' / 'sub').mkdir()
+    run_git(repo, 'mv', 'wiki/theory/wall/L3_third', 'wiki/theory/wall/sub/L3_third')
+    index = repo / 'wiki' / 'theory' / 'wall' / 'sub' / 'L3_third' / '_index.md'
+    content = index.read_text(encoding='utf-8')
+    if edit == 'flip':
+        content = content.replace('status: refuted\ntier: 1', 'status: open')
+    elif edit == 'raise':
+        content = content.replace('tier: 1', 'tier: 2\nlean: Collatz.L3.refutation')
+    index.write_text(content, encoding='utf-8')
+    write_views(repo / 'wiki')
+    lane_commit(repo, 'move L3')
+    result = run_screen(
+        repo,
+        owner='wall',
+        docket='wiki/theory/wall',
+        target='main',
+        candidate='lane',
+        id_block=id_block,
+        custody=('wiki/theory/wall=wall',),
+    )
+    assert any(
+        '[PASS] C3 ids' in line and '(no fresh mints)' in line for line in result.lines
+    ), result.lines
+    if verdict is None:
+        assert result.exit_code == 0, result.lines
+        assert any('[PASS] C4 tiers' in line for line in result.lines)
+        assert any('[PASS] C7 refuted' in line for line in result.lines)
+    else:
+        assert any(line.startswith(verdict) for line in result.lines), result.lines
 
 
 def test_custody_blocks_a_non_custodian_card_touch(repo: pathlib.Path) -> None:

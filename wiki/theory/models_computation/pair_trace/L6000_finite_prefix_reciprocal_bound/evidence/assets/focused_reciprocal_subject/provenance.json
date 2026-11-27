@@ -1,0 +1,22 @@
+{
+  "freeze_utc": "2026-10-27T00:22:27.170653+00:00",
+  "question": "Attempt to refute the finite distinct-prefix census, reciprocal-sum bound and logarithmic carry conclusion of L6000, including all constants and terminal cases. No downstream claim or tier is commissioned.",
+  "marker": "[cut]",
+  "files": {
+    "statement.md": {
+      "source": "wiki/theory/models_computation/pair_trace/L6000_finite_prefix_reciprocal_bound/_index.md",
+      "selection": "complete statement field, first two indentation spaces removed; no Conventions or Scope paragraph exists on card"
+    },
+    "_proof.md": {
+      "source": "wiki/theory/models_computation/pair_trace/L6000_finite_prefix_reciprocal_bound/_proof.md",
+      "selection": "whole file except the sentence beginning The estimate is a finite-prefix form and ending already recorded in L683., replaced with uniform [cut] marker; that sentence is novelty/context only"
+    },
+    "author_main.py": {
+      "source": "wiki/theory/models_computation/pair_trace/L6000_finite_prefix_reciprocal_bound/evidence/main.py",
+      "selection": "whole file byte-exact"
+    }
+  },
+  "premises": "No consumed external or corpus mathematical premise is supplied by the proof; L683 is context only and excluded.",
+  "runtime": "Authored code is read-only mathematical input. Independent checkers must be standalone standard-library Python with -S, no repository imports.",
+  "provenance_note": "Subject metadata transcribed from the supplied extraction manifest, omitting its revision identifier. The three supplied extraction files are preserved byte-exact."
+}

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:20:00Z
-updated: 2026-10-07T21:35:04Z
+updated: 2026-11-06T20:43:05Z
 ---
 
 # theory/g0_cycles/L167_marf_no_decrease_certificate/_proof
@@ -267,11 +267,11 @@ classes are fixed for t large. Neither sub-case of the third case
 consumes a sign of alpha or B1, so the four cases cover all
 candidates over (alpha, B0, B1, B31). QED.
 
-**Status.** Proposition 2 is a prose-level argument on top of the
-mechanized fixed-K kill: the four sign cases stand as analysis and
-are not themselves mechanized (the evidence mechanizes the coupling
-identity and the EVEN3X1 direction it consumes). Consumers should
-cite it as prose, not as a certificate.
+**Status.** Proposition 2 is proved in Lean as part of the card's
+`lean:` declaration (`noAdaptiveCertificate`, for the honest map and
+the twin), by a sign argument on one window that does not go through
+the four cases above; the evidence separately mechanizes the coupling
+identity and the EVEN3X1 direction.
 
 ## Annexes (robustness: no nearby escape)
 
@@ -301,8 +301,7 @@ cite it as prose, not as a certificate.
   projection digraph, which is strongly connected (mechanized for
   m in {0, 2, 4}, both maps), so gamma_1 is constant and the top is
   trivial; induct down the stack. Prose-level annex: the crash
-  families sit outside the committed certificate set, like
-  Proposition 2.
+  families sit outside the committed certificate set.
 - **E. The 3n-1 twin (sign validation).** Everything mirrors under
   negation (the twin's climb runs on x = +1 mod 2^t with potential
   nu2(x-1)); mirrored certificates verified at (K, m) = (8, 2) and

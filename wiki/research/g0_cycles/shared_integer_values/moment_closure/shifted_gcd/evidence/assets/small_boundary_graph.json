@@ -1,0 +1,4206 @@
+{
+  "seeds": [
+    [
+      0,
+      -151
+    ],
+    [
+      1,
+      151
+    ],
+    [
+      1,
+      -8
+    ],
+    [
+      1,
+      538
+    ],
+    [
+      0,
+      -39
+    ]
+  ],
+  "states": [
+    {
+      "state": [
+        0,
+        -151
+      ],
+      "cap": 100,
+      "counts": {
+        "reject": 7,
+        "boundary": 1
+      },
+      "leaves": [
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 0,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 2,
+          "rows": 0,
+          "path": 0,
+          "word": [
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 6,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 5,
+          "residue": 1,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 5,
+          "residue": 17,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "boundary",
+          "bits": 4,
+          "residue": 9,
+          "rows": 1,
+          "words": [
+            [
+              4
+            ],
+            [
+              1
+            ]
+          ],
+          "target": [
+            1,
+            -224
+          ],
+          "raw": [
+            1,
+            -224
+          ],
+          "low_map": [
+            "3/16",
+            "5/16"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 5,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 3,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 2
+        }
+      ]
+    },
+    {
+      "state": [
+        1,
+        151
+      ],
+      "cap": 100,
+      "counts": {
+        "boundary": 3,
+        "reject": 20
+      },
+      "leaves": [
+        {
+          "kind": "boundary",
+          "bits": 1,
+          "residue": 0,
+          "rows": 1,
+          "words": [
+            [
+              1
+            ],
+            [
+              4
+            ]
+          ],
+          "target": [
+            0,
+            -28
+          ],
+          "raw": [
+            0,
+            -28
+          ],
+          "low_map": [
+            "3/2",
+            "-28"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 5,
+          "residue": 1,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 6,
+          "residue": 17,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 6
+        },
+        {
+          "kind": "reject",
+          "bits": 11,
+          "residue": 49,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 11
+        },
+        {
+          "kind": "reject",
+          "bits": 12,
+          "residue": 1073,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 12
+        },
+        {
+          "kind": "reject",
+          "bits": 17,
+          "residue": 3121,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 17
+        },
+        {
+          "kind": "reject",
+          "bits": 17,
+          "residue": 68657,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            7,
+            1,
+            4,
+            1,
+            1
+          ],
+          "e": 6
+        },
+        {
+          "kind": "reject",
+          "bits": 16,
+          "residue": 35889,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            7,
+            1,
+            4,
+            1,
+            1
+          ],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 15,
+          "residue": 19505,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 15
+        },
+        {
+          "kind": "reject",
+          "bits": 14,
+          "residue": 11313,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 14
+        },
+        {
+          "kind": "reject",
+          "bits": 13,
+          "residue": 7217,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            7,
+            1,
+            4,
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 12,
+          "residue": 561,
+          "rows": 2,
+          "path": 1,
+          "word": [
+            7,
+            1,
+            4
+          ],
+          "e": 3
+        },
+        {
+          "kind": "boundary",
+          "bits": 12,
+          "residue": 2609,
+          "rows": 3,
+          "words": [
+            [
+              10,
+              1,
+              1
+            ],
+            [
+              7,
+              1,
+              4
+            ]
+          ],
+          "target": [
+            1,
+            7
+          ],
+          "raw": [
+            1,
+            7
+          ],
+          "low_map": [
+            "27/4096",
+            "3285/4096"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 11,
+          "residue": 1585,
+          "rows": 1,
+          "path": 1,
+          "word": [
+            7,
+            1,
+            4
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 9,
+          "residue": 305,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 9
+        },
+        {
+          "kind": "reject",
+          "bits": 8,
+          "residue": 177,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 8
+        },
+        {
+          "kind": "reject",
+          "bits": 7,
+          "residue": 113,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            7,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 5,
+          "residue": 9,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 8
+        },
+        {
+          "kind": "reject",
+          "bits": 7,
+          "residue": 25,
+          "rows": 0,
+          "path": 0,
+          "word": [
+            4
+          ],
+          "e": 3
+        },
+        {
+          "kind": "boundary",
+          "bits": 7,
+          "residue": 89,
+          "rows": 1,
+          "words": [
+            [
+              4
+            ],
+            [
+              10
+            ]
+          ],
+          "target": [
+            1,
+            -1
+          ],
+          "raw": [
+            1,
+            -1
+          ],
+          "low_map": [
+            "3/128",
+            "-11/128"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 6,
+          "residue": 57,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 9
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 5,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 3,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 2
+        }
+      ]
+    },
+    {
+      "state": [
+        1,
+        -8
+      ],
+      "cap": 100,
+      "counts": {
+        "boundary": 1,
+        "reject": 8,
+        "known": 1
+      },
+      "leaves": [
+        {
+          "kind": "boundary",
+          "bits": 1,
+          "residue": 0,
+          "rows": 1,
+          "words": [
+            [
+              1
+            ],
+            [
+              1
+            ]
+          ],
+          "target": [
+            1,
+            -12
+          ],
+          "raw": [
+            1,
+            -12
+          ],
+          "low_map": [
+            "3/2",
+            "0"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 5,
+          "residue": 1,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 6,
+          "residue": 17,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 6
+        },
+        {
+          "kind": "reject",
+          "bits": 9,
+          "residue": 49,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 9,
+          "residue": 305,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 9
+        },
+        {
+          "kind": "reject",
+          "bits": 8,
+          "residue": 177,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 8
+        },
+        {
+          "kind": "known",
+          "bits": 7,
+          "residue": 113,
+          "rows": 1,
+          "words": [
+            [
+              7
+            ],
+            [
+              1
+            ]
+          ],
+          "target": [
+            3,
+            168
+          ],
+          "raw": [
+            3,
+            168
+          ],
+          "low_map": [
+            "3/128",
+            "45/128"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 4,
+          "residue": 9,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 5,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 3,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 2
+        }
+      ]
+    },
+    {
+      "state": [
+        1,
+        538
+      ],
+      "cap": 100,
+      "counts": {
+        "boundary": 1,
+        "reject": 1
+      },
+      "leaves": [
+        {
+          "kind": "boundary",
+          "bits": 1,
+          "residue": 0,
+          "rows": 1,
+          "words": [
+            [
+              1
+            ],
+            [
+              1
+            ]
+          ],
+          "target": [
+            1,
+            807
+          ],
+          "raw": [
+            1,
+            807
+          ],
+          "low_map": [
+            "3/2",
+            "0"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 1,
+          "residue": 1,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1
+          ],
+          "e": 3
+        }
+      ]
+    },
+    {
+      "state": [
+        0,
+        -39
+      ],
+      "cap": 100,
+      "counts": {
+        "reject": 19,
+        "known": 1,
+        "bounded": 1
+      },
+      "leaves": [
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 0,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 2,
+          "rows": 0,
+          "path": 0,
+          "word": [
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 6,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 5,
+          "residue": 1,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 6,
+          "residue": 17,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 6
+        },
+        {
+          "kind": "reject",
+          "bits": 11,
+          "residue": 49,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 11
+        },
+        {
+          "kind": "reject",
+          "bits": 12,
+          "residue": 1073,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 12
+        },
+        {
+          "kind": "reject",
+          "bits": 14,
+          "residue": 3121,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            4,
+            1,
+            1,
+            1,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 14,
+          "residue": 11313,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 14
+        },
+        {
+          "kind": "reject",
+          "bits": 13,
+          "residue": 7217,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            4,
+            1,
+            1,
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "known",
+          "bits": 10,
+          "residue": 561,
+          "rows": 1,
+          "words": [
+            [
+              10
+            ],
+            [
+              1
+            ]
+          ],
+          "target": [
+            3,
+            124
+          ],
+          "raw": [
+            3,
+            124
+          ],
+          "low_map": [
+            "3/1024",
+            "365/1024"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 9,
+          "residue": 305,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 9
+        },
+        {
+          "kind": "reject",
+          "bits": 8,
+          "residue": 177,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 8
+        },
+        {
+          "kind": "reject",
+          "bits": 8,
+          "residue": 113,
+          "rows": 1,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1
+          ],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 11,
+          "residue": 241,
+          "rows": 2,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1
+          ],
+          "e": 8
+        },
+        {
+          "kind": "reject",
+          "bits": 11,
+          "residue": 1265,
+          "rows": 2,
+          "path": 0,
+          "word": [
+            7,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 10,
+          "residue": 753,
+          "rows": 2,
+          "path": 0,
+          "word": [
+            7,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 9,
+          "residue": 497,
+          "rows": 2,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1
+          ],
+          "e": 6
+        },
+        {
+          "kind": "bounded",
+          "bits": 4,
+          "residue": 9,
+          "rows": 1,
+          "words": [
+            [
+              4
+            ],
+            [
+              1
+            ]
+          ],
+          "target": [
+            1,
+            -56
+          ],
+          "raw": [
+            1,
+            -56
+          ],
+          "low_map": [
+            "3/16",
+            "5/16"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 5,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 3,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 2
+        }
+      ]
+    },
+    {
+      "state": [
+        1,
+        -224
+      ],
+      "cap": 100,
+      "counts": {
+        "boundary": 1,
+        "reject": 2
+      },
+      "leaves": [
+        {
+          "kind": "boundary",
+          "bits": 1,
+          "residue": 0,
+          "rows": 1,
+          "words": [
+            [
+              1
+            ],
+            [
+              1
+            ]
+          ],
+          "target": [
+            1,
+            -336
+          ],
+          "raw": [
+            1,
+            -336
+          ],
+          "low_map": [
+            "3/2",
+            "0"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 1,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 3,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 2
+        }
+      ]
+    },
+    {
+      "state": [
+        0,
+        -28
+      ],
+      "cap": 100,
+      "counts": {
+        "boundary": 1,
+        "reject": 3
+      },
+      "leaves": [
+        {
+          "kind": "boundary",
+          "bits": 1,
+          "residue": 0,
+          "rows": 1,
+          "words": [
+            [
+              1
+            ],
+            [
+              1
+            ]
+          ],
+          "target": [
+            0,
+            -42
+          ],
+          "raw": [
+            0,
+            -42
+          ],
+          "low_map": [
+            "3/2",
+            "0"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 1,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 5,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 3,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 2
+        }
+      ]
+    },
+    {
+      "state": [
+        1,
+        7
+      ],
+      "cap": 100,
+      "counts": {
+        "boundary": 1,
+        "reject": 2
+      },
+      "leaves": [
+        {
+          "kind": "boundary",
+          "bits": 1,
+          "residue": 0,
+          "rows": 1,
+          "words": [
+            [
+              1
+            ],
+            [
+              4
+            ]
+          ],
+          "target": [
+            0,
+            -1
+          ],
+          "raw": [
+            0,
+            -1
+          ],
+          "low_map": [
+            "3/2",
+            "-1"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 1,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 3,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 2
+        }
+      ]
+    },
+    {
+      "state": [
+        1,
+        -1
+      ],
+      "cap": 100,
+      "counts": {
+        "reject": 14,
+        "known": 1,
+        "known_cross": 1
+      },
+      "leaves": [
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 0,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 2,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 6
+        },
+        {
+          "kind": "reject",
+          "bits": 8,
+          "residue": 6,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 11
+        },
+        {
+          "kind": "reject",
+          "bits": 9,
+          "residue": 134,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 12
+        },
+        {
+          "kind": "reject",
+          "bits": 9,
+          "residue": 390,
+          "rows": 0,
+          "path": 0,
+          "word": [
+            1,
+            4,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "known",
+          "bits": 8,
+          "residue": 70,
+          "rows": 2,
+          "words": [
+            [
+              1,
+              4
+            ],
+            [
+              10,
+              1
+            ]
+          ],
+          "target": [
+            1,
+            4
+          ],
+          "raw": [
+            1,
+            4
+          ],
+          "low_map": [
+            "9/256",
+            "69/128"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 10,
+          "residue": 198,
+          "rows": 1,
+          "path": 1,
+          "word": [
+            10
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 10,
+          "residue": 710,
+          "rows": 1,
+          "path": 0,
+          "word": [
+            1,
+            4,
+            1,
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 9,
+          "residue": 454,
+          "rows": 1,
+          "path": 1,
+          "word": [
+            10
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 6,
+          "residue": 38,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 9
+        },
+        {
+          "kind": "reject",
+          "bits": 5,
+          "residue": 22,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 8
+        },
+        {
+          "kind": "reject",
+          "bits": 4,
+          "residue": 14,
+          "rows": 0,
+          "path": 0,
+          "word": [
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 4,
+          "residue": 1,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            4,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "known_cross",
+          "bits": 4,
+          "residue": 9,
+          "rows": 1,
+          "words": [
+            [
+              4
+            ],
+            [
+              4
+            ]
+          ],
+          "target": [
+            1,
+            2
+          ],
+          "raw": [
+            1,
+            2
+          ],
+          "low_map": [
+            "3/16",
+            "5/16"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 5,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 3,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 2
+        }
+      ]
+    },
+    {
+      "state": [
+        1,
+        -12
+      ],
+      "cap": 100,
+      "counts": {
+        "reject": 3
+      },
+      "leaves": [
+        {
+          "kind": "reject",
+          "bits": 1,
+          "residue": 0,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 1,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 3,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 2
+        }
+      ]
+    },
+    {
+      "state": [
+        1,
+        807
+      ],
+      "cap": 100,
+      "counts": {
+        "boundary": 1,
+        "reject": 2
+      },
+      "leaves": [
+        {
+          "kind": "boundary",
+          "bits": 1,
+          "residue": 0,
+          "rows": 1,
+          "words": [
+            [
+              1
+            ],
+            [
+              4
+            ]
+          ],
+          "target": [
+            0,
+            -151
+          ],
+          "raw": [
+            0,
+            -151
+          ],
+          "low_map": [
+            "3/2",
+            "-151"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 1,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 3,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 2
+        }
+      ]
+    },
+    {
+      "state": [
+        1,
+        -336
+      ],
+      "cap": 100,
+      "counts": {
+        "boundary": 1,
+        "reject": 28,
+        "known": 1
+      },
+      "leaves": [
+        {
+          "kind": "boundary",
+          "bits": 1,
+          "residue": 0,
+          "rows": 1,
+          "words": [
+            [
+              1
+            ],
+            [
+              1
+            ]
+          ],
+          "target": [
+            1,
+            -504
+          ],
+          "raw": [
+            1,
+            -504
+          ],
+          "low_map": [
+            "3/2",
+            "0"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 5,
+          "residue": 1,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 6,
+          "residue": 17,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 6
+        },
+        {
+          "kind": "reject",
+          "bits": 7,
+          "residue": 49,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            4
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 9,
+          "residue": 113,
+          "rows": 1,
+          "path": 0,
+          "word": [
+            7
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 9,
+          "residue": 369,
+          "rows": 1,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            4
+          ],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 11,
+          "residue": 241,
+          "rows": 2,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            4,
+            4
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 11,
+          "residue": 1265,
+          "rows": 2,
+          "path": 0,
+          "word": [
+            7,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 10,
+          "residue": 753,
+          "rows": 2,
+          "path": 0,
+          "word": [
+            7,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 11,
+          "residue": 497,
+          "rows": 3,
+          "path": 0,
+          "word": [
+            7,
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 12,
+          "residue": 1521,
+          "rows": 3,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            4,
+            4,
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 12,
+          "residue": 3569,
+          "rows": 3,
+          "path": 0,
+          "word": [
+            7,
+            1,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 16,
+          "residue": 1009,
+          "rows": 4,
+          "path": 0,
+          "word": [
+            7,
+            1,
+            1,
+            1
+          ],
+          "e": 6
+        },
+        {
+          "kind": "reject",
+          "bits": 16,
+          "residue": 33777,
+          "rows": 4,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            4,
+            4,
+            1,
+            4
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 15,
+          "residue": 17393,
+          "rows": 4,
+          "path": 0,
+          "word": [
+            7,
+            1,
+            1,
+            1
+          ],
+          "e": 5
+        },
+        {
+          "kind": "known",
+          "bits": 18,
+          "residue": 9201,
+          "rows": 6,
+          "words": [
+            [
+              7,
+              1,
+              1,
+              1,
+              4,
+              4
+            ],
+            [
+              1,
+              1,
+              1,
+              4,
+              4,
+              1
+            ]
+          ],
+          "target": [
+            3,
+            151
+          ],
+          "raw": [
+            3,
+            151
+          ],
+          "low_map": [
+            "729/262144",
+            "108215/262144"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 18,
+          "residue": 140273,
+          "rows": 5,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            4,
+            4,
+            1,
+            4,
+            1,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 17,
+          "residue": 74737,
+          "rows": 5,
+          "path": 0,
+          "word": [
+            7,
+            1,
+            1,
+            1,
+            4
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 16,
+          "residue": 41969,
+          "rows": 5,
+          "path": 0,
+          "word": [
+            7,
+            1,
+            1,
+            1,
+            4
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 16,
+          "residue": 25585,
+          "rows": 6,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            4,
+            4,
+            1,
+            4,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 17,
+          "residue": 58353,
+          "rows": 6,
+          "path": 0,
+          "word": [
+            7,
+            1,
+            1,
+            1,
+            4,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 17,
+          "residue": 123889,
+          "rows": 6,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            4,
+            4,
+            1,
+            4,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 13,
+          "residue": 5105,
+          "rows": 4,
+          "path": 0,
+          "word": [
+            7,
+            1,
+            1,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 12,
+          "residue": 3057,
+          "rows": 4,
+          "path": 0,
+          "word": [
+            7,
+            1,
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 11,
+          "residue": 2033,
+          "rows": 4,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            4,
+            4,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 5,
+          "residue": 9,
+          "rows": 1,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1
+          ],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 6,
+          "residue": 25,
+          "rows": 1,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1
+          ],
+          "e": 6
+        },
+        {
+          "kind": "reject",
+          "bits": 6,
+          "residue": 57,
+          "rows": 1,
+          "path": 0,
+          "word": [
+            4
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 5,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 3,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 2
+        }
+      ]
+    },
+    {
+      "state": [
+        0,
+        -42
+      ],
+      "cap": 100,
+      "counts": {
+        "boundary": 1,
+        "reject": 2
+      },
+      "leaves": [
+        {
+          "kind": "boundary",
+          "bits": 1,
+          "residue": 0,
+          "rows": 1,
+          "words": [
+            [
+              1
+            ],
+            [
+              1
+            ]
+          ],
+          "target": [
+            0,
+            -63
+          ],
+          "raw": [
+            0,
+            -63
+          ],
+          "low_map": [
+            "3/2",
+            "0"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 1,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 3,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 2
+        }
+      ]
+    },
+    {
+      "state": [
+        0,
+        -1
+      ],
+      "cap": 100,
+      "counts": {
+        "reject": 8,
+        "known": 1
+      },
+      "leaves": [
+        {
+          "kind": "reject",
+          "bits": 5,
+          "residue": 0,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 6,
+          "residue": 16,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 6
+        },
+        {
+          "kind": "reject",
+          "bits": 6,
+          "residue": 48,
+          "rows": 0,
+          "path": 0,
+          "word": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "known",
+          "bits": 4,
+          "residue": 8,
+          "rows": 1,
+          "words": [
+            [
+              1
+            ],
+            [
+              4
+            ]
+          ],
+          "target": [
+            1,
+            4
+          ],
+          "raw": [
+            1,
+            4
+          ],
+          "low_map": [
+            "3/16",
+            "1/2"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 4,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 2,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 1,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 5,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 3,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 2
+        }
+      ]
+    },
+    {
+      "state": [
+        1,
+        -504
+      ],
+      "cap": 100,
+      "counts": {
+        "boundary": 1,
+        "reject": 38,
+        "cross": 1,
+        "known": 1
+      },
+      "leaves": [
+        {
+          "kind": "boundary",
+          "bits": 1,
+          "residue": 0,
+          "rows": 1,
+          "words": [
+            [
+              1
+            ],
+            [
+              1
+            ]
+          ],
+          "target": [
+            1,
+            -756
+          ],
+          "raw": [
+            1,
+            -756
+          ],
+          "low_map": [
+            "3/2",
+            "0"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 5,
+          "residue": 1,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 6,
+          "residue": 17,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 6
+        },
+        {
+          "kind": "reject",
+          "bits": 7,
+          "residue": 49,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 9,
+          "residue": 113,
+          "rows": 1,
+          "path": 0,
+          "word": [
+            7
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 14,
+          "residue": 369,
+          "rows": 3,
+          "path": 0,
+          "word": [
+            7,
+            4,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "cross",
+          "bits": 16,
+          "residue": 8561,
+          "rows": 4,
+          "words": [
+            [
+              7,
+              4,
+              1,
+              4
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "target": [
+            5,
+            11176
+          ],
+          "raw": [
+            5,
+            11176
+          ],
+          "low_map": [
+            "81/65536",
+            "27455/65536"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 16,
+          "residue": 41329,
+          "rows": 3,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 15,
+          "residue": 24945,
+          "rows": 3,
+          "path": 0,
+          "word": [
+            7,
+            4,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 15,
+          "residue": 4465,
+          "rows": 4,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            1,
+            1,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 15,
+          "residue": 20849,
+          "rows": 4,
+          "path": 0,
+          "word": [
+            7,
+            4,
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 14,
+          "residue": 12657,
+          "rows": 4,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            1,
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 13,
+          "residue": 2417,
+          "rows": 2,
+          "path": 0,
+          "word": [
+            7,
+            4
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 14,
+          "residue": 6513,
+          "rows": 2,
+          "path": 0,
+          "word": [
+            7,
+            4
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 14,
+          "residue": 14705,
+          "rows": 2,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            1,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 12,
+          "residue": 1393,
+          "rows": 1,
+          "path": 0,
+          "word": [
+            7
+          ],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 12,
+          "residue": 3441,
+          "rows": 1,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 10,
+          "residue": 881,
+          "rows": 1,
+          "path": 0,
+          "word": [
+            7
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 10,
+          "residue": 241,
+          "rows": 2,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "e": 6
+        },
+        {
+          "kind": "reject",
+          "bits": 10,
+          "residue": 753,
+          "rows": 2,
+          "path": 0,
+          "word": [
+            7,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 9,
+          "residue": 497,
+          "rows": 2,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 7,
+          "residue": 9,
+          "rows": 2,
+          "path": 0,
+          "word": [
+            4,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 8,
+          "residue": 73,
+          "rows": 2,
+          "path": 0,
+          "word": [
+            4,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 9,
+          "residue": 201,
+          "rows": 2,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 10,
+          "residue": 457,
+          "rows": 2,
+          "path": 0,
+          "word": [
+            4,
+            1
+          ],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 11,
+          "residue": 969,
+          "rows": 2,
+          "path": 0,
+          "word": [
+            4,
+            1
+          ],
+          "e": 6
+        },
+        {
+          "kind": "reject",
+          "bits": 13,
+          "residue": 1993,
+          "rows": 2,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            4
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 13,
+          "residue": 6089,
+          "rows": 2,
+          "path": 0,
+          "word": [
+            4,
+            1
+          ],
+          "e": 8
+        },
+        {
+          "kind": "reject",
+          "bits": 14,
+          "residue": 4041,
+          "rows": 3,
+          "path": 0,
+          "word": [
+            4,
+            1,
+            7
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 18,
+          "residue": 12233,
+          "rows": 3,
+          "path": 0,
+          "word": [
+            4,
+            1,
+            7
+          ],
+          "e": 6
+        },
+        {
+          "kind": "reject",
+          "bits": 18,
+          "residue": 143305,
+          "rows": 3,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            4,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 17,
+          "residue": 77769,
+          "rows": 3,
+          "path": 0,
+          "word": [
+            4,
+            1,
+            7
+          ],
+          "e": 5
+        },
+        {
+          "kind": "known",
+          "bits": 16,
+          "residue": 45001,
+          "rows": 4,
+          "words": [
+            [
+              4,
+              1,
+              7,
+              4
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "target": [
+            5,
+            9916
+          ],
+          "raw": [
+            5,
+            9916
+          ],
+          "low_map": [
+            "81/65536",
+            "24935/65536"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 15,
+          "residue": 28617,
+          "rows": 3,
+          "path": 0,
+          "word": [
+            4,
+            1,
+            7
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 15,
+          "residue": 8137,
+          "rows": 4,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            4,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 15,
+          "residue": 24521,
+          "rows": 4,
+          "path": 0,
+          "word": [
+            4,
+            1,
+            7,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 14,
+          "residue": 16329,
+          "rows": 4,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            4,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 6,
+          "residue": 41,
+          "rows": 2,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 5,
+          "residue": 25,
+          "rows": 1,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 5,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 3,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 2
+        }
+      ]
+    },
+    {
+      "state": [
+        0,
+        -63
+      ],
+      "cap": 100,
+      "counts": {
+        "reject": 8,
+        "boundary": 1
+      },
+      "leaves": [
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 0,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 2,
+          "rows": 0,
+          "path": 0,
+          "word": [
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 6,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 5,
+          "residue": 1,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 6,
+          "residue": 17,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 6
+        },
+        {
+          "kind": "reject",
+          "bits": 6,
+          "residue": 49,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "boundary",
+          "bits": 4,
+          "residue": 9,
+          "rows": 1,
+          "words": [
+            [
+              4
+            ],
+            [
+              1
+            ]
+          ],
+          "target": [
+            1,
+            -92
+          ],
+          "raw": [
+            1,
+            -92
+          ],
+          "low_map": [
+            "3/16",
+            "5/16"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 5,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 3,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 2
+        }
+      ]
+    },
+    {
+      "state": [
+        1,
+        -756
+      ],
+      "cap": 100,
+      "counts": {
+        "boundary": 1,
+        "reject": 1
+      },
+      "leaves": [
+        {
+          "kind": "boundary",
+          "bits": 1,
+          "residue": 0,
+          "rows": 1,
+          "words": [
+            [
+              1
+            ],
+            [
+              1
+            ]
+          ],
+          "target": [
+            1,
+            -1134
+          ],
+          "raw": [
+            1,
+            -1134
+          ],
+          "low_map": [
+            "3/2",
+            "0"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 1,
+          "residue": 1,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1,
+            1
+          ],
+          "e": 2
+        }
+      ]
+    },
+    {
+      "state": [
+        1,
+        -92
+      ],
+      "cap": 100,
+      "counts": {
+        "reject": 5,
+        "boundary": 1
+      },
+      "leaves": [
+        {
+          "kind": "reject",
+          "bits": 1,
+          "residue": 0,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 4,
+          "residue": 1,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1,
+            1
+          ],
+          "e": 5
+        },
+        {
+          "kind": "boundary",
+          "bits": 5,
+          "residue": 9,
+          "rows": 2,
+          "words": [
+            [
+              4,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "target": [
+            0,
+            -3
+          ],
+          "raw": [
+            2,
+            -177
+          ],
+          "low_map": [
+            "9/32",
+            "15/32"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 5,
+          "residue": 25,
+          "rows": 1,
+          "path": 1,
+          "word": [
+            1,
+            1
+          ],
+          "e": 6
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 5,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 3,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 2
+        }
+      ]
+    },
+    {
+      "state": [
+        1,
+        -1134
+      ],
+      "cap": 100,
+      "counts": {
+        "reject": 19,
+        "known": 1,
+        "boundary": 1
+      },
+      "leaves": [
+        {
+          "kind": "reject",
+          "bits": 1,
+          "residue": 0,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 5,
+          "residue": 1,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 6,
+          "residue": 17,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 6
+        },
+        {
+          "kind": "reject",
+          "bits": 11,
+          "residue": 49,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 11
+        },
+        {
+          "kind": "reject",
+          "bits": 11,
+          "residue": 1073,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1,
+            7,
+            1
+          ],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 13,
+          "residue": 561,
+          "rows": 2,
+          "path": 0,
+          "word": [
+            10,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 14,
+          "residue": 4657,
+          "rows": 2,
+          "path": 0,
+          "word": [
+            10,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "known",
+          "bits": 15,
+          "residue": 12849,
+          "rows": 3,
+          "words": [
+            [
+              10,
+              1,
+              4
+            ],
+            [
+              1,
+              7,
+              1
+            ]
+          ],
+          "target": [
+            3,
+            151
+          ],
+          "raw": [
+            3,
+            151
+          ],
+          "low_map": [
+            "27/32768",
+            "13525/32768"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 15,
+          "residue": 29233,
+          "rows": 2,
+          "path": 1,
+          "word": [
+            1,
+            7,
+            1,
+            4,
+            1,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 13,
+          "residue": 2609,
+          "rows": 3,
+          "path": 1,
+          "word": [
+            1,
+            7,
+            1,
+            4,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 14,
+          "residue": 6705,
+          "rows": 3,
+          "path": 1,
+          "word": [
+            1,
+            7,
+            1,
+            4,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 14,
+          "residue": 14897,
+          "rows": 3,
+          "path": 0,
+          "word": [
+            10,
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 13,
+          "residue": 1585,
+          "rows": 1,
+          "path": 0,
+          "word": [
+            10
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 13,
+          "residue": 5681,
+          "rows": 1,
+          "path": 1,
+          "word": [
+            1,
+            7,
+            1,
+            4
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 12,
+          "residue": 3633,
+          "rows": 1,
+          "path": 0,
+          "word": [
+            10
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 9,
+          "residue": 305,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 9
+        },
+        {
+          "kind": "reject",
+          "bits": 8,
+          "residue": 177,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 8
+        },
+        {
+          "kind": "boundary",
+          "bits": 7,
+          "residue": 113,
+          "rows": 1,
+          "words": [
+            [
+              7
+            ],
+            [
+              1
+            ]
+          ],
+          "target": [
+            1,
+            -24
+          ],
+          "raw": [
+            3,
+            -1521
+          ],
+          "low_map": [
+            "3/128",
+            "45/128"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 4,
+          "residue": 9,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1
+          ],
+          "e": 6
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 5,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 3,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 2
+        }
+      ]
+    },
+    {
+      "state": [
+        0,
+        -3
+      ],
+      "cap": 100,
+      "counts": {
+        "reject": 8,
+        "boundary": 1
+      },
+      "leaves": [
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 0,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 2,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 3
+        },
+        {
+          "kind": "boundary",
+          "bits": 4,
+          "residue": 6,
+          "rows": 1,
+          "words": [
+            [
+              1
+            ],
+            [
+              4
+            ]
+          ],
+          "target": [
+            1,
+            7
+          ],
+          "raw": [
+            1,
+            7
+          ],
+          "low_map": [
+            "3/16",
+            "7/8"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 4,
+          "residue": 14,
+          "rows": 0,
+          "path": 0,
+          "word": [
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 5,
+          "residue": 1,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 5,
+          "residue": 17,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 4,
+          "residue": 9,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 5,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 3,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 2
+        }
+      ]
+    },
+    {
+      "state": [
+        1,
+        -24
+      ],
+      "cap": 100,
+      "counts": {
+        "boundary": 1,
+        "reject": 16,
+        "known": 1
+      },
+      "leaves": [
+        {
+          "kind": "boundary",
+          "bits": 1,
+          "residue": 0,
+          "rows": 1,
+          "words": [
+            [
+              1
+            ],
+            [
+              1
+            ]
+          ],
+          "target": [
+            1,
+            -36
+          ],
+          "raw": [
+            1,
+            -36
+          ],
+          "low_map": [
+            "3/2",
+            "0"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 4,
+          "residue": 1,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 7,
+          "residue": 9,
+          "rows": 2,
+          "path": 0,
+          "word": [
+            4,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 8,
+          "residue": 73,
+          "rows": 2,
+          "path": 0,
+          "word": [
+            4,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "known",
+          "bits": 9,
+          "residue": 201,
+          "rows": 3,
+          "words": [
+            [
+              4,
+              1,
+              4
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "target": [
+            3,
+            124
+          ],
+          "raw": [
+            3,
+            124
+          ],
+          "low_map": [
+            "27/512",
+            "205/512"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 10,
+          "residue": 457,
+          "rows": 2,
+          "path": 0,
+          "word": [
+            4,
+            1
+          ],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 11,
+          "residue": 969,
+          "rows": 2,
+          "path": 0,
+          "word": [
+            4,
+            1
+          ],
+          "e": 6
+        },
+        {
+          "kind": "reject",
+          "bits": 13,
+          "residue": 1993,
+          "rows": 2,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            1,
+            1,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 13,
+          "residue": 6089,
+          "rows": 2,
+          "path": 0,
+          "word": [
+            4,
+            1
+          ],
+          "e": 8
+        },
+        {
+          "kind": "reject",
+          "bits": 12,
+          "residue": 4041,
+          "rows": 2,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            1,
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 9,
+          "residue": 41,
+          "rows": 4,
+          "path": 0,
+          "word": [
+            4,
+            1,
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 10,
+          "residue": 297,
+          "rows": 4,
+          "path": 0,
+          "word": [
+            4,
+            1,
+            1,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 10,
+          "residue": 809,
+          "rows": 4,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "e": 8
+        },
+        {
+          "kind": "reject",
+          "bits": 8,
+          "residue": 169,
+          "rows": 4,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "e": 6
+        },
+        {
+          "kind": "reject",
+          "bits": 7,
+          "residue": 105,
+          "rows": 3,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 5,
+          "residue": 25,
+          "rows": 1,
+          "path": 1,
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 5,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 3,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 2
+        }
+      ]
+    },
+    {
+      "state": [
+        1,
+        -36
+      ],
+      "cap": 100,
+      "counts": {
+        "boundary": 1,
+        "reject": 1
+      },
+      "leaves": [
+        {
+          "kind": "boundary",
+          "bits": 1,
+          "residue": 0,
+          "rows": 1,
+          "words": [
+            [
+              1
+            ],
+            [
+              1
+            ]
+          ],
+          "target": [
+            1,
+            -54
+          ],
+          "raw": [
+            1,
+            -54
+          ],
+          "low_map": [
+            "3/2",
+            "0"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 1,
+          "residue": 1,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1,
+            1
+          ],
+          "e": 2
+        }
+      ]
+    },
+    {
+      "state": [
+        1,
+        -54
+      ],
+      "cap": 100,
+      "counts": {
+        "boundary": 1,
+        "reject": 1
+      },
+      "leaves": [
+        {
+          "kind": "boundary",
+          "bits": 1,
+          "residue": 0,
+          "rows": 1,
+          "words": [
+            [
+              1
+            ],
+            [
+              1
+            ]
+          ],
+          "target": [
+            1,
+            -81
+          ],
+          "raw": [
+            1,
+            -81
+          ],
+          "low_map": [
+            "3/2",
+            "0"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 1,
+          "residue": 1,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1
+          ],
+          "e": 3
+        }
+      ]
+    },
+    {
+      "state": [
+        1,
+        -81
+      ],
+      "cap": 100,
+      "counts": {
+        "reject": 17,
+        "boundary": 1,
+        "known": 1
+      },
+      "leaves": [
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 0,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 6
+        },
+        {
+          "kind": "boundary",
+          "bits": 4,
+          "residue": 4,
+          "rows": 1,
+          "words": [
+            [
+              1
+            ],
+            [
+              7
+            ]
+          ],
+          "target": [
+            1,
+            18
+          ],
+          "raw": [
+            1,
+            18
+          ],
+          "low_map": [
+            "3/16",
+            "9/4"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 4,
+          "residue": 12,
+          "rows": 0,
+          "path": 0,
+          "word": [
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 2,
+          "rows": 0,
+          "path": 1,
+          "word": [],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 5,
+          "residue": 1,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 6,
+          "residue": 17,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 6
+        },
+        {
+          "kind": "reject",
+          "bits": 11,
+          "residue": 49,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 11
+        },
+        {
+          "kind": "reject",
+          "bits": 12,
+          "residue": 1073,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 12
+        },
+        {
+          "kind": "reject",
+          "bits": 15,
+          "residue": 3121,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            4,
+            4,
+            7
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 15,
+          "residue": 19505,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 15
+        },
+        {
+          "kind": "reject",
+          "bits": 14,
+          "residue": 11313,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 14
+        },
+        {
+          "kind": "known",
+          "bits": 13,
+          "residue": 7217,
+          "rows": 1,
+          "words": [
+            [
+              13
+            ],
+            [
+              4
+            ]
+          ],
+          "target": [
+            4,
+            1447
+          ],
+          "raw": [
+            4,
+            1447
+          ],
+          "low_map": [
+            "3/8192",
+            "2925/8192"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 10,
+          "residue": 561,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            4,
+            4
+          ],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 9,
+          "residue": 305,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 9
+        },
+        {
+          "kind": "reject",
+          "bits": 8,
+          "residue": 177,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 8
+        },
+        {
+          "kind": "reject",
+          "bits": 7,
+          "residue": 113,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            4,
+            4
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 4,
+          "residue": 9,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            4
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 5,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 3,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 2
+        }
+      ]
+    },
+    {
+      "state": [
+        1,
+        18
+      ],
+      "cap": 100,
+      "counts": {
+        "reject": 15,
+        "known": 1
+      },
+      "leaves": [
+        {
+          "kind": "reject",
+          "bits": 1,
+          "residue": 0,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 5,
+          "residue": 1,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 5
+        },
+        {
+          "kind": "reject",
+          "bits": 6,
+          "residue": 17,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 6
+        },
+        {
+          "kind": "reject",
+          "bits": 11,
+          "residue": 49,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 11
+        },
+        {
+          "kind": "reject",
+          "bits": 12,
+          "residue": 1073,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 12
+        },
+        {
+          "kind": "reject",
+          "bits": 12,
+          "residue": 3121,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1,
+            10,
+            1
+          ],
+          "e": 3
+        },
+        {
+          "kind": "known",
+          "bits": 11,
+          "residue": 561,
+          "rows": 2,
+          "words": [
+            [
+              10,
+              1
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "target": [
+            1,
+            4
+          ],
+          "raw": [
+            1,
+            4
+          ],
+          "low_map": [
+            "9/2048",
+            "1095/2048"
+          ]
+        },
+        {
+          "kind": "reject",
+          "bits": 13,
+          "residue": 1585,
+          "rows": 1,
+          "path": 0,
+          "word": [
+            10
+          ],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 13,
+          "residue": 5681,
+          "rows": 1,
+          "path": 1,
+          "word": [
+            1,
+            10,
+            1,
+            1,
+            1
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 12,
+          "residue": 3633,
+          "rows": 1,
+          "path": 0,
+          "word": [
+            10
+          ],
+          "e": 2
+        },
+        {
+          "kind": "reject",
+          "bits": 9,
+          "residue": 305,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 9
+        },
+        {
+          "kind": "reject",
+          "bits": 8,
+          "residue": 177,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 8
+        },
+        {
+          "kind": "reject",
+          "bits": 7,
+          "residue": 113,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1
+          ],
+          "e": 9
+        },
+        {
+          "kind": "reject",
+          "bits": 4,
+          "residue": 9,
+          "rows": 0,
+          "path": 1,
+          "word": [
+            1
+          ],
+          "e": 6
+        },
+        {
+          "kind": "reject",
+          "bits": 3,
+          "residue": 5,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 3
+        },
+        {
+          "kind": "reject",
+          "bits": 2,
+          "residue": 3,
+          "rows": 0,
+          "path": 0,
+          "word": [],
+          "e": 2
+        }
+      ]
+    }
+  ],
+  "remaining": []
+}

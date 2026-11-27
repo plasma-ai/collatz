@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T23:13:06Z
-updated: 2026-10-07T12:21:20Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # Theorem 1.1: natural-density logarithmic-time theorem
@@ -36,7 +36,7 @@ paper fixes the two clock constants
 
     C_Syr = 501501/(5000 log 2),    C_Coll = 1509503/(5000 log 2)    (3)
 
-and proves two density statements about them.
+and asserts two density statements about them.
 
 (i) Let f : N → R tend to +∞ along the odd integers. Then the set of odd N
 that have some m ∈ N with

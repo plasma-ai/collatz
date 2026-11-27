@@ -1,0 +1,43 @@
+{
+  "local_odd_bound": 65536,
+  "inverse_odd_bound": 2048,
+  "large_sample_count": 4096,
+  "large_seed": 5284560,
+  "large_parameter_bits": 48,
+  "inverse_depth_cap": 128,
+  "inverse_vertex_cap": 1000000,
+  "envelope_state_bound": 200,
+  "weighted_levels": 80,
+  "engineered_r": [
+    1,
+    9,
+    17,
+    33,
+    65,
+    129,
+    257,
+    513
+  ],
+  "price_r": [
+    10,
+    12,
+    16,
+    24,
+    32,
+    40,
+    64,
+    96,
+    128
+  ],
+  "recharge_r": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "live_recharge_r": [
+    6,
+    8,
+    12
+  ]
+}

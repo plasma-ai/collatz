@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:39:32Z
-updated: 2026-10-07T19:32:00Z
+updated: 2026-11-25T19:19:44Z
 ---
 
 # Identity (4): block counts as window counts of the walk a q^x mod m
@@ -75,3 +75,9 @@ over the block positions x + 1 for 0 ≤ x < P ≤ τ, and the route's
 "h′-terms" are the h′ of property 1° and display (12). The reading matches the
 print at aligned windows; the route itself records the alignment
 bookkeeping for arbitrary windows as its open obligation.
+[[../wiki/theory/models_computation/guarded_mod8/L1235_large_order_finite_reader_normality/_index|L1235's
+card]] and
+[[../wiki/theory/models_computation/guarded_mod8/L1225_full_order_tail_group_normality/_index|L1225's
+card]] credit the identity, at q = 2, for their reading of a binary h-window of
+a rational tail as a dyadic interval of length 2^{−h} met by the walk
+a 2^x mod m; neither consumes it as a premise.

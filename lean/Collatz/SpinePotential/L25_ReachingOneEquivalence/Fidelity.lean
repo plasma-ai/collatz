@@ -27,24 +27,24 @@ namespace Collatz.L25
 
 -- "For even n, T(n) = C(n). For odd n, C(n) = 3n+1 is even, so
 -- C(C(n)) = (3n+1)/2 = T(n): an odd T-step is two C-steps."
-example (n : ℕ) (h : Even n) : collatzT n = collatzC n :=
+private theorem pin_1 (n : ℕ) (h : Even n) : collatzT n = collatzC n :=
   collatzT_eq_C_of_even (Nat.even_iff.mp h)
 
-example (n : ℕ) (h : Odd n) : collatzT n = collatzC (collatzC n) :=
+private theorem pin_2 (n : ℕ) (h : Odd n) : collatzT n = collatzC (collatzC n) :=
   collatzT_eq_CC_of_odd (Nat.odd_iff.mp h)
 
 -- "T^i(n) = (3n+1)/2^i for i ≤ v(n)" (odd n, 1 ≤ i).
-example (n : ℕ) (hodd : n % 2 = 1) (i : ℕ) (h1 : 1 ≤ i)
+private theorem pin_3 (n : ℕ) (hodd : n % 2 = 1) (i : ℕ) (h1 : 1 ≤ i)
     (hv : i ≤ padicValNat 2 (3 * n + 1)) :
     collatzT^[i] n = (3 * n + 1) / 2 ^ i :=
   iterate_T_of_odd hodd h1 hv
 
 -- "in particular Syr(n) = T^{v(n)}(n)" and "odd(n) = T^{v2(n)}(n)".
-example (n : ℕ) (hodd : n % 2 = 1) :
+private theorem pin_4 (n : ℕ) (hodd : n % 2 = 1) :
     collatzT^[padicValNat 2 (3 * n + 1)] n = syracuse n :=
   iterate_T_syracuse hodd
 
-example (n : ℕ) : collatzT^[padicValNat 2 n] n = oddPart n :=
+private theorem pin_5 (n : ℕ) : collatzT^[padicValNat 2 n] n = oddPart n :=
   iterate_T_oddPart n
 
 -- Definition pins for the fusing identities on concrete values:
@@ -60,9 +60,9 @@ example (n : ℕ) : collatzT^[padicValNat 2 n] n = oddPart n :=
 
 -- odd(n) of an odd n is n itself; odd(n) of any n ≥ 1 is an odd
 -- positive integer (so (iii) quantifies over the intended domain).
-example (n : ℕ) (h : n % 2 = 1) : oddPart n = n := oddPart_of_odd h
+private theorem pin_6 (n : ℕ) (h : n % 2 = 1) : oddPart n = n := oddPart_of_odd h
 
-example (n : ℕ) (hn : 1 ≤ n) : Odd (oddPart n) ∧ 1 ≤ oddPart n :=
+private theorem pin_7 (n : ℕ) (hn : 1 ≤ n) : Odd (oddPart n) ∧ 1 ≤ oddPart n :=
   ⟨oddPart_odd (by omega), oddPart_pos (by omega)⟩
 
 -- Evaluation helpers (padicValNat sits behind a well-founded
@@ -111,32 +111,32 @@ orbit reading (the orbit contains its start; k = 0 allowed), each
 equivalence landing on its named part. -/
 
 -- The named parts say exactly the raw prose forms.
-example : equivalenceCT ↔
+private theorem pin_8 : equivalenceCT ↔
     ∀ n : ℕ, 1 ≤ n →
       ((∃ k : ℕ, collatzC^[k] n = 1) ↔ ∃ k : ℕ, collatzT^[k] n = 1) :=
   Iff.rfl
 
-example : equivalenceTSyr ↔
+private theorem pin_9 : equivalenceTSyr ↔
     ∀ n : ℕ, 1 ≤ n →
       ((∃ k : ℕ, collatzT^[k] n = 1) ↔
         ∃ k : ℕ, syracuse^[k] (oddPart n) = 1) :=
   Iff.rfl
 
 -- The claim delivers each named part.
-example : equivalenceCT := claim.1
-example : equivalenceTSyr := claim.2.1
-example : transferT := claim.2.2.1
-example : transferSyr := claim.2.2.2
+private theorem pin_10 : equivalenceCT := claim.1
+private theorem pin_11 : equivalenceTSyr := claim.2.1
+private theorem pin_12 : transferT := claim.2.2.1
+private theorem pin_13 : transferSyr := claim.2.2.2
 
 -- (i) ⇔ (iii), the transitive closure of the chain.
-example (n : ℕ) (hn : 1 ≤ n) :
+private theorem pin_14 (n : ℕ) (hn : 1 ≤ n) :
     (∃ k : ℕ, collatzC^[k] n = 1) ↔
       ∃ k : ℕ, syracuse^[k] (oddPart n) = 1 :=
   reachesOne_C_iff_syracuse_oddPart hn
 
 -- For odd n, (iii) reads on n itself (odd(n) = n) -- the form the
 -- Syracuse literature quantifies over.
-example (n : ℕ) (hodd : n % 2 = 1) :
+private theorem pin_15 (n : ℕ) (hodd : n % 2 = 1) :
     (∃ k : ℕ, collatzC^[k] n = 1) ↔ ∃ k : ℕ, syracuse^[k] n = 1 := by
   have h := reachesOne_C_iff_syracuse_oddPart (n := n) (by omega)
   rwa [oddPart_of_odd hodd] at h
@@ -144,10 +144,10 @@ example (n : ℕ) (hodd : n % 2 = 1) :
 -- The prose's orbit-inclusion sub-claims ("the T-orbit of n is a
 -- subset of the C-orbit of n"; "the Syr-orbit of odd(n) is a subset
 -- of the T-orbit of n").
-example (n j : ℕ) : ∃ i : ℕ, collatzC^[i] n = collatzT^[j] n :=
+private theorem pin_16 (n j : ℕ) : ∃ i : ℕ, collatzC^[i] n = collatzT^[j] n :=
   exists_iterate_C_eq_iterate_T n j
 
-example (n : ℕ) (hn : n ≠ 0) (j : ℕ) :
+private theorem pin_17 (n : ℕ) (hn : n ≠ 0) (j : ℕ) :
     ∃ i : ℕ, collatzT^[i] n = syracuse^[j] (oddPart n) :=
   exists_iterate_T_eq_iterate_syracuse hn j
 
@@ -155,12 +155,12 @@ example (n : ℕ) (hn : n ≠ 0) (j : ℕ) :
 
 -- (ii) ⇒ (i) on n = 6: a T-certificate (6 steps) yields a
 -- C-certificate.
-example : ReachesOne collatzC 6 :=
+private theorem pin_18 : ReachesOne collatzC 6 :=
   (reachesOne_C_iff_T (n := 6) (by norm_num)).mpr ⟨6, by decide⟩
 
 -- (ii) ⇒ (iii) on n = 3: a T-certificate yields a Syr-certificate
 -- for odd(3) = 3.
-example : ReachesOne syracuse 3 := by
+private theorem pin_19 : ReachesOne syracuse 3 := by
   have h := (reachesOne_T_iff_syracuse_oddPart (n := 3) (by norm_num)).mp
     ⟨5, by decide⟩
   rwa [oddPart_of_odd (by norm_num)] at h
@@ -168,12 +168,12 @@ example : ReachesOne syracuse 3 := by
 -- (iii) ⇒ (ii) on n = 12 (an even start, exercising the odd(n)
 -- routing): the Syr-certificate for odd(12) = 3 yields a
 -- T-certificate for 12.
-example : ReachesOne collatzT 12 :=
+private theorem pin_20 : ReachesOne collatzT 12 :=
   (reachesOne_T_iff_syracuse_oddPart (n := 12) (by norm_num)).mpr
     (by rw [oddPart_twelve]; exact syracuse_reaches_one_three)
 
 -- (iii) ⇒ (i) on n = 12, through the composite bridge.
-example : ReachesOne collatzC 12 :=
+private theorem pin_21 : ReachesOne collatzC 12 :=
   (reachesOne_C_iff_syracuse_oddPart (n := 12) (by norm_num)).mpr
     (by rw [oddPart_twelve]; exact syracuse_reaches_one_three)
 
@@ -189,30 +189,30 @@ sides are open shells; these implications prove no component. -/
 
 -- The instantiation data is the real thing: `posT`/`oddSyr` iterate
 -- as `T`/`Syr` on the underlying naturals, and the targets are 1.
-example (k : ℕ) (p : Pos) : (posT^[k] p).1 = collatzT^[k] p.1 :=
+private theorem pin_22 (k : ℕ) (p : Pos) : (posT^[k] p).1 = collatzT^[k] p.1 :=
   posT_iterate k p
-example (k : ℕ) (q : OddPos) : (oddSyr^[k] q).1 = syracuse^[k] q.1 :=
+private theorem pin_23 (k : ℕ) (q : OddPos) : (oddSyr^[k] q).1 = syracuse^[k] q.1 :=
   oddSyr_iterate k q
 #guard posOne.1 = 1
 #guard oddPosOne.1 = 1
 
 -- Conjecture-form transfers (consequences of the schema transfers,
 -- and exactly the old "certificates for T/Syr transfer" crossing).
-example : CollatzConjectureT → CollatzConjectureC :=
+private theorem pin_24 : CollatzConjectureT → CollatzConjectureC :=
   collatzConjectureT_implies_C
 
-example : CollatzConjectureSyr → CollatzConjectureC :=
+private theorem pin_25 : CollatzConjectureSyr → CollatzConjectureC :=
   collatzConjectureSyr_implies_C
 
 -- Shell-content pins: the transfer implications say no more and no
 -- less than "every-T-orbit-reaches-1 implies every-C-orbit-reaches-1"
 -- (and the Syr twin over odd starts).
-example : (CollatzConjectureT → CollatzConjectureC) ↔
+private theorem pin_26 : (CollatzConjectureT → CollatzConjectureC) ↔
     ((∀ n : ℕ, 1 ≤ n → ReachesOne collatzT n) →
       ∀ n : ℕ, 1 ≤ n → ReachesOne collatzC n) :=
   Iff.rfl
 
-example : (CollatzConjectureSyr → CollatzConjectureC) ↔
+private theorem pin_27 : (CollatzConjectureSyr → CollatzConjectureC) ↔
     ((∀ n : ℕ, Odd n → ReachesOne syracuse n) →
       ∀ n : ℕ, 1 ≤ n → ReachesOne collatzC n) :=
   Iff.rfl

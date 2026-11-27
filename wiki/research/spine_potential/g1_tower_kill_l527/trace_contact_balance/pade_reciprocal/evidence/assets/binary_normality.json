@@ -1,0 +1,272 @@
+{
+  "standard": [
+    {
+      "k": 3,
+      "exponent": 1,
+      "rank": 6,
+      "dimension": 7,
+      "kernel": [
+        {
+          "beta": 59,
+          "tau": 0,
+          "q_weight": 14
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "exponent": 1,
+      "rank": 9,
+      "dimension": 9,
+      "kernel": []
+    },
+    {
+      "k": 5,
+      "exponent": 1,
+      "rank": 11,
+      "dimension": 11,
+      "kernel": []
+    },
+    {
+      "k": 6,
+      "exponent": 1,
+      "rank": 13,
+      "dimension": 13,
+      "kernel": []
+    },
+    {
+      "k": 7,
+      "exponent": 1,
+      "rank": 15,
+      "dimension": 15,
+      "kernel": []
+    }
+  ],
+  "k4_bad": [
+    {
+      "k": 4,
+      "exponent": 7,
+      "rank": 6,
+      "dimension": 9,
+      "kernel": [
+        {
+          "beta": 14,
+          "tau": 0,
+          "q_weight": 62
+        },
+        {
+          "beta": 83,
+          "tau": 0,
+          "q_weight": 62
+        },
+        {
+          "beta": 161,
+          "tau": 0,
+          "q_weight": 60
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "exponent": 11,
+      "rank": 8,
+      "dimension": 9,
+      "kernel": [
+        {
+          "beta": 119,
+          "tau": 1,
+          "q_weight": 62
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "exponent": 13,
+      "rank": 8,
+      "dimension": 9,
+      "kernel": [
+        {
+          "beta": 240,
+          "tau": 1,
+          "q_weight": 68
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "exponent": 14,
+      "rank": 6,
+      "dimension": 9,
+      "kernel": [
+        {
+          "beta": 50,
+          "tau": 0,
+          "q_weight": 66
+        },
+        {
+          "beta": 84,
+          "tau": 0,
+          "q_weight": 62
+        },
+        {
+          "beta": 129,
+          "tau": 0,
+          "q_weight": 60
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "exponent": 19,
+      "rank": 8,
+      "dimension": 9,
+      "kernel": [
+        {
+          "beta": 255,
+          "tau": 0,
+          "q_weight": 70
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "exponent": 22,
+      "rank": 8,
+      "dimension": 9,
+      "kernel": [
+        {
+          "beta": 177,
+          "tau": 1,
+          "q_weight": 62
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "exponent": 26,
+      "rank": 8,
+      "dimension": 9,
+      "kernel": [
+        {
+          "beta": 183,
+          "tau": 1,
+          "q_weight": 68
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "exponent": 28,
+      "rank": 6,
+      "dimension": 9,
+      "kernel": [
+        {
+          "beta": 18,
+          "tau": 0,
+          "q_weight": 60
+        },
+        {
+          "beta": 109,
+          "tau": 0,
+          "q_weight": 66
+        },
+        {
+          "beta": 173,
+          "tau": 0,
+          "q_weight": 60
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "exponent": 37,
+      "rank": 8,
+      "dimension": 9,
+      "kernel": [
+        {
+          "beta": 124,
+          "tau": 0,
+          "q_weight": 66
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "exponent": 38,
+      "rank": 8,
+      "dimension": 9,
+      "kernel": [
+        {
+          "beta": 226,
+          "tau": 0,
+          "q_weight": 70
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "exponent": 41,
+      "rank": 8,
+      "dimension": 9,
+      "kernel": [
+        {
+          "beta": 114,
+          "tau": 0,
+          "q_weight": 66
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "exponent": 43,
+      "rank": 8,
+      "dimension": 9,
+      "kernel": [
+        {
+          "beta": 59,
+          "tau": 0,
+          "q_weight": 60
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "exponent": 44,
+      "rank": 8,
+      "dimension": 9,
+      "kernel": [
+        {
+          "beta": 123,
+          "tau": 1,
+          "q_weight": 62
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "exponent": 47,
+      "rank": 8,
+      "dimension": 9,
+      "kernel": [
+        {
+          "beta": 181,
+          "tau": 0,
+          "q_weight": 70
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "exponent": 49,
+      "rank": 8,
+      "dimension": 9,
+      "kernel": [
+        {
+          "beta": 108,
+          "tau": 0,
+          "q_weight": 70
+        }
+      ]
+    }
+  ]
+}

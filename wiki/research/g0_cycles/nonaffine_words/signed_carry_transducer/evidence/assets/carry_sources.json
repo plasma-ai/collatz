@@ -1,0 +1,7440 @@
+[
+  {
+    "word": [
+      2
+    ],
+    "forcing": 1,
+    "multiplier": 3,
+    "native_conductor": 1
+  },
+  {
+    "word": [
+      3
+    ],
+    "forcing": 5,
+    "multiplier": 3,
+    "native_conductor": 5
+  },
+  {
+    "word": [
+      1,
+      1,
+      3
+    ],
+    "forcing": 5,
+    "multiplier": 3,
+    "native_conductor": 5
+  },
+  {
+    "word": [
+      1,
+      2,
+      2
+    ],
+    "forcing": 5,
+    "multiplier": 3,
+    "native_conductor": 5
+  },
+  {
+    "word": [
+      1,
+      3
+    ],
+    "forcing": 7,
+    "multiplier": 3,
+    "native_conductor": 7
+  },
+  {
+    "word": [
+      1,
+      5
+    ],
+    "forcing": 11,
+    "multiplier": 3,
+    "native_conductor": 11
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      2,
+      1,
+      1,
+      3,
+      3
+    ],
+    "forcing": 11,
+    "multiplier": 3,
+    "native_conductor": 11
+  },
+  {
+    "word": [
+      4
+    ],
+    "forcing": 13,
+    "multiplier": 3,
+    "native_conductor": 13
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      5,
+      1,
+      1,
+      1,
+      3
+    ],
+    "forcing": 13,
+    "multiplier": 3,
+    "native_conductor": 13
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      4
+    ],
+    "forcing": 13,
+    "multiplier": 3,
+    "native_conductor": 13
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      2
+    ],
+    "forcing": 13,
+    "multiplier": 3,
+    "native_conductor": 13
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      3
+    ],
+    "forcing": 13,
+    "multiplier": 3,
+    "native_conductor": 13
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      1,
+      2
+    ],
+    "forcing": 13,
+    "multiplier": 3,
+    "native_conductor": 13
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      3
+    ],
+    "forcing": 13,
+    "multiplier": 3,
+    "native_conductor": 13
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      2,
+      2
+    ],
+    "forcing": 13,
+    "multiplier": 3,
+    "native_conductor": 13
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      2,
+      2
+    ],
+    "forcing": 13,
+    "multiplier": 3,
+    "native_conductor": 13
+  },
+  {
+    "word": [
+      2,
+      5
+    ],
+    "forcing": 17,
+    "multiplier": 3,
+    "native_conductor": 17
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      4,
+      3
+    ],
+    "forcing": 19,
+    "multiplier": 3,
+    "native_conductor": 19
+  },
+  {
+    "word": [
+      1,
+      4
+    ],
+    "forcing": 23,
+    "multiplier": 3,
+    "native_conductor": 23
+  },
+  {
+    "word": [
+      2,
+      3
+    ],
+    "forcing": 23,
+    "multiplier": 3,
+    "native_conductor": 23
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      5,
+      1,
+      4
+    ],
+    "forcing": 25,
+    "multiplier": 3,
+    "native_conductor": 25
+  },
+  {
+    "word": [
+      1,
+      2,
+      3,
+      2
+    ],
+    "forcing": 25,
+    "multiplier": 3,
+    "native_conductor": 25
+  },
+  {
+    "word": [
+      5
+    ],
+    "forcing": 29,
+    "multiplier": 3,
+    "native_conductor": 29
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      2,
+      1,
+      2,
+      1,
+      3,
+      4
+    ],
+    "forcing": 29,
+    "multiplier": 3,
+    "native_conductor": 29
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      1,
+      2,
+      2,
+      3,
+      1,
+      4,
+      1,
+      3
+    ],
+    "forcing": 31,
+    "multiplier": 3,
+    "native_conductor": 31
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      5
+    ],
+    "forcing": 35,
+    "multiplier": 3,
+    "native_conductor": 35
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      4
+    ],
+    "forcing": 35,
+    "multiplier": 3,
+    "native_conductor": 35
+  },
+  {
+    "word": [
+      1,
+      1,
+      4
+    ],
+    "forcing": 37,
+    "multiplier": 3,
+    "native_conductor": 37
+  },
+  {
+    "word": [
+      1,
+      2,
+      3
+    ],
+    "forcing": 37,
+    "multiplier": 3,
+    "native_conductor": 37
+  },
+  {
+    "word": [
+      1,
+      3,
+      2
+    ],
+    "forcing": 37,
+    "multiplier": 3,
+    "native_conductor": 37
+  },
+  {
+    "word": [
+      1,
+      1,
+      9,
+      2,
+      1,
+      3,
+      1,
+      2
+    ],
+    "forcing": 41,
+    "multiplier": 3,
+    "native_conductor": 41
+  },
+  {
+    "word": [
+      1,
+      4,
+      6
+    ],
+    "forcing": 43,
+    "multiplier": 3,
+    "native_conductor": 43
+  },
+  {
+    "word": [
+      1,
+      2,
+      3,
+      3,
+      1,
+      4,
+      4
+    ],
+    "forcing": 47,
+    "multiplier": 3,
+    "native_conductor": 47
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      4
+    ],
+    "forcing": 47,
+    "multiplier": 3,
+    "native_conductor": 47
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      2
+    ],
+    "forcing": 47,
+    "multiplier": 3,
+    "native_conductor": 47
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      3
+    ],
+    "forcing": 47,
+    "multiplier": 3,
+    "native_conductor": 47
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      3
+    ],
+    "forcing": 47,
+    "multiplier": 3,
+    "native_conductor": 47
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "forcing": 47,
+    "multiplier": 3,
+    "native_conductor": 47
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      8
+    ],
+    "forcing": 55,
+    "multiplier": 3,
+    "native_conductor": 55
+  },
+  {
+    "word": [
+      2,
+      4
+    ],
+    "forcing": 55,
+    "multiplier": 3,
+    "native_conductor": 55
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      5
+    ],
+    "forcing": 59,
+    "multiplier": 3,
+    "native_conductor": 59
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      1,
+      3
+    ],
+    "forcing": 59,
+    "multiplier": 3,
+    "native_conductor": 59
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      4,
+      1,
+      2
+    ],
+    "forcing": 59,
+    "multiplier": 3,
+    "native_conductor": 59
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      3
+    ],
+    "forcing": 59,
+    "multiplier": 3,
+    "native_conductor": 59
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      4
+    ],
+    "forcing": 59,
+    "multiplier": 3,
+    "native_conductor": 59
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2
+    ],
+    "forcing": 59,
+    "multiplier": 3,
+    "native_conductor": 59
+  },
+  {
+    "word": [
+      6
+    ],
+    "forcing": 61,
+    "multiplier": 3,
+    "native_conductor": 61
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      4,
+      1,
+      3,
+      1,
+      4,
+      3,
+      1,
+      3
+    ],
+    "forcing": 65,
+    "multiplier": 3,
+    "native_conductor": 65
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      2,
+      4
+    ],
+    "forcing": 71,
+    "multiplier": 3,
+    "native_conductor": 71
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      5,
+      2
+    ],
+    "forcing": 71,
+    "multiplier": 3,
+    "native_conductor": 71
+  },
+  {
+    "word": [
+      1,
+      3,
+      5,
+      3
+    ],
+    "forcing": 73,
+    "multiplier": 3,
+    "native_conductor": 73
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      1,
+      2,
+      1,
+      3,
+      3
+    ],
+    "forcing": 73,
+    "multiplier": 3,
+    "native_conductor": 73
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      5,
+      1,
+      1,
+      2,
+      2
+    ],
+    "forcing": 79,
+    "multiplier": 3,
+    "native_conductor": 79
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      2,
+      4,
+      1,
+      1,
+      2,
+      1,
+      3
+    ],
+    "forcing": 79,
+    "multiplier": 3,
+    "native_conductor": 79
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      4,
+      3
+    ],
+    "forcing": 83,
+    "multiplier": 3,
+    "native_conductor": 83
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      2,
+      1,
+      3
+    ],
+    "forcing": 83,
+    "multiplier": 3,
+    "native_conductor": 83
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      1,
+      3,
+      3,
+      4,
+      1,
+      2
+    ],
+    "forcing": 83,
+    "multiplier": 3,
+    "native_conductor": 83
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      3,
+      4,
+      2,
+      1,
+      2
+    ],
+    "forcing": 89,
+    "multiplier": 3,
+    "native_conductor": 89
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      6,
+      1,
+      2
+    ],
+    "forcing": 91,
+    "multiplier": 3,
+    "native_conductor": 91
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      3,
+      2,
+      2
+    ],
+    "forcing": 91,
+    "multiplier": 3,
+    "native_conductor": 91
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      4,
+      2
+    ],
+    "forcing": 95,
+    "multiplier": 3,
+    "native_conductor": 95
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      4,
+      4
+    ],
+    "forcing": 95,
+    "multiplier": 3,
+    "native_conductor": 95
+  },
+  {
+    "word": [
+      1,
+      2,
+      3,
+      8,
+      2,
+      2
+    ],
+    "forcing": 97,
+    "multiplier": 3,
+    "native_conductor": 97
+  },
+  {
+    "word": [
+      2,
+      4,
+      3
+    ],
+    "forcing": 97,
+    "multiplier": 3,
+    "native_conductor": 97
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      5,
+      4
+    ],
+    "forcing": 101,
+    "multiplier": 3,
+    "native_conductor": 101
+  },
+  {
+    "word": [
+      1,
+      4,
+      2
+    ],
+    "forcing": 101,
+    "multiplier": 3,
+    "native_conductor": 101
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      7
+    ],
+    "forcing": 101,
+    "multiplier": 3,
+    "native_conductor": 101
+  },
+  {
+    "word": [
+      1,
+      1,
+      5
+    ],
+    "forcing": 101,
+    "multiplier": 3,
+    "native_conductor": 101
+  },
+  {
+    "word": [
+      1,
+      2,
+      4
+    ],
+    "forcing": 101,
+    "multiplier": 3,
+    "native_conductor": 101
+  },
+  {
+    "word": [
+      1,
+      3,
+      3
+    ],
+    "forcing": 101,
+    "multiplier": 3,
+    "native_conductor": 101
+  },
+  {
+    "word": [
+      2,
+      2,
+      3
+    ],
+    "forcing": 101,
+    "multiplier": 3,
+    "native_conductor": 101
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      1,
+      7,
+      1,
+      3,
+      4
+    ],
+    "forcing": 103,
+    "multiplier": 3,
+    "native_conductor": 103
+  },
+  {
+    "word": [
+      1,
+      6
+    ],
+    "forcing": 119,
+    "multiplier": 3,
+    "native_conductor": 119
+  },
+  {
+    "word": [
+      3,
+      4
+    ],
+    "forcing": 119,
+    "multiplier": 3,
+    "native_conductor": 119
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      4,
+      3,
+      2,
+      1,
+      2,
+      2,
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    "forcing": 119,
+    "multiplier": 3,
+    "native_conductor": 119
+  },
+  {
+    "word": [
+      7
+    ],
+    "forcing": 125,
+    "multiplier": 3,
+    "native_conductor": 125
+  },
+  {
+    "word": [
+      1,
+      2,
+      9,
+      2
+    ],
+    "forcing": 137,
+    "multiplier": 3,
+    "native_conductor": 137
+  },
+  {
+    "word": [
+      1,
+      3,
+      1,
+      3,
+      2,
+      2,
+      4
+    ],
+    "forcing": 143,
+    "multiplier": 3,
+    "native_conductor": 143
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      5,
+      3,
+      4
+    ],
+    "forcing": 143,
+    "multiplier": 3,
+    "native_conductor": 143
+  },
+  {
+    "word": [
+      2,
+      8
+    ],
+    "forcing": 145,
+    "multiplier": 3,
+    "native_conductor": 145
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      5,
+      2,
+      1,
+      3,
+      1,
+      5
+    ],
+    "forcing": 145,
+    "multiplier": 3,
+    "native_conductor": 145
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      1,
+      1,
+      3
+    ],
+    "forcing": 151,
+    "multiplier": 3,
+    "native_conductor": 151
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      3,
+      1,
+      6
+    ],
+    "forcing": 161,
+    "multiplier": 3,
+    "native_conductor": 161
+  },
+  {
+    "word": [
+      1,
+      2,
+      5,
+      1,
+      3,
+      3
+    ],
+    "forcing": 161,
+    "multiplier": 3,
+    "native_conductor": 161
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      2,
+      3,
+      1,
+      3,
+      2
+    ],
+    "forcing": 167,
+    "multiplier": 3,
+    "native_conductor": 167
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      3,
+      2,
+      1,
+      4,
+      2
+    ],
+    "forcing": 167,
+    "multiplier": 3,
+    "native_conductor": 167
+  },
+  {
+    "word": [
+      1,
+      3,
+      1,
+      4,
+      1,
+      3,
+      4,
+      2,
+      5
+    ],
+    "forcing": 169,
+    "multiplier": 3,
+    "native_conductor": 169
+  },
+  {
+    "word": [
+      1,
+      2,
+      4,
+      3,
+      2,
+      1,
+      4
+    ],
+    "forcing": 173,
+    "multiplier": 3,
+    "native_conductor": 173
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      3
+    ],
+    "forcing": 175,
+    "multiplier": 3,
+    "native_conductor": 175
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      3
+    ],
+    "forcing": 175,
+    "multiplier": 3,
+    "native_conductor": 175
+  },
+  {
+    "word": [
+      1,
+      1,
+      4,
+      2
+    ],
+    "forcing": 175,
+    "multiplier": 3,
+    "native_conductor": 175
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      3,
+      3,
+      5,
+      1,
+      3,
+      2
+    ],
+    "forcing": 175,
+    "multiplier": 3,
+    "native_conductor": 175
+  },
+  {
+    "word": [
+      1,
+      3,
+      2,
+      2
+    ],
+    "forcing": 175,
+    "multiplier": 3,
+    "native_conductor": 175
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      4
+    ],
+    "forcing": 175,
+    "multiplier": 3,
+    "native_conductor": 175
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      5,
+      3,
+      1,
+      2
+    ],
+    "forcing": 175,
+    "multiplier": 3,
+    "native_conductor": 175
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      4,
+      3,
+      5,
+      1,
+      2
+    ],
+    "forcing": 181,
+    "multiplier": 3,
+    "native_conductor": 181
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      5,
+      1,
+      4,
+      1,
+      2,
+      1,
+      3
+    ],
+    "forcing": 181,
+    "multiplier": 3,
+    "native_conductor": 181
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      3,
+      2,
+      1,
+      2,
+      3,
+      2,
+      3,
+      4
+    ],
+    "forcing": 193,
+    "multiplier": 3,
+    "native_conductor": 193
+  },
+  {
+    "word": [
+      1,
+      7,
+      4,
+      3,
+      3
+    ],
+    "forcing": 193,
+    "multiplier": 3,
+    "native_conductor": 193
+  },
+  {
+    "word": [
+      1,
+      2,
+      3,
+      1,
+      2,
+      6
+    ],
+    "forcing": 199,
+    "multiplier": 3,
+    "native_conductor": 199
+  },
+  {
+    "word": [
+      1,
+      4,
+      2,
+      3,
+      3,
+      2
+    ],
+    "forcing": 199,
+    "multiplier": 3,
+    "native_conductor": 199
+  },
+  {
+    "word": [
+      1,
+      9
+    ],
+    "forcing": 203,
+    "multiplier": 3,
+    "native_conductor": 203
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      5,
+      1,
+      2,
+      1,
+      2
+    ],
+    "forcing": 209,
+    "multiplier": 3,
+    "native_conductor": 209
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      5,
+      3
+    ],
+    "forcing": 209,
+    "multiplier": 3,
+    "native_conductor": 209
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      1,
+      2,
+      1,
+      3,
+      2
+    ],
+    "forcing": 209,
+    "multiplier": 3,
+    "native_conductor": 209
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      2,
+      2,
+      1,
+      3,
+      5,
+      2
+    ],
+    "forcing": 215,
+    "multiplier": 3,
+    "native_conductor": 215
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      3,
+      2,
+      2,
+      4,
+      2
+    ],
+    "forcing": 215,
+    "multiplier": 3,
+    "native_conductor": 215
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      2,
+      1,
+      2,
+      8,
+      2
+    ],
+    "forcing": 221,
+    "multiplier": 3,
+    "native_conductor": 221
+  },
+  {
+    "word": [
+      1,
+      5,
+      2
+    ],
+    "forcing": 229,
+    "multiplier": 3,
+    "native_conductor": 229
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      2,
+      4,
+      6
+    ],
+    "forcing": 229,
+    "multiplier": 3,
+    "native_conductor": 229
+  },
+  {
+    "word": [
+      1,
+      1,
+      6
+    ],
+    "forcing": 229,
+    "multiplier": 3,
+    "native_conductor": 229
+  },
+  {
+    "word": [
+      1,
+      2,
+      5
+    ],
+    "forcing": 229,
+    "multiplier": 3,
+    "native_conductor": 229
+  },
+  {
+    "word": [
+      1,
+      3,
+      4
+    ],
+    "forcing": 229,
+    "multiplier": 3,
+    "native_conductor": 229
+  },
+  {
+    "word": [
+      2,
+      2,
+      4
+    ],
+    "forcing": 229,
+    "multiplier": 3,
+    "native_conductor": 229
+  },
+  {
+    "word": [
+      1,
+      4,
+      3
+    ],
+    "forcing": 229,
+    "multiplier": 3,
+    "native_conductor": 229
+  },
+  {
+    "word": [
+      2,
+      3,
+      3
+    ],
+    "forcing": 229,
+    "multiplier": 3,
+    "native_conductor": 229
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      5
+    ],
+    "forcing": 233,
+    "multiplier": 3,
+    "native_conductor": 233
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      2,
+      3
+    ],
+    "forcing": 233,
+    "multiplier": 3,
+    "native_conductor": 233
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      3,
+      1,
+      1,
+      3
+    ],
+    "forcing": 233,
+    "multiplier": 3,
+    "native_conductor": 233
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      5,
+      2
+    ],
+    "forcing": 233,
+    "multiplier": 3,
+    "native_conductor": 233
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      4,
+      2,
+      2
+    ],
+    "forcing": 233,
+    "multiplier": 3,
+    "native_conductor": 233
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      3,
+      3
+    ],
+    "forcing": 233,
+    "multiplier": 3,
+    "native_conductor": 233
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      4,
+      1,
+      2,
+      2
+    ],
+    "forcing": 233,
+    "multiplier": 3,
+    "native_conductor": 233
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      1,
+      3,
+      1,
+      2
+    ],
+    "forcing": 233,
+    "multiplier": 3,
+    "native_conductor": 233
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      4,
+      1,
+      1,
+      2,
+      2
+    ],
+    "forcing": 233,
+    "multiplier": 3,
+    "native_conductor": 233
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      4
+    ],
+    "forcing": 233,
+    "multiplier": 3,
+    "native_conductor": 233
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      3,
+      1,
+      2,
+      1,
+      2
+    ],
+    "forcing": 233,
+    "multiplier": 3,
+    "native_conductor": 233
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      4
+    ],
+    "forcing": 233,
+    "multiplier": 3,
+    "native_conductor": 233
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      1,
+      4
+    ],
+    "forcing": 233,
+    "multiplier": 3,
+    "native_conductor": 233
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      2,
+      1,
+      3,
+      2
+    ],
+    "forcing": 233,
+    "multiplier": 3,
+    "native_conductor": 233
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      2,
+      2
+    ],
+    "forcing": 233,
+    "multiplier": 3,
+    "native_conductor": 233
+  },
+  {
+    "word": [
+      1,
+      1,
+      7,
+      1,
+      3,
+      2,
+      1,
+      2,
+      2,
+      3,
+      2
+    ],
+    "forcing": 235,
+    "multiplier": 3,
+    "native_conductor": 235
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      3,
+      2,
+      2,
+      1,
+      2,
+      7,
+      2,
+      2
+    ],
+    "forcing": 235,
+    "multiplier": 3,
+    "native_conductor": 235
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      5,
+      5,
+      4,
+      2,
+      1,
+      2
+    ],
+    "forcing": 235,
+    "multiplier": 3,
+    "native_conductor": 235
+  },
+  {
+    "word": [
+      1,
+      7
+    ],
+    "forcing": 247,
+    "multiplier": 3,
+    "native_conductor": 247
+  },
+  {
+    "word": [
+      2,
+      6
+    ],
+    "forcing": 247,
+    "multiplier": 3,
+    "native_conductor": 247
+  },
+  {
+    "word": [
+      3,
+      5
+    ],
+    "forcing": 247,
+    "multiplier": 3,
+    "native_conductor": 247
+  },
+  {
+    "word": [
+      8
+    ],
+    "forcing": 253,
+    "multiplier": 3,
+    "native_conductor": 253
+  },
+  {
+    "word": [
+      1,
+      1,
+      5,
+      2,
+      1,
+      2
+    ],
+    "forcing": 259,
+    "multiplier": 3,
+    "native_conductor": 259
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      4,
+      1,
+      3
+    ],
+    "forcing": 259,
+    "multiplier": 3,
+    "native_conductor": 259
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      1,
+      2,
+      1,
+      1,
+      3,
+      5,
+      3,
+      2
+    ],
+    "forcing": 259,
+    "multiplier": 3,
+    "native_conductor": 259
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      4
+    ],
+    "forcing": 259,
+    "multiplier": 3,
+    "native_conductor": 259
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      4,
+      1,
+      2,
+      1,
+      2,
+      1,
+      4,
+      5
+    ],
+    "forcing": 259,
+    "multiplier": 3,
+    "native_conductor": 259
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      2,
+      3,
+      3
+    ],
+    "forcing": 259,
+    "multiplier": 3,
+    "native_conductor": 259
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      1,
+      3
+    ],
+    "forcing": 269,
+    "multiplier": 3,
+    "native_conductor": 269
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      5,
+      1,
+      1,
+      4
+    ],
+    "forcing": 269,
+    "multiplier": 3,
+    "native_conductor": 269
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      3
+    ],
+    "forcing": 269,
+    "multiplier": 3,
+    "native_conductor": 269
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      4,
+      2
+    ],
+    "forcing": 269,
+    "multiplier": 3,
+    "native_conductor": 269
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      5
+    ],
+    "forcing": 269,
+    "multiplier": 3,
+    "native_conductor": 269
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      5,
+      1,
+      3,
+      1,
+      2
+    ],
+    "forcing": 269,
+    "multiplier": 3,
+    "native_conductor": 269
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      2,
+      2
+    ],
+    "forcing": 269,
+    "multiplier": 3,
+    "native_conductor": 269
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      2,
+      3
+    ],
+    "forcing": 269,
+    "multiplier": 3,
+    "native_conductor": 269
+  },
+  {
+    "word": [
+      1,
+      1,
+      4,
+      1,
+      2
+    ],
+    "forcing": 269,
+    "multiplier": 3,
+    "native_conductor": 269
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      1,
+      3
+    ],
+    "forcing": 269,
+    "multiplier": 3,
+    "native_conductor": 269
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      2,
+      3
+    ],
+    "forcing": 269,
+    "multiplier": 3,
+    "native_conductor": 269
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      3,
+      2
+    ],
+    "forcing": 269,
+    "multiplier": 3,
+    "native_conductor": 269
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      3,
+      2
+    ],
+    "forcing": 269,
+    "multiplier": 3,
+    "native_conductor": 269
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      4
+    ],
+    "forcing": 269,
+    "multiplier": 3,
+    "native_conductor": 269
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      4
+    ],
+    "forcing": 269,
+    "multiplier": 3,
+    "native_conductor": 269
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      2,
+      2
+    ],
+    "forcing": 269,
+    "multiplier": 3,
+    "native_conductor": 269
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      4,
+      1,
+      11,
+      2
+    ],
+    "forcing": 281,
+    "multiplier": 3,
+    "native_conductor": 281
+  },
+  {
+    "word": [
+      1,
+      5,
+      3,
+      2
+    ],
+    "forcing": 281,
+    "multiplier": 3,
+    "native_conductor": 281
+  },
+  {
+    "word": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "forcing": 281,
+    "multiplier": 3,
+    "native_conductor": 281
+  },
+  {
+    "word": [
+      1,
+      2,
+      6,
+      2
+    ],
+    "forcing": 281,
+    "multiplier": 3,
+    "native_conductor": 281
+  },
+  {
+    "word": [
+      2,
+      3,
+      2,
+      4
+    ],
+    "forcing": 281,
+    "multiplier": 3,
+    "native_conductor": 281
+  },
+  {
+    "word": [
+      2,
+      2,
+      2,
+      5
+    ],
+    "forcing": 281,
+    "multiplier": 3,
+    "native_conductor": 281
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      5,
+      7
+    ],
+    "forcing": 283,
+    "multiplier": 3,
+    "native_conductor": 283
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      1,
+      5,
+      3,
+      1,
+      1,
+      3
+    ],
+    "forcing": 287,
+    "multiplier": 3,
+    "native_conductor": 287
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      2,
+      2,
+      4,
+      3,
+      1,
+      1,
+      2
+    ],
+    "forcing": 287,
+    "multiplier": 3,
+    "native_conductor": 287
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      3,
+      2,
+      1,
+      1,
+      2,
+      3,
+      2,
+      3
+    ],
+    "forcing": 287,
+    "multiplier": 3,
+    "native_conductor": 287
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      4,
+      3,
+      1,
+      2,
+      1,
+      2,
+      2,
+      2,
+      2
+    ],
+    "forcing": 287,
+    "multiplier": 3,
+    "native_conductor": 287
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      5,
+      1,
+      1,
+      1,
+      4
+    ],
+    "forcing": 295,
+    "multiplier": 3,
+    "native_conductor": 295
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      5,
+      1,
+      1,
+      3,
+      1,
+      2
+    ],
+    "forcing": 295,
+    "multiplier": 3,
+    "native_conductor": 295
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      3,
+      3
+    ],
+    "forcing": 295,
+    "multiplier": 3,
+    "native_conductor": 295
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      4,
+      2
+    ],
+    "forcing": 295,
+    "multiplier": 3,
+    "native_conductor": 295
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      2,
+      2
+    ],
+    "forcing": 295,
+    "multiplier": 3,
+    "native_conductor": 295
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      3
+    ],
+    "forcing": 295,
+    "multiplier": 3,
+    "native_conductor": 295
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      1,
+      2,
+      2
+    ],
+    "forcing": 295,
+    "multiplier": 3,
+    "native_conductor": 295
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      2,
+      3
+    ],
+    "forcing": 295,
+    "multiplier": 3,
+    "native_conductor": 295
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      2,
+      1,
+      3
+    ],
+    "forcing": 295,
+    "multiplier": 3,
+    "native_conductor": 295
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    "forcing": 295,
+    "multiplier": 3,
+    "native_conductor": 295
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      2,
+      1,
+      2
+    ],
+    "forcing": 295,
+    "multiplier": 3,
+    "native_conductor": 295
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      3,
+      2
+    ],
+    "forcing": 295,
+    "multiplier": 3,
+    "native_conductor": 295
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      4
+    ],
+    "forcing": 295,
+    "multiplier": 3,
+    "native_conductor": 295
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      1,
+      4
+    ],
+    "forcing": 295,
+    "multiplier": 3,
+    "native_conductor": 295
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      3,
+      2
+    ],
+    "forcing": 295,
+    "multiplier": 3,
+    "native_conductor": 295
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      2,
+      2,
+      2
+    ],
+    "forcing": 295,
+    "multiplier": 3,
+    "native_conductor": 295
+  },
+  {
+    "word": [
+      1,
+      2,
+      3,
+      1,
+      3,
+      3,
+      5,
+      2
+    ],
+    "forcing": 299,
+    "multiplier": 3,
+    "native_conductor": 299
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      6,
+      5,
+      1,
+      2,
+      2,
+      2
+    ],
+    "forcing": 307,
+    "multiplier": 3,
+    "native_conductor": 307
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      1,
+      3,
+      1,
+      2,
+      9
+    ],
+    "forcing": 307,
+    "multiplier": 3,
+    "native_conductor": 307
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      5,
+      1,
+      3,
+      3,
+      2,
+      2
+    ],
+    "forcing": 307,
+    "multiplier": 3,
+    "native_conductor": 307
+  },
+  {
+    "word": [
+      2,
+      7,
+      3
+    ],
+    "forcing": 313,
+    "multiplier": 3,
+    "native_conductor": 313
+  },
+  {
+    "word": [
+      1,
+      6,
+      5
+    ],
+    "forcing": 313,
+    "multiplier": 3,
+    "native_conductor": 313
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      1,
+      1,
+      4,
+      2,
+      1,
+      4,
+      1,
+      3,
+      2
+    ],
+    "forcing": 325,
+    "multiplier": 3,
+    "native_conductor": 325
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      1,
+      2,
+      1,
+      1,
+      4,
+      1,
+      1,
+      5,
+      3
+    ],
+    "forcing": 325,
+    "multiplier": 3,
+    "native_conductor": 325
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      3,
+      1,
+      2,
+      3,
+      2,
+      1,
+      3,
+      2
+    ],
+    "forcing": 329,
+    "multiplier": 3,
+    "native_conductor": 329
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      3,
+      4,
+      1,
+      2,
+      3
+    ],
+    "forcing": 329,
+    "multiplier": 3,
+    "native_conductor": 329
+  },
+  {
+    "word": [
+      1,
+      1,
+      5,
+      3,
+      1,
+      2,
+      1,
+      2
+    ],
+    "forcing": 337,
+    "multiplier": 3,
+    "native_conductor": 337
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      4,
+      4,
+      1,
+      2,
+      2
+    ],
+    "forcing": 337,
+    "multiplier": 3,
+    "native_conductor": 337
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      5,
+      5
+    ],
+    "forcing": 337,
+    "multiplier": 3,
+    "native_conductor": 337
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      2,
+      3,
+      2,
+      2,
+      2
+    ],
+    "forcing": 337,
+    "multiplier": 3,
+    "native_conductor": 337
+  },
+  {
+    "word": [
+      1,
+      2,
+      3,
+      1,
+      3,
+      2,
+      1,
+      3
+    ],
+    "forcing": 337,
+    "multiplier": 3,
+    "native_conductor": 337
+  },
+  {
+    "word": [
+      1,
+      2,
+      10
+    ],
+    "forcing": 355,
+    "multiplier": 3,
+    "native_conductor": 355
+  },
+  {
+    "word": [
+      3,
+      4,
+      6
+    ],
+    "forcing": 355,
+    "multiplier": 3,
+    "native_conductor": 355
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      3,
+      3,
+      3
+    ],
+    "forcing": 359,
+    "multiplier": 3,
+    "native_conductor": 359
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      6,
+      1,
+      1,
+      2
+    ],
+    "forcing": 359,
+    "multiplier": 3,
+    "native_conductor": 359
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      1,
+      5
+    ],
+    "forcing": 359,
+    "multiplier": 3,
+    "native_conductor": 359
+  },
+  {
+    "word": [
+      1,
+      1,
+      4,
+      1,
+      2,
+      2,
+      1,
+      3
+    ],
+    "forcing": 359,
+    "multiplier": 3,
+    "native_conductor": 359
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      1,
+      5,
+      1,
+      3
+    ],
+    "forcing": 359,
+    "multiplier": 3,
+    "native_conductor": 359
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      2,
+      1,
+      1,
+      2,
+      5
+    ],
+    "forcing": 359,
+    "multiplier": 3,
+    "native_conductor": 359
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      2,
+      1,
+      5,
+      1,
+      2
+    ],
+    "forcing": 359,
+    "multiplier": 3,
+    "native_conductor": 359
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      3,
+      1,
+      1,
+      2,
+      4
+    ],
+    "forcing": 359,
+    "multiplier": 3,
+    "native_conductor": 359
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      4,
+      2
+    ],
+    "forcing": 359,
+    "multiplier": 3,
+    "native_conductor": 359
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      2,
+      4,
+      2,
+      2
+    ],
+    "forcing": 359,
+    "multiplier": 3,
+    "native_conductor": 359
+  },
+  {
+    "word": [
+      1,
+      1,
+      4,
+      3,
+      2
+    ],
+    "forcing": 361,
+    "multiplier": 3,
+    "native_conductor": 361
+  },
+  {
+    "word": [
+      1,
+      2,
+      3,
+      2,
+      3
+    ],
+    "forcing": 361,
+    "multiplier": 3,
+    "native_conductor": 361
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      1,
+      7,
+      3,
+      2,
+      1,
+      3
+    ],
+    "forcing": 361,
+    "multiplier": 3,
+    "native_conductor": 361
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      4,
+      2
+    ],
+    "forcing": 361,
+    "multiplier": 3,
+    "native_conductor": 361
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      3,
+      5,
+      1,
+      4,
+      2,
+      2
+    ],
+    "forcing": 361,
+    "multiplier": 3,
+    "native_conductor": 361
+  },
+  {
+    "word": [
+      1,
+      3,
+      3,
+      2,
+      2
+    ],
+    "forcing": 361,
+    "multiplier": 3,
+    "native_conductor": 361
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      2,
+      1,
+      1,
+      3,
+      7,
+      2
+    ],
+    "forcing": 361,
+    "multiplier": 3,
+    "native_conductor": 361
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      4,
+      2,
+      5,
+      1,
+      2,
+      2,
+      2
+    ],
+    "forcing": 361,
+    "multiplier": 3,
+    "native_conductor": 361
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      2,
+      4
+    ],
+    "forcing": 361,
+    "multiplier": 3,
+    "native_conductor": 361
+  },
+  {
+    "word": [
+      1,
+      1,
+      4,
+      6
+    ],
+    "forcing": 365,
+    "multiplier": 3,
+    "native_conductor": 365
+  },
+  {
+    "word": [
+      1,
+      7,
+      2,
+      2
+    ],
+    "forcing": 365,
+    "multiplier": 3,
+    "native_conductor": 365
+  },
+  {
+    "word": [
+      2,
+      3,
+      4,
+      3
+    ],
+    "forcing": 365,
+    "multiplier": 3,
+    "native_conductor": 365
+  },
+  {
+    "word": [
+      1,
+      5,
+      5,
+      2,
+      3,
+      2
+    ],
+    "forcing": 385,
+    "multiplier": 3,
+    "native_conductor": 385
+  },
+  {
+    "word": [
+      1,
+      2,
+      3,
+      4,
+      4,
+      1,
+      3,
+      2
+    ],
+    "forcing": 391,
+    "multiplier": 3,
+    "native_conductor": 391
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      8,
+      1,
+      2,
+      4
+    ],
+    "forcing": 391,
+    "multiplier": 3,
+    "native_conductor": 391
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      4,
+      3,
+      1,
+      3,
+      5
+    ],
+    "forcing": 391,
+    "multiplier": 3,
+    "native_conductor": 391
+  },
+  {
+    "word": [
+      1,
+      1,
+      6,
+      2,
+      1,
+      4,
+      2,
+      2,
+      1,
+      2
+    ],
+    "forcing": 395,
+    "multiplier": 3,
+    "native_conductor": 395
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      4,
+      2,
+      1,
+      6,
+      3,
+      2
+    ],
+    "forcing": 395,
+    "multiplier": 3,
+    "native_conductor": 395
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      2,
+      8,
+      1,
+      3
+    ],
+    "forcing": 395,
+    "multiplier": 3,
+    "native_conductor": 395
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      3,
+      2,
+      3,
+      2,
+      2,
+      2,
+      3
+    ],
+    "forcing": 395,
+    "multiplier": 3,
+    "native_conductor": 395
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      5,
+      1,
+      6,
+      1,
+      1,
+      3,
+      2
+    ],
+    "forcing": 395,
+    "multiplier": 3,
+    "native_conductor": 395
+  },
+  {
+    "word": [
+      1,
+      3,
+      2,
+      3
+    ],
+    "forcing": 431,
+    "multiplier": 3,
+    "native_conductor": 431
+  },
+  {
+    "word": [
+      1,
+      3,
+      3,
+      2
+    ],
+    "forcing": 431,
+    "multiplier": 3,
+    "native_conductor": 431
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      4,
+      5,
+      1,
+      2,
+      2
+    ],
+    "forcing": 431,
+    "multiplier": 3,
+    "native_conductor": 431
+  },
+  {
+    "word": [
+      1,
+      2,
+      4,
+      2
+    ],
+    "forcing": 431,
+    "multiplier": 3,
+    "native_conductor": 431
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      5
+    ],
+    "forcing": 431,
+    "multiplier": 3,
+    "native_conductor": 431
+  },
+  {
+    "word": [
+      1,
+      3,
+      1,
+      4
+    ],
+    "forcing": 431,
+    "multiplier": 3,
+    "native_conductor": 431
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      1,
+      2,
+      1,
+      2,
+      7
+    ],
+    "forcing": 431,
+    "multiplier": 3,
+    "native_conductor": 431
+  },
+  {
+    "word": [
+      1,
+      1,
+      5,
+      2
+    ],
+    "forcing": 431,
+    "multiplier": 3,
+    "native_conductor": 431
+  },
+  {
+    "word": [
+      1,
+      4,
+      2,
+      2
+    ],
+    "forcing": 431,
+    "multiplier": 3,
+    "native_conductor": 431
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      4,
+      3,
+      4,
+      1,
+      2
+    ],
+    "forcing": 431,
+    "multiplier": 3,
+    "native_conductor": 431
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      6
+    ],
+    "forcing": 431,
+    "multiplier": 3,
+    "native_conductor": 431
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      4
+    ],
+    "forcing": 431,
+    "multiplier": 3,
+    "native_conductor": 431
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      5
+    ],
+    "forcing": 431,
+    "multiplier": 3,
+    "native_conductor": 431
+  },
+  {
+    "word": [
+      1,
+      1,
+      4,
+      3
+    ],
+    "forcing": 431,
+    "multiplier": 3,
+    "native_conductor": 431
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      4
+    ],
+    "forcing": 431,
+    "multiplier": 3,
+    "native_conductor": 431
+  },
+  {
+    "word": [
+      1,
+      2,
+      3,
+      3
+    ],
+    "forcing": 431,
+    "multiplier": 3,
+    "native_conductor": 431
+  },
+  {
+    "word": [
+      2,
+      2,
+      2,
+      3
+    ],
+    "forcing": 431,
+    "multiplier": 3,
+    "native_conductor": 431
+  },
+  {
+    "word": [
+      1,
+      2,
+      4,
+      2,
+      4,
+      3,
+      3,
+      1,
+      4
+    ],
+    "forcing": 433,
+    "multiplier": 3,
+    "native_conductor": 433
+  },
+  {
+    "word": [
+      1,
+      2,
+      3,
+      3,
+      1,
+      3
+    ],
+    "forcing": 439,
+    "multiplier": 3,
+    "native_conductor": 439
+  },
+  {
+    "word": [
+      1,
+      3,
+      1,
+      4,
+      2,
+      2
+    ],
+    "forcing": 439,
+    "multiplier": 3,
+    "native_conductor": 439
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      5
+    ],
+    "forcing": 439,
+    "multiplier": 3,
+    "native_conductor": 439
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      6,
+      1,
+      3
+    ],
+    "forcing": 439,
+    "multiplier": 3,
+    "native_conductor": 439
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      7
+    ],
+    "forcing": 439,
+    "multiplier": 3,
+    "native_conductor": 439
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      1,
+      4,
+      3
+    ],
+    "forcing": 439,
+    "multiplier": 3,
+    "native_conductor": 439
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      6,
+      3,
+      2,
+      2
+    ],
+    "forcing": 443,
+    "multiplier": 3,
+    "native_conductor": 443
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      6,
+      2,
+      2,
+      2
+    ],
+    "forcing": 443,
+    "multiplier": 3,
+    "native_conductor": 443
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      1,
+      3,
+      1,
+      6
+    ],
+    "forcing": 443,
+    "multiplier": 3,
+    "native_conductor": 443
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      4,
+      10,
+      6,
+      1,
+      3
+    ],
+    "forcing": 445,
+    "multiplier": 3,
+    "native_conductor": 445
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      7,
+      2,
+      2,
+      1,
+      1,
+      3,
+      2,
+      2
+    ],
+    "forcing": 455,
+    "multiplier": 3,
+    "native_conductor": 455
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      5,
+      1,
+      1,
+      4,
+      2,
+      2
+    ],
+    "forcing": 481,
+    "multiplier": 3,
+    "native_conductor": 481
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      5
+    ],
+    "forcing": 481,
+    "multiplier": 3,
+    "native_conductor": 481
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      7,
+      2,
+      3,
+      2
+    ],
+    "forcing": 481,
+    "multiplier": 3,
+    "native_conductor": 481
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      4,
+      4
+    ],
+    "forcing": 481,
+    "multiplier": 3,
+    "native_conductor": 481
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      4,
+      1,
+      4
+    ],
+    "forcing": 481,
+    "multiplier": 3,
+    "native_conductor": 481
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      4,
+      2,
+      3,
+      1,
+      4,
+      1,
+      2,
+      2
+    ],
+    "forcing": 481,
+    "multiplier": 3,
+    "native_conductor": 481
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      2,
+      3,
+      2
+    ],
+    "forcing": 481,
+    "multiplier": 3,
+    "native_conductor": 481
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      1,
+      3,
+      3
+    ],
+    "forcing": 481,
+    "multiplier": 3,
+    "native_conductor": 481
+  },
+  {
+    "word": [
+      1,
+      2,
+      3,
+      2,
+      2,
+      2
+    ],
+    "forcing": 481,
+    "multiplier": 3,
+    "native_conductor": 481
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      7
+    ],
+    "forcing": 481,
+    "multiplier": 3,
+    "native_conductor": 481
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      2,
+      4,
+      2
+    ],
+    "forcing": 481,
+    "multiplier": 3,
+    "native_conductor": 481
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      3,
+      3,
+      2
+    ],
+    "forcing": 481,
+    "multiplier": 3,
+    "native_conductor": 481
+  },
+  {
+    "word": [
+      1,
+      1,
+      7
+    ],
+    "forcing": 485,
+    "multiplier": 3,
+    "native_conductor": 485
+  },
+  {
+    "word": [
+      1,
+      2,
+      6
+    ],
+    "forcing": 485,
+    "multiplier": 3,
+    "native_conductor": 485
+  },
+  {
+    "word": [
+      1,
+      6,
+      2
+    ],
+    "forcing": 485,
+    "multiplier": 3,
+    "native_conductor": 485
+  },
+  {
+    "word": [
+      1,
+      3,
+      5
+    ],
+    "forcing": 485,
+    "multiplier": 3,
+    "native_conductor": 485
+  },
+  {
+    "word": [
+      2,
+      2,
+      5
+    ],
+    "forcing": 485,
+    "multiplier": 3,
+    "native_conductor": 485
+  },
+  {
+    "word": [
+      1,
+      4,
+      4
+    ],
+    "forcing": 485,
+    "multiplier": 3,
+    "native_conductor": 485
+  },
+  {
+    "word": [
+      1,
+      5,
+      3
+    ],
+    "forcing": 485,
+    "multiplier": 3,
+    "native_conductor": 485
+  },
+  {
+    "word": [
+      2,
+      3,
+      4
+    ],
+    "forcing": 485,
+    "multiplier": 3,
+    "native_conductor": 485
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      2,
+      1,
+      5,
+      2,
+      2,
+      1,
+      2
+    ],
+    "forcing": 497,
+    "multiplier": 3,
+    "native_conductor": 497
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      3,
+      3,
+      2,
+      1,
+      3,
+      2,
+      2
+    ],
+    "forcing": 497,
+    "multiplier": 3,
+    "native_conductor": 497
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      2,
+      2,
+      2,
+      1,
+      1,
+      6
+    ],
+    "forcing": 497,
+    "multiplier": 3,
+    "native_conductor": 497
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      5,
+      1,
+      2,
+      2,
+      5
+    ],
+    "forcing": 497,
+    "multiplier": 3,
+    "native_conductor": 497
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      6,
+      2,
+      2,
+      2
+    ],
+    "forcing": 497,
+    "multiplier": 3,
+    "native_conductor": 497
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      1,
+      3,
+      1,
+      3
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      3,
+      1,
+      2,
+      1,
+      2,
+      3
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      1,
+      1,
+      2,
+      4
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      4,
+      1,
+      1,
+      4
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      2,
+      1,
+      2,
+      1,
+      1,
+      3
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      2,
+      1,
+      3,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      2,
+      1,
+      1,
+      5
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      2,
+      3,
+      3
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      4,
+      1,
+      3
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      1,
+      2,
+      3
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      2,
+      2,
+      2,
+      3
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      5,
+      2,
+      1,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      4,
+      1,
+      1,
+      3
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      3,
+      2,
+      1,
+      3
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      3,
+      1,
+      3,
+      1,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      4,
+      1,
+      1,
+      2,
+      2,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      3,
+      1,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      4,
+      1,
+      3,
+      1,
+      1,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      1,
+      3,
+      1,
+      1,
+      2,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      3,
+      1,
+      1,
+      2,
+      3
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      2,
+      1,
+      1,
+      3,
+      2,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      1,
+      1,
+      4,
+      1,
+      1,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      4
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      5,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      3,
+      3,
+      1,
+      2,
+      1,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      2,
+      2,
+      1,
+      2,
+      1,
+      3
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      4,
+      1,
+      1,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      3,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      2,
+      3,
+      1,
+      2,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      3,
+      1,
+      2,
+      1,
+      2,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      2,
+      1,
+      1,
+      4
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      2,
+      4,
+      1,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      3,
+      2,
+      1,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      4,
+      1,
+      1,
+      2,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      3,
+      2,
+      1,
+      1,
+      2,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      4,
+      2,
+      1,
+      2,
+      1,
+      1,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      1,
+      2,
+      2,
+      1,
+      2
+    ],
+    "forcing": 499,
+    "multiplier": 3,
+    "native_conductor": 499
+  },
+  {
+    "word": [
+      3,
+      6
+    ],
+    "forcing": 503,
+    "multiplier": 3,
+    "native_conductor": 503
+  },
+  {
+    "word": [
+      1,
+      8
+    ],
+    "forcing": 503,
+    "multiplier": 3,
+    "native_conductor": 503
+  },
+  {
+    "word": [
+      2,
+      7
+    ],
+    "forcing": 503,
+    "multiplier": 3,
+    "native_conductor": 503
+  },
+  {
+    "word": [
+      4,
+      5
+    ],
+    "forcing": 503,
+    "multiplier": 3,
+    "native_conductor": 503
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      4,
+      3,
+      2
+    ],
+    "forcing": 505,
+    "multiplier": 3,
+    "native_conductor": 505
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      4,
+      2,
+      4
+    ],
+    "forcing": 505,
+    "multiplier": 3,
+    "native_conductor": 505
+  },
+  {
+    "word": [
+      1,
+      3,
+      2,
+      1,
+      3,
+      4
+    ],
+    "forcing": 505,
+    "multiplier": 3,
+    "native_conductor": 505
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      5,
+      1,
+      3
+    ],
+    "forcing": 505,
+    "multiplier": 3,
+    "native_conductor": 505
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      2,
+      6,
+      2
+    ],
+    "forcing": 505,
+    "multiplier": 3,
+    "native_conductor": 505
+  },
+  {
+    "word": [
+      9
+    ],
+    "forcing": 509,
+    "multiplier": 3,
+    "native_conductor": 509
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      4,
+      4
+    ],
+    "forcing": 517,
+    "multiplier": 3,
+    "native_conductor": 517
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      1,
+      1,
+      2,
+      4
+    ],
+    "forcing": 517,
+    "multiplier": 3,
+    "native_conductor": 517
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      4,
+      3
+    ],
+    "forcing": 517,
+    "multiplier": 3,
+    "native_conductor": 517
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      4,
+      2
+    ],
+    "forcing": 517,
+    "multiplier": 3,
+    "native_conductor": 517
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      4,
+      2,
+      1,
+      1,
+      3
+    ],
+    "forcing": 517,
+    "multiplier": 3,
+    "native_conductor": 517
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      4,
+      3,
+      1,
+      1,
+      2
+    ],
+    "forcing": 517,
+    "multiplier": 3,
+    "native_conductor": 517
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      3,
+      4
+    ],
+    "forcing": 517,
+    "multiplier": 3,
+    "native_conductor": 517
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      2,
+      2,
+      1,
+      3,
+      2
+    ],
+    "forcing": 517,
+    "multiplier": 3,
+    "native_conductor": 517
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      1,
+      2,
+      4,
+      2
+    ],
+    "forcing": 517,
+    "multiplier": 3,
+    "native_conductor": 517
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      6,
+      2,
+      1,
+      4,
+      4
+    ],
+    "forcing": 533,
+    "multiplier": 3,
+    "native_conductor": 533
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      8,
+      5,
+      2
+    ],
+    "forcing": 539,
+    "multiplier": 3,
+    "native_conductor": 539
+  },
+  {
+    "word": [
+      1,
+      3,
+      3,
+      5,
+      3,
+      3
+    ],
+    "forcing": 539,
+    "multiplier": 3,
+    "native_conductor": 539
+  },
+  {
+    "word": [
+      1,
+      2,
+      3,
+      1,
+      3,
+      4,
+      1,
+      3,
+      1,
+      3
+    ],
+    "forcing": 551,
+    "multiplier": 3,
+    "native_conductor": 551
+  },
+  {
+    "word": [
+      1,
+      3,
+      1,
+      4,
+      10,
+      2
+    ],
+    "forcing": 553,
+    "multiplier": 3,
+    "native_conductor": 553
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      5,
+      2,
+      2,
+      6,
+      1,
+      3
+    ],
+    "forcing": 557,
+    "multiplier": 3,
+    "native_conductor": 557
+  },
+  {
+    "word": [
+      1,
+      2,
+      5,
+      1,
+      3,
+      2,
+      2,
+      1,
+      6
+    ],
+    "forcing": 557,
+    "multiplier": 3,
+    "native_conductor": 557
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      2,
+      8,
+      5
+    ],
+    "forcing": 557,
+    "multiplier": 3,
+    "native_conductor": 557
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      5,
+      4,
+      1,
+      2
+    ],
+    "forcing": 577,
+    "multiplier": 3,
+    "native_conductor": 577
+  },
+  {
+    "word": [
+      1,
+      3,
+      2,
+      2,
+      1,
+      4,
+      2
+    ],
+    "forcing": 577,
+    "multiplier": 3,
+    "native_conductor": 577
+  },
+  {
+    "word": [
+      1,
+      1,
+      4,
+      1,
+      2,
+      2,
+      4
+    ],
+    "forcing": 577,
+    "multiplier": 3,
+    "native_conductor": 577
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      4,
+      1,
+      1,
+      6
+    ],
+    "forcing": 577,
+    "multiplier": 3,
+    "native_conductor": 577
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      2,
+      1,
+      2,
+      5
+    ],
+    "forcing": 577,
+    "multiplier": 3,
+    "native_conductor": 577
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      2,
+      7
+    ],
+    "forcing": 577,
+    "multiplier": 3,
+    "native_conductor": 577
+  },
+  {
+    "word": [
+      1,
+      1,
+      4,
+      3,
+      3,
+      1,
+      2
+    ],
+    "forcing": 577,
+    "multiplier": 3,
+    "native_conductor": 577
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      1,
+      3,
+      1,
+      8
+    ],
+    "forcing": 593,
+    "multiplier": 3,
+    "native_conductor": 593
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      6,
+      3,
+      1,
+      1,
+      3
+    ],
+    "forcing": 593,
+    "multiplier": 3,
+    "native_conductor": 593
+  },
+  {
+    "word": [
+      3,
+      6,
+      7
+    ],
+    "forcing": 601,
+    "multiplier": 3,
+    "native_conductor": 601
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      5,
+      1,
+      3,
+      2,
+      8
+    ],
+    "forcing": 601,
+    "multiplier": 3,
+    "native_conductor": 601
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      1,
+      1,
+      6,
+      3,
+      1,
+      6
+    ],
+    "forcing": 601,
+    "multiplier": 3,
+    "native_conductor": 601
+  },
+  {
+    "word": [
+      1,
+      2,
+      11,
+      3,
+      1,
+      3,
+      3,
+      4
+    ],
+    "forcing": 629,
+    "multiplier": 3,
+    "native_conductor": 629
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      4,
+      10
+    ],
+    "forcing": 643,
+    "multiplier": 3,
+    "native_conductor": 643
+  },
+  {
+    "word": [
+      1,
+      8,
+      3,
+      2,
+      5
+    ],
+    "forcing": 643,
+    "multiplier": 3,
+    "native_conductor": 643
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      2,
+      3,
+      3,
+      2,
+      2
+    ],
+    "forcing": 667,
+    "multiplier": 3,
+    "native_conductor": 667
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      1,
+      3,
+      2,
+      1,
+      5
+    ],
+    "forcing": 667,
+    "multiplier": 3,
+    "native_conductor": 667
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      4,
+      2,
+      3
+    ],
+    "forcing": 667,
+    "multiplier": 3,
+    "native_conductor": 667
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      2,
+      6,
+      2
+    ],
+    "forcing": 667,
+    "multiplier": 3,
+    "native_conductor": 667
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      5,
+      4
+    ],
+    "forcing": 667,
+    "multiplier": 3,
+    "native_conductor": 667
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      4,
+      3,
+      1,
+      2,
+      2
+    ],
+    "forcing": 667,
+    "multiplier": 3,
+    "native_conductor": 667
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      3,
+      2,
+      1,
+      3,
+      1,
+      3
+    ],
+    "forcing": 667,
+    "multiplier": 3,
+    "native_conductor": 667
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      1,
+      5,
+      3,
+      1,
+      2
+    ],
+    "forcing": 667,
+    "multiplier": 3,
+    "native_conductor": 667
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      1,
+      5,
+      2
+    ],
+    "forcing": 667,
+    "multiplier": 3,
+    "native_conductor": 667
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      2,
+      1,
+      2,
+      3,
+      2,
+      2
+    ],
+    "forcing": 667,
+    "multiplier": 3,
+    "native_conductor": 667
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      2,
+      12,
+      2,
+      2
+    ],
+    "forcing": 673,
+    "multiplier": 3,
+    "native_conductor": 673
+  },
+  {
+    "word": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      3,
+      2
+    ],
+    "forcing": 673,
+    "multiplier": 3,
+    "native_conductor": 673
+  },
+  {
+    "word": [
+      1,
+      7,
+      2,
+      3,
+      3,
+      2
+    ],
+    "forcing": 679,
+    "multiplier": 3,
+    "native_conductor": 679
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      3,
+      4,
+      1,
+      2,
+      1,
+      5
+    ],
+    "forcing": 697,
+    "multiplier": 3,
+    "native_conductor": 697
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      5,
+      8
+    ],
+    "forcing": 697,
+    "multiplier": 3,
+    "native_conductor": 697
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      1,
+      4,
+      6,
+      2,
+      2
+    ],
+    "forcing": 697,
+    "multiplier": 3,
+    "native_conductor": 697
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      4,
+      1,
+      2,
+      1,
+      1,
+      2,
+      3,
+      3,
+      2,
+      2
+    ],
+    "forcing": 697,
+    "multiplier": 3,
+    "native_conductor": 697
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      6,
+      1,
+      3,
+      5
+    ],
+    "forcing": 697,
+    "multiplier": 3,
+    "native_conductor": 697
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      3,
+      2,
+      1,
+      2,
+      3,
+      2,
+      1,
+      3
+    ],
+    "forcing": 697,
+    "multiplier": 3,
+    "native_conductor": 697
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      5,
+      3,
+      4,
+      1,
+      2
+    ],
+    "forcing": 697,
+    "multiplier": 3,
+    "native_conductor": 697
+  },
+  {
+    "word": [
+      1,
+      4,
+      1,
+      4,
+      2,
+      2,
+      3
+    ],
+    "forcing": 745,
+    "multiplier": 3,
+    "native_conductor": 745
+  },
+  {
+    "word": [
+      1,
+      2,
+      3,
+      2,
+      3,
+      4,
+      2
+    ],
+    "forcing": 745,
+    "multiplier": 3,
+    "native_conductor": 745
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      3,
+      6
+    ],
+    "forcing": 745,
+    "multiplier": 3,
+    "native_conductor": 745
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      4,
+      1,
+      6,
+      2
+    ],
+    "forcing": 745,
+    "multiplier": 3,
+    "native_conductor": 745
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      6,
+      1,
+      5
+    ],
+    "forcing": 745,
+    "multiplier": 3,
+    "native_conductor": 745
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      8,
+      1,
+      2
+    ],
+    "forcing": 745,
+    "multiplier": 3,
+    "native_conductor": 745
+  },
+  {
+    "word": [
+      1,
+      2,
+      3,
+      1,
+      2,
+      5,
+      3
+    ],
+    "forcing": 745,
+    "multiplier": 3,
+    "native_conductor": 745
+  },
+  {
+    "word": [
+      1,
+      3,
+      1,
+      5,
+      1,
+      3,
+      3
+    ],
+    "forcing": 745,
+    "multiplier": 3,
+    "native_conductor": 745
+  },
+  {
+    "word": [
+      1,
+      1,
+      4,
+      2,
+      1,
+      1,
+      7
+    ],
+    "forcing": 745,
+    "multiplier": 3,
+    "native_conductor": 745
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      6,
+      2,
+      3,
+      3
+    ],
+    "forcing": 745,
+    "multiplier": 3,
+    "native_conductor": 745
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      1,
+      1,
+      3,
+      4
+    ],
+    "forcing": 755,
+    "multiplier": 3,
+    "native_conductor": 755
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      1,
+      1,
+      2,
+      4,
+      1,
+      3
+    ],
+    "forcing": 755,
+    "multiplier": 3,
+    "native_conductor": 755
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      2,
+      1,
+      3,
+      2,
+      1,
+      3,
+      2
+    ],
+    "forcing": 755,
+    "multiplier": 3,
+    "native_conductor": 755
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      6,
+      1,
+      1,
+      2,
+      1,
+      2,
+      2
+    ],
+    "forcing": 755,
+    "multiplier": 3,
+    "native_conductor": 755
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      4,
+      1,
+      2,
+      1,
+      1,
+      4
+    ],
+    "forcing": 755,
+    "multiplier": 3,
+    "native_conductor": 755
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      3,
+      1,
+      2,
+      3,
+      2
+    ],
+    "forcing": 755,
+    "multiplier": 3,
+    "native_conductor": 755
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      2,
+      3
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      3,
+      2
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      1,
+      4,
+      2,
+      2
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      1,
+      5,
+      1,
+      2
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      6
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      1,
+      4,
+      1,
+      3
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      2,
+      3
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      3,
+      2
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      4,
+      3,
+      1,
+      4,
+      1,
+      2
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      1,
+      4
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      4,
+      3
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      1,
+      4
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      3,
+      3
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      2,
+      3,
+      1,
+      3
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      3,
+      2,
+      1,
+      2,
+      1,
+      7
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      4
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      5
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      2,
+      3,
+      2,
+      2
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      5
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      2,
+      4
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      3,
+      1,
+      3,
+      2
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      4,
+      2
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      2,
+      5,
+      3,
+      1,
+      1,
+      3
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      3,
+      2,
+      2,
+      2
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      3,
+      3
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      4,
+      2
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      4,
+      3,
+      3,
+      1,
+      2,
+      2
+    ],
+    "forcing": 781,
+    "multiplier": 3,
+    "native_conductor": 781
+  },
+  {
+    "word": [
+      1,
+      4,
+      1,
+      6
+    ],
+    "forcing": 803,
+    "multiplier": 3,
+    "native_conductor": 803
+  },
+  {
+    "word": [
+      2,
+      2,
+      2,
+      6
+    ],
+    "forcing": 803,
+    "multiplier": 3,
+    "native_conductor": 803
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      8
+    ],
+    "forcing": 803,
+    "multiplier": 3,
+    "native_conductor": 803
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      9
+    ],
+    "forcing": 803,
+    "multiplier": 3,
+    "native_conductor": 803
+  },
+  {
+    "word": [
+      1,
+      3,
+      1,
+      7
+    ],
+    "forcing": 803,
+    "multiplier": 3,
+    "native_conductor": 803
+  },
+  {
+    "word": [
+      1,
+      1,
+      5,
+      5
+    ],
+    "forcing": 803,
+    "multiplier": 3,
+    "native_conductor": 803
+  },
+  {
+    "word": [
+      1,
+      4,
+      5,
+      2
+    ],
+    "forcing": 803,
+    "multiplier": 3,
+    "native_conductor": 803
+  },
+  {
+    "word": [
+      1,
+      2,
+      5,
+      4
+    ],
+    "forcing": 803,
+    "multiplier": 3,
+    "native_conductor": 803
+  },
+  {
+    "word": [
+      2,
+      3,
+      3,
+      4
+    ],
+    "forcing": 803,
+    "multiplier": 3,
+    "native_conductor": 803
+  },
+  {
+    "word": [
+      2,
+      3,
+      5,
+      4,
+      5
+    ],
+    "forcing": 815,
+    "multiplier": 3,
+    "native_conductor": 815
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      2,
+      6,
+      2,
+      1,
+      2,
+      3
+    ],
+    "forcing": 827,
+    "multiplier": 3,
+    "native_conductor": 827
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      2,
+      1,
+      2,
+      1,
+      1,
+      7,
+      1,
+      2,
+      1,
+      2
+    ],
+    "forcing": 827,
+    "multiplier": 3,
+    "native_conductor": 827
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      2,
+      3,
+      1,
+      1,
+      4,
+      1,
+      3,
+      1,
+      3
+    ],
+    "forcing": 827,
+    "multiplier": 3,
+    "native_conductor": 827
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      3,
+      1,
+      3,
+      1,
+      1,
+      1,
+      2,
+      3,
+      4
+    ],
+    "forcing": 827,
+    "multiplier": 3,
+    "native_conductor": 827
+  },
+  {
+    "word": [
+      1,
+      1,
+      6,
+      2,
+      2,
+      2,
+      3
+    ],
+    "forcing": 865,
+    "multiplier": 3,
+    "native_conductor": 865
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      4,
+      4,
+      4
+    ],
+    "forcing": 865,
+    "multiplier": 3,
+    "native_conductor": 865
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      2,
+      1,
+      2,
+      3
+    ],
+    "forcing": 893,
+    "multiplier": 3,
+    "native_conductor": 893
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      2,
+      4
+    ],
+    "forcing": 893,
+    "multiplier": 3,
+    "native_conductor": 893
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      2,
+      5
+    ],
+    "forcing": 893,
+    "multiplier": 3,
+    "native_conductor": 893
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      1,
+      3,
+      1,
+      2,
+      2
+    ],
+    "forcing": 893,
+    "multiplier": 3,
+    "native_conductor": 893
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      2,
+      3,
+      1,
+      1,
+      3
+    ],
+    "forcing": 893,
+    "multiplier": 3,
+    "native_conductor": 893
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      1,
+      4
+    ],
+    "forcing": 893,
+    "multiplier": 3,
+    "native_conductor": 893
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      3,
+      1,
+      1,
+      5
+    ],
+    "forcing": 893,
+    "multiplier": 3,
+    "native_conductor": 893
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      4,
+      2,
+      2,
+      2
+    ],
+    "forcing": 893,
+    "multiplier": 3,
+    "native_conductor": 893
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      4,
+      1,
+      3
+    ],
+    "forcing": 893,
+    "multiplier": 3,
+    "native_conductor": 893
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      6,
+      1,
+      2
+    ],
+    "forcing": 893,
+    "multiplier": 3,
+    "native_conductor": 893
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      3,
+      2,
+      1,
+      3
+    ],
+    "forcing": 893,
+    "multiplier": 3,
+    "native_conductor": 893
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      3,
+      1,
+      2
+    ],
+    "forcing": 893,
+    "multiplier": 3,
+    "native_conductor": 893
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      2,
+      1,
+      4,
+      2
+    ],
+    "forcing": 893,
+    "multiplier": 3,
+    "native_conductor": 893
+  },
+  {
+    "word": [
+      1,
+      1,
+      4,
+      1,
+      2,
+      2,
+      1,
+      2
+    ],
+    "forcing": 893,
+    "multiplier": 3,
+    "native_conductor": 893
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      2,
+      1,
+      3,
+      2,
+      2
+    ],
+    "forcing": 893,
+    "multiplier": 3,
+    "native_conductor": 893
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      4,
+      2,
+      1,
+      2
+    ],
+    "forcing": 893,
+    "multiplier": 3,
+    "native_conductor": 893
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      5,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      3,
+      3
+    ],
+    "forcing": 925,
+    "multiplier": 3,
+    "native_conductor": 925
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      3,
+      2,
+      2,
+      3,
+      2,
+      3,
+      1,
+      3
+    ],
+    "forcing": 925,
+    "multiplier": 3,
+    "native_conductor": 925
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      3,
+      1,
+      5,
+      2,
+      1,
+      1,
+      3,
+      2
+    ],
+    "forcing": 925,
+    "multiplier": 3,
+    "native_conductor": 925
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      2,
+      1,
+      1,
+      6,
+      2,
+      3,
+      1,
+      2,
+      2
+    ],
+    "forcing": 925,
+    "multiplier": 3,
+    "native_conductor": 925
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      10,
+      1,
+      1,
+      2
+    ],
+    "forcing": 925,
+    "multiplier": 3,
+    "native_conductor": 925
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      2,
+      3,
+      4,
+      1,
+      2,
+      2,
+      2,
+      1,
+      3
+    ],
+    "forcing": 925,
+    "multiplier": 3,
+    "native_conductor": 925
+  },
+  {
+    "word": [
+      1,
+      2,
+      5,
+      2
+    ],
+    "forcing": 943,
+    "multiplier": 3,
+    "native_conductor": 943
+  },
+  {
+    "word": [
+      1,
+      5,
+      2,
+      2
+    ],
+    "forcing": 943,
+    "multiplier": 3,
+    "native_conductor": 943
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      1,
+      2,
+      4,
+      2,
+      6
+    ],
+    "forcing": 943,
+    "multiplier": 3,
+    "native_conductor": 943
+  },
+  {
+    "word": [
+      1,
+      3,
+      4,
+      2
+    ],
+    "forcing": 943,
+    "multiplier": 3,
+    "native_conductor": 943
+  },
+  {
+    "word": [
+      1,
+      3,
+      1,
+      5
+    ],
+    "forcing": 943,
+    "multiplier": 3,
+    "native_conductor": 943
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      6
+    ],
+    "forcing": 943,
+    "multiplier": 3,
+    "native_conductor": 943
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      3,
+      7,
+      1,
+      3,
+      2
+    ],
+    "forcing": 943,
+    "multiplier": 3,
+    "native_conductor": 943
+  },
+  {
+    "word": [
+      1,
+      4,
+      3,
+      2
+    ],
+    "forcing": 943,
+    "multiplier": 3,
+    "native_conductor": 943
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      7
+    ],
+    "forcing": 943,
+    "multiplier": 3,
+    "native_conductor": 943
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      3,
+      5,
+      4,
+      2,
+      2
+    ],
+    "forcing": 943,
+    "multiplier": 3,
+    "native_conductor": 943
+  },
+  {
+    "word": [
+      1,
+      4,
+      2,
+      3
+    ],
+    "forcing": 943,
+    "multiplier": 3,
+    "native_conductor": 943
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      6
+    ],
+    "forcing": 943,
+    "multiplier": 3,
+    "native_conductor": 943
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      5
+    ],
+    "forcing": 943,
+    "multiplier": 3,
+    "native_conductor": 943
+  },
+  {
+    "word": [
+      2,
+      2,
+      2,
+      4
+    ],
+    "forcing": 943,
+    "multiplier": 3,
+    "native_conductor": 943
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      5
+    ],
+    "forcing": 943,
+    "multiplier": 3,
+    "native_conductor": 943
+  },
+  {
+    "word": [
+      1,
+      1,
+      6,
+      2
+    ],
+    "forcing": 943,
+    "multiplier": 3,
+    "native_conductor": 943
+  },
+  {
+    "word": [
+      1,
+      1,
+      4,
+      4
+    ],
+    "forcing": 943,
+    "multiplier": 3,
+    "native_conductor": 943
+  },
+  {
+    "word": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "forcing": 943,
+    "multiplier": 3,
+    "native_conductor": 943
+  },
+  {
+    "word": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "forcing": 943,
+    "multiplier": 3,
+    "native_conductor": 943
+  },
+  {
+    "word": [
+      1,
+      1,
+      5,
+      3
+    ],
+    "forcing": 943,
+    "multiplier": 3,
+    "native_conductor": 943
+  },
+  {
+    "word": [
+      1,
+      2,
+      4,
+      3
+    ],
+    "forcing": 943,
+    "multiplier": 3,
+    "native_conductor": 943
+  },
+  {
+    "word": [
+      1,
+      3,
+      3,
+      3
+    ],
+    "forcing": 943,
+    "multiplier": 3,
+    "native_conductor": 943
+  },
+  {
+    "word": [
+      2,
+      2,
+      3,
+      3
+    ],
+    "forcing": 943,
+    "multiplier": 3,
+    "native_conductor": 943
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      10
+    ],
+    "forcing": 959,
+    "multiplier": 3,
+    "native_conductor": 959
+  },
+  {
+    "word": [
+      1,
+      3,
+      3,
+      7
+    ],
+    "forcing": 959,
+    "multiplier": 3,
+    "native_conductor": 959
+  },
+  {
+    "word": [
+      2,
+      2,
+      7,
+      3
+    ],
+    "forcing": 959,
+    "multiplier": 3,
+    "native_conductor": 959
+  },
+  {
+    "word": [
+      1,
+      5,
+      2,
+      6
+    ],
+    "forcing": 959,
+    "multiplier": 3,
+    "native_conductor": 959
+  },
+  {
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      2,
+      2,
+      1,
+      2,
+      4,
+      1,
+      1,
+      6
+    ],
+    "forcing": 965,
+    "multiplier": 3,
+    "native_conductor": 965
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      3,
+      3,
+      3,
+      5,
+      2,
+      1,
+      1,
+      2
+    ],
+    "forcing": 965,
+    "multiplier": 3,
+    "native_conductor": 965
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      3,
+      1,
+      2,
+      3,
+      2,
+      2,
+      1,
+      3,
+      2
+    ],
+    "forcing": 965,
+    "multiplier": 3,
+    "native_conductor": 965
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      6,
+      2,
+      1,
+      5,
+      1,
+      1,
+      2,
+      2
+    ],
+    "forcing": 965,
+    "multiplier": 3,
+    "native_conductor": 965
+  },
+  {
+    "word": [
+      1,
+      1,
+      4,
+      3,
+      2,
+      3,
+      1,
+      2,
+      2,
+      1,
+      2,
+      2
+    ],
+    "forcing": 965,
+    "multiplier": 3,
+    "native_conductor": 965
+  },
+  {
+    "word": [
+      2,
+      3,
+      5
+    ],
+    "forcing": 997,
+    "multiplier": 3,
+    "native_conductor": 997
+  },
+  {
+    "word": [
+      1,
+      6,
+      3
+    ],
+    "forcing": 997,
+    "multiplier": 3,
+    "native_conductor": 997
+  },
+  {
+    "word": [
+      1,
+      1,
+      8
+    ],
+    "forcing": 997,
+    "multiplier": 3,
+    "native_conductor": 997
+  },
+  {
+    "word": [
+      1,
+      2,
+      7
+    ],
+    "forcing": 997,
+    "multiplier": 3,
+    "native_conductor": 997
+  },
+  {
+    "word": [
+      1,
+      7,
+      2
+    ],
+    "forcing": 997,
+    "multiplier": 3,
+    "native_conductor": 997
+  },
+  {
+    "word": [
+      1,
+      3,
+      6
+    ],
+    "forcing": 997,
+    "multiplier": 3,
+    "native_conductor": 997
+  },
+  {
+    "word": [
+      2,
+      2,
+      6
+    ],
+    "forcing": 997,
+    "multiplier": 3,
+    "native_conductor": 997
+  },
+  {
+    "word": [
+      1,
+      4,
+      5
+    ],
+    "forcing": 997,
+    "multiplier": 3,
+    "native_conductor": 997
+  },
+  {
+    "word": [
+      2,
+      5,
+      3
+    ],
+    "forcing": 997,
+    "multiplier": 3,
+    "native_conductor": 997
+  },
+  {
+    "word": [
+      2,
+      4,
+      4
+    ],
+    "forcing": 997,
+    "multiplier": 3,
+    "native_conductor": 997
+  },
+  {
+    "word": [
+      1,
+      5,
+      4
+    ],
+    "forcing": 997,
+    "multiplier": 3,
+    "native_conductor": 997
+  },
+  {
+    "word": [
+      3,
+      3,
+      4
+    ],
+    "forcing": 997,
+    "multiplier": 3,
+    "native_conductor": 997
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      3,
+      1,
+      1,
+      5,
+      1,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      6,
+      2,
+      3,
+      3
+    ],
+    "forcing": 29,
+    "multiplier": 3,
+    "native_conductor": 29
+  },
+  {
+    "word": [
+      1,
+      2,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      1,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      5,
+      3,
+      1,
+      3,
+      1,
+      1,
+      1,
+      1,
+      3,
+      2,
+      1,
+      2,
+      2,
+      3,
+      2
+    ],
+    "forcing": 29,
+    "multiplier": 3,
+    "native_conductor": 29
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      7
+    ],
+    "forcing": 2428309,
+    "multiplier": 3,
+    "native_conductor": 2428309
+  },
+  {
+    "word": [
+      1,
+      1,
+      3,
+      3,
+      3,
+      2,
+      2,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "forcing": 5077565,
+    "multiplier": 3,
+    "native_conductor": 5077565
+  },
+  {
+    "word": [
+      1,
+      1,
+      4,
+      1,
+      3,
+      3,
+      1,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "forcing": 1015513,
+    "multiplier": 3,
+    "native_conductor": 1015513
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      5,
+      1,
+      1,
+      1,
+      4,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "forcing": 1015513,
+    "multiplier": 3,
+    "native_conductor": 1015513
+  },
+  {
+    "word": [
+      3,
+      1,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      6
+    ],
+    "forcing": 5077565,
+    "multiplier": 3,
+    "native_conductor": 5077565
+  },
+  {
+    "word": [
+      1,
+      2,
+      2,
+      5,
+      1,
+      1,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    "forcing": 5077565,
+    "multiplier": 3,
+    "native_conductor": 5077565
+  },
+  {
+    "word": [
+      1,
+      2
+    ],
+    "forcing": -1,
+    "multiplier": 3,
+    "native_conductor": 1
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      4
+    ],
+    "forcing": -1,
+    "multiplier": 3,
+    "native_conductor": 1
+  },
+  {
+    "word": [
+      1,
+      4
+    ],
+    "forcing": 1,
+    "multiplier": 5,
+    "native_conductor": 1
+  },
+  {
+    "word": [
+      1,
+      1,
+      5
+    ],
+    "forcing": 1,
+    "multiplier": 5,
+    "native_conductor": 1
+  },
+  {
+    "word": [
+      1,
+      3,
+      3
+    ],
+    "forcing": 1,
+    "multiplier": 5,
+    "native_conductor": 1
+  }
+]

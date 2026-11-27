@@ -1,0 +1,81 @@
+{
+  "kind": "formal_words_only",
+  "checked_odd_events": 4096,
+  "observed_max_input_odd_run": 6,
+  "proved_input_odd_run_bound": 8,
+  "clock_drawdown": 0,
+  "input_height_increment_upper_bound": 2,
+  "output_height_increment": "diverges by harmonic lower bound",
+  "snapshots": [
+    {
+      "odd_count": 16,
+      "p": 19,
+      "q": 21,
+      "lag": 2,
+      "input_height_increment": [
+        "1189/1000",
+        "119/100"
+      ],
+      "output_height_increment": [
+        "767/500",
+        "307/200"
+      ]
+    },
+    {
+      "odd_count": 64,
+      "p": 92,
+      "q": 95,
+      "lag": 3,
+      "input_height_increment": [
+        "1397/1000",
+        "699/500"
+      ],
+      "output_height_increment": [
+        "329/125",
+        "2633/1000"
+      ]
+    },
+    {
+      "odd_count": 256,
+      "p": 392,
+      "q": 397,
+      "lag": 5,
+      "input_height_increment": [
+        "1461/1000",
+        "731/500"
+      ],
+      "output_height_increment": [
+        "3801/1000",
+        "1901/500"
+      ]
+    },
+    {
+      "odd_count": 1024,
+      "p": 1606,
+      "q": 1613,
+      "lag": 7,
+      "input_height_increment": [
+        "739/500",
+        "1479/1000"
+      ],
+      "output_height_increment": [
+        "999/200",
+        "1249/250"
+      ]
+    },
+    {
+      "odd_count": 4096,
+      "p": 6471,
+      "q": 6480,
+      "lag": 9,
+      "input_height_increment": [
+        "1483/1000",
+        "371/250"
+      ],
+      "output_height_increment": [
+        "1549/250",
+        "6197/1000"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "modulus": 1,
+    "searched_slopes": 67,
+    "first_below_B": null,
+    "B_calibration": "pass"
+  },
+  {
+    "modulus": 3,
+    "searched_slopes": 203,
+    "first_below_B": null,
+    "B_calibration": "pass"
+  },
+  {
+    "modulus": 5,
+    "searched_slopes": 339,
+    "first_below_B": null,
+    "B_calibration": "pass"
+  },
+  {
+    "modulus": 9,
+    "searched_slopes": 611,
+    "first_below_B": null,
+    "B_calibration": "pass"
+  },
+  {
+    "modulus": 23,
+    "searched_slopes": 1563,
+    "first_below_B": null,
+    "B_calibration": "pass"
+  }
+]

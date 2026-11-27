@@ -2,9 +2,10 @@
 aggregated verify legs.
 
 The canonical evidence lives with the import record at
-spine_potential/L528_g2_prime_top_density_kill/leads/garcia_tal_floor_import/
-evidence/ (four independently authored legs: exact dyadic summation,
-Chernoff constants, disjoint reverse-lift reproduction, 3n-1 twin control).
+wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/
+garcia_tal_floor_import/evidence/ (four independently authored legs: exact
+dyadic summation, Chernoff constants, disjoint reverse-lift reproduction,
+3n-1 twin control).
 This runner executes that aggregator and requires its aggregate verdict
 line, keeping one canonical copy of the legs. Exit 0 = every leg green.
 """

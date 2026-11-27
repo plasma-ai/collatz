@@ -20,7 +20,7 @@ sources:
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T00:39:57Z
-updated: 2026-10-19T01:45:17Z
+updated: 2026-11-25T05:30:46Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/novelty_pass_mn_family
@@ -134,7 +134,12 @@ preprint that claims a proof of superlinear complexity for a boundary word
 (arXiv v2, unrefereed) with
 [[../library/stephan_2026_steering_word_complexity/theorem_1_1|Theorem 1.1]]
 transcribed; statement checked against the v2 page images, proof and
-Lean development not verified.
+Lean development not verified. A quantitative sequel on the same word,
+[[../library/stephan_2026_exponent_half_complexity/theorem_c|Stephan's
+exponent-1/2 Theorem C]], states p_T(k) > Ck(log k)^η for infinitely many k
+and every η < 1/2 (unrefereed; claims checked, proof not verified); like the
+qualitative theorem it is a complexity floor for a boundary word, not an
+exclusion.
 
 ## What would sharpen this
 

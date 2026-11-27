@@ -24,9 +24,10 @@ statement: |
   no convergence input. [map: C]
 status: proved
 tier: 0
+lean: Collatz.L40.claim
 depends_on: []
 created: 2026-07-23T20:05:00Z
-updated: 2026-10-07T20:29:18Z
+updated: 2026-11-11T20:14:31Z
 ---
 
 # theory/g2_divergence/b1/L40_root_uniform_predecessor_pressure
@@ -80,7 +81,23 @@ empirically the density P_m(x)/x converges to positive root-dependent
 constants for small fertile roots (e.g. about 93.8 percent of all
 n <= 2^30 pass through 5), so the honest expectation for each fixed
 root is positive density, exponent 1. Nor is exponent-uniformity in
-the root novel: Krasikov-Lagarias 2003 (Bounds for the 3x+1 problem
+the root novel. Krasikov 1989 (How many numbers satisfy the 3x+1
+conjecture?, Internat. J. Math. Math. Sci. 12;
+[[../library/krasikov_1989_how_many_numbers/_index|the analytic shelf's Krasikov 1989 card grounds this comparison
+citation -- not a proof dependency; claims checked, proofs unread]]) states in
+its introduction (printed page 792) that its proof gives the following.
+For the shortcut map T, every target v == 1 or 2 (mod 3) on no T-cycle
+and every x >= 1, at least c_0 x^{3/7} predecessors n <= vx reach v,
+with c_0 > 0 unnamed and independent of v. This comes from the mod-9
+difference system the paper solves by hand. Since T-orbit values are a
+subsequence of C-orbit values, Pred_T(m) subset Pred_C(m). Read with v
+itself counted, as the paper's counts |G(v, x)| count it, the floor
+transfers to P_m(x) >= c_0 (x/m)^{3/7} for every real x >= m and every
+root m with 3 nmid m on no T-cycle, with the same unnamed c_0,
+independent of m. The printed form counts only steps k >= 1, and it
+fails just above x = 1: no n < 9 reaches 7 at a step k >= 1. This is an earlier
+floor that is root-uniform at every scale, with a larger exponent than
+9/40. Krasikov-Lagarias 2003 (Bounds for the 3x+1 problem
 using difference inequalities, Acta Arith. 109; arXiv math/0205002;
 [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|the analytic shelf's Krasikov-Lagarias 2003 card grounds this comparison-and-transfer
 citation -- not a proof dependency, the proof here is self-contained]])
@@ -89,15 +106,15 @@ EVERY positive target a not == 0 (mod 3), that
 pi_a(x) = #{n <= x : T^j(n) = a, some j} satisfies pi_a(x) >= x^0.84
 for all sufficiently large x >= x_0(a) (their Theorem 6.1; the
 threshold is unspecified in a, hence ineffective as stated, and the
-k = 11 feasible point behind it was computed numerically). Since
-T-orbit values are a subsequence of C-orbit values,
-Pred_T(m) subset Pred_C(m) and their bound transfers to this page's
-P_m in the >= direction. What L40 adds is the fully explicit form:
-c = 1/4 and K = 1 hand-checkable, all real x >= m, charter-map native,
-no cycle exclusion anywhere (the internal Theorem 2.2 machinery of
-Krasikov-Lagarias excludes targets lying in T-cycles; a corpus that
-must not assume "no nontrivial cycles" cares), and an elementary proof
-with no computer-aided step -- the only load-bearing arithmetic is
+k = 11 feasible point behind it was computed numerically), and their
+bound transfers the same way to this page's P_m in the >= direction.
+What L40 adds against both is the explicit absolute pair c = 1/4,
+K = 1 at every real x >= m (Krasikov's c_0 is unnamed and
+Krasikov-Lagarias's x_0(a) unspecified), the charter-map-native
+statement, and no cycle exclusion anywhere. Krasikov's floor and the
+internal Theorem 2.2 machinery of Krasikov-Lagarias exclude targets
+lying in T-cycles, and a corpus that must not assume "no nontrivial
+cycles" cares. The proof's only load-bearing arithmetic is
 2^14 <= 3^9 and 22^9 <= 2^80.
 
 **No root-specific anchoring, and no obstruction.** The proof consumes
@@ -145,7 +162,12 @@ size floors stand on]].
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); machine evidence green in quick and full modes.
-Recorded by its author (tier 0). This card describes a fresh-context
+Recorded by its author (tier 0). The declaration named in the `lean:`
+field, `Collatz.L40.claim`, exists in the Lean corpus and passes the
+axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+tier stays as recorded. This card describes a fresh-context
 refutation review -- the filed statement matched to the registry row
 exactly (theta = 9/40, c = 1/4, K = 1 absolute, no exceptional roots),
 Lemmas A-E and the 3-step theorem re-derived by hand (the inverse-step

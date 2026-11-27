@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-08T18:25:18Z
+updated: 2026-11-25T09:15:18Z
 ---
 
 # Pollack (2017): Bounds for the first several prime character nonresidues
@@ -53,11 +53,17 @@ $u_2=e^{1/2}$ (p. 2). Theorem 1.3 (p. 3) is a partial analogue for quadratic
 characters: at least $(\log m)^A$ primes $\ell\le m^{\frac14+\varepsilon}$
 with $\chi(\ell)=1$, for $m>m_0(\varepsilon,A)$, a count that falls short of a
 power of $m$; its proof ends in a contradiction with Siegel's theorem
-(p. 10). The proof of Theorems 1.1 and 1.2 combines a sieve fundamental
-lemma, Norton's version of the Burgess character-sum bounds, and a theorem
-of Tenenbaum on smooth numbers subject to a coprimality condition. The paper reads Theorems 1.1 and 1.3 as
-statements about quadratic fields: many inert (resp. split) primes below a
-power of the discriminant (p. 3). A remark on p. 8 states, with the proof only
+(p. 10), in the corpus's reading its only input with an ineffective
+constant. Since no Dirichlet $L$-function has a real zero in $(1/2,1)$, the
+corpus reads $m_0(\varepsilon,A)$ as effectively computable in principle,
+without computing it and without independent review;
+[[pollack_2017_bounds_first_several_prime_character_nonresidues/theorem_1_3|the page for Theorem 1.3]]
+sets out the reading. The proof of Theorems 1.1 and 1.2 combines a sieve
+fundamental lemma, Norton's version of the Burgess character-sum bounds,
+and a theorem of Tenenbaum on smooth numbers subject to a coprimality
+condition. The paper reads Theorems 1.1 and 1.3 as statements about
+quadratic fields: many inert (resp. split) primes below a power of the
+discriminant (p. 3). A remark on p. 8 states, with the proof only
 outlined, a version for primes outside any proper subgroup of index at least
 $k_0$ of $(\mathbf Z/m\mathbf Z)^\times$ (Theorem 2.7).
 
@@ -96,8 +102,10 @@ and the card cites the edition it names above.
 **Bears on.** Context, a candidate row and not a consumed result, for
 [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/import_triviality_frontier/_index|L568's import-triviality frontier]],
 which matches published character-sum bodies, Burgess in a composite
-form and Ankeny's GRH-conditional control among them, against the deep
-regime at the S-unit conductors of L568's ladder.
+form and the bounds of the Riemann hypothesis for Dirichlet
+$L$-functions among them, the latter theorems through
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the Lean proof of that hypothesis]],
+against the deep regime at the S-unit conductors of L568's ladder.
 [[pollack_2017_bounds_first_several_prime_character_nonresidues/theorem_1_1|Theorem 1.1]]
 and
 [[pollack_2017_bounds_first_several_prime_character_nonresidues/theorem_1_2|Theorem 1.2]]

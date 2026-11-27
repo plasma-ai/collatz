@@ -47,9 +47,10 @@ statement: |
   (mod 6); units are Cm-closed). [map: C; 3n-1 mirror in-statement]
 status: proved
 tier: 1
-depends_on: [L12, L13]
+lean: Collatz.L55.claim
+depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-10-07T20:16:05Z
+updated: 2026-11-23T20:33:20Z
 ---
 
 # theory/g2_divergence/c1/L55_ancestry_first_decomposition
@@ -131,14 +132,21 @@ of value-pinned anchor facts]].
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); machine evidence green in quick and full modes.
-The dependency edges
+The declaration named in the `lean:` field, `Collatz.L55.claim`, exists
+in the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide); no `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, and the tier stays as recorded below.
+The card declares no dependency edges: the proof re-derives inline the
+preimage facts filed as
 [[theory/g2_divergence/c1/L12_preimage_characterization/_index|L12]] and
-[[theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]]
-follow the proof's actual citations and deliberately diverge from the
-old registry row's dependency note, which named L14's window machinery:
-the counting identity here is elementary ray arithmetic and consumes no
-L14 content. Tier 1 on a filed record: the whole statement, proof and
-evidence as of 2026-09-18 survived an independent fresh-context
+the ray identity above 3-multiples filed as
+[[theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]](c),
+and cites them as context only. It consumes no content from L14's window
+machinery either, which the old registry row's dependency note named: the
+counting identity here is elementary ray arithmetic. Tier 1 on a filed
+record: the whole statement, proof and evidence as of 2026-09-18
+survived an independent fresh-context
 refutation-charge review (reviewer: fresh-context session, Claude Fable
 5.1; verdict **refutation-failed**), graded **PASS** with tier 1 asserted
 by a separately spawned fresh-context grader (Claude Fable 5.1), distinct
@@ -167,10 +175,11 @@ The grader re-derived (a)-(e) and the mirror, diffed the extraction
 against the frozen bytes, ran a third route (`spotcheck.py`: color-walk
 membership, halving floor-log, (c) at every x <= 3000, (e) as an exact
 set equality), reran the evidence and the attack leg, and diffed the M3
-control against the frozen `main.py`. Four findings, none load-bearing,
-recorded on the record page, none applied: the docstring of
-`evidence/main.py` names in its item 5 a check of the equivalence's two
-sides that the program does not contain (the evidence index makes no
+control against the frozen `main.py`. Four findings, none load-bearing, are
+recorded on the record page, the first applied as described below and
+the others not: as reviewed, item 5 of the `evidence/main.py` docstring
+names a check of the equivalence's two sides that the program does not
+contain (the evidence index makes no
 such claim; the reviewer's own leg confirms the equivalence on both
 maps); the charter-map legs (a), (c) and (e) cannot fail within the
 checked range, every n <= 200000 being a member, so their teeth come
@@ -190,24 +199,27 @@ below indicates no exposure (a natural cap for a quadratic leg; no
 figure, parameter or phrase shared); the record's filing page states
 these rulings. The acceptance applies to the statement field,
 [_proof.md](_proof.md), `evidence/_index.md` and `evidence/main.py` as
-they stood on 2026-09-18, which are the current text: since that date
-this folder has changed only in this card's tier line,
-`updated:` stamp and body, the `verify/` row and `updated:` stamp in
+they stood on 2026-09-18. The statement field and [_proof.md](_proof.md)
+are that text. `evidence/main.py` differs from it only in docstring item
+5, which no longer carries the unimplemented sentence on the
+equivalence's two sides (Finding 1), and `evidence/_index.md` only in a
+sentence disclosing that change: a docstring-only change with no
+mathematical check altered, which under the grade's fourth condition
+leaves the acceptance in force. Otherwise, since that date this folder
+has changed only in this card's tier line, `depends_on` line, `updated:`
+stamp and body, the `verify/` row and `updated:` stamp in
 `evidence/_index.md`, the record's row, lane paragraph, `desc:` field
 and `updated:` stamp in `evidence/verify/_index.md`, and the added
-record. Dependency reading: L12 and L13 proved, tier 1, no
-`standing: stale` mark in the live ledger as of 2026-09-18 and at this
-filing, the reading the grade's first condition requires, each on its
-own filed record (L12 at `refutation_review/`, L13 at
-`refutation_review/` under their cards' `evidence/verify/`);
-L13 consumes L12 and L12 consumes nothing, so there is no cycle; neither
-is load-bearing, the proof re-deriving the preimage facts and the ray
-identity inline. Under the standing rules, if either premise later falls
-to tier 0 for want of a retained record the acceptance stays in force
-and this card discloses the premise's live standing; a refutation of
-either would make L55 stale. An earlier fresh-context review's
-robustness note is folded into the evidence: its two walk loops carry
-the same raise-on-exhaustion step bound as the membership table
+record. Dependency reading: the grade's first condition read L12 and L13
+proved, tier 1, with no `standing: stale` mark in the live ledger as of
+2026-09-18 and at filing, each on its own filed record (L12 at
+`refutation_review/`, L13 at `refutation_review/` under their cards'
+`evidence/verify/`); neither is load-bearing, as the report's dependency
+section finds, the proof re-deriving the preimage facts and the ray
+identity inline, so neither is a premise of this acceptance. An earlier
+fresh-context review's robustness note is folded into the evidence: its
+two walk loops carry the same raise-on-exhaustion step bound as the
+membership table
 (`is_cm_cycle`, on its two fixed inputs, carries none: the third
 finding above). That earlier review's second-route harness is
 retained verbatim under
@@ -226,11 +238,9 @@ in. Open:
   reviewer's attack leg and seven planted controls with their recorded
   logs, the grader's spot-check with its output, and the grade PASS by a
   grader distinct from author and reviewer.
-- [ ] The review's non-blocking evidence repairs, each an edit to a
+- [ ] The review's remaining non-blocking evidence repair, an edit to a
   reviewed byte to be disclosed on the standing line and in
   `evidence/_index.md` when made, as the grade's fourth condition says:
-  remove or implement item 5 of the `evidence/main.py` docstring, which
-  names a check of the equivalence's two sides the program does not
-  contain (Finding 1), and cap `is_cm_cycle` so that a divergent input
-  fails instead of hanging (Finding 3). Not required for the tier; the
-  statement and proof are unchanged either way.
+  cap `is_cm_cycle` so that a divergent input fails instead of hanging
+  (Finding 3). Not required for the tier; the statement and proof are
+  unchanged either way.

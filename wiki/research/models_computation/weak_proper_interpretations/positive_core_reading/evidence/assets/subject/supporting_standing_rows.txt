@@ -1,0 +1,20 @@
+[cut]
+
+| id | claim | area | status | tier | lean |
+| --- | --- | --- | --- | --- | --- |
+
+
+[cut]
+
+| L5326 | [reduced joint carry system](theory/models_computation/weak_proper_interpretations/L5326_reduced_joint_carry_system/_index.md) | models_computation | proved | 0 |  |
+| L5327 | [carry comparison criterion](theory/models_computation/weak_proper_interpretations/L5327_carry_comparison_criterion/_index.md) | models_computation | proved | 0 |  |
+| L5328 | [carry slack rigidity](theory/models_computation/weak_proper_interpretations/L5328_carry_slack_rigidity/_index.md) | models_computation | proved | 0 |  |
+| L5329 | [invertible carry normal form](theory/models_computation/weak_proper_interpretations/L5329_invertible_carry_normal_form/_index.md) | models_computation | proved | 0 |  |
+
+
+[cut]
+
+| L5332 | [no core carry counterexample](theory/models_computation/weak_proper_interpretations/L5332_no_core_carry_counterexample/_index.md) | models_computation | proved | 0 |  |
+
+
+[cut]

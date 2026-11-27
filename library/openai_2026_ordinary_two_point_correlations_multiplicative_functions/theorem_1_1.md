@@ -7,7 +7,7 @@ desc: |
   with c absolute, its case n, n+h presented as the ordinary two-point Chowla
   conjecture. Claims checked only.
 created: 2026-10-12T23:13:55Z
-updated: 2026-10-12T23:13:55Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -82,10 +82,11 @@ and $Y=c_0$. Proposition 2.1 applies to the class $c_0$ whatever
 $\gcd(c_0,l)$ is, so the first is $\ll X/(\log X)^c$ with the same exponent,
 and the second is at most $c_0$ in size.
 
-Proposition 2.1 is proved in Sections 2--8 by a divisor-graph argument; its
-page gives the outline. In brief, the progression average $F(X)$ is compared
-with averages of dilated correlations $\lambda(n)\lambda(n+hqd)$ in which each
-prime of the label $d$ enters through the centered factor
+The manuscript's proof of Proposition 2.1, in Sections 2--8, is a
+divisor-graph argument; its page gives the outline. In brief, the progression
+average $F(X)$ is compared with averages of dilated correlations
+$\lambda(n)\lambda(n+hqd)$ in which each prime of the label $d$ enters through
+the centered factor
 $\mathbf 1_{p\mid n}-1/p$; the centering errors are controlled by the
 short-interval exponential-sum theorem of Matomäki, Radziwiłł and Tao, and the
 centered sums by a high moment of a nonbacktracking operator on a weighted

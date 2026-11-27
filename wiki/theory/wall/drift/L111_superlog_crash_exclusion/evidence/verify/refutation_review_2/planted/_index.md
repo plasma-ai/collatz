@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-19T01:35:00Z
-updated: 2026-09-19T01:35:00Z
+updated: 2026-10-31T21:50:00Z
 ---
 
 # theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review_2/planted
@@ -56,11 +56,11 @@ the reviewer's recorded full-mode output of the mutated copy. The
 reviewer's driver `planted_controls.sh` in the record folder regenerates
 the same seven copies by `sed` and reports one summary line per control
 (`planted_controls.out`). To reconstruct a control by hand, in an empty
-folder inside a clone (the committed `evidence/main.py` is the frozen
-program, byte-identical to its text of 2026-09-18 on 2026-10-03):
+folder inside a clone (the retained copy under `evidence/assets/frozen_subject/`
+is the frozen program):
 
 ```sh
-cp <repository root>/collatz/theory/wall/drift/L111_superlog_crash_exclusion/evidence/main.py main.py
+cp <repository root>/wiki/theory/wall/drift/L111_superlog_crash_exclusion/evidence/assets/frozen_subject/collatz/theory/wall/drift/L111_superlog_crash_exclusion/evidence/main.py main.py
 patch -p1 < <record folder>/planted/<name>.patch
 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<repository root> python3 main.py
 ```

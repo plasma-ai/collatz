@@ -23,9 +23,10 @@ statement: |
   n == 1, 3, 5 (mod 6) respectively. [map: C]
 status: proved
 tier: 1
+lean: Collatz.L12.claim
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-10-07T19:33:41Z
+updated: 2026-11-11T19:42:53Z
 ---
 
 # theory/g2_divergence/c1/L12_preimage_characterization
@@ -88,12 +89,20 @@ whose branching classification every ancestry, rotation, and
 child-count claim above it consumes]].
 
 **Standing.** Proved at tier 1 by the self-contained argument in
-[_proof.md](_proof.md). A kernel formalization is intended under the
-declaration `Collatz.L12` (with the preimage set equality, the
-branching biconditional, and the odd-preimage residue facts as
-companion declarations); no such declaration exists in this tree yet,
-so the `lean:` field stays empty until it lands, and no tier is
-asserted on its account. The whole statement survived an independent
+[_proof.md](_proof.md). The declaration named in the `lean:` field,
+`Collatz.L12.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide); it states the preimage set equality, the branching
+classification (A) and the mod-18 residue transition (B) as the parts
+of one statement. No `Fidelity.lean` pins are retained. An independent
+whole-statement fidelity audit of that declaration as of
+2026-11-04T22:23:03Z is filed under `evidence/verify/statement_fidelity/`
+(report refutation-failed; grade PASS, tier 2 asserted). The grade's
+tier-2 assertion is not taken here: the clean gate of 2026-11-04
+checked that tree before it landed, and promotion waits for a
+non-author clean gate (`lean/scripts/gate.sh --clean`) of the tree as
+landed. The tier stays as recorded: tier 1, resting on the review and
+grade below. The whole statement survived an independent
 fresh-context refutation-charge review as of 2026-09-18
 (reviewer: fresh-context session, Claude Fable 5.1; verdict
 **refutation-failed**), graded **PASS** by a separately spawned
@@ -144,9 +153,9 @@ and the report (`report.md` beside it) and asserts no tier of its
 own. It applies to the statement field, [_proof.md](_proof.md),
 `evidence/_index.md` and `evidence/main.py` as they stood on
 2026-09-18, which are the current text: since that date this folder has
-changed only in this card's tier line, `updated:` stamp and body,
+changed only in this card's tier and `lean:` lines, `updated:` stamp and body,
 the `verify/` row and `updated:` stamp in `evidence/_index.md` and the
-added `evidence/verify/` record. The evidence tightening the review
+added `evidence/verify/` records. The evidence tightening the review
 suggests is an open Roadmap item, an edit to a reviewed byte disclosed
 here and in `evidence/_index.md` when made; the acceptance stays in
 force while the statement and proof are unchanged. Dependency reading:
@@ -155,10 +164,13 @@ the Remark points forward to later bookkeeping.
 
 ## Roadmap
 
-- [ ] Kernel formalization under the intended declaration
-  `Collatz.L12` (the preimage set equality, the branching
-  biconditional, and the residue facts as companions); the `lean:`
-  field stays empty until it lands.
+- [x] Kernel formalization: `Collatz.L12.claim` states the preimage
+  set equality, the branching classification and the residue
+  transition, and passes the axiom audit.
+- [ ] Tier 2: the independent whole-statement fidelity audit of
+  `Collatz.L12.claim` and a distinct grader's grade are filed under
+  `evidence/verify/statement_fidelity/`; promotion waits for a
+  non-author clean gate of the tree as landed.
 - [x] Tier 1: filed at `evidence/verify/refutation_review/` --
   the subject date and paths, the fresh-context reviewer's report
   with its restatement, attacks and verdict refutation-failed, the
@@ -174,6 +186,6 @@ the Remark points forward to later bookkeeping.
 
 **Next:**
 
-1. Land `Collatz.L12` in the Lean corpus -- an elementary parity case
-   split, and the root fact the backward-tree structure theory
-   consumes everywhere.
+1. Run the non-author clean gate of the landed tree and promote
+   `Collatz.L12.claim` -- the root fact the backward-tree structure
+   theory consumes everywhere.

@@ -7,7 +7,7 @@ desc: |
   class b mod l, unit or not, tends to zero through all real cutoffs. Claims
   checked only.
 created: 2026-10-12T23:13:55Z
-updated: 2026-10-12T23:13:55Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -36,8 +36,8 @@ The introduction refers to this statement (p. 4) as the precise form of the
 progression restriction permitted in Theorem 1.2. With
 $f_1=f_2=\lambda$ it gives, without a rate, the conclusion of
 [[openai_2026_ordinary_two_point_correlations_multiplicative_functions/proposition_2_1|Proposition 2.1]]
-(p. 86), and by the closing paragraph of Section 18 it holds for every pair
-$f_1,f_2\in\{\lambda,\mu\}$.
+(p. 86), and the closing paragraph of Section 18 states that it holds for
+every pair $f_1,f_2\in\{\lambda,\mu\}$.
 
 **Source.** OpenAI, *Ordinary two-point correlations of multiplicative
 functions*, release folder
@@ -64,7 +64,7 @@ and Lemma 18.2 writes each dilate as a signed sum of $2^{\omega(d)}$ normalized
 multiplicative functions that agree with $\chi$ at prime powers coprime to $d$;
 the case of a nonunit class, including the zero class, is handled by the same
 formula. Multiplying each component by $f_j$ gives a multiplicative function
-that agrees with $f_j\chi$ off a finite set of primes, and Lemma 18.1 shows it
+that agrees with $f_j\chi$ off a finite set of primes, and Lemma 18.1 states it
 is uniformly nonpretentious, since a twist by a fixed character and finitely
 many prime changes move the squared distance by a bounded amount. Theorem 1.2,
 applied to each such product at shift $h_j$ together with the other factor at
@@ -73,8 +73,8 @@ integers; passing to real $X$ changes the average by at most $1/X$.
 
 ## Dependencies
 
-Theorem 1.2 and Lemmas 18.1--18.3 of the same manuscript, proved in the text;
-Lemma 18.1 extends Lemma 12.1. Dirichlet character orthogonality on
+Theorem 1.2 and Lemmas 18.1--18.3 of the same manuscript, with proofs in the
+text; Lemma 18.1 extends Lemma 12.1. Dirichlet character orthogonality on
 $(\mathbb Z/q\mathbb Z)^\times$. None was checked here.
 
 ## Bears on

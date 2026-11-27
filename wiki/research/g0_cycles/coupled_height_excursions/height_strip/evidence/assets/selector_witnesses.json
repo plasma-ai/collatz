@@ -1,0 +1,34 @@
+{
+  "provenance": "Exact ordinary boundary paths and changed-forcing selector controls; every equation and completeness claim is recomputed.",
+  "boundary_paths": [
+    {"t": 5, "a": 8, "h": 2, "x": 19, "y": 27},
+    {"t": 17, "a": 27, "h": 2, "x": 2369, "y": 107},
+    {"t": 17, "a": 27, "h": 4, "x": 2493, "y": 27}
+  ],
+  "proper_switch": {
+    "forcing": 103427,
+    "word": [1, 1, 1, 1, 3, 1, 3, 2, 1, 1, 1, 4],
+    "crossings": [0, 3, 5],
+    "outgoing": [37170, 3835, 4307],
+    "maximum_word": [3, 1, 1, 2, 1, 2],
+    "maximum_error": 78877808,
+    "repair_word": [3, 1, 1, 1, 3, 1],
+    "repair_error": 72258480,
+    "repair_start": 811639
+  },
+  "near_source_controls": [
+    {"t": 4, "a": 7, "forcing": 11, "minimum": 13, "word": [1, 1, 2, 2, 1, 1, 3, 3]},
+    {"t": 8, "a": 15, "forcing": 67, "minimum": 17, "word": [1, 1, 1, 1, 1, 1, 4, 1, 4, 1, 1, 2, 5, 3, 1, 2]},
+    {"t": 9, "a": 15, "forcing": 413, "minimum": 911, "word": [1, 1, 1, 1, 2, 3, 2, 1, 3, 1, 1, 2, 1, 1, 2, 4, 1, 2]}
+  ],
+  "forcing47_boundary_words": [
+    {"word": [3, 2, 1, 2, 2, 1, 2, 1], "residue": 29},
+    {"word": [3, 2, 2, 1, 2, 1, 2, 1], "residue": 197},
+    {"word": [3, 3, 1, 1, 2, 1, 2, 1], "residue": 31},
+    {"word": [5, 1, 1, 1, 2, 1, 2, 1], "residue": 180},
+    {"word": [1, 1, 1, 1, 2, 1, 2, 5], "residue": 63},
+    {"word": [1, 1, 1, 1, 2, 1, 4, 3], "residue": 136},
+    {"word": [1, 1, 1, 1, 2, 4, 1, 3], "residue": 107},
+    {"word": [1, 1, 1, 1, 5, 1, 1, 3], "residue": 168}
+  ]
+}

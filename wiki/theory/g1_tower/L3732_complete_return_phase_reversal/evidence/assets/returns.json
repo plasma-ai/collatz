@@ -1,0 +1,7 @@
+{
+  "phase_cases": [
+    {"source": 10, "N": 1, "M": 6, "states": [10, 5, 8, 4, 2, 1], "J": 24, "time_grid": 128, "space_grid": 256, "phase_grid": 32, "lower": "-0.023684", "upper": "-0.023117"},
+    {"source": 7, "N": 3, "M": 5, "states": [7, 11, 17, 26, 13], "J": 40, "time_grid": 256, "space_grid": 1024, "phase_grid": 64, "lower": "-0.000002853", "upper": "-0.000002752"}
+  ],
+  "mass_case": {"source": 9, "cuts": [11, 14], "states": [9, 14, 7, 11, 17, 26, 13, 20, 10, 5, 8, 4, 2, 1], "J": 20, "time_grid": 512, "space_grid": 1024, "lower_difference": "0.08"}
+}

@@ -1,0 +1,752 @@
+[
+  {
+    "code": "constant0",
+    "prefix": "000000000",
+    "rows": [
+      {
+        "blocks": 1,
+        "relative_B_price": "1/2",
+        "original_slope": "17/64",
+        "inverse_length": 6,
+        "inverse_odds": 5,
+        "source_a": 17,
+        "source_b": -75,
+        "source_denominator": 64,
+        "forward_word": "111110",
+        "explored_states": 13,
+        "recursive_calls": 13,
+        "literal_fixture": {
+          "n": 4699,
+          "m": 1247,
+          "target": 4738
+        }
+      },
+      {
+        "blocks": 2,
+        "relative_B_price": "1/4",
+        "original_slope": "17/128",
+        "inverse_length": 12,
+        "inverse_odds": 10,
+        "source_a": 17,
+        "source_b": -139,
+        "source_denominator": 128,
+        "forward_word": "111101111110",
+        "explored_states": 30,
+        "recursive_calls": 30,
+        "literal_fixture": {
+          "n": 1659483,
+          "m": 220399,
+          "target": 3177346
+        }
+      },
+      {
+        "blocks": 3,
+        "relative_B_price": "1/4",
+        "original_slope": "17/128",
+        "inverse_length": 19,
+        "inverse_odds": 15,
+        "source_a": 17,
+        "source_b": -139,
+        "source_denominator": 128,
+        "forward_word": "1111011111100111110",
+        "explored_states": 107,
+        "recursive_calls": 107,
+        "literal_fixture": {
+          "n": 16339547,
+          "m": 2170095,
+          "target": 59391994
+        }
+      },
+      {
+        "blocks": 4,
+        "relative_B_price": "1/4",
+        "original_slope": "17/128",
+        "inverse_length": 26,
+        "inverse_odds": 20,
+        "source_a": 17,
+        "source_b": -139,
+        "source_denominator": 128,
+        "forward_word": "11110111111001111100111110",
+        "explored_states": 300,
+        "recursive_calls": 300,
+        "literal_fixture": {
+          "n": 26591449691,
+          "m": 3531676911,
+          "target": 183495819082
+        }
+      },
+      {
+        "blocks": 5,
+        "relative_B_price": "1/4",
+        "original_slope": "17/128",
+        "inverse_length": 33,
+        "inverse_odds": 25,
+        "source_a": 17,
+        "source_b": -139,
+        "source_denominator": 128,
+        "forward_word": "111101111110011111001111100111110",
+        "explored_states": 796,
+        "recursive_calls": 796,
+        "literal_fixture": {
+          "n": 4321558745691,
+          "m": 573957020911,
+          "target": 56613614564866
+        }
+      },
+      {
+        "blocks": 6,
+        "relative_B_price": "1/4",
+        "original_slope": "17/128",
+        "inverse_length": 40,
+        "inverse_odds": 30,
+        "source_a": 17,
+        "source_b": -139,
+        "source_denominator": 128,
+        "forward_word": "1111011111100111110011111001111100111110",
+        "explored_states": 1917,
+        "recursive_calls": 1917,
+        "literal_fixture": {
+          "n": 518893000544859,
+          "m": 68915476634863,
+          "target": 12904898088158518
+        }
+      },
+      {
+        "blocks": 7,
+        "relative_B_price": "1/4",
+        "original_slope": "17/128",
+        "inverse_length": 47,
+        "inverse_odds": 35,
+        "source_a": 17,
+        "source_b": -139,
+        "source_denominator": 128,
+        "forward_word": "11110111111001111100111110011111001111100111110",
+        "explored_states": 4429,
+        "recursive_calls": 4429,
+        "literal_fixture": {
+          "n": 10651992162128475,
+          "m": 1414717709032687,
+          "target": 502925792473423138
+        }
+      },
+      {
+        "blocks": 8,
+        "relative_B_price": "1/4",
+        "original_slope": "17/128",
+        "inverse_length": 54,
+        "inverse_odds": 40,
+        "source_a": 17,
+        "source_b": -139,
+        "source_denominator": 128,
+        "forward_word": "111101111110011111001111100111110011111001111100111110",
+        "explored_states": 10026,
+        "recursive_calls": 10026,
+        "literal_fixture": {
+          "n": 1523861466958615131,
+          "m": 202387851080441071,
+          "target": 136588728461752626178
+        }
+      }
+    ]
+  },
+  {
+    "code": "constant1",
+    "prefix": "111111111",
+    "rows": [
+      {
+        "blocks": 1,
+        "relative_B_price": "1/2",
+        "original_slope": "17/64",
+        "inverse_length": 6,
+        "inverse_odds": 5,
+        "source_a": 17,
+        "source_b": -87,
+        "source_denominator": 64,
+        "forward_word": "110111",
+        "explored_states": 16,
+        "recursive_calls": 16,
+        "literal_fixture": {
+          "n": 15527,
+          "m": 4123,
+          "target": 15659
+        }
+      },
+      {
+        "blocks": 2,
+        "relative_B_price": "9/32",
+        "original_slope": "153/1024",
+        "inverse_length": 9,
+        "inverse_odds": 8,
+        "source_a": 153,
+        "source_b": -975,
+        "source_denominator": 1024,
+        "forward_word": "111110111",
+        "explored_states": 47,
+        "recursive_calls": 47,
+        "literal_fixture": {
+          "n": 1604775,
+          "m": 239775,
+          "target": 3072599
+        }
+      },
+      {
+        "blocks": 3,
+        "relative_B_price": "9/32",
+        "original_slope": "153/1024",
+        "inverse_length": 16,
+        "inverse_odds": 13,
+        "source_a": 153,
+        "source_b": -975,
+        "source_denominator": 1024,
+        "forward_word": "1111101111110011",
+        "explored_states": 163,
+        "recursive_calls": 163,
+        "literal_fixture": {
+          "n": 119045287,
+          "m": 17787039,
+          "target": 432713123
+        }
+      },
+      {
+        "blocks": 4,
+        "relative_B_price": "9/32",
+        "original_slope": "153/1024",
+        "inverse_length": 23,
+        "inverse_odds": 18,
+        "source_a": 153,
+        "source_b": -975,
+        "source_denominator": 1024,
+        "forward_word": "11111011111100111110011",
+        "explored_states": 455,
+        "recursive_calls": 455,
+        "literal_fixture": {
+          "n": 17030479015,
+          "m": 2544593055,
+          "target": 117519794243
+        }
+      },
+      {
+        "blocks": 5,
+        "relative_B_price": "9/32",
+        "original_slope": "153/1024",
+        "inverse_length": 30,
+        "inverse_odds": 23,
+        "source_a": 153,
+        "source_b": -975,
+        "source_denominator": 1024,
+        "forward_word": "111110111111001111100111110011",
+        "explored_states": 1121,
+        "recursive_calls": 1121,
+        "literal_fixture": {
+          "n": 3212486147239,
+          "m": 479990605983,
+          "target": 42084456844679
+        }
+      },
+      {
+        "blocks": 6,
+        "relative_B_price": "9/32",
+        "original_slope": "153/1024",
+        "inverse_length": 37,
+        "inverse_odds": 28,
+        "source_a": 153,
+        "source_b": -975,
+        "source_denominator": 1024,
+        "forward_word": "1111101111110011111001111100111110011",
+        "explored_states": 2605,
+        "recursive_calls": 2605,
+        "literal_fixture": {
+          "n": 161542160546983,
+          "m": 24136670472351,
+          "target": 4017562612351235
+        }
+      },
+      {
+        "blocks": 7,
+        "relative_B_price": "9/32",
+        "original_slope": "153/1024",
+        "inverse_length": 44,
+        "inverse_odds": 33,
+        "source_a": 153,
+        "source_b": -975,
+        "source_denominator": 1024,
+        "forward_word": "11111011111100111110011111001111100111110011",
+        "explored_states": 5945,
+        "recursive_calls": 5945,
+        "literal_fixture": {
+          "n": 57019487456099495,
+          "m": 8519513262483615,
+          "target": 2692132183240088579
+        }
+      },
+      {
+        "blocks": 8,
+        "relative_B_price": "9/32",
+        "original_slope": "153/1024",
+        "inverse_length": 51,
+        "inverse_odds": 38,
+        "source_a": 153,
+        "source_b": -975,
+        "source_denominator": 1024,
+        "forward_word": "111110111111001111100111110011111001111100111110011",
+        "explored_states": 13412,
+        "recursive_calls": 13412,
+        "literal_fixture": {
+          "n": 561422645721595047,
+          "m": 83884438276761759,
+          "target": 50322163117487809643
+        }
+      }
+    ]
+  },
+  {
+    "code": "alternating",
+    "prefix": "010101010",
+    "rows": [
+      {
+        "blocks": 1,
+        "relative_B_price": "1/2",
+        "original_slope": "17/64",
+        "inverse_length": 6,
+        "inverse_odds": 5,
+        "source_a": 17,
+        "source_b": -75,
+        "source_denominator": 64,
+        "forward_word": "111011",
+        "explored_states": 15,
+        "recursive_calls": 15,
+        "literal_fixture": {
+          "n": 5211,
+          "m": 1383,
+          "target": 5255
+        }
+      },
+      {
+        "blocks": 2,
+        "relative_B_price": "1/2",
+        "original_slope": "17/64",
+        "inverse_length": 13,
+        "inverse_odds": 10,
+        "source_a": 17,
+        "source_b": -75,
+        "source_denominator": 64,
+        "forward_word": "1110111110110",
+        "explored_states": 48,
+        "recursive_calls": 48,
+        "literal_fixture": {
+          "n": 922715,
+          "m": 245095,
+          "target": 1766686
+        }
+      },
+      {
+        "blocks": 3,
+        "relative_B_price": "1/2",
+        "original_slope": "17/64",
+        "inverse_length": 20,
+        "inverse_odds": 15,
+        "source_a": 17,
+        "source_b": -75,
+        "source_denominator": 64,
+        "forward_word": "11101111101100111011",
+        "explored_states": 170,
+        "recursive_calls": 170,
+        "literal_fixture": {
+          "n": 160306267,
+          "m": 42581351,
+          "target": 582691067
+        }
+      },
+      {
+        "blocks": 4,
+        "relative_B_price": "1/2",
+        "original_slope": "17/64",
+        "inverse_length": 27,
+        "inverse_odds": 20,
+        "source_a": 17,
+        "source_b": -75,
+        "source_denominator": 64,
+        "forward_word": "111011111011001110111110110",
+        "explored_states": 337,
+        "recursive_calls": 337,
+        "literal_fixture": {
+          "n": 21903578203,
+          "m": 5818137959,
+          "target": 151146893830
+        }
+      },
+      {
+        "blocks": 5,
+        "relative_B_price": "1/2",
+        "original_slope": "17/64",
+        "inverse_length": 34,
+        "inverse_odds": 25,
+        "source_a": 17,
+        "source_b": -75,
+        "source_denominator": 64,
+        "forward_word": "1110111110110011101111101100111011",
+        "explored_states": 928,
+        "recursive_calls": 928,
+        "literal_fixture": {
+          "n": 3938913752155,
+          "m": 1046273965415,
+          "target": 51600859340651
+        }
+      },
+      {
+        "blocks": 6,
+        "relative_B_price": "1/2",
+        "original_slope": "17/64",
+        "inverse_length": 41,
+        "inverse_odds": 30,
+        "source_a": 17,
+        "source_b": -75,
+        "source_denominator": 64,
+        "forward_word": "11101111101100111011111011001110111110110",
+        "explored_states": 1753,
+        "recursive_calls": 1753,
+        "literal_fixture": {
+          "n": 518510355551323,
+          "m": 137729313193319,
+          "target": 12895381685662546
+        }
+      },
+      {
+        "blocks": 7,
+        "relative_B_price": "1/2",
+        "original_slope": "17/64",
+        "inverse_length": 48,
+        "inverse_odds": 35,
+        "source_a": 17,
+        "source_b": -75,
+        "source_denominator": 64,
+        "forward_word": "111011111011001110111110110011101111101100111011",
+        "explored_states": 4791,
+        "recursive_calls": 4791,
+        "literal_fixture": {
+          "n": 58502355557946459,
+          "m": 15539688195079527,
+          "target": 2762144684554765211
+        }
+      },
+      {
+        "blocks": 8,
+        "relative_B_price": "1/2",
+        "original_slope": "17/64",
+        "inverse_length": 55,
+        "inverse_odds": 40,
+        "source_a": 17,
+        "source_b": -75,
+        "source_denominator": 64,
+        "forward_word": "1110111110110011101111101100111011111011001110111110110",
+        "explored_states": 8987,
+        "recursive_calls": 8987,
+        "literal_fixture": {
+          "n": 5318706720326685787,
+          "m": 1412781472586775911,
+          "target": 476733222633635957146
+        }
+      }
+    ]
+  },
+  {
+    "code": "thue_morse",
+    "prefix": "011010011",
+    "rows": [
+      {
+        "blocks": 1,
+        "relative_B_price": "1/2",
+        "original_slope": "17/64",
+        "inverse_length": 6,
+        "inverse_odds": 5,
+        "source_a": 17,
+        "source_b": -75,
+        "source_denominator": 64,
+        "forward_word": "111011",
+        "explored_states": 15,
+        "recursive_calls": 15,
+        "literal_fixture": {
+          "n": 5211,
+          "m": 1383,
+          "target": 5255
+        }
+      },
+      {
+        "blocks": 2,
+        "relative_B_price": "27/64",
+        "original_slope": "459/2048",
+        "inverse_length": 8,
+        "inverse_odds": 7,
+        "source_a": 459,
+        "source_b": -1833,
+        "source_denominator": 2048,
+        "forward_word": "11110111",
+        "explored_states": 42,
+        "recursive_calls": 42,
+        "literal_fixture": {
+          "n": 595035,
+          "m": 133359,
+          "target": 1139291
+        }
+      },
+      {
+        "blocks": 3,
+        "relative_B_price": "27/64",
+        "original_slope": "459/2048",
+        "inverse_length": 15,
+        "inverse_odds": 12,
+        "source_a": 459,
+        "source_b": -1833,
+        "source_denominator": 2048,
+        "forward_word": "111101111110110",
+        "explored_states": 96,
+        "recursive_calls": 96,
+        "literal_fixture": {
+          "n": 157881435,
+          "m": 35384559,
+          "target": 573877138
+        }
+      },
+      {
+        "blocks": 4,
+        "relative_B_price": "27/64",
+        "original_slope": "459/2048",
+        "inverse_length": 22,
+        "inverse_odds": 17,
+        "source_a": 459,
+        "source_b": -1833,
+        "source_denominator": 2048,
+        "forward_word": "1111011111101100111011",
+        "explored_states": 292,
+        "recursive_calls": 292,
+        "literal_fixture": {
+          "n": 25122378843,
+          "m": 5630455023,
+          "target": 173358411695
+        }
+      },
+      {
+        "blocks": 5,
+        "relative_B_price": "27/64",
+        "original_slope": "459/2048",
+        "inverse_length": 29,
+        "inverse_odds": 22,
+        "source_a": 459,
+        "source_b": -1833,
+        "source_denominator": 2048,
+        "forward_word": "11110111111011001110111110110",
+        "explored_states": 538,
+        "recursive_calls": 538,
+        "literal_fixture": {
+          "n": 1055914529883,
+          "m": 236652719343,
+          "target": 13832772322702
+        }
+      },
+      {
+        "blocks": 6,
+        "relative_B_price": "27/64",
+        "original_slope": "459/2048",
+        "inverse_length": 36,
+        "inverse_odds": 27,
+        "source_a": 459,
+        "source_b": -1833,
+        "source_denominator": 2048,
+        "forward_word": "111101111110110011101111101100111110",
+        "explored_states": 1155,
+        "recursive_calls": 1155,
+        "literal_fixture": {
+          "n": 300123077284955,
+          "m": 67263912340719,
+          "target": 7464077800625578
+        }
+      },
+      {
+        "blocks": 7,
+        "relative_B_price": "27/64",
+        "original_slope": "459/2048",
+        "inverse_length": 43,
+        "inverse_odds": 32,
+        "source_a": 459,
+        "source_b": -1833,
+        "source_denominator": 2048,
+        "forward_word": "1111011111101100111011111011001111100111011",
+        "explored_states": 4446,
+        "recursive_calls": 4446,
+        "literal_fixture": {
+          "n": 863073030706267,
+          "m": 193432871628015,
+          "target": 40749343533468719
+        }
+      },
+      {
+        "blocks": 8,
+        "relative_B_price": "27/64",
+        "original_slope": "459/2048",
+        "inverse_length": 50,
+        "inverse_odds": 37,
+        "source_a": 459,
+        "source_b": -1833,
+        "source_denominator": 2048,
+        "forward_word": "11110111111011001110111110110011111001110111110011",
+        "explored_states": 10592,
+        "recursive_calls": 10592,
+        "literal_fixture": {
+          "n": 5044894655685661787,
+          "m": 1130667308085800175,
+          "target": 452190544340543859311
+        }
+      }
+    ]
+  },
+  {
+    "code": "fibonacci",
+    "prefix": "010010100",
+    "rows": [
+      {
+        "blocks": 1,
+        "relative_B_price": "1/2",
+        "original_slope": "17/64",
+        "inverse_length": 6,
+        "inverse_odds": 5,
+        "source_a": 17,
+        "source_b": -75,
+        "source_denominator": 64,
+        "forward_word": "111011",
+        "explored_states": 15,
+        "recursive_calls": 15,
+        "literal_fixture": {
+          "n": 5211,
+          "m": 1383,
+          "target": 5255
+        }
+      },
+      {
+        "blocks": 2,
+        "relative_B_price": "1/2",
+        "original_slope": "17/64",
+        "inverse_length": 13,
+        "inverse_odds": 10,
+        "source_a": 17,
+        "source_b": -75,
+        "source_denominator": 64,
+        "forward_word": "1110111110110",
+        "explored_states": 48,
+        "recursive_calls": 48,
+        "literal_fixture": {
+          "n": 922715,
+          "m": 245095,
+          "target": 1766686
+        }
+      },
+      {
+        "blocks": 3,
+        "relative_B_price": "1/2",
+        "original_slope": "17/64",
+        "inverse_length": 20,
+        "inverse_odds": 15,
+        "source_a": 17,
+        "source_b": -75,
+        "source_denominator": 64,
+        "forward_word": "11101111101100111110",
+        "explored_states": 128,
+        "recursive_calls": 128,
+        "literal_fixture": {
+          "n": 219026523,
+          "m": 58178919,
+          "target": 796131058
+        }
+      },
+      {
+        "blocks": 4,
+        "relative_B_price": "1/2",
+        "original_slope": "17/64",
+        "inverse_length": 27,
+        "inverse_odds": 20,
+        "source_a": 17,
+        "source_b": -75,
+        "source_denominator": 64,
+        "forward_word": "111011111011001111100111011",
+        "explored_states": 473,
+        "recursive_calls": 473,
+        "literal_fixture": {
+          "n": 23036040283,
+          "m": 6118948199,
+          "target": 158961513167
+        }
+      },
+      {
+        "blocks": 5,
+        "relative_B_price": "1/2",
+        "original_slope": "17/64",
+        "inverse_length": 34,
+        "inverse_odds": 25,
+        "source_a": 17,
+        "source_b": -75,
+        "source_denominator": 64,
+        "forward_word": "1110111110110011111001110111110110",
+        "explored_states": 837,
+        "recursive_calls": 837,
+        "literal_fixture": {
+          "n": 2977973539931,
+          "m": 791024221543,
+          "target": 39012276841582
+        }
+      },
+      {
+        "blocks": 6,
+        "relative_B_price": "1/2",
+        "original_slope": "17/64",
+        "inverse_length": 41,
+        "inverse_odds": 30,
+        "source_a": 17,
+        "source_b": -75,
+        "source_denominator": 64,
+        "forward_word": "11101111101100111110011101111101100111011",
+        "explored_states": 2177,
+        "recursive_calls": 2177,
+        "literal_fixture": {
+          "n": 38162345628763,
+          "m": 10136873057639,
+          "target": 949099680718703
+        }
+      },
+      {
+        "blocks": 7,
+        "relative_B_price": "1/2",
+        "original_slope": "17/64",
+        "inverse_length": 48,
+        "inverse_odds": 35,
+        "source_a": 17,
+        "source_b": -75,
+        "source_denominator": 64,
+        "forward_word": "111011111011001111100111011111011001110111110110",
+        "explored_states": 4063,
+        "recursive_calls": 4063,
+        "literal_fixture": {
+          "n": 70969856476714075,
+          "m": 18851368126627175,
+          "target": 3350788356489407302
+        }
+      },
+      {
+        "blocks": 8,
+        "relative_B_price": "1/2",
+        "original_slope": "17/64",
+        "inverse_length": 55,
+        "inverse_odds": 40,
+        "source_a": 17,
+        "source_b": -75,
+        "source_denominator": 64,
+        "forward_word": "1110111110110011111001110111110110011101111101100111110",
+        "explored_states": 8091,
+        "recursive_calls": 8091,
+        "literal_fixture": {
+          "n": 1944467301462840411,
+          "m": 516499126951066983,
+          "target": 174289016423746688242
+        }
+      }
+    ]
+  }
+]

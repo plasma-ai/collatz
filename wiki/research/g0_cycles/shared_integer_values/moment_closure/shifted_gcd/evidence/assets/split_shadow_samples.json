@@ -1,0 +1,1517 @@
+{
+  "differences": {
+    "1": [
+      1
+    ],
+    "2": [
+      3
+    ],
+    "3": [
+      3
+    ],
+    "4": [
+      9
+    ],
+    "6": [
+      9
+    ],
+    "7": [
+      7
+    ],
+    "8": [
+      1,
+      27
+    ],
+    "9": [
+      9
+    ],
+    "11": [
+      11
+    ],
+    "12": [
+      27
+    ],
+    "13": [
+      13
+    ],
+    "16": [
+      3,
+      81
+    ],
+    "18": [
+      27
+    ],
+    "19": [
+      19
+    ],
+    "21": [
+      21
+    ],
+    "22": [
+      33
+    ],
+    "24": [
+      3,
+      81
+    ],
+    "27": [
+      27
+    ],
+    "28": [
+      63
+    ],
+    "29": [
+      29
+    ],
+    "31": [
+      31
+    ],
+    "33": [
+      33
+    ],
+    "34": [
+      51
+    ],
+    "36": [
+      81
+    ],
+    "37": [
+      37
+    ],
+    "38": [
+      57
+    ],
+    "39": [
+      39
+    ],
+    "42": [
+      63
+    ],
+    "44": [
+      99
+    ],
+    "47": [
+      47
+    ],
+    "51": [
+      51
+    ],
+    "52": [
+      117
+    ],
+    "54": [
+      81
+    ],
+    "57": [
+      57
+    ],
+    "63": [
+      63
+    ],
+    "66": [
+      99
+    ],
+    "78": [
+      117
+    ],
+    "81": [
+      81
+    ],
+    "92": [
+      207
+    ],
+    "99": [
+      99
+    ],
+    "117": [
+      117
+    ],
+    "121": [
+      121
+    ],
+    "151": [
+      151
+    ],
+    "152": [
+      19,
+      513
+    ],
+    "157": [
+      157
+    ],
+    "178": [
+      267
+    ],
+    "217": [
+      217
+    ],
+    "228": [
+      513
+    ],
+    "267": [
+      267
+    ],
+    "298": [
+      447
+    ],
+    "342": [
+      513
+    ],
+    "376": [
+      47,
+      1269
+    ],
+    "394": [
+      591
+    ],
+    "412": [
+      927
+    ],
+    "447": [
+      447
+    ],
+    "513": [
+      513
+    ],
+    "541": [
+      541
+    ],
+    "564": [
+      1269
+    ],
+    "591": [
+      591
+    ],
+    "618": [
+      927
+    ],
+    "649": [
+      649
+    ],
+    "691": [
+      691
+    ],
+    "706": [
+      1059
+    ],
+    "723": [
+      723
+    ],
+    "846": [
+      1269
+    ],
+    "927": [
+      927
+    ],
+    "1059": [
+      1059
+    ],
+    "1269": [
+      1269
+    ],
+    "1834": [
+      2751
+    ],
+    "2751": [
+      2751
+    ],
+    "12954": [
+      19431
+    ],
+    "18443": [
+      18443
+    ],
+    "19431": [
+      19431
+    ]
+  },
+  "shadows": {
+    "1": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            21,
+            2
+          ]
+        ],
+        "exponent_sum": 2
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -21,
+            1
+          ],
+          [
+            -29,
+            1
+          ],
+          [
+            -41,
+            1
+          ],
+          [
+            -59,
+            2
+          ]
+        ],
+        "exponent_sum": 5
+      }
+    },
+    "3": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            63,
+            1
+          ],
+          [
+            97,
+            3
+          ]
+        ],
+        "exponent_sum": 4
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -63,
+            3
+          ]
+        ],
+        "exponent_sum": 3
+      }
+    },
+    "7": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            147,
+            1
+          ],
+          [
+            223,
+            1
+          ],
+          [
+            337,
+            3
+          ]
+        ],
+        "exponent_sum": 5
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -147,
+            2
+          ]
+        ],
+        "exponent_sum": 2
+      }
+    },
+    "9": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            189,
+            2
+          ]
+        ],
+        "exponent_sum": 2
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -189,
+            1
+          ],
+          [
+            -281,
+            1
+          ],
+          [
+            -419,
+            2
+          ]
+        ],
+        "exponent_sum": 4
+      }
+    },
+    "11": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            231,
+            1
+          ],
+          [
+            349,
+            2
+          ]
+        ],
+        "exponent_sum": 3
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -231,
+            4
+          ],
+          [
+            -43,
+            2
+          ]
+        ],
+        "exponent_sum": 6
+      }
+    },
+    "13": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            273,
+            3
+          ]
+        ],
+        "exponent_sum": 3
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -273,
+            1
+          ],
+          [
+            -407,
+            6
+          ]
+        ],
+        "exponent_sum": 7
+      }
+    },
+    "19": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            399,
+            1
+          ],
+          [
+            601,
+            4
+          ],
+          [
+            113,
+            3
+          ]
+        ],
+        "exponent_sum": 8
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -399,
+            3
+          ]
+        ],
+        "exponent_sum": 3
+      }
+    },
+    "21": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            441,
+            4
+          ],
+          [
+            83,
+            1
+          ],
+          [
+            127,
+            1
+          ],
+          [
+            193,
+            3
+          ]
+        ],
+        "exponent_sum": 9
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -441,
+            1
+          ],
+          [
+            -659,
+            2
+          ]
+        ],
+        "exponent_sum": 3
+      }
+    },
+    "27": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            567,
+            1
+          ],
+          [
+            853,
+            2
+          ]
+        ],
+        "exponent_sum": 3
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -567,
+            5
+          ]
+        ],
+        "exponent_sum": 5
+      }
+    },
+    "29": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            609,
+            3
+          ]
+        ],
+        "exponent_sum": 3
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -609,
+            1
+          ],
+          [
+            -911,
+            3
+          ]
+        ],
+        "exponent_sum": 4
+      }
+    },
+    "31": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            651,
+            1
+          ],
+          [
+            979,
+            1
+          ],
+          [
+            1471,
+            1
+          ],
+          [
+            2209,
+            3
+          ]
+        ],
+        "exponent_sum": 6
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -651,
+            2
+          ]
+        ],
+        "exponent_sum": 2
+      }
+    },
+    "33": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            693,
+            2
+          ]
+        ],
+        "exponent_sum": 2
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -693,
+            1
+          ],
+          [
+            -1037,
+            1
+          ],
+          [
+            -1553,
+            1
+          ],
+          [
+            -2327,
+            6
+          ]
+        ],
+        "exponent_sum": 9
+      }
+    },
+    "37": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            777,
+            5
+          ]
+        ],
+        "exponent_sum": 5
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -777,
+            1
+          ],
+          [
+            -1163,
+            2
+          ]
+        ],
+        "exponent_sum": 3
+      }
+    },
+    "39": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            819,
+            1
+          ],
+          [
+            1231,
+            1
+          ],
+          [
+            1849,
+            4
+          ],
+          [
+            347,
+            1
+          ],
+          [
+            523,
+            1
+          ],
+          [
+            787,
+            1
+          ],
+          [
+            1183,
+            1
+          ],
+          [
+            1777,
+            3
+          ]
+        ],
+        "exponent_sum": 13
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -819,
+            2
+          ]
+        ],
+        "exponent_sum": 2
+      }
+    },
+    "47": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            987,
+            1
+          ],
+          [
+            1483,
+            1
+          ],
+          [
+            2227,
+            1
+          ],
+          [
+            3343,
+            1
+          ],
+          [
+            5017,
+            4
+          ],
+          [
+            941,
+            2
+          ]
+        ],
+        "exponent_sum": 10
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -987,
+            2
+          ]
+        ],
+        "exponent_sum": 2
+      }
+    },
+    "51": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            1071,
+            1
+          ],
+          [
+            1609,
+            5
+          ]
+        ],
+        "exponent_sum": 6
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -1071,
+            3
+          ]
+        ],
+        "exponent_sum": 3
+      }
+    },
+    "57": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            1197,
+            2
+          ]
+        ],
+        "exponent_sum": 2
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -1197,
+            1
+          ],
+          [
+            -1793,
+            1
+          ],
+          [
+            -2687,
+            3
+          ]
+        ],
+        "exponent_sum": 5
+      }
+    },
+    "63": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            1323,
+            1
+          ],
+          [
+            1987,
+            1
+          ],
+          [
+            2983,
+            1
+          ],
+          [
+            4477,
+            2
+          ]
+        ],
+        "exponent_sum": 5
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -1323,
+            2
+          ]
+        ],
+        "exponent_sum": 2
+      }
+    },
+    "81": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            1701,
+            2
+          ]
+        ],
+        "exponent_sum": 2
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -1701,
+            1
+          ],
+          [
+            -2549,
+            1
+          ],
+          [
+            -3821,
+            1
+          ],
+          [
+            -5729,
+            1
+          ],
+          [
+            -8591,
+            3
+          ]
+        ],
+        "exponent_sum": 7
+      }
+    },
+    "99": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            2079,
+            1
+          ],
+          [
+            3121,
+            3
+          ]
+        ],
+        "exponent_sum": 4
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -2079,
+            3
+          ]
+        ],
+        "exponent_sum": 3
+      }
+    },
+    "117": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            2457,
+            4
+          ],
+          [
+            461,
+            2
+          ]
+        ],
+        "exponent_sum": 6
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -2457,
+            1
+          ],
+          [
+            -3683,
+            2
+          ]
+        ],
+        "exponent_sum": 3
+      }
+    },
+    "121": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            2541,
+            2
+          ]
+        ],
+        "exponent_sum": 2
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -2541,
+            1
+          ],
+          [
+            -3809,
+            1
+          ],
+          [
+            -5711,
+            3
+          ]
+        ],
+        "exponent_sum": 5
+      }
+    },
+    "151": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            3171,
+            1
+          ],
+          [
+            4759,
+            1
+          ],
+          [
+            7141,
+            2
+          ]
+        ],
+        "exponent_sum": 4
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -3171,
+            2
+          ]
+        ],
+        "exponent_sum": 2
+      }
+    },
+    "157": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            3297,
+            3
+          ]
+        ],
+        "exponent_sum": 3
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -3297,
+            1
+          ],
+          [
+            -4943,
+            3
+          ]
+        ],
+        "exponent_sum": 4
+      }
+    },
+    "207": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            4347,
+            1
+          ],
+          [
+            6523,
+            1
+          ],
+          [
+            9787,
+            1
+          ],
+          [
+            14683,
+            1
+          ],
+          [
+            22027,
+            1
+          ],
+          [
+            33043,
+            1
+          ],
+          [
+            49567,
+            1
+          ],
+          [
+            74353,
+            3
+          ]
+        ],
+        "exponent_sum": 10
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -4347,
+            2
+          ]
+        ],
+        "exponent_sum": 2
+      }
+    },
+    "217": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            4557,
+            2
+          ]
+        ],
+        "exponent_sum": 2
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -4557,
+            1
+          ],
+          [
+            -6833,
+            1
+          ],
+          [
+            -10247,
+            4
+          ],
+          [
+            -1921,
+            1
+          ],
+          [
+            -2879,
+            3
+          ]
+        ],
+        "exponent_sum": 10
+      }
+    },
+    "267": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            5607,
+            1
+          ],
+          [
+            8413,
+            2
+          ]
+        ],
+        "exponent_sum": 3
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -5607,
+            4
+          ],
+          [
+            -1051,
+            2
+          ]
+        ],
+        "exponent_sum": 6
+      }
+    },
+    "447": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            9387,
+            1
+          ],
+          [
+            14083,
+            1
+          ],
+          [
+            21127,
+            1
+          ],
+          [
+            31693,
+            2
+          ]
+        ],
+        "exponent_sum": 5
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -9387,
+            2
+          ]
+        ],
+        "exponent_sum": 2
+      }
+    },
+    "513": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            10773,
+            2
+          ]
+        ],
+        "exponent_sum": 2
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -10773,
+            1
+          ],
+          [
+            -16157,
+            1
+          ],
+          [
+            -24233,
+            1
+          ],
+          [
+            -36347,
+            2
+          ]
+        ],
+        "exponent_sum": 5
+      }
+    },
+    "541": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            11361,
+            3
+          ]
+        ],
+        "exponent_sum": 3
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -11361,
+            1
+          ],
+          [
+            -17039,
+            3
+          ]
+        ],
+        "exponent_sum": 4
+      }
+    },
+    "591": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            12411,
+            1
+          ],
+          [
+            18619,
+            1
+          ],
+          [
+            27931,
+            1
+          ],
+          [
+            41899,
+            1
+          ],
+          [
+            62851,
+            1
+          ],
+          [
+            94279,
+            1
+          ],
+          [
+            141421,
+            2
+          ]
+        ],
+        "exponent_sum": 8
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -12411,
+            2
+          ]
+        ],
+        "exponent_sum": 2
+      }
+    },
+    "649": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            13629,
+            2
+          ]
+        ],
+        "exponent_sum": 2
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -13629,
+            1
+          ],
+          [
+            -20441,
+            1
+          ],
+          [
+            -30659,
+            2
+          ]
+        ],
+        "exponent_sum": 4
+      }
+    },
+    "691": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            14511,
+            1
+          ],
+          [
+            21769,
+            5
+          ]
+        ],
+        "exponent_sum": 6
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -14511,
+            3
+          ]
+        ],
+        "exponent_sum": 3
+      }
+    },
+    "723": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            15183,
+            1
+          ],
+          [
+            22777,
+            4
+          ],
+          [
+            4271,
+            1
+          ],
+          [
+            6409,
+            5
+          ]
+        ],
+        "exponent_sum": 11
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -15183,
+            3
+          ]
+        ],
+        "exponent_sum": 3
+      }
+    },
+    "927": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            19467,
+            1
+          ],
+          [
+            29203,
+            1
+          ],
+          [
+            43807,
+            1
+          ],
+          [
+            65713,
+            3
+          ]
+        ],
+        "exponent_sum": 6
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -19467,
+            2
+          ]
+        ],
+        "exponent_sum": 2
+      }
+    },
+    "1059": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            22239,
+            1
+          ],
+          [
+            33361,
+            3
+          ]
+        ],
+        "exponent_sum": 4
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -22239,
+            3
+          ]
+        ],
+        "exponent_sum": 3
+      }
+    },
+    "1269": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            26649,
+            4
+          ],
+          [
+            4997,
+            2
+          ]
+        ],
+        "exponent_sum": 6
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -26649,
+            1
+          ],
+          [
+            -39971,
+            2
+          ]
+        ],
+        "exponent_sum": 3
+      }
+    },
+    "2751": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            57771,
+            1
+          ],
+          [
+            86659,
+            1
+          ],
+          [
+            129991,
+            1
+          ],
+          [
+            194989,
+            2
+          ]
+        ],
+        "exponent_sum": 5
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -57771,
+            2
+          ]
+        ],
+        "exponent_sum": 2
+      }
+    },
+    "18443": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            387303,
+            1
+          ],
+          [
+            580957,
+            2
+          ]
+        ],
+        "exponent_sum": 3
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -387303,
+            4
+          ],
+          [
+            -72619,
+            2
+          ]
+        ],
+        "exponent_sum": 6
+      }
+    },
+    "19431": {
+      "positive": {
+        "status": "reject",
+        "path": [
+          [
+            408051,
+            1
+          ],
+          [
+            612079,
+            1
+          ],
+          [
+            918121,
+            6
+          ]
+        ],
+        "exponent_sum": 8
+      },
+      "negative": {
+        "status": "reject",
+        "path": [
+          [
+            -408051,
+            2
+          ]
+        ],
+        "exponent_sum": 2
+      }
+    }
+  },
+  "counts": {
+    "reject": 80
+  }
+}

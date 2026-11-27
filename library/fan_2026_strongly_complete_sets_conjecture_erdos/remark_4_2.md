@@ -6,9 +6,9 @@ desc: |
   divergent sums of distances to integers were strongly complete, the
   nonzero floors of the doubling multiples of two reals whose ratio is not a
   power of two, one of them not a dyadic rational, would be strongly
-  complete; the proved threshold is five.
+  complete; the paper's claimed threshold is five.
 created: 2026-09-28T03:20:00Z
-updated: 2026-10-07T20:53:41Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***

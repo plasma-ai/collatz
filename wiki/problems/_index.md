@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T04:31:28Z
-updated: 2026-10-07T04:31:55Z
+updated: 2026-11-25T09:17:17Z
 ---
 
 # problems
@@ -38,7 +38,9 @@ derived from the claim pages under its `claims/` folder, as
 [docs/anatomy.md](../../docs/anatomy.md) "Problems and claims" states, and the
 tags are the library's shelves. The project's own theorems stay claim cards
 under [[theory/_index|theory/]], named on the problem pages in prose; the claim
-pages record results claimed from outside the project. The Collatz conjecture,
-the no-nontrivial-cycles problem and Mahler's 3/2 problem derive `status: open`,
-`claim: none` from partial claim pages; the other four have no claim page and
-stand at the same values, the standing zero claims derive.
+pages record results claimed from outside the project. The no-nontrivial-cycles
+problem and Mahler's 3/2 problem derive `status: open`, `claim: none` from
+partial claim pages, and the Collatz conjecture derives `status: claimed`,
+`claim: proved` from a pending full-proof claim page, a claim and not its
+acceptance; the other four have no claim page and stand at `status: open`,
+`claim: none`, the standing zero claims derive.

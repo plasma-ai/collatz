@@ -1,0 +1,588 @@
+{
+  "digit_first": [
+    {
+      "args": [
+        4,
+        4,
+        0,
+        -40,
+        32,
+        0
+      ],
+      "H": 9160,
+      "k3": -1422,
+      "norm_floor": 10375,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        4,
+        4,
+        0,
+        -40,
+        32,
+        1
+      ],
+      "H": 9358,
+      "k3": -1546,
+      "norm_floor": 10584,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        4,
+        4,
+        4,
+        -40,
+        32,
+        0
+      ],
+      "H": 16443,
+      "k3": -2105,
+      "norm_floor": 18759,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        4,
+        4,
+        4,
+        -40,
+        32,
+        1
+      ],
+      "H": 16753,
+      "k3": -2291,
+      "norm_floor": 19059,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        4,
+        8,
+        0,
+        -40,
+        32,
+        0
+      ],
+      "H": 26488,
+      "k3": -2582,
+      "norm_floor": 31487,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        4,
+        8,
+        0,
+        -40,
+        32,
+        1
+      ],
+      "H": 26806,
+      "k3": -2794,
+      "norm_floor": 31835,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        8,
+        8,
+        0,
+        -40,
+        32,
+        0
+      ],
+      "H": 246373,
+      "k3": -10500,
+      "norm_floor": 296980,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        8,
+        8,
+        0,
+        -40,
+        32,
+        1
+      ],
+      "H": 248061,
+      "k3": -11904,
+      "norm_floor": 299630,
+      "positive_gain": false
+    }
+  ],
+  "digit_carry": [
+    {
+      "args": [
+        8,
+        4,
+        0,
+        -40,
+        32,
+        0
+      ],
+      "H": 80274,
+      "k3": -5881,
+      "norm_floor": 94422,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        8,
+        4,
+        0,
+        -40,
+        32,
+        1
+      ],
+      "H": 81795,
+      "k3": -6980,
+      "norm_floor": 96275,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        8,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "H": 22382,
+      "k3": -61180,
+      "norm_floor": 42650,
+      "positive_gain": false
+    }
+  ],
+  "affine_and_plateau": [
+    {
+      "args": [
+        4,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "H": 4554,
+      "k3": -6710,
+      "norm_floor": 7132,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        4,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "H": 14478,
+      "k3": -20142,
+      "norm_floor": 21244,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        8,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "H": 74658,
+      "k3": -190764,
+      "norm_floor": 122781,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        4,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "H": 1224,
+      "k3": -1936,
+      "norm_floor": 1704,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        8,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "H": 4397,
+      "k3": -13248,
+      "norm_floor": 8623,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        8,
+        1,
+        1,
+        -43,
+        30,
+        0
+      ],
+      "H": 17980,
+      "k3": -4008,
+      "norm_floor": 21047,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        8,
+        1,
+        1,
+        -45,
+        32,
+        0
+      ],
+      "H": 17980,
+      "k3": -3378,
+      "norm_floor": 21025,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        8,
+        1,
+        1,
+        -49,
+        32,
+        0
+      ],
+      "H": 17980,
+      "k3": -3354,
+      "norm_floor": 20982,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        8,
+        1,
+        1,
+        -40,
+        26,
+        0
+      ],
+      "H": 17977,
+      "k3": -5240,
+      "norm_floor": 21039,
+      "positive_gain": false
+    }
+  ],
+  "critical_replay": [
+    {
+      "args": [
+        4,
+        1,
+        1,
+        -40,
+        32,
+        0
+      ],
+      "H": 2796,
+      "k3": -713,
+      "norm_floor": 2879,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        6,
+        1,
+        5,
+        -40,
+        32,
+        0
+      ],
+      "H": 17487,
+      "k3": -2501,
+      "norm_floor": 19470,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        8,
+        1,
+        1,
+        -40,
+        32,
+        0
+      ],
+      "H": 17977,
+      "k3": -2641,
+      "norm_floor": 19857,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        10,
+        1,
+        8,
+        -40,
+        32,
+        0
+      ],
+      "H": 76136,
+      "k3": -6717,
+      "norm_floor": 88040,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        12,
+        1,
+        1,
+        -40,
+        32,
+        0
+      ],
+      "H": 55780,
+      "k3": -5751,
+      "norm_floor": 63865,
+      "positive_gain": false
+    }
+  ],
+  "reciprocal_first": [
+    {
+      "args": [
+        4,
+        1,
+        1,
+        "reciprocal",
+        1,
+        0
+      ],
+      "H": 3418,
+      "k3": 859,
+      "norm_floor": 5475,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        4,
+        1,
+        1,
+        "reciprocal",
+        2,
+        0
+      ],
+      "H": 4157,
+      "k3": 1711,
+      "norm_floor": 9528,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        4,
+        1,
+        1,
+        "reciprocal",
+        4,
+        0
+      ],
+      "H": 6000,
+      "k3": 3799,
+      "norm_floor": 19453,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        8,
+        1,
+        1,
+        "reciprocal",
+        1,
+        0
+      ],
+      "H": 20542,
+      "k3": 3197,
+      "norm_floor": 39999,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        8,
+        1,
+        1,
+        "reciprocal",
+        2,
+        0
+      ],
+      "H": 23394,
+      "k3": 5931,
+      "norm_floor": 70168,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        8,
+        1,
+        1,
+        "reciprocal",
+        4,
+        0
+      ],
+      "H": 29931,
+      "k3": 12167,
+      "norm_floor": 139182,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        8,
+        1,
+        1,
+        "reciprocal",
+        8,
+        0
+      ],
+      "H": 46365,
+      "k3": 27695,
+      "norm_floor": 311290,
+      "positive_gain": false
+    }
+  ],
+  "series_first": [
+    {
+      "args": [
+        4,
+        1,
+        1,
+        "series",
+        0,
+        0
+      ],
+      "H": 3032,
+      "k3": 184,
+      "norm_floor": 3096,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        4,
+        1,
+        1,
+        "series",
+        1,
+        0
+      ],
+      "H": 3092,
+      "k3": 24,
+      "norm_floor": 3380,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        4,
+        1,
+        1,
+        "series",
+        2,
+        0
+      ],
+      "H": 3269,
+      "k3": -184,
+      "norm_floor": 3740,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        4,
+        1,
+        1,
+        "series",
+        4,
+        0
+      ],
+      "H": 3560,
+      "k3": -582,
+      "norm_floor": 4430,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        8,
+        1,
+        1,
+        "series",
+        0,
+        0
+      ],
+      "H": 19086,
+      "k3": 688,
+      "norm_floor": 21054,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        8,
+        1,
+        1,
+        "series",
+        2,
+        0
+      ],
+      "H": 19919,
+      "k3": -560,
+      "norm_floor": 23182,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        8,
+        1,
+        1,
+        "series",
+        4,
+        0
+      ],
+      "H": 21158,
+      "k3": -1871,
+      "norm_floor": 25410,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        8,
+        1,
+        1,
+        "series",
+        8,
+        0
+      ],
+      "H": 23650,
+      "k3": -4680,
+      "norm_floor": 30162,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        8,
+        1,
+        1,
+        "series",
+        16,
+        0
+      ],
+      "H": 28634,
+      "k3": -11064,
+      "norm_floor": 40880,
+      "positive_gain": false
+    }
+  ]
+}

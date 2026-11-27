@@ -7,7 +7,7 @@ desc: |
   one color a graph with independence number at most 2 and clique number at
   most r − 1.
 created: 2026-10-08T14:24:01Z
-updated: 2026-10-08T14:24:01Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -16,10 +16,10 @@ updated: 2026-10-08T14:24:01Z
 
 **Setting** (§2, p. 2). The edges of $K_{r^2+1}$ are colored with $r$ colors
 so that every $(r+1)$-set of vertices sees all $r$ colors, the hypothetical
-counterexample to the Erdős–Gyárfás question that the paper refutes, and $G_i$
-is the graph of the edges of color $i$. Then $\alpha(G_i)\le r$ (equation
-(1)), and every $(r+1)$-set spans at most $\binom r2+1$ edges of color $i$
-(equation (2)).
+counterexample to the Erdős–Gyárfás question that the paper claims to refute,
+and $G_i$ is the graph of the edges of color $i$. Then $\alpha(G_i)\le r$
+(equation (1)), and every $(r+1)$-set spans at most $\binom r2+1$ edges of
+color $i$ (equation (2)).
 
 **Theorem 2.1** (Colored terminal core, p. 3). "Let $r\ge6$. There is no
 vertex set $W$ of order at least $2r$ such that

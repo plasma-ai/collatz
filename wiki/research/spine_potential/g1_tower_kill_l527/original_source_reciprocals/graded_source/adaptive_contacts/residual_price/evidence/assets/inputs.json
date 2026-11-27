@@ -1,0 +1,696 @@
+{
+  "residual": [
+    {
+      "arguments": [
+        "third reset narrow",
+        11417944064,
+        3,
+        [
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        5,
+        8
+      ],
+      "expected": {
+        "old_W": 26,
+        "new_W": 50,
+        "new_image_rank": 3,
+        "residual_zero_image_smith": [
+          14507109835375550096474112
+        ],
+        "actual_value_obstruction_order": 16777216
+      }
+    },
+    {
+      "arguments": [
+        "third reset widened head",
+        11417944064,
+        3,
+        [
+          3,
+          2,
+          2,
+          2,
+          2
+        ],
+        5,
+        8
+      ],
+      "expected": {
+        "old_W": 26,
+        "new_W": 50,
+        "new_image_rank": 5,
+        "residual_zero_image_smith": [
+          2097152,
+          2305843009213693952,
+          73786976294838206464
+        ],
+        "actual_value_obstruction_order": 16777216
+      }
+    },
+    {
+      "arguments": [
+        "third reset full width",
+        11417944064,
+        3,
+        [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        5,
+        8
+      ],
+      "expected": {
+        "old_W": 26,
+        "new_W": 49,
+        "new_image_rank": 5,
+        "residual_zero_image_smith": [
+          2097152,
+          2199023255552,
+          17592186044416
+        ],
+        "actual_value_obstruction_order": 8388608
+      }
+    },
+    {
+      "arguments": [
+        "seed seven",
+        7,
+        3,
+        [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        12,
+        14
+      ],
+      "expected": {
+        "old_W": 12,
+        "new_W": 14,
+        "new_image_rank": 5,
+        "residual_zero_image_smith": [
+          1,
+          4
+        ],
+        "actual_value_obstruction_order": 4
+      }
+    },
+    {
+      "arguments": [
+        "signed cycle",
+        -5,
+        3,
+        [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        12,
+        14
+      ],
+      "expected": {
+        "old_W": 12,
+        "new_W": null,
+        "new_image_rank": 4,
+        "residual_zero_image_smith": [
+          1
+        ],
+        "actual_value_obstruction_order": null
+      }
+    },
+    {
+      "arguments": [
+        "multiplier five",
+        94208,
+        5,
+        [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        12,
+        14
+      ],
+      "expected": {
+        "old_W": 27,
+        "new_W": 42,
+        "new_image_rank": 5,
+        "residual_zero_image_smith": [
+          134217728,
+          4294967296
+        ],
+        "actual_value_obstruction_order": 32768
+      }
+    }
+  ],
+  "boundary": [
+    {
+      "arguments": [
+        "narrow-before",
+        11417944064,
+        3,
+        [
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        5
+      ],
+      "expected": {
+        "nu": 26,
+        "jet_orders": [
+          26,
+          1,
+          0,
+          0,
+          0
+        ],
+        "kappa": 38,
+        "exact_elementary_root_exponents": [
+          39,
+          39,
+          39,
+          39
+        ],
+        "complete_mixed_binary_couplings": [
+          {
+            "linear": [
+              3845121,
+              1,
+              0,
+              0,
+              0
+            ],
+            "modulus": 16777216
+          },
+          {
+            "linear": [
+              50344925185,
+              -5119,
+              16777216,
+              0,
+              0
+            ],
+            "modulus": 274877906944
+          }
+        ],
+        "primitive_V": 26,
+        "nonnegative": false
+      }
+    },
+    {
+      "arguments": [
+        "narrow-after",
+        11417944064,
+        3,
+        [
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        8
+      ],
+      "expected": {
+        "rank": 3,
+        "captured": false
+      }
+    },
+    {
+      "arguments": [
+        "widen-head",
+        11417944064,
+        3,
+        [
+          3,
+          2,
+          2,
+          2,
+          2
+        ],
+        8
+      ],
+      "expected": {
+        "nu": 50,
+        "jet_orders": [
+          50,
+          26,
+          0,
+          0,
+          0
+        ],
+        "kappa": 34,
+        "exact_elementary_root_exponents": [
+          39,
+          39,
+          39,
+          39
+        ],
+        "complete_mixed_binary_couplings": [
+          {
+            "linear": [
+              3073,
+              1,
+              0,
+              0,
+              0
+            ],
+            "modulus": 8192
+          },
+          {
+            "linear": [
+              -350209,
+              0,
+              1,
+              0,
+              0
+            ],
+            "modulus": 2097152
+          }
+        ],
+        "primitive_V": 50,
+        "nonnegative": false
+      }
+    },
+    {
+      "arguments": [
+        "full-width",
+        11417944064,
+        3,
+        [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        8
+      ],
+      "expected": {
+        "nu": 49,
+        "jet_orders": [
+          49,
+          18,
+          0,
+          0,
+          0
+        ],
+        "kappa": 0,
+        "exact_elementary_root_exponents": [
+          18,
+          18,
+          18,
+          18
+        ],
+        "complete_mixed_binary_couplings": [],
+        "primitive_V": 49,
+        "nonnegative": false
+      }
+    },
+    {
+      "arguments": [
+        "seed-seven",
+        7,
+        3,
+        [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        14
+      ],
+      "expected": {
+        "nu": 14,
+        "jet_orders": [
+          14,
+          0,
+          0,
+          0,
+          0
+        ],
+        "kappa": 0,
+        "exact_elementary_root_exponents": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "complete_mixed_binary_couplings": [],
+        "primitive_V": 12,
+        "nonnegative": true
+      }
+    },
+    {
+      "arguments": [
+        "signed-cycle",
+        -5,
+        3,
+        [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        14
+      ],
+      "expected": {
+        "rank": 4,
+        "captured": true
+      }
+    },
+    {
+      "arguments": [
+        "quinary",
+        94208,
+        5,
+        [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        14
+      ],
+      "expected": {
+        "nu": 42,
+        "jet_orders": [
+          42,
+          12,
+          0,
+          0,
+          0
+        ],
+        "kappa": 2,
+        "exact_elementary_root_exponents": [
+          14,
+          14,
+          14,
+          14
+        ],
+        "complete_mixed_binary_couplings": [
+          {
+            "linear": [
+              -1,
+              1,
+              1,
+              0,
+              0
+            ],
+            "modulus": 4
+          }
+        ],
+        "primitive_V": 42,
+        "nonnegative": false
+      }
+    },
+    {
+      "arguments": [
+        "quinary-cycle",
+        1,
+        5,
+        [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        14
+      ],
+      "expected": {
+        "rank": 4,
+        "captured": true
+      }
+    },
+    {
+      "arguments": [
+        "quinary-cycle-wide",
+        1,
+        5,
+        [
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        14
+      ],
+      "expected": {
+        "nu": 14,
+        "jet_orders": [
+          14,
+          0,
+          0,
+          0,
+          0
+        ],
+        "kappa": 0,
+        "exact_elementary_root_exponents": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "complete_mixed_binary_couplings": [],
+        "primitive_V": 8,
+        "nonnegative": true
+      }
+    }
+  ],
+  "growing_carries": {
+    "62": [
+      4,
+      56,
+      49,
+      75,
+      246,
+      4,
+      1237474705058972
+    ],
+    "63": [
+      8,
+      49,
+      36,
+      25,
+      116,
+      140,
+      2474949410117942
+    ]
+  },
+  "norm_jump_upper": [
+    -36381062796692502626702718595669,
+    -46554684944471160681636641404468,
+    702162142974126774287997881528,
+    2833959056155233981294569127,
+    35810196153081227859354658,
+    -341664422669902339461904,
+    51395101559479863909790
+  ],
+  "division": [
+    [
+      "widened-head",
+      11417944064,
+      3,
+      [
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      8
+    ],
+    [
+      "full-width",
+      11417944064,
+      3,
+      [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      8
+    ],
+    [
+      "seed-seven",
+      7,
+      3,
+      [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      14
+    ],
+    [
+      "signed-cycle",
+      -5,
+      3,
+      [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      14
+    ],
+    [
+      "quinary",
+      94208,
+      5,
+      [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      14
+    ],
+    [
+      "cross-reset",
+      530676453887,
+      3,
+      [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      22
+    ]
+  ],
+  "frames": [
+    {
+      "arguments": [
+        "retained-reset",
+        11417944064,
+        3,
+        8
+      ],
+      "expected": {
+        "row_degrees": [
+          2,
+          2,
+          2,
+          1,
+          1
+        ],
+        "determinant_valuation": 185,
+        "uniform_value_conductor": 71,
+        "missing_binary_saturation_bits": 75,
+        "full_cap_W": 50
+      }
+    },
+    {
+      "arguments": [
+        "seed-seven",
+        7,
+        3,
+        14
+      ],
+      "expected": {
+        "row_degrees": [
+          3,
+          3,
+          3,
+          3,
+          2
+        ],
+        "determinant_valuation": 14,
+        "uniform_value_conductor": 14,
+        "missing_binary_saturation_bits": 0,
+        "full_cap_W": 14
+      }
+    },
+    {
+      "arguments": [
+        "signed-cycle",
+        -5,
+        3,
+        14
+      ],
+      "expected": {
+        "row_degrees": [
+          6,
+          2,
+          2,
+          2,
+          2
+        ],
+        "determinant_valuation": 24,
+        "uniform_value_conductor": 18
+      }
+    },
+    {
+      "arguments": [
+        "quinary",
+        94208,
+        5,
+        14
+      ],
+      "expected": {
+        "row_degrees": [
+          3,
+          3,
+          3,
+          3,
+          2
+        ],
+        "determinant_valuation": 145,
+        "uniform_value_conductor": 68,
+        "missing_binary_saturation_bits": 32,
+        "full_cap_W": 54
+      }
+    },
+    {
+      "arguments": [
+        "growing-control",
+        62,
+        3,
+        64
+      ],
+      "expected": {
+        "row_degrees": [
+          13,
+          13,
+          13,
+          13,
+          12
+        ],
+        "determinant_valuation": 99,
+        "uniform_value_conductor": 89,
+        "missing_binary_saturation_bits": 7,
+        "full_cap_W": 88
+      }
+    }
+  ]
+}

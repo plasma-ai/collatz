@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-10-07T20:42:02Z
+updated: 2026-11-25T07:28:20Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count
@@ -121,6 +121,15 @@ the avoidance clause stays the honest residual.
   below: repulsion is only needed in the surviving sign/beta lanes.
   Character-sum equidistribution of the dlogs would re-enter the
   Fourier fence and needs its own escape statement.
+  The Riemann hypothesis for Dirichlet L-functions, a theorem
+  ([[../library/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the
+  Lean proof of that hypothesis, the theorem this item weighs against
+  DL-POSITION]]), does not
+  supply DL-POSITION: no character expansion of a window of at most
+  about `phi(D)^{1/2}` offsets, with one bound for all nonprincipal
+  characters, controls its count or certifies it empty up to `D/2`, as
+  [[research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count/_index|the
+  L568 copy of this lead records, with the window lengths it covers]].
 - **DL-ANCHOR (window identification).** Identify the wall-relevant
   offset windows Omega_k and prove their offsets agree with the
   exponents the avoidance list counts, for both signs and both prime

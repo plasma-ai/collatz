@@ -1,0 +1,11 @@
+     rebuilt 26 files of the pinned tools/ tree and main.py
+     import probe exit 0
+     sources: ['tools/core/harness.py', 'tools/core/harness.py', 'tools/core/maps.py']
+  [ok] whole pinned tools package exports the names from harness.py and maps.py
+     --quick: pinned-package run exit 0, shim run exit 0
+  [ok] --quick: exit 0, ALL CHECKS PASS (21 checks) with the whole pinned package
+  [ok] --quick: transcript equals the shim run's transcript
+     full: pinned-package run exit 0, shim run exit 0
+  [ok] full: exit 0, ALL CHECKS PASS (22 checks) with the whole pinned package
+  [ok] full: transcript equals the shim run's transcript
+ALL CHECKS PASS

@@ -1,0 +1,5 @@
+| id | claim | area | status | tier | lean |
+| --- | --- | --- | --- | --- | --- |
+| L26 | [schema v1 reduction](theory/spine_potential/L26_schema_v1_reduction/_index.md) | spine_potential | proved | 1 | `Collatz.L26.claim` |
+| L37 | [vt transition structure](theory/spine_potential/L37_vt_transition_structure/_index.md) | spine_potential | proved | 0 |  |
+| L62 | [t gauge capstone](theory/spine_potential/L62_t_gauge_capstone/_index.md) | spine_potential | proved | 0 |  |

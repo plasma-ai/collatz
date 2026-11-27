@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T06:42:50Z
-updated: 2026-10-19T19:45:33Z
+updated: 2026-11-26T19:48:49Z
 ---
 
 # lean_authoring
@@ -368,22 +368,70 @@ governs here.
 - **Module names.** Claim modules are `Collatz.<Area>.<Claim>.<Leaf>`, so a
   targeted build reads `lake build Collatz.<Area>.<Claim>.<Leaf>`. The reference
   linter is `collatz reflint`.
+
 - **Accepted closure.** Kernel evaluation and compiled evaluation are both
   permissible under the axiom policy; the accepted closure is `lean/Collatz/`,
   and a proof that uses `native_decide` records `assumes: compiler` on its card
   under [[compiler_trust]]. Here the Lean gate reads the sources before the
-  build and refuses a `native_decide`, `decide +native` or `native :=` option
-  inside an `example`, whose compiler axiom no declaration carries, so a
-  Fidelity pin that needs compiled evaluation is a `#guard`. It also refuses, in
-  a corpus module, a `set_option` line that mentions `sorry`, any spelling of
-  the `warn.sorry` option and `#guard_msgs`, comments included, since each could
-  hide the build's sorry warning (`lean/README.md` "Warrant model").
+  build, with Lean's own parser, and refuses an `example`, which leaves no
+  declaration for the audit or the kernel replay to check. So a Fidelity pin
+  that the kernel checks is a named theorem, `private theorem pin_<n>` where
+  nothing better names it (a `private def` when its type is data and not a
+  proposition), and a pin that needs compiled evaluation is a `#guard`. The same
+  pass refuses any command, option or attribute that is not on its list, and
+  each listed form through which a proof or a term runs code written in the
+  file, such as `run_tac`, a tactic setting given as a term (`(config := …)`),
+  and `unsafe`. `lean/README.md` "Before the build" gives the lists and says
+  what a new entry needs.
+
+- **`open` inside a namespace.** Inside `namespace A`, Lean takes `open B` as
+  `A.B` once the corpus declares any name under `A.B`, such as a lemma named
+  `B.foo` stated inside `namespace A`, and as the library's `B` only otherwise.
+  The gate reads the sources before a build and cannot tell which the compiler
+  will take, so it refuses that `open` whenever the corpus declares such a name.
+  Write `open _root_.B` for the library's namespace.
+
+- **What a source may hold.** The gate refuses by kind, so it also refuses some
+  things an author writes in good faith. What to write instead:
+
+  - `notation`, `local notation`, `macro`, `syntax`, `elab`: for a term, a `def`
+    or an `abbrev` for the thing, and its name where the notation stood; for a
+    tactic, its tactics written out where it was used. The corpus declares no
+    syntax, so that every file parses as the libraries alone make it parse.
+  - `#print`, `#check`, `#synth`, `#eval`, `#guard_msgs`, `#exit`, `run_cmd`,
+    `initialize`: remove them before committing. They check nothing that the
+    gate keeps, and the last two run code as the file is compiled.
+    `#print axioms` and `#guard` are allowed.
+  - `@[reducible] def`: an `abbrev`.
+  - `irreducible_def`: a `def` marked `@[irreducible]`, and its unfolding lemma
+    stated by hand where a proof needs it.
+  - `@[simps]`: the projection lemmas it would make, each stated as a
+    `@[simp] theorem`.
+  - `@[to_additive]`: the additive statement written out, with its own proof.
+  - a tactic setting given as a term, such as `simp (maxSteps := n)`: the
+    `+name` or `-name` form where the setting is a switch.
+  - `example`: a named theorem, as "Accepted closure" says.
+  - a syntax quotation, `` `(…) ``: the term itself. The corpus holds no
+    metaprogramming, and a quotation that names a parser would have the compiler
+    run it.
+  - an erased attribute, `attribute [-simp] name`: leave the attribute where it
+    is and leave the lemma out at the call, `simp [-name]`, or name what the
+    call may use, `simp only […]`.
+  - `mutual`, and any kind not named here: there is nothing to write in its
+    place. It needs a change to a list, as the next paragraph says.
+
+  A kind that the corpus comes to need goes on its list by a change to
+  `lean/Audit/Sources.lean` with a fixture beside it; `lean/README.md` "Before
+  the build" says what the lists are for.
+
 - **Accumulator twin, in-tree shape.**
   `Collatz/Wall/L261_CfLadderFloors/Cells.lean` holds `wordCP`, `wordCP_spec`,
   and `chkRot1054`.
+
 - **Bare-namespace constants.** The shared map `collatzT` is a constant of the
   bare `Collatz` namespace, of the kind the statement digests leave untracked
   and the `surface` digest covers.
+
 - **Bare-namespace promotion is a dedicated refactor.** Claim folders declare
   shared vocabulary in the bare `Collatz` namespace — for example L325's
   `TOrbitDiverges_iterate` and `oddSteps_succ` in its `TameWindow.lean` leaf —

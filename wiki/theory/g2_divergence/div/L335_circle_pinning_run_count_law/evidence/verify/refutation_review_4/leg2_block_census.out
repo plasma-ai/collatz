@@ -1,0 +1,42 @@
+L335 independent leg 2 (full); subject: wiki/theory/g2_divergence/div/L335_circle_pinning_run_count_law/{_index.md (statement field), _proof.md, evidence/main.py} as frozen at 2026-11-11T00:28:46Z; examined 2026-11-11 (UTC)
+  [ok] 1. L329(a) letter dichotomy, every odd x in B_j, j = 2..24
+  [ok] 2. (a)(iv) interface at full continuing length; dwell_j(gamma_j) = 1
+  [ok] 3. internal words avoid 11 and 222
+  [ok] 4. same intrinsic word of length L-1 => same residue mod 2^{E_w}
+  [ok] 5. (c) arc by arc: arc word = intrinsic word; count <= |A|/2^E + 1
+  [ok] 6a. (c) N(L) <= 2^{j-E_min(L)} + L, all L >= 2 (exact)
+  [ok] 6b. N(L) <= W(L-1) max(1, 2^{j-E_min(L)}) (multiplicative law)
+  [ok] 7. (d) H_j <= L*(j)
+  [ok] 8. (e) census-mass bound, every 2 <= L_0 < L*(j)
+  [ok]    no in-block cycle met (dwell finite on every scanned block)
+  [ok] NC1. negative control: per-arc bound without + 1 is violated somewhere
+  [ok] NC2. negative control: N(L) <= 2^{j-E_min(L)}/4 is violated somewhere
+  [ok] NC3. negative control: (e) bound / 4 is violated somewhere
+  datum: some (j, L) has N(L) > 2^(j-E_min(L)), i.e. the + L term is used: False
+  datum: tightest (e) ratio mass / bound over the census = 0.4188
+  data per block: j, max dwell, L*(j), H_j, max_L N(L)/(2^{j-E_min(L)}+L)
+    j= 2  max dwell= 1  L*= 3  H_j=0  tightest=0.0000 (0)
+    j= 3  max dwell= 1  L*= 4  H_j=0  tightest=0.0000 (0)
+    j= 4  max dwell= 3  L*= 5  H_j=0  tightest=0.2000 (1/5)
+    j= 5  max dwell= 2  L*= 5  H_j=0  tightest=0.2222 (2/9)
+    j= 6  max dwell= 3  L*= 6  H_j=0  tightest=0.2941 (5/17)
+    j= 7  max dwell= 4  L*= 7  H_j=0  tightest=0.3030 (10/33)
+    j= 8  max dwell= 5  L*= 7  H_j=0  tightest=0.3714 (13/35)
+    j= 9  max dwell= 7  L*= 8  H_j=0  tightest=0.4030 (27/67)
+    j=10  max dwell= 6  L*= 9  H_j=0  tightest=0.4351 (57/131)
+    j=11  max dwell= 6  L*= 9  H_j=0  tightest=0.4324 (16/37)
+    j=12  max dwell= 8  L*=10  H_j=0  tightest=0.4408 (227/515)
+    j=13  max dwell= 8  L*=11  H_j=0  tightest=0.4411 (453/1027)
+    j=14  max dwell= 9  L*=11  H_j=0  tightest=0.4432 (909/2051)
+    j=15  max dwell=10  L*=12  H_j=0  tightest=0.4438 (1819/4099)
+    j=16  max dwell=11  L*=13  H_j=0  tightest=0.4443 (331/745)
+    j=17  max dwell=10  L*=13  H_j=0  tightest=0.4443 (1040/2341)
+    j=18  max dwell=10  L*=14  H_j=0  tightest=0.4444 (14563/32771)
+    j=19  max dwell=13  L*=15  H_j=0  tightest=0.4444 (29125/65539)
+    j=20  max dwell=14  L*=15  H_j=0  tightest=0.4444 (58253/131075)
+    j=21  max dwell=12  L*=16  H_j=0  tightest=0.4444 (116507/262147)
+    j=22  max dwell=14  L*=17  H_j=0  tightest=0.4444 (233017/524291)
+    j=23  max dwell=14  L*=17  H_j=0  tightest=0.4444 (66576/149797)
+    j=24  max dwell=15  L*=18  H_j=0  tightest=0.4444 (932067/2097155)
+  [ok] 9. orbit corollary on 2003 reference orbits
+ALL CHECKS PASS

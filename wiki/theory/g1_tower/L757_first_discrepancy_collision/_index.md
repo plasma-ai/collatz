@@ -23,9 +23,10 @@ statement: |
   Here v_2 is normalized by v_2(2)=1.
 status: proved
 tier: 0
+lean: Collatz.L757.claim
 depends_on: []
 created: 2026-10-20T20:19:31Z
-updated: 2026-10-20T20:19:31Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g1_tower/L757_first_discrepancy_collision
@@ -67,6 +68,12 @@ separation hypothesis.
 Proved, tier 0: an author-recorded argument by Plasma AI.
 The executable checks test the stated identities and controls;
 they are not independent verification of the general statement.
+The declaration named in the `lean:` field, `Collatz.L757.claim`,
+exists in the Lean corpus and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity
+audit of that declaration are retained, so the card stays
+author-recorded (tier 0).
 
 ## Roadmap
 

@@ -23,7 +23,7 @@ tier: 1
 lean: Collatz.L25.claim
 depends_on: [L24]
 created: 2026-07-23T11:43:30Z
-updated: 2026-10-07T21:45:38Z
+updated: 2026-11-26T21:53:56Z
 ---
 
 # theory/spine_potential/L25_reaching_one_equivalence
@@ -47,7 +47,7 @@ certificate this area ever produces will be stated for T or Syr, and this
 page is the sanctioned crossing to the charter statement. Step counts, cycle
 lengths, and stopping-time constants are NOT comparable across the three
 maps -- only the reaching-1 predicate transfers, and exactly that transfer is
-what is proved. No novelty is claimed.
+what is proved. This page makes no claim of priority.
 
 **How to verify.** [_proof.md](_proof.md) proves the step-fusing identities
 (T = C on evens, T = C.C on odds, Syr = T^{v}, odd(n) = T^{v2(n)}(n)) and the

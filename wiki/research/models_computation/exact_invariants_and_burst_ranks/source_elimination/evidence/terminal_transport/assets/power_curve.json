@@ -1,0 +1,278 @@
+{
+  "rows": [
+    {
+      "k": 5,
+      "original_rank_bits": 5,
+      "active_companion_bits": 4,
+      "companion_deadline_from_curve": 3,
+      "terminal_source": "233",
+      "first_forward_clock": 44,
+      "first_direct_clock": 46,
+      "first_fixed_companion_merger_clock": 51,
+      "checked_clause_residual_at_deadline": true,
+      "even_valuation": 3,
+      "negative_cycle_repeats": 1,
+      "negative_cycle_exit": {
+        "residual_v2": 0,
+        "terminal_driver": 1,
+        "upper_terminal": 233
+      },
+      "root_candidate_checks": [
+        {
+          "negative_cycle_index": 0,
+          "root_Q_mod27": 26,
+          "canonical_price_exceeds_original": true
+        }
+      ]
+    },
+    {
+      "k": 29,
+      "original_rank_bits": 29,
+      "active_companion_bits": 28,
+      "companion_deadline_from_curve": 214,
+      "terminal_source": "638",
+      "first_forward_clock": 83,
+      "first_direct_clock": 87,
+      "first_fixed_companion_merger_clock": 246,
+      "checked_clause_residual_at_deadline": false,
+      "even_valuation": 0,
+      "negative_cycle_repeats": 0,
+      "negative_cycle_exit": {
+        "residual_v2": 0,
+        "upper_word": "O",
+        "lower_word": "O",
+        "A": 27,
+        "B": -28,
+        "lower_bits": 42
+      },
+      "root_candidate_checks": []
+    },
+    {
+      "k": 77,
+      "original_rank_bits": 77,
+      "active_companion_bits": 76,
+      "companion_deadline_from_curve": 607,
+      "terminal_source": "already hit1",
+      "first_forward_clock": 158,
+      "first_direct_clock": 162,
+      "first_fixed_companion_merger_clock": 463,
+      "checked_clause_residual_at_deadline": false,
+      "even_valuation": 0,
+      "negative_cycle_repeats": 0,
+      "negative_cycle_exit": {
+        "residual_v2": 0,
+        "upper_word": "O",
+        "lower_word": "O",
+        "A": 27,
+        "B": -28,
+        "lower_bits": 118
+      },
+      "root_candidate_checks": []
+    },
+    {
+      "k": 101,
+      "original_rank_bits": 101,
+      "active_companion_bits": 100,
+      "companion_deadline_from_curve": 832,
+      "terminal_source": "1",
+      "first_forward_clock": 254,
+      "first_direct_clock": 256,
+      "first_fixed_companion_merger_clock": 259,
+      "checked_clause_residual_at_deadline": false,
+      "even_valuation": 2,
+      "negative_cycle_repeats": 0,
+      "negative_cycle_exit": {
+        "residual_v2": 2,
+        "upper_word": "EOE",
+        "lower_word": "EEO",
+        "A": 27,
+        "B": -17,
+        "lower_bits": 154
+      },
+      "root_candidate_checks": []
+    },
+    {
+      "k": 149,
+      "original_rank_bits": 149,
+      "active_companion_bits": 148,
+      "companion_deadline_from_curve": 1138,
+      "terminal_source": "1",
+      "first_forward_clock": 405,
+      "first_direct_clock": 409,
+      "first_fixed_companion_merger_clock": 420,
+      "checked_clause_residual_at_deadline": false,
+      "even_valuation": 1,
+      "negative_cycle_repeats": 0,
+      "negative_cycle_exit": {
+        "residual_v2": 1,
+        "upper_word": "EE",
+        "lower_word": "EO",
+        "A": 9,
+        "B": -7,
+        "lower_bits": 231
+      },
+      "root_candidate_checks": []
+    },
+    {
+      "k": 173,
+      "original_rank_bits": 173,
+      "active_companion_bits": 172,
+      "companion_deadline_from_curve": 1138,
+      "terminal_source": "1",
+      "first_forward_clock": 419,
+      "first_direct_clock": 421,
+      "first_fixed_companion_merger_clock": 542,
+      "checked_clause_residual_at_deadline": false,
+      "even_valuation": 0,
+      "negative_cycle_repeats": 0,
+      "negative_cycle_exit": {
+        "residual_v2": 0,
+        "upper_word": "O",
+        "lower_word": "O",
+        "A": 27,
+        "B": -28,
+        "lower_bits": 270
+      },
+      "root_candidate_checks": []
+    },
+    {
+      "k": 221,
+      "original_rank_bits": 221,
+      "active_companion_bits": 220,
+      "companion_deadline_from_curve": 1699,
+      "terminal_source": "74",
+      "first_forward_clock": 558,
+      "first_direct_clock": 560,
+      "first_fixed_companion_merger_clock": 1709,
+      "checked_clause_residual_at_deadline": false,
+      "even_valuation": 0,
+      "negative_cycle_repeats": 0,
+      "negative_cycle_exit": {
+        "residual_v2": 0,
+        "upper_word": "O",
+        "lower_word": "O",
+        "A": 27,
+        "B": -28,
+        "lower_bits": 346
+      },
+      "root_candidate_checks": []
+    },
+    {
+      "k": 245,
+      "original_rank_bits": 245,
+      "active_companion_bits": 244,
+      "companion_deadline_from_curve": 1699,
+      "terminal_source": "1",
+      "first_forward_clock": 497,
+      "first_direct_clock": 500,
+      "first_fixed_companion_merger_clock": 983,
+      "checked_clause_residual_at_deadline": false,
+      "even_valuation": 1,
+      "negative_cycle_repeats": 0,
+      "negative_cycle_exit": {
+        "residual_v2": 1,
+        "upper_word": "EE",
+        "lower_word": "EO",
+        "A": 9,
+        "B": -7,
+        "lower_bits": 383
+      },
+      "root_candidate_checks": []
+    },
+    {
+      "k": 293,
+      "original_rank_bits": 293,
+      "active_companion_bits": 292,
+      "companion_deadline_from_curve": 2406,
+      "terminal_source": "already hit1",
+      "first_forward_clock": 676,
+      "first_direct_clock": 677,
+      "first_fixed_companion_merger_clock": 1953,
+      "checked_clause_residual_at_deadline": false,
+      "even_valuation": 2,
+      "negative_cycle_repeats": 0,
+      "negative_cycle_exit": {
+        "residual_v2": 2,
+        "upper_word": "EOE",
+        "lower_word": "EEO",
+        "A": 27,
+        "B": -17,
+        "lower_bits": 458
+      },
+      "root_candidate_checks": []
+    },
+    {
+      "k": 317,
+      "original_rank_bits": 317,
+      "active_companion_bits": 316,
+      "companion_deadline_from_curve": 2807,
+      "terminal_source": "1",
+      "first_forward_clock": 835,
+      "first_direct_clock": 837,
+      "first_fixed_companion_merger_clock": 766,
+      "checked_clause_residual_at_deadline": false,
+      "even_valuation": 0,
+      "negative_cycle_repeats": 0,
+      "negative_cycle_exit": {
+        "residual_v2": 0,
+        "upper_word": "O",
+        "lower_word": "O",
+        "A": 27,
+        "B": -28,
+        "lower_bits": 499
+      },
+      "root_candidate_checks": []
+    },
+    {
+      "k": 365,
+      "original_rank_bits": 365,
+      "active_companion_bits": 364,
+      "companion_deadline_from_curve": 2772,
+      "terminal_source": "1",
+      "first_forward_clock": 1174,
+      "first_direct_clock": 1180,
+      "first_fixed_companion_merger_clock": 315,
+      "checked_clause_residual_at_deadline": false,
+      "even_valuation": 0,
+      "negative_cycle_repeats": 0,
+      "negative_cycle_exit": {
+        "residual_v2": 0,
+        "upper_word": "O",
+        "lower_word": "O",
+        "A": 27,
+        "B": -28,
+        "lower_bits": 575
+      },
+      "root_candidate_checks": []
+    },
+    {
+      "k": 389,
+      "original_rank_bits": 389,
+      "active_companion_bits": 388,
+      "companion_deadline_from_curve": 2772,
+      "terminal_source": "1",
+      "first_forward_clock": 1129,
+      "first_direct_clock": 1131,
+      "first_fixed_companion_merger_clock": 357,
+      "checked_clause_residual_at_deadline": false,
+      "even_valuation": 3,
+      "negative_cycle_repeats": 1,
+      "negative_cycle_exit": {
+        "residual_v2": 0,
+        "upper_word": "O",
+        "lower_word": "O",
+        "A": 243,
+        "B": -136,
+        "lower_bits": 610
+      },
+      "root_candidate_checks": [
+        {
+          "negative_cycle_index": 0,
+          "root_Q_mod27": 26,
+          "canonical_price_exceeds_original": true
+        }
+      ]
+    }
+  ],
+  "scope": "Finite calibrations plus exact identities; no universal terminal closure."
+}

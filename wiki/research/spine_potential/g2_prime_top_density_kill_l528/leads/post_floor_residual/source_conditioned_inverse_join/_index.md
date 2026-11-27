@@ -9,12 +9,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T12:07:34Z
-updated: 2026-10-21T15:22:23Z
+updated: 2026-11-11T18:08:17Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|..]]
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/completion_comparison|completion_comparison]]: Completion barriers and known gains prove exact comparison families; failed finite alternatives leave a joint original-and-side construction and the first-gain supplier open.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/coupled_carry|coupled_carry]]: Exact coupled-insertion coordinates and integer carry states. On
 isolated-zero sources, termwise nonnegative retained contributions
@@ -27,17 +29,29 @@ incoming-prefix failures and positive/negative splices. Periodic
 and quadratic formal controls remain separate from integer sources.
 Finite corroboration only; no H2 supplier is certified.
 
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/fractional_carry|fractional_carry]]: Long unequal-count joins, guarded composition, source valuation, and exact losing branches isolate an unbounded fractional-carry choice problem.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/fresh_side_clocks|fresh_side_clocks]]: All-count inverse clocks give a subcritical fresh-side upper budget.
+Full-conductor early-head joins and exact finite failures isolate the
+missing lower arrival estimate on one actual integer orbit.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/guarded_head_repair/_index|guarded_head_repair/]]: Exact unit pricing, monotone code refinement and scoped transport failures leave source-conditioned donor supply open.
+
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/integer_tail|integer_tail]]: Deleting a head with two odd letters turns the first carry guard
 into the complete guard of an integer joining tail. A same-time
 nonnegative surplus gives strict descent without an extra mod-nine
 source phase. An exact 39-step family exercises signed shifts and
 a positive source with no smaller direct ancestor or displayed drop.
 
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/inverse_clock_models|inverse_clock_models]]: Exact Haar upper tails, a separate independent branching model, and the loss caused by conditioning on one bounded positive source.
+
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/inverse_efficiency|inverse_efficiency]]: Exact inverse efficiency and shortest-word normalization on one
 positive source. Finite real completion bounds every efficient join.
 Expanding periodic controls have eventually constant shortening,
 including an all-order family with none. The fixed-source supplier
 remains open; local repairs must change an early source bit.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/joint_anchor_returns/_index|joint_anchor_returns/]]: Coupled rational anchors isolate a failed selector and two descent cylinders; an unequal-count family gives a guarded gain at unbounded clocks, while the universal signed source return stays open.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/padding_budget|padding_budget]]: On late NT prefixes, trailing even padding cannot lift an already
 satisfied first ternary guard while keeping a smaller original seed.
@@ -51,6 +65,13 @@ endpoint guards, but both its negative initial and terminal heights
 must grow superlinearly. The small rounded terminal shadow cannot
 supply cofinal efficient joins, regardless of the initial anchor.
 
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/source_order|source_order]]: Noncontracting transport and exact source-order exclusions leave two separate gaps: compare larger realized heads beyond the carry thresholds, then force a first strict gain.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/wirsching_optimality_comparison|wirsching_optimality_comparison]]: Exact coefficient and conductor dictionary for Wirsching's predecessor
+counts. The checked density criterion is conditional and concerns a
+different coefficient range from strict inverse efficiency. The book's
+optimality definitions and result on pages 134-137 remain uninspected.
+
 ***
 
 This is an author-recorded source investigation by Plasma AI. The target is
@@ -59,6 +80,13 @@ not a statement about formal words. The construction supplies a finite
 joining family and a useful sufficient criterion with one less arithmetic
 obligation. It does not prove that every residual source satisfies that
 criterion. L528 remains open.
+
+The [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/guarded_head_repair/_index|guarded-head repair argument]]
+classifies denominator clearing and incoming-prefix transport while
+allowing endpoint adaptation. Its exact scalar price equals the legal
+inverse-clock envelope. Relaxed adelic tightness leaves the fixed
+positive-height source domain unresolved, and the new guarded binary
+cylinders do not supply a universal selector.
 
 ## Target and the least-seed argument
 

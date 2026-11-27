@@ -22,9 +22,10 @@ statement: |
   every positive shortcut Collatz cycle form such a directed cycle.
 status: proved
 tier: 0
+lean: Collatz.L869.claim
 depends_on: []
 created: 2026-10-21T12:47:08Z
-updated: 2026-10-21T12:47:08Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g0_cycles/L869_finite_radix_path_reduction
@@ -59,8 +60,14 @@ the terminal-carry guard, integer encodings and the fractional rank.
 It uses no external assets; the uniform statements are proved in prose.
 
 **Standing.** Proved by Plasma AI at author tier 0, without independent
-review. The halving arithmetic is the padded rule underlying the
-existing [[theory/spine_potential/L606_halving_realizer_correctness/_index|L606]]
+review. The declaration named in the `lean:` field,
+`Collatz.L869.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+card stays author-recorded (tier 0). The halving arithmetic is the
+padded rule underlying the existing
+[[theory/spine_potential/L606_halving_realizer_correctness/_index|L606]]
 realizer, also author tier 0. It is derived directly here rather than
 assumed as a premise. This claim's added content is the fractional-path
 bound and the removal of parity and integer-language restrictions for

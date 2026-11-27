@@ -18,7 +18,7 @@ status: open
 lean: Collatz.L528.statement
 depends_on: [L527, L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-10-22T05:06:40Z
+updated: 2026-11-11T03:04:35Z
 ---
 
 # theory/spine_potential/L528_g2_prime_top_density_kill
@@ -101,6 +101,21 @@ corpus it names]].
   reductions L565 to L568 over L343, L393, and L396; it shares the CARRY face
   with the primary sketch. The ranking of all sketches is on
   [[research/spine_potential/g2_prime_top_density_kill_l528/routes/_index|routes/]].
+- [ ] Bounded-depth-returns sketch:
+  [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/_index|bounded_depth_returns reduces the whole H2 target to one joint certificate supplier]]
+  — induce on every shallow pd anchor of a hypothetical divergent positive H2
+  orbit, keep both endpoint banks of each return, and read the full tape's unique
+  two-adic seed, which is the orbit's own n; a nonzero integer form `A_r n+B_r`
+  whose dyadic precision outruns its height then contradicts itself. The open link
+  (its GAP 1) is constructing such forms nonzero at that same n on the same
+  indices.
+  [[theory/g2_divergence/L1014_seed_certificate_characterization/_index|L1014 shows the unrestricted wordwise certificate condition equivalent to L528 itself]],
+  so that condition is no weaker keystone;
+  [[theory/g2_divergence/L1011_full_tape_primitive_seed_hankel/_index|L1011's primitive Hankel forms are unboundedly nonvanishing at the same seed]]
+  without the needed height estimate, and
+  [[theory/g2_divergence/L1020_complementary_return_certificates/_index|L1020's complementary-return cancellation supplies the forms on specified bounded-depth and deep-excursion classes]],
+  with coverage of the hypothetical integer orbit still open. These claims are
+  proved at tier 0, author-recorded; the sketch claims no referee confirmation.
 - [ ]
   [[research/spine_potential/g2_prime_top_density_kill_l528/doors/div_ks_mass/_index|div_ks_mass]]
   (DIV face): superseded -- the DIV face closes on the composition of L683

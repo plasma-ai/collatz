@@ -7,7 +7,7 @@ desc: |
   product of the primes outside a fixed finite set at which the point meets
   one of the five to odd order. Claims checked only.
 created: 2026-10-12T23:13:55Z
-updated: 2026-10-12T23:13:55Z
+updated: 2026-11-25T18:57:10Z
 ---
 
 ***
@@ -51,9 +51,22 @@ that one branch value is $\infty$; the manuscript does not print their
 coordinates or values for $S$, $H$ and $c$, and says the precise value of $c$
 is not needed (p. 10). It does not claim the constants are effective: the
 proof bounds the fibers with complex multiplication through the finiteness
-of CM $j$-invariants of bounded degree, a finiteness that, in the text's
-words, "need not be effective" (p. 36), and the proof's $H$ absorbs that
-bound. The proof of Lemma 4.7 allows the level bound $N\le CM^2$, but no
+of CM $j$-invariants of bounded degree, which it derives from class-number
+growth for imaginary quadratic fields and the class-number formula for
+orders (citing Siegel 1935 and Cox), a finiteness that, in the text's words,
+"need not be effective" (p. 36), and the proof's $H$ absorbs that bound. On
+the corpus's reading, the step's only ineffective input in that passage is
+Siegel's lower bound for class numbers, which is ineffective only through a
+possible real zero of the $L$-function of a real Dirichlet character. The
+corpus reads that finiteness
+as effectively computable in principle, since no Dirichlet $L$-function has
+a real zero in $(1/2,1)$ (see
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the Lean proof's card]];
+the corpus's reading, not independently reviewed). Whether the theorem's
+other inputs give computable values was not read, among them Faltings'
+theorems (Lemma 4.8) and the fixed data and constants the proof only asserts
+to exist, so whether $S$, $H$ and $c$ are effectively computable is not
+determined. The proof of Lemma 4.7 allows the level bound $N\le CM^2$, but no
 value of $c$ is stated.
 
 **Source.** OpenAI, *Hilbert's tenth problem over the rational numbers*,
@@ -89,8 +102,9 @@ symplectic representation into a Siegel datum. The composite
 $\pi:Y\to\mathbf P^1$ has ramification index exactly two over $\mathcal C$,
 and fibers over a common base point are geometrically isogenous.
 
-For a rational $s\notin\mathcal C$ with $M=M_S(s)$, the local equation
-$t=z^2$ at the branch sections shows that the splitting field $K_0$ of
+For a rational $s\notin\mathcal C$ with $M=M_S(s)$, the manuscript argues
+from the local equation $t=z^2$ at the branch sections that the splitting
+field $K_0$ of
 $\pi^{-1}(s)$ has bounded degree and is unramified outside $S$ and the
 primes dividing $M$, and that every fiber over $s$ has good reduction
 outside $S$ (Lemma 4.1). Lemma 4.2 bounds the base height by
@@ -103,7 +117,8 @@ are defined. If the centralizer of the quaternion action is an imaginary
 quadratic field, $A$ is isogenous over $L$ to the square of a CM elliptic
 curve whose $j$-invariant has degree at most $[L:\mathbb Q]$; only finitely
 many such $j$-invariants exist (by Siegel's class-number theorem, a
-finiteness the text says need not be effective), and the Gaudron--Rémond
+finiteness the text says need not be effective and the corpus reads as
+effective in principle, as stated above), and the Gaudron--Rémond
 isogeny theorem then bounds $h_{\mathrm F}(A)$ uniformly. Otherwise
 $\operatorname{End}^0(A)$ is the quaternion algebra, conjugate isogenies
 compatible with it define a sign cocycle, and Lemma 4.5 splits that cocycle
@@ -133,7 +148,8 @@ Maclachlan and Reid, and Nualart Riera, for comparison of the quotient;
 Mumford's *Abelian Varieties* and Guitart and Molina for the family; Pazuki's
 theta-height comparison, Bombieri and Gubler's height machine and Gaudron and
 Rémond's normalization of the Faltings height for Lemma 4.2; Siegel's
-class-number theorem and Cox for the CM case (not effective); Ribet, Pyle
+class-number theorem and Cox for the CM case (a finiteness the text says
+"need not be effective"; the corpus's reading is stated above); Ribet, Pyle
 and Quer on $\mathbb Q$-curves and building blocks; local class
 field theory and the Brauer group (Serre, Milne); Scholze's de Rham
 comparison and Fontaine for the Hodge--Tate data; Theorem 1.1 and Section 2.1

@@ -6,7 +6,7 @@ desc: |
   of the prime factors of p-1, listed with multiplicity in decreasing order,
   converge in every finite joint distribution to PD(1) (Ford-Konyagin-Luca).
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -125,7 +125,10 @@ total-mass identity.
 
 At statement level, none checked here: the prime number theorem with
 logarithmic savings, Mertens' theorems and Siegel--Walfisz (Lemma 2.1, cited
-to Tao's lecture notes; constants ineffective); the block sieve and the
+to Tao's lecture notes; constants stated as "need not be effective", read by
+the corpus as effectively computable in principle on
+[[openai_2026_uniform_exclusion_landau_siegel_zeros/_index|the Landau-Siegel card]]);
+the block sieve and the
 dilation-graph transference and ideal-family theorems of the companion
 [[openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/_index|S]]
 (its Lemma 2.9, Theorem 3.5, Corollary 3.11, Lemma 3.4, Theorem 4.1 and Lemma
@@ -134,11 +137,11 @@ size-biased sampling and Arratia, Kochman and Miller (2014) for identifying
 a law through its factorial measures; the exceptional-time
 technique of Matomäki and Radziwiłł (2017) and Soundararajan (2009) in
 Section 6; and, for the consequence (1.3), the identification of the law of
-$L_1$ with Dickman's distribution. Appendix A of the manuscript proves the
-bounds it needs for Dirichlet polynomials over primes of size between
-$x^\tau$ and $x^\eta$ (Lemma 2.3) and for logarithmic phases on progressions
-(Lemma 2.4), from a Vinogradov mean-value iteration (exposition cited to
-Wooley 2012).
+$L_1$ with Dickman's distribution. Appendix A of the manuscript gives its own
+proofs of the bounds it needs for Dirichlet polynomials over primes of size
+between $x^\tau$ and $x^\eta$ (Lemma 2.3) and for logarithmic phases on
+progressions (Lemma 2.4), from a Vinogradov mean-value iteration (exposition
+cited to Wooley 2012).
 
 ## Bears on
 

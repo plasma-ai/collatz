@@ -13,7 +13,7 @@ license:
   rochev_2011_q_series_linear_independence_english.pdf: reserved
   rochev_2011_q_series_linear_independence_russian.pdf: reserved
 created: 2026-09-09T15:29:19Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-30T01:55:10Z
 ---
 
 # Rochev (2011): linear independence of q-series values
@@ -172,6 +172,24 @@ No proof is verified: §§ 2–6 are unaudited, and the paper's other
 theorems and corollaries were not read. Of the consumers' arithmetic,
 the route's α = 5/24, β = 7/54 and its C_0 at d = 1 were re-derived from
 the printed displays; the perimeter table's numerics were not.
+
+The auxiliary construction in displays (3.1)–(3.4) was also checked
+against English print page 189. The
+[[../wiki/research/spine_potential/g1_tower_kill_l527/normalized_tail/integral_sources/scalar_controls|bank-direction specialization]]
+re-derives its reduction to a doubly decimated determinant and retains
+finite primitive-size tests. This consumes the defining construction,
+not a linear-independence theorem. No complete proof audit of §§ 2–6
+is recorded.
+
+The
+[[../wiki/research/spine_potential/g1_tower_kill_l527/direct_confluence/polynomial_clocks/_index|polynomial-clock specialization]]
+checks the two-point window at q=243/64, alpha1=512/6561 and
+alpha2=128/2187 against English print pages179–180. Its
+[[../wiki/theory/g1_tower/L12399_shallow_clock_polynomial_exclusion/_index|L12399
+derivation]] proves the needed restricted irrationality by explicit
+binary moments and ternary coefficient-content bounds. It credits the
+auxiliary construction without consuming the paper's unaudited proof
+as a premise or asserting novelty over its theorem.
 
 ## Extracted result
 

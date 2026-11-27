@@ -28,9 +28,10 @@ statement: |
   [map: shortcut T]
 status: proved
 tier: 0
+lean: Collatz.L960.claim
 depends_on: [L957, L959]
 created: 2026-10-21T13:25:22Z
-updated: 2026-10-21T13:25:22Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g2_divergence/L960_joint_profile_run_rank_obstruction
@@ -72,7 +73,12 @@ would require a separate proof that the actual orbit belongs to it.
 
 ## Standing
 
-Proved, tier 0: author-recorded by Plasma AI. No independent review,
+Proved, tier 0: author-recorded by Plasma AI. The declaration named in
+the `lean:` field, `Collatz.L960.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+tier stays as recorded. No independent review,
 depth-two nondivergence theorem, or all-depth SAT exclusion is asserted.
 The finite witness is a control for the uniform argument, not its
 all-memory warrant.

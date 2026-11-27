@@ -9,17 +9,21 @@ What this checks
 2. Packing cap (ii) at every cut of the same rides (their sampled
    prefixes are verified distinct): P_p <= C(k_p) exactly, plus the
    TIGHTNESS witness -- the orbit of 3 attains P = C(3) = 128/81
-   exactly (odd values {3, 5, 1}, the three smallest), so the
-   unconditional cap is unimprovable.
+   exactly (odd values {3, 5, 1}, the three smallest), so the cap is
+   attained at k_p = 3 and cannot be lowered there.
 3. Headline cap shape, certified on data: E_p <= 1/2 + (1/6) log k_p
    is equivalent to P_p <= e^{1/2} k_p^{1/6}; on data this is
    implied by P_p^6 <= LB(e^3) * k_p with LB(e^3) the cube of an
    exact rational lower partial sum of the exponential series --
    checked as exact Fractions at every cut with k_p >= 1. The
-   density-edge display (iii) is exercised as its exact integer
-   certificate 3^{6 k_p} n_0^6 k_p e^3 >= 2^{6 e_p}, decided in the
-   safe direction with LB(e^3) at every cut with k_p >= 1 of the
-   same rides.
+   density-edge display (iii) is exercised as its certificate
+   3^{6 k_p} n_0^6 k_p e^3 >= 2^{6 e_p}, integer but for the factor
+   e^3, decided in the safe direction with LB(e^3) at every cut with
+   k_p >= 1 of the same rides. The headline constant is also checked
+   on the rational cap itself: C(k)^6 <= LB(e^3) k exactly for
+   1 <= k <= 10^4 (10^3 under --quick), a finite illustration of the
+   all-k bound the proof gives, which a constant 1/4 fails at k = 1,
+   since C(1)^6 = 4096/729 > e^{3/2}.
 4. Odd-harmonic rational reduction of (ii): S_a <= 1 + (1/2) H_{a-1}
    exactly for 2 <= a <= 10^3 (quick) / 10^4 (full). The remaining
    classical step H_m <= 1 + log m is cited on the page and NOT
@@ -44,9 +48,10 @@ What this checks
 Exact integer/Fraction arithmetic only; no floats. Deterministic.
 Exit 0 iff all checks pass.
 
-Runtime: ~0.1 s (--quick), ~2 s (default = full; the cost is the
-exact-Fraction cap comparison along the 63728127 ride and the
-odd-harmonic reduction to 10^4).
+Runtime: under a second (--quick), about ten seconds (default = full;
+the cost is the exact rational cap C(k)^6 <= LB(e^3) k to k = 10^4,
+then the exact-Fraction cap comparison along the 63728127 ride and
+the odd-harmonic reduction to 10^4).
 """
 
 import sys
@@ -130,6 +135,20 @@ def main():
             f"(iii) density-edge certificate at every cut, n0={n0}",
             all(3 ** (6 * c[0]) * n0 ** 6 * c[0] * lb_e3 >= 2 ** (6 * c[1])
                 for c in data if c[0] >= 1))
+
+    # leg 3: headline constant on the rational cap itself, C(k)^6 <= e^3 k
+    # (a constant 1/4, C(k)^12 <= e^3 k^2, already fails at k = 1)
+    k_max = 10 ** 3 if quick else 10 ** 4
+    cap, cap_ok = Fraction(1), True
+    for kk in range(1, k_max + 1):
+        cap *= 1 + Fraction(1, 3 * (2 * kk - 1))
+        if cap ** 6 > lb_e3 * kk:
+            cap_ok = False
+            break
+    checker.check(
+        f"(ii) headline constant on the rational cap: C(k)^6 <= e^3 k, "
+        f"1 <= k <= {k_max}",
+        cap_ok)
 
     # leg 2 tightness: the orbit of 3 attains C(3) = 128/81 exactly
     data3 = cuts(3, 8)

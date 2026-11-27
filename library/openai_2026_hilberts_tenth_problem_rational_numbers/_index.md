@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-12T23:13:55Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-11-25T18:19:54Z
 ---
 
 # OpenAI (2026): Hilbert's tenth problem over the rational numbers
@@ -212,13 +212,13 @@ with the PDF page numbers.
   diagrams that proof, and the proof of Theorem 1.1 closes the section
   (p. 17).
 - Section 3, An existential condition excluding odd poles (pp. 18--26;
-  `03-parity.tex`). Proves Proposition 2.8, comparing it with the existential
+  `03-parity.tex`). Argues Proposition 2.8, comparing it with the existential
   divisibility predicates of Demeyer and Van Geel (2006). The formula uses
   the curves $E_l:y^2=x(x-l)(x+3l)$: for $b\ne0$, $\Phi(b)$ asks, for
   listed multipliers $m,m_d$ and rational $t,e$, that two twists $E_e$ and
   $E_{eH'}$, with $H'$ a rational function of $b$ and $t$, both have a
   rational point whose $x$-coordinate lies in the square class of $mb$.
-  Lemma 3.1 (p. 18) proves the pole restriction by a valuation count.
+  Lemma 3.1 (p. 18) argues the pole restriction by a valuation count.
   Lemma 3.2 (p. 20) prepares square classes for an integer input. Lemma 3.3
   (p. 21): for squarefree $l>0$ prime to $6$ with $l\equiv3\pmod4$,
   $l\equiv2\pmod3$, a condition on its prime support and a kernel and
@@ -226,7 +226,7 @@ with the PDF page numbers.
   support, $\dim_{\mathbb F_2}\mathrm{Sel}_2(E_l/\mathbb Q)=3$ with a
   prescribed Selmer class outside the two-torsion classes. Lemma 3.4
   (p. 23): such an $E_l$ has a rational point with $x$-coordinate in the
-  prescribed square class; the proof shows rank one and
+  prescribed square class; the proof argues rank one and
   $\mathrm{Sha}(E_l/\mathbb Q)[2]=0$, applying the finiteness of the
   Tate--Shafarevich group from the pointwise 2-converse and the alternating
   Cassels--Tate pairing (Cassels 1962; Poonen and Stoll 1999). Remark 3.5
@@ -236,7 +236,7 @@ with the PDF page numbers.
   Heath-Brown (1994), Mokrani (2020) and Wei and Guo (2022) are cited for
   the matrix viewpoint on these $\pi/3$-congruent number curves.
 - Section 4, A height bound from odd contact with five points (pp. 26--44;
-  `04-height.tex`). Proves Theorem 2.4 through Lemmas 4.1--4.8, with Remark
+  `04-height.tex`). Argues Theorem 2.4 through Lemmas 4.1--4.8, with Remark
   4.3 giving a second route to Lemma 4.2; the result page outlines the
   argument: the discriminant-$210$ Shimura curve and its Atkin--Lehner
   quotient $\mathbf P^1$ with five rational branch values (Section 4.1,
@@ -250,7 +250,7 @@ with the PDF page numbers.
   proof closing on p. 44. Remark 4.9 (p. 44) compares related
   Faltings-height bounds of von Känel and of von Känel and Kret.
 - Section 5, The rank-one elliptic group and its local parameters
-  (pp. 44--46; `05-elliptic.tex`). Proves Proposition 2.1 by a two-isogeny
+  (pp. 44--46; `05-elliptic.tex`). Argues Proposition 2.1 by a two-isogeny
   descent over $\mathbb Z[\sqrt2]$ (class number one, $d$ of norm $7$, the
   point $(-dw,2\sqrt2\,d^2)$ with $w=-5+4\sqrt2$), and Proposition 2.2 from
   the valuation properties of the formal logarithm, with a recursion for its
@@ -262,9 +262,9 @@ with the PDF page numbers.
   $k\in\mathcal K$ and $r>B$ prime, split in $F$, good for $E$ and
   $E^\sigma$, and with the two reduction orders $d_1,d_2$ satisfying
   $\gcd(d_1,d_2)\mid4$ and $r\nmid d_1d_2$. Corollary 6.2 (p. 47) builds the
-  test witnesses $h,j_0$ by the Chinese remainder theorem, and Corollary 2.6
-  follows (p. 48). The proof of Lemma 6.1 restricts to primes
-  $r\equiv1\pmod8$, $r\equiv3\pmod7$, where $E$ and $E^\sigma$ reduce to
+  test witnesses $h,j_0$ by the Chinese remainder theorem, and the paper
+  derives Corollary 2.6 from it (p. 48). The proof of Lemma 6.1 restricts to
+  primes $r\equiv1\pmod8$, $r\equiv3\pmod7$, where $E$ and $E^\sigma$ reduce to
   opposite twists of $y^2=x^3-x$ with orders $r+1\pm2a$ ($r=a^2+b^2$); fixes
   a finite multiplier catalog; obtains $\gg X^3/(\log X)^{13}$ patterns
   from the Green--Tao--Ziegler theorem on linear equations in primes (Green
@@ -272,7 +272,7 @@ with the PDF page numbers.
   and removes patterns with a large common odd factor of the orders by a
   Selberg upper sieve (Lemma 6.3, p. 52) and a fiber sieve, closing on p. 56.
 - Section 7, Turing degree and a quartic normal form (pp. 56--57;
-  `07-consequences.tex`). States and proves
+  `07-consequences.tex`). States and argues
   [[openai_2026_hilberts_tenth_problem_rational_numbers/corollary_7_1|Corollary 7.1]]
   (p. 56).
 - References (pp. 57--62), 74 entries, three of them release manuscripts:
@@ -289,7 +289,17 @@ than computed, and the text says their existence suffices for its argument
 (p. 12); the exceptional set and constants $S,H,c$ of Theorem 2.4 enter only
 the proof, which gives no values for them, and its bound for the fibers with
 complex multiplication in Section 4 rests on a finiteness that "need not be
-effective" (p. 36). The release folder for this manuscript holds only the
+effective" (p. 36). That finiteness, of CM $j$-invariants of bounded degree,
+rests on Siegel's lower bound for class numbers, ineffective only through a
+possible real zero of a Dirichlet $L$-function; the corpus reads it as
+effectively computable in principle, since no Dirichlet $L$-function has a
+real zero in $(1/2,1)$ (see
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the Lean proof's card]];
+the corpus's reading, not independently reviewed). Whether $S$, $H$ and $c$
+are effectively computable is not determined: the other inputs, among them
+Faltings' theorems and the data asserted to exist, were not read for it, as
+[[openai_2026_hilberts_tenth_problem_rational_numbers/theorem_2_4|the Theorem 2.4 page]]
+records. The release folder for this manuscript holds only the
 README, `main.pdf` and the TeX build directory; there is no `verification/`
 folder.
 

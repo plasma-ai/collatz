@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T14:10:25Z
+updated: 2026-11-25T05:13:14Z
 ---
 
 # OpenAI (2026): Incompressible Box Transport and Finite Computation
@@ -44,6 +44,26 @@ copied from the release at that revision.
   year = {2026}
 }
 ```
+
+The release's current edition is dated October 6, 2026, in the folder
+`preprints/Incompressible-Box-Transport-and-Finite-Computation-October-6-2026`;
+its README says that it supplies effective torus-projection and common-clock
+decay estimates, including the projected-force and pressure bounds, and
+links the September 27 edition as the previous version, and the release's
+history lists the revision among its fixes of October 7, 2026. A comparison
+of the two editions' TeX sources in the release, made on 2026-11-25, finds
+changes only in the title-page date, in Proposition 2.4 (projection on a
+flat torus, page 6 of the new edition), which now states explicit constants
+bounding the projected force and its gradient part in C^r, and the pressure
+shift in C^(r+1), by the H^(r+2) norm of the force at each time, with a
+Fourier tail bound and an effective-evaluation clause, and in the proof of
+Corollary 15.2 (the two profiles of the input-offset processor), which now
+states a decay rate (1 + t)^(−1−h) common to all spatial orders. The
+sections that hold Lemmas 2.1–2.3 and Theorems 3.4 and 4.1 are unchanged,
+so the statements this card records read the same in both editions; in the
+new edition, of 78 pages, Theorem 3.4 is on page 10 and Theorem 4.1 on
+page 12. The new edition's PDF is not held, and the page numbers and read
+status below are the September 27 edition's.
 
 A release preprint, not refereed; the release's README warns that some
 unformalized results could have issues. Statement-grade throughout, with
@@ -142,7 +162,13 @@ exactly `propext`, `Classical.choice` and `Quot.sound`; the release's
 comparator challenge `lean/ComparatorChallenges/BalancedBoxRouting.lean` pins
 the first declaration, `lean/ComparatorChallenges/BalancedThreeStack.lean` and
 `lean/ComparatorChallenges/ForcedNavierStokesComputation.lean` each pin the
-second, and every fingerprint was found identical to its challenge. An audit
+second, and every fingerprint was found identical to its challenge. The three
+challenge files and the release's toolchain pin read the same at the
+release's current revision, read 2026-11-25. The toolchain v4.34.1 lies
+outside the range that the advisory of 2026-08-02 on a Lean 4 kernel
+soundness defect (https://openwall.com/lists/oss-security/2026/08/02/1)
+states as affected: all Lean 4 versions up to and including v4.31.0, with
+nightlies through 2026-07-27, fixed in nightly-2026-07-29. An audit
 of each Lean statement clause by clause against the paper found that the first
 states Theorem 3.4 exactly, the field smooth, compactly supported,
 divergence-free, zero outside `[1/4, 3/4]` and effective for the given

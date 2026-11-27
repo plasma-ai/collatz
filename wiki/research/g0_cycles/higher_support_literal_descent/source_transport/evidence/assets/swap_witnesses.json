@@ -1,0 +1,399 @@
+[
+  {
+    "kind": "full_D_zero",
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      3
+    ],
+    "target_bits": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "cuts": [
+      3,
+      5,
+      7
+    ],
+    "D": 13,
+    "native_b": 13,
+    "modulus": 1,
+    "origin": 1,
+    "source_max_numerator": 665,
+    "target_max_numerator": 761,
+    "delta_at_safe_cut": -52
+  },
+  {
+    "kind": "full_D_zero",
+    "word": [
+      1,
+      1,
+      3,
+      1,
+      2
+    ],
+    "target_bits": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "cuts": [
+      2,
+      4,
+      6
+    ],
+    "D": 13,
+    "native_b": 13,
+    "modulus": 1,
+    "origin": 0,
+    "source_max_numerator": 761,
+    "target_max_numerator": 665,
+    "delta_at_safe_cut": 52
+  },
+  {
+    "kind": "three_swap_repair",
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      3,
+      3,
+      2
+    ],
+    "target_bits": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "cuts": [
+      2,
+      5,
+      8
+    ],
+    "D": 6005,
+    "native_b": 1201,
+    "modulus": 5,
+    "source_max_numerator": 26545,
+    "target_max_numerator": 19525,
+    "delta_at_safe_cut": 1380
+  },
+  {
+    "kind": "three_swap_repair",
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      3,
+      3
+    ],
+    "target_bits": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "cuts": [
+      4,
+      7,
+      9
+    ],
+    "D": 1631,
+    "native_b": 233,
+    "modulus": 7,
+    "source_max_numerator": 55699,
+    "target_max_numerator": 44863,
+    "delta_at_safe_cut": -560
+  },
+  {
+    "kind": "three_swap_repair",
+    "word": [
+      1,
+      1,
+      2,
+      1,
+      3,
+      1,
+      1,
+      3
+    ],
+    "target_bits": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "cuts": [
+      5,
+      10,
+      12
+    ],
+    "D": 1631,
+    "native_b": 233,
+    "modulus": 7,
+    "source_max_numerator": 33187,
+    "target_max_numerator": 29407,
+    "delta_at_safe_cut": 784
+  },
+  {
+    "kind": "three_swap_repair",
+    "word": [
+      1,
+      1,
+      2,
+      2,
+      1,
+      1,
+      2,
+      5
+    ],
+    "target_bits": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cuts": [
+      2,
+      5,
+      8
+    ],
+    "D": 26207,
+    "native_b": 359,
+    "modulus": 73,
+    "source_max_numerator": 130159,
+    "target_max_numerator": 113515,
+    "delta_at_safe_cut": 876
+  },
+  {
+    "kind": "three_swap_repair",
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      1,
+      7
+    ],
+    "target_bits": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "cuts": [
+      8,
+      10,
+      16
+    ],
+    "D": 111389,
+    "native_b": 4843,
+    "modulus": 23,
+    "source_max_numerator": 1397641,
+    "target_max_numerator": 1151725,
+    "delta_at_safe_cut": -32384
+  },
+  {
+    "kind": "three_swap_repair",
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      5,
+      2
+    ],
+    "target_bits": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "cuts": [
+      5,
+      10,
+      16
+    ],
+    "D": 111389,
+    "native_b": 4843,
+    "modulus": 23,
+    "source_max_numerator": 1151725,
+    "target_max_numerator": 817489,
+    "delta_at_safe_cut": -26864
+  },
+  {
+    "kind": "three_swap_repair",
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      2,
+      3,
+      4
+    ],
+    "target_bits": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "cuts": [
+      5,
+      7,
+      10
+    ],
+    "D": 111389,
+    "native_b": 3841,
+    "modulus": 29,
+    "source_max_numerator": 973849,
+    "target_max_numerator": 801937,
+    "delta_at_safe_cut": 2784
+  },
+  {
+    "kind": "three_swap_repair",
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      1,
+      2,
+      5
+    ],
+    "target_bits": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "cuts": [
+      4,
+      10,
+      16
+    ],
+    "D": 111389,
+    "native_b": 3841,
+    "modulus": 29,
+    "source_max_numerator": 607405,
+    "target_max_numerator": 444889,
+    "delta_at_safe_cut": -26216
+  }
+]

@@ -11,7 +11,7 @@ sources:
 - Y. Bugeaud and M. Laurent, Minoration effective de la distance p-adique entre
   puissances de nombres algébriques, J. Number Theory 61 (1996), 311-342, Theorem 3.
 created: 2026-09-05T00:36:37Z
-updated: 2026-10-07T05:42:03Z
+updated: 2026-10-30T00:23:12Z
 ---
 
 # Theorem 3: a two-logarithm p-adic valuation bound
@@ -65,3 +65,10 @@ specialization to `v_2(3^d m - 1)`, its consumer interfaces, and the
 dependent case `m = 3^r`, which is handled separately by exact lifting
 the exponent identities. Multiplicative independence is a hypothesis of
 this theorem, not a condition that its application may silently omit.
+
+The [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/source_divisor_exchange/price_constraints|source-exchange price discussion]]
+uses the two rational squared bases p^2 and (D/u)^2, at the other native
+prime, to bound the small-coordinate orientation. It checks the fixed field
+and principal-unit parameters and treats multiplicative dependence separately.
+This gives a necessary relative-core growth condition at the same published
+statement-level standing; no source-conditioned successor is supplied.

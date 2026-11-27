@@ -1,0 +1,57 @@
+-- 1. brackets and L591's source-literal constants
+PASS  ln2_ln3_brackets_vs_exact_powers
+PASS  ln2_bracket_width_below_1e-100
+PASS  ln2_matches_reference_digits
+PASS  sqrt3_bracket_by_squaring
+   K in [2.6168713083e+12, 2.6168713083e+12],  A_2 ~ 228.446151,  delta ~ 0.03348708
+PASS  K_over_A2log2_above_1_6e10   [ratio ~ 1.65262e+10]
+PASS  100_A2_below_22845   [100 A_2 ~ 22844.6151]
+PASS  theta_exceeds_21301   [10 - delta - log 21301 ~ 3.622e-06]
+PASS  21300_plus_1_over_log3_le_21301
+-- 2. elementary steps behind (1.2), (3.1) and the fixpoint lemma
+PASS  log2_3_below_8_over_5
+PASS  8tlam_step_8log2_minus_2_gt_3
+PASS  8tlam_step_partial_in_lambda
+PASS  inner_le_e_t
+PASS  one_plus_lam_over_log3_le_3lam_at_log2
+PASS  L328_face_le_20S
+PASS  K_log2_at_least_20
+PASS  lambda_W_at_least_1
+PASS  c_M_at_least_e11
+PASS  A_at_least_10
+PASS  v_at_least_21
+PASS  21_ge_log4_plus_2_log21
+-- 3. (3.1): floor(Psi_0) is excluded and the slope beyond it is below log 3
+PASS  psi0_excludes_M_1_to_1e100_and_lambda_up_to_1e6_log10
+-- 4. (3.2): gamma = 9.4e13 on [log 2, log 1e100], monotone pieces per box
+PASS  piece2_decreasing_on_range
+PASS  piece4_decreasing_on_range
+PASS  card_c_ge_20_suffices
+PASS  boxes_increasing_and_cover
+PASS  point_step_9_4e13_all_boxes   [max R/lam <= 1.0286049e+14 vs gamma log3 = 1.0326956e+14]
+PASS  slope_step_9_4e13_below_log3   [U <= 0.027839]
+PASS  author_point_comparison_first_closes_at_9_4e13   [first grid point 188 * 5e11]
+PASS  author_point_comparison_fails_at_7_5e13
+PASS  envelope_coefficient_at_top_in_9_35e13_to_9_4e13   [t* in [21556329192416083, 21556329192416084], t*/lambda ~ 9.361794818e+13]
+PASS  envelope_permits_t_above_7_5e13_line_at_M3   [permitted t = 88468071299607]
+-- 5. 3(c): refinement vs a certified LOWER crossover
+PASS  refinement_decreases_every_round
+PASS  within_factor_2_within_8_rounds
+PASS  ratio_after_8_rounds_below_1_plus_1e-11   [worst ratio - 1 ~ 3.587e-12]
+-- 6. section 5: kappa = 1 constants, the eps range and E1/E2
+PASS  eps_at_1_below_1_4e-8   [2.167449e-09]
+PASS  eps_at_1e100_below_1_4e-8   [1.381390e-08]
+PASS  eps_quasiconvex_condition_L_ge_P_and_Pu_ge_half
+PASS  E2_eps_1e101_below_and_1e102_above_1_4e-8
+PASS  coefficient_5_3_le_2_4e12   [2.38198e+12]
+PASS  tail_and_constants_5_3
+PASS  E1_share_floor_not_implied_by_5_2   [1.7615e-25 < 2.6162e-24]
+-- 7. backward census: every hop with odd m' <= 255 and A = d' + g <= 90
+   hops 171225, bounded-bank (M = 255) 250, largest such d 9, equal face 2, power-of-3 face 7, run bound attained 5896
+PASS  backward_census_all_exact_checks   [0 failures]
+PASS  backward_census_hits_all_faces
+PASS  negative_control_box_test_rejects_9_35e13
+PASS  negative_control_shifted_zero_run_rejected   [4110/4110]
+
+45/45 checks pass
+RESULT PASS

@@ -63,7 +63,7 @@ theorem wordRho_display (w : List ℕ) :
 -- The tree-defined Christoffel words are exactly the floor words of
 -- reduced slopes in [1,2] -- both directions, so (iii)'s quantifier
 -- ranges over precisely the words (i) introduces.
-example (w : List ℕ) :
+private theorem pin_1 (w : List ℕ) :
     IsChristoffel w ↔ ∃ p q : ℕ, 0 < q ∧ q ≤ p ∧ p ≤ 2 * q ∧
       Nat.gcd p q = 1 ∧ w = mech p q :=
   isChristoffel_iff_exists_mech w
@@ -84,7 +84,7 @@ slope 11/7 -/
 of it") -/
 
 -- `j = 0` in `necklaceCoprime` is the word `mech p q` itself.
-example (p q : ℕ) : (mech p q).rotate 0 = mech p q :=
+private theorem pin_2 (p q : ℕ) : (mech p q).rotate 0 = mech p q :=
   List.rotate_zero (mech p q)
 
 -- A nontrivial rotation sample at the reduced slope 5/3.
@@ -102,11 +102,11 @@ accumulation identity D(w) * x = rho(w) at their witnesses -/
 #guard wordDenom [1, 2] = -1
 #guard wordRho [1, 2] = 5
 
-example : wordDenom [2] * 1 = wordRho [2] :=
+private theorem pin_3 : wordDenom [2] * 1 = wordRho [2] :=
   ExactChain.denom_mul_eq L375.claim.2.2.2.1
-example : wordDenom [1] * (-1) = wordRho [1] :=
+private theorem pin_4 : wordDenom [1] * (-1) = wordRho [1] :=
   ExactChain.denom_mul_eq L375.claim.2.2.2.2.1
-example : wordDenom [1, 2] * (-5) = wordRho [1, 2] :=
+private theorem pin_5 : wordDenom [1, 2] * (-5) = wordRho [1, 2] :=
   ExactChain.denom_mul_eq L375.claim.2.2.2.2.2
 
 /-! ### Boundary and junk documentation -/
@@ -114,7 +114,7 @@ example : wordDenom [1, 2] * (-5) = wordRho [1, 2] :=
 -- Christoffel words are nonempty with positive letters (the prose's
 -- "finite sequences of positive integers"): part (iii) never sees
 -- the empty word or a zero letter.
-example (w : List ℕ) (h : IsChristoffel w) : w ≠ [] ∧ ∀ e ∈ w, 1 ≤ e :=
+private theorem pin_6 (w : List ℕ) (h : IsChristoffel w) : w ≠ [] ∧ ∀ e ∈ w, 1 ≤ e :=
   h.isStepWord
 
 -- The degenerate cell (p, q) = (1, 0) has |2^1 - 3^0| = 1; part
@@ -130,13 +130,13 @@ example (w : List ℕ) (h : IsChristoffel w) : w ≠ [] ∧ ∀ e ∈ w, 1 ≤ e
 -- never quantifies over it (`1 ≤ d` and Christoffel words nonempty).
 #guard wordRho ([] : List ℕ) = 0
 #guard wordDenom ([] : List ℕ) = 0
-example (x : ℤ) : ExactChain [] x x := rfl
+private theorem pin_7 (x : ℤ) : ExactChain [] x x := rfl
 
 /-! ### Projection pins: the named parts in card order -/
 
-example : L375.necklaceCoprime := L375.claim.1
-example : L375.unitCells := L375.claim.2.1
-example : L375.cycleHosts := L375.claim.2.2.1
-example : L375.hostsAttained := L375.claim.2.2.2
+private theorem pin_8 : L375.necklaceCoprime := L375.claim.1
+private theorem pin_9 : L375.unitCells := L375.claim.2.1
+private theorem pin_10 : L375.cycleHosts := L375.claim.2.2.1
+private theorem pin_11 : L375.hostsAttained := L375.claim.2.2.2
 
 end Collatz

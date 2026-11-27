@@ -1,0 +1,957 @@
+[
+  {
+    "name": "retained_cancel_p",
+    "algorithm": "greedy",
+    "m": 3,
+    "b": 1,
+    "desired_q": 13,
+    "words": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        7
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        7
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2
+      ]
+    ]
+  },
+  {
+    "name": "eight_native",
+    "algorithm": "greedy",
+    "m": 3,
+    "b": 1,
+    "desired_q": 233,
+    "words": [
+      [
+        1,
+        1,
+        2,
+        1,
+        3,
+        1,
+        1,
+        3
+      ]
+    ]
+  },
+  {
+    "name": "minus5",
+    "algorithm": "greedy",
+    "m": 3,
+    "b": -1,
+    "desired_q": 1,
+    "words": [
+      [
+        1,
+        2
+      ]
+    ]
+  },
+  {
+    "name": "minus17",
+    "algorithm": "greedy",
+    "m": 3,
+    "b": -1,
+    "desired_q": 1,
+    "words": [
+      [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        4
+      ]
+    ]
+  },
+  {
+    "name": "five13",
+    "algorithm": "greedy",
+    "m": 5,
+    "b": 1,
+    "desired_q": 1,
+    "words": [
+      [
+        1,
+        1,
+        5
+      ],
+      [
+        1,
+        3,
+        3
+      ]
+    ]
+  },
+  {
+    "name": "five17",
+    "algorithm": "greedy",
+    "m": 5,
+    "b": 1,
+    "desired_q": 1,
+    "words": [
+      [
+        1,
+        3,
+        3
+      ]
+    ]
+  },
+  {
+    "name": "offset59_six",
+    "algorithm": "greedy",
+    "m": 3,
+    "b": 59,
+    "desired_q": 1,
+    "words": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        5
+      ],
+      [
+        1,
+        1,
+        1,
+        2,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        1,
+        2,
+        1,
+        3
+      ]
+    ]
+  },
+  {
+    "name": "offset59_least_six",
+    "algorithm": "greedy",
+    "m": 3,
+    "b": 59,
+    "desired_q": 1,
+    "words": [
+      [
+        1,
+        2,
+        1,
+        2,
+        1,
+        3
+      ]
+    ]
+  },
+  {
+    "name": "offset59_eleven",
+    "algorithm": "greedy",
+    "m": 3,
+    "b": 59,
+    "desired_q": 1,
+    "words": [
+      [
+        1,
+        1,
+        2,
+        5,
+        1,
+        1,
+        4,
+        7,
+        1,
+        3,
+        2
+      ]
+    ]
+  },
+  {
+    "name": "offset31_terminal",
+    "algorithm": "greedy",
+    "m": 3,
+    "b": 31,
+    "desired_q": 1,
+    "words": [
+      [
+        1,
+        1,
+        1,
+        3,
+        1,
+        2,
+        2,
+        3,
+        1,
+        4,
+        1,
+        3
+      ]
+    ]
+  },
+  {
+    "name": "retained_family_r4",
+    "algorithm": "greedy",
+    "m": 3,
+    "b": 1,
+    "desired_q": 13,
+    "words": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        10
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        10
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        8
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        7
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        6
+      ],
+      [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        5
+      ],
+      [
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3
+      ]
+    ]
+  },
+  {
+    "name": "r4_single_guard_primitive",
+    "algorithm": "atomic",
+    "m": 3,
+    "b": 1,
+    "desired_q": 13,
+    "depth": 1,
+    "guard": true,
+    "normalize_each": true,
+    "words": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        10
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        10
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        8
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        6
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        5
+      ],
+      [
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        1,
+        2,
+        2
+      ]
+    ]
+  },
+  {
+    "name": "r4_double_guard_primitive",
+    "algorithm": "atomic",
+    "m": 3,
+    "b": 1,
+    "desired_q": 13,
+    "depth": 2,
+    "guard": true,
+    "normalize_each": true,
+    "words": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        10
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        8
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        3
+      ],
+      [
+        1,
+        2,
+        1,
+        2,
+        2
+      ]
+    ]
+  },
+  {
+    "name": "native13_double_primitive",
+    "algorithm": "atomic",
+    "m": 3,
+    "b": 1,
+    "desired_q": 13,
+    "depth": 2,
+    "guard": false,
+    "normalize_each": true,
+    "words": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        5,
+        1,
+        1,
+        1,
+        3
+      ],
+      [
+        1,
+        1,
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        2,
+        1,
+        2,
+        2
+      ]
+    ]
+  },
+  {
+    "name": "eight_double_primitive",
+    "algorithm": "atomic",
+    "m": 3,
+    "b": 1,
+    "desired_q": 233,
+    "depth": 2,
+    "guard": false,
+    "normalize_each": true,
+    "words": [
+      [
+        1,
+        1,
+        2,
+        1,
+        3,
+        1,
+        1,
+        3
+      ],
+      [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2
+      ]
+    ]
+  },
+  {
+    "name": "minus5_double",
+    "algorithm": "atomic",
+    "m": 3,
+    "b": -1,
+    "desired_q": 1,
+    "depth": 2,
+    "guard": true,
+    "normalize_each": false,
+    "words": [
+      [
+        1,
+        2
+      ]
+    ]
+  },
+  {
+    "name": "minus17_double",
+    "algorithm": "atomic",
+    "m": 3,
+    "b": -1,
+    "desired_q": 1,
+    "depth": 2,
+    "guard": true,
+    "normalize_each": false,
+    "words": [
+      [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        4
+      ]
+    ]
+  },
+  {
+    "name": "five13_double",
+    "algorithm": "atomic",
+    "m": 5,
+    "b": 1,
+    "desired_q": 1,
+    "depth": 2,
+    "guard": true,
+    "normalize_each": false,
+    "words": [
+      [
+        1,
+        1,
+        5
+      ],
+      [
+        1,
+        3,
+        3
+      ]
+    ]
+  },
+  {
+    "name": "five17_double",
+    "algorithm": "atomic",
+    "m": 5,
+    "b": 1,
+    "desired_q": 1,
+    "depth": 2,
+    "guard": true,
+    "normalize_each": false,
+    "words": [
+      [
+        1,
+        3,
+        3
+      ]
+    ]
+  },
+  {
+    "name": "offset59_six_double",
+    "algorithm": "atomic",
+    "m": 3,
+    "b": 59,
+    "desired_q": 1,
+    "depth": 2,
+    "guard": true,
+    "normalize_each": false,
+    "words": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        5
+      ],
+      [
+        1,
+        2,
+        1,
+        2,
+        1,
+        3
+      ]
+    ]
+  },
+  {
+    "name": "offset59_least_six_double",
+    "algorithm": "atomic",
+    "m": 3,
+    "b": 59,
+    "desired_q": 1,
+    "depth": 2,
+    "guard": true,
+    "normalize_each": false,
+    "words": [
+      [
+        1,
+        2,
+        1,
+        2,
+        1,
+        3
+      ]
+    ]
+  },
+  {
+    "name": "offset59_eleven_double",
+    "algorithm": "atomic",
+    "m": 3,
+    "b": 59,
+    "desired_q": 1,
+    "depth": 2,
+    "guard": true,
+    "normalize_each": false,
+    "words": [
+      [
+        1,
+        1,
+        2,
+        5,
+        1,
+        1,
+        4,
+        7,
+        1,
+        3,
+        2
+      ]
+    ]
+  },
+  {
+    "name": "offset31_terminal_double",
+    "algorithm": "atomic",
+    "m": 3,
+    "b": 31,
+    "desired_q": 1,
+    "depth": 2,
+    "guard": true,
+    "normalize_each": false,
+    "words": [
+      [
+        1,
+        1,
+        1,
+        3,
+        1,
+        2,
+        2,
+        3,
+        1,
+        4,
+        1,
+        3
+      ]
+    ]
+  }
+]

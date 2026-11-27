@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:41:07Z
-updated: 2026-07-23T23:41:07Z
+updated: 2026-11-11T02:55:00Z
 ---
 
 # Proof of L329 (in-block dwell rigidity)
@@ -105,8 +105,11 @@ by 2^N -- so T(x) == T(x') (mod 2^N) and P_{N+1} is well defined by
 induction. Injectivity: the two lifts x and x + 2^N of a class mod
 2^N share their first parity, and their T-images differ by exactly
 3 2^{N-1} (odd case) or 2^{N-1} (even case), hence are DISTINCT mod
-2^N; by the induction hypothesis their parity tails differ. So
-P_{N+1} is injective, hence bijective by counting. QED
+2^N; by the induction hypothesis their parity tails differ. Two
+classes mod 2^{N+1} that already differ mod 2^N have different
+length-N parity vectors by the induction hypothesis, and P_{N+1}
+extends P_N (its first N entries are P_N), so their vectors differ
+too. So P_{N+1} is injective, hence bijective by counting. QED
 
 **Word determines parity vector.** An internal letter v contributes
 the parity string 1 0^{v-1} (the odd point, then v-1 even points).
@@ -168,7 +171,10 @@ q^2 = 2/9 < 1/4. Dividing by 2^j:
     2^{-j} sum_{L_0 <= dwell < L*(j)} dwell
         <= delta(L_0) := 2^{5/2} (L_0+1) (sqrt2/3)^{L_0-1},
 
-uniformly in j. Exact rational instances (evidence check 6):
+uniformly in j. Here L_0 is a positive integer; for L_0 = 1 the first
+term uses R'(1) <= 2^{j-1} (B_j holds 2^{j-1} odd integers and runs
+have distinct entries) in place of (c), which is stated for L >= 2.
+Exact rational instances (evidence check 7):
 delta(10) = 1408/3^9 < 8/100; delta(15)^2 = 2048^2 32/3^{28}
 < (1/400)^2; delta(20) = 86016/3^{19} < 1/10000. LOUD FENCE: this
 is a per-block density statement; sum_j delta(L_0) over all j
@@ -191,7 +197,7 @@ of its word class. Hence H_j <= W(L*(j) - 1). Then
 
 where (4/3)^{2/3} < 2^{7/25} is equivalent (raise to the 75th
 power) to (4/3)^{50} < 2^{21}, i.e. 2^{100} < 2^{21} 3^{50}, i.e.
-the integer certificate 2^79 < 3^50 (evidence check 7). Against
+the integer certificate 2^79 < 3^50 (evidence check 8). Against
 block capacity ~2^j/3 this is rarity of order
 2^{(7/25) j - j} = 2^{-(18/25) j}. What is NOT bounded: an
 individual hover run's dwell -- see (f). QED (e)
@@ -214,19 +220,28 @@ inequalities: f_1 maps [2^j, c_j) into [(3 2^j + 1)/2, 2^{j+1})
 and f_2 maps [c_j, 2^{j+1}) into [2^j, 3 2^{j-1} + 1/4), both
 inside [2^j, 2^{j+1}) for j >= 1. Iterating from
 I = (2^j, 2^{j+1}) produces, for every M, a forced word of length M
-with a nonempty realizer interval. In log2 coordinates
-t = log2 x - j both maps are t -> t + (log2 3 - 1) + o(1)
-corrections wrapping at the block edge: the letter sequence is the
-width-1 corridor coding of the circle rotation by log2 3 - 1
-(irrational), which is the structural reason no finite obstruction
-appears. Hence NO absolute dwell cap holds at word level; any
+with a nonempty realizer interval. In log2 coordinates t = log2 x - j,
+since (3x+1)/2^v = (3x/2^v)(1 + 1/(3x)), both maps are
+t -> t + (log2 3 - 1) + log2(1 + 1/(3x)), wrapping by -1 on the high
+region; since x >= 2^j, the correction satisfies
+0 < log2(1 + 1/(3x)) <= log2(1 + 2^{-j}/3). The letter sequence is the
+width-1 corridor coding of this perturbed rotation. It is not a coding
+of the rotation by log2 3 - 1: since x < 2^{j+1}, each correction
+exceeds e_j = log2(1 + 2^{-j-1}/3) > 0, so n in-block steps with b
+wraps satisfy b > n(log2 3 - 1) + n e_j - 1, while a coding of that
+rotation has at most n(log2 3 - 1) + 1 wraps in n steps; the two
+conflict once n e_j > 2. (Explanation, not
+a step of the proof: the underlying rotation by log2 3 - 1 is
+irrational, which is the structural reason no finite obstruction
+appears.) Hence NO absolute dwell cap holds at word level; any
 dwell theorem must price INTEGER realizability -- one integer per
 word class per block at hover scale, which is exactly what (c)
 does. QED (f)
 
 **Remark (the guard, part of the claim of record).** Strip-language results for
-full T-orbits in the style of the L320 lane classify log2-width-B strips by the
-representative-choice window B - (log2 3 - 1); "sub-L3" means window length < 1.
+full T-orbits in the style of the L320 lane classify strips of log2-width w by
+the representative-choice window w - (log2 3 - 1); "sub-L3" means window
+length < 1.
 The odd-only dyadic-block corridor above has window length exactly 1 -- the
 width-L3 Sturmian BOUNDARY stratum, where infinite words exist for every phase.
 So such results, at any verification tier, neither cap odd-point block dwells
@@ -238,9 +253,10 @@ records the killed route.)
 ## Consumption ledger
 
 - [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]]:
-  ambient distinct-values setup and divergence basics (its clause
-  (a)); the mod-3 lemma and the equivalence package are NOT used
-  here.
+  context only -- its clause (a) says which orbits (divergent ones,
+  pre-1 segments of convergent ones) meet the distinct-values
+  hypothesis the statement carries; no step consumes it, and the
+  mod-3 lemma and the equivalence package are not used.
 - Lemma T is proved self-contained above (its content matches the
   classical Terras parity-vector bijection); nothing external is
   consumed for it.

@@ -27,9 +27,10 @@ statement: |
   equation x_min * D = rho, which every consumer names per part.]
 status: proved
 tier: 0
+lean: Collatz.L73.claim
 depends_on: []
 created: 2026-07-23T16:32:49Z
-updated: 2026-10-07T19:14:47Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g0_cycles/L73_divisor_lattice_structure
@@ -94,11 +95,17 @@ fundamental-domain point count certifying the lattice index wherever
 ord_p(2) * ord_p(3) <= 2 * 10^5.
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md);
-machine evidence green. The mod-p^2 lifting refinement (Wieferich-type dichotomy
-per prime) is recorded as a dormant door, not developed. Author-recorded (tier
-0): no independent verification record (subject date, scope, verdict) is
-retained under `evidence/verify/`; the standing rests on the proof and evidence
-named here.
+machine evidence green. The declaration named in the `lean:` field,
+`Collatz.L73.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins are retained for its module, and no independent
+whole-statement fidelity audit of that declaration is retained (no report, grade
+or decision record naming its subject date, paths, scope and verdict). The
+mod-p^2 lifting refinement (Wieferich-type dichotomy per prime) is recorded as a
+dormant door, not developed. Author-recorded (tier 0): no independent
+verification record (subject date, scope, verdict) is retained under
+`evidence/verify/`; the standing rests on the proof, evidence and Lean
+declaration named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the divisor-lattice wall's opening: the exact rank-2 lattice

@@ -28,29 +28,29 @@ namespace Collatz.L142
 
 /-- `IsSpan` unfolds to exactly the prose block data: all values odd
 plus the block equations. -/
-example (a b : ℕ) {p : ℕ} (x : Fin (p + 1) → ℕ) (v : Fin p → ℕ) :
+private theorem pin_1 (a b : ℕ) {p : ℕ} (x : Fin (p + 1) → ℕ) (v : Fin p → ℕ) :
     IsSpan a b x v ↔
       ((∀ i, Odd (x i)) ∧
         ∀ j : Fin p, 2 ^ v j * x j.succ = a * x j.castSucc + b) :=
   Iff.rfl
 
 /-- `spanHalvings` is the prose total `e = v_0 + … + v_{p-1}`. -/
-example {p : ℕ} (v : Fin p → ℕ) : spanHalvings v = ∑ j : Fin p, v j :=
+private theorem pin_2 {p : ℕ} (v : Fin p → ℕ) : spanHalvings v = ∑ j : Fin p, v j :=
   rfl
 
 /-- `OffBase` is the prose "x_j ≥ 3 for all j < p" (last exempt). -/
-example {p : ℕ} (x : Fin (p + 1) → ℕ) :
+private theorem pin_3 {p : ℕ} (x : Fin (p + 1) → ℕ) :
     OffBase x ↔ ∀ j : Fin (p + 1), (j : ℕ) < p → 3 ≤ x j :=
   Iff.rfl
 
 /-- `NonDescending` is the prose "x_p ≥ x_0". -/
-example {p : ℕ} (x : Fin (p + 1) → ℕ) :
+private theorem pin_4 {p : ℕ} (x : Fin (p + 1) → ℕ) :
     NonDescending x ↔ x 0 ≤ x (Fin.last p) :=
   Iff.rfl
 
 /-- `IsSpanZ` unfolds to exactly the same block data as `IsSpan`,
 with the pair and the values at ℤ type. -/
-example (a b : ℤ) {p : ℕ} (x : Fin (p + 1) → ℤ) (v : Fin p → ℕ) :
+private theorem pin_5 (a b : ℤ) {p : ℕ} (x : Fin (p + 1) → ℤ) (v : Fin p → ℕ) :
     IsSpanZ a b x v ↔
       ((∀ i, Odd (x i)) ∧
         ∀ j : Fin p, 2 ^ v j * x j.succ = a * x j.castSucc + b) :=
@@ -58,7 +58,7 @@ example (a b : ℤ) {p : ℕ} (x : Fin (p + 1) → ℤ) (v : Fin p → ℕ) :
 
 /-- `episodeConsumed` sums exactly the episode's own blocks `[lo, hi)`
 ("consumed_i counts only halvings of the episode's own blocks"). -/
-example {p : ℕ} (v : Fin p → ℕ) (lo hi : ℕ) :
+private theorem pin_6 {p : ℕ} (v : Fin p → ℕ) (lo hi : ℕ) :
     episodeConsumed v lo hi
       = ∑ j ∈ Finset.univ.filter
           (fun j : Fin p => lo ≤ (j : ℕ) ∧ (j : ℕ) < hi), v j :=
@@ -68,7 +68,7 @@ example {p : ℕ} (v : Fin p → ℕ) (lo hi : ℕ) :
 episode inside the span, entry depth d ≥ 2, and the exit dichotomy --
 divergence exit (r = 0, consumed ≥ d) or tie exit (1 ≤ r ≤ H_max = 5,
 consumed = d − r, ℕ-safe as d = consumed + r). -/
-example {p : ℕ} (v : Fin p → ℕ) (lo hi d r : ℕ) :
+private theorem pin_7 {p : ℕ} (v : Fin p → ℕ) (lo hi d r : ℕ) :
     IsCompletedEpisode v lo hi d r ↔
       (lo ≤ hi ∧ hi ≤ p ∧ 2 ≤ d ∧
         ((r = 0 ∧ d ≤ episodeConsumed v lo hi) ∨
@@ -77,20 +77,20 @@ example {p : ℕ} (v : Fin p → ℕ) (lo hi d r : ℕ) :
 
 /-- `BlockDisjoint` is the prose block-disjointness: the ranges
 `[lo i, hi i)` are pairwise disjoint. -/
-example {m : ℕ} (lo hi : Fin m → ℕ) :
+private theorem pin_8 {m : ℕ} (lo hi : Fin m → ℕ) :
     BlockDisjoint lo hi ↔
       ∀ i i' : Fin m, i ≠ i' → hi i ≤ lo i' ∨ hi i' ≤ lo i :=
   Iff.rfl
 
 /-- The frozen core's `syracuse` IS the prose map
 `Syr(x) = (3x + 1)/2^{v2(3x+1)}`, definitionally. -/
-example (n : ℕ) :
+private theorem pin_9 (n : ℕ) :
     syracuse n = (3 * n + 1) / 2 ^ padicValNat 2 (3 * n + 1) :=
   rfl
 
 /-- The prose (5, 1) block map `(5x + 1)/2^{v2(5x+1)}` is `oddPart`
 of `5x + 1`, definitionally (no core decl needed). -/
-example (n : ℕ) :
+private theorem pin_10 (n : ℕ) :
     oddPart (5 * n + 1) = (5 * n + 1) / 2 ^ padicValNat 2 (5 * n + 1) :=
   rfl
 
@@ -208,22 +208,22 @@ theorem span27_isSpan : IsSpan 3 1 ![27, 41, 31, 47, 71] ![1, 2, 1, 1] :=
   ⟨by decide, by decide⟩
 
 /-- Concrete map pin: `syracuse 27 = 41` (through the span). -/
-example : syracuse 27 = 41 := by
+private theorem pin_11 : syracuse 27 = 41 := by
   have h := (span_orbit span27_isSpan 1 (by omega)).symm
   exact h
 
 /-- Concrete orbit pin: `syracuse^[4] 27 = 71` -- the span values ARE
 the core `syracuse` orbit of 27. -/
-example : syracuse^[4] 27 = 71 := by
+private theorem pin_12 : syracuse^[4] 27 = 71 := by
   have h := (span_orbit span27_isSpan 4 (by omega)).symm
   exact h
 
 /-- Concrete halvings pin: `e = 5` on the 27-window. -/
-example : spanHalvings (![1, 2, 1, 1] : Fin 4 → ℕ) = 5 := by decide
+private theorem pin_13 : spanHalvings (![1, 2, 1, 1] : Fin 4 → ℕ) = 5 := by decide
 
 /-- Valuation pin: the span component `v_0 = 1` really is
 `v2(3·27 + 1)` (via `halvings_eq_padicValNat`). -/
-example : padicValNat 2 (3 * 27 + 1) = 1 := by
+private theorem pin_14 : padicValNat 2 (3 * 27 + 1) = 1 := by
   have h := span27_isSpan.halvings_eq_padicValNat 0
   simpa using h.symm
 
@@ -302,7 +302,7 @@ theorem negSpan_isSpanZ : IsSpanZ 3 1 ![(-3 : ℤ), -1] ![3] :=
 /-- On the negative span the (ii) display FAILS (`4·3 + 1 > 7·1`):
 the span definition's positivity is load-bearing, which is exactly
 why (ii)/(iii) keep the ℕ-typed `IsSpan` while (i) generalizes. -/
-example : ¬(4 * spanHalvings (![3] : Fin 1 → ℕ) + 1 ≤ 7 * 1) := by
+private theorem pin_15 : ¬(4 * spanHalvings (![3] : Fin 1 → ℕ) + 1 ≤ 7 * 1) := by
   decide
 
 /-- The `(3, −1)` block map is exercised by genuine ℤ-span data the ℕ
@@ -314,7 +314,7 @@ theorem threeNegOneCycle_isSpanZ :
 
 /-- CONSEQUENCE PROBE, ℤ identity on the `(3, −1)` cycle span:
 `span_identity` itself yields the cleared identity there. -/
-example :
+private theorem pin_16 :
     (2 : ℤ) ^ spanHalvings (![1, 2] : Fin 2 → ℕ)
         * (![(5 : ℤ), 7, 5]) (Fin.last 2)
         * ∏ j : Fin 2, (![(5 : ℤ), 7, 5]) j.castSucc
@@ -325,7 +325,7 @@ example :
 /-- ℤ valuation pin: the `(3, −1)` cycle span's `v_0 = 1` really is
 the exact 2-adic valuation `v₂(3·5 − 1) = v₂(14)` (via
 `isSpanZ_halvings_eq_padicValInt`). -/
-example : padicValInt 2 (3 * 5 + -1) = 1 := by
+private theorem pin_17 : padicValInt 2 (3 * 5 + -1) = 1 := by
   have h := isSpanZ_halvings_eq_padicValInt threeNegOneCycle_isSpanZ 0
   simpa using h.symm
 
@@ -338,20 +338,20 @@ hypothesis ((i) is prose-faithful with it; the part also holds at
 `p = 0`, a documented harmless widening). -/
 
 -- The claim delivers each named part.
-example : spanIdentity := claim.1
-example : spanIdentityZ := claim.2.1
-example : wedgeDeficit := claim.2.2.1
-example : naturalRateDescends := claim.2.2.2.1
-example : fiveGrowth := claim.2.2.2.2.1
-example : fiveCeiling := claim.2.2.2.2.2.1
-example : fiveOrbitWitness := claim.2.2.2.2.2.2.1
-example : episodeBudgetComposition := claim.2.2.2.2.2.2.2
+private theorem pin_18 : spanIdentity := claim.1
+private theorem pin_19 : spanIdentityZ := claim.2.1
+private theorem pin_20 : wedgeDeficit := claim.2.2.1
+private theorem pin_21 : naturalRateDescends := claim.2.2.2.1
+private theorem pin_22 : fiveGrowth := claim.2.2.2.2.1
+private theorem pin_23 : fiveCeiling := claim.2.2.2.2.2.1
+private theorem pin_24 : fiveOrbitWitness := claim.2.2.2.2.2.2.1
+private theorem pin_25 : episodeBudgetComposition := claim.2.2.2.2.2.2.2
 
 /-- RESTATEMENT PIN, page (i) (cleared span identity): over any span
 of any `(a, b)` block map, exactly and in integers,
 `2^e·x_p·Π_{j<p} x_j = x_0·Π_{j<p} (a·x_j + b)` -- with the halvings
 total written out raw. -/
-example (a b p : ℕ) (_hp : 1 ≤ p) (x : Fin (p + 1) → ℕ) (v : Fin p → ℕ)
+private theorem pin_26 (a b p : ℕ) (_hp : 1 ≤ p) (x : Fin (p + 1) → ℕ) (v : Fin p → ℕ)
     (hs : IsSpan a b x v) :
     2 ^ (∑ j : Fin p, v j) * x (Fin.last p) * ∏ j : Fin p, x j.castSucc
       = x 0 * ∏ j : Fin p, (a * x j.castSucc + b) :=
@@ -360,7 +360,7 @@ example (a b p : ℕ) (_hp : 1 ≤ p) (x : Fin (p + 1) → ℕ) (v : Fin p → �
 /-- RESTATEMENT PIN, page (i) at the full "any (a, b) block map"
 generality: the identity over ℤ pairs, with the halvings total
 written out raw. -/
-example (a b : ℤ) (p : ℕ) (_hp : 1 ≤ p) (x : Fin (p + 1) → ℤ)
+private theorem pin_27 (a b : ℤ) (p : ℕ) (_hp : 1 ≤ p) (x : Fin (p + 1) → ℤ)
     (v : Fin p → ℕ) (hs : IsSpanZ a b x v) :
     2 ^ (∑ j : Fin p, v j) * x (Fin.last p) * ∏ j : Fin p, x j.castSucc
       = x 0 * ∏ j : Fin p, (a * x j.castSucc + b) :=
@@ -368,13 +368,13 @@ example (a b : ℤ) (p : ℕ) (_hp : 1 ≤ p) (x : Fin (p + 1) → ℤ)
 
 /-- RESTATEMENT PIN, the (ii) certificate as the prose spells it:
 `10^4 = 10000 < 10368 = 3^4·2^7`. -/
-example : (10 : ℕ) ^ 4 = 10000 ∧ (3 : ℕ) ^ 4 * 2 ^ 7 = 10368 ∧
+private theorem pin_28 : (10 : ℕ) ^ 4 = 10000 ∧ (3 : ℕ) ^ 4 * 2 ^ 7 = 10368 ∧
     (10 : ℕ) ^ 4 < 3 ^ 4 * 2 ^ 7 :=
   ⟨by norm_num, by norm_num, cert_wedge⟩
 
 /-- RESTATEMENT PIN, the (iii) certificate as the prose spells it:
 `16^2 = 256 < 288 = 3^2·2^5`. -/
-example : (16 : ℕ) ^ 2 = 256 ∧ (3 : ℕ) ^ 2 * 2 ^ 5 = 288 ∧
+private theorem pin_29 : (16 : ℕ) ^ 2 = 256 ∧ (3 : ℕ) ^ 2 * 2 ^ 5 = 288 ∧
     (16 : ℕ) ^ 2 < 3 ^ 2 * 2 ^ 5 :=
   ⟨by norm_num, by norm_num, cert_five⟩
 
@@ -384,7 +384,7 @@ every non-descending window of `p ≥ 1` odd steps avoiding the base
 value 1 (all window values except the last are ≥ 3) has total
 halvings `4e ≤ 7p − 1`, with `e` the sum of the exact 2-adic
 valuations `v2(3·x_j + 1)`. -/
-example (n : ℕ) (hn : Odd n) (p : ℕ) (hp : 1 ≤ p)
+private theorem pin_30 (n : ℕ) (hn : Odd n) (p : ℕ) (hp : 1 ≤ p)
     (hoff : ∀ j : ℕ, j < p → 3 ≤ syracuse^[j] n)
     (hnd : n ≤ syracuse^[p] n) :
     4 * (∑ j : Fin p, padicValNat 2 (3 * syracuse^[(j : ℕ)] n + 1))
@@ -402,7 +402,7 @@ example (n : ℕ) (hn : Odd n) (p : ℕ) (hp : 1 ≤ p)
 below the 2-bit line is at least a quarter bit per odd step,
 `2p − e ≥ (p + 1)/4` (ℕ-division transcription; equivalent to the
 exact form `p + 1 ≤ 4·(2p − e)` of `deficit_quarter_bit`). -/
-example (p : ℕ) (hp : 1 ≤ p) (x : Fin (p + 1) → ℕ) (v : Fin p → ℕ)
+private theorem pin_31 (p : ℕ) (hp : 1 ≤ p) (x : Fin (p + 1) → ℕ) (v : Fin p → ℕ)
     (hs : IsSpan 3 1 x v) (hoff : OffBase x) (hnd : NonDescending x) :
     (p + 1) / 4 ≤ 2 * p - spanHalvings v := by
   have h := hs.deficit_quarter_bit hp hoff hnd
@@ -411,7 +411,7 @@ example (p : ℕ) (hp : 1 ≤ p) (x : Fin (p + 1) → ℕ) (v : Fin p → ℕ)
 /-- RESTATEMENT PIN, page (ii) contrapositive, on Syracuse orbits: an
 off-base window at or above the natural halving rate (`e ≥ 2p`)
 descends STRICTLY. -/
-example (n : ℕ) (hn : Odd n) (p : ℕ) (hp : 1 ≤ p)
+private theorem pin_32 (n : ℕ) (hn : Odd n) (p : ℕ) (hp : 1 ≤ p)
     (hoff : ∀ j : ℕ, j < p → 3 ≤ syracuse^[j] n)
     (hnat : 2 * p ≤ ∑ j : Fin p, padicValNat 2 (3 * syracuse^[(j : ℕ)] n + 1)) :
     syracuse^[p] n < n := by
@@ -424,7 +424,7 @@ example (n : ℕ) (hn : Odd n) (p : ℕ) (hp : 1 ≤ p)
 
 /-- RESTATEMENT PIN, page (ii) "never coexists": on off-base `(3, 1)`
 spans, `e ≥ 2p` never coexists with `x_p ≥ x_0`. -/
-example (p : ℕ) (hp : 1 ≤ p) (x : Fin (p + 1) → ℕ) (v : Fin p → ℕ)
+private theorem pin_33 (p : ℕ) (hp : 1 ≤ p) (x : Fin (p + 1) → ℕ) (v : Fin p → ℕ)
     (hs : IsSpan 3 1 x v) (hoff : OffBase x) :
     ¬(2 * p ≤ spanHalvings v ∧ x 0 ≤ x (Fin.last p)) := by
   rintro ⟨hnat, hnd⟩
@@ -434,14 +434,14 @@ example (p : ℕ) (hp : 1 ≤ p) (x : Fin (p + 1) → ℕ) (v : Fin p → ℕ)
 `e ≤ 2p` grows geometrically, `4^p·x_p > 5^p·x_0`, in particular
 `x_p > x_0` -- descent on 5x+1 REQUIRES above-natural halving. No
 off-base or non-descending hypothesis, exactly as the page states. -/
-example (p : ℕ) (hp : 1 ≤ p) (x : Fin (p + 1) → ℕ) (v : Fin p → ℕ)
+private theorem pin_34 (p : ℕ) (hp : 1 ≤ p) (x : Fin (p + 1) → ℕ) (v : Fin p → ℕ)
     (hs : IsSpan 5 1 x v) (hle : (∑ j : Fin p, v j) ≤ 2 * p) :
     4 ^ p * x (Fin.last p) > 5 ^ p * x 0 ∧ x 0 < x (Fin.last p) :=
   ⟨hs.five_growth hp hle, hs.five_growth_gt hp hle⟩
 
 /-- RESTATEMENT PIN, page (iii) descent reading: non-ascent on a
 `(5, 1)` span requires above-natural halving, `e > 2p`. -/
-example (p : ℕ) (hp : 1 ≤ p) (x : Fin (p + 1) → ℕ) (v : Fin p → ℕ)
+private theorem pin_35 (p : ℕ) (hp : 1 ≤ p) (x : Fin (p + 1) → ℕ) (v : Fin p → ℕ)
     (hs : IsSpan 5 1 x v) (hdesc : x (Fin.last p) ≤ x 0) :
     2 * p < spanHalvings v :=
   hs.five_descent_above_natural hp hdesc
@@ -449,7 +449,7 @@ example (p : ℕ) (hp : 1 ≤ p) (x : Fin (p + 1) → ℕ) (v : Fin p → ℕ)
 /-- RESTATEMENT PIN, page (iii) ceiling display: off-base
 non-descending `(5, 1)` spans allow halvings up to `2e ≤ 5p − 1` --
 strictly ABOVE the 2-bit line, so no deficit is forced on 5x+1. -/
-example (p : ℕ) (hp : 1 ≤ p) (x : Fin (p + 1) → ℕ) (v : Fin p → ℕ)
+private theorem pin_36 (p : ℕ) (hp : 1 ≤ p) (x : Fin (p + 1) → ℕ) (v : Fin p → ℕ)
     (hs : IsSpan 5 1 x v) (hoff : OffBase x) (hnd : NonDescending x) :
     2 * (∑ j : Fin p, v j) ≤ 5 * p - 1 := by
   have h := hs.five_ceiling_sub hp hoff hnd
@@ -460,7 +460,7 @@ leg, "verbatim" per the proof page and WINDOW-SAFE: episode-local
 bookkeeping needs no off-base, non-descent, or `(3, 1)` hypothesis):
 block-disjoint completed episodes charge at most the total halvings,
 `∑ (dᵢ − rᵢ) ≤ e`. -/
-example (p m : ℕ) (v : Fin p → ℕ) (lo hi d r : Fin m → ℕ)
+private theorem pin_37 (p m : ℕ) (v : Fin p → ℕ) (lo hi d r : Fin m → ℕ)
     (heps : ∀ i, IsCompletedEpisode v (lo i) (hi i) (d i) (r i))
     (hdisj : BlockDisjoint lo hi) :
     (∑ i, (d i - r i)) ≤ spanHalvings v :=
@@ -471,7 +471,7 @@ example (p m : ℕ) (v : Fin p → ℕ) (lo hi d r : Fin m → ℕ)
 off-base non-descending `(3, 1)` spans the total charge is capped by
 the page's `(7p − 1)/4` (ℕ-division transcription of the chain
 `∑ (dᵢ − rᵢ) ≤ e ≤ (7p − 1)/4`). -/
-example (p : ℕ) (hp : 1 ≤ p) (x : Fin (p + 1) → ℕ) (v : Fin p → ℕ)
+private theorem pin_38 (p : ℕ) (hp : 1 ≤ p) (x : Fin (p + 1) → ℕ) (v : Fin p → ℕ)
     (hs : IsSpan 3 1 x v) (hoff : OffBase x) (hnd : NonDescending x)
     (m : ℕ) (lo hi d r : Fin m → ℕ)
     (heps : ∀ i, IsCompletedEpisode v (lo i) (hi i) (d i) (r i))
@@ -482,7 +482,7 @@ example (p : ℕ) (hp : 1 ≤ p) (x : Fin (p + 1) → ℕ) (v : Fin p → ℕ)
 
 /-- The ledger's charge `d − r` is honest ℕ subtraction: exit
 residuals never exceed entry depths (`residual_le_depth`). -/
-example {p : ℕ} (v : Fin p → ℕ) (lo hi d r : ℕ)
+private theorem pin_39 {p : ℕ} (v : Fin p → ℕ) (lo hi d r : ℕ)
     (h : IsCompletedEpisode v lo hi d r) : r ≤ d :=
   h.residual_le_depth
 
@@ -493,7 +493,7 @@ The theorems produce their own advertised concrete instances
 
 /-- CONSEQUENCE PROBE, (ii) on the 27-orbit window (`p = 4`,
 `e = 5`): `wedge_deficit` itself yields `4·5 + 1 ≤ 7·4`. -/
-example : 4 * spanHalvings (![1, 2, 1, 1] : Fin 4 → ℕ) + 1 ≤ 7 * 4 :=
+private theorem pin_40 : 4 * spanHalvings (![1, 2, 1, 1] : Fin 4 → ℕ) + 1 ≤ 7 * 4 :=
   span27_isSpan.wedge_deficit (by norm_num)
     (by unfold OffBase; decide) (by unfold NonDescending; decide)
 
@@ -504,19 +504,19 @@ theorem span5_isSpan : IsSpan 3 1 ![5, 1] ![4] :=
 
 /-- CONSEQUENCE PROBE, (ii) contrapositive on `5 → 1`:
 `natural_rate_descends` itself yields the strict descent `1 < 5`. -/
-example : (1 : ℕ) < 5 :=
+private theorem pin_41 : (1 : ℕ) < 5 :=
   span5_isSpan.natural_rate_descends (by norm_num)
     (by unfold OffBase; decide) (by decide)
 
 /-- CONSEQUENCE PROBE, (iii) growth on the orbit-of-7 path (`p = 14`,
 `e = 21 ≤ 28`): `five_growth` itself yields `5^14·7 < 4^14·21873`. -/
-example : 5 ^ 14 * 7 < 4 ^ 14 * 21873 :=
+private theorem pin_42 : 5 ^ 14 * 7 < 4 ^ 14 * 21873 :=
   fiveWitnessPath_isSpan.five_growth (by norm_num) (by decide)
 
 /-- CONSEQUENCE PROBE, (iii) ceiling on the witness span (`r = 4`,
 `e = 9`): `five_ceiling` itself yields `2·9 + 1 ≤ 5·4` -- the witness
 sits one halving below the ceiling. -/
-example : 2 * spanHalvings (![1, 3, 1, 4] : Fin 4 → ℕ) + 1 ≤ 5 * 4 :=
+private theorem pin_43 : 2 * spanHalvings (![1, 3, 1, 4] : Fin 4 → ℕ) + 1 ≤ 5 * 4 :=
   fiveWitnessSpan_isSpan.five_ceiling (by norm_num)
     (by unfold OffBase; decide) fiveWitnessSpan_nonDescending
 
@@ -524,14 +524,14 @@ example : 2 * spanHalvings (![1, 3, 1, 4] : Fin 4 → ℕ) + 1 ≤ 5 * 4 :=
 the (ii) conclusion FAILS (`4·9 + 1 = 37 > 28 = 7·4`) -- the page's
 "the (ii) mechanism is therefore 6-specific: its conclusion FAILS on
 (5, 1)", kernel-checked. -/
-example : ¬(4 * spanHalvings (![1, 3, 1, 4] : Fin 4 → ℕ) + 1 ≤ 7 * 4) := by
+private theorem pin_44 : ¬(4 * spanHalvings (![1, 3, 1, 4] : Fin 4 → ℕ) + 1 ≤ 7 * 4) := by
   decide
 
 /-- CONSEQUENCE PROBE, the witness path really is the 5x+1 odd-map
 orbit of 7: its endpoint 21873 is the 14th iterate of
 `w ↦ oddPart (5·w + 1)` from 7 (via `span_orbit`, not by direct
 computation). -/
-example : (fun w => oddPart (5 * w + 1))^[14] 7 = 21873 := by
+private theorem pin_45 : (fun w => oddPart (5 * w + 1))^[14] 7 = 21873 := by
   have h := (span_orbit fiveWitnessPath_isSpan 14 (by omega)).symm
   exact h
 
@@ -566,7 +566,7 @@ theorem span27_episode :
 `v₂(27 + 1)` (the depth to the germ −1, computed on numerators) and
 the in-lock residual after the agreement block really is
 `1 = v₂(41 + 1)`. -/
-example : padicValNat 2 (27 + 1) = 2 ∧ padicValNat 2 (41 + 1) = 1 :=
+private theorem pin_46 : padicValNat 2 (27 + 1) = 2 ∧ padicValNat 2 (41 + 1) = 1 :=
   ⟨by rw [show (27 + 1 : ℕ) = 2 ^ 2 * 7 by norm_num]
       exact padicValNat_two_pow_mul (by decide),
     by rw [show (41 + 1 : ℕ) = 2 ^ 1 * 21 by norm_num]
@@ -589,7 +589,7 @@ theorem span27_episode2 :
 /-- CONSEQUENCE PROBE, (iv) on the two-episode booking of the
 27-window: `episode_budget` itself yields the chain -- total charge
 `(2 − 0) + (2 − 0) = 4 ≤ 5 = e` and the cap `4·5 + 1 ≤ 7·4`. -/
-example :
+private theorem pin_47 :
     (∑ i : Fin 2, ((![2, 2] : Fin 2 → ℕ) i - (![0, 0] : Fin 2 → ℕ) i))
         ≤ spanHalvings (![1, 2, 1, 1] : Fin 4 → ℕ) ∧
       4 * spanHalvings (![1, 2, 1, 1] : Fin 4 → ℕ) + 1 ≤ 7 * 4 :=
@@ -608,7 +608,7 @@ inhabited. -/
 /-- NON-VACUITY, (ii): the hypotheses of `wedgeDeficit` are jointly
 satisfiable -- the 27-orbit window is a `(3, 1)` span with `p ≥ 1`,
 off-base and non-descending. -/
-example :
+private theorem pin_48 :
     IsSpan 3 1 ![27, 41, 31, 47, 71] ![1, 2, 1, 1] ∧ (1 : ℕ) ≤ 4 ∧
       OffBase (![27, 41, 31, 47, 71] : Fin 5 → ℕ) ∧
       NonDescending (![27, 41, 31, 47, 71] : Fin 5 → ℕ) :=
@@ -617,14 +617,14 @@ example :
 
 /-- NON-VACUITY, (ii) contrapositive: off-base + `e ≥ 2p` is
 satisfiable (`5 → 1` with `e = 4`). -/
-example :
+private theorem pin_49 :
     IsSpan 3 1 ![5, 1] ![4] ∧ OffBase (![5, 1] : Fin 2 → ℕ) ∧
       2 * 1 ≤ spanHalvings (![4] : Fin 1 → ℕ) :=
   ⟨span5_isSpan, by unfold OffBase; decide, by decide⟩
 
 /-- NON-VACUITY, (iii) ceiling: the witness span satisfies ALL of the
 ceiling's hypotheses at once, and is above-natural. -/
-example :
+private theorem pin_50 :
     IsSpan 5 1 ![21873, 54683, 34177, 85443, 26701] ![1, 3, 1, 4] ∧
       OffBase (![21873, 54683, 34177, 85443, 26701] : Fin 5 → ℕ) ∧
       NonDescending (![21873, 54683, 34177, 85443, 26701] : Fin 5 → ℕ) ∧
@@ -638,7 +638,7 @@ non-descending `(3, 1)` span with `p ≥ 1` carrying a block-disjoint
 two-episode booking (the genuine germ-(−1) episode on `[0, 2)` plus
 the `[2, 4)` booking); episode-carrying spans are plentiful, as the
 page's evidence says. -/
-example :
+private theorem pin_51 :
     IsSpan 3 1 ![27, 41, 31, 47, 71] ![1, 2, 1, 1] ∧ (1 : ℕ) ≤ 4 ∧
       OffBase (![27, 41, 31, 47, 71] : Fin 5 → ℕ) ∧
       NonDescending (![27, 41, 31, 47, 71] : Fin 5 → ℕ) ∧
@@ -653,7 +653,7 @@ example :
 `(3, 1)` span at EXACTLY the natural rate (`e = 2p`) on which the
 (ii) conclusion fails -- off-base excludes exactly this (the
 `base_span_*` decls, instantiated at `p = 3`). -/
-example :
+private theorem pin_52 :
     IsSpan 3 1 (fun _ : Fin 4 => 1) (fun _ : Fin 3 => 2) ∧
       spanHalvings (fun _ : Fin 3 => 2) = 2 * 3 ∧
       (NonDescending (fun _ : Fin 4 => 1) ∧

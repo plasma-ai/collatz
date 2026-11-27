@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-27T03:09:19Z
 ---
 
 # Applegate–Lagarias (2003): Lower bounds for the total stopping time of 3x+1 iterates
@@ -36,8 +36,14 @@ and the card cites the edition it names above.
 
 **Read status: claims checked for Theorem 1.1, preprint p. 4**, with the map,
 total stopping time, stopping-time ratio, and ones-ratio definitions on pp. 1–2.
-The proof route was located; its computational certificates were not rerun or
-independently verified.
+The proof route was located; its computational certificates for
+Theorem 1.1 were not rerun or independently verified. Separately, the
+36 displayed rows of Table 2, preprint p. 11, were checked against
+the page image. Their residue partition, unit guards and path
+properties are re-derived and checked in
+[[../wiki/theory/models_computation/pair_trace/L6027_monotone_guarded_code_graft/_index|L6027's finite guarded-code construction]].
+This does not verify Theorem 3.1 or the larger certificates used for
+Theorem 1.1.
 
 The source constructs infinitely many inputs that do reach 1 but take a
 provably large number of shortcut steps relative to the logarithm of the input.

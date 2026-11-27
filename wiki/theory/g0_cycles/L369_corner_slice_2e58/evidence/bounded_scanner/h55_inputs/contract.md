@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-13T04:56:25Z
-updated: 2026-10-19T19:53:44Z
+updated: 2026-10-31T21:28:12Z
 ---
 
 # h55 numerical input contract
@@ -114,9 +114,6 @@ actual TSV offset, and requires simultaneous exhaustion of all three streams.
 Aggregate counts or matching hashes alone cannot establish this property.
 
 The first retained offset is 87456263410090 and the last is 36028794863325610.
-SHA256 over every canonical decimal offset followed by a newline is
-`272c02e14a3fb3e5489d7ff4946319fb87b336a864fc7aec96c237f611c722ca`.
-This digest is diagnostic; it is not used in place of literal comparison.
 
 ## Exact witnesses and accepted accounting
 

@@ -5,9 +5,11 @@ desc: |
   The manuscript's main claim, checked at claims level only and unverified
   here: no finite-order Hecke L-function over Q(sqrt(-3)), hence no Dirichlet
   L-function and not the zeta function, has a zero with real part above 11/12,
-  proved from a mean-square bound for sextic-twisted Möbius sums.
+  argued from a mean-square bound for sextic-twisted Möbius sums. Its
+  Dirichlet part holds at Re s > 1/2 by the Riemann hypothesis for
+  Dirichlet L-functions, a theorem.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T03:52:50Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -56,6 +58,28 @@ records the provenance and the release's Lean catalog for the family.
 structure only, as recorded below, and no step was checked. Nothing here is
 independently reviewed.
 
+## What the theorem gives
+
+The Riemann hypothesis for Dirichlet $L$-functions is a theorem:
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the 2026 Lean proof]]
+proves that $L(s,\chi)\ne0$ whenever $\operatorname{Re}s>1/2$, for every
+modulus and every Dirichlet character, primitive or not, except the trivial
+character at $s=1$, and the Riemann hypothesis for $\zeta$. So the
+theorem's consequence for Dirichlet $L$-functions and $\zeta$ holds with
+$\operatorname{Re}s>1/2$ in place of $11/12$. For a character
+$\nu=\chi\circ\mathrm N$, the factorization the proof uses,
+$L_K(s,\chi\circ\mathrm N)=L(s,\chi)L(s,\chi\chi_{-3})$ up to Euler factors
+nonzero on $\operatorname{Re}s>0$, makes $L_K(s,\nu)$ zero-free on
+$\operatorname{Re}s>1/2$ as well. A finite-order Hecke character of $K$
+that is not fixed by complex conjugation is not of that form; its
+$L$-function is that of an irreducible two-dimensional representation and
+is no product of Dirichlet $L$-functions, so for such characters the
+half-plane $\operatorname{Re}s>11/12$ stays the manuscript's unreviewed
+claim. The
+[[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/theorem_1_1|companion card's Theorem 1.1 page]]
+gives these steps in full; they are made here and are not independently
+reviewed.
+
 ## Proof pointer
 
 Section 3 (pp. 11--12) deduces the theorem from Proposition 3.1, the mean
@@ -90,7 +114,7 @@ $L_K(s,\chi\circ\mathrm N)=L(s,\chi)L(s,\chi\chi_{-3})$ up to Euler factors
 nonzero on $\operatorname{Re}s>0$, and $L(1,\chi_{-3})>0$ against a pole--zero
 cancellation at $s=1$.
 
-The manuscript proves Proposition 3.1 in three layers. Proposition 4.5
+The manuscript's proof of Proposition 3.1 has three layers. Proposition 4.5
 (pp. 15--18) expands the square, applies Poisson summation in $u$ with the
 common factor of the two columns excluded (Lemma 4.2), converts the resulting
 sextic Gauss sums together with the Möbius coefficients into the cubic
@@ -99,14 +123,14 @@ $a_\xi(n)=\overline{\alpha(n)}\gamma_2(n)\xi(n)$ through the identities of
 Lemma 4.1, and reduces to the dual mean square
 $\mathcal E(\mathcal H,X,F;\xi,W)$ of Definition 4.3 in the ranges
 $X=D/(BF)$, $\mathcal H\le CD^2/(HB^2)$. Proposition 5.1 (which Section
-5.5 proves) bounds $\mathcal E$ by $D^\varepsilon XF$ whenever
+5.5 argues) bounds $\mathcal E$ by $D^\varepsilon XF$ whenever
 $\mathcal H,X,F\ge1$, $XF\le D^{C_0}$ and
 $\mathcal H\le XF\cdot D^{-\kappa}$, by induction on the size of the row range: Lemma 5.3 inverts the cube
 completion and splits the cube divisors at $H_c^3=\min(X,X^2/\mathcal H^2)$;
 the short part is bounded by Proposition 5.2, the completed mean-square
-estimate, which Section 6 proves by realizing the completed sums as
+estimate, which Section 6 argues by realizing the completed sums as
 coefficients of Kubota's cubic theta function (Lemma 6.1), applying the theta
-transformation at three cusps (Proposition 6.2, proved in Appendix A.2 after
+transformation at three cusps (Proposition 6.2, argued in Appendix A.2 after
 Dunn and Radziwiłł), observing that the twist at each prime dividing a
 squarefree row becomes the quadratic character $\chi_p^3$, and applying the
 Goldmakher--Louvel quadratic large sieve (Lemma 6.5); the long part is

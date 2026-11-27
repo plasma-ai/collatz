@@ -1,10 +1,16 @@
 #!/usr/bin/env python3
 """Entry point: runs the two-leg exact driver and its separate verifier from
-util/ into a temporary directory (no outputs are committed) and exits 0 only
-if the recorded figures reproduce -- the mixed primitive conductors 7153 and
-1015513 with their corrected boundary gaps, the 80/88 aggregate versus 88/88
-structural deletion-mutation pair, and the 475-head generic-demand census
-with its 330-value argmin spectrum."""
+util/ into a temporary directory (no outputs are committed), then the row-3
+rung table (util/rungs.py), and exits 0 only if the recorded figures
+reproduce -- the mixed primitive conductors 7153 and 1015513 with their
+corrected boundary gaps, the 80/88 aggregate versus 88/88 structural
+deletion-mutation pair, the 475-head generic-demand census with its 330-value
+argmin spectrum, and at six rungs the index, deep cut, orthogonality barrier,
+the Lamzouri-Li-Soundararajan onsets, the per-factor Burgess gaps and the
+window barrier the dlog_avoidance_count lead quotes.
+
+From the repository root: uv run --no-sync python <this path>. About ten
+seconds."""
 
 from __future__ import annotations
 
@@ -28,6 +34,7 @@ def main() -> int:
         cert = Path(raw) / "certificate.json"
         run([sys.executable, str(UTIL / "driver.py"), "--certificate", str(cert)])
         run([sys.executable, str(UTIL / "verify.py"), str(cert)])
+    run([sys.executable, str(UTIL / "rungs.py")])
     print("ALL CHECKS PASS")
     return 0
 

@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-27T21:54:49Z
 ---
 
 # Bugeaud–Corvaja–Zannier (2003): An upper bound for the G.C.D. of a^n - 1 and b^n - 1
@@ -49,7 +49,18 @@ and
 [[../wiki/research/wall/adelic/deep_agreement_rigidity_l221/doors/wild_places_obstruction/_index|the
 wall's wild-places obstruction, whose per-word route is a factorization black
 box at corner scale -- nothing computes v_p(Delta) for Delta = 2^p' - 3^q']].
-All three prospective: only L372's door names this machinery.
+These three uses are prospective; only L372's door names this machinery.
+
+The [[../wiki/theory/g1_tower/L3680_proportional_gap_subquadratic_source_index/_index|proportional-gap source-ideal application]]
+uses the fixed multiplicatively independent pairs $(a^9,2^9)$ and
+$(a^{15},2^{15})$, for a fixed odd integer $a\ge3$. It needs only
+the theorem as stated, then a weighted summation of its bound. Its
+proof includes an author reconstruction relative to the rational
+Subspace Theorem, based on pages 1-4 of this author copy. The sign
+issue in display (1) on page two was checked visually: the later
+linear forms give the consistent signs. This is an application with
+author standing, not an independent verification of the source proof
+and not an expansion of the scoped source-statement verdict below.
 
 Read status: claims checked — the Theorem (multiplicatively independent integers
 a, b >= 2, every epsilon > 0, n sufficiently large, gcd(a^n - 1, b^n - 1) <

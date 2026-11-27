@@ -59,9 +59,10 @@ statement: |
   (1, -1), both in shortcut form]
 status: proved
 tier: 0
+lean: Collatz.L96.claim
 depends_on: [L32, L33, L34]
 created: 2026-07-23T20:55:00Z
-updated: 2026-10-07T22:39:57Z
+updated: 2026-11-23T20:33:20Z
 ---
 
 # theory/g2_divergence/bx/L96_backward_package_bx
@@ -168,6 +169,14 @@ offset class mod 3^K gives the threshold form), both proved in
 [[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/_index|L33]], and
 [[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]] are all
 load-bearing in the statement as filed.
+The declaration named in the `lean:` field, `Collatz.L96.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide); its proof uses the Lean modules of
+[[theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]],
+[[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/_index|L33]] and
+[[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]]. No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of
+that declaration are retained, and the tier stays as recorded.
 Author-recorded (tier 0): the retained evidence is the proof, the
 primary harness, and the reviewer's harness under
 [[theory/g2_divergence/bx/L96_backward_package_bx/evidence/verify/_index|evidence/verify/]]

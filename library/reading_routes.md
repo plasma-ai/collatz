@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-11-25T08:45:21Z
 ---
 
 # reading_routes
@@ -33,7 +33,18 @@ This is not a pointwise convergence result. Read
 [[mazur_2026_natural_density_log_time/_index|Mazur's natural-density
 logarithmic-time paper]] for the natural-density and uniform-clock
 strengthening of Tao's conclusion (claims checked; proof not verified; not
-arrival at 1). Compare
+arrival at 1), and set beside it
+[[allikvere_2026_almost_bounded_natural_density/_index|Allikvere's
+paper]], which keeps every threshold with a shorter clock, below 12 ln N raw
+steps for large N, and gives a timed fixed-threshold rate
+(log N_0)^{−1/29},
+[[shaik_2026_polylogarithmic_descent_natural_density/_index|Shaik's
+polylogarithmic-descent paper]], which reaches only polylogarithmic thresholds
+but with two-sided times near (3/log(4/3)) log n, and
+[[al_jammas_kolpakov_luo_2026_ternary_residue_mixing/_index|al-Jammas,
+Kolpakov and Luo's paper]], which keeps every threshold, has no clock and
+gives a fixed-threshold rate faster than every power of 1/log N_0 (each claims
+checked; proofs not verified). Compare
 [[lagarias_weiss_1992_stochastic_models/_index|Lagarias–Weiss]] and
 [[kontorovich_lagarias_2009_stochastic_models/_index|Kontorovich–Lagarias]]
 to see which assumptions belong to a probabilistic model.
@@ -57,7 +68,13 @@ density for the predecessors of every such target, without a clock or
 effective constants. Because failing to reach 1 is invariant along orbits, its
 corollary makes the nonconvergent starts empty or of positive lower density.
 It gives no access from an arbitrary start either: it counts the starts that
-reach a target, not where a given start goes.
+reach a target, not where a given start goes. For the constants of both papers,
+read [[lau_2026_explicit_positive_lower_density/_index|Lau's explicit-density
+paper]] (claims checked; proof not verified), which keeps Mazur's clock and
+claims the density 1/D_A with D_A = 2^(2^(2^163)) and an effective constant for
+every target, and [[shaik_2026_positive_density_every_rate/_index|Shaik's
+paper]] (claims checked; proof not verified), which claims every clock above
+3/log(4/3); neither supplies the access either.
 
 A concrete bridge question is whether non-descending starts can be placed in
 arithmetic classes with a uniform conditional estimate, and whether recurrence

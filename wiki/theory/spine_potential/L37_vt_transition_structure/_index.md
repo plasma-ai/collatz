@@ -31,9 +31,10 @@ statement: |
   -1 and its preimages -(2^v+1)/3, v odd. [map: Syr]
 status: proved
 tier: 0
+lean: Collatz.L37.claim
 depends_on: []
 created: 2026-07-23T12:04:02Z
-updated: 2026-10-07T21:09:12Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/spine_potential/L37_vt_transition_structure
@@ -110,8 +111,12 @@ harness -- is described here as having failed to refute the claim; no
 report, grade or verification record of that review is retained in this
 repository, so it warrants no tier, and the claim stands as author-recorded
 until a record is filed under `evidence/verify/`. Depends on no other
-claim. No Lean declaration for this claim exists in this tree, and no
-tier is asserted on kernel grounds.
+claim. The declaration named in the `lean:` field, `Collatz.L37.claim`,
+exists in the Lean corpus and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of
+that declaration are retained, so no tier is asserted on kernel grounds
+and the tier stays as recorded (tier 0).
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the certificate stratum's shared frame: the

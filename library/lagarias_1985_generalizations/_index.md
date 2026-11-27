@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-31T20:25:08Z
 ---
 
 # Lagarias (1985): The 3x+1 Problem and Its Generalizations
@@ -47,14 +47,17 @@ three trajectory types and the stopping time (pages 4–5); the parity
 sequence (2.2), the parity vector (2.3) with the affine formula
 (2.4)–(2.6), the coefficient stopping time and Theorem B (pages 6–7); the
 class S(v), its least element n_0(v), admissibility and the constant
-θ = (log_2 3)^{-1} of (2.11) (page 8); the Coefficient Stopping Time
-Conjecture and Theorem E (page 11); the Divergent Trajectories Conjecture
-with (2.30), the count N*(k) and relation (2.31) (pages 15–16); the 2-adic
-setup, the extension of T to Z_2, the parity variables, Q_∞ in (2.33),
+θ = (log_2 3)^{-1} of (2.11) (page 8); Theorem D (2.17)–(2.18), with the
+inflating vectors of (2.15), the sets C_1 and C_2 and the bound (2.19) of its
+proof and the Ash tail estimate it applies (pages 9–10); the Coefficient
+Stopping Time Conjecture and Theorem E (page 11); the Divergent Trajectories
+Conjecture with (2.30), the count N*(k) and relation (2.31) (pages 15–16); the
+2-adic setup, the extension of T to Z_2, the parity variables, Q_∞ in (2.33),
 Theorem L and the Third form of the 3x+1 Conjecture (pages 16–17); Q_2, the
 Periodicity Conjecture and the two consequences stated with it (page 18).
-No proof was verified: Theorem E's proof sketch and Theorem L's proof were
-looked at only to see what they rest on. The revised HTML text was
+No proof was verified: Theorem D's proof was read for the sets and bounds
+named, and Theorem E's proof sketch and Theorem L's proof were looked at only
+to see what they rest on. The revised HTML text was
 consulted for orientation only. There are no extracted result pages; the
 paragraphs below are the card's record of the checked statements.
 
@@ -97,9 +100,34 @@ proper prefix of length i + 1 has a ones count whose product with ln 3
 exceeds (i + 1) ln 2; then h = [kθ] with θ = ln 2/ln 3 = (log_2 3)^{-1},
 printed as ≈ .63093 (2.11).
 
+**Theorem D (pages 9–10).** For every k ≥ 1, the density 1 − F(k) of the
+integers whose stopping time exceeds k is at most 2^{−ηk}, with η = 1 − H(θ)
+and H the binary entropy function (2.17)–(2.18). The proof writes
+1 − F(k) = 2^{−k}|C_2|, with C_2 the inflating vectors of length k. (2.15)
+defines "inflating" for a vector that is not itself admissible, as one with no
+admissible initial segment, so C_2 is the length-k words whose prefix
+ones-counts h_i keep 3^{h_i} > 2^i at every level i ≤ k. The proof bounds
+|C_2| by the binomial tail over ones-counts above kθ (2.19), then applies
+Ash's estimate (the binomial coefficients C(k, j) summed over j > kα total at
+most 2^{H(α)k} for α > 1/2) at α = θ. A remark after the proof asserts, with
+no proof, the matching lower bound |C_2| ≥ 2^{(H(θ)−ε)k} for every ε > 0 and
+all k large enough depending on ε. There the print's "it cannot be proved
+that" (page 10) reads as a misprint for "it can be proved that", since the
+"Hence" that follows uses the bound. Prior art, nothing consumed:
+[[../wiki/theory/models_computation/L498_m3_survival_upper_bound/_index|L498's
+all-k survivor bound N3(k)^65 ≤ R^k runs this route with θ replaced by its
+convergent 41/65, certified in exact rational arithmetic at a rate strictly
+above Theorem D's 2^{H(θ)}]], and
+[[../wiki/research/models_computation/m3_survival_upper_bound_l498/doors/tighten_the_relaxation/_index|the
+tighten_the_relaxation door credits Theorem D with the entropy-floor rate its
+program must pass]].
+
 **Theorem E (page 11).** Section 2.3 poses the Coefficient Stopping Time
 Conjecture, σ(n) = ω(n) for all n ≥ 2, credited to Terras and Garner, and
-notes that it would exclude non-trivial cycles. Theorem E, one of the
+notes that it would exclude non-trivial cycles.
+[[../wiki/theory/models_computation/L22_sigma_chi_agreement/_index|L22 cites
+this credit when it names the conjecture, whose bounded case it proves through
+level 30]]. Theorem E, one of the
 results whose proof the survey includes as new or sharpened, says there is
 an effectively computable k_0 such that for every admissible v of length
 k ≥ k_0, every element of S(v) has stopping time exactly k "except
@@ -212,9 +240,10 @@ finds proved as Corollary 2.1b of the 1990 paper, there for T on the
 odd-denominator rationals; the survey states the integer case earlier,
 without proof.
 
-**Unread.** Theorems A, C, D, F–K and M and the Section 3 theorems are
+**Unread.** Theorems A, C, F–K and M and the Section 3 theorems are
 unread for consumption (no consumer uses them); the proofs of every
-theorem, including Theorem E's proof sketch and Theorem L's proof; the
+theorem, including Theorem D's beyond the sets and bounds named above,
+Theorem E's proof sketch and Theorem L's proof; the
 tables; the heuristic of Section 2.1, the counting of Section 2.4, the
 total stopping time material of Section 2.5, the cycle Diophantine
 equations of Section 2.6 and all of Sections 3 and 4 beyond the
@@ -234,3 +263,8 @@ checking terminology and locating original papers. Numerical records and lists
 of open questions belong to the edition's period. A result needed in a proof
 should be recovered from its original source, with the actual map and density
 convention retained, rather than inherited from the survey's narrative.
+
+The [[../wiki/research/g2_native_remainder/transported_defects/arithmetic|restricted native-language argument]]
+uses the Periodicity Conjecture only to state the published implication
+toward no divergent integer orbit, then toward L528 and the three restricted
+block exclusions. It assumes no periodicity theorem and asserts no converse.

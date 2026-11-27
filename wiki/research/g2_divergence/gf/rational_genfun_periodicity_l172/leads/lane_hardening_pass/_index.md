@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:33:30Z
+updated: 2026-10-31T20:40:09Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lane_hardening_pass
@@ -47,9 +47,10 @@ them states.
    claim's only open door]] exactly as the pre-declared novelty fence
    in [_proof.md](../../../../../../theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof.md)'s attribution section predicted --
    with mechanism (2-adic injectivity of the parity map, not the
-   valuation escape) and scope (the single map (3, 1, 1) on Q[(2)],
-   not the uniform family) both narrower than the fence needs to
-   assume. Per the door's own closing conditions its second task --
+   valuation escape) narrower than the fence needs to assume, and
+   with scope stated for T on Q[(2)] that T_k(x) = k T(x/k) and the
+   fused halving carry to every odd k in both normalizations at
+   a = 3. Per the door's own closing conditions its second task --
    the post-2015 novelty-sweep refresh before any external claim of
    the resolution -- remains.
 

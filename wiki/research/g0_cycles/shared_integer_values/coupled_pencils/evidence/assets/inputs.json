@@ -1,0 +1,992 @@
+{
+  "three_state_constants": {
+    "promotion_ladder": [
+      {
+        "event": "VU",
+        "chain": [
+          235,
+          241,
+          244,
+          247,
+          248,
+          251
+        ]
+      },
+      {
+        "event": "VU",
+        "chain": [
+          251,
+          257
+        ]
+      },
+      {
+        "event": "VU",
+        "chain": [
+          257,
+          263
+        ]
+      },
+      {
+        "event": "VU",
+        "chain": [
+          263,
+          268
+        ]
+      },
+      {
+        "event": "VU",
+        "chain": [
+          268,
+          275
+        ]
+      },
+      {
+        "event": "VU",
+        "chain": [
+          275,
+          278
+        ]
+      },
+      {
+        "event": "VU",
+        "chain": [
+          278,
+          281
+        ]
+      },
+      {
+        "event": "VU",
+        "chain": [
+          281,
+          284
+        ]
+      },
+      {
+        "event": "VU",
+        "chain": [
+          284,
+          287
+        ]
+      },
+      {
+        "event": "VU",
+        "chain": [
+          287,
+          292
+        ]
+      },
+      {
+        "event": "VU",
+        "chain": [
+          292,
+          295
+        ]
+      },
+      {
+        "event": "VU",
+        "chain": [
+          295,
+          298
+        ]
+      }
+    ],
+    "base": [
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      3,
+      2,
+      1,
+      2,
+      1,
+      3,
+      0
+    ],
+    "U_response": [
+      0,
+      0,
+      1,
+      -1,
+      1,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "V_response": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "previous_V_response": [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "E": [
+      -486777830487640090174734030864384,
+      -202824096036516704239472512860160,
+      -81129638414606681695789005144064,
+      -10141204801825835211973625643008,
+      -7605903601369376408980219232256,
+      -1901475900342344102245054808064,
+      -475368975085586025561263702016,
+      -158456325028528675187087900672,
+      -39614081257132168796771975168,
+      -29710560942849126597578981376,
+      -9903520314283042199192993792,
+      -1856910058928070412348686336,
+      -1237940039285380274899124224,
+      -154742504910672534362390528,
+      -116056878683004400771792896,
+      -77371252455336267181195264,
+      -12089258196146291747061760,
+      -2417851639229258349412352,
+      -1511157274518286468382720,
+      -604462909807314587353088,
+      -75557863725914323419136,
+      -56668397794435742564352,
+      -14167099448608935641088,
+      -3541774862152233910272,
+      -1180591620717411303424,
+      -295147905179352825856,
+      -221360928884514619392,
+      -73786976294838206464,
+      -13835058055282163712,
+      -9223372036854775808,
+      -2882303761517117440,
+      -1152921504606846976,
+      -288230376151711744,
+      -90071992547409920,
+      -18014398509481984,
+      -11258999068426240,
+      -4503599627370496,
+      -562949953421312,
+      -422212465065984,
+      -105553116266496,
+      -26388279066624,
+      -8796093022208,
+      -2199023255552,
+      -1649267441664,
+      -549755813888,
+      -103079215104,
+      -68719476736,
+      -21474836480,
+      -8589934592,
+      -2147483648,
+      -671088640,
+      67108864
+    ],
+    "variants": [
+      {
+        "last_mark": 0,
+        "E_degree": 51,
+        "resultant_core": 408184821578329335967811803158054728042711185,
+        "resultant_factors": [
+          {
+            "prime": 5,
+            "valuation": 1,
+            "order_u": 1,
+            "possible_odd_coprime_three_period": true,
+            "common": [
+              2,
+              1
+            ],
+            "root": 3,
+            "order_root_over_three": 1,
+            "obstruction": "true root only"
+          },
+          {
+            "prime": 13,
+            "valuation": 1,
+            "order_u": 12,
+            "possible_odd_coprime_three_period": false
+          },
+          {
+            "prime": 71,
+            "valuation": 1,
+            "order_u": 1,
+            "possible_odd_coprime_three_period": true,
+            "common": [
+              68,
+              1
+            ],
+            "root": 3,
+            "order_root_over_three": 1,
+            "obstruction": "true root only"
+          },
+          {
+            "prime": 14303,
+            "valuation": 1,
+            "order_u": 1,
+            "possible_odd_coprime_three_period": true,
+            "common": [
+              14300,
+              1
+            ],
+            "root": 3,
+            "order_root_over_three": 1,
+            "obstruction": "true root only"
+          },
+          {
+            "prime": 201877720228013,
+            "valuation": 1,
+            "order_u": 50469430057003,
+            "possible_odd_coprime_three_period": true,
+            "common": [
+              131927990916399,
+              1
+            ],
+            "root": 69949729311614,
+            "order_root_over_three": 201877720228012,
+            "obstruction": "order shares a factor with 51*reduced base order"
+          },
+          {
+            "prime": 30631595310382309781821,
+            "valuation": 1,
+            "order_u": 6126319062076461956364,
+            "possible_odd_coprime_three_period": false
+          }
+        ]
+      },
+      {
+        "last_mark": 1,
+        "E_degree": 52,
+        "resultant_core": 5344652823104099898475558900240140194435101615,
+        "resultant_factors": [
+          {
+            "prime": 5,
+            "valuation": 1,
+            "order_u": 1,
+            "possible_odd_coprime_three_period": true,
+            "common": [
+              2,
+              1
+            ],
+            "root": 3,
+            "order_root_over_three": 1,
+            "obstruction": "true root only"
+          },
+          {
+            "prime": 13,
+            "valuation": 1,
+            "order_u": 12,
+            "possible_odd_coprime_three_period": false
+          },
+          {
+            "prime": 23,
+            "valuation": 1,
+            "order_u": 11,
+            "possible_odd_coprime_three_period": true,
+            "common": [
+              20,
+              1
+            ],
+            "root": 3,
+            "order_root_over_three": 1,
+            "obstruction": "true root only"
+          },
+          {
+            "prime": 71,
+            "valuation": 1,
+            "order_u": 1,
+            "possible_odd_coprime_three_period": true,
+            "common": [
+              68,
+              1
+            ],
+            "root": 3,
+            "order_root_over_three": 1,
+            "obstruction": "true root only"
+          },
+          {
+            "prime": 14303,
+            "valuation": 1,
+            "order_u": 1,
+            "possible_odd_coprime_three_period": true,
+            "common": [
+              14300,
+              1
+            ],
+            "root": 3,
+            "order_root_over_three": 1,
+            "obstruction": "true root only"
+          },
+          {
+            "prime": 49068703,
+            "valuation": 1,
+            "order_u": 49068702,
+            "possible_odd_coprime_three_period": false
+          },
+          {
+            "prime": 46769376341,
+            "valuation": 1,
+            "order_u": 11692344085,
+            "possible_odd_coprime_three_period": true,
+            "common": [
+              40660844229,
+              1
+            ],
+            "root": 6108532112,
+            "order_root_over_three": 23384688170,
+            "obstruction": "order shares a factor with 51*reduced base order"
+          },
+          {
+            "prime": 1534004600886507923,
+            "valuation": 1,
+            "order_u": 1534004600886507922,
+            "possible_odd_coprime_three_period": false
+          }
+        ]
+      }
+    ],
+    "prime_certificates": {
+      "5": {
+        "method": "trial division"
+      },
+      "13": {
+        "method": "trial division"
+      },
+      "71": {
+        "method": "trial division"
+      },
+      "2": {
+        "method": "trial division"
+      },
+      "7151": {
+        "method": "trial division"
+      },
+      "14303": {
+        "method": "Lucas",
+        "base": 5,
+        "factors": [
+          [
+            2,
+            1
+          ],
+          [
+            7151,
+            1
+          ]
+        ]
+      },
+      "563": {
+        "method": "trial division"
+      },
+      "17": {
+        "method": "trial division"
+      },
+      "29": {
+        "method": "trial division"
+      },
+      "283": {
+        "method": "trial division"
+      },
+      "3": {
+        "method": "trial division"
+      },
+      "2677": {
+        "method": "trial division"
+      },
+      "16063": {
+        "method": "Lucas",
+        "base": 5,
+        "factors": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2677,
+            1
+          ]
+        ]
+      },
+      "89643747881": {
+        "method": "Lucas",
+        "base": 6,
+        "factors": [
+          [
+            2,
+            3
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            29,
+            1
+          ],
+          [
+            283,
+            1
+          ],
+          [
+            16063,
+            1
+          ]
+        ]
+      },
+      "201877720228013": {
+        "method": "Lucas",
+        "base": 2,
+        "factors": [
+          [
+            2,
+            2
+          ],
+          [
+            563,
+            1
+          ],
+          [
+            89643747881,
+            1
+          ]
+        ]
+      },
+      "67": {
+        "method": "trial division"
+      },
+      "59": {
+        "method": "trial division"
+      },
+      "353": {
+        "method": "trial division"
+      },
+      "374887": {
+        "method": "Lucas",
+        "base": 3,
+        "factors": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            59,
+            1
+          ],
+          [
+            353,
+            1
+          ]
+        ]
+      },
+      "23": {
+        "method": "trial division"
+      },
+      "367": {
+        "method": "trial division"
+      },
+      "16883": {
+        "method": "Lucas",
+        "base": 2,
+        "factors": [
+          [
+            2,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            367,
+            1
+          ]
+        ]
+      },
+      "701": {
+        "method": "trial division"
+      },
+      "7951": {
+        "method": "trial division"
+      },
+      "11147303": {
+        "method": "Lucas",
+        "base": 5,
+        "factors": [
+          [
+            2,
+            1
+          ],
+          [
+            701,
+            1
+          ],
+          [
+            7951,
+            1
+          ]
+        ]
+      },
+      "20325590987293": {
+        "method": "Lucas",
+        "base": 2,
+        "factors": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            16883,
+            1
+          ],
+          [
+            11147303,
+            1
+          ]
+        ]
+      },
+      "30631595310382309781821": {
+        "method": "Lucas",
+        "base": 2,
+        "factors": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            67,
+            1
+          ],
+          [
+            374887,
+            1
+          ],
+          [
+            20325590987293,
+            1
+          ]
+        ]
+      },
+      "73": {
+        "method": "trial division"
+      },
+      "107": {
+        "method": "trial division"
+      },
+      "349": {
+        "method": "trial division"
+      },
+      "49068703": {
+        "method": "Lucas",
+        "base": 3,
+        "factors": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            73,
+            1
+          ],
+          [
+            107,
+            1
+          ],
+          [
+            349,
+            1
+          ]
+        ]
+      },
+      "131": {
+        "method": "trial division"
+      },
+      "11": {
+        "method": "trial division"
+      },
+      "683": {
+        "method": "trial division"
+      },
+      "991717": {
+        "method": "Lucas",
+        "base": 2,
+        "factors": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            683,
+            1
+          ]
+        ]
+      },
+      "17850907": {
+        "method": "Lucas",
+        "base": 2,
+        "factors": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            991717,
+            1
+          ]
+        ]
+      },
+      "46769376341": {
+        "method": "Lucas",
+        "base": 2,
+        "factors": [
+          [
+            2,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            131,
+            1
+          ],
+          [
+            17850907,
+            1
+          ]
+        ]
+      },
+      "47": {
+        "method": "trial division"
+      },
+      "12409": {
+        "method": "Lucas",
+        "base": 7,
+        "factors": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            47,
+            1
+          ]
+        ]
+      },
+      "7": {
+        "method": "trial division"
+      },
+      "2143": {
+        "method": "trial division"
+      },
+      "25717": {
+        "method": "Lucas",
+        "base": 2,
+        "factors": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2143,
+            1
+          ]
+        ]
+      },
+      "1800191": {
+        "method": "Lucas",
+        "base": 7,
+        "factors": [
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            25717,
+            1
+          ]
+        ]
+      },
+      "3600383": {
+        "method": "Lucas",
+        "base": 5,
+        "factors": [
+          [
+            2,
+            1
+          ],
+          [
+            1800191,
+            1
+          ]
+        ]
+      },
+      "457": {
+        "method": "trial division"
+      },
+      "2087": {
+        "method": "trial division"
+      },
+      "17167663": {
+        "method": "Lucas",
+        "base": 3,
+        "factors": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            457,
+            1
+          ],
+          [
+            2087,
+            1
+          ]
+        ]
+      },
+      "1534004600886507923": {
+        "method": "Lucas",
+        "base": 2,
+        "factors": [
+          [
+            2,
+            1
+          ],
+          [
+            12409,
+            1
+          ],
+          [
+            3600383,
+            1
+          ],
+          [
+            17167663,
+            1
+          ]
+        ]
+      }
+    },
+    "full_word_checks": [
+      {
+        "ell": 5,
+        "marks": [
+          0,
+          3
+        ],
+        "K": 255
+      },
+      {
+        "ell": 5,
+        "marks": [
+          0,
+          4
+        ],
+        "K": 255
+      },
+      {
+        "ell": 17,
+        "marks": [
+          6,
+          13
+        ],
+        "K": 867
+      },
+      {
+        "ell": 17,
+        "marks": [
+          2,
+          16
+        ],
+        "K": 867
+      },
+      {
+        "ell": 65,
+        "marks": [
+          16,
+          19
+        ],
+        "K": 3315
+      }
+    ]
+  },
+  "five_power_instances": [
+    {
+      "t": 1,
+      "ell": 65,
+      "marks": [
+        16,
+        19
+      ]
+    },
+    {
+      "t": 2,
+      "ell": 325,
+      "marks": [
+        56,
+        39
+      ]
+    },
+    {
+      "t": 3,
+      "ell": 1625,
+      "marks": [
+        356,
+        339
+      ]
+    }
+  ],
+  "distinct_root_instances": [
+    {
+      "prime": 941,
+      "exponent": 1,
+      "ell": 1645,
+      "marks": [
+        64,
+        565
+      ],
+      "iota": 97
+    },
+    {
+      "prime": 941,
+      "exponent": 2,
+      "ell": 1547945,
+      "marks": [
+        58344,
+        843745
+      ],
+      "iota": 456482
+    }
+  ],
+  "same_root_instance": {
+    "prime": 71,
+    "ell": 17,
+    "marks": [
+      6,
+      13
+    ],
+    "root": 25
+  },
+  "global_word": [
+    2,
+    3,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    3,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1
+  ]
+}

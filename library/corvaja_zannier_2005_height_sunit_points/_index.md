@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-27T19:20:23Z
 ---
 
 # Corvaja–Zannier (2005): A lower bound for the height of a rational function at S-unit points
@@ -20,6 +20,8 @@ reformulation (1.3), and an explicit map of supplied and missing conventions.
 
 [[corvaja_zannier_2005_height_sunit_points/evidence/_index|evidence/]]: Retained source-statement examination record for Corvaja and Zannier (2005)
 and its exact examined inputs.
+
+[[corvaja_zannier_2005_height_sunit_points/subspace_theorem|subspace_theorem]]: The rational-place specialization and projective normalization used by the fixed-run bank argument; statement checked, source proof not reconstructed.
 
 ***
 
@@ -103,3 +105,12 @@ favorable verdict from the historical reading or the earlier INCOMPLETE
 review, and it establishes no consumer application. The exceptional-translate
 assertion remains unverified consumer reasoning; source proofs remain unread
 and unverified.
+
+## Classical Subspace Theorem interface
+
+[[corvaja_zannier_2005_height_sunit_points/subspace_theorem|A separate bounded statement reading of the classical Subspace Theorem]]
+covers the displayed theorem and height definitions on printed/file page 3.
+[[../wiki/theory/g2_divergence/L4766_fixed_run_bank_height/_index|L4766 consumes its rational-place specialization for the ordered full-bank induction]].
+The source proof is an imported external premise, not reconstructed here.
+This reading does not change the Corollary 1 examination or its INCOMPLETE
+verdict, and supplies no uniform height bound on exceptional hyperplanes.

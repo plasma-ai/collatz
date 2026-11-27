@@ -1,0 +1,55 @@
+id: L595
+statement: |
+  THE BOUNDED-BANK CONSECUTIVE-PD-PAIR EXCLUSION (three-log route;
+  conditional). Setting: L577's anchor-clearance vocabulary verbatim;
+  divergent positive shortcut-T orbit past the initial segment; consecutive
+  pd anchors p_n, depths δ_n, mantissas m_n, exits x_{e_n} = 3^{δ_n}m_n − 1,
+  canonical witness lengths τ_n = O_n + E_n, clearance Q_n; pair-window
+  coordinates (L381): O^w_n = δ_n + O_n, ν_n = τ_n + δ_{n+1},
+  u_n = m_{n+1}/m_n = b/a lowest terms, H_n hops, X_n least anchor value in
+  (p_n, p_{n+1}]. IMPORT (L591, interface C1/(I.1); archimedean leg:
+  Matveev n = 3, D = 1): |b_1 ln3 − b_2 ln2 − ln(b/a)| >
+  exp(−C·ln3·ln2·max(ln max(a,b), 0.16)·ln(e·max(b_1, b_2))) when nonzero,
+  C absolute and explicit. Write C_M := C·ln3·ln2·max(ln M, 0.16).
+  (0) [the per-anchor witness identity, unconditional] At every
+  positive-clearance pd anchor the attaining witness is the next pd anchor,
+  so Q_n = 3δ_{n+1} − 2τ_n and L578(c)/(d) price the pair window; L578(a)
+  gives Q_n ≤ 5δ_n, hence 3δ_{n+1} ≤ 5δ_n + 2τ_n.
+  (1) COEFFICIENT CAPS: B_n := max(O^w_n, ν_n) ≤ (5/3)(δ_n + τ_n) <
+  240·δ_n + 150·log2 M + 284 when m_n ≤ M (via L578(d) and
+  t_n := log2 x_{e_n} + 1 < 1.585·δ_n + log2 M + 1). (2) THE FORM IS THE
+  TELESCOPE ERROR (L381 LEMMA LOCK's pair ledger + THEOREM U's hop
+  product): O^w_n·ln3 − ν_n·ln2 − ln u_n = −ε_n·ln2 ≠ 0 with
+  ε_n = log2 Φ_n, Φ_n = 2^{ν_n}m_{n+1}/(3^{O^w_n}m_n) > 1. (3) THE ERROR IS
+  EXPONENTIALLY SMALL IN DEPTH (L579(vi)'s f-bracket + L578(c) +
+  tail-halving): ε_n < (1/ln2)·H_n/X_n < 1.74·t_n·2^{−0.4·t_n},
+  t_n ≥ δ_n·L3 > (19/12)·δ_n (certificate 2^19 < 3^12). (4) THE PAIRWISE
+  ENGINE (divergence only, NO H1): for every M ≥ 1 there is an explicit
+  δ*(M) — the least δ ≥ 1 beyond which, for ALL δ' ≥ δ,
+  (19/30)·δ' ≥
+  log2(1.74·(1.585δ' + log2 M + 1)) + C_M·log2(e·(240δ' + 150·log2 M + 284))
+  (it exists, and the two sides cross exactly once: the right side is
+  concave in δ' and the left linear, so their difference is convex,
+  negative at δ' = 1 and unbounded above, hence crosses zero once and
+  stays positive past it; shape δ*(M) = Θ(C·ln M·ln(C ln M))) — such that NO
+  positive-clearance pd anchor past the value-floor index with
+  δ_n ≥ δ*(M) has both m_n ≤ M and m_{n+1} ≤ M. (For u_n = 1 the import is
+  not consumed: L328's measure gives ε_n > 1/(360·(O^w_n)^{13.3}) — tier
+  read live.) (5) THE H1 COROLLARY (Conditional, like the engine it
+  applies; TENDING consumed at L577(E) exactly — QUALITATIVE, no rate):
+  under H1, for every M the low-bank pd anchors eventually have no two
+  consecutive members — eventually always along pd anchors,
+  max(log2 m_n, log2 m_{n+1}) → ∞, and the sub-stream {n : m_n > M} has
+  gaps ≤ 2. NO explicit lower rate is stated: a displayed φ(Q) would need
+  the inverse of the monotone δ*(M) with a named positive constant and an
+  explicit onset — deriving that inverse is owed work on the roadmap, not
+  a statement here. (6) SCOPE, LOUD: pair-max at density 1/2,
+  never per-anchor; bank LEVEL, never increments; no bar clause of
+  break_ledger_rate cleared; the pairwise engine survives deleting H1
+  (shared/L528-side credit, like every fragment); the corollary breaks at
+  merely-unbounded Q (the mechanical H2 check, run — the eventually-always
+  proof breaks exactly at L577(E)'s TENDING consumption); single-sided low
+  returns (m_n ≤ M, m_{n+1} > M) fully open; onset δ*(M) astronomically
+  large (the import's C) — truth is eventual, effectivity explicit but not
+  small. Sign-sites consumed: c'_n > 0 odd (accumulated Mersenne carries),
+  the f-bracket's +1, LOCK's 2^δ | x+1. [map: T]

@@ -1,0 +1,9 @@
+{
+  "source_cutoff": 9000000,
+  "depth": 16,
+  "endpoint_range": [
+    3,
+    40
+  ],
+  "denominator": 281474976710656
+}

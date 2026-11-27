@@ -1,0 +1,286 @@
+{
+  "cycles": [
+    {
+      "p": 3,
+      "offset": 1,
+      "x0": 1,
+      "N": 2,
+      "period": 2,
+      "O": 1,
+      "E": 1,
+      "F": {
+        "1": 1
+      },
+      "unit_evaluation": -1,
+      "b": 2,
+      "bounds": [
+        {
+          "T": 16,
+          "Q_numerator": 2,
+          "Q_denominator": 1
+        },
+        {
+          "T": 32,
+          "Q_numerator": 2,
+          "Q_denominator": 1
+        },
+        {
+          "T": 64,
+          "Q_numerator": 2,
+          "Q_denominator": 1
+        },
+        {
+          "T": 128,
+          "Q_numerator": 2,
+          "Q_denominator": 1
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "offset": -1,
+      "x0": 5,
+      "N": 4,
+      "period": 3,
+      "O": 2,
+      "E": 1,
+      "F": {
+        "2": 1
+      },
+      "unit_evaluation": 1,
+      "b": 4,
+      "bounds": [
+        {
+          "T": 16,
+          "Q_numerator": 4,
+          "Q_denominator": 1
+        },
+        {
+          "T": 32,
+          "Q_numerator": 4,
+          "Q_denominator": 1
+        },
+        {
+          "T": 64,
+          "Q_numerator": 4,
+          "Q_denominator": 1
+        },
+        {
+          "T": 128,
+          "Q_numerator": 4,
+          "Q_denominator": 1
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "offset": -1,
+      "x0": 17,
+      "N": 16,
+      "period": 11,
+      "O": 7,
+      "E": 4,
+      "F": {
+        "4": 1,
+        "7": 14
+      },
+      "unit_evaluation": 139,
+      "b": 2224,
+      "bounds": [
+        {
+          "T": 16,
+          "Q_numerator": 16,
+          "Q_denominator": 1
+        },
+        {
+          "T": 32,
+          "Q_numerator": 16,
+          "Q_denominator": 1
+        },
+        {
+          "T": 64,
+          "Q_numerator": 16,
+          "Q_denominator": 1
+        },
+        {
+          "T": 128,
+          "Q_numerator": 16,
+          "Q_denominator": 1
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "offset": 1,
+      "x0": 1,
+      "N": 4,
+      "period": 5,
+      "O": 2,
+      "E": 3,
+      "F": {
+        "2": 7
+      },
+      "unit_evaluation": -7,
+      "b": 28,
+      "bounds": [
+        {
+          "T": 16,
+          "Q_numerator": 4,
+          "Q_denominator": 1
+        },
+        {
+          "T": 32,
+          "Q_numerator": 4,
+          "Q_denominator": 1
+        },
+        {
+          "T": 64,
+          "Q_numerator": 4,
+          "Q_denominator": 1
+        },
+        {
+          "T": 128,
+          "Q_numerator": 4,
+          "Q_denominator": 1
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "offset": -1,
+      "x0": 1,
+      "N": 2,
+      "period": 2,
+      "O": 1,
+      "E": 1,
+      "F": {
+        "1": 1
+      },
+      "unit_evaluation": 1,
+      "b": 2,
+      "bounds": [
+        {
+          "T": 16,
+          "Q_numerator": 2,
+          "Q_denominator": 1
+        },
+        {
+          "T": 32,
+          "Q_numerator": 2,
+          "Q_denominator": 1
+        },
+        {
+          "T": 64,
+          "Q_numerator": 2,
+          "Q_denominator": 1
+        },
+        {
+          "T": 128,
+          "Q_numerator": 2,
+          "Q_denominator": 1
+        }
+      ]
+    }
+  ],
+  "augmented_images": [
+    {
+      "family": "density",
+      "L": 20,
+      "T": 69,
+      "s": 0,
+      "nu": 69
+    },
+    {
+      "family": "density",
+      "L": 40,
+      "T": 138,
+      "s": 0,
+      "nu": 138
+    },
+    {
+      "family": "tm",
+      "L": 60,
+      "T": 188,
+      "s": 4,
+      "nu": 184
+    },
+    {
+      "family": "density",
+      "L": 20,
+      "T": 69,
+      "s": 0,
+      "nu": 69
+    },
+    {
+      "family": "density",
+      "L": 20,
+      "T": 80,
+      "s": 1,
+      "nu": 79
+    },
+    {
+      "family": "density",
+      "L": 20,
+      "T": 96,
+      "s": 17,
+      "nu": 79
+    },
+    {
+      "family": "density",
+      "L": 20,
+      "T": 128,
+      "s": 49,
+      "nu": 79
+    },
+    {
+      "family": "density",
+      "L": 20,
+      "T": 192,
+      "s": 113,
+      "nu": 79
+    },
+    {
+      "family": "density",
+      "L": 20,
+      "T": 79,
+      "s": 0,
+      "nu": 79
+    },
+    {
+      "family": "density",
+      "L": 20,
+      "T": 80,
+      "s": 1,
+      "nu": 79
+    },
+    {
+      "family": "density",
+      "L": 40,
+      "T": 161,
+      "s": 0,
+      "nu": 161
+    },
+    {
+      "family": "density",
+      "L": 40,
+      "T": 162,
+      "s": 1,
+      "nu": 161
+    },
+    {
+      "family": "tm",
+      "L": 60,
+      "T": 202,
+      "s": 6,
+      "nu": 196
+    },
+    {
+      "family": "tm",
+      "L": 60,
+      "T": 203,
+      "s": 7,
+      "nu": 196
+    }
+  ],
+  "Delta_at_7": "0"
+}

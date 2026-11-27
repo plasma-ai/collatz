@@ -1,0 +1,806 @@
+[
+  {
+    "delta": 17,
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "t": 0,
+    "A": 19,
+    "B": 0,
+    "result": {
+      "kind": "bounded",
+      "bound": 2,
+      "history": 1,
+      "digits": [],
+      "terminal_root": "0",
+      "terminal_valuations": [
+        0,
+        2
+      ]
+    },
+    "direct_constant_valuations": [
+      0,
+      2
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "t": 1,
+    "A": 21,
+    "B": 4,
+    "result": {
+      "kind": "bounded",
+      "bound": 0,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      0,
+      0
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "t": 3,
+    "A": 135,
+    "B": 0,
+    "result": {
+      "kind": "bounded",
+      "bound": 5,
+      "history": 1,
+      "digits": [],
+      "terminal_root": "0",
+      "terminal_valuations": [
+        0,
+        2
+      ]
+    },
+    "direct_constant_valuations": [
+      3,
+      5
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "t": 4,
+    "A": 423,
+    "B": -40,
+    "result": {
+      "kind": "bounded",
+      "bound": 0,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      0,
+      0
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "t": 5,
+    "A": 693,
+    "B": -56,
+    "result": {
+      "kind": "bounded",
+      "bound": 0,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      0,
+      0
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "t": 6,
+    "A": 927,
+    "B": -40,
+    "result": {
+      "kind": "bounded",
+      "bound": 0,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      0,
+      0
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "t": 7,
+    "A": 477,
+    "B": 136,
+    "result": {
+      "kind": "bounded",
+      "bound": 0,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      0,
+      0
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "t": 11,
+    "A": 36549,
+    "B": -3896,
+    "result": {
+      "kind": "bounded",
+      "bound": 0,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      0,
+      0
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "t": 12,
+    "A": 35919,
+    "B": -3496,
+    "result": {
+      "kind": "bounded",
+      "bound": 0,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      0,
+      0
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "t": 18,
+    "A": 402687,
+    "B": -201256,
+    "result": {
+      "kind": "bounded",
+      "bound": 0,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      0,
+      0
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      0,
+      0,
+      1
+    ],
+    "t": 15,
+    "A": 175815,
+    "B": -31464,
+    "result": {
+      "kind": "bounded",
+      "bound": 3,
+      "history": 1,
+      "digits": [],
+      "terminal_root": "3496/19535",
+      "terminal_valuations": [
+        1,
+        0
+      ]
+    },
+    "direct_constant_valuations": [
+      3,
+      2
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      0,
+      1,
+      0
+    ],
+    "t": 8,
+    "A": 5085,
+    "B": -504,
+    "result": {
+      "kind": "bounded",
+      "bound": 3,
+      "history": 1,
+      "digits": [],
+      "terminal_root": "56/565",
+      "terminal_valuations": [
+        1,
+        0
+      ]
+    },
+    "direct_constant_valuations": [
+      3,
+      2
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      0,
+      1,
+      0
+    ],
+    "t": 9,
+    "A": 6039,
+    "B": -488,
+    "result": {
+      "kind": "bounded",
+      "bound": 0,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      0,
+      0
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      0,
+      1,
+      0
+    ],
+    "t": 18,
+    "A": 402687,
+    "B": -181672,
+    "result": {
+      "kind": "bounded",
+      "bound": 0,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      0,
+      0
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      0,
+      1,
+      1
+    ],
+    "t": 15,
+    "A": 175815,
+    "B": -29288,
+    "result": {
+      "kind": "bounded",
+      "bound": 0,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      0,
+      0
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      1,
+      0,
+      0
+    ],
+    "t": 1,
+    "A": 55,
+    "B": -5,
+    "result": {
+      "kind": "bounded",
+      "bound": 3,
+      "history": 1,
+      "digits": [],
+      "terminal_root": "1/11",
+      "terminal_valuations": [
+        3,
+        0
+      ]
+    },
+    "direct_constant_valuations": [
+      3,
+      0
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      1,
+      0,
+      0
+    ],
+    "t": 2,
+    "A": 93,
+    "B": -7,
+    "result": {
+      "kind": "bounded",
+      "bound": 0,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      0,
+      0
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      1,
+      0,
+      0
+    ],
+    "t": 3,
+    "A": 135,
+    "B": -5,
+    "result": {
+      "kind": "bounded",
+      "bound": 0,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      0,
+      0
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      1,
+      0,
+      0
+    ],
+    "t": 4,
+    "A": 117,
+    "B": 17,
+    "result": {
+      "kind": "bounded",
+      "bound": 0,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      0,
+      0
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      1,
+      0,
+      0
+    ],
+    "t": 7,
+    "A": 477,
+    "B": 153,
+    "result": {
+      "kind": "bounded",
+      "bound": 3,
+      "history": 1,
+      "digits": [],
+      "terminal_root": "-17/53",
+      "terminal_valuations": [
+        1,
+        0
+      ]
+    },
+    "direct_constant_valuations": [
+      3,
+      2
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      1,
+      0,
+      0
+    ],
+    "t": 11,
+    "A": 36549,
+    "B": -3743,
+    "result": {
+      "kind": "bounded",
+      "bound": 0,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      0,
+      0
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      1,
+      0,
+      0
+    ],
+    "t": 12,
+    "A": 35919,
+    "B": -3037,
+    "result": {
+      "kind": "bounded",
+      "bound": 0,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      0,
+      0
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      1,
+      0,
+      0
+    ],
+    "t": 18,
+    "A": 402687,
+    "B": -164077,
+    "result": {
+      "kind": "bounded",
+      "bound": 0,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      0,
+      0
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      1,
+      0,
+      1
+    ],
+    "t": 15,
+    "A": 175815,
+    "B": -27333,
+    "result": {
+      "kind": "bounded",
+      "bound": 3,
+      "history": 1,
+      "digits": [],
+      "terminal_root": "3037/19535",
+      "terminal_valuations": [
+        1,
+        0
+      ]
+    },
+    "direct_constant_valuations": [
+      3,
+      2
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      1,
+      1,
+      0
+    ],
+    "t": 8,
+    "A": 5085,
+    "B": -487,
+    "result": {
+      "kind": "bounded",
+      "bound": 0,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      0,
+      0
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      1,
+      1,
+      0
+    ],
+    "t": 9,
+    "A": 6039,
+    "B": -437,
+    "result": {
+      "kind": "bounded",
+      "bound": 0,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      0,
+      0
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      1,
+      1,
+      0
+    ],
+    "t": 18,
+    "A": 402687,
+    "B": -144493,
+    "result": {
+      "kind": "bounded",
+      "bound": 0,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      0,
+      0
+    ]
+  },
+  {
+    "delta": 17,
+    "bits": [
+      1,
+      1,
+      1
+    ],
+    "t": 15,
+    "A": 175815,
+    "B": -25157,
+    "result": {
+      "kind": "bounded",
+      "bound": 0,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      0,
+      0
+    ]
+  },
+  {
+    "delta": 26,
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "t": 0,
+    "A": 10,
+    "B": 0,
+    "result": {
+      "kind": "bounded",
+      "bound": 2,
+      "history": 1,
+      "digits": [],
+      "terminal_root": "0",
+      "terminal_valuations": [
+        0,
+        2
+      ]
+    },
+    "direct_constant_valuations": [
+      0,
+      2
+    ]
+  },
+  {
+    "delta": 26,
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "t": 3,
+    "A": 54,
+    "B": 0,
+    "result": {
+      "kind": "bounded",
+      "bound": 5,
+      "history": 1,
+      "digits": [],
+      "terminal_root": "0",
+      "terminal_valuations": [
+        0,
+        2
+      ]
+    },
+    "direct_constant_valuations": [
+      3,
+      5
+    ]
+  },
+  {
+    "delta": 26,
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "t": 5,
+    "A": 450,
+    "B": -48,
+    "result": {
+      "kind": "bounded",
+      "bound": 1,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      1,
+      1
+    ]
+  },
+  {
+    "delta": 26,
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "t": 6,
+    "A": 198,
+    "B": -16,
+    "result": {
+      "kind": "bounded",
+      "bound": 0,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      0,
+      0
+    ]
+  },
+  {
+    "delta": 26,
+    "bits": [
+      1,
+      0,
+      0
+    ],
+    "t": 2,
+    "A": 66,
+    "B": -6,
+    "result": {
+      "kind": "bounded",
+      "bound": 4,
+      "history": 1,
+      "digits": [],
+      "terminal_root": "1/11",
+      "terminal_valuations": [
+        3,
+        0
+      ]
+    },
+    "direct_constant_valuations": [
+      4,
+      1
+    ]
+  },
+  {
+    "delta": 26,
+    "bits": [
+      1,
+      0,
+      0
+    ],
+    "t": 3,
+    "A": 54,
+    "B": -2,
+    "result": {
+      "kind": "bounded",
+      "bound": 0,
+      "history": 0,
+      "digits": []
+    },
+    "direct_constant_valuations": [
+      0,
+      0
+    ]
+  },
+  {
+    "delta": 32,
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "t": 0,
+    "A": 4,
+    "B": 0,
+    "result": {
+      "kind": "bounded",
+      "bound": 2,
+      "history": 1,
+      "digits": [],
+      "terminal_root": "0",
+      "terminal_valuations": [
+        0,
+        2
+      ]
+    },
+    "direct_constant_valuations": [
+      0,
+      2
+    ]
+  },
+  {
+    "delta": 32,
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "t": 3,
+    "A": 0,
+    "B": 0,
+    "result": {
+      "kind": "identity"
+    }
+  }
+]

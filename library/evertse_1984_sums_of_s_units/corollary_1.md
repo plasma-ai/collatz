@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:11:17Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-29T14:34:45Z
 ---
 
 # Corollary 1: the integer form over Q
@@ -67,3 +67,22 @@ S-unit-lattice bank route]] proposes it at the fixed set S_0 = {2, 3} ∪ S
 for endpoint mantissas of any size in the S-unit lattice. The corollary
 counts tuples, not projective points; the two gcd-1 representatives of a
 projective point are negatives of each other.
+
+[[../wiki/theory/g1_tower/L3883_finite_entry_potential_obstruction/_index|L3883]]
+uses the corollary at three, four and six coordinates to bound every
+competing finite-entry carry representation. Its constants remain
+fixed-dimensional; no bound uniform in the number of terms is inferred.
+
+[[../wiki/theory/g2_divergence/L11331_coupled_polynomial_consumer/_index|L11331 consumes the three-coordinate specialization at S_0={2,3}]]
+to exclude a sublinear product of two local row prices and their residual
+cores. Its elementary localization retains the complete common content;
+its conclusion is qualitative and does not claim an effective height bound.
+The published corollary remains an external proof dependency.
+
+[[../wiki/theory/models_computation/L9906_bounded_switch_source_height/_index|L9906 uses the same corollary for a fixed switch bound]]
+in the integer recurrence 128t'=243t-d, d in {8,9}. Its primitive
+nondegenerate tuple has switch terms supported on {2,3} and two
+endpoint coordinates whose non-{2,3} parts need not be 1. Finiteness
+therefore yields an ineffective height inequality, with constants
+depending on the fixed switch bound; it gives no uniform estimate as
+the dimension grows.

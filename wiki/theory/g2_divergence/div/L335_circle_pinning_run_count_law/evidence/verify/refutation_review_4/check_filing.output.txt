@@ -1,0 +1,14 @@
+  [ok] F2. BEGIN and END markers each occur once
+  [ok] F2. nothing follows the END marker
+  [ok] F1. the returned text starts with the BEGIN line's line break
+  [ok] F1. report.md == returned text between the markers (byte-exact)
+     report.md: 33865 bytes; returned text: 33865 bytes
+  [ok] F3. report Verdict section opens with refutation-failed in full
+  [ok] F3. returned verdict field opens with refutation-failed in full
+  [ok] F3. neither verdict surface claims refuted-as-stated or proof defective
+  [ok] F4. every listed file exists
+  [ok] F5. no 40/64-hex identity string in report.md
+  [ok] F5. no 40/64-hex identity string in leg1_circle_complexity.py
+  [ok] F5. no 40/64-hex identity string in leg2_block_census.py
+  [ok] F5. no 40/64-hex identity string in leg3_counts_certificates.py
+ALL CHECKS PASS

@@ -25,7 +25,7 @@ the prose's side condition, `Φ`/`m` total on `S` (the documented
 benign widening: neither hypothesis nor conclusion reads them at
 `t`). Discharged by `claim`, so the packaged statement says no more
 and no less than the prose. -/
-example {S W : Type} (F : S → S) (t : S)
+private theorem pin_1 {S W : Type} (F : S → S) (t : S)
     (r : W → W → Prop) (hwf : WellFounded r) (Φ : S → W) (m : S → ℕ)
     (hm : ∀ n, n ≠ t → 1 ≤ m n)
     (h : ∀ n, n ≠ t →
@@ -36,17 +36,17 @@ example {S W : Type} (F : S → S) (t : S)
 
 /-- NAMED-PART PINS: the statement's part defs say exactly what the
 prose's (a), (b), hypothesis bundle, and conclusion say. -/
-example {S : Type} (F : S → S) (t : S) (m : S → ℕ) (n : S) :
+private theorem pin_2 {S : Type} (F : S → S) (t : S) (m : S → ℕ) (n : S) :
     WindowHits F t m n ↔ ∃ i, 1 ≤ i ∧ i ≤ m n ∧ F^[i] n = t :=
   Iff.rfl
 
-example {S W : Type} (F : S → S) (t : S) (r : W → W → Prop)
+private theorem pin_3 {S W : Type} (F : S → S) (t : S) (r : W → W → Prop)
     (Φ : S → W) (m : S → ℕ) (n : S) :
     WindowDescends F t r Φ m n ↔
       (F^[m n] n ≠ t ∧ r (Φ (F^[m n] n)) (Φ n)) :=
   Iff.rfl
 
-example {S : Type} (F : S → S) (t : S) :
+private theorem pin_4 {S : Type} (F : S → S) (t : S) :
     Converges F t ↔ ∀ n, ∃ k, F^[k] n = t :=
   Iff.rfl
 
@@ -99,7 +99,7 @@ satisfiable and produce real content -- instantiated at
 "every n descends to 0". This also witnesses the deliberately unused
 `m ≥ 1` hypothesis (a documented fidelity artifact): the witness
 supplies it even though the proof never reads it. -/
-example : ∀ n : ℕ, ∃ k, (fun n : ℕ => n - 1)^[k] n = 0 := by
+private theorem pin_5 : ∀ n : ℕ, ∃ k, (fun n : ℕ => n - 1)^[k] n = 0 := by
   refine L24.claim ℕ ℕ (fun n : ℕ => n - 1) 0 (· < ·) wellFounded_lt
     id (fun _ => 1) ⟨fun _ _ => le_refl 1, fun n hn => ?_⟩
   unfold WindowHits WindowDescends

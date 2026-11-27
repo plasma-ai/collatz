@@ -1,0 +1,238 @@
+{
+  "state_tests": 1053,
+  "max_test_steering_length": 22,
+  "corridors": [
+    {
+      "gap": 2,
+      "length": 8,
+      "source_word": "EOEEEEEO",
+      "final_word": "EOEOOOEE",
+      "U_guard": 43,
+      "modulus": 256,
+      "exponent_class": 31,
+      "exponent_period": 64,
+      "shifted_carry": 125,
+      "source_odds": 2,
+      "edges": [
+        {
+          "edge": 0,
+          "prefix_profile": [
+            -2,
+            -1
+          ],
+          "clock": 8,
+          "steering_length": 5,
+          "bound": 45
+        }
+      ]
+    },
+    {
+      "gap": 4,
+      "length": 18,
+      "source_word": "EOEEEEEOEEEEEEEEEO",
+      "final_word": "EOEEOOEEOEEEOEOOEE",
+      "U_guard": 101931,
+      "modulus": 262144,
+      "exponent_class": 14111,
+      "exponent_period": 65536,
+      "shifted_carry": 131447,
+      "source_odds": 3,
+      "edges": [
+        {
+          "edge": 0,
+          "prefix_profile": [
+            -2,
+            -1
+          ],
+          "clock": 8,
+          "steering_length": 5,
+          "bound": 45
+        },
+        {
+          "edge": 1,
+          "prefix_profile": [
+            -3,
+            7
+          ],
+          "clock": 18,
+          "steering_length": 10,
+          "bound": 61
+        }
+      ]
+    },
+    {
+      "gap": 6,
+      "length": 22,
+      "source_word": "EOEEEEEOEEEEEEEEEOEEEO",
+      "final_word": "EOEOEEOOOOEEEOEEOEOOEE",
+      "U_guard": 1936939,
+      "modulus": 4194304,
+      "exponent_class": 669471,
+      "exponent_period": 1048576,
+      "shifted_carry": 2491493,
+      "source_odds": 4,
+      "edges": [
+        {
+          "edge": 0,
+          "prefix_profile": [
+            -2,
+            -1
+          ],
+          "clock": 8,
+          "steering_length": 5,
+          "bound": 45
+        },
+        {
+          "edge": 1,
+          "prefix_profile": [
+            -3,
+            7
+          ],
+          "clock": 18,
+          "steering_length": 10,
+          "bound": 61
+        },
+        {
+          "edge": 2,
+          "prefix_profile": [
+            -1,
+            1
+          ],
+          "clock": 22,
+          "steering_length": 4,
+          "bound": 22
+        }
+      ]
+    },
+    {
+      "gap": 8,
+      "length": 34,
+      "source_word": "EOEEEEEOEEEEEEEEEOEEEOEEEEEEEEEEEO",
+      "final_word": "EOEEEOOOEOOEEOEEOEEEEOEEEEOOEEOOEE",
+      "U_guard": 14740721195,
+      "modulus": 17179869184,
+      "exponent_class": 4249499423,
+      "exponent_period": 4294967296,
+      "shifted_carry": 8597409071,
+      "source_odds": 5,
+      "edges": [
+        {
+          "edge": 0,
+          "prefix_profile": [
+            -2,
+            -1
+          ],
+          "clock": 8,
+          "steering_length": 5,
+          "bound": 45
+        },
+        {
+          "edge": 1,
+          "prefix_profile": [
+            -3,
+            7
+          ],
+          "clock": 18,
+          "steering_length": 10,
+          "bound": 61
+        },
+        {
+          "edge": 2,
+          "prefix_profile": [
+            -1,
+            1
+          ],
+          "clock": 22,
+          "steering_length": 4,
+          "bound": 22
+        },
+        {
+          "edge": 3,
+          "prefix_profile": [
+            -3,
+            16
+          ],
+          "clock": 34,
+          "steering_length": 12,
+          "bound": 61
+        }
+      ]
+    },
+    {
+      "gap": 10,
+      "length": 38,
+      "source_word": "EOEEEEEOEEEEEEEEEOEEEOEEEEEEEEEEEOOOEE",
+      "final_word": "EOEOOEEEOEEEOOOOEOOEOEEOEOOEEOEOEEEEEO",
+      "U_guard": 117819936299,
+      "modulus": 274877906944,
+      "exponent_class": 30019303199,
+      "exponent_period": 68719476736,
+      "shifted_carry": 163276027559,
+      "source_odds": 7,
+      "edges": [
+        {
+          "edge": 0,
+          "prefix_profile": [
+            -2,
+            -1
+          ],
+          "clock": 8,
+          "steering_length": 5,
+          "bound": 45
+        },
+        {
+          "edge": 1,
+          "prefix_profile": [
+            -3,
+            7
+          ],
+          "clock": 18,
+          "steering_length": 10,
+          "bound": 61
+        },
+        {
+          "edge": 2,
+          "prefix_profile": [
+            -1,
+            1
+          ],
+          "clock": 22,
+          "steering_length": 4,
+          "bound": 22
+        },
+        {
+          "edge": 3,
+          "prefix_profile": [
+            -3,
+            16
+          ],
+          "clock": 34,
+          "steering_length": 12,
+          "bound": 61
+        },
+        {
+          "edge": 4,
+          "prefix_profile": [
+            1,
+            -1
+          ],
+          "clock": 38,
+          "steering_length": 4,
+          "bound": 22
+        }
+      ]
+    }
+  ],
+  "pointwise_failure": {
+    "R": 28,
+    "target": 91,
+    "known_companion": 10,
+    "profile": [
+      -2,
+      -1
+    ],
+    "chosen": "E",
+    "actual": "O"
+  },
+  "scope": "Every finite steering/corridor has a refined cylinder; no fixed-original occurrence selector."
+}

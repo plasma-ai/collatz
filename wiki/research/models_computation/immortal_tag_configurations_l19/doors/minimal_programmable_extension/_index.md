@@ -84,6 +84,31 @@ two-sided at candidate-proof grade — a strict beat needs a compatible
 universal machine with \(b(P)\in[6,65]\) (\(m\in[36,390]\), 66 ties), the
 floor \(b(P)\ge6\) carried by the lead's five-class decidability theorem.
 
+**Settled programmed instances leave the boundary where it was.** With
+the Riemann hypothesis a theorem of
+[[../library/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the
+Lean proof the corpus accepts on its public verification record]], the
+programmable family holds explicit settled members. The corpus's own
+composition, not independently reviewed, of
+[[../library/matiyasevich_2020_riemann_hypothesis_computer_science/_index|Matiyasevich's
+register machine for the hypothesis]] with
+[[../library/conway_1987_fractran/_index|Conway's translation of register
+machines into fraction lists]] gives an unprinted partial generalized
+Collatz map whose orbit from one start never halts, if that machine
+implements its program;
+[[research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|the
+hardness_frontier_register]] records it with the published Turing-machine
+encodings and their standing. Such a map is no extension of the exact
+Syracuse map along any axis the pose names: it has no additive constant,
+is undefined on every class prime to its modulus, while the instance
+carries its \(+1\) on its own unit class, the odd numbers, and it is not
+of relatively prime type. Its non-halting
+is proved from the hypothesis through the encoded arithmetic, never from
+the map. It is one fixed program, not a universal construction, so it is
+no candidate for the residual window below 396, and it decides one
+orbit, not a class, so it is no decidability fence. Neither closing
+condition of the door moves.
+
 **Why this door hangs on L19.** L19 fixes the instance fence on the tag side:
 the immortal configurations, and the corollary that a global termination
 certificate for De Mol's system is dead and must be relativized. This door is

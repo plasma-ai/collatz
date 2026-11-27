@@ -1,0 +1,1 @@
+{"certificate":{"positive_bound":"1","sum":{},"terms":[{"context":["f0","0f"],"difference":{},"multiplier":"1","rule_id":0}]},"constraints":11,"label":"rank_window_1_rule_0","strict_ids":[0],"support_size":1,"variables":5}

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T13:45:00Z
-updated: 2026-10-07T22:02:21Z
+updated: 2026-10-31T21:20:00Z
 ---
 
 # theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review
@@ -240,13 +240,14 @@ certificate 3^{12k} n_0^{12} k^2 e^3 >= 2^{12e}) and is the control the
 harness does not catch (Finding 2); `planted_b.py` replaces the cap's
 2i - 1 by 2i + 1 (line 81) and is caught by the tightness leg alone. Their
 difference from the frozen evidence is reconstructed by
-`diff <this folder>/planted_a.py wiki/theory/wall/drift/L63_quantified_drift_floor/evidence/main.py`
-and likewise for `planted_b.py`. `grader_spot.py` is the grader's own
-spot-check (standard library only, `math` and `fractions`; no path, no
-`tools` import), written from the statement and proof; it prints its
-results and exits 0 whenever it runs to completion, so its content is the
-printed lines, not the exit code. From the repository root, with `W` this
-folder:
+`diff <this folder>/planted_a.py wiki/theory/wall/drift/L63_quantified_drift_floor/evidence/assets/frozen_subject/collatz/theory/wall/drift/L63_quantified_drift_floor/evidence/main.py`
+and likewise for `planted_b.py`; that retained copy is `evidence/main.py` as it
+stood on 2026-09-18, from which the live file differs as the card's Standing
+lists. `grader_spot.py` is the grader's own spot-check (standard library only,
+`math` and `fractions`; no path, no `tools` import), written from the statement
+and proof; it prints its results and exits 0 whenever it runs to completion, so
+its content is the printed lines, not the exit code. From the repository root,
+with `W` this folder:
 
 ```sh
 W=wiki/theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review
@@ -340,5 +341,9 @@ filed unchanged. The machine-local paths removed carried a home-directory
 user name and a scratch prefix; no other name of a person, seat, session or
 harness was present to remove. These edits were made at filing by an
 integrator who is neither the reviewer nor the grader, after the grade was
-written. The report's counts, findings, verdict and the grade's conditions
-are unchanged. Reviewer and grader are identified by role and model only.
+written. Path maintenance after filing: the planted controls' reconstruction
+line diffs against the retained copy of `evidence/main.py` as it stood on
+2026-09-18, under `evidence/assets/frozen_subject/`, in place of the committed
+`evidence/main.py`; no control, check or verdict changed. The report's counts,
+findings, verdict and the grade's conditions are unchanged. Reviewer and grader
+are identified by role and model only.

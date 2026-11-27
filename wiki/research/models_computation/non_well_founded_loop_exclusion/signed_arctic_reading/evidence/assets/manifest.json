@@ -1,0 +1,52 @@
+{
+  "frozen_utc": "2026-10-26T20:23:00Z",
+  "marker": "[cut]",
+  "files": [
+    {
+      "file": "frozen/L5354_statement.md",
+      "source": "wiki/theory/models_computation/non_well_founded_loop_exclusion/L5354_biased_parity_block_mixing/_index.md",
+      "cut": "statement field only; conventions in accompanying proof"
+    },
+    {
+      "file": "frozen/L5354_proof.md",
+      "source": "wiki/theory/models_computation/non_well_founded_loop_exclusion/L5354_biased_parity_block_mixing/_proof.md",
+      "cut": "proof complete; one standing sentence replaced by [cut]"
+    },
+    {
+      "file": "frozen/evidence/main.py",
+      "source": "wiki/theory/models_computation/non_well_founded_loop_exclusion/L5354_biased_parity_block_mixing/evidence/main.py",
+      "cut": "complete code; source reading only; do not execute against live tools imports"
+    },
+    {
+      "file": "frozen/L5355_statement.md",
+      "source": "wiki/theory/models_computation/non_well_founded_loop_exclusion/L5355_signed_arctic_uniform_drop_obstruction/_index.md",
+      "cut": "statement field only; conventions in accompanying proof"
+    },
+    {
+      "file": "frozen/L5355_proof.md",
+      "source": "wiki/theory/models_computation/non_well_founded_loop_exclusion/L5355_signed_arctic_uniform_drop_obstruction/_proof.md",
+      "cut": "proof complete except author-standing sentence and source-provenance assurance replaced by [cut]"
+    },
+    {
+      "file": "frozen/L5355_evidence.py",
+      "source": "wiki/theory/models_computation/non_well_founded_loop_exclusion/L5355_signed_arctic_uniform_drop_obstruction/evidence/main.py",
+      "cut": "complete code; source reading only; do not execute against live tools imports"
+    },
+    {
+      "file": "frozen/premises.md.txt",
+      "source": "wiki/theory/models_computation/guarded_mod8/L1201_sparse_arctic_rule_removal_obstruction/_index.md; wiki/standing.md",
+      "cut": "L1201 statement and one standing row only"
+    },
+    {
+      "file": "frozen/L1201_A_F.md",
+      "source": "wiki/theory/models_computation/guarded_mod8/L1201_sparse_arctic_rule_removal_obstruction/_proof.md",
+      "cut": "Sections A-F complete: C-E are the support/rate/window subject, A-B/F supply frozen notation and matching context"
+    },
+    {
+      "file": "frozen/scope.md",
+      "source": "commission",
+      "cut": "neutral decision scope and explicit binary reading convention; no proof or verdict"
+    }
+  ],
+  "review_scope": "Focused decision review only; no claim tier or K-strength review."
+}

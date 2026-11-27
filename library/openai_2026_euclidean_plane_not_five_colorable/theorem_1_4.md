@@ -3,12 +3,12 @@ name: openai_2026_euclidean_plane_not_five_colorable/theorem_1_4
 title: "Theorem 1.4: no weak measurable five-coloring of the plane"
 desc: |
   The claimed measurable obstruction: no Lebesgue measurable five-coloring
-  of the plane has a null set of same-color unit pairs; proved through
+  of the plane has a null set of same-color unit pairs; argued through
   angular palettes, locally finite cyclic centers, connected exclusion
   continua and three angular cases ending in a rationally certified Moser
   spindle. Unverified here.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -54,14 +54,14 @@ at centers tending to $x$ and radii tending to one, and the palette $P_x(e)$
 collects the labels with positive weight at the direction $e$ in some trace.
 Lemma 5.2 transports exclusions along two-direction sums; Corollary 5.4 makes
 $P_x(f)$ and $P_x(Rf)$ disjoint, $R$ the rotation by $\pi/3$; Lemma 5.5
-shows that centers binary for a fixed pair of labels are uniformly separated,
+states that centers binary for a fixed pair of labels are uniformly separated,
 by iterating six circle maps with bounded distortion until a conull interval
 fills a period; Proposition 5.6 concludes that almost every palette has one
 or two labels. *Transitions* (Section 6, pp. 34--42). The transition graph
 $\Gamma_x$ joins two labels when their transitions near $x$ under small
 shifts $h$ have area of order $|h|$; Lemma 6.2 turns an edge into a trace
 avoiding both labels, by the decay of the Fourier transform of circle
-measure; Theorem 6.5 proves that the set of centers $x$ with a cycle in
+measure; Theorem 6.5 states that the set of centers $x$ with a cycle in
 $\Gamma_x$ is closed and meets each compact set in finitely many points,
 with separate arguments for triangles, four-cycles (continuity of states,
 Lemma 6.6, and angular transport) and five-cycles (a step ban, Lemma 6.7).

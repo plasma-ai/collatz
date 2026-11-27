@@ -28,15 +28,18 @@ arithmetic (gamma rational throughout, every decision a Fraction comparison):
       necessity leg, this walls the (6)-route at that gamma for EVERY lambda).
   T4  The counting corollary on feasible trees: #P_j <= lambda^j/m_j <= gamma^j
       exactly (c(root) = 1).
-  T5  Separation from N8(b): a caterpillar family that is (AC)-feasible while
-      the indicator-class condition prod_{i<j} K_i <= gamma^j FAILS -- general
-      contents strictly beat indicator contents.
-  T6  Levels-vs-antichains strictness: a family with #P_j <= gamma^j at EVERY
-      level whose antichain supremum exceeds 1 -- the (6)-route demands
-      strictly more than the aggregate level counts.
+  T5  Separation from N8(b): a caterpillar family that is content-feasible
+      ((AC)-feasible) at gamma = 15/8 while the indicator-class condition
+      prod_{i<j} K_i <= gamma^j FAILS, first at j = 11 and at every j through
+      14 -- general contents strictly beat indicator contents.
+  T6  Levels-vs-antichains strictness: a family with level counts exactly
+      1, 1, 2, 3, 5, 6, each <= gamma^j, whose antichain supremum is exactly
+      316/243 > 1, attained by the extracted antichain -- the (6)-route
+      demands strictly more than the aggregate level counts.
   T7  The congruence PROXY family (v_2-style window read as a root congruence,
-      Theta(j) = ceil(t*j); explicitly a PROXY, not the D4 target): DP verdict
-      at gamma = 3/2, plus the exact level counts 2^(j - Theta(j)).
+      Theta(j) = ceil(t*j); explicitly a PROXY, not the D4 target): the exact
+      level counts 2^(j - Theta(j)), and at gamma = 3/2 infeasibility with
+      S(root) = 5344744/4782969 attained by an extracted 46-node antichain.
 
 Exits nonzero on any failed decision.
 """
@@ -308,17 +311,20 @@ def main() -> int:
         Ks[j] = max((len(ch_in(P, u)) for u in lv[j]), default=0)
     prod = Fraction(1)
     first_fail = None
+    failing = []
     for j in sorted(lv):
         if j == 0:
             continue
         prod *= Ks[j - 1]
-        if prod > gamma ** j and first_fail is None:
-            first_fail = j
+        if prod > gamma ** j:
+            failing.append(j)
+            if first_fail is None:
+                first_fail = j
     print(f"    K_j by level: {Ks}")
     print(f"    indicator condition first fails at j = {first_fail} "
-          f"(prod 2^(j-1) vs (15/8)^j)  -> separation from N8(b): "
-          f"{first_fail is not None}")
-    ok &= first_fail is not None
+          f"(prod 2^(j-1) vs (15/8)^j), fails at j = {failing}  -> "
+          f"separation from N8(b): {first_fail is not None}")
+    ok &= first_fail == 11 and failing == list(range(11, 15))
 
     print("T6  levels-vs-antichains witness, gamma = 3/2")
     P = levels_witness()
@@ -328,11 +334,13 @@ def main() -> int:
     print(f"    level counts {[len(lv[j]) for j in sorted(lv)]} all <= "
           f"(3/2)^j: {lc_ok}")
     ok &= lc_ok
+    ok &= [len(lv[j]) for j in sorted(lv)] == [1, 1, 2, 3, 5, 6]
     S = dp_S(P, gamma)
     print(f"    S(root) = {S[()]} > 1: {S[()] > 1}   "
           f"(so the (6)-route is walled at gamma = 3/2 for EVERY lambda, "
           f"though every level count meets the target)")
     ok &= S[()] > 1
+    ok &= S[()] == Fraction(316, 243)
     A = dp_argmax_antichain(P, S, gamma)
     sA = antichain_sum(A, gamma)
     depths = sorted(len(u) for u in A)
@@ -350,14 +358,15 @@ def main() -> int:
     S = dp_S(P, Fraction(3, 2))
     print(f"    S(root) = {S[()]} = {float(S[()]):.6f} -> proxy feasible at "
           f"gamma = 3/2: {S[()] <= 1}")
-    if S[()] > 1:
-        A = dp_argmax_antichain(P, S, Fraction(3, 2))
-        sA = antichain_sum(A, Fraction(3, 2))
-        print(f"    violating antichain: depths {sorted(len(u) for u in A)}, "
-              f"sum = {sA} > 1: {sA > 1}")
-        ok &= sA > 1 and sA == S[()]
-    # the DP verdict itself is a report; the asserted exact facts are the
-    # count identity above and (when infeasible) the extracted certificate.
+    A = dp_argmax_antichain(P, S, Fraction(3, 2))
+    sA = antichain_sum(A, Fraction(3, 2))
+    print(f"    violating antichain: {len(A)} nodes, depths "
+          f"{sorted(len(u) for u in A)}, sum = {sA} > 1: {sA > 1}")
+    ok &= (S[()] > 1 and S[()] == Fraction(5344744, 4782969)
+           and len(A) == 46 and sA == S[()])
+    # asserted exact facts: the count identity, the proxy's infeasibility,
+    # S(root) = 5344744/4782969 and the extracted 46-node antichain
+    # attaining it.
 
     print("ALL EXACT ASSERTIONS PASSED" if ok else "FAILURE")
     return 0 if ok else 1

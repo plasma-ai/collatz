@@ -40,9 +40,10 @@ statement: |
   eventually a shift of Thue-Morse, paperfolding, or their complements.
 status: proved
 tier: 1
+lean: Collatz.L798.claim
 depends_on: []
 created: 2026-10-20T02:30:00Z
-updated: 2026-10-20T17:44:40Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g2_divergence/L798_complement_splice_modular_selection
@@ -87,6 +88,12 @@ The [filing account](evidence/verify/_index.md) retains their exact subjects,
 keepers and custody limitation: the historical assertion that the original
 delivery contained `uv.lock` is rejected, and its exact reconstruction
 remains separately labeled. Project mathematics is credited to Plasma AI.
+
+The declaration named in the `lean:` field, `Collatz.L798.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the tier rests on the review and grade recorded above.
 
 The combinatorial claim consumes no project theorem. The direct AC/SM
 composition does not consume L797. The separate irrationality implication

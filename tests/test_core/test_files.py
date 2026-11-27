@@ -10,6 +10,7 @@ import pytest
 import wiki.util.glob
 
 from tools.core.files import (
+    changed_paths,
     is_library_canonical,
     prospective_tree,
     readable_files,
@@ -32,6 +33,7 @@ __all__ = [
     'test_prospective_tree_rejects_non_top_level_roots',
     'test_prospective_tree_fails_when_git_is_missing',
     'test_prospective_tree_hashes_entries_the_index_marks_as_unchanged',
+    'test_changed_paths_names_both_paths_of_a_rename',
 ]
 
 
@@ -332,3 +334,22 @@ def test_prospective_tree_hashes_entries_the_index_marks_as_unchanged(
     assert prospective_tree(repo, 'lean') == expected
     # the real index keeps its mark
     assert run_git(repo, 'ls-files', '-v').stdout == marked
+
+
+@pytest.mark.parametrize('rename', ['staged', 'intent to add'])
+def test_changed_paths_names_both_paths_of_a_rename(
+    tmp_path: pathlib.Path, rename: str
+) -> None:
+    """A rename in the index or in the working tree names its source and its destination."""
+    run_git(tmp_path, 'init', '-q', '-b', 'main')
+    write_page(tmp_path / 'old.md', 'line one', 'line two', 'line three')
+    write_page(tmp_path / 'kept.md', 'kept')
+    run_git(tmp_path, 'add', '-A')
+    run_git(tmp_path, 'commit', '-qm', 'seed')
+    if rename == 'staged':
+        run_git(tmp_path, 'mv', 'old.md', 'new.md')
+    else:
+        # a rename git status reports in the working-tree column
+        (tmp_path / 'old.md').rename(tmp_path / 'new.md')
+        run_git(tmp_path, 'add', '-N', 'new.md')
+    assert changed_paths(tmp_path) == ['new.md', 'old.md']

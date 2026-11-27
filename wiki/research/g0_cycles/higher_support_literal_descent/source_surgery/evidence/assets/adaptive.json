@@ -1,0 +1,344 @@
+[
+  {
+    "name": "retained_cancel_p",
+    "native_modulus": 186793,
+    "necessary_exchanges": 1,
+    "minimum_exchanges": 3,
+    "selected": {
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        5,
+        1,
+        1,
+        1,
+        3
+      ],
+      "primitive_period": 15,
+      "phases": [
+        "179/13",
+        "275/13",
+        "419/13",
+        "635/13",
+        "959/13",
+        "1445/13",
+        "1087/13",
+        "1637/13",
+        "1231/13",
+        "1853/13",
+        "1393/13",
+        "131/13",
+        "203/13",
+        "311/13",
+        "473/13"
+      ],
+      "conductor": 13,
+      "maximum": "1853/13",
+      "positive": true,
+      "flux_width": 3,
+      "bit_flips": 6,
+      "target_binary_rotation": 17,
+      "flux_path": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "exchanges": 3,
+      "edit_alignment": 17
+    }
+  },
+  {
+    "name": "eight_native",
+    "native_modulus": 7,
+    "necessary_exchanges": 1,
+    "minimum_exchanges": 2,
+    "selected": {
+      "word": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "primitive_period": 8,
+      "phases": [
+        "1907/233",
+        "2977/233",
+        "2291/233",
+        "3553/233",
+        "2723/233",
+        "4201/233",
+        "3209/233",
+        "2465/233"
+      ],
+      "conductor": 233,
+      "maximum": "4201/233",
+      "positive": true,
+      "flux_width": 1,
+      "bit_flips": 4,
+      "target_binary_rotation": 4,
+      "flux_path": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "exchanges": 2,
+      "edit_alignment": 4
+    }
+  },
+  {
+    "name": "minus5",
+    "outcome": "empty exact native cell below original rank"
+  },
+  {
+    "name": "minus17",
+    "outcome": "empty exact native cell below original rank"
+  },
+  {
+    "name": "negative5",
+    "outcome": "empty exact native cell below original rank"
+  },
+  {
+    "name": "negative17",
+    "outcome": "empty exact native cell below original rank"
+  },
+  {
+    "name": "five13",
+    "native_modulus": 3,
+    "necessary_exchanges": 1,
+    "minimum_exchanges": 1,
+    "selected": {
+      "word": [
+        1,
+        3,
+        3
+      ],
+      "primitive_period": 3,
+      "phases": [
+        "17",
+        "43",
+        "27"
+      ],
+      "conductor": 1,
+      "maximum": "43",
+      "positive": true,
+      "flux_width": 1,
+      "bit_flips": 2,
+      "target_binary_rotation": 0,
+      "flux_path": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "exchanges": 1,
+      "edit_alignment": 0
+    }
+  },
+  {
+    "name": "five17",
+    "outcome": "empty exact native cell below original rank"
+  },
+  {
+    "name": "offset59_six",
+    "native_modulus": 5,
+    "necessary_exchanges": 1,
+    "minimum_exchanges": 1,
+    "selected": {
+      "word": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        4
+      ],
+      "primitive_period": 6,
+      "phases": [
+        "149",
+        "253",
+        "409",
+        "643",
+        "497",
+        "775"
+      ],
+      "conductor": 1,
+      "maximum": "775",
+      "positive": true,
+      "flux_width": 1,
+      "bit_flips": 2,
+      "target_binary_rotation": 0,
+      "flux_path": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "exchanges": 1,
+      "edit_alignment": 0
+    }
+  },
+  {
+    "name": "offset59_least_six",
+    "outcome": "empty exact native cell below original rank"
+  },
+  {
+    "name": "offset59_eleven",
+    "outcome": "empty exact native cell below original rank"
+  },
+  {
+    "name": "offset31_terminal",
+    "outcome": "empty exact native cell below original rank"
+  },
+  {
+    "name": "retained_r4_adaptive",
+    "native_modulus": 62167915,
+    "necessary_exchanges": 1,
+    "minimum_exchanges": 6,
+    "selected": {
+      "word": [
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "primitive_period": 5,
+      "phases": [
+        "319/13",
+        "485/13",
+        "367/13",
+        "557/13",
+        "421/13",
+        "319/13",
+        "485/13",
+        "367/13",
+        "557/13",
+        "421/13",
+        "319/13",
+        "485/13",
+        "367/13",
+        "557/13",
+        "421/13",
+        "319/13",
+        "485/13",
+        "367/13",
+        "557/13",
+        "421/13"
+      ],
+      "conductor": 13,
+      "maximum": "557/13",
+      "positive": true,
+      "flux_width": 6,
+      "bit_flips": 12,
+      "target_binary_rotation": 0,
+      "flux_path": [
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        4,
+        4,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        5,
+        6,
+        6
+      ],
+      "exchanges": 6,
+      "edit_alignment": 0
+    }
+  }
+]

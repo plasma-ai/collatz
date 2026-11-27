@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-10-07T21:39:09Z
+updated: 2026-10-31T20:50:13Z
 ---
 
 # theory/g2_divergence/L585_regular_variation_capacity_package/evidence
@@ -37,6 +37,8 @@ The analytic universal statements are proved in `_proof.md`; finite
 calculations support only their stated samples and exact finite witnesses.
 
 `verify/refutation_review_2/` holds the review and grade of 2026-10-07 that
-warrant tier 1.  Its grade (Finding 5) notes that `util/feasibility_check.py`
-prints the pinned values 316/243 and 5344744/4782969 and the 46-node size
-without asserting them; the review's own legs assert all three.
+warrant tier 1.  `util/feasibility_check.py` asserts the finite values clause
+2d pins: the level counts 1, 1, 2, 3, 5, 6, the antichain mass 316/243, the
+proxy's infeasibility with its 46-node antichain of mass 5344744/4782969, and
+the caterpillar's indicator failure from j = 11; the review's own legs assert
+the antichain values independently.

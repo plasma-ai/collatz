@@ -2,7 +2,7 @@
 name: adamczewski_2026_erdos126
 title: "Adamczewski (2026): A two-copy proof of Erdős Problem 126"
 desc: |
-  Proves that a finite set of nonnegative integers whose sums of two
+  States that a finite set of nonnegative integers whose sums of two
   distinct elements have r prime factors in all has O(r^2) elements, by a
   signed-laminar estimate and a two-copy matching: a bound on sets whose
   pairwise sums are S-units, context beside Erdős–Stewart–Tijdeman on the
@@ -11,17 +11,17 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-05T05:03:38Z
-updated: 2026-10-16T00:44:01Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # Adamczewski (2026): A two-copy proof of Erdős Problem 126
 
 [[_index|..]]
 
-[[adamczewski_2026_erdos126/logarithmic_kernel|logarithmic_kernel]]: Proves that the logarithm of a sum of two positive coordinates defines
+[[adamczewski_2026_erdos126/logarithmic_kernel|logarithmic_kernel]]: States that the logarithm of a sum of two positive coordinates defines
 a conditionally negative semidefinite kernel.
 
-[[adamczewski_2026_erdos126/main_theorem|main_theorem]]: Proves a square-root lower bound for the number of primes dividing
+[[adamczewski_2026_erdos126/main_theorem|main_theorem]]: States a square-root lower bound for the number of primes dividing
 off-diagonal pair sums.
 
 [[adamczewski_2026_erdos126/proposition_1|proposition_1]]: Bounds the number of vertices by three times the square of the number
@@ -53,7 +53,7 @@ read 2026-10-02) but does not hold this exposition; the term is unstated.
 ## Result and proof structure
 
 For a finite set $A$ of nonnegative integers, let $S(A)$ be the set of
-primes $p$ with $p\mid a+b$ for some $a\ne b$ in $A$. The exposition proves
+primes $p$ with $p\mid a+b$ for some $a\ne b$ in $A$. The exposition states
 $|A|\ll|S(A)|^2+1$ with an absolute implied constant (p. 1), and concludes
 that the extremal function $f(n)$, the least $|S(A)|$ over $n$-element sets,
 satisfies $f(n)\gg\sqrt n$, so $f(n)/\log n\to\infty$. Its constants are

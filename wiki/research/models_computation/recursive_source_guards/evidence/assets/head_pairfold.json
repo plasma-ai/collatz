@@ -1,0 +1,317 @@
+[
+  {
+    "J": 1,
+    "Z": 1,
+    "x": 17,
+    "y": 35,
+    "w": "OEO",
+    "u": "OOEE",
+    "meeting": 20
+  },
+  {
+    "J": 1,
+    "Z": 3,
+    "x": 25,
+    "y": 51,
+    "w": "OEO",
+    "u": "OOEE",
+    "meeting": 29
+  },
+  {
+    "J": 1,
+    "Z": 5,
+    "x": 33,
+    "y": 67,
+    "w": "OEO",
+    "u": "OOEE",
+    "meeting": 38
+  },
+  {
+    "J": 1,
+    "Z": 101,
+    "x": 417,
+    "y": 835,
+    "w": "OEO",
+    "u": "OOEE",
+    "meeting": 470
+  },
+  {
+    "J": 1,
+    "Z": 1001,
+    "x": 4017,
+    "y": 8035,
+    "w": "OEO",
+    "u": "OOEE",
+    "meeting": 4520
+  },
+  {
+    "J": 3,
+    "Z": 1,
+    "x": 71,
+    "y": 143,
+    "w": "OOOEO",
+    "u": "OOOOEE",
+    "meeting": 182
+  },
+  {
+    "J": 3,
+    "Z": 3,
+    "x": 103,
+    "y": 207,
+    "w": "OOOEO",
+    "u": "OOOOEE",
+    "meeting": 263
+  },
+  {
+    "J": 3,
+    "Z": 5,
+    "x": 135,
+    "y": 271,
+    "w": "OOOEO",
+    "u": "OOOOEE",
+    "meeting": 344
+  },
+  {
+    "J": 3,
+    "Z": 101,
+    "x": 1671,
+    "y": 3343,
+    "w": "OOOEO",
+    "u": "OOOOEE",
+    "meeting": 4232
+  },
+  {
+    "J": 3,
+    "Z": 1001,
+    "x": 16071,
+    "y": 32143,
+    "w": "OOOEO",
+    "u": "OOOOEE",
+    "meeting": 40682
+  },
+  {
+    "J": 5,
+    "Z": 1,
+    "x": 287,
+    "y": 575,
+    "w": "OOOOOEO",
+    "u": "OOOOOOEE",
+    "meeting": 1640
+  },
+  {
+    "J": 5,
+    "Z": 3,
+    "x": 415,
+    "y": 831,
+    "w": "OOOOOEO",
+    "u": "OOOOOOEE",
+    "meeting": 2369
+  },
+  {
+    "J": 5,
+    "Z": 5,
+    "x": 543,
+    "y": 1087,
+    "w": "OOOOOEO",
+    "u": "OOOOOOEE",
+    "meeting": 3098
+  },
+  {
+    "J": 5,
+    "Z": 101,
+    "x": 6687,
+    "y": 13375,
+    "w": "OOOOOEO",
+    "u": "OOOOOOEE",
+    "meeting": 38090
+  },
+  {
+    "J": 5,
+    "Z": 1001,
+    "x": 64287,
+    "y": 128575,
+    "w": "OOOOOEO",
+    "u": "OOOOOOEE",
+    "meeting": 366140
+  },
+  {
+    "J": 7,
+    "Z": 1,
+    "x": 1151,
+    "y": 2303,
+    "w": "OOOOOOOEO",
+    "u": "OOOOOOOOEE",
+    "meeting": 14762
+  },
+  {
+    "J": 7,
+    "Z": 3,
+    "x": 1663,
+    "y": 3327,
+    "w": "OOOOOOOEO",
+    "u": "OOOOOOOOEE",
+    "meeting": 21323
+  },
+  {
+    "J": 7,
+    "Z": 5,
+    "x": 2175,
+    "y": 4351,
+    "w": "OOOOOOOEO",
+    "u": "OOOOOOOOEE",
+    "meeting": 27884
+  },
+  {
+    "J": 7,
+    "Z": 101,
+    "x": 26751,
+    "y": 53503,
+    "w": "OOOOOOOEO",
+    "u": "OOOOOOOOEE",
+    "meeting": 342812
+  },
+  {
+    "J": 7,
+    "Z": 1001,
+    "x": 257151,
+    "y": 514303,
+    "w": "OOOOOOOEO",
+    "u": "OOOOOOOOEE",
+    "meeting": 3295262
+  },
+  {
+    "J": 9,
+    "Z": 1,
+    "x": 4607,
+    "y": 9215,
+    "w": "OOOOOOOOOEO",
+    "u": "OOOOOOOOOOEE",
+    "meeting": 132860
+  },
+  {
+    "J": 9,
+    "Z": 3,
+    "x": 6655,
+    "y": 13311,
+    "w": "OOOOOOOOOEO",
+    "u": "OOOOOOOOOOEE",
+    "meeting": 191909
+  },
+  {
+    "J": 9,
+    "Z": 5,
+    "x": 8703,
+    "y": 17407,
+    "w": "OOOOOOOOOEO",
+    "u": "OOOOOOOOOOEE",
+    "meeting": 250958
+  },
+  {
+    "J": 9,
+    "Z": 101,
+    "x": 107007,
+    "y": 214015,
+    "w": "OOOOOOOOOEO",
+    "u": "OOOOOOOOOOEE",
+    "meeting": 3085310
+  },
+  {
+    "J": 9,
+    "Z": 1001,
+    "x": 1028607,
+    "y": 2057215,
+    "w": "OOOOOOOOOEO",
+    "u": "OOOOOOOOOOEE",
+    "meeting": 29657360
+  },
+  {
+    "J": 19,
+    "Z": 1,
+    "x": 4718591,
+    "y": 9437183,
+    "w": "OOOOOOOOOOOOOOOOOOOEO",
+    "u": "OOOOOOOOOOOOOOOOOOOOEE",
+    "meeting": 7845264902
+  },
+  {
+    "J": 19,
+    "Z": 3,
+    "x": 6815743,
+    "y": 13631487,
+    "w": "OOOOOOOOOOOOOOOOOOOEO",
+    "u": "OOOOOOOOOOOOOOOOOOOOEE",
+    "meeting": 11332049303
+  },
+  {
+    "J": 19,
+    "Z": 5,
+    "x": 8912895,
+    "y": 17825791,
+    "w": "OOOOOOOOOOOOOOOOOOOEO",
+    "u": "OOOOOOOOOOOOOOOOOOOOEE",
+    "meeting": 14818833704
+  },
+  {
+    "J": 19,
+    "Z": 101,
+    "x": 109576191,
+    "y": 219152383,
+    "w": "OOOOOOOOOOOOOOOOOOOEO",
+    "u": "OOOOOOOOOOOOOOOOOOOOEE",
+    "meeting": 182184484952
+  },
+  {
+    "J": 19,
+    "Z": 1001,
+    "x": 1053294591,
+    "y": 2106589183,
+    "w": "OOOOOOOOOOOOOOOOOOOEO",
+    "u": "OOOOOOOOOOOOOOOOOOOOEE",
+    "meeting": 1751237465402
+  },
+  {
+    "J": 39,
+    "Z": 1,
+    "x": 4947802324991,
+    "y": 9895604649983,
+    "w": "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOEO",
+    "u": "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOEE",
+    "meeting": 27354747282878089802
+  },
+  {
+    "J": 39,
+    "Z": 3,
+    "x": 7146825580543,
+    "y": 14293651161087,
+    "w": "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOEO",
+    "u": "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOEE",
+    "meeting": 39512412741935018603
+  },
+  {
+    "J": 39,
+    "Z": 5,
+    "x": 9345848836095,
+    "y": 18691697672191,
+    "w": "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOEO",
+    "u": "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOEE",
+    "meeting": 51670078200991947404
+  },
+  {
+    "J": 39,
+    "Z": 101,
+    "x": 114898965102591,
+    "y": 229797930205183,
+    "w": "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOEO",
+    "u": "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOEE",
+    "meeting": 635238020235724529852
+  },
+  {
+    "J": 39,
+    "Z": 1001,
+    "x": 1104459430100991,
+    "y": 2208918860201983,
+    "w": "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOEO",
+    "u": "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOEE",
+    "meeting": 6106187476811342490302
+  }
+]

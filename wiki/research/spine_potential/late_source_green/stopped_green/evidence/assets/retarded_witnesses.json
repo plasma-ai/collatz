@@ -1,0 +1,214 @@
+[
+  {
+    "K": 9,
+    "H": 85,
+    "Gamma": 400,
+    "coefficients": [
+      {
+        "J": 0,
+        "c": 0,
+        "numerator": 21156,
+        "denominator": 1000000
+      },
+      {
+        "J": 0,
+        "c": 1,
+        "numerator": 21469,
+        "denominator": 1000000
+      },
+      {
+        "J": 2,
+        "c": 5,
+        "numerator": 13717,
+        "denominator": 1000000
+      },
+      {
+        "J": 3,
+        "c": 3,
+        "numerator": 11200,
+        "denominator": 1000000
+      },
+      {
+        "J": 3,
+        "c": 5,
+        "numerator": 9026,
+        "denominator": 1000000
+      },
+      {
+        "J": 4,
+        "c": 42,
+        "numerator": 6615,
+        "denominator": 1000000
+      },
+      {
+        "J": 5,
+        "c": 57,
+        "numerator": 15027,
+        "denominator": 1000000
+      },
+      {
+        "J": 5,
+        "c": 59,
+        "numerator": 16147,
+        "denominator": 1000000
+      },
+      {
+        "J": 6,
+        "c": 8,
+        "numerator": 40480,
+        "denominator": 1000000
+      },
+      {
+        "J": 7,
+        "c": 7,
+        "numerator": 89596,
+        "denominator": 1000000
+      }
+    ]
+  },
+  {
+    "K": 12,
+    "H": 90,
+    "Gamma": 400,
+    "coefficients": [
+      {
+        "J": 1,
+        "c": 1,
+        "numerator": 989,
+        "denominator": 1000000
+      },
+      {
+        "J": 3,
+        "c": 5,
+        "numerator": 690,
+        "denominator": 1000000
+      },
+      {
+        "J": 6,
+        "c": 8,
+        "numerator": 6663,
+        "denominator": 1000000
+      },
+      {
+        "J": 7,
+        "c": 1,
+        "numerator": 7924,
+        "denominator": 1000000
+      },
+      {
+        "J": 7,
+        "c": 4,
+        "numerator": 14859,
+        "denominator": 1000000
+      },
+      {
+        "J": 7,
+        "c": 6,
+        "numerator": 8743,
+        "denominator": 1000000
+      },
+      {
+        "J": 7,
+        "c": 9,
+        "numerator": 9818,
+        "denominator": 1000000
+      },
+      {
+        "J": 8,
+        "c": 14,
+        "numerator": 5651,
+        "denominator": 1000000
+      },
+      {
+        "J": 8,
+        "c": 36,
+        "numerator": 12475,
+        "denominator": 1000000
+      },
+      {
+        "J": 9,
+        "c": 0,
+        "numerator": 39959,
+        "denominator": 1000000
+      },
+      {
+        "J": 9,
+        "c": 5,
+        "numerator": 11213,
+        "denominator": 1000000
+      },
+      {
+        "J": 9,
+        "c": 16,
+        "numerator": 24158,
+        "denominator": 1000000
+      },
+      {
+        "J": 9,
+        "c": 66,
+        "numerator": 67209,
+        "denominator": 1000000
+      },
+      {
+        "J": 9,
+        "c": 81,
+        "numerator": 57958,
+        "denominator": 1000000
+      },
+      {
+        "J": 10,
+        "c": 63,
+        "numerator": 5950,
+        "denominator": 1000000
+      },
+      {
+        "J": 10,
+        "c": 64,
+        "numerator": 51068,
+        "denominator": 1000000
+      },
+      {
+        "J": 10,
+        "c": 80,
+        "numerator": 233804,
+        "denominator": 1000000
+      },
+      {
+        "J": 10,
+        "c": 82,
+        "numerator": 20752,
+        "denominator": 1000000
+      },
+      {
+        "J": 11,
+        "c": 21,
+        "numerator": 24747,
+        "denominator": 1000000
+      },
+      {
+        "J": 11,
+        "c": 24,
+        "numerator": 29829,
+        "denominator": 1000000
+      },
+      {
+        "J": 11,
+        "c": 62,
+        "numerator": 45263,
+        "denominator": 1000000
+      },
+      {
+        "J": 11,
+        "c": 67,
+        "numerator": 153702,
+        "denominator": 1000000
+      },
+      {
+        "J": 12,
+        "c": 71,
+        "numerator": 124930,
+        "denominator": 1000000
+      }
+    ]
+  }
+]

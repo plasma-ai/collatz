@@ -167,7 +167,15 @@ The proof combines four inputs, each recorded on its own card or section:
 - **The zero-free half-plane.** The Dirichlet part of
   [[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/theorem_1_1|Theorem 1.1 of the Quasi-Riemann Hypothesis manuscript]],
   $\operatorname{Re}s>7/8$, supplies the analytic input to the rectangle
-  estimate.
+  estimate. That input is also a consequence of the Riemann hypothesis for
+  Dirichlet $L$-functions, which
+  [[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the 2026 Lean proof]]
+  makes a theorem with the half-plane $\operatorname{Re}s>1/2$, so the
+  paper's proof does not need the unrefereed manuscript for it. This
+  transfer is the corpus's own reading and is not independently reviewed.
+  The standing of Theorem 1.1 here does not rest on it: the formalization
+  proves the half-plane through its vendored Lean proof and does not use the
+  Lean proof of the Riemann hypothesis.
 
 The formalization proves the inputs as it uses them. It vendors Lean proofs of
 the half-plane, from `openai/math`, and of the weighted-dilation-graph

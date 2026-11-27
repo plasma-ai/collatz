@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-28T04:32:48Z
 ---
 
 # Bugeaud–Laurent (1996): Minoration effective de la distance p-adique entre puissances de nombres algébriques
@@ -82,3 +82,10 @@ only). Further consumers ride L591's interface: L580's two_completion_bank_pinch
 lead (the specialization audited by its fresh-context verifier), L568's
 gap_cost_dlog_law lead, and L528's f1_endclass_two_log_floor route (Corollary
 1).
+
+[[../wiki/theory/g2_divergence/L4779_repeated_word_original_power/_index|L4779 applies Theorem 3 to repeated-word pieces of an original-power boundary future]].
+Its negative rational centre target is proved multiplicatively independent
+of three, and its height charges both the preceding time and the new period
+length. This gives an effective restricted bound while leaving arbitrary
+switching open. The published theorem remains an external premise; the
+finite checks verify its application algebra, not its proof.

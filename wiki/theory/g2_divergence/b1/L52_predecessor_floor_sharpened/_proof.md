@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:35:00Z
-updated: 2026-10-07T20:31:56Z
+updated: 2026-10-31T21:00:00Z
 ---
 
 # theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_proof
@@ -304,21 +304,17 @@ N >= 0, so induction on N proves S(Y) for all Y. (The value
 +infinity satisfies every inequality; no nonemptiness of any class is
 used.) QED
 
-Remark (why the base is [0, smax], not shorter — a repaired defect).
+Remark (why the base is [0, smax], not shorter).
 The induction step consumes ALL FOUR terms of each class's
 certificate row, and Lemma G's hypothesis for that is y > smax = 12:
 the deepest branch node, at shift 12, must fit in the box 2^y w
-(Lemma F's s_i <= y). An earlier assembly of this argument set the
-base at [0, smax - alpha] — the maximal RETARDATION rather than the
-maximal SHIFT — which the induction step cannot reach back from: the
-step at y just above smax - alpha consumes arguments y - t(s) that
-Lemma G is not yet entitled to produce. The defect was caught and
-fixed before this claim was recorded; it affected only the assembled
-constant (one factor 3^theta ~ 1.59 — the candidate ~5.94e-3 became
-the certified ~3.74e-3) and never the certificate, the exponent, or
-the class vector. The lesson is structural and recurs at every rung
-of the ladder: the induction base must cover the maximal shift, and
-the recursion at height y may use only shifts s_i <= y.
+(Lemma F's s_i <= y). A base ending at smax - alpha — the maximal
+RETARDATION rather than the maximal SHIFT — does not support the
+step: at y just above smax - alpha the step needs Lemma G's
+inequality at a height y <= smax, where Lemma G does not apply. The
+same holds at every rung of the ladder: the induction base must
+cover the maximal shift, and the recursion at height y may use only
+shifts s_i <= y.
 
 ## 4. The certificate (exact data)
 
@@ -495,6 +491,19 @@ x >= m. QED
    the certified-system version, and the system (class-tracked
    states, min-over-lifts, exact-rational Perron certificate) is the
    template for the higher rungs L148 (k = 3) and L149 (k = 4).
+   The class system is Krasikov's, adapted from T to C:
+   [[../library/krasikov_1989_how_many_numbers/_index|Krasikov 1989 --
+   attribution and comparison only, not a proof dependency; claims
+   checked, proofs unread]] defines the box-closure counts G(v, x),
+   the class infima phi_n^m over non-cycle roots with their
+   monotonicity (Lemma 3), and the difference system (2.4)-(2.5)
+   with its minimum over three lifts, the shortcut-map counterparts
+   of this page's P*, H^m and M^gamma and of the inequalities Lemma F
+   unrolls along a ray; the step from a feasible certificate to
+   growth (Lemma H) has the shape of
+   [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_2_2|Krasikov-Lagarias 2003 Theorem 2.2 --
+   consistency only, not a proof dependency; claims checked, proof
+   unread]]. Every step on this page is proved here.
 3. **Where the certified exponent sits.** 27/64 = 0.421875 is a
    deliberately rationalized value under the k = 2 system's true
    capacity: the J = 2 window truncation caps the feasible exponent
@@ -510,11 +519,17 @@ x >= m. QED
    caps and that match are estimates the evidence does not reproduce
    (it certifies only the two failures with this class vector). The
    tradeoffs bought by certifying below the supremum: charter-map
-   nativeness, EFFECTIVE constants (explicit c_*, K = 1, all real
-   x >= m), no cycle exclusion in the statement (the
-   Krasikov-Lagarias phi-infima exclude T-cycle targets; Step A
-   handles cycle roots explicitly), and machine-verifiable exactness
-   end to end.
+   nativeness, an EFFECTIVE constant (explicit c_*), no cycle
+   exclusion in the statement (the Krasikov and Krasikov-Lagarias
+   phi-infima exclude T-cycle targets; Step A handles cycle roots
+   explicitly), and machine-verifiable exactness end to end. A
+   threshold linear in the root (all real x >= m) is not among
+   them: Krasikov 1989's page-792 statement (card linked in
+   Remark 2), read with the root itself counted, already gives
+   through Pred_T(m) subset Pred_C(m) a floor c_0 (x/m)^{3/7} for
+   x >= m, for every 3-indivisible root on no T-cycle, with
+   3/7 > 27/64 and c_0 > 0 unspecified and independent of m (claims
+   checked, proof unread).
 4. **Sign honesty.** The window algebra, the recursion, and the
    certificate are sign-blind: the 3n - 1 analog of this construction
    (branch nodes z == 2 (mod 6), children (z + 1)/3, fertile classes

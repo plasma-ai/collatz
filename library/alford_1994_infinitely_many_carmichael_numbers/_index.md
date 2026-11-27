@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-17T10:55:00Z
-updated: 2026-10-08T14:36:14Z
+updated: 2026-11-25T12:50:45Z
 ---
 
 # Alford–Granville–Pomerance (1994): There are infinitely many Carmichael numbers
@@ -52,8 +52,7 @@ The copy read for this card is
 an image-only scan of the twenty printed pages (physical p. $n$ is printed
 p. $702+n$) with no text layer; its identity was confirmed on the page
 images of the title page, p. 704 and the reference list (pp. 721--722).
-The statements below were read on the page images of pp. 703--712 and
-715--721.
+The statements below were read on the page images of pp. 703--722.
 Provenance: the copy came from the survey download set of
 September 2026; the download URL was not recorded. 1,777,857 bytes. No notice
 is printed in the image-only scan (pages 1 and 20 rendered); the journal's
@@ -66,6 +65,8 @@ other right reserved.
 
 Read status: claims checked for Theorems 1, 3, 4 and 5 and the consequence
 $C(x)>x^{2/7}$ (pp. 705--708), each recorded on its result page; the proofs
+of Theorem 2.1 (Section 2, pp. 711--715) and Theorem 3 (Section 5,
+pp. 720--721) were read only for the inputs they use, and the other proofs
 (pp. 709--721) were located but not checked.
 
 ## Contents
@@ -99,7 +100,11 @@ prime $p\mid n$.
   $1\le d\le\min\{x^B,y/x^{1-B}\}$, except for $d$ divisible by a member
   of an exceptional set of at most $D_B$ integers exceeding $\log x$;
   $(0,5/12)\subset\mathcal B$ follows from the Huxley--Jutila zero-density
-  bounds (section 2).
+  bounds (Section 2). The paper also recalls (p. 705) that the
+  Riemann hypothesis for Dirichlet $L$-functions gives
+  $\pi(x;d,a)\sim\pi(x)/\varphi(d)$ uniformly for coprime $a,d$ with
+  $d\le x^{1/2-\varepsilon}$, against the conjectured
+  $d\le x^{1-\varepsilon}$.
 - Theorem 1 (p. 705): for each $E\in\mathcal E$ and $B\in\mathcal B$
   there is $x_0=x_0(E,B)$ such that $C(x)\ge x^{EB}$ for all $x\ge x_0$.
   Hence $C(x)\ge x^{\beta-\varepsilon}$ for every $\varepsilon>0$ and all
@@ -131,9 +136,10 @@ prime $p\mid n$.
   $n(G)<m(1+\log(|G|/m))$, and Proposition 1.2 (p. 711) counts
   subsequences with product the identity. Section 2 (pp. 711--715):
   Theorem 2.1 (p. 712), a prime number theorem for progressions outside a
-  bounded set of exceptional moduli, giving $(0,5/12)\subset\mathcal B$.
-  Section 3 (pp. 715--717): Theorem 3.1 (p. 715), the modification of
-  Prachar's theorem. Section 4 (pp. 717--719): Theorem 4.1 (p. 717),
+  bounded set of exceptional moduli, giving $(0,5/12)\subset\mathcal B$ by
+  a proof the paper calls effective (p. 707). Section 3 (pp. 715--717):
+  Theorem 3.1 (p. 715), the modification of Prachar's theorem. Section 4
+  (pp. 717--719): Theorem 4.1 (p. 717),
   $C(x)\ge x^{EB-\varepsilon}$ for large $x$. Section 5 (pp. 719--721):
   Proposition 5.1 (p. 719), $\mathcal E=(0,E_0)$ for some $0<E_0\le1$,
   which with Theorem 4.1 gives Theorem 1 (p. 717), and the proof of
@@ -145,11 +151,95 @@ Result pages:
 [[alford_1994_infinitely_many_carmichael_numbers/theorem_4|Theorem 4]],
 [[alford_1994_infinitely_many_carmichael_numbers/theorem_5|Theorem 5]].
 
+The paper names one ineffective input: the larger members of
+$\mathcal E$, up to Friedlander's $1-(2\sqrt e)^{-1}$, are proved to lie in
+$\mathcal E$ through the ineffective Bombieri--Vinogradov theorem
+(p. 707). It states that the proof of Theorem 1 produces $x_0(E,B)$ from
+numerical values of $\gamma_1(E)$, $x_1(E)$ and $x_2(B)$, that its proof
+that every $B<5/12$ lies in $\mathcal B$ is effective, and that the proof
+of Theorem 3 then gives computable $\gamma_1(E)$ and $x_1(E)$ for every
+$E<5/12$ (p. 707). The Remark after the proof of Theorem 2.1 adds that the
+zero-density constant $\gamma_2(A)$ of (2.1) can in principle be computed
+from Huxley's and Jutila's work, and from it every constant of that proof
+(p. 715). The exceptional moduli of Theorem 2.1 cost no effectivity. They
+are the $d'\le x^{1/A-\delta}$ with a primitive character modulo $d'$ whose
+$L$-function has a zero, real or not, with real part at least
+$\tau=1-\rho/\log x$ and height at most a constant $\nu$ fixed by $A$,
+$\varepsilon$ and $\delta$ (pp. 713--714). A zero-density estimate from
+Bombieri's *Le Grand Crible*, with computable constants, bounds their
+number, and the Landau--Page lemma, with computable constants, leaves at
+most one of them not exceeding $x^\eta$; that one comes from a real zero
+and exceeds $\log x$ (p. 715). The proof's other cited inputs were not read
+here:
+[[davenport_1980_multiplicative_number_theory/_index|Davenport's book]]
+(p. 123 for moduli up to $\log y$, Chapter 16 for (2.2), and Chapters 16,
+19 and 20 for the explicit formula, pp. 712--713), Theorem 14 of Bombieri's
+*Le Grand Crible* and the Landau--Page lemma (p. 715). That their constants
+are computable, and that the proofs of Sections 1, 3 and 4 are effective,
+rests on the paper's statements (pp. 707, 712, 715).
+
+The Riemann hypothesis for Dirichlet $L$-functions is a theorem, proved
+by
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the 2026 Lean proof]].
+Besides the range $d\le x^{1/2-\varepsilon}$ recalled above (p. 705), the
+paper notes (p. 712) that each $A\in\mathcal A$ puts every $B<1/A$ in
+$\mathcal B$, and that one form of the density hypothesis asks for every
+$A>2$ in $\mathcal A$. Since
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/l_function_ne_zero_of_half_lt_re|no Dirichlet $L$-function vanishes in $\operatorname{Re}s>1/2$]],
+(2.1), which counts zeros with real part at least $1-1/A>1/2$, holds for
+every $A>2$ with $\gamma_2(A)=1$, and Theorem 2.1 has no exceptional moduli
+once $\tau>1/2$, that is once $\log x>2\rho$. So every $B<1/2$ lies in
+$\mathcal B$ with no exceptional moduli, and Theorem 1 gives
+$C(x)\ge x^{\beta'-\varepsilon}$ for every $\varepsilon>0$ and all large
+$x$, with $\beta'=(1-(2\sqrt e)^{-1})/2=0.3483\ldots$; the
+[[alford_1994_infinitely_many_carmichael_numbers/theorem_1|Theorem 1 page]]
+reaches the same $\mathcal B$ from the hypothesis's error term. The absence
+of real zeros in $(1/2,1)$ alone would only put every exceptional modulus
+above $x^\eta$, since the one modulus the Landau--Page lemma allows below
+it comes from a real zero; the others may come from zeros that are not
+real. These steps are the corpus's own deduction, made here and not
+independently reviewed.
+
+With $\gamma_2(A)=1$ the effective proof of Section 2 gives a computable
+$x_2(B)$ for every $B<1/2$, the proof of Theorem 3 then gives computable
+$\gamma_1(E)$ and $x_1(E)$ for every $E<1/2$, and the paper's argument for
+Theorem 5 (p. 707), run with these, gives for every $0<\alpha<1/4$ a
+computable $x(\alpha)$ with $C(x)\ge x^\alpha$ for all $x\ge x(\alpha)$,
+where the paper has $0<\alpha<25/144$. The
+[[alford_1994_infinitely_many_carmichael_numbers/theorem_1|Theorem 1 page]]'s
+route reaches every $B<1/2$ without Section 2's inputs from Davenport,
+Bombieri and Landau--Page: there (0.3) follows from the hypothesis's error
+term $O(y^{1/2}\log y)$ once $x$ is large in terms of $B$ and that error
+term's absolute constant, so $x_2(B)$ is computable once that constant is;
+this is the corpus's reading, not independently reviewed. No value is
+computed here. Whether
+$\beta'$ comes with a computable threshold cannot be told from what was
+read: it uses the members of $\mathcal E$ above $1/2$, which rest on the
+Bombieri--Vinogradov theorem, and Friedlander's paper [Fr] (*Shifted primes
+without large prime factors*, 1989), with the form of that theorem it
+uses, would have to be read to tell. These deductions are the corpus's
+reading of the paper's proofs, made here and not independently reviewed.
+The hypothesis of Theorem 4, which reaches $d\le x^{1-\varepsilon}$, is
+supplied only for $\varepsilon>1/2$, where its conclusion is empty.
+
+These are not the largest exponents claimed for $C(x)$. A Lean proof
+registered on Conjectures.io under the handles JenW1N and gus
+([record](https://conjectures.io/results/4b28b5fa-7e89-47ae-8eb1-1ffd8fcbe516),
+read on 2026-11-25, which dates its verification 10 October 2026) claims
+$C(x)=x^{1-o(1)}$, in the form that $\log C(x)/\log x$ tends to $1$; that
+would supersede every power exponent. It was not built or read in this
+corpus. Against it, the paper's construction with the theorem above gives
+$x^{0.3483\ldots-\varepsilon}$, as the first paragraph of this reading has
+it. The two statements differ in kind: the Lean statement is a limit, and
+the record states no threshold for it; the reading here gives a computable
+threshold, at an exponent below $1/4$.
+
 ## Compiled scope
 
-Pages 703--712 and 715--722 were read on the page images for the
-statements, labels and section ranges above; no proof was checked and
-nothing here is independently reviewed.
+Pages 703--722 were read on the page images for the statements, labels
+and section ranges above, and pp. 711--715 and 720--721 also for the inputs
+that the proofs of Theorem 2.1 and Theorem 3 use; no proof was checked step
+by step and nothing here is independently reviewed.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

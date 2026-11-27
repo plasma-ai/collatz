@@ -1,0 +1,1023 @@
+{
+  "max_donor_rank": 536576,
+  "complete_donor_state_count": 750760,
+  "complete_checks": [
+    {
+      "R": 28,
+      "q": 14,
+      "deadline": 6,
+      "terminal": 242,
+      "terminal_rho": 122,
+      "complete_smaller_source_first_meeting": 57,
+      "unpaid_by_all_smaller_sources_at_deadline": true,
+      "first_donor_attempts": [
+        {
+          "clock": 6,
+          "K": 32,
+          "unit": 1,
+          "smallest_same_unit_rank": 2,
+          "strictly_smaller_waiting_possible": true,
+          "strictly_smaller_original_possible": true
+        },
+        {
+          "clock": 7,
+          "K": 122,
+          "unit": 61,
+          "smallest_same_unit_rank": 122,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 8,
+          "K": 122,
+          "unit": 61,
+          "smallest_same_unit_rank": 122,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 9,
+          "K": 92,
+          "unit": 23,
+          "smallest_same_unit_rank": 46,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 10,
+          "K": 92,
+          "unit": 23,
+          "smallest_same_unit_rank": 46,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 11,
+          "K": 92,
+          "unit": 23,
+          "smallest_same_unit_rank": 46,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 12,
+          "K": 104,
+          "unit": 13,
+          "smallest_same_unit_rank": 26,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": true
+        },
+        {
+          "clock": 13,
+          "K": 104,
+          "unit": 13,
+          "smallest_same_unit_rank": 26,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": true
+        }
+      ]
+    },
+    {
+      "R": 32,
+      "q": 16,
+      "deadline": 8,
+      "terminal": 233,
+      "terminal_rho": 104,
+      "complete_smaller_source_first_meeting": 0,
+      "unpaid_by_all_smaller_sources_at_deadline": false,
+      "first_donor_attempts": []
+    },
+    {
+      "R": 92,
+      "q": 46,
+      "deadline": 11,
+      "terminal": 668,
+      "terminal_rho": 112,
+      "complete_smaller_source_first_meeting": 0,
+      "unpaid_by_all_smaller_sources_at_deadline": false,
+      "first_donor_attempts": []
+    },
+    {
+      "R": 104,
+      "q": 52,
+      "deadline": 15,
+      "terminal": 638,
+      "terminal_rho": 320,
+      "complete_smaller_source_first_meeting": 0,
+      "unpaid_by_all_smaller_sources_at_deadline": false,
+      "first_donor_attempts": []
+    },
+    {
+      "R": 284,
+      "q": 142,
+      "deadline": 11,
+      "terminal": 2051,
+      "terminal_rho": 608,
+      "complete_smaller_source_first_meeting": 0,
+      "unpaid_by_all_smaller_sources_at_deadline": false,
+      "first_donor_attempts": []
+    },
+    {
+      "R": 704,
+      "q": 352,
+      "deadline": 48,
+      "terminal": 17614,
+      "terminal_rho": 5872,
+      "complete_smaller_source_first_meeting": 76,
+      "unpaid_by_all_smaller_sources_at_deadline": true,
+      "first_donor_attempts": [
+        {
+          "clock": 49,
+          "K": 5872,
+          "unit": 367,
+          "smallest_same_unit_rank": 734,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 50,
+          "K": 5872,
+          "unit": 367,
+          "smallest_same_unit_rank": 734,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 51,
+          "K": 5872,
+          "unit": 367,
+          "smallest_same_unit_rank": 734,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 52,
+          "K": 5872,
+          "unit": 367,
+          "smallest_same_unit_rank": 734,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 53,
+          "K": 14864,
+          "unit": 929,
+          "smallest_same_unit_rank": 1858,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 54,
+          "K": 14864,
+          "unit": 929,
+          "smallest_same_unit_rank": 1858,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 55,
+          "K": 14864,
+          "unit": 929,
+          "smallest_same_unit_rank": 1858,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 56,
+          "K": 14864,
+          "unit": 929,
+          "smallest_same_unit_rank": 1858,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        }
+      ]
+    },
+    {
+      "R": 796,
+      "q": 398,
+      "deadline": 19,
+      "terminal": 5453,
+      "terminal_rho": 1616,
+      "complete_smaller_source_first_meeting": 10,
+      "unpaid_by_all_smaller_sources_at_deadline": false,
+      "first_donor_attempts": []
+    },
+    {
+      "R": 872,
+      "q": 436,
+      "deadline": 18,
+      "terminal": 17906,
+      "terminal_rho": 8954,
+      "complete_smaller_source_first_meeting": 32,
+      "unpaid_by_all_smaller_sources_at_deadline": true,
+      "first_donor_attempts": [
+        {
+          "clock": 18,
+          "K": 11938,
+          "unit": 5969,
+          "smallest_same_unit_rank": 11938,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 19,
+          "K": 8954,
+          "unit": 4477,
+          "smallest_same_unit_rank": 8954,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 20,
+          "K": 8954,
+          "unit": 4477,
+          "smallest_same_unit_rank": 8954,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 21,
+          "K": 6716,
+          "unit": 1679,
+          "smallest_same_unit_rank": 3358,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 22,
+          "K": 6716,
+          "unit": 1679,
+          "smallest_same_unit_rank": 3358,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 23,
+          "K": 6716,
+          "unit": 1679,
+          "smallest_same_unit_rank": 3358,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 24,
+          "K": 7556,
+          "unit": 1889,
+          "smallest_same_unit_rank": 3778,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 25,
+          "K": 7556,
+          "unit": 1889,
+          "smallest_same_unit_rank": 3778,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        }
+      ]
+    },
+    {
+      "R": 1640,
+      "q": 820,
+      "deadline": 27,
+      "terminal": 47978,
+      "terminal_rho": 23990,
+      "complete_smaller_source_first_meeting": 7,
+      "unpaid_by_all_smaller_sources_at_deadline": false,
+      "first_donor_attempts": []
+    },
+    {
+      "R": 1696,
+      "q": 848,
+      "deadline": 20,
+      "terminal": 19592,
+      "terminal_rho": 2450,
+      "complete_smaller_source_first_meeting": 28,
+      "unpaid_by_all_smaller_sources_at_deadline": true,
+      "first_donor_attempts": [
+        {
+          "clock": 20,
+          "K": 8708,
+          "unit": 2177,
+          "smallest_same_unit_rank": 4354,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 22,
+          "K": 3266,
+          "unit": 1633,
+          "smallest_same_unit_rank": 3266,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 23,
+          "K": 2450,
+          "unit": 1225,
+          "smallest_same_unit_rank": 2450,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 24,
+          "K": 2450,
+          "unit": 1225,
+          "smallest_same_unit_rank": 2450,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 25,
+          "K": 1838,
+          "unit": 919,
+          "smallest_same_unit_rank": 1838,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 26,
+          "K": 1838,
+          "unit": 919,
+          "smallest_same_unit_rank": 1838,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 28,
+          "K": 460,
+          "unit": 115,
+          "smallest_same_unit_rank": 230,
+          "strictly_smaller_waiting_possible": true,
+          "strictly_smaller_original_possible": true
+        }
+      ]
+    },
+    {
+      "R": 2048,
+      "q": 1024,
+      "deadline": 32,
+      "terminal": 47942,
+      "terminal_rho": 23972,
+      "complete_smaller_source_first_meeting": 0,
+      "unpaid_by_all_smaller_sources_at_deadline": false,
+      "first_donor_attempts": []
+    },
+    {
+      "R": 2288,
+      "q": 1144,
+      "deadline": 20,
+      "terminal": 17614,
+      "terminal_rho": 5872,
+      "complete_smaller_source_first_meeting": 0,
+      "unpaid_by_all_smaller_sources_at_deadline": false,
+      "first_donor_attempts": []
+    },
+    {
+      "R": 2752,
+      "q": 1376,
+      "deadline": 23,
+      "terminal": 5959,
+      "terminal_rho": 5960,
+      "complete_smaller_source_first_meeting": 37,
+      "unpaid_by_all_smaller_sources_at_deadline": true,
+      "first_donor_attempts": [
+        {
+          "clock": 23,
+          "K": 5960,
+          "unit": 745,
+          "smallest_same_unit_rank": 1490,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": true
+        },
+        {
+          "clock": 24,
+          "K": 5960,
+          "unit": 745,
+          "smallest_same_unit_rank": 1490,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": true
+        },
+        {
+          "clock": 25,
+          "K": 5960,
+          "unit": 745,
+          "smallest_same_unit_rank": 1490,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": true
+        },
+        {
+          "clock": 26,
+          "K": 5960,
+          "unit": 745,
+          "smallest_same_unit_rank": 1490,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": true
+        },
+        {
+          "clock": 27,
+          "K": 10058,
+          "unit": 5029,
+          "smallest_same_unit_rank": 10058,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 28,
+          "K": 10058,
+          "unit": 5029,
+          "smallest_same_unit_rank": 10058,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 29,
+          "K": 7544,
+          "unit": 943,
+          "smallest_same_unit_rank": 1886,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": true
+        },
+        {
+          "clock": 30,
+          "K": 7544,
+          "unit": 943,
+          "smallest_same_unit_rank": 1886,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": true
+        }
+      ]
+    },
+    {
+      "R": 4256,
+      "q": 2128,
+      "deadline": 47,
+      "terminal": 1276901,
+      "terminal_rho": 567512,
+      "complete_smaller_source_first_meeting": 65,
+      "unpaid_by_all_smaller_sources_at_deadline": true,
+      "first_donor_attempts": [
+        {
+          "clock": 47,
+          "K": 567512,
+          "unit": 70939,
+          "smallest_same_unit_rank": 141878,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 48,
+          "K": 567512,
+          "unit": 70939,
+          "smallest_same_unit_rank": 141878,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 50,
+          "K": 319226,
+          "unit": 159613,
+          "smallest_same_unit_rank": 319226,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 51,
+          "K": 239420,
+          "unit": 59855,
+          "smallest_same_unit_rank": 119710,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 52,
+          "K": 239420,
+          "unit": 59855,
+          "smallest_same_unit_rank": 119710,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 53,
+          "K": 239420,
+          "unit": 59855,
+          "smallest_same_unit_rank": 119710,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 54,
+          "K": 269348,
+          "unit": 67337,
+          "smallest_same_unit_rank": 134674,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 55,
+          "K": 269348,
+          "unit": 67337,
+          "smallest_same_unit_rank": 134674,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        }
+      ]
+    },
+    {
+      "R": 7936,
+      "q": 3968,
+      "deadline": 29,
+      "terminal": 16309,
+      "terminal_rho": 16310,
+      "complete_smaller_source_first_meeting": 32,
+      "unpaid_by_all_smaller_sources_at_deadline": true,
+      "first_donor_attempts": [
+        {
+          "clock": 29,
+          "K": 16310,
+          "unit": 8155,
+          "smallest_same_unit_rank": 16310,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 30,
+          "K": 16310,
+          "unit": 8155,
+          "smallest_same_unit_rank": 16310,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 32,
+          "K": 4078,
+          "unit": 2039,
+          "smallest_same_unit_rank": 4078,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": true
+        }
+      ]
+    },
+    {
+      "R": 15040,
+      "q": 7520,
+      "deadline": 54,
+      "terminal": 1427543,
+      "terminal_rho": 281984,
+      "complete_smaller_source_first_meeting": 16,
+      "unpaid_by_all_smaller_sources_at_deadline": false,
+      "first_donor_attempts": []
+    },
+    {
+      "R": 26240,
+      "q": 13120,
+      "deadline": 30,
+      "terminal": 161770,
+      "terminal_rho": 53924,
+      "complete_smaller_source_first_meeting": 0,
+      "unpaid_by_all_smaller_sources_at_deadline": false,
+      "first_donor_attempts": []
+    },
+    {
+      "R": 133120,
+      "q": 66560,
+      "deadline": 52,
+      "terminal": 526417,
+      "terminal_rho": 526418,
+      "complete_smaller_source_first_meeting": 57,
+      "unpaid_by_all_smaller_sources_at_deadline": true,
+      "first_donor_attempts": [
+        {
+          "clock": 52,
+          "K": 526418,
+          "unit": 263209,
+          "smallest_same_unit_rank": 526418,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 53,
+          "K": 526418,
+          "unit": 263209,
+          "smallest_same_unit_rank": 526418,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 54,
+          "K": 394814,
+          "unit": 197407,
+          "smallest_same_unit_rank": 394814,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 55,
+          "K": 394814,
+          "unit": 197407,
+          "smallest_same_unit_rank": 394814,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 57,
+          "K": 98704,
+          "unit": 6169,
+          "smallest_same_unit_rank": 12338,
+          "strictly_smaller_waiting_possible": true,
+          "strictly_smaller_original_possible": true
+        }
+      ]
+    },
+    {
+      "R": 206848,
+      "q": 103424,
+      "deadline": 83,
+      "terminal": 35858765,
+      "terminal_rho": 23905844,
+      "complete_smaller_source_first_meeting": 113,
+      "unpaid_by_all_smaller_sources_at_deadline": true,
+      "first_donor_attempts": [
+        {
+          "clock": 83,
+          "K": 23905844,
+          "unit": 5976461,
+          "smallest_same_unit_rank": 11952922,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 84,
+          "K": 23905844,
+          "unit": 5976461,
+          "smallest_same_unit_rank": 11952922,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 86,
+          "K": 8964692,
+          "unit": 2241173,
+          "smallest_same_unit_rank": 4482346,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 87,
+          "K": 8964692,
+          "unit": 2241173,
+          "smallest_same_unit_rank": 4482346,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 89,
+          "K": 3361760,
+          "unit": 105055,
+          "smallest_same_unit_rank": 210110,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 90,
+          "K": 3361760,
+          "unit": 105055,
+          "smallest_same_unit_rank": 210110,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 91,
+          "K": 3361760,
+          "unit": 105055,
+          "smallest_same_unit_rank": 210110,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 92,
+          "K": 3361760,
+          "unit": 105055,
+          "smallest_same_unit_rank": 210110,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        }
+      ]
+    },
+    {
+      "R": 272384,
+      "q": 136192,
+      "deadline": 50,
+      "terminal": 1436161,
+      "terminal_rho": 1436162,
+      "complete_smaller_source_first_meeting": 64,
+      "unpaid_by_all_smaller_sources_at_deadline": true,
+      "first_donor_attempts": [
+        {
+          "clock": 50,
+          "K": 1436162,
+          "unit": 718081,
+          "smallest_same_unit_rank": 1436162,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 51,
+          "K": 1436162,
+          "unit": 718081,
+          "smallest_same_unit_rank": 1436162,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 52,
+          "K": 1077122,
+          "unit": 538561,
+          "smallest_same_unit_rank": 1077122,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 53,
+          "K": 1077122,
+          "unit": 538561,
+          "smallest_same_unit_rank": 1077122,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 54,
+          "K": 807842,
+          "unit": 403921,
+          "smallest_same_unit_rank": 807842,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 55,
+          "K": 807842,
+          "unit": 403921,
+          "smallest_same_unit_rank": 807842,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 56,
+          "K": 605882,
+          "unit": 302941,
+          "smallest_same_unit_rank": 605882,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 57,
+          "K": 605882,
+          "unit": 302941,
+          "smallest_same_unit_rank": 605882,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        }
+      ]
+    },
+    {
+      "R": 471040,
+      "q": 235520,
+      "deadline": 61,
+      "terminal": 11934692,
+      "terminal_rho": 1989116,
+      "complete_smaller_source_first_meeting": 74,
+      "unpaid_by_all_smaller_sources_at_deadline": true,
+      "first_donor_attempts": [
+        {
+          "clock": 61,
+          "K": 5304308,
+          "unit": 1326077,
+          "smallest_same_unit_rank": 2652154,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 63,
+          "K": 1989116,
+          "unit": 497279,
+          "smallest_same_unit_rank": 994558,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 64,
+          "K": 1989116,
+          "unit": 497279,
+          "smallest_same_unit_rank": 994558,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 65,
+          "K": 2237756,
+          "unit": 559439,
+          "smallest_same_unit_rank": 1118878,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 66,
+          "K": 2237756,
+          "unit": 559439,
+          "smallest_same_unit_rank": 1118878,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 67,
+          "K": 2237756,
+          "unit": 559439,
+          "smallest_same_unit_rank": 1118878,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 68,
+          "K": 2517476,
+          "unit": 629369,
+          "smallest_same_unit_rank": 1258738,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        },
+        {
+          "clock": 69,
+          "K": 2517476,
+          "unit": 629369,
+          "smallest_same_unit_rank": 1258738,
+          "strictly_smaller_waiting_possible": false,
+          "strictly_smaller_original_possible": false
+        }
+      ]
+    },
+    {
+      "R": 536576,
+      "q": 268288,
+      "deadline": 69,
+      "terminal": 12904753,
+      "terminal_rho": 12904754,
+      "complete_smaller_source_first_meeting": 0,
+      "unpaid_by_all_smaller_sources_at_deadline": false,
+      "first_donor_attempts": []
+    }
+  ],
+  "symbolic_family_calibrations": [
+    {
+      "k": 5,
+      "R": 28,
+      "q": 14,
+      "terminal_clock": 6,
+      "terminal": 242,
+      "new_incoming_rank": 32,
+      "new_companion": 8
+    },
+    {
+      "k": 11,
+      "R": 1820,
+      "q": 910,
+      "terminal_clock": 12,
+      "terminal": 177146,
+      "new_incoming_rank": 2048,
+      "new_companion": 512
+    },
+    {
+      "k": 23,
+      "R": 7456540,
+      "q": 3728270,
+      "terminal_clock": 24,
+      "terminal": 94143178826,
+      "new_incoming_rank": 8388608,
+      "new_companion": 2097152
+    },
+    {
+      "k": 29,
+      "R": 477218588,
+      "q": 238609294,
+      "terminal_clock": 30,
+      "terminal": 68630377364882,
+      "new_incoming_rank": 536870912,
+      "new_companion": 134217728
+    },
+    {
+      "k": 41,
+      "R": 1954687338268,
+      "q": 977343669134,
+      "terminal_clock": 42,
+      "terminal": 36472996377170786402,
+      "new_incoming_rank": 2199023255552,
+      "new_companion": 549755813888
+    },
+    {
+      "k": 47,
+      "R": 125099989649180,
+      "q": 62549994824590,
+      "terminal_clock": 48,
+      "terminal": 26588814358957503287786,
+      "new_incoming_rank": 140737488355328,
+      "new_companion": 35184372088832
+    },
+    {
+      "k": 59,
+      "R": 512409557603043100,
+      "q": 256204778801521550,
+      "terminal_clock": 60,
+      "terminal": 14130386091738734504764811066,
+      "new_incoming_rank": 576460752303423488,
+      "new_companion": 144115188075855872
+    },
+    {
+      "k": 65,
+      "R": 32794211686594758428,
+      "q": 16397105843297379214,
+      "terminal_clock": 66,
+      "terminal": 10301051460877537453973547267842,
+      "new_incoming_rank": 36893488147419103232,
+      "new_companion": 9223372036854775808
+    },
+    {
+      "k": 77,
+      "R": 134325091068292130522908,
+      "q": 67162545534146065261454,
+      "terminal_clock": 78,
+      "terminal": 5474401089420219382077155933569751762,
+      "new_incoming_rank": 151115727451828646838272,
+      "new_companion": 37778931862957161709568
+    },
+    {
+      "k": 83,
+      "R": 8596805828370696353466140,
+      "q": 4298402914185348176733070,
+      "terminal_clock": 84,
+      "terminal": 3990838394187339929534246675572349035226,
+      "new_incoming_rank": 9671406556917033397649408,
+      "new_companion": 2417851639229258349412352
+    },
+    {
+      "k": 95,
+      "R": 35212516673006372263797311260,
+      "q": 17606258336503186131898655630,
+      "terminal_clock": 96,
+      "terminal": 2120895147045314119491609587512844743630072106,
+      "new_incoming_rank": 39614081257132168796771975168,
+      "new_companion": 9903520314283042199192993792
+    },
+    {
+      "k": 101,
+      "R": 2253601067072407824883027920668,
+      "q": 1126800533536203912441513960334,
+      "terminal_clock": 102,
+      "terminal": 1546132562196033993109383389296863818106322566002,
+      "new_incoming_rank": 2535301200456458802993406410752,
+      "new_companion": 633825300114114700748351602688
+    }
+  ],
+  "power_guard_lifts": [
+    {
+      "residue": 81099,
+      "bits": 17,
+      "exponent_residue": 9975,
+      "exponent_period": 32768,
+      "family_exponent": 42743,
+      "family_exponent_classes": [
+        42743,
+        239351
+      ],
+      "joint_period": 294912,
+      "minus_residue_mod8": 5,
+      "minus_attained_by_power3": false
+    },
+    {
+      "residue": 134986246795,
+      "bits": 39,
+      "exponent_residue": 84127991687,
+      "exponent_period": 137438953472,
+      "family_exponent": 496444852103,
+      "family_exponent_classes": [
+        496444852103,
+        908761712519
+      ],
+      "joint_period": 1236950581248,
+      "minus_residue_mod8": 5,
+      "minus_attained_by_power3": false
+    },
+    {
+      "residue": 684742060683,
+      "bits": 40,
+      "exponent_residue": 221566945159,
+      "exponent_period": 274877906944,
+      "family_exponent": 496444852103,
+      "family_exponent_classes": [
+        496444852103,
+        2145712293767
+      ],
+      "joint_period": 2473901162496,
+      "minus_residue_mod8": 5,
+      "minus_attained_by_power3": false
+    }
+  ]
+}

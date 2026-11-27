@@ -8,7 +8,7 @@ desc: |
   x; with the known members of the two sets this gives more than x to the
   2/7 Carmichael numbers up to x for all large x.
 created: 2026-10-08T14:26:20Z
-updated: 2026-10-08T14:26:20Z
+updated: 2026-11-25T09:15:18Z
 ---
 
 ***
@@ -54,6 +54,34 @@ many Carmichael numbers.
 
 The paper also notes (p. 708) that Theorem 1 settles Duparc's problem: there
 are infinitely many integers that are pseudoprimes to both bases $2$ and $3$.
+
+**With the Riemann hypothesis for Dirichlet $L$-functions.** The paper
+recalls (p. 705) that this hypothesis gives
+$\pi(x;d,a)\sim\pi(x)/\varphi(d)$ uniformly for coprime $a,d$ with
+$d\le x^{1/2-\varepsilon}$. The hypothesis is a theorem, proved by
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the 2026 Lean proof]]
+for every modulus and every character, and it enlarges $\mathcal B$:
+every $B$ with $0<B<1/2$ lies in $\mathcal B$, with no exceptional moduli.
+In a line: the hypothesis gives
+$\pi(y;d,a)=\pi(y)/\varphi(d)+O(y^{1/2}\log y)$ uniformly for $d\le y$, so
+(0.3) holds once $d^2(\log y)^4\le c\,y$ for a suitable absolute $c>0$; the
+range $d\le\min\{x^B,y/x^{1-B}\}$ gives $d^2\le y\,x^{2B-1}$, which
+suffices when $y\le x^2$ and $x$ is large, and $d^2\le x^{2B}\le y^B$,
+which suffices when $y>x^2$. With Friedlander's $\mathcal E$, Theorem 1 then
+gives, for every $\varepsilon>0$ and all large $x$,
+$C(x)\ge x^{\beta'-\varepsilon}$ with
+
+$$
+\beta'=\bigl(1-(2\sqrt e)^{-1}\bigr)\frac12=0.3483\ldots
+$$
+
+(computed here in floating point), in place of $0.290306\ldots$. The
+progression estimate is the classical one the paper recalls, not reproved
+here; the deduction is made here and is not independently reviewed. The
+hypothesis of
+[[alford_1994_infinitely_many_carmichael_numbers/theorem_4|Theorem 4]]
+asks for $d$ up to $x^{1-\varepsilon}$ and is supplied only for
+$\varepsilon>1/2$, where its conclusion is empty.
 
 **Source.** W. R. Alford, A. Granville and C. Pomerance, *There are
 infinitely many Carmichael numbers*, Ann. of Math. (2) **139** (1994), no. 3,

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-10-21T22:18:09Z
+updated: 2026-11-25T13:15:38Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes
@@ -85,6 +85,8 @@ price, and the remaining distance is the program-reliance leg
 plus a uniform-in-m instrument consuming Delta > 0. Lead
 language throughout.
 
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/finite_support_cycle_rigidity/_index|finite_support_cycle_rigidity/]]: Exact polynomial fixed-vector rigidity is equivalent to L526. The Hardy-index supplier fails by L1130. L1131 rules out fixed-depth generalized-flow quotients, monotone weights fail the Fredholm test, and a kernel-one observation quotient leaves cycle-span faithfulness open.
+
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/integer_flow_balance/_index|integer_flow_balance/]]: Exact positive integer transitions balance every prime valuation and
 ordinary row size without closing. A 22-edge example has distinct
 inputs and distinct outputs, so injectivity does not repair the
@@ -137,14 +139,14 @@ as-written corner evaluation is dead (one side needs ~1.03e20
 bits); the posed sub-problem is the compression bridge. Live
 target: two-term-reducible strata within m >= 92 words.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/_index|order_carrier_omission_path/]]: Open route and candidate second end-to-end map: the whole-word
-integrality demand Delta | S(w) at every gcd(K,A) = 1 cell is
-exactly divisibility by the 2-sparse element h = 3 - 2 alpha^(A-K)
-in the monogenic order Z[alpha], alpha = 2^(1/K), with
-N(h) = -Delta — so g1's structural-omission sub-problem restates
-as: the positive-2-power-coefficient manifold misses the ideal (h),
-a carry-propagation statement that closes only at full period. Lead
-language throughout.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/_index|order_carrier_omission_path/]]: Open route: the demand Delta | S(w) at every gcd(K,A) = 1 cell is
+exactly divisibility by the 2-sparse h = 3 - 2 alpha^(A-K) in
+Z[alpha], alpha = 2^(1/K), N(h) = -Delta. Its relation plan, a short
+relation between 2 and 3 modulo the original gcd, is walled: on an
+integral word it is a property of the cell, absent outside four
+small cells with Delta > 1 (on qualified L328 for A >= 2048). Its
+unit-defect and exponential-sum plans are not examined by the
+post-mortem. Lead language throughout.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/paired_parity_conductors/_index|paired_parity_conductors/]]: Complementary periodic words have two exact carry systems. Their
 common-conductor consumer needs only the qualified Rhin input and

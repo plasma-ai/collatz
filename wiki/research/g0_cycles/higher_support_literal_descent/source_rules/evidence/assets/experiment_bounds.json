@@ -1,0 +1,72 @@
+{
+  "prefix_support": 4,
+  "prefix_radius": 2,
+  "max_blocks": 4,
+  "controls": {
+    "retained13": {
+      "sampling_lower": 2,
+      "first_circuit_support": null,
+      "block_lower": 0
+    },
+    "retained1": {
+      "sampling_lower": 0,
+      "first_circuit_support": null,
+      "block_lower": 0
+    },
+    "eight": {
+      "sampling_lower": 0,
+      "first_circuit_support": 3,
+      "block_lower": 0
+    },
+    "minus5": {
+      "sampling_lower": 0,
+      "first_circuit_support": null,
+      "block_lower": 0
+    },
+    "minus17": {
+      "sampling_lower": 0,
+      "first_circuit_support": null,
+      "block_lower": 0
+    },
+    "five13": {
+      "sampling_lower": 1,
+      "first_circuit_support": 1,
+      "block_lower": 1
+    },
+    "five17": {
+      "sampling_lower": 0,
+      "first_circuit_support": null,
+      "block_lower": 0
+    },
+    "raw59six": {
+      "sampling_lower": 0,
+      "first_circuit_support": 2,
+      "block_lower": 1
+    },
+    "least59six": {
+      "sampling_lower": 0,
+      "first_circuit_support": null,
+      "block_lower": 0
+    },
+    "offset59eleven": {
+      "sampling_lower": 0,
+      "first_circuit_support": null,
+      "block_lower": 0
+    },
+    "terminal31": {
+      "sampling_lower": 0,
+      "first_circuit_support": null,
+      "block_lower": 0
+    },
+    "negative5": {
+      "sampling_lower": 0,
+      "first_circuit_support": null,
+      "block_lower": 0
+    },
+    "negative17": {
+      "sampling_lower": 0,
+      "first_circuit_support": null,
+      "block_lower": 0
+    }
+  }
+}

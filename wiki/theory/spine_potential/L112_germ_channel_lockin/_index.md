@@ -70,9 +70,10 @@ statement: |
   Syr]
 status: proved
 tier: 0
+lean: Collatz.L112.claim
 depends_on: [L92, L93]
 created: 2026-07-23T12:55:00Z
-updated: 2026-10-07T19:34:53Z
+updated: 2026-11-23T20:33:20Z
 ---
 
 # theory/spine_potential/L112_germ_channel_lockin
@@ -175,8 +176,14 @@ stands as author-recorded until a record is filed under
 [[theory/spine_potential/L112_germ_channel_lockin/_proof|_proof]] states the
 tie-exit accounting exactly: at tie exits the charge equals the
 consumed halvings (the episode closes in-lock, so consumed = d - r
-there); the theorem's charge bound is unaffected. No
-Lean declaration exists in this tree.
+there); the theorem's charge bound is unaffected. The declaration named in
+the `lean:` field, `Collatz.L112.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide); its proof uses
+[[theory/spine_potential/L93_entry_sequence_realizer/_index|L93]]'s Lemma V
+(V1) for the nonempty exact classes of (iii). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the tier stays at 0, author-recorded.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the family line's charge ledger: the lock-in

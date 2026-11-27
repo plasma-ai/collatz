@@ -3,13 +3,14 @@ name: neklyudov_2021_functional_analysis_collatz
 title: "Neklyudov (2021): Functional Analysis Approach to the Collatz Conjecture"
 desc: |
   Neklyudov (2021): a composition/transfer-operator dictionary for Collatz --
-  cycles and divergent trajectories as fixed-point classes, with an index
-  bound on the number of cycles.
+  cycles and divergent trajectories as fixed-point classes, with a
+  proposed index bound on the number of cycles; the finite Fredholm
+  interpretation meets the author-recorded obstruction L1130.
 tags: []
 sources: []
 license: CC-BY-NC-SA-4.0
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-24T09:29:37Z
 ---
 
 # Neklyudov (2021): Functional Analysis Approach to the Collatz Conjecture
@@ -49,10 +50,24 @@ determinant is the untruncated cycle zeta]], and
 composition operator on Mahler coefficients over Z_2]] -- a different space with
 no hypercyclicity content; the fit is not verbatim.
 
-Read status: unread — no consumer; the Fredholm-index cycle bound (index of Id -
-T on H^2(D) bounds the number of cycles) and the hypercyclicity dictionary are
-summarized from the paper, not read clause by clause, and the only in-tree
-contact is L269's open neklyudov_index_twin_audit lead, whose author-recorded
-page-level pass through the PDF (sign-covariance of the quantitative
-skeleton) awaits the fresh-context audit and consumes nothing. Proofs not
-verified.
+**Reading coverage.** Partial, author-recorded reading. Section 1,
+Theorem 2.3 and the relevant part of Section 4 were read in the v9
+transcription. Printed page 7, containing Lemma 4.3 and Theorem 4.4
+with their proofs, was visually checked against the v9 PDF on
+2026-10-24. Theorem 4.4 states a bound using an index but supplies no
+Fredholm hypothesis there. The broader sign-covariance reading in
+L269's open lead awaits independent examination. This is not a
+clause-by-clause verification of the source's proofs; the Bergman and
+hypercyclicity machinery remains unverified here.
+
+**Use and limitation.** Theorem 4.4 motivates the
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/finite_support_cycle_rigidity/_index|finite-support cycle argument]].
+The self-contained derivation in
+[[../wiki/theory/g0_cycles/L1130_hardy_cycle_transfer_obstruction/_index|L1130]]
+is author-recorded, not independently reviewed: it proves that the
+same Hardy transfer operator has an infinite-dimensional fixed space
+and that its identity difference has nonclosed range. No theorem of
+this paper is a premise of that construction. An ordinary finite
+Fredholm index is therefore unavailable; an infinite dimension
+difference supplies no finite cycle bound. This finding does not
+audit the paper's other assertions or change L526's open status.

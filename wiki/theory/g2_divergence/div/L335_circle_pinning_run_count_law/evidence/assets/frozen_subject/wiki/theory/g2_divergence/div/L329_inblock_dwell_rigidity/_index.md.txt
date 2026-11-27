@@ -1,0 +1,64 @@
+statement: |
+  Setting: T(x) = (3x+1)/2 for odd x, x/2 for even x; the odd points
+  of a positive T-orbit are its Syracuse sequence, with step
+  x -> (3x+1)/2^v, v = v_2(3x+1). B_j = [2^j, 2^{j+1}) for j >= 2
+  (the finitely many odd points in B_0, B_1 are carried as an
+  explicit exceptional prefix). A j-run of an orbit with pairwise
+  distinct values is a maximal set of consecutive odd points lying
+  in B_j; its dwell L >= 1 is the number of odd points in it; its
+  internal word is the sequence of v-values of its L-1 internal odd
+  steps. (a) LETTER DICHOTOMY: let b_j = floor((2^{j+2}-2)/3); for
+  odd x in B_j the v=1 step (3x+1)/2 lands in B_j iff x <= b_j (else
+  in B_{j+1}); the v=2 step (3x+1)/4 lands in B_j iff x > b_j (else
+  in B_{j-1}); every v >= 3 step lands below 2^j. The two in-block
+  conditions are exact complements ("3x+1 >= 2^{j+2}" is "x >= b_j+1"
+  for both parities of j), so the continuing letter is forced by
+  position: 1 on the low region x <= b_j, 2 on the high region
+  x > b_j. (b) SUBWORD EXCLUSIONS + v-SUM BRACKET: internal words
+  contain no 11 (after an in-block 1-letter, (3x+1)/2 > b_j exactly:
+  9 2^j + 3 > 8 2^j - 4) and no 222 (a fourth in-block point would
+  need 27x + 37 >= 2^{j+6}, impossible for j >= 1); hence with
+  m = L - 1 internal letters, a = #1s <= ceil(m/2),
+  b = #2s <= ceil(2m/3), and the v-sum E = m + b satisfies
+  E_min(L) := m + floor(m/2) <= E <= m + ceil(2m/3); the run's
+  internal T-length is exactly N = E. (c) RESIDUE PINNING: Lemma T
+  (Terras bijection): for every N >= 1 the map
+  x mod 2^N -> (parity of T^i(x), 0 <= i < N) is a bijection of
+  Z/2^N onto {0,1}^N. Consequently entries of same-B_j runs sharing
+  a length-m internal-word prefix agree mod 2^{E(prefix)}; with
+  W(m) := #{words over {1,2} of length m with no 11, no 222}
+  (W(0..7) = 1,2,3,4,5,7,9,12; W(m) = W(m-2) + W(m-3) for m >= 4;
+  W(m) <= 2 (4/3)^m), every distinct-values orbit satisfies, for
+  L >= 2, R_j(L) := #{j-runs with dwell >= L}
+  <= W(L-1) max(1, 2^{j+1-E_min(L)}). (d) PER-BLOCK LONG-DWELL
+  SUPPRESSION: in the sub-modulus regime E_min(L) <= j+1 the two
+  factors give R_j(L) <= 2^{j+5/2} (sqrt2/3)^{L-1} (per-letter ratio
+  q = (4/3) 2^{-3/2} = sqrt2/3, certificate q^2 = 2/9 < 1/4), and
+  with L*(j) := min{L : E_min(L) >= j+1} the block-j odd-point mass
+  of runs with L_0 <= dwell < L*(j) obeys
+  2^{-j} sum_{such runs} dwell <= delta(L_0) :=
+  2^{5/2} (L_0+1) (sqrt2/3)^{L_0-1}, UNIFORMLY in j (delta(10) <
+  8/100, delta(15) < 1/400, delta(20) < 1/10000). This is a
+  per-block density suppression only -- summed over blocks it bounds
+  nothing. (e) HOVER COUNT CAP: a hover run is a j-run with dwell
+  >= L*(j) (its word pin exceeds the block width, so its entry is
+  the unique representative of its word's residue class in B_j);
+  H_j := #{hover runs in B_j} <= W(L*(j) - 1) < 6 2^{(7/25)(j+1)}
+  (integer certificate 2^79 < 3^50), an exponent-gap rarity of
+  2^{-(18/25) j} against block capacity; an individual hover run's
+  dwell is NOT bounded here. (f) WORD-LEVEL FENCE: for every j,
+  arbitrarily long in-block letter words have nonempty real-interval
+  realizer sets (greedy region-forced induction; the letter sequence is
+  the width-1 log2-corridor coding of the circle map
+  t -> t + (log2 3 - 1) + log2(1 + 2^{-(j+t)}/3) mod 1, t = log2 x - j:
+  a rotation by log2(3) - 1 perturbed at each step by a positive
+  correction of at most log2(1 + 2^{-j}/3), so not an exact rotation
+  coding), so NO absolute dwell cap holds at word level -- bounded-dwell
+  results must come from integer realizability, which is exactly what
+  (c) prices. GUARD (carried on the claim): sub-L3
+  strip-language results for full T-orbits (the L320 lane) do NOT
+  cap odd-point block dwells -- the odd-only corridor sits at the
+  width-L3 Sturmian boundary stratum, where infinite words exist at
+  every phase; nothing in this claim consumes L320.
+  [map: T; odd points in Syracuse form; runs, dwell, and internal
+  words per the setting above]

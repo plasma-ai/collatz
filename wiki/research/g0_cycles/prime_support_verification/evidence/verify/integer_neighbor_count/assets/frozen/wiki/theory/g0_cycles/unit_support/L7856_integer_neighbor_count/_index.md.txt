@@ -1,0 +1,6 @@
+# L7856 — frozen statement
+
+  Let S be a finite set of s rational primes containing 2, and let X_S consist of the positive integers t for which every prime divisor of t(t+1) lies in S.
+  Then |X_S| <= 2*3^(s-1)-2^(s-1).
+  For any fixed odd prime p in S, each of the subsets t=p*n with p not dividing n and t+1=p*n with p not dividing n has cardinality at most 2*3^(s-2).
+

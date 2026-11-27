@@ -1,0 +1,104 @@
+{
+  "graded_table": [
+    {
+      "label": "unit",
+      "n": 12,
+      "cap": 0,
+      "kernel_rank": 14,
+      "graded_image_rank": 3,
+      "exact_image_index": null,
+      "specialized_coefficient_rank": null,
+      "specialized_coefficient_index": null
+    },
+    {
+      "label": "unit",
+      "n": 12,
+      "cap": 2,
+      "kernel_rank": 70,
+      "graded_image_rank": 5,
+      "exact_image_index": 1,
+      "specialized_coefficient_rank": 28,
+      "specialized_coefficient_index": 1
+    },
+    {
+      "label": "unit",
+      "n": 16,
+      "cap": 2,
+      "kernel_rank": 90,
+      "graded_image_rank": 5,
+      "exact_image_index": 1,
+      "specialized_coefficient_rank": 39,
+      "specialized_coefficient_index": 1
+    },
+    {
+      "label": "unit",
+      "n": 16,
+      "cap": 4,
+      "kernel_rank": 168,
+      "graded_image_rank": 5,
+      "exact_image_index": 1,
+      "specialized_coefficient_rank": 39,
+      "specialized_coefficient_index": 1
+    },
+    {
+      "label": "unit",
+      "n": 24,
+      "cap": 4,
+      "kernel_rank": 230,
+      "graded_image_rank": 5,
+      "exact_image_index": 1,
+      "specialized_coefficient_rank": 60,
+      "specialized_coefficient_index": 1
+    },
+    {
+      "label": "three",
+      "n": 12,
+      "cap": 2,
+      "kernel_rank": 2,
+      "graded_image_rank": 2,
+      "exact_image_index": null,
+      "specialized_coefficient_rank": null,
+      "specialized_coefficient_index": null
+    },
+    {
+      "label": "three",
+      "n": 12,
+      "cap": 4,
+      "kernel_rank": 44,
+      "graded_image_rank": 5,
+      "exact_image_index": 32,
+      "specialized_coefficient_rank": 28,
+      "specialized_coefficient_index": 4096
+    },
+    {
+      "label": "three",
+      "n": 12,
+      "cap": 8,
+      "kernel_rank": 156,
+      "graded_image_rank": 5,
+      "exact_image_index": 1,
+      "specialized_coefficient_rank": 28,
+      "specialized_coefficient_index": 1
+    },
+    {
+      "label": "half",
+      "n": 12,
+      "cap": 4,
+      "kernel_rank": 20,
+      "graded_image_rank": 5,
+      "exact_image_index": 256,
+      "specialized_coefficient_rank": 20,
+      "specialized_coefficient_index": null
+    },
+    {
+      "label": "half",
+      "n": 12,
+      "cap": 8,
+      "kernel_rank": 132,
+      "graded_image_rank": 5,
+      "exact_image_index": 1,
+      "specialized_coefficient_rank": 28,
+      "specialized_coefficient_index": 1
+    }
+  ]
+}

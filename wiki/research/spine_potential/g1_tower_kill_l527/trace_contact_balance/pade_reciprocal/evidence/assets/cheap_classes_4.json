@@ -1,0 +1,10 @@
+{
+  "k": 4,
+  "basis_size": 58,
+  "pool_size": 172,
+  "primitive_classes_tested": 172,
+  "pool_log_norm_min": 8.943895895670794,
+  "pool_log_norm_max": 10.261567029795984,
+  "unit_projective_reciprocal_matches": [],
+  "scope": "basis rows and sums/differences of adjacent rows only; no exhaustion of a short ball"
+}

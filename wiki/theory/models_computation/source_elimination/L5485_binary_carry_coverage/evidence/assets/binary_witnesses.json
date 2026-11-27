@@ -1,0 +1,42 @@
+[
+  {
+    "n": 27,
+    "m": 7,
+    "forward": "OOEOOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEE",
+    "companion": "OOOEO",
+    "meeting": 20,
+    "first_rank_drop": 57
+  },
+  {
+    "n": 21351,
+    "m": 9883,
+    "forward": "OOOEOOOOOOEOEEOOEOOOOEOEOOOEOEEOEOOOEEOOEOOOOOOEEOOOOEOEEEEOOOEE",
+    "companion": "OOEOOOOEO",
+    "meeting": 42221,
+    "first_rank_drop": 65
+  },
+  {
+    "n": 41919,
+    "m": 25179,
+    "forward": "OOOOOOEOOEOOOOEOEOEOEEOOEE",
+    "companion": "OOEOOOEOOEO",
+    "meeting": 80669,
+    "first_rank_drop": 27
+  },
+  {
+    "n": 42111,
+    "m": 29979,
+    "forward": "OOOOOOOEOEOEEOOOOOOEE",
+    "companion": "OOEOOOOOOEO",
+    "meeting": 288137,
+    "first_rank_drop": 33
+  },
+  {
+    "n": 866751,
+    "m": 365659,
+    "forward": "OOOOOOEOOOEOOOEOOOEEEEOOOOEE",
+    "companion": "OOEOOOEOOOEOOEOEOOOOEO",
+    "meeting": 3752831,
+    "first_rank_drop": 62
+  }
+]

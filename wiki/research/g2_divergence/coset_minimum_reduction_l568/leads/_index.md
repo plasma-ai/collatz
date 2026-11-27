@@ -14,7 +14,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-10-21T02:28:42Z
+updated: 2026-11-25T07:28:20Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads
@@ -131,13 +131,13 @@ per-prefix cap but retains log(m) -- no offset-uniform polylog
 law.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/import_triviality_frontier/_index|import_triviality_frontier/]]: The triviality frontier for counting-shaped analytic imports at
-S-unit conductors, term-matched to published theorems: per-factor
-Burgess is the deepest published selection-shaped control and
-still dies strictly before the deep regime at every recorded
-rung; the p_max^(1/4) display is refuted at mixed cells and the
-corrected bar is lower, so the import bar strengthens.  Carries
-the generic-demand refutation record (330 distinct argmin
-exponents over the 475 exact Zone-II heads at (27,17)).
+S-unit conductors.  On initial intervals the Riemann hypothesis for
+Dirichlet L-functions, a theorem, controls character sums far below
+Burgess range, yet an orthogonality barrier keeps per-character
+counts out of the deep regime at every recorded rung; Burgess's
+p_max^(1/4) display fails at mixed cells.  Carries the
+generic-demand refutation record (330 argmin exponents over 475
+Zone-II heads at (27,17)).
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/_index|ladder_step_closure/]]: Open lead: the exact conductor step identity explains the ladder's
 recurrences as step data. The fan closed form determines the

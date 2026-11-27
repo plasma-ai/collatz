@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T11:12:36Z
-updated: 2026-10-16T00:44:01Z
+updated: 2026-11-25T09:55:16Z
 ---
 
 # Dusart (1999): The kth prime is greater than k(ln k + ln ln k − 1) for k ≥ 2
@@ -143,14 +143,15 @@ and the card cites the edition it names above.
 is the effective measure $|\log_2 3-p/q|>1/(360q^{14.3})$ for all $q\ge1$,
 derived from Rhin's 1987 Proposition, and
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|its sharpening bench]]
-records that the asymptotic record exponent of
-[[wu_2003_linear_independence_logs/_index|Wu (2003)]] has no printed
+records that the asymptotic exponents of
+[[wu_wang_2014_irrationality_measure_log3/_index|Wu–Wang (2014)]] and
+[[wu_2003_linear_independence_logs/_index|Wu (2003)]] have no printed
 validity threshold, to be reopened only with a computed $q_0$. Integral
 constructions of this kind clear their denominators with least common
 multiples of $1,\dots,n$, whose logarithm is the Chebyshev function
 $\psi(n)$, so an explicit estimate for $\psi$ is one input such a
 computation would need (an observation of this card; the bench names no such
-input, and the Rhin and Wu constructions were not read for it).
+input, and the Rhin, Wu and Wu–Wang constructions were not read for it).
 [[dusart_1999_kth_prime_lower_bound/theorem_2|Theorem 2]] supplies one for
 $x\ge e^{50}$, $|\psi(x)-x|\le0.905\cdot10^{-7}x$, proved here relative to the
 external Rosser–Schoenfeld formula and zero verification; smaller $x$ need

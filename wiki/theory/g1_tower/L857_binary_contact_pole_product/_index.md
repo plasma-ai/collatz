@@ -21,9 +21,10 @@ statement: |
   then each zero has modulus greater than 1/4+delta^(-1/4).
 status: proved
 tier: 0
+lean: Collatz.L857.claim
 depends_on: []
 created: 2026-10-21T00:00:00Z
-updated: 2026-10-21T05:14:21Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g1_tower/L857_binary_contact_pole_product
@@ -59,9 +60,14 @@ The proof is analytic and algebraic; no finite computation is a premise.
 
 ## Current standing
 
-Proved, tier 0: an author-recorded proof by Plasma AI. No independent
-whole-statement review or formal verification is asserted. The general
-individual-pole statement is outside the claim's conclusion.
+Proved, tier 0: an author-recorded proof by Plasma AI. The declaration
+named in the `lean:` field, `Collatz.L857.claim`, exists in the Lean
+corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, and no other independent review is asserted, so the tier
+stays as recorded (tier 0). The general individual-pole statement is
+outside the claim's conclusion.
 
 ## Roadmap
 

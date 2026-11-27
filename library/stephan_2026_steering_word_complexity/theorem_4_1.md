@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:05:16Z
-updated: 2026-10-07T10:15:09Z
+updated: 2026-11-25T05:22:30Z
 ---
 
 # Theorem 4.1: the Corvaja–Zannier Main Theorem, with Remark 4.2
@@ -54,6 +54,15 @@ once |δqu| > 1 holds the pseudo-Pisot exclusion says no more than
 δqu ∉ Z, and that already follows from ‖δqu‖ > 0. The remark records
 that each of these choices restricts the source statement, so the form
 used is an instance of the source theorem and, in its word, harmless.
+
+Version 4 has neither statement. Its Theorem 4.1 (pages 8–9) is the p-adic
+subspace theorem in Schlickewei's form, and it cites the Corvaja–Zannier Main
+Theorem without stating it: the comment after its Lemma 4.2 (pages 9–10)
+calls that lemma, finiteness of 0 < ‖ξ(3/2)^a‖ ≤ θ^a for a fixed rational
+ξ > 0, the simplest instance of the Main Theorem (group ⟨2, 3⟩, d = 1,
+q = 1), and Remark 4.8 says that the formalization derives it from the
+subspace theorem. This page records Theorem 4.1 and Remark 4.2 of v2, which
+v3 keeps.
 
 ## Proof and use
 

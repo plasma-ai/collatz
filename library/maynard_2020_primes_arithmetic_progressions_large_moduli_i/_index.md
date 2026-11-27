@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T15:54:55Z
+updated: 2026-11-25T12:56:43Z
 ---
 
 # Maynard (2020): Primes in arithmetic progressions to large moduli I: Fixed residue classes
@@ -65,7 +65,10 @@ Source: <https://arxiv.org/abs/2006.06572v2>.
 **Read status.** Claims checked: Theorem 1.1 and Corollaries 1.2-1.4
 (pp. 3-4) and the deductions of the corollaries from Theorem 1.1 (Section 4,
 pp. 9-10) were read clause by clause on the printed pages. The proof of
-Theorem 1.1 (Sections 7-20, pp. 12-101) was read for structure only.
+Theorem 1.1 (Sections 7-20, pp. 12-101) was read for structure only, except
+the proof of Lemma 10.2, read in the TeX source for its definition of the
+coefficients alpha_d and beta_d; Part III cites that lemma as
+[May1, Lemma 9.2].
 
 **Results.** Labels and pages are those of v2.
 

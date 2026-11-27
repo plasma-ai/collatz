@@ -1,0 +1,26 @@
+[
+  {
+    "forcing": 6487,
+    "mean": [
+      8,
+      5
+    ],
+    "minimum_bound": 206374,
+    "tested_minima": 103187,
+    "longest_orbit": 364,
+    "total_steps": 418093,
+    "unresolved": []
+  },
+  {
+    "forcing": 781,
+    "mean": [
+      2,
+      1
+    ],
+    "minimum_bound": 781,
+    "tested_minima": 391,
+    "longest_orbit": 89,
+    "total_steps": 3546,
+    "unresolved": []
+  }
+]

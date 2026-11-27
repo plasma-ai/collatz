@@ -1,0 +1,100 @@
+{
+  "clauses": [
+    {
+      "code": [],
+      "curve_source_word": "EEEEEEOOOOOEOEOOEEOEEOEOOOEE",
+      "curve_known_word": "EOOOOOOOOOOEOEEEOOEEOEEEEOEO",
+      "curve_length": 28,
+      "full_quarter_source_word": "EOEOOEEEEEEOOOOOEOEOOEEOEEOEOOOEE",
+      "full_quarter_known_word": "EOEEOEOOOOOOOOOOEOEEEOOEEOEEEEOEO",
+      "full_quarter_length": 33,
+      "shifted_carry": 11399970445,
+      "weak_z_guard": 178427902,
+      "weak_modulus": 268435456,
+      "strong_z_guard": 178427902,
+      "strong_z_modulus": 536870912,
+      "strong_U_guard": 5709692851,
+      "strong_U_modulus": 17179869184,
+      "exponent_classes": [
+        8059355861,
+        33829159637
+      ],
+      "exponent_period": 38654705664,
+      "uniform_price_threshold_k": 172
+    },
+    {
+      "code": [
+        0
+      ],
+      "curve_source_word": "EEEEEEOOOOOEOEOOEOOOOOOOOOOOOEOEEEEEEEOEOEEOEOOOEE",
+      "curve_known_word": "EOOOOOOOOOOEOEEEOEEOOOOOOOOOOEEEOOOEOEEOEEOEEEEOEO",
+      "curve_length": 50,
+      "full_quarter_source_word": "EOEOOEEEEEEOOOOOEOEOOEOOOOOOOOOOOOEOEEEEEEEOEOEEOEOOOEE",
+      "full_quarter_known_word": "EOEEOEOOOOOOOOOOEOEEEOEEOOOOOOOOOOEEEOOOEOEEOEEOEEEEOEO",
+      "full_quarter_length": 55,
+      "shifted_carry": 57056547304066981,
+      "weak_z_guard": 564432344225790,
+      "weak_modulus": 1125899906842624,
+      "strong_z_guard": 1690332251068414,
+      "strong_z_modulus": 2251799813685248,
+      "strong_U_guard": 54090632034189235,
+      "strong_U_modulus": 72057594037927936,
+      "exponent_classes": [
+        86880455381484245,
+        140923650909930197
+      ],
+      "exponent_period": 162129586585337856,
+      "uniform_price_threshold_k": 282
+    },
+    {
+      "code": [
+        1
+      ],
+      "curve_source_word": "EEEEEEOOOOOEOEOOEOOOOOOOOOOOEOOEEEEEEEOEOEEOEOOOEE",
+      "curve_known_word": "EOOOOOOOOOOEOEEEOEEOOOOOOOOOEEOOEOOEOEEOEEOEEEEOEO",
+      "curve_length": 50,
+      "full_quarter_source_word": "EOEOOEEEEEEOOOOOEOEOOEOOOOOOOOOOOEOOEEEEEEEOEOEEOEOOOEE",
+      "full_quarter_known_word": "EOEEOEOOOOOOOOOOEOEEEOEEOOOOOOOOOEEOOEOOEOEEOEEOEEEEOEO",
+      "full_quarter_length": 55,
+      "shifted_carry": 57075333491019685,
+      "weak_z_guard": 570934119405566,
+      "weak_modulus": 1125899906842624,
+      "strong_z_guard": 1696834026248190,
+      "strong_z_modulus": 2251799813685248,
+      "strong_U_guard": 54298688839942067,
+      "strong_U_modulus": 72057594037927936,
+      "exponent_classes": [
+        64932062249878229,
+        118975257778324181
+      ],
+      "exponent_period": 162129586585337856,
+      "uniform_price_threshold_k": 282
+    },
+    {
+      "code": [
+        0,
+        1
+      ],
+      "curve_source_word": "EEEEEEOOOOOEOEOOEOOOOOOOOOOOOEOEEEEEEEOOOOOOOOOOOOEOOEEEEEEEOEOEEOEOOOEE",
+      "curve_known_word": "EOOOOOOOOOOEOEEEOEEOOOOOOOOOOEEEOOOEOEEEEOOOOOOOOOEEOOEOOEOEEOEEOEEEEOEO",
+      "curve_length": 72,
+      "full_quarter_source_word": "EOEOOEEEEEEOOOOOEOEOOEOOOOOOOOOOOOEOEEEEEEEOOOOOOOOOOOOEOOEEEEEEEOEOEEOEOOOEE",
+      "full_quarter_known_word": "EOEEOEOOOOOOOOOOEOEEEOEEOOOOOOOOOOEEEOOOEOEEEEOOOOOOOOOEEOOEOOEOEEOEEOEEEEOEO",
+      "full_quarter_length": 77,
+      "shifted_carry": 283593612976872056384509,
+      "weak_z_guard": 3887476461331781031934,
+      "weak_modulus": 4722366482869645213696,
+      "strong_z_guard": 8609842944201426245630,
+      "strong_z_modulus": 9444732965739290427392,
+      "strong_U_guard": 275514974214445639860147,
+      "strong_U_modulus": 302231454903657293676544,
+      "exponent_classes": [
+        286751859854624097829589,
+        513425451032367068086997
+      ],
+      "exponent_period": 680020773533228910772224,
+      "uniform_price_threshold_k": 392
+    }
+  ],
+  "scope": "Each fixed finite code has one actual guarded original family; occurrence remains open."
+}

@@ -5,13 +5,14 @@ desc: |
   for Rhin's 1987 Proposition (Wu 2000 thesis p. 82, Waldschmidt,
   Simons-de Weger, with Wu 2003 / Zudilin 2004 digit-level
   cross-checks), the candidate families examined and excluded with
-  exact reasons (two-log Baker genre, Bryansk single-log school,
-  holonomy program), and the sharpening bench: Wu's 7.6155 asymptotic
-  has no printed validity threshold -- reopen only with a computed q0.
+  exact reasons (two-log Baker genre, measures for ln 3, holonomy
+  program), and the sharpening bench: Wu-Wang's 4.1163051 and Wu's
+  7.6155 asymptotics have no printed validity threshold -- reopen only
+  with a computed q0.
 tags: []
 sources: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-10-08T01:49:54Z
+updated: 2026-11-25T13:36:44Z
 ---
 
 # theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening
@@ -23,7 +24,8 @@ updated: 2026-10-08T01:49:54Z
 The claim needs one published input: an effective irrationality
 measure for L3 = log2(3) of polynomial shape 1/(kappa * q^mu) with
 every constant in print. This page records where that input comes
-from, what was examined and excluded, and the one known sharpening.
+from, what was examined and excluded, and the known asymptotic
+sharpenings.
 
 ## The provenance chain for Rhin's Proposition
 
@@ -107,14 +109,56 @@ consumed digit (v2 adds "nonzero" and a Section 4).
   not shape. Simons-de
   Weger say exactly this: for x log 2 + y log 3, Rhin's result is
   best.
-- **Bryansk-school single-log measures** (Salikhov school; e.g.
-  mu(ln 3) <= 5.1163051, Wu-Wang 2014): measures for a SINGLE
-  logarithm of a rational do not transfer to the ratio
-  ln 3 / ln 2 -- the ratio needs the joint linear form in 1, ln 2,
-  ln 3. No direct published mu(log2 3) below 8.616 + 1 was found in
-  this school. WARNING for consumers: an illustrative mu = 5.2 in a
-  reduction table resembles the mu(ln 3) record; it is NOT a usable
-  L3 measure.
+- **Measures for ln 3** (Salikhov 2007, Wu-Wang 2014,
+  Bondareva-Luchin-Salikhov 2018): Q. Wu and
+  L. Wang, "On the irrationality measure of log 3", J. Number Theory
+  142 (2014), 264-273,
+  [[../library/wu_wang_2014_irrationality_measure_log3/_index|carded at wu_wang_2014_irrationality_measure_log3]]
+  (claims checked on the page images, proof not checked). Its bound
+  mu(ln 3) <= 5.1163051 (Corollary 1, p. 266) is read off a joint
+  measure, not a single-logarithm one: Theorem 1 (p. 266) gives, for
+  every eps > 0, an effectively computable positive integer H_0(eps)
+  with |p + q_1 ln 2 + q_2 ln 3| >= H^(-4.1163051-eps) for all
+  integers p, q_1, q_2 with H = max(|q_1|, |q_2|) >= H_0(eps), a
+  linear independence measure nu in the sense of p. 265, where
+  mu(alpha) = nu(1, alpha) + 1. The corpus's own one-line deduction
+  from that statement, which no retained review has examined and no
+  claim consumes: put p = 0, q_1 = -a, q_2 = b with
+  1 < a/b < 2 and b >= H_0(eps) (every other a/b lies more than 0.41
+  from log2(3)), so b <= H = a < 2b; then
+  b ln 2 |log2(3) - a/b| = |b ln 3 - a ln 2| >= H^(-4.1163051-eps)
+  > (2b)^(-4.1163051-eps), and since eps is arbitrary, log2(3) has
+  irrationality exponent at most 5.1163051, with a threshold that is
+  effectively computable and not printed. A non-source, excluded by
+  its threshold, not by shape: H_0(eps) is not printed, so neither a
+  q0 nor a kappa valid for every q >= 1 is in print; its exponent
+  heads the sharpening bench below. Salikhov's 2007 bound
+  mu(ln 3) <= 5.125..., by an analytic method, is known here only as
+  later papers report it (Wu and Wang's introduction, p. 265, and the
+  introduction of the 2018 paper below, p. 18); his paper was not
+  read. I. V. Bondareva, M. Yu. Luchin and V. Kh. Salikhov,
+  "Symmetrized polynomials in a problem of estimating of the
+  irrationality measure of number ln 3", Chebyshevskii Sbornik 19
+  (2018), no. 1, 15-25 (in Russian;
+  [[../library/bondareva_luchin_salikhov_2018_symmetrized_polynomials_ln3/_index|carded at bondareva_luchin_salikhov_2018_symmetrized_polynomials_ln3]];
+  Theorem 1 and Corollary 1 read on the page image of p. 18, proof not
+  checked), state
+  a joint measure of the same shape with a slightly smaller exponent:
+  |h_1 ln 2 + h_2 ln 3 + h| > H^(-4.116201) for all integers h_1,
+  h_2, h with H = max(|h_1|, |h_2|) >= H_0, and
+  mu(ln 3) <= 5.116201. The deduction above, applied to that
+  statement, would give log2(3) irrationality exponent at most
+  5.116201. A non-source for the same reason, and not on the bench
+  below: H_0 occurs only as the threshold in the hypotheses of
+  Theorem 1 (p. 18), of Lemma 5 (p. 22) and at the end of the proof
+  (p. 23), read on the page images; a search of the PDF's text layer
+  finds no value for it, and none of the three calls it effectively
+  computable. A measure for ln 3 alone,
+  such as Salikhov's as reported or either paper's Corollary 1 taken
+  by itself, does not bound log2(3); only the joint form does.
+  WARNING for consumers: no exponent from these measures, 5.1163051,
+  5.116201 or any figure above them, is a usable L3 measure, since
+  none comes with a kappa or q0 in print.
 - **Holonomy program** (Calegari-Dimitrov-Tang genre, incl.
   arXiv:2408.15403 and arXiv:2510.04156): no named (mu, kappa, q0)
   for the (ln 2, ln 3) plane in the parts read for this claim;
@@ -131,7 +175,7 @@ consumed digit (v2 adds "nonzero" and a Section 4).
   [[../library/openai_2026_irrationality_exponent_of_pi_is_2/_index|OpenAI release preprint claiming mu(pi) = 2]]
   claims, for every nu > 2, |pi - p/q| >= q^(-nu) for all integers p and
   all q >= Q(nu), by an interpolation determinant on logarithmic curves
-  whose centres approximate the periods 2 pi i j of the exponential
+  whose centers approximate the periods 2 pi i j of the exponential
   ([[../library/openai_2026_irrationality_exponent_of_pi_is_2/theorem_1_1|Theorem 1.1, page 1]];
   unrefereed; claims checked and formally verified by a Lean build). A
   non-source, excluded
@@ -139,25 +183,71 @@ consumed digit (v2 adds "nonzero" and a Section 4).
   its threshold Q(nu) is not effective, so it carries no (mu, kappa, q0) of
   the polynomial form 1/(kappa q^mu) this claim consumes; and it concerns
   pi alone, naming no logarithm of a rational and no linear form in log 2
-  and log 3. Open question, filed and not pursued: whether the construction
-  (interpolation centres at approximations to the zeros of e^z - 1) yields
-  any exponent for log2(3), even an ineffective one -- the paper does not
-  ask it. A positive answer would still not serve this claim or the leads
+  and log 3. Whether the construction (interpolation centers at
+  approximations to the zeros of e^z - 1) yields any exponent for
+  log2(3), a question the paper does not ask, is claimed for a two-torus
+  version of it with centers (3^j, 2^j, 0):
+  [[../library/chudnovsky_2026_irrationality_exponents_logarithmic_numbers/theorem_11_1|Chudnovsky's Theorem 11.1 (arXiv:2610.28079v1, unrefereed; claims checked, proof not checked)]]
+  states mu(log a / log b) <= 3 for multiplicatively independent positive
+  rationals, hence mu(log2(3)) <= 3 if it holds, with no threshold or
+  constant computed.
+  That answer does not serve this claim or the leads
   that ride its explicit constants,
   [[research/g2_divergence/div/twin_dwell_cap_l413/leads/two_log_second_measure/_index|two_log_second_measure, whose j >= 4500 leg needs a constant floor out to a computed q0]]
   and
   [[research/spine_potential/reaching_one_iff_kills_l315/leads/measure_discharges_lc_s/_index|measure_discharges_lc_s, which pays the keyhole's (LC) and (S) holes with EIM(14.3, 360, 1)'s explicit thresholds]];
-  it would reach the sharpening bench only with a computed threshold, the
-  same condition the bench already sets.
+  it would reach the sharpening bench only if its source called its
+  threshold effectively computable, and would serve the claim only with
+  a computed threshold, the conditions the bench already sets.
+- **Ineffective linear-form measures** (Chudnovsky 2026):
+  [[../library/chudnovsky_2026_linear_forms_logarithms_rationals/theorem_1_1|Theorem 1.1 of arXiv:2611.30820v1]]
+  bounds |u0 + u1 ln 2 + u2 ln 3| below by
+  C max(1, |u0|, |u1|, |u2|)^(-2-eps) for every eps > 0, the best possible
+  exponent, with a constant C that the paper states is not effective;
+  [[../library/chudnovsky_2026_irrationality_exponents_logarithmic_numbers/corollary_11_5|Corollary 11.5 of arXiv:2610.28079v1]]
+  gives the same exponent for the form with u0 = 0, its constant given no
+  value. Both are unrefereed preprints, claims checked. Non-sources,
+  excluded by effectivity, not shape: neither source calls its constant
+  effectively computable, so neither yields a (mu, kappa, q0) with kappa
+  and q0 in print, and neither reaches the sharpening bench.
+- **The Lean development of the Riemann hypothesis** (2026;
+  [[../library/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the
+  development that proves the Riemann hypothesis and the Riemann
+  hypothesis for Dirichlet L-functions]]): a non-source. Its five
+  theorems concern the zeros of the Riemann zeta function and of
+  Dirichlet L-functions, not linear forms in 1, ln 2 and ln 3. A search
+  of its source by the names of the results and of their authors, at
+  the cleanup commit its card names, found no lower bound for linear
+  forms in logarithms, no effective irrationality measure, no Padé
+  construction and no finiteness theorem for S-unit equations; a search
+  by name is not a proof of absence. Nothing in this ledger changes.
 
 ## The sharpening bench
 
-The asymptotic record is nu(1, ln 2, ln 3) <= 7.6155 (Wu 2003,
-p. 911, improving Rhin's 7.616), which would give
-mu_eff(L3) <= 8.6155 + eps -- but the validity threshold H0(eps) is
-effectively computable and NOT printed anywhere located. Computing
-H0(eps) from the Rhin/Wu construction is new derivation work, out of
-scope for a published-constants claim. If a consumer ever needs the
-kill threshold below ~2^295, this is the route: at mu around 8.62 the
-u=1 depth-reduction threshold drops to roughly 2^173. Reopen only
-with a computed q0.
+The bench holds asymptotic exponents whose sources call the validity
+threshold H0(eps) effectively computable. Bondareva, Luchin and
+Salikhov's 4.116201 of 2018 (the "Measures for ln 3" entry above) is
+not admitted, since its source does not call its threshold
+effectively computable; it is smaller than Wu and Wang's exponent by
+about 0.0001 and would lower the Wu-Wang figure below (2^102.5) by
+about 0.002 bits. The smallest on the bench is Wu and Wang's:
+Theorem 1 of Wu-Wang 2014 (p. 266) gives exponent 4.1163051 for the
+joint form in 1, ln 2, ln 3, which
+by the deduction in the "Measures for ln 3" entry above would give
+mu_eff(L3) <= 5.1163051 + eps. Wu 2003 (p. 911, improving Rhin's
+7.616) gives nu(1, ln 2, ln 3) <= 7.6155, which would give
+mu_eff(L3) <= 8.6155 + eps. In both, H0(eps) is effectively computable
+and NOT printed anywhere located. Computing H0(eps) from the Rhin/Wu
+or Wu-Wang construction is new derivation work, out of scope for a
+published-constants claim. If a consumer ever needs the kill threshold
+below ~2^295, this is the route. By the claim's consumption line,
+(mu - 1) log2 O + log2 kappa + log2(N + 2) + 53/100 at N = O = 10^6,
+with log2 kappa left out (it is positive, and by the corpus's own
+arithmetic a constant drawn from either joint measure is at least
+(log2 3)^nu ln 2, about 2.2 bits for Wu-Wang and 4.5 for Wu, so each
+figure is a floor): at mu around 8.62 the u=1 depth-reduction
+threshold drops to about 2^172.3, and at mu = 5.1163051 to about
+2^102.5; rounded up to whole powers of two, as 294.04 is to 2^295,
+roughly 2^173 and 2^103. Both figures also leave out the eps (about
+0.2 bits for each 0.01 of eps), and the measure behind each holds
+only above its unprinted threshold. Reopen only with a computed q0.

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T12:10:08Z
-updated: 2026-10-22T05:48:29Z
+updated: 2026-11-26T17:09:24Z
 ---
 
 # tools
@@ -91,9 +91,9 @@ completed checks with failing findings exit 1.
 ## Gate battery contract
 
 The Lean leg, labeled `lean build+audit+stamp` in the summary, delegates build,
-axiom audit, and self-test stamp validation to `lean/scripts/gate.sh`. It is
-heavy and opt-in; skipped legs print SKIPPED visibly — a skipped leg is never
-silently certified.
+axiom audit, self-test stamp validation, and kernel replay to
+`lean/scripts/gate.sh`. It is heavy and opt-in; skipped legs print SKIPPED
+visibly — a skipped leg is never silently certified.
 
 Each leg prints one `[PASS]`, `[FAIL]`, or `[SKIPPED]` line: passing and skipped
 legs and a passing count summary go to stderr, failed legs and a failing count
@@ -120,10 +120,12 @@ fixing hook's rewrite, to review and commit. A file outside the batch was
 written by another process, since the hooks see only the batch, so leave the
 tree alone while the gate runs. When a hook modified files and nothing was
 written, another process changed the index or deleted a file. Output that names
-no hook, such as a configuration error, keeps its tail.
+no hook, such as a configuration error, keeps its tail. A configuration the gate
+cannot read, or whose top-level `files` or `exclude` is not a valid pattern,
+fails the leg before any batch runs and names the reason.
 
-- `--lean` always runs the complete Lean gate and, when it passes, refreshes the
-  validated-tree receipt.
+- `--lean` always runs the complete Lean gate and, when it passes on the tracked
+  text, refreshes the validated-tree receipt.
 - `--lean-if-changed` (mutually exclusive with `--lean`) fingerprints the
   prospective `lean/` tree — the tree id a commit made now would record for
   `lean/`, computed in a scratch copy of the index so staged, unstaged,
@@ -131,18 +133,42 @@ no hook, such as a configuration error, keeps its tail.
   `lean/.lake` runtime content never does (it is kept out of the copy outright,
   whether or not the ignore rules cover it, and is never hashed); the real index
   is never touched. The fingerprint is taken at the Lean leg's position, after
-  pre-commit, so formatter rewrites are already applied. When the receipt names
-  that tree the leg reports
+  pre-commit, so formatter rewrites are already applied. Before it trusts a
+  receipt the leg applies the launcher's two rules on tracked names, in the
+  launcher's words: only the nine admitted names at the top of `lean/`, and
+  under it only paths made of the bytes `A-Z a-z 0-9 . _ / -`, no two equal
+  ignoring ASCII case. While either is broken the leg fails and does not skip: a
+  receipt committed by force lies under a name that is not admitted, and of two
+  names that a disk folds together only one file was ever validated. When the
+  receipt names that tree the leg reports
   `[SKIPPED] unchanged inputs previously validated (receipt lean/.lake/validated.json)`;
-  a missing, obsolete, malformed, or mismatching receipt runs the full gate.
+  a missing, obsolete, malformed, or mismatching receipt runs the full gate. The
+  leg skips on no record while a file under `lean/` outside the build folder is
+  one Git does not track, ignored ones included: Lake compiles such a file, and
+  an ignored one is in no fingerprint, so the launcher runs and counts it.
   Outside a Git checkout, or when Git cannot produce the prospective tree (a
   `lean/` holding no trackable content), the leg runs, its detail states the
   reason, and no receipt is written.
 - The receipt `lean/.lake/validated.json` (`{"version": 2, "tree": "<sha>"}`,
   relative paths only, so it travels between worktrees with identical `lean/`
-  content) is written only after build, audit, and stamp validation pass and the
-  fingerprint recomputed afterwards equals the one taken before. Inputs that
-  changed during validation fail the leg with
+  content) is written only after build, audit, stamp validation, and kernel
+  replay pass, the launcher's last line names the tree it judged, that tree is
+  the fingerprint taken before the launcher ran, and the fingerprint recomputed
+  afterwards equals it. The launcher names a tree only in a checkout with
+  nothing under `lean/` outside the build folder edited and unstaged, or
+  untracked, ignored files included (`lean/README.md` "Before the build"). The
+  leg's detail repeats what the launcher said: on a pass with a receipt,
+  `build, audit, self-test stamp, and kernel replay checked on tree <id>; receipt written (lean/.lake/validated.json)`,
+  the id in full, so that a gate can be matched to a commit by
+  `git rev-parse <commit>:lean`; with something edited or untracked, the
+  launcher's two counts and `no receipt written`. So a gate on work that is not
+  staged leaves no receipt, and the next conditional run validates again; a hook
+  that runs before its commit is staged can hand the battery a copy of the index
+  with `lean/` staged into it (`GIT_INDEX_FILE`). A launcher that exits zero
+  without one of its verdict lines fails the leg, and so does one whose line
+  names no tree and gives no counts where the leg took a fingerprint: outside a
+  checkout that line is right, and in one it means the launcher judged no
+  tracked file. Inputs that changed during validation fail the leg with
   `inputs under lean/ changed during validation; rerun the gate (no receipt written)`,
   since the validated bytes are not the bytes the commit would record; like any
   failure, that writes nothing. A commit made without running the gate still
@@ -155,6 +181,34 @@ no hook, such as a configuration error, keeps its tail.
   carries forward, whatever a record's own wording, when a change touches only
   Markdown, license texts or attribution records under `lean/`, or only comments
   in a Lean file (`docs/verification.md`).
+- `--lean-partial`, with `--lean-if-changed` and a usage error without it, is
+  for work in progress. When the conditional leg runs and a receipt names a
+  tree, the launcher replays only the modules whose source differs between that
+  tree and the fingerprint (`lean/README.md` "Before the build"); with no
+  receipt it runs in full. The detail of such a run is
+  `build, audit, and self-test stamp checked; kernel replay partial: <k> of <n> modules; no receipt written; partial note written (lean/.lake/partial.json)`:
+  no receipt is written, and nothing in the line has the form of a full verdict.
+  The note `lean/.lake/partial.json`, of the receipt's shape, is written under
+  the receipt's rule and names the tree that passed in part. A later leg asked
+  for the partial replay skips on it, after the same rules on names, with
+  `[SKIPPED] unchanged inputs previously checked in part, no full replay (note lean/.lake/partial.json)`.
+  A leg asked for the partial replay removes the note when a tree passes in
+  full, since the next partial check starts from that receipt. A leg not asked
+  for the partial replay neither reads nor writes the note, so a run that gates
+  a merge replays everything. The option is for a hook that checks work in
+  progress before a commit; a caller that gates a merge does not pass it.
+- `--lean-wrapper <command>` runs the launcher through a command the caller
+  names, such as a lock wrapper, whenever the Lean leg runs it and only then:
+  the command's words, split as a shell splits them, run from the repository
+  root with `bash lean/scripts/gate.sh` as their arguments, and the command must
+  run those and exit with their status. A lock the command takes is therefore
+  held exactly while the launcher runs, and a leg the receipt skips never starts
+  it. A wait inside the command counts as validation time, so inputs that change
+  meanwhile fail the leg, and a command that exits without running the launcher
+  fails the leg with the tail of its output. Without the option the launcher
+  runs directly. The option given without `--lean` or `--lean-if-changed`, or
+  naming no command, is a usage error, since a caller would believe the launcher
+  runs through a wrapper that never starts.
 - The launcher refuses a cold `lean/.lake` cache before any build (see
   `lean/README.md`); a missing `lake` binary fails it at `lake build` with the
   shell's command-not-found exit (127), also before any build. Either way a
@@ -167,9 +221,25 @@ no hook, such as a configuration error, keeps its tail.
   merge whose later full battery runs the repository tests: pytest reports
   `SKIPPED` with `disabled by --intake`, and the Lean leg follows the Lean flag
   as it does without the option.
+- `--light` runs a light battery for a hook run before every commit: the
+  structural and reference legs, `wiki update --check` and `wiki lint` on each
+  wiki root holding a changed path, and pre-commit on the changed working files.
+  A changed path is one a commit made now would change: staged, unstaged,
+  deleted and renamed paths, and untracked files that are not ignored. When a
+  changed path under a wiki root is gone, deleted or renamed away, every wiki
+  root is checked, since a link from any root may name it and only that root's
+  lint reads the link; when `.pre-commit-config.yaml` changed, pre-commit runs
+  on every working file. The repository tests run when a changed path is
+  tooling: a path under `tools/`, `tests/` or `scripts/`, or
+  `.pre-commit-config.yaml`, `pyproject.toml` or `uv.lock`; otherwise they
+  report `SKIPPED` with `disabled by --light; no tooling change`. The library
+  licenses and the display gate report `SKIPPED` with `disabled by --light`, an
+  untouched wiki root with `disabled by --light; untouched`, and the Lean leg
+  follows the Lean flag as it does without the option. When Git cannot list the
+  changed paths, every wiki root, working file and test is checked.
 - `--strict` turns a `SKIPPED` leg whose required tool is unavailable (`wiki`,
   `pre-commit`) into `FAIL`; deliberate skips (no Lean flag, `--no-precommit`,
-  `--intake`, a receipt match) stay `SKIPPED`.
+  `--intake`, `--light`, a receipt match) stay `SKIPPED`.
 
 ## Evidence command contract
 
@@ -465,11 +535,12 @@ on findings (`path:line: message` on stdout, advisory notes on stderr):
    whose continuation indents as far) and an inline code span. Absolute paths
    are findings. A relative path that climbs above the repository root at any
    step is a finding (`reference outside the repository`), whatever exists
-   outside the clone. Wikilinks are the wiki tool's: each wiki leg of the gate
-   reads `wiki lint --json` and fails on a stale wikilink (a `link_stale` note)
-   as on any lint issue, such as a relative or outside link. Folder links are
-   checked only for folders the wiki indexes; a link to an excluded folder goes
-   unchecked.
+   outside the clone. A page that is not UTF-8 text is a finding
+   (`not UTF-8 text`), and its references go unchecked. Wikilinks are the wiki
+   tool's: each wiki leg of the gate reads `wiki lint --json` and fails on a
+   stale wikilink (a `link_stale` note) as on any lint issue, such as a relative
+   or outside link. Folder links are checked only for folders the wiki indexes;
+   a link to an excluded folder goes unchecked.
 2. Generated files regenerate to an empty diff: the ledger and the standing
    view, each reported as missing or stale by name. The ledger scan's own
    findings surface here too: malformed claim frontmatter and, inside
@@ -595,7 +666,7 @@ byte-exact copies that are never edited to satisfy a check.
 
 ### Gate battery command
 
-`collatz gate [--path <repo root>] [--lean | --lean-if-changed] [--intake] [--strict] [--settled] [--precommit/--no-precommit]`
+`collatz gate [--path <repo root>] [--lean | --lean-if-changed [--lean-partial]] [--lean-wrapper <command>] [--intake] [--light] [--strict] [--settled] [--precommit/--no-precommit]`
 runs the whole binding convention-6 battery as one command, printing and exiting
 under the gate output contract above: both generated views current, the problem
 and claim pages consistent with the claims schema (the `problem claims` leg,
@@ -698,15 +769,16 @@ reference linter, the display gate, plus the conditional legs — pytest when
 `tools/`, `tests/`, root `pyproject.toml`, or root `uv.lock` is touched,
 pre-commit on the touched paths the configuration's top-level `files` and
 `exclude` patterns cover, read from `.pre-commit-config.yaml` as the gate reads
-them; a `lean/` touch is FLAGGED (build, audit, and self-test stamp validation
-owed, never silently certified). A recorded waiver — `--admit CHECK:path` paired
-in order with `--warrant '<text>'` — prints a `[WAIVED]` verdict line carrying
-the warrant, so the screen's output is the complete decision record: re-running
-with the recorded waivers reproduces the decision, not just the blocks. Unused
-admissions are disclosed as notes. C6 and the baseline lint every wiki root
-present and read `wiki lint --json` as the gate's wiki legs do, failing on an
-issue or a stale-wikilink note; a stale cross-root link shows on the root that
-holds the linking page, so a candidate can break a root it never touches.
+them; a `lean/` touch is FLAGGED (build, audit, self-test stamp validation, and
+kernel replay owed, never silently certified). A recorded waiver —
+`--admit CHECK:path` paired in order with `--warrant '<text>'` — prints a
+`[WAIVED]` verdict line carrying the warrant, so the screen's output is the
+complete decision record: re-running with the recorded waivers reproduces the
+decision, not just the blocks. Unused admissions are disclosed as notes. C6 and
+the baseline lint every wiki root present and read `wiki lint --json` as the
+gate's wiki legs do, failing on an issue or a stale-wikilink note; a stale
+cross-root link shows on the root that holds the linking page, so a candidate
+can break a root it never touches.
 
 The CLI rejects malformed allocation blocks, empty docket/custody components,
 and unpaired admissions before inspecting the repository. Malformed candidate
@@ -714,7 +786,8 @@ claim IDs or tiers produce BLOCK findings rather than aborting the decision
 record. C6 emits one verdict with BLOCK taking precedence over FLAG, and FLAG
 over PASS; failed commands retain bounded, single-line diagnostics from both
 output streams. Unavailable pre-commit is a FLAG, never PASS. Failed Git file
-enumeration blocks C6 before any mutating hook runs.
+enumeration, or a pre-commit configuration whose top-level filters cannot be
+read, blocks C6 before any mutating hook runs.
 
 Screened Python commands load the rehearsed checkout's own `tools` package and
 root `pyproject.toml`, with a fresh bytecode cache per subprocess. The

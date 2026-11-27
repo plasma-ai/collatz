@@ -25,8 +25,7 @@ What this checks
    every depth-k word count over 1..N satisfies |count(w, N) -
    N 2^(-k)| <= 2^j, and each word's realizers fill exactly the
    residue classes the level-map theorem predicts.
-5. The consistency remark: sigma(10) = 1 under T_minus (the cycle
-   lives inside the finite-stopping-time set).
+5. The consistency remark: sigma(10) = 1 under T_minus.
 
 Exact integer arithmetic only; no floats. Deterministic.
 Exit 0 iff all checks pass.

@@ -6,7 +6,7 @@ desc: |
   every subset of Z_n of size more than n - f(n) is a sumset A+A, improving
   O~(n^(2/3)).
 created: 2026-10-08T14:54:07Z
-updated: 2026-10-08T14:54:07Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -27,7 +27,7 @@ O(n^{3/5})$. Specifically, let $G$ be an abelian group of size $n$. Then
 there exists a subset of $G$ of size at least $n-\tilde O(n^{3/5})$ which
 cannot be represented as a sumset $A+A$ for $A\subset G$."
 
-The second sentence holds in every abelian group of size $n$; the case
+The second sentence is stated for every abelian group of size $n$; the case
 $G=\mathbb Z_n$ is the bound on Green's $f(n)$. The proof (pp. 11--12)
 takes the edge probability $p=\xi'n^{-2/5}(\log n)^{19/10}$ for a
 sufficiently large constant $\xi'$.

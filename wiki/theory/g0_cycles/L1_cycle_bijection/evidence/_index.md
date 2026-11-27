@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:35:50Z
-updated: 2026-10-08T00:02:50Z
+updated: 2026-11-11T03:04:35Z
 ---
 
 # theory/g0_cycles/L1_cycle_bijection/evidence
@@ -16,12 +16,13 @@ updated: 2026-10-08T00:02:50Z
 
 [[theory/g0_cycles/L1_cycle_bijection/evidence/main.py|main.py]]: ...
 
-[[theory/g0_cycles/L1_cycle_bijection/evidence/verify/_index|verify/]]: Independent verification records for L1: refutation_review/
-holds the fresh-context refutation-charge whole-claim review as of
-2026-09-18 -- the reviewer's report (verdict refutation-failed on
-the whole statement) with its runnable set-level leg and six planted
-controls, and the grade (PASS; tier 1 asserted, the acceptance L1's tier 1
-cites; tier 2 not asserted) -- the record the card's tier 1 cites.
+[[theory/g0_cycles/L1_cycle_bijection/evidence/verify/_index|verify/]]: Independent verification records for L1, one per review cycle:
+refutation_review/ holds the review of the statement as of 2026-09-18
+(verdict refutation-failed; grade PASS with tier 1 asserted for that
+statement, whose closing sentence differs from the card's), and
+refutation_review_2/ the fresh blind review of the repaired statement as
+frozen at 2026-11-11T00:19:14Z (verdict refutation-failed; D1-D8, none
+load-bearing; an earlier VOID grade; the PASS grade that L1's tier 1 cites).
 
 ***
 

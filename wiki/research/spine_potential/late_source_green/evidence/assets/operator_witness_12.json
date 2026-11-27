@@ -1,0 +1,22 @@
+{
+  "depth": 12,
+  "endpoint": 2308,
+  "denominator": 4294967296,
+  "summed_lower_numerator": 7197083902,
+  "sources": [
+    {
+      "m": 63422,
+      "y": 2308,
+      "o": 72,
+      "t": 119,
+      "lower_numerator": 3751297303
+    },
+    {
+      "m": 42281,
+      "y": 2308,
+      "o": 73,
+      "t": 120,
+      "lower_numerator": 3445786599
+    }
+  ]
+}

@@ -1,0 +1,10667 @@
+{
+  "records": [
+    {
+      "state": [
+        0,
+        -19431
+      ],
+      "carry": -408051,
+      "valuation": 0,
+      "odd_carry": -408051,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              408051,
+              1
+            ],
+            [
+              612079,
+              1
+            ],
+            [
+              918121,
+              6
+            ]
+          ],
+          "exponent_sum": 8
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -408051,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -18443
+      ],
+      "carry": -387303,
+      "valuation": 0,
+      "odd_carry": -387303,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              387303,
+              1
+            ],
+            [
+              580957,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -387303,
+              4
+            ],
+            [
+              -72619,
+              2
+            ]
+          ],
+          "exponent_sum": 6
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -12954
+      ],
+      "carry": -272034,
+      "valuation": 1,
+      "odd_carry": -136017,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              136017,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -136017,
+              1
+            ],
+            [
+              -204023,
+              5
+            ]
+          ],
+          "exponent_sum": 6
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -2751
+      ],
+      "carry": -57771,
+      "valuation": 0,
+      "odd_carry": -57771,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              57771,
+              1
+            ],
+            [
+              86659,
+              1
+            ],
+            [
+              129991,
+              1
+            ],
+            [
+              194989,
+              2
+            ]
+          ],
+          "exponent_sum": 5
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -57771,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -1834
+      ],
+      "carry": -38514,
+      "valuation": 1,
+      "odd_carry": -19257,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              19257,
+              4
+            ],
+            [
+              3611,
+              1
+            ],
+            [
+              5419,
+              1
+            ],
+            [
+              8131,
+              1
+            ],
+            [
+              12199,
+              1
+            ],
+            [
+              18301,
+              2
+            ]
+          ],
+          "exponent_sum": 10
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -19257,
+              1
+            ],
+            [
+              -28883,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -1269
+      ],
+      "carry": -26649,
+      "valuation": 0,
+      "odd_carry": -26649,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              26649,
+              4
+            ],
+            [
+              4997,
+              2
+            ]
+          ],
+          "exponent_sum": 6
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -26649,
+              1
+            ],
+            [
+              -39971,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -1059
+      ],
+      "carry": -22239,
+      "valuation": 0,
+      "odd_carry": -22239,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              22239,
+              1
+            ],
+            [
+              33361,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -22239,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -927
+      ],
+      "carry": -19467,
+      "valuation": 0,
+      "odd_carry": -19467,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              19467,
+              1
+            ],
+            [
+              29203,
+              1
+            ],
+            [
+              43807,
+              1
+            ],
+            [
+              65713,
+              3
+            ]
+          ],
+          "exponent_sum": 6
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -19467,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -846
+      ],
+      "carry": -17766,
+      "valuation": 1,
+      "odd_carry": -8883,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              8883,
+              1
+            ],
+            [
+              13327,
+              1
+            ],
+            [
+              19993,
+              4
+            ],
+            [
+              3749,
+              2
+            ]
+          ],
+          "exponent_sum": 8
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -8883,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -723
+      ],
+      "carry": -15183,
+      "valuation": 0,
+      "odd_carry": -15183,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              15183,
+              1
+            ],
+            [
+              22777,
+              4
+            ],
+            [
+              4271,
+              1
+            ],
+            [
+              6409,
+              5
+            ]
+          ],
+          "exponent_sum": 11
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -15183,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -706
+      ],
+      "carry": -14826,
+      "valuation": 1,
+      "odd_carry": -7413,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              7413,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -7413,
+              1
+            ],
+            [
+              -11117,
+              1
+            ],
+            [
+              -16673,
+              1
+            ],
+            [
+              -25007,
+              3
+            ]
+          ],
+          "exponent_sum": 6
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -691
+      ],
+      "carry": -14511,
+      "valuation": 0,
+      "odd_carry": -14511,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              14511,
+              1
+            ],
+            [
+              21769,
+              5
+            ]
+          ],
+          "exponent_sum": 6
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -14511,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -649
+      ],
+      "carry": -13629,
+      "valuation": 0,
+      "odd_carry": -13629,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              13629,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -13629,
+              1
+            ],
+            [
+              -20441,
+              1
+            ],
+            [
+              -30659,
+              2
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -618
+      ],
+      "carry": -12978,
+      "valuation": 1,
+      "odd_carry": -6489,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              6489,
+              4
+            ],
+            [
+              1217,
+              3
+            ]
+          ],
+          "exponent_sum": 7
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -6489,
+              1
+            ],
+            [
+              -9731,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -591
+      ],
+      "carry": -12411,
+      "valuation": 0,
+      "odd_carry": -12411,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              12411,
+              1
+            ],
+            [
+              18619,
+              1
+            ],
+            [
+              27931,
+              1
+            ],
+            [
+              41899,
+              1
+            ],
+            [
+              62851,
+              1
+            ],
+            [
+              94279,
+              1
+            ],
+            [
+              141421,
+              2
+            ]
+          ],
+          "exponent_sum": 8
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -12411,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -564
+      ],
+      "carry": -11844,
+      "valuation": 2,
+      "odd_carry": -2961,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              2961,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -2961,
+              1
+            ],
+            [
+              -4439,
+              10
+            ],
+            [
+              -13,
+              1
+            ],
+            [
+              -17,
+              1
+            ],
+            [
+              -23,
+              6
+            ]
+          ],
+          "exponent_sum": 19
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -541
+      ],
+      "carry": -11361,
+      "valuation": 0,
+      "odd_carry": -11361,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              11361,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -11361,
+              1
+            ],
+            [
+              -17039,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -513
+      ],
+      "carry": -10773,
+      "valuation": 0,
+      "odd_carry": -10773,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              10773,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -10773,
+              1
+            ],
+            [
+              -16157,
+              1
+            ],
+            [
+              -24233,
+              1
+            ],
+            [
+              -36347,
+              2
+            ]
+          ],
+          "exponent_sum": 5
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -447
+      ],
+      "carry": -9387,
+      "valuation": 0,
+      "odd_carry": -9387,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              9387,
+              1
+            ],
+            [
+              14083,
+              1
+            ],
+            [
+              21127,
+              1
+            ],
+            [
+              31693,
+              2
+            ]
+          ],
+          "exponent_sum": 5
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -9387,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -412
+      ],
+      "carry": -8652,
+      "valuation": 2,
+      "odd_carry": -2163,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              2163,
+              1
+            ],
+            [
+              3247,
+              1
+            ],
+            [
+              4873,
+              5
+            ]
+          ],
+          "exponent_sum": 7
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -2163,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -394
+      ],
+      "carry": -8274,
+      "valuation": 1,
+      "odd_carry": -4137,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              4137,
+              7
+            ],
+            [
+              97,
+              3
+            ]
+          ],
+          "exponent_sum": 10
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -4137,
+              1
+            ],
+            [
+              -6203,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -376
+      ],
+      "carry": -7896,
+      "valuation": 3,
+      "odd_carry": -987,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              987,
+              1
+            ],
+            [
+              1483,
+              1
+            ],
+            [
+              2227,
+              1
+            ],
+            [
+              3343,
+              1
+            ],
+            [
+              5017,
+              4
+            ],
+            [
+              941,
+              2
+            ]
+          ],
+          "exponent_sum": 10
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -987,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -342
+      ],
+      "carry": -7182,
+      "valuation": 1,
+      "odd_carry": -3591,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              3591,
+              1
+            ],
+            [
+              5389,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -3591,
+              4
+            ],
+            [
+              -673,
+              1
+            ],
+            [
+              -1007,
+              3
+            ]
+          ],
+          "exponent_sum": 8
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -298
+      ],
+      "carry": -6258,
+      "valuation": 1,
+      "odd_carry": -3129,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              3129,
+              4
+            ],
+            [
+              587,
+              1
+            ],
+            [
+              883,
+              1
+            ],
+            [
+              1327,
+              1
+            ],
+            [
+              1993,
+              5
+            ]
+          ],
+          "exponent_sum": 12
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -3129,
+              1
+            ],
+            [
+              -4691,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -267
+      ],
+      "carry": -5607,
+      "valuation": 0,
+      "odd_carry": -5607,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              5607,
+              1
+            ],
+            [
+              8413,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -5607,
+              4
+            ],
+            [
+              -1051,
+              2
+            ]
+          ],
+          "exponent_sum": 6
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -228
+      ],
+      "carry": -4788,
+      "valuation": 2,
+      "odd_carry": -1197,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              1197,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -1197,
+              1
+            ],
+            [
+              -1793,
+              1
+            ],
+            [
+              -2687,
+              3
+            ]
+          ],
+          "exponent_sum": 5
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -217
+      ],
+      "carry": -4557,
+      "valuation": 0,
+      "odd_carry": -4557,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              4557,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -4557,
+              1
+            ],
+            [
+              -6833,
+              1
+            ],
+            [
+              -10247,
+              4
+            ],
+            [
+              -1921,
+              1
+            ],
+            [
+              -2879,
+              3
+            ]
+          ],
+          "exponent_sum": 10
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -178
+      ],
+      "carry": -3738,
+      "valuation": 1,
+      "odd_carry": -1869,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              1869,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -1869,
+              1
+            ],
+            [
+              -2801,
+              1
+            ],
+            [
+              -4199,
+              4
+            ],
+            [
+              -787,
+              2
+            ]
+          ],
+          "exponent_sum": 8
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -157
+      ],
+      "carry": -3297,
+      "valuation": 0,
+      "odd_carry": -3297,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              3297,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -3297,
+              1
+            ],
+            [
+              -4943,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -152
+      ],
+      "carry": -3192,
+      "valuation": 3,
+      "odd_carry": -399,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              399,
+              1
+            ],
+            [
+              601,
+              4
+            ],
+            [
+              113,
+              3
+            ]
+          ],
+          "exponent_sum": 8
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -399,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -151
+      ],
+      "carry": -3171,
+      "valuation": 0,
+      "odd_carry": -3171,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              3171,
+              1
+            ],
+            [
+              4759,
+              1
+            ],
+            [
+              7141,
+              2
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -3171,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -121
+      ],
+      "carry": -2541,
+      "valuation": 0,
+      "odd_carry": -2541,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              2541,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -2541,
+              1
+            ],
+            [
+              -3809,
+              1
+            ],
+            [
+              -5711,
+              3
+            ]
+          ],
+          "exponent_sum": 5
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -117
+      ],
+      "carry": -2457,
+      "valuation": 0,
+      "odd_carry": -2457,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              2457,
+              4
+            ],
+            [
+              461,
+              2
+            ]
+          ],
+          "exponent_sum": 6
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -2457,
+              1
+            ],
+            [
+              -3683,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -99
+      ],
+      "carry": -2079,
+      "valuation": 0,
+      "odd_carry": -2079,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              2079,
+              1
+            ],
+            [
+              3121,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -2079,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -92
+      ],
+      "carry": -1932,
+      "valuation": 2,
+      "odd_carry": -483,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              483,
+              1
+            ],
+            [
+              727,
+              1
+            ],
+            [
+              1093,
+              2
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -483,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -81
+      ],
+      "carry": -1701,
+      "valuation": 0,
+      "odd_carry": -1701,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              1701,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -1701,
+              1
+            ],
+            [
+              -2549,
+              1
+            ],
+            [
+              -3821,
+              1
+            ],
+            [
+              -5729,
+              1
+            ],
+            [
+              -8591,
+              3
+            ]
+          ],
+          "exponent_sum": 7
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -78
+      ],
+      "carry": -1638,
+      "valuation": 1,
+      "odd_carry": -819,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              819,
+              1
+            ],
+            [
+              1231,
+              1
+            ],
+            [
+              1849,
+              4
+            ],
+            [
+              347,
+              1
+            ],
+            [
+              523,
+              1
+            ],
+            [
+              787,
+              1
+            ],
+            [
+              1183,
+              1
+            ],
+            [
+              1777,
+              3
+            ]
+          ],
+          "exponent_sum": 13
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -819,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -66
+      ],
+      "carry": -1386,
+      "valuation": 1,
+      "odd_carry": -693,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              693,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -693,
+              1
+            ],
+            [
+              -1037,
+              1
+            ],
+            [
+              -1553,
+              1
+            ],
+            [
+              -2327,
+              6
+            ]
+          ],
+          "exponent_sum": 9
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -63
+      ],
+      "carry": -1323,
+      "valuation": 0,
+      "odd_carry": -1323,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              1323,
+              1
+            ],
+            [
+              1987,
+              1
+            ],
+            [
+              2983,
+              1
+            ],
+            [
+              4477,
+              2
+            ]
+          ],
+          "exponent_sum": 5
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -1323,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -57
+      ],
+      "carry": -1197,
+      "valuation": 0,
+      "odd_carry": -1197,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              1197,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -1197,
+              1
+            ],
+            [
+              -1793,
+              1
+            ],
+            [
+              -2687,
+              3
+            ]
+          ],
+          "exponent_sum": 5
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -54
+      ],
+      "carry": -1134,
+      "valuation": 1,
+      "odd_carry": -567,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              567,
+              1
+            ],
+            [
+              853,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -567,
+              5
+            ]
+          ],
+          "exponent_sum": 5
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -52
+      ],
+      "carry": -1092,
+      "valuation": 2,
+      "odd_carry": -273,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              273,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -273,
+              1
+            ],
+            [
+              -407,
+              6
+            ]
+          ],
+          "exponent_sum": 7
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -51
+      ],
+      "carry": -1071,
+      "valuation": 0,
+      "odd_carry": -1071,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              1071,
+              1
+            ],
+            [
+              1609,
+              5
+            ]
+          ],
+          "exponent_sum": 6
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -1071,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -47
+      ],
+      "carry": -987,
+      "valuation": 0,
+      "odd_carry": -987,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              987,
+              1
+            ],
+            [
+              1483,
+              1
+            ],
+            [
+              2227,
+              1
+            ],
+            [
+              3343,
+              1
+            ],
+            [
+              5017,
+              4
+            ],
+            [
+              941,
+              2
+            ]
+          ],
+          "exponent_sum": 10
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -987,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -44
+      ],
+      "carry": -924,
+      "valuation": 2,
+      "odd_carry": -231,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              231,
+              1
+            ],
+            [
+              349,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -231,
+              4
+            ],
+            [
+              -43,
+              2
+            ]
+          ],
+          "exponent_sum": 6
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -42
+      ],
+      "carry": -882,
+      "valuation": 1,
+      "odd_carry": -441,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              441,
+              4
+            ],
+            [
+              83,
+              1
+            ],
+            [
+              127,
+              1
+            ],
+            [
+              193,
+              3
+            ]
+          ],
+          "exponent_sum": 9
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -441,
+              1
+            ],
+            [
+              -659,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -39
+      ],
+      "carry": -819,
+      "valuation": 0,
+      "odd_carry": -819,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              819,
+              1
+            ],
+            [
+              1231,
+              1
+            ],
+            [
+              1849,
+              4
+            ],
+            [
+              347,
+              1
+            ],
+            [
+              523,
+              1
+            ],
+            [
+              787,
+              1
+            ],
+            [
+              1183,
+              1
+            ],
+            [
+              1777,
+              3
+            ]
+          ],
+          "exponent_sum": 13
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -819,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -38
+      ],
+      "carry": -798,
+      "valuation": 1,
+      "odd_carry": -399,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              399,
+              1
+            ],
+            [
+              601,
+              4
+            ],
+            [
+              113,
+              3
+            ]
+          ],
+          "exponent_sum": 8
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -399,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -37
+      ],
+      "carry": -777,
+      "valuation": 0,
+      "odd_carry": -777,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              777,
+              5
+            ]
+          ],
+          "exponent_sum": 5
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -777,
+              1
+            ],
+            [
+              -1163,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -36
+      ],
+      "carry": -756,
+      "valuation": 2,
+      "odd_carry": -189,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              189,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -189,
+              1
+            ],
+            [
+              -281,
+              1
+            ],
+            [
+              -419,
+              2
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -34
+      ],
+      "carry": -714,
+      "valuation": 1,
+      "odd_carry": -357,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              357,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -357,
+              1
+            ],
+            [
+              -533,
+              1
+            ],
+            [
+              -797,
+              1
+            ],
+            [
+              -1193,
+              1
+            ],
+            [
+              -1787,
+              2
+            ]
+          ],
+          "exponent_sum": 6
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -33
+      ],
+      "carry": -693,
+      "valuation": 0,
+      "odd_carry": -693,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              693,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -693,
+              1
+            ],
+            [
+              -1037,
+              1
+            ],
+            [
+              -1553,
+              1
+            ],
+            [
+              -2327,
+              6
+            ]
+          ],
+          "exponent_sum": 9
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -31
+      ],
+      "carry": -651,
+      "valuation": 0,
+      "odd_carry": -651,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              651,
+              1
+            ],
+            [
+              979,
+              1
+            ],
+            [
+              1471,
+              1
+            ],
+            [
+              2209,
+              3
+            ]
+          ],
+          "exponent_sum": 6
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -651,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -29
+      ],
+      "carry": -609,
+      "valuation": 0,
+      "odd_carry": -609,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              609,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -609,
+              1
+            ],
+            [
+              -911,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -28
+      ],
+      "carry": -588,
+      "valuation": 2,
+      "odd_carry": -147,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              147,
+              1
+            ],
+            [
+              223,
+              1
+            ],
+            [
+              337,
+              3
+            ]
+          ],
+          "exponent_sum": 5
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -147,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -27
+      ],
+      "carry": -567,
+      "valuation": 0,
+      "odd_carry": -567,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              567,
+              1
+            ],
+            [
+              853,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -567,
+              5
+            ]
+          ],
+          "exponent_sum": 5
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -24
+      ],
+      "carry": -504,
+      "valuation": 3,
+      "odd_carry": -63,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              63,
+              1
+            ],
+            [
+              97,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -63,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -22
+      ],
+      "carry": -462,
+      "valuation": 1,
+      "odd_carry": -231,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              231,
+              1
+            ],
+            [
+              349,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -231,
+              4
+            ],
+            [
+              -43,
+              2
+            ]
+          ],
+          "exponent_sum": 6
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -21
+      ],
+      "carry": -441,
+      "valuation": 0,
+      "odd_carry": -441,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              441,
+              4
+            ],
+            [
+              83,
+              1
+            ],
+            [
+              127,
+              1
+            ],
+            [
+              193,
+              3
+            ]
+          ],
+          "exponent_sum": 9
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -441,
+              1
+            ],
+            [
+              -659,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -19
+      ],
+      "carry": -399,
+      "valuation": 0,
+      "odd_carry": -399,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              399,
+              1
+            ],
+            [
+              601,
+              4
+            ],
+            [
+              113,
+              3
+            ]
+          ],
+          "exponent_sum": 8
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -399,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -18
+      ],
+      "carry": -378,
+      "valuation": 1,
+      "odd_carry": -189,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              189,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -189,
+              1
+            ],
+            [
+              -281,
+              1
+            ],
+            [
+              -419,
+              2
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -16
+      ],
+      "carry": -336,
+      "valuation": 4,
+      "odd_carry": -21,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              21,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -21,
+              1
+            ],
+            [
+              -29,
+              1
+            ],
+            [
+              -41,
+              1
+            ],
+            [
+              -59,
+              2
+            ]
+          ],
+          "exponent_sum": 5
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -13
+      ],
+      "carry": -273,
+      "valuation": 0,
+      "odd_carry": -273,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              273,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -273,
+              1
+            ],
+            [
+              -407,
+              6
+            ]
+          ],
+          "exponent_sum": 7
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -12
+      ],
+      "carry": -252,
+      "valuation": 2,
+      "odd_carry": -63,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              63,
+              1
+            ],
+            [
+              97,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -63,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -11
+      ],
+      "carry": -231,
+      "valuation": 0,
+      "odd_carry": -231,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              231,
+              1
+            ],
+            [
+              349,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -231,
+              4
+            ],
+            [
+              -43,
+              2
+            ]
+          ],
+          "exponent_sum": 6
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -9
+      ],
+      "carry": -189,
+      "valuation": 0,
+      "odd_carry": -189,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              189,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -189,
+              1
+            ],
+            [
+              -281,
+              1
+            ],
+            [
+              -419,
+              2
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -8
+      ],
+      "carry": -168,
+      "valuation": 3,
+      "odd_carry": -21,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              21,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -21,
+              1
+            ],
+            [
+              -29,
+              1
+            ],
+            [
+              -41,
+              1
+            ],
+            [
+              -59,
+              2
+            ]
+          ],
+          "exponent_sum": 5
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -7
+      ],
+      "carry": -147,
+      "valuation": 0,
+      "odd_carry": -147,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              147,
+              1
+            ],
+            [
+              223,
+              1
+            ],
+            [
+              337,
+              3
+            ]
+          ],
+          "exponent_sum": 5
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -147,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -6
+      ],
+      "carry": -126,
+      "valuation": 1,
+      "odd_carry": -63,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              63,
+              1
+            ],
+            [
+              97,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -63,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -4
+      ],
+      "carry": -84,
+      "valuation": 2,
+      "odd_carry": -21,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              21,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -21,
+              1
+            ],
+            [
+              -29,
+              1
+            ],
+            [
+              -41,
+              1
+            ],
+            [
+              -59,
+              2
+            ]
+          ],
+          "exponent_sum": 5
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -3
+      ],
+      "carry": -63,
+      "valuation": 0,
+      "odd_carry": -63,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              63,
+              1
+            ],
+            [
+              97,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -63,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -2
+      ],
+      "carry": -42,
+      "valuation": 1,
+      "odd_carry": -21,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              21,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -21,
+              1
+            ],
+            [
+              -29,
+              1
+            ],
+            [
+              -41,
+              1
+            ],
+            [
+              -59,
+              2
+            ]
+          ],
+          "exponent_sum": 5
+        }
+      }
+    },
+    {
+      "state": [
+        0,
+        -1
+      ],
+      "carry": -21,
+      "valuation": 0,
+      "odd_carry": -21,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              21,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -21,
+              1
+            ],
+            [
+              -29,
+              1
+            ],
+            [
+              -41,
+              1
+            ],
+            [
+              -59,
+              2
+            ]
+          ],
+          "exponent_sum": 5
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -98361
+      ],
+      "carry": -2065616,
+      "valuation": 4,
+      "odd_carry": -129101,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              129101,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -129101,
+              1
+            ],
+            [
+              -193649,
+              1
+            ],
+            [
+              -290471,
+              4
+            ],
+            [
+              -54463,
+              3
+            ]
+          ],
+          "exponent_sum": 9
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -65574
+      ],
+      "carry": -1377089,
+      "valuation": 0,
+      "odd_carry": -1377089,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              1377089,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -1377089,
+              1
+            ],
+            [
+              -2065631,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -43716
+      ],
+      "carry": -918071,
+      "valuation": 0,
+      "odd_carry": -918071,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              918071,
+              1
+            ],
+            [
+              1377109,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -918071,
+              5
+            ]
+          ],
+          "exponent_sum": 5
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -29144
+      ],
+      "carry": -612059,
+      "valuation": 0,
+      "odd_carry": -612059,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              612059,
+              1
+            ],
+            [
+              918091,
+              1
+            ],
+            [
+              1377139,
+              1
+            ],
+            [
+              2065711,
+              1
+            ],
+            [
+              3098569,
+              5
+            ]
+          ],
+          "exponent_sum": 9
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -612059,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -5166
+      ],
+      "carry": -108521,
+      "valuation": 0,
+      "odd_carry": -108521,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              108521,
+              6
+            ]
+          ],
+          "exponent_sum": 6
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -108521,
+              1
+            ],
+            [
+              -162779,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -4124
+      ],
+      "carry": -86639,
+      "valuation": 0,
+      "odd_carry": -86639,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              86639,
+              1
+            ],
+            [
+              129961,
+              8
+            ]
+          ],
+          "exponent_sum": 9
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -86639,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -3444
+      ],
+      "carry": -72359,
+      "valuation": 0,
+      "odd_carry": -72359,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              72359,
+              1
+            ],
+            [
+              108541,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -72359,
+              4
+            ],
+            [
+              -13567,
+              3
+            ]
+          ],
+          "exponent_sum": 7
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -1782
+      ],
+      "carry": -37457,
+      "valuation": 0,
+      "odd_carry": -37457,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              37457,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -37457,
+              1
+            ],
+            [
+              -56183,
+              5
+            ]
+          ],
+          "exponent_sum": 6
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -1388
+      ],
+      "carry": -29183,
+      "valuation": 0,
+      "odd_carry": -29183,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              29183,
+              1
+            ],
+            [
+              43777,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -29183,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -1188
+      ],
+      "carry": -24983,
+      "valuation": 0,
+      "odd_carry": -24983,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              24983,
+              1
+            ],
+            [
+              37477,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -24983,
+              6
+            ]
+          ],
+          "exponent_sum": 6
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -1134
+      ],
+      "carry": -23849,
+      "valuation": 0,
+      "odd_carry": -23849,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              23849,
+              7
+            ],
+            [
+              559,
+              1
+            ],
+            [
+              841,
+              5
+            ]
+          ],
+          "exponent_sum": 13
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -23849,
+              1
+            ],
+            [
+              -35771,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -809
+      ],
+      "carry": -17024,
+      "valuation": 7,
+      "odd_carry": -133,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              133,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -133,
+              1
+            ],
+            [
+              -197,
+              1
+            ],
+            [
+              -293,
+              1
+            ],
+            [
+              -437,
+              1
+            ],
+            [
+              -653,
+              1
+            ],
+            [
+              -977,
+              1
+            ],
+            [
+              -1463,
+              5
+            ]
+          ],
+          "exponent_sum": 11
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -792
+      ],
+      "carry": -16667,
+      "valuation": 0,
+      "odd_carry": -16667,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              16667,
+              1
+            ],
+            [
+              25003,
+              1
+            ],
+            [
+              37507,
+              1
+            ],
+            [
+              56263,
+              1
+            ],
+            [
+              84397,
+              2
+            ]
+          ],
+          "exponent_sum": 6
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -16667,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -756
+      ],
+      "carry": -15911,
+      "valuation": 0,
+      "odd_carry": -15911,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              15911,
+              1
+            ],
+            [
+              23869,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -15911,
+              4
+            ],
+            [
+              -2983,
+              4
+            ],
+            [
+              -559,
+              3
+            ]
+          ],
+          "exponent_sum": 11
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -668
+      ],
+      "carry": -14063,
+      "valuation": 0,
+      "odd_carry": -14063,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              14063,
+              1
+            ],
+            [
+              21097,
+              6
+            ]
+          ],
+          "exponent_sum": 7
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -14063,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -606
+      ],
+      "carry": -12761,
+      "valuation": 0,
+      "odd_carry": -12761,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              12761,
+              4
+            ],
+            [
+              2393,
+              4
+            ],
+            [
+              449,
+              3
+            ]
+          ],
+          "exponent_sum": 11
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -12761,
+              1
+            ],
+            [
+              -19139,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -528
+      ],
+      "carry": -11123,
+      "valuation": 0,
+      "odd_carry": -11123,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              11123,
+              1
+            ],
+            [
+              16687,
+              1
+            ],
+            [
+              25033,
+              5
+            ]
+          ],
+          "exponent_sum": 7
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -11123,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -513
+      ],
+      "carry": -10808,
+      "valuation": 3,
+      "odd_carry": -1351,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              1351,
+              1
+            ],
+            [
+              2029,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -1351,
+              4
+            ],
+            [
+              -253,
+              1
+            ],
+            [
+              -377,
+              1
+            ],
+            [
+              -563,
+              2
+            ]
+          ],
+          "exponent_sum": 8
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -504
+      ],
+      "carry": -10619,
+      "valuation": 0,
+      "odd_carry": -10619,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              10619,
+              1
+            ],
+            [
+              15931,
+              1
+            ],
+            [
+              23899,
+              1
+            ],
+            [
+              35851,
+              1
+            ],
+            [
+              53779,
+              1
+            ],
+            [
+              80671,
+              1
+            ],
+            [
+              121009,
+              3
+            ]
+          ],
+          "exponent_sum": 9
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -10619,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -489
+      ],
+      "carry": -10304,
+      "valuation": 6,
+      "odd_carry": -161,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              161,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -161,
+              1
+            ],
+            [
+              -239,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -404
+      ],
+      "carry": -8519,
+      "valuation": 0,
+      "odd_carry": -8519,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              8519,
+              1
+            ],
+            [
+              12781,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -8519,
+              4
+            ],
+            [
+              -1597,
+              1
+            ],
+            [
+              -2393,
+              1
+            ],
+            [
+              -3587,
+              2
+            ]
+          ],
+          "exponent_sum": 8
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -398
+      ],
+      "carry": -8393,
+      "valuation": 0,
+      "odd_carry": -8393,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              8393,
+              5
+            ]
+          ],
+          "exponent_sum": 5
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -8393,
+              1
+            ],
+            [
+              -12587,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -353
+      ],
+      "carry": -7448,
+      "valuation": 3,
+      "odd_carry": -931,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              931,
+              1
+            ],
+            [
+              1399,
+              1
+            ],
+            [
+              2101,
+              2
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -931,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -342
+      ],
+      "carry": -7217,
+      "valuation": 0,
+      "odd_carry": -7217,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              7217,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -7217,
+              1
+            ],
+            [
+              -10823,
+              4
+            ],
+            [
+              -2029,
+              1
+            ],
+            [
+              -3041,
+              1
+            ],
+            [
+              -4559,
+              3
+            ]
+          ],
+          "exponent_sum": 10
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -336
+      ],
+      "carry": -7091,
+      "valuation": 0,
+      "odd_carry": -7091,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              7091,
+              1
+            ],
+            [
+              10639,
+              1
+            ],
+            [
+              15961,
+              4
+            ],
+            [
+              2993,
+              3
+            ]
+          ],
+          "exponent_sum": 9
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -7091,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -326
+      ],
+      "carry": -6881,
+      "valuation": 0,
+      "odd_carry": -6881,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              6881,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -6881,
+              1
+            ],
+            [
+              -10319,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -288
+      ],
+      "carry": -6083,
+      "valuation": 0,
+      "odd_carry": -6083,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              6083,
+              1
+            ],
+            [
+              9127,
+              1
+            ],
+            [
+              13693,
+              2
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -6083,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -233
+      ],
+      "carry": -4928,
+      "valuation": 6,
+      "odd_carry": -77,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              77,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -77,
+              1
+            ],
+            [
+              -113,
+              1
+            ],
+            [
+              -167,
+              4
+            ],
+            [
+              -31,
+              3
+            ]
+          ],
+          "exponent_sum": 9
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -228
+      ],
+      "carry": -4823,
+      "valuation": 0,
+      "odd_carry": -4823,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              4823,
+              1
+            ],
+            [
+              7237,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -4823,
+              7
+            ],
+            [
+              -113,
+              1
+            ],
+            [
+              -167,
+              4
+            ],
+            [
+              -31,
+              3
+            ]
+          ],
+          "exponent_sum": 15
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -224
+      ],
+      "carry": -4739,
+      "valuation": 0,
+      "odd_carry": -4739,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              4739,
+              1
+            ],
+            [
+              7111,
+              1
+            ],
+            [
+              10669,
+              2
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -4739,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -201
+      ],
+      "carry": -4256,
+      "valuation": 5,
+      "odd_carry": -133,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              133,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -133,
+              1
+            ],
+            [
+              -197,
+              1
+            ],
+            [
+              -293,
+              1
+            ],
+            [
+              -437,
+              1
+            ],
+            [
+              -653,
+              1
+            ],
+            [
+              -977,
+              1
+            ],
+            [
+              -1463,
+              5
+            ]
+          ],
+          "exponent_sum": 11
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -192
+      ],
+      "carry": -4067,
+      "valuation": 0,
+      "odd_carry": -4067,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              4067,
+              1
+            ],
+            [
+              6103,
+              1
+            ],
+            [
+              9157,
+              2
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -4067,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -188
+      ],
+      "carry": -3983,
+      "valuation": 0,
+      "odd_carry": -3983,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              3983,
+              1
+            ],
+            [
+              5977,
+              4
+            ],
+            [
+              1121,
+              3
+            ]
+          ],
+          "exponent_sum": 8
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -3983,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -153
+      ],
+      "carry": -3248,
+      "valuation": 4,
+      "odd_carry": -203,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              203,
+              1
+            ],
+            [
+              307,
+              1
+            ],
+            [
+              463,
+              1
+            ],
+            [
+              697,
+              4
+            ],
+            [
+              131,
+              1
+            ],
+            [
+              199,
+              1
+            ],
+            [
+              301,
+              2
+            ]
+          ],
+          "exponent_sum": 11
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -203,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -108
+      ],
+      "carry": -2303,
+      "valuation": 0,
+      "odd_carry": -2303,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              2303,
+              1
+            ],
+            [
+              3457,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -2303,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -102
+      ],
+      "carry": -2177,
+      "valuation": 0,
+      "odd_carry": -2177,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              2177,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -2177,
+              1
+            ],
+            [
+              -3263,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -94
+      ],
+      "carry": -2009,
+      "valuation": 0,
+      "odd_carry": -2009,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              2009,
+              4
+            ],
+            [
+              377,
+              4
+            ],
+            [
+              71,
+              1
+            ],
+            [
+              109,
+              2
+            ]
+          ],
+          "exponent_sum": 11
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -2009,
+              1
+            ],
+            [
+              -3011,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -92
+      ],
+      "carry": -1967,
+      "valuation": 0,
+      "odd_carry": -1967,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              1967,
+              1
+            ],
+            [
+              2953,
+              5
+            ]
+          ],
+          "exponent_sum": 6
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -1967,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -72
+      ],
+      "carry": -1547,
+      "valuation": 0,
+      "odd_carry": -1547,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              1547,
+              1
+            ],
+            [
+              2323,
+              1
+            ],
+            [
+              3487,
+              1
+            ],
+            [
+              5233,
+              3
+            ]
+          ],
+          "exponent_sum": 6
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -1547,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -68
+      ],
+      "carry": -1463,
+      "valuation": 0,
+      "odd_carry": -1463,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              1463,
+              1
+            ],
+            [
+              2197,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -1463,
+              5
+            ]
+          ],
+          "exponent_sum": 5
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -64
+      ],
+      "carry": -1379,
+      "valuation": 0,
+      "odd_carry": -1379,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              1379,
+              1
+            ],
+            [
+              2071,
+              1
+            ],
+            [
+              3109,
+              2
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -1379,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -57
+      ],
+      "carry": -1232,
+      "valuation": 4,
+      "odd_carry": -77,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              77,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -77,
+              1
+            ],
+            [
+              -113,
+              1
+            ],
+            [
+              -167,
+              4
+            ],
+            [
+              -31,
+              3
+            ]
+          ],
+          "exponent_sum": 9
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -56
+      ],
+      "carry": -1211,
+      "valuation": 0,
+      "odd_carry": -1211,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              1211,
+              1
+            ],
+            [
+              1819,
+              1
+            ],
+            [
+              2731,
+              1
+            ],
+            [
+              4099,
+              1
+            ],
+            [
+              6151,
+              1
+            ],
+            [
+              9229,
+              2
+            ]
+          ],
+          "exponent_sum": 7
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -1211,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -49
+      ],
+      "carry": -1064,
+      "valuation": 3,
+      "odd_carry": -133,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              133,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -133,
+              1
+            ],
+            [
+              -197,
+              1
+            ],
+            [
+              -293,
+              1
+            ],
+            [
+              -437,
+              1
+            ],
+            [
+              -653,
+              1
+            ],
+            [
+              -977,
+              1
+            ],
+            [
+              -1463,
+              5
+            ]
+          ],
+          "exponent_sum": 11
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -48
+      ],
+      "carry": -1043,
+      "valuation": 0,
+      "odd_carry": -1043,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              1043,
+              1
+            ],
+            [
+              1567,
+              1
+            ],
+            [
+              2353,
+              3
+            ]
+          ],
+          "exponent_sum": 5
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -1043,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -44
+      ],
+      "carry": -959,
+      "valuation": 0,
+      "odd_carry": -959,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              959,
+              1
+            ],
+            [
+              1441,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -959,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -38
+      ],
+      "carry": -833,
+      "valuation": 0,
+      "odd_carry": -833,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              833,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -833,
+              1
+            ],
+            [
+              -1247,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -36
+      ],
+      "carry": -791,
+      "valuation": 0,
+      "odd_carry": -791,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              791,
+              1
+            ],
+            [
+              1189,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -791,
+              6
+            ]
+          ],
+          "exponent_sum": 6
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -24
+      ],
+      "carry": -539,
+      "valuation": 0,
+      "odd_carry": -539,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              539,
+              1
+            ],
+            [
+              811,
+              1
+            ],
+            [
+              1219,
+              1
+            ],
+            [
+              1831,
+              1
+            ],
+            [
+              2749,
+              2
+            ]
+          ],
+          "exponent_sum": 6
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -539,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -17
+      ],
+      "carry": -392,
+      "valuation": 3,
+      "odd_carry": -49,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              49,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -49,
+              1
+            ],
+            [
+              -71,
+              4
+            ],
+            [
+              -13,
+              1
+            ],
+            [
+              -17,
+              1
+            ],
+            [
+              -23,
+              6
+            ]
+          ],
+          "exponent_sum": 13
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -14
+      ],
+      "carry": -329,
+      "valuation": 0,
+      "odd_carry": -329,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              329,
+              5
+            ]
+          ],
+          "exponent_sum": 5
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -329,
+              1
+            ],
+            [
+              -491,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -12
+      ],
+      "carry": -287,
+      "valuation": 0,
+      "odd_carry": -287,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              287,
+              1
+            ],
+            [
+              433,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -287,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -9
+      ],
+      "carry": -224,
+      "valuation": 5,
+      "odd_carry": -7,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              7,
+              1
+            ],
+            [
+              13,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -7,
+              4
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "exponent_sum": 8
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -8
+      ],
+      "carry": -203,
+      "valuation": 0,
+      "odd_carry": -203,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              203,
+              1
+            ],
+            [
+              307,
+              1
+            ],
+            [
+              463,
+              1
+            ],
+            [
+              697,
+              4
+            ],
+            [
+              131,
+              1
+            ],
+            [
+              199,
+              1
+            ],
+            [
+              301,
+              2
+            ]
+          ],
+          "exponent_sum": 11
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -203,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -6
+      ],
+      "carry": -161,
+      "valuation": 0,
+      "odd_carry": -161,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              161,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -161,
+              1
+            ],
+            [
+              -239,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -4
+      ],
+      "carry": -119,
+      "valuation": 0,
+      "odd_carry": -119,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              119,
+              1
+            ],
+            [
+              181,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -119,
+              5
+            ]
+          ],
+          "exponent_sum": 5
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        -1
+      ],
+      "carry": -56,
+      "valuation": 3,
+      "odd_carry": -7,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              7,
+              1
+            ],
+            [
+              13,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -7,
+              4
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "exponent_sum": 8
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        7
+      ],
+      "carry": 112,
+      "valuation": 4,
+      "odd_carry": 7,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -7,
+              4
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "exponent_sum": 8
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              7,
+              1
+            ],
+            [
+              13,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        8
+      ],
+      "carry": 133,
+      "valuation": 0,
+      "odd_carry": 133,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -133,
+              1
+            ],
+            [
+              -197,
+              1
+            ],
+            [
+              -293,
+              1
+            ],
+            [
+              -437,
+              1
+            ],
+            [
+              -653,
+              1
+            ],
+            [
+              -977,
+              1
+            ],
+            [
+              -1463,
+              5
+            ]
+          ],
+          "exponent_sum": 11
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              133,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        12
+      ],
+      "carry": 217,
+      "valuation": 0,
+      "odd_carry": 217,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -217,
+              1
+            ],
+            [
+              -323,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              217,
+              4
+            ],
+            [
+              41,
+              7
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "exponent_sum": 14
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        16
+      ],
+      "carry": 301,
+      "valuation": 0,
+      "odd_carry": 301,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -301,
+              1
+            ],
+            [
+              -449,
+              1
+            ],
+            [
+              -671,
+              3
+            ]
+          ],
+          "exponent_sum": 5
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              301,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        18
+      ],
+      "carry": 343,
+      "valuation": 0,
+      "odd_carry": 343,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -343,
+              10
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "exponent_sum": 14
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              343,
+              1
+            ],
+            [
+              517,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        24
+      ],
+      "carry": 469,
+      "valuation": 0,
+      "odd_carry": 469,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -469,
+              1
+            ],
+            [
+              -701,
+              1
+            ],
+            [
+              -1049,
+              1
+            ],
+            [
+              -1571,
+              2
+            ]
+          ],
+          "exponent_sum": 5
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              469,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        26
+      ],
+      "carry": 511,
+      "valuation": 0,
+      "odd_carry": 511,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -511,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              511,
+              1
+            ],
+            [
+              769,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        28
+      ],
+      "carry": 553,
+      "valuation": 0,
+      "odd_carry": 553,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -553,
+              1
+            ],
+            [
+              -827,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              553,
+              7
+            ],
+            [
+              13,
+              2
+            ]
+          ],
+          "exponent_sum": 9
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        31
+      ],
+      "carry": 616,
+      "valuation": 3,
+      "odd_carry": 77,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -77,
+              1
+            ],
+            [
+              -113,
+              1
+            ],
+            [
+              -167,
+              4
+            ],
+            [
+              -31,
+              3
+            ]
+          ],
+          "exponent_sum": 9
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              77,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        32
+      ],
+      "carry": 637,
+      "valuation": 0,
+      "odd_carry": 637,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -637,
+              1
+            ],
+            [
+              -953,
+              1
+            ],
+            [
+              -1427,
+              2
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              637,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        34
+      ],
+      "carry": 679,
+      "valuation": 0,
+      "odd_carry": 679,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -679,
+              4
+            ],
+            [
+              -127,
+              3
+            ]
+          ],
+          "exponent_sum": 7
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              679,
+              1
+            ],
+            [
+              1021,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        36
+      ],
+      "carry": 721,
+      "valuation": 0,
+      "odd_carry": 721,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -721,
+              1
+            ],
+            [
+              -1079,
+              5
+            ]
+          ],
+          "exponent_sum": 6
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              721,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        39
+      ],
+      "carry": 784,
+      "valuation": 4,
+      "odd_carry": 49,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -49,
+              1
+            ],
+            [
+              -71,
+              4
+            ],
+            [
+              -13,
+              1
+            ],
+            [
+              -17,
+              1
+            ],
+            [
+              -23,
+              6
+            ]
+          ],
+          "exponent_sum": 13
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              49,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        42
+      ],
+      "carry": 847,
+      "valuation": 0,
+      "odd_carry": 847,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -847,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              847,
+              1
+            ],
+            [
+              1273,
+              4
+            ],
+            [
+              239,
+              1
+            ],
+            [
+              361,
+              6
+            ]
+          ],
+          "exponent_sum": 12
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        44
+      ],
+      "carry": 889,
+      "valuation": 0,
+      "odd_carry": 889,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -889,
+              1
+            ],
+            [
+              -1331,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              889,
+              4
+            ],
+            [
+              167,
+              1
+            ],
+            [
+              253,
+              2
+            ]
+          ],
+          "exponent_sum": 7
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        48
+      ],
+      "carry": 973,
+      "valuation": 0,
+      "odd_carry": 973,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -973,
+              1
+            ],
+            [
+              -1457,
+              1
+            ],
+            [
+              -2183,
+              4
+            ],
+            [
+              -409,
+              1
+            ],
+            [
+              -611,
+              2
+            ]
+          ],
+          "exponent_sum": 9
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              973,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        52
+      ],
+      "carry": 1057,
+      "valuation": 0,
+      "odd_carry": 1057,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -1057,
+              1
+            ],
+            [
+              -1583,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              1057,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        56
+      ],
+      "carry": 1141,
+      "valuation": 0,
+      "odd_carry": 1141,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -1141,
+              1
+            ],
+            [
+              -1709,
+              1
+            ],
+            [
+              -2561,
+              1
+            ],
+            [
+              -3839,
+              3
+            ]
+          ],
+          "exponent_sum": 6
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              1141,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        58
+      ],
+      "carry": 1183,
+      "valuation": 0,
+      "odd_carry": 1183,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -1183,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              1183,
+              1
+            ],
+            [
+              1777,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        63
+      ],
+      "carry": 1288,
+      "valuation": 3,
+      "odd_carry": 161,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -161,
+              1
+            ],
+            [
+              -239,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              161,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        64
+      ],
+      "carry": 1309,
+      "valuation": 0,
+      "odd_carry": 1309,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -1309,
+              1
+            ],
+            [
+              -1961,
+              1
+            ],
+            [
+              -2939,
+              2
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              1309,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        66
+      ],
+      "carry": 1351,
+      "valuation": 0,
+      "odd_carry": 1351,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -1351,
+              4
+            ],
+            [
+              -253,
+              1
+            ],
+            [
+              -377,
+              1
+            ],
+            [
+              -563,
+              2
+            ]
+          ],
+          "exponent_sum": 8
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              1351,
+              1
+            ],
+            [
+              2029,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        71
+      ],
+      "carry": 1456,
+      "valuation": 4,
+      "odd_carry": 91,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -91,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              91,
+              1
+            ],
+            [
+              139,
+              1
+            ],
+            [
+              211,
+              1
+            ],
+            [
+              319,
+              1
+            ],
+            [
+              481,
+              3
+            ]
+          ],
+          "exponent_sum": 7
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        72
+      ],
+      "carry": 1477,
+      "valuation": 0,
+      "odd_carry": 1477,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -1477,
+              1
+            ],
+            [
+              -2213,
+              1
+            ],
+            [
+              -3317,
+              1
+            ],
+            [
+              -4973,
+              1
+            ],
+            [
+              -7457,
+              1
+            ],
+            [
+              -11183,
+              3
+            ]
+          ],
+          "exponent_sum": 8
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              1477,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        76
+      ],
+      "carry": 1561,
+      "valuation": 0,
+      "odd_carry": 1561,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -1561,
+              1
+            ],
+            [
+              -2339,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              1561,
+              4
+            ],
+            [
+              293,
+              2
+            ]
+          ],
+          "exponent_sum": 6
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        79
+      ],
+      "carry": 1624,
+      "valuation": 3,
+      "odd_carry": 203,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -203,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              203,
+              1
+            ],
+            [
+              307,
+              1
+            ],
+            [
+              463,
+              1
+            ],
+            [
+              697,
+              4
+            ],
+            [
+              131,
+              1
+            ],
+            [
+              199,
+              1
+            ],
+            [
+              301,
+              2
+            ]
+          ],
+          "exponent_sum": 11
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        82
+      ],
+      "carry": 1687,
+      "valuation": 0,
+      "odd_carry": 1687,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -1687,
+              6
+            ]
+          ],
+          "exponent_sum": 6
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              1687,
+              1
+            ],
+            [
+              2533,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        84
+      ],
+      "carry": 1729,
+      "valuation": 0,
+      "odd_carry": 1729,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -1729,
+              1
+            ],
+            [
+              -2591,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              1729,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        87
+      ],
+      "carry": 1792,
+      "valuation": 8,
+      "odd_carry": 7,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -7,
+              4
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "exponent_sum": 8
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              7,
+              1
+            ],
+            [
+              13,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        88
+      ],
+      "carry": 1813,
+      "valuation": 0,
+      "odd_carry": 1813,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -1813,
+              1
+            ],
+            [
+              -2717,
+              1
+            ],
+            [
+              -4073,
+              1
+            ],
+            [
+              -6107,
+              2
+            ]
+          ],
+          "exponent_sum": 5
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              1813,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        96
+      ],
+      "carry": 1981,
+      "valuation": 0,
+      "odd_carry": 1981,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -1981,
+              1
+            ],
+            [
+              -2969,
+              1
+            ],
+            [
+              -4451,
+              2
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              1981,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        98
+      ],
+      "carry": 2023,
+      "valuation": 0,
+      "odd_carry": 2023,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -2023,
+              4
+            ],
+            [
+              -379,
+              2
+            ]
+          ],
+          "exponent_sum": 6
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              2023,
+              1
+            ],
+            [
+              3037,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        106
+      ],
+      "carry": 2191,
+      "valuation": 0,
+      "odd_carry": 2191,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -2191,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              2191,
+              1
+            ],
+            [
+              3289,
+              4
+            ],
+            [
+              617,
+              6
+            ]
+          ],
+          "exponent_sum": 11
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        108
+      ],
+      "carry": 2233,
+      "valuation": 0,
+      "odd_carry": 2233,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -2233,
+              1
+            ],
+            [
+              -3347,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              2233,
+              4
+            ],
+            [
+              419,
+              1
+            ],
+            [
+              631,
+              1
+            ],
+            [
+              949,
+              2
+            ]
+          ],
+          "exponent_sum": 8
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        114
+      ],
+      "carry": 2359,
+      "valuation": 0,
+      "odd_carry": 2359,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -2359,
+              5
+            ]
+          ],
+          "exponent_sum": 5
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              2359,
+              1
+            ],
+            [
+              3541,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        122
+      ],
+      "carry": 2527,
+      "valuation": 0,
+      "odd_carry": 2527,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -2527,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              2527,
+              1
+            ],
+            [
+              3793,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        124
+      ],
+      "carry": 2569,
+      "valuation": 0,
+      "odd_carry": 2569,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -2569,
+              1
+            ],
+            [
+              -3851,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              2569,
+              5
+            ]
+          ],
+          "exponent_sum": 5
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        127
+      ],
+      "carry": 2632,
+      "valuation": 3,
+      "odd_carry": 329,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -329,
+              1
+            ],
+            [
+              -491,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              329,
+              5
+            ]
+          ],
+          "exponent_sum": 5
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        132
+      ],
+      "carry": 2737,
+      "valuation": 0,
+      "odd_carry": 2737,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -2737,
+              1
+            ],
+            [
+              -4103,
+              4
+            ],
+            [
+              -769,
+              1
+            ],
+            [
+              -1151,
+              3
+            ]
+          ],
+          "exponent_sum": 9
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              2737,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        136
+      ],
+      "carry": 2821,
+      "valuation": 0,
+      "odd_carry": 2821,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -2821,
+              1
+            ],
+            [
+              -4229,
+              1
+            ],
+            [
+              -6341,
+              1
+            ],
+            [
+              -9509,
+              1
+            ],
+            [
+              -14261,
+              1
+            ],
+            [
+              -21389,
+              1
+            ],
+            [
+              -32081,
+              1
+            ],
+            [
+              -48119,
+              5
+            ]
+          ],
+          "exponent_sum": 12
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              2821,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        144
+      ],
+      "carry": 2989,
+      "valuation": 0,
+      "odd_carry": 2989,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -2989,
+              1
+            ],
+            [
+              -4481,
+              1
+            ],
+            [
+              -6719,
+              3
+            ]
+          ],
+          "exponent_sum": 5
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              2989,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        148
+      ],
+      "carry": 3073,
+      "valuation": 0,
+      "odd_carry": 3073,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -3073,
+              1
+            ],
+            [
+              -4607,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              3073,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        151
+      ],
+      "carry": 3136,
+      "valuation": 6,
+      "odd_carry": 49,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -49,
+              1
+            ],
+            [
+              -71,
+              4
+            ],
+            [
+              -13,
+              1
+            ],
+            [
+              -17,
+              1
+            ],
+            [
+              -23,
+              6
+            ]
+          ],
+          "exponent_sum": 13
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              49,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        159
+      ],
+      "carry": 3304,
+      "valuation": 3,
+      "odd_carry": 413,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -413,
+              1
+            ],
+            [
+              -617,
+              1
+            ],
+            [
+              -923,
+              2
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              413,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        162
+      ],
+      "carry": 3367,
+      "valuation": 0,
+      "odd_carry": 3367,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -3367,
+              4
+            ],
+            [
+              -631,
+              5
+            ]
+          ],
+          "exponent_sum": 9
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              3367,
+              1
+            ],
+            [
+              5053,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        172
+      ],
+      "carry": 3577,
+      "valuation": 0,
+      "odd_carry": 3577,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -3577,
+              1
+            ],
+            [
+              -5363,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              3577,
+              4
+            ],
+            [
+              671,
+              1
+            ],
+            [
+              1009,
+              3
+            ]
+          ],
+          "exponent_sum": 8
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        183
+      ],
+      "carry": 3808,
+      "valuation": 5,
+      "odd_carry": 119,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -119,
+              5
+            ]
+          ],
+          "exponent_sum": 5
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              119,
+              1
+            ],
+            [
+              181,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        184
+      ],
+      "carry": 3829,
+      "valuation": 0,
+      "odd_carry": 3829,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -3829,
+              1
+            ],
+            [
+              -5741,
+              1
+            ],
+            [
+              -8609,
+              1
+            ],
+            [
+              -12911,
+              3
+            ]
+          ],
+          "exponent_sum": 6
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              3829,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        186
+      ],
+      "carry": 3871,
+      "valuation": 0,
+      "odd_carry": 3871,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -3871,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              3871,
+              1
+            ],
+            [
+              5809,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        196
+      ],
+      "carry": 4081,
+      "valuation": 0,
+      "odd_carry": 4081,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -4081,
+              1
+            ],
+            [
+              -6119,
+              4
+            ],
+            [
+              -1147,
+              2
+            ]
+          ],
+          "exponent_sum": 7
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              4081,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        204
+      ],
+      "carry": 4249,
+      "valuation": 0,
+      "odd_carry": 4249,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -4249,
+              1
+            ],
+            [
+              -6371,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              4249,
+              4
+            ],
+            [
+              797,
+              2
+            ]
+          ],
+          "exponent_sum": 6
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        208
+      ],
+      "carry": 4333,
+      "valuation": 0,
+      "odd_carry": 4333,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -4333,
+              1
+            ],
+            [
+              -6497,
+              1
+            ],
+            [
+              -9743,
+              3
+            ]
+          ],
+          "exponent_sum": 5
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              4333,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        216
+      ],
+      "carry": 4501,
+      "valuation": 0,
+      "odd_carry": 4501,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -4501,
+              1
+            ],
+            [
+              -6749,
+              1
+            ],
+            [
+              -10121,
+              1
+            ],
+            [
+              -15179,
+              2
+            ]
+          ],
+          "exponent_sum": 5
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              4501,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        223
+      ],
+      "carry": 4648,
+      "valuation": 3,
+      "odd_carry": 581,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -581,
+              1
+            ],
+            [
+              -869,
+              1
+            ],
+            [
+              -1301,
+              1
+            ],
+            [
+              -1949,
+              1
+            ],
+            [
+              -2921,
+              1
+            ],
+            [
+              -4379,
+              2
+            ]
+          ],
+          "exponent_sum": 7
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              581,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        258
+      ],
+      "carry": 5383,
+      "valuation": 0,
+      "odd_carry": 5383,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -5383,
+              4
+            ],
+            [
+              -1009,
+              1
+            ],
+            [
+              -1511,
+              4
+            ],
+            [
+              -283,
+              2
+            ]
+          ],
+          "exponent_sum": 11
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              5383,
+              1
+            ],
+            [
+              8077,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        268
+      ],
+      "carry": 5593,
+      "valuation": 0,
+      "odd_carry": 5593,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -5593,
+              1
+            ],
+            [
+              -8387,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              5593,
+              4
+            ],
+            [
+              1049,
+              4
+            ],
+            [
+              197,
+              2
+            ]
+          ],
+          "exponent_sum": 10
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        271
+      ],
+      "carry": 5656,
+      "valuation": 3,
+      "odd_carry": 707,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -707,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              707,
+              1
+            ],
+            [
+              1063,
+              1
+            ],
+            [
+              1597,
+              2
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        279
+      ],
+      "carry": 5824,
+      "valuation": 6,
+      "odd_carry": 91,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -91,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              91,
+              1
+            ],
+            [
+              139,
+              1
+            ],
+            [
+              211,
+              1
+            ],
+            [
+              319,
+              1
+            ],
+            [
+              481,
+              3
+            ]
+          ],
+          "exponent_sum": 7
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        306
+      ],
+      "carry": 6391,
+      "valuation": 0,
+      "odd_carry": 6391,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -6391,
+              5
+            ]
+          ],
+          "exponent_sum": 5
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              6391,
+              1
+            ],
+            [
+              9589,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        312
+      ],
+      "carry": 6517,
+      "valuation": 0,
+      "odd_carry": 6517,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -6517,
+              1
+            ],
+            [
+              -9773,
+              1
+            ],
+            [
+              -14657,
+              1
+            ],
+            [
+              -21983,
+              3
+            ]
+          ],
+          "exponent_sum": 6
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              6517,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        324
+      ],
+      "carry": 6769,
+      "valuation": 0,
+      "odd_carry": 6769,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -6769,
+              1
+            ],
+            [
+              -10151,
+              4
+            ],
+            [
+              -1903,
+              3
+            ]
+          ],
+          "exponent_sum": 8
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              6769,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        328
+      ],
+      "carry": 6853,
+      "valuation": 0,
+      "odd_carry": 6853,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -6853,
+              1
+            ],
+            [
+              -10277,
+              1
+            ],
+            [
+              -15413,
+              1
+            ],
+            [
+              -23117,
+              1
+            ],
+            [
+              -34673,
+              1
+            ],
+            [
+              -52007,
+              4
+            ],
+            [
+              -9751,
+              6
+            ]
+          ],
+          "exponent_sum": 15
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              6853,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        367
+      ],
+      "carry": 7672,
+      "valuation": 3,
+      "odd_carry": 959,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -959,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              959,
+              1
+            ],
+            [
+              1441,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        376
+      ],
+      "carry": 7861,
+      "valuation": 0,
+      "odd_carry": 7861,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -7861,
+              1
+            ],
+            [
+              -11789,
+              1
+            ],
+            [
+              -17681,
+              1
+            ],
+            [
+              -26519,
+              6
+            ]
+          ],
+          "exponent_sum": 9
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              7861,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        394
+      ],
+      "carry": 8239,
+      "valuation": 0,
+      "odd_carry": 8239,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -8239,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              8239,
+              1
+            ],
+            [
+              12361,
+              5
+            ]
+          ],
+          "exponent_sum": 6
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        402
+      ],
+      "carry": 8407,
+      "valuation": 0,
+      "odd_carry": 8407,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -8407,
+              7
+            ],
+            [
+              -197,
+              1
+            ],
+            [
+              -293,
+              1
+            ],
+            [
+              -437,
+              1
+            ],
+            [
+              -653,
+              1
+            ],
+            [
+              -977,
+              1
+            ],
+            [
+              -1463,
+              5
+            ]
+          ],
+          "exponent_sum": 17
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              8407,
+              1
+            ],
+            [
+              12613,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        426
+      ],
+      "carry": 8911,
+      "valuation": 0,
+      "odd_carry": 8911,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -8911,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              8911,
+              1
+            ],
+            [
+              13369,
+              4
+            ],
+            [
+              2507,
+              1
+            ],
+            [
+              3763,
+              1
+            ],
+            [
+              5647,
+              1
+            ],
+            [
+              8473,
+              4
+            ],
+            [
+              1589,
+              2
+            ]
+          ],
+          "exponent_sum": 14
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        468
+      ],
+      "carry": 9793,
+      "valuation": 0,
+      "odd_carry": 9793,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -9793,
+              1
+            ],
+            [
+              -14687,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              9793,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        492
+      ],
+      "carry": 10297,
+      "valuation": 0,
+      "odd_carry": 10297,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -10297,
+              1
+            ],
+            [
+              -15443,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              10297,
+              4
+            ],
+            [
+              1931,
+              1
+            ],
+            [
+              2899,
+              1
+            ],
+            [
+              4351,
+              1
+            ],
+            [
+              6529,
+              3
+            ]
+          ],
+          "exponent_sum": 10
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        511
+      ],
+      "carry": 10696,
+      "valuation": 3,
+      "odd_carry": 1337,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -1337,
+              1
+            ],
+            [
+              -2003,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              1337,
+              4
+            ],
+            [
+              251,
+              1
+            ],
+            [
+              379,
+              1
+            ],
+            [
+              571,
+              1
+            ],
+            [
+              859,
+              1
+            ],
+            [
+              1291,
+              1
+            ],
+            [
+              1939,
+              1
+            ],
+            [
+              2911,
+              1
+            ],
+            [
+              4369,
+              3
+            ]
+          ],
+          "exponent_sum": 14
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        514
+      ],
+      "carry": 10759,
+      "valuation": 0,
+      "odd_carry": 10759,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -10759,
+              4
+            ],
+            [
+              -2017,
+              1
+            ],
+            [
+              -3023,
+              3
+            ]
+          ],
+          "exponent_sum": 8
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              10759,
+              1
+            ],
+            [
+              16141,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        538
+      ],
+      "carry": 11263,
+      "valuation": 0,
+      "odd_carry": 11263,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -11263,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              11263,
+              1
+            ],
+            [
+              16897,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        564
+      ],
+      "carry": 11809,
+      "valuation": 0,
+      "odd_carry": 11809,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -11809,
+              1
+            ],
+            [
+              -17711,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              11809,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        591
+      ],
+      "carry": 12376,
+      "valuation": 3,
+      "odd_carry": 1547,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -1547,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              1547,
+              1
+            ],
+            [
+              2323,
+              1
+            ],
+            [
+              3487,
+              1
+            ],
+            [
+              5233,
+              3
+            ]
+          ],
+          "exponent_sum": 6
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        634
+      ],
+      "carry": 13279,
+      "valuation": 0,
+      "odd_carry": 13279,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -13279,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              13279,
+              1
+            ],
+            [
+              19921,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        639
+      ],
+      "carry": 13384,
+      "valuation": 3,
+      "odd_carry": 1673,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -1673,
+              1
+            ],
+            [
+              -2507,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              1673,
+              5
+            ]
+          ],
+          "exponent_sum": 5
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        738
+      ],
+      "carry": 15463,
+      "valuation": 0,
+      "odd_carry": 15463,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -15463,
+              4
+            ],
+            [
+              -2899,
+              2
+            ]
+          ],
+          "exponent_sum": 6
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              15463,
+              1
+            ],
+            [
+              23197,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        807
+      ],
+      "carry": 16912,
+      "valuation": 4,
+      "odd_carry": 1057,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -1057,
+              1
+            ],
+            [
+              -1583,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              1057,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        951
+      ],
+      "carry": 19936,
+      "valuation": 5,
+      "odd_carry": 623,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -623,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              623,
+              1
+            ],
+            [
+              937,
+              8
+            ]
+          ],
+          "exponent_sum": 9
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        976
+      ],
+      "carry": 20461,
+      "valuation": 0,
+      "odd_carry": 20461,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -20461,
+              1
+            ],
+            [
+              -30689,
+              1
+            ],
+            [
+              -46031,
+              3
+            ]
+          ],
+          "exponent_sum": 5
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              20461,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        1039
+      ],
+      "carry": 21784,
+      "valuation": 3,
+      "odd_carry": 2723,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -2723,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              2723,
+              1
+            ],
+            [
+              4087,
+              1
+            ],
+            [
+              6133,
+              2
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        1087
+      ],
+      "carry": 22792,
+      "valuation": 3,
+      "odd_carry": 2849,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -2849,
+              1
+            ],
+            [
+              -4271,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              2849,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        1159
+      ],
+      "carry": 24304,
+      "valuation": 4,
+      "odd_carry": 1519,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -1519,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              1519,
+              1
+            ],
+            [
+              2281,
+              6
+            ]
+          ],
+          "exponent_sum": 7
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        1231
+      ],
+      "carry": 25816,
+      "valuation": 3,
+      "odd_carry": 3227,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -3227,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              3227,
+              1
+            ],
+            [
+              4843,
+              1
+            ],
+            [
+              7267,
+              1
+            ],
+            [
+              10903,
+              1
+            ],
+            [
+              16357,
+              2
+            ]
+          ],
+          "exponent_sum": 6
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        1402
+      ],
+      "carry": 29407,
+      "valuation": 0,
+      "odd_carry": 29407,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -29407,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              29407,
+              1
+            ],
+            [
+              44113,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        1456
+      ],
+      "carry": 30541,
+      "valuation": 0,
+      "odd_carry": 30541,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -30541,
+              1
+            ],
+            [
+              -45809,
+              1
+            ],
+            [
+              -68711,
+              4
+            ],
+            [
+              -12883,
+              2
+            ]
+          ],
+          "exponent_sum": 8
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              30541,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        1464
+      ],
+      "carry": 30709,
+      "valuation": 0,
+      "odd_carry": 30709,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -30709,
+              1
+            ],
+            [
+              -46061,
+              1
+            ],
+            [
+              -69089,
+              1
+            ],
+            [
+              -103631,
+              3
+            ]
+          ],
+          "exponent_sum": 6
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              30709,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        1591
+      ],
+      "carry": 33376,
+      "valuation": 5,
+      "odd_carry": 1043,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -1043,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              1043,
+              1
+            ],
+            [
+              1567,
+              1
+            ],
+            [
+              2353,
+              3
+            ]
+          ],
+          "exponent_sum": 5
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        1906
+      ],
+      "carry": 39991,
+      "valuation": 0,
+      "odd_carry": 39991,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -39991,
+              5
+            ]
+          ],
+          "exponent_sum": 5
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              39991,
+              1
+            ],
+            [
+              59989,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        2007
+      ],
+      "carry": 42112,
+      "valuation": 7,
+      "odd_carry": 329,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -329,
+              1
+            ],
+            [
+              -491,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              329,
+              5
+            ]
+          ],
+          "exponent_sum": 5
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        2103
+      ],
+      "carry": 44128,
+      "valuation": 5,
+      "odd_carry": 1379,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -1379,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              1379,
+              1
+            ],
+            [
+              2071,
+              1
+            ],
+            [
+              3109,
+              2
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        2184
+      ],
+      "carry": 45829,
+      "valuation": 0,
+      "odd_carry": 45829,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -45829,
+              1
+            ],
+            [
+              -68741,
+              1
+            ],
+            [
+              -103109,
+              1
+            ],
+            [
+              -154661,
+              1
+            ],
+            [
+              -231989,
+              1
+            ],
+            [
+              -347981,
+              1
+            ],
+            [
+              -521969,
+              1
+            ],
+            [
+              -782951,
+              4
+            ],
+            [
+              -146803,
+              2
+            ]
+          ],
+          "exponent_sum": 13
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              45829,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        2196
+      ],
+      "carry": 46081,
+      "valuation": 0,
+      "odd_carry": 46081,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -46081,
+              1
+            ],
+            [
+              -69119,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              46081,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        2199
+      ],
+      "carry": 46144,
+      "valuation": 6,
+      "odd_carry": 721,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -721,
+              1
+            ],
+            [
+              -1079,
+              5
+            ]
+          ],
+          "exponent_sum": 6
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              721,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        2242
+      ],
+      "carry": 47047,
+      "valuation": 0,
+      "odd_carry": 47047,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -47047,
+              4
+            ],
+            [
+              -8821,
+              1
+            ],
+            [
+              -13229,
+              1
+            ],
+            [
+              -19841,
+              1
+            ],
+            [
+              -29759,
+              3
+            ]
+          ],
+          "exponent_sum": 10
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              47047,
+              1
+            ],
+            [
+              70573,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        2296
+      ],
+      "carry": 48181,
+      "valuation": 0,
+      "odd_carry": 48181,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -48181,
+              1
+            ],
+            [
+              -72269,
+              1
+            ],
+            [
+              -108401,
+              1
+            ],
+            [
+              -162599,
+              4
+            ],
+            [
+              -30487,
+              6
+            ]
+          ],
+          "exponent_sum": 13
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              48181,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        2458
+      ],
+      "carry": 51583,
+      "valuation": 0,
+      "odd_carry": 51583,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -51583,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              51583,
+              1
+            ],
+            [
+              77377,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        2698
+      ],
+      "carry": 56623,
+      "valuation": 0,
+      "odd_carry": 56623,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -56623,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              56623,
+              1
+            ],
+            [
+              84937,
+              5
+            ]
+          ],
+          "exponent_sum": 6
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        3276
+      ],
+      "carry": 68761,
+      "valuation": 0,
+      "odd_carry": 68761,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -68761,
+              1
+            ],
+            [
+              -103139,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              68761,
+              4
+            ],
+            [
+              12893,
+              2
+            ]
+          ],
+          "exponent_sum": 6
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        3364
+      ],
+      "carry": 70609,
+      "valuation": 0,
+      "odd_carry": 70609,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -70609,
+              1
+            ],
+            [
+              -105911,
+              5
+            ]
+          ],
+          "exponent_sum": 6
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              70609,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        3444
+      ],
+      "carry": 72289,
+      "valuation": 0,
+      "odd_carry": 72289,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -72289,
+              1
+            ],
+            [
+              -108431,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              72289,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        3687
+      ],
+      "carry": 77392,
+      "valuation": 4,
+      "odd_carry": 4837,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -4837,
+              1
+            ],
+            [
+              -7253,
+              1
+            ],
+            [
+              -10877,
+              1
+            ],
+            [
+              -16313,
+              1
+            ],
+            [
+              -24467,
+              2
+            ]
+          ],
+          "exponent_sum": 6
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              4837,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        4047
+      ],
+      "carry": 84952,
+      "valuation": 3,
+      "odd_carry": 10619,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -10619,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              10619,
+              1
+            ],
+            [
+              15931,
+              1
+            ],
+            [
+              23899,
+              1
+            ],
+            [
+              35851,
+              1
+            ],
+            [
+              53779,
+              1
+            ],
+            [
+              80671,
+              1
+            ],
+            [
+              121009,
+              3
+            ]
+          ],
+          "exponent_sum": 9
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        4348
+      ],
+      "carry": 91273,
+      "valuation": 0,
+      "odd_carry": 91273,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -91273,
+              1
+            ],
+            [
+              -136907,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              91273,
+              5
+            ]
+          ],
+          "exponent_sum": 5
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        4914
+      ],
+      "carry": 103159,
+      "valuation": 0,
+      "odd_carry": 103159,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -103159,
+              5
+            ]
+          ],
+          "exponent_sum": 5
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              103159,
+              1
+            ],
+            [
+              154741,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        6522
+      ],
+      "carry": 136927,
+      "valuation": 0,
+      "odd_carry": 136927,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -136927,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              136927,
+              1
+            ],
+            [
+              205393,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        9783
+      ],
+      "carry": 205408,
+      "valuation": 5,
+      "odd_carry": 6419,
+      "unequal_possible": false,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -6419,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              6419,
+              1
+            ],
+            [
+              9631,
+              1
+            ],
+            [
+              14449,
+              3
+            ]
+          ],
+          "exponent_sum": 5
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        32992
+      ],
+      "carry": 692797,
+      "valuation": 0,
+      "odd_carry": 692797,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -692797,
+              1
+            ],
+            [
+              -1039193,
+              1
+            ],
+            [
+              -1558787,
+              2
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              692797,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        49488
+      ],
+      "carry": 1039213,
+      "valuation": 0,
+      "odd_carry": 1039213,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -1039213,
+              1
+            ],
+            [
+              -1558817,
+              1
+            ],
+            [
+              -2338223,
+              3
+            ]
+          ],
+          "exponent_sum": 5
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              1039213,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        74232
+      ],
+      "carry": 1558837,
+      "valuation": 0,
+      "odd_carry": 1558837,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -1558837,
+              1
+            ],
+            [
+              -2338253,
+              1
+            ],
+            [
+              -3507377,
+              1
+            ],
+            [
+              -5261063,
+              4
+            ],
+            [
+              -986449,
+              1
+            ],
+            [
+              -1479671,
+              5
+            ]
+          ],
+          "exponent_sum": 13
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              1558837,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        1,
+        111348
+      ],
+      "carry": 2338273,
+      "valuation": 0,
+      "odd_carry": 2338273,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -2338273,
+              1
+            ],
+            [
+              -3507407,
+              3
+            ]
+          ],
+          "exponent_sum": 4
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              2338273,
+              3
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        2,
+        -88
+      ],
+      "carry": -2163,
+      "valuation": 0,
+      "odd_carry": -2163,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              2163,
+              1
+            ],
+            [
+              3247,
+              1
+            ],
+            [
+              4873,
+              5
+            ]
+          ],
+          "exponent_sum": 7
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              -2163,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        5,
+        8048
+      ],
+      "carry": 5173,
+      "valuation": 0,
+      "odd_carry": 5173,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -5173,
+              1
+            ],
+            [
+              -7757,
+              1
+            ],
+            [
+              -11633,
+              1
+            ],
+            [
+              -17447,
+              4
+            ],
+            [
+              -3271,
+              4
+            ],
+            [
+              -613,
+              1
+            ],
+            [
+              -917,
+              1
+            ],
+            [
+              -1373,
+              1
+            ],
+            [
+              -2057,
+              1
+            ],
+            [
+              -3083,
+              2
+            ]
+          ],
+          "exponent_sum": 17
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              5173,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        5,
+        10472
+      ],
+      "carry": 56077,
+      "valuation": 0,
+      "odd_carry": 56077,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -56077,
+              1
+            ],
+            [
+              -84113,
+              1
+            ],
+            [
+              -126167,
+              7
+            ],
+            [
+              -2957,
+              1
+            ],
+            [
+              -4433,
+              1
+            ],
+            [
+              -6647,
+              5
+            ]
+          ],
+          "exponent_sum": 16
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              56077,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        5,
+        11176
+      ],
+      "carry": 70861,
+      "valuation": 0,
+      "odd_carry": 70861,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -70861,
+              1
+            ],
+            [
+              -106289,
+              1
+            ],
+            [
+              -159431,
+              4
+            ],
+            [
+              -29893,
+              1
+            ],
+            [
+              -44837,
+              1
+            ],
+            [
+              -67253,
+              1
+            ],
+            [
+              -100877,
+              1
+            ],
+            [
+              -151313,
+              1
+            ],
+            [
+              -226967,
+              6
+            ]
+          ],
+          "exponent_sum": 17
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              70861,
+              2
+            ]
+          ],
+          "exponent_sum": 2
+        }
+      }
+    },
+    {
+      "state": [
+        6,
+        89658
+      ],
+      "carry": 572103,
+      "valuation": 0,
+      "odd_carry": 572103,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -572103,
+              4
+            ],
+            [
+              -107269,
+              1
+            ],
+            [
+              -160901,
+              1
+            ],
+            [
+              -241349,
+              1
+            ],
+            [
+              -362021,
+              1
+            ],
+            [
+              -543029,
+              1
+            ],
+            [
+              -814541,
+              1
+            ],
+            [
+              -1221809,
+              1
+            ],
+            [
+              -1832711,
+              4
+            ],
+            [
+              -343633,
+              1
+            ],
+            [
+              -515447,
+              5
+            ]
+          ],
+          "exponent_sum": 21
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              572103,
+              1
+            ],
+            [
+              858157,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        6,
+        89738
+      ],
+      "carry": 573783,
+      "valuation": 0,
+      "odd_carry": 573783,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -573783,
+              10
+            ],
+            [
+              -1681,
+              1
+            ],
+            [
+              -2519,
+              7
+            ],
+            [
+              -59,
+              2
+            ]
+          ],
+          "exponent_sum": 20
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              573783,
+              1
+            ],
+            [
+              860677,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        6,
+        92583
+      ],
+      "carry": 633528,
+      "valuation": 3,
+      "odd_carry": 79191,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -79191,
+              13
+            ],
+            [
+              -29,
+              1
+            ],
+            [
+              -41,
+              1
+            ],
+            [
+              -59,
+              2
+            ]
+          ],
+          "exponent_sum": 17
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              79191,
+              1
+            ],
+            [
+              118789,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    },
+    {
+      "state": [
+        7,
+        745018
+      ],
+      "carry": 5159623,
+      "valuation": 0,
+      "odd_carry": 5159623,
+      "unequal_possible": true,
+      "shadows": {
+        "-1": {
+          "status": "reject",
+          "path": [
+            [
+              -5159623,
+              4
+            ],
+            [
+              -967429,
+              1
+            ],
+            [
+              -1451141,
+              1
+            ],
+            [
+              -2176709,
+              1
+            ],
+            [
+              -3265061,
+              1
+            ],
+            [
+              -4897589,
+              1
+            ],
+            [
+              -7346381,
+              1
+            ],
+            [
+              -11019569,
+              1
+            ],
+            [
+              -16529351,
+              4
+            ],
+            [
+              -3099253,
+              1
+            ],
+            [
+              -4648877,
+              1
+            ],
+            [
+              -6973313,
+              1
+            ],
+            [
+              -10459967,
+              3
+            ]
+          ],
+          "exponent_sum": 21
+        },
+        "1": {
+          "status": "reject",
+          "path": [
+            [
+              5159623,
+              1
+            ],
+            [
+              7739437,
+              2
+            ]
+          ],
+          "exponent_sum": 3
+        }
+      }
+    }
+  ],
+  "counts": {
+    "reject": 402
+  }
+}

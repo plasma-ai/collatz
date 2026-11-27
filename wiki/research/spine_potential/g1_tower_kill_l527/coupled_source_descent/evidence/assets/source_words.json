@@ -1,0 +1,101 @@
+{
+  "collisions": [
+    {
+      "source": 103,
+      "clock": 9,
+      "other": 91,
+      "other_clock": 12,
+      "endpoint": 445
+    },
+    {
+      "source": 159,
+      "clock": 12,
+      "other": 27,
+      "other_clock": 46,
+      "endpoint": 2308,
+      "old_word": "111110111110",
+      "new_word": "1101111101011011101111010011101101111110011110",
+      "old_y_carry": 9824,
+      "new_y_carry": 6827734442671532,
+      "slope": [
+        17179869184,
+        94143178827
+      ],
+      "y_shift": [
+        -112770062284,
+        94143178827
+      ]
+    }
+  ],
+  "asynchronous_controls": [
+    {
+      "source": 27,
+      "clock": 9,
+      "endpoint": 121,
+      "hits": 0
+    },
+    {
+      "source": 103,
+      "clock": 9,
+      "endpoint": 445,
+      "hits": 16
+    },
+    {
+      "source": 159,
+      "clock": 12,
+      "endpoint": 2308,
+      "hits": 34
+    },
+    {
+      "source": 751,
+      "clock": 10,
+      "endpoint": 4819,
+      "hits": 1
+    },
+    {
+      "source": 871,
+      "clock": 11,
+      "endpoint": 8383,
+      "hits": 0
+    },
+    {
+      "source": 1471,
+      "clock": 14,
+      "endpoint": 47749,
+      "hits": 3
+    }
+  ],
+  "conductor_samples": [
+    [
+      3,
+      6,
+      1
+    ],
+    [
+      5,
+      14,
+      1
+    ],
+    [
+      7,
+      11,
+      6
+    ],
+    [
+      9,
+      19,
+      3
+    ],
+    [
+      21,
+      43,
+      3
+    ],
+    [
+      51,
+      110,
+      10
+    ]
+  ],
+  "scope": "Exact finite inputs, not an infinite H1 realization."
+}

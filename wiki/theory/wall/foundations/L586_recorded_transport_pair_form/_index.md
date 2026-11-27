@@ -45,14 +45,11 @@ statement: |
   aperiodic classes is information-theoretic and supplies no formula; no
   statement is made about which tail classes are realized.
 status: proved
-tier: 1
+tier: 0
 depends_on:
-  - L16
   - L30
-  - L146
-  - L147
 created: 2026-07-29T00:00:00Z
-updated: 2026-10-07T20:03:13Z
+updated: 2026-10-31T21:28:12Z
 ---
 
 # theory/wall/foundations/L586_recorded_transport_pair_form
@@ -72,7 +69,7 @@ equivalence, and mark-law checks on the whole line.
 [[theory/wall/foundations/L586_recorded_transport_pair_form/verification_record|verification_record]]: Adopted candidate verification record for the five component lemmas, the
 explicit boundary between those verdicts and the repaired assembly, the
 charged full-statement pass, and the commissioning parent's non-author
-countersign that warrants the tier-1 assertion.
+countersign, which is not a grade under the tier law and warrants no tier.
 
 ***
 
@@ -90,16 +87,17 @@ the aperiodic-class mark is determined by the class with no formula
 supplied, so an effective instrument may still gain from being handed it.
 
 **Dependency roles.**
-[[theory/g2_divergence/c2/L16_negation_transfer_isomorphism/_index|L16
-supplies the negation-transfer dictionary, whose integer conjugacy instance
-is used in Lemma 3 and clause (iv)]];
 [[theory/wall/foundations/L30_golden_mean_conjugacy/_index|L30(ii) supplies
 the parity-itinerary homeomorphism]] on \(\mathbb Z_2\), restricted
 set-theoretically in Lemma 3, while the self-contained \(\nu_2\) route makes
-the claim independent of L30;
-[[theory/wall/sign_datum/L146_additive_sign_datum/_index|L146]] and
-[[theory/wall/sign_datum/L147_sign_consumption_witnesses/_index|L147]] supply
-the orbit-affine sign datum and cycle-side law used in the cyclic engine.
+the claim independent of L30.  Three claims are context, not consumed:
+[[theory/g2_divergence/c2/L16_negation_transfer_isomorphism/_index|L16's
+negation-transfer dictionary is the residue-level counterpart of the integer
+conjugacy \(NT_cN=T_{-c}\) that Lemma 3 and clause (iv) verify directly]],
+and [[theory/wall/sign_datum/L146_additive_sign_datum/_index|L146(P3)]] and
+[[theory/wall/sign_datum/L147_sign_consumption_witnesses/_index|L147(c)]] are
+the positive-integer, charter-form instances of the orbit-affine identity and
+the cycle mark law that the cyclic engine derives on all of \(\mathbb Z\).
 
 The proof is [_proof.md](_proof.md).  Its exact finite evidence is:
 
@@ -120,15 +118,28 @@ the symbolic proof; they do not extrapolate their finite bounds.
 
 The independent verifier's integer-orbit leg for the five cyclic component
 claims is preserved under `evidence/verify/`, and the grading record is held
-on `verification_record.md`.  The whole full-interface statement survived
-its own charged fresh-context pass (all five clauses and the whole statement
-refutation-failed), and the commissioning grader's non-author countersign
-warrants the tier-1 standing; the countersign record and the full-card
-fidelity walk executed at the row edit are held on `verification_record.md`.
-The card's statement is byte-identical to the whole statement that
-full-statement review of 2026-07-30 examined; the component report of
-2026-07-29 under `evidence/verify/` examined the
-draft clauses, not this statement, and is not the warrant. The D1-D3
+on `verification_record.md`.  The whole full-interface statement was
+charged to its own fresh-context reviewer, whose report
+`evidence/verify/report.md` returns refutation-failed on clauses (i)-(v)
+and on the whole statement; the card's statement is byte-identical to the
+whole statement that full-statement review of 2026-07-30 examined.  No
+retained record grades that report under the tier law, so the claim is
+author-recorded at tier 0.  The only grading act on it is the
+commissioning manager's adoption of its verdicts on
+`verification_record.md`, and the commissioning chain authored the claim,
+so that act is void as a grade.  A non-author higher in the commissioning
+chain countersigned it in its own working context, after re-running the
+legs, re-checking the isolation record and spot-checking clause (ii); that
+countersign was not a grade by a separately spawned fresh-context grader
+given only its assignment, it took the report-contract check from the
+author's grading act, and it warrants no tier.  The reviewer's read set
+also went beyond its subject: it read the whole card, with its then tier,
+standing and roadmap, and the prior-pass `verification_record.md` and
+`evidence/verify/`, which hold the component verdicts, and no grader has
+ruled on that exposure.  The countersign record and the full-card fidelity
+walk executed at the row edit are held on `verification_record.md`.  The
+component report of 2026-07-29 under `evidence/verify/` examined the draft
+clauses, not this statement. The D1-D3
 orbit-partition door that both reviews read as definitional context has
 since gained a note that Mori's Lemma 4.2.2 as printed does not give that
 every reducing subspace is a sum of orbit-class spans; the statement and
@@ -137,11 +148,15 @@ takes the D1-to-D3 enrichment only as the itinerary data it transports), so
 the standing is unchanged.
 
 **Dependency standing.** The whole-statement report's dependency check
-(`evidence/verify/report.md`, part (e)) read the four consumed premises
-L16, L30, L146 and L147 at tier 1 with no stale mark at verdict filing.
-L16, L146 and L147 read tier 0 in the live ledger, each for want of a
-retained record of its own; each stays `proved` with no stale mark. L30
-reads tier 1 on the refutation review filed under its `evidence/verify/`.
+(`evidence/verify/report.md`, part (e)) read the rows of L16, L30, L146 and
+L147 at tier 1 with no stale mark at verdict filing, and read L146 and L147
+as vocabulary whose needed formulas the proof derives directly.  The card's
+dependency list, its Dependency roles paragraph and the proof's citation
+sentences for L16, L146 and L147 (in the cyclic engine and in its
+Dependencies and standing list) differ from the text that review examined,
+which declared those three as consumed premises; the difference changes no
+statement and no proof step.  L30, the one consumed premise, reads tier 1
+on the refutation review filed under its `evidence/verify/`.
 
 ## Roadmap
 
@@ -152,6 +167,12 @@ reads tier 1 on the refutation review filed under its `evidence/verify/`.
 - [x] Replace the absent scratch-only checks with committed runnable primary
   evidence.
 - [x] Charge the whole full-interface statement to an independent verifier.
+- [ ] Tier 1 needs one of two records: a grade of the full-statement report
+  `evidence/verify/report.md` by a separately spawned fresh-context grader,
+  distinct from the author and the reviewer and given only the grading
+  assignment, that checks the whole report contract and rules on the
+  reviewer's read of the card's standing and the prior-pass verdicts; or a
+  new blind whole-statement review under the current extraction cut.
 - [ ] The stronger non-tautology/walling inference is not this claim's
   obligation: the commissioning door records that its bar's clause (1)(iii)
   is not adjudicable as an extensional condition, and the remaining call

@@ -58,6 +58,10 @@ def hop(values: list[int], left: int, right: int) -> tuple[int, int, int, int, i
     return d, m, g, d_next, m_next
 
 
+def log_b_exponent(n: int, rank: int) -> int:
+    return (6 * n) ** (3 * n) * (rank + 1)
+
+
 def no_nonempty_zero_subsum(terms: list[Fraction]) -> bool:
     for mask in range(1, 1 << len(terms)):
         if sum((terms[i] for i in range(len(terms)) if mask >> i & 1),
@@ -80,7 +84,7 @@ def main() -> int:
     for w in range(1, 5):
         n = 2 * w + 1
         rank = n
-        exponent = (6 * n) ** (3 * n) * (rank + 1)
+        exponent = log_b_exponent(n, rank)
         log_bound_exponents[str(w)] = {
             "n": n,
             "rank": rank,
@@ -99,10 +103,8 @@ def main() -> int:
         for w, row in log_bound_exponents.items()
     )
     # A deliberately wrong r=n-1 substitution must be distinguishable.
-    wrong_b1 = 18**9 * 3
-    checks["negative_control_wrong_rank_fires"] = (
-        wrong_b1 != expected_b1 and wrong_b1 < expected_b1
-    )
+    wrong_b1 = log_b_exponent(3, 2)
+    checks["negative_control_wrong_rank_fires"] = wrong_b1 != expected_b1
     details["constant_instantiations"] = log_bound_exponents
 
     seed_stop = 81 if args.quick else 401

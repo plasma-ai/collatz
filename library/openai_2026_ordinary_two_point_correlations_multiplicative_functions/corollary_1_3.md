@@ -7,7 +7,7 @@ desc: |
   nonproportional affine forms, intercepts zero and common factors allowed.
   Claims checked only.
 created: 2026-10-12T23:13:55Z
-updated: 2026-10-12T23:13:55Z
+updated: 2026-11-25T15:23:08Z
 ---
 
 ***
@@ -34,8 +34,9 @@ $$
 $$
 
 The proof notes (p. 84) that it covers forms with a zero intercept and
-coefficients sharing a factor. By Lemma 18.5 and the closing paragraph of Section 18
-(pp. 85--86) the corollary applies to every pair $f_1,f_2\in\{\lambda,\mu\}$.
+coefficients sharing a factor. By Lemma 18.5, the closing paragraph of
+Section 18 (pp. 85--86) concludes that the corollary applies to every pair
+$f_1,f_2\in\{\lambda,\mu\}$.
 For $f_1=f_2=\lambda$ it recovers, without a rate, the conclusion of
 [[openai_2026_ordinary_two_point_correlations_multiplicative_functions/theorem_1_1|Theorem 1.1]];
 the text says that with a Möbius factor it gives convergence without a rate.
@@ -89,9 +90,9 @@ $c_0$ terms.
 ## Dependencies
 
 Theorem 1.2 through Proposition 18.4, and Lemmas 12.1 and 18.1--18.3 of the
-same manuscript, all proved in the text. For the Liouville and Möbius cases,
-Lemma 18.5 uses Lemma C.1 of Matomäki, Radziwiłł and Tao and the prime number
-theorem in progressions. None was checked here.
+same manuscript, all with proofs in the text. For the Liouville and Möbius
+cases, Lemma 18.5 uses Lemma C.1 of Matomäki, Radziwiłł and Tao and the prime
+number theorem in progressions. None was checked here.
 
 ## Bears on
 

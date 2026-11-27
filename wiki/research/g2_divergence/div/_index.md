@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-13T21:16:40Z
+updated: 2026-11-11T18:08:17Z
 ---
 
 # research/g2_divergence/div
@@ -101,13 +101,13 @@ strip-language normalization mismatch, and the exact 4/9 density
 fence on dwell-1 entry pinning.
 
 [[research/g2_divergence/div/index_fixed_record_identity_l169/_index|index_fixed_record_identity_l169/]]: Approaches around L169's window identity for mod p^j records of the
-odd-step map: a Lean formalization by induction in ZMod (p^j), whose
-scaffolding would also cover L170; a pair-collision refinement of
+odd-step map: the Lean formalization by induction in ZMod (p^j),
+complete as Collatz.L169.claim, whose scaffolding L170 can reuse; a pair-collision refinement of
 the long-orbit tail decomposition, testing whether block-length >= 2
 letter correlations explain the ~0.30 conditional concentration gap;
 and mass-scale record columns for the 3n-1 and 5x+1 drivers (the
-3n-1 column first needs its own stop-set and cycle semantics). Only
-the Lean port is open.
+3n-1 column first needs its own stop-set and cycle semantics). The
+Lean port is complete and the other two are dormant.
 
 [[research/g2_divergence/div/logarithmic_corset_l547/_index|logarithmic_corset_l547/]]: Approaches around L547's logarithmic corset: for every c > 2/3 the
 runs of dwell at least c log2 j carry finite mass, so an orbit of

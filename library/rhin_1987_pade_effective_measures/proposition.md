@@ -12,7 +12,7 @@ sources:
   de Théorie des Nombres, Paris 1985-86, Progress in Mathematics 71 (1987), 155-164,
   Proposition, p. 160.
 created: 2026-09-05T00:36:37Z
-updated: 2026-10-07T19:39:24Z
+updated: 2026-10-29T14:34:45Z
 ---
 
 # Proposition: an effective lower bound for a linear form in logarithms
@@ -63,3 +63,17 @@ derives the corpus's normalized irrationality measure from this published
 input using a certified finite window and exact inequalities. Those
 derivations, constants, and consumer thresholds remain with L328; they
 are not part of Rhin's source Proposition.
+
+[[../wiki/theory/g0_cycles/L8696_ordered_return_exclusion/_proof|L8696's
+ordered-return exclusion]] uses the same published display (7) directly
+to obtain $2^E-3^L>3^L/E^{14}$ when $2^E>3^L$ and $E>L>0$.
+That strict denominator bound is combined with a separate source-specific
+divisibility certificate; the required finite constants belong to L8696.
+
+[[../wiki/theory/g0_cycles/L11793_two_constant_block_exclusion/_proof|L11793's
+two-constant-block exclusion]] consumes the same display (7) to bound
+2^E-3^L from below, then combines it with a uniform cancellation bound
+and an exhaustive finite remainder. It does not strengthen this source's
+recorded reading depth.
+
+[[../wiki/theory/models_computation/annular_gluing/L9298_burst_carry_packing/_index|L9298 uses display (7) to bound expanding-burst affine parameters]], and [[../wiki/theory/models_computation/annular_gluing/L9299_five_run_price/_index|L9299 uses the same all-height bound to reduce a finite-excursion payment problem to exact coefficient checks]]. These consumers retain the source's claims-checked, proof-not-verified rider; neither uses the asymptotic companion.

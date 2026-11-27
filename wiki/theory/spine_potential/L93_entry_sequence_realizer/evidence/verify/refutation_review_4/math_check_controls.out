@@ -1,0 +1,6 @@
+  [ok] wrong class residue is caught by the (V1) leg
+  [ok] e + max(A, B) is caught by the (V3) check
+  [ok] connector c = v_1 is caught (interior and exits)
+  [ok] shifted periodic point is caught by the realizer leg
+  [ok] a gap word that leaves V is caught by the F1 check
+ALL CONTROLS CAUGHT (5 controls)

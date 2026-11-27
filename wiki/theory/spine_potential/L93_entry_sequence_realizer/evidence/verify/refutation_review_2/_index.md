@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-19T01:30:00Z
-updated: 2026-10-03T01:54:24Z
+updated: 2026-11-11T02:59:51Z
 ---
 
 # theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_2
@@ -314,9 +314,12 @@ the card owed a fresh blind refutation-charge review of the repaired frozen
 bytes under the full contract with a separate grade (its Roadmap's tier-1 item),
 an outcome this grade "does not pre-accept ..., although the record supports
 it"; that review was filed beside this folder at `refutation_review_3/`
-(verdict refutation-failed; grade PASS with tier 1 asserted), the acceptance the
-card's tier cites. Condition 5: consumers re-confirmed at this filing from the
-statement and proof sites as well as `depends_on`: L112
+(verdict refutation-failed; grade PASS with tier 1 asserted for that text), and
+the review of the statement as repaired after it, filed at
+`refutation_review_4/` (verdict refutation-failed; grade PASS, tier 1
+accepted), is the acceptance the card's tier cites. Condition 5: consumers
+re-confirmed at this filing from the statement and proof sites as well as
+`depends_on`: L112
 (`depends_on: [L92, L93]`) consumes Lemma V (V1)-(V3) and the grounding fact
 that x_W is an odd 2-adic unit with exact v-word V repeated (its Conventions
 paragraph and its proof's part (i)), both surviving; L329 cites Lemma V's
@@ -387,8 +390,9 @@ negative-depth edges; `witness2.py` hand-checks the Syr_{3,-3} N = 2 witness and
 searches for N >= 2 witnesses with a + b > 0 (`total found: 0`).
 `grader_check.py` is the grader's brute-force route, filed unchanged (standard
 library only; no file read; `v2(0)` reported as `None`), ending `GRADER CHECK:
-ALL ASSERTIONS PASS`. The author evidence imports only `sys` and `itertools`.
-From the repository root, with `E` the evidence folder and `W` this folder:
+ALL ASSERTIONS PASS`. The author evidence as reviewed imports only `sys` and
+`itertools`. From the repository root, with `E` the evidence folder and `W` this
+folder:
 
 ```sh
 E=wiki/theory/spine_potential/L93_entry_sequence_realizer/evidence

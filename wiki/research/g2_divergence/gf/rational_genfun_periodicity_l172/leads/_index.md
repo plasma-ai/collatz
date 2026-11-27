@@ -12,7 +12,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-13T07:26:33Z
+updated: 2026-10-31T21:28:12Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/leads
@@ -33,9 +33,9 @@ parametrizes and L135 differences within a cycle.
 against the held journal scan of Lagarias, Acta Arith. 56
 (1990). Cor. 2.1b (top of p. 38) plus the p. 37 dichotomy state
 exactly L172's back half for T = 3x+1 on Q[(2)] -- proved by
-2-adic injectivity of the parity map, not the valuation escape,
-and only for the single map (3, 1, 1). The fence holds; L172's
-uniform (a, k, sigma) back half exceeds the prior art in scope.
+2-adic injectivity of the parity map, not the valuation escape.
+Through T_k(x) = k T(x/k) and the fused halving they cover every
+odd k in both normalizations at a = 3; only a != 3 lies beyond.
 Sec.-7 sweep re-run: negative.
 
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lane_hardening_pass/_index|lane_hardening_pass/]]: Open lead: four recorded links compose so one absorption pass
@@ -76,9 +76,10 @@ back half for T = 3x+1 on Q[(2)]. The pre-declared novelty fence in
 _proof.md's attribution section holds as recorded, with one refinement
 the fence does not state: the prior art's mechanism is 2-adic
 injectivity of the parity-sequence map, not the affine return map and
-valuation escape, and its scope is the single map (a, k, sigma) = (3,
-1, 1) on Q[(2)], so L172's uniform-(a, k, sigma) back half exceeds the
-reported prior art in scope. The door's second task, the post-2015
+valuation escape. Its scope reaches every odd k in both normalizations
+at a = 3, through T_k(x) = k T(x/k) and the fused halving, so L172's
+uniform-(a, k, sigma) back half goes beyond the reported prior art
+only at a != 3. The door's second task, the post-2015
 section-7 sweep, stands re-run and negative. The lead's recorded
 upgrade is the three-edit absorption -- checked citation into the
 attribution section, Cor. 2.1b and the dichotomy recorded on the

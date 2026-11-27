@@ -1,0 +1,95 @@
+{
+  "phase_originals": [
+    {
+      "ell": 10,
+      "h": 27,
+      "K": 85620559955,
+      "u": 1112149778217
+    },
+    {
+      "ell": 20,
+      "h": 160,
+      "K": 226423535778955586320627862948366257139571641602979,
+      "u": 941764801948724594163
+    }
+  ],
+  "double_packet_witness": {
+    "ell": 20,
+    "h": 160,
+    "K": 15967300003305566099297247037221502309117355414435,
+    "u": 66412888896625720491
+  },
+  "adapter_witness": {
+    "ell": 20,
+    "h": 160,
+    "u": 256015655346280646741350542713067,
+    "K": 61552491427076573873681957513826067852819785705956255991649187
+  },
+  "cofactor_original": 12679900850444997896502569321776529014779,
+  "precision_switch_K": 115217832624639000899963498911619433489611,
+  "reserve_certificates": [
+    {
+      "j": 4,
+      "original_intercept": 487676768908476411,
+      "original_stride": 1729382256910270464,
+      "companion_intercept": 451476305551477291,
+      "companion_stride": 1601009443167990624,
+      "source_word": "OOEOOEOOEOOEOOEOOEOOEOOEOOEOOEOOEOOEEOEOOOOOOOEOEOEOEEOOEE",
+      "companion_word": "OOEO"
+    },
+    {
+      "j": 5,
+      "original_intercept": 595763159965368315,
+      "original_stride": 1729382256910270464,
+      "companion_intercept": 413654546812107529,
+      "companion_stride": 1200757082375992968,
+      "source_word": "OOEOOEOOEOOEOOEOOEOOEOOEOOEOOEOOEOOEEOEOOOOOOOEOEOEOEEOEE",
+      "companion_word": "O"
+    },
+    {
+      "j": 9,
+      "original_intercept": 1028108724192935931,
+      "original_stride": 1729382256910270464,
+      "companion_intercept": 713843817406105771,
+      "companion_stride": 1200757082375992968,
+      "source_word": "OOEOOEOOEOOEOOEOOEOOEOOEOOEOOEOOEOOEEOEOOOOOOOEOEOEOEEOEE",
+      "companion_word": "O"
+    },
+    {
+      "j": 11,
+      "original_intercept": 1244281506306719739,
+      "original_stride": 1729382256910270464,
+      "companion_intercept": 647953839527328669,
+      "companion_stride": 900567811781994726,
+      "source_word": "OOEOOEOOEOOEOOEOOEOOEOOEOOEOOEOOEOOEEOEOOOOOOOEOEOEOEEOEOEE",
+      "companion_word": "O"
+    },
+    {
+      "j": 12,
+      "original_intercept": 1352367897363611643,
+      "original_stride": 1729382256910270464,
+      "companion_intercept": 1251981027135472603,
+      "companion_stride": 1601009443167990624,
+      "source_word": "OOEOOEOOEOOEOOEOOEOOEOOEOOEOOEOOEOOEEOEOOOOOOOEOEOEOEEOOEE",
+      "companion_word": "OOEO"
+    },
+    {
+      "j": 13,
+      "original_intercept": 1460454288420503547,
+      "original_stride": 1729382256910270464,
+      "companion_intercept": 1014033088000104013,
+      "companion_stride": 1200757082375992968,
+      "source_word": "OOEOOEOOEOOEOOEOOEOOEOOEOOEOOEOOEOOEEOEOOOOOOOEOEOEOEEOEE",
+      "companion_word": "O"
+    },
+    {
+      "j": 14,
+      "original_intercept": 1568540679477395451,
+      "original_stride": 1729382256910270464,
+      "companion_intercept": 1452107207531471431,
+      "companion_stride": 1601009443167990624,
+      "source_word": "OOEOOEOOEOOEOOEOOEOOEOOEOOEOOEOOEOOEEOEOOOOOOOEOEOEOEEOOOEE",
+      "companion_word": "OOOEO"
+    }
+  ]
+}

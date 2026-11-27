@@ -1,0 +1,64 @@
+{
+  "depth": 24,
+  "endpoint": 2,
+  "denominator": 4294967296,
+  "summed_lower_numerator": 4341989930,
+  "sources": [
+    {
+      "m": 2,
+      "y": 2,
+      "o": 12,
+      "t": 24,
+      "lower_numerator": 1811939328
+    },
+    {
+      "m": 8,
+      "y": 2,
+      "o": 12,
+      "t": 26,
+      "lower_numerator": 649018506
+    },
+    {
+      "m": 3,
+      "y": 2,
+      "o": 13,
+      "t": 26,
+      "lower_numerator": 588444558
+    },
+    {
+      "m": 4,
+      "y": 2,
+      "o": 12,
+      "t": 25,
+      "lower_numerator": 402295541
+    },
+    {
+      "m": 26,
+      "y": 2,
+      "o": 13,
+      "t": 29,
+      "lower_numerator": 257272475
+    },
+    {
+      "m": 6,
+      "y": 2,
+      "o": 13,
+      "t": 27,
+      "lower_numerator": 245838836
+    },
+    {
+      "m": 17,
+      "y": 2,
+      "o": 14,
+      "t": 30,
+      "lower_numerator": 236319858
+    },
+    {
+      "m": 9,
+      "y": 2,
+      "o": 16,
+      "t": 32,
+      "lower_numerator": 150860828
+    }
+  ]
+}

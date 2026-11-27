@@ -10,17 +10,20 @@ What this checks
    preimage ((2^{j+1}-1)/3 < 2^j), b_j < gamma_j <= b_j + 1 with
    equality iff j even; for even j: gamma_j odd integer,
    v_2(3 gamma_j + 1) = j + 2, T-successor odd point = 1.
-2. Cut-chain / arc census (b), fresh scan j = 3..8, m <= 8
-   (--quick) / j = 3..12, m <= 12 (full), exact rationals:
-   |S_m| <= m + 1, arc itineraries give p_j(m) <= m + 1, arc words
-   avoid 11 and 222 with letter sum >= E_min(m+1); equality
-   p_j(m) = m + 1 at every scanned (j, m) with j >= 3, in
-   particular at m = L*(j) - 1; the j = 2 exception (chain dies at
-   level 1: 19/3 in [25/4, 13/2); p_2(m) = 3 for m >= 2).
-   PROVENANCE: the full sharpness census of the claim (equality at
-   m = L*(j)-1 for j = 2..16 and at every (j, m), 3 <= j <= 16,
-   m <= 20) is a recorded certified datum of the source estate;
-   the fresh scan here re-verifies the stated subrange only.
+2. Itinerary complexity (b) by forward cylinder refinement, exact
+   rationals, j = 2..8, m <= 8 (--quick) / j = 2..16, m <= 20
+   (full): a cylinder (the points of B_j sharing their first m
+   region letters) is refined by the two letter cells, so the
+   nonempty cylinders count p_j(m) itself, with no cut chain and no
+   sampling; a refinement past the cylinder cap fails the run. On
+   that range: p_j(m) <= m + 1 (it fails on any map whose coding
+   partition has more than m + 1 cells); equality p_j(m) = m + 1 at
+   every scanned (j, m) with j >= 3 and at m = L*(j) - 1, so full
+   mode recomputes the claim's whole sharpness range (j = 3..16 at
+   every m <= 20, and m = L*(j) - 1 for j = 2..16); every realized
+   word avoids 11 and 222 with letter sum >= E_min(m+1); the j = 2
+   exception (chain dies at level 1: 19/3 in [25/4, 13/2);
+   p_2(m) = 3 for m >= 2).
 3. Integer interface (a)(iv): on scanned blocks, every odd x with
    dwell_j(x) >= m + 1 has its first m intrinsic letters equal to
    the f-itinerary of x as a circle point (j <= 8, m <= 6).
@@ -76,8 +79,8 @@ arguments = evidence_parser(
 checker = Checker()
 
 circle_j_max = 16 if arguments.quick else 48
-arc_j_max = 8 if arguments.quick else 12
-arc_m_max = 8 if arguments.quick else 12
+arc_j_max = 8 if arguments.quick else 16
+arc_m_max = 8 if arguments.quick else 20
 census_j_max = 9 if arguments.quick else 12
 
 
@@ -182,32 +185,48 @@ checker.check(
 )
 
 
-# --- 2. cut chain and arc census ----------------------------------
-def arc_census(j, m):
-    """Return (|S_m|, sorted arc list, list of arc itineraries)."""
+# --- 2. itinerary census by forward cylinder refinement -----------
+LETTER_BRANCHES = {
+    1: (Fraction(3, 2), Fraction(1, 2)),
+    2: (Fraction(3, 4), Fraction(1, 4)),
+}
+
+
+def cylinder_census(j, m_max, cap=4096):
+    """Return {m: set of realized length-m itineraries}, m <= m_max.
+
+    A cylinder is the half-open interval of points of B_j sharing
+    their first m region letters, carried with the affine map f^m on
+    it. Refining forward by the two letter cells counts every realized
+    itinerary exactly, with no cut chain and no sampling; a refinement
+    past the cylinder cap fails the run.
+    """
     low, high = Fraction(2**j), Fraction(2 ** (j + 1))
-    cuts = {low}  # the seam, represented as 2^j on the circle
-    point = gamma_of(j)
-    for _ in range(m):
-        if point is None:
-            break
-        cuts.add(point)
-        point = f_preimage(j, point)
-    ordered = sorted(cuts)
-    arcs = []
-    for index, left in enumerate(ordered):
-        right = ordered[index + 1] if index + 1 < len(ordered) else high
-        if left < right:
-            arcs.append((left, right))
-    words = []
-    for left, right in arcs:
-        x = (left + right) / 2
-        word = []
-        for _ in range(m):
-            word.append(f_letter(j, x))
-            x = f_apply(j, x)
-        words.append(tuple(word))
-    return len(cuts), arcs, words
+    cells = {1: (low, gamma_of(j)), 2: (gamma_of(j), high)}
+    level = [((), low, high, Fraction(1), Fraction(0))]
+    census = {}
+    for m in range(1, m_max + 1):
+        refined = []
+        for word, left, right, slope, offset in level:
+            image = (slope * left + offset, slope * right + offset)
+            for letter, (cell_left, cell_right) in cells.items():
+                cut_left = max(image[0], cell_left)
+                cut_right = min(image[1], cell_right)
+                if cut_left >= cut_right:
+                    continue
+                branch_slope, branch_offset = LETTER_BRANCHES[letter]
+                refined.append((
+                    word + (letter,),
+                    (cut_left - offset) / slope,
+                    (cut_right - offset) / slope,
+                    branch_slope * slope,
+                    branch_slope * offset + branch_offset,
+                ))
+        if len(refined) > cap:
+            raise RuntimeError(f"cylinder cap exceeded at j = {j}, m = {m}")
+        level = refined
+        census[m] = {word for word, _, _, _, _ in level}
+    return census
 
 
 def word_legal(word):
@@ -218,30 +237,27 @@ def word_legal(word):
 arc_ok = True
 sharp_ok = True
 legal_ok = True
-for j in range(3, arc_j_max + 1):
-    for m in range(1, arc_m_max + 1):
-        size, arcs, words = arc_census(j, m)
-        distinct = set(words)
-        arc_ok &= size <= m + 1
-        arc_ok &= len(distinct) <= m + 1
-        sharp_ok &= len(distinct) == m + 1
-        legal_ok &= all(word_legal(word) for word in distinct)
-        legal_ok &= all(
-            sum(word) >= e_min(m + 1) for word in distinct
-        )
+for j in range(2, arc_j_max + 1):
+    census = cylinder_census(j, arc_m_max)
+    sharp_ok &= l_star(j) - 1 <= arc_m_max
+    for m, words in census.items():
+        arc_ok &= len(words) <= m + 1
+        if j >= 3 or m == l_star(j) - 1:
+            sharp_ok &= len(words) == m + 1
+        legal_ok &= all(word_legal(word) for word in words)
+        legal_ok &= all(sum(word) >= e_min(m + 1) for word in words)
 checker.check(
-    f"complexity (b): p_j(m) <= m+1, fresh scan j = 3..{arc_j_max}, "
-    f"m <= {arc_m_max}",
+    f"complexity (b): p_j(m) <= m+1 by forward cylinder refinement, "
+    f"j = 2..{arc_j_max}, m <= {arc_m_max}",
     arc_ok,
 )
 checker.check(
-    "sharpness datum: equality p_j(m) = m+1 at every scanned (j, m) "
-    "(includes m = L*(j)-1; full j = 2..16, m <= 20 census quoted "
-    "as recorded)",
+    "sharpness datum: p_j(m) = m+1 at every scanned (j, m) with j >= 3 "
+    f"and at m = L*(j)-1 for j = 2..{arc_j_max}",
     sharp_ok,
 )
 checker.check(
-    "arc words avoid 11/222 and have letter sum >= E_min", legal_ok
+    "realized words avoid 11/222 and have letter sum >= E_min", legal_ok
 )
 
 # the j = 2 exception: the level-1 chain point 19/3 lands in the
@@ -250,9 +266,9 @@ level_one = f_preimage(2, gamma_of(2))
 exception_ok = level_one == Fraction(19, 3)
 exception_ok &= Fraction(25, 4) <= Fraction(19, 3) < Fraction(13, 2)
 exception_ok &= f_preimage(2, Fraction(19, 3)) is None
+census_two = cylinder_census(2, arc_m_max)
 for m in range(2, arc_m_max + 1):
-    _, _, words = arc_census(2, m)
-    exception_ok &= len(set(words)) == 3
+    exception_ok &= len(census_two[m]) == 3
 checker.check(
     "j = 2 exception: cut chain dies at level 1 (19/3 in the gap), "
     "p_2(m) = 3 for m >= 2",

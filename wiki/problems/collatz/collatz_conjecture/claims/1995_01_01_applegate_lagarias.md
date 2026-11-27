@@ -21,7 +21,7 @@ links:
 - url: https://doi.org/10.1090/S0025-5718-1995-1270612-0
   kind: paper
 created: 2026-10-07T05:06:38Z
-updated: 2026-10-18T03:30:10Z
+updated: 2026-11-25T07:24:21Z
 ---
 
 ***
@@ -64,7 +64,12 @@ it settles no single orbit, its constant is not made effective, and the
 result page does not reduce the signed count to positive starts.
 [[problems/collatz/collatz_conjecture/claims/2002_04_30_krasikov_lagarias|The
 Krasikov–Lagarias claim page records the later exponent 0.84 for positive
-targets]].
+targets]]. Part I poses the linear bound as Conjecture A (p. 411): for each a
+not divisible by 3 a constant c_a > 0 with π_a(x) ≥ c_a x for all x ≥ |a|;
+[[problems/collatz/collatz_conjecture/claims/2026_09_28_el_jaouhari|El
+Jaouhari's claim page records an unrefereed claimed proof of it, resting on
+Mazur's predecessor-density claim for positive targets and on a new 3x − 1
+analogue for negative ones]].
 
 **Depends on.** Nothing in this wiki; the result is the paper's own theorem.
 

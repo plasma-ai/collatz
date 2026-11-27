@@ -1,0 +1,90 @@
+[
+  {
+    "phase": "B2",
+    "n": 27,
+    "m": 12,
+    "target_pole_slope": "3/16",
+    "input_word": "110",
+    "output_word": "001"
+  },
+  {
+    "phase": "B2",
+    "n": 27,
+    "m": 12,
+    "target_pole_slope": "3/16",
+    "input_word": "1101",
+    "output_word": "0011"
+  },
+  {
+    "phase": "P",
+    "n": 31,
+    "m": 16,
+    "target_pole_slope": "3/16",
+    "input_word": "1",
+    "output_word": "0"
+  },
+  {
+    "phase": "B3",
+    "n": 39,
+    "m": 19,
+    "target_pole_slope": "1/2",
+    "input_word": "1",
+    "output_word": "1"
+  },
+  {
+    "phase": "B3",
+    "n": 39,
+    "m": 19,
+    "target_pole_slope": "1/2",
+    "input_word": "11",
+    "output_word": "11"
+  },
+  {
+    "phase": "B2",
+    "n": 91,
+    "m": 46,
+    "target_pole_slope": "1/16",
+    "input_word": "1101110",
+    "output_word": "0111000"
+  },
+  {
+    "phase": "B3",
+    "n": 103,
+    "m": 53,
+    "target_pole_slope": "1/16",
+    "input_word": "1110",
+    "output_word": "1000"
+  },
+  {
+    "phase": "P",
+    "n": 223,
+    "m": 118,
+    "target_pole_slope": "1/16",
+    "input_word": "111110010",
+    "output_word": "011011000"
+  },
+  {
+    "phase": "P",
+    "n": 223,
+    "m": 118,
+    "target_pole_slope": "1/16",
+    "input_word": "1111100101",
+    "output_word": "0110110001"
+  },
+  {
+    "phase": "P",
+    "n": 223,
+    "m": 118,
+    "target_pole_slope": "1/16",
+    "input_word": "11111001011",
+    "output_word": "01101100011"
+  },
+  {
+    "phase": "P",
+    "n": 447,
+    "m": 237,
+    "target_pole_slope": "1/256",
+    "input_word": "11111101110010111100100",
+    "output_word": "10010110001100110100100"
+  }
+]

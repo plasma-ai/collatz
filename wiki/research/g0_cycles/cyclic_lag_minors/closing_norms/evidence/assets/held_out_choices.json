@@ -1,0 +1,107 @@
+[
+  {
+    "name": "19/5",
+    "fields": [
+      {
+        "p": 2,
+        "rank": 0,
+        "centered": false
+      },
+      {
+        "p": 3,
+        "rank": 4,
+        "centered": false
+      }
+    ]
+  },
+  {
+    "name": "bounded range 94",
+    "fields": [
+      {
+        "p": 2,
+        "rank": 0,
+        "centered": false
+      },
+      {
+        "p": 3,
+        "rank": 0,
+        "centered": false
+      }
+    ]
+  },
+  {
+    "name": "original 306",
+    "fields": [
+      {
+        "p": 2,
+        "rank": 305,
+        "centered": false
+      },
+      {
+        "p": 3,
+        "rank": 484,
+        "centered": false
+      }
+    ]
+  },
+  {
+    "name": "modified 306",
+    "fields": [
+      {
+        "p": 2,
+        "rank": 305,
+        "centered": false
+      },
+      {
+        "p": 3,
+        "rank": 484,
+        "centered": false
+      }
+    ]
+  },
+  {
+    "name": "third 306",
+    "fields": [
+      {
+        "p": 2,
+        "rank": 305,
+        "centered": false
+      },
+      {
+        "p": 3,
+        "rank": 484,
+        "centered": false
+      }
+    ]
+  },
+  {
+    "name": "long trial 1",
+    "fields": [
+      {
+        "p": 2,
+        "rank": 15600,
+        "centered": false
+      },
+      {
+        "p": 3,
+        "rank": 24726,
+        "centered": false
+      }
+    ]
+  },
+  {
+    "name": "long trial 3",
+    "fields": [
+      {
+        "p": 2,
+        "rank": 15600,
+        "centered": false
+      },
+      {
+        "p": 3,
+        "rank": 24726,
+        "centered": false
+      }
+    ]
+  }
+]

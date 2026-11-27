@@ -26,9 +26,10 @@ statement: |
   beta(p)-alpha=-ln(1-p)/(600000 ln(2) ln(3))>0.
 status: proved
 tier: 0
+lean: Collatz.L901.claim
 depends_on: []
 created: 2026-10-21T05:29:39Z
-updated: 2026-10-21T05:29:39Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g0_cycles/L901_inverse_transfer_potential_obstruction
@@ -50,7 +51,12 @@ positive odd predecessor of the literal map
 in which case the hypothesized finite upper bound fails.
 
 **Standing.** This is a complete author-recorded proof by Plasma AI,
-tier 0, with no independent verification. It does not refute the
+tier 0, with no independent verification. The declaration named in the
+`lean:` field, `Collatz.L901.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+card stays author-recorded (tier 0). It does not refute the
 coarse BULK estimate, a general positive potential, or L526.
 
 **Significance.** The

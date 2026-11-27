@@ -1,0 +1,60 @@
+PASS found verbatim blocks: 7 blocks
+PASS verbatim docs/verification.md lines 425-490: 66 quoted lines, 66 source lines
+PASS verbatim docs/verification.md lines 541-567 and 582-584: 31 quoted lines, 31 source lines
+PASS verbatim docs/verification.md lines 586-681: 96 quoted lines, 96 source lines
+PASS verbatim docs/verification.md lines 878-884: 7 quoted lines, 7 source lines
+PASS verbatim docs/anatomy.md lines 253-332: 80 quoted lines, 80 source lines
+PASS verbatim docs/approach_vetting.md lines 148-178 and 198-210: 45 quoted lines, 45 source lines
+PASS verbatim docs/verification.md lines 146-170: 25 quoted lines, 25 source lines
+PASS card extract line 1 is id: L610: id: L610
+PASS assignment 2.1 == extract lines 2-292: stmt 291 lines, extract 291 lines
+PASS extract has exactly 292 lines: 292
+PASS repo size wiki/theory/g1_tower/L610_two_run_hop_ceiling/_index.md
+PASS extract size wiki/theory/g1_tower/L610_two_run_hop_ceiling/_index.md
+PASS extract == kept lines wiki/theory/g1_tower/L610_two_run_hop_ceiling/_index.md
+PASS repo size wiki/theory/g1_tower/L610_two_run_hop_ceiling/evidence/_index.md
+PASS extract size wiki/theory/g1_tower/L610_two_run_hop_ceiling/evidence/_index.md
+PASS extract == kept lines wiki/theory/g1_tower/L610_two_run_hop_ceiling/evidence/_index.md
+PASS repo size wiki/theory/g1_tower/L610_two_run_hop_ceiling/evidence/main.py
+PASS extract size wiki/theory/g1_tower/L610_two_run_hop_ceiling/evidence/main.py
+PASS extract == kept lines wiki/theory/g1_tower/L610_two_run_hop_ceiling/evidence/main.py
+PASS repo size wiki/theory/g1_tower/L610_two_run_hop_ceiling/evidence/resolve_recheck.py
+PASS extract size wiki/theory/g1_tower/L610_two_run_hop_ceiling/evidence/resolve_recheck.py
+PASS extract == kept lines wiki/theory/g1_tower/L610_two_run_hop_ceiling/evidence/resolve_recheck.py
+PASS repo size wiki/theory/g1_tower/L610_two_run_hop_ceiling/evidence/two_run_sweep.py
+PASS extract size wiki/theory/g1_tower/L610_two_run_hop_ceiling/evidence/two_run_sweep.py
+PASS extract == kept lines wiki/theory/g1_tower/L610_two_run_hop_ceiling/evidence/two_run_sweep.py
+PASS repo size wiki/theory/wall/foundations/L29_divergence_dichotomy/_index.md
+PASS extract size wiki/theory/wall/foundations/L29_divergence_dichotomy/_index.md
+PASS extract == kept lines wiki/theory/wall/foundations/L29_divergence_dichotomy/_index.md
+PASS repo size wiki/theory/g1_tower/L328_rhin87_effective_measure/_index.md
+PASS extract size wiki/theory/g1_tower/L328_rhin87_effective_measure/_index.md
+PASS extract == kept lines wiki/theory/g1_tower/L328_rhin87_effective_measure/_index.md
+PASS repo size wiki/theory/g1_tower/L379_break_rewrite_dissolved/_index.md
+PASS extract size wiki/theory/g1_tower/L379_break_rewrite_dissolved/_index.md
+PASS extract == kept lines wiki/theory/g1_tower/L379_break_rewrite_dissolved/_index.md
+PASS repo size wiki/theory/g1_tower/L591_linear_forms_import_row/_index.md
+PASS extract size wiki/theory/g1_tower/L591_linear_forms_import_row/_index.md
+PASS extract == kept lines wiki/theory/g1_tower/L591_linear_forms_import_row/_index.md
+PASS repo size wiki/theory/g1_tower/L579_bounded_recycling_exclusion/_index.md
+PASS extract size wiki/theory/g1_tower/L579_bounded_recycling_exclusion/_index.md
+PASS extract == kept lines wiki/theory/g1_tower/L579_bounded_recycling_exclusion/_index.md
+PASS repo size wiki/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index.md
+PASS extract size wiki/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index.md
+PASS extract == kept lines wiki/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index.md
+PASS repo size wiki/theory/g1_tower/L595_pd_pair_three_log_exclusion/_index.md
+PASS extract size wiki/theory/g1_tower/L595_pd_pair_three_log_exclusion/_index.md
+PASS extract == kept lines wiki/theory/g1_tower/L595_pd_pair_three_log_exclusion/_index.md
+PASS repo size wiki/theory/g1_tower/L597_saturated_flat_family/_index.md
+PASS extract size wiki/theory/g1_tower/L597_saturated_flat_family/_index.md
+PASS extract == kept lines wiki/theory/g1_tower/L597_saturated_flat_family/_index.md
+PASS repo size wiki/standing.md
+PASS extract size wiki/standing.md
+PASS extract == kept lines wiki/standing.md
+PASS omitted lines 26-32 are the evidence/verify/ entry
+PASS omitted lines 78-84 recount an earlier verify/ record
+PASS kept evidence-index lines name no verify/ record
+card front-matter keys in omitted lines 1-13: ['name', 'desc', 'tags', 'sources']
+PASS repo card line 14 is id: L610: id: L610
+PASS line 306 starts a new front-matter key (statement field ends at 305): status
+0 failure(s)

@@ -1,0 +1,18 @@
+==== Appendix A: 33 nonblank lines in assignment, 33 in the cited ranges
+(identical apart from blank lines)
+==== Appendix B: 59 nonblank lines in assignment, 59 in the cited ranges
+--- doc
++++ assignment
+@@ -1 +1 @@
+-## Report contract — void if any part is missing
++### Report contract — void if any part is missing
+==== Appendix C: 96 nonblank lines in assignment, 95 in the cited ranges
+--- doc
++++ assignment
+@@ -1 +1 @@
+-## Audit checklist — the canonical failure modes
++### Audit checklist — the canonical failure modes
+@@ -90,0 +91 @@
++From the Collatz-specific section of the same page:
+==== Appendix D: 56 nonblank lines in assignment, 56 in the cited ranges
+(identical apart from blank lines)

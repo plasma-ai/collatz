@@ -7,15 +7,18 @@ q = 3, T(x) = (3x+1)/2 for odd x, x/2 for even x):
 1. Integer certificates: the attainment/stopping certificate
    3^3 < 2^5; the constant ladder 10^4 < 3^4 * 2^7 (4/7 < delta*_3),
    372 < 410 (delta*_3 < delta*_41), 123 < 124 (delta*_41 < 1/L3);
-   the one-odd-step payment certificate 124^24 < 41^24 * 2^39.
+   the one-odd-step payment certificate 124^24 < 41^24 * 2^39; the
+   OL7 floor certificate 37^24 < 12^24 * 2^39, failing at B = 11
+   (the payment closes from odd points >= 13).
 2. W2(i): D3(x) = max(3 v_2(x+1), D3(Tx) - 2) exactly on every
    x < W2_BOUND (both parities), D3 by the certified-stopping
    forward evaluator (fails loud at cap, never returns a capped
    value).
 3. OL0: on every scanned orbit, every attainment index of D3 is pd;
    pd times recur within the scan fence; between consecutive pd
-   times all interior points are fd and D3 rises exactly +2 per
-   step.
+   times all interior points are fd, D3 rises exactly +2 at each
+   step out of an interior point, and the step out of the pd start
+   obeys D3(x_{s+1}) <= D3(x_s) + 2 (it may fall).
 4. OL1: 3 Delta v <= 2N over every pd pair (consecutive and
    distant) of the scan; the saturation witness 61 -> 92 -> 46 -> 23
    (consecutive pd, N = 3, 3 Delta v = 2N exactly, boundary tie
@@ -23,12 +26,17 @@ q = 3, T(x) = (3x+1)/2 for odd x, x/2 for even x):
 5. OL2: the integer product identity
    x_N 2^N prod(3 x_j) = x_0 3^O prod(3 x_j + 1) on orbit windows;
    D3 = 3 v_2(x+1) at every scanned pd point (the R_A1 = R_M
-   collapse is this equality, by 24 R_A1 = 24 log2 x + 5 D3).
+   collapse is this equality, by 24 R_A1 = 24 log2 x + 5 D3); the
+   eta~ bracket on the off-base pd windows of the scan: eta~ > 0
+   exactly when O >= 1, and the cap
+   (3B)^O prod(3x+1) <= (3B+1)^O prod(3x) at B = 3 and, where every
+   odd point is >= 41, at B = 41.
 6. OL3 on off-base pd-endpoint windows of the scan: (i) certified
    descent is SOUND (criterion 10^{24O} 2^{15 dv} < 3^{24O} 2^{24N}
    implies the exact 24-power response comparison
    x_N^{24} 2^{15 dv} < x_0^{24}); (ii) every window with
-   response >= 0 satisfies the forced ledger inequality; (iv) every
+   response >= 0 satisfies the forced ledger inequality; (iii) every
+   response >= 0 window has 10^{24O} >= 3^{24O} 2^{14N}; (iv) every
    response >= 0 window with dv <= 0 has 10^O >= 3^O 2^N
    (density >= delta*_3), and >= 41 windows meet the delta*_41 form
    124^O >= 41^O 2^N.
@@ -110,6 +118,9 @@ checker.check('ladder delta*_41 < 1/L3: 3*41 < 124',
               3 * 41 < 124)
 checker.check('one-odd-step payment: 124^24 < 41^24 * 2^39',
               124**24 < 41**24 * 2**39)
+checker.check('OL7 floor: payment (3B+1)^24 < B^24 * 2^39 holds at B = 12 '
+              '(37^24 < 12^24 * 2^39) and fails at B = 11',
+              37**24 < 12**24 * 2**39 and not 34**24 < 11**24 * 2**39)
 
 # -- 2: W2(i) recurrence ----------------------------------------------
 recurrence_ok = all(
@@ -143,12 +154,14 @@ for seed, (orbit, flags) in orbits.items():
     if not pd_times or pd_times[-1] < SCAN_H - 60:
         ol0bc_ok = False
     for s, e in zip(pd_times, pd_times[1:]):
+        if d3(orbit[s + 1]) > d3(orbit[s]) + 2:
+            ol0bc_ok = False
         for j in range(s + 1, e):
             if flags[j] or d3(orbit[j + 1]) != d3(orbit[j]) + 2:
                 ol0bc_ok = False
 checker.check('OL0(a) every attainment index of D3 is pd (scan)', ol0a_ok)
-checker.check('OL0(b,c) pd recurs in fence; fd spans rise +2/step (scan)',
-              ol0bc_ok)
+checker.check('OL0(b,c) pd recurs in fence; fd spans rise +2/step, the step '
+              'out of the pd start at most +2 (scan)', ol0bc_ok)
 
 # -- 4: OL1 ------------------------------------------------------------
 ol1_ok, pd_pairs = True, 0
@@ -204,7 +217,8 @@ checker.check('OL2 collapse D3 = 3 v_2(x+1) at every scanned pd point '
               '(R_A1 = R_M there)', ol2c_ok)
 
 # -- 6: OL3 on off-base pd-endpoint windows ---------------------------
-ol3i_ok, ol3ii_ok, ol3iv_ok, ol3iv41_ok = True, True, True, True
+ol3i_ok, ol3ii_ok, ol3iii_ok, ol3iv_ok, ol3iv41_ok = True, True, True, True, True
+eta_cap_ok, eta_sign_ok = True, True
 windows_seen = positives_seen = 0
 for seed, (orbit, flags) in orbits.items():
     pd_times = [k for k, flag in enumerate(flags) if flag]
@@ -218,6 +232,17 @@ for seed, (orbit, flags) in orbits.items():
             continue
         windows_seen += 1
         o_count, n_len = len(odd_points), e - s
+        # OL2 eta~ bracket in integers: eta~ = log2(prod(3x+1) / prod(3x))
+        num = den = 1
+        for x in odd_points:
+            num *= 3 * x + 1
+            den *= 3 * x
+        if (num <= den) if o_count else (num != den):
+            eta_sign_ok = False
+        for floor in (3, 41):
+            if all(x >= floor for x in odd_points) and \
+                    (3 * floor)**o_count * num > (3 * floor + 1)**o_count * den:
+                eta_cap_ok = False
         dv = (v2(window[-1] + 1) if (window[-1] + 1) % 2 == 0 else 0) - \
              (v2(window[0] + 1) if (window[0] + 1) % 2 == 0 else 0)
         # exact response sign: 24 dR = 24 dlog2 + 15 dv
@@ -237,6 +262,9 @@ for seed, (orbit, flags) in orbits.items():
             # (ii) forced ledger inequality
             if criterion:
                 ol3ii_ok = False
+            # (iii) with OL1: 24 O log2(10/3) >= 14N
+            if 10**(24 * o_count) < 3**(24 * o_count) * 2**(14 * n_len):
+                ol3iii_ok = False
             # (iv) density legs
             if dv <= 0:
                 if 10**o_count < 3**o_count * 2**n_len:
@@ -250,10 +278,18 @@ checker.check(
 checker.check(
     f'OL3(ii) forced ledger inequality at every response >= 0 window '
     f'({positives_seen} seen)', ol3ii_ok)
+checker.check(
+    f'OL3(iii) response >= 0 windows meet 10^(24O) >= 3^(24O) 2^(14N) '
+    f'({positives_seen} seen)', ol3iii_ok)
 checker.check('OL3(iv) dv <= 0 positive windows meet density delta*_3 '
               '(10^O >= 3^O 2^N)', ol3iv_ok)
 checker.check('OL3(iv) >= 41 windows meet density delta*_41 '
               '(124^O >= 41^O 2^N)', ol3iv41_ok)
+checker.check(
+    f'OL2 eta~ cap (3B)^O prod(3x+1) <= (3B+1)^O prod(3x) at B = 3 and '
+    f'B = 41 on {windows_seen} off-base pd windows', eta_cap_ok)
+checker.check('OL2 eta~ > 0 exactly when O >= 1 (prod(3x+1) > prod(3x), '
+              'equality at O = 0) on the same windows', eta_sign_ok)
 
 # -- 7: OL4 ------------------------------------------------------------
 ol4a_ok = all(

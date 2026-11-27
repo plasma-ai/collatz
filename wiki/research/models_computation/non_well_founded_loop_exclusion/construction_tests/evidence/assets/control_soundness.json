@@ -1,0 +1,197 @@
+{
+  "control_scopes": [
+    {
+      "q": 3,
+      "sign": -1,
+      "start": 5,
+      "strict_rule": null,
+      "closed": true,
+      "verdict": "sat"
+    },
+    {
+      "q": 3,
+      "sign": -1,
+      "start": 5,
+      "strict_rule": null,
+      "closed": false,
+      "verdict": "sat"
+    },
+    {
+      "q": 3,
+      "sign": -1,
+      "start": 5,
+      "strict_rule": "Df",
+      "closed": true,
+      "verdict": "unsat"
+    },
+    {
+      "q": 3,
+      "sign": -1,
+      "start": 5,
+      "strict_rule": "Df",
+      "closed": false,
+      "verdict": "sat"
+    },
+    {
+      "q": 3,
+      "sign": -1,
+      "start": 5,
+      "strict_rule": "Dt",
+      "closed": true,
+      "verdict": "unsat"
+    },
+    {
+      "q": 3,
+      "sign": -1,
+      "start": 5,
+      "strict_rule": "Dt",
+      "closed": false,
+      "verdict": "sat"
+    },
+    {
+      "q": 3,
+      "sign": -1,
+      "start": 17,
+      "strict_rule": null,
+      "closed": true,
+      "verdict": "sat"
+    },
+    {
+      "q": 3,
+      "sign": -1,
+      "start": 17,
+      "strict_rule": null,
+      "closed": false,
+      "verdict": "sat"
+    },
+    {
+      "q": 3,
+      "sign": -1,
+      "start": 17,
+      "strict_rule": "Df",
+      "closed": true,
+      "verdict": "unsat"
+    },
+    {
+      "q": 3,
+      "sign": -1,
+      "start": 17,
+      "strict_rule": "Df",
+      "closed": false,
+      "verdict": "sat"
+    },
+    {
+      "q": 3,
+      "sign": -1,
+      "start": 17,
+      "strict_rule": "Dt",
+      "closed": true,
+      "verdict": "unsat"
+    },
+    {
+      "q": 3,
+      "sign": -1,
+      "start": 17,
+      "strict_rule": "Dt",
+      "closed": false,
+      "verdict": "sat"
+    },
+    {
+      "q": 5,
+      "sign": 1,
+      "start": 13,
+      "strict_rule": null,
+      "closed": true,
+      "verdict": "sat"
+    },
+    {
+      "q": 5,
+      "sign": 1,
+      "start": 13,
+      "strict_rule": null,
+      "closed": false,
+      "verdict": "sat"
+    },
+    {
+      "q": 5,
+      "sign": 1,
+      "start": 13,
+      "strict_rule": "Df",
+      "closed": true,
+      "verdict": "unsat"
+    },
+    {
+      "q": 5,
+      "sign": 1,
+      "start": 13,
+      "strict_rule": "Df",
+      "closed": false,
+      "verdict": "sat"
+    },
+    {
+      "q": 5,
+      "sign": 1,
+      "start": 13,
+      "strict_rule": "Dt",
+      "closed": true,
+      "verdict": "unsat"
+    },
+    {
+      "q": 5,
+      "sign": 1,
+      "start": 13,
+      "strict_rule": "Dt",
+      "closed": false,
+      "verdict": "sat"
+    },
+    {
+      "q": 5,
+      "sign": 1,
+      "start": 17,
+      "strict_rule": null,
+      "closed": true,
+      "verdict": "sat"
+    },
+    {
+      "q": 5,
+      "sign": 1,
+      "start": 17,
+      "strict_rule": null,
+      "closed": false,
+      "verdict": "sat"
+    },
+    {
+      "q": 5,
+      "sign": 1,
+      "start": 17,
+      "strict_rule": "Df",
+      "closed": true,
+      "verdict": "unsat"
+    },
+    {
+      "q": 5,
+      "sign": 1,
+      "start": 17,
+      "strict_rule": "Df",
+      "closed": false,
+      "verdict": "sat"
+    },
+    {
+      "q": 5,
+      "sign": 1,
+      "start": 17,
+      "strict_rule": "Dt",
+      "closed": true,
+      "verdict": "unsat"
+    },
+    {
+      "q": 5,
+      "sign": 1,
+      "start": 17,
+      "strict_rule": "Dt",
+      "closed": false,
+      "verdict": "sat"
+    }
+  ],
+  "acyclic_calibration": "X -> X/4, R -> 1R"
+}

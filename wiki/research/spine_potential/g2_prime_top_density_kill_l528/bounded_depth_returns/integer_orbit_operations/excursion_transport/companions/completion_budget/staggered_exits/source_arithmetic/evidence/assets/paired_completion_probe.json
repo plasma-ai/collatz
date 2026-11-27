@@ -1,0 +1,110 @@
+[
+  {
+    "r": 2,
+    "length": 114,
+    "odd": 58,
+    "ramp": 40,
+    "end_bits": -23,
+    "low_bits": -23,
+    "low_output_bits": -23,
+    "reciprocal_bits": 25,
+    "output_reciprocal_bits": 24,
+    "min_at_endpoint": false
+  },
+  {
+    "r": 6,
+    "length": 85,
+    "odd": 49,
+    "ramp": 14,
+    "end_bits": -8,
+    "low_bits": -9,
+    "low_output_bits": -8,
+    "reciprocal_bits": 11,
+    "output_reciprocal_bits": 9,
+    "min_at_endpoint": false
+  },
+  {
+    "r": 10,
+    "length": 129,
+    "odd": 74,
+    "ramp": 22,
+    "end_bits": -12,
+    "low_bits": -13,
+    "low_output_bits": -12,
+    "reciprocal_bits": 15,
+    "output_reciprocal_bits": 13,
+    "min_at_endpoint": false
+  },
+  {
+    "r": 20,
+    "length": 270,
+    "odd": 145,
+    "ramp": 70,
+    "end_bits": -41,
+    "low_bits": -41,
+    "low_output_bits": -41,
+    "reciprocal_bits": 43,
+    "output_reciprocal_bits": 42,
+    "min_at_endpoint": false
+  },
+  {
+    "r": 40,
+    "length": 416,
+    "odd": 247,
+    "ramp": 44,
+    "end_bits": -25,
+    "low_bits": -26,
+    "low_output_bits": -25,
+    "reciprocal_bits": 28,
+    "output_reciprocal_bits": 26,
+    "min_at_endpoint": false
+  },
+  {
+    "r": 80,
+    "length": 829,
+    "odd": 498,
+    "ramp": 70,
+    "end_bits": -40,
+    "low_bits": -41,
+    "low_output_bits": -40,
+    "reciprocal_bits": 43,
+    "output_reciprocal_bits": 41,
+    "min_at_endpoint": false
+  },
+  {
+    "r": 160,
+    "length": 1647,
+    "odd": 991,
+    "ramp": 132,
+    "end_bits": -77,
+    "low_bits": -78,
+    "low_output_bits": -77,
+    "reciprocal_bits": 80,
+    "output_reciprocal_bits": 78,
+    "min_at_endpoint": false
+  },
+  {
+    "r": 320,
+    "length": 3229,
+    "odd": 1950,
+    "ramp": 238,
+    "end_bits": -139,
+    "low_bits": -140,
+    "low_output_bits": -139,
+    "reciprocal_bits": 142,
+    "output_reciprocal_bits": 140,
+    "min_at_endpoint": false
+  },
+  {
+    "r": 640,
+    "length": 6555,
+    "odd": 3876,
+    "ramp": 706,
+    "end_bits": -412,
+    "low_bits": -413,
+    "low_output_bits": -412,
+    "reciprocal_bits": 415,
+    "output_reciprocal_bits": 413,
+    "min_at_endpoint": false
+  }
+]

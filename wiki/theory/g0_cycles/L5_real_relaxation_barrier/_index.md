@@ -29,11 +29,12 @@ statement: |
   NOT barred. [map: shortcut T]
 status: proved
 tier: 0
+lean: Collatz.L5.claim
 depends_on:
   - L2
   - L3
 created: 2026-07-23T17:10:00Z
-updated: 2026-10-07T16:45:20Z
+updated: 2026-11-06T20:43:05Z
 ---
 
 # theory/g0_cycles/L5_real_relaxation_barrier
@@ -112,8 +113,13 @@ with green machine evidence. The barrier excludes nothing itself â€” for the 3xâ
 cousins the analogous relaxation is also satisfiable, and cousins do have
 cycles, so there is no proves-too-much exposure. Two doors record the approaches
 shaped by the barrier: the full-orbit-chain sharpening (open) and the
-S-unit/subspace recast of the cycle equation (walled). Author-recorded (tier 0):
-no independent verification record (revision, scope, verdict) is retained under
+S-unit/subspace recast of the cycle equation (walled). The declaration named in
+the `lean:` field, `Collatz.L5.claim`, exists in the Lean corpus and passes the
+axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide); it carries L3's product identity as a conjunct, through L3's
+Lean proof. No `Fidelity.lean` pins and no independent whole-statement fidelity
+audit of that declaration are retained. Author-recorded (tier 0): no
+independent verification record (revision, scope, verdict) is retained under
 `evidence/verify/`; the standing rests on the proof and evidence named here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this

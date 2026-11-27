@@ -1,0 +1,348 @@
+[
+  {
+    "root": [
+      6,
+      89658
+    ],
+    "chain": [
+      [
+        6,
+        89658
+      ],
+      [
+        7,
+        789847
+      ],
+      [
+        7,
+        803456
+      ]
+    ],
+    "certificates": [
+      {
+        "state": [
+          6,
+          89658
+        ],
+        "target": [
+          7,
+          789847
+        ],
+        "leaves": [
+          {
+            "kind": "reject",
+            "bits": 1,
+            "residue": 0,
+            "rows": 0,
+            "path": 1,
+            "word": [
+              1,
+              4,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              4,
+              1
+            ],
+            "e": 2
+          },
+          {
+            "kind": "reject",
+            "bits": 4,
+            "residue": 1,
+            "rows": 0,
+            "path": 1,
+            "word": [
+              1,
+              4,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              4,
+              1
+            ],
+            "e": 5
+          },
+          {
+            "kind": "edge",
+            "bits": 4,
+            "residue": 9,
+            "rows": 1,
+            "words": [
+              [
+                4
+              ],
+              [
+                1
+              ]
+            ],
+            "target": [
+              7,
+              789847
+            ]
+          },
+          {
+            "kind": "reject",
+            "bits": 3,
+            "residue": 5,
+            "rows": 0,
+            "path": 0,
+            "word": [],
+            "e": 3
+          },
+          {
+            "kind": "reject",
+            "bits": 2,
+            "residue": 3,
+            "rows": 0,
+            "path": 0,
+            "word": [],
+            "e": 2
+          }
+        ]
+      },
+      {
+        "state": [
+          7,
+          789847
+        ],
+        "target": [
+          7,
+          803456
+        ],
+        "leaves": [
+          {
+            "kind": "reject",
+            "bits": 1,
+            "residue": 0,
+            "rows": 0,
+            "path": 1,
+            "word": [
+              4,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              4,
+              1
+            ],
+            "e": 6
+          },
+          {
+            "kind": "reject",
+            "bits": 4,
+            "residue": 1,
+            "rows": 0,
+            "path": 1,
+            "word": [
+              4,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              4,
+              1
+            ],
+            "e": 9
+          },
+          {
+            "kind": "edge",
+            "bits": 4,
+            "residue": 9,
+            "rows": 1,
+            "words": [
+              [
+                4
+              ],
+              [
+                4
+              ]
+            ],
+            "target": [
+              7,
+              803456
+            ]
+          },
+          {
+            "kind": "reject",
+            "bits": 3,
+            "residue": 5,
+            "rows": 0,
+            "path": 0,
+            "word": [],
+            "e": 3
+          },
+          {
+            "kind": "reject",
+            "bits": 2,
+            "residue": 3,
+            "rows": 0,
+            "path": 0,
+            "word": [],
+            "e": 2
+          }
+        ]
+      }
+    ],
+    "head_counts": {
+      "reject": 2438,
+      "open": 296,
+      "known": 1
+    }
+  },
+  {
+    "root": [
+      7,
+      745018
+    ],
+    "chain": [
+      [
+        7,
+        745018
+      ],
+      [
+        7,
+        1117527
+      ],
+      [
+        6,
+        209536
+      ]
+    ],
+    "certificates": [
+      {
+        "state": [
+          7,
+          745018
+        ],
+        "target": [
+          7,
+          1117527
+        ],
+        "leaves": [
+          {
+            "kind": "edge",
+            "bits": 1,
+            "residue": 0,
+            "rows": 1,
+            "words": [
+              [
+                1
+              ],
+              [
+                1
+              ]
+            ],
+            "target": [
+              7,
+              1117527
+            ]
+          },
+          {
+            "kind": "reject",
+            "bits": 1,
+            "residue": 1,
+            "rows": 0,
+            "path": 1,
+            "word": [
+              1,
+              4,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              4,
+              1,
+              1,
+              1
+            ],
+            "e": 3
+          }
+        ]
+      },
+      {
+        "state": [
+          7,
+          1117527
+        ],
+        "target": [
+          6,
+          209536
+        ],
+        "leaves": [
+          {
+            "kind": "edge",
+            "bits": 1,
+            "residue": 0,
+            "rows": 1,
+            "words": [
+              [
+                1
+              ],
+              [
+                4
+              ]
+            ],
+            "target": [
+              6,
+              209536
+            ]
+          },
+          {
+            "kind": "reject",
+            "bits": 2,
+            "residue": 1,
+            "rows": 0,
+            "path": 1,
+            "word": [
+              4,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              4,
+              1,
+              1,
+              1
+            ],
+            "e": 5
+          },
+          {
+            "kind": "reject",
+            "bits": 2,
+            "residue": 3,
+            "rows": 0,
+            "path": 0,
+            "word": [],
+            "e": 2
+          }
+        ]
+      }
+    ],
+    "head_counts": {
+      "reject": 3003,
+      "open": 450,
+      "known": 11
+    }
+  }
+]

@@ -7,7 +7,7 @@ desc: |
   d_i log Y + O(d_i log(2/d_i) + tau_i) uniformly, and with the sum of
   tau_i/n_i over n_i <= X equal to o(log X).
 created: 2026-10-08T15:45:58Z
-updated: 2026-10-08T15:45:58Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -62,6 +62,6 @@ no condition on them.
 ## Status in the paper
 
 Open. The paper proves neither conjecture. Its
-[[chojecki_2026_truncated_congruence_sieves_erdos_problem_25/proposition_6_3|Proposition 6.3]] shows that the charges $\tau_i$
+[[chojecki_2026_truncated_congruence_sieves_erdos_problem_25/proposition_6_3|Proposition 6.3]] argues that the charges $\tau_i$
 cannot simply be dropped, and Section 8 (p. 13) says that whether the
 estimate can be proved in full generality is still open.

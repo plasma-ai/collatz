@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-13T12:01:07Z
-updated: 2026-10-13T12:01:07Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # Formalization: positive lower density of Collatz predecessors
@@ -61,7 +61,7 @@ and the two assertions of
 [[mazur_2026_positive_lower_density_predecessors/corollary_1_2|Corollary 1.2]]
 in the form Section 6 of the manuscript states, with no extra hypothesis, no
 accelerated map and no fallback value for an orbit that does not reach its
-target. Display (1.3) and the converse of the criterion are proved in the
+target. Display (1.3) and the converse of the criterion are argued in the
 text only; Proposition 3.1 is the text's presentation of inputs the formal
 proof uses in its own form; none is a separate declaration.
 
@@ -88,10 +88,19 @@ formalization page adds that the publisher later rebuilt the complete
 388-file import closure with the owning Lake target, reusing compiled
 third-party dependencies including mathlib, and audited the three roots with
 no `sorryAx` or unexpected axiom. Both are external evidence; neither is a
-corpus build or audit.
+corpus build or audit. The formalization page (read 2026-11-25) states that
+the supporting package's `lean-toolchain` pins
+`leanprover/lean4:v4.30.0-rc2`, the version named above, which lies in the
+range that the advisory of 2026-08-02 on a Lean 4 kernel soundness defect
+(https://openwall.com/lists/oss-security/2026/08/02/1) states as affected:
+all Lean 4 versions up to and including v4.31.0, with nightlies through
+2026-07-27, fixed in nightly-2026-07-29. Both checks ran on that version. A
+check on an affected version does not rule the defect out; no sign of it
+was looked for here.
 
 The corpus's
 [[../wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]
 adapts the preceding release's target-1 endpoint natively. No corpus Lean
 module adapts or imports this extension, and no claim card states its
-theorems.
+theorems, so the corpus accepts no claim on it: the paper's claim page stays
+claimed.

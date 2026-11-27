@@ -1,0 +1,76 @@
+{
+  "constant_fiber": {
+    "length": 28,
+    "constant": 422849469,
+    "words": {
+      "9": "EEEEEOEOOOEEEEOEEEOOEOEEEEEO",
+      "10": "EOEEEOEOOOEEEEOEEEOOEOEEEEEO",
+      "11": "EEEOOEOEEEOOEEEOEOEEOOEEOOEE",
+      "12": "EOEOOEOEEEOOEEEOEOEEOOEEOOEE"
+    }
+  },
+  "overlap_calibration": {
+    "birth_positions": [3, 4], "birth_debt": 629856,
+    "birth_swaps": 25,
+    "greedy_final_word": "EEEEEEOEOOEOEOOEOOEOOEOEOEEE",
+    "greedy_final_debt": 4378130,
+    "greedy_repair_swaps": 32, "greedy_repair_increasing_swaps": 5,
+    "R": 8870533940641792, "quarter_R": 2217633485160448
+  },
+  "phase": {
+    "i": 7,
+    "w": 257,
+    "R": 32896,
+    "U": 562059,
+    "quarter_R": 8224,
+    "quarter_U": 62451,
+    "seed": "EOEEEOE",
+    "seed_shifts": [562059, 281030, 421545, 210773, 105387, 52694, 79041, 39521],
+    "seed_fiber_ranks": [32896, 281030, 281030, 70258, 52694, 52694],
+    "original_terminal_clock": 96,
+    "quarter_terminal_clock": 115,
+    "terminal_shift": 3,
+    "direct_payment_clock": 8,
+    "direct_payment_rank": 13174,
+    "lookahead_cut_clock": 6,
+    "lookahead_meeting_clock": 12,
+    "lookahead_rank": 824,
+    "unequal_meeting": [37, 56, 183],
+    "changed_constant_repair": {
+      "Q": 2,
+      "clock": 96,
+      "actual_B": 103184145854761354716759390111,
+      "alternative_B": 237684248243463782163102260925
+    }
+  },
+  "blocks": [
+    {
+      "L": 22, "p": 14, "B": 6867833, "D": 21192164,
+      "residue": 2469887, "m": 6664191, "new_m": 7599503,
+      "V": "OOOOOOOOOOOOEOEEEEEEEO", "W": "EEOOOOOOOOOOEEEOOOEOEE"
+    },
+    {
+      "L": 22, "p": 14, "B": 6886265, "D": 21247460,
+      "residue": 4007935, "m": 8202239, "new_m": 9353414,
+      "V": "OOOOOOOOOOOEOOEEEEEEEO", "W": "EEOOOOOOOOOEEOOEOOEOEE"
+    }
+  ],
+  "unpaid_original": {
+    "i": 10, "w": 186952723, "R": 191439588352,
+    "U": 11039371340427, "quarter_R": 47859897088,
+    "m": 517470531583, "return_parameter": 590096833940,
+    "minimum_normalized_rank": 258735265792
+  },
+  "fixed_block_examples": [
+    {"count": 1, "initial": 2469887},
+    {"count": 2, "initial": 34774142267391},
+    {"count": 3, "initial": 29236647091031617535},
+    {"count": 5, "initial": 729202972513359272249863776350207}
+  ],
+  "switch_examples": [
+    {"count": 1, "initial": 16417452044287, "final": 21349174122434},
+    {"count": 2, "initial": 39878493916329521151, "final": 59135971027954824668},
+    {"count": 3, "initial": 148970263420597552638439423, "final": 251912797966006762857144860},
+    {"count": 5, "initial": 4075609721823477962718983121404254597119, "final": 8962281037777463521658529794946630079436}
+  ]
+}

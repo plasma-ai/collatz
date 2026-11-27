@@ -45,11 +45,12 @@ statement: |
   (3n+1)/2 (n odd); the ghost part is abstract, not arithmetic]
 status: proved
 tier: 1
+lean: Collatz.L34.claim
 depends_on:
   - L32
   - L33
 created: 2026-07-23T20:35:00Z
-updated: 2026-09-18T21:15:24Z
+updated: 2026-11-23T20:33:20Z
 ---
 
 # theory/g2_divergence/b2/L34_ghost_ray_divergence
@@ -245,8 +246,14 @@ instance pushed to N = 10^8, and the non-expanding word (1, 0) shown
 bounded -- and two precision findings folded into the proof and evidence,
 with a mutation pass that made the enumeration loops fail fast on a
 non-increasing block start) left no retained record and conferred no
-tier; the text it described is part of what this record reviewed. No
-Lean declaration exists for this claim in this tree.
+tier; the text it described is part of what this record reviewed. The
+declaration named in the `lean:` field, `Collatz.L34.claim`, exists in the Lean
+corpus and passes the axiom audit (propext, Classical.choice, Quot.sound; no
+sorry, no native_decide); it states and proves every part (a)-(d), taking the
+integer part of the Ax3 budget from Lemma M of L33 and part (c)'s statistics
+from the Lean proof of L32, which is why both are in `depends_on`. No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of that
+declaration are retained, and the tier stays as recorded.
 
 ## Roadmap
 

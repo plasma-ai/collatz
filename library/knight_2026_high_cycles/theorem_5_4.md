@@ -2,11 +2,12 @@
 name: knight_2026_high_cycles/theorem_5_4
 desc: |
   Knight's Theorem 5.4: the printed high-cycle exclusion, its fixed-length
-  and odd-term-count definitions, and the trivial-cycle boundary at (2, 1).
+  and odd-term-count definitions, its adjacent-swap proof mechanism, and the
+  trivial-cycle boundary at (2, 1).
 tags: []
 sources: []
 created: 2026-09-11T00:00:00Z
-updated: 2026-10-07T19:33:04Z
+updated: 2026-10-31T21:29:19Z
 ---
 
 # knight_2026_high_cycles/theorem_5_4
@@ -33,15 +34,16 @@ as an exclusion of negative cycles or as a theorem about a corpus-defined
 class of balanced or Christoffel words.
 
 **Read status: claims checked**, limited to the displayed statement and the
-listed definitions; the proof is unread. The displayed statement and the
-listed definitions were compared against page images. The trivial-cycle
-boundary is the exception \((k,x)=(2,1)\) computed below; the
-correspondence to the corpus terminology remains unresolved. No complete,
-unqualified theorem import or blanket claims-checked status is asserted.
+listed definitions. The displayed statement and the listed definitions were
+compared against page images. The trivial-cycle boundary is the exception
+\((k,x)=(2,1)\) computed below; the correspondence to L375's
+balanced-necklace terminology remains unresolved. No complete, unqualified
+theorem import or blanket claims-checked status is asserted.
 
-The proof begins immediately after the statement on printed page 8
-(PDF index 8). Only its heading was inspected for this location; its argument
-and proof dependencies were not read or verified.
+The proof follows the statement on printed page 8 (PDF index 8, file page
+9). It was read on the page images for the comparison recorded under Proof
+mechanism. It was not verified, and the results it cites were not checked
+against their sources.
 
 ## Map, cycles, and the fixed parameters
 
@@ -95,7 +97,9 @@ The text immediately following (2.1) restricts attention to cycles with
 \(k>x\log_2 3\). These are the source's conventions accompanying the
 formula, not an extension of Theorem 5.4 to either sign. Equation (2.1) is
 transcribed for that definition and sign restriction; its derivation and
-the source it cites were not examined.
+the source it cites were not examined. Equation (2.2) on the same page
+names its numerator
+\(g(\mathbf v)=\sum_{i=0}^{x-1}2^{d_i(\mathbf v)}3^{x-i-1}\).
 
 Later on page 3, the source notes that rotations of a parity vector give
 other terms in the same rational cycle. It then restricts to **aperiodic
@@ -123,6 +127,33 @@ The opening sentence of printed page 6 (PDF index 6, file page 7) calls
 al. [3]; that identification is the source's, and no equivalence with the
 corpus's balanced-necklace formulation is drawn from it here.
 
+## Proof mechanism
+
+Section 5 opens on printed page 7 (PDF index 7, file page 8) with two cited
+facts about \(\mathbf v_h\). Theorem 5.1, credited to Cohn, says that its
+reverse \(\mathbf v_h^R\) is one of its rotations. Theorem 5.2, credited to
+Berstel et al., says that an aperiodic \(\mathbf v_h\) has the form
+\(1\mathbf u0\) with reverse \(0\mathbf u1\). Through \(g\) the source
+writes \(f(\mathbf v_h)=(2g(\mathbf u)+3^{x-1})/(2^k-3^x)\) and
+\(f(\mathbf v_h^R)=(6g(\mathbf u)+2^{k-1})/(2^k-3^x)\) (printed page 8).
+
+The proof takes both values as members of the high cycle, citing Theorems
+4.7 and 5.1. It observes that if both are integers, so is
+\(3f(\mathbf v_h)-f(\mathbf v_h^R)+1=2^{k-1}/(2^k-3^x)\), and it rules this
+out on the ground that \(2^{k-1}\) has no odd divisor. The two vectors are
+rotations that differ by exchanging one cyclically adjacent pair of
+letters. The paragraph after Example 5.5 gives the argument with a plain
+difference. Left-rotating both vectors by one place gives \(\mathbf u01\)
+and \(\mathbf u10\), whose members differ by \(2^{k-2}/(2^k-3^x)\); at
+\((k,x)=(8,5)\) these members are \(485/13\) and \(421/13\). Neither
+argument excludes the denominator one, which for \(x\ge1\) occurs only at
+\((k,x)=(2,1)\), the boundary computed below.
+
+The material summarized in this section was read on the page images of
+printed pages 3, 7 and 8 for the comparison with L2636 below. The proof is
+recorded here, not verified. Theorem 4.7 was not read, and Theorems 5.1 and
+5.2 were read only as stated, without their sources.
+
 ## Boundary and consumer questions
 
 The introduction explicitly recognizes \(1\to2\to1\). When reporting
@@ -148,6 +179,17 @@ unestablished here. The link records the source of
 the comparison, not a proof dependency, a novelty judgment, or a new
 equivalence. Reading L375 was limited to its prior-art paragraph.
 
+[[../wiki/theory/g0_cycles/L2636_narrow_cycle_exclusion/_index|L2636's prior-art paragraph, which compares its non-integrality step with this proof]]
+reads the vectors as gaps with \(k=A\) and \(x=K\). Then the ones of
+Definition 4.1 sit at the prefix sums of that card's intercept-0 exponent
+word, and \(g\) of Equation (2.2) is its carry \(\rho_e\). The card swaps
+the adjacent letters \((1,2)\) and \((2,1)\) at the front of its exponent
+word, and the remark swaps the last two letters of its parity vector, so
+the card's carries differ by \(2\cdot3^{K-2}\) where the source's
+numerators differ by \(2^{k-2}\). The link records a prior-art comparison
+of words and numerators, not a proof dependency, and it leaves the L375
+correspondence question above as stated.
+
 ## Exact source coverage
 
 The page images support the following retained material; a page number in
@@ -158,15 +200,17 @@ this table does not imply a full-page statement or proof audit.
 | HAL cover | 0 / 1 | Title, author, version URL, submission date; identity only. |
 | Page 1 | 1 / 2 | Title/date, abstract, shortcut map; introductory page image inspected. |
 | Page 2 | 2 / 3 | Cycle and rational example, fixed-\((k,x)\) ordering, circuit/high-cycle definitions, beginning of circuit exception. |
-| Page 3 | 3 / 4 | Introduction continuation, parity convention, (2.1) and positivity paragraph, rotation and aperiodic-vector paragraphs. |
+| Page 3 | 3 / 4 | Introduction continuation, parity convention, (2.1) and positivity paragraph, (2.2), rotation and aperiodic-vector paragraphs. |
 | Page 4 | 4 / 5 | Opening circuit-vector definition and its displayed specialization of (2.1). |
 | Page 5 | 5 / 6 | Section 4 heading, Definition 4.1 and adjacent Example 4.2. |
 | Page 6 | 6 / 7 | Opening sentence naming \(\mathbf v_h\) the (upper) Christoffel word; identification only. |
-| Page 8 | 8 / 9 | Theorem 5.4 heading and statement; proof-heading word only. |
+| Page 7 | 7 / 8 | Section 5 opening, Theorems 5.1 and 5.2 as stated, Example 5.3 and the paragraph introducing the \(g(\mathbf u)\) expressions. |
+| Page 8 | 8 / 9 | The \(g(\mathbf u)\) expressions, Theorem 5.4 heading, statement and proof, Example 5.5 and the paragraph after it; the proof read, not verified. |
 
-Seven distinct content pages and the identity cover were inspected; pages
-3–6 and 8 only in selected regions. Lemma 3.3, all proof arguments, and the
-intervening characterization results are outside this extraction. The
-previously recorded, separate Lemma 3.3 reading retains exactly the scope
-described by the source digest. The journal edition and any differences
-in its statements or numbering remain unexamined.
+Eight distinct content pages and the identity cover were inspected; pages
+3–8 only in selected regions. Lemma 3.3, every proof argument other than
+that of Theorem 5.4, and the intervening characterization results are
+outside this extraction; the proof of Theorem 5.4 was read and not
+verified. The separate Lemma 3.3 reading has exactly the scope described
+by the source digest. The journal edition and any differences in its
+statements or numbering remain unexamined.

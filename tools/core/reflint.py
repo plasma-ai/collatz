@@ -154,13 +154,19 @@ def _lint_markdown_links(root: pathlib.Path) -> list[str]:
     masked so example links never count. Absolute-path targets are findings --
     intra-repo references must survive clones and worktrees -- and so is
     a target that climbs above the repository root at any step, whatever
-    exists outside the clone.
+    exists outside the clone. A page that is not UTF-8 text is itself a
+    finding, its links unchecked.
     """
     # walk every markdown file outside skipped subtrees
     issues = []
     for path in _markdown_files(root):
         relative = path.relative_to(root).as_posix()
-        text = path.read_text(encoding='utf-8')
+        # a page that is not UTF-8 text is a finding in its place, not a command error
+        try:
+            text = path.read_text(encoding='utf-8')
+        except UnicodeDecodeError as e:
+            issues.append(f'{relative}:1: not UTF-8 text ({e.reason})')
+            continue
         for number, line in enumerate(_mask_code(text).split('\n'), start=1):
             for match in _LINK_PATTERN.finditer(line):
                 target = match.group(1)
@@ -370,10 +376,19 @@ def _standing_mismatches(
         tier = int(match.group(2))
         for cited in re.findall(r'L(\d+)', match.group(1)):
             claim = ledger.get(int(cited))
-            if claim is not None and claim.tier != tier:
+            if claim is None:
+                continue
+            if claim.tier != tier:
                 messages.append(
                     f'L{claim.id} cited at tier {tier}; the ledger reads'
                     f' {_ledger_standing(claim)}'
+                )
+            elif claim.standing == 'stale' and not _STALE_WORD.search(
+                _clause(sentence, match)
+            ):
+                messages.append(
+                    f'L{claim.id} cited at tier {tier} without its stale mark;'
+                    f' the ledger reads {_ledger_standing(claim)}'
                 )
     for match in [
         *_CITED_STATUS_PAREN.finditer(sentence),

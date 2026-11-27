@@ -4,14 +4,15 @@ title: "Fan and Pollack (2025): The maximal order of the shifted-prime divisor f
 desc: |
   Proves that omega*(n), the number of primes p with p - 1 dividing n,
   exceeds exp(0.6736 log 2 log n/log log n) for infinitely many n, and
-  exp((log((1 + sqrt5)/2) + o(1)) log n/log log n) under GRH. By Fermat each
-  such p >= 5 divides gcd(2^n - 1, 3^n - 1): context for the gcd bounds the
-  cycle question cites.
+  exp((log((1 + sqrt5)/2) + o(1)) log n/log log n) under the Riemann
+  hypothesis for Dirichlet L-functions, a theorem, so both bounds hold. By
+  Fermat each such p >= 5 divides gcd(2^n - 1, 3^n - 1): context for the gcd
+  bounds the cycle question cites.
 tags: []
 sources: []
 license: CC-BY-NC-ND-4.0
 created: 2026-09-05T08:30:00Z
-updated: 2026-10-16T00:44:01Z
+updated: 2026-11-25T07:28:46Z
 ---
 
 # Fan and Pollack (2025): The maximal order of the shifted-prime divisor function
@@ -22,7 +23,8 @@ updated: 2026-10-16T00:44:01Z
 divisors in a narrow logarithmic window.
 
 [[fan_2025_maximal_order_shifted_prime_divisor_function/grh_divisor_family|grh_divisor_family]]: Constructs the golden-ratio-sized family of comparable moduli and verifies
-the prime-progression estimate under GRH.
+the prime-progression estimate under the Riemann hypothesis for Dirichlet
+L-functions, a theorem.
 
 [[fan_2025_maximal_order_shifted_prime_divisor_function/h_n_corollary|h_n_corollary]]: Uses Fermat's theorem to transfer the shifted-prime divisor lower bound to
 the coprimality threshold H(n).
@@ -37,7 +39,8 @@ lower bound for primes congruent to one.
 many distinct shifted-prime divisors.
 
 [[fan_2025_maximal_order_shifted_prime_divisor_function/theorem_1_1|theorem_1_1]]: Proves the unconditional 0.6736 log 2 lower bound and the golden-ratio
-lower bound under GRH.
+lower bound under the Riemann hypothesis for Dirichlet L-functions, a
+theorem, so both hold.
 
 [[fan_2025_maximal_order_shifted_prime_divisor_function/unconditional_good_moduli|unconditional_good_moduli]]: Removes exceptional conductors from the random divisor family and verifies
 every hypothesis of Harman's prime-progression theorem.
@@ -124,6 +127,22 @@ $$
 \frac{\log n}{\log\log n}\right).
 $$
 
+That hypothesis is a theorem:
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the 2026 Lean proof of the Riemann hypothesis for Dirichlet $L$-functions]]
+proves it for every modulus and every character. The golden-ratio bound
+therefore holds without the hypothesis, on the paper's proof. This transfer
+is the corpus's own reading and is not independently reviewed. The paper's
+proof of (1.5) in Section 3 uses the hypothesis at one step only: the prime
+number theorem in progressions
+$\pi(x;d,1)=\operatorname{Li}(x)/\varphi(d)+O(\sqrt x\log x)$ for the
+moduli $d$ of its divisor family, which it cites as Corollary 13.8 of
+Montgomery and Vaughan's textbook (not read here), as the
+[[fan_2025_maximal_order_shifted_prime_divisor_function/grh_divisor_family|divisor-family page]]
+records. Its constant $\log((1+\sqrt5)/2)=0.4812\ldots$, which is
+$0.6942\ldots\log2$ (both computed here in floating point), exceeds the
+unconditional $0.6736\log2$, so the golden-ratio bound is the stronger of
+the two.
+
 The complete same-paper route is split into the
 [[fan_2025_maximal_order_shifted_prime_divisor_function/representation_counting|representation-counting lemma]],
 the [[fan_2025_maximal_order_shifted_prime_divisor_function/entropy_divisor_family|Bernoulli divisor-family lemma]],
@@ -149,17 +168,23 @@ $$
 H(n)>\exp\!\left(n^{0.6736\log 2/\log\log n}\right).
 $$
 
+The golden-ratio bound gives the stronger form
+$\log H(n)>n^{(\log((1+\sqrt5)/2)+o(1))/\log\log n}$ for infinitely many
+$n$, by the same substitution; the corollary page derives both.
+
 This elementary implication is not a labeled Fan--Pollack result: the
 underlying connection belongs to Erdős's 1974 discussion.
 
 ## External-input and coverage boundary
 
-The GRH prime-number theorem in progressions, Harman's 2008 theorem, the
-exceptional-zero statement and Montgomery zero-density estimate used to
-discard bad conductors, and standard prime- and divisor-function estimates
-are stated at the exact strength used. Their original proofs are external and
-are not recursively reconstructed. Conditional conclusions remain explicitly
-conditional.
+The prime-number theorem in progressions under the Riemann hypothesis for
+Dirichlet $L$-functions, Harman's 2008 theorem, the exceptional-zero
+statement and Montgomery zero-density estimate used to discard bad
+conductors, and standard prime- and divisor-function estimates are stated at
+the exact strength used. Their original proofs are external and are not
+recursively reconstructed; in particular the classical deduction of the
+progression estimate from the Riemann hypothesis for Dirichlet $L$-functions
+is not reconstructed here.
 
 Sections 2 and 4 of the paper also discuss Prachar's older construction, a
 Density-Hypothesis extension, and consequences of Pomerance's smooth
@@ -205,7 +230,10 @@ $p-1\mid n$ divides both $2^n-1$ and $3^n-1$, so
 $\log\gcd(2^n-1,3^n-1)\ge(\omega^*(n)-2)\log5$, which exceeds $\omega^*(n)$
 once $\omega^*(n)\ge6$. Along the sequence of Theorem 1.1, therefore,
 $\log\gcd(2^n-1,3^n-1)>\exp(0.6736\log2\,\log n/\log\log n)$ for all large
-members. That reading is made here, not stated in the paper; it gives the
+members, and along the golden-ratio sequence
+$\log\gcd(2^n-1,3^n-1)>\exp((\log((1+\sqrt5)/2)+o(1))\log n/\log\log n)$.
+That reading is made here, not stated in the paper, and is not independently
+reviewed; it gives the
 lower bound the corpus cites an explicit constant for $(a,b)=(2,3)$, stays far
 below the upper bound $\varepsilon n$, and says nothing about the actual
 conductor gcd that L372's CP clause asks about. No claim or lead cites the

@@ -1,0 +1,15 @@
+subject_path	repo_path	repo_bytes	extract_bytes	repo_lines_kept	role
+wiki/theory/g1_tower/L610_two_run_hop_ceiling/_index.md	wiki/theory/g1_tower/L610_two_run_hop_ceiling/_index.md	30177	15417	14-305	claim card: the id line and the statement: field only (Conventions paragraph, sections 0-5 with their proofs, section 6 Scope); the card has no _proof.md or other proof page
+wiki/theory/g1_tower/L610_two_run_hop_ceiling/evidence/_index.md	wiki/theory/g1_tower/L610_two_run_hop_ceiling/evidence/_index.md	4780	3928	1-25,33-77,85-88	evidence index: lines 26-32 (the evidence/verify/ entry) and 78-84 omitted under the cut
+wiki/theory/g1_tower/L610_two_run_hop_ceiling/evidence/main.py	wiki/theory/g1_tower/L610_two_run_hop_ceiling/evidence/main.py	26590	26590	all	evidence program, verbatim
+wiki/theory/g1_tower/L610_two_run_hop_ceiling/evidence/resolve_recheck.py	wiki/theory/g1_tower/L610_two_run_hop_ceiling/evidence/resolve_recheck.py	16454	16454	all	evidence program, verbatim
+wiki/theory/g1_tower/L610_two_run_hop_ceiling/evidence/two_run_sweep.py	wiki/theory/g1_tower/L610_two_run_hop_ceiling/evidence/two_run_sweep.py	18475	18475	all	evidence program, verbatim
+wiki/theory/wall/foundations/L29_divergence_dichotomy/_index.md	wiki/theory/wall/foundations/L29_divergence_dichotomy/_index.md	10924	1591	14-41	premise L29: id line and statement: field only
+wiki/theory/g1_tower/L328_rhin87_effective_measure/_index.md	wiki/theory/g1_tower/L328_rhin87_effective_measure/_index.md	19291	1723	15-43	premise L328: id line and statement: field only
+wiki/theory/g1_tower/L379_break_rewrite_dissolved/_index.md	wiki/theory/g1_tower/L379_break_rewrite_dissolved/_index.md	17674	3540	14-70	premise L379: id line and statement: field only
+wiki/theory/g1_tower/L591_linear_forms_import_row/_index.md	wiki/theory/g1_tower/L591_linear_forms_import_row/_index.md	21029	14070	17-353	premise L591: id line and statement: field only
+wiki/theory/g1_tower/L579_bounded_recycling_exclusion/_index.md	wiki/theory/g1_tower/L579_bounded_recycling_exclusion/_index.md	24308	7257	12-125	row named in L610 section 6 (positioning): id line and statement: field only
+wiki/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index.md	wiki/theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index.md	21366	4584	15-80	row named in L610 sections 4 and 6 (positioning): id line and statement: field only
+wiki/theory/g1_tower/L595_pd_pair_three_log_exclusion/_index.md	wiki/theory/g1_tower/L595_pd_pair_three_log_exclusion/_index.md	10473	3776	13-67	row named in L610 section 6 (positioning): id line and statement: field only
+wiki/theory/g1_tower/L597_saturated_flat_family/_index.md	wiki/theory/g1_tower/L597_saturated_flat_family/_index.md	8223	2755	14-64	row named in L610 section 6 (killed-lanes list): id line and statement: field only
+wiki/standing.md	wiki/standing.md	825704	1063	17-18,44,323,355,434-435,444,448,450	generated standing table: header lines and the rows of L29, L328, L379, L579, L580, L591, L595, L597 only

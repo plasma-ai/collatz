@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-12T23:13:55Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # OpenAI (2026): Simultaneous primitive roots: a conditional lower bound for prime bases
@@ -137,9 +137,11 @@ this list and stated in full on the page of Theorem 1.1.
   `01-introduction.tex`). Defines $\operatorname{ord}_p(q)$ and primitive
   roots. Places the one-base problem in Artin's conjecture (recorded by
   Hasse in 1927, cited to Hasse's diaries) and recalls Hooley's asymptotic
-  under generalized Riemann hypotheses, Matthews's densities for
-  simultaneous primitive roots under the same hypotheses, Anwar and
-  Pappalardi's infinitude criterion under Schinzel's Hypothesis H, and the
+  under "suitable generalized Riemann hypotheses" (in Hooley's paper, the
+  Riemann hypothesis for the Dedekind zeta functions of the Kummer fields
+  $\mathbb Q(\zeta_n,a^{1/n})$, $n$ squarefree), Matthews's densities for
+  simultaneous primitive roots under generalized Riemann hypotheses, Anwar
+  and Pappalardi's infinitude criterion under Schinzel's Hypothesis H, and the
   unconditional results of Gupta and Murty and of Heath-Brown, the latter
   read as making one member of any three distinct positive primes a
   primitive root modulo infinitely many primes. Calls the result an
@@ -171,10 +173,10 @@ this list and stated in full on the page of Theorem 1.1.
   and uniformly in primes $\ell$ with $\exp(L^{0.1})<\ell<\exp(L^{0.3})$,
   the primes $p\in(x,2x)$ with $p\nmid q\ell$, $p\equiv1\pmod\ell$ and
   $q^{(p-1)/\ell}\equiv1\pmod p$ number
-  $\ll_q x/(\ell(\ell-1)L)+x^{1-\eta}$. Proves Theorem 1.1 from the two
+  $\ll_q x/(\ell(\ell-1)L)+x^{1-\eta}$. Argues Theorem 1.1 from the two
   propositions (pp. 2--3), as summarized on the result page.
 - Section 3, A uniform splitting estimate (pp. 3--6; `03-splitting.tex`).
-  States Input 3.1, citing the companion's Theorem 1.2, and proves
+  States Input 3.1, citing the companion's Theorem 1.2, and argues
   Proposition 2.2: degree $\ell(\ell-1)$ and a discriminant bound for
   $K=\mathbb Q(\mu_\ell,q^{1/\ell})$ (3.1)--(3.2); the two congruences as
   complete splitting, by Frobenius; zero-freeness of $\zeta_K$ in
@@ -213,8 +215,8 @@ this list and stated in full on the page of Theorem 1.1.
   5.2 (5.12)--(5.13). Section 5.3 (p. 17): an upper-bound sieve for
   balanced semiprimes with a constant independent of $\kappa$, $b$ and $K$
   (5.20); the order of the parameter choices; the conclusion (5.21) that
-  primes carry at least $\mathfrak S_MX_0/(2L)$ of the weight, which proves
-  Proposition 2.1 (p. 20).
+  primes carry at least $\mathfrak S_MX_0/(2L)$ of the weight, from which the
+  paper concludes Proposition 2.1 (p. 20).
 - References (pp. 20--21; `references.tex`): 12 entries, one of them the
   companion release manuscript.
 
@@ -246,6 +248,30 @@ is marked numerical or computer-assisted; the constants are explicit
 ($\eta=10^{-6}$ and the exponents $0.1$, $0.24$, $0.3$ and $0.9$) or are
 fixed in a stated order. The release folder holds only the README, the PDF
 and the TeX build directory; there is no `verification/` folder.
+
+Which part of Input 3.1 is a theorem. The Riemann hypothesis for Dirichlet
+$L$-functions, every modulus and every character, is a theorem
+([[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the Lean development whose theorems the corpus takes on the public verification record]]).
+It gives Input 3.1, in the stronger half-plane $\operatorname{Re}s>1/2$,
+for the finite-order Hecke characters $\chi$ of $F$ whose field is abelian
+over $\mathbb Q$, the characters $\chi=\psi\circ N_{F/\mathbb Q}$ with
+$\psi$ a Dirichlet character, since $L_F(s,\chi)$ is then, up to finitely
+many Euler factors whose zeros lie on $\operatorname{Re}s=0$, a product of
+Dirichlet $L$-functions. It does not give the $\ell-1$ nonprincipal Kummer
+characters that Proposition 2.2 uses. Section 3 (read for its structure) places $K=\mathbb Q(\mu_\ell,q^{1/\ell})$ under
+$\widetilde K=K\mathbb Q(\mu_{12\ell})$ and factors $\zeta_{\widetilde K}$ as
+the product of $L_{\mathbb Q(\mu_{12\ell})}(s,\chi)$ over the $\ell$
+characters $\chi$ of $\operatorname{Gal}(\widetilde K/\mathbb Q(\mu_{12\ell}))$.
+Only the principal factor, $\zeta_{\mathbb Q(\mu_{12\ell})}$, is a product
+of Dirichlet $L$-functions. The other $\ell-1$ factors belong to Kummer
+characters, whose field $\widetilde K$ is not abelian over $\mathbb Q$,
+since it contains $\mathbb Q(q^{1/\ell})$, which is not normal over
+$\mathbb Q$ for the prime base $q$ and the odd prime $\ell$. For those
+characters Input 3.1 remains an assumption, so Proposition 2.2 and
+Theorem 1.1 stay conditional on it as on Inputs 4.1, 5.1 and 5.2; the
+companion's Theorem 1.2, the source of Input 3.1, is in the same position
+([[openai_2026_primitive_roots_every_admissible_integer_base/_index|the Artin card, which records the same split for the companion's own use of it]]).
+This deduction is the corpus's own and is not independently reviewed.
 
 ## Bears on
 

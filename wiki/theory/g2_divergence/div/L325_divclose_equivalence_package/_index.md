@@ -34,23 +34,23 @@ statement: |
   sum_{j<p} 1/R_j = 3(y_p - x_0), and
   sum_j V_j 2^{-(j+1)} <= sum_j 1/x_j <= sum_j V_j 2^{-j}, the left
   strict when sum_j 1/x_j < inf.
-  (e) DIV-CLOSE, self-contained form: on the T-clock write, for
-  s_0 < k, N = k - s_0, O_k = #odd steps in [s_0, k), and call k
-  W-tame iff 3^{O_k} <= 2^{N+W}. If sum_j 1/x_j < infinity on every
-  divergent positive T-orbit, then every divergent orbit has, for
-  every fixed W, only finitely many W-tame times k (tame values are
-  distinct positive integers below x_{s_0} 2^W P_inf).
-  Contrapositive: a divergent orbit with infinitely many W-tame
-  times has sum_j 1/x_j = infinity and non-summable dyadic occupancy
-  sum_j V_j/2^j = infinity. [map: T; odd points in Syracuse form;
-  clause labels (a)-(e) skip (d) by convention of the source
+  (e) DIV-CLOSE, self-contained form: on the T-clock fix a base time
+  s_0 >= 0 and write, for k > s_0, N = k - s_0, O_k = #odd steps in
+  [s_0, k), and call k W-tame iff 3^{O_k} <= 2^{N+W}. If
+  sum_j 1/x_j < infinity on every divergent positive T-orbit, then every
+  divergent orbit has, for every fixed W, only finitely many W-tame
+  times k (tame values are distinct positive integers below
+  x_{s_0} 2^W P_inf). Contrapositive: a divergent orbit with infinitely
+  many W-tame times has sum_j 1/x_j = infinity and non-summable dyadic
+  occupancy sum_j V_j/2^j = infinity. [map: T; odd points in Syracuse
+  form; clause labels (a)-(e) skip (d) by convention of the source
   statement, whose (d) was cited context, not claim content]
 status: proved
 tier: 1
 lean: Collatz.L325.claim
 depends_on: []
 created: 2026-07-23T22:55:00Z
-updated: 2026-10-07T22:02:39Z
+updated: 2026-11-11T03:54:09Z
 ---
 
 # theory/g2_divergence/div/L325_divclose_equivalence_package
@@ -95,8 +95,8 @@ L330(d).
 hypothesis, so the forward composition gives the tame-face exclusion;
 the author-recorded
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post-FLOOR residual]]
-spells out this use of L683 (tier 0, kernel-checked) and L325(e) (tier 1
-on the record below).
+spells out this use of L683 (tier 0, kernel-checked) and L325(e) (tier 1;
+see the Standing below).
 The CONVERSE remains unproved by this claim: the recorded dip-profile
 caveat concerns an infinite reciprocal sum through dips of size
 ~ p log p at odd-step time p while never being W-tame. That hypothetical
@@ -114,8 +114,8 @@ general renormalized-value identity
 [[theory/spine_potential/L92_renormalized_value_identity/_index|L92]] (frame
 agreement, not a dependency -- the proof here is self-contained).
 The growth-cap context this statement deliberately omits (the old
-clause (d)): an unconditional cap ln P_p <= 1/2 + (1/6) ln p on
-divergent orbits is known separately -- the quantified drift floor
+clause (d)): an unconditional cap ln P_p <= 1/2 + (1/6) ln p for p >= 1
+on divergent orbits is known separately -- the quantified drift floor
 [[theory/wall/drift/L63_quantified_drift_floor/_index|L63]] (ii) (tier 1;
 the filed form is sharper, 1/2 + (1/6) ln k_p in the odd count k_p <= p, on
 pairwise-distinct odd values as divergence supplies) --
@@ -125,7 +125,8 @@ bounded, not just log;
 that log rate by a further 1/3.
 
 **Program standing.** FLOOR and the tame-face exclusion are established
-by L683 and its forward composition with (e). The earlier lane remains
+by L683 and its forward composition with (e), and carry L683's tier (0; see
+the Standing). The earlier lane remains
 an alternative approach: the floor reduces to run-mass convergence
 (the run-mass identity of
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]]), and the
@@ -191,177 +192,117 @@ of an actual orbit is the same as unboundedness, the filed word of clause (a))
 and `OddPointFullOrbit.lean` (the full-orbit reciprocal mass reduces to the
 odd-point mass).
 
-The corrected statement survived a second independent
-fresh-context refutation-charge review (reviewer: fresh-context session,
-Opus 5.5; verdict **refutation-failed**), graded **PASS** by a separately
-spawned fresh-context grader (Opus 5.5), distinct from author and reviewer;
-the record is retained under
-[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]].
-The grade's PASS is the tier-1 acceptance of the current statement: this card
-cites the grade (`grade.md`) and the report (`report.md`) and asserts no tier
-of its own. It applies to the statement field with its Conventions and Scope
-paragraphs, [_proof.md](_proof.md) and `evidence/main.py` as they stood on
-2026-10-07 after the statement repair of 2026-10-07T21:10:00Z, unchanged
-through the review and the grade (2026-10-07T21:44Z); `evidence/_index.md` and
-`evidence/verify/` were outside the subject. The tier covers clauses (a), (b),
-(c) and (e), with (e) read with the base time s_0 fixed, for every s_0 and
-every W, the reading its bound x_{s_0} 2^W P_inf names. With s_0 free, every
-orbit would have infinitely many 0-tame times (every even step gives one), and
-(e) would assert a conclusion the proof does not give; the review files this
-as a wording defect, not a refutation (Finding 1). Adding "fix a base time
-s_0" to the statement field would make a new frozen subject that this record
-does not cover, so the statement is not edited under this acceptance. Clause
-(e) stays conditional on its floor hypothesis; the floor is
-[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]]'s, which the
-ledger reads at tier 0, and the Scope paragraph's composition with L683 lies
-outside the statement and outside this warrant. The reviewer re-derived the
-dyadic bracket in both the finite and the infinite case, the bound and
-finiteness in (e), and the logarithm constants with (I1) and (I2); attacked
-the free-s_0 reading of (e), proving that every positive orbit has infinitely
-many even steps; and ran 17 exact checks with three negative controls
-(`review_checks.py`; 236,361 tame pairs). The grader re-derived (a), (b), (c)
-and (e) by hand, reran the author evidence (exit 0, 8/8, both modes) and the
-reviewer's checks, and added a spot-check on fresh seeds
-(`grader_spotcheck.py`; 185,247 tame pairs). The other three findings are
-wording only: "exact two-sided constants" means explicit, not sharp, the
-optimal upper constant being 1/ln(4/3) = 3.4761... (Finding 2); the strict
-"below" in (e) is true, since P_win < P_inf, but the proof does not say why
-(Finding 3); x indexes odd points in (a)-(c) and T-clock values in (e), and
-every reading is true (Finding 4). The grader also notes that the proof's
-(1) <=> (5) display still writes a strict "<" on the left, "strict once the
-orbit is nonempty", which fails for a divergent full series; the statement no
-longer asserts it and no step uses it, so it is a proof-text overstatement,
-not a gap (Roadmap). The reviewer disclosed three exposures, and the grade
-rules each immaterial under the content test: the proof's "Gloss at filing",
-which recounts Finding 1 of the earlier review (its mathematics is written
-into the repaired statement, and the reviewer's attack direction did not
-follow it); the Scope paragraph's tier remark on L325(e), which carries no
-mathematics; and the file names under `evidence/verify/` seen in a directory
-listing, none of them opened. The proof consumes no claim as a premise
-(`depends_on: []`), so no premise's later standing can make this acceptance
-stale. Tier 2 is declined: the review is not a whole-statement fidelity audit
-of `Collatz.L325.claim`, and no non-author clean-checkout Lean gate was run.
+L325 stands at tier 1 on the acceptance at
+`evidence/verify/refutation_review_3/grade.md`, a PASS grade by a fresh-context
+grader (Claude Opus 5.5) on the refutation-charge whole-claim review at
+`evidence/verify/refutation_review_3/report.md` by a fresh-context reviewer
+(Claude Opus 5.5), verdict **refutation-failed**; the record is
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review_3/_index|evidence/verify/refutation_review_3/]].
+This card records the tier citing that grade and asserts none of its own. The
+subject is the statement field with its Scope and Conventions paragraphs,
+[_proof.md](_proof.md), `evidence/_index.md`, `evidence/main.py` and the
+`tools/` package as frozen at 2026-11-11T00:26:38Z, the text with the base time
+of (e) fixed, read from an extraction that withheld the card's standing text
+(three standing remarks among it), the proof's gloss recounting the first review
+and the `evidence/verify/` link row; the extraction is preserved at
+`evidence/assets/frozen_subject/`. The acceptance covers clauses (a), (b), (c)
+and (e), every displayed constant and inequality, and the "Contrapositive"
+sentence of (e), which is a per-orbit statement and is proved in that form. It
+reads x_{s_0} and x_k in (e) as T-clock values, as the clause's frame "on the
+T-clock fix a base time s_0" and the proof's window ledger fix them. Under the
+other reading, where x_{s_0} is the s_0-th odd point, the parenthetical bound
+"tame values ... below x_{s_0} 2^W P_inf" is not proved: given the floor, it
+would hold only if no divergent orbit exists, and the acceptance does not cover
+that reading (finding F2). Nor does it cover the Scope paragraph's tame-face
+exclusion, which composes (e) with
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]]: that conclusion
+rests on L683 and carries L683's live tier, 0 (finding F1), while clause (e)
+itself stays conditional on its floor hypothesis. The proof consumes no claim as
+a premise (`depends_on: []`; L63 and L326 are context, L92 frame agreement and
+L683 the Scope composition only), so no premise's later standing can make this
+acceptance stale, and the grade needs no promotion before it. L335's acceptance,
+which requires L325 and L329 at tier 1, is promoted after L325 and L329. The
+reviewer disclosed two exposures, the organization-wide agent instruction file
+in its context and the prescribed rerun's execution of the `wiki.core` package
+from the checkout, its contents unread, and the grade rules both immaterial. The
+grade also rules immaterial the assignment's two signs that earlier reviews
+exist (the record's folder name and the assignment's description of the withheld
+proof paragraph), and records the grader's own exposure, the same instruction
+file and a directory listing that showed the name of an earlier grade of this
+record, unopened, as not material. That earlier grade, made before `report.md`
+was filed, found no report and graded the record VOID, with no verdict and no
+tier (`void_grade.md`). The statement field, [_proof.md](_proof.md) and
+`evidence/main.py` are byte-identical to the reviewed text, and
+`evidence/_index.md` differs from it only in its `updated:` stamp, which
+`wiki update` sets when it regenerates the withheld `evidence/verify/` link row.
+Beyond that stamp, the current text differs from the reviewed text in one place,
+the correction the grade authorizes for finding F3, outside the statement field,
+which leaves the acceptance in force: the Conventions sentence reads "an
+unconditional cap ln P_p <= 1/2 + (1/6) ln p for p >= 1 on divergent orbits",
+where the reviewed text had no "for p >= 1" and failed literally at p = 0. The
+withheld standing text lies outside the reviewed bytes. Findings F4 (wording)
+and F5 (evidence coverage) change nothing accepted here and stay on the Roadmap.
 
-Earlier, the whole statement survived an independent fresh-context
-refutation-charge review as of 2026-09-18T09:03:29Z (reviewer: fresh-context
-session, Claude Fable 5.1; verdict **refutation-failed**), graded **PASS** by a
-separately spawned fresh-context grader (Claude Fable 5.1), distinct from
-author and reviewer; the record is retained under
-[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject by date and paths (the statement field
-with its Conventions and Scope paragraphs, [_proof.md](_proof.md),
-`evidence/_index.md`, `evidence/main.py`, this claim's row of
-`wiki/standing.md` and `tools/` at that revision), the reviewer and the
-grader by role and model, the dependency rows read, and the extraction's
-redactions. The review re-derived every load-bearing step by hand (the
-pigeonhole dichotomy under both readings of x_k, the congruence via
-2 == -1 (mod 3), the identities (I1)/(I2) from positivity alone, the constants
-3 and 18/5 through (5/6) t <= ln(1+t) <= t on (0, 1/3], the window ledger and
-the finiteness of tame times, with the quantifier order of (e) checked per
-orbit), swept the mod-3 congruence by an independent route over every odd
-seed <= 3*10^5 and the full orbits of every seed 3 mod 6 below 10^5, tested
-the (c) constants in the claim's own units with exact rational enclosures of
-ln(1+t) on ten orbits at every prefix (observed S_p/ln P_p within
-[3.0000, 3.0709]; the pointwise supremum 1/ln(4/3) = 3.4761 lies below 18/5),
-checked the window ledger on every pair s_0 < k of five T-trajectories
-(50,002 pairs; 193,463 tame instances for W in {-3, -1, 0, 1, 5}), reran the
-author evidence in both modes (exit 0, 8/8) and planted eight controls on it,
-every one caught; the grader re-derived the (c)(1)<=>(2) constants and (e)
-by hand, reran the author evidence and both reviewer legs, and added a
-spot-check of its own on seeds neither program used. Six findings, none a
-counterexample or an unproved load-bearing step. Finding 1, the one real
-defect: the dyadic bracket of (c),
-sum_j V_j 2^{-(j+1)} < sum_j 1/x_j <= sum_j V_j 2^{-j}, asserts a strict `<`
-for full series, but the proof's strictness argument covers finite prefixes
-and convergent series only; when sum_j 1/x_j = infinity both members are
-+infinity and the strict form fails. It is not load-bearing -- the
-equivalence (1)<=>(5) and the contrapositive of (e) use only the non-strict
-bracket -- and it has no exhibitable witness (one would be a divergent orbit
-with infinite reciprocal sum). The statement's display was not repaired at
-filing; [_proof.md](_proof.md) carries a gloss at its (1)<=>(5) paragraph,
-marked as not part of the reviewed text, that says so. The other findings are
-informational: "Contrapositive" in (e) labels the contrapositive of the
-per-orbit implication, which is what the proof proves, and the written
-sentence is true (Finding 2); s_0 is a fixed parameter of "W-tame", the only
-reading consistent with the bound x_{s_0} 2^W P_inf (Finding 3); "exact
-two-sided constants" means explicit, not sharp (Finding 4); the Scope
-paragraph's composition sentence with L683 depends on L683's statement,
-outside the reviewer's read set, and the grader resolved it (L683's frozen
-statement is precisely the floor hypothesis of (e), proved, tier 2 as the
-ledger read at the grading of 2026-09-18; L683 reads tier 0 in the ledger, for
-want of a graded record of its own) (Finding 5); the bare rerun line in
-`evidence/_index.md` presupposes an interpreter with `tools` importable
-(Finding 6). That grade's PASS was the tier-1 acceptance of the statement as
-it then stood, citing its `grade.md` and `report.md`. It applies
-to the statement field with its Conventions and Scope paragraphs,
-[_proof.md](_proof.md), `evidence/_index.md` and `evidence/main.py` as they
-stood on 2026-09-18T09:03:29Z, and it does not warrant the corrected
-statement, whose tier rests on the second record above. The current text
-differs from that record's reviewed text in five places, the first four not
-mathematical: the Scope paragraph's tier remark on L325(e) and the
-Conventions paragraph's tier remark on L63, two of the three tier remarks
-the commissioning extraction redacted from the reviewer's subject, which read
-tier 1 in the current text (the L63 remark since L63's own acceptance was
-filed under its `evidence/verify/`), and [_proof.md](_proof.md) carries the
-gloss just described, appended on 2026-09-18T12:20:51Z, when this record was
-filed; `evidence/main.py` is byte-identical to its text of
-2026-09-18T09:03:29Z, the statement field was so until the fifth place's
-correction, and every reviewed sentence of `evidence/_index.md` is unchanged
-(its `evidence/verify/` link row, which the extraction omitted, is
-regenerated). The fourth place: the Scope paragraph's gloss of L683's tier
-reads tier 0, kernel-checked, where the reviewed text read tier 2, recording
-the live standing of the floor premise that sentence composes with; the gloss
-is not examined mathematics, and the grade is not conditional on it. The
-fifth place: the statement's (c) dyadic bracket was corrected from
-"sum_j V_j 2^{-(j+1)} < sum_j 1/x_j" to "<=", the left strict when
-sum_j 1/x_j < inf, weakening the display to what [_proof.md](_proof.md)'s
-(1) <=> (5) paragraph and its gloss prove (strictness for finite prefixes and
-convergent series only), per Finding 1 of the review's `report.md`; the
-gloss's closing clause states the corrected display, and the corrected statement
-is the subject of the second record above. That review's dependency reading
-likewise classified the mentions of L92, L326, L683 and L63 as none of them
-load-bearing.
-The filed acceptance of
+The earlier records under `evidence/verify/` examined earlier statement wording
+and are not reviews of this statement.
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review_2/_index|refutation_review_2/]]
+reviewed the statement as it stood on 2026-10-07 after the repair of
+2026-10-07T21:10:00Z (reviewer: fresh-context session, Opus 5.5; four wording
+findings; verdict **refutation-failed**, graded **PASS** by a separately spawned
+fresh-context grader, Opus 5.5, tier 1 for that text read with s_0 fixed, tier
+2 declined). Its Finding 1, that (e) fixed its base time only implicitly, was
+repaired in the statement field: (e)'s "on the T-clock write, for s_0 < k,"
+reads "on the T-clock fix a base time s_0 >= 0 and write, for k > s_0,", which
+made the text the third record reviews a new frozen subject. Its other findings:
+"exact two-sided constants" means explicit, not sharp, the per-term ratio lying
+in (3, 1/ln(4/3)] with 1/ln(4/3) = 3.4761... (Finding 2); the strict "below" in
+(e) is true, since P_win < P_inf, though the proof does not say why (Finding 3);
+x indexes odd points in (a)-(c) and T-clock values in (e), and every reading
+that review checked is true (Finding 4). Its reviewer observed, and its grader
+confirmed, that the proof's (1) <=> (5) display then wrote a strict "<" on the
+left, which fails for a divergent full series and which no step uses; that
+display reads "<=" on the left, strict when sum_p 1/x_p < infinity, as that
+grade's condition 4 words it. Its reviewer disclosed three exposures (the
+proof's gloss, the Scope paragraph's tier remark on L325(e), and file names
+under `evidence/verify/` seen in a listing), and its grade ruled each
+immaterial.
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/_index|refutation_review/]]
+reviewed the statement, proof and author evidence as of 2026-09-18 (reviewer and
+grader: fresh-context sessions, Claude Fable 5.1; six findings, none a
+counterexample or an unproved load-bearing step; verdict **refutation-failed**,
+graded **PASS**, tier 1 for that text, tier 2 declined). Its Finding 1, the one
+real defect, was that the dyadic bracket of (c) asserted a strict "<" for full
+series, which fails when sum_j 1/x_j = infinity; the statement's display reads
+"<=" on the left, strict when the sum is finite, and [_proof.md](_proof.md)
+carries a gloss after its (1) <=> (5) paragraph, marked as not part of the
+reviewed text, that recounts the finding as that record's `report.md` and
+`grade.md` state it. The filed acceptance of
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]],
 written conditional on six premises standing at tier at least 1, names this
-claim among them and reads the record of 2026-09-18; the order is L325, then
-L647, recorded on both cards.
+claim among them and read that record; the order is L325, then L647, recorded on
+both cards.
 
-An earlier fresh-context refutation review, of which only the harness is
-retained, is described here as having
-matched the statement clause-for-clause to the row of record (the deliberate
-(d) skip verified against the record's cited-context (d), the dyadic bracket's
-right side checked against the canonical section); re-derived every load-bearing
-step hostilely (the pigeonhole dichotomy, the mod-3 congruence via
-2^{-1} == -1 (mod 3), the telescoping identities (I1)/(I2), the pointwise
-inequality t(1-3t)/6 >= 0 on (0, 1/3], the block bracket, and the W-tame
-window ledger, with the quantifier order of (e) checked per-orbit); found
-both evidence modes green with four external mutation probes convicting red
-and fast; audited the doors and the unminted-waypoint consumption rider
-against the source lane (the three waypoints named one-for-one, the old
-seam-audit flag on the L29(1) frame discharged by the self-contained proof of
-(a)); and mounted an original attack the filed evidence never runs -- a
-certified log-bracket verification of the (c)(1)<=>(2) constants, exact
-Fraction arithmetic with two-sided rational enclosures of e^q on eleven
-distinct real orbits and six adversarial synthetic lists including the
-boundary x = 1, with a negative control at constant 3.4 (below the true
-per-term supremum 1/ln(4/3)) correctly refuted -- that failed to refute the
-claim. That harness is retained verbatim under
-[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/_index|evidence/verify/]]
-as a reviewer leg, without a report or grade, so it confers no tier; the
-records that do are the two above. The declaration named in the `lean:`
-field, `Collatz.L325.claim`, exists in the Lean corpus as the conjunction of
-four parts named for clauses (a), (b), (c) and (e), and passes the axiom
-audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide);
-the author-recorded statement-correspondence note
+`evidence/verify/main.py` is the retained harness of an earlier fresh-context
+review whose report and grade were not retained, so it confers no tier, and this
+card records no ruling of that review. The harness is a certified log-bracket
+check of the (c)(1)<=>(2) constants: exact Fraction arithmetic with two-sided
+rational enclosures of e^q, on eleven distinct real orbits and six synthetic
+value lists including the boundary x = 1, with a negative control at the
+constant 3.4, below the per-term supremum 1/ln(4/3), that it refutes. The
+declaration named in the `lean:` field, `Collatz.L325.claim`, exists in the Lean
+corpus as the conjunction of four parts named for clauses (a), (b), (c) and (e),
+and passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide); it states clause (e) at every fixed base time, so the repair of
+(e) left the Lean statement unchanged. The author-recorded
+statement-correspondence note
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/kernel_correspondence|kernel_correspondence]]
 prepares the whole-statement fidelity audit and asserts no tier (its remark
 that the ledger row stays `proved | 1 | Collatz.L325.claim` records the row
 as it stood when the note was filed).
 No independent whole-statement fidelity audit of that rendering is retained, so
-the kernel proof does not lift the card above tier 1; the grade declines tier 2
-on that ground and names the non-author clean-checkout Lean gate as the other
-requirement at that promotion.
+the kernel proof lifts no tier; the second grade declined tier 2 on that ground
+and named the non-author clean-checkout Lean gate as the other requirement at
+that promotion. The third review examined no Lean text.
 
 ## Roadmap
 
@@ -379,17 +320,18 @@ refinements; they are not needed to establish the floor or tame-face result.
   [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/face_internal_contradiction/_index|face_internal_contradiction]]
   (dormant): blocked on a proved sweeper pin no verified claim supplies.
 - [x] The floor is proved by
-  [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]]; with clause (e)
-  it gives the tame-face exclusion recorded in
-  [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]].
-  L325 itself still supplies only the forward implication, with no converse
-  proof here.
-- [x] Tier 1 for the corrected statement: filed at
-  `evidence/verify/refutation_review_2/` -- the subject by date and paths, the
-  fresh-context reviewer's report (verdict refutation-failed, four wording
-  findings) with its 17 checks, the grader's spot-check, and the grade PASS by
-  a grader distinct from author and reviewer, covering (e) read with s_0
-  fixed; the claim consumes no premise.
+  [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0); with
+  clause (e) it gives the tame-face exclusion recorded in
+  [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]],
+  which carries L683's tier. L325 itself still supplies only the forward
+  implication, with no converse proof here.
+- [x] A second refutation-charge review of the corrected statement as it stood
+  on 2026-10-07: filed at `evidence/verify/refutation_review_2/` -- the subject
+  by date and paths, the fresh-context reviewer's report (verdict
+  refutation-failed, four wording findings) with its 17 checks, the grader's
+  spot-check, and the grade PASS by a grader distinct from author and reviewer,
+  covering (e) read with s_0 fixed; the claim consumes no premise. It covers
+  that text, not the repaired statement.
 - [x] Tier 1 for the statement as it stood on 2026-09-18: filed at
   `evidence/verify/refutation_review/` -- the subject by
   date and paths, the fresh-context reviewer's report with its
@@ -400,24 +342,35 @@ refinements; they are not needed to establish the floor or tame-face result.
 - [ ] Tier 2 needs, beside the kernel proof `Collatz.L325.claim`, a retained
   record under `evidence/verify/` of an independent whole-statement fidelity
   audit (subject date, paths, verdict) graded by a separate grader, and
-  the non-author clean-checkout Lean gate run at that promotion; the filed
-  grade declines tier 2 on this ground.
-- [ ] The review's remaining non-blocking repair, an edit to a reviewed byte
-  to be disclosed on the standing line when made: say in `evidence/_index.md`
-  that the rerun line presupposes an interpreter with `tools` importable
-  (Finding 6). It does not affect the verdict. Finding 1's repair of the (c)
-  dyadic bracket is in place (Standing).
-- [ ] Open findings of the second review, none affecting its verdict. The
-  grade permits one repair outside the statement field: in
-  [_proof.md](_proof.md)'s (1) <=> (5) display, write "<=" on the left and
-  replace "(the left inequality is strict once the orbit is nonempty since
-  1/x_p > 2^{-(j+1)} strictly)" with "(the left inequality is strict when
-  sum_p 1/x_p < infinity, since the positive differences
-  1/x_p - 2^{-(j+1)} then sum to a positive finite number)". Made exactly so
-  and disclosed on the standing line as where the current text differs from
-  the reviewed text, it leaves the acceptance in force. Finding 1's wording
-  ("fix a base time s_0" in (e)) would edit the statement field and needs a
-  fresh review before it holds a tier; Findings 2 to 4 need no change.
+  the non-author clean-checkout Lean gate run at that promotion; the grades of
+  the first two records decline tier 2 on this ground.
+- [x] Finding 1 of the second review: (e) fixes a base time s_0 >= 0. Findings 2
+  to 4 need no change.
+- [x] Tier 1 for the repaired statement as frozen at 2026-11-11T00:26:38Z:
+  filed at `evidence/verify/refutation_review_3/` with the subject preserved at
+  `evidence/assets/frozen_subject/` -- the fresh-context reviewer's report
+  (verdict refutation-failed, five findings F1 to F5, none a counterexample or
+  an unproved load-bearing step) with its 28 independent checks and its sealed
+  rerun of the author evidence, the grader's checks, and the grade PASS by a
+  grader distinct from author and reviewer, reading x_{s_0} and x_k in (e) as
+  T-clock values, with the Scope paragraph's tame-face exclusion outside it;
+  the claim consumes no premise, and L335's acceptance is promoted after L325
+  and L329.
+- [ ] Open findings of the third review, none affecting the acceptance. F2: x
+  names odd points in the statement's preamble and T-clock values in (e);
+  writing n_t for T-clock values would settle the reading the acceptance fixes,
+  but it edits the statement field, which makes a new frozen subject that needs
+  a fresh blind review. F4: outside the statement field, the Conventions remark
+  that the filed L63 form is sharper compares two clocks (on the odd-point clock
+  the two forms are equal), and the proof's Remarks call growth like log log p
+  a harmonic tail; inside it, "Contrapositive" labels the stronger per-orbit
+  statement and "exact two-sided constants" means explicit, both proved and
+  kept as frozen. F5: item 4 of `evidence/main.py` tests a polynomial identity
+  on a grid and never evaluates the bracket on an orbit (the reviewer's legs C1
+  and C2 and the grader's K1 cover it), and item 6's tame sub-check follows
+  from its ledger sub-check.
+- [ ] Once L683 reaches tier 1 or higher with no stale mark, the Standing's
+  qualification of the tame-face exclusion may name that tier (finding F1).
 
 **Possible continuations within the earlier approach:**
 1. Attack the contraction question on

@@ -1,0 +1,132 @@
+{
+  "feedback_blocks": 4096,
+  "near_critical_windows": [
+    {
+      "start": 61,
+      "lengths": [
+        8192,
+        8193
+      ],
+      "odd_count": 5173,
+      "entry": [
+        -4,
+        -69201
+      ],
+      "exit": [
+        -4,
+        -26982
+      ],
+      "signed_window_numerator_nonzero": true,
+      "numerator_bits": 8212,
+      "denominator": 9
+    },
+    {
+      "start": 61,
+      "lengths": [
+        16386,
+        16387
+      ],
+      "odd_count": 10349,
+      "entry": [
+        -4,
+        -69201
+      ],
+      "exit": [
+        -3,
+        -22059
+      ],
+      "signed_window_numerator_nonzero": true,
+      "numerator_bits": 16413,
+      "denominator": 1
+    },
+    {
+      "start": 61,
+      "lengths": [
+        32769,
+        32770
+      ],
+      "odd_count": 20696,
+      "entry": [
+        -4,
+        -69201
+      ],
+      "exit": [
+        -4,
+        -55404
+      ],
+      "signed_window_numerator_nonzero": true,
+      "numerator_bits": 32813,
+      "denominator": 1
+    }
+  ],
+  "unequal_prefix_test": {
+    "starts": [
+      61,
+      361
+    ],
+    "lengths": [
+      8192,
+      8193
+    ],
+    "entry_difference": "3071/9",
+    "residual_nonzero": true,
+    "residual_numerator_bits": 8208,
+    "residual_denominator_bits": 8207
+  },
+  "fast_zero_defect_periodic_tau": [
+    4,
+    6,
+    9
+  ],
+  "signed_cycle_native_tau": [
+    4,
+    6,
+    9
+  ],
+  "finite_horizon_last_exits": [
+    {
+      "level": 6,
+      "start": 712,
+      "length": 1126,
+      "odd_count": 711,
+      "entry_lag": -5,
+      "exit_lag": -4
+    },
+    {
+      "level": 7,
+      "start": 1838,
+      "length": 1026,
+      "odd_count": 648,
+      "entry_lag": -4,
+      "exit_lag": -4
+    },
+    {
+      "level": 10,
+      "start": 4574,
+      "length": 1026,
+      "odd_count": 648,
+      "entry_lag": -4,
+      "exit_lag": -4
+    }
+  ],
+  "ordinary_histories": [
+    {
+      "n": 27,
+      "h": 13,
+      "complete_pair_clocks": 70,
+      "input_even_boundaries": 29
+    },
+    {
+      "n": 23547,
+      "h": 11773,
+      "complete_pair_clocks": 113,
+      "input_even_boundaries": 61
+    },
+    {
+      "n": 17023,
+      "h": 8511,
+      "complete_pair_clocks": 138,
+      "input_even_boundaries": 60
+    }
+  ]
+}

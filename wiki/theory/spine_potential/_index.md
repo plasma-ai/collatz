@@ -10,12 +10,112 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-10-22T05:36:39Z
+updated: 2026-11-11T03:04:35Z
 ---
 
 # theory/spine_potential
 
 [[theory/_index|..]]
+
+[[theory/spine_potential/L10835_complete_diagonal_green_consumer/_index|L10835_complete_diagonal_green_consumer/]]: Complete original diagonal Green finiteness alone implies no divergent orbit.
+
+[[theory/spine_potential/L10836_diagonal_source_charge_identities/_index|L10836_diagonal_source_charge_identities/]]: Exact finite-boundary identities and original seed/core payments reduce diagonal finiteness to uniform signed charges.
+
+[[theory/spine_potential/L10837_uniform_diagonal_signed_excess/_index|L10837_uniform_diagonal_signed_excess/]]: A uniform original-band price for actual signed exterior excess is an open sufficient estimate.
+
+[[theory/spine_potential/L10838_uniform_two_window_defect_budget/_index|L10838_uniform_two_window_defect_budget/]]: The actual aggregate two-window positive defect has an unproved uniform original-source price.
+
+[[theory/spine_potential/L10839_all_band_two_window_contraction/_index|L10839_all_band_two_window_contraction/]]: Uniform contraction over every original source band fails for the complete band B_7.
+
+[[theory/spine_potential/L10840_fresh_band_diagonal_envelope/_index|L10840_fresh_band_diagonal_envelope/]]: A nonexpanding fresh-band envelope fails because one transported source forces a large full-band charge.
+
+[[theory/spine_potential/L10841_undamped_window_occupation/_index|L10841_undamped_window_occupation/]]: Removing normalized damping makes all-generation occupation infinite even for powers of two.
+
+[[theory/spine_potential/L10842_first_progression_member_flat_bound/_index|L10842_first_progression_member_flat_bound/]]: An actual first progression member can have a fully odd next window despite its complete progression mean.
+
+[[theory/spine_potential/L10843_sampled_half_descent_renewal/_index|L10843_sampled_half_descent_renewal/]]: Geometric sampled resets pay the complete incoming source mass and the first three head terms.
+
+[[theory/spine_potential/L10844_killed_head_charge_identities/_index|L10844_killed_head_charge_identities/]]: The threshold-labelled head kernel retains its outgoing boundary and gives exact signed-defect and carry charges.
+
+[[theory/spine_potential/L10845_sampled_late_head_summability/_index|L10845_sampled_late_head_summability/]]: The complete incoming law is paid, but its original-correlated head cost after age two remains open.
+
+[[theory/spine_potential/L10846_independent_record_survival/_index|L10846_independent_record_survival/]]: The literal independent renewal of exceptional-source counts fails already in the band from 16 to 31.
+
+[[theory/spine_potential/L10847_half_reset_contraction_cone/_index|L10847_half_reset_contraction_cone/]]: A half-reset can send an immediately killed head law to an expanding all-odd head.
+
+[[theory/spine_potential/L10848_uniform_surviving_carry_charge/_index|L10848_uniform_surviving_carry_charge/]]: The positive carry charge is not uniformly coercive on surviving sampled windows.
+
+[[theory/spine_potential/L10849_eventual_incoming_head_contraction/_index|L10849_eventual_incoming_head_contraction/]]: Contraction beyond the finite core for the complete fixed incoming law is a surviving sufficient estimate.
+
+[[theory/spine_potential/L10850_all_band_head_nonexpansion/_index|L10850_all_band_head_nonexpansion/]]: At one exact head age both surviving sources in the band from 16 to 31 expand.
+
+[[theory/spine_potential/L10851_head_moment_decoupling/_index|L10851_head_moment_decoupling/]]: Incoming-law Holder decoupling is sufficient, and its existential moment condition is exactly a sub-three-quarter polynomial head bound.
+
+[[theory/spine_potential/L10852_original_band_adjoint_sign/_index|L10852_original_band_adjoint_sign/]]: Complete original bands can make strictly positive incoming adjoint contributions despite all signed compensation.
+
+[[theory/spine_potential/L10853_one_age_head_moment_nonexpansion/_index|L10853_one_age_head_moment_nonexpansion/]]: One-age nonexpansion fails at low moments by exact complete-band witnesses and at the eighth moment by the all-odd family.
+
+[[theory/spine_potential/L10854_polynomial_age_head_reduction/_index|L10854_polynomial_age_head_reduction/]]: Polynomial age retains exact outgoing boundaries and converts a source-priced two-window defect bound into the complete Green estimate.
+
+[[theory/spine_potential/L10855_polynomial_age_defect_budget/_index|L10855_polynomial_age_defect_budget/]]: The complete original-band polynomial-age defect budget is a sufficient uniform estimate whose arithmetic input remains open.
+
+[[theory/spine_potential/L10856_geometric_age_forces_convergence/_index|L10856_geometric_age_forces_convergence/]]: Fixed geometric age imposes a convergence demand: finite geometric head energy beyond the checked core implies full Collatz.
+
+[[theory/spine_potential/L10857_guarded_moment_profile_contraction/_index|L10857_guarded_moment_profile_contraction/]]: At the reduced moment exponent the odd predecessor contracts, but exact even-predecessor spikes still defeat scalar source-profile propagation.
+
+[[theory/spine_potential/L10858_survivor_residue_support_barrier/_index|L10858_survivor_residue_support_barrier/]]: Sparse surviving parity classes force total variation near one at linear residue resolution, even after a linear number of deletions.
+
+[[theory/spine_potential/L10859_finite_source_horizon_consumer/_index|L10859_finite_source_horizon_consumer/]]: A finite original-source polynomial-age defect budget implies eventual periodicity by an integer endpoint-floor and carry argument.
+
+[[theory/spine_potential/L10860_two_window_source_moment/_index|L10860_two_window_source_moment/]]: The complete original-source second-window r-moment is bounded with source-band exponent 55/64, without a second parity average.
+
+[[theory/spine_potential/L10861_finite_source_tail_defect/_index|L10861_finite_source_tail_defect/]]: The signed original-source defect after the paid initial windows remains open through the source-dependent finite horizon.
+
+[[theory/spine_potential/L10862_unkilled_flat_pairing/_index|L10862_unkilled_flat_pairing/]]: A positive flat charge cannot be paid by a killed future state after the original head has already exited.
+
+[[theory/spine_potential/L10863_flat_energy_fraction/_index|L10863_flat_energy_fraction/]]: The shifted flat-age orbit-ratio energy can exceed the proposed zero-allowance contraction fraction on a complete source band.
+
+[[theory/spine_potential/L10864_higher_degree_finite_source_consumer/_index|L10864_higher_degree_finite_source_consumer/]]: A higher polynomial age weight enlarges the finite source allowance, and estimates on infinitely many bands suffice for nondivergence.
+
+[[theory/spine_potential/L10865_quartic_source_tail_defect/_index|L10865_quartic_source_tail_defect/]]: The first two positive defects are paid with quartic age weights; the remaining finite original-source tail is open.
+
+[[theory/spine_potential/L10866_exact_inherited_image_transfer/_index|L10866_exact_inherited_image_transfer/]]: Two source-bit lifts give an exact parity-image recurrence with the even permutation and guarded odd injection retained.
+
+[[theory/spine_potential/L10867_conditional_inherited_image_moment/_index|L10867_conditional_inherited_image_moment/]]: The critical first-word image law has an open uniform moment bound for its actual next window.
+
+[[theory/spine_potential/L10868_joint_likelihood_consumer/_index|L10868_joint_likelihood_consumer/]]: A fixed original-source moment through 28 un-killed actual windows would imply no divergent positive orbit.
+
+[[theory/spine_potential/L10869_joint_likelihood_bound/_index|L10869_joint_likelihood_bound/]]: The full original-weight 28-window likelihood has a passing finite first test and an open uniform band bound.
+
+[[theory/spine_potential/L10870_even_return_source_identity/_index|L10870_even_return_source_identity/]]: An exact even-return identity retains every original source price, prefix clock and outgoing boundary.
+
+[[theory/spine_potential/L10871_return_power_bound_consumer/_index|L10871_return_power_bound_consumer/]]: Subcritical polynomial growth of one fixed even-return source mass implies eventual periodicity of every positive integer.
+
+[[theory/spine_potential/L10872_fixed_source_return_power_bound/_index|L10872_fixed_source_return_power_bound/]]: A uniform subcritical polynomial bound on the complete fixed-source even-return mass remains open.
+
+[[theory/spine_potential/L10873_first_even_return_band_moment/_index|L10873_first_even_return_band_moment/]]: The complete first even return has a uniformly bounded weighted source-band moment by an exact CRT count.
+
+[[theory/spine_potential/L10874_even_source_profile_domination/_index|L10874_even_source_profile_domination/]]: Moving all-odd originals refute every finite pointwise domination constant for the even-return source profile.
+
+[[theory/spine_potential/L10875_sampled_likelihood_profile_domination/_index|L10875_sampled_likelihood_profile_domination/]]: A moving positive-integer family defeats every polynomial valuation profile under the sampled likelihood transfer.
+
+[[theory/spine_potential/L10876_tilted_even_resolvent_domination/_index|L10876_tilted_even_resolvent_domination/]]: An exact moving valuation family defeats a completed even-resolvent profile despite its contracting homogeneous mean.
+
+[[theory/spine_potential/L10877_expanding_periodic_word_exclusion/_index|L10877_expanding_periodic_word_exclusion/]]: A repeated expanding parity word forces an exact denominator divisibility bound and cannot persist for one positive integer.
+
+[[theory/spine_potential/L10878_sampled_ordinary_survival_inclusion/_index|L10878_sampled_ordinary_survival_inclusion/]]: A surviving sampled window can already have crossed the original half threshold at its first ordinary step.
+
+[[theory/spine_potential/L10879_flat_multiplier_fraction/_index|L10879_flat_multiplier_fraction/]]: Complete B12 multiplier energies refute the zero-allowance flat fraction for both quadratic and quartic age weights.
+
+[[theory/spine_potential/L10880_inherited_image_local_induction/_index|L10880_inherited_image_local_induction/]]: Reachable integer images refute one-, two-, four- and eight-extension local superharmonicity for the proposed likelihood.
+
+[[theory/spine_potential/L10881_sparse_source_holder_barrier/_index|L10881_sparse_source_holder_barrier/]]: The size-only binomial Holder optimization exactly matches the survival likelihood exponent and leaves no strict continuation gain.
+
+[[theory/spine_potential/L10882_ordinary_horizon_transfer/_index|L10882_ordinary_horizon_transfer/]]: A uniform ordinary-survival horizon comparison would force logarithmic half stopping, but remains open beyond the free parity horizon.
+
+[[theory/spine_potential/L10883_sampled_survival_depth_rate/_index|L10883_sampled_survival_depth_rate/]]: A geometric saving per actual sampled window would imply bounded sample half stopping, but originally labelled propagation remains open.
+
+[[theory/spine_potential/L10884_aligned_language_small_representative/_index|L10884_aligned_language_small_representative/]]: The three expanding aligned block languages have an open uniform prohibition on small positive representatives beyond a linear horizon.
 
 [[theory/spine_potential/L112_germ_channel_lockin/_index|L112_germ_channel_lockin/]]: L112 (germ channel lock-in, stage 2): entry at exact depth d
 locks the orbit to the germ's channel through a divergence
@@ -25,6 +125,54 @@ ties (depth >= H+1, unbounded), and the boundary consumed = d
 is inhabited at every target depth. Episode budget
 sum(d_i - r_i) <= e(K), r_i <= H_max = 5, and 2^{e(K)} <= 4^p
 n_0 exact on prefixes. Proved; map: Syr.
+
+[[theory/spine_potential/L11956_uniform_band_moment_consumer/_index|L11956_uniform_band_moment_consumer/]]: A uniform positive-band multiplier moment forces polynomial repetition and excursion bounds; nonuniform per-band boundedness is equivalent to nondivergence.
+
+[[theory/spine_potential/L11957_band_future_renewal_consumer/_index|L11957_band_future_renewal_consumer/]]: A contracting comparison with the complete future of every destination band closes an ordinary-time induction.
+
+[[theory/spine_potential/L11958_uniform_band_future_comparison/_index|L11958_uniform_band_future_comparison/]]: The all-band, all-future quarter-moment comparison is a quantitative sufficient nondivergence supplier and remains open.
+
+[[theory/spine_potential/L11959_dyadic_band_horizon_windows/_index|L11959_dyadic_band_horizon_windows/]]: Exact source-bit compression preserves the horizon and certifies 84 complete finite future-band comparisons.
+
+[[theory/spine_potential/L11960_finite_band_renewal_certificates/_index|L11960_finite_band_renewal_certificates/]]: Exact radical enclosures certify the complete small-band base, FF for band 9, and three paid delayed reset boundaries.
+
+[[theory/spine_potential/L11961_shorter_clock_positive_band_cover/_index|L11961_shorter_clock_positive_band_cover/]]: The moving all-odd source forbids a contracting positive cover by fresh bands at strictly shorter clocks.
+
+[[theory/spine_potential/L11962_fourier_absolute_norm_obstructions/_index|L11962_fourier_absolute_norm_obstructions/]]: Primitive fixed-block sup-norm contraction and complete absolute Fourier control lose the arithmetic needed by a fixed positive source.
+
+[[theory/spine_potential/L11963_signed_band_defect_and_coalescence/_index|L11963_signed_band_defect_and_coalescence/]]: The exact signed defect retains both complete futures; a same-time domination boundary pays every later comparison.
+
+[[theory/spine_potential/L11964_shallow_coalescence_obstruction/_index|L11964_shallow_coalescence_obstruction/]]: An actual all-odd source forces exponential pointwise comparison costs at fixed depth and at depths up to one quarter of the band index.
+
+[[theory/spine_potential/L11965_delayed_band_renewal_consumer/_index|L11965_delayed_band_renewal_consumer/]]: An explicitly paid positive remainder of the transported signed defect yields a delayed renewal with both clocks earlier than the target.
+
+[[theory/spine_potential/L11966_linear_raw_reset_clock/_index|L11966_linear_raw_reset_clock/]]: The retained positive source 63728127 refutes the proposed raw reset at total age eleven times its band index.
+
+[[theory/spine_potential/L11967_divergent_source_cut_equivalence/_index|L11967_divergent_source_cut_equivalence/]]: Requiring the complete renewal only at the canonical offending cut of a hypothetical divergent original is equivalent to L529 by vacuity.
+
+[[theory/spine_potential/L11968_adaptive_band_cut_supplier/_index|L11968_adaptive_band_cut_supplier/]]: A uniform construction of paid signed-defect boundaries and their preceding windows remains an alternative sufficient nondivergence supplier.
+
+[[theory/spine_potential/L11969_partial_sum_green_consumer/_index|L11969_partial_sum_green_consumer/]]: An actual partial-sum comparison pays a Green renewal and yields nondivergence; the comparison is still an input.
+
+[[theory/spine_potential/L11970_positive_occupation_comparison/_index|L11970_positive_occupation_comparison/]]: The positive occupation strengthening fails at K=9 for every block length, although the scalar comparison there holds.
+
+[[theory/spine_potential/L11971_stopped_green_boundary_consumer/_index|L11971_stopped_green_boundary_consumer/]]: Clocks chosen separately for each comparator preserve a complete earlier-time induction and have an exact finite dual.
+
+[[theory/spine_potential/L11972_early_stopped_band_capacity/_index|L11972_early_stopped_band_capacity/]]: The moving all-odd atom has sharp earlier-clock capacity 1/(2b), even when all earlier visits are summed.
+
+[[theory/spine_potential/L11973_finite_green_cut_certificates/_index|L11973_finite_green_cut_certificates/]]: A complete finite Green base and six exact boundary packets retain every original window and comparator future price.
+
+[[theory/spine_potential/L11974_binary_source_green_reduction/_index|L11974_binary_source_green_reduction/]]: Guarded one-bit deletion and exact source masks reduce the complete Green induction to the residual odd quarter.
+
+[[theory/spine_potential/L11975_residual_stopped_green_supplier/_index|L11975_residual_stopped_green_supplier/]]: The all-band paid stopped capacity of the residual odd class is the remaining sufficient input for nondivergence.
+
+[[theory/spine_potential/L11976_sparse_predecessor_green_policy/_index|L11976_sparse_predecessor_green_policy/]]: The specified depth-12 shortcut family costs more than 824 at the retained high atom; the full stopped cone is not refuted.
+
+[[theory/spine_potential/L11977_residue_green_moment_limits/_index|L11977_residue_green_moment_limits/]]: An early collision criterion and finite Haar Green variance do not supply the late atomic comparison.
+
+[[theory/spine_potential/L11978_partial_sum_green_supplier/_index|L11978_partial_sum_green_supplier/]]: The complete Green partial-sum comparison is a sufficient alternative to the residual stopped supplier; its uniform bound is open.
+
+[[theory/spine_potential/L13350_distinct_prefix_carry_bound/_index|L13350_distinct_prefix_carry_bound/]]: On a distinct shortcut orbit prefix the odd-step carry factor satisfies E_t^6<=6(t+1), bounding each state by its coefficient times a slowly growing factor.
 
 [[theory/spine_potential/L142_syracuse_wedge_price/_index|L142_syracuse_wedge_price/]]: L142 (Syracuse wedge price): on 3n+1, every off-base
 non-descending span of p odd steps has total halvings
@@ -44,6 +192,70 @@ would certify 3n-1 descent on Z_{>=1}, refuted by the realized
 outright and forces every candidate to spend a mu-breaking
 check. Proved; map: shortcut T_{a,b}, 3n-1 falsifier
 in-statement.
+
+[[theory/spine_potential/L1540_strict_pole_green_classification/_index|L1540_strict_pole_green_classification/]]: An explicit strict pole potential has finite physical mass exactly when Collatz holds and its value at one is finite.
+
+[[theory/spine_potential/L1541_resonance_pair_noncontraction/_index|L1541_resonance_pair_noncontraction/]]: The exceptional pole pair is another depth-one inverse equation; its actual source rules out a uniform contraction fraction.
+
+[[theory/spine_potential/L1542_positive_source_height_envelope/_index|L1542_positive_source_height_envelope/]]: An exact Bellman height minimum equals the minimum over positive integer sources; its escape is equivalent to absence of divergent orbits.
+
+[[theory/spine_potential/L1543_finite_positive_inverse_spectrum/_index|L1543_finite_positive_inverse_spectrum/]]: Each positive endpoint has a finite bounded-cost inverse spectrum, while properness of its physical minimum remains equivalent to no divergence.
+
+[[theory/spine_potential/L1544_inverse_conductor_obstructions/_index|L1544_inverse_conductor_obstructions/]]: Exact conductor lifts block bounded extra odd counts at prescribed prefixes, while genuine positive approximations make the inverse minimum discontinuous.
+
+[[theory/spine_potential/L1545_guarded_two_depth_descent/_index|L1545_guarded_two_depth_descent/]]: A whole two-depth divergent integer profile has a smaller bounded-depth divergent source under an explicit odd-modulus guard.
+
+[[theory/spine_potential/L1546_previous_depth_clock_classification/_index|L1546_previous_depth_clock_classification/]]: Complete arbitrary-clock affine classification on the previous-depth state for depths two, three and four.
+
+[[theory/spine_potential/L1547_bounded_offset_profile_obstruction/_index|L1547_bounded_offset_profile_obstruction/]]: A positive finite profile with noncontracting prefix coefficients defeats every bounded fixed-slope matching-count correction.
+
+[[theory/spine_potential/L1548_optimal_prefix_carry_counterexample/_index|L1548_optimal_prefix_carry_counterexample/]]: A globally optimal inverse clock has an exact normalized additive carry greater than four.
+
+[[theory/spine_potential/L1549_finite_uniform_filter_budget/_index|L1549_finite_uniform_filter_budget/]]: Independent binary block choices impose a finite budget on all bounded-scale integer polynomial filters.
+
+[[theory/spine_potential/L1550_integer_filter_completion_descent/_index|L1550_integer_filter_completion_descent/]]: An admissible contracting integer macro filter decreases the original positive source and may change its orbit component.
+
+[[theory/spine_potential/L1551_synchronous_ratio_rigidity/_index|L1551_synchronous_ratio_rigidity/]]: A finite positive synchronous ratio limit forces two divergent integer shortcut orbits to coalesce.
+
+[[theory/spine_potential/L1552_no_fixed_modulus_inverse_selector/_index|L1552_no_fixed_modulus_inverse_selector/]]: Every arithmetic neighborhood of 5 contains arbitrarily large positive endpoints whose maximizing incoming edge is even, while the unique maximizing edge into 5 is odd.
+
+[[theory/spine_potential/L1553_negative_center_unit_bridges/_index|L1553_negative_center_unit_bridges/]]: Exact affine center identities give positive unit predecessor gains on full binary cylinders, with regular, later-endpoint and same-cycle families.
+
+[[theory/spine_potential/L1554_all_length_capped_optimal_family/_index|L1554_all_length_capped_optimal_family/]]: A complete dyadic-head classification and signed-cycle potentials prove capped optimality for every length on an infinite family of positive cylinders.
+
+[[theory/spine_potential/L1555_adaptive_inverse_mean_bound/_index|L1555_adaptive_inverse_mean_bound/]]: Explicit full-Haar and pruned-unit singleton selectors have mean clock 25/24; a 162-cell positive-ones-ratio certificate has mean 77117/73728.
+
+[[theory/spine_potential/L1556_proper_height_join_consumer/_index|L1556_proper_height_join_consumer/]]: Common futures of strictly smaller proper integer height give a full-conjecture descent criterion without a reciprocal estimate.
+
+[[theory/spine_potential/L1557_finite_postburst_template_obstruction/_index|L1557_finite_postburst_template_obstruction/]]: No finite collection of fixed suffix templates or fixed full word pairs supplies strict proper-height joins for every Mersenne source.
+
+[[theory/spine_potential/L1558_homogeneous_mersenne_classes/_index|L1558_homogeneous_mersenne_classes/]]: An exact clock invariant classifies homogeneous Mersenne joins; the explicit reciprocal-bound premise makes each convergent anchor class finite.
+
+[[theory/spine_potential/L1559_guarded_proper_height_cylinders/_index|L1559_guarded_proper_height_cylinders/]]: Exact mixed-clock word pairs and a variable-burst identity give strict original-height descent on fully guarded ordinary source progressions.
+
+[[theory/spine_potential/L1560_excess_conductor_bank_census/_index|L1560_excess_conductor_bank_census/]]: Signed-cycle banks give exact extra-conductor joins; a complete finite source census excludes the all-odd excess-stem simplification.
+
+[[theory/spine_potential/L1561_original_source_record_cuts/_index|L1561_original_source_record_cuts/]]: An exact minimum over original integer sources gives a finite-cut criterion equivalent to no divergence, with proper finite-cohort ranks.
+
+[[theory/spine_potential/L1562_fixed_arithmetic_signature_obstruction/_index|L1562_fixed_arithmetic_signature_obstruction/]]: Arbitrarily long positive record shadows exclude every scalar potential consisting of increasing height plus a fixed finite arithmetic signature.
+
+[[theory/spine_potential/L1563_negative_five_join_clock/_index|L1563_negative_five_join_clock/]]: Exact proper-height classification through two extra odd steps, with a guarded three-extra-odd repair on negative-five shadow endpoints.
+
+[[theory/spine_potential/L1564_negative_five_exit_companion/_index|L1564_negative_five_exit_companion/]]: A paid Mersenne companion after a negative-five shadow exit, an infinite guarded joining family, and an obstruction to uniformly bounded adjacent joining clocks.
+
+[[theory/spine_potential/L1565_shifted_mersenne_shadow_join/_index|L1565_shifted_mersenne_shadow_join/]]: An original-height-paid shifted Mersenne joins the negative-five exponential family on the exponent class thirteen modulo thirty-two.
+
+[[theory/spine_potential/L1566_finite_mersenne_catalogue_barrier/_index|L1566_finite_mersenne_catalogue_barrier/]]: The negative parameter minus thirty-nine prevents any finite catalogue of fixed shifted-Mersenne suffix pairs from covering every large odd exponent.
+
+[[theory/spine_potential/L1567_short_suffix_merger_rigidity/_index|L1567_short_suffix_merger_rigidity/]]: An exact ternary divisibility bound forces short paid suffix mergers to be affine identities and gives a linear clock cost for varying nonternary donor cofactors.
+
+[[theory/spine_potential/L1568_rudin_shapiro_source_exclusion/_index|L1568_rudin_shapiro_source_exclusion/]]: A three-row polynomial determinant proves a priced two-adic Rudin-Shapiro exclusion and its finite integer-source bound.
+
+[[theory/spine_potential/L1569_prefix_correction_prices/_index|L1569_prefix_correction_prices/]]: Exact denominators and full source prices for polynomial, rational-function and evaluated-residue corrections to the Rudin-Shapiro determinant.
+
+[[theory/spine_potential/L1570_dyadic_defect_source_exclusion/_index|L1570_dyadic_defect_source_exclusion/]]: A four-function integer certificate pays a dyadic Rudin-Shapiro defect series at all three native binary ratios, including every fixed suffix and finite alteration.
+
+[[theory/spine_potential/L1571_geometric_defect_source_exclusion/_index|L1571_geometric_defect_source_exclusion/]]: Cofinal complementary windows exclude integer sources for geometric Rudin-Shapiro defects at two native ratios, although these signs have no fixed finite polynomial Mahler system.
 
 [[theory/spine_potential/L24_windowed_descent_schema/_index|L24_windowed_descent_schema/]]: L24 (windowed descent schema): windowed/amortized strict decrease
 of a well-founded-valued potential forces every orbit of an
@@ -257,6 +469,106 @@ proposition is the equivalence -- L315 re-coordinated, direction
 equivalent, the bridge an open obligation. Open, no tier; no conjunct
 asserted. Map: C/T.
 
+[[theory/spine_potential/L8933_exact_size_renewal_kernel/_index|L8933_exact_size_renewal_kernel/]]: Exact renewal partition, guarded odd-jump kernel, even conjugation, and positive carry bound.
+
+[[theory/spine_potential/L8934_two_renewal_source_bound/_index|L8934_two_renewal_source_bound/]]: Summable source-band bounds for two complete renewal segments.
+
+[[theory/spine_potential/L8935_finite_potential_source_consumer/_index|L8935_finite_potential_source_consumer/]]: A non-strict finite-depth comparison pays every fixed source future, including all cycle tails.
+
+[[theory/spine_potential/L8936_nonstrict_exterior_comparison/_index|L8936_nonstrict_exterior_comparison/]]: Refuted non-strict depth-16 exterior comparison, defeated by one exact positive source that remains exterior.
+
+[[theory/spine_potential/L8937_strict_comparison_cycle_threshold/_index|L8937_strict_comparison_cycle_threshold/]]: A strict half-factor comparison at depth 16 also excludes nontrivial positive cycles.
+
+[[theory/spine_potential/L8938_fixed_clock_valuation_barrier/_index|L8938_fixed_clock_valuation_barrier/]]: Every fixed ordinary or accelerated odd clock has unbounded fixed-profile ratios.
+
+[[theory/spine_potential/L8939_complete_small_endpoint_rows/_index|L8939_complete_small_endpoint_rows/]]: Exact complete rows through endpoint 40, with an analytic infinite-source remainder.
+
+[[theory/spine_potential/L8940_finite_green_polynomial_failures/_index|L8940_finite_green_polynomial_failures/]]: Exact source-row counterexamples to specific finite Green-polynomial potentials.
+
+[[theory/spine_potential/L8941_same_time_lift_charge_failure/_index|L8941_same_time_lift_charge_failure/]]: All matching binary lifts together have vanishing initial price relative to a fixed source.
+
+[[theory/spine_potential/L8942_maximum_envelope_source_consumer/_index|L8942_maximum_envelope_source_consumer/]]: A summable maximum envelope of individual source contributions suffices to pay every source's complete sampled Green series.
+
+[[theory/spine_potential/L8943_all_odd_source_transport/_index|L8943_all_odd_source_transport/]]: An exact transport of the valuation-weighted Green sum to a binary-prefix source price, with a finite prefix correction.
+
+[[theory/spine_potential/L8944_three_renewal_dyadic_half_moment/_index|L8944_three_renewal_dyadic_half_moment/]]: A summable complete-source half-moment through three size renewals for the transported binary-prefix price.
+
+[[theory/spine_potential/L8945_dominant_stream_partition/_index|L8945_dominant_stream_partition/]]: The transported maximum has attained owners, an exact owned-segment partition, and explicit descent and coefficient consequences.
+
+[[theory/spine_potential/L8946_subcritical_maximum_consumer/_index|L8946_subcritical_maximum_consumer/]]: A subcritical polynomial bound on the transported maximum implies no divergence by a distinct-integer carry argument.
+
+[[theory/spine_potential/L8947_short_backward_domination/_index|L8947_short_backward_domination/]]: Refuted domination by the square-summable short backward envelope, with an exact infinite all-odd counterfamily.
+
+[[theory/spine_potential/L8948_eligible_packet_retirement/_index|L8948_eligible_packet_retirement/]]: Eligible backward streams have a finite first exit, injective defect ownership, and a summable complete packet-birth budget.
+
+[[theory/spine_potential/L8949_first_defect_packet_identity/_index|L8949_first_defect_packet_identity/]]: The full maximum equals its eligible comparator plus the maximum of whole first-defect packets; two complete post-birth renewals are paid.
+
+[[theory/spine_potential/L8950_three_defect_flight_contraction/_index|L8950_three_defect_flight_contraction/]]: Refuted contraction across three consecutive positive-defect flights, witnessed on the exact orbit of 703.
+
+[[theory/spine_potential/L8951_packet_excursion_implications/_index|L8951_packet_excursion_implications/]]: The packet bound lies between two different polynomial excursion bounds; neither reverse implication is asserted.
+
+[[theory/spine_potential/L8952_finite_norm_excursion_consumer/_index|L8952_finite_norm_excursion_consumer/]]: Finite fixed-weight Green norms and bounded sampled maxima give explicit orbit-height bounds, with every incomplete sampling block retained.
+
+[[theory/spine_potential/L8953_half_descent_green_identity/_index|L8953_half_descent_green_identity/]]: The first actual half descent gives a contracting completed transfer, a summable incoming source measure, and an exact full Green identity.
+
+[[theory/spine_potential/L8954_even_resolvent_domination/_index|L8954_even_resolvent_domination/]]: No constant multiple of the complete even resolvent dominates the incoming half-descent measure.
+
+[[theory/spine_potential/L8955_half_descent_power_rows/_index|L8955_half_descent_power_rows/]]: Actual coasting orbit segments give unbounded incoming row ratios for every smooth power profile.
+
+[[theory/spine_potential/L8956_paid_half_descent_windows/_index|L8956_paid_half_descent_windows/]]: All post-reset first size windows are paid, with geometric band decay and an exact labelled late boundary.
+
+[[theory/spine_potential/L8957_late_head_summability/_index|L8957_late_head_summability/]]: The complete labelled late-head cost for the fixed-v half-descent construction is finite.
+
+[[theory/spine_potential/L8958_source_grouped_green_finiteness/_index|L8958_source_grouped_green_finiteness/]]: Finiteness of every full source Green future, or of every labelled late head, is equivalent to no divergence; global summability is additional.
+
+[[theory/spine_potential/L8959_labelled_second_window_bounds/_index|L8959_labelled_second_window_bounds/]]: Exact two-window boundaries and summable original-source second-window costs; complete incoming costs are paid on contracted first endpoints.
+
+[[theory/spine_potential/L8960_full_window_fourier_concentration/_index|L8960_full_window_fourier_concentration/]]: Flat and fixed-v whole-band endpoint laws concentrate relative to the original band scale, so their first full-window Fourier mode tends to one.
+
+[[theory/spine_potential/L8961_half_descent_ancestry_tail/_index|L8961_half_descent_ancestry_tail/]]: An explicit tail bounds omitted original-source ancestry in any fixed reset band, including unknown unfinished ancestors.
+
+[[theory/spine_potential/L8962_late_head_moment_bound/_index|L8962_late_head_moment_bound/]]: A uniform higher moment of complete incoming late-head costs is an open sufficient supplier for the fixed-source Green norm.
+
+[[theory/spine_potential/L8963_transported_seed_moment/_index|L8963_transported_seed_moment/]]: Exact weighted parity products give the transported source a finite 59/200 moment and an explicit power-moment ceiling.
+
+[[theory/spine_potential/L8964_transported_two_window_identity/_index|L8964_transported_two_window_identity/]]: Transport before half descent pays two complete reset windows with every original ancestor and leaves an exact labelled tail.
+
+[[theory/spine_potential/L8965_section_source_intertwining/_index|L8965_section_source_intertwining/]]: A leading-ternary section gives bounded return times, exact source intertwining, full birth support and a complete Green identity.
+
+[[theory/spine_potential/L8966_section_power_profile_comparison/_index|L8966_section_power_profile_comparison/]]: Every power tilt of the transported birth measure fails the section comparison even after arbitrary correction on the specified finite core.
+
+[[theory/spine_potential/L8967_fixed_source_residue_balance/_index|L8967_fixed_source_residue_balance/]]: Exact residue-balance and delayed-birth identities characterize the full fixed-source Green norm without proving contraction.
+
+[[theory/spine_potential/L8968_transported_image_resolution/_index|L8968_transported_image_resolution/]]: High-resolution transported birth laws concentrate near zero while exact residue transfer consumes its input resolution.
+
+[[theory/spine_potential/L8969_marginal_renewal_closure/_index|L8969_marginal_renewal_closure/]]: A uniform input marginal need not renew under actual weighted Collatz transport.
+
+[[theory/spine_potential/L8970_survivor_eight_step_contraction/_index|L8970_survivor_eight_step_contraction/]]: The native open first-half-descent cohort need not contract over eight steps even for a complete source band.
+
+[[theory/spine_potential/L8971_integer_source_target_horizon/_index|L8971_integer_source_target_horizon/]]: Exact binary/ternary quotient matching and localization of size-window collisions.
+
+[[theory/spine_potential/L8972_size_window_walsh_identity/_index|L8972_size_window_walsh_identity/]]: Finite Walsh product and shifted size-window recursion with the original source law retained.
+
+[[theory/spine_potential/L8973_calendar_window_green_consumer/_index|L8973_calendar_window_green_consumer/]]: A finite calendar boundary and pointwise core payment turn signed band drift into no divergence.
+
+[[theory/spine_potential/L8974_fractional_window_norm/_index|L8974_fractional_window_norm/]]: A fractional band norm pays complete windows and admits the transported seed.
+
+[[theory/spine_potential/L8975_source_merger_capital_budgets/_index|L8975_source_merger_capital_budgets/]]: Positive normalization gives finite original-capital and entropy budgets for newly created mergers.
+
+[[theory/spine_potential/L8976_complete_merger_renewal/_index|L8976_complete_merger_renewal/]]: A complete diagonal and norm-defect renewal bounds the fractional Green norm without repeated original-pair charges.
+
+[[theory/spine_potential/L8977_merger_source_band_summability/_index|L8977_merger_source_band_summability/]]: The full source-band cost of diagonal and new norm-defect futures is an open sufficient Green estimate.
+
+[[theory/spine_potential/L8978_critical_weak_moment/_index|L8978_critical_weak_moment/]]: A critical weak fourth-moment decays polynomially and bounds each exact parity window by a Lorentz norm.
+
+[[theory/spine_potential/L8979_lorentz_renewal_cone/_index|L8979_lorentz_renewal_cone/]]: Lorentz concentration and the source-sized band envelope do not form an invariant forced-renewal class.
+
+[[theory/spine_potential/L8980_local_spatial_merger_charge/_index|L8980_local_spatial_merger_charge/]]: A universal local spatial payment for newly created mergers fails on two actual-priced sources.
+
+[[theory/spine_potential/L8981_source_band_absolute_walsh/_index|L8981_source_band_absolute_walsh/]]: A uniform absolute Walsh bound on each original source band fails at its highest image band.
+
+[[theory/spine_potential/L8982_calendar_band_drift/_index|L8982_calendar_band_drift/]]: Uniform signed drift of the actual calendar-truncated size-window law remains open.
+
 [[theory/spine_potential/L92_renormalized_value_identity/_index|L92_renormalized_value_identity/]]: L92 (renormalized value identity): along any Syracuse orbit the
 renormalized value y_p = x_p 2^{e_p}/3^p satisfies an exact
 additive identity; on a level-W marginal prefix the orbit grows
@@ -275,6 +587,8 @@ unobstructed. Stage 2 (mixed words) open; map: Syr.
 start and every fixed W it has only finitely many W-tame times. The
 composition of L683 (FLOOR, tier 0) with L325(e) (DIV-CLOSE, tier 1),
 bounded by L683's standing. Map: T.
+
+[[theory/spine_potential/paid_excursion/_index|paid_excursion/]]: Original-source coefficient prices, positive primitive rank, exact carry calculus, and scoped certificate barriers.
 
 ***
 
@@ -344,8 +658,9 @@ negation-mirror transfer -- the family line's outer fence
 ([[theory/spine_potential/L143_negation_mirror_transfer/_index|L143]]) -- are proved,
 the identity and the wedge price additionally kernel-checked
 (`Collatz.L92.claim`, `Collatz.L142.claim`); L93 stands at tier 1 on the
-refutation review filed under its `evidence/verify/`, and the other four are
-author-recorded at tier 0. The claims named above carry green machine
+refutation review filed under its `evidence/verify/refutation_review_4/`, and
+the other four are author-recorded at tier 0. The claims named above carry
+green machine
 evidence. The later rows -- the halving realizer and the occupancy line
 ([[theory/spine_potential/L606_halving_realizer_correctness/_index|L606]]-[[theory/spine_potential/L609_lifetime_occupancy_density/_index|L609]],
 whose evidence lives under the `derivation/evidence/` packages their cards

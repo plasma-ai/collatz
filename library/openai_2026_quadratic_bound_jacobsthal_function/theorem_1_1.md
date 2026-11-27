@@ -7,7 +7,7 @@ desc: |
   count of Theorem 1.2 by an upper sieve; Jacobsthal's question h(k) ≪ k^2
   with an iterated-logarithm saving, unverified here.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -76,13 +76,14 @@ the other primes $p\le z$; the survivors are coprime to every divisor prime
 up to $z$. Each remaining divisor prime $q>z$ has at most $1+X$ multiples
 in the interval; enclosing them in a progression of step $q$ and length
 about $X$ and sieving it by the primes up to $X^\theta$ (which lie below $z$
-and whose classes the survivors already avoid), the upper bound of Lemma
-2.3 with Mertens' formula shows that $q$ removes at most $C_1(1+X/\log X)$
+and whose classes the survivors already avoid), the manuscript argues from
+the upper bound of Lemma 2.3 with Mertens' formula that $q$ removes at most
+$C_1(1+X/\log X)$
 survivors, uniformly in $q$, the classes and the translation, including
 $q>Y$. With at most $k$ such primes the total removed is at most
 $C_1(1/A_0+o(1))\,Y\log w/L^2$, against the survivor lower bound
 $c_0Y\log w/L^2$, so choosing $A_0>2C_1/c_0$ leaves a survivor coprime to
-$n$. Hence $h(k)\le Y\ll k^2/(\log\log k)^2$
+$n$. The proof concludes $h(k)\le Y\ll k^2/(\log\log k)^2$
 for large $k$, and $\log\log(3k)/\log\log k\to1$ gives the displayed form.
 For the finitely many remaining $k$, inclusion--exclusion over the $r\le k$
 distinct primes of $n$ gives at least $m\prod_{p\mid n}(1-1/p)-2^r\ge

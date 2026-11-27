@@ -1,0 +1,60 @@
+{
+  "fixed_norm_checks": 105,
+  "geometric_H1_calibration": [
+    {
+      "cut": 10,
+      "next_cut": 26,
+      "exact_v2": 27,
+      "gain_floor": 11,
+      "root_negative": true,
+      "full_gcd": 1
+    },
+    {
+      "cut": 26,
+      "next_cut": 52,
+      "exact_v2": 54,
+      "gain_floor": 12,
+      "root_negative": true,
+      "full_gcd": 1
+    },
+    {
+      "cut": 52,
+      "next_cut": 94,
+      "exact_v2": 97,
+      "gain_floor": 14,
+      "root_negative": true,
+      "full_gcd": 1
+    },
+    {
+      "cut": 94,
+      "next_cut": 162,
+      "exact_v2": 166,
+      "gain_floor": 17,
+      "root_negative": true,
+      "full_gcd": 1
+    },
+    {
+      "cut": 162,
+      "next_cut": 271,
+      "exact_v2": 276,
+      "gain_floor": 19,
+      "root_negative": true,
+      "full_gcd": 1
+    },
+    {
+      "cut": 271,
+      "next_cut": 446,
+      "exact_v2": 452,
+      "gain_floor": 22,
+      "root_negative": true,
+      "full_gcd": 1
+    }
+  ],
+  "scope_counterexamples": {
+    "nonconvex_gain": "1/26",
+    "invalid_lower": "4/5",
+    "mixed_gap_A": "3/8",
+    "mixed_gap_B": "7/8",
+    "epsilon_exit_upper": "11/3 < 7"
+  }
+}

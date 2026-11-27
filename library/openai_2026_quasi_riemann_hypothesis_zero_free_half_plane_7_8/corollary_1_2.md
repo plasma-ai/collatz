@@ -4,9 +4,11 @@ title: "Corollary 1.2: the least quadratic nonresidue modulo p is at most C (log
 desc: |
   The manuscript's stated arithmetic consequence of its Dirichlet half-plane:
   n(p) <= C (log p)^A for every odd prime p, hence Vinogradov's conjecture,
-  and deterministic polynomial-time square roots over F_p. Claims checked only.
+  and deterministic polynomial-time square roots over F_p. Claims checked
+  only. It holds with A = 2, C = 2, from the Riemann hypothesis for
+  Dirichlet L-functions, a theorem.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -46,8 +48,37 @@ attestations are on
 **Read depth.** Claims checked: the statement was read clause by clause in
 the TeX source, and its two-paragraph proof was read for structure; the
 cited theorem of Bhargava, Ivanyos, Mittal and Saxena was not opened, and
-nothing here is independently reviewed. The corollary stands or falls with
-[[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/theorem_1_1|Theorem 1.1]].
+nothing here is independently reviewed. As the manuscript argues it, the
+corollary rests on
+[[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/theorem_1_1|Theorem 1.1]];
+its statement holds independently of the manuscript, as follows.
+
+## What the theorem gives
+
+The Riemann hypothesis for Dirichlet $L$-functions is a theorem, proved by
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the 2026 Lean proof]],
+and it gives the corollary with $A=2$ and $C=2$. Lamzouri, Li and
+Soundararajan
+([[lamzouri_li_soundararajan_2015_conditional_bounds_least_quadratic_non_residue/corollary_1_1|their Corollary 1.1, whose card records the version read and how far]])
+prove that, assuming GRH, the
+least quadratic nonresidue modulo a prime $q\ge5$ lies below $(\log q)^2$;
+their hypothesis concerns Dirichlet $L$-functions, so the bound holds
+without it, on their proof. For $p=3$, $n(3)=2<2(\log3)^2=2.41\ldots$
+(computed here). Hence every odd prime $p$ has
+
+$$
+n(p)\le2(\log p)^2,
+$$
+
+Vinogradov's conjecture follows as in the manuscript, and the manuscript's
+algorithm finds a nonresidue among $2,3,\ldots,\lfloor2(\log p)^2\rfloor$,
+so square roots modulo $p$ are computed in deterministic polynomial time.
+The manuscript's own route also goes through: the theorem puts every
+nontrivial zero of a primitive Dirichlet $L$-function on
+$\operatorname{Re}s=1/2$, inside the strip $1/16<\operatorname{Re}s<15/16$
+that the proof feeds to Bhargava, Ivanyos, Mittal and Saxena, so their
+Theorem 6.7 gives the bound with $A=32$ (that paper was not opened). These
+deductions are made here and are not independently reviewed.
 
 ## Proof pointer
 
@@ -81,8 +112,7 @@ None was checked here.
 ## Bears on
 
 - [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/import_triviality_frontier/_index|L568's import-triviality frontier]]:
-  context only; row 7 reads this corollary as the manuscript's only stated
-  form of polylogarithmic character-sum control, for prime moduli, and finds
-  that any such exponent fails below the deep cut, as the
+  context only; row 7 cites this corollary, whose bound holds with
+  $A=2$ as derived above, and the lead's verdict does not rest on it, as the
   [[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/_index|source card]]
   explains.

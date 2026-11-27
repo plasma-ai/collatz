@@ -5,16 +5,16 @@ desc: |-
   against the held journal scan of Lagarias, Acta Arith. 56
   (1990). Cor. 2.1b (top of p. 38) plus the p. 37 dichotomy state
   exactly L172's back half for T = 3x+1 on Q[(2)] -- proved by
-  2-adic injectivity of the parity map, not the valuation escape,
-  and only for the single map (3, 1, 1). The fence holds; L172's
-  uniform (a, k, sigma) back half exceeds the prior art in scope.
+  2-adic injectivity of the parity map, not the valuation escape.
+  Through T_k(x) = k T(x/k) and the fused halving they cover every
+  odd k in both normalizations at a = 3; only a != 3 lies beyond.
   Sec.-7 sweep re-run: negative.
 tags: []
 sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:33:30Z
+updated: 2026-10-31T20:40:09Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21b
@@ -26,8 +26,8 @@ updated: 2026-10-07T22:33:30Z
 **Status: open.** A literature lead: the one citation the claim's only
 open door asks to verify has been read against the paper itself, and
 the reading confirms the reported positioning while sharpening it --
-the prior art's mechanism and scope are both narrower than the
-recorded fence needs to assume. Literature is tier-0 context
+the prior art's mechanism is narrower than the recorded fence needs
+to assume. Literature is tier-0 context
 throughout; nothing below asserts standing, and the door closes only
 by its own recorded tasks being absorbed, never by this lead existing.
 
@@ -68,18 +68,32 @@ integers Z_2", citing the paper's ref. 10 (J. C. Lagarias, "The 3x+1 problem
 and its generalizations", Amer. Math. Monthly 92 (1985), 3-23) --
 plus Theorem 2.1's periodic-point realization, not via
 [_proof.md](../../../../../../theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof.md)'s affine return map and 2-adic valuation
-escape. And the prior art's scope is the single map
-(a, k, sigma) = (3, 1, 1) on Q[(2)], not the
+escape. As to scope, Lagarias states the corollary and the dichotomy
+for T on Q[(2)] alone, and that already reaches every odd k: since
+T_k(x) = k T(x/k), the map x -> x/k carries the T_k-orbit of an
+integer n onto the T-orbit of n/k in Q[(2)], with the same parity
+sequence -- the orbit form of the denominator-clearing
+correspondence the paper states for cycles in its introduction and
+at the start of section 3. So the two statements give Steps 4-6 for
+every odd k at sigma = 1, and fusing the forced halving after each
+odd step carries them to sigma = 0. Steps 4-6 of the
 [[theory/g2_divergence/gf/L172_rational_genfun_periodicity/_index|claim's
 uniform (a, k, sigma) family -- every odd a >= 3, every odd k, both
-normalizations, all integer seeds]]. So the pre-declared novelty
-fence in [_proof.md](../../../../../../theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof.md)'s attribution section holds
-exactly as recorded -- the content claimed as new narrows to the
-front half (Fatou plus the mod-2 companion pigeonhole) plus the
-assembly -- and the reading adds one refinement the recorded fence
-does not state: the back half itself exceeds the reported prior art
-in scope, since the prior art covers only (3, 1, 1) on Q[(2)] while
-Steps 4-6 are uniform in (a, k, sigma). The in-corpus anchor is
+normalizations, all integer seeds]] therefore go beyond Lagarias
+1990 only at a != 3: at a = 3, the whole Bell-Lagarias family
+included, they add only this elementary transport. At a != 3,
+Lemma 4 of
+[[../library/matthews_watts_1984_generalized_syracuse/_index|Matthews-Watts
+1984 (card claims checked for Theorem 3 only)]] (p. 172, display
+(3.2)), read with d = 2 for the map (ax + k)/2 on odd x and x/2 on
+even x, is a candidate for the parity-map injectivity ingredient.
+The card's read does not cover it, so it is not cited as checked,
+and no prior statement of the back half at a != 3 is recorded. So
+the pre-declared novelty fence in
+[_proof.md](../../../../../../theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof.md)'s
+attribution section holds exactly as recorded -- the content
+claimed as new narrows to the front half (Fatou plus the mod-2
+companion pigeonhole) plus the assembly. The in-corpus anchor is
 untouched either way:
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260's schedule
 rigidity holds the back half's rigidity object at tier 0 on the 3n+1

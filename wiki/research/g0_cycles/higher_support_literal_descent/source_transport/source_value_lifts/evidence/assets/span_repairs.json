@@ -1,0 +1,8740 @@
+{
+  "nonformal": [
+    {
+      "name": "retained",
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        7
+      ],
+      "blocks": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          7
+        ]
+      ],
+      "seq": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          7
+        ]
+      ],
+      "m": 3,
+      "b": 1,
+      "D": 2428309,
+      "R": 6,
+      "targets": 153,
+      "outputs": [
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            10
+          ],
+          "delta": [
+            0,
+            0,
+            -1,
+            -3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "4885766009/2428309",
+          "source_C": 14455403,
+          "target_C": 14316139
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            9
+          ],
+          "delta": [
+            0,
+            0,
+            -1,
+            -2
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "3259556549/2428309",
+          "source_C": 14455403,
+          "target_C": 14332523
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            8
+          ],
+          "delta": [
+            0,
+            0,
+            -1,
+            -1
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "3265933841/2428309",
+          "source_C": 14455403,
+          "target_C": 14365291
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            7
+          ],
+          "delta": [
+            0,
+            0,
+            -1,
+            0
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "3278688425/2428309",
+          "source_C": 14455403,
+          "target_C": 14430827
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            6
+          ],
+          "delta": [
+            0,
+            0,
+            -1,
+            1
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "3304197593/2428309",
+          "source_C": 14455403,
+          "target_C": 14561899
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            5
+          ],
+          "delta": [
+            0,
+            0,
+            -1,
+            2
+          ],
+          "formal": false,
+          "Q": 186793,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "258093533/186793",
+          "source_C": 14455403,
+          "target_C": 14824043
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            7,
+            4
+          ],
+          "delta": [
+            0,
+            0,
+            -1,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "3457252601/2428309",
+          "source_C": 14455403,
+          "target_C": 15348331
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            8,
+            3
+          ],
+          "delta": [
+            0,
+            0,
+            -1,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "3661325945/2428309",
+          "source_C": 14455403,
+          "target_C": 16396907
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            9,
+            2
+          ],
+          "delta": [
+            0,
+            0,
+            -1,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "4069472633/2428309",
+          "source_C": 14455403,
+          "target_C": 18494059
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            9
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            -2
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2449468793/2428309",
+          "source_C": 14455403,
+          "target_C": 14357099
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            8
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            -1
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "2179668437/2428309",
+          "source_C": 14455403,
+          "target_C": 14389867
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            4,
+            6
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2205177605/2428309",
+          "source_C": 14455403,
+          "target_C": 14586475
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            5,
+            5
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2239189829/2428309",
+          "source_C": 14455403,
+          "target_C": 14848619
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            6,
+            4
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2307214277/2428309",
+          "source_C": 14455403,
+          "target_C": 15372907
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            7,
+            3
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "formal": false,
+          "Q": 186793,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "187943321/186793",
+          "source_C": 14455403,
+          "target_C": 16421483
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            8,
+            2
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2715360965/2428309",
+          "source_C": 14455403,
+          "target_C": 18518635
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            8
+          ],
+          "delta": [
+            0,
+            0,
+            1,
+            -1
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "2186045729/2428309",
+          "source_C": 14455403,
+          "target_C": 14439019
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            7
+          ],
+          "delta": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "formal": false,
+          "Q": 186793,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "168811445/186793",
+          "source_C": 14455403,
+          "target_C": 14504555
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            6
+          ],
+          "delta": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2211554897/2428309",
+          "source_C": 14455403,
+          "target_C": 14635627
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            4,
+            5
+          ],
+          "delta": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2245567121/2428309",
+          "source_C": 14455403,
+          "target_C": 14897771
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            5,
+            4
+          ],
+          "delta": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2313591569/2428309",
+          "source_C": 14455403,
+          "target_C": 15422059
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            6,
+            3
+          ],
+          "delta": [
+            0,
+            0,
+            1,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2449640465/2428309",
+          "source_C": 14455403,
+          "target_C": 16470635
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            7,
+            2
+          ],
+          "delta": [
+            0,
+            0,
+            1,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2721738257/2428309",
+          "source_C": 14455403,
+          "target_C": 18567787
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            7
+          ],
+          "delta": [
+            0,
+            0,
+            2,
+            0
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2207303369/2428309",
+          "source_C": 14455403,
+          "target_C": 14602859
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            2,
+            6
+          ],
+          "delta": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2224309481/2428309",
+          "source_C": 14455403,
+          "target_C": 14733931
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            3,
+            5
+          ],
+          "delta": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2258321705/2428309",
+          "source_C": 14455403,
+          "target_C": 14996075
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            4,
+            4
+          ],
+          "delta": [
+            0,
+            0,
+            2,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2326346153/2428309",
+          "source_C": 14455403,
+          "target_C": 15520363
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            5,
+            3
+          ],
+          "delta": [
+            0,
+            0,
+            2,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2462395049/2428309",
+          "source_C": 14455403,
+          "target_C": 16568939
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            6,
+            2
+          ],
+          "delta": [
+            0,
+            0,
+            2,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2734492841/2428309",
+          "source_C": 14455403,
+          "target_C": 18666091
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            1,
+            6
+          ],
+          "delta": [
+            0,
+            0,
+            3,
+            1
+          ],
+          "formal": false,
+          "Q": 186793,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "173062973/186793",
+          "source_C": 14455403,
+          "target_C": 14930539
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            2,
+            5
+          ],
+          "delta": [
+            0,
+            0,
+            3,
+            2
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2283830873/2428309",
+          "source_C": 14455403,
+          "target_C": 15192683
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            3,
+            4
+          ],
+          "delta": [
+            0,
+            0,
+            3,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2351855321/2428309",
+          "source_C": 14455403,
+          "target_C": 15716971
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            4,
+            3
+          ],
+          "delta": [
+            0,
+            0,
+            3,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2487904217/2428309",
+          "source_C": 14455403,
+          "target_C": 16765547
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            5,
+            2
+          ],
+          "delta": [
+            0,
+            0,
+            3,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2760002009/2428309",
+          "source_C": 14455403,
+          "target_C": 18862699
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            1,
+            5
+          ],
+          "delta": [
+            0,
+            0,
+            4,
+            2
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2334849209/2428309",
+          "source_C": 14455403,
+          "target_C": 15585899
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            2,
+            4
+          ],
+          "delta": [
+            0,
+            0,
+            4,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2402873657/2428309",
+          "source_C": 14455403,
+          "target_C": 16110187
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            3,
+            3
+          ],
+          "delta": [
+            0,
+            0,
+            4,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2538922553/2428309",
+          "source_C": 14455403,
+          "target_C": 17158763
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            4,
+            2
+          ],
+          "delta": [
+            0,
+            0,
+            4,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2811020345/2428309",
+          "source_C": 14455403,
+          "target_C": 19255915
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            7,
+            1,
+            4
+          ],
+          "delta": [
+            0,
+            0,
+            5,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2504910329/2428309",
+          "source_C": 14455403,
+          "target_C": 16896619
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            7,
+            2,
+            3
+          ],
+          "delta": [
+            0,
+            0,
+            5,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2640959225/2428309",
+          "source_C": 14455403,
+          "target_C": 17945195
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            7,
+            3,
+            2
+          ],
+          "delta": [
+            0,
+            0,
+            5,
+            5
+          ],
+          "formal": false,
+          "Q": 186793,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "224081309/186793",
+          "source_C": 14455403,
+          "target_C": 20042347
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            8,
+            1,
+            3
+          ],
+          "delta": [
+            0,
+            0,
+            6,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2845032569/2428309",
+          "source_C": 14455403,
+          "target_C": 19518059
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            8,
+            2,
+            2
+          ],
+          "delta": [
+            0,
+            0,
+            6,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "3117130361/2428309",
+          "source_C": 14455403,
+          "target_C": 21615211
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            9
+          ],
+          "delta": [
+            0,
+            1,
+            0,
+            -2
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2455760249/2428309",
+          "source_C": 14455403,
+          "target_C": 14393963
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            2,
+            8
+          ],
+          "delta": [
+            0,
+            1,
+            0,
+            -1
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1639552709/2428309",
+          "source_C": 14455403,
+          "target_C": 14426731
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            3,
+            7
+          ],
+          "delta": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1645930001/2428309",
+          "source_C": 14455403,
+          "target_C": 14492267
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            4,
+            6
+          ],
+          "delta": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1658684585/2428309",
+          "source_C": 14455403,
+          "target_C": 14623339
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            5,
+            5
+          ],
+          "delta": [
+            0,
+            1,
+            0,
+            2
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1684193753/2428309",
+          "source_C": 14455403,
+          "target_C": 14885483
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            6,
+            4
+          ],
+          "delta": [
+            0,
+            1,
+            0,
+            3
+          ],
+          "formal": false,
+          "Q": 186793,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "133477853/186793",
+          "source_C": 14455403,
+          "target_C": 15409771
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            7,
+            3
+          ],
+          "delta": [
+            0,
+            1,
+            0,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1837248761/2428309",
+          "source_C": 14455403,
+          "target_C": 16458347
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            8,
+            2
+          ],
+          "delta": [
+            0,
+            1,
+            0,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "2041322105/2428309",
+          "source_C": 14455403,
+          "target_C": 18555499
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1,
+            8
+          ],
+          "delta": [
+            0,
+            1,
+            1,
+            -1
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1459743029/2428309",
+          "source_C": 14455403,
+          "target_C": 14475883
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            7
+          ],
+          "delta": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1465411733/2428309",
+          "source_C": 14455403,
+          "target_C": 14541419
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            6
+          ],
+          "delta": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1476749141/2428309",
+          "source_C": 14455403,
+          "target_C": 14672491
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            4,
+            5
+          ],
+          "delta": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1499423957/2428309",
+          "source_C": 14455403,
+          "target_C": 14934635
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            5,
+            4
+          ],
+          "delta": [
+            0,
+            1,
+            1,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1544773589/2428309",
+          "source_C": 14455403,
+          "target_C": 15458923
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            6,
+            3
+          ],
+          "delta": [
+            0,
+            1,
+            1,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1635472853/2428309",
+          "source_C": 14455403,
+          "target_C": 16507499
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            7,
+            2
+          ],
+          "delta": [
+            0,
+            1,
+            1,
+            5
+          ],
+          "formal": false,
+          "Q": 186793,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "139759337/186793",
+          "source_C": 14455403,
+          "target_C": 18604651
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            1,
+            7
+          ],
+          "delta": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1473914789/2428309",
+          "source_C": 14455403,
+          "target_C": 14639723
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            2,
+            6
+          ],
+          "delta": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "formal": false,
+          "Q": 186793,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "114250169/186793",
+          "source_C": 14455403,
+          "target_C": 14770795
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            3,
+            5
+          ],
+          "delta": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1507927013/2428309",
+          "source_C": 14455403,
+          "target_C": 15032939
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            4,
+            4
+          ],
+          "delta": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1553276645/2428309",
+          "source_C": 14455403,
+          "target_C": 15557227
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            5,
+            3
+          ],
+          "delta": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1643975909/2428309",
+          "source_C": 14455403,
+          "target_C": 16605803
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            6,
+            2
+          ],
+          "delta": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1825374437/2428309",
+          "source_C": 14455403,
+          "target_C": 18702955
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            4,
+            1,
+            6
+          ],
+          "delta": [
+            0,
+            1,
+            3,
+            1
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1502258309/2428309",
+          "source_C": 14455403,
+          "target_C": 14967403
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            4,
+            2,
+            5
+          ],
+          "delta": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1524933125/2428309",
+          "source_C": 14455403,
+          "target_C": 15229547
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            4,
+            3,
+            4
+          ],
+          "delta": [
+            0,
+            1,
+            3,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1570282757/2428309",
+          "source_C": 14455403,
+          "target_C": 15753835
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            4,
+            4,
+            3
+          ],
+          "delta": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1660982021/2428309",
+          "source_C": 14455403,
+          "target_C": 16802411
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            4,
+            5,
+            2
+          ],
+          "delta": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1842380549/2428309",
+          "source_C": 14455403,
+          "target_C": 18899563
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            5,
+            1,
+            5
+          ],
+          "delta": [
+            0,
+            1,
+            4,
+            2
+          ],
+          "formal": false,
+          "Q": 186793,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "119918873/186793",
+          "source_C": 14455403,
+          "target_C": 15622763
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            5,
+            2,
+            4
+          ],
+          "delta": [
+            0,
+            1,
+            4,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1604294981/2428309",
+          "source_C": 14455403,
+          "target_C": 16147051
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            5,
+            3,
+            3
+          ],
+          "delta": [
+            0,
+            1,
+            4,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1694994245/2428309",
+          "source_C": 14455403,
+          "target_C": 17195627
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            5,
+            4,
+            2
+          ],
+          "delta": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1876392773/2428309",
+          "source_C": 14455403,
+          "target_C": 19292779
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            6,
+            1,
+            4
+          ],
+          "delta": [
+            0,
+            1,
+            5,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1672319429/2428309",
+          "source_C": 14455403,
+          "target_C": 16933483
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            6,
+            2,
+            3
+          ],
+          "delta": [
+            0,
+            1,
+            5,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1763018693/2428309",
+          "source_C": 14455403,
+          "target_C": 17982059
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            6,
+            3,
+            2
+          ],
+          "delta": [
+            0,
+            1,
+            5,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1944417221/2428309",
+          "source_C": 14455403,
+          "target_C": 20079211
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            7,
+            1,
+            3
+          ],
+          "delta": [
+            0,
+            1,
+            6,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1899067589/2428309",
+          "source_C": 14455403,
+          "target_C": 19554923
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            7,
+            2,
+            2
+          ],
+          "delta": [
+            0,
+            1,
+            6,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "2080466117/2428309",
+          "source_C": 14455403,
+          "target_C": 21652075
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1,
+            8
+          ],
+          "delta": [
+            0,
+            2,
+            1,
+            -1
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1466120321/2428309",
+          "source_C": 14455403,
+          "target_C": 14549611
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            2,
+            7
+          ],
+          "delta": [
+            0,
+            2,
+            1,
+            0
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1471789025/2428309",
+          "source_C": 14455403,
+          "target_C": 14615147
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            3,
+            6
+          ],
+          "delta": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1483126433/2428309",
+          "source_C": 14455403,
+          "target_C": 14746219
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            4,
+            5
+          ],
+          "delta": [
+            0,
+            2,
+            1,
+            2
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1505801249/2428309",
+          "source_C": 14455403,
+          "target_C": 15008363
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            5,
+            4
+          ],
+          "delta": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1551150881/2428309",
+          "source_C": 14455403,
+          "target_C": 15532651
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            6,
+            3
+          ],
+          "delta": [
+            0,
+            2,
+            1,
+            4
+          ],
+          "formal": false,
+          "Q": 186793,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "126296165/186793",
+          "source_C": 14455403,
+          "target_C": 16581227
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            7,
+            2
+          ],
+          "delta": [
+            0,
+            2,
+            1,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1823248673/2428309",
+          "source_C": 14455403,
+          "target_C": 18678379
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            1,
+            7
+          ],
+          "delta": [
+            0,
+            2,
+            2,
+            0
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1480292081/2428309",
+          "source_C": 14455403,
+          "target_C": 14713451
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            2,
+            6
+          ],
+          "delta": [
+            0,
+            2,
+            2,
+            1
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1491629489/2428309",
+          "source_C": 14455403,
+          "target_C": 14844523
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            3,
+            5
+          ],
+          "delta": [
+            0,
+            2,
+            2,
+            2
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1514304305/2428309",
+          "source_C": 14455403,
+          "target_C": 15106667
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            4,
+            4
+          ],
+          "delta": [
+            0,
+            2,
+            2,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1559653937/2428309",
+          "source_C": 14455403,
+          "target_C": 15630955
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            5,
+            3
+          ],
+          "delta": [
+            0,
+            2,
+            2,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1650353201/2428309",
+          "source_C": 14455403,
+          "target_C": 16679531
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            6,
+            2
+          ],
+          "delta": [
+            0,
+            2,
+            2,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1831751729/2428309",
+          "source_C": 14455403,
+          "target_C": 18776683
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            1,
+            6
+          ],
+          "delta": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1508635601/2428309",
+          "source_C": 14455403,
+          "target_C": 15041131
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            2,
+            5
+          ],
+          "delta": [
+            0,
+            2,
+            3,
+            2
+          ],
+          "formal": false,
+          "Q": 186793,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "117793109/186793",
+          "source_C": 14455403,
+          "target_C": 15303275
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            3,
+            4
+          ],
+          "delta": [
+            0,
+            2,
+            3,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1576660049/2428309",
+          "source_C": 14455403,
+          "target_C": 15827563
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            4,
+            3
+          ],
+          "delta": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1667359313/2428309",
+          "source_C": 14455403,
+          "target_C": 16876139
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            5,
+            2
+          ],
+          "delta": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1848757841/2428309",
+          "source_C": 14455403,
+          "target_C": 18973291
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            4,
+            1,
+            5
+          ],
+          "delta": [
+            0,
+            2,
+            4,
+            2
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1565322641/2428309",
+          "source_C": 14455403,
+          "target_C": 15696491
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            4,
+            2,
+            4
+          ],
+          "delta": [
+            0,
+            2,
+            4,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1610672273/2428309",
+          "source_C": 14455403,
+          "target_C": 16220779
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            4,
+            3,
+            3
+          ],
+          "delta": [
+            0,
+            2,
+            4,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1701371537/2428309",
+          "source_C": 14455403,
+          "target_C": 17269355
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            4,
+            4,
+            2
+          ],
+          "delta": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1882770065/2428309",
+          "source_C": 14455403,
+          "target_C": 19366507
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            5,
+            1,
+            4
+          ],
+          "delta": [
+            0,
+            2,
+            5,
+            3
+          ],
+          "formal": false,
+          "Q": 186793,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "129130517/186793",
+          "source_C": 14455403,
+          "target_C": 17007211
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            5,
+            2,
+            3
+          ],
+          "delta": [
+            0,
+            2,
+            5,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1769395985/2428309",
+          "source_C": 14455403,
+          "target_C": 18055787
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            5,
+            3,
+            2
+          ],
+          "delta": [
+            0,
+            2,
+            5,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1950794513/2428309",
+          "source_C": 14455403,
+          "target_C": 20152939
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            6,
+            1,
+            3
+          ],
+          "delta": [
+            0,
+            2,
+            6,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1905444881/2428309",
+          "source_C": 14455403,
+          "target_C": 19628651
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            6,
+            2,
+            2
+          ],
+          "delta": [
+            0,
+            2,
+            6,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "2086843409/2428309",
+          "source_C": 14455403,
+          "target_C": 21725803
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            1,
+            7
+          ],
+          "delta": [
+            0,
+            3,
+            2,
+            0
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1493046665/2428309",
+          "source_C": 14455403,
+          "target_C": 14860907
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            2,
+            6
+          ],
+          "delta": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1504384073/2428309",
+          "source_C": 14455403,
+          "target_C": 14991979
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            3,
+            5
+          ],
+          "delta": [
+            0,
+            3,
+            2,
+            2
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1527058889/2428309",
+          "source_C": 14455403,
+          "target_C": 15254123
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            4,
+            4
+          ],
+          "delta": [
+            0,
+            3,
+            2,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1572408521/2428309",
+          "source_C": 14455403,
+          "target_C": 15778411
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            5,
+            3
+          ],
+          "delta": [
+            0,
+            3,
+            2,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1663107785/2428309",
+          "source_C": 14455403,
+          "target_C": 16826987
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            6,
+            2
+          ],
+          "delta": [
+            0,
+            3,
+            2,
+            5
+          ],
+          "formal": false,
+          "Q": 186793,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "141885101/186793",
+          "source_C": 14455403,
+          "target_C": 18924139
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            2,
+            1,
+            6
+          ],
+          "delta": [
+            0,
+            3,
+            3,
+            1
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1521390185/2428309",
+          "source_C": 14455403,
+          "target_C": 15188587
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            2,
+            2,
+            5
+          ],
+          "delta": [
+            0,
+            3,
+            3,
+            2
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1544065001/2428309",
+          "source_C": 14455403,
+          "target_C": 15450731
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            2,
+            3,
+            4
+          ],
+          "delta": [
+            0,
+            3,
+            3,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1589414633/2428309",
+          "source_C": 14455403,
+          "target_C": 15975019
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            2,
+            4,
+            3
+          ],
+          "delta": [
+            0,
+            3,
+            3,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1680113897/2428309",
+          "source_C": 14455403,
+          "target_C": 17023595
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            2,
+            5,
+            2
+          ],
+          "delta": [
+            0,
+            3,
+            3,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1861512425/2428309",
+          "source_C": 14455403,
+          "target_C": 19120747
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            3,
+            1,
+            5
+          ],
+          "delta": [
+            0,
+            3,
+            4,
+            2
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1578077225/2428309",
+          "source_C": 14455403,
+          "target_C": 15843947
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            3,
+            2,
+            4
+          ],
+          "delta": [
+            0,
+            3,
+            4,
+            3
+          ],
+          "formal": false,
+          "Q": 186793,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "124878989/186793",
+          "source_C": 14455403,
+          "target_C": 16368235
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            3,
+            3,
+            3
+          ],
+          "delta": [
+            0,
+            3,
+            4,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1714126121/2428309",
+          "source_C": 14455403,
+          "target_C": 17416811
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            3,
+            4,
+            2
+          ],
+          "delta": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1895524649/2428309",
+          "source_C": 14455403,
+          "target_C": 19513963
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            4,
+            1,
+            4
+          ],
+          "delta": [
+            0,
+            3,
+            5,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1691451305/2428309",
+          "source_C": 14455403,
+          "target_C": 17154667
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            4,
+            2,
+            3
+          ],
+          "delta": [
+            0,
+            3,
+            5,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1782150569/2428309",
+          "source_C": 14455403,
+          "target_C": 18203243
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            4,
+            3,
+            2
+          ],
+          "delta": [
+            0,
+            3,
+            5,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1963549097/2428309",
+          "source_C": 14455403,
+          "target_C": 20300395
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            5,
+            1,
+            3
+          ],
+          "delta": [
+            0,
+            3,
+            6,
+            4
+          ],
+          "formal": false,
+          "Q": 186793,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "147553805/186793",
+          "source_C": 14455403,
+          "target_C": 19776107
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            5,
+            2,
+            2
+          ],
+          "delta": [
+            0,
+            3,
+            6,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "2099597993/2428309",
+          "source_C": 14455403,
+          "target_C": 21873259
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            1,
+            1,
+            6
+          ],
+          "delta": [
+            0,
+            4,
+            3,
+            1
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1546899353/2428309",
+          "source_C": 14455403,
+          "target_C": 15483499
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            1,
+            2,
+            5
+          ],
+          "delta": [
+            0,
+            4,
+            3,
+            2
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1569574169/2428309",
+          "source_C": 14455403,
+          "target_C": 15745643
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            1,
+            3,
+            4
+          ],
+          "delta": [
+            0,
+            4,
+            3,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1614923801/2428309",
+          "source_C": 14455403,
+          "target_C": 16269931
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            1,
+            4,
+            3
+          ],
+          "delta": [
+            0,
+            4,
+            3,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1705623065/2428309",
+          "source_C": 14455403,
+          "target_C": 17318507
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            1,
+            5,
+            2
+          ],
+          "delta": [
+            0,
+            4,
+            3,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1887021593/2428309",
+          "source_C": 14455403,
+          "target_C": 19415659
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            2,
+            1,
+            5
+          ],
+          "delta": [
+            0,
+            4,
+            4,
+            2
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1603586393/2428309",
+          "source_C": 14455403,
+          "target_C": 16138859
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            2,
+            2,
+            4
+          ],
+          "delta": [
+            0,
+            4,
+            4,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1648936025/2428309",
+          "source_C": 14455403,
+          "target_C": 16663147
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            2,
+            3,
+            3
+          ],
+          "delta": [
+            0,
+            4,
+            4,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1739635289/2428309",
+          "source_C": 14455403,
+          "target_C": 17711723
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            2,
+            4,
+            2
+          ],
+          "delta": [
+            0,
+            4,
+            4,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1921033817/2428309",
+          "source_C": 14455403,
+          "target_C": 19808875
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            3,
+            1,
+            4
+          ],
+          "delta": [
+            0,
+            4,
+            5,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1716960473/2428309",
+          "source_C": 14455403,
+          "target_C": 17449579
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            3,
+            2,
+            3
+          ],
+          "delta": [
+            0,
+            4,
+            5,
+            4
+          ],
+          "formal": false,
+          "Q": 186793,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "139050749/186793",
+          "source_C": 14455403,
+          "target_C": 18498155
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            3,
+            3,
+            2
+          ],
+          "delta": [
+            0,
+            4,
+            5,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1989058265/2428309",
+          "source_C": 14455403,
+          "target_C": 20595307
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            4,
+            1,
+            3
+          ],
+          "delta": [
+            0,
+            4,
+            6,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1943708633/2428309",
+          "source_C": 14455403,
+          "target_C": 20071019
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            4,
+            2,
+            2
+          ],
+          "delta": [
+            0,
+            4,
+            6,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "2125107161/2428309",
+          "source_C": 14455403,
+          "target_C": 22168171
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            1,
+            1,
+            5
+          ],
+          "delta": [
+            0,
+            5,
+            4,
+            2
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1654604729/2428309",
+          "source_C": 14455403,
+          "target_C": 16728683
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            1,
+            2,
+            4
+          ],
+          "delta": [
+            0,
+            5,
+            4,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1699954361/2428309",
+          "source_C": 14455403,
+          "target_C": 17252971
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            1,
+            3,
+            3
+          ],
+          "delta": [
+            0,
+            5,
+            4,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1790653625/2428309",
+          "source_C": 14455403,
+          "target_C": 18301547
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            1,
+            4,
+            2
+          ],
+          "delta": [
+            0,
+            5,
+            4,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1972052153/2428309",
+          "source_C": 14455403,
+          "target_C": 20398699
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            2,
+            1,
+            4
+          ],
+          "delta": [
+            0,
+            5,
+            5,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1767978809/2428309",
+          "source_C": 14455403,
+          "target_C": 18039403
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            2,
+            2,
+            3
+          ],
+          "delta": [
+            0,
+            5,
+            5,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1858678073/2428309",
+          "source_C": 14455403,
+          "target_C": 19087979
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            2,
+            3,
+            2
+          ],
+          "delta": [
+            0,
+            5,
+            5,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "2040076601/2428309",
+          "source_C": 14455403,
+          "target_C": 21185131
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            3,
+            1,
+            3
+          ],
+          "delta": [
+            0,
+            5,
+            6,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1994726969/2428309",
+          "source_C": 14455403,
+          "target_C": 20660843
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            3,
+            2,
+            2
+          ],
+          "delta": [
+            0,
+            5,
+            6,
+            5
+          ],
+          "formal": false,
+          "Q": 186793,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "167394269/186793",
+          "source_C": 14455403,
+          "target_C": 22757995
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            7,
+            1,
+            1,
+            4
+          ],
+          "delta": [
+            0,
+            6,
+            5,
+            3
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1870015481/2428309",
+          "source_C": 14455403,
+          "target_C": 19219051
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            7,
+            1,
+            2,
+            3
+          ],
+          "delta": [
+            0,
+            6,
+            5,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1960714745/2428309",
+          "source_C": 14455403,
+          "target_C": 20267627
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            7,
+            1,
+            3,
+            2
+          ],
+          "delta": [
+            0,
+            6,
+            5,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "2142113273/2428309",
+          "source_C": 14455403,
+          "target_C": 22364779
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            7,
+            2,
+            1,
+            3
+          ],
+          "delta": [
+            0,
+            6,
+            6,
+            4
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "2096763641/2428309",
+          "source_C": 14455403,
+          "target_C": 21840491
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            7,
+            2,
+            2,
+            2
+          ],
+          "delta": [
+            0,
+            6,
+            6,
+            5
+          ],
+          "formal": false,
+          "Q": 2428309,
+          "p_cancel": false,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2278162169/2428309",
+          "source_C": 14455403,
+          "target_C": 23937643
+        }
+      ]
+    },
+    {
+      "name": "offset59",
+      "word": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        3
+      ],
+      "blocks": [
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      "seq": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "m": 3,
+      "b": 59,
+      "D": 295,
+      "R": 6,
+      "targets": 19,
+      "outputs": [
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            5
+          ],
+          "delta": [
+            0,
+            -1,
+            -2,
+            0
+          ],
+          "formal": false,
+          "Q": 1,
+          "p_cancel": true,
+          "native": true,
+          "full_D": false,
+          "lower": false,
+          "max": "1399",
+          "source_C": 1085,
+          "target_C": 665
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            2,
+            1,
+            4
+          ],
+          "delta": [
+            0,
+            -1,
+            -1,
+            0
+          ],
+          "formal": false,
+          "Q": 1,
+          "p_cancel": true,
+          "native": true,
+          "full_D": false,
+          "lower": false,
+          "max": "775",
+          "source_C": 1085,
+          "target_C": 745
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            3,
+            1,
+            3
+          ],
+          "delta": [
+            0,
+            -1,
+            0,
+            0
+          ],
+          "formal": false,
+          "Q": 1,
+          "p_cancel": true,
+          "native": true,
+          "full_D": false,
+          "lower": false,
+          "max": "751",
+          "source_C": 1085,
+          "target_C": 905
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            4,
+            1,
+            2
+          ],
+          "delta": [
+            0,
+            -1,
+            1,
+            0
+          ],
+          "formal": false,
+          "Q": 1,
+          "p_cancel": true,
+          "native": true,
+          "full_D": false,
+          "lower": false,
+          "max": "967",
+          "source_C": 1085,
+          "target_C": 1225
+        },
+        {
+          "word": [
+            2,
+            1,
+            1,
+            1,
+            1,
+            4
+          ],
+          "delta": [
+            0,
+            0,
+            -1,
+            1
+          ],
+          "formal": false,
+          "Q": 5,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "5699/5",
+          "source_C": 1085,
+          "target_C": 1087
+        },
+        {
+          "word": [
+            2,
+            1,
+            1,
+            2,
+            1,
+            3
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "formal": false,
+          "Q": 5,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "3227/5",
+          "source_C": 1085,
+          "target_C": 1247
+        },
+        {
+          "word": [
+            2,
+            1,
+            1,
+            3,
+            1,
+            2
+          ],
+          "delta": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "formal": false,
+          "Q": 5,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "3179/5",
+          "source_C": 1085,
+          "target_C": 1567
+        },
+        {
+          "word": [
+            2,
+            1,
+            1,
+            4,
+            1,
+            1
+          ],
+          "delta": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "formal": false,
+          "Q": 5,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "4259/5",
+          "source_C": 1085,
+          "target_C": 2207
+        },
+        {
+          "word": [
+            2,
+            2,
+            1,
+            1,
+            1,
+            3
+          ],
+          "delta": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "formal": false,
+          "Q": 5,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "4187/5",
+          "source_C": 1085,
+          "target_C": 1607
+        },
+        {
+          "word": [
+            3,
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          "delta": [
+            0,
+            1,
+            0,
+            2
+          ],
+          "formal": false,
+          "Q": 5,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "5051/5",
+          "source_C": 1085,
+          "target_C": 1931
+        },
+        {
+          "word": [
+            2,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "delta": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "formal": false,
+          "Q": 5,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "2471/5",
+          "source_C": 1085,
+          "target_C": 1927
+        },
+        {
+          "word": [
+            3,
+            1,
+            1,
+            2,
+            1,
+            2
+          ],
+          "delta": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "formal": false,
+          "Q": 5,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2903/5",
+          "source_C": 1085,
+          "target_C": 2251
+        },
+        {
+          "word": [
+            2,
+            2,
+            1,
+            3,
+            1,
+            1
+          ],
+          "delta": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "formal": false,
+          "Q": 5,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "2567/5",
+          "source_C": 1085,
+          "target_C": 2567
+        },
+        {
+          "word": [
+            3,
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "delta": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "formal": false,
+          "Q": 5,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2891/5",
+          "source_C": 1085,
+          "target_C": 2891
+        },
+        {
+          "word": [
+            2,
+            3,
+            1,
+            1,
+            1,
+            2
+          ],
+          "delta": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "formal": false,
+          "Q": 5,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "3431/5",
+          "source_C": 1085,
+          "target_C": 2647
+        },
+        {
+          "word": [
+            3,
+            2,
+            1,
+            1,
+            1,
+            2
+          ],
+          "delta": [
+            0,
+            2,
+            1,
+            2
+          ],
+          "formal": false,
+          "Q": 5,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "3863/5",
+          "source_C": 1085,
+          "target_C": 2971
+        },
+        {
+          "word": [
+            4,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "delta": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "formal": false,
+          "Q": 5,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "4727/5",
+          "source_C": 1085,
+          "target_C": 3619
+        },
+        {
+          "word": [
+            2,
+            3,
+            1,
+            2,
+            1,
+            1
+          ],
+          "delta": [
+            0,
+            2,
+            2,
+            1
+          ],
+          "formal": false,
+          "Q": 5,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "3287/5",
+          "source_C": 1085,
+          "target_C": 3287
+        },
+        {
+          "word": [
+            3,
+            2,
+            1,
+            2,
+            1,
+            1
+          ],
+          "delta": [
+            0,
+            2,
+            2,
+            2
+          ],
+          "formal": false,
+          "Q": 5,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "3611/5",
+          "source_C": 1085,
+          "target_C": 3611
+        }
+      ]
+    },
+    {
+      "name": "negative17",
+      "word": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        4
+      ],
+      "blocks": [
+        [
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ]
+      ],
+      "seq": [
+        [
+          1,
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          4
+        ]
+      ],
+      "m": 3,
+      "b": 1,
+      "D": -139,
+      "R": 6,
+      "targets": 9,
+      "outputs": [
+        {
+          "word": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            4
+          ],
+          "delta": [
+            0,
+            -1,
+            0,
+            -1
+          ],
+          "formal": false,
+          "Q": 139,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "15529/139",
+          "source_C": 2363,
+          "target_C": 2903
+        },
+        {
+          "word": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            2,
+            3
+          ],
+          "delta": [
+            0,
+            -1,
+            0,
+            0
+          ],
+          "formal": false,
+          "Q": 139,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "10885/139",
+          "source_C": 2363,
+          "target_C": 3031
+        },
+        {
+          "word": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            3,
+            2
+          ],
+          "delta": [
+            0,
+            -1,
+            0,
+            1
+          ],
+          "formal": false,
+          "Q": 139,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "11857/139",
+          "source_C": 2363,
+          "target_C": 3287
+        },
+        {
+          "word": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            4,
+            1
+          ],
+          "delta": [
+            0,
+            -1,
+            0,
+            2
+          ],
+          "formal": false,
+          "Q": 139,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "13801/139",
+          "source_C": 2363,
+          "target_C": 3799
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            2,
+            1,
+            2,
+            3
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "formal": false,
+          "Q": 139,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "8965/139",
+          "source_C": 2363,
+          "target_C": 2491
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            2,
+            1,
+            3,
+            2
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "formal": false,
+          "Q": 139,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "9937/139",
+          "source_C": 2363,
+          "target_C": 2747
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            2,
+            1,
+            4,
+            1
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "formal": false,
+          "Q": 139,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "11881/139",
+          "source_C": 2363,
+          "target_C": 3259
+        },
+        {
+          "word": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            3
+          ],
+          "delta": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "formal": false,
+          "Q": 139,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "9733/139",
+          "source_C": 2363,
+          "target_C": 2707
+        },
+        {
+          "word": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            3,
+            2
+          ],
+          "delta": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "formal": false,
+          "Q": 139,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "10705/139",
+          "source_C": 2363,
+          "target_C": 2963
+        }
+      ]
+    },
+    {
+      "name": "minus17",
+      "word": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        4
+      ],
+      "blocks": [
+        [
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ]
+      ],
+      "seq": [
+        [
+          1,
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          4
+        ]
+      ],
+      "m": 3,
+      "b": -1,
+      "D": -139,
+      "R": 6,
+      "targets": 9,
+      "outputs": [
+        {
+          "word": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            4
+          ],
+          "delta": [
+            0,
+            -1,
+            0,
+            -1
+          ],
+          "formal": false,
+          "Q": 139,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "15529/139",
+          "source_C": 2363,
+          "target_C": 2903
+        },
+        {
+          "word": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            2,
+            3
+          ],
+          "delta": [
+            0,
+            -1,
+            0,
+            0
+          ],
+          "formal": false,
+          "Q": 139,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "10885/139",
+          "source_C": 2363,
+          "target_C": 3031
+        },
+        {
+          "word": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            3,
+            2
+          ],
+          "delta": [
+            0,
+            -1,
+            0,
+            1
+          ],
+          "formal": false,
+          "Q": 139,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "11857/139",
+          "source_C": 2363,
+          "target_C": 3287
+        },
+        {
+          "word": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            4,
+            1
+          ],
+          "delta": [
+            0,
+            -1,
+            0,
+            2
+          ],
+          "formal": false,
+          "Q": 139,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "13801/139",
+          "source_C": 2363,
+          "target_C": 3799
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            2,
+            1,
+            2,
+            3
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "formal": false,
+          "Q": 139,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "8965/139",
+          "source_C": 2363,
+          "target_C": 2491
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            2,
+            1,
+            3,
+            2
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "formal": false,
+          "Q": 139,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "9937/139",
+          "source_C": 2363,
+          "target_C": 2747
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            2,
+            1,
+            4,
+            1
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "formal": false,
+          "Q": 139,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "11881/139",
+          "source_C": 2363,
+          "target_C": 3259
+        },
+        {
+          "word": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            3
+          ],
+          "delta": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "formal": false,
+          "Q": 139,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "9733/139",
+          "source_C": 2363,
+          "target_C": 2707
+        },
+        {
+          "word": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            3,
+            2
+          ],
+          "delta": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "formal": false,
+          "Q": 139,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "10705/139",
+          "source_C": 2363,
+          "target_C": 2963
+        }
+      ]
+    },
+    {
+      "name": "five13",
+      "word": [
+        1,
+        1,
+        5
+      ],
+      "blocks": [
+        [
+          1
+        ],
+        [
+          5
+        ]
+      ],
+      "seq": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          5
+        ]
+      ],
+      "m": 5,
+      "b": 1,
+      "D": 3,
+      "R": 6,
+      "targets": 3,
+      "outputs": [
+        {
+          "word": [
+            1,
+            2,
+            4
+          ],
+          "delta": [
+            0,
+            1
+          ],
+          "formal": true,
+          "Q": 3,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "137/3",
+          "source_C": 39,
+          "target_C": 43
+        },
+        {
+          "word": [
+            1,
+            3,
+            3
+          ],
+          "delta": [
+            0,
+            2
+          ],
+          "formal": true,
+          "Q": 1,
+          "p_cancel": true,
+          "native": true,
+          "full_D": true,
+          "lower": true,
+          "max": "43",
+          "source_C": 39,
+          "target_C": 51
+        },
+        {
+          "word": [
+            1,
+            4,
+            2
+          ],
+          "delta": [
+            0,
+            3
+          ],
+          "formal": true,
+          "Q": 3,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "169/3",
+          "source_C": 39,
+          "target_C": 67
+        }
+      ]
+    },
+    {
+      "name": "five17",
+      "word": [
+        1,
+        3,
+        3
+      ],
+      "blocks": [
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ],
+      "seq": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ]
+      ],
+      "m": 5,
+      "b": 1,
+      "D": 3,
+      "R": 6,
+      "targets": 1,
+      "outputs": [
+        {
+          "word": [
+            2,
+            3,
+            2
+          ],
+          "delta": [
+            0,
+            1
+          ],
+          "formal": true,
+          "Q": 3,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "97/3",
+          "source_C": 51,
+          "target_C": 77
+        }
+      ]
+    },
+    {
+      "name": "c281",
+      "word": [
+        5,
+        1,
+        2,
+        3
+      ],
+      "blocks": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ]
+      ],
+      "seq": [
+        [
+          5
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "m": 3,
+      "b": 281,
+      "D": 1967,
+      "R": 6,
+      "targets": 29,
+      "outputs": [
+        {
+          "word": [
+            8,
+            1,
+            1,
+            1
+          ],
+          "delta": [
+            0,
+            0,
+            -1,
+            -3
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "4891/7",
+          "source_C": 763,
+          "target_C": 4891
+        },
+        {
+          "word": [
+            7,
+            1,
+            1,
+            2
+          ],
+          "delta": [
+            0,
+            0,
+            -1,
+            -2
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2623/7",
+          "source_C": 763,
+          "target_C": 2459
+        },
+        {
+          "word": [
+            6,
+            1,
+            1,
+            3
+          ],
+          "delta": [
+            0,
+            0,
+            -1,
+            -1
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2659/7",
+          "source_C": 763,
+          "target_C": 1243
+        },
+        {
+          "word": [
+            5,
+            1,
+            1,
+            4
+          ],
+          "delta": [
+            0,
+            0,
+            -1,
+            0
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2731/7",
+          "source_C": 763,
+          "target_C": 635
+        },
+        {
+          "word": [
+            4,
+            1,
+            1,
+            5
+          ],
+          "delta": [
+            0,
+            0,
+            -1,
+            1
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2875/7",
+          "source_C": 763,
+          "target_C": 331
+        },
+        {
+          "word": [
+            3,
+            1,
+            1,
+            6
+          ],
+          "delta": [
+            0,
+            0,
+            -1,
+            2
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "3163/7",
+          "source_C": 763,
+          "target_C": 179
+        },
+        {
+          "word": [
+            2,
+            1,
+            1,
+            7
+          ],
+          "delta": [
+            0,
+            0,
+            -1,
+            3
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "3739/7",
+          "source_C": 763,
+          "target_C": 103
+        },
+        {
+          "word": [
+            7,
+            1,
+            2,
+            1
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            -2
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2971/7",
+          "source_C": 763,
+          "target_C": 2971
+        },
+        {
+          "word": [
+            6,
+            1,
+            2,
+            2
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            -1
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "1499/7",
+          "source_C": 763,
+          "target_C": 1499
+        },
+        {
+          "word": [
+            4,
+            1,
+            2,
+            4
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "1451/7",
+          "source_C": 763,
+          "target_C": 395
+        },
+        {
+          "word": [
+            3,
+            1,
+            2,
+            5
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "1595/7",
+          "source_C": 763,
+          "target_C": 211
+        },
+        {
+          "word": [
+            2,
+            1,
+            2,
+            6
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "formal": false,
+          "Q": 1,
+          "p_cancel": true,
+          "native": true,
+          "full_D": false,
+          "lower": false,
+          "max": "269",
+          "source_C": 763,
+          "target_C": 119
+        },
+        {
+          "word": [
+            6,
+            1,
+            3,
+            1
+          ],
+          "delta": [
+            0,
+            0,
+            1,
+            -1
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2011/7",
+          "source_C": 763,
+          "target_C": 2011
+        },
+        {
+          "word": [
+            5,
+            1,
+            3,
+            2
+          ],
+          "delta": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1219/7",
+          "source_C": 763,
+          "target_C": 1019
+        },
+        {
+          "word": [
+            4,
+            1,
+            3,
+            3
+          ],
+          "delta": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1315/7",
+          "source_C": 763,
+          "target_C": 523
+        },
+        {
+          "word": [
+            3,
+            1,
+            3,
+            4
+          ],
+          "delta": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "1507/7",
+          "source_C": 763,
+          "target_C": 275
+        },
+        {
+          "word": [
+            2,
+            1,
+            3,
+            5
+          ],
+          "delta": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "1891/7",
+          "source_C": 763,
+          "target_C": 151
+        },
+        {
+          "word": [
+            5,
+            1,
+            4,
+            1
+          ],
+          "delta": [
+            0,
+            0,
+            2,
+            0
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "1531/7",
+          "source_C": 763,
+          "target_C": 1531
+        },
+        {
+          "word": [
+            4,
+            1,
+            4,
+            2
+          ],
+          "delta": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "1387/7",
+          "source_C": 763,
+          "target_C": 779
+        },
+        {
+          "word": [
+            3,
+            1,
+            4,
+            3
+          ],
+          "delta": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "1579/7",
+          "source_C": 763,
+          "target_C": 403
+        },
+        {
+          "word": [
+            2,
+            1,
+            4,
+            4
+          ],
+          "delta": [
+            0,
+            0,
+            2,
+            3
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "1963/7",
+          "source_C": 763,
+          "target_C": 215
+        },
+        {
+          "word": [
+            3,
+            1,
+            5,
+            2
+          ],
+          "delta": [
+            0,
+            0,
+            3,
+            2
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "1723/7",
+          "source_C": 763,
+          "target_C": 659
+        },
+        {
+          "word": [
+            2,
+            1,
+            5,
+            3
+          ],
+          "delta": [
+            0,
+            0,
+            3,
+            3
+          ],
+          "formal": false,
+          "Q": 1,
+          "p_cancel": true,
+          "native": true,
+          "full_D": false,
+          "lower": false,
+          "max": "301",
+          "source_C": 763,
+          "target_C": 343
+        },
+        {
+          "word": [
+            2,
+            1,
+            6,
+            2
+          ],
+          "delta": [
+            0,
+            0,
+            4,
+            3
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": false,
+          "max": "2395/7",
+          "source_C": 763,
+          "target_C": 599
+        },
+        {
+          "word": [
+            5,
+            2,
+            2,
+            2
+          ],
+          "delta": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "formal": false,
+          "Q": 1,
+          "p_cancel": true,
+          "native": true,
+          "full_D": false,
+          "lower": true,
+          "max": "173",
+          "source_C": 763,
+          "target_C": 1211
+        },
+        {
+          "word": [
+            4,
+            2,
+            2,
+            3
+          ],
+          "delta": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "995/7",
+          "source_C": 763,
+          "target_C": 619
+        },
+        {
+          "word": [
+            3,
+            2,
+            2,
+            4
+          ],
+          "delta": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "1067/7",
+          "source_C": 763,
+          "target_C": 323
+        },
+        {
+          "word": [
+            4,
+            2,
+            3,
+            2
+          ],
+          "delta": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "formal": false,
+          "Q": 1,
+          "p_cancel": true,
+          "native": true,
+          "full_D": false,
+          "lower": true,
+          "max": "125",
+          "source_C": 763,
+          "target_C": 875
+        },
+        {
+          "word": [
+            3,
+            2,
+            3,
+            3
+          ],
+          "delta": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "formal": false,
+          "Q": 7,
+          "p_cancel": true,
+          "native": false,
+          "full_D": false,
+          "lower": true,
+          "max": "803/7",
+          "source_C": 763,
+          "target_C": 451
+        }
+      ]
+    }
+  ],
+  "detours": [
+    {
+      "name": "offset59",
+      "lift": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        4
+      ],
+      "liftmax": "967",
+      "lifted_up": true,
+      "successful": [],
+      "chain": {
+        "w": [
+          1,
+          2,
+          1,
+          1,
+          1,
+          4
+        ],
+        "m": 3,
+        "b": 59,
+        "D": 295,
+        "source_max": "967",
+        "steps": [
+          {
+            "word": [
+              2,
+              1,
+              1,
+              1,
+              2,
+              3
+            ],
+            "U": [
+              1
+            ],
+            "V": [
+              0
+            ],
+            "labels": [
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            "alpha": "1",
+            "beta": "226",
+            "full_zero": false,
+            "Q": 5,
+            "admitted": false,
+            "max": "3863/5",
+            "lower_from_source": true
+          },
+          {
+            "word": [
+              1,
+              1,
+              1,
+              2,
+              2,
+              3
+            ],
+            "U": [
+              1
+            ],
+            "V": [
+              0
+            ],
+            "labels": [
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "alpha": "1",
+            "beta": "693",
+            "full_zero": false,
+            "Q": 5,
+            "admitted": false,
+            "max": "3431/5",
+            "lower_from_source": true
+          },
+          {
+            "word": [
+              1,
+              1,
+              2,
+              2,
+              2,
+              2
+            ],
+            "U": [
+              1
+            ],
+            "V": [
+              0
+            ],
+            "labels": [
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "alpha": "1",
+            "beta": "1285",
+            "full_zero": false,
+            "Q": 1,
+            "admitted": true,
+            "max": "571",
+            "lower_from_source": true
+          },
+          {
+            "word": [
+              1,
+              2,
+              1,
+              2,
+              2,
+              2
+            ],
+            "U": [
+              1
+            ],
+            "V": [
+              1,
+              0
+            ],
+            "labels": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "alpha": "1/2",
+            "beta": "1501/2",
+            "full_zero": false,
+            "Q": 5,
+            "admitted": false,
+            "max": "2471/5",
+            "lower_from_source": true
+          },
+          {
+            "word": [
+              1,
+              2,
+              2,
+              1,
+              2,
+              2
+            ],
+            "U": [
+              1,
+              1,
+              0
+            ],
+            "V": [
+              1,
+              0
+            ],
+            "labels": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "alpha": "1/2",
+            "beta": "1789/2",
+            "full_zero": false,
+            "Q": 5,
+            "admitted": false,
+            "max": "2183/5",
+            "lower_from_source": true
+          }
+        ],
+        "absorptions": 3,
+        "terminal": [
+          1,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "primitive_terminal": [
+          1,
+          2,
+          2
+        ],
+        "terminal_Q": 5
+      }
+    },
+    {
+      "name": "offset59",
+      "lift": [
+        1,
+        2,
+        1,
+        4,
+        1,
+        1
+      ],
+      "liftmax": "775",
+      "lifted_up": true,
+      "successful": [],
+      "chain": {
+        "w": [
+          1,
+          2,
+          1,
+          4,
+          1,
+          1
+        ],
+        "m": 3,
+        "b": 59,
+        "D": 295,
+        "source_max": "775",
+        "steps": [
+          {
+            "word": [
+              2,
+              1,
+              2,
+              3,
+              1,
+              1
+            ],
+            "U": [
+              1
+            ],
+            "V": [
+              0
+            ],
+            "labels": [
+              1,
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            "alpha": "1",
+            "beta": "306",
+            "full_zero": false,
+            "Q": 5,
+            "admitted": false,
+            "max": "2903/5",
+            "lower_from_source": true
+          },
+          {
+            "word": [
+              1,
+              2,
+              2,
+              2,
+              1,
+              2
+            ],
+            "U": [
+              1
+            ],
+            "V": [
+              0
+            ],
+            "labels": [
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            "alpha": "1",
+            "beta": "1053",
+            "full_zero": false,
+            "Q": 5,
+            "admitted": false,
+            "max": "2471/5",
+            "lower_from_source": true
+          },
+          {
+            "word": [
+              2,
+              1,
+              2,
+              2,
+              1,
+              2
+            ],
+            "U": [
+              1,
+              1,
+              0
+            ],
+            "V": [
+              1,
+              0
+            ],
+            "labels": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "alpha": "1/2",
+            "beta": "1377/2",
+            "full_zero": false,
+            "Q": 5,
+            "admitted": false,
+            "max": "2183/5",
+            "lower_from_source": true
+          }
+        ],
+        "absorptions": 3,
+        "terminal": [
+          1,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "primitive_terminal": [
+          1,
+          2,
+          2
+        ],
+        "terminal_Q": 5
+      }
+    },
+    {
+      "name": "offset59",
+      "lift": [
+        1,
+        3,
+        1,
+        3,
+        1,
+        1
+      ],
+      "liftmax": "751",
+      "lifted_up": true,
+      "successful": [],
+      "chain": {
+        "w": [
+          1,
+          3,
+          1,
+          3,
+          1,
+          1
+        ],
+        "m": 3,
+        "b": 59,
+        "D": 295,
+        "source_max": "751",
+        "steps": [
+          {
+            "word": [
+              2,
+              2,
+              2,
+              2,
+              1,
+              1
+            ],
+            "U": [
+              1
+            ],
+            "V": [
+              0
+            ],
+            "labels": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            "alpha": "1",
+            "beta": "450",
+            "full_zero": false,
+            "Q": 1,
+            "admitted": true,
+            "max": "571",
+            "lower_from_source": true
+          },
+          {
+            "word": [
+              2,
+              2,
+              2,
+              1,
+              2,
+              1
+            ],
+            "U": [
+              1
+            ],
+            "V": [
+              1,
+              0
+            ],
+            "labels": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "alpha": "3/4",
+            "beta": "2669/4",
+            "full_zero": false,
+            "Q": 5,
+            "admitted": false,
+            "max": "2471/5",
+            "lower_from_source": true
+          },
+          {
+            "word": [
+              1,
+              2,
+              2,
+              1,
+              2,
+              2
+            ],
+            "U": [
+              1,
+              1,
+              0
+            ],
+            "V": [
+              1,
+              0
+            ],
+            "labels": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "alpha": "81/256",
+            "beta": "152587/256",
+            "full_zero": false,
+            "Q": 5,
+            "admitted": false,
+            "max": "2183/5",
+            "lower_from_source": true
+          }
+        ],
+        "absorptions": 3,
+        "terminal": [
+          1,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "primitive_terminal": [
+          1,
+          2,
+          2
+        ],
+        "terminal_Q": 5
+      }
+    },
+    {
+      "name": "c281",
+      "lift": [
+        5,
+        2,
+        2,
+        2
+      ],
+      "liftmax": "173",
+      "lifted_up": false,
+      "successful": [],
+      "chain": {
+        "w": [
+          5,
+          2,
+          2,
+          2
+        ],
+        "m": 3,
+        "b": 281,
+        "D": 1967,
+        "source_max": "173",
+        "steps": [
+          {
+            "word": [
+              4,
+              2,
+              2,
+              3
+            ],
+            "U": [
+              1,
+              0
+            ],
+            "V": [
+              0
+            ],
+            "labels": [
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "alpha": "1",
+            "beta": "27",
+            "full_zero": false,
+            "Q": 7,
+            "admitted": false,
+            "max": "995/7",
+            "lower_from_source": true
+          },
+          {
+            "word": [
+              3,
+              2,
+              3,
+              3
+            ],
+            "U": [
+              1,
+              0
+            ],
+            "V": [
+              0
+            ],
+            "labels": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "alpha": "1/2",
+            "beta": "593/2",
+            "full_zero": false,
+            "Q": 7,
+            "admitted": false,
+            "max": "803/7",
+            "lower_from_source": true
+          }
+        ],
+        "absorptions": 5,
+        "terminal": [
+          2,
+          3,
+          3,
+          3
+        ],
+        "primitive_terminal": [
+          2,
+          3,
+          3,
+          3
+        ],
+        "terminal_Q": 7
+      }
+    },
+    {
+      "name": "c281",
+      "lift": [
+        2,
+        1,
+        2,
+        6
+      ],
+      "liftmax": "269",
+      "lifted_up": true,
+      "successful": [
+        {
+          "word": [
+            2,
+            2,
+            2,
+            5
+          ],
+          "U": [
+            1
+          ],
+          "V": [
+            0
+          ],
+          "labels": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "alpha": "1",
+          "beta": "231",
+          "full_zero": false,
+          "Q": 1,
+          "admitted": true,
+          "max": "173",
+          "lower_from_source": true
+        }
+      ],
+      "chain": {
+        "w": [
+          2,
+          1,
+          2,
+          6
+        ],
+        "m": 3,
+        "b": 281,
+        "D": 1967,
+        "source_max": "269",
+        "steps": [
+          {
+            "word": [
+              1,
+              2,
+              2,
+              6
+            ],
+            "U": [
+              1
+            ],
+            "V": [
+              0
+            ],
+            "labels": [
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "alpha": "1",
+            "beta": "83",
+            "full_zero": false,
+            "Q": 7,
+            "admitted": false,
+            "max": "1499/7",
+            "lower_from_source": true
+          },
+          {
+            "word": [
+              2,
+              2,
+              2,
+              5
+            ],
+            "U": [
+              1
+            ],
+            "V": [
+              0
+            ],
+            "labels": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "alpha": "1",
+            "beta": "231",
+            "full_zero": false,
+            "Q": 1,
+            "admitted": true,
+            "max": "173",
+            "lower_from_source": true
+          },
+          {
+            "word": [
+              2,
+              2,
+              3,
+              4
+            ],
+            "U": [
+              1,
+              0
+            ],
+            "V": [
+              0
+            ],
+            "labels": [
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            "alpha": "1/2",
+            "beta": "359/2",
+            "full_zero": false,
+            "Q": 7,
+            "admitted": false,
+            "max": "995/7",
+            "lower_from_source": true
+          },
+          {
+            "word": [
+              2,
+              3,
+              3,
+              3
+            ],
+            "U": [
+              1,
+              0
+            ],
+            "V": [
+              0
+            ],
+            "labels": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "alpha": "1/2",
+            "beta": "711/2",
+            "full_zero": false,
+            "Q": 7,
+            "admitted": false,
+            "max": "803/7",
+            "lower_from_source": true
+          }
+        ],
+        "absorptions": 5,
+        "terminal": [
+          2,
+          3,
+          3,
+          3
+        ],
+        "primitive_terminal": [
+          2,
+          3,
+          3,
+          3
+        ],
+        "terminal_Q": 7
+      }
+    },
+    {
+      "name": "c281",
+      "lift": [
+        5,
+        3,
+        2,
+        1
+      ],
+      "liftmax": "301",
+      "lifted_up": true,
+      "successful": [
+        {
+          "word": [
+            5,
+            2,
+            2,
+            2
+          ],
+          "U": [
+            1
+          ],
+          "V": [
+            0
+          ],
+          "labels": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          "alpha": "1/2",
+          "beta": "2737/2",
+          "full_zero": false,
+          "Q": 1,
+          "admitted": true,
+          "max": "173",
+          "lower_from_source": true
+        }
+      ],
+      "chain": {
+        "w": [
+          5,
+          3,
+          2,
+          1
+        ],
+        "m": 3,
+        "b": 281,
+        "D": 1967,
+        "source_max": "301",
+        "steps": [
+          {
+            "word": [
+              5,
+              3,
+              1,
+              2
+            ],
+            "U": [
+              1
+            ],
+            "V": [
+              0
+            ],
+            "labels": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            "alpha": "1",
+            "beta": "1083",
+            "full_zero": false,
+            "Q": 7,
+            "admitted": false,
+            "max": "1595/7",
+            "lower_from_source": true
+          },
+          {
+            "word": [
+              5,
+              2,
+              2,
+              2
+            ],
+            "U": [
+              1
+            ],
+            "V": [
+              0
+            ],
+            "labels": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "alpha": "1/2",
+            "beta": "2737/2",
+            "full_zero": false,
+            "Q": 1,
+            "admitted": true,
+            "max": "173",
+            "lower_from_source": true
+          },
+          {
+            "word": [
+              4,
+              2,
+              2,
+              3
+            ],
+            "U": [
+              1,
+              0
+            ],
+            "V": [
+              0
+            ],
+            "labels": [
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "alpha": "1/4",
+            "beta": "2845/4",
+            "full_zero": false,
+            "Q": 7,
+            "admitted": false,
+            "max": "995/7",
+            "lower_from_source": true
+          },
+          {
+            "word": [
+              3,
+              2,
+              3,
+              3
+            ],
+            "U": [
+              1,
+              0
+            ],
+            "V": [
+              0
+            ],
+            "labels": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "alpha": "1/8",
+            "beta": "5109/8",
+            "full_zero": false,
+            "Q": 7,
+            "admitted": false,
+            "max": "803/7",
+            "lower_from_source": true
+          }
+        ],
+        "absorptions": 5,
+        "terminal": [
+          2,
+          3,
+          3,
+          3
+        ],
+        "primitive_terminal": [
+          2,
+          3,
+          3,
+          3
+        ],
+        "terminal_Q": 7
+      }
+    },
+    {
+      "name": "c281",
+      "lift": [
+        4,
+        2,
+        3,
+        2
+      ],
+      "liftmax": "125",
+      "lifted_up": false,
+      "successful": [],
+      "chain": {
+        "w": [
+          4,
+          2,
+          3,
+          2
+        ],
+        "m": 3,
+        "b": 281,
+        "D": 1967,
+        "source_max": "125",
+        "steps": [
+          {
+            "word": [
+              3,
+              3,
+              2,
+              3
+            ],
+            "U": [
+              1,
+              0
+            ],
+            "V": [
+              0
+            ],
+            "labels": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            "alpha": "1",
+            "beta": "219",
+            "full_zero": false,
+            "Q": 7,
+            "admitted": false,
+            "max": "803/7",
+            "lower_from_source": true
+          }
+        ],
+        "absorptions": 5,
+        "terminal": [
+          2,
+          3,
+          3,
+          3
+        ],
+        "primitive_terminal": [
+          2,
+          3,
+          3,
+          3
+        ],
+        "terminal_Q": 7
+      }
+    },
+    {
+      "name": "c233",
+      "lift": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        2,
+        3
+      ],
+      "liftmax": "5689",
+      "lifted_up": true,
+      "successful": [],
+      "chain": {
+        "w": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          3
+        ],
+        "m": 3,
+        "b": 233,
+        "D": 1631,
+        "source_max": "5689",
+        "steps": [
+          {
+            "word": [
+              2,
+              1,
+              2,
+              1,
+              1,
+              2,
+              2,
+              2
+            ],
+            "U": [
+              1
+            ],
+            "V": [
+              0
+            ],
+            "labels": [
+              1,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "alpha": "1",
+            "beta": "4546",
+            "full_zero": false,
+            "Q": 7,
+            "admitted": false,
+            "max": "35935/7",
+            "lower_from_source": true
+          },
+          {
+            "word": [
+              2,
+              2,
+              1,
+              1,
+              2,
+              1,
+              2,
+              2
+            ],
+            "U": [
+              1
+            ],
+            "V": [
+              1,
+              0
+            ],
+            "labels": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            "alpha": "1",
+            "beta": "7642",
+            "full_zero": false,
+            "Q": 7,
+            "admitted": false,
+            "max": "32863/7",
+            "lower_from_source": true
+          },
+          {
+            "word": [
+              2,
+              2,
+              1,
+              2,
+              1,
+              2,
+              1,
+              2
+            ],
+            "U": [
+              1
+            ],
+            "V": [
+              1,
+              0
+            ],
+            "labels": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "alpha": "1",
+            "beta": "10906",
+            "full_zero": false,
+            "Q": 1,
+            "admitted": true,
+            "max": "4201",
+            "lower_from_source": true
+          },
+          {
+            "word": [
+              1,
+              2,
+              1,
+              2,
+              2,
+              1,
+              2,
+              2
+            ],
+            "U": [
+              1,
+              1,
+              0
+            ],
+            "V": [
+              1,
+              0
+            ],
+            "labels": [
+              1,
+              1,
+              0,
+              1,
+              0
+            ],
+            "alpha": "9/16",
+            "beta": "128003/16",
+            "full_zero": false,
+            "Q": 7,
+            "admitted": false,
+            "max": "26815/7",
+            "lower_from_source": true
+          }
+        ],
+        "absorptions": 5,
+        "terminal": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "primitive_terminal": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "terminal_Q": 7
+      }
+    },
+    {
+      "name": "c233",
+      "lift": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        3,
+        2,
+        1
+      ],
+      "liftmax": "5173",
+      "lifted_up": true,
+      "successful": [],
+      "chain": {
+        "w": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          3,
+          2,
+          1
+        ],
+        "m": 3,
+        "b": 233,
+        "D": 1631,
+        "source_max": "5173",
+        "steps": [
+          {
+            "word": [
+              2,
+              1,
+              2,
+              1,
+              2,
+              3,
+              1,
+              1
+            ],
+            "U": [
+              1
+            ],
+            "V": [
+              0
+            ],
+            "labels": [
+              1,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            "alpha": "1",
+            "beta": "6978",
+            "full_zero": false,
+            "Q": 7,
+            "admitted": false,
+            "max": "33295/7",
+            "lower_from_source": true
+          },
+          {
+            "word": [
+              1,
+              2,
+              1,
+              2,
+              2,
+              2,
+              1,
+              2
+            ],
+            "U": [
+              1
+            ],
+            "V": [
+              0
+            ],
+            "labels": [
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            "alpha": "1",
+            "beta": "15141",
+            "full_zero": false,
+            "Q": 1,
+            "admitted": true,
+            "max": "4201",
+            "lower_from_source": true
+          },
+          {
+            "word": [
+              1,
+              2,
+              2,
+              1,
+              2,
+              2,
+              1,
+              2
+            ],
+            "U": [
+              1,
+              1,
+              0
+            ],
+            "V": [
+              1,
+              0
+            ],
+            "labels": [
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "alpha": "1/2",
+            "beta": "17733/2",
+            "full_zero": false,
+            "Q": 7,
+            "admitted": false,
+            "max": "26815/7",
+            "lower_from_source": true
+          }
+        ],
+        "absorptions": 5,
+        "terminal": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "primitive_terminal": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "terminal_Q": 7
+      }
+    }
+  ],
+  "direction_counterexamples": [
+    {
+      "name": "offset59",
+      "index": 8,
+      "source": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        3
+      ],
+      "target": [
+        2,
+        2,
+        1,
+        3,
+        1,
+        1
+      ],
+      "source_spread": 8,
+      "target_spread": 8
+    }
+  ]
+}

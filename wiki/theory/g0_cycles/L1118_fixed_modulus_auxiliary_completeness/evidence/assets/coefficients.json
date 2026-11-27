@@ -1,0 +1,19 @@
+{
+  "modulus": 2048,
+  "fixtures": [
+    {
+      "word": "11110100",
+      "signed": [0, 0, 0, 2, 0, 0, 1, -1],
+      "positive": [0, 0, 0, 2, 0, 0, 0, 1],
+      "positive_quotient": 1,
+      "positive_mu": [1803, 13312]
+    },
+    {
+      "word": "10111100",
+      "signed": [0, 0, 2, -3, 3, -2, 2, 0],
+      "positive": [1, 2, 0, 1, 2, 2, 1, 0],
+      "positive_quotient": 3,
+      "positive_mu": [3069, 6656]
+    }
+  ]
+}

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T23:03:24Z
-updated: 2026-10-20T23:03:24Z
+updated: 2026-11-25T14:15:46Z
 ---
 
 # Cyclic cofactor elimination and its vanishing components
@@ -223,12 +223,12 @@ complement.
 
 Reopening this elimination requires more than a nonzero resultant on a
 subclass. A proposed certificate must use \(q_w=1\) before it is
-cancelled, retain every factor in (9), prove its nonvanishing or a
-useful binomial alternative, and show a net saving after the degree,
-index and height charges. The regular case in (3) still has rank
-\(K\), and no such saving is established there. The sign condition
-also remains: the attained minus control has \(q_w=1\) but does
-not satisfy positive plus forcing.
+cancelled, retain every factor in (9), prove its nonvanishing, and
+show a net saving after the degree, index and height charges. The
+regular case in (3) still has rank \(K\), and no such saving is
+established there. The sign condition also remains: the attained
+minus control has \(q_w=1\) but does not satisfy positive plus
+forcing.
 
 The present operations have been tested and fail to prove the proposed
 minimum estimate. No other construction with controlled constants is

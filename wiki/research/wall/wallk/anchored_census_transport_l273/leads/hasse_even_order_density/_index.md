@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:57:13Z
+updated: 2026-11-25T07:28:20Z
 ---
 
 # research/wall/wallk/anchored_census_transport_l273/leads/hasse_even_order_density
@@ -87,8 +87,19 @@ manuscript; claims checked, proof not verified). Every such prime has
 <2> = F_p^*, so -1 lies in <2> and the prime sits on the transport side of
 this fence; the primes with primitive root 2 are claimed to number at
 least c x/(log x)^2 per large dyadic interval, a lower bound one
-logarithm below the prime scale, and under GRH they have positive density
-(Hooley), inside the density-17/24 set that Hasse's unconditional theorem
-already describes. The preprint adds no density information to the
-classification this lead calibrates and changes nothing here; the
-conditional-routes market under L315 is where its reservoir is consumed.
+logarithm below the prime scale, and they have positive density (Hooley
+1967) under the Riemann hypothesis for the Dedekind zeta functions of the
+Kummer fields Q(zeta_n, 2^(1/n)) with n squarefree, inside the
+density-17/24 set that Hasse's unconditional theorem already describes.
+That hypothesis is not supplied by the Riemann Hypothesis or the Riemann
+hypothesis for Dirichlet L-functions, although both are theorems
+([[../library/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the Lean development whose theorems the corpus takes on the public verification record]]):
+for n with an odd prime factor l the field contains Q(zeta_l, 2^(1/l)),
+whose zeta function is that of Q(zeta_l) times the (l - 1)-th power of
+the L-function of an irreducible representation of degree l - 1, and
+within the classes p = 1 (mod l) no residue class of p decides whether 2
+is an l-th power residue. The
+preprint adds no density information to the classification this lead
+calibrates and changes nothing here; the conditional-routes market under
+L315 is where its reservoir is consumed, and
+[[research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/source_notes|the market's source notes record Hooley's hypothesis as read in his paper and why it stays open]].

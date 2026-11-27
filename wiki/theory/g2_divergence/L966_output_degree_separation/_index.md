@@ -41,9 +41,10 @@ statement: |
   individual depths and one even shortcut after each depth.
 status: proved
 tier: 0
+lean: Collatz.L966.claim
 depends_on: []
 created: 2026-10-21T17:15:01Z
-updated: 2026-10-21T17:15:01Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # Finite separation between minimum-degree and larger integral outputs
@@ -60,7 +61,12 @@ whole-lattice lower bounds; retained larger slices give the replacement.
 The [_proof.md](_proof.md) supplies the reduction from the exact
 calculations to the whole normal-degree lattices, including every
 prime. The retained checker replays the inputs and all clauses.
-No independent examination or Lean warrant is claimed.
+The declaration named in the `lean:` field, `Collatz.L966.claim`,
+exists in the Lean corpus and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity
+audit of that declaration are retained, and no independent
+examination is claimed, so the card stays author-recorded (tier 0).
 
 **Scope.** The negative covers every integral centered pair in
 the indicated degree-s slice, not merely a chosen normal basis.

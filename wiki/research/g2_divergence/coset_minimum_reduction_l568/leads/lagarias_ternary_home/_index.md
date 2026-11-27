@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:06:02Z
+updated: 2026-11-25T08:44:18Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/lagarias_ternary_home
@@ -68,6 +68,49 @@ is 3^1]] stand: powers of 3 with exponent >= 2 are never S-unit
 conductors, and no weld between the two conductor families is
 asserted. This context therefore splits across the tower end and
 the S-unit end of the family rather than covering one object.
+
+**The exact local form (the corpus's own derivation).** Let plog_3
+be the 3-adic discrete logarithm, the continuous homomorphism from
+the units of Z_3 onto Z_3 with plog_3(2) = 1 and plog_3(-1) = 0. For
+integers n >= 0 and a prime to 3 with 2^n == a (mod 3),
+
+  v_3(2^n - a) = 1 + v_3(n - plog_3(a)).
+
+Proof: 2^n/a lies in 1 + 3Z_3, which -2 generates topologically, so
+2^n/a = (-2)^t with t = n - plog_3(a), and v_3((-2)^t - 1) =
+1 + v_3(t) by lifting the exponent. So 2^n enters the 3-adic ball of
+radius 3^(-j) around a, for j >= 1, exactly when n lies in one class
+mod 2*3^(j-1): n == plog_3(a) (mod 3^(j-1)), with the parity that
+2^n == a (mod 3) fixes. The depth of each entry is one more than the
+number of base-3 digits, read up from the units digit, that n and
+plog_3(a) share before their first difference. The question above,
+when and how often a power of 2 enters a shallow 3-adic neighborhood
+of a small integer, becomes how closely the 3-adic numbers plog_3(a),
+for small a, approach small natural numbers. This is the 3-adic
+mirror of
+[[research/g1_tower/shared_break_ledger_l428/routes/depth_dlog_ruler/_index|the
+depth–dlog ruler's dictionary v_2(3^d m + 1) = 2 + v_2(d - s(m)) on
+the 2-adic side]]. The identity is elementary. Its finite form, that
+2 is a primitive root modulo every power of 3, is the first step of
+the proof of Theorem 1.4 in
+[[../library/lagarias_2009_ternary_expansions_powers_2/_index|Lagarias's
+paper, whose card on the p-adic dynamics shelf carries that theorem]]
+(read in arXiv:math/0512006v4); the exact valuation is not taken from
+the paper and has not been independently reviewed. It changes no
+standing. The
+[[../library/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|Lean
+development that proves the Riemann hypothesis and the Riemann
+hypothesis for Dirichlet L-functions, whose source defines the
+discrete logarithm]] has plog_3 as the case l = 3 of
+`GroundTheory.Global.Cyclotomic.padicUnitsLog`, which it normalizes by
+sending 4 to 2:
+`GroundTheory.Global.Cyclotomic.padicUnitsLog_genPadicUnit`, stated and
+proved in the development at the cleanup commit its card names
+(statement read, proof not read, nothing built here; it lies outside
+the five theorems the card accepts, and no record cited there covers
+it), states that the logarithm sends l + 1 to l - 1 at every odd prime
+l and 3 to 1 at l = 2. It does not state this identity, and
+nothing from it is imported.
 
 **What the record lacks.** The
 [[../library/diophantine|diophantine shelves -- linear forms,

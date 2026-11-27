@@ -1,0 +1,59 @@
+## Fixed original annuli and full-unit corrections
+
+The
+[[research/spine_potential/adjacent_pair_trace/arithmetic_correction/_index|least-bad
+adjacent-pair argument]] keeps one original finite annulus. Its missing
+cumulative signed payment is convergence-equivalent; first-descent
+censorship preserves the least bad edge but does not bound the surviving
+energy. The
+[[research/spine_potential/adjacent_pair_trace/arithmetic_correction/full_unit_transport|full-unit
+transport analysis]] distinguishes the finite landing payment from its
+unproved prefix bound and derives a finite polynomial horizon estimate
+with the original weights. It does not extend that estimate to every
+horizon of one fixed annulus.
+
+[[theory/models_computation/pair_trace/L1410_near_return_chains/_index|Near-return
+chains]] exclude locally controlled subcubic-log landing corrections even
+with arbitrary valuation and fixed-modulus dependence. Uncontrolled
+oscillation and growing-depth arithmetic data are outside that theorem.
+The same research analysis shows that an error proportional to the square
+root of the predicted survivor count could force integer extinction;
+no such arithmetic estimate is proved. The larger and surviving windows,
+the initial-to-time stopped bound, and the quantitative surplus bound
+remain open at their stated scopes.
+
+[[theory/models_computation/pair_trace/L1411_cubic_landing_counterexample/_index|A
+certified very close near-return]] refutes the concrete landing correction
+8(log x)^3. An
+[[research/spine_potential/adjacent_pair_trace/arithmetic_correction/arithmetic_profile|explicit
+multiplier-gap profile]] pays the canonical chains, with a conditional
+general payment retaining the actual additive carry. It does not bound
+every prefix. The full-unit analysis also tests the tail route against
+sign reflection: Fourier magnitudes are identical for the sign control,
+and finitely many low frequencies lose its persistent one-integer
+oriented difference. An estimate keeping the full modulus, sign and
+original small positive interval remains open.
+
+The
+[[research/spine_potential/adjacent_pair_trace/arithmetic_correction/conditioned_tail_transport|growing-depth
+transport]] retains those phases but has increments of both signs.
+Its exact affine height cutoff removes starts that the multiplier-word
+majorant still counts after descent. The remaining input is an
+arithmetic estimate for the joint residue and cutoff on one original
+interval, not a claim that the exact counting identity proves decay.
+
+The direct odd-orbit
+[[research/models_computation/annular_gluing/finite_horizon/unit_carry/_index|annular finite-window construction]]
+also retains one original integer and complete exit addresses. Its
+positive-defect summability criterion is convergence-equivalent.
+The rate-three supplier L5009 is refuted by actual integer windows;
+the rank suppliers at coefficients 8 and 16 remain open. L5012 proves
+a uniform necessary word-information bound using the absolute unit
+carry, but that bound does not count low positive integer residues.
+L5013 gives a compact coherent rational failing word defeating every
+primitive local-period height certificate, even after real horizon and
+rank localization. Exact modular inversion excludes that particular
+cylinder. A uniform estimate linking the literal carry polynomial to
+its least positive representative remains missing; the scoped failure
+does not exclude all unbounded arithmetic corrections.
+

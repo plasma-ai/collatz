@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T17:56:00Z
+updated: 2026-10-16T00:44:25Z
 ---
 
 # Ha–Soundararajan (2019): Many solutions to the S-unit equation a + 1 = c
@@ -55,6 +55,27 @@ when S is the first s primes, Lagarias-Soundararajan's exp(s^{1/8-eps}) under
 GRH and Harper's unconditional exp(s^delta). Heuristics suggest exp(s^{1/2-eps})
 solutions for a + 1 = c with S the first s primes and no more than
 exp(s^{1/2+eps}) in general.
+
+Lagarias and Soundararajan's GRH is the Riemann hypothesis for the zeta
+function and for Dirichlet L-functions: their paper (Counting smooth solutions
+to the equation A + B = C, Proc. London Math. Soc. (3) 104 (2012), 770-798,
+as Ha and Soundararajan's reference list gives it; arXiv:1102.4911v2, p. 3)
+states "all non-trivial zeros of the Riemann zeta function and Dirichlet
+L-functions lie on the critical line". Both are theorems, proved by
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the 2026 Lean proof of the Riemann hypothesis for Dirichlet L-functions]],
+so their Theorems 1.2 to 1.4 hold without the hypothesis, on their paper's
+proof: for each eps > 0 infinitely many primitive solutions of X + Y = Z have
+every prime factor of XYZ below (log max(|X|, |Y|, |Z|))^{8+eps} (Theorem
+1.2); for fixed kappa > 8 the number of such solutions up to H with every
+prime factor below (log H)^kappa has the lower bound (1.6) (Theorem 1.3); and
+when S is the first s primes, the primitive solutions of X + Y = Z with every
+prime factor of XYZ in S number at least of order exp(s^{1/8-eps}) for each
+eps > 0 (Theorem 1.4). This transfer is the corpus's own reading and is not
+independently reviewed. Those statements and the definition were read on the
+arXiv v2 pages (pp. 3-6); their proof was not read. They concern the general
+equation X + Y = Z. For a + 1 = c with S the first s primes, Ha and
+Soundararajan record the analogue as unknown (p. 2); no cited result gives it
+from the hypothesis, so the theorem leaves it open.
 
 Source: <https://arxiv.org/abs/1902.07397v1>.
 

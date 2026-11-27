@@ -1,0 +1,71 @@
+[
+  {
+    "J": 1,
+    "period": 2,
+    "maximum_ones": 1,
+    "density": "1/2",
+    "phases": [
+      0
+    ]
+  },
+  {
+    "J": 2,
+    "period": 6,
+    "maximum_ones": 4,
+    "density": "2/3",
+    "phases": [
+      1,
+      0
+    ]
+  },
+  {
+    "J": 3,
+    "period": 18,
+    "maximum_ones": 9,
+    "density": "1/2",
+    "phases": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "J": 4,
+    "period": 54,
+    "maximum_ones": 34,
+    "density": "17/27",
+    "phases": [
+      0,
+      0,
+      0,
+      7
+    ]
+  },
+  {
+    "J": 5,
+    "period": 162,
+    "maximum_ones": 81,
+    "density": "1/2",
+    "phases": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "J": 6,
+    "period": 486,
+    "maximum_ones": 284,
+    "density": "142/243",
+    "phases": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      79
+    ]
+  }
+]

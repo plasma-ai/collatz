@@ -1,0 +1,199 @@
+{
+  "coords": [
+    [
+      4,
+      -565
+    ],
+    [
+      4,
+      -436
+    ],
+    [
+      4,
+      -430
+    ],
+    [
+      4,
+      -355
+    ],
+    [
+      5,
+      -646
+    ],
+    [
+      5,
+      -598
+    ],
+    [
+      5,
+      -592
+    ],
+    [
+      5,
+      -436
+    ]
+  ],
+  "tags": [
+    "P",
+    "Q",
+    "P",
+    "Q",
+    "P",
+    "R",
+    "P",
+    "Q"
+  ],
+  "contexts": {
+    "3": [
+      17,
+      1
+    ],
+    "4": [
+      41,
+      0
+    ]
+  },
+  "rows": [
+    {
+      "state": 0,
+      "macro": "P",
+      "next": 4,
+      "out": "001",
+      "potential": 0
+    },
+    {
+      "state": 0,
+      "macro": "Q",
+      "next": 1,
+      "out": "00111",
+      "potential": 0
+    },
+    {
+      "state": 0,
+      "macro": "R",
+      "next": 5,
+      "out": "00111101011010011",
+      "potential": 0
+    },
+    {
+      "state": 1,
+      "macro": "P",
+      "next": 6,
+      "out": "100",
+      "potential": 0
+    },
+    {
+      "state": 1,
+      "macro": "Q",
+      "next": 7,
+      "out": "10010",
+      "potential": 0
+    },
+    {
+      "state": 2,
+      "macro": "P",
+      "next": 0,
+      "out": "110",
+      "potential": 0
+    },
+    {
+      "state": 2,
+      "macro": "Q",
+      "next": 1,
+      "out": "11001",
+      "potential": 0
+    },
+    {
+      "state": 2,
+      "macro": "R",
+      "next": 5,
+      "out": "11001101011010011",
+      "potential": 0
+    },
+    {
+      "state": 3,
+      "macro": "P",
+      "next": 2,
+      "out": "011",
+      "potential": 0
+    },
+    {
+      "state": 3,
+      "macro": "Q",
+      "next": 3,
+      "out": "01110",
+      "potential": 0
+    },
+    {
+      "state": 4,
+      "macro": "P",
+      "next": 4,
+      "out": "101",
+      "potential": 0
+    },
+    {
+      "state": 4,
+      "macro": "Q",
+      "next": 1,
+      "out": "10111",
+      "potential": 0
+    },
+    {
+      "state": 4,
+      "macro": "R",
+      "next": 5,
+      "out": "10111101011010011",
+      "potential": 0
+    },
+    {
+      "state": 5,
+      "macro": "P",
+      "next": 6,
+      "out": "101",
+      "potential": 0
+    },
+    {
+      "state": 5,
+      "macro": "Q",
+      "next": 7,
+      "out": "10110",
+      "potential": 0
+    },
+    {
+      "state": 6,
+      "macro": "P",
+      "next": 4,
+      "out": "110",
+      "potential": 0
+    },
+    {
+      "state": 6,
+      "macro": "Q",
+      "next": 1,
+      "out": "11011",
+      "potential": 0
+    },
+    {
+      "state": 6,
+      "macro": "R",
+      "next": 5,
+      "out": "11011101011010011",
+      "potential": 0
+    },
+    {
+      "state": 7,
+      "macro": "P",
+      "next": 2,
+      "out": "111",
+      "potential": 0
+    },
+    {
+      "state": 7,
+      "macro": "Q",
+      "next": 3,
+      "out": "11110",
+      "potential": 0
+    }
+  ],
+  "edges": 48
+}

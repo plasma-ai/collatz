@@ -15,7 +15,7 @@ sources:
   version 1.0, September 6, 2026, ProofAtlas, 8 pages.
 license: reserved
 created: 2026-10-13T12:01:07Z
-updated: 2026-10-19T07:38:05Z
+updated: 2026-11-10T22:11:42Z
 ---
 
 # Mazur (2026): positive lower density of Collatz predecessors
@@ -131,7 +131,12 @@ Tao diagonal-decay lead]] and
 set the theorem's ineffective linear count beside the certified exponents
 they seek;
 [[../wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]],
-which notes that the theorem reuses its construction without the clock; and
+which notes that the theorem reuses its construction without the clock;
+[[../wiki/research/g2_divergence/growth_ceiling_l984/_index|the growth-ceiling
+research page, which derives from Theorem 1.1 a conditional zero-one law for the
+starts whose orbit has upper odd density one]], and
+[[../wiki/theory/g2_divergence/L984_no_odd_density_one_orbit/_index|L984, which
+restates that law]]; and
 [[../wiki/problems/collatz/collatz_conjecture/claims/2026_09_06_mazur|the
 claim page on the Collatz conjecture]],
 [[../wiki/problems/collatz/collatz_conjecture/_index|the Collatz conjecture

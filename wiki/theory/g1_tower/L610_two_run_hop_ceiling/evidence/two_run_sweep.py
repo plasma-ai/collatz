@@ -16,7 +16,7 @@ published theorems imported by L591.  It:
 
 All pass/fail decisions use integers or fractions.Fraction.  Floating point
 is used nowhere.  The output destination is configurable and defaults beside
-this script, under output/results.json.
+this script, under output/two_run_sweep_results.json.
 """
 
 from __future__ import annotations
@@ -479,7 +479,7 @@ def main() -> int:
     parser.add_argument(
         "--output",
         type=Path,
-        default=Path(__file__).with_name("output") / "results.json",
+        default=Path(__file__).with_name("output") / "two_run_sweep_results.json",
     )
     args = parser.parse_args()
     if args.seed_max < 2 or args.step_cap < 1:

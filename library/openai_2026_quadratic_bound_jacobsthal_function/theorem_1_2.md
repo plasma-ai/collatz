@@ -7,7 +7,7 @@ desc: |
   integers in [1, Y], Y = z^2/(log z)^2, avoid every class; the lower-bound
   sieve at the critical parameter 2 behind Theorem 1.1, unverified here.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-25T18:19:54Z
 ---
 
 ***
@@ -79,7 +79,7 @@ small-prime sieve of Lemma 2.3. Replacing each node's small-prime count
 $N_d$ by $\mu_d=J_dV_0$ defines a reference tree, and the identity (3.7)
 writes the stopped lower bound minus the reference value as a signed sum of
 the errors $N_d-\mu_d$ over expanded nodes plus the stopped differences
-$S_d-\mu_dP_{\mathrm e}$, which the proof shows to be nonnegative in
+$S_d-\mu_dP_{\mathrm e}$, which the proof argues to be nonnegative in
 aggregate. Three things are then needed.
 
 First, a positive reference margin (Sections 4--6). The root sits at ratio
@@ -103,13 +103,13 @@ error by their total mass. A compact node with relative error above
 $\varepsilon$ has a witnessing edge among its last $H_e$ edges (Lemma 7.1),
 and all but a small mass of such nodes lie in regular boxes in which chosen
 prime bins vary independently (Proposition 7.2). The inverse estimate
-(Proposition 8.2) shows that, outside a small box fraction, a discrepant
+(Proposition 8.2) states that, outside a small box fraction, a discrepant
 edge forces the isolated prime to align, $Da_p\equiv A\pmod p$, with one of
 at most $F$ rationals attached to the box, of small effective modulus; its
 proof uses polynomial interpolation, Jarník's lattice-point bound and the
 pair counting of Gallagher's larger sieve. The variance estimate
 (Proposition 9.2, through the modular hyperbola count of Appendix A and the
-Kloosterman bound) shows that only a rational of effective size at most
+Kloosterman bound) states that only a rational of effective size at most
 $w^{C_s}$ can explain more than a small fraction of the discrepant
 endpoints; Corollary 9.3
 leaves the "hard" endpoints, whose large prime factors all align with one
@@ -119,10 +119,10 @@ Third, stops (Section 10). The tree is stopped at the first even node whose
 primes all align with the owner rational of a search bin, in a ratio window
 $[2.06,2.16]$. Averaging the exact counts over one aligned prime bin
 (Lemma 10.3: the summed counts are at least $0.39\,V_{\mathrm{all}}(P)$ times
-the summed progression lengths) shows the
+the summed progression lengths) is how the proof argues that the
 stopped exact counts dominate their reference subtrees (Proposition 10.5),
-and the marked-visit lemma shows almost all hard endpoints lie below a stop
-(Proposition 10.6).
+and the marked-visit lemma is how it argues that almost all hard endpoints
+lie below a stop (Proposition 10.6).
 
 Section 11.1 fixes the constants in order ($K$, $\varepsilon$, $\beta$,
 $K_*$, the regularity exceptions, $\sigma$, the variance fraction, $C_s$,
@@ -136,8 +136,9 @@ Lemma 2.1, a dimension-two fundamental lemma of the sieve (Sofos 2023,
 Lemma 2.8; Friedlander--Iwaniec, *Opera de Cribro*, Corollary 6.10); Lemma
 2.2, the prime number theorem with zero-free-region error and its Mertens
 product (Iwaniec--Kowalski 2004; Fiori--Kadiri--Swidinsky 2023),
-Siegel--Walfisz with ineffective constants and Brun--Titchmarsh
-(Granville--Soundararajan drafts), and a short-interval prime count in
+Siegel--Walfisz, whose implied constants "may be ineffective", and
+Brun--Titchmarsh (Granville--Soundararajan drafts), and a short-interval
+prime count in
 $v^{9/10}\le H\le v$ from Huxley's theorem in Heath-Brown's 1982 proof; the
 additive large sieve (Montgomery--Vaughan 1973); the Weil-type Kloosterman
 bound $|\mathrm{Kl}(h,k;N)|\ll\tau(N)(h,k,N)^{1/2}N^{1/2}$ for arbitrary
@@ -151,6 +152,16 @@ sieve order bound, a Bézout bound and Brun--Titchmarsh. Numerical inputs
 stated by hand in the text: $I>0.14$ (and $I>0.2229793730$ "using rational
 arithmetic", Remark 6.4), $e^\gamma<1.95$, $\gamma<0.66$, $e^{0.70}<2.014$.
 External premises are taken at statement level; none was checked here.
+
+The corpus reads the Siegel--Walfisz constants as effectively computable in
+principle, since no Dirichlet $L$-function has a real zero in $(1/2,1)$ (see
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the Lean proof's card]];
+the corpus's reading, not independently reviewed). The manuscript's blanket
+remark that its constants "need not be effective" has other possible sources,
+which the
+[[openai_2026_quadratic_bound_jacobsthal_function/_index|source card]]'s
+Effectivity paragraph names; whether the theorem holds with effectively
+computable constants is not determined.
 
 ## Bears on
 

@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-26T08:11:16Z
 ---
 
 # Kraft–Monks (2010): shift endomorphisms and Collatz quotients
@@ -33,10 +33,15 @@ statement is its footer "Copyright © Kenneth G. Monks", with no grant
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
 
-**Read status: claims checked** for Theorem 1 and its definitions in
-Sections 1–2, pp. 1–2. Section 3.1's proof location was checked, but its
-argument was not independently verified. The later cycle theorems are not
-covered by this status.
+**Read status: proof partially verified.** Theorem 1 and its definitions in
+Sections 1–2, pp. 1–2, were checked as statements. The forward quotient
+construction, the contiguous-XOR construction of Theorem 2, and the
+elementary arguments in Lemmas 14–17 were checked against the
+[[../wiki/research/models_computation/integer_geometry_transfers/folding|explicit block construction and its arithmetic tests]].
+The statements on manuscript pp. 2–3 were checked as page images. This is
+an author check of the specified operations, not independent verification
+of the whole paper. The converse of Theorem 1, the imported parity
+conjugacy, and the later cycle theorems are outside this proof-check scope.
 
 A continuous endomorphism of the one-sided binary shift is described by a
 finite block rule. Transporting such a rule through the parity conjugacy
@@ -58,3 +63,9 @@ intertwining bijection preserves positive integers, rational origins, or
 arithmetic size. Consequently an equivalent quotient can reorganize cycle
 questions while leaving the arithmetic restriction that makes Collatz hard
 entirely unresolved.
+
+The [[../wiki/research/models_computation/integer_geometry_transfers/folding|positive-integer transfer analysis]]
+uses this quotient operation to test a proposed cycle-shortening argument.
+It proves exact failures for the contiguous-XOR family and short nonlinear
+rules, while keeping successor consistency distinct from integer and
+original-label preservation. It supplies no whole-cycle exclusion theorem.

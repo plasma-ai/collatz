@@ -35,9 +35,10 @@ statement: |
   same asymptotic coefficient bound.
 status: proved
 tier: 0
+lean: Collatz.L749.claim
 depends_on: []
 created: 2026-10-20T20:00:29Z
-updated: 2026-10-20T20:00:29Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g1_tower/L749_relative_slab_subspaces
@@ -96,6 +97,11 @@ page]] specifies the finite domain and its limits.
 Proved, tier 0: an author-recorded argument by Plasma AI.
 The proof has no imported mathematical premise. Author checks
 and the retained finite witnesses confer no independent tier.
+The declaration named in the `lean:` field, `Collatz.L749.claim`,
+exists in the Lean corpus and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit
+of that declaration are retained, so the tier stays as recorded.
 The uniform relative-width supplier and L527 remain open.
 
 ## Roadmap

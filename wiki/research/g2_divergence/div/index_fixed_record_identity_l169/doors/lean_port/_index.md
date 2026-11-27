@@ -1,16 +1,15 @@
 ---
 name: research/g2_divergence/div/index_fixed_record_identity_l169/doors/lean_port
 desc: |
-  Open door: formalize the record identity in Lean. The source
-  author flags it straightforwardly mechanical -- induction over
-  the orbit list plus ZMod (p^j) arithmetic -- and L170 can reuse
-  the same scaffolding. A port alone raises no tier; this door
-  records the route and its assessed difficulty.
+  Closed door: the record identity is formalized in Lean as
+  Collatz.L169.claim -- induction over the orbit list plus ZMod
+  (p^j) arithmetic -- and L170 can reuse the same scaffolding. A
+  port alone raises no tier; this door records the route.
 tags: []
 sources: []
-status: open
+status: complete
 created: 2026-07-24T01:45:00Z
-updated: 2026-10-07T21:06:34Z
+updated: 2026-11-11T19:42:53Z
 ---
 
 # research/g2_divergence/div/index_fixed_record_identity_l169/doors/lean_port
@@ -19,7 +18,9 @@ updated: 2026-10-07T21:06:34Z
 
 ***
 
-**Status: open.**
+**Status: complete.** The declaration `Collatz.L169.claim` is
+kernel-proved and passes the axiom audit; no independent whole-statement
+fidelity audit of it is retained.
 
 **The route.** The whole claim is elementary modular arithmetic with
 one induction: formalize the telescoped orbit identity (*) by
@@ -36,5 +37,4 @@ top of it.
 **Fence.** A port raises no tier by itself: tier 2 needs the Lean
 declaration in this repository's Lean tree passing the axiom audit,
 plus a retained independent whole-statement fidelity audit
-(docs/anatomy.md "Tiers"). The door exists so the assessed low
-cost of the port is not forgotten.
+(docs/anatomy.md "Tiers").

@@ -1,0 +1,590 @@
+{
+  "arc_word": "EECECEECEECEECEECEECEECEECEECECEECEECEECEECEECEECECECEECEECEECECEECEECEECEECEECEECEECEECEECEECEECEECEECECEECEECEECECECEECEECEECEECECEECECEECEECEECECECEECEECEECEECEECEECEECEECEECEECEECEECEECEECEECEECEECEECEECEECECEECEECEECEECECEECEECECEECEECECEECEECEECEECECEECEECECECEECECEECEECEECEECECEECEECEECEECEECEECEECEECEECEECEECEECEECEECECEECEECECEECECEECEECEECEECEECEECEECEECEECEECEECEECEECEECEECEECEECEECEECEECEECEECEECECEECEECEECECEECEECEECEECEECEECEECEECEECECEECEECEECEECEECEECEECEECEECEECECECEECECEECECEECEECEECEECECEECECECEECEECECECEECEECEECEECEECEECEECEECEECEECEECEECEECECECEECEECEECECEECEECEECEECECECEECECEECEECECEECEECEECEECECEECEECEECECEECEECEECECEECECECEECEECEECEECEECECEECECEECEECEECEECEECEECEECEECECEECECEECEECEECECEECEECEECEECECEECEECECEECEECEECEECEECEECECEECECECEECEECEECEECEECEECEECECEECEECEECEECEECECECECEECEECEECECEECEECEECEECEECEECEECEECEECECEECEECEECECEECEECEECEECECECEECEECEECEECEECEECEECEECEECEECEECEECEECEECEECEECECEECEECEECEECECEECEECECECEECEECEECECEECECEECECEECEECECECECECEECEECEECEECEECEECEECEECEECECECEECEECECEECEECEECEECEECEECEECEECEECEECEECEECEECECEECEECEECEECEECEECEECEECEECEECEECEECEECEECEECEECEEC",
+  "arc_tail": "EEC repeated infinitely",
+  "arc_construction": "400 EC/EEC blocks; exact word retained as the input",
+  "first_lifts": [
+    {
+      "z": 28,
+      "T": 0,
+      "y": 28,
+      "e": 2,
+      "K": 1,
+      "k": 3,
+      "w": 32,
+      "v": 13,
+      "target": [
+        293,
+        -12
+      ],
+      "scalar": 375,
+      "content": 375,
+      "c": [
+        1,
+        13333,
+        -6144,
+        1673
+      ],
+      "price": 21151,
+      "root": [
+        -239,
+        6692
+      ],
+      "raw": [
+        109875,
+        -4500
+      ],
+      "Q": "8192/305",
+      "C_T": "0"
+    },
+    {
+      "z": 28,
+      "T": 1,
+      "y": 42,
+      "e": 1,
+      "K": 1,
+      "k": 2,
+      "w": 32,
+      "v": 13,
+      "target": [
+        293,
+        -12
+      ],
+      "scalar": 1125,
+      "content": 1125,
+      "c": [
+        40000,
+        -18432,
+        5019
+      ],
+      "price": 63451,
+      "root": [
+        -717,
+        20076
+      ],
+      "raw": [
+        329625,
+        -13500
+      ],
+      "Q": "8192/305",
+      "C_T": "0"
+    },
+    {
+      "z": 28,
+      "T": 6,
+      "y": 108,
+      "e": 2,
+      "K": 1,
+      "k": 3,
+      "w": 122,
+      "v": 20,
+      "target": [
+        37449,
+        4
+      ],
+      "scalar": 13095,
+      "content": 13095,
+      "c": [
+        -1,
+        1075407,
+        -110592,
+        -246861
+      ],
+      "price": 1432861,
+      "root": [
+        2221749,
+        -62208972
+      ],
+      "raw": [
+        490394655,
+        52380
+      ],
+      "Q": "1048576/37453",
+      "C_T": "4/9"
+    },
+    {
+      "z": 28,
+      "T": 11,
+      "y": 92,
+      "e": 2,
+      "K": 1,
+      "k": 3,
+      "w": 104,
+      "v": 20,
+      "target": [
+        37449,
+        4
+      ],
+      "scalar": 301077,
+      "content": 301077,
+      "c": [
+        -1,
+        1178427,
+        -93312,
+        -298057
+      ],
+      "price": 1569797,
+      "root": [
+        85023999,
+        -2380671972
+      ],
+      "raw": [
+        11275032573,
+        1204308
+      ],
+      "Q": "1048576/37453",
+      "C_T": "4708/6561"
+    }
+  ],
+  "extensions": [
+    {
+      "S": 3,
+      "scalar": 375,
+      "c": [
+        3997,
+        12001,
+        -6144,
+        1673
+      ],
+      "price": 23815,
+      "root": [
+        -239,
+        6692
+      ],
+      "raw": [
+        109875,
+        -4500
+      ],
+      "content": 375
+    },
+    {
+      "S": 4,
+      "scalar": 375,
+      "c": [
+        3997,
+        12001,
+        -6144,
+        164,
+        503
+      ],
+      "price": 22809,
+      "root": [
+        -239,
+        6692
+      ],
+      "raw": [
+        109875,
+        -4500
+      ],
+      "content": 375
+    },
+    {
+      "S": 8,
+      "scalar": 15,
+      "c": [
+        292,
+        884,
+        -1984,
+        -1,
+        -2,
+        -1,
+        1,
+        -1,
+        7
+      ],
+      "price": 3173,
+      "root": [
+        -233,
+        6524
+      ],
+      "raw": [
+        4395,
+        -180
+      ],
+      "content": 15
+    },
+    {
+      "S": 9,
+      "scalar": 15,
+      "c": [
+        4,
+        20,
+        -1984,
+        1,
+        -1,
+        1,
+        0,
+        18,
+        7,
+        -5
+      ],
+      "price": 2041,
+      "root": [
+        -233,
+        6524
+      ],
+      "raw": [
+        4395,
+        -180
+      ],
+      "content": 15
+    },
+    {
+      "S": 10,
+      "scalar": 15,
+      "c": [
+        43,
+        135,
+        -4577280,
+        100,
+        310,
+        1859,
+        5585,
+        16763,
+        18432,
+        -6146,
+        0
+      ],
+      "price": 4626653,
+      "root": [
+        -588359,
+        16474052
+      ],
+      "raw": [
+        4395,
+        -180
+      ],
+      "content": 15
+    }
+  ],
+  "selected_original_rows": [
+    {
+      "z": 898,
+      "T": 0,
+      "y": 898,
+      "ell": 7,
+      "c": [
+        18728,
+        0,
+        -9474,
+        0,
+        2150,
+        0,
+        0,
+        -119,
+        0
+      ],
+      "roots": [
+        [
+          17,
+          -15266
+        ],
+        [
+          51,
+          -45798
+        ],
+        [
+          51,
+          -45798
+        ],
+        [
+          153,
+          -137394
+        ]
+      ],
+      "raw": [
+        174951,
+        5554
+      ],
+      "primitive": [
+        63,
+        2
+      ],
+      "content": 2777,
+      "price": 30471,
+      "precision": 8,
+      "Q": "256/65"
+    },
+    {
+      "z": 4994,
+      "T": 0,
+      "y": 4994,
+      "ell": 39,
+      "c": [
+        103976,
+        0,
+        -52674,
+        0,
+        11974,
+        0,
+        0,
+        -663,
+        0
+      ],
+      "roots": [
+        [
+          17,
+          -84898
+        ],
+        [
+          51,
+          -254694
+        ],
+        [
+          51,
+          -254694
+        ],
+        [
+          153,
+          -764082
+        ]
+      ],
+      "raw": [
+        973287,
+        30898
+      ],
+      "primitive": [
+        63,
+        2
+      ],
+      "content": 15449,
+      "price": 169287,
+      "precision": 8,
+      "Q": "256/65"
+    },
+    {
+      "z": 9090,
+      "T": 0,
+      "y": 9090,
+      "ell": 71,
+      "c": [
+        189224,
+        0,
+        -95874,
+        0,
+        21798,
+        0,
+        0,
+        -1207,
+        0
+      ],
+      "roots": [
+        [
+          17,
+          -154530
+        ],
+        [
+          51,
+          -463590
+        ],
+        [
+          51,
+          -463590
+        ],
+        [
+          153,
+          -1390770
+        ]
+      ],
+      "raw": [
+        1771623,
+        56242
+      ],
+      "primitive": [
+        63,
+        2
+      ],
+      "content": 28121,
+      "price": 308103,
+      "precision": 8,
+      "Q": "256/65"
+    },
+    {
+      "z": 29570,
+      "T": 0,
+      "y": 29570,
+      "ell": 231,
+      "c": [
+        615464,
+        0,
+        -311874,
+        0,
+        70918,
+        0,
+        0,
+        -3927,
+        0
+      ],
+      "roots": [
+        [
+          17,
+          -502690
+        ],
+        [
+          51,
+          -1508070
+        ],
+        [
+          51,
+          -1508070
+        ],
+        [
+          153,
+          -4524210
+        ]
+      ],
+      "raw": [
+        5763303,
+        182962
+      ],
+      "primitive": [
+        63,
+        2
+      ],
+      "content": 91481,
+      "price": 1002183,
+      "precision": 8,
+      "Q": "256/65"
+    },
+    {
+      "z": 4096898,
+      "T": 0,
+      "y": 4096898,
+      "ell": 32007,
+      "c": [
+        85266728,
+        0,
+        -43209474,
+        0,
+        9826150,
+        0,
+        0,
+        -544119,
+        0
+      ],
+      "roots": [
+        [
+          17,
+          -69647266
+        ],
+        [
+          51,
+          -208941798
+        ],
+        [
+          51,
+          -208941798
+        ],
+        [
+          153,
+          -626825394
+        ]
+      ],
+      "raw": [
+        798510951,
+        25349554
+      ],
+      "primitive": [
+        63,
+        2
+      ],
+      "content": 12674777,
+      "price": 138846471,
+      "precision": 8,
+      "Q": "256/65"
+    },
+    {
+      "z": 61356,
+      "T": 8,
+      "y": 58242,
+      "ell": 455,
+      "c": [
+        1212200,
+        0,
+        -614274,
+        0,
+        139686,
+        0,
+        0,
+        -7735,
+        0
+      ],
+      "roots": [
+        [
+          4131,
+          -253461636
+        ],
+        [
+          12393,
+          -760384908
+        ],
+        [
+          12393,
+          -760384908
+        ],
+        [
+          37179,
+          -2281154724
+        ]
+      ],
+      "raw": [
+        2758452165,
+        5132389540
+      ],
+      "primitive": [
+        15309,
+        28484
+      ],
+      "content": 180185,
+      "price": 1973895,
+      "precision": 16,
+      "Q": "65536/43793"
+    },
+    {
+      "z": 69026,
+      "T": 5,
+      "y": 58242,
+      "ell": 455,
+      "c": [
+        1212200,
+        0,
+        -614274,
+        0,
+        139686,
+        0,
+        0,
+        -7735,
+        0
+      ],
+      "roots": [
+        [
+          459,
+          -31682934
+        ],
+        [
+          1377,
+          -95048802
+        ],
+        [
+          1377,
+          -95048802
+        ],
+        [
+          4131,
+          -285146406
+        ]
+      ],
+      "raw": [
+        306494685,
+        488301350
+      ],
+      "primitive": [
+        1701,
+        2710
+      ],
+      "content": 180185,
+      "price": 1973895,
+      "precision": 13,
+      "Q": "8192/4411"
+    }
+  ]
+}

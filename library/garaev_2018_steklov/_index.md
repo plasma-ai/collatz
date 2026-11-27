@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T20:44:20Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-11-25T19:48:58Z
 ---
 
 # Garaev (2018): subgroup elements in arithmetic progressions mod p
@@ -103,8 +103,18 @@ case of Theorem 17 of Bourgain, Garaev, Konyagin and Shparlinski [3]),
 Lemma 3 (from Montgomery's Ten lectures, Ch. 1, Theorem 1) and Lemma 4
 with Corollary 3; none was read.
 
-The corpus consumes Theorem 1, in the abstract's form, on research pages
-only.
+The corpus consumes Theorem 1, in the abstract's form, and displays (1)-(2)
+on research pages only. The passage introducing displays (1)-(2) calls the
+deduction "the standard procedure" ("следуя стандартной процедуре", page 59).
+[[../wiki/theory/models_computation/guarded_mod8/L1235_large_order_finite_reader_normality/_index|L1235's
+card]] credits it as the completion step from a bound on sums over a subgroup
+to the count of a coset in an interval, which its proof writes out, and
+[[../wiki/research/models_computation/guarded_mod8_termination/configuration_frontier|the
+configuration frontier's wall-supply paragraph]] applies display (2) with
+Theorem 1.1 of
+[[kowalski_2024_exponential_sums_small_subgroups/_index|the Kowalski card]] to
+read a prime-denominator variant of L1235, a reading of its own that is not
+independently reviewed.
 [[../wiki/research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count/_index|L419's
 dlog_avoidance_count lead]] transcribes it ("displayed statement
 and exponents transcribed from the publisher source") as the
@@ -140,11 +150,11 @@ threshold for p, as the lead says. The related cards are
 papers are not carded.
 
 **Read status: claims checked.** The abstract, the setting and notation
-of pages 59-60, Theorems 1 and 2 (page 60) and Corollaries 1 and 2 (page
-61) were read clause by clause on the page images and text layer of the
-Russian original; Lemmas 1-4, Corollary 3 and the proofs (pages 61-65)
-were not read; the English translation was not inspected, so its wording
-and page placement of Theorem 1 are unverified.
+of pages 59-60 with displays (1)-(2), Theorems 1 and 2 (page 60) and
+Corollaries 1 and 2 (page 61) were read clause by clause on the page images
+and text layer of the Russian original; Lemmas 1-4, Corollary 3 and the
+proofs (pages 61-65) were not read; the English translation was not
+inspected, so its wording and page placement of Theorem 1 are unverified.
 
 ## Extracted result
 

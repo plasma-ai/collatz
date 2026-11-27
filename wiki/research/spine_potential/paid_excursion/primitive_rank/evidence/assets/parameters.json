@@ -1,0 +1,27 @@
+{
+  "full_rank_limit": 16777216,
+  "quick_rank_limit": 4096,
+  "full_rank_edges": 8676589,
+  "full_rank_max_depth": 21,
+  "full_cover_odd_limit": 20,
+  "full_cover_size": 1630863177,
+  "full_cover_modulus": 3486784401,
+  "discovery_exponents": {
+    "start": 64,
+    "stop": 100000000,
+    "threshold": 4,
+    "stopgap": 8
+  },
+  "exact_near_candidate": {
+    "n": 18309,
+    "s": 47,
+    "odd_after_run": 39
+  },
+  "clock_free_sources": [
+    27,
+    31,
+    47,
+    63,
+    6631675
+  ]
+}

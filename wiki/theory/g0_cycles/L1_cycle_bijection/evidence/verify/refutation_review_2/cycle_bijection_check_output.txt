@@ -1,0 +1,40 @@
+  [ok] k=1: enumerator holds every swept cycle of bounded period (5 C, 5 T)
+  [ok] k=1: bridge on all 5 C-cycles (period <= 25) and 5 T-cycles (period <= 24); 1 positive C-cycles, max w 1 among them
+  [ok] k=-1: enumerator holds every swept cycle of bounded period (5 C, 5 T)
+  [ok] k=-1: bridge on all 5 C-cycles (period <= 22) and 5 T-cycles (period <= 21); 3 positive C-cycles, max w 7 among them
+  [ok] k=3: enumerator holds every swept cycle of bounded period (5 C, 5 T)
+  [ok] k=3: bridge on all 5 C-cycles (period <= 20) and 5 T-cycles (period <= 19); 1 positive C-cycles, max w 1 among them
+  [ok] k=5: enumerator holds every swept cycle of bounded period (8 C, 8 T)
+  [ok] k=5: bridge on all 8 C-cycles (period <= 22) and 8 T-cycles (period <= 21); 4 positive C-cycles, max w 3 among them
+  [ok] k=7: enumerator holds every swept cycle of bounded period (6 C, 6 T)
+  [ok] k=7: bridge on all 6 C-cycles (period <= 20) and 6 T-cycles (period <= 19); 2 positive C-cycles, max w 2 among them
+  [ok] k=11: enumerator holds every swept cycle of bounded period (7 C, 8 T)
+  [ok] k=11: bridge on all 7 C-cycles (period <= 20) and 8 T-cycles (period <= 19); 2 positive C-cycles, max w 2 among them
+  [ok] k=13: enumerator holds every swept cycle of bounded period (13 C, 13 T)
+  [ok] k=13: bridge on all 13 C-cycles (period <= 20) and 13 T-cycles (period <= 19); 9 positive C-cycles, max w 5 among them
+  [ok] k=17: enumerator holds every swept cycle of bounded period (8 C, 8 T)
+  [ok] k=17: bridge on all 8 C-cycles (period <= 20) and 8 T-cycles (period <= 19); 2 positive C-cycles, max w 2 among them
+  [ok] k=19: enumerator holds every swept cycle of bounded period (6 C, 7 T)
+  [ok] k=19: bridge on all 6 C-cycles (period <= 20) and 7 T-cycles (period <= 19); 2 positive C-cycles, max w 5 among them
+  [ok] k=23: enumerator holds every swept cycle of bounded period (7 C, 14 T)
+  [ok] k=23: bridge on all 7 C-cycles (period <= 20) and 15 T-cycles (period <= 19); 3 positive C-cycles, max w 2 among them
+  [ok] k=25: enumerator holds every swept cycle of bounded period (9 C, 10 T)
+  [ok] k=25: bridge on all 9 C-cycles (period <= 20) and 10 T-cycles (period <= 19); 5 positive C-cycles, max w 4 among them
+  [ok] k=29: enumerator holds every swept cycle of bounded period (7 C, 8 T)
+  [ok] k=29: bridge on all 7 C-cycles (period <= 20) and 8 T-cycles (period <= 19); 2 positive C-cycles, max w 1 among them
+  [ok] k=31: enumerator holds every swept cycle of bounded period (6 C, 6 T)
+  [ok] k=31: bridge on all 6 C-cycles (period <= 20) and 6 T-cycles (period <= 19); 1 positive C-cycles, max w 1 among them
+  [ok] k=1: C-census to period 25 is exactly {0}, {1,4,2} and the cycles through -1, -5, -17 -- (min -272, len 18, w 7), (min -20, len 5, w 2), (min -2, len 2, w 1), (min 0, len 1, w 0), (min 1, len 3, w 1)
+  [ok] k=1: T-census to period 24 is exactly {0}, {1,2} and the cycles through -1, -5, -17 -- (min -136, len 11, w 7), (min -10, len 3, w 2), (min -1, len 1, w 1), (min 0, len 1, w 0), (min 1, len 2, w 1)
+  [ok] k=1: Phi({1,4,2}) = {1,2} and Psi({1,2}) = {1,4,2}
+  [ok] mutation caught: Phi deletes (3u+k)/2 -- 9 obligations failed
+  [ok] mutation caught: Phi deletes nothing -- 9 obligations failed
+  [ok] mutation caught: Phi deletes every even element -- 9 obligations failed
+  [ok] mutation caught: Psi inserts 3u+k+2 -- 8 obligations failed
+  [ok] mutation caught: Psi inserts (3u+k)/2 -- 8 obligations failed
+  [ok] mutation caught: Psi inserts 3u+k after every element -- 8 obligations failed
+  [ok] k=1, negative side: C-cycle through -5 has length 5, its T-partner length 3
+  [ok] k=5, positive side: corresponding cycles have different lengths -- (C-length, T-length) pairs: [(3, 2), (4, 3), (8, 5), (8, 5)]
+  [ok] loose reading (one cycle plus fixed points): T permutes {-1,-5,-7,-10} as a fixed point plus a 3-cycle, and Psi of it splits into C-cycles of lengths 2 and 5
+  [ok] no fixed point of C or T on [1, 100000] (the readings agree on Z+; C(x) = x and T(x) = x have no positive solution)
+ALL CHECKS PASS (39 checks)

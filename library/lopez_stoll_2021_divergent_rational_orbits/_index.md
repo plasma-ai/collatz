@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-09-09T18:01:13Z
-updated: 2026-10-07T19:35:41Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # López–Stoll (2021): the 3x+1 periodicity conjecture in R (unrefereed)
@@ -22,7 +22,7 @@ updated: 2026-10-07T19:35:41Z
 [[lopez_stoll_2021_divergent_rational_orbits/lopez_stoll_2021_divergent_rational_orbits.pdf|lopez_stoll_2021_divergent_rational_orbits.pdf]]: ...
 
 [[lopez_stoll_2021_divergent_rational_orbits/result_4|result_4]]: For an aperiodic word v with liminf h/ℓ > ln 2/ln 3, the real limit
-Φ_R(v) < −1 exists and Φ_R(v) ∉ Q_odd; page 15, proved by Lemmas 23 and
+Φ_R(v) < −1 exists and Φ_R(v) ∉ Q_odd; page 15, argued by Lemmas 23 and
 26 (pages 27–29). The displayed statement the corpus refutes under the
 label "Result 1".
 
@@ -96,7 +96,7 @@ irrational slope α > ln 2/ln 3, and
 (page 15) states, for an aperiodic word v with liminf h/ℓ > ln 2/ln 3,
 that the limit Φ_R(v) < −1 exists and Φ_R(v) ∉ Q_odd [Lemmas 23, 26].
 Sections 4–14 (pages 20–50; the References follow on pages 50–51) hold
-the chain of Lemmas 1–58; Section 6 (pages 26–30) proves Theorem 1 with
+the chain of Lemmas 1–58; Section 6 (pages 26–30) argues Theorem 1 with
 Lemma 19 (an existing Φ_R(v) forces 2^ℓ/3^h → 0 and liminf h/ℓ ≥
 ln 2/ln 3), Lemma 22 (a Sturmian word lifts onto a word above it by
 01 → 10 replacements), Lemma 23 (liminf > ln 2/ln 3 gives an existing

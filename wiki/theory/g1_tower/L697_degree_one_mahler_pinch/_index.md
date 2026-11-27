@@ -6,7 +6,7 @@ desc: |
   B=1-2^g x, A=x^2 has exact remainder order 5 and gives an
   elementary two-completion irrationality proof at q=(2/3)^D.  Its
   vanishing-to-denominator ratio is the ceiling 2, certified by 4>3.
-  Author-recorded tier 0; no novelty or priority claim.
+  Author-recorded tier 0; no claim of priority.
 tags: []
 sources: []
 id: L697
@@ -47,7 +47,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-31T23:25:09Z
-updated: 2026-10-07T20:17:23Z
+updated: 2026-11-26T21:53:56Z
 ---
 
 # theory/g1_tower/L697_degree_one_mahler_pinch
@@ -87,7 +87,7 @@ the quantified irrationality conclusion rests on the proof.
 ## Current standing
 
 **Candidate proof awaiting adversarial audit**, author-recorded at tier 0 on
-the digit-forcing door's own chain. No novelty or priority claim is made.
+the digit-forcing door's own chain. This page makes no claim of priority.
 Prior-art relations for the whole W/P1/K/NT package are recorded in
 [[theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]]'s prior-art
 section; this lemma's Pade-plus-two-completion scheme is standard at

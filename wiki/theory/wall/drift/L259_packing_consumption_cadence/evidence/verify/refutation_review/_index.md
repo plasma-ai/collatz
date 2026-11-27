@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T21:05:00Z
-updated: 2026-10-03T02:29:25Z
+updated: 2026-10-31T22:10:48Z
 ---
 
 # theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review
@@ -264,8 +264,9 @@ overshoot ratio, the ten brackets and g(10) > 2; the decade staircase; the
 counting legs and the 703 exhibit; 45 checks. `grader_spot.py` is the
 grader's own spot-check (standard library only, `fractions` and `decimal`;
 no `tools` import), written from the statement and proof; it takes the path
-of the committed `evidence/main.py` as its one argument, for the two text
-checks behind Findings 4 and 7, and prints 21 result lines. The twelve
+of the frozen `evidence/main.py` as its one argument, for the two text checks
+behind Findings 4 and 7 (the copy retained at `evidence/assets/frozen_subject/collatz/theory/wall/drift/L259_packing_consumption_cadence/evidence/main.py`,
+the text of 2026-09-18 the grader read), and prints 21 result lines. The twelve
 planted controls are filed under `planted/` as the reviewer's full copies
 of the frozen `evidence/main.py` with the reviewer's recorded transcripts;
 `planted/_index.md` gives the reconstruction line, the line each control
@@ -275,7 +276,7 @@ this folder:
 ```sh
 W=wiki/theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review
 uv run --no-sync python $W/independent.py; echo "independent exit $?"
-python3 $W/grader_spot.py wiki/theory/wall/drift/L259_packing_consumption_cadence/evidence/main.py; echo "grader_spot exit $?"
+python3 $W/grader_spot.py wiki/theory/wall/drift/L259_packing_consumption_cadence/evidence/assets/frozen_subject/collatz/theory/wall/drift/L259_packing_consumption_cadence/evidence/main.py; echo "grader_spot exit $?"
 uv run --no-sync python $W/planted/p1_pstar74.py --quick; echo "planted exit $?"
 uv run --no-sync python wiki/theory/wall/drift/L259_packing_consumption_cadence/evidence/main.py --quick
 uv run --no-sync python wiki/theory/wall/drift/L259_packing_consumption_cadence/evidence/main.py
@@ -353,6 +354,11 @@ present to remove. For the display gate, the report's attack 2 decimal for
 2000/1649 (`1.212856`) gains a trailing ellipsis, the truncation marker the
 gate requires of a rounded-down decimal; no digit changed. These edits were
 made at filing by an integrator who is neither the reviewer nor the grader,
-after the grade was written. The report's counts, findings, verdict and the
-grade's conditions are unchanged. Reviewer and grader are identified by role
-and model only.
+after the grade was written. Path maintenance after filing: `grader_spot.py`'s
+argument here and the reconstruction on the `planted/` page read the retained
+copy of `evidence/main.py` as it stood on 2026-09-18, under
+`evidence/assets/frozen_subject/`, in place of the committed
+`evidence/main.py`, and the `planted/` page's rerun lines name the `wiki/` root
+in place of `collatz/`; no control, check or verdict changed. The report's
+counts, findings, verdict and the grade's conditions are unchanged. Reviewer
+and grader are identified by role and model only.

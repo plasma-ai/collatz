@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T15:53:03Z
-updated: 2026-10-20T16:06:08Z
+updated: 2026-11-25T14:15:46Z
 ---
 
 # Dyadic normalization retains the original denominator
@@ -316,12 +316,16 @@ No fixed bound \(N\le CAh\) can therefore hold on this relaxed
 normalized class, for which \(h=1\).
 
 The limitation is exact: the original gcd in (8) is 1, not
-\(\Delta\), and these words are not integral survivors. They do
-not disprove an extractor on the original integral domain. They
-disprove obtaining that extractor from these normalized features
+\(\Delta\), and these words are not integral survivors. They
+disprove obtaining a relation from these normalized features
 alone while replacing \(g=\gcd(\Delta,\rho)\) by
-\(\gcd(\Delta,R)=\Delta\). A valid use of original integrality
-must retain and exploit condition (6).
+\(\gcd(\Delta,R)=\Delta\). The bound (11) reaches further than
+the family. It uses only \(\Delta>2^{A-1}\), and an integral word
+in one of these cells has original gcd \(\Delta\), so (11) applies
+to it: modulo the gcd of an integral word there, no relation has
+\(0<N\le(A-1)^2/18\). A valid use of original integrality
+must retain and exploit condition (6), and its output cannot be
+such a relation.
 
 ## Consequence and next obligation
 
@@ -341,21 +345,25 @@ exclude none. No bound on the original gcd, uniform in height and
 run count, is obtained. In particular, this result does not justify
 reopening the failed circular-order or cofactor-only inductions.
 
-A possible sufficient output remains a relation modulo the
-**original** \(g>1\) with
+A relation modulo the **original** \(g>1\) with
 \[
  0<|Av+Ku|\le CAh
 \]
-and effective uniform \(C\). By (1) and the
+and effective uniform \(C\) is a sufficient certificate for a single
+word. By (1) and the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/parse_collapse/source_comparison|whole-gcd
-lattice bound]], that would give
-\(\log g=O(\sqrt{A\log A})\), contrary to the qualified linear
-lower bound for \(\log\Delta\) on sufficiently large integral cycles.
-An explicit finite remainder would still be required.
+lattice bound]], it gives \(\log g=O(\sqrt{A\log A})\).
+It is not an output on integral cycles. There \(g=\Delta\) and
+\(K>A/2\), and by (1) the bound \(CAh\) is \(O(A\log A)\), on
+qualified L328. The
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/integral_lattice/relation_margin|relation-margin
+page]] proves on the same input that every signed relation modulo
+\(\Delta\) with \(0<N\le AK\) has \(N>AK-(22+28\log_2K)K\). So no
+integral cycle has such a relation once \(A\) passes a threshold that
+depends only on \(C\), and supplying it there is the exclusion itself.
 No construction of this relation from the retained remainders is
-presently supplied. Merely declaring \(r_0=0\), or naming a
-nonlinear invariant without an operation and estimate, leaves
-the original gap intact.
+supplied. Merely declaring \(r_0=0\), or naming a nonlinear invariant
+without an operation and estimate, leaves the original gap intact.
 
 The exact rational identities, named examples, bounded family controls,
 and mutation tests are checked by the local

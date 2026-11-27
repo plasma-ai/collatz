@@ -1,0 +1,115 @@
+[
+  {
+    "name": "rootideal",
+    "source": "54361255",
+    "raw_pair": [
+      "0",
+      "0"
+    ],
+    "content": "0",
+    "primitive_pair": [
+      "0",
+      "0"
+    ],
+    "scalar_source": "173654016",
+    "scalar_pair": [
+      "0",
+      "0"
+    ],
+    "positive_original_predicate": false
+  },
+  {
+    "name": "zeta",
+    "source": "14038596381612258492094717403681371",
+    "raw_pair": [
+      "1",
+      "-14038596381612258492094717403681371"
+    ],
+    "content": "1",
+    "primitive_pair": [
+      "1",
+      "-14038596381612258492094717403681371"
+    ],
+    "scalar_source": "14038596381612258492094717403681372",
+    "scalar_pair": [
+      "1",
+      "-14038596381612258492094717403681372"
+    ],
+    "positive_original_predicate": false
+  },
+  {
+    "name": "gamma",
+    "source": "14038596381612258492094717403681371",
+    "raw_pair": [
+      "115",
+      "-1614438583885409726590892501423357665"
+    ],
+    "content": "115",
+    "primitive_pair": [
+      "1",
+      "-14038596381612258492094717403681371"
+    ],
+    "scalar_source": "389961010600340513669297705657816",
+    "scalar_pair": [
+      "115",
+      "-44845516219039159071969236150648840"
+    ],
+    "positive_original_predicate": false
+  },
+  {
+    "name": "3x-1@5",
+    "source": 5,
+    "raw_pair": [
+      1,
+      -5
+    ],
+    "content": 1,
+    "primitive_pair": [
+      1,
+      -5
+    ],
+    "positive_original_predicate": false
+  },
+  {
+    "name": "3x-1@17",
+    "source": 17,
+    "raw_pair": [
+      139,
+      -2363
+    ],
+    "content": 139,
+    "primitive_pair": [
+      1,
+      -17
+    ],
+    "positive_original_predicate": false
+  },
+  {
+    "name": "5x+1@13",
+    "source": 13,
+    "raw_pair": [
+      -3,
+      39
+    ],
+    "content": 3,
+    "primitive_pair": [
+      -1,
+      13
+    ],
+    "positive_original_predicate": false
+  },
+  {
+    "name": "5x+1@17",
+    "source": 17,
+    "raw_pair": [
+      -3,
+      51
+    ],
+    "content": 3,
+    "primitive_pair": [
+      -1,
+      17
+    ],
+    "positive_original_predicate": false
+  }
+]

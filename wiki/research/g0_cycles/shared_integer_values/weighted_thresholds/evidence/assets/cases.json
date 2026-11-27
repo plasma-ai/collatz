@@ -1,0 +1,46 @@
+{
+  "controls": [
+    {"name": "trivial", "m": 3, "c": 1, "values": [1]},
+    {"name": "minus5", "m": 3, "c": -1, "values": [5, 7]},
+    {"name": "minus17", "m": 3, "c": -1, "values": [17, 25, 37, 55, 41, 61, 91]},
+    {"name": "five13", "m": 5, "c": 1, "values": [13, 33, 83]},
+    {"name": "five17", "m": 5, "c": 1, "values": [17, 43, 27]},
+    {"name": "offset5_17", "m": 3, "c": 5, "values": [187, 283, 427, 643, 967, 1453, 1091, 1639, 2461, 1847, 2773, 2081, 781, 587, 883, 1327, 1993]},
+    {"name": "offset5_3", "m": 3, "c": 5, "values": [19, 31, 49]},
+    {"name": "offset59", "m": 3, "c": 59, "values": [217, 355, 281, 451, 353, 559]}
+  ],
+  "witnesses": [
+    {
+      "name": "small", "K": 17, "E": 27,
+      "word": [1, 1, 1, 1, 1, 1, 2, 1, 2, 2, 6, 2, 1, 1, 1, 1, 2],
+      "q": 5077565, "q_bits": 23,
+      "plus": [16, 3], "minus": [11, 13],
+      "plus_ranks": [6, 9], "minus_ranks": [1, 2],
+      "arity": 2, "cut": 3, "width": 17, "M": 8192,
+      "v2": 13, "v3": 0,
+      "core_interval": ["0.06819075", "0.06819077"],
+      "previous_record": [5, 8],
+      "first_mass_loss": 7, "first_order_loss": 8, "first_tail_loss": 8,
+      "repair_powers_three": 24, "repair_coefficient_bits": 37,
+      "tuple_counts": [3, 91], "support_counts": [3, 90],
+      "lift_start": 1365276914303, "lift_end": 1313627386495,
+      "lift_gap": 5379047612416, "lift_gap_quotient_bits": 30,
+      "corrected_numerator": 2836422656
+    },
+    {
+      "name": "large", "K": 15601, "E": 24727,
+      "word_path": "adaptive_arity/evidence/assets/word.json",
+      "q_bits": 24712,
+      "plus": [8, 9, 15598], "minus": [0, 1, 15600],
+      "plus_ranks": [9, 10, 18], "minus_ranks": [0, 1, 8],
+      "arity": 3, "cut": 9, "width": 40, "M": 21233664,
+      "v2": 18, "v3": 4,
+      "core_interval": ["0.55364310", "0.55364311"],
+      "previous_record": [14936, 23673],
+      "first_mass_loss": 1, "first_order_loss": 3, "first_tail_loss": 1,
+      "repair_powers_three": 15615, "repair_coefficient_bits": 24745,
+      "tuple_counts": [84, 4495], "support_counts": [84, 4494],
+      "lift_gap_quotient_bits": 24736
+    }
+  ]
+}

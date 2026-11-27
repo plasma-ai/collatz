@@ -48,7 +48,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-30T07:20:00Z
-updated: 2026-10-08T01:49:54Z
+updated: 2026-10-31T20:26:15Z
 ---
 
 # theory/g1_tower/L611_ess_uniform_count_import_row
@@ -246,12 +246,19 @@ did not commission the reviewer, and did not write the report) is
 retained as the earlier non-author confirmation, filed as
 `countersign.md`.  The reviewed text is the card as of
 2026-07-30T23:11:06Z, then under `math/`; the `statement:` field is
-byte-identical to it.  Card prose outside the statement changed after the
-review: the source pins became library-card links, `evidence/main.py` was
-reduced when its digest checks moved to the library cards' provenance
-lines (with `evidence/assets/SHA256SUMS` and the cached `results.json`
-removed), and this section records the pass; the reviewer's leg passes on
-the pinned card and on this one.
+byte-identical to it.  The card's prose and evidence outside the
+statement differ from the reviewed text: the source pins became
+library-card links; `evidence/main.py` was reduced when its digest checks
+moved to the library cards' provenance lines (with
+`evidence/assets/SHA256SUMS` and the cached `results.json` removed), and
+its wrong-rank control runs the \(B_W\) instantiation code at
+\(r=n-1\) where the reviewed driver compared two literals, a change to
+evidence code only that touches neither the `statement:` field nor the
+reviewed proof or inputs; the scope section states that Rémond's carried
+bound does not improve \(B_W\), its exponent exceeding the ESS exponent
+at every \(n\ge3\), where the reviewed text called it sharper; and this
+section records the pass.  The reviewer's leg passes on the pinned card
+and on this one.
 
 History, kept for the record and not the warrant for the current text.
 The pre-repair card was adjudicated refuted-as-stated by the earlier
@@ -280,11 +287,6 @@ evidence line, with no orphan claims.
 The source bytes and finite specializations are checked; the published
 theorem is consumed as published and has not been independently proved
 in this corpus.
-
-Correction since the review: the scope section formerly called Rémond's
-carried bound sharper and said it would replace \(B_W\) by a smaller
-constant; its exponent exceeds the ESS exponent at every \(n\ge3\), so it
-does not, and the statement field is unaffected.
 
 ## Roadmap
 

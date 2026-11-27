@@ -6,7 +6,7 @@ desc: |
   Cayley and Cayley sum graphs, the first improvement of the exponent 2 in
   Alon's p^(-2) bound.
 created: 2026-09-18T15:55:00Z
-updated: 2026-10-08T14:49:25Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -27,7 +27,7 @@ sum graph $G^+(p)$ is at most $\tilde O(p^{-3/2})$ whp."
 
 The proof (pp. 10--11) works with
 $s=\xi p^{-3/2}(\log n)^{19/4}$ for a sufficiently large absolute constant
-$\xi$ and shows, for the Cayley graph,
+$\xi$ and argues, for the Cayley graph, that
 $\mathbb P[\alpha(\Gamma(G;S))>s]\le\exp(-\Omega(p^{-1/2}(\log n)^{11/4}))$;
 for the Cayley sum graph it states that "a similar argument" gives similar
 bounds, without writing it out. The paper adds that the polylogarithmic

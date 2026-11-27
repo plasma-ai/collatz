@@ -30,9 +30,10 @@ statement: |
   1-2^s z^p with p>=1 and 0<=s<=p.
 status: proved
 tier: 0
+lean: Collatz.L752.claim
 depends_on: []
 created: 2026-10-20T22:22:04Z
-updated: 2026-10-20T22:22:04Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g1_tower/L752_three_run_relative_rows
@@ -94,7 +95,11 @@ these checks do not extrapolate from a recurrence census.
 ## Current standing
 
 Proved, tier 0: an author-recorded argument by Plasma AI.
-No independent review or Lean verification is asserted.
+The declaration named in the `lean:` field, `Collatz.L752.claim`,
+exists in the Lean corpus and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit
+of that declaration are retained, so the tier stays as recorded.
 The uniform relative supplier for arbitrary words remains
 open; L527 is not resolved.
 

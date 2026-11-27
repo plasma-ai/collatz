@@ -23,6 +23,7 @@ __all__ = [
     'test_scan_rejects_claims_outside_legal_homes',
     'test_scan_aggregates_every_frontmatter_problem',
     'test_a_closed_claim_requires_a_tier',
+    'test_a_tier_outside_the_vocabulary_fails_the_scan',
     'test_lean_pins_name_one_of_the_claims_own_triple',
     'test_assumes_requires_one_value_and_the_own_proof_pin',
 ]
@@ -393,6 +394,25 @@ def test_a_closed_claim_requires_a_tier(tmp_path: pathlib.Path, status: str) -> 
     assert f'{error.value}' == (
         'theory/wall/L1_closed/_index.md: closed claims require an explicit tier of'
         ' 0, 1 or 2'
+    )
+
+
+@pytest.mark.parametrize('tier', ['3', 'one'])
+def test_a_tier_outside_the_vocabulary_fails_the_scan(
+    tmp_path: pathlib.Path, tier: str
+) -> None:
+    """Test that a tier outside 0/1/2 fails the scan by name."""
+    # build one proved claim, then rewrite its tier outside the vocabulary
+    math_root = tmp_path / 'wiki'
+    folder = write_claim(math_root, 'wall', 1, 'tiered', status='proved', tier=0)
+    index = folder / '_index.md'
+    content = index.read_text(encoding='utf-8').replace('tier: 0', f'tier: {tier}')
+    index.write_text(content, encoding='utf-8')
+    # the scan raises once, naming the one problem
+    with pytest.raises(ValueError) as error:
+        scan_claims(math_root)
+    assert f'{error.value}' == (
+        f"theory/wall/L1_tiered/_index.md: invalid tier '{tier}' (expected 0/1/2)"
     )
 
 

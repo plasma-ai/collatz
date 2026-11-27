@@ -1,0 +1,118 @@
+## Registers, states, and interpretation
+
+There is one control state MAIN and seven nonnegative counters
+
+    D, Y, Z, W, Q, U, V.
+
+At the beginning of a bit test, for a current FRACTRAN value N and candidate
+numerator m=d+r, the intended configuration is
+
+    state MAIN,
+    Y = floor(M/2^r),
+    Z = W = 0,
+    D = N-Y,
+    q = floor(m*N/d),
+    V = m*N mod d,       U = d-1-V,
+    Q = q-N.
+
+Both D and Q are nonnegative: N>M>=Y, and m>=d implies q>=N.
+
+During a scan/restore episode, define the conceptual current copy counter
+X=D+Y. The physical counter Q represents q-X. This second quantity stays
+nonnegative because q>=N while 0<=X<=N. The current fraction value N is copied
+between X and W; it is not a separate physical register.
+
+Write a for the initial interpreter configuration
+
+    MAIN; D=N_0-M, Y=M, Z=W=Q=V=0, U=d-1.
+
+## The nine branches
+
+Unlisted counters are unchanged. Every guard is a conjunction of exact
+nonnegative values and lower bounds. Parameters M and d are fixed constants.
+There is only one state, so it is omitted from the table.
+
+| # | Guard | Changes |
+|---|-------|---------|
+| 1 | W=0, Y>=2 | D+2, Y-2, Z+1 |
+| 2 | W=0, Y=1, V>=1 | D+1, Y-1 |
+| 3 | Y=0, Z>=1, D>=1, U>=1 | D-1, W+1, Q+1, U-1, V+1 |
+| 4 | Y=0, Z>=1, D>=1, U=0, V=d-1 | D-1, W+1, Q+2, U+(d-1), V-(d-1) |
+| 5 | D=0, W>=1, Z>=1, Q>=1 | Y+1, Z-1, W-1, Q-1 |
+| 6 | Z=0, W>=1, Q>=1 | D+1, W-1, Q-1 |
+| 7 | W=0, Y=1, V=0, Z>=1, Q>=1 | D+1, Q-1 |
+| 8 | W=0, Y=1, V=0, Q=0, Z>=2 | Z-1 |
+| 9 | W=0, Y=1, V=0, Q=0, Z=1, U=d-1, D>=M-1 | D-(M-1), Y+(M-1), Z-1 |
+
+A configuration halts when no branch applies. In particular the valid final
+sentinel configuration has W=0,Y=1,V=0,Z=0 and no successor.
+
+All guards are globally disjoint, even on arbitrary counter values. Branch 1
+has W=0,Y>=2; branch 2 has W=0,Y=1,V>=1; branches 7--9 have W=0,Y=1,V=0 and
+are separated by Q and Z. Branches 3--4 have Y=0,Z>=1,D>=1 and different U
+cases. Branch 5 has W>=1,D=0,Z>=1, and branch 6 has W>=1,Z=0. These separate
+every pair, including the scan/restore cases. Every decrement is legal on
+its stated guard. Thus this is a deterministic partial guarded-translation
+program on all counter configurations.
+
+## One complete interpreter step
+
+Start at the displayed bit-test configuration for N and m=d+r.
+
+Branch 1 runs floor(Y/2) times, leaving the bit `epsilon=Y mod 2` in Y and
+placing the next suffix `Z=floor(Y_old/2)` in Z. Its D+2 change preserves
+X=D+Y=N. Q, q, and the remainder counters are unchanged.
+
+If epsilon=1 and V=0, the candidate fraction is applicable. If Z=0, this was
+the final sentinel and the interpreter halts. Otherwise Z>=1, and the
+configuration already enables the reset work without a separate transition
+or state. It has Y=1,D=N-1,Q=q-N,W=0.
+
+Branch 7 runs q-N times and leaves D=q-1,Q=0, preserving Y=1. Branch 8
+reduces Z to one. This positive marker separates a completed reset from the
+sentinel Z=0. Branch 9 is then legal because q>=N>M, and it sets
+
+    D=q-M, Y=M, Z=0.
+
+Since acceptance required V=0, U=d-1 remains true. This is precisely the
+initial bit-test configuration for the new value N'=q=m*N/d and m'=d.
+All reset loops have finite length. They also work when q=N: branch 7 is
+simply skipped, although every genuine accepted fraction in the preprocessed
+program is strictly greater than one.
+
+If epsilon=0, or if epsilon=1 and V>0, the candidate is skipped. In the latter
+case branch 2 clears the residual bit while preserving X=N. In either case
+Y=0 and Z>=1. The latter inequality holds because the highest set bit is the
+sentinel and that sentinel is always applicable; it cannot be skipped.
+
+Branches 3--4 then run exactly N times. Each decreases X=D by one and
+increases W by one. They add one to the mixed-radix count q*d+V. On a step
+without a carry, q is unchanged and Q=q-X increases by one. On a carry, q
+increases by one while X decreases by one, so Q increases by two. The U,V
+changes maintain U+V=d-1. At the end,
+
+    X=Y=D=0, W=N,
+    q=floor((m+1)*N/d), V=(m+1)*N mod d, Q=q,
+    Z=floor(Y_old/2).
+
+Branch 5 now runs Z times. This is possible because Z<=M<N=W initially. It
+simultaneously restores one unit of X via Y, restores one program bit-count
+unit from Z into Y, and decrements Q to maintain Q=q-X. It leaves D=0,Z=0,
+Y=floor(Y_old/2),W=N-Y. Branch 6 runs N-Y times, completing restoration of X
+and maintaining the same Q interpretation. The resulting configuration is
+exactly the next bit-test configuration, with m increased by one and Y shifted
+right by one bit. Both loops have finite length; q>=N guarantees all Q>=1
+guards required during restoration.
+
+This proves the exact macrostep equivalence. Repeatedly skipping candidates
+finds the first applicable genuine fraction or the sentinel. There are only
+finitely many bit positions before the sentinel. Every selected genuine
+fraction restarts the bit scan at d, so the original FRACTRAN priority order
+is respected. Every accepted fraction is greater than one and therefore
+preserves N>M. Thus induction applies forever or until the interpreter halts.
+
+Consequently the nine-branch program halts on its prescribed input iff the
+original FRACTRAN program halts on n. Infinite computations cannot disappear
+inside a macro: every halving, scan, restore, and reset loop just described
+has finite length.
+

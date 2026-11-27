@@ -1,0 +1,21 @@
+{
+  "seed_bands": [
+    40,
+    56
+  ],
+  "caps": [
+    75,
+    100
+  ],
+  "rise_bits": 5,
+  "burn_extra": 2,
+  "minimum_height": 65536,
+  "quota_per_class_cell": 2500,
+  "maximum_candidates_per_cell_map": 2000000,
+  "permutations": 199,
+  "null_rng": "numpy.PCG64",
+  "null_seed_base": 17029,
+  "calibration_positive_max": 1000000,
+  "calibration_negative_max": 100000,
+  "calibration_five_max": 100000
+}

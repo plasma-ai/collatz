@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T08:22:00Z
-updated: 2026-10-07T20:55:23Z
+updated: 2026-11-25T05:30:46Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/reformulation_quarry_census
@@ -125,10 +125,15 @@ reopens only under its stated condition.**
   Part I Theorem 3) is refuted as stated by exact counterexample — an
   aperiodic-by-construction backward itinerary of the periodic point
   1 has χ₃(z) = 1, with the proof gap at "some rational address"
-  versus the needed "every" (χ₃ is non-injective; Part I concedes) —
-  and integrality of χ₃ at irrational addresses is dynamics-blind
-  (backward-tree membership is 3-coprimality). Embed scoping: the
-  anchor stream does not embed as domain points; values and
+  versus the needed "every" (χ₃ is non-injective; Part I concedes); Part
+  I's arXiv version 4 (2007.15936v4, October 28, 2026) withdraws that
+  theorem in a Corrections section by the same kind of counterexample, a
+  backward orbit of 1 coded by an irrational 2-adic input at which χ₃
+  equals 1, and keeps the periodic-point principle, as
+  [[../library/siegel_2026_hydra_map_numen_formalisms/_index|the Siegel
+  card]] records — and integrality of χ₃ at irrational addresses is
+  dynamics-blind (backward-tree membership is 3-coprimality). Embed
+  scoping: the anchor stream does not embed as domain points; values and
   word-as-one-point do. Author of record: Maxwell Charles Siegel. A
   later preprint with Rory O'Dwyer (arXiv:2609.33018, read at its
   abstract only) claims Tao's almost-boundedness for Siegel's

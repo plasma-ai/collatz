@@ -31,10 +31,10 @@ Definition 4, p. 2, and the proof of Theorem 23, p. 15), E = 7 * 10^11
 enclosure 70.18...), and S(j) := (delta^j - 1)/(delta - 1).
 
 **Inputs.** The Q7 round formula below is the published per-m
-exclusion machinery -- Hercher's Thm 21 margin bound (consumed as
-repaired: L183, the Thm 21' repair, covers this consumer via the
-machine-checked consumer map; the weakening flag stands, so coverage
-is per-consumer, never automatic), Lemma 22 (the least-denominator
+exclusion machinery -- Hercher's Thm 21 margin bound (consumed at
+printed strength, which L183's part C proves; L183's Thm 21' repair
+also covers this consumer via the machine-checked consumer map),
+Lemma 22 (the least-denominator
 step), and Thm 23's usage (entry bound, floor, iteration); constants
 are consumed verbatim from the printed line, never re-derived.
 [SdW] Lemma 12 (Rhin) enters in its printed form

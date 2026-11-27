@@ -35,7 +35,7 @@ namespace Collatz.L92
 
 /-! ### The statement is exactly the ∧-chain of the named parts -/
 
-example : statement ↔
+private theorem pin_1 : statement ↔
     (additiveIdentity ∧ productIdentity ∧ valuationPinned ∧
       levelWWindow ∧ budgetCorollary ∧
       integerBandRational ∧ halfIntegerBandSquares ∧
@@ -43,35 +43,35 @@ example : statement ↔
 
 /-! ### Setup pins: `e_0 = 0`, `R_0 = 1`, the two spellings of `y` -/
 
-example (v : ℕ → ℕ) : eSum v 0 = 0 := rfl
+private theorem pin_2 (v : ℕ → ℕ) : eSum v 0 = 0 := rfl
 
-example (v : ℕ → ℕ) (p : ℕ) : eSum v (p + 1) = eSum v p + v p :=
+private theorem pin_3 (v : ℕ → ℕ) (p : ℕ) : eSum v (p + 1) = eSum v p + v p :=
   eSum_succ v p
 
-example (a : ℤ) (v : ℕ → ℕ) : ratio a v 0 = 1 := ratio_zero a v
+private theorem pin_4 (a : ℤ) (v : ℕ → ℕ) : ratio a v 0 = 1 := ratio_zero a v
 
-example (a : ℤ) (v : ℕ → ℕ) (j : ℕ) :
+private theorem pin_5 (a : ℤ) (v : ℕ → ℕ) (j : ℕ) :
     ratio a v j = (a : ℚ) ^ j / 2 ^ eSum v j := rfl
 
-example (a : ℤ) (x : ℕ → ℤ) (v : ℕ → ℕ) (j : ℕ) :
+private theorem pin_6 (a : ℤ) (x : ℕ → ℤ) (v : ℕ → ℕ) (j : ℕ) :
     renorm a x v j = (x j : ℚ) / ratio a v j := rfl
 
 -- "y_j = x_j/R_j = x_j 2^{e_j}/a^j": the second spelling.
-example (a : ℤ) (x : ℕ → ℤ) (v : ℕ → ℕ) (j : ℕ) :
+private theorem pin_7 (a : ℤ) (x : ℕ → ℤ) (v : ℕ → ℕ) (j : ℕ) :
     renorm a x v j = (x j : ℚ) * 2 ^ eSum v j / (a : ℚ) ^ j :=
   renorm_eq a x v j
 
 /-! ### The orbit predicate and the marginal band read literally -/
 
-example (a b : ℤ) (x : ℕ → ℤ) (v : ℕ → ℕ) : SyrOrbit a b x v ↔
+private theorem pin_8 (a b : ℤ) (x : ℕ → ℤ) (v : ℕ → ℕ) : SyrOrbit a b x v ↔
     ((∀ j, Odd (x j)) ∧ ∀ j, 2 ^ v j * x (j + 1) = a * x j + b) := Iff.rfl
 
-example (W : ℝ) (v : ℕ → ℕ) (p : ℕ) : MarginalPrefix W v p ↔
+private theorem pin_9 (W : ℝ) (v : ℕ → ℕ) (p : ℕ) : MarginalPrefix W v p ↔
     ∀ j ≤ p, (6 : ℝ) ^ (-W) ≤ (ratio 3 v j : ℝ) ∧
       (ratio 3 v j : ℝ) ≤ (6 : ℝ) ^ W := Iff.rfl
 
 -- At `W = 0` both band edges are the numeral 1.
-example : (6 : ℝ) ^ (-(0 : ℝ)) = 1 ∧ (6 : ℝ) ^ (0 : ℝ) = 1 := by
+private theorem pin_10 : (6 : ℝ) ^ (-(0 : ℝ)) = 1 ∧ (6 : ℝ) ^ (0 : ℝ) = 1 := by
   rw [neg_zero, Real.rpow_zero]
   exact ⟨rfl, rfl⟩
 
@@ -79,32 +79,32 @@ example : (6 : ℝ) ^ (-(0 : ℝ)) = 1 ∧ (6 : ℝ) ^ (0 : ℝ) = 1 := by
 
 -- The fixed orbit of `Syr_{3,1}` at 1: `x ≡ 1`, `v ≡ 2`
 -- (3·1 + 1 = 2²·1).
-example : SyrOrbit 3 1 (fun _ => 1) (fun _ => 2) :=
+private theorem pin_11 : SyrOrbit 3 1 (fun _ => 1) (fun _ => 2) :=
   ⟨fun _ => ⟨0, by norm_num⟩, fun _ => by norm_num⟩
 
-example : ratio 3 (fun _ => 2) 2 = 9 / 16 := by
+private theorem pin_12 : ratio 3 (fun _ => 2) 2 = 9 / 16 := by
   norm_num [ratio, eSum, Finset.sum_range_succ, Finset.sum_range_zero]
 
-example : renorm 3 (fun _ => 1) (fun _ => 2) 2 = 16 / 9 := by
+private theorem pin_13 : renorm 3 (fun _ => 1) (fun _ => 2) 2 = 16 / 9 := by
   norm_num [renorm, ratio, eSum, Finset.sum_range_succ,
     Finset.sum_range_zero]
 
 -- The additive identity read concretely at `p = 2` on that orbit:
 -- `y_2 = x_0 + (1/3)(R_0⁻¹ + R_1⁻¹) = 1 + (1/3)(1 + 4/3) = 16/9`,
 -- the statement's `(b/a) = 1/3` increment scale at `(3,1)`.
-example : (1 : ℚ) + 1 / 3 * ((1 : ℚ)⁻¹ + (3 / 4 : ℚ)⁻¹) = 16 / 9 := by
+private theorem pin_14 : (1 : ℚ) + 1 / 3 * ((1 : ℚ)⁻¹ + (3 / 4 : ℚ)⁻¹) = 16 / 9 := by
   norm_num
 
 /-! ### Each named part is carried by the claim -/
 
-example : additiveIdentity := claim.1
-example : productIdentity := claim.2.1
-example : valuationPinned := claim.2.2.1
-example : levelWWindow := claim.2.2.2.1
-example : budgetCorollary := claim.2.2.2.2.1
-example : integerBandRational := claim.2.2.2.2.2.1
-example : halfIntegerBandSquares := claim.2.2.2.2.2.2.1
-example : marginalDivergence := claim.2.2.2.2.2.2.2.1
-example : noBandedCycle := claim.2.2.2.2.2.2.2.2
+private theorem pin_15 : additiveIdentity := claim.1
+private theorem pin_16 : productIdentity := claim.2.1
+private theorem pin_17 : valuationPinned := claim.2.2.1
+private theorem pin_18 : levelWWindow := claim.2.2.2.1
+private theorem pin_19 : budgetCorollary := claim.2.2.2.2.1
+private theorem pin_20 : integerBandRational := claim.2.2.2.2.2.1
+private theorem pin_21 : halfIntegerBandSquares := claim.2.2.2.2.2.2.1
+private theorem pin_22 : marginalDivergence := claim.2.2.2.2.2.2.2.1
+private theorem pin_23 : noBandedCycle := claim.2.2.2.2.2.2.2.2
 
 end Collatz.L92

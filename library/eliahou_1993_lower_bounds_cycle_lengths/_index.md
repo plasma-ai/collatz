@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-19T00:02:06Z
-updated: 2026-10-19T07:38:05Z
+updated: 2026-11-25T05:13:14Z
 ---
 
 # Eliahou (1993): The 3x+1 problem: new lower bounds on nontrivial cycle lengths
@@ -192,3 +192,33 @@ entries recomputed as recorded above. The short proofs of Lemma 2.2, Theorem
 but no check of them is filed, so no proof is recorded as verified. Table 1's
 remaining rows, Bacher's remark and the value of K(2^1000) were not checked.
 This card extracts no result page.
+
+## Outside formalization
+
+The GitHub account tangentproofs, which names no person, publishes
+[eliahou-collatz-bounds](https://github.com/tangentproofs/eliahou-collatz-bounds),
+an MIT-licensed Lean development of this paper created 2026-04-09; its
+README says that it was edited by Aristotle, Harmonic's AI system. It has no
+tag or release. Read as text on 2026-11-25 on its default branch, whose
+last commit is dated 2026-11-02, `results_eliahou_theorem_1_1` in
+`Results.lean` states Theorem 1.1's linear form,
+Card Ω = 301994a + 17087915b + 85137581c with a, b, c ≥ 0, b > 0 and
+ac = 0, for an injectively indexed cycle of the shortcut map on the positive
+integers whose least element exceeds 2^40, and `results_eliahou_bound` the
+length bound 17,087,915 for any such cycle; the file also states forms of
+Lemma 2.2, Theorem 2.1 and Lemma 3.1 that were not compared with the print.
+That is an author reading, not a fidelity audit. Like the paper, the Lean
+takes min Ω > 2^40 as a hypothesis and does not formalize the computation
+behind it. The README states that no `native_decide` remains but reports
+no axioms, and the trust page of the repository's own documentation
+(`learn/pages/trust.md`) says that the repository runs no Lean build in
+continuous integration and records no `#print axioms` output. The
+`lean-toolchain` pins `leanprover/lean4:v4.28.0`, with Mathlib v4.28.0. The
+advisory of 2026-08-02 on a Lean 4 kernel soundness defect
+(https://openwall.com/lists/oss-security/2026/08/02/1) states the affected
+range as all Lean 4 versions up to and including v4.31.0, with nightlies
+through 2026-07-27, and the fix as nightly-2026-07-29; v4.28.0 lies in that
+range, so a check on it would not rule the defect out, and no sign of it was
+looked for here. The development has not been built, replayed or audited:
+these are the publisher's claims, reported and not counted, the read status
+above is unchanged, and no corpus page consumes it.

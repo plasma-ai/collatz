@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T20:10:00Z
-updated: 2026-10-07T20:58:00Z
+updated: 2026-11-25T07:28:20Z
 ---
 
 # research/g1_tower/consecutive_germ_empty_l378/doors/v3_all_m_closure
@@ -69,4 +69,15 @@ interval (x, 2x) holds at least c x/(log x)^2 primes p with
 ord_p(2) = p - 1. That is a thin supply of primes at which 2 has maximal
 order, not a lower bound on ord_m(2) at the moduli a route through F_w
 would meet, and the route's needed statement is not yet specified; so the
-route stays unpursued and the door's status is unchanged.
+route stays unpursued and the door's status is unchanged. The genre's
+model conditional result, Hooley's 1967 theorem on Artin's conjecture,
+assumes the Riemann hypothesis for the Dedekind zeta functions of the
+Kummer fields Q(zeta_n, 2^(1/n)) with n squarefree. The Riemann hypothesis
+for Dirichlet L-functions is a theorem
+([[../library/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the Lean development whose theorems the corpus takes on the public verification record]]),
+but it gives that hypothesis only for n = 1, 2: for n with an odd prime
+factor l the field is not abelian over Q, and within the classes
+p = 1 (mod l) no residue class of p decides whether 2 is an l-th power
+residue, as
+[[research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/source_notes|the conditional-routes market's source notes show for Hooley's hypothesis]].
+The route's conditionality is therefore unchanged.

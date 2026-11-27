@@ -1,0 +1,917 @@
+{
+  "feedback_snapshots": [
+    {
+      "block": 1,
+      "lag": -3,
+      "carry": -32718,
+      "zero_defect_lag_mass": "-130924/27"
+    },
+    {
+      "block": 16,
+      "lag": -4,
+      "carry": -74358,
+      "zero_defect_lag_mass": "-297592/81"
+    },
+    {
+      "block": 256,
+      "lag": -3,
+      "carry": -20109,
+      "zero_defect_lag_mass": "-80488/27"
+    },
+    {
+      "block": 4096,
+      "lag": -4,
+      "carry": -117612,
+      "zero_defect_lag_mass": "-470608/81"
+    }
+  ],
+  "feedback_lag_signs_after_entry": [
+    -1
+  ],
+  "feedback_excursions": {
+    "counts": {},
+    "first": {}
+  },
+  "fast_lag_mass_after_merge": 0,
+  "ordinary": {
+    "27": {
+      "clocks": 68,
+      "terminal": [
+        8,
+        -19680
+      ],
+      "excursions": {
+        "counts": {},
+        "first": {}
+      }
+    },
+    "23547": {
+      "clocks": 111,
+      "terminal": [
+        -10,
+        118095
+      ],
+      "excursions": {
+        "counts": {
+          "1": 1
+        },
+        "first": {
+          "1": {
+            "start": 10,
+            "end": 13,
+            "c_start": -3,
+            "c_end": -4,
+            "weighted_mass": "20/9",
+            "endpoint_weight": "8/9"
+          }
+        }
+      }
+    },
+    "17023": {
+      "clocks": 136,
+      "terminal": [
+        1,
+        -6
+      ],
+      "excursions": {
+        "counts": {
+          "-1": 4,
+          "1": 6
+        },
+        "first": {
+          "-1": {
+            "start": 36,
+            "end": 57,
+            "c_start": -67,
+            "c_end": -44,
+            "weighted_mass": "-58179812/1594323",
+            "endpoint_weight": "2097152/1594323"
+          },
+          "1": {
+            "start": 59,
+            "end": 62,
+            "c_start": -99,
+            "c_end": -112,
+            "weighted_mass": "20/9",
+            "endpoint_weight": "8/9"
+          }
+        }
+      }
+    },
+    "895_bit": {
+      "clocks": 5955,
+      "terminal": [
+        0,
+        0
+      ],
+      "excursions": {
+        "counts": {
+          "-1": 37,
+          "1": 41
+        },
+        "first": {
+          "-1": {
+            "start": 24,
+            "end": 27,
+            "c_start": -9,
+            "c_end": -3,
+            "weighted_mass": "-4",
+            "endpoint_weight": "8/3"
+          },
+          "1": {
+            "start": 27,
+            "end": 36,
+            "c_start": -3,
+            "c_end": -4,
+            "weighted_mass": "7220/81",
+            "endpoint_weight": "512/81"
+          }
+        }
+      },
+      "bursts": [
+        {
+          "ell": 6,
+          "start": 18,
+          "lag_start": 3,
+          "lag_end": 0,
+          "interruptions": [
+            0,
+            1,
+            3
+          ],
+          "mass_sign": 1,
+          "mass": "88/3"
+        },
+        {
+          "ell": 7,
+          "start": 32,
+          "lag_start": 3,
+          "lag_end": -1,
+          "interruptions": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "mass_sign": 1,
+          "mass": "2120/81"
+        },
+        {
+          "ell": 8,
+          "start": 49,
+          "lag_start": 3,
+          "lag_end": -1,
+          "interruptions": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "mass_sign": 1,
+          "mass": "5848/243"
+        },
+        {
+          "ell": 9,
+          "start": 68,
+          "lag_start": 3,
+          "lag_end": -1,
+          "interruptions": [
+            1,
+            5,
+            6,
+            7
+          ],
+          "mass_sign": 1,
+          "mass": "29948/729"
+        },
+        {
+          "ell": 10,
+          "start": 84,
+          "lag_start": 3,
+          "lag_end": -1,
+          "interruptions": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "mass_sign": 1,
+          "mass": "72784/2187"
+        },
+        {
+          "ell": 11,
+          "start": 105,
+          "lag_start": 3,
+          "lag_end": -2,
+          "interruptions": [
+            0,
+            1,
+            6,
+            7,
+            10
+          ],
+          "mass_sign": 1,
+          "mass": "196136/6561"
+        },
+        {
+          "ell": 12,
+          "start": 131,
+          "lag_start": 3,
+          "lag_end": 2,
+          "interruptions": [
+            7
+          ],
+          "mass_sign": 1,
+          "mass": "9104636/177147"
+        },
+        {
+          "ell": 13,
+          "start": 159,
+          "lag_start": 3,
+          "lag_end": -3,
+          "interruptions": [
+            0,
+            1,
+            3,
+            6,
+            7,
+            12
+          ],
+          "mass_sign": 1,
+          "mass": "36104/59049"
+        },
+        {
+          "ell": 14,
+          "start": 187,
+          "lag_start": 3,
+          "lag_end": -1,
+          "interruptions": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "mass_sign": 1,
+          "mass": "3451012/177147"
+        },
+        {
+          "ell": 15,
+          "start": 217,
+          "lag_start": 3,
+          "lag_end": -2,
+          "interruptions": [
+            1,
+            2,
+            5,
+            8,
+            11
+          ],
+          "mass_sign": 1,
+          "mass": "17158124/531441"
+        },
+        {
+          "ell": 16,
+          "start": 252,
+          "lag_start": 3,
+          "lag_end": -2,
+          "interruptions": [
+            1,
+            2,
+            11,
+            13,
+            15
+          ],
+          "mass_sign": 1,
+          "mass": "68470852/1594323"
+        },
+        {
+          "ell": 17,
+          "start": 286,
+          "lag_start": 3,
+          "lag_end": -3,
+          "interruptions": [
+            2,
+            4,
+            6,
+            10,
+            11,
+            14
+          ],
+          "mass_sign": 1,
+          "mass": "177774020/4782969"
+        },
+        {
+          "ell": 18,
+          "start": 320,
+          "lag_start": 3,
+          "lag_end": -2,
+          "interruptions": [
+            0,
+            9,
+            12,
+            13,
+            17
+          ],
+          "mass_sign": 1,
+          "mass": "671800336/14348907"
+        },
+        {
+          "ell": 19,
+          "start": 359,
+          "lag_start": 3,
+          "lag_end": -3,
+          "interruptions": [
+            2,
+            6,
+            8,
+            15,
+            17,
+            18
+          ],
+          "mass_sign": 1,
+          "mass": "2030264996/43046721"
+        },
+        {
+          "ell": 20,
+          "start": 398,
+          "lag_start": 3,
+          "lag_end": -2,
+          "interruptions": [
+            2,
+            3,
+            7,
+            11,
+            19
+          ],
+          "mass_sign": 1,
+          "mass": "5591102860/129140163"
+        },
+        {
+          "ell": 21,
+          "start": 444,
+          "lag_start": 3,
+          "lag_end": -3,
+          "interruptions": [
+            1,
+            2,
+            11,
+            14,
+            15,
+            18
+          ],
+          "mass_sign": 1,
+          "mass": "16309524620/387420489"
+        },
+        {
+          "ell": 22,
+          "start": 487,
+          "lag_start": 3,
+          "lag_end": -3,
+          "interruptions": [
+            0,
+            2,
+            7,
+            11,
+            14,
+            21
+          ],
+          "mass_sign": 1,
+          "mass": "44391420544/1162261467"
+        },
+        {
+          "ell": 23,
+          "start": 533,
+          "lag_start": 3,
+          "lag_end": -3,
+          "interruptions": [
+            0,
+            2,
+            12,
+            17,
+            19,
+            22
+          ],
+          "mass_sign": 1,
+          "mass": "146893417856/3486784401"
+        },
+        {
+          "ell": 24,
+          "start": 584,
+          "lag_start": 3,
+          "lag_end": -2,
+          "interruptions": [
+            0,
+            2,
+            14,
+            18,
+            23
+          ],
+          "mass_sign": 1,
+          "mass": "444220491904/10460353203"
+        },
+        {
+          "ell": 25,
+          "start": 634,
+          "lag_start": 3,
+          "lag_end": -3,
+          "interruptions": [
+            0,
+            3,
+            7,
+            15,
+            18,
+            21
+          ],
+          "mass_sign": 1,
+          "mass": "1309604154512/31381059609"
+        },
+        {
+          "ell": 26,
+          "start": 688,
+          "lag_start": 3,
+          "lag_end": -2,
+          "interruptions": [
+            1,
+            5,
+            11,
+            21,
+            23
+          ],
+          "mass_sign": 1,
+          "mass": "4452762673396/94143178827"
+        },
+        {
+          "ell": 27,
+          "start": 742,
+          "lag_start": 3,
+          "lag_end": -3,
+          "interruptions": [
+            3,
+            8,
+            9,
+            21,
+            22,
+            23
+          ],
+          "mass_sign": 1,
+          "mass": "13919058269012/282429536481"
+        },
+        {
+          "ell": 28,
+          "start": 799,
+          "lag_start": 3,
+          "lag_end": -3,
+          "interruptions": [
+            3,
+            6,
+            8,
+            12,
+            14,
+            15
+          ],
+          "mass_sign": 1,
+          "mass": "37459612494076/847288609443"
+        },
+        {
+          "ell": 29,
+          "start": 863,
+          "lag_start": 3,
+          "lag_end": -3,
+          "interruptions": [
+            5,
+            8,
+            12,
+            23,
+            26,
+            27
+          ],
+          "mass_sign": 1,
+          "mass": "128880890934740/2541865828329"
+        }
+      ]
+    },
+    "963_bit": {
+      "clocks": 5896,
+      "terminal": [
+        0,
+        0
+      ],
+      "excursions": {
+        "counts": {
+          "-1": 31,
+          "1": 35
+        },
+        "first": {
+          "-1": {
+            "start": 24,
+            "end": 27,
+            "c_start": -9,
+            "c_end": -3,
+            "weighted_mass": "-4",
+            "endpoint_weight": "8/3"
+          },
+          "1": {
+            "start": 27,
+            "end": 36,
+            "c_start": -3,
+            "c_end": -4,
+            "weighted_mass": "7220/81",
+            "endpoint_weight": "512/81"
+          }
+        }
+      },
+      "bursts": [
+        {
+          "ell": 6,
+          "start": 18,
+          "lag_start": 3,
+          "lag_end": 0,
+          "interruptions": [
+            0,
+            1,
+            3
+          ],
+          "mass_sign": 1,
+          "mass": "88/3"
+        },
+        {
+          "ell": 7,
+          "start": 32,
+          "lag_start": 3,
+          "lag_end": -1,
+          "interruptions": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "mass_sign": 1,
+          "mass": "2120/81"
+        },
+        {
+          "ell": 8,
+          "start": 49,
+          "lag_start": 3,
+          "lag_end": -1,
+          "interruptions": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "mass_sign": 1,
+          "mass": "5848/243"
+        },
+        {
+          "ell": 9,
+          "start": 68,
+          "lag_start": 3,
+          "lag_end": -1,
+          "interruptions": [
+            1,
+            5,
+            6,
+            7
+          ],
+          "mass_sign": 1,
+          "mass": "29948/729"
+        },
+        {
+          "ell": 10,
+          "start": 84,
+          "lag_start": 3,
+          "lag_end": -1,
+          "interruptions": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "mass_sign": 1,
+          "mass": "72784/2187"
+        },
+        {
+          "ell": 11,
+          "start": 105,
+          "lag_start": 3,
+          "lag_end": -2,
+          "interruptions": [
+            0,
+            1,
+            6,
+            7,
+            10
+          ],
+          "mass_sign": 1,
+          "mass": "196136/6561"
+        },
+        {
+          "ell": 12,
+          "start": 131,
+          "lag_start": 3,
+          "lag_end": 2,
+          "interruptions": [
+            7
+          ],
+          "mass_sign": 1,
+          "mass": "9104636/177147"
+        },
+        {
+          "ell": 13,
+          "start": 159,
+          "lag_start": 3,
+          "lag_end": -3,
+          "interruptions": [
+            0,
+            1,
+            3,
+            6,
+            7,
+            12
+          ],
+          "mass_sign": 1,
+          "mass": "36104/59049"
+        },
+        {
+          "ell": 14,
+          "start": 187,
+          "lag_start": 3,
+          "lag_end": -1,
+          "interruptions": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "mass_sign": 1,
+          "mass": "3451012/177147"
+        },
+        {
+          "ell": 15,
+          "start": 217,
+          "lag_start": 3,
+          "lag_end": -2,
+          "interruptions": [
+            1,
+            2,
+            5,
+            8,
+            11
+          ],
+          "mass_sign": 1,
+          "mass": "17158124/531441"
+        },
+        {
+          "ell": 16,
+          "start": 252,
+          "lag_start": 3,
+          "lag_end": -2,
+          "interruptions": [
+            1,
+            2,
+            11,
+            13,
+            15
+          ],
+          "mass_sign": 1,
+          "mass": "68470852/1594323"
+        },
+        {
+          "ell": 17,
+          "start": 286,
+          "lag_start": 3,
+          "lag_end": -3,
+          "interruptions": [
+            2,
+            4,
+            6,
+            10,
+            11,
+            14
+          ],
+          "mass_sign": 1,
+          "mass": "177774020/4782969"
+        },
+        {
+          "ell": 18,
+          "start": 320,
+          "lag_start": 3,
+          "lag_end": -2,
+          "interruptions": [
+            0,
+            9,
+            12,
+            13,
+            17
+          ],
+          "mass_sign": 1,
+          "mass": "671800336/14348907"
+        },
+        {
+          "ell": 19,
+          "start": 359,
+          "lag_start": 3,
+          "lag_end": -3,
+          "interruptions": [
+            2,
+            6,
+            8,
+            15,
+            17,
+            18
+          ],
+          "mass_sign": 1,
+          "mass": "2030264996/43046721"
+        },
+        {
+          "ell": 20,
+          "start": 398,
+          "lag_start": 3,
+          "lag_end": -2,
+          "interruptions": [
+            2,
+            3,
+            7,
+            11,
+            19
+          ],
+          "mass_sign": 1,
+          "mass": "5591102860/129140163"
+        },
+        {
+          "ell": 21,
+          "start": 444,
+          "lag_start": 3,
+          "lag_end": -3,
+          "interruptions": [
+            1,
+            2,
+            11,
+            14,
+            15,
+            18
+          ],
+          "mass_sign": 1,
+          "mass": "16309524620/387420489"
+        },
+        {
+          "ell": 22,
+          "start": 487,
+          "lag_start": 3,
+          "lag_end": -3,
+          "interruptions": [
+            0,
+            2,
+            7,
+            11,
+            14,
+            21
+          ],
+          "mass_sign": 1,
+          "mass": "44391420544/1162261467"
+        },
+        {
+          "ell": 23,
+          "start": 533,
+          "lag_start": 3,
+          "lag_end": -3,
+          "interruptions": [
+            0,
+            2,
+            12,
+            17,
+            19,
+            22
+          ],
+          "mass_sign": 1,
+          "mass": "146893417856/3486784401"
+        },
+        {
+          "ell": 24,
+          "start": 584,
+          "lag_start": 3,
+          "lag_end": -2,
+          "interruptions": [
+            0,
+            2,
+            14,
+            18,
+            23
+          ],
+          "mass_sign": 1,
+          "mass": "444220491904/10460353203"
+        },
+        {
+          "ell": 25,
+          "start": 634,
+          "lag_start": 3,
+          "lag_end": -3,
+          "interruptions": [
+            0,
+            3,
+            7,
+            15,
+            18,
+            21
+          ],
+          "mass_sign": 1,
+          "mass": "1309604154512/31381059609"
+        },
+        {
+          "ell": 26,
+          "start": 688,
+          "lag_start": 3,
+          "lag_end": -2,
+          "interruptions": [
+            1,
+            5,
+            11,
+            21,
+            23
+          ],
+          "mass_sign": 1,
+          "mass": "4452762673396/94143178827"
+        },
+        {
+          "ell": 27,
+          "start": 742,
+          "lag_start": 3,
+          "lag_end": -3,
+          "interruptions": [
+            3,
+            8,
+            9,
+            21,
+            22,
+            23
+          ],
+          "mass_sign": 1,
+          "mass": "13919058269012/282429536481"
+        },
+        {
+          "ell": 28,
+          "start": 799,
+          "lag_start": 3,
+          "lag_end": -3,
+          "interruptions": [
+            3,
+            6,
+            8,
+            12,
+            14,
+            15
+          ],
+          "mass_sign": 1,
+          "mass": "37459612494076/847288609443"
+        },
+        {
+          "ell": 29,
+          "start": 863,
+          "lag_start": 3,
+          "lag_end": -3,
+          "interruptions": [
+            5,
+            8,
+            12,
+            23,
+            26,
+            27
+          ],
+          "mass_sign": 1,
+          "mass": "128880890934740/2541865828329"
+        },
+        {
+          "ell": 30,
+          "start": 929,
+          "lag_start": 3,
+          "lag_end": -2,
+          "interruptions": [
+            5,
+            10,
+            12,
+            24,
+            27
+          ],
+          "mass_sign": 1,
+          "mass": "388736357799292/7625597484987"
+        }
+      ]
+    }
+  },
+  "local_nonnegative_interruption": {
+    "n": 27,
+    "clock": 7,
+    "before": [
+      5,
+      -243,
+      0,
+      1
+    ],
+    "after": [
+      4,
+      -121
+    ]
+  },
+  "truncation_prefix_checks": 39,
+  "scope": "Finite identities only for convergent ordinary sources; infinite feedback mass uses the proved zero-defect limit."
+}

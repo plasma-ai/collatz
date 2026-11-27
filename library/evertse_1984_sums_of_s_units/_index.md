@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:11:17Z
-updated: 2026-10-22T05:06:14Z
+updated: 2026-10-31T21:29:19Z
 ---
 
 # Evertse (1984): sums of S-units and linear recurrences
@@ -134,9 +134,9 @@ cycle-lineage prior pass]] and
 coset-minimum duality route]] sweep its reverse citation graph; and
 [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/_index|the
 reset-toll ceiling lead]] names it as an external input it has not checked.
-Theorem 2 has one consumer:
+Theorem 2 is also consumed by
 [[../wiki/theory/g2_divergence/L925_large_power_bridge_separation/_index|L925]]
-consumes its display (14) (page 228) at this card's standing, claims checked
+using its display (14) (page 228) at this card's standing, claims checked
 and proof unverified, at its published qualitative strength with ineffective
 constants and onset, and its page discloses that the underlying proof of
 Schlickewei's theorem is unread.
@@ -170,3 +170,58 @@ recursion.
 
 - [[evertse_1984_sums_of_s_units/theorem_1|Theorem 1: finitely many nondegenerate admissible solutions]].
 - [[evertse_1984_sums_of_s_units/corollary_1|Corollary 1: the integer form over Q]].
+
+[[../wiki/theory/g1_tower/L3580_priced_resonance_resource/_index|L3580 consumes Theorem 2 at fixed dimension]] to prove finiteness of priced
+positive-offset records and rational-pole asymptotics. Its specialization
+retains every coordinate's factor outside 2 and 3 and makes no dimension-uniform
+constant claim. [[../wiki/theory/g1_tower/L3582_binary_cost_lookahead_barrier/_index|L3582 consumes Theorem 1's projective finiteness]] for a minimal vanishing
+subsum of a fixed-length S-unit relation, reading the multiplier exponent
+from a projective ratio. The digit-count threshold is ineffective, separately
+for each fixed number of binary blocks; neither a solution count nor an
+effective onset is inferred. Both deductions retain author standing.
+
+[[../wiki/theory/g1_tower/L3835_bank_elimination_price/_index|L3835 consumes Theorem 2 for a three-coordinate bank comparison]]
+and [[../wiki/theory/g1_tower/L3838_joint_common_phase_price/_index|L3838 consumes it for three- and four-coordinate signed comparisons]].
+Both use K=Q and S=T={infinity,2,q}, q in {3,5}, with all primitive
+outside factors retained and no proper vanishing subsum. They derive
+Phi<=epsilon log H+C at each fixed dimension; neither supplies a
+constant uniform in growing support or an independent review of the
+source theorem. The source read status is unchanged.
+
+[[../wiki/theory/g1_tower/L3792_fixed_horizon_arithmetic_profiles/_index|L3792 consumes Theorem 2 for finite arithmetic horizons]]
+over Q with S={infinity,2,3}, using T={2} for binary spans and T=S for
+primitive height prices. It omits one coordinate of each minimal vanishing
+component before applying the theorem, and keeps every outside part.
+[[../wiki/theory/g1_tower/L3793_continuous_horizon_blend_obstruction/_index|L3793 consumes those profiles through L3792]]
+to exclude continuous finite blends. Both have author standing only;
+neither uses a constant uniform in the horizon or the polynomial degree.
+For this application the statement on printed page 228, displays (13)-(14),
+was checked against the page image, and the induction through displays
+(22)-(23) was read. The underlying Subspace Theorem remains an external
+published premise; this reading does not independently verify the source proof.
+
+[[../wiki/theory/g1_tower/L3811_phase_funded_fixed_bank_windows/_index|L3811 specializes Theorem 2, display (14), to each fixed positive reset window and separately to arrivals and departures]]. Its constants retain their dependence on the number of summands; the application does not provide a growing-window bound or change this source's read status.
+
+[[../wiki/theory/g1_tower/L1452_fixed_term_run_concentration/_index|L1452 consumes Theorem 2, display (14), for its fixed-term depth budgets]]
+over Q with S={infinity,2,3} and T={2}, at each fixed number of summands.
+It keeps every coordinate's factor outside 2 and 3 and charges the heights
+of those factors. Its constants depend on that number, and no bound uniform
+as the number of summands grows is inferred. L1452 has author standing only,
+and the source read status is unchanged.
+
+[[../wiki/theory/g1_tower/L3817_source_path_height_account/_index|L3817 applies Theorem 2 to the two primitive children of each positive packet merge with binary excess]]. It uses K=Q, n=1, S={infinity,2,3}, T={2}, and the same fixed constant at every such merge. The sum of these point heights is bounded separately by an exact positive source-path identity, so no constant uniform in growing support is inferred. The statement on printed page 228, displays (13)-(14), was checked against the page image for this application. Its proof re-derives the specialization only; the published theorem and its underlying Subspace Theorem remain external premises, with this source's read status unchanged.
+
+[[../wiki/theory/g1_tower/L11803_primitive_chain_full_content/_index|L11803 applies Theorem 2 to a primitive center-chain relation after omitting one coordinate]].
+It uses K=Q and S=T={infinity,2,3}, retains every outside factor and proves
+the actual point-height bound separately. Nondegeneracy is explicit and
+the constant depends on the fixed number of links. The specialization was
+rederived from the statement in the transcription; no additional page-image
+or independent source-proof verification is claimed, and the source read
+status is unchanged.
+
+The [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/source_divisor_exchange/_index|source-divisor exchange sketch]]
+consumes Corollary 1 for primitive three-term comparison tuples with
+S_0={2,3}. Polynomial leading bounds and a fixed power saving in the complete
+price imply its weighted size hypothesis. This is a conditional contradiction
+consumer with no effective cutoff; the H2-conditioned schedule supplier
+remains open.

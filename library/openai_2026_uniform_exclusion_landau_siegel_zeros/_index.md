@@ -5,13 +5,15 @@ desc: |
   Claims an absolute constant c>0 with (1-beta) log q >= c for every real zero
   beta of every primitive nonprincipal real Dirichlet L-function of conductor
   q>=3, by comparing Hadamard and prime-divisibility bounds for an interpolation
-  determinant. Unrefereed. A weak link to the Siegel-Walfisz inputs of the held
-  primitive-roots preprint behind L315's conditional-routes market.
+  determinant. Unrefereed, and superseded: the Riemann hypothesis for Dirichlet
+  L-functions, a theorem, gives the bound with c = (log 3)/2. A weak link to
+  the Siegel-Walfisz inputs of the held primitive-roots preprint behind L315's
+  conditional-routes market.
 tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # OpenAI (2026): Uniform exclusion of Landau–Siegel zeros
@@ -23,6 +25,8 @@ updated: 2026-10-15T23:40:39Z
 [[openai_2026_uniform_exclusion_landau_siegel_zeros/theorem_1|theorem_1]]: An absolute constant c>0 such that every real zero beta of every primitive
 nonprincipal real Dirichlet L-function of conductor q>=3 has (1-beta) log q
 at least c, by an interpolation-determinant comparison; claims checked only.
+It holds with c = (log 3)/2 by the Riemann hypothesis for Dirichlet
+L-functions, a theorem.
 
 ***
 
@@ -77,7 +81,7 @@ with `sorry` placeholders, quantified over `DirichletCharacter ℂ q` with
 `χ.LFunction β = 0` for `0 < β < 1`, concluding
 `c ≤ (1 - β) * Real.log q`; its configuration permits the axioms `propext`,
 `Classical.choice` and `Quot.sound`. All of this is read statically from the
-release's catalogue; not built, replayed or audited for fidelity in this
+release's catalog; not built, replayed or audited for fidelity in this
 repository. The release presents this comparator statement as its
 formalization of Theorem 1; no fidelity is asserted here.
 
@@ -97,6 +101,21 @@ Lemma 6 and Lemma 7, read clause by clause in the TeX source
 `lem:exponents` and `lem:divisibility`, with the displays `eq:upper`,
 `eq:lower` and `eq:master` of Sections 5 and 6); the proofs were read for their
 structure only and no step was checked; nothing here is independently reviewed.
+
+**Superseded by the Riemann hypothesis for Dirichlet $L$-functions.** That
+hypothesis is a theorem:
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the 2026 Lean proof]]
+proves that every zero of every Dirichlet $L$-function with
+$0<\operatorname{Re}s<1$ has real part $1/2$. A real zero $\beta\in(0,1)$ of
+a primitive nonprincipal real character of conductor $q\ge3$ is therefore
+$\beta=1/2$, and $(1-\beta)\log q=(\log q)/2\ge(\log3)/2=0.5493\ldots$
+(computed here). So
+[[openai_2026_uniform_exclusion_landau_siegel_zeros/theorem_1|Theorem 1]]
+holds with the explicit constant $c=(\log3)/2$, without the manuscript; the
+theorem says nothing about whether $L(1/2,\chi)$ can vanish. This
+deduction is made here and is not independently reviewed. Nothing of the
+manuscript is left that the theorem does not give: its one result concerns
+Dirichlet $L$-functions only.
 
 ## Contents
 
@@ -196,7 +215,7 @@ and no verification folder.
   $\theta^p\equiv g_p(\theta)\pmod{p\mathcal R}$ with $g_p=\sigma$ or
   $\sigma\tau$ according to $(2/p)$ (`eq:frobenius`); Lemma 7
   (`lem:divisibility`) states $\Delta\in p^{E_p}\mathcal R$ with
-  $E_p=\sum_\alpha\lfloor\alpha_1/p\rfloor$, proved by replacing
+  $E_p=\sum_\alpha\lfloor\alpha_1/p\rfloor$, argued by replacing
   $\theta_n^{\alpha_1}$ with $\theta_n^r(\theta_n^p-g_p(\theta_n))^k$, a row
   change by a unitriangular matrix over $K$ because every correction row has
   smaller weight. Summing over admissible $p\le U$, with Chebyshev's bound
@@ -228,14 +247,73 @@ supplies the thin reservoir of primes with primitive root 2 in the GRH-ARTIN
 row of
 [[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|the conditional-routes market under L315]],
 with absolute base-2 constants that it does not display. Its prime
-construction applies the classical Siegel–Walfisz estimate (in its section on
-marked Type II estimates), whose constants cannot be computed while a Siegel
-zero is not excluded. Theorem 1 claims to exclude every real zero in
-$(1-c/\log q,1)$; with an explicit $c$ this would make such Siegel–Walfisz
-inputs effective, but the manuscript's $c$ is not explicit, since its proof
-argues by contradiction along a sequence of conductors, so even granted it
-yields no computable constant for that preprint. The manuscript is grouped
-with
+construction, the proof of its Proposition 2.1 in Sections 10--12, rests on
+three inputs whose proofs, as given, do not yield computable constants: the
+Siegel–Walfisz estimate for characters of modulus at most a power of
+$\log x$ (display (10.16), p. 68), the Bombieri–Vinogradov theorem (display
+(12.16), p. 77), and a marked Type II estimate imported from the release's
+Poisson–Dirichlet preprint (Theorem 10.1, p. 64), whose source states its
+own Siegel–Walfisz input with constants that "need not be effective" (its
+Lemma 2.1, p. 6). The first two, and that Siegel–Walfisz input, concern
+Dirichlet $L$-functions. For the Siegel–Walfisz estimate, and for the
+Siegel–Walfisz input that the Type II estimate's source states, the only
+obstruction is a possible real zero near $1$ of the $L$-function of a real
+character, which Siegel's theorem bounds ineffectively. The
+Bombieri–Vinogradov estimate (12.16) needs no reading of its classical
+proof: with no zero of a Dirichlet $L$-function in $\operatorname{Re}s>1/2$,
+the conditional bound
+$\pi(Y;q,v)=\operatorname{Li}(Y)/\varphi(q)+O(Y^{1/2}\log Y)$, whose
+constant is absolute and computable, summed over $q<Y^{1/2-\eta}$, gives it
+with computable constants; this deduction is the corpus's own and not
+independently reviewed.
+Theorem 1 claims to exclude every real zero in $(1-c/\log q,1)$; with an
+explicit $c$ this would make such inputs effective, but the manuscript's $c$
+is not explicit, since its proof argues by contradiction along a sequence of
+conductors, so even granted it yields no computable constant for that
+preprint.
+
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|The Lean proof of the Riemann hypothesis for Dirichlet L-functions]]
+excludes every real zero in $(1/2,1)$, so the Siegel–Walfisz estimate, the
+Bombieri–Vinogradov theorem and the Siegel–Walfisz input of the Type II
+estimate hold with constants that are effectively computable in principle;
+whether the Type II estimate as a whole does is the open question set out
+below. The preprint's other analytic input, its Theorem 1.2, a common
+zero-free width for Hecke $L$-functions of cyclotomic fields, does not gain
+this way. The splitting bound (Proposition 2.2) needs it for Kummer
+characters, whose fields are not abelian over $\mathbb Q$; the Lean proof
+gives nothing for them, as the primitive-roots card explains, and Theorem
+1.2 keeps the preprint's unrefereed standing. That input adds no ineffective
+constant: Section 9 (pp. 60--63) uses only the absence of zeros in
+$\operatorname{Re}s>1-10^{-6}$, through an explicit formula whose constants
+depend on the field only through its degree and discriminant, with the zero
+count of Hasanalizade, Shen and Wong. These effectivity verdicts are the
+corpus's reading, not independently reviewed; no value is computed.
+
+Whether the base-2 constants are effectively computable in principle cannot
+be told from what was read. Sections 2 and 9--12 of the preprint (pp. 5--8
+and 60--84) were read only for the inputs they use, and show no other
+ineffective step. The arguments it imports from two companions were read
+only for the inputs they cite. The proof of the marked Type II estimate
+(Sections 3--5 of the Poisson–Dirichlet preprint) cites no analytic input
+but that preprint's Lemmas 2.1--2.5, of which only Lemma 2.1 is stated as
+ineffective. Of the long prime polynomial and logarithmic-phase estimates
+that Section 10 cites (Lemmas 3.1 and 3.3 of the release's
+prime-predecessors preprint), only the zero-free strip and contour shift
+behind Lemma 3.1 were read (its Lemmas 3.4--3.6 and the end of its Section
+3, pp. 8--11); that strip lies at heights at least $1$ and involves no real
+zero. Settling the question needs those companion proofs read step by step
+for any other ineffective argument: the Poisson–Dirichlet preprint's
+Sections 3--5 and its Appendix A, which argues its Lemmas 2.3 and 2.4, and
+the prime-predecessors preprint's mean-value and logarithmic-phase lemmas
+(Lemmas 3.2 and 3.3). No explicit value is computed here, and
+this is the corpus's reading of the proofs, not independently reviewed.
+
+The row's name recalls Hooley's theorem on Artin's conjecture, which assumes
+the Riemann hypothesis for the Dedekind zeta functions of the Kummer fields
+$\mathbb Q(\mu_n,2^{1/n})$, $n$ squarefree, as the preprint's introduction
+reports it; those fields are not abelian once $n$ has an odd prime factor,
+and neither Theorem 1 nor the Lean proof supplies that hypothesis. The
+manuscript is grouped with
 [[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/_index|the quasi-Riemann hypothesis manuscript]]
 whose method the primitive-roots preprint adapts, but it uses no zero-free
 half-plane. The GRH-ARTIN row is killed for L568's every-rung target by

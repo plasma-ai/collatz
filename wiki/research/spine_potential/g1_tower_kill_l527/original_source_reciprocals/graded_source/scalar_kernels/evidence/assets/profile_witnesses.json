@@ -1,0 +1,26 @@
+{
+  "witnesses": [
+    {
+      "family": "binary_ramp",
+      "n": 60,
+      "a": "-5802534513590910449671588127348988844835441",
+      "b": "-13605230415257831740019599990226232748401849",
+      "assignment": 476,
+      "literal_precision": 130,
+      "initial_unit": false,
+      "evaluated_precision": 132,
+      "evaluated_is_lower_bound": false
+    },
+    {
+      "family": "three_ramp",
+      "n": 70,
+      "a": "-11929787937378597221760178830078537",
+      "b": "-20306153863485294602105750136021241",
+      "assignment": 422,
+      "literal_precision": 150,
+      "initial_unit": true,
+      "evaluated_precision": 150,
+      "evaluated_is_lower_bound": false
+    }
+  ]
+}

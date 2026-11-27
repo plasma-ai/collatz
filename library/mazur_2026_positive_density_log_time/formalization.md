@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-06T00:00:00Z
-updated: 2026-10-07T19:37:16Z
+updated: 2026-11-25T08:15:44Z
 ---
 
 # Formalization: explicit positive-density logarithmic-time convergence
@@ -83,6 +83,27 @@ public source identity. All 1,482 Lean files shared by the complete package
 and its checked-source distribution are byte-identical. The complete package
 additionally supplies three `Verification/` modules.
 
+The publisher's
+[formalization page](https://www.proofatlas.ai/formalizations/positive-density-log-time-collatz/)
+and
+[source page](https://www.proofatlas.ai/sources/positive-density-log-time-collatz/),
+read on 2026-11-25, name a later source in place of this release: manuscript
+v2.1 of September 6, 2026, with a source at commit
+`830b9d3f38f2a8da8cd921bf6a9310dd69336fd0` on the same toolchain. The
+formalization page says that source is reduced to the dependency closure of
+the public root. The two pages count 386 Lean files and a 23-line
+`CollatzPositiveDensity.lean`, where the artifact record counts 1,482 files
+and a 38-line main file; 386 is also the number of source modules that the
+dependency check below found in the public theorem-root closure of the pinned
+release. The formalization page calls the version 2 snapshot and its evidence
+historical, and says the reduced repository has no parent, so that earlier
+pins record provenance and not ancestry. The artifact record still names
+`0aef8b0cfaaf6959500063472f2e328c60df8d54`, the release this page and L715
+rest on. The reduced source was not compared with the pinned release here,
+and its main file was not read.
+[[mazur_2026_positive_lower_density_predecessors/formalization|The predecessors companion]]
+builds on the reduced source.
+
 The publisher's artifact record reports a successful owning-target build and
 the axiom set `propext`, `Classical.choice`, and `Quot.sound` for the four public
 roots. It reports no `sorryAx` or unexpected axioms. This is external evidence,
@@ -90,6 +111,15 @@ distinct from an independently executed corpus audit. The complete package also
 contains older cached-validation reports; those historical reports do not
 certify the corrected release. The pinned source includes the missing private
 base-monotonicity helper described in its release notes.
+
+The pinned `leanprover/lean4:v4.30.0-rc2` lies in the range that the
+advisory of 2026-08-02 on a Lean 4 kernel soundness defect
+(https://openwall.com/lists/oss-security/2026/08/02/1) states as affected:
+all Lean 4 versions up to and including v4.31.0, with nightlies through
+2026-07-27, fixed in nightly-2026-07-29. The publisher's build and axiom
+report ran on that version, and so did the local baseline below, which
+built the source at its own pin. A check on an affected version does not
+rule the defect out; no sign of it was looked for here.
 
 Locally, every file hash in both supplied manifests matched. The supplied
 `scripts/verify-sources.py` check passed on all 1,485 Lean sources, checking source
@@ -116,10 +146,13 @@ of mathlib itself, or independent verification of every argument in the paper.
 
 ## External source and corpus adaptation
 
-The [public formalization](https://www.proofatlas.ai/formalizations/positive-density-log-time-collatz/),
-[source distribution](https://www.proofatlas.ai/sources/positive-density-log-time-collatz/),
-and [artifact record](https://www.proofatlas.ai/proofs/artifact.collatz.positive_density_log_time.lean-package.v002.html)
-provide the external implementation and its published verification evidence.
+The [artifact record](https://www.proofatlas.ai/proofs/artifact.collatz.positive_density_log_time.lean-package.v002.html)
+provides the external implementation at the pinned release and its published
+verification evidence. The
+[public formalization](https://www.proofatlas.ai/formalizations/positive-density-log-time-collatz/)
+and
+[source distribution](https://www.proofatlas.ai/sources/positive-density-log-time-collatz/)
+pages serve the later reduced source described above.
 The author-owned code and scripts are Apache-2.0, with the original Formal
 Conjectures notices retained. That code license expressly does not grant a
 license to the paper or infographic.
@@ -211,3 +244,11 @@ not by themselves supply the independent whole-statement fidelity needed for
 tier 2; such an assessment must identify recoverable, exact source inputs and
 cover the full native statement, including its constants and ordinary-map
 convention.
+
+The corpus's acceptance of
+[[../wiki/problems/collatz/collatz_conjecture/claims/2026_09_05_mazur|the
+positive-density claim page]] as formalized rests on that native build, not
+on the publisher's or the local baseline's: L715's tier-2 warrant cites the
+non-author clean gate of 2026-11-11 over the repository's own Lean project,
+pinned to `leanprover/lean4:v4.34.1`, which is outside the affected range
+above.

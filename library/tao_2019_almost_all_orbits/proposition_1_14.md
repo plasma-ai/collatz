@@ -1,12 +1,13 @@
 ---
 name: tao_2019_almost_all_orbits/proposition_1_14
-desc: |
-  Tao Proposition 1.14: fine-scale oscillation of Syracuse offsets, with the source total-variation convention.
+desc: 'Tao Proposition 1.14: fine-scale oscillation of Syracuse offsets, with the source total-variation convention.
+
+  '
 tags: []
 sources:
-  - https://arxiv.org/abs/1909.03562v7
+- https://arxiv.org/abs/1909.03562v7
 created: 2026-09-11T00:00:00Z
-updated: 2026-10-05T06:03:24Z
+updated: '2026-10-24T15:50:03Z'
 ---
 
 # tao_2019_almost_all_orbits/proposition_1_14
@@ -106,3 +107,9 @@ The Section 6 proof was not read. Page 12 separately says that Section 5
 uses this proposition with Proposition 1.9 to obtain Proposition 1.11 and
 then the headline theorem. That is a proof pointer, not coverage of those
 implications or a verification of the consumer's first-passage/restart gap.
+
+The statement-grade conclusion is also consumed by
+[[../wiki/theory/models_computation/tao_power_rate/L1159_stationary_collision_growth/_index|L1159's absolute-continuity argument]].
+That consumer gives the L1 Cauchy deduction and derives collision growth
+from branch overlap. This use does not extend the source's recorded
+proof-reading coverage.

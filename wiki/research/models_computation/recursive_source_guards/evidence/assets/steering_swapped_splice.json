@@ -1,0 +1,176 @@
+{
+  "A": "EEEEEEOOOOOEOEOOE",
+  "B": "EOOOOOOOOOOEOEEEO",
+  "W": "EOEOOEEEEEEOOOOOEOEOOEEOEEOEOOOEE",
+  "V": "EOEEOEOOOOOOOOOOEOEEEOOEEOEEEEOEO",
+  "known_upper_tail": "OEEOEEEEOEO",
+  "target_tail": "EOEEOEOOOEE",
+  "lengths": [
+    17,
+    33
+  ],
+  "source_map": [
+    43046721,
+    11443017166,
+    8589934592
+  ],
+  "companion_map": [
+    387420489,
+    11787390934,
+    8589934592
+  ],
+  "shifted_carry": 11399970445,
+  "weak_U_guard": [
+    5709692851,
+    8589934592
+  ],
+  "strong_U_guard": [
+    5709692851,
+    17179869184
+  ],
+  "k_classes": [
+    8059355861,
+    33829159637
+  ],
+  "k_modulus": 38654705664,
+  "rank_rows": [
+    {
+      "t": 1,
+      "odd_count": 0,
+      "increment": 1,
+      "valuation": 0,
+      "alpha": "1/2",
+      "beta": "1/2"
+    },
+    {
+      "t": 3,
+      "odd_count": 1,
+      "increment": 7,
+      "valuation": 0,
+      "alpha": "3/8",
+      "beta": "7/8"
+    },
+    {
+      "t": 4,
+      "odd_count": 2,
+      "increment": 21,
+      "valuation": 1,
+      "alpha": "3/8",
+      "beta": "7/8"
+    },
+    {
+      "t": 11,
+      "odd_count": 3,
+      "increment": 2079,
+      "valuation": 3,
+      "alpha": "1/256",
+      "beta": "77/256"
+    },
+    {
+      "t": 12,
+      "odd_count": 4,
+      "increment": 6237,
+      "valuation": 4,
+      "alpha": "1/256",
+      "beta": "77/256"
+    },
+    {
+      "t": 13,
+      "odd_count": 5,
+      "increment": 18711,
+      "valuation": 5,
+      "alpha": "1/256",
+      "beta": "77/256"
+    },
+    {
+      "t": 14,
+      "odd_count": 6,
+      "increment": 56133,
+      "valuation": 6,
+      "alpha": "1/256",
+      "beta": "77/256"
+    },
+    {
+      "t": 15,
+      "odd_count": 7,
+      "increment": 168399,
+      "valuation": 7,
+      "alpha": "1/256",
+      "beta": "77/256"
+    },
+    {
+      "t": 17,
+      "odd_count": 8,
+      "increment": 570733,
+      "valuation": 0,
+      "alpha": "6561/131072",
+      "beta": "570733/131072"
+    },
+    {
+      "t": 19,
+      "odd_count": 9,
+      "increment": 1974343,
+      "valuation": 0,
+      "alpha": "19683/524288",
+      "beta": "1974343/524288"
+    },
+    {
+      "t": 20,
+      "odd_count": 10,
+      "increment": 5923029,
+      "valuation": 1,
+      "alpha": "19683/524288",
+      "beta": "1974343/524288"
+    },
+    {
+      "t": 23,
+      "odd_count": 11,
+      "increment": 24060543,
+      "valuation": 1,
+      "alpha": "59049/4194304",
+      "beta": "8020181/4194304"
+    },
+    {
+      "t": 26,
+      "odd_count": 12,
+      "increment": 122513277,
+      "valuation": 1,
+      "alpha": "177147/33554432",
+      "beta": "40837759/33554432"
+    },
+    {
+      "t": 28,
+      "odd_count": 13,
+      "increment": 501757559,
+      "valuation": 0,
+      "alpha": "1594323/268435456",
+      "beta": "501757559/268435456"
+    },
+    {
+      "t": 29,
+      "odd_count": 14,
+      "increment": 1505272677,
+      "valuation": 1,
+      "alpha": "1594323/268435456",
+      "beta": "501757559/268435456"
+    },
+    {
+      "t": 30,
+      "odd_count": 15,
+      "increment": 4515818031,
+      "valuation": 2,
+      "alpha": "1594323/268435456",
+      "beta": "501757559/268435456"
+    },
+    {
+      "t": 33,
+      "odd_count": 16,
+      "increment": 19989905037,
+      "valuation": 1,
+      "alpha": "14348907/4294967296",
+      "beta": "6663301679/4294967296"
+    }
+  ],
+  "min_alpha": "14348907/4294967296",
+  "canonical_i_threshold": 15
+}

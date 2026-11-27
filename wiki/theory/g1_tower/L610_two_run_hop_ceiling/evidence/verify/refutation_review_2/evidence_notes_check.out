@@ -1,0 +1,8 @@
+PASS  index_note_K_over_1000_test_fails_with_K_unchanged   [unmutated crossover at M=3: 88468071299607]
+PASS  index_note_695100_occurrences_reproduced
+PASS  effective_sample_distinct_eligible_hops_is_860   [695100 occurrences of 860 distinct hops]
+PASS  decoration_carry_sign_mutation_is_identity_source_minus_2
+PASS  decoration_realized_hop_mutation_always_detected
+
+5/5 checks pass
+RESULT PASS

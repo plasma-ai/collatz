@@ -1,0 +1,3830 @@
+Frozen mathematical subject of the focused selector-strength examination.
+Examination date: 2026-10-26 UTC.
+The boundary markers identify original repository-relative paths.
+Each enclosed page is preserved as read, before adding the assessment link.
+
+===== BEGIN wiki/theory/spine_potential/L526_no_nontrivial_t_cycles/_index.md =====
+---
+name: theory/spine_potential/L526_no_nontrivial_t_cycles
+desc: |
+  L526 (G0 kill, no nontrivial T-cycles): the only T-cycle in
+  Z_{>=1} is {1, 2} -- every positive T-periodic point is 1 or 2.
+  One of the three fronts of the L315 decomposition. Open; map: T.
+tags: []
+sources: []
+id: L526
+statement: |
+  Every positive T-periodic point is trivial: for every n >= 1, if
+  T^p(n) = n for some p >= 1, then n = 1 or n = 2 -- the only
+  T-cycle in Z_{>=1} is {1, 2}. [map: T]
+status: open
+lean: Collatz.L526.statement
+depends_on: []
+created: 2026-07-23T20:35:00Z
+updated: 2026-10-24T14:33:27Z
+---
+
+# theory/spine_potential/L526_no_nontrivial_t_cycles
+
+[[theory/spine_potential/_index|..]]
+
+[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/_index|evidence/]]: Shared evidence for the no-nontrivial-cycle claim and its related
+reductions: carry-spectrum calculations, exact witnesses, and independent
+verification dossiers consumed by linked theory claims.
+
+***
+
+**Significance.** The G0 front of the program: the charter conjecture
+fails if a positive orbit enters a cycle other than the trivial one, and
+this claim says no such cycle exists. Through
+[[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] it is one of
+the three conjuncts jointly equivalent to the conjecture. The T-side
+formulation is the standard one (the trivial T-cycle is `1 → 2 → 1`);
+cycle statements do NOT transfer across maps step-for-step -- only
+reaching-1 transfers (see
+[[theory/spine_potential/L25_reaching_one_equivalence/_index|L25]]) -- but a
+T-cycle and its C-image determine each other, so the T-form is the
+sanctioned representative. The problem itself is tracked at
+[[problems/collatz/no_nontrivial_cycles/_index|the no-nontrivial-cycles
+problem page, with the literature's exclusion ladder as its claims]].
+
+**Non-vacuity.** The statement's `{1, 2}` is genuinely a cycle: the
+sanity theorem `Collatz.L526.collatzT_trivial_cycle`
+(kernel-checked next to the statement shell) exhibits `T^[2] 1 = 1` and
+`T^[2] 2 = 2`, so the claim excludes exactly the nontrivial cycles and
+nothing else.
+
+**Standing.** Open. The Lean statement shell is the declaration named in
+the `lean:` field; it passes the axiom audit, and no tier rides a
+statement shell. The mathematics of this front lives in the
+[[theory/g0_cycles/_index|g0_cycles area chapter]] -- the cycle-exclusion
+corpus this shell names as its target.
+
+**Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
+frames this claim as the decomposition's cycle front (G0): a kill
+shell open by design, whose mathematics lives in the cycle-exclusion
+corpus it names]].
+
+## Roadmap
+
+- [x] Statement shell kernel-held: `Collatz.L526.statement` passes the
+  axiom audit, with non-vacuity kernel-checked
+  (`Collatz.L526.collatzT_trivial_cycle`); no tier rides a statement
+  shell.
+- [x] Wired as the G0 conjunct of the
+  [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] equivalence; the
+  front's mathematics lives in the [[theory/g0_cycles/_index|g0_cycles]] chapter.
+  Walled:
+  [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/recorded_ideation_kills_corner/_index|recorded_ideation_kills_corner]].
+- [ ]
+  [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/_index|corner_window]]
+  (rank 1): the corner cell at m = 92 -- where the cycle equation and the
+  Hercher ladder pin the band frontier's cycles -- is excluded either by its
+  one-bit-slack integrality residue or by raising the verification floor,
+  both finite certified computations; beyond the cell lie the band-scale gaps
+  above m = 92.
+- [ ]
+  [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/new_arithmetic/_index|new_arithmetic]]
+  (rank 2): a uniform-in-m instrument consuming Delta = 2^A - 3^K > 0 past the
+  proved barrier theorems, which show that whole method families can never
+  exclude a nontrivial cycle.
+- [ ]
+  [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/wild_primes/_index|wild_primes]]
+  (rank 3, no handle): the p >= 5 isometry wall -- the word map is a p-adic
+  isometry at those primes and no instrument in the corpus reads it --
+  recorded so silence is not mistaken for coverage.
+- [ ] Dormant:
+  [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_cycles/_index|unexplored_leads_cycles]]
+  -- cycle-side mechanisms recorded with their wall answer and a stated first
+  test, none yet pushed past that test.
+
+**Next:**
+
+1. Work the corner window in order: exclude the one-bit-slack integrality
+   residue, then raise the verification floor, then close the band-scale gaps
+   above m = 92; each step removes the corner cell, or the band it names,
+   from the candidate set.
+2. Open the next stratum of new arithmetic: the two-defect corner/straddle
+   four-term S-unit word family above the closed area-1 shell, whose
+   exclusion would be a further uniform-in-m result on a primitive word
+   family after
+   [[theory/g0_cycles/L717_one_defect_uck_exclusion/_index|L717's one-defect
+   circuit-word exclusion]] (author-recorded, tier 0).
+3. Run one dormant lead's stated first test; a mechanism that survives its
+   wall answer becomes a route.
+
+## Research
+
+Approaches and exploratory work concerning L526 are collected in
+[[research/spine_potential/no_nontrivial_t_cycles_l526/_index|its research collection]].
+
+The
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/finite_support_cycle_rigidity/_index|finite-support cycle argument]]
+retains the exact positive integer lattice in a polynomial identity.
+Its proposed Hardy-index supplier is false by the author-recorded
+L1130 construction; the polynomial rigidity itself remains equivalent
+to this open claim.
+
+The [[research/g0_cycles/rotation_fourier_counting/_index|rotation-counting
+argument]] uses the least period as the zero-residue exclusion threshold.
+[[theory/g0_cycles/L1132_blockwise_fourier_collision_obstruction/_index|L1132]]
+gives an exact three-block family defeating both its aggregate Fourier
+bound and its centered collision repair. The union restricted to two
+blocks remains unproved here; on single necklaces either strict bound is
+equivalent to integer nonclosure. This is a failure of the specified
+suppliers, with no change to the standing of L526.
+
+The [[research/g0_cycles/uniform_gcd_cycle_exclusion/_index|Diophantine
+cycle sketch]] retains the author-recorded L1050--L1056 results. Its
+repeated-motif exclusion allows arbitrarily many repeated blocks, but
+does not cover arbitrary interleavings. The rational counterexamples,
+norm criterion, compression obstruction and proper-prefix gcd bound
+leave a uniform construction using positive integer closure unproved.
+
+The [[research/g0_cycles/integer_cycle_divisibility/_index|integer
+divisibility sketch]] retains the author-recorded L1090--L1097 results:
+full-tail nonvanishing, exact denominator recovery, a necessary jump
+bound and exclusions for one or two level arcs in their stated ranges.
+The finite remainders are executable. These exclusions do not bound the
+arc count, conductor gcd or jump complexity of an arbitrary integer
+cycle. Both arithmetic sketches preserve the recorded qualification of
+Rhin's published lower bound; the first also uses Levin's published gcd
+theorem at its recorded source standing. No result here supplies the
+missing admissible reduction or changes the open standing of L526.
+===== END wiki/theory/spine_potential/L526_no_nontrivial_t_cycles/_index.md =====
+
+===== BEGIN wiki/research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/_index.md =====
+---
+name: research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height
+desc: "Literal corrections at changing half discrepancies, exact affine reachability and its integer-selection gap, with full inverse lifts and scoped counterexamples."
+tags: []
+sources: []
+created: 2026-10-25T01:09:27Z
+updated: 2026-10-25T02:43:02Z
+---
+
+# research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height
+
+[[research/g0_cycles/uniform_gcd_cycle_exclusion/_index|..]]
+
+[[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/diagnostics|diagnostics]]: Exact literal decoding, local and global scope tests, adjacent determinants, and rational denominator controls for the reconstruction sketch.
+
+[[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/evidence/_index|evidence/]]: Self-contained exact checks for the changing-height claims, corrected decoder and rational controls; no scratch dependencies.
+
+[[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/twisted_differences|twisted_differences]]: Twisted divisibility, constant-height transition graphs, and the exact limits of separate conductor tests and coordinate splicing.
+
+***
+
+The target remains
+[[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526: every positive
+shortcut periodic point is 1 or 2]]. This argument chooses a hypothetical
+nontrivial positive integer cycle of least primitive odd period and seeks
+either a nonzero integer residual of absolute value below one or a
+strictly shorter nontrivial positive integer cycle. Every retained new
+result is author-recorded, tier 0.
+
+There are actual corrections at changing heights:
+[[theory/g0_cycles/L1077_padded_excursion_integer_descent/_index|the padded height-three family closes globally]], and
+[[theory/g0_cycles/L1079_explicit_dyadic_quotient_folds/_index|the two larger rational witness words have explicit dyadic quotient targets]].
+The unresolved step is a uniform choice of useful target words from
+the full integer source. [[theory/g0_cycles/L1080_affine_reconstruction_denominator_criterion/_index|The affine reconstruction criterion]]
+solves coefficient transport once such a target is given; it does not
+choose it. [[theory/g0_cycles/L1081_integral_sum_half_target_supplier/_index|An integer sum loop alone fails to supply a target]].
+
+## Full constrained interface
+
+For a positive exponent word $w=(e_0,\ldots,e_{2t-1})$ of total
+$2a$, use $E_j=\sum_{i<j}e_i$ and
+
+$$
+\rho(w)=\sum_{j<2t}3^{2t-1-j}2^{E_j},\quad
+D=2^a-3^t>0,\quad M=2^a+3^t,\quad
+x_i=\frac{\rho(\sigma^iw)}{DM}.
+$$
+
+Let $h_i=\sum_{j<t}e_{i+j}-a$, $m_i=\min(h_i,0)$,
+$H_i=|h_i|$, $f_i=e_{i+t}$. Then
+$h_{i+t}=-h_i$ and $h_{i+1}-h_i=f_i-e_i$.
+Define
+
+$$
+S_i=2^{-m_i}(x_i+2^{h_i}x_{i+t}),\qquad
+U_i=2^{-m_i}(x_i-2^{h_i}x_{i+t}),
+$$
+
+$$
+Q_i=1+2^{H_i},\quad
+C_i=2^{\max(-h_i,0)}-2^{\max(h_i,0)},\quad
+\alpha_i=e_i+m_{i+1}-m_i.
+$$
+
+Direct substitution gives the exact equations
+
+$$
+2^{\alpha_i}S_{i+1}=3S_i+Q_i,\quad
+2^{\alpha_i}U_{i+1}=3U_i+C_i,\quad
+S_{i+t}=S_i,\quad U_{i+t}=-U_i,\quad
+\sum_{i<t}\alpha_i=a.
+$$
+
+Every $\alpha_i$ is positive. Without a sign crossing it is $e_i$
+or $f_i$; crossing from positive to negative gives $h_i+f_i$,
+and crossing from negative to positive gives $e_i-h_i$.
+The sum has denominator dividing $D$, and the difference denominator
+divides $M$, as follows from their periodic and antiperiodic returns.
+Since $\gcd(D,M)=1$, the two conductor conditions remain distinct.
+
+For $h_i=H_i\ge0$ the inverse is
+
+$$
+x_i=(S_i+U_i)/2,\qquad x_{i+t}=(S_i-U_i)/2^{H_i+1}.
+$$
+
+Odd integer lifts require
+$S_i+U_i\equiv2\pmod4$ and
+$S_i-U_i\equiv2^{H_i+1}\pmod{2^{H_i+2}}$; positivity
+requires $S_i>|U_i|$. For negative $h_i$, interchange the two
+denominators. The coordinates and congruences belong to one original
+orbit. Choosing them independently, or retaining only the integral
+sum coordinate, does not retain full integer closure.
+
+For $Z_i=A_iS_i+B_iU_i+\gamma_i$, coefficientwise literal target
+exponents $v_i>0$ require
+
+$$
+2^{v_i}A_{i+1}=2^{\alpha_i}A_i,\quad
+2^{v_i}B_{i+1}=2^{\alpha_i}B_i,\quad
+2^{v_i}\gamma_{i+1}=3\gamma_i+1-A_iQ_i-B_iC_i.
+$$
+
+A formal half-period return with nonzero $A$ has
+$A_t=A_0,B_t=-B_0,\gamma_t=\gamma_0$ and $\sum v_i=a$,
+forcing $B=0$ in this particular affine class. This does not exclude
+using $U$ and the inverse lifts to select $A,\gamma,v$.
+Constant $|h|=H$ gives $A=(1+2^H)^{-1}$, $\gamma=0$ and
+recovers [[theory/g0_cycles/L1071_constant_magnitude_half_sum_fold/_index|L1071]].
+Changing heights can have nonzero offsets whose weighted defect
+cancels around the entire return, as L1077 demonstrates.
+
+## What the arithmetic constructions supply
+
+[[theory/g0_cycles/L1072_hankel_literal_half_fold/_index|L1072 gives the constant-forcing Hankel system and resultant]];
+it need not be invertible. [[theory/g0_cycles/L1073_hankel_conductor_prime_image/_index|L1073 gives its image condition at conductor primes]],
+with a converse only at determinant valuation one. This restriction
+does not forbid structural coefficient cancellations or affine offsets.
+[[theory/g0_cycles/L1074_formal_affine_period_constraint/_index|L1074 restricts formally periodic nonzero weights to matching slopes]]:
+with $g=\gcd(K,A)$ the eligible shorter totals are
+$(jK/g,jA/g)$ for $1\le j<g$. Half periods are not the only option.
+
+[[theory/g0_cycles/L1076_odd_last_height_change_obstruction/_index|An odd final height change prevents an unchanged averaged block]],
+but that hypothesis does not cover a longer block with unchanged-height
+padding. L1077 supplies one successful padding pattern.
+[[theory/g0_cycles/L1078_common_one_padding_obstruction/_index|Common-one padding of the competing first excursion fails for every length]].
+These obstructions have different scopes; neither erases the successful
+pattern or its global closure. The [diagnostics](diagnostics.md) retain
+the complete literal decoder, its positive controls, and all named tests.
+
+L1079 gives actual carry paths for the two larger fixtures. Write
+$Z_i=(x_i+b_i)/2^{s_i}$. The exact recurrence is
+
+$$
+b_{i+1}=\frac{3b_i+2^{s_i}-1}{2^{e_i}},\qquad
+s_{i+1}=s_i+v_i-e_i.
+$$
+
+At a half boundary, with raw difference $R=x_0-2^hx_t$, closure is
+$s_t=s_0-h$, $2^hb_t=b_0+R$. The two displayed tables have
+nonnegative integral $s_i$ and positive integral $b_i$. There is
+no proved rule selecting their starts or letters for an arbitrary
+fully integral source, and no decreasing carry potential is held.
+
+For unrestricted coefficients in $\mathbb Z[1/6]$, L1080 gives
+exact reachability by reduced-denominator divisibility. For
+$S_0=F/D$ it is $\gcd(D,F)\mid\rho(v)$; for pure 2/3-power
+slopes it is membership of $\rho(v)$ in the $\langle2,3\rangle$
+orbit of $F\pmod D$. If the source is integral, $F\equiv0\pmod D$:
+the required target must already satisfy $D\mid\rho(v)$.
+Enlarging a coefficient window cannot supply that word. L1081's
+integer-sum counterfeit fails exactly the difference/inverse-lift
+condition and must not be treated as an integer source.
+
+## End-to-end sketch and exact gaps
+
+1. **Proved encoding and consumers.** Take a primitive nontrivial
+   positive integer cycle of globally least odd period $K$.
+   Full closure is $2^A-3^K\mid\rho(w)$; all rotations are positive
+   odd integers, and $A<2K$. A proved nonzero integer residual below
+   one or a shorter nontrivial positive integer cycle is contradictory.
+2. **Proved on small balanced discrepancies; [GAP 1] at large ones.**
+   [[theory/g0_cycles/L1068_rational_shift_crossing_exclusion/_index|L1068]]
+   excludes a non-invariant balanced shift with maximum discrepancy
+   at most two, including odd-order splits. The supplier of a useful
+   residual at larger discrepancies is open.
+3. **Proved constant-magnitude exclusions; [GAP 2] at larger noncoprime heights.**
+   L1071 closes constant absolute half discrepancy when
+   $\gcd(1+2^H,D)=1$, automatically for $H=1,3$. The $H=2$
+   class is already excluded by L1068.
+   [[theory/g0_cycles/L1082_constant_magnitude_twisted_graph_exclusion/_index|L1082 excludes every constant height through twenty]],
+   including noncoprime denominators, by an integral twisted transition graph.
+   At arbitrary height, the separate difference gcd test in
+   [the twisted analysis](twisted_differences.md) is also available.
+   [[theory/g0_cycles/L1083_uniform_constant_height_plus_exclusion/_index|L1083 refutes unrestricted extension of the difference graph at height 31]].
+   [[theory/g0_cycles/L1084_constant_height_small_return_exclusion/_index|L1084 repairs every constant height whose reversals return to crossing seeds]],
+   by a uniform strict decrease using the ordinary sum-coordinate lift.
+   Constant $H\ge21$ with large reversal outputs, outside both gcd tests,
+   remains open.
+4. **Partly repaired changing-height link; [GAP 3] uniform integer selection.**
+   L1077 closes one unbounded family with a strict primitive-period
+   decrease and no lift from 1. L1079 repairs both explicit larger
+   witnesses, but these are rational fixtures. L1080 proves coefficient
+   reconstruction after compatible target selection. Selection from
+   $S$ alone is the refuted supplier L1081. Selection from both coordinates and
+   all lifts of the same fully integral source is open.
+5. **[GAP 4] Other common-divisor cells.** For odd $g>1$ and for
+   all eligible $j$ when $g>2$, no uniform literal shortening or
+   residual supplier is held. A half-period calculation cannot close
+   these cells or justify discarding their other eligible targets.
+6. **[GAP 5] Coprime cells.**
+   [[theory/g0_cycles/L1070_positive_conductor_split_crossing_obstruction/_index|L1070]]
+   blocks every transported two-point crossing in $(K,A)=(306,485)$.
+   The retained four-point fixture in the
+   [[research/g0_cycles/uniform_gcd_cycle_exclusion/shift_crossings/_index|shift-crossing analysis]]
+   has no uniform multipoint supplier. Formal affine slope rigidity
+   does not prohibit other integer-only operations here.
+7. **Proved conditional implication.** Closing all remaining cells by
+   one of the two consumers proves L526. No fixed-height, fixed-block,
+   or finite successful family replaces that uniform obligation.
+
+The changing-height gap's strict weakness relative to L526 is unknown
+and has no independent referee confirmation. The union of all uncovered
+cells is the remaining cycle-exclusion problem, not an easier theorem
+merely because it has been encoded by carries.
+
+## Controls, post-mortem and next construction
+
+[[theory/g0_cycles/L1075_forcing_59_short_cycle_control/_index|The complete short 3x+59 control]] and L1081's $3x+499$
+control rule out forcing-equivariant uniform descent. They fail full
+forcing-one conductor divisibility. The negative $3x+1$ and positive
+$3x-1$ cycles fail the positive-conductor hypothesis; the negative
+cycles also fail positivity. The $5x+1$ controls have multiplier five,
+while the new padded identity has an explicit nonzero multiplier-five
+defect. All seven integer controls are retained in the exact evidence.
+
+The useful repair is the constructed quotient/carry operation. A larger
+affine coefficient search is no longer a plausible uniform supplier:
+its reach is completely described by L1080 and it leaves the zero
+residue class unchanged. The next construction should use the integral
+$U$ and inverse lifts to select $(s_0,b_0,v)$, prove every required
+division integral, close the twisted boundary, and exclude target 1.
+A well-founded choice or decreasing potential is still missing.
+Its first tests are the two positive carry tables, the local pair
+$(329,41)$, and the integer-$S$, noninteger-$U$ counterfeit, which
+must be rejected at its failed lift. Coprime words still need a
+separate multipoint input. The successful repairs leave this mechanism
+live; neither L526 nor a uniform descent theorem has been established.
+===== END wiki/research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/_index.md =====
+
+===== BEGIN wiki/research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/diagnostics.md =====
+---
+name: research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/diagnostics
+desc: "Exact literal decoding, local and global scope tests, adjacent determinants, and rational denominator controls for the reconstruction sketch."
+tags: []
+sources: []
+created: 2026-10-25T01:09:27Z
+updated: 2026-10-25T01:09:27Z
+---
+
+# research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/diagnostics
+
+***
+
+These are scoped calculations supporting the
+[[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/_index|reconstruction sketch]], not uniform suppliers.
+Run the [research evidence](evidence/_index.md) to reproduce them.
+
+## Literal numerator decoding
+
+Given $c,n,A$, recover the first $n-1$ letters recursively using
+$\rho(e)=3^{n-1}+2^{e_0}\rho(e_1,\ldots,e_{n-1})$.
+The tail numerator is odd, so $e_0=\nu_2(c-3^{n-1})$ is forced.
+Reject nonintegral $c$, a nonpositive remainder, or a nonpositive
+exponent. The final numerator must be one. The last exponent is
+$A$ minus the sum of the recovered $n-1$ letters, and must be positive.
+This recovers the unique word at the declared length and total, if one
+exists. It does not require the first $n-1$ letters to sum to $A$.
+All 1,715 words with $1\le n\le6$ and $n\le A\le n+6$
+are positive controls for the decoder.
+
+For the length-20 and length-46 words of [[theory/g0_cycles/L1079_explicit_dyadic_quotient_folds/_index|L1079]], and
+the intermediate length-18 word
+
+```text
+(3, 1, 1, 2, 1, 2, 1, 3, 2, 3, 1, 3, 1, 1, 1, 1, 2, 1)
+```
+
+test every cut and every block length at most half the source length
+whose signed endpoints agree and whose absolute height changes inside.
+The complete counts are:
+
+| Half totals | Return blocks | Odd final change | Literal replacements |
+| --- | ---: | ---: | ---: |
+| (10,16) | 14 | 6 | 0 |
+| (9,15) | 14 | 8 | 0 |
+| (23,37) | 92 | 34 | 4 |
+
+The four replacements occur at phases 9 and 32, lengths 8 and 9.
+The length-eight target is $(2,1,1,1,1,4,2,2)$; length nine appends
+one. They do not cover a complete half return. Testing the averaged
+intercept at every distinct half cut gives no complete half-word
+replacement for any of these three sources. This excludes the
+unchanged averaged starts, not changed starts: L1079 provides the
+latter for the larger two fixtures. All three sources fail full
+integer closure.
+
+Neither the height-three template of L1077 nor the height-one
+calibration below occurs at any phase of these three words, in either
+orientation. The actual integer pair starting at $(329,41)$ has
+height list $(3,3,3,3,1,0,-1)$ over six steps and contains neither
+template. It is a local path, not an integer periodic counterexample.
+
+The height-one calibration is
+
+$$
+e=(u,v,1,1,b),\quad f=(u+1,v-1,1,1,b),\quad
+v^*=(u,1,v-1,4,b-2),
+$$
+
+for $u\ge1,v\ge2,b\ge3$. Equal totals and direct expansion give
+$(\rho(e)+2\rho(f))/3=\rho(v^*)=81+45\cdot2^u+19\cdot2^{u+v}$.
+The evidence checks the 64 choices $1\le u\le4$, $2\le v\le5$,
+$3\le b\le6$. This calibration does not extend the small-discrepancy
+exclusion of L1068.
+
+Nearest-positive-odd rounding fails even on actual local integer paths:
+the pairs $(3,17),(5,13),(1,5)$ have heights $(1,2,1)$ and
+averages $37/3,57/5,11/3$. Rounding gives $(13,11,3)$, but the
+odd Collatz successors of 13 and 11 are 5 and 17. Global closure
+could still support a different correction.
+
+## Adjacent-profile determinant calculation
+
+For integers $h\ge0,a,e\ge1$, put
+
+$$
+F=2^a(1+2^h)^2-2^{2e}(1+2^{h+1})^2.
+$$
+
+For $h\ge1$, $|F|$ is a power of two exactly when $h=1,a=2e$.
+For $h=0$, it is a power of two exactly when $a=2e+1$ or
+$a=2e-2$. To see the first assertion, put $Q=1+2^h$.
+If $a>2e$, divide by $2^{2e}$: at difference one the odd
+factor is $1-2^{2h+1}$, and at differences at least two it is
+at least $4Q-1>1$. If $a<2e$, dividing by $2^a$ leaves an
+odd negative factor of magnitude greater than one. If $a=2e$,
+the remaining magnitude is $2^h(2+3\cdot2^h)$, dyadic exactly
+at $h=1$. For $h=0$, use $F=2^{a+2}-9\cdot2^{2e}$
+and factor the smaller power of two.
+
+The word $(e,a+h-e,e+1,a-h-e-1)$ realizes the adjacent profile
+when all letters are positive. There are 1,569 such realizations
+with $h\le8,a\le24$, of which 31 are dyadic, as predicted.
+This calculation concerns this two-by-two specialization, not every
+Hankel minor or every coefficient denominator.
+
+## Rational denominator controls
+
+For $w=(3,2,1,1,1,1,4,1,1)$, the primitive totals are $(9,15)$,
+all reduced denominators are $2617=32^2+32\cdot27+27^2$, and the
+minimum is $7975/2617>3$. The matching-slope shorter cells are
+$(3,5)$ and $(6,10)$, with conductors 5 and 295, both coprime to
+2617. The complete sets of 6 and 126 words respectively contain
+no integer target. By [[theory/g0_cycles/L1080_affine_reconstruction_denominator_criterion/_index|the denominator criterion]], neither
+cell admits an affine target over $\mathbb Z[1/6]$, at any
+coefficient size. This is not a half-only argument and leaves
+different-total or integer-conditioned operations open.
+
+Replacing period decrease by maximum decrease also has an exact rational
+control. The primitive word $c=(1,2,1,2,2,1,2,2,2)$ has numerators
+
+```text
+10339,16817,13267,21209,16561,13075,20921,16345,12913
+```
+
+over 2617. Any positive odd rational cycle of denominator dividing
+2617 and maximum below $21209/2617$ would correspond to a cycle
+in the complete graph on the 10,604 odd integers $0<n<21209$,
+under $n\mapsto(3n+2617)/2^{\nu_2(3n+2617)}$.
+The evidence resolves every vertex into a cycle or an edge outside
+the interval. Its sole cycle is $n=2617$, representing the fixed
+point 1; the largest distance to an exit is 144. Thus there is no
+smaller nontrivial compatible-denominator target at any period.
+This limits a universal rational affine maximum-decrease repair,
+not a rule conditional on full positive integer source closure.
+
+The six forcing-59 words in [[theory/g0_cycles/L1075_forcing_59_short_cycle_control/_index|L1075]] already have
+forcing-one residual crossings in the discrepancy-at-most-two range.
+The first crossing triples (phase, height, raw residual), in their
+listed order, are
+
+```text
+(3,2,57/59), (3,2,47/59), (3,2,27/59),
+(2,1,11/59), (3,1,1/59), (3,1,17/59).
+```
+
+Each obeys $0<3R<2^h-1$. With forcing 59 both the residual and
+the right side scale by 59, so the actual integer control cycles
+survive. This diagnostic adds no large-discrepancy inequality.
+
+## Required sign and multiplier controls
+
+The evidence reconstructs the positive $3x-1$ cycles through 5 and
+17, the positive $5x+1$ cycles through 13 and 17, and the negative
+$3x+1$ cycles through $-1,-5,-17$. Their primitive totals are
+coprime, so repeated presentations do not produce a strict primitive
+half-period decrease. The three-multiplier controls have negative
+$2^A-3^K$; the negative cycles also fail positivity. The five-multiplier
+controls lie outside the multiplier-three coefficient identities.
+The complete values and exact exponents are retained in the checker.
+===== END wiki/research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/diagnostics.md =====
+
+===== BEGIN wiki/research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/twisted_differences.md =====
+---
+name: research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/twisted_differences
+desc: "Twisted divisibility, constant-height transition graphs, and the exact limits of separate conductor tests and coordinate splicing."
+tags: []
+sources: []
+created: 2026-10-25T02:03:51Z
+updated: 2026-10-25T02:43:02Z
+---
+
+# research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/twisted_differences
+
+***
+
+Use the $S,U,h,\alpha,Q,C,D,M$ notation of
+[[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/_index|the constrained reconstruction interface]].
+The target is still L526. The deductions below are author-recorded.
+
+## Height-lattice divisibility
+
+Suppose $M\mid\rho(w)$, so every $U_i$ is integral, and the word is
+not invariant under its half shift. Let $g$ be the gcd of its nonzero
+heights, $L=2^g-1$, and $B=L/\gcd(L,M)$. Unrolling the difference
+recurrence for a half period gives
+
+$$
+M U_i=-\sum_{j<t}3^{t-1-j}2^{\alpha_i+\cdots+\alpha_{i+j-1}}C_{i+j}.
+$$
+
+Each $C_j$ is divisible by $L$, so $B\mid U_i$. This uses the whole
+quotient $L/\gcd(L,M)$, not just the part of $L$ coprime to $M$.
+Every $U_i$ is nonzero: if a normalized difference vanishes, the two
+2-adic-unit source values first force $h_i=0$, then equality of their
+literal deterministic trajectories forces half-shift invariance.
+
+At a positive-to-negative crossing the recurrence gives $h_i>0$ and
+$0<3U_i<2^{h_i}-1$. A negative-to-positive crossing gives the analogous
+inequality with absolute values. Consequently every crossing must satisfy
+
+$$
+3B<2^{|h_i|}-1. \tag{1}
+$$
+
+Antiperiodicity supplies a crossing. Thus excluding (1) at every possible
+crossing excludes $M$-divisibility. For constant $|h|=H$ with
+$\gcd(2^H-1,M)=1$, it immediately gives a contradiction.
+For $g=1$, $B=1$ and it reduces to the small-crossing obstruction.
+It supplies no general exclusion at a unit crossing of height three.
+
+## A transition condition beyond the gcd bound
+
+The next literal exponent is additional information. At constant $|h|=H$,
+a change of the height's sign forces $\alpha\ge H+1$. Scaling the
+integral difference by the 3-part of $2^H-1$ gives the odd-integer graph
+in [[theory/g0_cycles/L1082_constant_magnitude_twisted_graph_exclusion/_index|L1082, which excludes every constant height from one through twenty uniformly in period]].
+This includes noncoprime cases left by both the sum fold and (1).
+The cases $H=4$ at $(t,a)=(20,38)$ and $H=6$ at $(9,15)$ are
+excluded by the explicit two- and four-vertex graphs. No search through
+words of those lengths is needed.
+
+The exact height-31 counterexample refuting
+[[theory/g0_cycles/L1083_uniform_constant_height_plus_exclusion/_index|L1083]]
+also refutes the unrestricted all-height graph exclusion.
+For $c=2^{31}-1$, the normal trajectory from 1 reaches $-1$ after
+$11545611$ steps, the last of valuation 32. Reversing that last output
+closes the graph walk with one reversal. The reconstructed primitive
+word has constant height magnitude 31 and full $M$-divisibility, but
+one source value lies strictly between 1 and 2. Strict decrease of the
+crossing seed is false; full source integrality is not contradicted.
+
+## A uniform repair using both coordinates
+
+[[theory/g0_cycles/L1084_constant_height_small_return_exclusion/_index|L1084 proves uniform decrease of an ordinary source value between small returns]].
+Write $B=2^H$, $b=3^{\nu_3(B-1)}$ and $c=(B-1)/b$.
+For a normal segment from a crossing seed $r$ to $-s$, followed by
+a reversal to another crossing seed $s$, let $n$ be its length,
+$A$ its exponent total and $\mu=3^n/2^A$. Its proof gives
+
+$$
+0<3r,3s<c\quad\Longrightarrow\quad \mu<1/2.
+\tag{2}
+$$
+
+The arithmetic estimate covers every height and every segment length.
+If the word numerator exceeds $3^n$, (2) follows directly from
+$c\rho=3^nr+2^As$. The only smaller-numerator prefixes are all ones
+or ones followed by a penultimate 2. Their final large valuation
+forces respectively $n=\nu_2(c-r)<H$ or $n-1=\nu_2(c-r)<H$,
+which also gives (2).
+
+The inverse source coordinate at a reversal output is
+$Y=(S-br)/(2B)$, an actual positive odd integer for a full integer
+source. Keeping the sum recurrence gives the exact return
+
+$$
+Y'=\mu Y+\frac{\mu r+s/B}{c}<Y\qquad(Y\ge1).
+\tag{3}
+$$
+
+Thus a fully integral constant-height cycle cannot have every reversal
+output in the positive crossing-seed range. It must have a reversal
+from $W=-z$ to a positive $s\ge c/3$, forcing
+$bz\ge(B-1)(2B-3)/9$. This is a uniform necessary large excursion,
+not an exclusion of all such excursions. The height-31 counterword
+has the small return $r=s=1$ and is correctly rejected by (3).
+
+The first local test of an automatic small-output repair is false:
+the positive integer pair $(213,35)$ at height 3 has literal next
+values $(5,53)$, exponents 7 and 1, and the permitted normalized
+reversal $-67\to13$. Its output exceeds the seed range for $c=7$.
+These are local integer trajectories, not a globally closed source.
+Hence a new bound on the large returns must use global closure;
+it cannot follow from those single-step lift congruences alone.
+
+Constant $H\ge21$ outside the sum-fold gcd condition, (1), and the
+small-return theorem remains open. Changing heights require a further
+operation, since both the forcing and the normalization can change.
+
+## What the two conductor conditions do and do not imply
+
+For an original rational source word, $S$-integrality is the $D$ condition
+and $U$-integrality is the $M$ condition. The inverse odd-lift congruences
+already hold in the localization at 2, because the original source values
+are 2-adic units. If both coordinates are ordinary integers, the inverse
+formulas therefore give ordinary odd integers. This does not license
+discarding the inverse congruences when constructing an independent target:
+the observation assumes that the coordinates came from the same source word.
+
+At an integer source value, an affine target over $\mathbb Z[1/6]$ is
+integral. [[theory/g0_cycles/L1080_affine_reconstruction_denominator_criterion/_index|The exact denominator criterion]]
+therefore requires an integral target word before it constructs the
+coefficient loop. It does not select such a word. This is also not a
+prohibition on a selection rule using the full $M$ condition: the final
+congruence for a selected target can depend only on its conductor even
+when the rule selecting it used other information.
+
+Nor is a general shorter target's conductor confined to $D$. At source
+totals $(K,A)=(18,30)$, the matching-slope target $(12,20)$ has conductor
+$517135$, with gcd 5 with $D=13085$ and gcd 59 with $M=52451$.
+These are only eligible totals, not a constructed integral target.
+
+The six forcing-59 words from L1075, read with forcing one, satisfy the
+$D$ condition at $(t,a)=(3,5)$ but not the $M$ condition. No positive
+three-letter word of total five has numerator divisible by five: the
+six numerators are $19,23,29,31,37,49$. This refutes a supplier using
+only that $D$ condition. The three rational unit witnesses at
+$(t,a)=(10,16),(9,15),(23,37)$ satisfy the $M$ condition but not
+the $D$ condition, with crossings $(|h|,|U|)=(3,1)$. They refute a
+claim that the raw crossing difference alone must have magnitude below one.
+Neither control refutes a supplier using full integer closure, and neither
+is an impossibility theorem for every expression involving $U$.
+
+## Mixed-coordinate splice test
+
+A fixed coefficientwise affine half-period map has no $U$ term by the
+return equations on the interface page. A nonlinear test is to take the
+smaller of the two normalized terms in $S$, then remove its power of two
+to obtain an odd source value. It chooses $x_{i+t}$ when $U_i>0$ and
+$x_i$ when $U_i<0$.
+
+Assume $M\mid\rho(w)$, so the crossing difference is an odd integer.
+At a positive-to-negative crossing, write $x_i=2^H y+r$, where
+$y=x_{i+t}>0$ and $r=U_i>0$. The crossing gives $3r<2^H-1$.
+Since $y$ is a 2-adic unit, the current exponent is
+$e=\nu_2(3r+1)<H$. The selected odd values across the splice are
+
+$$
+y\longmapsto x_{i+1}
+ =3\,2^{H-e}y+\frac{3r+1}{2^e}>3y+1.
+$$
+
+This cannot be a literal positive-exponent $3x+1$ step. At the unit
+crossing $(H,r)=(3,1)$ it is $y\mapsto6y+1$.
+For the opposite choice, the larger normalized term, the splice is
+$x_i\mapsto y_{i+1}$ and
+
+$$
+\frac{3x_i+1}{y_{i+1}}
+ =2^f\left(2^H-\frac{2^H-3r-1}{3y+1}\right),
+$$
+
+where $f$ is the opposite source exponent. For an integer source $y\ge1$,
+this lies strictly between $2^{f+H-1}$ and $2^{f+H}$, so it also cannot
+be a literal step. These failures concern the proposed splice.
+They do not contradict the existence of the source cycle.
+
+Grouping more steps while keeping a target start equal to a phase of the
+same primitive source cannot repair a strictly shorter literal return:
+determinism would give that source value a shorter primitive period.
+A useful correction must change the values, as L1077 and L1079 do.
+
+A bounded rounding correction of the changing average also fails as a local
+repair. For every integer $k\ge0$, take the two independent integer starts
+$x_0=329+4608k$ and $y_0=41+576k$, with initial height 3.
+Their first four exponent lists are $(2,1,1,3)$ and $(2,1,1,1)$,
+so the heights are $(3,3,3,3,1)$. The initial average is the odd integer
+$z_0=(x_0+8y_0)/9=73+1024k$. Its own literal four-step orbit has
+the first list and ends at $z_4=47+648k$. The new average is
+$S_4/Q_4=141+1944k=3z_4$. Thus its difference from the literal target is
+$94+1296k$, unbounded with this fixed excursion and fixed denominator data.
+All identities follow by four substitutions; no asymptotic estimate is used.
+These are integer local trajectories, not globally closed source cycles.
+They rule out a uniform bounded-error repair that starts at the exact
+average and follows literal steps. They do not rule out a changed initial
+value, larger nonlocal corrections or a rule consuming global closure.
+
+## Second-fold test
+
+Folding the sum loop again retains its actual forcings. For second-level
+height $\ell_i$ its twisted forcing is
+
+$$
+C'_i=2^{-\min(\ell_i,0)}(Q_i-2^{\ell_i}Q_{i+t/2}).
+$$
+
+For the $(10,16)$ half-cell witness with full word
+$(2,1,2,1,2,1,4,2,1,3,1,1,1,1,1,1,1,2,3,1)$,
+the second height list is
+$(0,-1,-1,-1,1,0,1,1,1,-1)$ and the forcing list is
+$(7,8,1,-3,-3,-7,-8,-1,3,3)$. Its gcd is one. The second plus factor
+is 499; the crossing twisted value is $-699/499$, at forcing 7.
+Thus the hoped-for common forcing divisor is absent in this first test.
+The $(9,15)$ and $(23,37)$ half cells cannot be split this way because
+their lengths are odd. Full original integer closure would make the
+second twisted values integral, but no bound excluding their possible
+crossings is supplied here. The tower repair remains open at that input.
+===== END wiki/research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/twisted_differences.md =====
+
+===== BEGIN wiki/research/g0_cycles/half_coordinate_integrality/_index.md =====
+---
+name: research/g0_cycles/half_coordinate_integrality
+title: Exact integrality in the two half coordinates
+desc: >-
+  The normalized half sum and difference split the original reduced
+  denominator exactly. Inverse binary congruences accept rational words;
+  a height-bounded residue test recovers ordinary integrality but leaves
+  uniform positive-word strictness open.
+tags: []
+sources: []
+created: 2026-10-25T02:00:00Z
+updated: 2026-10-25T02:03:45Z
+---
+
+# Exact integrality in the two half coordinates
+
+[[research/g0_cycles/_index|..]]
+
+[[research/g0_cycles/half_coordinate_integrality/evidence/_index|evidence/]]: Exact denominator splits, inverse congruences, height-bounded residues, primitive rational fixtures, finite integer shadows and signed controls.
+
+***
+
+This author-recorded argument tests whether simultaneous inverse constraints
+on normalized half coordinates supply an arithmetic certificate for
+[[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|positive integer cycle exclusion]].
+The exact denominator decomposition below identifies the missing ordinary
+integer input. The binary congruences alone do not supply it. A bounded
+residue repair is exact, but its uniform strictness remains unproved.
+No cycle-exclusion conclusion or independent verification is asserted.
+
+The existing
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/integral_lattice/_index|cycle-lattice argument retains the full conductor as a single cyclic obstruction]]:
+the edge matrix has determinant Delta, coprime power-of-two and
+power-of-three maximal minors, and cyclic cokernel of order Delta. The
+forcing vector's class has order equal to the original reduced denominator.
+The calculation here shows how that obligation divides between two
+coprime half factors. It does not add an independent closure condition.
+It complements
+[[theory/g0_cycles/L1071_constant_magnitude_half_sum_fold/_index|the scoped literal half fold]],
+whose integer descent requires constant absolute discrepancy and its stated
+coprimality condition.
+
+## Exact denominator decomposition
+
+Let w=(e_0,...,e_(2t-1)) have positive integer letters and total 2a,
+with Delta=2^(2a)-3^(2t)>0. All indices of the word are cyclic. Put
+
+    D=2^a-3^t, M=2^a+3^t, Delta=DM,
+    E_(i,j)=sum_(0<=k<j)e_(i+k),
+    rho_i=sum_(0<=j<2t)3^(2t-1-j)*2^E_(i,j),
+    x_i=rho_i/Delta,
+    h_i=sum_(0<=j<t)e_(i+j)-a,
+    l_i=max(-h_i,0), r_i=max(h_i,0),
+    S_i=2^l_i*x_i+2^r_i*x_(i+t),
+    U_i=2^l_i*x_i-2^r_i*x_(i+t).
+
+Write den(x) for the positive reduced denominator of a rational number.
+The identity 2^e_i*rho_(i+1)=3rho_i+Delta shows that every rotation
+has the same reduced denominator q, since 2 and 3 are units modulo Delta.
+The half factors are positive and coprime: their common divisor is odd,
+and divides both 2*3^t and 2^(a+1), so is one.
+
+Since h_(i+1)=h_i+e_(i+t)-e_i and h_(i+t)=-h_i, the normalized equations are
+
+    alpha_i=e_i+min(h_(i+1),0)-min(h_i,0),
+    Q_i=2^l_i+2^r_i=1+2^|h_i|,
+    C_i=2^l_i-2^r_i,
+    2^alpha_i*S_(i+1)=3S_i+Q_i,
+    2^alpha_i*U_(i+1)=3U_i+C_i,
+    S_(i+t)=S_i, U_(i+t)=-U_i, sum_(i<t)alpha_i=a.
+
+Each alpha_i is a positive integer. If both discrepancies are
+nonnegative, it is e_i; if both are nonpositive, it is e_(i+t).
+At a crossing from negative to nonnegative it is e_i-h_i>0;
+at a crossing from nonnegative to negative it is e_(i+t)+h_i>0.
+The half sum of the alphas is a by telescoping the two min terms.
+
+The periodic and antiperiodic returns give den(S_i)|D and den(U_i)|M.
+Their definitions also give den(S_i)|q and den(U_i)|q. The inverse
+equations are
+
+    x_i=(S_i+U_i)/2^(l_i+1),
+    x_(i+t)=(S_i-U_i)/2^(r_i+1).
+
+As q is odd, these imply q|lcm(den(S_i),den(U_i)). The two coordinate
+denominators are coprime, and their product also divides q. Consequently,
+at every cut,
+
+    den(S_i)=gcd(q,D),
+    den(U_i)=gcd(q,M),
+    q=den(S_i)*den(U_i).                                  (1)
+
+These are equalities of reduced denominators. In particular, for
+coordinates obtained from this same fixed word,
+
+    every x_i is an ordinary integer
+      iff S_i and U_i are ordinary integers at one cut.    (2)
+
+Once (2) holds, reducing the literal source equations modulo two gives
+oddness of all original phases, hence exact valuations. Positivity follows
+from Delta>0 and the positive word. Independently chosen integers S and U
+do not satisfy this statement: they must be the actual coordinates of the
+same original rational cycle.
+
+There is also a direct numerator identity. Let F_j=sum_(i<j)alpha_i and
+
+    B_S=sum_(j<t)3^(t-1-j)*2^F_j*Q_j,
+    B_U=sum_(j<t)3^(t-1-j)*2^F_j*C_j.
+
+Then S_0=B_S/D and U_0=-B_U/M. Recombining the coordinates gives
+
+    M*B_S-D*B_U=2^(l_0+1)*rho_0.                          (3)
+
+Since D and M are coprime and odd, (3) implies
+gcd(D,B_S)=gcd(D,rho_0) and gcd(M,B_U)=gcd(M,rho_0).
+The two vanishings are an exact factorization of the full-conductor test,
+not independent random data or additional arithmetic premises.
+
+## Inverse congruences and rational controls
+
+Every positive exponent word already has all x_i in the odd units of Z_2:
+rho_i and Delta are odd. Thus every such rational word satisfies
+
+    S_i+U_i = 2^(l_i+1) modulo 2^(l_i+2),
+    S_i-U_i = 2^(r_i+1) modulo 2^(r_i+2).                 (4)
+
+Residues of rationals with odd denominator use its inverse modulo the
+indicated power of two. Also S_i>|U_i| for every positive rational source.
+Neither (4) nor this positivity distinguishes ordinary integer coordinates
+from rational coordinates with odd denominator.
+
+A primitive sum-only counterfeit makes the missing condition explicit:
+
+    w=(1,2,2,2,4,1,1,1,1,1), D=13, M=499,
+    S=(163,249,189,143,108),
+    U=(1257,139,-769,-951,-838)/499,
+    B_S=2119, B_U=-1257,
+    q=499, den(S)=1, den(U)=499, min x=5005/499>10.
+
+It satisfies the normalized periodic and antiperiodic equations, positivity
+and all inverse congruences in (4). It fails ordinary integrality of U,
+precisely the plus-factor test M|B_U. It is not a counterexample to a
+construction whose premise includes ordinary integer U.
+
+Arbitrarily long finite integer shadows do not supply closure either.
+For any positive r, choose a positive odd integer N congruent to x_0
+modulo 2^(2ar+1). After a prefix of exponent sum E, the difference from
+the corresponding rational phase is 3^j*(N-x_0)/2^E. Inductively its
+2-adic valuation exceeds the next prescribed exponent, so the next
+r repetitions of w have exactly the prescribed valuations. They do not
+close: the r-fold affine word has the same unique fixed point x_0,
+which is not an ordinary integer. For the displayed witness one
+repetition starts at 23723 and ends at 21383. The evidence also constructs
+four- and seventeen-repetition shadows. This is a finite-orbit statement,
+not an integer periodic realization retaining the same half sums.
+
+The converse temptation also fails. Integral U does not force the original
+word to be repeated. Two primitive positive words have the opposite split:
+
+    (t,a)=(10,16): D=6487, M=124585,
+    q=den(S)=6487, den(U)=1,
+    B_S=873447, B_U=-124585, min x=54185/6487>3;
+
+    (t,a)=(23,37): D=43295774645, M=231582132299,
+    q=den(S)=43295774645, den(U)=1,
+    B_S=3162214784199, B_U=-1621074926093,
+    min x=255759507371/43295774645>5.
+
+Their complete words are fixed executable inputs in `evidence/main.py`;
+no search is needed to reconstruct either witness. Neither has an ordinary
+integer full lift.
+
+## A height-bounded residue repair
+
+The preceding failure does not obstruct every use of binary residues.
+An ordinary integer in a bounded interval can be isolated by sufficiently
+precise residue information. Suppose the actual S_0 is an ordinary positive
+integer, |U_0|<S_0, and U_0=-B_U/M. Choose B with
+
+    2^B>2*M*S_0,
+
+and let r_B be the centered integer representative of U_0 modulo 2^B. Then
+
+    |r_B|<S_0 iff U_0 is an ordinary integer.              (5)
+
+If the left side holds, M*r_B+B_U is divisible by 2^B and has absolute
+value M*|r_B-U_0|<2*M*S_0<2^B. It is zero, so r_B=U_0.
+Conversely, an integral U_0 is inside the centered residue interval and
+is its own representative. This uses an ordinary integer representative
+and an archimedean bound, beyond the congruence assertions in (4).
+
+For the counterfeit, B=18 and r_B=47283, outside (-163,163), so this
+repair rejects its missing integer lift. But (5) is equivalent to M|B_U.
+On an integral source the residue lies inside the interval. An exclusion
+requires proving that it lies outside for every nontrivial primitive
+positive word with integral S. No such uniform residue bound is supplied.
+Increasing the bit precision alone does not supply that estimate.
+
+This is the same missing strictness, in a different coordinate chart, as
+the distinction exposed by
+[[theory/g0_cycles/L1118_fixed_modulus_auxiliary_completeness/_index|the qualified fixed-modulus completeness result]].
+That result supplies certificates for nonintegral words under its stated
+conditions; it does not establish their nonintegrality. Neither result
+precludes a new construction proving the required strictness.
+
+## Finite scope, controls and remaining gap
+
+The complete positive-word cell (K,A)=(10,16) has 5005 words. The exact
+denominator counts are:
+
+| (den(S), den(U)) | Words | Primitive words |
+| --- | --- | --- |
+| (1, 499) | 410 | 410 |
+| (13, 1) | 35 | 0 |
+| (13, 499) | 4560 | 4560 |
+
+No word has both denominators one, and all 410 integral-S words fail the
+bounded-U test. The larger primitive fixtures show why the repeatedness
+of the 35 words cannot be extrapolated. The cell contains ten one-block
+and 225 two-block presentations. Their nonintegrality is a finite check,
+not a universal proof for one- or two-block cycles.
+
+Seven literal controls are checked in doubled presentations: the 3x-1
+cycles through 5 and 17, the negative 3x+1 cycles through -1, -5 and -17,
+and the 5x+1 cycles through 13 and 17. Each has q=den(S)=den(U)=1.
+The positive controls have U=0 and pass the bounded test. The negative
+controls are outside its positivity premise, while their exact integer
+denominator split is accepted. No comparison-map cycle is excluded.
+
+Run from the repository root:
+
+```sh
+uv run --no-sync python -O wiki/research/g0_cycles/half_coordinate_integrality/evidence/main.py
+```
+
+The deterministic evidence uses exact integers and fractions. It checks
+the normalized equations, denominator identities, recombination and inverse
+congruences throughout the finite cell, the bounded-lift subdomain, three
+primitive rational fixtures, three finite integer shadows and seven literal
+controls. It takes seconds and reads no cached success output. The universal
+statements (1)-(5) are supported by the proofs above, not by the enumeration.
+
+For an exclusion in the primitive even-even class, one must force M not to
+divide B_U once S is integral, or use full integral S,U to construct a
+smaller nontrivial integer cycle. The former is precisely integer exclusion
+on that class; the latter needs a new target-selection operation. No
+reduction of all remaining period and exponent cells to this class is
+proved here, and no strictly weaker keystone is claimed.
+
+The attempted extra inverse information is redundant on the rational
+domain. The height repair distinguishes the counterfeit but recovers
+the same full ordinary-integer predicate. A larger bit window or more
+linear congruences, by themselves, do not prove the missing strictness.
+A construction using full integer S,U remains possible and is not refuted
+by these rational fixtures. No concrete uniform selector follows from
+these completed tests, and no uniform-to-per-block Diophantine reduction
+is obtained.
+===== END wiki/research/g0_cycles/half_coordinate_integrality/_index.md =====
+
+===== BEGIN wiki/research/g0_cycles/affine_reconstruction/_index.md =====
+---
+name: research/g0_cycles/affine_reconstruction
+desc: >-
+  Affine reconstruction of positive rational cycles is equivalent to denominator
+  divisibility. Explicit primitive rational cycles defeat block descent at a
+  fixed slope and maximum descent at every slope and period. The integer-only
+  supplier remains equivalent to the open cycle target.
+tags: []
+sources: []
+created: 2026-10-25T00:50:00Z
+updated: 2026-10-25T00:51:36Z
+---
+
+# research/g0_cycles/affine_reconstruction
+
+[[research/g0_cycles/_index|..]]
+
+[[research/g0_cycles/affine_reconstruction/evidence/_index|evidence/]]: Exact affine loops, complete lower-block targets and a finite ranking of all smaller-maximum rational states.
+
+***
+
+This is an author-recorded research argument with complete algebraic deductions
+and exact finite reductions at their stated scopes. It examines arbitrary
+translations as a repair of
+[[research/g0_cycles/synchronous_mixing/_index|the cyclic-module obstruction to
+synchronous mixing]]. It does not prove
+[[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526, the exclusion of
+nontrivial positive integer cycles]], or change any claim's standing.
+
+## Exact reachability
+
+Let e be a positive exponent word of length K, total A, with
+
+    D = 2^A - 3^K > 0,
+    rho(e) = sum_(0<=i<K) 3^(K-1-i) 2^(e_0+...+e_(i-1)),
+    G_e = gcd(D,rho(e)), q_e = D/G_e.
+
+The odd states x_i have common reduced denominator q_e, prime to six, and
+satisfy 2^e_i x_(i+1)=3x_i+1. This follows directly by composing the affine
+branches and rotating the word. The recurrence also proves that the numerator
+of every reduced odd state is odd. Thus an integral target really has the
+prescribed exact valuations.
+
+For two rational numbers x=n/q and z=m/r in lowest terms with q,r positive
+and prime to six, the following conditions are equivalent:
+
+1. z=a*x+b for a,b in Z[1/6].
+2. r divides q.
+3. z=a*x+b for some integers a,b.
+
+Necessity follows prime by prime. At any prime p dividing r, a and b are
+p-integral, so v_p(z)>=min(v_p(x),0)>=-v_p(q). For sufficiency choose a
+solving a*n=m*(q/r) modulo q, possible because gcd(n,q)=1, and set
+b=(m*(q/r)-a*n)/q. This also handles q=1. The same necessity holds for
+an affine combination of any number of phases sharing denominator q.
+More generally, coefficients whose denominators are coprime to the target's
+conductor satisfy the same valuation argument. This is a statement about
+these coefficient classes; it does not cover nonlinear or integer-conditioned
+division rules.
+
+Consequently, for two words e,v in the same cell (K,A), unrestricted
+transported affine reconstruction with admissible periodic translations exists
+exactly when
+
+    q_v | q_e, equivalently G_e | rho(v).                       (A)
+
+The necessity is already true at a single phase. For a constructive converse,
+choose an integer a solving
+
+    a*(rho(e)/G_e) = rho(v)/G_e  (mod D/G_e),
+
+and put d_0=(rho(v)-a*rho(e))/D, an integer. Define
+
+    E_i=sum_(j<i)e_j, V_i=sum_(j<i)v_j,
+    w_i=a*2^(E_i-V_i),
+    z_i=w_i*x_i+d_i,
+    2^v_i d_(i+1)-3d_i=1-w_i.                                  (B)
+
+All w_i,d_i are dyadic. Starting from z_0=rho(v)/D, equation (B) makes z
+the literal v-orbit. Since E_K=V_K and both orbits close, w_K=w_0 and
+d_K=d_0: the entire coefficient loop is periodic. The target is positive
+by its word formula. If the source is integral, z belongs to Z[1/2], while
+its reduced denominator divides the odd number D; hence z is integral.
+The same argument for arbitrary admissible affine mixtures gives no larger
+reachability set than (A). Arbitrary periodic translations have removed the
+extra cyclic-module obstruction, leaving precisely the closure gcd.
+
+The explicit use of source integrality is the intersection of the affine
+coefficient ring with the target's odd-denominator rational orbit. A rational
+or 2-adic source alone does not supply this intersection.
+
+## The mod-7 obstruction is repaired
+
+For
+
+    e=(1,1,1,1,2,3,1,3), v=(1,1,1,1,1,1,1,6),
+    D=1631, rho(e)=8833, rho(v)=6305,
+
+G_e=1, so (A) admits the one-block target. One exact reconstruction is
+
+    a=310,
+    w=(310,310,310,310,310,620,2480,2480),
+    d=(-1675,-2667,-4155,-6387,-9735,-14757,-22445,-34907).
+
+Every equation (B) holds. This repairs the earlier synchronous mod-7 failure;
+that earlier failure must not be used against affine translations. Similarly,
+(1,2,2) maps to (1,1,3) with w=(3,3,6), d=(-10,-16,-25). These examples
+are literal diagnostics, not a fresh universal proof of the one/two-block
+base cases. The whole-target sketch below retains the explicitly qualified calibration.
+
+## A primitive three-block obstruction survives all translations
+
+Take
+
+    e_*=(3,2,1,1,1,1,4,1,1), (K,A)=(9,15),
+    D=13085, rho(e_*)=125785, G=5, q=2617.
+
+Its odd states, with denominator 2617, have numerators
+
+    (25157,9761,7975,13271,21215,33131,51005,9727,15899).
+
+The unique letter 4 makes the word primitive. It has three odd/even blocks,
+minimum 7975/2617>3 and A<2K. Thus the obstruction is not caused by allowing
+small positive states absent from a nontrivial integer cycle. It is still a
+rational cycle, not an integer counterexample.
+
+No same-cell target with fewer than three primitive blocks has rho divisible
+by five. Here is an analytic explanation of the direct one/two-block part.
+Modulo five, 2/3=-1. Rotate a word with two blocks so one exceptional
+exponent is last and the other is at r-1. Then
+
+    rho/3^(K-1) = sum_(i<r)(-1)^i + 2^b sum_(r<=i<K)(-1)^i  (mod 5),
+
+where b is the first excess exponent. If K is odd, exactly one of the two
+alternating sums is one and the other is zero. The result is 1 or 2^b,
+never zero. A one-block word gives the same conclusion directly. This holds
+for every odd K, not just K=9.
+
+A target of primitive length p in the cell (9,15) has repetition count
+dividing gcd(9,15)=3. The only additional shorter possibility has (p,a)=(3,5),
+repeated three times. Its primitive conductor is 5 and its one/two-block
+numerator is nonzero modulo 5. The repeating factor is D/5=2617, also nonzero
+modulo 5, so it does not restore cancellation. Thus every target of lower
+primitive block count fails (A).
+
+The checker independently enumerates all 3003 words in this cell. Exactly
+195 have lower primitive block count: 9 one-block, 180 two-block, and six
+repeated presentations of the two primitive three-letter necklaces. All
+195 have nonzero rho modulo five. Counting only the first 189 would miss the
+primitive-period issue.
+
+## Arbitrary repetition does not restore a lower-block target at this slope
+
+Repetition leaves q unchanged. Any target of the same slope A/K=5/3 has
+(K,A)=(3t,5t) for some positive integer t. Suppose it has at most two
+primitive blocks and reduced denominator dividing q=2617. Work with its
+primitive word; its t is still a positive integer.
+
+Every positive odd state is n/q for an integer n>=1, hence x>=1/q.
+For a run of r odd shortcut steps beginning at x>0, write y_0=x and
+y_(j+1)=(3y_j+1)/2. Then y_j+1=(3/2)^j(x+1), and
+
+    product_(j<r)(1+1/(3y_j))
+       = (x+1-(2/3)^r)/x < 1+1/x <= q+1.                     (C)
+
+Partition the odd states of the cycle into its m shortcut odd/even blocks.
+The final odd step in a block precedes the even steps; (C) concerns its
+input and therefore applies to that entire block. Multiplying the block
+bounds and using the exact cycle product gives
+
+    (32/27)^t = 2^A/3^K
+       = product_i(1+1/(3x_i)) < (q+1)^m <= 2618^2.            (D)
+
+Exact integers satisfy 32^93>2618^2*27^93. Thus t<=92. This is an elementary
+bound on this fixed rational fixture and these two block counts, not a new
+per-m reduction proposed as a proof of L526.
+
+For each 1<=t<=92, put K=3t and B=2t. Up to rotation, a one-block word
+has numerator
+
+    rho_1=3^K-2^K.
+
+Splitting the numerator sum into its two geometric sums shows that every
+two-block word has odd-run lengths r,K-r and excess even counts s,B-s,
+with 1<=r<K, 1<=s<B, and numerator
+
+    rho_2=3^(K-r)(3^r-2^r) + 2^(r+s)(3^(K-r)-2^(K-r)).       (E)
+
+The target denominator divides q exactly when
+
+    (2^(5t)-3^(3t)) | q*rho_j.
+
+The exact check tests all 92 one-block cases and all 1,561,562 oriented
+two-block cases; none satisfies this divisibility. It compares (E) against
+the direct word formula throughout t<=4. Equations (C)-(E) and the complete
+integer remainder prove that no lower-block target of slope 5/3 exists for
+e_* at any repeated presentation. Finite affine chains preserve denominator
+divisibility and cannot evade this conclusion when their final target has
+that slope, regardless of intermediate block counts, maxima or slopes.
+
+## Changing the rank works once, then changing the slope cannot help it
+
+The word e_* does admit a smaller-maximum target:
+
+    c=(1,2,1,2,2,1,2,2,2),
+    numerators=(10339,16817,13267,21209,16561,13075,20921,16345,12913),
+    q=2617.
+
+This primitive binary word has minimum 10339/2617>3 and maximum
+21209/2617<51005/2617. Condition (A) holds. An exact affine loop uses a=1235
+and
+
+    w=(1235,4940,4940,4940,2470,1235,1235,4940,2470),
+    d=(-11868,-18419,-15049,-25043,-20017,-15630,-24062,-18355,-15001).
+
+Its block count increases from three to six, so this is specifically a
+maximum-rank repair. It cannot be described as block descent.
+
+For c itself there is no smaller nontrivial positive target of denominator
+dividing 2617, at any slope, any period or any number of blocks. This follows
+from a complete finite functional graph, not a cutoff on period.
+
+Represent every such rational odd state as n/2617. Having maximum less than
+21209/2617 is exactly the finite vertex condition
+
+    V={1,3,5,...,21207},  |V|=10604.
+
+The literal successor is f(n)=(3n+2617)/2^v2(3n+2617). The checker constructs
+an integer rank on all V, with rank(2617)=0, rank(n)=1 for edges exiting V,
+and rank(n)=rank(f(n))+1 for every remaining n other than 2617. It verifies
+every edge and all 10,604 vertices; its largest rank is 144. The only cycle
+left in this graph is 2617->2617, the trivial rational value 1. Therefore
+there is no smaller nontrivial target, including a target with denominator
+one, a different period, or a different exponent total. A repeated source or
+a finite chain of admissible affine combinations still has final denominator
+dividing 2617, so neither evades this result.
+
+This is stronger than binary-word rigidity for positive mixtures: translations,
+signed coefficients and changes of clock are all permitted by the stated
+denominator-preserving target class. It remains a failure of the all-rational
+supplier. It does not refute an operation that uses full source integrality
+in a way outside this coefficient class.
+
+## Controls and exact consequence for L526
+
+The checker literally retains the positive 3x-1 cycles through 5 and 17,
+the negative 3x+1 cycles through -1,-5,-17, the trivial positive 3x+1 cycle,
+and the 5x+1 cycles (13,33,83), (17,43,27). For multiplier p and forcing b,
+the affine correction becomes 2^v d_next-p*d=b*(1-w). The two 5x+1 controls
+are admitted in both directions using integer coefficients. The ring Z[1/6]
+is not automatically admissible for a general multiplier-five target whose
+conductor may be divisible by three. No theorem here excludes the controls; the
+small-block base and positive multiplier-three domain are indispensable in
+the intended contradiction.
+
+On an actual nontrivial positive integer source, q=1. A well-founded descent
+to a literal positive nontrivial integer cycle with smaller maximum, or to a
+smaller primitive block count using the qualified base, would prove L526.
+Its uniform supply is still target-equivalent, not a weaker keystone. The
+new exact affine solver is a concrete tool for that equivalent form, but its
+reachability criterion at q=1 requires the desired target already to be
+integral. It does not produce one. The all-rational supplier proposed to
+make that task easier is false at the two stated ranks.
+
+Post-mortem: allowing arbitrary translations was a real repair of the extra
+mod-7 cyclic component. It then exposed a genuine closure-gcd restriction.
+Repetition cannot reach the calibrated base for e_* at the preserved slope.
+Changing rank reaches c, and the complete bounded graph closes the proposed
+changing-slope maximum repair at c. Further coefficient searches within this
+affine class cannot alter either existence result. An integer-conditioned
+operation outside the class, or a different arithmetic certificate, remains
+possible; no concrete closing construction of the former is held. Changing-height reconstruction and additive norm selection have separate
+interfaces; the present obstruction supplies neither their needed constructions
+nor a refutation of them.
+
+## Whole-target argument and exact gaps
+
+The target is that every positive periodic point of the shortcut map
+T(n)=n/2 for even n and T(n)=(3n+1)/2 for odd n is 1 or 2.
+
+1. A hypothetical nontrivial positive integer cycle has a primitive accelerated
+   word e, length K, total A, positive conductor D=2^A-3^K, and states
+   x_i=rho_i/D with full D|rho_i. Each x_i is an odd integer at least 3.
+   Multiplication of the recurrence gives 2^A=product_i(3+1/x_i)<4^K,
+   hence A<2K. Its primitive odd/even block count is m=#{i:e_i>1}.
+   Primitivity need not imply gcd(K,A)=1.
+
+2. For a least-block contradiction, retain
+   [[theory/g0_cycles/L1136_unit_offset_pair_supplier/_calibration|the complete
+   one/two-block U calibration]], conditional on the explicitly imported
+   L328/Rhin inequality Lambda>log(2)/(360 K^(133/10)). This includes an
+   unbounded-tail argument and its finite remainder. On an integer source,
+   the calibrated nonzero U certificate has absolute odd part both an integer
+   and less than one, a contradiction. Thus the least-block countercycle has
+   m>=3 on that qualified input. **[GAP 1: the present affine operation alone
+   does not reprove that universal calibration.]** The diagnostic examples
+   below are not a replacement for the qualified input.
+
+3. The exact reachability argument below solves fixed-source, fixed-target
+   affine reconstruction. Its integrality consumer uses one integer source:
+   the literal target's denominator is both supported on {2,3} and prime to
+   six, so it is one. The target word guarantees positivity and exact
+   valuations. Preserving A/K<2 prevents a repetition of the trivial word.
+
+4. **[GAP 2: construct a smaller-block literal target on every hypothetical
+   integer countercycle.]** With item 2, this would contradict the least
+   primitive block count and prove L526 uniformly in m. The rational-word
+   extension is false at the explicit three-block word below, even after
+   arbitrary repetition and finite affine chains with the same final slope.
+   On the integer domain the supplier remains equivalent to L526: L526 makes
+   its premise empty, and the supplier yields the least-block contradiction.
+   The exact congruence solver is the proposed tool, but at source denominator
+   one its criterion already requires an integral target. No strictly weaker
+   keystone or independent referee confirmation is claimed.
+
+5. **[GAP 3: construct a smaller-maximum nontrivial literal integer target.]**
+   This alternative would contradict the least largest odd state without a
+   small-block premise, and is likewise equivalent to L526. Its rational
+   extension fails at the second word below at every possible slope and
+   period, by a complete finite graph. The constant target 1 does not suffice
+   because nontriviality is necessary for this contradiction.
+
+Each gap has its exact boundary stated. The rational failures decide the two
+proposed stronger suppliers, not their integer-only forms. Those forms remain
+open, and no closing continuation of this affine descent is constructed.
+
+## Executable evidence and verification scope
+
+Run from the repository root:
+
+```sh
+uv run --no-sync python -O wiki/research/g0_cycles/affine_reconstruction/evidence/main.py
+```
+
+The [entry point](evidence/main.py) uses exact integer and Fraction arithmetic,
+the shared Checker and evidence parser. All required words and coefficients
+are embedded in the script. Default and `--quick` both run the full check:
+the displayed affine loops and controls; all 3003 words of the (9,15) cell,
+including all 195 targets with fewer primitive blocks; all 92 one-block and
+1,561,562 oriented two-block cases after the exact tail bound; and every
+vertex and edge of the 10,604-vertex terminal graph. The run normally takes
+a few seconds and well below 2 GiB. It writes no files, reads no success cache,
+and fails nonzero under ordinary or optimized Python.
+
+The infinite scope of the same-slope obstruction uses the written bound
+(C)-(E). The arbitrary-period and arbitrary-slope maximum obstruction uses
+the written reduction to all odd numerators below 21209, not a period cutoff.
+The general reachability criterion rests on the exposed valuation argument
+and congruence construction. No independent verification, formal proof or
+whole-target solution is claimed. The small-block source qualification is
+retained only in the corresponding conditional whole-target implication;
+none of the rational obstructions uses it.
+===== END wiki/research/g0_cycles/affine_reconstruction/_index.md =====
+
+===== BEGIN wiki/theory/g0_cycles/L1069_half_arc_conductor_split/_index.md =====
+---
+name: theory/g0_cycles/L1069_half_arc_conductor_split
+desc: "Half-arc sum and difference coordinates split the two coprime conductor factors and reconstruct a twisted affine return."
+tags: []
+sources: []
+id: L1069
+statement: |
+  Let w be a positive exponent word of length 2t and total 2a.
+  Put D=2^a-3^t, M=2^a+3^t, Delta=DM, and x_k=rho_k/Delta.
+  Let S_k be its cyclic t-arc exponent sums, h_k=S_k-a,
+  R_k=x_k-2^h_k*x_(k+t), and s_k=x_k+2^h_k*x_(k+t).
+  Then 2^e_k*R_(k+1)=3R_k+1-2^h_k and
+  2^e_k*s_(k+1)=3s_k+1+2^h_k, while
+  R_(k+t)=-2^(-h_k)*R_k and s_(k+t)=2^(-h_k)*s_k.
+  At a cut with h_0>=0, write P,Q for the two half words and
+  p=rho(P), q=rho(Q). Then R_0=(2^h_0*q-p)/M and
+  s_0=(p+2^h_0*q)/D. Since gcd(D,M)=1, the original cycle is
+  integral exactly when both M divides p-2^h_0*q and
+  D divides p+2^h_0*q. Moreover M divides rho(w) exactly when
+  every 2^max(0,-h_k)*R_k is integral. The original coordinates
+  are x_k=(s_k+R_k)/2 and x_(k+t)=(s_k-R_k)/2^(h_k+1).
+  For y=x_t the literal half word Q has affine return
+  T^Q(y)=2^h_0*y+R_0 and y=(q-2^(a-h_0)*R_0)/D.
+status: proved
+tier: 0
+depends_on: []
+created: 2026-10-24T21:48:31Z
+updated: 2026-10-24T21:48:31Z
+---
+
+# theory/g0_cycles/L1069_half_arc_conductor_split
+
+[[theory/g0_cycles/_index|..]]
+
+[[theory/g0_cycles/L1069_half_arc_conductor_split/_proof|_proof]]: Exact half-word equations, the coprime split, normalized integrality, and the affine return boundary.
+
+[[theory/g0_cycles/L1069_half_arc_conductor_split/evidence/_index|evidence/]]: Exact half-arc factor, normalized-integrality and inverse-coordinate checks, with both literal unit witnesses.
+
+***
+
+Here $T^Q$ means the composition of the odd-step branches
+$x\mapsto(3x+1)/2^e$ specified by $Q$, rather than a count of
+shortcut steps. The [proof](_proof.md) is algebraic and applies to
+both signs of the conductor.
+
+**Standing.** Author-recorded proof, tier 0. This is exact
+reconstruction in sum and difference coordinates. The sum sequence has
+boundary $s_t=2^{-h_0}s_0$ and variable forcing. It is not asserted to
+be a shorter Collatz cycle. Cancelling $M$ alone does not give integer
+closure or a well-founded descent in the original class.
+
+**Evidence.** From the repository root, run
+`uv run --no-sync python wiki/theory/g0_cycles/L1069_half_arc_conductor_split/evidence/main.py`.
+Finite exact checks cover the formulas and equivalences, both unit
+witnesses recorded with L1067, and the known shorter-word calibration.
+
+## Roadmap
+
+The identities have no remaining proof obligation.
+[[research/g0_cycles/uniform_gcd_cycle_exclusion/shift_crossings/_index|Literal
+reconstruction after the split]] still needs positivity, exact
+valuations, a closed target class, inverse congruences, and a strict
+decrease. These are not consequences of a smaller denominator alone.
+===== END wiki/theory/g0_cycles/L1069_half_arc_conductor_split/_index.md =====
+
+===== BEGIN wiki/theory/g0_cycles/L1069_half_arc_conductor_split/_proof.md =====
+---
+name: theory/g0_cycles/L1069_half_arc_conductor_split/_proof
+desc: "Exact half-word equations, the coprime split, normalized integrality, and the affine return boundary."
+tags: []
+sources: []
+created: 2026-10-24T21:48:31Z
+updated: 2026-10-24T21:48:31Z
+---
+
+# theory/g0_cycles/L1069_half_arc_conductor_split/_proof
+
+***
+
+Put $X=2^a$, $Y=3^t$, and $h=h_0$. Concatenation and rotation
+give
+
+$$
+\rho_0=Yp+2^{a+h}q,\qquad
+\rho_t=Yq+2^{a-h}p.
+$$
+
+Subtracting and adding $2^h\rho_t$ yields
+
+$$
+\rho_0-2^h\rho_t=D(2^hq-p),\qquad
+\rho_0+2^h\rho_t=M(p+2^hq).
+$$
+
+Division by $\Delta=DM$ proves the stated formulas for $R_0,s_0$.
+Both $D$ and $M$ are odd; a common divisor divides $2X$ and
+$2Y$, hence is one. Also $Y$ is a unit modulo either factor.
+Modulo $M$ the first numerator is $Y(p-2^hq)$; modulo $D$ it
+is $Y(p+2^hq)$. The Chinese remainder theorem now gives precisely
+the two stated divisibility conditions for $\Delta\mid\rho_0$.
+Full divisibility makes every rotation integral: rotation divisions
+are by powers of two, coprime to the odd conductor. The integer
+values are odd, so their valuations are exactly the word's letters.
+
+The exponent identities
+$h_{k+1}=h_k+e_{k+t}-e_k$ and $h_{k+t}=-h_k$ give the two
+recurrences and the twisted boundary formulas by direct substitution.
+The inverse coordinate formulas follow by addition and subtraction.
+
+At a cut with $h_0\ge0$, $M\mid\rho_0$ is equivalent to
+$R_0\in\mathbb Z$. The recurrence then makes every $R_k$
+dyadic, namely an element of $\mathbb Z[1/2]$. On the other hand,
+
+$$
+2^{\max(0,-h_k)}R_k
+=\frac{2^{\max(0,-h_k)}\rho_k-2^{\max(0,h_k)}\rho_{k+t}}{\Delta}
+$$
+
+has odd denominator. It is both dyadic and of odd denominator, so
+is an integer. Conversely normalized integrality at every phase
+includes integrality at the selected cut. This proves the equivalence.
+It does not assert that unnormalized $R_k$ is integral at a phase
+with $h_k<0$.
+
+Finally $Q$ has total $a-h$, and its actual return is
+
+$$
+T^Q(y)=\frac{Yy+q}{2^{a-h}}=x_0=2^hy+R_0.
+$$
+
+Rearranging gives $Dy=q-2^{a-h}R_0$. These equations determine
+the original values exactly, but their right endpoint is $2^hy+R_0$,
+not generally $y$. Likewise the sum equation closes at
+$s_t=2^{-h}s_0$. These are the boundaries of the stated identities;
+no literal half-length periodic orbit is constructed.
+
+## What a crossing adds
+
+Suppose at some phase $R=r$ is an odd positive integer and
+$0<3r<2^h-1$ with integral $h\ge1$. Writing
+$x=r+2^h y$, with $y$ an odd rational of odd denominator, gives
+
+$$
+e=\nu_2(3r+1)<h,\qquad
+R_{\mathrm{next}}=\frac{3r+1}{2^e}-2^{h-e}.
+$$
+
+At $r=1,h=3$, this forces $e=2$ and $R_{\mathrm{next}}=-1$.
+If the opposite letter is $f$, then $h_{\mathrm{next}}=1+f$.
+The equality $x_{\mathrm{next}}+1=2^{1+f}y_{\mathrm{next}}$
+forces a run of exactly $f$ subsequent letters equal to one, followed
+by a letter at least two: during a letter one, the valuation of $x+1$
+decreases by one. All these deductions already hold for rational
+2-adic units. They therefore do not discharge the remaining $D$-part.
+===== END wiki/theory/g0_cycles/L1069_half_arc_conductor_split/_proof.md =====
+
+===== BEGIN wiki/theory/g0_cycles/L1071_constant_magnitude_half_sum_fold/_proof.md =====
+---
+name: theory/g0_cycles/L1071_constant_magnitude_half_sum_fold/_proof
+desc: "Literal barycentric folding, the denominator intersection, and the exact boundary at changing half discrepancies."
+tags: []
+sources: []
+created: 2026-10-24T22:17:44Z
+updated: 2026-10-24T22:42:19Z
+---
+
+# theory/g0_cycles/L1071_constant_magnitude_half_sum_fold/_proof
+
+***
+
+All indices of the original word are cyclic modulo $2t$. Write
+$f_k=e_{k+t}$, $s_k=x_k+2^{h_k}x_{k+t}$ and $q_k=1+2^{h_k}$.
+The original equations give
+
+$$
+h_{k+1}-h_k=f_k-e_k,\qquad
+2^{e_k}s_{k+1}=3s_k+q_k.
+$$
+
+Also $h_{k+t}=-h_k$ and $s_{k+t}=2^{-h_k}s_k$. Consequently
+$z_k=s_k/q_k$ always satisfies $z_{k+t}=z_k$ and
+
+$$
+2^{e_k}\frac{q_{k+1}}{q_k}z_{k+1}=3z_k+1.                 \tag{1}
+$$
+
+If $h_k,h_{k+1}\in\{H,-H\}$, then
+
+$$
+\frac{q_{k+1}}{q_k}=2^{(h_{k+1}-h_k)/2}.
+$$
+
+The difference $f_k-e_k$ is $0$ or $\pm2H$. Thus
+$v_k=(e_k+f_k)/2$ is a positive integer, and (1) becomes the
+literal odd-step equation $2^{v_k}z_{k+1}=3z_k+1$. Summing
+$v_k$ over $0\le k<t$ gives $a$. Periodic closure of this
+literal word gives $z_0=\rho(v)/D$, with $D=2^a-3^t$; the
+same holds at every rotation. In particular the reduced denominator
+of each $z_k$ divides $D$.
+
+Now consume full integrality of the original orbit. All its $x_k$
+are positive odd integers. If $h_k=H$, then
+
+$$
+z_k=\frac{x_k+2^Hx_{k+t}}{2^H+1};
+$$
+
+if $h_k=-H$, interchange the two numerator weights. In either case
+the numerator is an odd positive integer. The reduced denominator
+also divides $2^H+1$. Coprimality with $D$ forces denominator
+one. Since $2^H+1$ is odd, $z_k$ is odd, so its displayed valuation
+$v_k$ is exact. These are values of one literal positive integer
+orbit, not merely a smaller factor or a generalized forcing system.
+
+The two coefficients in $z_k$ are strictly positive and sum to one.
+If $z_k=1$, both positive odd inputs equal 1. The original deterministic
+orbit then consists of 1 at every odd phase. Therefore a nontrivial
+source yields a nontrivial target of primitive odd period at most
+$t<2t$. For a primitive source presentation, this is already a
+strict primitive-period decrease.
+
+The same strictness holds for a repeated presentation. Let $p$ be
+the source's primitive odd period and write $2t=dp$. If $d$ were
+even, a half word would consist of whole primitive periods and every
+$h_k$ would be zero, contrary to $H\ge1$. Thus $d$ is odd,
+$p=2s$ is even and $t\equiv s\pmod p$. The source word and
+states are $p$-periodic, so $h_{k+s}=h_{k+t}=-h_k$ and
+$x_{k+s}=x_{k+t}$. The normalized half sum consequently satisfies
+$z_{k+s}=z_k$, and its target exponents are $s$-periodic too.
+Its primitive odd period is therefore at most $s=p/2<p$,
+even when the displayed $t$ exceeds $p$.
+
+Applying this to a hypothetical nontrivial cycle of globally least
+odd period proves the last assertion. No claim that the target
+retains the constant-discrepancy hypothesis is needed for that
+minimal-period consequence.
+
+For completeness, at a cut with $h=H$ put $q=2^H+1$ and
+$R=x-2^Hy$. The inverse coordinates are
+
+$$
+x=\frac{qz+R}{2},\qquad y=\frac{qz-R}{2^{H+1}}.
+$$
+
+For integral $z,R$, these are odd integers exactly when
+$qz+R\equiv2\pmod4$ and
+$qz-R\equiv2^{H+1}\pmod{2^{H+2}}$; both are positive exactly
+when $|R|<qz$. Thus the fold's lift conditions remain explicit.
+The forward argument already supplies these conditions from the
+same original orbit, and does not assume that an arbitrary target
+has a lift. The positivity argument above excludes a nontrivial
+lift of 1 independently of these congruences.
+
+Without the gcd hypothesis, the valid denominator conclusion is only
+that the target denominator divides $\gcd(D,2^H+1)$. For $H=1,3$
+that gcd is one, because $3\nmid D$.
+
+## Exact scope of the normalization
+
+For any integral $h$,
+
+$$
+q(h)=1+2^h=2^{\min(h,0)}(1+2^{|h|}).
+$$
+
+Its odd part is $1+2^{|h|}$ when $h\ne0$, and is 1 when
+$h=0$. These odd parts are distinct for distinct $|h|$. Thus
+$q(h')/q(h)$ is a power of two if and only if $|h'|=|h|$.
+Since every $z_{k+1}$ is positive, equation (1) can be a literal
+single odd step only under this condition. The unmodified weighted
+average therefore gives a literal one-step fold at every phase
+exactly when $|h_k|$ is constant. This limitation concerns this
+normalization, not all conditional integer operations or operations
+which change the phase itinerary.
+
+## Controls
+
+The negative $3x+1$ primitive controls through $-1,-5,-17$ have
+totals $(K,A)=(1,1),(2,3),(7,11)$. The positive $3x-1$ controls
+through 5 and 17 have the corresponding last two totals. The
+$5x+1$ primitive cycles through 13 and 17 both have $(K,A)=(3,7)$.
+None has the even-even totals of this statement. An even-even
+repetition of these words has half-shift discrepancy zero, so fails
+$H\ge1$. The folding algebra itself works with another multiplier
+and additive constant, with its corresponding conductor. It asserts
+a reduction under its hypotheses, not that those other maps lack cycles.
+
+The step excluding nontrivial lifts of 1 specifically uses positivity
+of the original integers and the constant $+1$ map with fixed odd
+point 1. It is not applied to negative cycles or to the other maps.
+===== END wiki/theory/g0_cycles/L1071_constant_magnitude_half_sum_fold/_proof.md =====
+
+===== BEGIN wiki/theory/g0_cycles/L1074_formal_affine_period_constraint/_index.md =====
+---
+name: theory/g0_cycles/L1074_formal_affine_period_constraint
+desc: "A nonzero formally periodic affine weight forces matching average exponents; eligible shorter periods need not be half periods."
+tags: []
+sources: []
+id: L1074
+statement: |
+  Let e_q be K-periodic positive exponents of total A, and v_k
+  r-periodic positive exponents of total b. Suppose nonzero rational
+  weights beta_(k,q), periodic in k with period r and in q with period K,
+  satisfy beta_(k+1,q+1)=2^(e_q-v_k) beta_(k,q).
+  Then K b=A r. Consequently a shorter formal affine target can have
+  only r=jK/g, b=jA/g, 1<=j<g, where g=gcd(K,A).
+  This necessity also holds when translations are added to the affine
+  functionals. It does not restrict operations lacking the formal
+  weight recurrence or its periodicity.
+status: proved
+tier: 0
+depends_on: []
+created: 2026-10-25T01:09:27Z
+updated: 2026-10-25T01:09:27Z
+---
+
+# theory/g0_cycles/L1074_formal_affine_period_constraint
+
+[[theory/g0_cycles/_index|..]]
+
+[[theory/g0_cycles/L1074_formal_affine_period_constraint/_proof|_proof]]: A nonzero formally periodic affine weight forces matching average exponents; eligible shorter periods need not be half periods. Argument and scope.
+
+[[theory/g0_cycles/L1074_formal_affine_period_constraint/evidence/_index|evidence/]]: Exact evidence for L1074, with its declared finite domain and limits.
+
+***
+
+The [proof](_proof.md) gives the exact scope.
+The [[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/_index|changing-height reconstruction argument]]
+uses this result at its stated link; it does not obtain uniform cycle exclusion.
+
+**Standing.** Author-recorded, tier 0. No independent verification is claimed.
+
+**Evidence.** From the repository root run
+`uv run --no-sync python wiki/theory/g0_cycles/L1074_formal_affine_period_constraint/evidence/main.py`.
+The [evidence specification](evidence/_index.md) distinguishes exact finite
+checks from the universal argument.
+
+## Roadmap
+
+There is no open proof obligation in this scoped claim.
+The application to arbitrary fully integral primitive cycle words remains
+at the explicit gaps in the linked reconstruction argument.
+===== END wiki/theory/g0_cycles/L1074_formal_affine_period_constraint/_index.md =====
+
+===== BEGIN wiki/theory/g0_cycles/L1074_formal_affine_period_constraint/_proof.md =====
+---
+name: theory/g0_cycles/L1074_formal_affine_period_constraint/_proof
+desc: "A nonzero formally periodic affine weight forces matching average exponents; eligible shorter periods need not be half periods. Argument and scope."
+tags: []
+sources: []
+created: 2026-10-25T01:09:27Z
+updated: 2026-10-25T01:09:27Z
+---
+
+# theory/g0_cycles/L1074_formal_affine_period_constraint/_proof
+
+***
+
+Choose a nonzero weight. After $r$ steps its source index advances
+by $r$ and its target phase returns. After
+$m=K/\gcd(K,r)$ such advances, it returns to the same source index.
+The multiplier accumulated by that weight is
+
+$$
+2^{(mr/K)A-mb}.
+$$
+
+Periodicity and nonvanishing force its exponent to be zero, proving
+$Kb=Ar$. Write $K=gK_0,A=gA_0$ with coprime $K_0,A_0$; then
+$r=jK_0,b=jA_0$. Requiring $0<r<K$ gives $1\le j<g$.
+Translations change the constant equation, not this coefficient equation.
+
+There is no general half-period dichotomy. For the primitive positive
+rational source $w=(1^{11},9)$ and target $v=(1,2,2)$, take
+
+$$
+\pi=(128,64,0,32,16,0,8,4,0,2,1,0)/255.
+$$
+
+Transporting these weights for three steps with target prefix totals
+$(0,1,3,5)$ gives rows of mass one, whose coefficients close after
+the source-index shift. Their values are the literal target cycle
+starting at $23/5$. Here $(K,A)=(12,20)$ and $(r,b)=(3,5)$.
+The finite certificate checks every coefficient and row, not just
+the evaluated starting value.
+
+For an even-even source, a formal half-period map on normalized
+coordinates $S_{k+t}=S_k,U_{k+t}=-U_k$ has boundary conditions
+$A_t=A_0,B_t=-B_0$ for $A_kS_k+B_kU_k+\gamma_k$.
+Positive coefficient transport and equal target total $a$ force
+$B_0=0$. This excludes direct nonzero difference weight in that
+specific map, but not choosing its parameters using difference or
+integer-lift information. A twisted construction may instead give a
+negative step multiplier: the word $(1,3)$ with weights $(2,-1)$
+gives $z=-1/7$ and $-4z=3z+1$, not a positive literal step.
+
+Nor do all other eligible target conductors avoid the plus factor.
+At $(K,A)=(18,30)$, the eligible $(r,b)=(12,20)$ conductor has
+gcd 5 with $2^{15}-3^9$ and gcd 59 with $2^{15}+3^9$.
+Coprime source totals exclude this formal shortening class, not
+signed, nonlinear, differently synchronized, or integer-conditioned
+operations outside its hypotheses.
+===== END wiki/theory/g0_cycles/L1074_formal_affine_period_constraint/_proof.md =====
+
+===== BEGIN wiki/theory/g0_cycles/L1077_padded_excursion_integer_descent/_index.md =====
+---
+name: theory/g0_cycles/L1077_padded_excursion_integer_descent
+desc: "An explicit padded height-three excursion assembles into a literal half-length fold with full integer transfer and no nontrivial lift of one."
+tags: []
+sources: []
+id: L1077
+statement: |
+  Let u>=1,z>=2 be integers and B any finite positive exponent
+  word, possibly empty. Put P=(u,4,1,z,B,7), Q=(u+1,3,1,z,B,1),
+  w=PQ, v=(u,3,3,z-1,B,4), t=5+length(B), and a=sum(v).
+  If D=2^a-3^t>0, the rational source cycle satisfies
+  (x_0+8x_t)/9=rho(v)/D, where x_j=rho(sigma^j w)/(2^(2a)-3^(2t)).
+  The word w is primitive. If its values are positive integers, v is
+  a literal positive odd integer cycle of primitive odd period at most t.
+  If the target passes through one, the source is trivial. Consequently
+  a nontrivial source of this form cannot have globally least odd period.
+status: proved
+tier: 0
+depends_on: []
+created: 2026-10-25T01:09:27Z
+updated: 2026-10-25T01:09:27Z
+---
+
+# theory/g0_cycles/L1077_padded_excursion_integer_descent
+
+[[theory/g0_cycles/_index|..]]
+
+[[theory/g0_cycles/L1077_padded_excursion_integer_descent/_proof|_proof]]: An explicit padded height-three excursion assembles into a literal half-length fold with full integer transfer and no nontrivial lift of one. Argument and scope.
+
+[[theory/g0_cycles/L1077_padded_excursion_integer_descent/evidence/_index|evidence/]]: Exact evidence for L1077, with its declared finite domain and limits.
+
+***
+
+The [proof](_proof.md) gives the exact scope.
+The [[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/_index|changing-height reconstruction argument]]
+uses this result at its stated link; it does not obtain uniform cycle exclusion.
+
+**Standing.** Author-recorded, tier 0. No independent verification is claimed.
+
+**Evidence.** From the repository root run
+`uv run --no-sync python wiki/theory/g0_cycles/L1077_padded_excursion_integer_descent/evidence/main.py`.
+The [evidence specification](evidence/_index.md) distinguishes exact finite
+checks from the universal argument.
+
+## Roadmap
+
+There is no open proof obligation in this scoped claim.
+The application to arbitrary fully integral primitive cycle words remains
+at the explicit gaps in the linked reconstruction argument.
+===== END wiki/theory/g0_cycles/L1077_padded_excursion_integer_descent/_index.md =====
+
+===== BEGIN wiki/theory/g0_cycles/L1077_padded_excursion_integer_descent/_proof.md =====
+---
+name: theory/g0_cycles/L1077_padded_excursion_integer_descent/_proof
+desc: "An explicit padded height-three excursion assembles into a literal half-length fold with full integer transfer and no nontrivial lift of one. Argument and scope."
+tags: []
+sources: []
+created: 2026-10-25T01:09:27Z
+updated: 2026-10-25T01:09:27Z
+---
+
+# theory/g0_cycles/L1077_padded_excursion_integer_descent/_proof
+
+***
+
+For a local pair with initial height three take
+$e=(u,4,1,z)$ and $f=(u+1,3,1,z)$. Their heights are
+$(3,4,3,3,3)$ and the literal replacement is $(u,3,3,z-1)$.
+Expanding the four-term numerators gives
+
+$$
+\frac{\rho(e)+8\rho(f)}9
+=27+17\cdot2^u+3\cdot2^{u+4}+2^{u+5}
+=27+9\cdot2^u+3\cdot2^{u+3}+2^{u+6}.
+$$
+
+For the actual local source paths $x_j,y_j$, define
+
+$$
+Z_0=\frac{x_0+8y_0}9,\quad
+Z_1=\frac{x_1+16y_1}9,\quad
+Z_2=\frac{2x_2+16y_2-1}9,\quad
+Z_3=\frac{x_3+8y_3-3}{18},\quad
+Z_4=\frac{x_4+8y_4}9.
+$$
+
+Substitution into the two source equations proves
+$2^{v_j}Z_{j+1}=3Z_j+1$ at each of the four steps. These are
+coefficient identities, with nonzero offsets at the intermediate
+phases. The unchanged endpoint averages do not require unchanged
+averages at every intermediate phase.
+
+Apply this block at the beginning of $P,Q$. Along the common word
+$B$, height stays three, so the usual average follows the common
+literal steps. The last exponent pair $(7,1)$ changes height from
+3 to $-3$ and has normalized exponent four. At the half boundary
+the two source states exchange places; the normalized average is
+$(8x_t+x_0)/9$, its initial value. Thus the assembled target is
+exactly $v$ and closes. Equivalently
+
+$$
+\rho(P)+8\rho(Q)=9\rho(v),\qquad
+Z_0=(x_0+8x_t)/9=\rho(v)/D.
+$$
+
+Use full integrality of the original positive orbit here. The first
+description makes the denominator of $Z_0$ divide 9, while the
+second makes it divide $D$. Since $3\nmid D$, $Z_0$ is integral;
+its numerator and denominator in the second description are odd.
+The rotation identity makes every target value an odd positive
+integer with exactly its displayed exponent. If $Z_0=1$, the
+positive odd integers $x_0,x_t$ have positive weighted average one,
+so both are one. The original deterministic orbit is then trivial.
+If any other target phase is one, the entire target is the fixed
+cycle, and the same argument applies.
+
+The height sequence of the displayed source has exactly two positions
+with absolute height four, one in each half, and starts at height
+three. If $w$ were a repetition of multiplicity $d$, its height
+sequence would repeat with the primitive word, so $d$ would divide
+two. An even repetition makes a half shift consist of whole primitive
+periods and forces every height to zero. Hence $d=1$. An actual
+integer orbit realizing this word has primitive odd period $2t$,
+while the target's primitive odd period is at most $t$.
+
+For a repeated presentation of this template, first reduce to this
+primitive word. Odd repetitions retain the height profile and give
+repetitions of the same target, whose primitive period is still at
+most $t$. Even repetitions have zero enlarged half discrepancy and
+do not justify a decrease by displayed lengths. This deals with
+repeated presentations without assuming the target is primitive.
+
+The inverse constraints have not been discarded. At height $H\ge0$,
+write $S=x+2^Hy,U=x-2^Hy$. Then
+$x=(S+U)/2$, $y=(S-U)/2^{H+1}$, with odd lifts precisely when
+$S+U\equiv2\pmod4$, $S-U\equiv2^{H+1}\pmod{2^{H+2}}$,
+and positive lifts when $S>|U|$. The same source orbit supplies
+these constraints; no lift of an arbitrary target is assumed.
+
+The local integer paths $(3395,5093,955,1433,1075)$ and
+$(209,157,59,89,67)$ give target $(563,845,317,119,179)$.
+They check the interface, not global integer periodicity. The global
+example $u=1,z=2,B=1^6$ has source minimum
+$67717641821/37338417127>1$ and target start $1010431/84997$;
+it is a rational identity fixture.
+
+For a multiplier $b$ in place of 3, the local averaged numerator
+minus the proposed target numerator is
+$(8/9)2^u(b-3)(b+12)$, nonzero at $b=5$. Negative $3x+1$
+and positive $3x-1$ control cycles fail the positive-conductor
+hypothesis; the negative ones also fail positivity. The no-lift-of-one
+argument specifically uses positive odd integers and forcing $+1$.
+The theorem does not supply this template for arbitrary words.
+===== END wiki/theory/g0_cycles/L1077_padded_excursion_integer_descent/_proof.md =====
+
+===== BEGIN wiki/theory/g0_cycles/L1079_explicit_dyadic_quotient_folds/_index.md =====
+---
+name: theory/g0_cycles/L1079_explicit_dyadic_quotient_folds
+desc: "Two explicit changing-height witnesses admit literal shorter cycles through dyadic quotients, with complete positive carry tables and twisted boundary closure."
+tags: []
+sources: []
+id: L1079
+statement: |
+  For the explicitly displayed words w_10 and w_23, use zero-based
+  rotation values x_i=rho(sigma^i w)/(2^sum(w)-3^length(w)).
+  The values (x_7+61)/2 for w_10 and (x_5+473)/8 for w_23 lie on
+  the respective literal target words
+  (1,2,2,2,1,3,1,1,1,2) and
+  (1,1,1,2,1,2,1,2,2,3,1,2,3,4,1,1,3,1,1,1,1,1,1).
+  Their source primitive periods are 20 and 46; their target primitive
+  periods are 10 and 23. The quotient carry recurrences and half-lift
+  boundaries in the proof hold exactly. Under positive integer source
+  closure these quotients give nontrivial positive odd integer targets.
+  The displayed source cycles themselves are nonintegral.
+status: proved
+tier: 0
+depends_on: []
+created: 2026-10-25T01:09:27Z
+updated: 2026-10-25T01:09:27Z
+---
+
+# theory/g0_cycles/L1079_explicit_dyadic_quotient_folds
+
+[[theory/g0_cycles/_index|..]]
+
+[[theory/g0_cycles/L1079_explicit_dyadic_quotient_folds/_proof|_proof]]: Two explicit changing-height witnesses admit literal shorter cycles through dyadic quotients, with complete positive carry tables and twisted boundary closure. Argument and scope.
+
+[[theory/g0_cycles/L1079_explicit_dyadic_quotient_folds/evidence/_index|evidence/]]: Exact evidence for L1079, with its declared finite domain and limits.
+
+***
+
+Write the source words as
+
+```text
+w_10 = (2, 1, 2, 1, 2, 1, 4, 2, 1, 3, 1, 1, 1, 1, 1, 1, 1, 2, 3, 1)
+w_23 = (2, 1, 1, 2, 3, 1, 1, 1, 1, 2, 1, 2, 2, 2, 2, 2, 1, 1, 3, 2, 1, 1, 3, 2, 2, 2, 2, 1, 1, 1, 1, 3, 1, 1, 2, 2, 2, 2, 1, 3, 1, 1, 1, 1, 2, 1)
+```
+
+The [proof](_proof.md) gives the exact scope.
+The [[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/_index|changing-height reconstruction argument]]
+uses this result at its stated link; it does not obtain uniform cycle exclusion.
+
+**Standing.** Author-recorded, tier 0. No independent verification is claimed.
+
+**Evidence.** From the repository root run
+`uv run --no-sync python wiki/theory/g0_cycles/L1079_explicit_dyadic_quotient_folds/evidence/main.py`.
+The [evidence specification](evidence/_index.md) distinguishes exact finite
+checks from the universal argument.
+
+## Roadmap
+
+There is no open proof obligation in this scoped claim.
+The application to arbitrary fully integral primitive cycle words remains
+at the explicit gaps in the linked reconstruction argument.
+===== END wiki/theory/g0_cycles/L1079_explicit_dyadic_quotient_folds/_index.md =====
+
+===== BEGIN wiki/theory/g0_cycles/L1079_explicit_dyadic_quotient_folds/_proof.md =====
+---
+name: theory/g0_cycles/L1079_explicit_dyadic_quotient_folds/_proof
+desc: "Two explicit changing-height witnesses admit literal shorter cycles through dyadic quotients, with complete positive carry tables and twisted boundary closure. Argument and scope."
+tags: []
+sources: []
+created: 2026-10-25T01:09:27Z
+updated: 2026-10-25T01:09:27Z
+---
+
+# theory/g0_cycles/L1079_explicit_dyadic_quotient_folds/_proof
+
+***
+
+The exact starting-value identities are
+
+$$
+2\cdot258589=121471+61\cdot6487,
+$$
+
+$$
+8\cdot2666596434811=853870071403+473\cdot43295774645.
+$$
+
+The source and target values divide the first identity by 6487 and
+the second by 43295774645. The retained finite certificate computes
+every rotation directly from its word, checks the primitive periods,
+and verifies each literal target equation.
+
+There is a coefficientwise carry description, not only equality of
+starting values. If $Z_i=(x_i+b_i)/2^{s_i}$, source exponent $e_i$
+and target exponent $v_i$ obey
+
+$$
+b_{i+1}=\frac{3b_i+2^{s_i}-1}{2^{e_i}},\qquad
+s_{i+1}=s_i+v_i-e_i.
+$$
+
+Starting at the stated cuts, the complete states including the endpoint are
+
+```text
+w_10:
+(1,61),(0,46),(1,69),(0,26),(1,39),(1,59),
+(3,89),(3,137),(3,209),(3,317),(4,479).
+
+w_23:
+(3,473),(3,713),(3,1073),(3,1613),(4,2423),(3,1821),
+(4,2735),(3,2055),(3,1543),(3,1159),(4,871),(3,657),
+(4,989),(6,1491),(7,567),(6,457),(6,717),(8,1107),
+(6,447),(5,351),(4,271),(3,207),(2,157),(2,237).
+```
+
+All $s_i$ are nonnegative integers and all $b_i$ positive integers.
+For $R=x_{\rm start}-2^hx_{{\rm start}+t}$, the final boundary is
+$s_t=s_0-h$ and $2^hb_t=b_0+R$. The two $(h,R)$ pairs are
+$(-3,-9/8)$ and $(1,1)$. Substitution of this same original
+inverse-lift relation gives $Z_t=Z_0$. In the first example the
+integral normalized difference is $U=-9$, not the raw $R=-9/8$.
+
+The correction also has a closed formal sum-coordinate representation.
+With $S_i=2^{\max(-h_i,0)}x_i+2^{\max(h_i,0)}x_{i+t}$,
+$Q_i=1+2^{|h_i|}$ and normalized exponent $\alpha_i$, write
+$Z_i=(2^{d_i}S_i-c_i)/81$. Its coefficients obey
+
+$$
+d_{i+1}=d_i+\alpha_i-v_i,\qquad
+c_{i+1}=\frac{3c_i+2^{d_i}Q_i-81}{2^{v_i}}.
+$$
+
+At the same source cuts choose $(d_0,c_0)=(0,-902)$ and
+$(0,-882)$ respectively, and rotate the displayed target words four
+places backwards. The evidence checks both formal coefficient
+equations and their half-period return. Following four target steps
+gives $(S+967)/32$ and $(S+947)/16$ at the original source cut;
+using the original differences $U=-9$ and $U=1$ yields the
+stated single-coordinate quotients. All coefficients have denominators
+supported at 2 and 3.
+
+For an integral source the first quotient numerator is even. The
+second source has three consecutive exponent-one steps at its cut,
+so $x_5\equiv-1\pmod8$ and $473\equiv1\pmod8$.
+Alternatively each quotient denominator is dyadic while its literal
+target denominator divides the odd target conductor; their
+intersection proves integrality. Every target rotation is odd by
+its literal cycle numerator. A positive source gives each displayed
+quotient strictly greater than one, excluding a nontrivial lift of
+the fixed point. This conditional inference uses one fully integral
+source, not merely the rational word identities.
+
+These finite words repair the named reconstruction tests, not an
+arbitrary-word supplier. Their fractional slopes and translations
+are outside the bounded class
+[[theory/g0_cycles/L1067_height_two_unit_fold_supplier/_index|refuted
+by L1067]]. No increasing coefficient search can replace the
+missing uniform choice of target and carry boundary.
+===== END wiki/theory/g0_cycles/L1079_explicit_dyadic_quotient_folds/_proof.md =====
+
+===== BEGIN wiki/theory/g0_cycles/L1080_affine_reconstruction_denominator_criterion/_index.md =====
+---
+name: theory/g0_cycles/L1080_affine_reconstruction_denominator_criterion
+desc: "Affine reconstruction over Z[1/6] is exactly reduced-denominator divisibility; for a half sum this exposes target selection as the remaining input."
+tags: []
+sources: []
+id: L1080
+statement: |
+  Let x=n/q and z=m/r be rational numbers in lowest terms, with
+  q,r positive and coprime to 6. There exist A,B in Z[1/6] such that
+  z=A x+B if and only if r divides q; integer A,B already suffice.
+  If z>1 and this condition holds, A>0 and B>1 can be chosen in Z[1/2].
+  For S_0=F/D with integral F and D=2^a-3^t>0, and a positive target
+  word v of length t and total a, the criterion is gcd(D,F)|rho(v).
+  If S obeys 2^alpha_i S_(i+1)=3S_i+Q_i with integer alpha_i
+  and Q_i in Z[1/6], S_t=S_0, and sum alpha_i=a,
+  this condition is also equivalent to a closed affine coefficient loop
+  Z_i=A_i S_i+B_i with A_i,B_i in Z[1/6], satisfying the formal
+  literal v equations and Z_0=rho(v)/D.
+  For the restricted boundary Z_0=(2^d S_0-c)/3^j, d,j>=0 and c
+  integral, existence is equivalent to rho(v) belonging to the orbit
+  of F modulo D under the unit subgroup generated by 2 and 3.
+status: proved
+tier: 0
+depends_on: []
+created: 2026-10-25T01:09:27Z
+updated: 2026-10-25T02:03:51Z
+---
+
+# theory/g0_cycles/L1080_affine_reconstruction_denominator_criterion
+
+[[theory/g0_cycles/_index|..]]
+
+[[theory/g0_cycles/L1080_affine_reconstruction_denominator_criterion/_proof|_proof]]: Affine reconstruction over Z[1/6] is exactly reduced-denominator divisibility; for a half sum this exposes target selection as the remaining input. Argument and scope.
+
+[[theory/g0_cycles/L1080_affine_reconstruction_denominator_criterion/evidence/_index|evidence/]]: Exact evidence for L1080, with its declared finite domain and limits.
+
+***
+
+The [proof](_proof.md) gives the exact scope.
+The [[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/_index|changing-height reconstruction argument]]
+uses this result at its stated link; it does not obtain uniform cycle exclusion.
+
+**Standing.** Author-recorded, tier 0. No independent verification is claimed.
+
+The normalized half-sum application has positive integer $\alpha_i$ and
+$Q_i=1+2^{|h_i|}$. These coefficient domains are part of the recurrence
+hypothesis; arbitrary rational forcings are not covered.
+
+**Evidence.** From the repository root run
+`uv run --no-sync python wiki/theory/g0_cycles/L1080_affine_reconstruction_denominator_criterion/evidence/main.py`.
+The [evidence specification](evidence/_index.md) distinguishes exact finite
+checks from the universal argument.
+
+## Roadmap
+
+There is no open proof obligation in this scoped claim.
+The application to arbitrary fully integral primitive cycle words remains
+at the explicit gaps in the linked reconstruction argument.
+===== END wiki/theory/g0_cycles/L1080_affine_reconstruction_denominator_criterion/_index.md =====
+
+===== BEGIN wiki/theory/g0_cycles/L1080_affine_reconstruction_denominator_criterion/_proof.md =====
+---
+name: theory/g0_cycles/L1080_affine_reconstruction_denominator_criterion/_proof
+desc: "Affine reconstruction over Z[1/6] is exactly reduced-denominator divisibility; for a half sum this exposes target selection as the remaining input. Argument and scope."
+tags: []
+sources: []
+created: 2026-10-25T01:09:27Z
+updated: 2026-10-25T02:03:51Z
+---
+
+# theory/g0_cycles/L1080_affine_reconstruction_denominator_criterion/_proof
+
+***
+
+Clearing the powers of 2 and 3 in the coefficients shows that
+the part of the reduced denominator of $Ax+B$ coprime to 6 divides
+$q$. This proves necessity of $r\mid q$. Conversely Bezout gives
+integers $A,B$ solving
+
+$$
+An+Bq=m(q/r),
+$$
+
+which proves sufficiency. If $z>1$, for sufficiently large $s$ choose
+$1\le k_s\le q$ with $k_sn\equiv2^sm(q/r)\pmod q$.
+Then $A=k_s/2^s>0$ and $B=z-Ax$ are dyadic, $A\to0$, and
+$B\to z>1$. Thus $B>1$ is available after the target is selected.
+
+For $S_0=F/D$, its reduced denominator is $D/g$ with
+$g=\gcd(D,F)$, and the target's is $D/\gcd(D,\rho(v))$.
+The latter divides the former exactly when $g\mid\rho(v)$.
+Having selected $A_0,B_0$, transport them by
+
+$$
+A_{i+1}=2^{\alpha_i-v_i}A_i,\qquad
+B_{i+1}=\frac{3B_i+1-A_iQ_i}{2^{v_i}}.
+$$
+
+These are precisely the formal slope and constant equations. Integer
+$\alpha_i$ and $Q_i\in\mathbb Z[1/6]$ ensure that they preserve
+$\mathbb Z[1/6]$. For the normalized half-sum recurrence,
+$\alpha_i$ is a positive integer and $Q_i=1+2^{|h_i|}$.
+Equal exponent totals give $A_t=A_0$;
+the source and target value returns then give $B_t=B_0$. Necessity
+follows by evaluating any such loop at phase zero.
+
+The restricted equation is equivalent to
+
+$$
+3^j\rho(v)\equiv2^dF\pmod D.
+$$
+
+Both 2 and 3 are units modulo $D$. Their finite orders make
+nonnegative exponents represent all powers, including inverses.
+This congruence is therefore precisely membership in the stated
+orbit, including when $F$ is noninvertible or zero. The congruence
+defines the integral $c=(2^dF-3^j\rho(v))/D$. If the chosen target
+exceeds one, adding multiples of the order of 3 to $j$ makes
+$c$ sufficiently negative to give any fixed positive-input
+nontriviality bound, without changing the congruence.
+
+For an ordinary source of totals $(K,A)$ and target of totals $(r,b)$,
+the same transport closes over $\operatorname{lcm}(K,r)$ if
+$Kb=Ar$. All eligible shorter periods in
+[[theory/g0_cycles/L1074_formal_affine_period_constraint/_index|L1074]]
+must therefore be considered, not just a half period.
+
+For an integral source sum $S_0$, however, $F\equiv0\pmod D$.
+Its unit orbit is the singleton zero, and the criterion becomes
+$D\mid\rho(v)$. A compatible literal target is already a shorter
+integer cycle. The coefficient transport neither selects that word
+nor supplies its existence. This leaves an integer-conditioned
+selection rule open; it is not an impossibility theorem for one.
+===== END wiki/theory/g0_cycles/L1080_affine_reconstruction_denominator_criterion/_proof.md =====
+
+===== BEGIN wiki/theory/g0_cycles/L1081_integral_sum_half_target_supplier/_index.md =====
+---
+name: theory/g0_cycles/L1081_integral_sum_half_target_supplier
+desc: "An integral changing-height sum coordinate alone does not supply an affine literal half target; an exact positive rational word fails the difference lift."
+tags: []
+sources: []
+id: L1081
+statement: |
+  For every primitive positive exponent word w of length 2t and total
+  2a with D=2^a-3^t>0, suppose all rational cycle values x_i exceed one,
+  the absolute half discrepancy changes, and all normalized half sums
+  S_i=2^max(-h_i,0)x_i+2^max(h_i,0)x_(i+t) are integers.
+  Then there exists a positive exponent word v of length t and total a
+  whose starting value rho(v)/D is an affine expression in the S_i
+  with coefficients and translation in Z[1/6].
+status: refuted
+tier: 0
+depends_on: []
+created: 2026-10-25T01:09:27Z
+updated: 2026-10-25T01:09:27Z
+---
+
+# theory/g0_cycles/L1081_integral_sum_half_target_supplier
+
+[[theory/g0_cycles/_index|..]]
+
+[[theory/g0_cycles/L1081_integral_sum_half_target_supplier/_refutation|_refutation]]: An integral changing-height sum coordinate alone does not supply an affine literal half target; an exact positive rational word fails the difference lift. Argument and scope.
+
+[[theory/g0_cycles/L1081_integral_sum_half_target_supplier/evidence/_index|evidence/]]: Exact evidence for L1081, with its declared finite domain and limits.
+
+***
+
+The [refutation](_refutation.md) gives the exact scope.
+The [[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/_index|changing-height reconstruction argument]]
+uses this result at its stated link; it does not obtain uniform cycle exclusion.
+
+**Standing.** Author-recorded, tier 0. No independent verification is claimed.
+
+**Evidence.** From the repository root run
+`uv run --no-sync python wiki/theory/g0_cycles/L1081_integral_sum_half_target_supplier/evidence/main.py`.
+The [evidence specification](evidence/_index.md) distinguishes exact finite
+checks from the universal argument.
+
+## Roadmap
+
+There is no open proof obligation in this scoped refutation.
+The application to arbitrary fully integral primitive cycle words remains
+at the explicit gaps in the linked reconstruction argument.
+===== END wiki/theory/g0_cycles/L1081_integral_sum_half_target_supplier/_index.md =====
+
+===== BEGIN wiki/theory/g0_cycles/L1081_integral_sum_half_target_supplier/_refutation.md =====
+---
+name: theory/g0_cycles/L1081_integral_sum_half_target_supplier/_refutation
+desc: "An integral changing-height sum coordinate alone does not supply an affine literal half target; an exact positive rational word fails the difference lift. Argument and scope."
+tags: []
+sources: []
+created: 2026-10-25T01:09:27Z
+updated: 2026-10-25T01:09:27Z
+---
+
+# theory/g0_cycles/L1081_integral_sum_half_target_supplier/_refutation
+
+***
+
+Take $w=(1,2,2,2,4,1,1,1,1,1)$, with $t=5,a=8$,
+$D=13,M=499$. Its primitive positive rational cycle has numerator
+list
+
+```text
+41297,62195,46771,35203,26527,5005,7757,11885,18077,27365
+```
+
+over 499, so every value exceeds ten. The height sequence is
+$(3,3,2,1,0,-3,-3,-2,-1,0)$. The normalized sum is the integer
+loop $(163,249,189,143,108)$, with exponents $(1,2,2,2,1)$
+and forcing $(9,9,5,3,2)$. Direct substitution verifies the full
+loop. The corresponding normalized difference over the first half is
+
+$$
+U=(1257,139,-769,-951,-838)/499,
+$$
+
+and the second half is its negative. The missing original integer
+lift is therefore explicit, not hidden by the integral sum.
+
+There are exactly $\binom74=35$ positive words of length five and
+total eight. Their numerators, in composition order, are
+
+```text
+211,227,259,323,251,283,347,331,395,491,287,319,383,367,431,
+527,439,503,599,743,341,373,437,421,485,581,493,557,653,797,
+601,665,761,905,1121.
+```
+
+None is divisible by 13. Any affine expression in integer $S_i$
+with coefficients whose denominators are prime to 13 has reduced
+denominator prime to 13. A literal target at $(t,a)=(5,8)$ has
+denominator dividing 13. Equality would force an integer target,
+contrary to the complete list. This refutes the statement even with
+arbitrary coefficients of either sign and without size bounds.
+
+Scaling the source by 499 gives an actual positive integer $3x+499$
+cycle with the displayed numerators. Since $\gcd(499,13)=1$, the
+same target list excludes a $3x+499$ half target. Thus a uniform
+forcing-equivariant half descent would also fail. This is not a
+positive integer $3x+1$ cycle and does not refute a supplier that
+uses the full sum, difference and inverse-lift conditions.
+===== END wiki/theory/g0_cycles/L1081_integral_sum_half_target_supplier/_refutation.md =====
+
+===== BEGIN wiki/theory/g0_cycles/L1083_uniform_constant_height_plus_exclusion/_index.md =====
+---
+name: theory/g0_cycles/L1083_uniform_constant_height_plus_exclusion
+desc: "A primitive height-31 positive rational word has full plus-conductor divisibility; its integral difference graph has an odd reversal cycle."
+tags: []
+sources: []
+id: L1083
+statement: |
+  Let w=(e_0,...,e_(2t-1)) be a positive exponent word of total 2a,
+  D=2^a-3^t>0, M=2^a+3^t, E_j=sum_(i<j)e_i, and
+  rho(w)=sum_(j<2t)3^(2t-1-j)2^E_j.
+  Put h_i=sum_(j<t)e_(i+j)-a, with cyclic indices.
+  If |h_i|=H for every i and H>=1, then M does not divide rho(w).
+status: refuted
+tier: 0
+depends_on: []
+created: 2026-10-25T02:30:00Z
+updated: 2026-10-25T02:43:02Z
+---
+
+# theory/g0_cycles/L1083_uniform_constant_height_plus_exclusion
+
+[[theory/g0_cycles/_index|..]]
+
+[[theory/g0_cycles/L1083_uniform_constant_height_plus_exclusion/_refutation|_refutation]]: An exact odd return at height 31, its positive primitive word, and the failed ordinary integrality of its sum coordinate.
+
+[[theory/g0_cycles/L1083_uniform_constant_height_plus_exclusion/evidence/_index|evidence/]]: Constant-memory exact replay of the height-31 return, its exponent totals and switch threshold, with symbolic reconstruction bounds.
+
+***
+
+The [exact counterexample](_refutation.md) has $H=31$,
+$t=11545611$, and $a=23091106$. Its positive word is primitive.
+Its normalized differences are ordinary integers, and its difference graph
+has a closed walk containing exactly one height-sign reversal. The reversal
+returns crossing seed 1 to 1, also refuting uniform strict seed decrease.
+
+The [executable evidence](evidence/_index.md) reconstructs the witness from
+one specified integer recurrence, using constant memory. No large word file
+or cached computation is required.
+
+**Standing.** Author-recorded, tier 0. This refutes the displayed all-height
+plus-conductor exclusion, not
+[[theory/g0_cycles/L1082_constant_magnitude_twisted_graph_exclusion/_index|the height range one through twenty]]
+or integer cycle exclusion. One source phase lies strictly between 1 and 2,
+so the full integer-source hypothesis fails. The sum-coordinate repair
+remains open as explained in
+[[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/twisted_differences|the coupled-coordinate analysis]].
+===== END wiki/theory/g0_cycles/L1083_uniform_constant_height_plus_exclusion/_index.md =====
+
+===== BEGIN wiki/theory/g0_cycles/L1084_constant_height_small_return_exclusion/_index.md =====
+---
+name: theory/g0_cycles/L1084_constant_height_small_return_exclusion
+desc: "At every constant height, returns between crossing seeds strictly decrease an ordinary positive integer source value; a cycle must leave that seed range."
+tags: []
+sources: []
+id: L1084
+statement: |
+  Let w=(e_0,...,e_(2t-1)) be a word of positive integers of total 2a,
+  with D=2^a-3^t>0. Define E_j=sum_(i<j)e_i and
+  rho(w)=sum_(j<2t)3^(2t-1-j)2^E_j, and suppose every
+  x_i=rho(rotation_i(w))/((2^a-3^t)(2^a+3^t)) is a positive integer.
+  Put h_i=sum_(j<t)e_(i+j)-a and suppose |h_i|=H>0 for every i.
+  Set b=3^v_3(2^H-1), c=(2^H-1)/b,
+  U_i=2^(-min(h_i,0))(x_i-2^h_i*x_(i+t)),
+  W_i=sign(h_i)*U_i/b.
+  Then at some height-sign change h_(i+1)=-h_i,
+  the output W_(i+1) is positive and 3W_(i+1)>=c.
+status: proved
+tier: 0
+depends_on: [L1069]
+created: 2026-10-25T02:39:00Z
+updated: 2026-10-25T02:43:02Z
+---
+
+# theory/g0_cycles/L1084_constant_height_small_return_exclusion
+
+[[theory/g0_cycles/_index|..]]
+
+[[theory/g0_cycles/L1084_constant_height_small_return_exclusion/_proof|_proof]]: A uniform gain bound from the two exceptional small-numerator prefixes, followed by strict decrease of an actual positive integer source value.
+
+***
+
+The [proof](_proof.md) gives a uniform, strict decrease for an ordinary
+source value between consecutive reversals whose outputs are positive
+crossing seeds. It has no height or period cutoff.
+
+**Dependency role.**
+[[theory/g0_cycles/L1069_half_arc_conductor_split/_index|The exact half-conductor coordinates]]
+give integral differences, the two recurrences and the inverse source values.
+The proof supplies the additional exponent-word estimate and uses positivity
+and ordinary integrality of the reconstructed source value explicitly.
+
+**Standing and remaining gap.** Author-recorded, tier 0. This does not exclude
+a source with a large positive reversal output, and it does not apply to
+changing height magnitudes. It repairs
+[[theory/g0_cycles/L1083_uniform_constant_height_plus_exclusion/_index|the height-31 difference-only counterexample]]
+by retaining the sum coordinate. The
+[[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/_index|uniform reconstruction sketch]]
+still has those two coverage gaps and the separate coprime supplier gap.
+===== END wiki/theory/g0_cycles/L1084_constant_height_small_return_exclusion/_index.md =====
+
+===== BEGIN wiki/theory/g0_cycles/L1084_constant_height_small_return_exclusion/_proof.md =====
+---
+name: theory/g0_cycles/L1084_constant_height_small_return_exclusion/_proof
+desc: "A uniform gain bound from the two exceptional small-numerator prefixes, followed by strict decrease of an actual positive integer source value."
+tags: []
+sources: []
+created: 2026-10-25T02:39:00Z
+updated: 2026-10-25T02:39:00Z
+---
+
+# theory/g0_cycles/L1084_constant_height_small_return_exclusion/_proof
+
+***
+
+## The normal return estimate
+
+Let $B=2^H$, $b=3^{\nu_3(B-1)}$, and $c=(B-1)/b$.
+Suppose a sequence of normal transitions
+
+$$
+z_0=r,\qquad 2^{\alpha_i}z_{i+1}=3z_i-c,
+\qquad \alpha_i=\nu_2(3z_i-c),\qquad z_n=-s
+\tag{1}
+$$
+
+has positive odd integer endpoints satisfying $3r<c$, $3s<c$, and
+last exponent $\ell=\alpha_{n-1}>H$. Put
+$A=\sum_{i<n}\alpha_i$, $\mu=3^n/2^A$, and let $R$ be the
+usual positive-forcing numerator of the word $\alpha$.
+The conclusion of this section is
+
+$$
+\mu<1/2.
+\tag{2}
+$$
+
+For $H=1,2$ there are no crossing seeds, since $c=1$.
+Thus $H\ge3$. Also $n\ge2$: for one step the negative numerator
+$3r-c$ has absolute value less than $c<2^H$, so its valuation
+cannot exceed $H$. Unrolling (1) gives
+
+$$
+cR=3^nr+2^As.
+\tag{3}
+$$
+
+If $R>3^n$, this implies $\mu(c-r)<s$, and hence
+$\mu<s/(c-r)<1/2$.
+
+There are exactly two possible exponent prefixes with $R<3^n$:
+all $n-1$ prefix letters equal 1, or the first $n-2$ equal 1 and
+the penultimate letter equals 2. Here the final letter is immaterial
+to $R$. To verify this classification, let $R_j$ be the prefix numerator,
+$E_j$ its exponent total, and put
+
+$$
+q_j=\frac{3^j-R_j}{2^{E_j}},\qquad
+q_0=1,\qquad q_{j+1}=\frac{3q_j-1}{2^{\alpha_j}}.
+\tag{4}
+$$
+
+Letters 1 keep $q=1$ until the first larger letter. A letter at least 2
+then makes $q\le1/2$; one further letter makes $q\le1/4$; a second
+further letter makes $q<0$, after which it stays negative.
+A penultimate letter at least 3 also makes the final $q$ negative.
+These observations give the stated two exceptions. Equality $R=3^n$
+is impossible, since the last summand of $R$ is a power of two and
+all other summands are divisible by three.
+
+For the all-one prefix, $R=3^n-2^n$, so (3) becomes
+
+$$
+3^n(c-r)=c2^n+2^{n-1+\ell}s.
+\tag{5}
+$$
+
+Both $c$ and $s$ are odd. Since $\ell>H\ge3$, the right side has
+exact valuation $n$. Thus $n=\nu_2(c-r)<H$, using the ordinary
+integer inequality $0<c-r<2^H$. Consequently
+
+$$
+\mu=\frac{3^n}{2^{n-1+\ell}}
+ \le\frac{(3/2)^n}{2^H}
+ <(3/4)^H\le27/64<1/2.
+\tag{6}
+$$
+
+For the prefix ending in 2, $R=3^n-2^{n-1}$ and $A=n+\ell$.
+Equation (3) instead gives
+
+$$
+3^n(c-r)=c2^{n-1}+2^{n+\ell}s.
+\tag{7}
+$$
+
+Now $n-1=\nu_2(c-r)<H$, so $n\le H$. It follows that
+
+$$
+\mu=\frac{3^n}{2^{n+\ell}}
+ \le\frac12(3/4)^H<1/2.
+\tag{8}
+$$
+
+This proves (2) in every case.
+
+## Retaining the ordinary source value
+
+For the source word in the statement, retain its normalized sum
+$S_i$ as well as $U_i$. Put $s_i=\operatorname{sign}(h_i)$,
+$m_i=\min(h_i,0)$ and $\alpha_i=e_i+m_{i+1}-m_i$.
+The exact half-coordinate identities give
+
+$$
+2^{\alpha_i}S_{i+1}=3S_i+B+1,
+\qquad 2^{\alpha_i}U_{i+1}=3U_i-s_i(B-1),
+\qquad S_{i+t}=S_i,\quad U_{i+t}=-U_i.
+\tag{9}
+$$
+
+All $\alpha_i$ are positive. At a height-sign change the two
+paired letters are $\alpha_i+H$ and $\alpha_i-H$, so
+$\alpha_i>H$. Unrolling the second recurrence gives
+$(B-1)\mid(2^a+3^t)U_i$. Since $3$ does not divide $2^a+3^t$,
+the odd integer $b$ divides $U_i$. The source values are odd,
+so every $U_i$, and therefore every $W_i=s_iU_i/b$, is odd.
+The resulting transition is
+
+$$
+W_{i+1}=s_{i+1}s_i\frac{3W_i-c}{2^{\alpha_i}}.
+\tag{10}
+$$
+
+Suppose, contrary to the claim, that every height-sign reversal has
+output $W=r$ in the positive crossing-seed range $0<3r<c$.
+There is at least one reversal, since $h_{i+t}=-h_i$.
+Between two consecutive reversals, the next normal transition from
+the initial seed is negative, and later normal transitions stay
+negative until the last one. Negating its output at the next reversal
+produces another seed $s$. Thus this segment has exactly the form (1).
+
+At its start define
+
+$$
+Y=\frac{S-br}{2B}.
+\tag{11}
+$$
+
+If the height is positive, $Y$ is the opposite-half source value;
+if the height is negative, $Y$ is the current source value. This follows
+from the inverse half-coordinate formulas. Hence $Y$ is an ordinary
+positive integer, so $Y\ge1$. The same definition at the end gives
+an ordinary source value $Y'=(S'-bs)/(2B)$.
+
+Unrolling the sum recurrence in (9) over the same segment and using (3)
+gives
+
+$$
+S'=\mu S+\frac{B+1}{c}(\mu r+s),\qquad
+Y'=\mu Y+\frac{\mu r+s/B}{c}.
+\tag{12}
+$$
+
+The second identity uses $bc=B-1$. By (2) and the seed inequalities,
+
+$$
+Y'<\frac{Y}{2}+\frac16+\frac1{3B}<Y,
+\tag{13}
+$$
+
+where the last step uses $Y\ge1$ and $B\ge8$.
+Thus consecutive reversals strictly decrease an actual source value.
+Since both $S$ and $W$ are half-periodic, these finitely many values
+return to their start around the half cycle. This contradicts (13).
+
+The stated positive large output follows as well. A negative reversal output
+stays negative under normal transitions, so the next reversal has positive
+output. If every positive reversal output were a crossing seed, its first
+normal successor would be negative. No reversal can occur at that seed,
+because $|3r-c|<2^H$. Hence its next reversal again has positive output.
+Following the cyclic sequence of reversals shows that all their outputs
+would be positive crossing seeds, the case just excluded. Thus at least
+one reversal has positive output $s$ with $3s\ge c$.
+
+At such a reversal the preceding $W$ is negative. Write it as $-z$,
+and let its exponent be $\ell>H$. Then
+
+$$
+3z+c=2^\ell s,\qquad
+bz\ge\frac{(B-1)(2B-3)}9.
+\tag{14}
+$$
+
+Indeed $s\ge c/3$ and $2^\ell\ge2B$ give the latter bound after
+multiplying by $b$, using $bc=B-1$. This is a necessary large signed
+excursion for a fully integral source, not an upper bound excluding it.
+
+## First tests and exact scope
+
+For $H=5$, $c=31$, the normal path $3\to-11\to-1$ has
+exponents $(1,6)$. Its reversed output is 1 and (12) is
+$Y'=(9Y+1)/128$. The integer local pair $(x,y)=(2275,71)$
+has paired paths $(2275,3413,5)$ and $(71,107,161)$, with
+exponents $(1,11)$ and $(1,1)$ respectively. Its height changes from
+5 to $-5$ at the last step, and its smaller ordinary value drops
+from 71 to 5. Every identity can be checked by direct substitution.
+
+The height-31 return in
+[[theory/g0_cycles/L1083_uniform_constant_height_plus_exclusion/_index|L1083]]
+has $r=s=1$. It satisfies the return estimate, but its reconstructed
+source value is less than one, so it does not contradict (13).
+In particular repeating its difference loop cannot produce an integer
+cycle by ignoring the sum equation.
+
+For forcing $d$, the difference forcing is $dc$, rather than $c$,
+and the seed range changes. The forcing-59 control at $H=2$ has
+normal path $19\to-1\to-31\to-19$, exponents $(1,1,3)$,
+and gain $27/32>1/2$. It fails both the literal forcing-one seed
+condition and the bound $dc<2^H$ used in (5)--(8). Thus the estimate
+does not wrongly exclude this integer control. The negative $3x+1$
+and positive $3x-1$ controls fail the positive even-even constant
+nonzero-height setup; multiplier 5 also changes (1) and (9).
+
+A reversal with a large positive output is not covered.
+There may then be additional positive normal transitions, or a reversal
+from a positive state to a negative one. No decrease through those parts
+has been proved. Changing the height magnitude also changes the forcing
+and normalization, so (12) does not apply unchanged there. Those are
+the remaining inputs for a uniform reconstruction, not consequences
+of this conditional theorem.
+
+Local integer lifts alone do not keep the output in the seed interval.
+At $H=3$, $b=1$, $c=7$, take the positive odd pair $(x,y)=(213,35)$.
+It has $U=x-8y=-67$. The literal next values are $(5,53)$, with
+exponents 7 and 1; the height changes from 3 to $-3$, and the
+normalized exponent is 4. Thus the graph transition is
+$-67\to13$, a permitted reversal with $3\cdot13>7$.
+This is a local pair of integer trajectories, not a closed cycle or
+a counterexample to a global supplier. It locates the missing input:
+global integer closure must constrain the large returns, beyond the
+single-step inverse congruences.
+===== END wiki/theory/g0_cycles/L1084_constant_height_small_return_exclusion/_proof.md =====
+
+===== BEGIN wiki/research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/evidence/main.py =====
+"""Exact evidence for changing-height reconstruction and its scope.
+
+Run from the repository root:
+uv run --no-sync python wiki/research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/evidence/main.py
+"""
+
+from pathlib import Path
+from runpy import run_path
+
+from tools import evidence_parser
+
+
+def main() -> int:
+    evidence_parser(__doc__, quick=False).parse_args()
+    namespace = run_path(str(Path(__file__).parent / 'util/checks.py'))
+    return namespace['run_checks']()
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())
+===== END wiki/research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/evidence/main.py =====
+
+===== BEGIN wiki/research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/evidence/util/checks.py =====
+"""Exact checks for changing-height folds and their arithmetic scope.
+
+Shared by the claim entry points and the research evidence entry point.
+Integer and Fraction arithmetic; SymPy computes exact resultants only.
+Every required word and carry table is included here.
+"""
+
+from __future__ import annotations
+
+import random
+from fractions import Fraction as F
+from itertools import combinations, product
+from math import gcd
+
+import sympy
+
+from tools import Checker
+
+checker = Checker(quiet=True)
+
+def require(ok: bool, label: str) -> None:
+    """Keep every obligation active under optimized Python."""
+    if not checker.check(label, bool(ok)):
+        raise ValueError(label)
+
+
+def rho(w: list[int]) -> int:
+    """Numerator of the first rotation of a positive odd-step word."""
+    n = a = 0
+    for e in w:
+        n = 3 * n + 2**a
+        a += e
+    return n
+
+
+def rotations(w: list[int], d: int = 1) -> list[F]:
+    """Rational cycle values of x -> (3x+d)/2^e along w."""
+    k, a = len(w), sum(w)
+    delta = 2**a - 3**k
+    return [F(d * rho(w[i:] + w[:i]), delta) for i in range(k)]
+
+
+def odd(n: int) -> int:
+    """Odd part of a nonzero integer."""
+    n = abs(n)
+    while n % 2 == 0:
+        n //= 2
+    return n
+
+
+def heights(w: list[int]) -> list[int]:
+    """Half-arc discrepancies h_q of an even-even word."""
+    t, a = len(w) // 2, sum(w) // 2
+    ww = w + w
+    return [sum(ww[q : q + t]) - a for q in range(2 * t)]
+
+
+def cumulative(w: list[int]) -> list[int]:
+    """E_j for 0<=j<=3t-1 with E_{j+2t}=E_j+2a."""
+    t, a = len(w) // 2, sum(w) // 2
+    e = [0]
+    for x in w + w:
+        e.append(e[-1] + x)
+    return e[: 4 * t]
+
+
+def solve(m: list[list[F]], y: list[F]) -> list[F] | None:
+    """Exact Gauss-Jordan solve; None when singular."""
+    n = len(m)
+    a = [row[:] + [y[i]] for i, row in enumerate(m)]
+    for c in range(n):
+        p = next((i for i in range(c, n) if a[i][c] != 0), None)
+        if p is None:
+            return None
+        a[c], a[p] = a[p], a[c]
+        inv = 1 / a[c][c]
+        a[c] = [x * inv for x in a[c]]
+        for i in range(n):
+            if i != c and a[i][c] != 0:
+                f = a[i][c]
+                a[i] = [x - f * z for x, z in zip(a[i], a[c], strict=True)]
+    return [a[i][n] for i in range(n)]
+
+
+def det(m: list[list[F]]) -> F:
+    """Exact determinant."""
+    n = len(m)
+    a = [r[:] for r in m]
+    out = F(1)
+    for c in range(n):
+        p = next((i for i in range(c, n) if a[i][c] != 0), None)
+        if p is None:
+            return F(0)
+        if p != c:
+            a[c], a[p] = a[p], a[c]
+            out = -out
+        out *= a[c][c]
+        for i in range(c + 1, n):
+            f = a[i][c] / a[c][c]
+            a[i] = [x - f * z for x, z in zip(a[i], a[c], strict=True)]
+    return out
+
+
+def hankel(w: list[int], sign: int = 1) -> list[list[F]]:
+    """H_{k,q}=G_{q+k}, G_j=2^{E_j}(1+sign*2^{h_j})."""
+    t = len(w) // 2
+    e, hs = cumulative(w), heights(w)
+    g = [F(2) ** e[j] * (1 + sign * F(2) ** hs[j % (2 * t)]) for j in range(2 * t - 1)]
+    return [[g[q + k] for q in range(t)] for k in range(t)]
+
+
+def fold(w: list[int], v_cum: list[int]) -> list[F] | None:
+    """Normalized constant-forcing weights pi on all 2t phases, or None."""
+    t = len(w) // 2
+    u = solve(hankel(w), [F(2) ** v_cum[k] for k in range(t)])
+    if u is None:
+        return None
+    e, hs = cumulative(w), heights(w)
+    pi = [F(0)] * (2 * t)
+    for q in range(t):
+        pi[q] = u[q] * F(2) ** e[q]
+        pi[q + t] = pi[q] * F(2) ** hs[q]
+    return pi
+
+
+def weight_den(pi: list[F]) -> int:
+    """Least common odd denominator of the weights."""
+    d = 1
+    for x in pi:
+        o = odd(x.denominator)
+        d = d * o // gcd(d, o)
+    return d
+
+
+def check_fold(w: list[int], v_cum: list[int], pi: list[F], d: int = 1) -> None:
+    """Every target phase is the literal rational cycle of v."""
+    t = len(w) // 2
+    xs = rotations(w, d)
+    e = cumulative(w)
+    v = [v_cum[k + 1] - v_cum[k] for k in range(t)]
+    zs = rotations(v, d)
+    for k in range(t + 1):
+        vk = v_cum[k] if k < t else sum(w) // 2
+        z = sum(
+            pi[q] * F(2) ** (e[q + k] - e[q] - vk) * xs[(q + k) % (2 * t)]
+            for q in range(2 * t)
+        )
+        require(z == zs[k % t], 'Hankel fold is the literal target cycle')
+
+
+def all_cum(t: int, a: int):
+    """All strictly increasing profiles 0=V_0<...<V_t=a."""
+    for cuts in combinations(range(1, a), t - 1):
+        yield [0, *cuts, a]
+
+
+def words(k: int, total: int):
+    """All positive words of length k and the given total."""
+    for cuts in combinations(range(1, total), k - 1):
+        c = (0, *cuts, total)
+        yield [c[i + 1] - c[i] for i in range(k)]
+
+
+def literal(v: list[int], d0: list[int], d1: list[int]) -> list[int]:
+    """Two-copy unit witness from its carry data (as in L1067)."""
+    t = len(v)
+    return [
+        x + ds[i + 1] - ds[i] + ((1 - 2 * b) if i == t - 1 else 0)
+        for b, ds in enumerate((d0, d1))
+        for i, x in enumerate(v)
+    ]
+
+
+def l1072() -> None:
+    """Hankel form, resultant determinant, zero-excursion recovery."""
+    x = sympy.symbols('X')
+    rng = random.Random(1072)
+    for t, a in ((3, 5), (4, 7), (5, 8)):
+        pool = list(words(2 * t, 2 * a))
+        for w in rng.sample(pool, 40):
+            e = cumulative(w)
+            r = sum(2 ** e[j] * x ** (2 * t - 1 - j) for j in range(2 * t))
+            res = int(sympy.resultant(x**t - 2**a, r, x))
+            dh = det(hankel(w))
+            require(abs(dh) * 2 ** (a * t) == abs(res), 'absolute determinant-resultant identity')
+            for v_cum in list(all_cum(t, a))[:5]:
+                pi = fold(w, v_cum)
+                require(pi is not None, 'nonsingular sample')
+                check_fold(w, v_cum, pi)
+    w = [1, 1, 1, 1, 7, 1, 1, 1, 1, 1]
+    hs = heights(w)
+    require(all(abs(h) == 3 for h in hs), 'constant-magnitude example')
+    e = cumulative(w)
+    v_cum = [e[k] + (hs[k] - hs[0]) // 2 for k in range(5)] + [8]
+    pi = fold(w, v_cum)
+    require(pi == [F(1, 9), 0, 0, 0, 0, F(8, 9), 0, 0, 0, 0], 'L1071 pair support')
+    check_fold(w, v_cum, pi)
+    require(rotations([1, 1, 1, 1, 4])[0] == F(211, 13), 'L1071 target recovered')
+
+
+def l1073() -> None:
+    """Left kernel at conductor primes and the exact equivalence."""
+    cases = 0
+    for t, a in ((3, 5), (4, 7), (5, 8)):
+        dd = 2**a - 3**t
+        primes = list(sympy.factorint(dd))
+        for w in words(2 * t, 2 * a):
+            if rho(w) % dd:
+                continue
+            h = hankel(w)
+            dh = det(h)
+            for p in primes:
+                lam = [3 ** (t - 1 - k) for k in range(t)]
+                for q in range(t):
+                    s = sum(lam[k] * h[k][q] for k in range(t))
+                    require(s.numerator % p == 0, 'lambda is a left null vector mod l')
+                require(dh.numerator % p == 0, 'l divides det H')
+            simple = all(dh.numerator % (p * p) for p in primes)
+            for v_cum in all_cum(t, a):
+                pi = fold(w, v_cum)
+                require(pi is not None, 'declared local sample nonsingular')
+                dv = weight_den(pi)
+                v = [v_cum[k + 1] - v_cum[k] for k in range(t)]
+                for p in primes:
+                    if dv % p:
+                        require(rho(v) % p == 0, 'l-integral weights force l | rho(v)')
+                    if simple:
+                        require((dv % p != 0) == (rho(v) % p == 0), 'exact equivalence')
+                    cases += 1
+    require(cases == 15206, 'complete D-integral case count')
+    print('L1073 cases:', cases)
+
+
+def l1075() -> None:
+    """Complete short cycles of x -> (3x+59)/2^e and every fold failing at 5."""
+    d = 59
+    found = set()
+    for k in range(1, 7):
+        for total in range(k, 6 * k):
+            den = 2**total - 3**k
+            if den <= 0:
+                continue
+            for w in words(k, total):
+                if (d * rho(w)) % den:
+                    continue
+                if any(w == w[p:] + w[:p] for p in range(1, k) if k % p == 0):
+                    continue
+                found.add(min(tuple(w[i:] + w[:i]) for i in range(k)))
+    expected = {
+        (2,),
+        (1, 1, 1, 1, 1, 5),
+        (1, 1, 1, 2, 1, 4),
+        (1, 1, 1, 3, 1, 3),
+        (1, 1, 1, 4, 1, 2),
+        (1, 1, 2, 2, 2, 2),
+        (1, 2, 1, 2, 1, 3),
+    }
+    require(found == expected, 'complete 3x+59 cycles of odd period at most six')
+    require([rho(v) for v in words(3, 5)] == [19, 23, 31, 29, 37, 49], 'half numerators')
+    require(all(rho(v) % 5 for v in words(3, 5)), 'no half word divisible by 5')
+    profiles = []
+    for w in sorted(expected - {(2,)}):
+        w = list(w)
+        xs = rotations(w, d)
+        require(all(x.denominator == 1 and x > 0 for x in xs), 'actual 3x+59 cycle')
+        profiles.append(tuple(abs(h) for h in heights(w)[:3]))
+        for v_cum in all_cum(3, 5):
+            pi = fold(w, v_cum)
+            require(weight_den(pi) % 5 == 0, 'every fold has 5 in its denominator')
+            check_fold(w, v_cum, pi, d)
+    require(
+        profiles == [(2, 2, 2), (2, 1, 1), (2, 0, 0), (2, 1, 1), (1, 0, 1), (1, 0, 1)],
+        'profiles include constant H=2 and a single excursion',
+    )
+
+
+def l1076() -> None:
+    """Odd last height change: c is not 3-integral or is divisible by 3."""
+    count = 0
+    for h in range(-4, 6):
+        for n in range(2, 7):
+            for e in product(range(1, 5), repeat=n):
+                for delta in (-3, -1, 1, 3):
+                    f = list(e)
+                    f[0] += -delta
+                    f[-1] += delta
+                    if min(f) < 1:
+                        continue
+                    c = (F(rho(list(e))) + F(2) ** h * rho(f)) / (1 + F(2) ** h)
+                    if h % 2:
+                        require(c.denominator % 3 == 0, 'odd h: c not 3-integral')
+                    else:
+                        require(c.numerator % 3 == 0, 'even h: 3 divides c')
+                    require(decode(c, n, sum(e)) is None, 'no literal replacement block')
+                    count += 1
+    print('L1076 blocks:', count)
+
+
+W1016 = [2, 1, 2, 1, 2, 1, 4, 2, 1, 3, 1, 1, 1, 1, 1, 1, 1, 2, 3, 1]
+
+
+W915 = literal(
+    [1, 2, 2, 1, 2, 2, 1, 2, 2],
+    [0, 2, 1, 0, 1, 0, 0, 0, 1, 0],
+    [0, 2, 1, 2, 2, 1, 0, 0, 0, 0],
+)
+
+
+W2337 = literal(
+    [1, 2, 1, 2, 2, 1, 1, 1, 2, 1, 2, 2, 2, 2, 2, 1, 2, 1, 2, 2, 1, 2, 2],
+    [0, 1, 0, 0, 0, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 1, 0, 0],
+    [0, 1, 1, 2, 2, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1, 1, 1, 2, 2, 1, 0, 0, 0, 0],
+)
+
+
+C1 = [
+    [1, 1, 1, 1, 1, 5],
+    [1, 1, 1, 2, 1, 4],
+    [1, 1, 1, 3, 1, 3],
+    [1, 1, 1, 4, 1, 2],
+    [1, 1, 2, 2, 2, 2],
+    [1, 2, 1, 2, 1, 3],
+]
+
+
+def decode(c, n, total):
+    """Recover n-1 letters from rho, then the last letter from the total."""
+    if c.denominator != 1:
+        return None
+    c, u = c.numerator, []
+    for left in range(n, 1, -1):
+        rem = c - 3 ** (left - 1)
+        if rem <= 0:
+            return None
+        e = (rem & -rem).bit_length() - 1
+        if e < 1:
+            return None
+        u.append(e)
+        c = rem >> e
+    if c != 1 or total <= sum(u):
+        return None
+    u.append(total - sum(u))
+    return u
+
+
+def check_decoder():
+    count = 0
+    for n in range(1, 7):
+        for total in range(n, n + 7):
+            for cuts in combinations(range(1, total), n - 1):
+                c = (0, *cuts, total)
+                w = [c[j + 1] - c[j] for j in range(n)]
+                require(decode(F(rho(w)), n, total) == w, 'decoder round trip')
+                count += 1
+    print('decoder positive controls', count)
+
+
+def block_tests():
+    for label, w in [('10,16', W1016), ('9,15', W915), ('23,37', W2337)]:
+        k, t = len(w), len(w) // 2
+        hs, ww = heights(w), w * 3
+        count = oddlast = 0
+        hits = []
+        for start in range(k):
+            for n in range(1, t + 1):
+                end = start + n
+                h = hs[start]
+                if hs[end % k] != h:
+                    continue
+                if all(abs(hs[(start + i) % k]) == abs(h) for i in range(n + 1)):
+                    continue
+                e, f = ww[start:end], ww[start + t:end + t]
+                c = (rho(e) + F(2) ** h * rho(f)) / (1 + F(2) ** h)
+                u = decode(c, n, sum(e))
+                count += 1
+                oddlast += (h - hs[(end - 1) % k]) % 2
+                if u is not None:
+                    require(rho(u) == c and sum(u) == sum(e), 'replacement exact')
+                    hits.append((start, n, h, u))
+        print('replacement blocks', label, 'count', count, 'odd last', oddlast, 'hits', hits)
+        half_hits = []
+        for start in range(t):
+            p = ww[start:start + t]
+            q = ww[start + t:start + 2 * t]
+            h = hs[start]
+            c = (rho(p) + F(2) ** h * rho(q)) / (1 + F(2) ** h)
+            v = decode(c, t, sum(w) // 2)
+            if v is not None:
+                half_hits.append((start, v))
+        print('complete half-block decoder', label, 'cuts', t, 'hits', half_hits)
+        require(not half_hits, 'fixtures defeat all-cut half-block coverage over rational words')
+
+
+def control_crossings():
+    for w in C1:
+        _, xs = cycle(w)
+        hs = heights(w)
+        rs = [xs[i] - F(2) ** hs[i] * xs[(i + 3) % 6] for i in range(6)]
+        cs = []
+        for i, r in enumerate(rs):
+            if r > 0 > rs[(i + 1) % 6]:
+                bound = (F(2) ** hs[i] - 1) / 3
+                require(0 < r < bound <= 1, 'forcing-one exclusion')
+                require((59 * r).denominator == 1 and 0 < 59 * r < 59 * bound, 'forcing-59 control')
+                cs.append((i, hs[i], str(r), str(59 * r)))
+        require(cs, 'crossing exists')
+        print('C1 crossing phase,h,R,R59', w, cs)
+
+
+def dyadic(n):
+    n = abs(n)
+    return n > 0 and n & (n - 1) == 0
+
+
+def determinant_strata():
+    hits = []
+    cases = 0
+    for h in range(9):
+        for a in range(2, 25):
+            for e in range(1, a):
+                # Four-letter realization with h0=h, h1=h+1.
+                w = [e, a + h - e, e + 1, a - h - e - 1]
+                if min(w) < 1:
+                    continue
+                val = 2 ** a * (1 + 2 ** h) ** 2 - 2 ** (2 * e) * (1 + 2 ** (h + 1)) ** 2
+                predicted = (h == 1 and a == 2 * e) or (h == 0 and a in (2 * e + 1, 2 * e - 2))
+                require(dyadic(val) == predicted, 'adjacent-profile classification')
+                require(heights(w)[:2] == [h, h + 1], 'profile realization')
+                cases += 1
+                if dyadic(val):
+                    hits.append((h, a, e))
+    print('adjacent-profile S-unit determinant:', cases, 'cases;', len(hits), 'hits; first', hits[:12])
+
+
+def odd_step(x):
+    r = 3 * x + 1
+    e = (r & -r).bit_length() - 1
+    return r >> e, e
+
+
+def padded_excursion():
+    # H=3, one adjacent up/down excursion, two equal-height padding steps.
+    # The target exponents are literal, not the average at intermediate phases.
+    count = 0
+    for u in range(1, 9):
+        for z in range(2, 10):
+            e = [u, 4, 1, z]
+            f = [u + 1, 3, 1, z]
+            v = [u, 3, 3, z - 1]
+            c = F(rho(e) + 8 * rho(f), 9)
+            require(c == rho(v), 'padded excursion numerator identity')
+            require(sum(e) == sum(f) == sum(v), 'padded excursion slope identity')
+            require(decode(c, 4, sum(e)) == v, 'padded excursion decodes')
+            count += 1
+    print('padded H=3 excursion identity checked:', count)
+    xs, ys = [3395], [209]
+    for e, f in zip([1, 4, 1, 2], [2, 3, 1, 2]):
+        xx, ee = odd_step(xs[-1])
+        yy, ff = odd_step(ys[-1])
+        require((ee, ff) == (e, f), 'actual integer excursion letters')
+        xs.append(xx)
+        ys.append(yy)
+    zs = [
+        F(xs[0] + 8 * ys[0], 9),
+        F(xs[1] + 16 * ys[1], 9),
+        F(2 * xs[2] + 16 * ys[2] - 1, 9),
+        F(xs[3] + 8 * ys[3] - 3, 18),
+        F(xs[4] + 8 * ys[4], 9),
+    ]
+    require(zs == [563, 845, 317, 119, 179], 'affine corrected integer path')
+    for z0, z1, v in zip(zs, zs[1:], [1, 3, 3, 1]):
+        require((3 * z0 + 1) == 2 ** v * z1, 'corrected literal step')
+    print('integer padded excursion', list(zip(xs, ys)), '->', list(map(int, zs)))
+    for u in range(1, 5):
+        for v in range(2, 6):
+            for b in range(3, 7):
+                e, f = [u, v, 1, 1, b], [u + 1, v - 1, 1, 1, b]
+                target = [u, 1, v - 1, 4, b - 2]
+                require(F(rho(e) + 2 * rho(f), 3) == rho(target), 'padded H=1 identity')
+                require(sum(e) == sum(f) == sum(target), 'H=1 total')
+    print('padded H=1 identity checked: 64 cases')
+    for u in range(1, 4):
+        for z in range(2, 5):
+            for b in ([], [1], [2], [1, 2], [2, 1, 3]):
+                p = [u, 4, 1, z] + b + [7]
+                q = [u + 1, 3, 1, z] + b + [1]
+                v = [u, 3, 3, z - 1] + b + [4]
+                require(rho(p) + 8 * rho(q) == 9 * rho(v), 'general global template concatenation')
+                w = p + q
+                require(sum(abs(h) == 4 for h in heights(w)) == 2, 'two exceptional height positions')
+                require(all(w != w[i:] + w[:i] for i in range(1, len(w))), 'template primitive')
+    for r in range(3, 7):
+        p = [1, 4, 1, 2] + [1] * r + [7]
+        q = [2, 3, 1, 2] + [1] * r + [1]
+        v = [1, 3, 3, 1] + [1] * r + [4]
+        w = p + q
+        t, a = len(p), sum(v)
+        require(len(q) == t and sum(w) == 2 * a and 2 ** a > 3 ** t and a < 2 * t, 'nontrivial positive cell')
+        require(len(set(map(abs, heights(w)))) > 1, 'not constant magnitude')
+        _, xs = cycle(w)
+        _, ys = cycle(v)
+        require(F(xs[0] + 8 * xs[t], 9) == ys[0], 'assembled half fold')
+        require((rho(p) + 8 * rho(q)) == 9 * rho(v), 'whole half-intercept identity')
+        print('assembled padded example t,a', (t, a), 'r', r, 'z0', ys[0], 'minimum source', min(xs), 'D,M residues', rho(w) % (2 ** a - 3 ** t), rho(w) % (2 ** a + 3 ** t))
+        if r == 6:
+            base_heights = heights(w)
+            for copies in (2, 3, 5):
+                repeated = w * copies
+                repeated_heights = heights(repeated)
+                _, rep_values = cycle(repeated)
+                require(rep_values == xs * copies, 'repeated source has same primitive orbit')
+                if copies % 2 == 0:
+                    require(set(repeated_heights) == {0}, 'even repetition does not activate fold')
+                else:
+                    require(repeated_heights == base_heights * copies, 'odd repeated height profile')
+                    _, rep_target = cycle(v * copies)
+                    require(rep_target == ys * copies, 'target primitive-period bound survives repetition')
+
+
+def no_all_one_padding():
+    for n in range(2, 41):
+        e, f = [1, 2] + [1] * (n - 2), [2, 1] + [1] * (n - 2)
+        for h in (1, 2, 3, 4):
+            c = F(rho(e) + 2 ** h * rho(f), 1 + 2 ** h)
+            require(rho(e) < c < rho(f), 'strictly between the top adjacent numerators')
+            require(decode(c, n, n + 1) is None, 'no all-one padding')
+            for j in range(1, n):
+                w = [1] * n
+                w[j] = 2
+                require(rho(w) <= rho(e), 'all other literal numerators lie below')
+    xs, ys = [347], [41]
+    for ee, ff in zip([1, 2, 1, 1], [2, 1, 1, 1]):
+        x, e = odd_step(xs[-1])
+        y, f = odd_step(ys[-1])
+        require((e, f) == (ee, ff), 'integer negative control exponents')
+        xs.append(x)
+        ys.append(y)
+    require(F(xs[0] + 8 * ys[0], 9) == 75, 'integer averaged start')
+    require(F(xs[-1] + 8 * ys[-1], 9) == 193, 'integer averaged end')
+    require(2 ** 5 * 193 == 3 ** 4 * 75 + 101, 'forbidden block intercept')
+    require(decode(F(101), 4, 5) is None, 'integer endpoint repair still fails')
+    print('all-one padding obstruction checked through n=40; integer pairs', list(zip(xs, ys)), 'average endpoints 75 -> 193, intercept 101')
+
+
+def retained_rule_scope():
+    def matches(h, e, f):
+        if h < 0:
+            h, e, f = -h, f, e
+        h3 = h == 3 and len(e) >= 4 and e[1:3] == [4, 1] and e[3] >= 2 and f[:4] == [e[0] + 1, 3, 1, e[3]]
+        h1 = h == 1 and len(e) >= 5 and e[1] >= 2 and e[2:4] == [1, 1] and e[4] >= 3 and f[:5] == [e[0] + 1, e[1] - 1, 1, 1, e[4]]
+        return h3, h1
+    for label, w in [('10,16', W1016), ('9,15', W915), ('23,37', W2337)]:
+        hs, t, ww = heights(w), len(w) // 2, w * 3
+        found = [(i, matches(hs[i], ww[i:i + 5], ww[i + t:i + t + 5])) for i in range(len(w))]
+        require(not any(any(z) for _, z in found), 'named fixtures outside new block templates')
+        print('new H=3/H=1 template occurrences', label, 'zero')
+    xs, ys, hs, es, fs = [329], [41], [3], [], []
+    for _ in range(6):
+        x, e = odd_step(xs[-1])
+        y, f = odd_step(ys[-1])
+        xs.append(x)
+        ys.append(y)
+        es.append(e)
+        fs.append(f)
+        hs.append(hs[-1] + f - e)
+    require(hs == [3, 3, 3, 3, 1, 0, -1], 'retained local height list')
+    require(not any(any(matches(hs[i], es[i:], fs[i:])) for i in range(6)), 'retained local pair outside new templates')
+    print('retained (329,41) local failure: neither new template applies')
+
+
+def denominator_controls():
+    # Compute the explicit word directly from its exponents.
+    w = [3, 2, 1, 1, 1, 1, 4, 1, 1]
+    D, xs = cycle(w)
+    require(D == 13085 and primitive_length(w) == 9, 'source cell and primitivity')
+    require(min(xs) > 3 and {x.denominator for x in xs} == {2617}, 'source rational domain')
+    require(2617 == 32 ** 2 + 32 * 27 + 27 ** 2, 'cyclotomic source denominator')
+    for r, total in [(3, 5), (6, 10)]:
+        d = 2 ** total - 3 ** r
+        require(gcd(d, 2617) == 1, 'coprime shorter conductor')
+        targets = [(v, rho(v)) for v in words(r, total)]
+        require(len(targets) == (6 if r == 3 else 126), 'complete word count')
+        require(all(n % d != 0 for _, n in targets), 'no shorter integer target in this cell')
+        require(all(2617 % F(n, d).denominator != 0 for _, n in targets), 'no S-unit affine target at either eligible period')
+        print('same-slope target cell', (r, total), 'complete targets', len(targets), 'affine matches 0')
+    print('rational denominator fixture:', w, 'minimum', str(min(xs)), 'denominator 2617')
+
+    # Independent check of the all-period maximum control. Every
+    # denominator dividing q is represented by an odd numerator over q.
+    q, bound = 2617, 21209
+    c = [1, 2, 1, 2, 2, 1, 2, 2, 2]
+    _, cs = cycle(c)
+    numerators = [10339, 16817, 13267, 21209, 16561, 13075, 20921, 16345, 12913]
+    require(cs == [F(n, q) for n in numerators], 'terminal rational fixture')
+    require(primitive_length(c) == 9 and max(cs) == F(bound, q), 'primitive source maximum')
+    next_state = {}
+    for n in range(1, bound, 2):
+        y = 3 * n + q
+        next_state[n] = y >> ((y & -y).bit_length() - 1)
+    require(len(next_state) == 10604, 'complete odd numerator graph')
+    outcomes, distance, cycles = {}, {}, set()
+    for start in next_state:
+        n, path, positions = start, [], {}
+        while n in next_state and n not in outcomes and n not in positions:
+            positions[n] = len(path)
+            path.append(n)
+            n = next_state[n]
+        if n in positions:
+            loop = path[positions[n]:]
+            cycles.add(tuple(sorted(loop)))
+            for v in loop:
+                outcomes[v], distance[v] = 'cycle', 0
+            path = path[:positions[n]]
+        elif n not in next_state:
+            outcomes[n], distance[n] = 'exit', 0
+        for v in reversed(path):
+            outcomes[v] = outcomes[next_state[v]]
+            distance[v] = distance[next_state[v]] + 1
+    require(cycles == {(q,)}, 'only trivial cycle below source maximum')
+    exit_rank = max(distance[n] for n in next_state if outcomes[n] == 'exit')
+    require(exit_rank == 144, 'independent exit-rank cross-check')
+    print('all-period rational maximum control: 10604 states, sole cycle', cycles, 'maximum exit rank', exit_rank)
+
+    controls = [
+        (3, -1, [5, 7], [1, 2]),
+        (3, -1, [17, 25, 37, 55, 41, 61, 91], [1, 1, 1, 2, 1, 1, 4]),
+        (5, 1, [13, 33, 83], [1, 1, 5]),
+        (5, 1, [17, 43, 27], [1, 3, 3]),
+        (3, 1, [-1], [1]),
+        (3, 1, [-5, -7], [1, 2]),
+        (3, 1, [-17, -25, -37, -55, -41, -61, -91], [1, 1, 1, 2, 1, 1, 4]),
+    ]
+    for multiplier, forcing, values, exponents in controls:
+        for i, (x, e) in enumerate(zip(values, exponents)):
+            require(multiplier * x + forcing == 2 ** e * values[(i + 1) % len(values)], 'control literal recurrence')
+        require(gcd(len(values), sum(exponents)) == 1, 'primitive control has no balanced proper split')
+        if multiplier == 3:
+            require(2 ** sum(exponents) - 3 ** len(values) < 0, 'sign control fails positive conductor')
+        else:
+            require(multiplier != 3, 'multiplier control is outside the 3-intertwiner')
+    print('seven integer sign/multiplier controls preserved')
+
+
+def cycle(w):
+    return 2 ** sum(w) - 3 ** len(w), rotations(w)
+
+
+def primitive_length(w):
+    for p in range(1, len(w) + 1):
+        if len(w) % p == 0 and w == w[:p] * (len(w) // p):
+            return p
+    raise ValueError('missing word period')
+
+
+def l1074():
+    w, v = [1] * 11 + [9], [1, 2, 2]
+    pi = [F(n, 255) for n in [128, 64, 0, 32, 16, 0, 8, 4, 0, 2, 1, 0]]
+    xs, zs = rotations(w), rotations(v)
+    require(primitive_length(w) == 12 and zs[0] == F(23, 5), 'primitive nonhalf fixture')
+    vcum = [0, 1, 3, 5]
+    for k in range(4):
+        weights = [pi[q] * F(2) ** (sum((w * 3)[q:q + k]) - vcum[k]) for q in range(12)]
+        require(sum(weights) == 1, 'nonhalf row mass one')
+        require(sum(weights[q] * xs[(q + k) % 12] for q in range(12)) == zs[k % 3], 'nonhalf literal value')
+        if k == 3:
+            require(all(weights[q] == pi[(q + 3) % 12] for q in range(12)), 'formal three-step row closure')
+    xs = rotations([1, 3])
+    z = 2 * xs[0] - xs[1]
+    require(z == F(-1, 7) and -4 * z == 3 * z + 1, 'difference fold is a signed step')
+    require(gcd(2 ** 20 - 3 ** 12, 2 ** 15 - 3 ** 9) == 5, 'eligible target meets minus factor')
+    require(gcd(2 ** 20 - 3 ** 12, 2 ** 15 + 3 ** 9) == 59, 'eligible target meets plus factor')
+
+
+def smooth23(n):
+    for p in (2, 3):
+        while n % p == 0:
+            n //= p
+    return n == 1
+
+
+QUOTIENTS = [
+    (W1016, 7, 1, 61, [1, 2, 2, 2, 1, 3, 1, 1, 1, 2],
+     F(121471, 6487), F(258589, 6487), -3, F(-9, 8),
+     [(1,61),(0,46),(1,69),(0,26),(1,39),(1,59),(3,89),(3,137),(3,209),(3,317),(4,479)]),
+    (W2337, 5, 3, 473, [1,1,1,2,1,2,1,2,2,3,1,2,3,4,1,1,3,1,1,1,1,1,1],
+     F(853870071403,43295774645), F(2666596434811,43295774645), 1, F(1),
+     [(3,473),(3,713),(3,1073),(3,1613),(4,2423),(3,1821),(4,2735),(3,2055),
+      (3,1543),(3,1159),(4,871),(3,657),(4,989),(6,1491),(7,567),(6,457),
+      (6,717),(8,1107),(6,447),(5,351),(4,271),(3,207),(2,157),(2,237)]),
+]
+
+
+def l1079():
+    for w, cut, s0, b0, v, x0, z0, h0, raw_r, expected in QUOTIENTS:
+        xs, zs, hs = rotations(w), rotations(v), heights(w)
+        t, k = len(v), len(w)
+        require(k == 2 * t and sum(w) == 2 * sum(v), 'quotient halves totals')
+        require(primitive_length(w) == k and primitive_length(v) == t, 'actual primitive periods')
+        require(xs[cut] == x0 and zs[0] == z0, 'exact quotient values')
+        require(hs[cut] == h0 and xs[cut] - F(2) ** h0 * xs[cut + t] == raw_r, 'raw inverse lift relation')
+        s, b, states = s0, F(b0), []
+        for i in range(t + 1):
+            x = xs[(cut + i) % k]
+            require((x + b) / F(2) ** s == zs[i % t], 'literal quotient at every phase')
+            require(s >= 0 and b.denominator == 1 and b > 0, 'positive integral carry state')
+            states.append((s, b))
+            if i < t:
+                e = w[(cut + i) % k]
+                b, s = (3 * b + F(2) ** s - 1) / 2 ** e, s + v[i] - e
+        require(states == expected, 'complete retained carry table')
+        require(s == s0 - h0 and F(2) ** h0 * b == b0 + raw_r, 'twisted carry boundary')
+        require(1 + b0 > 2 ** s0, 'positive source cannot lift target one')
+        if s0 == 3:
+            require((w * 2)[cut:cut + 3] == [1,1,1] and b0 % 8 == 1, 'source inverse congruence modulo eight')
+        else:
+            require(s0 == 1 and b0 % 2 == 1, 'odd source inverse congruence modulo two')
+        # Transport the original sum-coordinate boundary around the entire half.
+        original_v = v[-4:] + v[:-4]
+        q, d, c = 81, 0, F(-902 if t == 10 else -882)
+        c0 = c
+        target = rotations(original_v)
+        for i in range(t + 1):
+            j = (cut + i) % k
+            h = hs[j]
+            S = 2 ** max(-h,0) * xs[j] + 2 ** max(h,0) * xs[(j + t) % k]
+            require((F(2) ** d * S - c) / q == target[i % t], 'formal sum boundary value')
+            require(smooth23((F(2) ** d / q).denominator) and smooth23((c / q).denominator), 'only dyadic and triadic coefficient denominators')
+            if i < t:
+                alpha = w[j] + min(hs[(j+1) % k],0) - min(h,0)
+                next_d = d + alpha - original_v[i]
+                next_c = (3 * c + F(2) ** d * (1 + 2 ** abs(h)) - q) / 2 ** original_v[i]
+                require(2 ** original_v[i] * F(2) ** next_d == F(2) ** (d + alpha), 'formal slope equation')
+                require(-2 ** original_v[i] * next_c == -3 * c + q - F(2) ** d * (1 + 2 ** abs(h)), 'formal constant equation')
+                d, c = next_d, next_c
+        require(d == 0 and c == c0, 'formal sum coefficients close')
+
+
+def l1080():
+    # Bezout construction, including arbitrary compatible reduced denominators.
+    for q in range(1, 81):
+        if gcd(q, 6) != 1:
+            continue
+        for n in range(1, q + 2):
+            if gcd(n, q) != 1:
+                continue
+            for r in range(1, q + 1):
+                if q % r:
+                    continue
+                for m in (1, r + 1, 2 * r + 1):
+                    a = (m * (q // r) * pow(n, -1, q)) % q if q > 1 else 0
+                    b = (m * (q // r) - a * n) // q
+                    require(a * F(n, q) + b == F(m, r), 'integer affine reachability')
+                    z = F(m, r)
+                    if z > 1:
+                        s = 1
+                        while True:
+                            k = (2 ** s * m * (q // r) * pow(n, -1, q)) % q if q > 1 else 0
+                            k = k or q
+                            slope = F(k, 2 ** s)
+                            offset = z - slope * F(n, q)
+                            if offset > 1:
+                                break
+                            s += 1
+                        require(slope > 0 and offset.denominator & (offset.denominator - 1) == 0, 'positive dyadic affine map after target selection')
+    # The restricted pure-power criterion is checked on complete finite rings.
+    for D in range(1, 40):
+        if gcd(D,6) != 1:
+            continue
+        units2, units3 = {pow(2,i,D) for i in range(1, 2*D+1)}, {pow(3,i,D) for i in range(1,2*D+1)}
+        for F0 in range(D):
+            orbit = {u * v * F0 % D for u in units2 for v in units3}
+            for target in range(D):
+                congruence = any((v * target - u * F0) % D == 0 for u in units2 for v in units3)
+                require(congruence == (target in orbit), 'pure-power orbit criterion')
+
+
+def l1081():
+    w = [1,2,2,2,4,1,1,1,1,1]
+    xs, hs = rotations(w), heights(w)
+    numerators = [41297,62195,46771,35203,26527,5005,7757,11885,18077,27365]
+    require(xs == [F(n,499) for n in numerators] and min(xs) > 10, 'positive rational sum counterfeit')
+    require(primitive_length(w) == 10 and hs == [3,3,2,1,0,-3,-3,-2,-1,0], 'primitive changing-height word')
+    S, U, alphas, Q = [], [], [], []
+    for i,h in enumerate(hs):
+        S.append(2 ** max(-h,0) * xs[i] + 2 ** max(h,0) * xs[(i+5)%10])
+        U.append(2 ** max(-h,0) * xs[i] - 2 ** max(h,0) * xs[(i+5)%10])
+        alphas.append(w[i] + min(hs[(i+1)%10],0) - min(h,0))
+        Q.append(1 + 2 ** abs(h))
+    require(S == [163,249,189,143,108] * 2, 'entire sum loop integral')
+    require(U[:5] == [F(n,499) for n in [1257,139,-769,-951,-838]], 'missing difference integrality')
+    require(U[5:] == [-u for u in U[:5]], 'difference antiperiod')
+    require(alphas[:5] == [1,2,2,2,1] and Q[:5] == [9,9,5,3,2], 'normalized forcing')
+    for i in range(10):
+        require(2 ** alphas[i] * S[(i+1)%10] == 3 * S[i] + Q[i], 'closed constrained sum equation')
+    targets = list(words(5,8))
+    require(len(targets) == 35 and all(rho(v) % 13 for v in targets), 'complete target exclusion')
+    require(gcd(499,13) == 1 and rotations(w,499) == numerators, 'forcing 499 integer control')
+
+
+def diagnostic_checks():
+    check_decoder()
+    block_tests()
+    control_crossings()
+    determinant_strata()
+    retained_rule_scope()
+    denominator_controls()
+    xs, ys = [3,5,1], [17,13,5]
+    averages = [F(37,3), F(57,5), F(11,3)]
+    for i,h in enumerate([1,2,1]):
+        require(F(xs[i] + 2 ** h * ys[i],1+2 ** h) == averages[i], 'rounding control averages')
+    require(odd_step(13)[0] != 11 and odd_step(11)[0] != 3, 'nearest odd rounding fails map preservation')
+
+
+def run_checks(selection=None):
+    checks = {
+        'L1072': l1072, 'L1073': l1073, 'L1074': l1074, 'L1075': l1075,
+        'L1076': l1076, 'L1077': padded_excursion, 'L1078': no_all_one_padding,
+        'L1079': l1079, 'L1080': l1080, 'L1081': l1081,
+        'diagnostics': diagnostic_checks,
+    }
+    for name in checks if selection is None else selection:
+        print('Checking', name)
+        checks[name]()
+    return checker.finish()
+===== END wiki/research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/evidence/util/checks.py =====
+
+===== BEGIN wiki/research/g0_cycles/half_coordinate_integrality/evidence/main.py =====
+"""Exact half-conductor and inverse-lift diagnostic, not a cycle exclusion.
+
+Checks every positive word at (K,A)=(10,16), three primitive rational
+witnesses, three finite integer shadows and seven signed/multiplier
+controls. Uses no search bound as a universal premise. Run from the
+repository root with uv run --no-sync python -O followed by this path.
+Expected runtime is a few seconds. No files are written.
+"""
+
+import json
+from collections import Counter
+from fractions import Fraction
+from itertools import combinations
+from math import comb, gcd
+
+from tools import Checker, evidence_parser
+
+
+CHECKER = Checker(quiet=True)
+
+
+def require(condition, label):
+    if not CHECKER.check(str(label), bool(condition)):
+        raise ArithmeticError(label)
+
+
+def numerator(word, multiplier=3, offset=1):
+    total, prefix = 0, 0
+    for i, e in enumerate(word):
+        total += multiplier ** (len(word) - 1 - i) * 2 ** prefix
+        prefix += e
+    return offset * total
+
+
+def primitive(word):
+    n = len(word)
+    return all(word != word[d:] + word[:d] for d in range(1, n))
+
+
+def residue(x, modulus):
+    return x.numerator * pow(x.denominator, -1, modulus) % modulus
+
+
+def bounded_lift(s, u, plus):
+    """Exact odd-denominator/height intersection at a specified precision."""
+    require(s.denominator == 1 and s > abs(u), 'bounded-lift positive domain')
+    bits = (2 * int(s) * plus).bit_length()
+    modulus = 2 ** bits
+    require(modulus > 2 * s * plus, 'proved lift precision')
+    r = residue(u, modulus)
+    if r >= modulus // 2:
+        r -= modulus
+    inside = abs(r) < s
+    require(inside == (u.denominator == 1), 'bounded residue iff ordinary integrality')
+    return {'S': int(s), 'U': str(u), 'M': plus, 'bits': bits,
+            'centered_residue': r, 'inside': inside}
+
+
+def check_word(word, multiplier=3, offset=1, details=False):
+    require(bool(word) and all(isinstance(e, int) and e >= 1 for e in word),
+            'positive integer exponent word')
+    k, total = len(word), sum(word)
+    require(k % 2 == 0 and total % 2 == 0, 'even-even totals')
+    t, a = k // 2, total // 2
+    minus, plus = 2 ** a - multiplier ** t, 2 ** a + multiplier ** t
+    delta = minus * plus
+    require(delta != 0 and gcd(minus, plus) == 1, 'coprime half factors')
+    rho = numerator(word, multiplier, offset)
+    x = Fraction(rho, delta)
+    xs = []
+    for e in word:
+        xs.append(x)
+        require(x.numerator % 2 != 0 and x.denominator % 2 != 0,
+                'odd 2-adic phase')
+        x = (multiplier * x + offset) / 2 ** e
+    require(x == xs[0], 'literal full return')
+    q = xs[0].denominator
+    require(all(y.denominator == q for y in xs), 'one reduced denominator')
+
+    hs, ss, us, alphas, qs, cs = [], [], [], [], [], []
+    double_word = word * 2
+    for i in range(k):
+        h = sum(double_word[i:i+t]) - a
+        hs.append(h)
+        left, right = max(-h, 0), max(h, 0)
+        s = 2 ** left * xs[i] + 2 ** right * xs[(i+t) % k]
+        u = 2 ** left * xs[i] - 2 ** right * xs[(i+t) % k]
+        ss.append(s)
+        us.append(u)
+        qs.append(offset * (2 ** left + 2 ** right))
+        cs.append(offset * (2 ** left - 2 ** right))
+        require(abs(minus) % s.denominator == 0, 'sum denominator half factor')
+        require(plus % u.denominator == 0, 'difference denominator half factor')
+        require(s.denominator == gcd(q, abs(minus)), 'exact sum factor')
+        require(u.denominator == gcd(q, plus), 'exact difference factor')
+        require(s.denominator * u.denominator == q, 'exact denominator product')
+        require(s + u == 2 ** (left + 1) * xs[i], 'first inverse identity')
+        require(s - u == 2 ** (right + 1) * xs[(i+t) % k], 'second inverse identity')
+        require(residue(s + u, 2 ** (left + 2)) == 2 ** (left + 1),
+                'first dyadic odd-lift congruence')
+        require(residue(s - u, 2 ** (right + 2)) == 2 ** (right + 1),
+                'second dyadic odd-lift congruence')
+        require((s.denominator == u.denominator == 1) == (q == 1),
+                'full ordinary integer lift iff both coordinates integral')
+        if multiplier == 3 and offset == 1 and delta > 0:
+            require(s > abs(u), 'rational positive inverse lift')
+
+    for i in range(k):
+        j = (i + 1) % k
+        alpha = word[i] + min(hs[j], 0) - min(hs[i], 0)
+        alphas.append(alpha)
+        require(alpha >= 1, 'positive normalized exponent')
+        require(2 ** alpha * ss[j] == multiplier * ss[i] + qs[i], 'sum recurrence')
+        require(2 ** alpha * us[j] == multiplier * us[i] + cs[i], 'difference recurrence')
+        require(ss[(i+t) % k] == ss[i], 'periodic sum')
+        require(us[(i+t) % k] == -us[i], 'antiperiodic difference')
+    require(sum(alphas[:t]) == a, 'normalized half total')
+
+    bs = bu = prefix = 0
+    for i in range(t):
+        weight = multiplier ** (t - 1 - i) * 2 ** prefix
+        bs += weight * qs[i]
+        bu += weight * cs[i]
+        prefix += alphas[i]
+    require(ss[0] == Fraction(bs, minus), 'closed sum numerator')
+    require(us[0] == Fraction(-bu, plus), 'closed difference numerator')
+    require(plus * bs - minus * bu == 2 ** (max(-hs[0], 0) + 1) * rho,
+            'full-conductor recombination')
+    require(gcd(bs, minus) == gcd(rho, minus), 'sum numerator gcd')
+    require(gcd(bu, plus) == gcd(rho, plus), 'difference numerator gcd')
+
+    row = {'q': q, 'qS': ss[0].denominator, 'qU': us[0].denominator,
+           'primitive': primitive(word), 'blocks': sum(e > 1 for e in word)}
+    if details:
+        row.update({'word': word, 'multiplier': multiplier, 'offset': offset,
+                    'D': minus, 'M': plus, 'rho': rho, 'B_S': bs, 'B_U': bu,
+                    'states': list(map(str, xs)), 'h': hs,
+                    'alpha': alphas[:t], 'S': list(map(str, ss[:t])),
+                    'U': list(map(str, us[:t])), 'minimum': str(min(xs))})
+    return row
+
+
+def main():
+    evidence_parser(__doc__, quick=False).parse_args()
+    word = (1, 2, 2, 2, 4, 1, 1, 1, 1, 1)
+    counterfeit = check_word(word, details=True)
+    require(counterfeit['q'] == 499 and counterfeit['qS'] == 1
+            and counterfeit['qU'] == 499, 'retained counterfeit factor split')
+    require(counterfeit['S'] == ['163', '249', '189', '143', '108'], 'counterfeit sums')
+    require(counterfeit['U'] == ['1257/499', '139/499', '-769/499', '-951/499', '-838/499'],
+            'counterfeit differences')
+    require((counterfeit['D'], counterfeit['M'], counterfeit['B_S'], counterfeit['B_U'],
+             counterfeit['minimum']) == (13, 499, 2119, -1257, '5005/499'),
+            'counterfeit exact arithmetic data')
+    require(counterfeit['primitive'], 'counterfeit primitive period')
+    require(Fraction(counterfeit['minimum']) > 10, 'counterfeit positive height')
+
+    # The two primitive quotient fixtures retain the opposite conductor
+    # component. The small-cell repeated words must not be extrapolated
+    # to a claim that integral U forces a repeated source.
+    w10 = (2, 1, 2, 1, 2, 1, 4, 2, 1, 3, 1, 1, 1, 1, 1, 1, 1, 2, 3, 1)
+    base23 = (1, 2, 1, 2, 2, 1, 1, 1, 2, 1, 2, 2, 2, 2, 2, 1, 2, 1, 2, 2, 1, 2, 2)
+    d0 = (0, 1, 0, 0, 0, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 1, 0, 0)
+    d1 = (0, 1, 1, 2, 2, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1, 1, 1, 2, 2, 1, 0, 0, 0, 0)
+    w23 = tuple(e + ds[i+1] - ds[i] + (1-2*b if i == 22 else 0)
+                for b, ds in enumerate((d0, d1)) for i, e in enumerate(base23))
+    opposite = []
+    for w, expected_q, expected_m, expected_bs, expected_bu, expected_min in (
+        (w10, 6487, 124585, 873447, -124585, '54185/6487'),
+        (w23, 43295774645, 231582132299, 3162214784199,
+         -1621074926093, '255759507371/43295774645'),
+    ):
+        row = check_word(w, details=True)
+        require(row['primitive'], 'opposite-cancellation source primitive')
+        require(row['q'] == row['qS'] == expected_q and row['qU'] == 1,
+                'opposite-cancellation factor split')
+        require((row['D'], row['M'], row['B_S'], row['B_U'], row['minimum'])
+                == (expected_q, expected_m, expected_bs, expected_bu, expected_min),
+                'opposite-cancellation exact arithmetic data')
+        require(Fraction(row['minimum']) > (5 if len(w) == 46 else 3),
+                'opposite-cancellation positive height')
+        opposite.append(row)
+
+    # Positive integers can follow arbitrarily many repetitions of the
+    # noninteger rational orbit's word. This is only a finite diagnostic
+    # of the symbolic 2-adic statement on the owning research page.
+    shadows = []
+    for bits in (16, 64, 257):
+        repeats = (bits + sum(word) - 1) // sum(word)
+        itinerary = word * repeats
+        cylinder_bits = sum(itinerary) + 1
+        modulus = 2 ** cylinder_bits
+        start = residue(Fraction(counterfeit['states'][0]), modulus)
+        current = start
+        require(current > 0 and current % 2 == 1, 'positive integer cylinder start')
+        for e in itinerary:
+            value = 3 * current + 1
+            exact_e = (value & -value).bit_length() - 1
+            require(exact_e == e, 'integer shadow exact valuation')
+            current = value // 2 ** e
+        # A shadowed finite itinerary is not a periodic integer orbit.
+        require(current != start, 'integer shadow does not close')
+        shadows.append({'requested_bits': bits, 'repetitions': repeats,
+                        'cylinder_bits': cylinder_bits,
+                        'start': start, 'end': current})
+
+    require([(row['repetitions'], row['cylinder_bits']) for row in shadows]
+            == [(1, 17), (4, 65), (17, 273)], 'declared integer shadow domain')
+    require((shadows[0]['start'], shadows[0]['end']) == (23723, 21383),
+            'displayed one-repetition integer shadow')
+
+    counts, primitive_counts = Counter(), Counter()
+    bounded_lifts = []
+    small_blocks = Counter()
+    for cuts in combinations(range(1, 16), 9):
+        points = (0,) + cuts + (16,)
+        e = tuple(points[i+1] - points[i] for i in range(10))
+        row = check_word(e)
+        key = f"{row['qS']},{row['qU']}"
+        counts[key] += 1
+        if row['primitive']:
+            primitive_counts[key] += 1
+        if row['qS'] == 1:
+            detail = check_word(e, details=True)
+            bounded_lifts.append(bounded_lift(Fraction(detail['S'][0]),
+                                             Fraction(detail['U'][0]), detail['M']))
+        if row['blocks'] <= 2:
+            small_blocks[f"m={row['blocks']},q={row['q']}"] += 1
+    require(sum(counts.values()) == comb(15, 9) == 5005, 'complete positive cell')
+    require(dict(counts) == {'1,499': 410, '13,1': 35, '13,499': 4560},
+            'complete denominator split counts')
+    require(dict(primitive_counts) == {'1,499': 410, '13,499': 4560},
+            'complete primitive word counts')
+    require(dict(small_blocks) == {'m=1,q=6487': 10, 'm=2,q=13': 5,
+                                  'm=2,q=499': 10, 'm=2,q=6487': 210},
+            'complete one-block and two-block presentations')
+    require(counts.get('1,1', 0) == 0, 'no integral word in this finite cell')
+    require(len(bounded_lifts) == 410 and not any(row['inside'] for row in bounded_lifts),
+            'complete integral-sum bounded-lift subdomain')
+
+    controls = []
+    bounded_controls = []
+    for p, c, e, start in (
+        (3, -1, (1, 2), 5),
+        (3, -1, (1, 1, 1, 2, 1, 1, 4), 17),
+        (3, 1, (1,), -1),
+        (3, 1, (1, 2), -5),
+        (3, 1, (1, 1, 1, 2, 1, 1, 4), -17),
+        (5, 1, (1, 1, 5), 13),
+        (5, 1, (1, 3, 3), 17),
+    ):
+        # Doubling the literal control provides an even-even presentation.
+        row = check_word(e * 2, p, c, details=True)
+        require(Fraction(row['states'][0]) == start, 'literal control start')
+        require(row['q'] == row['qS'] == row['qU'] == 1, 'integer controls accepted')
+        if start > 0:
+            require(Fraction(row['U'][0]) == 0, 'doubled positive control difference')
+            bounded_controls.append(bounded_lift(Fraction(row['S'][0]),
+                                                Fraction(row['U'][0]), row['M']))
+        controls.append(row)
+
+    bounded_counterfeit = bounded_lift(Fraction(counterfeit['S'][0]),
+                                      Fraction(counterfeit['U'][0]), counterfeit['M'])
+    require((bounded_counterfeit['bits'], bounded_counterfeit['centered_residue'],
+             bounded_counterfeit['inside']) == (18, 47283, False),
+            'displayed bounded-lift rejection')
+    require(len(controls) == 7 and len(bounded_controls) == 4
+            and all(row['inside'] for row in bounded_controls),
+            'declared literal controls and their bounded lifts')
+    print(json.dumps({'words': 5005, 'denominator_counts': dict(sorted(counts.items())),
+                      'primitive_counts': dict(sorted(primitive_counts.items())),
+                      'integral_sum_cases': len(bounded_lifts),
+                      'opposite_cancellation_fixtures': len(opposite),
+                      'integer_shadows': len(shadows), 'controls': len(controls)}, indent=2))
+    return CHECKER.finish()
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())
+===== END wiki/research/g0_cycles/half_coordinate_integrality/evidence/main.py =====

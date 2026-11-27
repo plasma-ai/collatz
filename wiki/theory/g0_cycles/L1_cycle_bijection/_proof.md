@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:35:50Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-11-11T03:04:35Z
 ---
 
 # theory/g0_cycles/L1_cycle_bijection/_proof
@@ -20,8 +20,8 @@ Psi(Gamma) = Gamma union E, E = {3u + 1 : u in Gamma odd}:
 Phi maps C-cycles to T-cycles and Psi maps T-cycles to C-cycles, mutually
 inverse; corresponding cycles have the same odd elements; lengths correspond
 as p and p - w (w = number of odd elements); the trivial cycles
-{1, 4, 2} and {1, 2} correspond; nontrivial-cycle exclusion and lower bounds
-on odd-element counts transfer verbatim between the two maps.
+{1, 4, 2} and {1, 2} correspond; nontrivial-cycle exclusion and constant lower
+bounds on odd-element counts transfer verbatim between the two maps.
 
 Throughout, a cycle of a map f is a finite nonempty set Gamma on which f
 restricts to a cyclic permutation. The restriction f|Gamma is then a
@@ -94,17 +94,18 @@ Phi({1, 4, 2}) = {1, 4, 2} \ {4} = {1, 2}, and
 Psi({1, 2}) = {1, 2} union {4} = {1, 4, 2}. By bijectivity, every other
 C-cycle corresponds to a T-cycle other than {1, 2} and conversely; so
 nontrivial corresponds to nontrivial, "no nontrivial T-cycles iff no
-nontrivial C-cycles" follows, and any lower bound on the number of odd
-elements of a nontrivial cycle transfers verbatim (corresponding cycles have
-identical odd elements). QED
+nontrivial C-cycles" follows, and for every constant B, every nontrivial
+T-cycle has at least B odd elements iff every nontrivial C-cycle does
+(corresponding cycles have identical odd elements). QED
 
 ## Remarks
 
 1. The identical-odd-elements property is what makes odd-element-count
    bounds convention-independent while total lengths are not: a C-cycle of
-   length p with w odd elements is a T-cycle of length p - w. Statements
-   counted in cycle *length* must name their map.
-2. Nothing above uses positivity. The construction and all four steps work
-   verbatim for cycles on the negative integers; the machine evidence checks
-   the bridge on the three negative cycles (through -1, -5, -17) as well as
-   on the trivial positive one.
+   length p with w odd elements corresponds to a T-cycle of length p - w.
+   Statements counted in cycle *length* must name their map.
+2. Nothing above uses positivity beyond the elements being nonzero. With
+   'cyclic permutation' read strictly (one cycle covering the set), the
+   construction and steps (1)-(3) work verbatim for cycles on the negative
+   integers; the machine evidence checks the bridge on the three negative
+   cycles (through -1, -5, -17) as well as on the trivial positive one.

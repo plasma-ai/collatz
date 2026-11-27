@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-16T00:44:01Z
+updated: 2026-11-25T18:19:54Z
 ---
 
 # OpenAI (2026): A quadratic bound for Jacobsthal's function
@@ -135,7 +135,8 @@ reviewed.
   the sieve with a divisor-weighted remainder (cited to Sofos 2023 and
   Friedlander--Iwaniec, *Opera de Cribro*, Corollary 6.10); Lemma 2.2, the
   prime number theorem with its Mertens product in the zero-free-region form,
-  Siegel--Walfisz (with ineffective constants), Brun--Titchmarsh, and a
+  Siegel--Walfisz (whose implied constants "may be ineffective"),
+  Brun--Titchmarsh, and a
   short-interval prime count for $v^{9/10}\le H\le v$ from Huxley's theorem
   in Heath-Brown's proof; the additive large sieve $\ll(J+Q^2)\sum|b_j|^2$;
   the Weil-type Kloosterman bound
@@ -180,7 +181,7 @@ reviewed.
   $dx/x$ by reciprocal-prime sums with error $\exp(-c\sqrt{u\log w})$
   (Lemma 5.1), removes high states (Lemma 5.2), couples the tilted prime
   chain with the continuous chain (Proposition 5.3), bounds discrete
-  marginals (Lemma 5.4) and proves the prime occupation estimates
+  marginals (Lemma 5.4) and argues the prime occupation estimates
   (Proposition 5.5): compact-ending prefixes have harmonic mass $O_K(B^{-2})$,
   selected ones are bounded by $C_KB^{-2}$ times the probability of the event
   they imply, exponentially weighted tails vanish as $K\to\infty$, and
@@ -230,7 +231,7 @@ reviewed.
   $J\ge w^\delta$, with a stable version under a dominating measure;
   Proposition 9.2 (effective-size alternative): when the effective size
   $T>w^{C_s}$, fewer than $\sigma_2n_p$ aligned primes have relative error
-  above $\varepsilon$, proved through the modular hyperbola count of
+  above $\varepsilon$, argued through the modular hyperbola count of
   Appendix A; Corollary 9.3 (Hard endpoints): outside mass $\rho B^{-2}$,
   every bad regular compact endpoint has a rational with $Dq_{f,E}\le w^{C_s}$
   and $|C_0|/R\le w^{C_s}$, globally $D\le w^{C_s}$, $|A|\le Yw^{C_s+2}$, to
@@ -268,6 +269,27 @@ reviewed.
   2012 and 2014, Jarník 1926, Gallagher 1971 and 1976, four undated or draft
   book manuscripts (Montgomery--Vaughan II and III, two by Granville--
   Soundararajan) and a 2025 set of lecture notes on the large sieve.
+
+**Effectivity.** The manuscript's conventions (`sections/introduction.tex`,
+subsection "Conventions") say that the constants of the proof are absolute
+once the stated parameters are chosen and that they "need not be effective",
+without naming the step responsible. One stated input is ineffective through
+a real zero alone: Lemma 2.2(ii), Siegel--Walfisz for moduli up to
+$(\log v)^A$, whose implied constants "may be ineffective"
+(`sections/inputs.tex`, label `lem:prime-inputs`). The corpus reads that
+input as effectively computable in principle, since no Dirichlet $L$-function
+has a real zero in $(1/2,1)$ (see
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the Lean proof's card]];
+the corpus's reading, not independently reviewed). Three other possible
+sources of the blanket remark were found, none of them a real zero: the
+nonarithmetic key renewal theorem (Serfozo 2009) enters as a limit with no
+rate, through the compact occupation limit of Proposition 4.5; every bin
+width $\xi$, with the other parameters of Section 11, is fixed before
+$z\to\infty$; and Lemma 2.2(iv), the short-interval prime count from
+Huxley's theorem, is stated with an unquantified $1-o(1)$. Whether these
+steps give computable thresholds was not read, so whether Theorems 1.1 and
+1.2 hold with effectively computable constants is not determined; no value
+is computed.
 
 ## Bears on
 

@@ -64,7 +64,7 @@ status: proved
 tier: 1
 depends_on: [L63]
 created: 2026-07-23T20:45:00Z
-updated: 2026-10-07T20:03:03Z
+updated: 2026-10-31T21:40:00Z
 ---
 
 # theory/wall/drift/L134_depth_capacity_ledger
@@ -192,15 +192,20 @@ and Scope paragraphs, [_proof.md](_proof.md), `evidence/_index.md` and
 `evidence/main.py` as they stood on 2026-09-18. Since that date this
 folder has changed only in this card's tier line, `updated:` stamp and body
 (Standing and Roadmap), the `verify/` row and `updated:` stamp in
-`evidence/_index.md`, the added `evidence/verify/` record, and two finding
-repairs, each an edit to a reviewed byte that the filed
-report did not review: the Scope sentence on cycle-containing spans reads
-as Finding 1 proposes, and `_proof.md` (iv)(c) cites the one-line floor
-argument rather than (iii)'s conditional second bound (Finding 2); neither
-touches the statement field or a proof step's mathematics. The other
-findings' wording, docstring and harness suggestions are not applied; when
-any is made, it is an edit to a reviewed byte disclosed here. The
-grade's first condition: L63, the one declared premise (its (ii)
+`evidence/_index.md`, the added `evidence/verify/` record, a retained copy of
+the reviewed `evidence/main.py` under `evidence/assets/frozen_subject/` for
+that record's reconstruction lines, and three finding repairs, each an edit to
+a reviewed byte that the filed report did not review: the Scope sentence on
+cycle-containing spans reads as Finding 1 proposes; `_proof.md` (iv)(c) cites
+the one-line floor argument rather than (iii)'s conditional second bound
+(Finding 2); and the `evidence/main.py` docstring's leg-4 parenthesis reads
+"t <= 111 on the 27-orbit: before the first repeated value n_112 = n_109 = 4;
+cycle entry is index 109" in place of "t <= 111 on the 27-orbit, before cycle
+entry", as Finding 3 proposes; none touches the statement field, a proof
+step's mathematics or any check. The other findings' wording and harness
+suggestions (Finding 7's "natural log" in (iii), Finding 6's environment note)
+are not applied; when any is made, it is an edit to a reviewed byte disclosed
+here. The grade's first condition: L63, the one declared premise (its (ii)
 certificate chain carries the log shape of (iii); L29 is terrain whose
 one used direction the proof proves itself), stood proved at tier 1 with
 no stale mark in the live ledger at this filing, on its own retained
@@ -232,15 +237,16 @@ tier 2 is not in question.
 - [ ] The review's remaining non-blocking suggestions, each an edit to a
   reviewed byte to be disclosed on the standing line when made, the filed
   report never edited to imply it reviewed the repair: write "natural log"
-  once in (iii) (Finding 7); make the `main.py` docstring's "before cycle
-  entry" precise (cycle entry at index 109, the first repeated value at
-  index 112) (Finding 3); keep the equality-case leg on the ride of 3, the
-  leg that pins the cap's exact form (Finding 4). Findings 1 (Scope
-  wording) and 2 (`_proof.md` (iv)(c) citation) were repaired and are
-  disclosed on the standing line.
-- [x] Machine evidence green in quick and full modes; the ledger
-  display is attained with zero slack at every span, and the packing
-  cap is attained exactly on the ride of 3.
+  once in (iii) (Finding 7); keep the equality-case leg on the ride of 3,
+  the leg that pins the cap's exact form (Finding 4). Findings 1 (Scope
+  wording), 2 (`_proof.md` (iv)(c) citation) and 3 (`main.py` docstring
+  cycle-entry wording) were repaired and are disclosed on the standing
+  line.
+- [x] Machine evidence green in quick and full modes; the packing cap is
+  attained exactly on the ride of 3 (the equality-case leg); the ledger
+  display (ii) is checked as an inequality only, its sharpness
+  untested -- the review counted 990 equalities among the 11223
+  instances of the quick-mode grid, all at n_{t2} = 1.
 - [x] Disclosed statement-vs-proof note: the stated log shape is a
   benign weakening of the proof's sharper log(k_S - 1) form — the
   slack direction is safe.

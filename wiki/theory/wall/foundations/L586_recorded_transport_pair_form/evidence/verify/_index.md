@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-10-03T02:29:25Z
+updated: 2026-10-31T20:25:41Z
 ---
 
 # theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify
@@ -67,7 +67,7 @@ absent scratch checks are not recovered by this archive. The five surviving
 component verdicts alone warrant no tier;
 [verification_record.md](../../verification_record.md) records the separate
 full-statement pass of 2026-07-29T23:51:34Z and its
-tier-1 countersign.
+non-author countersign, which warrants no tier.
 
 [component_report.md](component_report.md) and [report.md](report.md) are
 the verifiers' documents, edited in place under convention 9: they name the

@@ -3,12 +3,12 @@
 mutation at a time, run it, and report whether the harness fails (exit != 0).
 The extraction is never modified.
 
-Filed copy: the author's main.py is the card's evidence/main.py two folders
-up from this file (the frozen bytes are its text of 2026-09-19, which the
-current file matches outside its docstring; the six mutations are filed
-beside this file as unified diffs under mutants/),
+Filed copy: the author's main.py is the frozen copy of the card's
+evidence/main.py, its text of 2026-09-19, retained under the evidence's
+assets/frozen_subject_2/ and located from this file's place (the six
+mutations are filed beside this file as unified diffs under mutants/),
 and the mutated copies go to a temporary folder so a rerun writes nothing
-into the tree. Mechanical path maintenance at filing; the mutations and the
+into the tree. Mechanical path maintenance; the mutations and the
 run-and-report logic are unchanged."""
 
 import pathlib
@@ -16,7 +16,8 @@ import subprocess
 import sys
 import tempfile
 
-SRC = pathlib.Path(__file__).resolve().parents[2] / 'main.py'
+SRC = (pathlib.Path(__file__).resolve().parents[2] / 'assets' / 'frozen_subject_2' / 'collatz' / 'theory'
+       / 'spine_potential' / 'L93_entry_sequence_realizer' / 'evidence' / 'main.py')
 WORK = pathlib.Path(tempfile.mkdtemp(prefix='l93_planted_controls_'))
 ORIG = SRC.read_text()
 

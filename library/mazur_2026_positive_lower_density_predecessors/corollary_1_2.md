@@ -10,7 +10,7 @@ sources:
 - Lech Mazur, Positive Lower Density of Collatz Predecessors, manuscript
   version 1.0, Corollary 1.2 and Section 5.
 created: 2026-10-13T12:01:07Z
-updated: 2026-10-13T12:01:07Z
+updated: 2026-11-25T15:23:08Z
 ---
 
 # Corollary 1.2: the starts not reaching 1 are empty or of positive lower density
@@ -67,19 +67,21 @@ The set `E` is the bad set `B` of
 assertion is a linear form of
 [[../wiki/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83]](b):
 if `B` is nonempty, then for every real `x >= X0`, with `X` the integer
-`floor(x) + 1`, the count `N_B(x)` equals `E(X)`, which is at least
-`cX > cx`. The threshold and `c` are not effective, as in L83(b), and the
-effective leg L83(c) is untouched. L83 keeps its refereed x^0.84 import,
-since this source is unrefereed and only claims checked here; its card
-records the comparison. The same invariance places the predecessors of any
-orbit value in the orbit's fate: if some orbit diverges, the starts whose
-orbits diverge have positive lower natural density, and if a nontrivial
-cycle exists, so do the starts that enter it, taking for `a` an orbit value
-not divisible by 3.
+`floor(x) + 1`, the count `N_B(x)` equals `E(X)`, which by the corollary
+is at least `cX` for `X >= X0`, and `cX > cx`. The threshold and `c` are
+not effective, as
+in L83(b), and the effective leg L83(c) is untouched. L83 keeps its
+refereed x^0.84 import, since this source is unrefereed and only claims
+checked here; its card records the comparison. The same invariance places
+the predecessors of any orbit value in the orbit's fate, so that, by
+Theorem 1.1, if some orbit diverges, the starts whose orbits diverge would
+have positive lower natural density, and if a nontrivial cycle exists, so
+would the starts that enter it, taking for `a` an orbit value not divisible
+by 3.
 
 The second assertion makes a zero-density statement about `B` as strong as
-the conjecture: lower natural density zero for `B` already forces `B` to be
-empty. The
+the conjecture: by the corollary, lower natural density zero for `B` already
+forces `B` to be empty. The
 [[../wiki/research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|density-zero
 door of L9]] and the
 [[../wiki/research/g2_divergence/b1/power_law_size_floor_l81/doors/density_clash/_index|density-clash

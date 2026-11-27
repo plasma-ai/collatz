@@ -1,0 +1,56 @@
+toolchain: leanprover/lean4:v4.34.1 (4.34.1)
+dependency mathlib: pinned, clean
+dependency plausible: pinned, clean
+dependency LeanSearchClient: pinned, clean
+dependency importGraph: pinned, clean
+dependency proofwidgets: pinned, clean
+dependency aesop: pinned, clean
+dependency Qq: pinned, clean
+dependency batteries: pinned, clean
+compiled Collatz/Core/Maps.lean
+compiled Collatz/Core/Orbits.lean
+compiled Collatz/Core/ParityVec.lean
+compiled Collatz/Core/CycleEquation.lean
+compiled Collatz/Core.lean
+compiled Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Constants.lean
+compiled Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Statement.lean
+==== GradeProbe.lean (must elaborate with no error)
+def Collatz.L715.sharpCountingBound : Prop :=
+∀ (X : ℕ), L715.cutoff ≤ X → ↑L715.densityConstant * ↑X ≤ ↑(L715.countBelow (523 / 50 : ℝ) X)
+def Collatz.L715.fastConvergent : ℝ → ℕ → Prop :=
+fun C n => (0 : ℕ) < n ∧ ∃ k, ↑k ≤ C * Real.log ↑n ∧ collatzC^[k] n = (1 : ℕ)
+def Collatz.L715.countBelow : ℝ → ℕ → ℕ :=
+fun C X => Nat.count (L715.fastConvergent C) X
+def Collatz.L715.coefficientPositive : Prop :=
+0 < L715.densityConstant
+def Collatz.L715.cutoffPositive : Prop :=
+0 < L715.cutoff
+def Collatz.L715.statement : Prop :=
+L715.coefficientPositive ∧ L715.cutoffPositive ∧ L715.sharpCountingBound
+(2, 1, 3, 2, 0)
+'L715Grade.statement_iff_prose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L715Grade.c_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L715Grade.X0_eq' depends on axioms: [propext, Quot.sound]
+'L715Grade.nthRoot_six_eq_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L715Grade.clog_two_eq_ceil_logb' depends on axioms: [propext, Classical.choice, Quot.sound]
+GradeProbe.lean exit: 0
+==== mutation MutClock262.lean (must fail)
+mutations/MutClock262.lean:24:25: error: Application type mismatch: The argument
+mutations/MutClock262.lean:26:27: error: Application type mismatch: The argument
+mutation MutClock262.lean: failed as required (exit 1)
+==== mutation MutNaturalDivisionC.lean (must fail)
+mutations/MutNaturalDivisionC.lean:10:56: error: unsolved goals
+mutation MutNaturalDivisionC.lean: failed as required (exit 1)
+==== mutation MutSeedGenerationIndex.lean (must fail)
+mutations/MutSeedGenerationIndex.lean:11:74: error: unsolved goals
+mutation MutSeedGenerationIndex.lean: failed as required (exit 1)
+==== mutation MutShortcutMap.lean (must fail)
+mutations/MutShortcutMap.lean:10:31: error: unsolved goals
+mutation MutShortcutMap.lean: failed as required (exit 1)
+==== mutation MutSwapEL.lean (must fail)
+mutations/MutSwapEL.lean:10:63: error: unsolved goals
+mutation MutSwapEL.lean: failed as required (exit 1)
+==== mutation MutUpperEndInclusive.lean (must fail)
+mutations/MutUpperEndInclusive.lean:24:14: error: omega could not prove the goal:
+mutation MutUpperEndInclusive.lean: failed as required (exit 1)
+PROBE PASS

@@ -10,7 +10,7 @@ sources:
 - Lech Mazur, Positive Lower Density of Collatz Predecessors, manuscript
   version 1.0, Theorem 1.1, display (1.3), Section 4 and Remark 4.3.
 created: 2026-10-13T12:01:07Z
-updated: 2026-10-19T01:14:03Z
+updated: 2026-11-25T15:23:08Z
 ---
 
 # Theorem 1.1: positive lower density of the predecessors of a fixed target
@@ -36,7 +36,7 @@ an integer `X_a` such that
 In particular `P(a)` has positive lower natural density. Each starting
 integer is counted once, however many paths lead from it to `a`. The target
 may be even, need not be known to reach 1, and may lie on a cycle; no
-classification of cycles is assumed. The bound holds at every integer cutoff
+classification of cycles is assumed. The bound is stated at every integer cutoff
 from `X_a` on, not only along a sequence of cutoffs. The constants depend on
 `a`: the theorem gives no constant uniform in the target, no density limit
 and no time bound.
@@ -53,13 +53,21 @@ with `C*` the mixing constant of the inherited input, and `H` is an integer
 at least that input's height `H(R, m)`. Remark 4.3 states that the choice of
 `R` is existential, because Lemma 2.1 bounds it by distinguishing whether a
 fixed endpoint is periodic; (4.3) and (4.6) therefore give no effective
-recipe from the target to the constants and no bound uniform in `a`.
+recipe from the target to the constants and no bound uniform in `a`. If
+either of these claims is right, the ineffectivity is not intrinsic to the
+statement:
+[[lau_2026_explicit_positive_lower_density/theorem_1_3|Lau's Theorem 1.3]] and
+[[shaik_2026_positive_density_every_rate/theorem_i_2|Shaik's Theorem I.2]] claim
+effective constants for every such target, with a logarithmic clock (each claims
+checked; proof not verified); Lau's seed is chosen between two candidates with
+the same Syracuse image, at most one of which is periodic, so it needs no case
+split on whether the target lies on a cycle.
 
 **The shortcut map.** For `T(n) = n/2` for even `n` and `(3n + 1)/2` for odd
 `n`, with predecessor set `P_T(a)`, the paper's display (1.3) is
 `P(2a) ⊆ P_T(a) ⊆ P(a)`: a T-orbit is a C-orbit with the even value after
 each odd step removed. Applied to `2a`, the theorem therefore gives positive
-lower density for T-predecessors as well. Display (1.3) is proved in the text
+lower density for T-predecessors as well. Display (1.3) is argued in the text
 and is not one of the formal statements (Section 6).
 
 ## Proof and read status
@@ -89,4 +97,12 @@ No claim card consumes this theorem; the
 page on the Collatz conjecture]] records it as claimed. Its consequence for
 the bad set of starts that never reach 1 is recorded on the
 [[mazur_2026_positive_lower_density_predecessors/corollary_1_2|Corollary 1.2
-page]].
+page]]. [[../wiki/research/g2_divergence/growth_ceiling_l984/_index|The
+growth-ceiling research page]] uses the theorem conditionally: the starts whose
+orbit has upper odd density one form an empty set or one of positive lower
+natural density, and
+[[../wiki/theory/g2_divergence/L984_no_odd_density_one_orbit/_index|L984]]
+restates that law.
+[[el_jaouhari_2026_applegate_lagarias_conjecture_a/theorem_a|El Jaouhari's
+Theorem A]] imports the theorem, in its formal form, as the positive-target
+half of Applegate and Lagarias's Conjecture A.

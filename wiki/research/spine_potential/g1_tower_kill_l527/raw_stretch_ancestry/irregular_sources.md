@@ -1,0 +1,228 @@
+---
+name: research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/irregular_sources
+title: The irregular-source height gap
+desc: Exact tests of perturbed Gaussian pairs, phase-supported repair and complete primitive determinants locate the unresolved height estimate beyond arithmetic ramps.
+created: 2026-10-28T15:31:21Z
+updated: 2026-10-28T18:17:03Z
+---
+
+# The irregular-source height gap
+
+The [[theory/g1_tower/L10444_arithmetic_ramp_source_height/_index|arithmetic-ramp calibration]]
+uses a nonzero integer auxiliary evaluated at one fixed original bank.
+Its Gaussian cancellation is explicit and its coefficient height small
+enough to contradict arbitrarily long such prefixes. Neither property
+has been transferred to general actual H1 words. This page records exact
+tests of that transfer, not an impossibility theorem for rational approximation.
+All tabulated integers are recomputed by the
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/evidence/_index|retained evidence]].
+
+## Arithmetic ramps are not supplied by formal H1
+
+Let $t_i$ be the parity of the number of ones in the binary expansion
+of $i$, and prescribe unit stretches with depths
+
+$$
+d_i=4+i+t_i.
+$$
+
+The increments belong to $\{0,1,2\}$ and the depths tend to infinity.
+With $c_{i+1}-c_i=d_i+1$, successive anchor scores have difference
+$3(d_{i+1}-d_i)-2(d_i+1)<0$. Every future score maximum is attained.
+A pd point of remaining depth $r_i$ in run $i$ must beat the next
+anchor, which requires $5r_i\geq3d_{i+1}-2$. Even gap points are not
+pd. Thus this formal tape has H1.
+
+There are no three consecutive depths in arithmetic progression: their
+binary perturbations would have to be constant, since a nonzero slope
+cannot stay in $\{0,1\}$ for three terms. Every three consecutive
+indices contain an aligned pair $2j,2j+1$, whose perturbations are
+opposite. The tape therefore refutes arithmetic-window selection from
+the word conditions alone. Its compatible two-adic source is not asserted
+to be an ordinary integer. An additional selection theorem using that
+integrality remains a different, unproved statement. Related finite-window
+transport and its limitations are developed in
+[[theory/g1_tower/L3290_finite_ramp_window_transfer/_index|L3290]].
+
+## Literal and recomputed Gaussian pairs
+
+At depths $d_i=4+i$, take the Gaussian denominator of orders $(m,n)=(8,5)$.
+Changing only $d_7$ to $d_7+1$ makes its formerly vanishing coefficients
+at degrees $9,10,11$ nonzero, with valuations $93,107,121$.
+This is an exact failure of the old denominator, not of every adapted
+denominator. A single finite defect can be bypassed by a fixed source
+shift; infinitely many defects require a cumulative source charge.
+
+For a general prescribed unit-stretch schedule, define its inverse-source
+coefficients
+
+$$
+c_i=\frac{2^{K_i}3^{d_0}}{3^{d_0+\cdots+d_i}},
+\qquad K_i=\sum_{j=1}^i(d_j+1).
+$$
+
+Recompute the rational Padé pair with $Q(0)=1$, $\deg Q\leq n$,
+$\deg P\leq m$, killing degrees $m+1$ through $m+n$ of
+$Q\sum c_iZ^i-P$. Evaluate at $Z=1$ and clear the pair by its
+complete rational denominator and integer gcd. Let $V$ be the exact
+residual valuation and $H$ the bit length of the larger primitive entry.
+
+| Depth schedule | $(m,n)$ | $V$ | $H$ |
+| --- | --- | --- | --- |
+| $4+i$ | $(24,15)$ | 900 | 806 |
+| $4+i+(i\bmod2)$ | $(24,15)$ | 928 | 1271 |
+| $4+i+1_{i\equiv1\pmod3}$ | $(24,15)$ | 924 | 1422 |
+| $4+i+t_i$ | $(24,15)$ | 928 | 1713 |
+| $4+i^2$ | $(24,15)$ | 15100 | 59358 |
+
+The evidence also checks orders $(8,5)$ and $(16,10)$ in each family.
+These finite negative margins prevent inheriting the displayed ramp
+estimate at these orders. They prove neither rationality nor an all-order
+barrier for the irregular source series.
+
+## Phase-supported linear repair
+
+For $d_i=d+i+(i\bmod2)$, put $q=2/3$ and
+$S(k)=dk+\binom{k+1}{2}+\lceil k/2\rceil$, so $c_k=2^kq^{S(k)}$.
+A two-step shift has exact ratio
+
+$$
+\frac{c_{k-2j}}{c_k}=4^{-j}q^{-2kj+2j^2-2j-2dj}.
+$$
+
+For $m\geq2n$, choose
+
+$$
+B_{2j}=(-1)^j4^jq^{(2m+3+2d)j-j^2}{n\brack j}_{q^2},
+\qquad B_{2j+1}=0,
+\qquad P=[B\sum c_kZ^k]_{\deg\leq m}.
+$$
+
+The ratio formula and finite Gaussian product give
+$\operatorname{coeff}_{Z^k}(B\sum c_kZ^k)=c_k\prod_{s=m+1}^{m+n}(1-q^{2(s-k)})$
+for $k>m$. Hence the intended cancellation window is restored exactly.
+The first surviving evaluated term and a clearing exponent are
+
+$$
+V=m+n+1+S(m+n+1)-n(n+1),\qquad E=S(m)+n^2+n.
+$$
+
+Later terms have strictly greater valuation. To check the denominator
+bound, a degree-$k$ product summand has maximal $q$-exponent
+$S(k)+(2(m-k)+1+2n)j-j^2$; for $k\leq m$ its maximum is at most
+$S(m)+n^2+n$. This also clears $B$ itself. Six exact pairs with
+$d=4$, up to $(m,n)=(36,10)$, check these identities.
+
+The displayed clearing bound is too costly. As $m/n\to z\geq2$,
+
+$$
+\frac VE\longrightarrow\frac{z^2+2z-1}{z^2+2}
+ <\frac32<\log_2 3.
+$$
+
+The first inequality follows from $(z-2)^2+4>0$, and the second from
+$2^3<3^2$. At $(36,10)$ the exact values are $V=1277$, $E=938$.
+This is a failure of these explicit estimates. It leaves open additional
+primitive content or a different auxiliary, rather than forbidding all
+phase-supported constructions.
+
+## Full primitive determinant repair
+
+Keep the entire inhomogeneous source pencil
+
+$$
+a_0=-3^{d_0},\quad b_0=-1,\qquad
+a_j=(3/2)^{d_j}a_{j-1},\quad
+b_j=(3/2)^{d_j}b_{j-1}-2^j.
+$$
+
+For entries indexed by $\ell+ri+sj$, $0\leq i,j<n$, form
+$Z(M)=\det(a_{\ell+ri+sj}M+b_{\ell+ri+sj})$. Clear its full
+rational denominator and divide by its **complete coefficient gcd**,
+including factors outside two and three. Let $H$ be the bit length of
+its integer coefficient $\ell^1$ norm and $V$ its exact valuation
+at the compatible original source. For an actual source with
+$Z(M)\ne0$, the useful estimate would be
+
+$$
+V\leq\log_2\|Z\|_1+\deg(Z)\log_2 M.
+$$
+
+Thus a growing precision-height surplus, its size relative to degree,
+and nonvanishing are all required. A small coefficient norm alone is
+insufficient. The mixed-grid mechanism is already developed in
+[[theory/g1_tower/L3335_three_phase_mixed_grid_supplier/_index|L3335]];
+its control values $(V,H)=(411,314),(1224,963)$ at $n=6,9$ are
+reproduced before interpreting the new finite tests.
+
+For the alternating schedule, $r=1,s=2,\ell=0$ gives
+$(V,H)=(133,98),(794,606),(2343,1764)$ at $n=3,6,9$.
+This repairs the tested linear margins but is only a finite calibration.
+For $d_i=4+i+t_i$, the same primitive construction gives:
+
+| $n$ | $r=1,s=1,\ell=0$: $V-H$ | $r=1,s=2,\ell=0$: $V-H$ | $r=1,s=3,\ell=0$: $V-H$ |
+| --- | --- | --- | --- |
+| 3 | 6 | -1 | -4 |
+| 6 | -26 | -93 | -209 |
+| 9 | -164 | -387 | -845 |
+
+The $n=6,s=2$ polynomial is also evaluated at one actual integer
+realizing a 30-edge prefix. Its bank has 631 bits and the exact evaluation
+valuation is 610. The complete bank, depths and primitive polynomial are
+retained in the evidence asset. All raw tolls in this witness are one,
+so its height deficit occurs before any ternary normalization debt.
+
+The identity $\sum_{j=1}^{2k+1}t_j=k+1$ makes the odd-index homogeneous
+exponents quadratic. Keeping those phases still does not remove the
+inhomogeneous prefix carries. The six menus
+
+$$
+(r,s,\ell)\in\{(2,2,1),(2,4,1),(4,4,1),(4,4,3),(2,2,0),(4,2,3)\}
+$$
+
+all have negative margins at $n=3,6,9$. The direct odd-index choice
+$(2,2,1)$ gives $-25,-255,-945$. These 18 cases refute inheritance
+of a useful margin for these grids only. A singular leading matrix in
+the wider menu is reported as such, not as a zero full determinant.
+
+## Complete bounded adaptive menus
+
+Take indices $\ell+R_i+C_j$ with
+$0=R_0<\cdots<R_{n-1}\leq R_{\max}$, and the same constraints on
+$C$. Enumerate every increasing pair, identifying a pair with its transpose.
+For each, form the full pencil above, clear all denominators and remove
+the complete coefficient gcd. The following are maxima of exact $V-H$
+over the whole indicated menus, not selected favorable examples:
+
+| Depth schedule | $n=3$, $R_{\max}=6$, $0\leq\ell\leq2$ | $n=4$, $R_{\max}=8$, $0\leq\ell\leq3$ | $n=5$, $R_{\max}=9$, $0\leq\ell\leq3$ |
+| --- | --- | --- | --- |
+| $4+i$ | 39 | 87 | 164 |
+| $4+i+(i\bmod2)$ | not tested | 73 | not tested |
+| $4+i+t_i$ | 7 | 3 | -8 |
+
+The automatic-tape menus contain 360, 6384 and 32004 minors, respectively.
+None has a singular leading matrix or an uncertified zero contact.
+Their median margins are $-31,-89,-147$. The best margin is attained
+by a contiguous block. Thus adaptivity within these tables does not
+retain the desired growing height surplus. Larger sizes, non-sum index
+patterns and products of pencils are outside this result's scope.
+
+The [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/evidence/_index|evidence entry point]]
+recomputes the entire seven-menu census. A polynomial still needs a
+nonvanishing value and a margin exceeding its degree times source height;
+a positive finite margin alone does not exclude a source.
+
+## Replacement and remaining input
+
+Fully determined Padé kernels in the formal source variable also lose
+the margin at their tested orders: for $n=48,64,96,128$, the automatic
+tape gives $V-H=-2,-9,-49,-93$. Requiring fewer cancellation equations
+leaves freedom to seek short integer vectors. The
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/source_kernels|complete-word kernel route]]
+uses that freedom and separates a proved coefficient price from an open
+arithmetic escape condition. Its weighted nonunit first tests survive.
+
+The full target still requires arbitrary complete actual words, including
+nonunit carries and source absorption. A result restricted to one formal
+automatic tape is not the supplier for all actual H1 orbits. Both cofinal
+escape and prices beyond the stated profile remain open.

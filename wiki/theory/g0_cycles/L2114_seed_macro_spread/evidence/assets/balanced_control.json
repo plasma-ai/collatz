@@ -1,0 +1,7 @@
+{
+  "construction": "m=k+ell, n=13k+14ell; l_i=floor((i+1)n/m)-floor(i*n/m); word is product_i A B^l_i",
+  "k": "201902421051802294661310853261423480250242627916561287396234884",
+  "ell": "152369620295044907601362924804749854598173621498548844537652895",
+  "log_series_terms": 240,
+  "provenance": "The counts used by L2112's grouped control, arranged by the displayed floor formula. The control is rational and is not an ordinary unit-forcing orbit."
+}

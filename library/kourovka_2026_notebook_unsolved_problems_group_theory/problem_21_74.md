@@ -2,8 +2,8 @@
 name: kourovka_2026_notebook_unsolved_problems_group_theory/problem_21_74
 title: "Problem 21.74: decidability of block systems and finite cycles in CT(Z)"
 desc: |
-  Kohl's problem 21.74 (21st issue, 2026, open in v47 and unchanged in v48):
-  is it algorithmically
+  Kohl's problem 21.74 (21st issue, 2026, open and unchanged in v47 to
+  v50): is it algorithmically
   decidable whether a given element of the class-transposition group CT(Z)
   (a) permutes a nontrivial partition of Z into residue classes, (b) has only
   finite cycles, (c) has no finite cycles? Stated with the definitions of
@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T00:43:40Z
-updated: 2026-10-06T00:00:00Z
+updated: 2026-11-25T05:07:12Z
 ---
 
 # Problem 21.74: decidability of block systems and finite cycles in CT(Z)
@@ -42,8 +42,10 @@ Problem 21.74 (S. Kohl, page 188), quoted as posed: "Is it algorithmically
 decidable whether a given element g ∈ CT(Z) (a) permutes a nontrivial
 partition of Z into residue classes? (b) has only finite cycles? (c) has no
 finite cycles?" In v47 the entry carries no solved mark, no comment and no
-answer, and in the notebook's arXiv version 48, dated 2026-10-06 and read in its
-TeX source, the entry is unchanged.
+answer. The notebook's arXiv versions 48, 49 and 50, dated 2026-10-06,
+2026-10-20 and 2026-11-02 and read in their TeX sources, print the same
+entry; in v50, the current version when read on 2026-11-25, it stands on page
+190, still with no solved mark, comment or answer.
 
 **Finite-partition caveat.** The print does not say that the partition in (a)
 has finitely many classes. Partitions of Z into infinitely many residue
@@ -66,7 +68,8 @@ notebook states none of this.
 
 **Read status: claims checked; a problem entry, so no proof applies.** The
 entry was read clause by clause on the page image of page 188 of the arXiv v47 and in the TeX source (`21tkt.tex`, lines 14469–14477), and the
-definitions on page 118 (lines 9911–9932). The caveat, the classification,
+definitions on page 118 (lines 9911–9932); in v50 it was read on the page
+image of page 190 and in the TeX source. The caveat, the classification,
 the input convention (an element given as a word in class transpositions) and
 the remark that every element of CT(Z) fixes N_0 setwise are the corpus's own
 observations, not the source's, which says only "a given element g ∈ CT(Z)".

@@ -40,9 +40,10 @@ statement: |
   implies L526.
 status: proved
 tier: 0
-depends_on: []
+lean: Collatz.L933.claim
+depends_on: [L526]
 created: 2026-10-21T11:35:38Z
-updated: 2026-10-21T11:42:20Z
+updated: 2026-11-11T18:08:17Z
 ---
 
 # theory/g0_cycles/L933_strict_inverse_rate_ancestor_growth
@@ -72,7 +73,15 @@ the local evidence checks by literal iteration.
 **Standing.** Plasma AI author work at tier 0, without independent
 verification. Parts (a)-(e) are proved analytically; part (f) adds
 the finite entry check. None of the inverse rates is asserted: the
-claim states what such a rate is, not that it holds.
+claim states what such a rate is, not that it holds. The declaration
+named in the `lean:` field, `Collatz.L933.claim`, exists in the Lean
+corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide); the finite entry of part (f)
+is checked there by kernel evaluation. No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the tier stays as recorded (tier 0).
+
+**Dependency roles.** [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526 supplies the statement that part (f) characterizes, as vocabulary only: L933's Lean statement names it, and no part assumes it]].
 
 **Significance.** The full-cycle consumer of the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion/actual_phase/inverse_branching|nonlinear

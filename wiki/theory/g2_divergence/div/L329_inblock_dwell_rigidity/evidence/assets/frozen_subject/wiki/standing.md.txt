@@ -1,0 +1,4 @@
+| id | claim | area | status | tier | lean |
+| --- | --- | --- | --- | --- | --- |
+| L320 | [pinch width classification](theory/wall/strips/L320_pinch_width_classification/_index.md) | wall | proved | 0 |  |
+| L325 | [divclose equivalence package](theory/g2_divergence/div/L325_divclose_equivalence_package/_index.md) | g2_divergence | proved | 0 | `Collatz.L325.claim` |

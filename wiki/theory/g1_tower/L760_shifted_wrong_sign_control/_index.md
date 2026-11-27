@@ -25,9 +25,10 @@ statement: |
   logarithmic-window contact scale.
 status: proved
 tier: 0
+lean: Collatz.L760.claim
 depends_on: []
 created: 2026-10-20T20:19:31Z
-updated: 2026-10-20T20:19:31Z
+updated: 2026-11-11T19:42:53Z
 ---
 
 # theory/g1_tower/L760_shifted_wrong_sign_control
@@ -37,6 +38,10 @@ updated: 2026-10-20T20:19:31Z
 [[theory/g1_tower/L760_shifted_wrong_sign_control/_proof|_proof]]: Shifting a known proper rational model preserves its wrong
 sign while making its leading coefficients satisfy the
 preceding-run congruence exactly.
+
+[[theory/g1_tower/L760_shifted_wrong_sign_control/evidence/_index|evidence/]]: Evidence lane for L760, which holds only its verification records:
+verify/ holds the independent whole-statement fidelity audit record of
+the kernel proof `Collatz.L760.claim`.
 
 ***
 
@@ -67,7 +72,17 @@ No decimal approximation or cached sign result is used.
 Proved, tier 0: an author-recorded finite control by Plasma AI.
 The general algebra is on the proof page; its one explicit
 large-depth sign and size input is checked by the retained
-executable evidence. No independent verification is asserted.
+executable evidence. The declaration named in the `lean:` field,
+`Collatz.L760.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins are retained. An independent
+whole-statement fidelity audit of that declaration as of
+2026-11-04T22:23:03Z is filed under `evidence/verify/statement_fidelity/`
+(report refutation-failed; grade PASS, tier 2 asserted). The grade's
+tier-2 assertion is not taken here: the clean gate of 2026-11-04
+checked that tree before it landed, and promotion waits for a
+non-author clean gate (`lean/scripts/gate.sh --clean`) of the tree as
+landed. The card stays author-recorded (tier 0).
 
 ## Roadmap
 

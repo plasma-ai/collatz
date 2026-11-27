@@ -20,7 +20,9 @@ __all__ = [
     'test_total_stopping_time_is_map_relative',
     'test_stopping_times_match_known_values',
     'test_coefficient_stopping_time_tracks_sigma_on_small_values',
+    'test_stopping_times_follow_the_generalized_map',
     'test_searches_answer_none_at_the_cap',
+    'test_searches_take_exactly_max_steps_steps',
     'test_find_cycle_returns_the_trivial_and_twin_cycles',
 ]
 
@@ -92,6 +94,13 @@ def test_coefficient_stopping_time_tracks_sigma_on_small_values() -> None:
         assert chi == sigma, (n, chi, sigma)
 
 
+def test_stopping_times_follow_the_generalized_map() -> None:
+    """Test that ``sigma`` and ``chi`` follow the ``5n+1`` cousin when ``m = 5``."""
+    # 3 -> 8 -> 4 -> 2 dips below 3 at step 3 (the 3n+1 map needs 4)
+    assert stopping_time(3, m=5, max_steps=100) == 3
+    assert coefficient_stopping_time(3, m=5, max_steps=100) == 3
+
+
 def test_searches_answer_none_at_the_cap() -> None:
     """Test that exhausted caps answer ``None`` rather than raising."""
     # 1 never dips below itself, so sigma(1) exhausts any cap
@@ -101,6 +110,24 @@ def test_searches_answer_none_at_the_cap() -> None:
     assert hitting_time(27, 31, max_steps=1) is None
     assert orbit_until(27, lambda value: value == 9232, max_steps=3) is None
     assert find_cycle(27, max_steps=5) is None
+
+
+def test_searches_take_exactly_max_steps_steps() -> None:
+    """Test that a hit at step ``max_steps`` counts and one a step later does not."""
+    # 27 dips below itself at shortcut step 59 and reaches 1 at step 70
+    assert stopping_time(27, max_steps=59) == 59
+    assert stopping_time(27, max_steps=58) is None
+    assert coefficient_stopping_time(27, max_steps=59) == 59
+    assert coefficient_stopping_time(27, max_steps=58) is None
+    assert total_stopping_time(27, max_steps=70) == 70
+    assert total_stopping_time(27, max_steps=69) is None
+    assert hitting_time(27, 1, max_steps=70) == 70
+    assert hitting_time(27, 1, max_steps=69) is None
+    assert orbit_until(27, lambda value: value == 1, max_steps=70) == orbit(27, 70)
+    assert orbit_until(27, lambda value: value == 1, max_steps=69) is None
+    # 7 reaches 1 at step 11 and repeats 2 at step 12
+    assert find_cycle(7, max_steps=12) == [2, 1]
+    assert find_cycle(7, max_steps=11) is None
 
 
 def test_find_cycle_returns_the_trivial_and_twin_cycles() -> None:

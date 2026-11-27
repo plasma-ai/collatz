@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T17:59:57Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-11-25T05:13:14Z
 ---
 
 # Corvaja–Zannier (2004): approximations to powers of an algebraic number
@@ -139,6 +139,35 @@ paragraph of §2 (page 177) were read clause by clause on the page images;
 in the remainder of §2, in §3 and in the appendix only the section headings,
 the statements of Lemmas 1–5 and the appendix's statement were read on the
 page images, for their location and shape. No proof is verified.
+
+## Outside formalization
+
+Ralf Stephan's Lean formalization of the whole paper is registered on
+Palomar as
+[PALOMAR-2026-09-27-000002, version 1](https://palomar-registry.org/entry?id=PALOMAR-2026-09-27-000002&version=1),
+registered 2026-09-27: the library `CorvajaZannier2004` of his repository
+[Subspace-Theorems](https://github.com/rwst/Subspace-Theorems), under
+Apache-2.0, at the commit the record pins, built on that repository's
+libraries ArithmeticHeights and DiophantineApproximation, whose Subspace
+Theorem it uses. The registry record, read through Palomar's public data
+interface on 2026-11-25, names as formalized the Main Theorem, Lemmas 1–5,
+Theorems 1 and 2, the Proposition in the proof of Theorem 2 and the
+Appendix; it compares eleven statements, among them
+`finite_setOf_not_isPseudoPisot` and `exists_isPisot_pow_of_frequently`,
+and calls the library free of `sorry` and within the axioms `propext`,
+`Quot.sound` and `Classical.choice`. It records the toolchain
+`leanprover/lean4:v4.35.0-rc3`, a check by the registry's workflow with the
+nanoda and con-ron kernels, a trust level of high, an automated review with
+outcome neutral and no warnings, and the paper's authors as not contacted.
+The advisory of 2026-08-02 on a Lean 4 kernel soundness defect
+(https://openwall.com/lists/oss-security/2026/08/02/1) states the affected
+range as all Lean 4 versions up to and including v4.31.0, with nightlies
+through 2026-07-27, and the fix as nightly-2026-07-29; v4.35.0-rc3 lies
+outside that range. The formal statements were not read against the paper
+here, and the development has not been built, replayed or audited: these
+are the registry's and the author's checks, reported and not counted, the
+read status above is unchanged, and no corpus page consumes the
+formalization.
 
 ## Extracted result
 

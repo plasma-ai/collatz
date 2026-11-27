@@ -1,0 +1,50 @@
+[
+  {
+    "n": 4,
+    "d": 6,
+    "J": 9,
+    "D": 14,
+    "module": "polynomial_4_6_9_14_module.json",
+    "witnesses": "polynomial_4_6_9_14_witnesses.json"
+  },
+  {
+    "n": 4,
+    "d": 8,
+    "J": 7,
+    "D": 8,
+    "module": "polynomial_4_8_7_8_module.json",
+    "witnesses": "polynomial_4_8_7_8_witnesses.json"
+  },
+  {
+    "n": 4,
+    "d": 8,
+    "J": 7,
+    "D": 10,
+    "module": "polynomial_4_8_7_10_module.json",
+    "witnesses": "polynomial_4_8_7_10_witnesses.json"
+  },
+  {
+    "n": 4,
+    "d": 8,
+    "J": 7,
+    "D": 11,
+    "module": "polynomial_4_8_7_11_module.json",
+    "witnesses": "polynomial_4_8_7_11_witnesses.json"
+  },
+  {
+    "n": 4,
+    "d": 8,
+    "J": 7,
+    "D": 12,
+    "module": "polynomial_4_8_7_12_module.json",
+    "witnesses": "polynomial_4_8_7_12_witnesses.json"
+  },
+  {
+    "n": 4,
+    "d": 8,
+    "J": 7,
+    "D": 16,
+    "module": "polynomial_4_8_7_16_module.json",
+    "witnesses": "polynomial_4_8_7_16_witnesses.json"
+  }
+]

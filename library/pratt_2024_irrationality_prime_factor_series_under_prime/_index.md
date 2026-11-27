@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T14:17:40Z
+updated: 2026-11-25T12:50:45Z
 ---
 
 # Pratt (2024): The irrationality of a prime factor series under a prime tuples conjecture
@@ -79,6 +79,13 @@ that the phi question is open and the sigma question settled, and its own
 subject is the omega series.
 
 Source: <https://arxiv.org/abs/2409.15185>.
+
+Read status: claims checked for Theorem 1.3, Conjecture 1.2 with the
+definitions it uses, and Proposition 2.1 (arXiv v1, pp. 1--3), each recorded
+on its result page; the deductions of Theorem 1.3 and Proposition 2.1
+(pp. 3--5) were read for structure, and the proof of Lemma 2.2 (Section 3,
+pp. 5--10) only for the inputs it uses; no step was checked and nothing here
+is independently reviewed.
 
 **Results.** Labels and pages are those of arXiv v1.
 

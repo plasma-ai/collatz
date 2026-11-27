@@ -11,7 +11,7 @@ sources:
   version 2, September 5, 2026, ProofAtlas, 13 pages.
 license: reserved
 created: 2026-09-06T22:00:00Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-11-25T08:15:44Z
 ---
 
 # Mazur (2026): positive-density convergence in logarithmic time
@@ -65,11 +65,15 @@ read 2026-10-02), so every other right is reserved; the Apache-2.0 term there
 covers the Lean source only, which this card does not hold. The version 2 bytes
 that were read are not held; the extracted statements below are read against
 version 2.1 (the "Version 2.1 read" paragraph below). The accompanying
-[formalization page](https://www.proofatlas.ai/formalizations/positive-density-log-time-collatz/) and [version 2 artifact
+[version 2 artifact
 page](https://www.proofatlas.ai/proofs/artifact.collatz.positive_density_log_time.lean-package.v002.html)
-identify the formal source and its supplied evidence: the public source is
+identifies the formal source and its supplied evidence: the public source is
 release commit `0aef8b0cfaaf6959500063472f2e328c60df8d54`, whose public module
-`CollatzPositiveDensity.lean` is the inspected upstream statement file. This
+`CollatzPositiveDensity.lean` is the inspected upstream statement file. The
+publisher's [formalization page](https://www.proofatlas.ai/formalizations/positive-density-log-time-collatz/),
+read on 2026-11-25, names a later reduced source instead, which
+[[mazur_2026_positive_density_log_time/formalization|the formalization page of this card]]
+records and which was not compared with that release. This
 paper is different from the same author's
 [[mazur_2026_natural_density_log_time/_index|natural-density
 almost-bounded orbits in logarithmic time]] (27 pages, version 2 of July 21,
@@ -133,7 +137,16 @@ with an ordinary-time bound. This is a positive **lower natural density** result
 not merely logarithmic density or descent below a growing target. It asserts
 neither density one nor existence of the natural density. Its explicit constants
 are extremely small and large, respectively; the paper claims no practical
-numerical range. The Collatz conjecture remains unresolved.
+numerical range.
+[[lau_2026_explicit_positive_lower_density/appendix_b|Lau's Appendix B]] (claims
+checked; the inequalities read, not recomputed) puts both X0 and 1/c below a
+tower of seven 2s topped by 173. Later preprints (each claims checked; proof not
+verified) keep the construction and claim better constants:
+[[lau_2026_explicit_positive_lower_density/corollary_1_2|Lau's Corollary 1.2]]
+the density 1/D_A, D_A = 2^(2^(2^163)), at the clock 10.46, and
+[[shaik_2026_positive_density_every_rate/theorem_i_1|Shaik's Theorem I.1]] every
+clock above 3/log(4/3), with one constant for all of them. The Collatz
+conjecture remains unresolved.
 
 The theorem strengthens the target-1 sublinear counting conclusion of
 [[krasikov_lagarias_2003_bounds_difference_inequalities/theorem_6_1|Krasikov-Lagarias

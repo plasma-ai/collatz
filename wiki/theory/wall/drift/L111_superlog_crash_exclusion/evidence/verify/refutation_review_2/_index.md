@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-19T01:35:00Z
-updated: 2026-10-03T02:29:25Z
+updated: 2026-10-31T21:50:00Z
 ---
 
 # theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review_2
@@ -319,11 +319,12 @@ per-file hash, the scratch paths replaced by the path maintenance the
 Filing edits paragraph discloses, and this page states the subject date,
 paths, scope, verdict, grade and tier and quotes the verdict-bearing
 content (condition 2); the current statement field, Conventions and Fence
-paragraphs, `_proof.md`, `evidence/_index.md` outside its `verify/` row and
-`evidence/main.py` are the reviewed bytes, the card's Standing says so, and
-the card's Roadmap tier-1 item is closed by this filing (condition 3);
-Findings 1-8 are recorded here and on the card's Roadmap and none is
-applied (condition 4).
+paragraphs and `_proof.md` are the reviewed bytes and `evidence/main.py` and
+`evidence/_index.md` differ by the removal of leg 3 (Finding 1, a condition-4
+post-review difference), as the card's Standing says, and the card's Roadmap
+tier-1 item is closed by this filing (condition 3); Findings 1-8 are recorded
+here and on the card's Roadmap; Finding 1 is applied by dropping leg 3 and the
+others are not (condition 4).
 
 **Reviewed bytes.** The L111 folder, the L63 folder, `wiki/standing.md`
 and `docs/anatomy.md` are byte-identical between the trees as they stood on
@@ -348,11 +349,13 @@ clause to stay under the wiki's description-length note) and bumps the
 `updated:` stamp; no mathematical text changed, and the statement field,
 the Conventions and Fence paragraphs, `_proof.md`, `evidence/_index.md`
 outside its `verify/` row and `evidence/main.py` are byte-identical to
-their text of 2026-09-18T23:06:10Z, and still so on 2026-10-03. Any later
-change to those bytes is a new frozen statement this record does not
-warrant (the grade's condition 3); the wording the findings invite
-(Findings 2, 4, 7 in the statement field; Findings 1, 8 in the evidence) is
-not applied.
+their text of 2026-09-18T23:06:10Z, and still so on 2026-10-03. A later
+change to the statement field, the Conventions or Fence paragraph,
+`_proof.md`, `evidence/_index.md` or `evidence/main.py` is a new frozen
+statement this record does not warrant (the grade's condition 3), except the
+evidence edits Findings 1 and 8 invite, which are disclosed post-review
+differences that leave it in force (condition 4); the card's Standing lists
+the one made, the removal of leg 3.
 
 **Legs.** `attack_display.py` is the reviewer's exact-arithmetic
 reproduction of display (i) and its counterexample search: the Route B
@@ -371,16 +374,16 @@ grader's third route (exact rationals and 60-digit Decimal logarithms):
 every distinct-value cut of every n_0 <= 3000 and its failure after a value
 repeat, the card's Standing witness from scratch, and C(k)^6 <= (4/3)^6 k
 for k <= 2000. None of the three imports anything from the repository.
-`planted_controls.sh` regenerates the seven planted copies by `sed` from
-the frozen `evidence/main.py`, which it copies from the committed
-`evidence/main.py` (byte-identical to the frozen program of
-2026-09-18T23:06:10Z; read from the history at filing, since 2026-10-03
-copied from the tree) under the repository root computed from its own
-location (eight levels above this folder, so the folder must sit at this
-path), runs each in full mode in a temporary folder with `PYTHONPATH` set
-to that root, and prints one summary line per control; it needs a Python
-with what `tools` imports (`typer`). From the repository root, with `E` the
-evidence folder and `W` this folder:
+`planted_controls.sh` regenerates the seven planted copies by `sed` from the
+frozen `evidence/main.py`, which it copies from the retained copy
+`evidence/assets/frozen_subject/collatz/theory/wall/drift/L111_superlog_crash_exclusion/evidence/main.py` (the
+frozen program of 2026-09-18T23:06:10Z; Filing edits lists the path
+maintenance) under the repository root computed from its own location (eight
+levels above this folder, so the folder must sit at this path), runs each in
+full mode in a temporary folder with `PYTHONPATH` set to that root, and prints
+one summary line per control; it needs a Python with what `tools` imports
+(`typer`). From the repository root, with `E` the evidence folder and `W` this
+folder:
 
 ```sh
 E=wiki/theory/wall/drift/L111_superlog_crash_exclusion/evidence
@@ -422,12 +425,11 @@ filed on
 as unified diffs `<name>.patch` against the frozen `evidence/main.py` as
 of 2026-09-18T23:06:10Z (labels `a/main.py`, `b/main.py`; each changes one
 line), each beside the reviewer's recorded full-mode output `<name>.out`.
-To reconstruct a control, in an empty folder inside a clone (the committed
-`evidence/main.py` is the frozen program, byte-identical to its text of
-2026-09-18T23:06:10Z on 2026-10-03):
+To reconstruct a control, in an empty folder inside a clone (the retained
+copy under `evidence/assets/frozen_subject/` is the frozen program):
 
 ```sh
-cp <repository root>/wiki/theory/wall/drift/L111_superlog_crash_exclusion/evidence/main.py main.py
+cp <repository root>/wiki/theory/wall/drift/L111_superlog_crash_exclusion/evidence/assets/frozen_subject/collatz/theory/wall/drift/L111_superlog_crash_exclusion/evidence/main.py main.py
 patch -p1 < <record folder>/planted/<name>.patch
 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<repository root> python3 main.py
 ```
@@ -517,8 +519,10 @@ each cited line below the Subject block now sits up to twenty-two lines
 lower. In `planted_controls.sh`, one edit: the frozen `main.py` is read
 from the repository under the root computed from the file's own location in
 place of the extraction's copy (fetched from the history by its date,
-2026-09-18T23:06:10Z, at filing; since 2026-10-03 copied from the committed
-`evidence/main.py`, byte-identical to it), the mutated copies
+2026-09-18T23:06:10Z, at filing; from 2026-10-03 copied from the committed
+`evidence/main.py`, then byte-identical to it; now copied from the retained
+copy under `evidence/assets/frozen_subject/`, since the committed file drops
+leg 3), the mutated copies
 are written to a fresh temporary folder in place of the reviewer's scratch
 `planted/` folder, and `PYTHONPATH` is that repository root in place of the
 worktree; a comment paragraph says so; the seven `sed` mutations and the
@@ -535,6 +539,9 @@ machine-local paths removed carried a home-directory user name, the name of
 the review worktree and a scratch prefix holding a temporary root and its
 folder identifier; no other name of a person, seat, session or harness was
 present to remove (the role phrase "fresh-context session" and the
-disclosed model stay). The extraction folder is not retained (the subject
+disclosed model stay). The reconstruction lines here and on the `planted/`
+page read the same retained copy in place of the committed
+`evidence/main.py`, which drops leg 3: path maintenance; no mutation, check
+or verdict changed. The extraction folder is not retained (the subject
 is the named paths as they stood on 2026-09-18T23:06:10Z). Reviewer and
 grader are identified by role and model only.

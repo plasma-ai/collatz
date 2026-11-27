@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # OpenAI (2026): The Euclidean plane is not five-colorable
@@ -27,12 +27,12 @@ here, attributed by the release to an internal model at OpenAI.
 
 [[openai_2026_euclidean_plane_not_five_colorable/theorem_1_3|theorem_1_3]]: The claimed transfer theorem: for every k, the plane has a proper
 k-coloring with arbitrary classes exactly when it has a Lebesgue measurable
-k-coloring whose same-color unit pairs form a null set; proved by amenable
+k-coloring whose same-color unit pairs form a null set; argued by amenable
 averaging on the algebraic plane and a Haar-rigidity theorem for character
 laws. Unverified here.
 
 [[openai_2026_euclidean_plane_not_five_colorable/theorem_1_4|theorem_1_4]]: The claimed measurable obstruction: no Lebesgue measurable five-coloring
-of the plane has a null set of same-color unit pairs; proved through
+of the plane has a null set of same-color unit pairs; argued through
 angular palettes, locally finite cyclic centers, connected exclusion
 continua and three angular cases ending in a rationally certified Moser
 spindle. Unverified here.
@@ -86,12 +86,13 @@ seven labels separating every unit pair exists). The release's own Lean page
 for this manuscript says the formalized results are that five colors do not
 suffice, for arbitrary colorings with no measurability or continuity
 assumption, and that seven colors do suffice, boundary points included. The
-two declarations cover the bounds only, not the value: no coloring of the
-plane with at most five colors avoids two same-colored points at distance $1$,
-with no regularity of the color classes assumed, so $\chi(\mathbb R^2)\ge6$,
-and seven colors do suffice, so $\chi(\mathbb R^2)\le7$; the two bounds are
-separate theorems on two models of the plane that differ only by a routine
-isometry, and whether $\chi$ is $6$ or $7$ stays open.
+two declarations cover the bounds only, not the value: they state that no
+coloring of the plane with at most five colors avoids two same-colored points
+at distance $1$, with no regularity of the color classes assumed, so
+$\chi(\mathbb R^2)\ge6$, and that seven colors do suffice, so
+$\chi(\mathbb R^2)\le7$; the two bounds are separate theorems on two models of
+the plane that differ only by a routine isometry, and they leave open whether
+$\chi$ is $6$ or $7$.
 
 The release groups this manuscript alone in its family ("The Euclidean plane
 cannot be colored with five colors") and lists no companion manuscript,
@@ -146,7 +147,7 @@ The PDF has 62 pages; page numbers below are the PDF's.
   left-invariant finitely additive probability on the isometry group, and
   the same bound for the needle frequency of a doubly periodic measurable
   five-coloring and, for any measurable five-coloring whose square-table
-  needle frequencies converge, for their limit; proved from Theorem 1.1, de
+  needle frequencies converge, for their limit; argued from Theorem 1.1, de
   Bruijn--Erdős compactness and finite-graph bounds of Gwyn and Stavrianos
   and of Bourgeat, Heinrich, Melotti and Robert.
 - Section 2, Spectral preliminaries and relative singularity (pp. 5--14).
@@ -154,21 +155,21 @@ The PDF has 62 pages; page numbers below are the PDF's.
   $K$, the compact character group $D$ of discrete $E$ and the Borel subgroup
   $C$ of continuous characters; calls a $K$-invariant law on $D$ wild when it
   gives $C$ mass zero. States Theorem 2.3 (every wild law is Haar measure),
-  proves Lemma 2.4 (wild laws kill every coset of $C$ and the line events
+  argues Lemma 2.4 (wild laws kill every coset of $C$ and the line events
   $L_a$), fixes a translation-invariant mean on the bounded functions on
   $F/\mathbb Z$ (von Neumann, Følner; Bekka, de la Harpe and Valette, Theorem
   G.2.1), periodized to an $F$-invariant functional on boundedly supported
-  functions on $F$, with which Lemma 2.5 shows line averages of a wild law's
-  Fourier coefficient vanish (Bochner's theorem on $\mathbb R$ after
-  extension), Lemma 2.6 (a
-  Borel equivariant center for probability measures on $\mathbb R^2$) and
+  functions on $F$, with which Lemma 2.5 states that line averages of a wild
+  law's Fourier coefficient vanish (Bochner's theorem on $\mathbb R$ after
+  extension), Lemma 2.6 (a Borel equivariant center for probability measures
+  on $\mathbb R^2$) and
   Lemma 2.7 (relative singularity along compact towers, by a universal
   transfinite induction with a phase-collision count).
 - Section 3, Compact factors, multiple averages, and Haar rigidity
   (pp. 14--22). Lemma 3.1 builds a countable compact-factor tower whose
   terminal relative product is ergodic (the Furstenberg--Zimmer method, with
   Furstenberg 1977, Lemmas 6.6 and 7.2, and Zimmer 1976 cited; Jamneshan's
-  structure theory and its corrigendum for context); Lemma 3.2 proves
+  structure theory and its corrigendum for context); Lemma 3.2 states
   conditional multiple averages along every Følner sequence for the power
   maps of $K$ (van der Corput, mean ergodic theorem); Lemma 3.3 gives a
   radial function $m$ on algebraic radii with $w=-\log m$ subadditive under
@@ -207,7 +208,7 @@ The PDF has 62 pages; page numbers below are the PDF's.
   Lemmas 6.3 and 6.4 (strict state separation; no singleton-pair alternation,
   using the irrationality of $\gamma/\pi$ for $\cos\gamma=5/6$); Theorem 6.5
   (the set of centers $x$ with a cycle in $\Gamma_x$ is closed and meets each
-  compact set in finitely many points), proved for triangles by Lemma 5.5,
+  compact set in finitely many points), argued for triangles by Lemma 5.5,
   for four-cycles by state continuity (Lemma 6.6) and angular transport, and
   for five-cycles by a support-contact step ban (Lemma 6.7).
 - Section 7, Extraction of common exclusion continua (pp. 42--51).
@@ -269,7 +270,7 @@ was read clause by clause for the
 take the field $E$ of complex algebraic numbers as a discrete group and its
 compact character group $D$; every probability measure on $D$ invariant under
 the algebraic unit rotations $K$ that gives the continuous characters $C$ mass
-zero is Haar measure, proved through a Furstenberg--Zimmer compact-factor tower
+zero is Haar measure, argued through a Furstenberg--Zimmer compact-factor tower
 (Section 3). It is a measure-rigidity theorem of the kind gathered on
 [[dynamics_rigidity|the rigidity shelf]], where
 [[rudolph_1990_x2_x3_invariant_measures/_index|Rudolph (1990)]] forces Lebesgue

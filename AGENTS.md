@@ -115,7 +115,7 @@ instructions:
 ```
 
 `lean/scripts/gate.sh` is the complete Lean gate: `lake build`,
-`lake exe audit --check`, and the self-test stamp validation;
+`lake exe audit --check`, the self-test stamp validation, and the kernel replay;
 `collatz gate --lean` runs the same script.
 
 ### Checks
@@ -142,11 +142,14 @@ uv run --no-sync collatz gate --lean
 Without `--lean`, the Lean checks are visibly skipped; `--lean-if-changed` runs
 them only when the `lean/` tree differs from the validated-tree receipt
 (`lean/.lake/validated.json`), a gate convenience and never an acceptance
-record; `--strict` fails a leg whose required tool is unavailable instead of
-skipping it. The gate never runs mathematical evidence and awards no
-verification tier. Run expensive claim evidence separately when the change
-affects it; passing the repository battery does not certify every mathematical
-computation. `docs/tools.md` "Gate battery contract" states the battery's rules.
+record, written only for a pass on the tracked text and never trusted beside a
+file under `lean/` that Git does not track, and fails, trusting no receipt,
+while `lean/` tracks a path whose name `lean/scripts/gate.sh` refuses;
+`--strict` fails a leg whose required tool is unavailable instead of skipping
+it. The gate never runs mathematical evidence and awards no verification tier.
+Run expensive claim evidence separately when the change affects it; passing the
+repository battery does not certify every mathematical computation.
+`docs/tools.md` "Gate battery contract" states the battery's rules.
 `collatz evidence` runs every evidence entry point (or `--select <owner path>`
 for one owner's) and writes a private report under ignored `tmp/evidence/`; it
 gates nothing, and `docs/tools.md` "Evidence command contract" states its rules.
@@ -185,7 +188,7 @@ evidence" states the numbering and citation guarantee.
 06. **Gates before commits.** Wiki update and lint must be clean on all three
     roots, and every other leg of the repository battery, including pre-commit,
     must pass. Lean changes require the complete Lean gate: build, axiom audit,
-    and self-test stamp validation (`lean/scripts/gate.sh`). Use
+    self-test stamp validation, and kernel replay (`lean/scripts/gate.sh`). Use
     `collatz gate --lean` for the full battery. See `docs/tools.md` "Gate
     battery contract".
 07. **Claim IDs.** `L<n>` IDs are immutable and never reused. Coordinate new
@@ -214,12 +217,13 @@ evidence" states the numbering and citation guarantee.
     verbatim copy keeps the digests and commit ids it prints: a quotation of a
     source, an external URL, a transcription or retained copy of a third-party
     file, or a preserved snapshot of reviewed text. No program refuses to run
-    because a file's hash changed, unless the file is gold data. Filed records
-    may be edited in place to remove any other commit id or hash, replacing a
-    removed commit with its UTC date where a sentence needs one, and to remove
-    the names of people, agents, sessions and tool harnesses, keeping their
-    paths, scope, dates and verdict. Private run state that never reaches the
-    default branch may name commits.
+    because a file's hash changed, unless the file is gold data or the program
+    is the Lean gate, which admits its own pins and its self-test stamp. Filed
+    records may be edited in place to remove any other commit id or hash,
+    replacing a removed commit with its UTC date where a sentence needs one, and
+    to remove the names of people, agents, sessions and tool harnesses, keeping
+    their paths, scope, dates and verdict. Private run state that never reaches
+    the default branch may name commits.
 10. **No change logs.** Prose carries no change logs. Correct a page in place:
     never record what it used to say, when it changed or who changed it, since
     git holds that history. A date enters prose only as a fact in its own right:
@@ -260,6 +264,19 @@ LFS's stub (re-run `collatz install-hooks` if that happens).
 The display gate is a leg of this repository's battery: `collatz display-gate`
 must pass before a commit, with the shared legs. `docs/tools.md` "Display gate
 contract" states the contract.
+
+### Lean source pass
+
+Here the complete Lean gate begins before the build, with the audit's source
+pass: `lake exe audit --sources` reads every corpus source with Lean's own
+parser and refuses an `example`, any command, option or attribute that is not on
+its list, and each listed form through which a proof or a term runs code written
+in the file. A kernel pin is a named theorem. Before any Lake call the launcher
+admits the toolchain file, the lakefile and the manifest, and holds every
+tracked file under `lean/` to its name and its bytes; its last line names the
+`lean/` tree it judged, or says that it did not run on the tracked text.
+`lean/README.md` "Before the build" states the lists and the rules; this governs
+here where the shared text names the gate's parts.
 
 ### Problem pages
 

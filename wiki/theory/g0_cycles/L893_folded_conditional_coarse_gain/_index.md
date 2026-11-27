@@ -32,9 +32,10 @@ statement: |
   complex function h on U, both norms being counting norms.
 status: proved
 tier: 0
+lean: Collatz.L893.claim
 depends_on: [L889]
 created: 2026-10-21T01:19:07Z
-updated: 2026-10-21T01:19:07Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g0_cycles/L893_folded_conditional_coarse_gain
@@ -51,6 +52,11 @@ with explicit uniform decay for polynomial terminal widths.
 is elementary and invokes no external inverse theorem. It bounds the
 actual folded coarse convolution, rather than a silently substituted
 unfolded law. Its norm estimate does not locate an atom at residue zero.
+The declaration named in the `lean:` field, `Collatz.L893.claim`, exists
+in the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the card stays author-recorded (tier 0).
 
 **Dependency role.**
 [[theory/g0_cycles/L889_central_balanced_carry_envelope/_index|L889 supplies

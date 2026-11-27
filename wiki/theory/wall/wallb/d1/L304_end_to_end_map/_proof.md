@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:30:59Z
-updated: 2026-10-07T20:33:39Z
+updated: 2026-10-31T20:25:41Z
 ---
 
 # Proof
@@ -120,10 +120,20 @@ subsequence has bounded depth":
   density stays >= 1/L3, the rate clause is vacuous and what
   remains is the named DEEP-TOP sub-face: depths diverge at top
   density. On divergent orbits the deep-top sub-face is exactly
-  H1's live content: anchored eps-dip windows have a finite carrier
-  (the scoping premise d1l5_1, an exhibit-grade page object —
-  carrier weight, not truth), so persistent density dips are not
-  the horn's substance; depth divergence is.
+  H1's live content, because anchored eps-dip windows have a finite
+  carrier. A divergent orbit is unbounded, hence not eventually
+  periodic, so its values are pairwise distinct and x_j -> infinity;
+  each odd-step term of eta~ then tends to 0, so eta~_N = o(N)
+  (L63(ii) gives O(log N)). The telescope of (i) gives
+  N - O L3 - eta~_N = log2 x_s* - log2 x_{s*+N} <= log2 x_s*, since
+  every orbit value is >= 1. On a window with O/N <= 1/L3 - eps the
+  left side is at least eps L3 N - eta~_N, so
+  eps L3 N <= log2 x_s* + eta~_N = log2 x_s* + o(N), which bounds N.
+  Hence for every eps > 0 only finitely many anchored windows dip to
+  density 1/L3 - eps, the liminf anchored density is >= 1/L3, and
+  the rate clause is vacuous at every eps: persistent density dips
+  are not the horn's substance; depth divergence is. L521(b)-(c)
+  records the same dip finiteness.
 
 The two horns are exhaustive by construction — H2 is a literal
 existential and H1 its complement.
@@ -132,14 +142,19 @@ existential and H1 its complement.
 by density or ledger bookkeeping alone, because H2's shape is
 word-realizable: the germ-quiet family with parity word (1,1,0)^R —
 witness walk 121 -> 182 -> 91 -> 137 -> 206 (-> 103) — has odd
-density 2/3 > 1/L3 (certificate 3^2 > 2^3), pd-checkpoint depths
-<= 2 (the raw walk visits depth 3, at 103 — the cap is a
-checkpoint statement), and value factor (3/2)^2 (1/2) = 9/8 per
-period, so it climbs at top density with bounded checkpoint depth —
-exactly H2's statistics, as a word. It is a combinatorial shape,
-not an integral orbit tail; what it proves is a lower bound on the
-required argument: any kill of G2' must read integral germ lock-in
-against top-density words, not their statistics.
+density 2/3 > 1/L3 (certificate 3^2 > 2^3), depth at most 2 at
+every point — the depth v(x) of a point is the length of the
+leading 1-run of its T-word, and no 1-run of the family is longer
+than 2 — so in particular pd-checkpoint depths <= 2, and value
+factor (3/2)^2 (1/2) = 9/8 per period, so it climbs at top density
+with bounded checkpoint depth — exactly H2's statistics, as a word.
+The integer walk leaves the family at 103, whose T-word begins
+1,1,1,0 (103 -> 155 -> 233 -> 350): 103 is a pd point of depth 3,
+D3(103) = 9 = 3 v(103), so the cap is a statement about the
+family, not about the extended integer walk. It is a combinatorial
+shape, not an integral orbit tail; what it proves is a lower bound on
+the required argument: any kill of G2' must read integral germ
+lock-in against top-density words, not their statistics.
 
 ## The map of what remains
 

@@ -49,9 +49,10 @@ statement: |
   exact (3x+1)/2^e steps]
 status: proved
 tier: 0
+lean: Collatz.L337.claim
 depends_on: [L375]
 created: 2026-07-24T12:40:00Z
-updated: 2026-10-07T20:23:11Z
+updated: 2026-11-10T20:25:33Z
 ---
 
 # theory/g0_cycles/L337_necklace_gcd_package
@@ -153,7 +154,19 @@ either mode.
 
 **Standing.** Recorded by its author (tier 0): proofs self-contained
 in [_proof.md](_proof.md) modulo the cited L375 inputs, evidence green
-in both modes, awaiting an independent adversarial pass.
+in both modes. The declaration named in the `lean:` field,
+`Collatz.L337.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide). It is a
+partial kernel warrant: it covers the ladder sizes, N1, N2's Wronskian identity
+for the standard words, N5, N5-general, and N6's divisor law, consecutive
+coprimality and the instance gcd(D_4, D_11) = 23. It leaves out N2's rider, that
+lower Christoffel words at the same slopes give a different Wronskian, still
+2-3-smooth by L375's tree rigidity, and that (4, 11) is the first nontrivial
+ladder instance; those rest on the prose proof, L375 and the evidence. No
+`Fidelity.lean` pins are retained, and no independent whole-statement fidelity
+audit is retained (no report, grade or decision record naming its subject date,
+paths, scope and verdict), so the card stays author-recorded (tier 0), awaiting
+an independent adversarial pass.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as an RC-0 dependency bundle converted to a claim: the

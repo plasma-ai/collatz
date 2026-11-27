@@ -3,7 +3,8 @@ name: fan_2025_maximal_order_shifted_prime_divisor_function/grh_divisor_family
 title: The GRH divisor family
 desc: |
   Constructs the golden-ratio-sized family of comparable moduli and verifies
-  the prime-progression estimate under GRH.
+  the prime-progression estimate under the Riemann hypothesis for Dirichlet
+  L-functions, a theorem.
 created: 2026-09-05T08:30:00Z
 updated: 2026-10-07T15:58:30Z
 ---
@@ -108,6 +109,11 @@ $d\le x^{1/2}/(\log x)^3$, and therefore
 $\pi(x;d,1)\gg x/(\varphi(d)\log x)$. This proves all three properties.
 $\square$
 
-**External boundary.** The GRH progression estimate is the form cited from
-Montgomery--Vaughan, Corollary 13.8. Its proof and GRH itself are external;
-the construction and all range checks are supplied above.
+**External boundary.** The progression estimate is the form cited from
+Montgomery--Vaughan, Corollary 13.8, under the Riemann hypothesis for
+Dirichlet $L$-functions; that book was not read here, and the deduction is
+external. The hypothesis itself is a theorem,
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|proved for every modulus and every character by the 2026 Lean proof]],
+so the family exists without it, on the paper's proof. This transfer is the
+corpus's own reading and is not independently reviewed. The construction and
+all range checks are supplied above.

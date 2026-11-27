@@ -1,0 +1,56 @@
+{
+  "orders": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8
+  ],
+  "minimum_tau": [
+    1,
+    3,
+    11,
+    14,
+    32,
+    60
+  ],
+  "minimum_rank": [
+    1,
+    1,
+    2,
+    1,
+    2,
+    5
+  ],
+  "repair_tau": {
+    "4": 15,
+    "6": 33
+  },
+  "guarded_gain_lower": {
+    "3": 98,
+    "4": 174,
+    "6": 355,
+    "8": 543
+  },
+  "native_rows": 82,
+  "native_depth": "16+i+floor(sqrt(i))",
+  "spike_last_stage": 18,
+  "quotient_orders": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "rounding_orders": [
+    2,
+    4,
+    8
+  ],
+  "phase_parameters": {
+    "e": 945,
+    "v": 142,
+    "s": 8,
+    "beta": 4117
+  }
+}

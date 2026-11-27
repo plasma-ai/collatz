@@ -56,10 +56,11 @@ statement: |
   statements about the genuine map are meta-statements about proofs]
 status: proved
 tier: 0
+lean: Collatz.L49.claim
 depends_on:
   - L32
 created: 2026-07-23T20:50:00Z
-updated: 2026-10-07T20:24:53Z
+updated: 2026-11-23T20:33:20Z
 ---
 
 # theory/g2_divergence/b2/L49_two_track_witness
@@ -207,7 +208,14 @@ of where G-orbits go). The no-go is scoped honestly: it kills proofs
 from Terras/Korec-grade statistics (+ Ax-P), not proofs consuming
 Tao-grade or backward-tree inputs (carried by the extension suites),
 and per the map convention it constrains nothing about the genuine
-(kind-2) bad set. Author-recorded (tier 0): no report, grade or
+(kind-2) bad set. The declaration named in the `lean:` field,
+`Collatz.L49.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide); its proof uses the Lean proof of
+[[theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]] for part
+(b). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, and the tier stays as
+recorded. Author-recorded (tier 0): no report, grade or
 verification record of an independent review of this claim is
 retained in this repository, so no tier is warranted; the consumed
 class definition L32 reads tier 1 on the refutation review filed under

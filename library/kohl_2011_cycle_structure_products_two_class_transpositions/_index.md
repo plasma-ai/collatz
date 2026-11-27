@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-10-07T02:02:46Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-11-25T05:30:46Z
 ---
 
 # Kohl (2011): on the cycle structure of products of two class transpositions
@@ -50,7 +50,7 @@ class transposition of two disjoint residue classes r_1(m_1), r_2(m_2), with
 the rest, so every class transposition fixes N_0 setwise; CT(Z) is the simple
 group they generate, citing
 [[kohl_2010_residue_class_simple_group/_index|Kohl 2010]]) and states the
-plan: the behaviour of a product of two class transpositions depends on how
+plan: the behavior of a product of two class transpositions depends on how
 its four residue classes intersect, there are 18 essentially different
 intersection patterns, and they are far from determining the cycle
 structure, since restricting the moduli to at most 6 already gives 88
@@ -83,10 +83,16 @@ has finite orders up to 60 and mixed types such as ({1, 2, 3, ∞}, 2).
 definitions, the reduction to 18 types and the two table rows named above
 were read clause by clause on the page images; the table is the
 author's RCWA computation and is not reproduced here, except that the lead
-below checks both example rows on finite windows, which proves nothing about
-the infinite cycle structure. The converter's reading copy omitted page 2's
-figure of the 18 types and misaligned thirteen table rows, five of them losing
-their example; the PDF governed the table.
+below checks both example rows on finite windows, which proves nothing about the
+infinite cycle structure, and that
+[[../wiki/research/models_computation/ct_finite_orbits/evidence/_index|the
+two-generator evidence]] checks its census of the pairs with moduli at most six
+against the table's count of pairs with an infinite cycle in each type. The
+table's rows for products with an infinite cycle, 23 rows of seven intersection
+types covering 283 pairs, were also read on the page images (pages 3–5). The
+converter's reading copy omitted page 2's figure of the 18 types and misaligned
+thirteen table rows, five of them losing their example; the PDF governed the
+table.
 
 **Bears on.**
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|The
@@ -98,3 +104,8 @@ it here]].
 [[../wiki/research/models_computation/threshold_boundary_resolved_l141/leads/tame_wild_dichotomy/_index|L141's
 tame_wild_dichotomy lead rests the existence half of its note, an element of
 infinite order with only finite cycles, on the (1,3,3,4) row read here]].
+[[../wiki/research/models_computation/ct_finite_orbits/two_generators|The
+two-generator finite-orbit argument]] uses these intersection types and examples
+to compare an arithmetic decision procedure with the table. Its proof is
+self-contained; the table comparison is a finite consistency check, not an
+assumed classification theorem.

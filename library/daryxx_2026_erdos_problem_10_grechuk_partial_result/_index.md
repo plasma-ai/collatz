@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-28T03:02:00Z
-updated: 2026-10-15T23:29:21Z
+updated: 2026-11-26T21:39:43Z
 ---
 
 # Daryxx (2026): Erdős Problem 10 — Grechuk partial result and Lean 4 formalisation
@@ -35,7 +35,7 @@ is identified there by its size and final theorem and is not held.
 
 **Read status.** Claims checked: the write-up's statement and argument were
 read in full and followed here; the Lean file's final theorem, its target type
-and its closing `exact` were read as text with a token scan, and the file was
+and its one-line proof were read as text with a token scan, and the file was
 not built. Conjectures.io's kernel acceptance is Conjectures.io's record, read
 on its page, not replayed here. Nothing here is independently reviewed.
 
@@ -75,9 +75,10 @@ boundary lemma that turns "not a prime plus one positive power" and "not a
 prime plus two unequal positive powers", with $t\equiv15\pmod{16}$ and $t$
 not prime, into $t\notin S_2$. Its theorems `family_mod_sixteen`,
 `family_gt_fifteen`, `family_not_S2` and `family_strictMono` feed
-`CrockerCRTAssembly.erdos10_grechuk`, and `theorem target` closes by `exact`
-against it. The header says the file was generated from a hash-locked modular
-proof; the bundled pieces carry their own digests in comments.
+`CrockerCRTAssembly.erdos10_grechuk`, and the one-line proof of
+`theorem target` applies that theorem. The header says the file was generated
+from a hash-locked modular proof; the bundled pieces carry their own digests in
+comments.
 
 ## Standing
 

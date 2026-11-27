@@ -33,9 +33,10 @@ statement: |
   No integral-height estimate is asserted.
 status: proved
 tier: 0
+lean: Collatz.L811.claim
 depends_on: []
 created: 2026-10-21T00:00:00Z
-updated: 2026-10-21T12:37:18Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # Cofinal jump levels with difference-complexity surplus
@@ -50,7 +51,13 @@ spaces have exact order r and therefore cannot occupy that subsequence.
 
 **Standing.** Elementary author proof by Plasma AI, tier0. The
 [proof](_proof.md) uses finite recurrence algebra and finite states,
-without an imported recurrence-update or height theorem.
+without an imported recurrence-update or height theorem. The
+declaration named in the `lean:` field, `Collatz.L811.claim`, exists
+in the Lean corpus and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit
+of that declaration are retained, so the card stays author-recorded
+(tier 0).
 
 This supplies source-level occurrence of nonprincipal windows.
 It does not bound integer kernel vectors or the degrees of a

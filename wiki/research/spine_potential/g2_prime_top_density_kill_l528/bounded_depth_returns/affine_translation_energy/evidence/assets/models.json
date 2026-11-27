@@ -1,0 +1,107 @@
+{
+  "bands": [
+    {
+      "b": 12,
+      "L": 13,
+      "K": 9,
+      "future": [
+        5212,
+        6140
+      ],
+      "past": [],
+      "raw_past_count": 1,
+      "raw_past": [
+        6557
+      ],
+      "raw_past_multiplicity": 1,
+      "future_leaves": 34,
+      "past_leaves": 16,
+      "depth_band_size": 768,
+      "future_only_energy": 2724,
+      "past_only_energy": 0,
+      "joint": [],
+      "pairs": 0,
+      "energy": 0,
+      "offdiag": 0,
+      "max_translation_hits": 0,
+      "collision_translations": []
+    },
+    {
+      "b": 18,
+      "L": 19,
+      "K": 12,
+      "future": [
+        393212,
+        508508
+      ],
+      "past": [
+        351212,
+        515336
+      ],
+      "raw_past_count": 8,
+      "raw_past": [
+        310001,
+        338189,
+        351212,
+        395114,
+        423482,
+        430286,
+        467465,
+        515336
+      ],
+      "raw_past_multiplicity": 9,
+      "future_leaves": 118,
+      "past_leaves": 37,
+      "depth_band_size": 49152,
+      "future_only_energy": 153372,
+      "past_only_energy": 122808,
+      "joint": [],
+      "pairs": 4,
+      "energy": 4,
+      "offdiag": 0,
+      "max_translation_hits": 1,
+      "collision_translations": []
+    },
+    {
+      "b": 22,
+      "L": 23,
+      "K": 15,
+      "future": [
+        4702812,
+        5188264,
+        7782396
+      ],
+      "past": [
+        5432504,
+        6313316
+      ],
+      "raw_past_count": 6,
+      "raw_past": [
+        5432504,
+        6313316,
+        6800774,
+        6929870,
+        7102481,
+        7754207
+      ],
+      "raw_past_multiplicity": 7,
+      "future_leaves": 258,
+      "past_leaves": 86,
+      "depth_band_size": 786432,
+      "future_only_energy": 4104572,
+      "past_only_energy": 2401236,
+      "joint": [],
+      "pairs": 6,
+      "energy": 6,
+      "offdiag": 0,
+      "max_translation_hits": 1,
+      "collision_translations": []
+    }
+  ],
+  "aggregate": {
+    "pairs": 10,
+    "energy": 10,
+    "offdiag": 0,
+    "collision_translations": []
+  }
+}

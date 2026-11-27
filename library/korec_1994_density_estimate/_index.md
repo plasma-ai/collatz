@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-11-25T05:13:14Z
 ---
 
 # Korec (1994): A density estimate for the 3x+1 problem
@@ -84,3 +84,30 @@ For related work on L32's exponent, see the
 [[../wiki/research/g2_divergence/b2/class_a_statistics_l32/doors/sharper_constants/_index|dormant sharper-constants route]].
 [[../wiki/theory/g2_divergence/bx/L71_counting_grade_nogo/_index|L71 records a limitation of the class-A counting input grade]].
 These contextual links are outside the source-statement reading recorded above.
+
+## Outside formalization
+
+Azad and Shastri L. Nimmagadda's
+[korec-lean](https://github.com/azadveersingh/korec-lean) repository, under
+Apache-2.0 and created 2026-10-03, holds a Lean development of Theorem 1,
+`Collatz.korec_density_one` in `formal/Collatz/Korec.lean`; its README calls
+it the code of the two authors' paper *A short formal proof of Korec's
+density theorem for the 3x+1 map* (2026), which was not located here. At the
+README's tag v1, the statement, read as text on 2026-11-25 against
+[the Theorem 1 page](theorem_1.md), says that for every real θ > log 3/log 4
+the proportion of n < N with T^k(n) < n^θ for some k tends to 1 as N → ∞,
+with T the shortcut map on the nonnegative integers and k = 0 allowed. With
+θ for the source's c, these are the source's domain, iteration convention,
+strict cutoff and natural density.
+That is an author reading, outside the review record above, not a fidelity
+audit. The same file derives the case θ = 1 as `terras_density_one`. The
+README states that the code contains no `sorry` and that `#print axioms`
+reports only `propext`, `Classical.choice` and `Quot.sound`; the folder's
+`formal/lean-toolchain` pins `leanprover/lean4:v4.34.1`, with Mathlib
+v4.34.1. The advisory of 2026-08-02 on a Lean 4 kernel soundness defect
+(https://openwall.com/lists/oss-security/2026/08/02/1) states the affected
+range as all Lean 4 versions up to and including v4.31.0, with nightlies
+through 2026-07-27, and the fix as nightly-2026-07-29; v4.34.1 lies outside
+that range. The development has not been built, replayed or audited here:
+these are the authors' checks, reported and not counted, the read status
+above is unchanged, and no corpus page consumes it.

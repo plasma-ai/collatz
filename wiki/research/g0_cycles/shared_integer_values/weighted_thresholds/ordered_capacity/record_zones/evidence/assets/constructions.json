@@ -1,0 +1,44 @@
+{
+  "shadows": [
+    {
+      "label": "canonical_join",
+      "multiplier": 5,
+      "seed": 7,
+      "N": 1140,
+      "L": 99,
+      "inverse_terminal": null,
+      "nonliteral": 24,
+      "denominator_bits": 2871
+    },
+    {
+      "label": "completed_join",
+      "multiplier": 5,
+      "seed": 7,
+      "N": 1144,
+      "L": 95,
+      "inverse_terminal": [
+        4,
+        24
+      ],
+      "nonliteral": 25,
+      "denominator_bits": 2872
+    }
+  ],
+  "scalar_words": [
+    {
+      "label": "sum_zero",
+      "word": "122",
+      "denominator": 5
+    },
+    {
+      "label": "rank_zero",
+      "word": "11221222",
+      "denominator": 1631
+    },
+    {
+      "label": "joint_zero",
+      "word": "1122212121222",
+      "denominator": 502829
+    }
+  ]
+}

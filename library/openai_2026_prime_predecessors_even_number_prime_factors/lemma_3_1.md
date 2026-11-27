@@ -7,7 +7,7 @@ desc: |
   most a power of log x and (log x)^B0 <= |t| <= x^2; the release's
   Artin-conjecture manuscript cites it. Claims checked only.
 created: 2026-10-12T23:13:55Z
-updated: 2026-10-12T23:13:55Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -64,7 +64,7 @@ Lemma 3.2 is a Vinogradov mean-value bound with explicit dependence on the
 degree: absolute constants $C_1,C_2$ such that every $k\ge2$ has some $s$
 with $k\le s\le C_1k^4$ and
 $J_{s,k}(M)\le\exp(C_1k^{C_2})M^{2s-k(k+1)/2+1/100}$ for all $M\ge1$. It is
-proved by Linnik's $p$-adic iteration, with auxiliary primes near $M^{1/k}$
+argued by Linnik's $p$-adic iteration, with auxiliary primes near $M^{1/k}$
 supplied by the prime number theorem; each step cuts the excess exponent by
 the factor $1-1/k$, and the constants are tracked through the $O(k\log 2k)$
 steps. Lemma 3.2 feeds
@@ -99,7 +99,7 @@ partial summation.
 
 ## Dependencies
 
-Proved in the manuscript: Lemmas 3.2--3.6. Used at statement level: the
+With proofs in the manuscript: Lemmas 3.2--3.6. Used at statement level: the
 prime number theorem of Proposition 2.1 (for the auxiliary primes of the
 mean-value lemma) and the first derivative test of Proposition 2.3 (in the
 proof of Lemma 3.3), both classical and recorded in the forms of the
@@ -110,10 +110,10 @@ theorem not used. None was checked here.
 
 The Poisson--Dirichlet companion
 ([[openai_2026_poisson_dirichlet_law_prime_predecessors/_index|card]])
-states the same estimate in the same ranges as its Lemma 2.3 and proves it in
-its own Appendix A, where it calls the method classical and points to
-stronger estimates of Ford (2002) and Khale (2024); that proof was not read
-or compared.
+states the same estimate in the same ranges as its Lemma 2.3 and gives a
+proof of it in its own Appendix A, where it calls the method classical and
+points to stronger estimates of Ford (2002) and Khale (2024); that proof was
+not read or compared.
 
 Uses in the release. Within this manuscript, Lemma 3.1 bounds the long prime
 polynomial in the proof of Theorem 4.1 at heights from a fixed power of $L$

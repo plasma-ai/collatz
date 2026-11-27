@@ -1,0 +1,2419 @@
+{
+  "entry_w": "OOEOOEOOEOOEOOEOOEOOEOOEOE",
+  "entry_u": "OOOOOOOOOOOOOOOO",
+  "entry_state": [
+    8,
+    895,
+    0
+  ],
+  "reset_pairs": [
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "return_pairs": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "A_pairs": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "B_pairs": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "terminal_pairs": [
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "terminal_even_steps": 8,
+  "centers": [
+    {
+      "name": "A",
+      "w": "OOOE",
+      "u": "OOEO",
+      "slope": "27/16",
+      "source_center": "19/11",
+      "companion_center": "23/11"
+    },
+    {
+      "name": "B",
+      "w": "OOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOE",
+      "u": "OOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEO",
+      "slope": "12157665459056928801/72057594037927936",
+      "source_center": "2977813141172655751/1726515409288428695",
+      "companion_center": "3053207435934051923/1726515409288428695"
+    }
+  ],
+  "reset_trace": [
+    [
+      8,
+      895,
+      0
+    ],
+    [
+      8,
+      1215,
+      1
+    ],
+    [
+      9,
+      1695,
+      0
+    ],
+    [
+      9,
+      2287,
+      1
+    ],
+    [
+      10,
+      3175,
+      0
+    ],
+    [
+      10,
+      4251,
+      1
+    ],
+    [
+      11,
+      5865,
+      0
+    ],
+    [
+      10,
+      3887,
+      1
+    ],
+    [
+      11,
+      5319,
+      0
+    ],
+    [
+      11,
+      6955,
+      1
+    ],
+    [
+      12,
+      9409,
+      0
+    ],
+    [
+      11,
+      6033,
+      1
+    ],
+    [
+      11,
+      4013,
+      0
+    ],
+    [
+      9,
+      1249,
+      1
+    ],
+    [
+      8,
+      809,
+      1
+    ],
+    [
+      8,
+      543,
+      0
+    ],
+    [
+      8,
+      687,
+      1
+    ],
+    [
+      8,
+      903,
+      1
+    ],
+    [
+      9,
+      1227,
+      0
+    ],
+    [
+      9,
+      1585,
+      1
+    ],
+    [
+      9,
+      1061,
+      0
+    ],
+    [
+      6,
+      167,
+      1
+    ],
+    [
+      7,
+      219,
+      0
+    ]
+  ],
+  "return_trace": [
+    [
+      7,
+      219,
+      0
+    ],
+    [
+      7,
+      265,
+      1
+    ],
+    [
+      6,
+      167,
+      1
+    ],
+    [
+      6,
+      219,
+      1
+    ],
+    [
+      7,
+      297,
+      0
+    ],
+    [
+      6,
+      191,
+      1
+    ],
+    [
+      7,
+      255,
+      0
+    ],
+    [
+      7,
+      319,
+      1
+    ],
+    [
+      8,
+      415,
+      0
+    ],
+    [
+      8,
+      495,
+      1
+    ],
+    [
+      8,
+      615,
+      1
+    ],
+    [
+      8,
+      795,
+      1
+    ],
+    [
+      8,
+      1065,
+      1
+    ],
+    [
+      8,
+      735,
+      0
+    ],
+    [
+      8,
+      975,
+      1
+    ],
+    [
+      8,
+      1335,
+      1
+    ],
+    [
+      9,
+      1875,
+      0
+    ],
+    [
+      9,
+      2557,
+      1
+    ],
+    [
+      8,
+      895,
+      0
+    ]
+  ],
+  "witnesses": [
+    {
+      "labels": "",
+      "n": 1310867124605054615547,
+      "m": 983150343453790961663,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEOO",
+      "meeting": 39363769840756282008473,
+      "ranks": [
+        1310867124605054615548,
+        655433562302527307776
+      ],
+      "first_difference_from_seed": 46,
+      "returns": []
+    },
+    {
+      "labels": "",
+      "n": 3081754555681171570683,
+      "m": 2311315916760878678015,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEOO",
+      "meeting": 92541398558671288584047,
+      "ranks": [
+        3081754555681171570684,
+        1540877277840585785344
+      ],
+      "first_difference_from_seed": 46,
+      "returns": []
+    },
+    {
+      "labels": "",
+      "n": 4852641986757288525819,
+      "m": 3639481490067966394367,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEOO",
+      "meeting": 145719027276586295159621,
+      "ranks": [
+        4852641986757288525820,
+        2426320993378644262912
+      ],
+      "first_difference_from_seed": 46,
+      "returns": []
+    },
+    {
+      "labels": "A",
+      "n": 9539267902984121483259,
+      "m": 7154450927238091112447,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOEOOEOOEOO",
+      "meeting": 483389084438043146954831,
+      "ranks": [
+        9539267902984121483260,
+        4769633951492060741632
+      ],
+      "first_difference_from_seed": 46,
+      "returns": [
+        {
+          "macro": "A",
+          "source_before": 134123300300308200303271,
+          "source_after": 226333069256770088011771,
+          "valuation_before": 6,
+          "valuation_after": 2
+        }
+      ]
+    },
+    {
+      "labels": "A",
+      "n": 37873466800201992765435,
+      "m": 28405100100151494574079,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOEOOEOOEOO",
+      "meeting": 1919185059821748324495329,
+      "ranks": [
+        37873466800201992765436,
+        18936733400100996382720
+      ],
+      "first_difference_from_seed": 46,
+      "returns": [
+        {
+          "macro": "A",
+          "source_before": 532505682062685643254439,
+          "source_after": 898603338480782022991867,
+          "valuation_before": 6,
+          "valuation_after": 2
+        }
+      ]
+    },
+    {
+      "labels": "A",
+      "n": 66207665697419864047611,
+      "m": 49655749273064898035711,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOEOOEOOEOO",
+      "meeting": 3354981035205453502035827,
+      "ranks": [
+        66207665697419864047612,
+        33103832848709932023808
+      ],
+      "first_difference_from_seed": 46,
+      "returns": [
+        {
+          "macro": "A",
+          "source_before": 930888063825063086205607,
+          "source_after": 1570873607704793957971963,
+          "valuation_before": 6,
+          "valuation_after": 2
+        }
+      ]
+    },
+    {
+      "labels": "B",
+      "n": 48405988532623082759229672353788067835,
+      "m": 36304491399467312069422254265341050879,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEOO",
+      "meeting": 245249164846235453369268466599285179556101,
+      "ranks": [
+        48405988532623082759229672353788067836,
+        24202994266311541379614836176894033920
+      ],
+      "first_difference_from_seed": 46,
+      "returns": [
+        {
+          "macro": "B",
+          "source_before": 680594255484040329425897630904489622639,
+          "source_after": 114830884683376819501660223958695941410811,
+          "valuation_before": 3,
+          "valuation_after": 2
+        }
+      ]
+    },
+    {
+      "labels": "B",
+      "n": 176011876127975006557995150140701147131,
+      "m": 132008907095981254918496362605525860351,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEOO",
+      "meeting": 891764984704584521953816428042005723262875,
+      "ranks": [
+        176011876127975006557995150140701147132,
+        88005938063987503278997575070350573568
+      ],
+      "first_difference_from_seed": 46,
+      "returns": [
+        {
+          "macro": "B",
+          "source_before": 2474749001540054063047425408022461561967,
+          "source_after": 417543367323957270452998638461368934897659,
+          "valuation_before": 3,
+          "valuation_after": 2
+        }
+      ]
+    },
+    {
+      "labels": "B",
+      "n": 303617763723326930356760627927614226427,
+      "m": 227713322792495197767570470945710669823,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEOO",
+      "meeting": 1538280804562933590538364389484726266969649,
+      "ranks": [
+        303617763723326930356760627927614226428,
+        151808881861663465178380313963807113216
+      ],
+      "first_difference_from_seed": 46,
+      "returns": [
+        {
+          "macro": "B",
+          "source_before": 4268903747596067796668953185140433501295,
+          "source_after": 720255849964537721404337052964041928384507,
+          "valuation_before": 3,
+          "valuation_after": 2
+        }
+      ]
+    },
+    {
+      "labels": "AAAAAAAAAAAAAAAAAAAA",
+      "n": 1357138836093096123688192530348378716578512891,
+      "m": 1017854127069822092766144397761284037433884671,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOEOOEOOEOO",
+      "meeting": 1429018728173364665415662516388446892264576770488919,
+      "ranks": [
+        1357138836093096123688192530348378716578512892,
+        678569418046548061844096265174189358289256448
+      ],
+      "first_difference_from_seed": 46,
+      "returns": [
+        {
+          "macro": "A",
+          "source_before": 19081541845111975710553720828804869014367740647,
+          "source_after": 32200101863626459011559403898608216461745562343,
+          "valuation_before": 82,
+          "valuation_after": 78
+        },
+        {
+          "macro": "A",
+          "source_before": 32200101863626459011559403898608216461745562343,
+          "source_after": 54337671894869649582006494078901365279195636455,
+          "valuation_before": 78,
+          "valuation_after": 74
+        },
+        {
+          "macro": "A",
+          "source_before": 54337671894869649582006494078901365279195636455,
+          "source_after": 91694821322592533669635958758146053908642636519,
+          "valuation_before": 74,
+          "valuation_after": 70
+        },
+        {
+          "macro": "A",
+          "source_before": 91694821322592533669635958758146053908642636519,
+          "source_after": 154735010981874900567510680404371465970834449127,
+          "valuation_before": 70,
+          "valuation_after": 66
+        },
+        {
+          "macro": "A",
+          "source_before": 154735010981874900567510680404371465970834449127,
+          "source_after": 261115331031913894707674273182376848825783132903,
+          "valuation_before": 66,
+          "valuation_after": 62
+        },
+        {
+          "macro": "A",
+          "source_before": 261115331031913894707674273182376848825783132903,
+          "source_after": 440632121116354697319200335995260932393509036775,
+          "valuation_before": 62,
+          "valuation_after": 58
+        },
+        {
+          "macro": "A",
+          "source_before": 440632121116354697319200335995260932393509036775,
+          "source_after": 743566704383848551726150566992002823414046499559,
+          "valuation_before": 58,
+          "valuation_after": 54
+        },
+        {
+          "macro": "A",
+          "source_before": 743566704383848551726150566992002823414046499559,
+          "source_after": 1254768813647744431037879081799004764511203468007,
+          "valuation_before": 54,
+          "valuation_after": 50
+        },
+        {
+          "macro": "A",
+          "source_before": 1254768813647744431037879081799004764511203468007,
+          "source_after": 2117422373030568727376420950535820540112655852263,
+          "valuation_before": 50,
+          "valuation_after": 46
+        },
+        {
+          "macro": "A",
+          "source_before": 2117422373030568727376420950535820540112655852263,
+          "source_after": 3573150254489084727447710354029197161440106750695,
+          "valuation_before": 46,
+          "valuation_after": 42
+        },
+        {
+          "macro": "A",
+          "source_before": 3573150254489084727447710354029197161440106750695,
+          "source_after": 6029691054450330477568011222424270209930180141799,
+          "valuation_before": 42,
+          "valuation_after": 38
+        },
+        {
+          "macro": "A",
+          "source_before": 6029691054450330477568011222424270209930180141799,
+          "source_after": 10175103654384932680896018937840955979257178989287,
+          "valuation_before": 38,
+          "valuation_after": 34
+        },
+        {
+          "macro": "A",
+          "source_before": 10175103654384932680896018937840955979257178989287,
+          "source_after": 17170487416774573899012031957606613214996489544423,
+          "valuation_before": 34,
+          "valuation_after": 30
+        },
+        {
+          "macro": "A",
+          "source_before": 17170487416774573899012031957606613214996489544423,
+          "source_after": 28975197515807093454582803928461159800306576106215,
+          "valuation_before": 30,
+          "valuation_after": 26
+        },
+        {
+          "macro": "A",
+          "source_before": 28975197515807093454582803928461159800306576106215,
+          "source_after": 48895645807924470204608481629278207163017347179239,
+          "valuation_before": 26,
+          "valuation_after": 22
+        },
+        {
+          "macro": "A",
+          "source_before": 48895645807924470204608481629278207163017347179239,
+          "source_after": 82511402300872543470276812749406974587591773364967,
+          "valuation_before": 22,
+          "valuation_after": 18
+        },
+        {
+          "macro": "A",
+          "source_before": 82511402300872543470276812749406974587591773364967,
+          "source_after": 139237991382722417106092121514624269616561117553383,
+          "valuation_before": 18,
+          "valuation_after": 14
+        },
+        {
+          "macro": "A",
+          "source_before": 139237991382722417106092121514624269616561117553383,
+          "source_after": 234964110458344078866530455055928454977946885871335,
+          "valuation_before": 14,
+          "valuation_after": 10
+        },
+        {
+          "macro": "A",
+          "source_before": 234964110458344078866530455055928454977946885871335,
+          "source_after": 396501936398455633087270142906879267775285369907879,
+          "valuation_before": 10,
+          "valuation_after": 6
+        },
+        {
+          "macro": "A",
+          "source_before": 396501936398455633087270142906879267775285369907879,
+          "source_after": 669097017672393880834768366155358764370794061719547,
+          "valuation_before": 6,
+          "valuation_after": 2
+        }
+      ]
+    },
+    {
+      "labels": "AAAAAAAAAAAAAAAAAAAA",
+      "n": 3498010375152035945275621484522621421152632827,
+      "m": 2623507781364026958956716113391966065864474623,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOEOOEOOEOO",
+      "meeting": 3683280003855182227369143497983274339063595071721293,
+      "ranks": [
+        3498010375152035945275621484522621421152632828,
+        1749005187576017972637810742261310710576316416
+      ],
+      "first_difference_from_seed": 46,
+      "returns": [
+        {
+          "macro": "A",
+          "source_before": 49182463557118866218488554595512941722412491495,
+          "source_after": 82995407252638086743699435879928089156571079399,
+          "valuation_before": 82,
+          "valuation_after": 78
+        },
+        {
+          "macro": "A",
+          "source_before": 82995407252638086743699435879928089156571079399,
+          "source_after": 140054749738826771379992798047378650451713696487,
+          "valuation_before": 78,
+          "valuation_after": 74
+        },
+        {
+          "macro": "A",
+          "source_before": 140054749738826771379992798047378650451713696487,
+          "source_after": 236342390184270176703737846704951472637266862823,
+          "valuation_before": 74,
+          "valuation_after": 70
+        },
+        {
+          "macro": "A",
+          "source_before": 236342390184270176703737846704951472637266862823,
+          "source_after": 398827783435955923187557616314605610075387831015,
+          "valuation_before": 70,
+          "valuation_after": 66
+        },
+        {
+          "macro": "A",
+          "source_before": 398827783435955923187557616314605610075387831015,
+          "source_after": 673021884548175620379003477530896967002216964839,
+          "valuation_before": 66,
+          "valuation_after": 62
+        },
+        {
+          "macro": "A",
+          "source_before": 673021884548175620379003477530896967002216964839,
+          "source_after": 1135724430175046359389568368333388631816241128167,
+          "valuation_before": 62,
+          "valuation_after": 58
+        },
+        {
+          "macro": "A",
+          "source_before": 1135724430175046359389568368333388631816241128167,
+          "source_after": 1916534975920390731469896621562593316189906903783,
+          "valuation_before": 58,
+          "valuation_after": 54
+        },
+        {
+          "macro": "A",
+          "source_before": 1916534975920390731469896621562593316189906903783,
+          "source_after": 3234152771865659359355450548886876221070467900135,
+          "valuation_before": 54,
+          "valuation_after": 50
+        },
+        {
+          "macro": "A",
+          "source_before": 3234152771865659359355450548886876221070467900135,
+          "source_after": 5457632802523300168912322801246603623056414581479,
+          "valuation_before": 50,
+          "valuation_after": 46
+        },
+        {
+          "macro": "A",
+          "source_before": 5457632802523300168912322801246603623056414581479,
+          "source_after": 9209755354258069035039544727103643613907699606247,
+          "valuation_before": 46,
+          "valuation_after": 42
+        },
+        {
+          "macro": "A",
+          "source_before": 9209755354258069035039544727103643613907699606247,
+          "source_after": 15541462160310491496629231726987398598469243085543,
+          "valuation_before": 42,
+          "valuation_after": 38
+        },
+        {
+          "macro": "A",
+          "source_before": 15541462160310491496629231726987398598469243085543,
+          "source_after": 26226217395523954400561828539291235134916847706855,
+          "valuation_before": 38,
+          "valuation_after": 34
+        },
+        {
+          "macro": "A",
+          "source_before": 26226217395523954400561828539291235134916847706855,
+          "source_after": 44256741854946673050948085660053959290172180505319,
+          "valuation_before": 34,
+          "valuation_after": 30
+        },
+        {
+          "macro": "A",
+          "source_before": 44256741854946673050948085660053959290172180505319,
+          "source_after": 74683251880222510773474894551341056302165554602727,
+          "valuation_before": 30,
+          "valuation_after": 26
+        },
+        {
+          "macro": "A",
+          "source_before": 74683251880222510773474894551341056302165554602727,
+          "source_after": 126027987547875486930238884555388032509904373392103,
+          "valuation_before": 26,
+          "valuation_after": 22
+        },
+        {
+          "macro": "A",
+          "source_before": 126027987547875486930238884555388032509904373392103,
+          "source_after": 212672228987039884194778117687217304860463630099175,
+          "valuation_before": 22,
+          "valuation_after": 18
+        },
+        {
+          "macro": "A",
+          "source_before": 212672228987039884194778117687217304860463630099175,
+          "source_after": 358884386415629804578688073597179201952032375792359,
+          "valuation_before": 18,
+          "valuation_after": 14
+        },
+        {
+          "macro": "A",
+          "source_before": 358884386415629804578688073597179201952032375792359,
+          "source_after": 605617402076375295226536124195239903294054634149607,
+          "valuation_before": 14,
+          "valuation_after": 10
+        },
+        {
+          "macro": "A",
+          "source_before": 605617402076375295226536124195239903294054634149607,
+          "source_after": 1021979366003883310694779709579467336808717195127463,
+          "valuation_before": 10,
+          "valuation_after": 6
+        },
+        {
+          "macro": "A",
+          "source_before": 1021979366003883310694779709579467336808717195127463,
+          "source_after": 1724590180131553086797440759915351130864710266777595,
+          "valuation_before": 6,
+          "valuation_after": 2
+        }
+      ]
+    },
+    {
+      "labels": "AAAAAAAAAAAAAAAAAAAA",
+      "n": 5638881914210975766863050438696864125726752763,
+      "m": 4229161435658231825147287829022648094295064575,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOEOOEOOEOO",
+      "meeting": 5937541279536999789322624479578101785862613372953667,
+      "ranks": [
+        5638881914210975766863050438696864125726752764,
+        2819440957105487883431525219348432062863376384
+      ],
+      "first_difference_from_seed": 46,
+      "returns": [
+        {
+          "macro": "A",
+          "source_before": 79283385269125756726423388362221014430457242343,
+          "source_after": 133790712641649714475839467861247961851396596455,
+          "valuation_before": 82,
+          "valuation_after": 78
+        },
+        {
+          "macro": "A",
+          "source_before": 133790712641649714475839467861247961851396596455,
+          "source_after": 225771827582783893177979102015855935624231756519,
+          "valuation_before": 78,
+          "valuation_after": 74
+        },
+        {
+          "macro": "A",
+          "source_before": 225771827582783893177979102015855935624231756519,
+          "source_after": 380989959045947819737839734651756891365891089127,
+          "valuation_before": 74,
+          "valuation_after": 70
+        },
+        {
+          "macro": "A",
+          "source_before": 380989959045947819737839734651756891365891089127,
+          "source_after": 642920555890036945807604552224839754179941212903,
+          "valuation_before": 70,
+          "valuation_after": 66
+        },
+        {
+          "macro": "A",
+          "source_before": 642920555890036945807604552224839754179941212903,
+          "source_after": 1084928438064437346050332681879417085178650796775,
+          "valuation_before": 66,
+          "valuation_after": 62
+        },
+        {
+          "macro": "A",
+          "source_before": 1084928438064437346050332681879417085178650796775,
+          "source_after": 1830816739233738021459936400671516331238973219559,
+          "valuation_before": 62,
+          "valuation_after": 58
+        },
+        {
+          "macro": "A",
+          "source_before": 1830816739233738021459936400671516331238973219559,
+          "source_after": 3089503247456932911213642676133183808965767308007,
+          "valuation_before": 58,
+          "valuation_after": 54
+        },
+        {
+          "macro": "A",
+          "source_before": 3089503247456932911213642676133183808965767308007,
+          "source_after": 5213536730083574287673022015974747677629732332263,
+          "valuation_before": 54,
+          "valuation_after": 50
+        },
+        {
+          "macro": "A",
+          "source_before": 5213536730083574287673022015974747677629732332263,
+          "source_after": 8797843232016031610448224651957386706000173310695,
+          "valuation_before": 50,
+          "valuation_after": 46
+        },
+        {
+          "macro": "A",
+          "source_before": 8797843232016031610448224651957386706000173310695,
+          "source_after": 14846360454027053342631379100178090066375292461799,
+          "valuation_before": 46,
+          "valuation_after": 42
+        },
+        {
+          "macro": "A",
+          "source_before": 14846360454027053342631379100178090066375292461799,
+          "source_after": 25053233266170652515690452231550526987008306029287,
+          "valuation_before": 42,
+          "valuation_after": 38
+        },
+        {
+          "macro": "A",
+          "source_before": 25053233266170652515690452231550526987008306029287,
+          "source_after": 42277331136662976120227638140741514290576516424423,
+          "valuation_before": 38,
+          "valuation_after": 34
+        },
+        {
+          "macro": "A",
+          "source_before": 42277331136662976120227638140741514290576516424423,
+          "source_after": 71342996293118772202884139362501305365347871466215,
+          "valuation_before": 34,
+          "valuation_after": 30
+        },
+        {
+          "macro": "A",
+          "source_before": 71342996293118772202884139362501305365347871466215,
+          "source_after": 120391306244637928092366985174220952804024533099239,
+          "valuation_before": 30,
+          "valuation_after": 26
+        },
+        {
+          "macro": "A",
+          "source_before": 120391306244637928092366985174220952804024533099239,
+          "source_after": 203160329287826503655869287481497857856791399604967,
+          "valuation_before": 26,
+          "valuation_after": 22
+        },
+        {
+          "macro": "A",
+          "source_before": 203160329287826503655869287481497857856791399604967,
+          "source_after": 342833055673207224919279422625027635133335486833383,
+          "valuation_before": 22,
+          "valuation_after": 18
+        },
+        {
+          "macro": "A",
+          "source_before": 342833055673207224919279422625027635133335486833383,
+          "source_after": 578530781448537192051284025679734134287503634031335,
+          "valuation_before": 18,
+          "valuation_after": 14
+        },
+        {
+          "macro": "A",
+          "source_before": 578530781448537192051284025679734134287503634031335,
+          "source_after": 976270693694406511586541793334551351610162382427879,
+          "valuation_before": 14,
+          "valuation_after": 10
+        },
+        {
+          "macro": "A",
+          "source_before": 976270693694406511586541793334551351610162382427879,
+          "source_after": 1647456795609310988302289276252055405842149020347047,
+          "valuation_before": 10,
+          "valuation_after": 6
+        },
+        {
+          "macro": "A",
+          "source_before": 1647456795609310988302289276252055405842149020347047,
+          "source_after": 2780083342590712292760113153675343497358626471835643,
+          "valuation_before": 6,
+          "valuation_after": 2
+        }
+      ]
+    },
+    {
+      "labels": "BAAAAAAAAAAAAAAAAAAAA",
+      "n": 99689543365011499886996994184637840666770710303067071290802171,
+      "m": 74767157523758624915247745638478380500078032727300303468101631,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOEOOEOOEOO",
+      "meeting": 17710616549821776398431514352837127077563935200313753406202091690011485,
+      "ranks": [
+        99689543365011499886996994184637840666770710303067071290802172,
+        49844771682505749943498497092318920333385355151533535645401088
+      ],
+      "first_difference_from_seed": 46,
+      "returns": [
+        {
+          "macro": "B",
+          "source_before": 1401647453193273666500026375236723356283579283967091583566232687,
+          "source_after": 236488062847247890386712842690542025551020749749250607669136040679,
+          "valuation_before": 3,
+          "valuation_after": 82
+        },
+        {
+          "macro": "A",
+          "source_before": 236488062847247890386712842690542025551020749749250607669136040679,
+          "source_after": 399073606054730815027577922040289668117347515201860400441667068647,
+          "valuation_before": 82,
+          "valuation_after": 78
+        },
+        {
+          "macro": "A",
+          "source_before": 399073606054730815027577922040289668117347515201860400441667068647,
+          "source_after": 673436710217358250359037743442988814948023931903139425745313178343,
+          "valuation_before": 78,
+          "valuation_after": 74
+        },
+        {
+          "macro": "A",
+          "source_before": 673436710217358250359037743442988814948023931903139425745313178343,
+          "source_after": 1136424448491792047480876192060043625224790385086547780945215988455,
+          "valuation_before": 74,
+          "valuation_after": 70
+        },
+        {
+          "macro": "A",
+          "source_before": 1136424448491792047480876192060043625224790385086547780945215988455,
+          "source_after": 1917716256829899080123978574101323617566833774833549380345051980519,
+          "valuation_before": 70,
+          "valuation_after": 66
+        },
+        {
+          "macro": "A",
+          "source_before": 1917716256829899080123978574101323617566833774833549380345051980519,
+          "source_after": 3236146183400454697709213843795983604644031995031614579332275217127,
+          "valuation_before": 66,
+          "valuation_after": 62
+        },
+        {
+          "macro": "A",
+          "source_before": 3236146183400454697709213843795983604644031995031614579332275217127,
+          "source_after": 5460996684488267302384298361405722332836803991615849602623214428903,
+          "valuation_before": 62,
+          "valuation_after": 58
+        },
+        {
+          "macro": "A",
+          "source_before": 5460996684488267302384298361405722332836803991615849602623214428903,
+          "source_after": 9215431905073951072773503484872156436662106735851746204426674348775,
+          "valuation_before": 58,
+          "valuation_after": 54
+        },
+        {
+          "macro": "A",
+          "source_before": 9215431905073951072773503484872156436662106735851746204426674348775,
+          "source_after": 15551041339812292435305287130721763986867305116749821719970012963559,
+          "valuation_before": 54,
+          "valuation_after": 50
+        },
+        {
+          "macro": "A",
+          "source_before": 15551041339812292435305287130721763986867305116749821719970012963559,
+          "source_after": 26242382260933243484577672033092976727838577384515324152449396876007,
+          "valuation_before": 50,
+          "valuation_after": 46
+        },
+        {
+          "macro": "A",
+          "source_before": 26242382260933243484577672033092976727838577384515324152449396876007,
+          "source_after": 44284020065324848380224821555844398228227599336369609507258357228263,
+          "valuation_before": 46,
+          "valuation_after": 42
+        },
+        {
+          "macro": "A",
+          "source_before": 44284020065324848380224821555844398228227599336369609507258357228263,
+          "source_after": 74729283860235681641629386375487422010134073880123716043498477822695,
+          "valuation_before": 42,
+          "valuation_after": 38
+        },
+        {
+          "macro": "A",
+          "source_before": 74729283860235681641629386375487422010134073880123716043498477822695,
+          "source_after": 126105666514147712770249589508635024642101249672708770823403681325799,
+          "valuation_before": 38,
+          "valuation_after": 34
+        },
+        {
+          "macro": "A",
+          "source_before": 126105666514147712770249589508635024642101249672708770823403681325799,
+          "source_after": 212803312242624265299796182295821604083545858822696050764493712237287,
+          "valuation_before": 34,
+          "valuation_after": 30
+        },
+        {
+          "macro": "A",
+          "source_before": 212803312242624265299796182295821604083545858822696050764493712237287,
+          "source_after": 359105589409428447693406057624198956890983636763299585665083139400423,
+          "valuation_before": 30,
+          "valuation_after": 26
+        },
+        {
+          "macro": "A",
+          "source_before": 359105589409428447693406057624198956890983636763299585665083139400423,
+          "source_after": 605990682128410505482622722240835739753534887038068050809827797738215,
+          "valuation_before": 26,
+          "valuation_after": 22
+        },
+        {
+          "macro": "A",
+          "source_before": 605990682128410505482622722240835739753534887038068050809827797738215,
+          "source_after": 1022609276091692728001925843781410310834090121876739835741584408683239,
+          "valuation_before": 22,
+          "valuation_after": 18
+        },
+        {
+          "macro": "A",
+          "source_before": 1022609276091692728001925843781410310834090121876739835741584408683239,
+          "source_after": 1725653153404731478503249861381129899532527080666998472813923689652967,
+          "valuation_before": 18,
+          "valuation_after": 14
+        },
+        {
+          "macro": "A",
+          "source_before": 1725653153404731478503249861381129899532527080666998472813923689652967,
+          "source_after": 2912039696370484369974234141080656705461139448625559922873496226289383,
+          "valuation_before": 14,
+          "valuation_after": 10
+        },
+        {
+          "macro": "A",
+          "source_before": 2912039696370484369974234141080656705461139448625559922873496226289383,
+          "source_after": 4914066987625192374331520113073608190465672819555632369849024881863335,
+          "valuation_before": 10,
+          "valuation_after": 6
+        },
+        {
+          "macro": "A",
+          "source_before": 4914066987625192374331520113073608190465672819555632369849024881863335,
+          "source_after": 8292488041617512131684440190811713821410822883000129624120229488144379,
+          "valuation_before": 6,
+          "valuation_after": 2
+        }
+      ]
+    },
+    {
+      "labels": "BAAAAAAAAAAAAAAAAAAAA",
+      "n": 253955595613874566339025355049389450508902197706215183479734267,
+      "m": 190466696710405924754269016287042087881676648279661387609800703,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOEOOEOOEOO",
+      "meeting": 45117170996868218837298238978888730350636016710663603318437973564215059,
+      "ranks": [
+        253955595613874566339025355049389450508902197706215183479734268,
+        126977797806937283169512677524694725254451098853107591739867136
+      ],
+      "first_difference_from_seed": 46,
+      "returns": [
+        {
+          "macro": "B",
+          "source_before": 3570647450084516940157256179999624243276691186757499290865122415,
+          "source_after": 602444999031090818067086556179310636322550012856530977621256413927,
+          "valuation_before": 3,
+          "valuation_after": 82
+        },
+        {
+          "macro": "A",
+          "source_before": 602444999031090818067086556179310636322550012856530977621256413927,
+          "source_after": 1016625935864965755488208563552586698794303146695396024735870198503,
+          "valuation_before": 82,
+          "valuation_after": 78
+        },
+        {
+          "macro": "A",
+          "source_before": 1016625935864965755488208563552586698794303146695396024735870198503,
+          "source_after": 1715556266772129712386351950994990054215386560048480791741780959975,
+          "valuation_before": 78,
+          "valuation_after": 74
+        },
+        {
+          "macro": "A",
+          "source_before": 1715556266772129712386351950994990054215386560048480791741780959975,
+          "source_after": 2895001200177968889651968917304045716488464820081811336064255369959,
+          "valuation_before": 74,
+          "valuation_after": 70
+        },
+        {
+          "macro": "A",
+          "source_before": 2895001200177968889651968917304045716488464820081811336064255369959,
+          "source_after": 4885314525300322501287697547950577146574284383888056629608430936807,
+          "valuation_before": 70,
+          "valuation_after": 66
+        },
+        {
+          "macro": "A",
+          "source_before": 4885314525300322501287697547950577146574284383888056629608430936807,
+          "source_after": 8243968261444294220922989612166598934844104897811095562464227205863,
+          "valuation_before": 66,
+          "valuation_after": 62
+        },
+        {
+          "macro": "A",
+          "source_before": 8243968261444294220922989612166598934844104897811095562464227205863,
+          "source_after": 13911696441187246497807544970531135702549427015056223761658383409895,
+          "valuation_before": 62,
+          "valuation_after": 58
+        },
+        {
+          "macro": "A",
+          "source_before": 13911696441187246497807544970531135702549427015056223761658383409895,
+          "source_after": 23475987744503478465050232137771291498052158087907377597798522004199,
+          "valuation_before": 58,
+          "valuation_after": 54
+        },
+        {
+          "macro": "A",
+          "source_before": 23475987744503478465050232137771291498052158087907377597798522004199,
+          "source_after": 39615729318849619909772266732489054402963016773343699696285005882087,
+          "valuation_before": 54,
+          "valuation_after": 50
+        },
+        {
+          "macro": "A",
+          "source_before": 39615729318849619909772266732489054402963016773343699696285005882087,
+          "source_after": 66851543225558733597740700111075279305000090805017493237480947426023,
+          "valuation_before": 50,
+          "valuation_after": 46
+        },
+        {
+          "macro": "A",
+          "source_before": 66851543225558733597740700111075279305000090805017493237480947426023,
+          "source_after": 112811979193130362946187431437439533827187653233467019838249098781415,
+          "valuation_before": 46,
+          "valuation_after": 42
+        },
+        {
+          "macro": "A",
+          "source_before": 112811979193130362946187431437439533827187653233467019838249098781415,
+          "source_after": 190370214888407487471691290550679213333379164831475595977045354193639,
+          "valuation_before": 42,
+          "valuation_after": 38
+        },
+        {
+          "macro": "A",
+          "source_before": 190370214888407487471691290550679213333379164831475595977045354193639,
+          "source_after": 321249737624187635108479052804271172500077340653115068211264035201767,
+          "valuation_before": 38,
+          "valuation_after": 34
+        },
+        {
+          "macro": "A",
+          "source_before": 321249737624187635108479052804271172500077340653115068211264035201767,
+          "source_after": 542108932240816634245558401607207603593880512352131677606508059402983,
+          "valuation_before": 34,
+          "valuation_after": 30
+        },
+        {
+          "macro": "A",
+          "source_before": 542108932240816634245558401607207603593880512352131677606508059402983,
+          "source_after": 914808823156378070289379802712162831064673364594222205960982350242535,
+          "valuation_before": 30,
+          "valuation_after": 26
+        },
+        {
+          "macro": "A",
+          "source_before": 914808823156378070289379802712162831064673364594222205960982350242535,
+          "source_after": 1543739889076387993613328417076774777421636302752749972559157716034279,
+          "valuation_before": 26,
+          "valuation_after": 22
+        },
+        {
+          "macro": "A",
+          "source_before": 1543739889076387993613328417076774777421636302752749972559157716034279,
+          "source_after": 2605061062816404739222491703817057436899011260895265578693578645807847,
+          "valuation_before": 22,
+          "valuation_after": 18
+        },
+        {
+          "macro": "A",
+          "source_before": 2605061062816404739222491703817057436899011260895265578693578645807847,
+          "source_after": 4396040543502682997437954750191284424767081502760760664045413964800743,
+          "valuation_before": 18,
+          "valuation_after": 14
+        },
+        {
+          "macro": "A",
+          "source_before": 4396040543502682997437954750191284424767081502760760664045413964800743,
+          "source_after": 7418318417160777558176548640947792466794450035908783620576636065601255,
+          "valuation_before": 14,
+          "valuation_after": 10
+        },
+        {
+          "macro": "A",
+          "source_before": 7418318417160777558176548640947792466794450035908783620576636065601255,
+          "source_after": 12518412328958812129422925831599399787715634435596072359723073360702119,
+          "valuation_before": 10,
+          "valuation_after": 6
+        },
+        {
+          "macro": "A",
+          "source_before": 12518412328958812129422925831599399787715634435596072359723073360702119,
+          "source_after": 21124820805117995468401187340823987141770133110068372107032686296184827,
+          "valuation_before": 6,
+          "valuation_after": 2
+        }
+      ]
+    },
+    {
+      "labels": "BAAAAAAAAAAAAAAAAAAAA",
+      "n": 408221647862737632791053715914141060351033685109363295668666363,
+      "m": 306166235897053224593290286935605795263275263832022471751499775,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOEOOEOOEOO",
+      "meeting": 72523725443914661276164963604940333623708098221013453230673855438418633,
+      "ranks": [
+        408221647862737632791053715914141060351033685109363295668666364,
+        204110823931368816395526857957070530175516842554681647834333184
+      ],
+      "first_difference_from_seed": 46,
+      "returns": [
+        {
+          "macro": "B",
+          "source_before": 5739647446975760213814485984762525130269803089547906998164012143,
+          "source_after": 968401935214933745747460269668079247094079275963811347573376787175,
+          "valuation_before": 3,
+          "valuation_after": 82
+        },
+        {
+          "macro": "A",
+          "source_before": 968401935214933745747460269668079247094079275963811347573376787175,
+          "source_after": 1634178265675200695948839205064883729471258778188931649030073328359,
+          "valuation_before": 82,
+          "valuation_after": 78
+        },
+        {
+          "macro": "A",
+          "source_before": 1634178265675200695948839205064883729471258778188931649030073328359,
+          "source_after": 2757675823326901174413666158546991293482749188193822157738248741607,
+          "valuation_before": 78,
+          "valuation_after": 74
+        },
+        {
+          "macro": "A",
+          "source_before": 2757675823326901174413666158546991293482749188193822157738248741607,
+          "source_after": 4653577951864145731823061642548047807752139255077074891183294751463,
+          "valuation_before": 74,
+          "valuation_after": 70
+        },
+        {
+          "macro": "A",
+          "source_before": 4653577951864145731823061642548047807752139255077074891183294751463,
+          "source_after": 7852912793770745922451416521799830675581734992942563878871809893095,
+          "valuation_before": 70,
+          "valuation_after": 66
+        },
+        {
+          "macro": "A",
+          "source_before": 7852912793770745922451416521799830675581734992942563878871809893095,
+          "source_after": 13251790339488133744136765380537214265044177800590576545596179194599,
+          "valuation_before": 66,
+          "valuation_after": 62
+        },
+        {
+          "macro": "A",
+          "source_before": 13251790339488133744136765380537214265044177800590576545596179194599,
+          "source_after": 22362396197886225693230791579656549072262050038496597920693552390887,
+          "valuation_before": 62,
+          "valuation_after": 58
+        },
+        {
+          "macro": "A",
+          "source_before": 22362396197886225693230791579656549072262050038496597920693552390887,
+          "source_after": 37736543583933005857326960790670426559442209439963008991170369659623,
+          "valuation_before": 58,
+          "valuation_after": 54
+        },
+        {
+          "macro": "A",
+          "source_before": 37736543583933005857326960790670426559442209439963008991170369659623,
+          "source_after": 63680417297886947384239246334256344819058728429937577672599998800615,
+          "valuation_before": 54,
+          "valuation_after": 50
+        },
+        {
+          "macro": "A",
+          "source_before": 63680417297886947384239246334256344819058728429937577672599998800615,
+          "source_after": 107460704190184223710903728189057581882161604225519662322512497976039,
+          "valuation_before": 50,
+          "valuation_after": 46
+        },
+        {
+          "macro": "A",
+          "source_before": 107460704190184223710903728189057581882161604225519662322512497976039,
+          "source_after": 181339938320935877512150041319034669426147707130564430169239840334567,
+          "valuation_before": 46,
+          "valuation_after": 42
+        },
+        {
+          "macro": "A",
+          "source_before": 181339938320935877512150041319034669426147707130564430169239840334567,
+          "source_after": 306011145916579293301753194725871004656624255782827475910592230564583,
+          "valuation_before": 42,
+          "valuation_after": 38
+        },
+        {
+          "macro": "A",
+          "source_before": 306011145916579293301753194725871004656624255782827475910592230564583,
+          "source_after": 516393808734227557446708516099907320358053431633521365599124389077735,
+          "valuation_before": 38,
+          "valuation_after": 34
+        },
+        {
+          "macro": "A",
+          "source_before": 516393808734227557446708516099907320358053431633521365599124389077735,
+          "source_after": 871414552239009003191320620918593603104215165881567304448522406568679,
+          "valuation_before": 34,
+          "valuation_after": 30
+        },
+        {
+          "macro": "A",
+          "source_before": 871414552239009003191320620918593603104215165881567304448522406568679,
+          "source_after": 1470512056903327692885353547800126705238363092425144826256881561084647,
+          "valuation_before": 30,
+          "valuation_after": 26
+        },
+        {
+          "macro": "A",
+          "source_before": 1470512056903327692885353547800126705238363092425144826256881561084647,
+          "source_after": 2481489096024365481744034111912713815089737718467431894308487634330343,
+          "valuation_before": 26,
+          "valuation_after": 22
+        },
+        {
+          "macro": "A",
+          "source_before": 2481489096024365481744034111912713815089737718467431894308487634330343,
+          "source_after": 4187512849541116750443057563852704562963932399913791321645572882932455,
+          "valuation_before": 22,
+          "valuation_after": 18
+        },
+        {
+          "macro": "A",
+          "source_before": 4187512849541116750443057563852704562963932399913791321645572882932455,
+          "source_after": 7066427933600634516372659639001438950001635924854522855276904239948519,
+          "valuation_before": 18,
+          "valuation_after": 14
+        },
+        {
+          "macro": "A",
+          "source_before": 7066427933600634516372659639001438950001635924854522855276904239948519,
+          "source_after": 11924597137951070746378863140814928228127760623192007318279775904913127,
+          "valuation_before": 14,
+          "valuation_after": 10
+        },
+        {
+          "macro": "A",
+          "source_before": 11924597137951070746378863140814928228127760623192007318279775904913127,
+          "source_after": 20122757670292431884514331550125191384965596051636512349597121839540903,
+          "valuation_before": 10,
+          "valuation_after": 6
+        },
+        {
+          "macro": "A",
+          "source_before": 20122757670292431884514331550125191384965596051636512349597121839540903,
+          "source_after": 33957153568618478805117934490836260462129443337136614589945143104225275,
+          "valuation_before": 6,
+          "valuation_after": 2
+        }
+      ]
+    },
+    {
+      "labels": "ABABAB",
+      "n": 1149700988058620113501305119602525923301397540824047114538278962898717900795,
+      "m": 862275741043965085125978839701894442476048155618035335903709222174038425599,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEOO",
+      "meeting": 796829778566745146088730625151542839380813475125274079938074583727078679131444645105,
+      "ranks": [
+        1149700988058620113501305119602525923301397540824047114538278962898717900796,
+        574850494029310056750652559801262961650698770412023557269139481449358950400
+      ],
+      "first_difference_from_seed": 46,
+      "returns": [
+        {
+          "macro": "A",
+          "source_before": 16164939746446287949089859198300678278963103125114744862219851532061768610919,
+          "source_after": 27278335822128110914089137397132394595750236523631131954995999460354234530927,
+          "valuation_before": 7,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 27278335822128110914089137397132394595750236523631131954995999460354234530927,
+          "source_after": 4602441777762953169017161658734757334968861292548788928345498050892531733820519,
+          "valuation_before": 3,
+          "valuation_after": 7
+        },
+        {
+          "macro": "A",
+          "source_before": 4602441777762953169017161658734757334968861292548788928345498050892531733820519,
+          "source_after": 7766620499974983472716460299114903002759953431176081316583027960881147300822127,
+          "valuation_before": 7,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 7766620499974983472716460299114903002759953431176081316583027960881147300822127,
+          "source_after": 1310395872174814781474882699729847934746778951973172919327057146450070403729519719,
+          "valuation_before": 3,
+          "valuation_after": 7
+        },
+        {
+          "macro": "A",
+          "source_before": 1310395872174814781474882699729847934746778951973172919327057146450070403729519719,
+          "source_after": 2211293034294999943738864555794118389885189481454729301364408934634493806293564527,
+          "valuation_before": 7,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 2211293034294999943738864555794118389885189481454729301364408934634493806293564527,
+          "source_after": 373092680956720178141225496184352934396869226579003501534791208841576848390763290619,
+          "valuation_before": 3,
+          "valuation_after": 2
+        }
+      ]
+    },
+    {
+      "labels": "ABABAB",
+      "n": 3863578079558218443741250080743648763612412806424997834213066088084181876731,
+      "m": 2897683559668663832805937560557736572709309604818748375659799566063136407551,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEOO",
+      "meeting": 2677751952538754833478600445413655475193771534443673999049224355207501823403865336947,
+      "ranks": [
+        3863578079558218443741250080743648763612412806424997834213066088084181876732,
+        1931789039779109221870625040371824381806206403212498917106533044042090938368
+      ],
+      "first_difference_from_seed": 46,
+      "returns": [
+        {
+          "macro": "A",
+          "source_before": 54322391222094765252438207411192835590859914234503574539194225947914662769767,
+          "source_after": 91669035187284916363489475006387910059576105270724782034890256287105993423983,
+          "valuation_before": 7,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 91669035187284916363489475006387910059576105270724782034890256287105993423983,
+          "source_after": 15466537255947155226150896697017778559295755590078186756972116521752763165504615,
+          "valuation_before": 3,
+          "valuation_after": 7
+        },
+        {
+          "macro": "A",
+          "source_before": 15466537255947155226150896697017778559295755590078186756972116521752763165504615,
+          "source_after": 26099781619410824444129638176217501318811587558256940152390446630457787841789039,
+          "valuation_before": 7,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 26099781619410824444129638176217501318811587558256940152390446630457787841789039,
+          "source_after": 4403594343105886232251670513659817280462650452444872877821113934158957642531140711,
+          "valuation_before": 3,
+          "valuation_after": 7
+        },
+        {
+          "macro": "A",
+          "source_before": 4403594343105886232251670513659817280462650452444872877821113934158957642531140711,
+          "source_after": 7431065453991183016924693991800941660780722638500722981323129763893241021771299951,
+          "valuation_before": 7,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 7431065453991183016924693991800941660780722638500722981323129763893241021771299951,
+          "source_after": 1253780520987510264966660656654587657338098788875318781447830699466155403367882078203,
+          "valuation_before": 3,
+          "valuation_after": 2
+        }
+      ]
+    },
+    {
+      "labels": "ABABAB",
+      "n": 6577455171057816773981195041884771603923428072025948553887853213269645852667,
+      "m": 4933091378293362580485896281413578702942571054019461415415889909952234389503,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEOO",
+      "meeting": 4558674126510764520868470265675768111006729593762073918160374126687924967676286028789,
+      "ranks": [
+        6577455171057816773981195041884771603923428072025948553887853213269645852668,
+        3288727585528908386990597520942385801961714036012974276943926606634822926336
+      ],
+      "first_difference_from_seed": 46,
+      "returns": [
+        {
+          "macro": "A",
+          "source_before": 92479842697743242555786555624084992902756725343892404216168600363767556928615,
+          "source_after": 156059734552441721812889812615643425523401974017818432114784513113857752317039,
+          "valuation_before": 7,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 156059734552441721812889812615643425523401974017818432114784513113857752317039,
+          "source_after": 26330632734131357283284631735300799783622649887607584585598734992612994597188711,
+          "valuation_before": 3,
+          "valuation_after": 7
+        },
+        {
+          "macro": "A",
+          "source_before": 26330632734131357283284631735300799783622649887607584585598734992612994597188711,
+          "source_after": 44432942738846665415542816053320099634863221685337798988197865300034428382755951,
+          "valuation_before": 7,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 44432942738846665415542816053320099634863221685337798988197865300034428382755951,
+          "source_after": 7496792814036957683028458327589786626178521952916572836315170721867844881332761703,
+          "valuation_before": 3,
+          "valuation_after": 7
+        },
+        {
+          "macro": "A",
+          "source_before": 7496792814036957683028458327589786626178521952916572836315170721867844881332761703,
+          "source_after": 12650837873687366090110523427807764931676255795546716661281850593151988237249035375,
+          "valuation_before": 7,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 12650837873687366090110523427807764931676255795546716661281850593151988237249035375,
+          "source_after": 2134468361018300351792095817124822380279328351171634061360870190090733958345000865787,
+          "valuation_before": 3,
+          "valuation_after": 2
+        }
+      ]
+    },
+    {
+      "labels": "BAAAAABBA",
+      "n": 2807359540332898865044641143580402522766263151328710023473311426307015881785339,
+      "m": 2105519655249674148783480857685301892074697363496532517604983569730261911339007,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOEOOOEOOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOEOOOEOOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOEOOEOOEOO",
+      "meeting": 9349966015811574072574203621783918710739125981806813025674778362641661147485166061207459,
+      "ranks": [
+        2807359540332898865044641143580402522766263151328710023473311426307015881785340,
+        1403679770166449432522320571790201261383131575664355011736655713153507940892672
+      ],
+      "first_difference_from_seed": 46,
+      "returns": [
+        {
+          "macro": "B",
+          "source_before": 39471826403073957106766808664021138587341084462102136466090503783087371769625711,
+          "source_after": 6659745816852462911430898084211923938127818018913496599947011256039096051003269863,
+          "valuation_before": 3,
+          "valuation_after": 23
+        },
+        {
+          "macro": "A",
+          "source_before": 6659745816852462911430898084211923938127818018913496599947011256039096051003269863,
+          "source_after": 11238321065938531163039640517107621645590692906916525512410581494565974586068017895,
+          "valuation_before": 23,
+          "valuation_after": 19
+        },
+        {
+          "macro": "A",
+          "source_before": 11238321065938531163039640517107621645590692906916525512410581494565974586068017895,
+          "source_after": 18964666798771271337629393372619111526934294280421636802192856272080082113989780199,
+          "valuation_before": 19,
+          "valuation_after": 15
+        },
+        {
+          "macro": "A",
+          "source_before": 18964666798771271337629393372619111526934294280421636802192856272080082113989780199,
+          "source_after": 32002875222926520382249601316294750701701621598211512103700444959135138567357754087,
+          "valuation_before": 15,
+          "valuation_after": 11
+        },
+        {
+          "macro": "A",
+          "source_before": 32002875222926520382249601316294750701701621598211512103700444959135138567357754087,
+          "source_after": 54004851938688503145046202221247391809121486446981926674994500868540546332416210023,
+          "valuation_before": 11,
+          "valuation_after": 7
+        },
+        {
+          "macro": "A",
+          "source_before": 54004851938688503145046202221247391809121486446981926674994500868540546332416210023,
+          "source_after": 91133187646536849057265466248354973677892508379282001264053220215662171935952354415,
+          "valuation_before": 7,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 91133187646536849057265466248354973677892508379282001264053220215662171935952354415,
+          "source_after": 15376128254308211366327952354941861512299571794642109016888602992058626039796799650927,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 15376128254308211366327952354941861512299571794642109016888602992058626039796799650927,
+          "source_after": 2594283446003434937171768398098320448386083423697654907156015659765973619204338104740519,
+          "valuation_before": 3,
+          "valuation_after": 6
+        },
+        {
+          "macro": "A",
+          "source_before": 2594283446003434937171768398098320448386083423697654907156015659765973619204338104740519,
+          "source_after": 4377853315130796456477359171790915756651515777489792655825776425855080482407320551749627,
+          "valuation_before": 6,
+          "valuation_after": 2
+        }
+      ]
+    },
+    {
+      "labels": "BAAAAABBA",
+      "n": 13923400107115253625707455704414441676680181679230204171261239491066676327219195,
+      "m": 10442550080336440219280591778310831257510136259422653128445929618300007245414399,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOEOOOEOOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOEOOOEOOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOEOOEOOEOO",
+      "meeting": 46372157166102640749469011294003081721445579463370878633539539314690829896199222538733545,
+      "ranks": [
+        13923400107115253625707455704414441676680181679230204171261239491066676327219196,
+        6961700053557626812853727852207220838340090839615102085630619745533338163609600
+      ],
+      "first_difference_from_seed": 46,
+      "returns": [
+        {
+          "macro": "B",
+          "source_before": 195764747647330120141281642944027414936870422766158782822977541390420826244267119,
+          "source_after": 33029722159751717208331507694171778714331053007168556455386791556272285943849525991,
+          "valuation_before": 3,
+          "valuation_after": 23
+        },
+        {
+          "macro": "A",
+          "source_before": 33029722159751717208331507694171778714331053007168556455386791556272285943849525991,
+          "source_after": 55737656144581022789059419233914876580433651949596939018465210751209482530246075111,
+          "valuation_before": 23,
+          "valuation_after": 19
+        },
+        {
+          "macro": "A",
+          "source_before": 55737656144581022789059419233914876580433651949596939018465210751209482530246075111,
+          "source_after": 94057294743980475956537769957231354229481787664944834593660043142666001769790251751,
+          "valuation_before": 19,
+          "valuation_after": 15
+        },
+        {
+          "macro": "A",
+          "source_before": 94057294743980475956537769957231354229481787664944834593660043142666001769790251751,
+          "source_after": 158721684880467053176657486802827910262250516684594408376801322803248877986521049831,
+          "valuation_before": 15,
+          "valuation_after": 11
+        },
+        {
+          "macro": "A",
+          "source_before": 158721684880467053176657486802827910262250516684594408376801322803248877986521049831,
+          "source_after": 267842843235788152235609508979772098567547746905253064135852232230482481602254271591,
+          "valuation_before": 11,
+          "valuation_after": 7
+        },
+        {
+          "macro": "A",
+          "source_before": 267842843235788152235609508979772098567547746905253064135852232230482481602254271591,
+          "source_after": 451984797960392506897591046403365416332736822902614545729250641888939187703804083311,
+          "valuation_before": 7,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 451984797960392506897591046403365416332736822902614545729250641888939187703804083311,
+          "source_after": 76259553757644490731967466896525448144025070538426579299927122744532653561129105636463,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 76259553757644490731967466896525448144025070538426579299927122744532653561129105636463,
+          "source_after": 12866626412122570509903644109823138256772585038321876332061708278411057884457451643120295,
+          "valuation_before": 3,
+          "valuation_after": 6
+        },
+        {
+          "macro": "A",
+          "source_before": 12866626412122570509903644109823138256772585038321876332061708278411057884457451643120295,
+          "source_after": 21712432070456837735462399435326545808303737252168166310354132719818660180021949647765499,
+          "valuation_before": 6,
+          "valuation_after": 2
+        }
+      ]
+    },
+    {
+      "labels": "BAAAAABBA",
+      "n": 25039440673897608386370270265248480830594100207131698319049167555826336772653051,
+      "m": 18779580505423206289777702698936360622945575155348773739286875666869752579489791,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOEOOOEOOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOOEOOOEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOOEOOOEOOOEOOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOEOOEOOEOOEOO",
+      "meeting": 83394348316393707426363818966222244732152032944934944241404300266739998644913279016259631,
+      "ranks": [
+        25039440673897608386370270265248480830594100207131698319049167555826336772653052,
+        12519720336948804193185135132624240415297050103565849159524583777913168386326528
+      ],
+      "first_difference_from_seed": 46,
+      "returns": [
+        {
+          "macro": "B",
+          "source_before": 352057668891586283175796477224033691286399761070215429179864578997754280718908527,
+          "source_after": 59399698502650971505232117304131633490534287995423616310826571856505475836695782119,
+          "valuation_before": 3,
+          "valuation_after": 23
+        },
+        {
+          "macro": "A",
+          "source_before": 59399698502650971505232117304131633490534287995423616310826571856505475836695782119,
+          "source_after": 100236991223223514415079197950722131515276610992277352524519840007852990474424132327,
+          "valuation_before": 23,
+          "valuation_after": 19
+        },
+        {
+          "macro": "A",
+          "source_before": 100236991223223514415079197950722131515276610992277352524519840007852990474424132327,
+          "source_after": 169149922689189680575446146541843596932029281049468032385127230013251921425590723303,
+          "valuation_before": 19,
+          "valuation_after": 15
+        },
+        {
+          "macro": "A",
+          "source_before": 169149922689189680575446146541843596932029281049468032385127230013251921425590723303,
+          "source_after": 285440494538007585971065372289361069822799411770977304649902200647362617405684345575,
+          "valuation_before": 15,
+          "valuation_after": 11
+        },
+        {
+          "macro": "A",
+          "source_before": 285440494538007585971065372289361069822799411770977304649902200647362617405684345575,
+          "source_after": 481680834532887801326172815738296805325974007363524201596709963592424416872092333159,
+          "valuation_before": 11,
+          "valuation_after": 7
+        },
+        {
+          "macro": "A",
+          "source_before": 481680834532887801326172815738296805325974007363524201596709963592424416872092333159,
+          "source_after": 812836408274248164737916626558375858987581137425947090194448063562216203471655812207,
+          "valuation_before": 7,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 812836408274248164737916626558375858987581137425947090194448063562216203471655812207,
+          "source_after": 137142979260980770097606981438109034775750569282211049582965642497006681082461411621999,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 137142979260980770097606981438109034775750569282211049582965642497006681082461411621999,
+          "source_after": 23138969378241706082635519821547956065159086652946097756967400897056142149710565181500071,
+          "valuation_before": 3,
+          "valuation_after": 6
+        },
+        {
+          "macro": "A",
+          "source_before": 23138969378241706082635519821547956065159086652946097756967400897056142149710565181500071,
+          "source_after": 39047010825782879014447439698862175859955958726846539964882489013782239877636578743781371,
+          "valuation_before": 6,
+          "valuation_after": 2
+        }
+      ]
+    },
+    {
+      "labels": "BBBBBBBBBB",
+      "n": 422508791404431734874503947639560598981387128178419480131282806962946854365010300311222524360797348963688261181220398493308391977902030828217664602087491455252480985375464588928138329718779,
+      "m": 316881593553323801155877960729670449236040346133814610098462105222210140773757725233416893270598011722766195885915298869981293983426523121163248451565618591439360739031598441696103747289087,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEOO",
+      "meeting": 237180007252037845121334205922961686966391242061510104970717905653870841828916618435338866663606818519040776668184468949352110318336847891752686400215714504917229666526510584267376846929754613212228765692071588321,
+      "ranks": [
+        422508791404431734874503947639560598981387128178419480131282806962946854365010300311222524360797348963688261181220398493308391977902030828217664602087491455252480985375464588928138329718780,
+        211254395702215867437251973819780299490693564089209740065641403481473427182505150155611262180398674481844130590610199246654195988951015414108832301043745727626240492687732294464069164859392
+      ],
+      "first_difference_from_seed": 46,
+      "returns": [
+        {
+          "macro": "B",
+          "source_before": 5940526472826035318246027463021785888985616949213145249809487373312290912628565779789051647609675573837787502942646819844126535022942585817408716905761194263776199977106725791458705248107631,
+          "source_after": 1002294546072068619962388361424542951770524171745017687367200659741633645461056495410827237450893298107828612574305569986188893445627378901202545848263354877123652244409911067752267535115369583,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 1002294546072068619962388361424542951770524171745017687367200659741633645461056495410827237450893298107828612574305569986188893445627378901202545848263354877123652244409911067752267535115369583,
+          "source_after": 169108640737679785830838832635366582509065781760957986896810018655596935754076832429964640761717546093378378608090036743779379596612094651054024199653322323410522777370234480075039215227247279215,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 169108640737679785830838832635366582509065781760957986896810018655596935754076832429964640761717546093378378608090036743779379596612094651054024199653322323410522777370234480075039215227247279215,
+          "source_after": 28532263778365776265483793581403458371741256580252640831942012143714126725247315207701717311608478376892358963367576957450705442826531810919759554268903206234356097247067156142369478659091850607727,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 28532263778365776265483793581403458371741256580252640831942012143714126725247315207701717311608478376892358963367576957450705442826531810919759554268903206234356097247067156142369478659091850607727,
+          "source_after": 4814006385286100602423526092098801385560145221683562218808771327602761876268094191266707712850262707394758265674799335681178687694458132093735639740809966287163441568989915726861084519993309984734319,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 4814006385286100602423526092098801385560145221683562218808771327602761876268094191266707712850262707394758265674799335681178687694458132093735639740809966287163441568989915726861084519993309984734319,
+          "source_after": 812226385455865434159831670159981890299312746532612028401503285945253117984330482198949207800936607422036181312911132689171230662564082692296109263748030557186953642962613802593563889268051047384366191,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 812226385455865434159831670159981890299312746532612028401503285945253117984330482198949207800936607422036181312911132689171230662564082692296109263748030557186953642962613802593563889268051047384366191,
+          "source_after": 137040055295126670277549996700727170816113090162014119262737260515431774263125500300510553898739018488011347018021085084233744041480921543422510114469634343339045615908955481341902904511170603518247058543,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 137040055295126670277549996700727170816113090162014119262737260515431774263125500300510553898739018488011347018021085084233744041480921543422510114469634343339045615908955481341902904511170603518247058543,
+          "source_after": 23121603892184609767290426336983326973445147947172008136759942219454867155096409254862367322395787980878743103289831233338174637264085172050065749982490949343555278814260666548868406902950225066148617534575,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 23121603892184609767290426336983326973445147947172008136759942219454867155096409254862367322395787980878743103289831233338174637264085172050065749982490949343555278814260666548868406902950225066148617534575,
+          "source_after": 3901111725296406088164256167938754049558108374790952754371983916274610800727529956087897425497743134818784684783628094777888144234236301553731136543930871695306096789089996288208011082482881731675007880805487,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 3901111725296406088164256167938754049558108374790952754371983916274610800727529956087897425497743134818784684783628094777888144234236301553731136543930871695306096789089996288208011082482881731675007880805487,
+          "source_after": 658201427730072097910252899849239748432486123306398439163551578908592901748484130202486240640577578371390900672012926622203630444393810145041134972586212925260664898215579995035784243084440499303553074956090479,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 658201427730072097910252899849239748432486123306398439163551578908592901748484130202486240640577578371390900672012926622203630444393810145041134972586212925260664898215579995035784243084440499303553074956090479,
+          "source_after": 111052733162362484409806230848245435506897408262910995651584424046439754015917063227154549366041784253999888115327341657126914021937326127642775891093228922284061810024301252075808820876117386341711136748368224251,
+          "valuation_before": 3,
+          "valuation_after": 2
+        }
+      ]
+    },
+    {
+      "labels": "BBBBBBBBBB",
+      "n": 7105771414874444262180907666927096719430452324343302190940646846854463212580846315700743244063978110358183831845665331077325049284604332583470586457149328645074738809145383949401098572267515,
+      "m": 5329328561155833196635680750195322539572839243257476643205485135140847409435634736775557433047983582768637873884248998307993786963453249437602939842861996483806054106859037962050823929200639,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEOO",
+      "meeting": 3988903781407958048836472580114581729272427775043234368559470088437011452198739533947397670148521351930301665909881040929950421941279089192309064426064494937498535934521622514958928632221303464532694369869444675895,
+      "ranks": [
+        7105771414874444262180907666927096719430452324343302190940646846854463212580846315700743244063978110358183831845665331077325049284604332583470586457149328645074738809145383949401098572267516,
+        3552885707437222131090453833463548359715226162171651095470323423427231606290423157850371622031989055179091915922832665538662524642302166291735293228574664322537369404572691974700549286133760
+      ],
+      "first_difference_from_seed": 46,
+      "returns": [
+        {
+          "macro": "B",
+          "source_before": 99908035190458720769820183427231603783849717307575428273149686220246904716890892667941355889789765798121109950559976323882821196314497102225074329826364158157836448637022562949497738358176879,
+          "source_after": 16856633707169667587031194268372657615098705542882399784411678526147515156639231896226760772182896016344552728905310311255418286755137449671195617495261921777228091172113567108161802290323799151,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 16856633707169667587031194268372657615098705542882399784411678526147515156639231896226760772182896016344552728905310311255418286755137449671195617495261921777228091172113567108161802290323799151,
+          "source_after": 2844076548958343833867301336684897459605938741987800121873975752702158446941810140074557441037213357295719209609986181144297634343817697967261720915697911411654598984258842153534712775258506017903,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 2844076548958343833867301336684897459605938741987800121873975752702158446941810140074557441037213357295719209609986181144297634343817697967261720915697911411654598984258842153534712775258506017903,
+          "source_after": 479856865661996827659132316467681612506978285375124107045075582916822356763702158064200082499740137772107737513390398512174004269586455721505223466460048002313919960963444262698083059608058463796335,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 479856865661996827659132316467681612506978285375124107045075582916822356763702158064200082499740137772107737513390398512174004269586455721505223466460048002313919960963444262698083059608058463796335,
+          "source_after": 80962170869588729835330591928708005989600709567915460984349413102628876298045672737522186086119697095829044514838172856746086319100208879368149824056234044161680249877406248027786637239340014017985647,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 80962170869588729835330591928708005989600709567915460984349413102628876298045672737522186086119697095829044514838172856746086319100208879368149824056234044161680249877406248027786637239340014017985647,
+          "source_after": 13660059032131521472139883259387879890135110208191157620065926050045213059859761324813194807958524147427152092354049560678755546385165233036042708323029392083972396260784460299679687978977284283989245039,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 13660059032131521472139883259387879890135110208191157620065926050045213059859761324813194807958524147427152092354049560678755546385165233036042708323029392083972396260784460299679687978977284283989245039,
+          "source_after": 2304745670195562930588356019704729994470777501810473112104573309760693329799836332166152125030024106783058317890408325052950369726473461339213831238372422954156809781049711619926810195899159924928468761711,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 2304745670195562930588356019704729994470777501810473112104573309760693329799836332166152125030024106783058317890408325052950369726473461339213831238372422954156809781049711619926810195899159924928468761711,
+          "source_after": 388860150003050958676512690613787944858025725659154371752183211412647612047761061898952247736830220490246116649123355153051485191974373579539929623646545004163442210350732598377267848913796958723973373770863,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 388860150003050958676512690613787944858025725659154371752183211412647612047761061898952247736830220490246116649123355153051485191974373579539929623646545004163442210350732598377267848913796958723973373770863,
+          "source_after": 65609068373936717630460054443832762792312192711551463891590709330406413048036146991640672512647672726414815419324166617528810017638224691754788400856298560089106425372064129160408288058244535261190491719875695,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 65609068373936717630460054443832762792312192711551463891590709330406413048036146991640672512647672726414815419324166617528810017638224691754788400856298560089106425372064129160408288058244535261190491719875695,
+          "source_after": 11069660526701257849193301796225967322674872088451366147826943773801096618390964493334361051771769388791361694484211259941604445565154849349790517099227117828966504568044612163760760712317334595185281730922167407,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 11069660526701257849193301796225967322674872088451366147826943773801096618390964493334361051771769388791361694484211259941604445565154849349790517099227117828966504568044612163760760712317334595185281730922167407,
+          "source_after": 1867689744929926402381594843181221623582517623065510742297621111366940890284183485487944771025187866655980295332289979841001020607164969059407627787969841251028121077709255352225854101232105508770680857222821832699,
+          "valuation_before": 3,
+          "valuation_after": 2
+        }
+      ]
+    },
+    {
+      "labels": "BBBBBBBBBB",
+      "n": 13789034038344456789487311386214632839879517520508184901750010886745979570796682331090263963767158871752679402510110263661341706591306634338723508312211165834896996632915303309874058814816251,
+      "m": 10341775528758342592115483539660974629909638140381138676312508165059484678097511748317697972825369153814509551882582697746006279943479975754042631234158374376172747474686477482405544111112191,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOOOOOOOEOOOOOEEOOOOOOOEOOOOEOEOEEOEOEOOOOOEOEEEOOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOOOEOOEOOEOOOOOEOOOEOOEOOEOOEOOEOOEOOEOOEOOOEOOOEOOEOOEOOEOOEOOEOO",
+      "meeting": 7740627555563878252551610954306201771578464308024958632148222271220152062568562449459456473633435885341562555151577612910548733564221330492865442451913275370079842202516734445650480417512852315853159974046817763469,
+      "ranks": [
+        13789034038344456789487311386214632839879517520508184901750010886745979570796682331090263963767158871752679402510110263661341706591306634338723508312211165834896996632915303309874058814816252,
+        6894517019172228394743655693107316419939758760254092450875005443372989785398341165545131981883579435876339701255055131830670853295653317169361754156105582917448498316457651654937029407408128
+      ],
+      "first_difference_from_seed": 46,
+      "returns": [
+        {
+          "macro": "B",
+          "source_before": 193875543908091406221394339391441421678713817665937711296489885067181518521153219556093660131969856022404432398177305827921515857606051618632739942746967122051896697296938400107536771468246127,
+          "source_after": 32710972868267266554100000175320772278426886914019781881456156392553396667817407297042694306914898734581276845236315052524647680064647520441188689142260488677332530099817223148571337045532228719,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 32710972868267266554100000175320772278426886914019781881456156392553396667817407297042694306914898734581276845236315052524647680064647520441188689142260488677332530099817223148571337045532228719,
+          "source_after": 5519044457179007881903763840734428336702811702214642256851141486748719958129543447719150241312709168498060040611882325544815889091023301283469417631742500499898675191147449826994386335289764756591,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 5519044457179007881903763840734428336702811702214642256851141486748719958129543447719150241312709168498060040611882325544815889091023301283469417631742500499898675191147449826994386335289764756591,
+          "source_after": 931181467545627879052780839353959766642215314169995573258209153689930586802157000920698447687871797167323116063413220066897303096346379632090687378651192798393483824679821369253796640557025076984943,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 931181467545627879052780839353959766642215314169995573258209153689930586802157000920698447687871797167323116063413220066897303096346379632090687378651192798393483824679821369253796640557025076984943,
+          "source_after": 157110335353891359068237657765317210593641273914147359749890054877654990719823251283777664459389131484263330764001546377810993950505959626642564008371658122036197058185822580328712189958686718051236975,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 157110335353891359068237657765317210593641273914147359749890054877654990719823251283777664459389131484263330764001546377810993950505959626642564008371658122036197058185822580328712189958686718051236975,
+          "source_after": 26507891678807177510119934848615777889970907669849703211730348814145173001735192167427440408116111687432268003395187988668339862107766383379789307382310753610757838878606306796765812068686517520594123887,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 26507891678807177510119934848615777889970907669849703211730348814145173001735192167427440408116111687432268003395187988668339862107766383379789307382310753610757838878606306796765812068686517520594123887,
+          "source_after": 4472451285095999190899162042708732818125441913458932104946409359005954885336547164031793696161309195078105288762795565021666995411466001135005152362275211564974573946190467758511717487287149246338690464879,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 4472451285095999190899162042708732818125441913458932104946409359005954885336547164031793696161309195078105288762795565021666995411466001135005152362275211564974573946190467758511717487287149246338690464879,
+          "source_after": 754598696113917307585734954890592562742606303371136735367606480605840356940425714543042128151264652999613490194956879072764795746684661987029793497310599058983329141887204530205667290924643692381798130007151,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 754598696113917307585734954890592562742606303371136735367606480605840356940425714543042128151264652999613490194956879072764795746684661987029793497310599058983329141887204530205667290924643692381798130007151,
+          "source_after": 127317025022577029172755852719726771535066277048311975028809434744538215295344764027193447599797602318010846153864705140279731891042213081955845665168666248482906753955038262032608565034006188790705975558945903,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 127317025022577029172755852719726771535066277048311975028809434744538215295344764027193447599797602318010846153864705140279731891042213081955845665168666248482906753955038262032608565034006188790705975558945903,
+          "source_after": 21481119625672443600476350692602694896917258053596333856490335968693600335033444856466235862902961199211332488296409593261005260685915888554539899225868022732672344237873644332485737181550228691067010386888244335,
+          "valuation_before": 3,
+          "valuation_after": 3
+        },
+        {
+          "macro": "B",
+          "source_before": 21481119625672443600476350692602694896917258053596333856490335968693600335033444856466235862902961199211332488296409593261005260685915888554539899225868022732672344237873644332485737181550228691067010386888244335,
+          "source_after": 3624326756697490320353383455514197811658137837868110488943657798687442026552449907748734992684333949057960702549252618024875127192392611991172479684846453579772180345394209452375899381588093631199650577697275441147,
+          "valuation_before": 3,
+          "valuation_after": 2
+        }
+      ]
+    }
+  ]
+}

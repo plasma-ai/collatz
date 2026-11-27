@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-18T16:10:00Z
-updated: 2026-10-22T05:35:57Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # Wang, Xie and Zhao (2026): An exact formula for Erdős' problem 1005
@@ -100,8 +100,9 @@ are leads with provenance, not status.
   (p. 8).
 - Section 5 (pp. 8--9): the proof sketch of
   [[wang_2026_exact_formula_erdos_problem_1005/theorem_1_3|Theorem 1.3]], with the ranges
-  $5000\le n\le83387$, $83388\le n\le181854$ and $181855\le n\le5504797$
-  verified by program and $n\ge5504798$ covered by the analytic estimate,
+  $5000\le n\le83387$, $83388\le n\le181854$ and $181855\le n\le5504797$,
+  which it reports verified by program, and $n\ge5504798$, which it treats
+  by the analytic estimate,
   together with a direct enumeration of $\mathcal F_n$ for $4\le n\le5000$;
   then the code availability statement and the AI-use declaration (p. 9).
 
@@ -129,7 +130,7 @@ and the card cites the edition it names above.
 
 **Bears on.** Context, not a consumed result. The paper counts the fractions of
 the Farey sequence $\mathcal F_n$ lying between two given fractions, through
-Dress's discrepancy bound and Dirichlet's approximation theorem, and finds how
+Dress's discrepancy bound and Dirichlet's approximation theorem, and states how
 close two oppositely ordered fractions can be. The corpus meets Farey adjacency
 on the cycle side:
 [[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]]

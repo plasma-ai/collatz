@@ -1,0 +1,167 @@
+[
+  {
+    "test": "native_diagonal_cross_ratio",
+    "h": 4,
+    "word": "111111000111111",
+    "n0": "2111",
+    "matrix": [
+      [
+        1,
+        1
+      ],
+      [
+        27,
+        1
+      ]
+    ],
+    "cross_ratio": "27"
+  },
+  {
+    "test": "native_diagonal_cross_ratio",
+    "h": 12,
+    "word": "1111111111111100000000000111111111111111111",
+    "n0": "8279852990463",
+    "matrix": [
+      [
+        1,
+        1
+      ],
+      [
+        177147,
+        1
+      ]
+    ],
+    "cross_ratio": "177147"
+  },
+  {
+    "test": "native_diagonal_cross_ratio",
+    "h": 40,
+    "word": "111111111111111111111111111111111111111111000000000000000000000000000000000000000111111111111111111111111111111111111111111111111111111111111",
+    "n0": "2127172114679369895418236867166920066990079",
+    "matrix": [
+      [
+        1,
+        1
+      ],
+      [
+        4052555153018976267,
+        1
+      ]
+    ],
+    "cross_ratio": "4052555153018976267"
+  },
+  {
+    "test": "native_nonunit_companion",
+    "seed": 27,
+    "order": 6,
+    "word": "110111110101",
+    "digits": [
+      1,
+      1,
+      0,
+      3,
+      3,
+      3,
+      3,
+      3,
+      0,
+      9,
+      0,
+      27
+    ],
+    "coefficients": [
+      -255,
+      9,
+      3,
+      162,
+      -201,
+      27,
+      94
+    ],
+    "determinant_absolute": "255/94",
+    "prime_to_six_part": 3995
+  },
+  {
+    "test": "native_nonunit_companion",
+    "seed": 703,
+    "order": 6,
+    "word": "111111010111",
+    "digits": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      3,
+      0,
+      9,
+      9,
+      9
+    ],
+    "coefficients": [
+      -279,
+      189,
+      63,
+      18,
+      6,
+      3,
+      1
+    ],
+    "determinant_absolute": "279",
+    "prime_to_six_part": 31
+  },
+  {
+    "test": "native_nonunit_companion",
+    "seed": 837799,
+    "order": 7,
+    "word": "11101101111011",
+    "digits": [
+      1,
+      1,
+      1,
+      0,
+      3,
+      3,
+      0,
+      9,
+      9,
+      9,
+      9,
+      0,
+      27,
+      27
+    ],
+    "coefficients": [
+      -813,
+      93,
+      -333,
+      253,
+      -37,
+      109,
+      -85,
+      93
+    ],
+    "determinant_absolute": "271/31",
+    "prime_to_six_part": 8401
+  },
+  {
+    "test": "primitive_quotient_overcost",
+    "H": 3,
+    "primitive_bill": 11,
+    "nonzero_direction_bill": 3
+  },
+  {
+    "test": "primitive_quotient_overcost",
+    "H": 9,
+    "primitive_bill": 89,
+    "nonzero_direction_bill": 9
+  },
+  {
+    "test": "primitive_quotient_overcost",
+    "H": 101,
+    "primitive_bill": 10301,
+    "nonzero_direction_bill": 101
+  }
+]

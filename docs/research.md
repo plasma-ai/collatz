@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-17T00:00:00Z
-updated: 2026-10-19T19:53:44Z
+updated: 2026-10-24T00:12:15Z
 ---
 
 # research
@@ -98,16 +98,18 @@ an easier one for a stated reason, moves far. Proving an easier link the sketch
 needs still counts, but most of the distance remains while the hardest link
 stays as hard, so easier links do not replace an attack on it. A link shown
 false, with the sketch corrected, counts because it stops later work from
-building on a false step. Correcting the sketch's standing is always useful
-work. The round ends with the sketch stating what it now establishes and what it
-still owes.
+building on a false step. Correcting the sketch's standing never stands in for
+an attempt. The round ends with the sketch stating what it now establishes and
+what it still owes.
 
 A laid-out sketch counts as progress only when each implication states its
-direction, its hardest link is neither equivalent to the target nor the link it
-replaces under a new name, and the reason that link is more tractable names the
-construction, estimate, or theorem it makes available. The next round attacks
-the new hard link: a round that replaces a sketch whose hard link has not yet
-been attacked makes no progress, unless a link of that sketch failed.
+direction, its hardest link is not the link it replaces under a new name, nor
+equivalent to the target unless it names the tool that equivalent form brings
+into reach ([[approach_vetting]] "Compare substance, not vocabulary"), and the
+reason that link is more tractable names the construction, estimate, or theorem
+it makes available. The next round attacks the new hard link: a round that
+replaces a sketch whose hard link has not yet been attacked makes no progress,
+unless a link of that sketch failed.
 
 Choose for each round the bet with the highest expected value toward solving the
 target within the attack's scope. The bet will need partial results along the

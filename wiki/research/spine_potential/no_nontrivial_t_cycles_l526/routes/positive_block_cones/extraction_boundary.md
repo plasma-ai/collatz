@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T00:00:00Z
-updated: 2026-10-21T00:00:00Z
+updated: 2026-10-24T15:48:21Z
 ---
 
 # The missing extraction from an unrestricted integral word
@@ -137,6 +137,19 @@ An integer entrance for the first map requires \(4\mid y\),
 and one for the second requires \(y\) odd. The class
 \(y=2\pmod4\) has no branch. Even though this coordinate is
 smaller on positive entrances, its map is no longer the original map.
+
+Allowing the additional block \(00\) completes this particular section:
+for \(y=2\pmod4\) its first-return branch is \((y-2)/4\).
+The resulting three-branch map is closed on nonnegative integers, and
+its positive cycles correspond exactly to nontrivial original cycles.
+The
+[[theory/g0_cycles/L1133_ternary_return_rational_chart_rigidity/_index|complete
+return and rational-chart classification]] proves that every bounded
+forward simulation back to the original map using one rational formula
+per parity only changes the phase of that same cycle. Thus completing
+the domain does not by itself supply strict descent. The
+[[research/g0_cycles/ternary_return_descent/_index|return-map descent argument]]
+states the remaining operation and the limits of this classification.
 
 The same normalization on (6) is the identity. Its pivot numerator
 is zero, its other numerator is 1, and its new commutator is \(D_u\).

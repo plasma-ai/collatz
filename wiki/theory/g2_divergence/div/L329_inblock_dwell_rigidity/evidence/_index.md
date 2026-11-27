@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:41:07Z
-updated: 2026-10-08T00:02:50Z
+updated: 2026-11-11T03:04:35Z
 ---
 
 # theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence
@@ -18,15 +18,16 @@ updated: 2026-10-08T00:02:50Z
 
 [[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/main.py|main.py]]: ...
 
-[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/_index|verify/]]: Independent verification records for L329: main.py, the harness of an
-earlier fresh-context adversarial review, kept as a leg without a
-report (it confers no tier), and refutation_review/, the
-graded refutation-charge whole-claim review as of 2026-09-18 (verdict
-refutation-failed; grade PASS, tier 1) with the reviewer's legs, six
-planted controls and the grader's spot-check; the record the claim's
-tier 1 cites.
+[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/_index|verify/]]: Independent verification records for L329: refutation_review_2/, the
+graded fresh blind refutation-charge review of the statement as frozen
+at 2026-11-11T00:27:37Z (verdict refutation-failed; grade PASS, the
+tier-1 acceptance the claim's tier 1 cites); refutation_review/, the
+graded review of the statement as of 2026-09-18, whose clause (f)
+wording differs; and main.py, the harness of an earlier fresh-context
+review, a leg without a report (it confers no tier).
 
 ***
 
-Run `python3 main.py --quick` for the fast pass; full mode extends
-the sweeps and reproduces the j = 12..16 dwell-census fence exactly.
+Run `uv run --no-sync python wiki/theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/main.py --quick`
+from the repository root for the fast pass; full mode (without `--quick`)
+extends the sweeps and reproduces the j = 12..16 dwell-census fence exactly.

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T11:25:00Z
-updated: 2026-10-07T20:29:59Z
+updated: 2026-10-24T17:30:20Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census
@@ -468,9 +468,12 @@ For the saturation-first `(R,β,c)=(6/5,3/10,3/20)` family and every `d₀≥24`
 [[research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|the pair-rigidity route records an author proof of this supply and its composed kill]]:
 no two consecutive blocks are unsaturated from block 0, and saturated indices
 `i≥11` have `δ̂_i≥0` and `ρ_i−δ_i≥(71/1450)d_i−2→∞`, including the carry.
-This restricted result is tier 0; it covers neither fixed-gap `w_R` nor `w*`
-and moves no map entry. The general demand and its instrument-class fences
-remain on
+This selector result is tier 0 and covers neither fixed-gap `w_R` nor `w*`.
+[[theory/g1_tower/L1450_unequal_toll_pair_exclusion/_index|L1450 supplies an author-recorded saturation bound for fixed-gap `w_R`]]:
+from depth 500, every adjacent pair has a residue at least its half-depth
+threshold, and the carry-corrected seed bounds diverge on saturated indices.
+Thus the finite `w_R` firing has an analytic supplier. The word `w*`, the
+general demand and its instrument-class fences remain on
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|the door's saturation-demand record]].
 
 **Provenance of the measured schedules (discharged — no hedge owed).**

@@ -6,13 +6,13 @@ desc: |
   2026-09-18T23:06:10Z: the reviewer's report (verdict refutation-failed;
   ten findings, none load-bearing) with its leg and six planted controls
   filed as diffs, each caught, and the separate grader's grade (PASS; tier
-  1 asserted, the acceptance L93's tier 1 cites; no tier 2) with its
+  1 asserted for the text it examined; no tier 2) with its
   check; both by fresh-context sessions named by role and model; no
   exposure disclosed.
 tags: []
 sources: []
 created: 2026-09-19T04:30:00Z
-updated: 2026-10-03T01:54:24Z
+updated: 2026-11-11T02:59:51Z
 ---
 
 # theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_3
@@ -310,8 +310,8 @@ forward, the L93 row alone changing (tier 0 to 1). L26 declares `depends_on:
 [L24, L25]` and consumes nothing from L93, so there is no cycle. The grade's
 condition 2 (L26 proved, tier 1, no stale mark in the live ledger when the
 record lands) is met at that reading, on which the grade is written; the order
-is L26 then L93. `depends_on` is unchanged at this filing (the drop stays the
-open Roadmap item). Consumers:
+is L26 then L93. `depends_on` is unchanged at this filing (the drop was left to
+the open Roadmap item; the card's Standing states its current form). Consumers:
 [[theory/spine_potential/L112_germ_channel_lockin/_index|L112]]
 (`depends_on: [L92, L93]`) is the one `depends_on` dependent, consuming Lemma V
 (V1)-(V3) and the grounding fact that x_W is an odd 2-adic unit with exact
@@ -321,16 +321,24 @@ context; nothing was refuted, so none needs a stale mark (condition 6), and none
 states a tier for L93 (L335's `refutation_review_2/` record page says "L93 is
 context only").
 
-**Standing.** The grade's acceptance is in force from this landing: L93 stands
-at tier 1 citing `grade.md` and `report.md`; the card asserts no tier of its
+**Standing.** The card's `statement:` field differs from the text this record
+examined in the depth domain and (V4)'s e, the repairs of its Findings 1 and
+10, which under the grade's condition 5 make a new frozen subject that this
+record does not warrant; the acceptance the card's tier cites is the fresh
+blind review of that repaired statement, filed beside this folder at
+`refutation_review_4/`. The rest of this paragraph states the standing as this
+record's filing made it. The grade's acceptance is in force from this landing:
+L93 stands at tier 1 citing `grade.md` and `report.md`; the card asserts no tier
+of its
 own, and this filing supplies none. The acceptance covers the `statement:`
 field, the three body paragraphs, `_proof.md`, `evidence/_index.md` (outside the
 cut) and `evidence/main.py` as of 2026-09-19T02:44:11Z, of which the statement
-field, the proof and the infinite-boundary and Scope paragraphs are the current
-bytes, while the Conventions paragraph and the evidence docstring differ by
-exactly the grade's conditions 4 and 3 (Reviewed bytes below). It rests on no
-load-bearing premise (L26 is attribution, Finding 5), and the grade is written
-conditional on L26's rows (its condition 2), so the sentence of
+field and the infinite-boundary and Scope paragraphs are the current bytes; the
+card's Standing lists where the current text differs, the Conventions paragraph
+and the evidence docstring by exactly the grade's conditions 4 and 3 (Reviewed
+bytes below) among them. It rests on no load-bearing premise (L26 is
+attribution, Finding 5), and the grade is written conditional on L26's rows (its
+condition 2), so the sentence of
 `docs/verification.md` "Grading and claim standing" applies in the grade's own
 words: "Should L26 later fall to tier 0 for want of a record rather than by
 refutation, the acceptance stays in force and the card discloses it; L26 is in
@@ -361,7 +369,7 @@ and Planted controls paragraphs record. Condition 2 (L26 proved, tier 1, no
 stale mark in the live ledger when the record lands): met as the Dependency rows
 paragraph states. Condition 3 (the `evidence/main.py` docstring correction):
 made exactly as worded and disclosed on the card's Standing and in
-`evidence/_index.md` (Reviewed bytes below); both modes exit 0
+`evidence/_index.md` (Reviewed bytes below); both modes exited 0 at this filing
 printing the frozen lines. Condition 4 (the Conventions sentence's prefix "For
 |a| >= 3, "): made as worded, with one letter lower-cased and that letter
 disclosed (Reviewed bytes below). Condition 5 (no change to the `statement:`
@@ -444,20 +452,22 @@ items; nested classes; the 13 realized landings; the (C7) probe on (3, 1) and
 |a| = 1; and the intra-run profile; it prints one line per battery and ends
 `independent checks: ALL PASS`, exit 0 iff every check passes (every failure
 prints `FAIL` and the witness). `planted_controls.py` is the reviewer's driver:
-it reads the card's `evidence/main.py` from its own location, applies each of
-its six `MUTATIONS` (one string substitution each, asserting the target occurs
-once) to a copy written to a temporary folder, runs the original and each mutant
-in full mode with `PYTHONDONTWRITEBYTECODE=1`, and prints one line per run with
-the exit code and the last output line; it exits 0 whatever the mutants do, its
-content being the seven printed lines, and a rerun writes nothing into the tree.
+it reads the frozen `evidence/main.py` retained at `evidence/assets/frozen_subject_2/collatz/theory/spine_potential/L93_entry_sequence_realizer/evidence/main.py`,
+the reviewed text, applies each of its six `MUTATIONS` (one string substitution
+each, asserting the target occurs once) to a copy written to a temporary folder,
+runs the original and each mutant in full mode with `PYTHONDONTWRITEBYTECODE=1`,
+and prints one line per run with the exit code and the last output line; it
+exits 0 whatever the mutants do, its content being the seven printed lines, and
+a rerun writes nothing into the tree.
 `grader_check.py` is the grader's own program (standard library only; no file
 read): complete residue sweeps for (V1), x_W two ways, (V2)/(V3) direct class
 pairs, the realizer clauses on Fractions for several members per class, the gap
 and finding-2 examples, both landing probes and the (C7) checks; it ends
 `grader spot-check: ALL PASS`, exit 0 iff every check passes. The author
-evidence imports only `sys` and `itertools`; no `PYTHONPATH` is needed for any
-line. From the repository root, with `E` the evidence folder and `W` this
-folder:
+evidence as reviewed imports only `sys` and `itertools`; the current
+`evidence/main.py` imports the shared `tools` package, which the repository
+`.venv` provides, so every line below runs there with no `PYTHONPATH`. From the
+repository root, with `E` the evidence folder and `W` this folder:
 
 ```sh
 E=wiki/theory/spine_potential/L93_entry_sequence_realizer/evidence
@@ -518,8 +528,8 @@ interior formula plus one (`AssertionError: ((1, 2), (10, 20, 40), 0, 13)`); the
 depth's sign flipped (`AssertionError: ((1, 2), (10, 20, 40), 0, 1)` at the
 entry bound); and the realizer legs pointed at (3, -1)
 (`AssertionError: [13, 22, 49]` against the planted expectation [13, 22, 43]).
-The patches apply to the frozen file, not to the `main.py` corrected by
-condition 3, whose docstring alone differs. At this filing every patch applied
+The patches apply to the frozen file, not to the live `main.py`, which differs
+from it as the card's Standing lists. At this filing every patch applied
 cleanly, every reconstructed copy was byte-identical to the copy the driver
 produces from the frozen bytes by its one substitution, which is the copy the
 reviewer ran (as at staging, when the diffs were made from the reviewer's
@@ -609,7 +619,14 @@ that condition; and "harness" only in that condition and as the corpus's own
 word for the evidence harness. The path maintenance was made after the grade was
 written by a preparer who is neither the reviewer nor the grader; the front
 matter, this page and the `mutants/` page were written at filing by the
-integrator, likewise neither. Not retained: the extraction folder (the subject
+integrator, likewise neither. Path maintenance after filing:
+`planted_controls.py`'s `SRC` reads the frozen copy retained at
+`evidence/assets/frozen_subject_2/collatz/theory/spine_potential/L93_entry_sequence_realizer/evidence/main.py`
+(its text of 2026-09-19T02:44:11Z) in place of the committed
+`evidence/main.py`, whose checks run through the shared `Checker`, so that its
+mutations stay on the reviewed bytes; its docstring says so; no mutation, mode,
+check or printed line changed, and its output matches `planted_controls.out`.
+Not retained: the extraction folder (the subject
 is the named paths as they stood on 2026-09-19T02:44:11Z), the reviewer's
 control copy of the frozen `main.py` and its mutated copies (the patches
 reconstruct them), the grader's copy of the reviewer's driver with its log (Legs

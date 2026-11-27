@@ -1,0 +1,259 @@
+{
+  "q6_companion_word": "EOEOOEEOOEOOOOOOOOEOOEOEEEEOEE",
+  "original_guards": [
+    {
+      "q": 5,
+      "r": 14,
+      "word": "",
+      "L": 78,
+      "P": 296,
+      "P_bits": 9,
+      "M": 1021,
+      "Y": 295500839074672206407995,
+      "Y_bits": 79,
+      "A": 20081322628621333145531,
+      "A_modulus": 151115727451828646838272,
+      "j": 8743541398917484260735,
+      "j_modulus": 37778931862957161709568
+    },
+    {
+      "q": 7,
+      "r": 16,
+      "word": "CX",
+      "L": 109,
+      "P": 214597727,
+      "P_bits": 28,
+      "M": 469911899,
+      "Y": 831951246002441786189815787809083,
+      "Y_bits": 110,
+      "A": 311999759912293358589019851827131,
+      "A_modulus": 324518553658426726783156020576256,
+      "j": 69481983803856501291505859308927,
+      "j_modulus": 81129638414606681695789005144064
+    },
+    {
+      "q": 12,
+      "r": 23,
+      "word": "XXCC",
+      "L": 164,
+      "P": 53785489571803,
+      "P_bits": 47,
+      "M": 96631185127211,
+      "Y": 38722331970924956940484218417851466188151766378811,
+      "Y_bits": 165,
+      "A": 6135310943933261514471741627453975044039659202491,
+      "A_modulus": 11692013098647223345629478661730264157247460343808,
+      "j": 576772002775813092323360003790484322408618143103,
+      "j_modulus": 2923003274661805836407369665432566039311865085952
+    }
+  ],
+  "exceptional_center_words": [
+    {
+      "mode": "4.0",
+      "r": 5,
+      "word": "OOEOEOEEEOOOEOEEOEEEOE"
+    },
+    {
+      "mode": "4.0",
+      "r": 6,
+      "word": "EOEOEOEEEOOOEOEEOEEEOE"
+    },
+    {
+      "mode": "4.0",
+      "r": 7,
+      "word": "OOOEOEEEEEOOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEEOE"
+    },
+    {
+      "mode": "4.0",
+      "r": 8,
+      "word": "EOOEOEEEEEOOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEEOE"
+    },
+    {
+      "mode": "4.0",
+      "r": 9,
+      "word": "OOEEEOOOOOEEOOEOOOEOEOOEOOEOEEEOEEOOOOEOOOOOEEEOEOEOEEEOEEOOOEEEEOEEEOE"
+    },
+    {
+      "mode": "4.0",
+      "r": 10,
+      "word": "EOEEEOOOOOEEOOEOOOEOEOOEOOEOEEEOEEOOOOEOOOOOEEEOEOEOEEEOEEOOOEEEEOEEEOE"
+    },
+    {
+      "mode": "4.0",
+      "r": 11,
+      "word": "OOOOOEEOOEOEOEEOEOOOOEEOOEEEEOOOOEOOOEOOEEOEOEOOOOEOOEEEOEOEEOEOEEEOEOEOOOEEOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEEOE"
+    },
+    {
+      "mode": "4.1",
+      "r": 5,
+      "word": "OOEEEOOEEOOEOEEOEEEOE"
+    },
+    {
+      "mode": "4.1",
+      "r": 6,
+      "word": "EOEEEOOEEOOEOEEOEEEOE"
+    },
+    {
+      "mode": "4.1",
+      "r": 7,
+      "word": "OOOOOEEEOEOEOEEEOEEOOOEEEEOEEEOE"
+    },
+    {
+      "mode": "4.1",
+      "r": 8,
+      "word": "EOOOOEEEOEOEOEEEOEEOOOEEEEOEEEOE"
+    },
+    {
+      "mode": "4.1",
+      "r": 9,
+      "word": "OOEOOOEOEEOEEEEOEEOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEEOE"
+    },
+    {
+      "mode": "4.1",
+      "r": 10,
+      "word": "EOEOOOEOEEOEEEEOEEOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEEOE"
+    },
+    {
+      "mode": "4.1",
+      "r": 11,
+      "word": "OOOEEOOOOEOEOOOEOOOEEEEEOEEOEEOEEEEOEOOEOEEOOEOOEEEOOEEOOEOEEOEEEOE"
+    },
+    {
+      "mode": "4.2",
+      "r": 5,
+      "word": "EOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEEOE"
+    },
+    {
+      "mode": "4.2",
+      "r": 6,
+      "word": "OOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEEOE"
+    },
+    {
+      "mode": "4.2",
+      "r": 7,
+      "word": "EOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEEOE"
+    },
+    {
+      "mode": "4.2",
+      "r": 8,
+      "word": "OOOEEOEOOOOEEOEEOOOOOOOOEOEOEEEEEEOEEOEOEOEEEOOOEOEEOEEEOE"
+    },
+    {
+      "mode": "4.2",
+      "r": 9,
+      "word": "EOOEEOEOOOOEEOEEOOOOOOOOEOEOEEEEEEOEEOEOEOEEEOOOEOEEOEEEOE"
+    },
+    {
+      "mode": "4.2",
+      "r": 10,
+      "word": "OOEEOEEEEOOEOOEEOOOOOOOOEOEOEEEEEEOEEOEOEOEEEOOOEOEEOEEEOE"
+    },
+    {
+      "mode": "4.2",
+      "r": 11,
+      "word": "EOEEOEEEEOOEOOEEOOOOOOOOEOEOEEEEEEOEEOEOEOEEEOOOEOEEOEEEOE"
+    }
+  ],
+  "controls": [
+    [
+      3,
+      -1,
+      [
+        5,
+        7,
+        10
+      ]
+    ],
+    [
+      3,
+      -1,
+      [
+        17,
+        25,
+        37,
+        55,
+        82,
+        41,
+        61,
+        91,
+        136,
+        68,
+        34
+      ]
+    ],
+    [
+      5,
+      1,
+      [
+        13,
+        33,
+        83,
+        208,
+        104,
+        52,
+        26
+      ]
+    ],
+    [
+      5,
+      1,
+      [
+        17,
+        43,
+        108,
+        54,
+        27,
+        68,
+        34
+      ]
+    ]
+  ],
+  "even_guards": [
+    {
+      "q": 3,
+      "r": 11,
+      "s": 1,
+      "h": 53,
+      "entry_clock": 56,
+      "Y": 376156051622804718115682871667003,
+      "bits": 110,
+      "A": 206597785515732043066415194286011,
+      "j": 64656400833183971359579515202943,
+      "j_modulus": 81129638414606681695789005144064
+    },
+    {
+      "q": 4,
+      "r": 5,
+      "s": 0,
+      "h": 19,
+      "entry_clock": 40,
+      "Y": 418951748260194619,
+      "bits": 60,
+      "A": 59459205449623483,
+      "j": 47125655041748351,
+      "j_modulus": 72057594037927936
+    },
+    {
+      "q": 7,
+      "r": 14,
+      "s": 2,
+      "h": 140,
+      "entry_clock": 78,
+      "Y": 245249685593445154817031104001732793829562752757595500811885209915,
+      "bits": 219,
+      "A": 126646495591311002733883676503016450455138932738343977457085032379,
+      "j": 7022054744490927006302556746716007641949130913075733020203953535,
+      "j_modulus": 52656145834278593348959013841835216159447547700274555627155488768
+    }
+  ],
+  "twofold": {
+    "first_third": "EOEEEEEEOOEEEEEOOEEOEEOEEOOOEEOOEEEOOOOEOOOEEEOOOOEOOOEEEOOOOEOOOEEEOEEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEO",
+    "second_source": "OEOEEEEOEEEOEEEEEOEEEOOEEOOOEEEEEOEO",
+    "second_third": "OOOOEEOOOEOEEEEOEOOOOEEEOEOEOEOEOEOE",
+    "Y": 944347397976194570010531637057274693739983413030700723840739643,
+    "bits": 210,
+    "A": 91351203124885080325802178049615123128078032070568539392812987,
+    "j": 80729115990725836868213228304768171957526212017448512242986367,
+    "j_modulus": 102844034832575377634685573909834406561420991602098741459288064
+  }
+}

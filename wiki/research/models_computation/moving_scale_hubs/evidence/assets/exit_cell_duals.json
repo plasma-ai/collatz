@@ -1,0 +1,499 @@
+[
+  {
+    "c": 1,
+    "bins": 32,
+    "mod": 9,
+    "dual_value": "-1/2",
+    "dual_rows": [
+      {
+        "cell": [
+          4,
+          9
+        ],
+        "kids": [
+          [
+            8,
+            19
+          ]
+        ],
+        "charge": -1,
+        "weight": "1/4",
+        "witness": null
+      },
+      {
+        "cell": [
+          4,
+          26
+        ],
+        "kids": [],
+        "charge": 3,
+        "weight": "1/4",
+        "witness": null
+      },
+      {
+        "cell": [
+          8,
+          19
+        ],
+        "kids": [
+          [
+            2,
+            13
+          ]
+        ],
+        "charge": 1,
+        "weight": "1/4",
+        "witness": null
+      },
+      {
+        "cell": [
+          2,
+          13
+        ],
+        "kids": [
+          [
+            4,
+            26
+          ],
+          [
+            4,
+            9
+          ]
+        ],
+        "charge": -1,
+        "weight": "1/4",
+        "witness": null
+      }
+    ]
+  },
+  {
+    "c": 1,
+    "bins": 64,
+    "mod": 9,
+    "dual_value": "-3/7",
+    "dual_rows": [
+      {
+        "cell": [
+          1,
+          17
+        ],
+        "kids": [
+          [
+            2,
+            35
+          ]
+        ],
+        "charge": -1,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          2,
+          25
+        ],
+        "kids": [
+          [
+            4,
+            51
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        "charge": -1,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          4,
+          19
+        ],
+        "kids": [
+          [
+            8,
+            38
+          ]
+        ],
+        "charge": -1,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          4,
+          21
+        ],
+        "kids": [
+          [
+            8,
+            43
+          ]
+        ],
+        "charge": -1,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          4,
+          23
+        ],
+        "kids": [
+          [
+            8,
+            46
+          ]
+        ],
+        "charge": -1,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          4,
+          51
+        ],
+        "kids": [],
+        "charge": 3,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          4,
+          59
+        ],
+        "kids": [],
+        "charge": 3,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          4,
+          63
+        ],
+        "kids": [],
+        "charge": 3,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          8,
+          38
+        ],
+        "kids": [
+          [
+            2,
+            25
+          ]
+        ],
+        "charge": 1,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          8,
+          43
+        ],
+        "kids": [
+          [
+            2,
+            29
+          ]
+        ],
+        "charge": 1,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          8,
+          46
+        ],
+        "kids": [
+          [
+            2,
+            31
+          ]
+        ],
+        "charge": 1,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          2,
+          29
+        ],
+        "kids": [
+          [
+            4,
+            59
+          ],
+          [
+            4,
+            19
+          ]
+        ],
+        "charge": -1,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          2,
+          31
+        ],
+        "kids": [
+          [
+            4,
+            63
+          ],
+          [
+            4,
+            21
+          ]
+        ],
+        "charge": -1,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          2,
+          35
+        ],
+        "kids": [
+          [
+            4,
+            23
+          ]
+        ],
+        "charge": 1,
+        "weight": "1/14",
+        "witness": null
+      }
+    ]
+  },
+  {
+    "c": 1,
+    "bins": 64,
+    "mod": 27,
+    "dual_value": "-3/7",
+    "dual_rows": [
+      {
+        "cell": [
+          4,
+          49
+        ],
+        "kids": [],
+        "charge": 3,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          10,
+          16
+        ],
+        "kids": [
+          [
+            20,
+            33
+          ]
+        ],
+        "charge": -1,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          13,
+          55
+        ],
+        "kids": [],
+        "charge": 3,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          13,
+          60
+        ],
+        "kids": [],
+        "charge": 3,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          22,
+          18
+        ],
+        "kids": [
+          [
+            17,
+            37
+          ]
+        ],
+        "charge": -1,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          22,
+          20
+        ],
+        "kids": [
+          [
+            17,
+            41
+          ]
+        ],
+        "charge": -1,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          22,
+          22
+        ],
+        "kids": [
+          [
+            17,
+            45
+          ]
+        ],
+        "charge": -1,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          17,
+          37
+        ],
+        "kids": [
+          [
+            2,
+            24
+          ]
+        ],
+        "charge": 1,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          2,
+          24
+        ],
+        "kids": [
+          [
+            4,
+            49
+          ],
+          [
+            10,
+            16
+          ]
+        ],
+        "charge": -1,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          17,
+          41
+        ],
+        "kids": [
+          [
+            20,
+            27
+          ]
+        ],
+        "charge": 1,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          17,
+          45
+        ],
+        "kids": [
+          [
+            20,
+            30
+          ]
+        ],
+        "charge": 1,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          20,
+          27
+        ],
+        "kids": [
+          [
+            13,
+            55
+          ],
+          [
+            22,
+            18
+          ]
+        ],
+        "charge": -1,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          20,
+          30
+        ],
+        "kids": [
+          [
+            13,
+            60
+          ],
+          [
+            22,
+            20
+          ]
+        ],
+        "charge": -1,
+        "weight": "1/14",
+        "witness": null
+      },
+      {
+        "cell": [
+          20,
+          33
+        ],
+        "kids": [
+          [
+            22,
+            22
+          ]
+        ],
+        "charge": 1,
+        "weight": "1/14",
+        "witness": null
+      }
+    ]
+  }
+]

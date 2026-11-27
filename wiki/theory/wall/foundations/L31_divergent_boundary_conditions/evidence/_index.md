@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:26:55Z
-updated: 2026-10-07T22:43:31Z
+updated: 2026-10-31T20:25:41Z
 ---
 
 # theory/wall/foundations/L31_divergent_boundary_conditions/evidence
@@ -61,11 +61,3 @@ n_0 <= 20000 + the six path records + 50 x 400). The asymptotic
 clauses over divergent orbits have no computational instances — no
 divergent orbit is available, conjecturally none exists; the checks
 pin every finite and pointwise ingredient the proofs stand on.
-
-On 2026-10-07 this page's cycle descriptor was corrected from "the two
-known positive 3n-1 cycles" to "the two known nontrivial positive 3n-1
-cycles" (three positive 3n-1 cycles are known, through 1, 5 and 17;
-Finding 2 of `verify/refutation_review/`), and "at every C-step" was
-qualified to the steps before arrival at 1 (Finding 1 of the same
-record); the docstring of `main.py` still carries the uncorrected
-cycle descriptor.

@@ -43,9 +43,10 @@ statement: |
   whose own provenance rides with the reduction, not with this claim]
 status: proved
 tier: 1
+lean: Collatz.L328.claim
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-10-13T07:26:33Z
+updated: 2026-11-25T13:36:44Z
 ---
 
 # theory/g1_tower/L328_rhin87_effective_measure
@@ -72,9 +73,10 @@ routes.
 for Rhin's 1987 Proposition (Wu 2000 thesis p. 82, Waldschmidt,
 Simons-de Weger, with Wu 2003 / Zudilin 2004 digit-level
 cross-checks), the candidate families examined and excluded with
-exact reasons (two-log Baker genre, Bryansk single-log school,
-holonomy program), and the sharpening bench: Wu's 7.6155 asymptotic
-has no printed validity threshold -- reopen only with a computed q0.
+exact reasons (two-log Baker genre, measures for ln 3, holonomy
+program), and the sharpening bench: Wu-Wang's 4.1163051 and Wu's
+7.6155 asymptotics have no printed validity threshold -- reopen only
+with a computed q0.
 
 ***
 
@@ -90,10 +92,11 @@ measure through a depth-reduction formula whose kill threshold is
 polynomial in the measure's constants, and (14.3, 360, 1) lands that
 threshold at X_f >= 2^295 (the deep-horn ladder's anchor). Among
 every published family examined -- two-log Baker-genre bounds
-(exp-quadratic in log B, wrong shape), Bryansk-school single-log
-measures (do not transfer to the ratio ln 3/ln 2), asymptotic records
-(no printed validity threshold) -- Rhin's 1987 Proposition is the
-only input with every constant in print; see
+(Laurent-Mignotte-Nesterenko's exp-quadratic in log B, wrong shape;
+Matveev's polynomial, with an exponent far above Rhin's), asymptotic
+joint measures for 1, ln 2, ln 3, among them the 2014 measure behind
+mu(ln 3) <= 5.1163051 (no printed validity threshold) -- Rhin's 1987
+Proposition is the only input with every constant in print; see
 [sources_and_sharpening.md](sources_and_sharpening.md) for the full
 candidate ledger and the sharpening bench. The wall names this
 object too:
@@ -179,6 +182,15 @@ consumed as published under the load-bearing, primary-confirmed
 provenance grade above -- trusted as published on a single
 Pade-approximant chain, one method, one primary, one derivation (the
 single-source rider the two_log_second_measure lead prices). The
+declaration named in the `lean:` field, `Collatz.L328.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide); it proves the measure without
+consuming Rhin's Proposition, by a Pade construction on Rhin's
+integrals over [2, 3] and [3, 4], Chebyshev's bound on lcm(1, ..., n)
+and an exact sweep of the convergents of log2(3) below 10^43. No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit
+of that declaration are retained, so the tier stays as recorded
+(tier 1). The
 claim consumes no Collatz mathematics and no other claim in this
 corpus; the consumption line's depth-reduction formula (including its
 53/100 constant) is consumed as conditional arithmetic whose
@@ -218,8 +230,14 @@ measure in its clause (b), and its own graded acceptance (under
 `L376_no_u1_return_pw/evidence/verify/refutation_review/`)
 takes effect once this claim stands at tier 1, with no new review of
 L376. The reviewed text is the current mathematical text: the
-statement field and `evidence/main.py` are unchanged since the
-review's subject revision of 2026-09-17, `_proof.md` differs from it
+statement field and the checks of `evidence/main.py` are unchanged
+since the review's subject revision of 2026-09-17; that program
+differs from it in one docstring sentence, which states the harness
+provenance only and points at the retained record, as the grade's
+second condition specifies (Finding 5), and in the wording of its
+consistency leg, whose docstring and label call 8.6155 Wu's
+asymptotic exponent rather than the record (the comparison is
+unchanged); `_proof.md` differs from it
 by a separator line added below its heading (no words changed), by the
 source glosses and by the wording recorded below, and the filing of
 2026-09-18 changed this card's body, `evidence/_index.md` and the
@@ -232,8 +250,28 @@ uses (8)), and the excluded-families entry of
 `sources_and_sharpening.md` was corrected to read Matveev's
 Corollary 2.3 (display (2.6), p. 1219) as a polynomial measure
 excluded by constants, not shape; and the same page's "Candidate
-families examined and excluded" list gained a non-source entry for the
-release manuscript on the irrationality exponent of pi, and that
+families examined and excluded" list gained non-source entries for the
+release manuscript on the irrationality exponent of pi, for
+Chudnovsky's two 2026 preprints on logarithms of rationals, one of which
+the release entry cites for its log2(3) question, and for the Lean
+development of the Riemann hypothesis; the same page's entry on
+Bryansk-school single-log measures was corrected and renamed
+"Measures for ln 3": it reads Wu and Wang's Theorem 1 (p. 266) as a
+joint measure for 1, ln 2 and ln 3 with an unprinted threshold, and
+adds the corpus's own one-line deduction from it, which the retained
+review did not examine and no claim consumes, that log2(3) has irrationality
+exponent at most 5.1163051, and it records the joint measure of
+Bondareva, Luchin and Salikhov (2018), exponent 4.116201, as a further
+non-source that the bench does not admit, since its source does not
+call its threshold effectively computable; the page's sharpening bench
+now states its
+admission rule, names Wu and Wang's exponent 4.1163051 beside Wu's
+7.6155 and prices both at N = O = 10^6 with the constant and the eps
+left out; the page's `desc` and opening paragraph name the measures
+for ln 3 and both asymptotic exponents, and its two passages on
+Chudnovsky's preprints, one in the release-manuscript entry and one in
+the entry on ineffective linear-form measures, state the bench's
+admission rule in the same terms; and that
 examined text changed in three more places: the Rhin proposition
 page's read status records that the chapter prints no proof of (7),
 only the computation it rests on (the best simultaneous approximations
@@ -254,15 +292,19 @@ revision. The citation glosses of `sources_and_sharpening.md` were
 reworded (a source's status and version, its holding wording, and the
 holonomy row's description), and `_proof.md` and the Rhin proposition
 page were reworded where they called the papers held. None of these
-changes touches the statement, a step of the derivation or
-`evidence/main.py`, so the record stays in force. The Rhin 1987 PDF
+changes touches the statement, a step of the derivation or a check of
+`evidence/main.py`; the docstring sentence is a correction outside the
+statement field made exactly as the grade specifies, so the record
+stays in force. The Rhin 1987 PDF
 whose printed pages 159-161 the record examined is no longer held in
 the repository, so the page images it cites are no longer reproducible
 from the tree; the record stands as examined. Promotion to tier 2
 would run only through the kernel.
-The known sharpening (an asymptotic exponent 7.6155 with no printed
-validity threshold, expected kill gain to roughly 2^173 if a
-threshold were ever computed) is a bench note, not a defect:
+The known sharpenings (asymptotic exponents with no printed validity
+threshold: Wu-Wang's 4.1163051 of 2014, which would lower the kill
+threshold to no less than roughly 2^103, and Wu's 7.6155 of 2003, to
+no less than roughly 2^173, both figures before the constant and the
+eps, if a threshold were ever computed) are bench notes, not defects:
 [sources_and_sharpening.md](sources_and_sharpening.md).
 
 **Area frame.** [[theory/g1_tower/_index|The g1_tower chapter frames this
@@ -291,10 +333,9 @@ stack every return-side kill is priced against]].
   revisions; the "under the u=1 depth-reduction formula" qualifier
   is restored in the `desc` (Finding 2). Any such edit moves the text off
   the reviewed subject, and the Standing must then say so.
-- [ ] `evidence/main.py` docstring: point its "two independent harness
-  designs the claim has survived" sentence at the retained record or
-  drop the survival wording (the grade's second condition;
-  `evidence/_index.md` and this card's Standing are reconciled).
+- [x] The grade's second condition: the `evidence/main.py` docstring,
+  `evidence/_index.md` and this card's Standing state the harness
+  provenance only and point at the retained record.
 - [x] Provenance grade stated and load-bearing: the Proposition is
   consumed as published under the primary-plus-corroboration chain
   with two digit-level cross-checks; residual transcription risk
@@ -303,16 +344,18 @@ stack every return-side kill is priced against]].
   and read directly: Proposition p. 160 confirms (7) at H >= 2 with
   no threshold, H0 attaching only to companion (8) -- the provenance
   chain rests on the primary beside both cross-checks.
-- [ ] The sharpening bench: Wu's 7.6155 asymptotic has no printed
-  validity threshold -- reopen only with a computed q0 (expected kill
-  gain to roughly 2^173); see
+- [ ] The sharpening bench: Wu-Wang's 4.1163051 and Wu's 7.6155
+  asymptotics have no printed validity threshold -- reopen only with a
+  computed q0 (a kill threshold no lower than roughly 2^103 and 2^173,
+  before the constant and the eps); see
   [sources_and_sharpening.md](sources_and_sharpening.md).
 
 **Next:**
 
-1. Reopen the exponent only if a validity threshold for Wu's 7.6155
-   asymptotic is ever computed (expected kill gain to roughly 2^173);
-   nothing else on the bench beats (14.3, 360, 1).
+1. Reopen the exponent only if a validity threshold for Wu-Wang's
+   4.1163051 or Wu's 7.6155 asymptotic is ever computed (a kill
+   threshold no lower than roughly 2^103 or 2^173, before the constant
+   and the eps); nothing else on the bench beats (14.3, 360, 1).
 
 ## Research
 

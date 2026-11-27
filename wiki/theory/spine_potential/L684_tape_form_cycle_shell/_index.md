@@ -20,10 +20,10 @@ statement: |
   equivalence, never a reduction. [map: T]
 status: proved
 tier: 0
-lean:
+lean: Collatz.L684.claim
 depends_on: [L526, L601]
 created: 2026-07-31T03:30:00Z
-updated: 2026-10-07T19:56:39Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/spine_potential/L684_tape_form_cycle_shell
@@ -44,8 +44,7 @@ strength.
 
 ## Proof
 
-The proof is the Lean theorem `Collatz.L601.l526_iff_l526TapeForm` named under
-How to verify (the card's `lean:` field is empty; Current standing says why).
+The proof is the Lean theorem `Collatz.L684.claim` named under How to verify.
 Its two mathematical directions are as follows.
 
 If [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]] holds and a \(p\)-periodic word has \(\nu(w)=n\ge1\), the seed-tail
@@ -70,7 +69,9 @@ claiming a kill must spend at that carry sign-site.
 
 ## How to verify
 
-The universal proof is
+The universal proof is `Collatz.L684.claim` in
+`lean/Collatz/SpinePotential/L684_TapeFormCycleShell/Proof.lean`, with the
+statement transcribed in the sibling `Statement.lean`; the same iff is also
 `Collatz.L601.l526_iff_l526TapeForm` in
 `lean/Collatz/G1Tower/L601_TapeInfinitudeForm/Minimal.lean`. The evidence is
 finite statement-content corroboration:
@@ -81,13 +82,14 @@ python3 evidence/main.py
 
 ## Current standing
 
-Proved, tier 0 — author-recorded. The statement is kernel-held as
-`Collatz.L601.l526_iff_l526TapeForm`, an interior theorem of [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]'s
-namespace — no claim-surface declaration of this card's own exists, so the
-ledger row's lean cell is deliberately empty (a lean cell certifies a claim
-triple, never a pointer into another claim's namespace). The
-card/declaration statement pairing has not received a non-author
-whole-statement fidelity audit.
+Proved, tier 0 — author-recorded. The declaration named in the `lean:`
+field, `Collatz.L684.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide); it
+builds on the seed lemmas of [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]'s
+Proof module. No `Fidelity.lean` pins are retained for it, and no independent
+whole-statement fidelity audit of that declaration is retained (no report,
+grade or decision record naming its subject date, paths, scope and verdict),
+so the card stays author-recorded (tier 0).
 
 ## Roadmap
 

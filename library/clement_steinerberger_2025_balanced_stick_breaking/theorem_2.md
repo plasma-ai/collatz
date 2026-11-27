@@ -4,10 +4,10 @@ title: "Theorem 2 (p. 2): a sequence whose r-spans stay within a factor 1 + c lo
 desc: |
   There is a sequence on the circle and a universal constant c such that for
   every r ≥ 2 and all large n the largest r-span is at most 1 + c log r/r times
-  the smallest, so μ_r ≤ 1 + c log r/r; proved for the golden-ratio Kronecker
+  the smallest, so μ_r ≤ 1 + c log r/r; claimed for the golden-ratio Kronecker
   and the van der Corput sequences.
 created: 2026-09-28T03:00:00Z
-updated: 2026-10-07T20:23:45Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -29,7 +29,7 @@ $$
 \ \le\ 1+\frac{c\log r}{r}.
 $$
 
-The paper proves it for two sequences, the golden-ratio Kronecker
+The paper claims it for two sequences, the golden-ratio Kronecker
 sequence $x_k=\{k\varphi\}$ with $\varphi=(1+\sqrt5)/2$ and the base-2 van
 der Corput sequence $\frac12,\frac14,\frac34,\frac18,\ldots$, and says
 the statement was conjectured in Brethouwer's 2024 Ph.D. thesis.
@@ -58,9 +58,9 @@ $$
 and the paper says the bound holds for all intervals of length $r/n$ on
 $S^1$ (p. 3). A short-interval discrepancy bound of this kind controls
 every $r$-span from both sides, which gives Theorem 2 (the derivation is
-on p. 9). Section 2 (pp. 3--9) proves Theorem 3 for the van der Corput
+on p. 9). Section 2 (pp. 3--9) argues Theorem 3 for the van der Corput
 sequence through an ordering lemma (Lemma 1, p. 4) and Lemmas 2--4
-(p. 5); Section 3 (pp. 9--11) proves it for the golden-ratio sequence
+(p. 5); Section 3 (pp. 9--11) argues it for the golden-ratio sequence
 through the three-distance structure of the Kronecker sequence (Lemma 5,
 p. 9). Not reconstructed here. Read literally, the $r=1$ case of both
 statements is false.
@@ -72,7 +72,7 @@ sequences; the paper's own short-interval discrepancy estimates.
 
 ## Bears on
 
-With $\mu_r=\inf_a\limsup_nM_n^r(a)/m_n^r(a)$ this gives
+With $\mu_r=\inf_a\limsup_nM_n^r(a)/m_n^r(a)$ this, if correct, gives
 $\mu_r\le1+c\log r/r$ for every $r\ge2$ (an authored one-line remark; at
 $r=1$ the printed statement would give $\mu_1\le1$, while $\mu_1=2$), so
 $r(\mu_r-1)\le c\log r$: the third expression of the de Bruijn--Erdős

@@ -6,7 +6,7 @@ desc: |
   that every quadratic character chi modulo m > m_0 has at least
   (log m)^A primes l <= m^(1/4 + eps) with chi(l) = 1.
 created: 2026-10-08T18:25:18Z
-updated: 2026-10-08T18:25:18Z
+updated: 2026-11-25T12:50:45Z
 ---
 
 ***
@@ -29,10 +29,35 @@ discriminant $\Delta$ once $|\Delta|$ is large in terms of $\varepsilon$
 and $A$ (p. 3).
 
 The proof ends in a contradiction with Siegel's lower bound for
-$L(1,\chi)$ (p. 10), so it supplies no computable value of
+$L(1,\chi)$ (p. 10), so, as written, it supplies no computable value of
 $m_0(\varepsilon,A)$; the paper itself does not discuss effectivity. It
 remarks (p. 10) that any improvement on Siegel's bound would increase the
 number of primes produced.
+
+Within this proof, Siegel's theorem is the one input with an ineffective
+constant. Proposition 3.1 rests on Norton's form of the Burgess bound, and
+the upper estimate (7) on de Bruijn's theorem and the divisor bound; none
+of these involves the zeros of an $L$-function, though Norton's and de
+Bruijn's papers were not read here. The constant in Siegel's theorem
+cannot be computed only because a real zero of $L(s,\chi)$ near $1$, for
+some quadratic Dirichlet character $\chi$, cannot be ruled out. No
+Dirichlet $L$-function has a real zero in $(1/2,1)$, by
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the Lean proof of the Riemann hypothesis for Dirichlet L-functions]],
+so Siegel's lower bound for $L(1,\chi)$ holds with an effectively
+computable constant, and $m_0(\varepsilon,A)$ is effectively computable in
+principle. No explicit value is computed here, and this is the corpus's
+reading of the proof, not independently reviewed.
+
+In this proof, a stronger lower bound for $L(1,\chi)$, such as the bound of
+order $1/\log\log m$ for primitive $\chi$ that the Riemann hypothesis for
+Dirichlet $L$-functions gives, would not change the exponent
+$\frac14+\varepsilon$. That exponent is the range of Proposition 3.1,
+$x\ge m^{1/4+\epsilon}$, in which the Burgess bound gives its error term
+$O_\epsilon(x^{1-\eta})$ (p. 9). The lower bound for $L(1,\chi)$ enters
+only where (5) and (7) are compared (p. 10), and by the paper's remark
+there a stronger one would raise the number of primes produced; no such
+count is derived here. This too is the corpus's reading of the proof, not
+independently reviewed.
 
 ## Proof pointer
 

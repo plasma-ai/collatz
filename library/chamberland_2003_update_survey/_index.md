@@ -47,9 +47,16 @@ equations, cellular automata and the origin of the problem. The
 corpus's fastest map from any approach idea to its prior literature.
 Hook prospective by nature — a navigation instrument for whoever opens a new
 approach or runs a literature pass, consumed as a dependency by no claim.
+Section 8 (pages 25–26) restates the binomial representation of
+[[margenstern_matiyasevich_1999_binomial_representation_3x1/_index|Margenstern–Matiyasevich (1999)]]
+with the term 3a + (4w + 4)(3t + 2r + s) where the derivation gives
+a + (4w + 4)(3t + 2r + s); that card shows why the restated equivalence fails
+as printed, so the formula is not to be consumed in this form.
 
 Read status: unread — no consumer; carded as a navigation instrument only, and
-no statement of the survey is read against its text by any corpus page (the
-corpus's Chamberland dependencies, L171/L177/L178's extension f_C, ride
+no statement of the survey is read against its text by any corpus page,
+except Section 8's restatement of Margenstern–Matiyasevich, read on the images
+of pages 25–26 for that paper's card (the corpus's Chamberland dependencies,
+L171/L177/L178's extension f_C, ride
 Chamberland's 1996 continuous-extension paper (the
 chamberland_1996_continuous_extension_real_line card), not this survey).

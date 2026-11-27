@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:41:07Z
-updated: 2026-10-07T22:08:35Z
+updated: 2026-10-31T21:28:12Z
 ---
 
 # theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence
@@ -28,5 +28,6 @@ earlier review's harness kept as a leg without a report (no tier).
 
 ***
 
-Run `python3 main.py --quick` (or full) from this folder; both modes
+Run `uv run --no-sync python wiki/theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/main.py --quick`
+(or without `--quick` for the full run) from the repository root; both modes
 cover every check.

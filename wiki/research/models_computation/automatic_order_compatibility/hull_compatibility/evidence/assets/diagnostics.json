@@ -1,0 +1,632 @@
+{
+  "controls": [
+    {
+      "a": 3,
+      "e": -1,
+      "word": "110",
+      "rotations": [
+        {
+          "control_start": 5,
+          "word": "110",
+          "target_affine": [
+            9,
+            8,
+            5
+          ],
+          "target_center": "-5",
+          "target_source": 3,
+          "target_end": 4
+        },
+        {
+          "control_start": 7,
+          "word": "101",
+          "target_affine": [
+            9,
+            8,
+            7
+          ],
+          "target_center": "-7",
+          "target_source": 9,
+          "target_end": 11
+        },
+        {
+          "control_start": 10,
+          "word": "011",
+          "target_affine": [
+            9,
+            8,
+            10
+          ],
+          "target_center": "-10",
+          "target_source": 6,
+          "target_end": 8
+        }
+      ]
+    },
+    {
+      "a": 3,
+      "e": -1,
+      "word": "11110111000",
+      "rotations": [
+        {
+          "control_start": 17,
+          "word": "11110111000",
+          "target_affine": [
+            2187,
+            2048,
+            2363
+          ],
+          "target_center": "-17",
+          "target_source": 2031,
+          "target_end": 2170
+        },
+        {
+          "control_start": 25,
+          "word": "11101110001",
+          "target_affine": [
+            2187,
+            2048,
+            3475
+          ],
+          "target_center": "-25",
+          "target_source": 2023,
+          "target_end": 2162
+        },
+        {
+          "control_start": 37,
+          "word": "11011100011",
+          "target_affine": [
+            2187,
+            2048,
+            5143
+          ],
+          "target_center": "-37",
+          "target_source": 2011,
+          "target_end": 2150
+        },
+        {
+          "control_start": 55,
+          "word": "10111000111",
+          "target_affine": [
+            2187,
+            2048,
+            7645
+          ],
+          "target_center": "-55",
+          "target_source": 1993,
+          "target_end": 2132
+        },
+        {
+          "control_start": 82,
+          "word": "01110001111",
+          "target_affine": [
+            2187,
+            2048,
+            11398
+          ],
+          "target_center": "-82",
+          "target_source": 1966,
+          "target_end": 2105
+        },
+        {
+          "control_start": 41,
+          "word": "11100011110",
+          "target_affine": [
+            2187,
+            2048,
+            5699
+          ],
+          "target_center": "-41",
+          "target_source": 2007,
+          "target_end": 2146
+        },
+        {
+          "control_start": 61,
+          "word": "11000111101",
+          "target_affine": [
+            2187,
+            2048,
+            8479
+          ],
+          "target_center": "-61",
+          "target_source": 1987,
+          "target_end": 2126
+        },
+        {
+          "control_start": 91,
+          "word": "10001111011",
+          "target_affine": [
+            2187,
+            2048,
+            12649
+          ],
+          "target_center": "-91",
+          "target_source": 1957,
+          "target_end": 2096
+        },
+        {
+          "control_start": 136,
+          "word": "00011110111",
+          "target_affine": [
+            2187,
+            2048,
+            18904
+          ],
+          "target_center": "-136",
+          "target_source": 1912,
+          "target_end": 2051
+        },
+        {
+          "control_start": 68,
+          "word": "00111101110",
+          "target_affine": [
+            2187,
+            2048,
+            9452
+          ],
+          "target_center": "-68",
+          "target_source": 1980,
+          "target_end": 2119
+        },
+        {
+          "control_start": 34,
+          "word": "01111011100",
+          "target_affine": [
+            2187,
+            2048,
+            4726
+          ],
+          "target_center": "-34",
+          "target_source": 2014,
+          "target_end": 2153
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "e": 1,
+      "word": "1110000",
+      "rotations": [
+        {
+          "control_start": 13,
+          "word": "1110000",
+          "target_affine": [
+            27,
+            128,
+            19
+          ],
+          "target_center": "19/101",
+          "target_source": 23,
+          "target_end": 5
+        },
+        {
+          "control_start": 33,
+          "word": "1100001",
+          "target_affine": [
+            27,
+            128,
+            79
+          ],
+          "target_center": "79/101",
+          "target_source": 35,
+          "target_end": 8
+        },
+        {
+          "control_start": 83,
+          "word": "1000011",
+          "target_affine": [
+            27,
+            128,
+            169
+          ],
+          "target_center": "169/101",
+          "target_source": 117,
+          "target_end": 26
+        },
+        {
+          "control_start": 208,
+          "word": "0000111",
+          "target_affine": [
+            27,
+            128,
+            304
+          ],
+          "target_center": "304/101",
+          "target_source": 112,
+          "target_end": 26
+        },
+        {
+          "control_start": 104,
+          "word": "0001110",
+          "target_affine": [
+            27,
+            128,
+            152
+          ],
+          "target_center": "152/101",
+          "target_source": 56,
+          "target_end": 13
+        },
+        {
+          "control_start": 52,
+          "word": "0011100",
+          "target_affine": [
+            27,
+            128,
+            76
+          ],
+          "target_center": "76/101",
+          "target_source": 92,
+          "target_end": 20
+        },
+        {
+          "control_start": 26,
+          "word": "0111000",
+          "target_affine": [
+            27,
+            128,
+            38
+          ],
+          "target_center": "38/101",
+          "target_source": 46,
+          "target_end": 10
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "e": 1,
+      "word": "1100100",
+      "rotations": [
+        {
+          "control_start": 17,
+          "word": "1100100",
+          "target_affine": [
+            27,
+            128,
+            31
+          ],
+          "target_center": "31/101",
+          "target_source": 51,
+          "target_end": 11
+        },
+        {
+          "control_start": 43,
+          "word": "1001001",
+          "target_affine": [
+            27,
+            128,
+            97
+          ],
+          "target_center": "97/101",
+          "target_source": 77,
+          "target_end": 17
+        },
+        {
+          "control_start": 108,
+          "word": "0010011",
+          "target_affine": [
+            27,
+            128,
+            196
+          ],
+          "target_center": "196/101",
+          "target_source": 116,
+          "target_end": 26
+        },
+        {
+          "control_start": 54,
+          "word": "0100110",
+          "target_affine": [
+            27,
+            128,
+            98
+          ],
+          "target_center": "98/101",
+          "target_source": 58,
+          "target_end": 13
+        },
+        {
+          "control_start": 27,
+          "word": "1001100",
+          "target_affine": [
+            27,
+            128,
+            49
+          ],
+          "target_center": "49/101",
+          "target_source": 93,
+          "target_end": 20
+        },
+        {
+          "control_start": 68,
+          "word": "0011001",
+          "target_affine": [
+            27,
+            128,
+            124
+          ],
+          "target_center": "124/101",
+          "target_source": 76,
+          "target_end": 17
+        },
+        {
+          "control_start": 34,
+          "word": "0110010",
+          "target_affine": [
+            27,
+            128,
+            62
+          ],
+          "target_center": "62/101",
+          "target_source": 102,
+          "target_end": 22
+        }
+      ]
+    }
+  ],
+  "rectangle": [
+    {
+      "a": 81,
+      "c": 65,
+      "words": 8190
+    },
+    {
+      "a": 81,
+      "c": -65,
+      "words": 8190
+    },
+    {
+      "a": 625,
+      "c": 203,
+      "words": 8190
+    }
+  ],
+  "survivors": {
+    "stats": {
+      "representatives": 109645,
+      "canonical": 13917,
+      "expanding_canonical": 28,
+      "noncanonical": 95728,
+      "distinct_crossing_words": 13917
+    },
+    "examples": {
+      "expanding_canonical": {
+        "source": 12126966479,
+        "end": 49840506434,
+        "word": "gggggg",
+        "P": 282429536481,
+        "D": 68719476736,
+        "C": 817126699025
+      },
+      "noncanonical": {
+        "source": 1156084515535,
+        "end": 58659024290,
+        "word": "gghghhhgghh",
+        "P": 3486784401,
+        "D": 68719476736,
+        "lift": 16
+      }
+    },
+    "crossing_clock_counts": {
+      "36": 3970,
+      "37": 1133,
+      "38": 1455,
+      "39": 1869,
+      "40": 2402,
+      "41": 3088
+    },
+    "exact_boundary_counts": {
+      "12": 9,
+      "18": 43,
+      "24": 196,
+      "30": 882,
+      "36": 3970
+    }
+  },
+  "quotient_clock": {
+    "strict_failures": 23,
+    "first": [
+      {
+        "source": 15,
+        "word": "gh",
+        "edge": [
+          20,
+          10
+        ],
+        "old": 0,
+        "new": 0
+      },
+      {
+        "source": 30,
+        "word": "hgh",
+        "edge": [
+          20,
+          10
+        ],
+        "old": 0,
+        "new": 0
+      },
+      {
+        "source": 60,
+        "word": "hhgh",
+        "edge": [
+          20,
+          10
+        ],
+        "old": 0,
+        "new": 0
+      },
+      {
+        "source": 120,
+        "word": "hhhgh",
+        "edge": [
+          20,
+          10
+        ],
+        "old": 0,
+        "new": 0
+      },
+      {
+        "source": 240,
+        "word": "hhhhgh",
+        "edge": [
+          20,
+          10
+        ],
+        "old": 0,
+        "new": 0
+      }
+    ]
+  },
+  "cycle_bound": {
+    "minimum_top": 2097152,
+    "sources_checked": 32768,
+    "max_g_record": [
+      4,
+      1120911,
+      "ghggg",
+      1438013
+    ],
+    "first_possible_g": 1739,
+    "first_possible_h": 591,
+    "minimum_clock": 11025
+  },
+  "control_shadow": {
+    "halvings": 49999,
+    "paid_g": 12500,
+    "failed_g": 0,
+    "finite_failures": [],
+    "repeated_phase": {
+      "source": 836892360699,
+      "end": 859884026861,
+      "states": [
+        836892360699,
+        941503905787,
+        1059191894011,
+        1191590880763,
+        1340539740859,
+        1508107208467,
+        1696620609526,
+        848310304763,
+        954349092859,
+        1073642729467,
+        1207848070651,
+        1358829079483,
+        1528682714419,
+        1719768053722,
+        859884026861
+      ],
+      "first_rank": [
+        0,
+        0
+      ],
+      "next_rank": [
+        848310304763,
+        6
+      ],
+      "incoming_rank": [
+        836892360699,
+        1
+      ],
+      "patched_clocks": [
+        15,
+        14,
+        13
+      ]
+    },
+    "repaired_scope_failure": {
+      "source": 1857721939287343099,
+      "end": 1934800215601160297,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        1883067331575021563,
+        6
+      ]
+    }
+  },
+  "potentials": {
+    "block_endpoints": [
+      {
+        "source": 15,
+        "word": "ghh",
+        "end": 5,
+        "delta_v": -5,
+        "delta_bitlength": -1
+      },
+      {
+        "source": 79,
+        "word": "g",
+        "end": 101,
+        "delta_v": -6,
+        "delta_bitlength": 0
+      },
+      {
+        "source": 1120911,
+        "word": "ghggg",
+        "end": 1438013,
+        "delta_v": -5,
+        "delta_bitlength": 0
+      },
+      {
+        "source": 30593743,
+        "word": "ggggh",
+        "end": 39248479,
+        "delta_v": -20,
+        "delta_bitlength": 1
+      },
+      {
+        "source": 30331599,
+        "word": "ggghg",
+        "end": 38912177,
+        "delta_v": -17,
+        "delta_bitlength": 1
+      }
+    ],
+    "halving_renewals": [
+      {
+        "k": 1,
+        "source": 30,
+        "target": 15,
+        "old_v": 0,
+        "new_v": 6,
+        "delta_length": -1
+      },
+      {
+        "k": 2,
+        "source": 1438,
+        "target": 719,
+        "old_v": 0,
+        "new_v": 12,
+        "delta_length": -1
+      },
+      {
+        "k": 4,
+        "source": 27633054,
+        "target": 13816527,
+        "old_v": 0,
+        "new_v": 25,
+        "delta_length": -1
+      },
+      {
+        "k": 8,
+        "source": 463605843994014,
+        "target": 231802921997007,
+        "old_v": 0,
+        "new_v": 49,
+        "delta_length": -1
+      },
+      {
+        "k": 16,
+        "source": 130493444141141261918778271134,
+        "target": 65246722070570630959389135567,
+        "old_v": 0,
+        "new_v": 97,
+        "delta_length": -1
+      }
+    ]
+  }
+}

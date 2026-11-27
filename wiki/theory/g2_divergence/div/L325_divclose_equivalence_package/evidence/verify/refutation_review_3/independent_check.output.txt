@@ -1,0 +1,38 @@
+Anchors (hand-derived instances)
+  [ok] anchor ln 2 enclosure meets [0.693147180559945309417232121458, +1e-30], width < 2^-70
+  [ok] anchor ln 3 enclosure meets [1.098612288668109691395245236922, +1e-30], width < 2^-70
+  [ok] anchor ln(4/3) enclosure meets [0.287682072451780927439219005993, +1e-30], width < 2^-70
+  [ok] anchor ln 10^6 enclosure meets [13.815510557964274104107948728106, +1e-30], width < 2^-70
+  [ok] series cap exhaustion raises
+  [ok] hand ledger 7..13: 13*2^4 == 7*3^3*(22*34*52)/(21*33*51)
+A. mod-3 lemma (b)
+  [ok] A1 complete case analysis over Z/3 x Z/2 (proof of (b))
+  [ok] A2 x_j == (-1)^(v_(j-1)) mod 3 via T-clock, all n <= 60000 (2033327 odd points)
+  [ok] A2 only the first odd point can be divisible by 3 (even starts too)
+  [ok] A2 no T-value after the first odd time is divisible by 3
+  [ok] A3 T-clock gap between odd points equals v_2(3x+1), odd n <= 4000
+B. identities (I1), (I2)
+  [ok] B1 (I1) integer form on 27543 prefixes, e_p from T-clock times
+  [ok] B2 (I2) integer form x_p 2^e_p = 3^p x_0 + sum 3^(p-1-j) 2^(e_j)
+  [ok] B3 y_p strictly increasing
+C. constant bracket of (c), certified logs
+  [ok] C1 3 ln P_p <= S_p on 28561 orbit prefixes (certified)
+  [ok] C2 S_p <= (18/5) ln P_p on 28561 orbit prefixes (certified)
+  [ok] C3 sup S/lnP = 1/ln(4/3) < 18/5 (18 ln(4/3) > 5, certified)
+  [ok] C4 sample maximum ratio sits at the one-term prefix (1) and is < 18/5 -- upper enclosure 3.476059 at (1, 1)
+  [ok] C5 sample minimum ratio > 3 (inf 3 approached, not attained) -- lower enclosure 3.000000
+  [ok] C6 leg C can fail: S_p > (17/5) ln P_p on some sampled prefix (certified)
+  [ok] C7 leg C can fail: S_p < (31/10) ln P_p on some sampled prefix (certified)
+D. dyadic occupancy bracket of (c)(5)
+  [ok] D1 sum V_j 2^-(j+1) <= sum 1/x <= sum V_j 2^-j on 25814 prefixes
+  [ok] D2 left inequality strict on every finite prefix
+E. window ledger and W-tameness of (e)
+  [ok] E1 ledger x_k 2^N = x_(s0) 3^O P_win on all 352270 windows, n <= 400
+  [ok] E2 W-tame <=> x_k <= x_(s0) 2^W P_win, W in {-1,0,1,2,5,1/2} (1298625 tame, 462725 non-tame cases)
+F. reading of x_(s0) in (e)
+  [ok] F1 n_0 = 12, s_0 = 0, k = 1, W = 0: k tame; T-clock bound holds (6 <= 12); odd-point reading fails (6 > 3) -- x_k=6, T-clock bound=12, odd-point bound=3
+G. context caps (Conventions paragraph)
+  [ok] G1 ln C(k) <= 1/2 + (1/6) ln k, 1 <= k <= 1500 (extremal packing)
+  [ok] G2 sieved ln P_p <= ln(10/9) + 1/3 + (1/9) ln(3p-2), 1 <= p <= 1500
+
+ALL CHECKS PASS (28 checks)

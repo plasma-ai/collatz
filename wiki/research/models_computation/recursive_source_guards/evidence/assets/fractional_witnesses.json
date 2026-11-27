@@ -1,0 +1,34 @@
+[
+  {
+    "n": 297688059,
+    "m": 209075839,
+    "forward": "OOEOOEOOEOEOOEOOEOEOOEOOEOO",
+    "inverse": "OOEOOEOOEOEOEEOOEEEEOOOEOOOOEOOOOOOO",
+    "delta": "512/729",
+    "beta": "47/81"
+  },
+  {
+    "n": 1654873083,
+    "m": 1549693679,
+    "forward": "OOEOOEOOEOEOOEOOOEOOEOOOOEE",
+    "inverse": "EEOOOOEOOEOOEEOOEEEEOOOEOOOOEOOOOEOOOO",
+    "delta": "2048/2187",
+    "beta": "221/243"
+  },
+  {
+    "n": 2295062523,
+    "m": 2149194351,
+    "forward": "OOEOOEOOEOOEOEOOEOOOOOOEOEOEEO",
+    "inverse": "OEEOEOEOOOOOOEOOEOEOOEOOEOEEOOOEOEOOEOOOO",
+    "delta": "2048/2187",
+    "beta": "-163/243"
+  },
+  {
+    "n": 5935815675,
+    "m": 5205263807,
+    "forward": "OOEOOEOOEOEOOEOOOOOEOOEOEOE",
+    "inverse": "EOEOEOOEOOOOOEOOEOEOOEOEEOOOEEEOEEOEOOOOOOEOOOOOO",
+    "delta": "4194304/4782969",
+    "beta": "-13219/19683"
+  }
+]

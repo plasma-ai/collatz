@@ -1,0 +1,1225 @@
+{
+  "original_source": 902935656227406830020894175659137042801878060707821848444940449338179575321135430350586133707943,
+  "phase_source": 479684567370809878448600030818916553988497719751030356986374613710907899389353197373748883532343,
+  "source_lock_length": 319,
+  "square_edit_first_empty": {
+    "length": 322,
+    "least_positive": 5080591967868582676851800615563532038929327733882226440496013715913341137436364156669148894174873,
+    "paid_count": 0
+  },
+  "square_edit_last_price": {
+    "length": 322,
+    "least_positive": 5080591967868582676851800615563532038929327733882226440496013715913341137436364156669148894174873,
+    "paid_count": 0
+  },
+  "single_late_bit": {
+    "position": 319,
+    "least_positive": 1547678085331264919646110883903692611289849980929356741959895417622017762279673472385229927000631
+  },
+  "late_balanced_swap": {
+    "position": 319,
+    "least_positive": 365726839603012077455851574463347960038024030980699410122608258255337769910956209015573024641816179550775
+  },
+  "relocation_prefix_length": 327,
+  "relocation_proposals": 30644,
+  "paid_relocation_candidates": 45,
+  "candidates": [
+    {
+      "source": 365137221001842584120115933409772032867721408446455281708346247825960938680898164871765421238839,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 319,
+        "insert": 163
+      },
+      "odd_index": 225,
+      "input_clock": 315,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 475875953417638725586362788645079309062911484114469435669896051693301941035905420578800935414327,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 286,
+        "insert": 281
+      },
+      "odd_index": 225,
+      "input_clock": 315,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": -1
+    },
+    {
+      "source": 479684567370809878448600030818916553988497719751030356986374613710907899389353197373748883532343,
+      "construction": {
+        "kind": "phase_calibration"
+      },
+      "odd_index": 225,
+      "input_clock": 315,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": -1
+    },
+    {
+      "source": 596081094620443852681583475628534551580883199983497481266658310764960339169738652044848993516903,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 3,
+        "insert": 105
+      },
+      "odd_index": 225,
+      "input_clock": 315,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": -1
+    },
+    {
+      "source": 691009018594328428411614851357667681251053479519011330721817334821125833504509980027116905081399,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 326,
+        "insert": 90
+      },
+      "odd_index": 225,
+      "input_clock": 315,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 709762142196403289177202152194415160179132032248695941118758116714441840387282553749631947881831,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 3,
+        "insert": 47
+      },
+      "odd_index": 225,
+      "input_clock": 315,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": -1
+    },
+    {
+      "source": 225276339677267756898262900374014191765478880320396601795146422800034710247896794381830698871351,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 305,
+        "insert": 155
+      },
+      "odd_index": 220,
+      "input_clock": 308,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 424107070272774236525204535021438881894552532766177693979847006162242412572501265694154518997559,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 305,
+        "insert": 75
+      },
+      "odd_index": 220,
+      "input_clock": 308,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 81497372295184938990865933844945883150170486965544406514141951700530886379129593261923432180279,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 297,
+        "insert": 120
+      },
+      "odd_index": 213,
+      "input_clock": 298,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 194185648539661084085214586245000062729287507451794185649675469787548227026360877325357518465591,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 291,
+        "insert": 27
+      },
+      "odd_index": 210,
+      "input_clock": 294,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 527733238230019277107949132377114377697673483320536085067419424953827706700076052189735845931575,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 286,
+        "insert": 84
+      },
+      "odd_index": 207,
+      "input_clock": 290,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 160277144579051246126629069693787399622462986249333461080119063007104275311358882975038141934135,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 272,
+        "insert": 276
+      },
+      "odd_index": 197,
+      "input_clock": 276,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": -1
+    },
+    {
+      "source": 454949892392229480143044249168964104818935781657605233959513722565636359528246124177733128071735,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 269,
+        "insert": 70
+      },
+      "odd_index": 193,
+      "input_clock": 270,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 582697403727532965067141183814152991126784765818407557797459947879557241022793259799959987001847,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 262,
+        "insert": 6
+      },
+      "odd_index": 190,
+      "input_clock": 266,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 227193047749838499284908936247025200854012153156771134905797779268116442711906408115446683576887,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 251,
+        "insert": 183
+      },
+      "odd_index": 182,
+      "input_clock": 255,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 484655362987668485716886607707331701850955786832672731944432597055292391155972710410009185986743,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 251,
+        "insert": 7
+      },
+      "odd_index": 182,
+      "input_clock": 255,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 782501708729658066728834389025260417465259171803272258509371410959446713491183088375385789082167,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 251,
+        "insert": 121
+      },
+      "odd_index": 182,
+      "input_clock": 255,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 457471436682217426352835499023364093152688586868890717847126134164751031169314467016398148512311,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 242,
+        "insert": 159
+      },
+      "odd_index": 175,
+      "input_clock": 245,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 544662514231545345264528453703098571181109183140789179240787848926398450370175666800164825508407,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 242,
+        "insert": 128
+      },
+      "odd_index": 175,
+      "input_clock": 245,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 121997943096231292827859304872963285345291843444965111820049068111420076936474803799280602884663,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 199,
+        "insert": 114
+      },
+      "odd_index": 143,
+      "input_clock": 200,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 442449102663285944658701151511696479161567296820798556344859946714833961985243194471702605376055,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 193,
+        "insert": 95
+      },
+      "odd_index": 140,
+      "input_clock": 196,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 43549584471724035287705601886065928306291932448840621072826956000784352247910291652370966555191,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 179,
+        "insert": 55
+      },
+      "odd_index": 130,
+      "input_clock": 182,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 95198285995521724713040751170834998959244557667505199892157577483866724071767041530219759708727,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 179,
+        "insert": 106
+      },
+      "odd_index": 130,
+      "input_clock": 182,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 322560381147440597704278104302596216155742222197902119596357189382829726506854844939785668438583,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 179,
+        "insert": 48
+      },
+      "odd_index": 130,
+      "input_clock": 182,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 50488307667294088830683142976743883113842710838497110444071386253446827137191170999713585736247,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 165,
+        "insert": 205
+      },
+      "odd_index": 120,
+      "input_clock": 168,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": -1
+    },
+    {
+      "source": 601631046084926552235060093069610944548506027219418899476216105035073551308213409494471605004855,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 165,
+        "insert": 124
+      },
+      "odd_index": 120,
+      "input_clock": 168,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 832715805728246858847970960056369467037540220617601261823179629079884756336739525346789827062327,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 130,
+        "insert": 76
+      },
+      "odd_index": 95,
+      "input_clock": 133,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 365310780432600240108712140560667920652921072810696862438694242254819707090426489993584990005815,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 125,
+        "insert": 35
+      },
+      "odd_index": 92,
+      "input_clock": 129,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 807959173693103884071242424932517916702983998447854877241892316202940918785526352066890159139383,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 125,
+        "insert": 219
+      },
+      "odd_index": 92,
+      "input_clock": 129,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": -1
+    },
+    {
+      "source": 792880550750208049537648123599952020229702760385744169041420990054925663496878221917939836430903,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 122,
+        "insert": 310
+      },
+      "odd_index": 88,
+      "input_clock": 123,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": -1
+    },
+    {
+      "source": 769309569691721030259020520892668463394828651371743939299577264933684756817877661157255873342007,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 111,
+        "insert": 81
+      },
+      "odd_index": 82,
+      "input_clock": 115,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 583313312532815515060006588108926148145528379353554068117400024610702591155557456151243300055607,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 101,
+        "insert": 132
+      },
+      "odd_index": 75,
+      "input_clock": 105,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": -1
+    },
+    {
+      "source": 217596675149054969813610113327864432852973416504355968566678793502885854301368946436708211403319,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 95,
+        "insert": 142
+      },
+      "odd_index": 70,
+      "input_clock": 98,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": -1
+    },
+    {
+      "source": 748044683518101206934185241099081980714439679734079740237306506311597864663549612094129745515630,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 90,
+        "insert": 0
+      },
+      "odd_index": 67,
+      "input_clock": 94,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 89035913284446286902535229257179642259693507762252366905203532825248611319444533769863829957175,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 87,
+        "insert": 67
+      },
+      "odd_index": 63,
+      "input_clock": 88,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 334872066210354302543389785782040599285332253940673565829773288099519470675090965481995388627511,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 81,
+        "insert": 110
+      },
+      "odd_index": 60,
+      "input_clock": 84,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": -1
+    },
+    {
+      "source": 303168948192091388248914566200190097463976469317744904567972106026419470915660033387228411767351,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 76,
+        "insert": 129
+      },
+      "odd_index": 57,
+      "input_clock": 80,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": -1
+    },
+    {
+      "source": 116370936837801016035323274267642928732346931269220981752259598984420664955946421786349431204407,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 73,
+        "insert": 18
+      },
+      "odd_index": 53,
+      "input_clock": 74,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 675008894413991674221632431599785009852899825745419352026960154153737543424307529175691410319927,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 67,
+        "insert": 86
+      },
+      "odd_index": 50,
+      "input_clock": 70,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": -1
+    },
+    {
+      "source": 130064058556150479222175519810292680890745607030252924807316174867649013415155350284225230449207,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 62,
+        "insert": 168
+      },
+      "odd_index": 47,
+      "input_clock": 66,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": -1
+    },
+    {
+      "source": 773988247805920010440297613049782841556014942228264700921796246840129227706813630005786292038199,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 52,
+        "insert": 233
+      },
+      "odd_index": 40,
+      "input_clock": 56,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": -1
+    },
+    {
+      "source": 36633555641994846242362765451196311971093549629000827279764168044493425769414286740451994413623,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 27,
+        "insert": 39
+      },
+      "odd_index": 22,
+      "input_clock": 31,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": -1
+    },
+    {
+      "source": 622434026786384275630292753105874799618102825900648442654724185672587735570849357397944566065719,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 27,
+        "insert": 290
+      },
+      "odd_index": 22,
+      "input_clock": 31,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": -1
+    },
+    {
+      "source": 637180591430060105406107695067266371707911184538821237183886873224799681014808711901751921650231,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 24,
+        "insert": 20
+      },
+      "odd_index": 18,
+      "input_clock": 25,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": 0
+    },
+    {
+      "source": 494554102915286783010677179836876292918453485988287757532084758315764219881176720019501525032503,
+      "construction": {
+        "kind": "zero_relocation",
+        "remove": 10,
+        "insert": 25
+      },
+      "odd_index": 8,
+      "input_clock": 11,
+      "reason": "drawdown",
+      "drawdown": 2,
+      "lag": -1
+    }
+  ],
+  "all_relocations_fail_C1_V3": true,
+  "all_smaller_height_bank_27_first_empty": {
+    "odd_index": 12,
+    "input_clock": 16,
+    "input_state": 233,
+    "input_height": "15269888/531441",
+    "smallest_output_height": "16777216/531441"
+  },
+  "all_smaller_height_bank_27_empty_rows": [
+    {
+      "odd_index": 12,
+      "input_clock": 16,
+      "input_state": 233,
+      "input_height": "15269888/531441",
+      "smallest_output_height": "16777216/531441"
+    },
+    {
+      "odd_index": 13,
+      "input_clock": 18,
+      "input_state": 175,
+      "input_height": "45875200/1594323",
+      "smallest_output_height": "67108864/1594323"
+    },
+    {
+      "odd_index": 14,
+      "input_clock": 19,
+      "input_state": 263,
+      "input_height": "137887744/4782969",
+      "smallest_output_height": "268435456/4782969"
+    },
+    {
+      "odd_index": 15,
+      "input_clock": 20,
+      "input_state": 395,
+      "input_height": "414187520/14348907",
+      "smallest_output_height": "1073741824/14348907"
+    },
+    {
+      "odd_index": 16,
+      "input_clock": 21,
+      "input_state": 593,
+      "input_height": "1243611136/43046721",
+      "smallest_output_height": "4294967296/43046721"
+    },
+    {
+      "odd_index": 17,
+      "input_clock": 23,
+      "input_state": 445,
+      "input_height": "3732930560/129140163",
+      "smallest_output_height": "17179869184/129140163"
+    },
+    {
+      "odd_index": 18,
+      "input_clock": 26,
+      "input_state": 167,
+      "input_height": "11207180288/387420489",
+      "smallest_output_height": "68719476736/387420489"
+    },
+    {
+      "odd_index": 19,
+      "input_clock": 27,
+      "input_state": 251,
+      "input_height": "33688649728/1162261467",
+      "smallest_output_height": "274877906944/1162261467"
+    },
+    {
+      "odd_index": 20,
+      "input_clock": 28,
+      "input_state": 377,
+      "input_height": "101200166912/3486784401",
+      "smallest_output_height": "1099511627776/3486784401"
+    },
+    {
+      "odd_index": 21,
+      "input_clock": 30,
+      "input_state": 283,
+      "input_height": "303868936192/10460353203",
+      "smallest_output_height": "4398046511104/10460353203"
+    },
+    {
+      "odd_index": 22,
+      "input_clock": 31,
+      "input_state": 425,
+      "input_height": "912680550400/31381059609",
+      "smallest_output_height": "17592186044416/31381059609"
+    },
+    {
+      "odd_index": 23,
+      "input_clock": 33,
+      "input_state": 319,
+      "input_height": "2740189134848/94143178827",
+      "smallest_output_height": "70368744177664/94143178827"
+    },
+    {
+      "odd_index": 24,
+      "input_clock": 34,
+      "input_state": 479,
+      "input_height": "8229157339136/282429536481",
+      "smallest_output_height": "281474976710656/282429536481"
+    },
+    {
+      "odd_index": 25,
+      "input_clock": 35,
+      "input_state": 719,
+      "input_height": "24704651886592/847288609443",
+      "smallest_output_height": "1125899906842624/847288609443"
+    },
+    {
+      "odd_index": 26,
+      "input_clock": 36,
+      "input_state": 1079,
+      "input_height": "74148315398144/2541865828329",
+      "smallest_output_height": "4503599627370496/2541865828329"
+    },
+    {
+      "odd_index": 27,
+      "input_clock": 37,
+      "input_state": 1619,
+      "input_height": "222513665671168/7625597484987",
+      "smallest_output_height": "18014398509481984/7625597484987"
+    },
+    {
+      "odd_index": 28,
+      "input_clock": 38,
+      "input_state": 2429,
+      "input_height": "667678435966976/22876792454961",
+      "smallest_output_height": "72057594037927936/22876792454961"
+    },
+    {
+      "odd_index": 29,
+      "input_clock": 41,
+      "input_state": 911,
+      "input_height": "2003310185807872/68630377364883",
+      "smallest_output_height": "288230376151711744/68630377364883"
+    },
+    {
+      "odd_index": 30,
+      "input_clock": 42,
+      "input_state": 1367,
+      "input_height": "6012129580679168/205891132094649",
+      "smallest_output_height": "1152921504606846976/205891132094649"
+    },
+    {
+      "odd_index": 31,
+      "input_clock": 43,
+      "input_state": 2051,
+      "input_height": "18040786788548608/617673396283947",
+      "smallest_output_height": "4611686018427387904/617673396283947"
+    },
+    {
+      "odd_index": 32,
+      "input_clock": 44,
+      "input_state": 3077,
+      "input_height": "54131156458668032/1853020188851841",
+      "smallest_output_height": "18446744073709551616/1853020188851841"
+    },
+    {
+      "odd_index": 33,
+      "input_clock": 48,
+      "input_state": 577,
+      "input_height": "162411061562048512/5559060566555523",
+      "smallest_output_height": "73786976294838206464/5559060566555523"
+    },
+    {
+      "odd_index": 34,
+      "input_clock": 50,
+      "input_state": 433,
+      "input_height": "487514659662856192/16677181699666569",
+      "smallest_output_height": "295147905179352825856/16677181699666569"
+    },
+    {
+      "odd_index": 35,
+      "input_clock": 52,
+      "input_state": 325,
+      "input_height": "1463669878895411200/50031545098999707",
+      "smallest_output_height": "1180591620717411303424/50031545098999707"
+    },
+    {
+      "odd_index": 36,
+      "input_clock": 56,
+      "input_state": 61,
+      "input_height": "4395513236313604096/150094635296999121",
+      "smallest_output_height": "4722366482869645213696/150094635296999121"
+    },
+    {
+      "odd_index": 37,
+      "input_clock": 59,
+      "input_state": 23,
+      "input_height": "13258597302978740224/450283905890997363",
+      "smallest_output_height": "18889465931478580854784/450283905890997363"
+    },
+    {
+      "odd_index": 38,
+      "input_clock": 60,
+      "input_state": 35,
+      "input_height": "40352252661239644160/1350851717672992089",
+      "smallest_output_height": "75557863725914323419136/1350851717672992089"
+    },
+    {
+      "odd_index": 39,
+      "input_clock": 61,
+      "input_state": 53,
+      "input_height": "122209679488325779456/4052555153018976267",
+      "smallest_output_height": "302231454903657293676544/4052555153018976267"
+    },
+    {
+      "odd_index": 40,
+      "input_clock": 66,
+      "input_state": 5,
+      "input_height": "368934881474191032320/12157665459056928801",
+      "smallest_output_height": "1208925819614629174706176/12157665459056928801"
+    },
+    {
+      "odd_index": 41,
+      "input_clock": 70,
+      "input_state": 1,
+      "input_height": "1180591620717411303424/36472996377170786403",
+      "smallest_output_height": "4835703278458516698824704/36472996377170786403"
+    },
+    {
+      "odd_index": 42,
+      "input_clock": 72,
+      "input_state": 1,
+      "input_height": "4722366482869645213696/109418989131512359209",
+      "smallest_output_height": "19342813113834066795298816/109418989131512359209"
+    },
+    {
+      "odd_index": 43,
+      "input_clock": 74,
+      "input_state": 1,
+      "input_height": "18889465931478580854784/328256967394537077627",
+      "smallest_output_height": "77371252455336267181195264/328256967394537077627"
+    },
+    {
+      "odd_index": 44,
+      "input_clock": 76,
+      "input_state": 1,
+      "input_height": "75557863725914323419136/984770902183611232881",
+      "smallest_output_height": "309485009821345068724781056/984770902183611232881"
+    },
+    {
+      "odd_index": 45,
+      "input_clock": 78,
+      "input_state": 1,
+      "input_height": "302231454903657293676544/2954312706550833698643",
+      "smallest_output_height": "1237940039285380274899124224/2954312706550833698643"
+    },
+    {
+      "odd_index": 46,
+      "input_clock": 80,
+      "input_state": 1,
+      "input_height": "1208925819614629174706176/8862938119652501095929",
+      "smallest_output_height": "4951760157141521099596496896/8862938119652501095929"
+    },
+    {
+      "odd_index": 47,
+      "input_clock": 82,
+      "input_state": 1,
+      "input_height": "4835703278458516698824704/26588814358957503287787",
+      "smallest_output_height": "19807040628566084398385987584/26588814358957503287787"
+    },
+    {
+      "odd_index": 48,
+      "input_clock": 84,
+      "input_state": 1,
+      "input_height": "19342813113834066795298816/79766443076872509863361",
+      "smallest_output_height": "79228162514264337593543950336/79766443076872509863361"
+    },
+    {
+      "odd_index": 49,
+      "input_clock": 86,
+      "input_state": 1,
+      "input_height": "77371252455336267181195264/239299329230617529590083",
+      "smallest_output_height": "316912650057057350374175801344/239299329230617529590083"
+    },
+    {
+      "odd_index": 50,
+      "input_clock": 88,
+      "input_state": 1,
+      "input_height": "309485009821345068724781056/717897987691852588770249",
+      "smallest_output_height": "1267650600228229401496703205376/717897987691852588770249"
+    },
+    {
+      "odd_index": 51,
+      "input_clock": 90,
+      "input_state": 1,
+      "input_height": "1237940039285380274899124224/2153693963075557766310747",
+      "smallest_output_height": "5070602400912917605986812821504/2153693963075557766310747"
+    },
+    {
+      "odd_index": 52,
+      "input_clock": 92,
+      "input_state": 1,
+      "input_height": "4951760157141521099596496896/6461081889226673298932241",
+      "smallest_output_height": "20282409603651670423947251286016/6461081889226673298932241"
+    },
+    {
+      "odd_index": 53,
+      "input_clock": 94,
+      "input_state": 1,
+      "input_height": "19807040628566084398385987584/19383245667680019896796723",
+      "smallest_output_height": "81129638414606681695789005144064/19383245667680019896796723"
+    },
+    {
+      "odd_index": 54,
+      "input_clock": 96,
+      "input_state": 1,
+      "input_height": "79228162514264337593543950336/58149737003040059690390169",
+      "smallest_output_height": "324518553658426726783156020576256/58149737003040059690390169"
+    },
+    {
+      "odd_index": 55,
+      "input_clock": 98,
+      "input_state": 1,
+      "input_height": "316912650057057350374175801344/174449211009120179071170507",
+      "smallest_output_height": "1298074214633706907132624082305024/174449211009120179071170507"
+    },
+    {
+      "odd_index": 56,
+      "input_clock": 100,
+      "input_state": 1,
+      "input_height": "1267650600228229401496703205376/523347633027360537213511521",
+      "smallest_output_height": "5192296858534827628530496329220096/523347633027360537213511521"
+    },
+    {
+      "odd_index": 57,
+      "input_clock": 102,
+      "input_state": 1,
+      "input_height": "5070602400912917605986812821504/1570042899082081611640534563",
+      "smallest_output_height": "20769187434139310514121985316880384/1570042899082081611640534563"
+    },
+    {
+      "odd_index": 58,
+      "input_clock": 104,
+      "input_state": 1,
+      "input_height": "20282409603651670423947251286016/4710128697246244834921603689",
+      "smallest_output_height": "83076749736557242056487941267521536/4710128697246244834921603689"
+    },
+    {
+      "odd_index": 59,
+      "input_clock": 106,
+      "input_state": 1,
+      "input_height": "81129638414606681695789005144064/14130386091738734504764811067",
+      "smallest_output_height": "332306998946228968225951765070086144/14130386091738734504764811067"
+    },
+    {
+      "odd_index": 60,
+      "input_clock": 108,
+      "input_state": 1,
+      "input_height": "324518553658426726783156020576256/42391158275216203514294433201",
+      "smallest_output_height": "1329227995784915872903807060280344576/42391158275216203514294433201"
+    },
+    {
+      "odd_index": 61,
+      "input_clock": 110,
+      "input_state": 1,
+      "input_height": "1298074214633706907132624082305024/127173474825648610542883299603",
+      "smallest_output_height": "5316911983139663491615228241121378304/127173474825648610542883299603"
+    },
+    {
+      "odd_index": 62,
+      "input_clock": 112,
+      "input_state": 1,
+      "input_height": "5192296858534827628530496329220096/381520424476945831628649898809",
+      "smallest_output_height": "21267647932558653966460912964485513216/381520424476945831628649898809"
+    },
+    {
+      "odd_index": 63,
+      "input_clock": 114,
+      "input_state": 1,
+      "input_height": "20769187434139310514121985316880384/1144561273430837494885949696427",
+      "smallest_output_height": "85070591730234615865843651857942052864/1144561273430837494885949696427"
+    },
+    {
+      "odd_index": 64,
+      "input_clock": 116,
+      "input_state": 1,
+      "input_height": "83076749736557242056487941267521536/3433683820292512484657849089281",
+      "smallest_output_height": "340282366920938463463374607431768211456/3433683820292512484657849089281"
+    },
+    {
+      "odd_index": 65,
+      "input_clock": 118,
+      "input_state": 1,
+      "input_height": "332306998946228968225951765070086144/10301051460877537453973547267843",
+      "smallest_output_height": "1361129467683753853853498429727072845824/10301051460877537453973547267843"
+    },
+    {
+      "odd_index": 66,
+      "input_clock": 120,
+      "input_state": 1,
+      "input_height": "1329227995784915872903807060280344576/30903154382632612361920641803529",
+      "smallest_output_height": "5444517870735015415413993718908291383296/30903154382632612361920641803529"
+    },
+    {
+      "odd_index": 67,
+      "input_clock": 122,
+      "input_state": 1,
+      "input_height": "5316911983139663491615228241121378304/92709463147897837085761925410587",
+      "smallest_output_height": "21778071482940061661655974875633165533184/92709463147897837085761925410587"
+    },
+    {
+      "odd_index": 68,
+      "input_clock": 124,
+      "input_state": 1,
+      "input_height": "21267647932558653966460912964485513216/278128389443693511257285776231761",
+      "smallest_output_height": "87112285931760246646623899502532662132736/278128389443693511257285776231761"
+    },
+    {
+      "odd_index": 69,
+      "input_clock": 126,
+      "input_state": 1,
+      "input_height": "85070591730234615865843651857942052864/834385168331080533771857328695283",
+      "smallest_output_height": "348449143727040986586495598010130648530944/834385168331080533771857328695283"
+    }
+  ],
+  "complete_pd_whole_paid_bank_failure": {
+    "original_source": 27,
+    "input_clock": 21,
+    "input_odd_index": 16,
+    "input_state": 593,
+    "complete_depth": 1,
+    "complete_D": 3,
+    "input_normalized_height": "1243611136/43046721",
+    "past_floor_through_clock": 58,
+    "past_floor": 27,
+    "tail_certificate": "universal_tail_bound",
+    "certificate_stop": 65,
+    "every_smaller_height_exceeds_twice_input": true,
+    "whole_paid_bank": [
+      {
+        "source": 1,
+        "matched_clock": 32,
+        "odd_state": 1,
+        "normalized_height": "4294967296/43046721"
+      },
+      {
+        "source": 2,
+        "matched_clock": 33,
+        "odd_state": 1,
+        "normalized_height": "8589934592/43046721"
+      },
+      {
+        "source": 3,
+        "matched_clock": 33,
+        "odd_state": 1,
+        "normalized_height": "8589934592/43046721"
+      },
+      {
+        "source": 4,
+        "matched_clock": 34,
+        "odd_state": 1,
+        "normalized_height": "17179869184/43046721"
+      },
+      {
+        "source": 5,
+        "matched_clock": 34,
+        "odd_state": 1,
+        "normalized_height": "17179869184/43046721"
+      },
+      {
+        "source": 6,
+        "matched_clock": 34,
+        "odd_state": 1,
+        "normalized_height": "17179869184/43046721"
+      },
+      {
+        "source": 7,
+        "matched_clock": 33,
+        "odd_state": 1,
+        "normalized_height": "8589934592/43046721"
+      },
+      {
+        "source": 8,
+        "matched_clock": 35,
+        "odd_state": 1,
+        "normalized_height": "34359738368/43046721"
+      },
+      {
+        "source": 9,
+        "matched_clock": 33,
+        "odd_state": 1,
+        "normalized_height": "8589934592/43046721"
+      },
+      {
+        "source": 10,
+        "matched_clock": 35,
+        "odd_state": 1,
+        "normalized_height": "34359738368/43046721"
+      },
+      {
+        "source": 11,
+        "matched_clock": 34,
+        "odd_state": 1,
+        "normalized_height": "17179869184/43046721"
+      },
+      {
+        "source": 12,
+        "matched_clock": 35,
+        "odd_state": 1,
+        "normalized_height": "34359738368/43046721"
+      },
+      {
+        "source": 13,
+        "matched_clock": 35,
+        "odd_state": 1,
+        "normalized_height": "34359738368/43046721"
+      },
+      {
+        "source": 14,
+        "matched_clock": 34,
+        "odd_state": 1,
+        "normalized_height": "17179869184/43046721"
+      },
+      {
+        "source": 15,
+        "matched_clock": 34,
+        "odd_state": 1,
+        "normalized_height": "17179869184/43046721"
+      },
+      {
+        "source": 16,
+        "matched_clock": 36,
+        "odd_state": 1,
+        "normalized_height": "68719476736/43046721"
+      },
+      {
+        "source": 17,
+        "matched_clock": 35,
+        "odd_state": 1,
+        "normalized_height": "34359738368/43046721"
+      },
+      {
+        "source": 18,
+        "matched_clock": 34,
+        "odd_state": 1,
+        "normalized_height": "17179869184/43046721"
+      },
+      {
+        "source": 19,
+        "matched_clock": 34,
+        "odd_state": 1,
+        "normalized_height": "17179869184/43046721"
+      },
+      {
+        "source": 20,
+        "matched_clock": 36,
+        "odd_state": 1,
+        "normalized_height": "68719476736/43046721"
+      },
+      {
+        "source": 21,
+        "matched_clock": 36,
+        "odd_state": 1,
+        "normalized_height": "68719476736/43046721"
+      },
+      {
+        "source": 22,
+        "matched_clock": 35,
+        "odd_state": 1,
+        "normalized_height": "34359738368/43046721"
+      },
+      {
+        "source": 23,
+        "matched_clock": 35,
+        "odd_state": 1,
+        "normalized_height": "34359738368/43046721"
+      },
+      {
+        "source": 24,
+        "matched_clock": 36,
+        "odd_state": 1,
+        "normalized_height": "68719476736/43046721"
+      },
+      {
+        "source": 25,
+        "matched_clock": 34,
+        "odd_state": 1,
+        "normalized_height": "17179869184/43046721"
+      },
+      {
+        "source": 26,
+        "matched_clock": 36,
+        "odd_state": 1,
+        "normalized_height": "68719476736/43046721"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "multiplier": 3,
+      "offset": 1,
+      "input": 27,
+      "output": 13,
+      "input_height": "4835703278458516698824704/26588814358957503287787",
+      "output_height": "158456325028528675187087900672/26588814358957503287787"
+    },
+    {
+      "multiplier": 5,
+      "offset": 1,
+      "input": 7,
+      "output": 3,
+      "input_height": "5340332281683904427899750583369728/710542735760100185871124267578125",
+      "output_height": "664613997892457936451903530140172288/710542735760100185871124267578125"
+    },
+    {
+      "multiplier": 3,
+      "offset": -1,
+      "input": 5,
+      "output": 1,
+      "input_height": "8264141345021879123968/26588814358957503287787",
+      "output_height": "140737488355328/26588814358957503287787"
+    }
+  ]
+}

@@ -13,7 +13,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-13T07:26:33Z
+updated: 2026-11-25T07:28:20Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/leads
@@ -36,7 +36,8 @@ reason mapped); the fast-growth independence channel aims at a
 witness the truth-picture says does not exist; the Goedelian
 residual per shell with its verification asymmetry; universality
 frontier rows beyond the modulus band; and the print absences
-(affine x2x3 at the wild places is virgin terrain).
+(affine x2x3 at the wild places is virgin terrain). Settled
+programmed instances give no 3x+1 leverage.
 
 [[research/models_computation/immortal_tag_configurations_l19/leads/immortality_tradition_citations/_index|immortality_tradition_citations/]]: Open lead: the novelty door's charged search pinned to three
 verified citations. Hooper 1966 founds the mortality tradition --

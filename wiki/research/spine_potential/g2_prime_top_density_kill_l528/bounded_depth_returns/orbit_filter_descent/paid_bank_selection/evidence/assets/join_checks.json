@@ -1,0 +1,615 @@
+{
+  "complete_join": {
+    "n": 27,
+    "complete_initial_envelope": 9,
+    "first_paid_join": 59,
+    "common_state": 23,
+    "winners": [
+      [
+        15,
+        1
+      ],
+      [
+        23,
+        0
+      ]
+    ],
+    "all_lengths_empty_input_clocks": [
+      0,
+      58
+    ],
+    "input_floor_before_first_join": 27,
+    "clock21": {
+      "state": 593,
+      "depth": 1,
+      "complete_envelope": 3
+    },
+    "first_forward_descent": 59,
+    "shallow_pd_before_first_join": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      11,
+      14,
+      15,
+      18,
+      19,
+      20,
+      21,
+      23,
+      26,
+      27,
+      33,
+      34,
+      35,
+      36,
+      37,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      48,
+      50,
+      52,
+      53,
+      54,
+      56
+    ],
+    "rows": [
+      {
+        "m": 1,
+        "first_input_hit": 69,
+        "output_hit": 1,
+        "common_state": 2,
+        "cycle_start": 0,
+        "finite_trajectory": [
+          1,
+          2
+        ]
+      },
+      {
+        "m": 2,
+        "first_input_hit": 69,
+        "output_hit": 0,
+        "common_state": 2,
+        "cycle_start": 0,
+        "finite_trajectory": [
+          2,
+          1
+        ]
+      },
+      {
+        "m": 3,
+        "first_input_hit": 66,
+        "output_hit": 1,
+        "common_state": 5,
+        "cycle_start": 4,
+        "finite_trajectory": [
+          3,
+          5,
+          8,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "m": 4,
+        "first_input_hit": 68,
+        "output_hit": 0,
+        "common_state": 4,
+        "cycle_start": 1,
+        "finite_trajectory": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "m": 5,
+        "first_input_hit": 66,
+        "output_hit": 0,
+        "common_state": 5,
+        "cycle_start": 3,
+        "finite_trajectory": [
+          5,
+          8,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "m": 6,
+        "first_input_hit": 66,
+        "output_hit": 2,
+        "common_state": 5,
+        "cycle_start": 5,
+        "finite_trajectory": [
+          6,
+          3,
+          5,
+          8,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "m": 7,
+        "first_input_hit": 64,
+        "output_hit": 5,
+        "common_state": 20,
+        "cycle_start": 10,
+        "finite_trajectory": [
+          7,
+          11,
+          17,
+          26,
+          13,
+          20,
+          10,
+          5,
+          8,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "m": 8,
+        "first_input_hit": 67,
+        "output_hit": 0,
+        "common_state": 8,
+        "cycle_start": 2,
+        "finite_trajectory": [
+          8,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "m": 9,
+        "first_input_hit": 64,
+        "output_hit": 7,
+        "common_state": 20,
+        "cycle_start": 12,
+        "finite_trajectory": [
+          9,
+          14,
+          7,
+          11,
+          17,
+          26,
+          13,
+          20,
+          10,
+          5,
+          8,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "m": 10,
+        "first_input_hit": 65,
+        "output_hit": 0,
+        "common_state": 10,
+        "cycle_start": 4,
+        "finite_trajectory": [
+          10,
+          5,
+          8,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "m": 11,
+        "first_input_hit": 64,
+        "output_hit": 4,
+        "common_state": 20,
+        "cycle_start": 9,
+        "finite_trajectory": [
+          11,
+          17,
+          26,
+          13,
+          20,
+          10,
+          5,
+          8,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "m": 12,
+        "first_input_hit": 66,
+        "output_hit": 3,
+        "common_state": 5,
+        "cycle_start": 6,
+        "finite_trajectory": [
+          12,
+          6,
+          3,
+          5,
+          8,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "m": 13,
+        "first_input_hit": 64,
+        "output_hit": 1,
+        "common_state": 20,
+        "cycle_start": 6,
+        "finite_trajectory": [
+          13,
+          20,
+          10,
+          5,
+          8,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "m": 14,
+        "first_input_hit": 64,
+        "output_hit": 6,
+        "common_state": 20,
+        "cycle_start": 11,
+        "finite_trajectory": [
+          14,
+          7,
+          11,
+          17,
+          26,
+          13,
+          20,
+          10,
+          5,
+          8,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "m": 15,
+        "first_input_hit": 59,
+        "output_hit": 1,
+        "common_state": 23,
+        "cycle_start": 11,
+        "finite_trajectory": [
+          15,
+          23,
+          35,
+          53,
+          80,
+          40,
+          20,
+          10,
+          5,
+          8,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "m": 16,
+        "first_input_hit": 67,
+        "output_hit": 1,
+        "common_state": 8,
+        "cycle_start": 3,
+        "finite_trajectory": [
+          16,
+          8,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "m": 17,
+        "first_input_hit": 64,
+        "output_hit": 3,
+        "common_state": 20,
+        "cycle_start": 8,
+        "finite_trajectory": [
+          17,
+          26,
+          13,
+          20,
+          10,
+          5,
+          8,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "m": 18,
+        "first_input_hit": 64,
+        "output_hit": 8,
+        "common_state": 20,
+        "cycle_start": 13,
+        "finite_trajectory": [
+          18,
+          9,
+          14,
+          7,
+          11,
+          17,
+          26,
+          13,
+          20,
+          10,
+          5,
+          8,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "m": 19,
+        "first_input_hit": 64,
+        "output_hit": 8,
+        "common_state": 20,
+        "cycle_start": 13,
+        "finite_trajectory": [
+          19,
+          29,
+          44,
+          22,
+          11,
+          17,
+          26,
+          13,
+          20,
+          10,
+          5,
+          8,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "m": 20,
+        "first_input_hit": 64,
+        "output_hit": 0,
+        "common_state": 20,
+        "cycle_start": 5,
+        "finite_trajectory": [
+          20,
+          10,
+          5,
+          8,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "m": 21,
+        "first_input_hit": 67,
+        "output_hit": 3,
+        "common_state": 8,
+        "cycle_start": 5,
+        "finite_trajectory": [
+          21,
+          32,
+          16,
+          8,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "m": 22,
+        "first_input_hit": 64,
+        "output_hit": 5,
+        "common_state": 20,
+        "cycle_start": 10,
+        "finite_trajectory": [
+          22,
+          11,
+          17,
+          26,
+          13,
+          20,
+          10,
+          5,
+          8,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "m": 23,
+        "first_input_hit": 59,
+        "output_hit": 0,
+        "common_state": 23,
+        "cycle_start": 10,
+        "finite_trajectory": [
+          23,
+          35,
+          53,
+          80,
+          40,
+          20,
+          10,
+          5,
+          8,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "m": 24,
+        "first_input_hit": 66,
+        "output_hit": 4,
+        "common_state": 5,
+        "cycle_start": 7,
+        "finite_trajectory": [
+          24,
+          12,
+          6,
+          3,
+          5,
+          8,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "m": 25,
+        "first_input_hit": 64,
+        "output_hit": 10,
+        "common_state": 20,
+        "cycle_start": 15,
+        "finite_trajectory": [
+          25,
+          38,
+          19,
+          29,
+          44,
+          22,
+          11,
+          17,
+          26,
+          13,
+          20,
+          10,
+          5,
+          8,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "m": 26,
+        "first_input_hit": 64,
+        "output_hit": 2,
+        "common_state": 20,
+        "cycle_start": 7,
+        "finite_trajectory": [
+          26,
+          13,
+          20,
+          10,
+          5,
+          8,
+          4,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  "shifted_formal": {
+    "input_label": 5,
+    "paid_output_label": 3,
+    "formal_join_clocks": [
+      0,
+      1
+    ],
+    "first_input_literal_failure": 1,
+    "first_output_literal_failure": 2,
+    "complete_input_depth_bound": 2,
+    "complete_output_depth_bound": 3,
+    "tested_levels": 12,
+    "ordinary_same_index_drawdown": 12,
+    "fixed_shift_q_k_plus_1_minus_p_k": 1,
+    "spikes": [
+      {
+        "k": 200,
+        "input_gap": 3,
+        "delta": -2,
+        "drawdown": 2
+      },
+      {
+        "k": 600,
+        "input_gap": 4,
+        "delta": -3,
+        "drawdown": 3
+      },
+      {
+        "k": 1200,
+        "input_gap": 5,
+        "delta": -4,
+        "drawdown": 4
+      },
+      {
+        "k": 2000,
+        "input_gap": 6,
+        "delta": -5,
+        "drawdown": 5
+      },
+      {
+        "k": 3000,
+        "input_gap": 7,
+        "delta": -6,
+        "drawdown": 6
+      },
+      {
+        "k": 4200,
+        "input_gap": 8,
+        "delta": -7,
+        "drawdown": 7
+      },
+      {
+        "k": 5600,
+        "input_gap": 9,
+        "delta": -8,
+        "drawdown": 8
+      },
+      {
+        "k": 7200,
+        "input_gap": 10,
+        "delta": -9,
+        "drawdown": 9
+      },
+      {
+        "k": 9000,
+        "input_gap": 11,
+        "delta": -10,
+        "drawdown": 10
+      },
+      {
+        "k": 11000,
+        "input_gap": 12,
+        "delta": -11,
+        "drawdown": 11
+      },
+      {
+        "k": 13200,
+        "input_gap": 13,
+        "delta": -12,
+        "drawdown": 12
+      }
+    ]
+  }
+}

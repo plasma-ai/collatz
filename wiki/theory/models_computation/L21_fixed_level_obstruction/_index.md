@@ -44,7 +44,7 @@ status: proved
 tier: 1
 depends_on: [L20]
 created: 2026-07-23T16:45:00Z
-updated: 2026-10-07T22:41:48Z
+updated: 2026-10-31T20:25:08Z
 ---
 
 # theory/models_computation/L21_fixed_level_obstruction
@@ -75,16 +75,40 @@ classes only above explicit member thresholds. This is the theorem-grade reason
 no fixed-level certificate layer over the
 [[theory/models_computation/L20_dk_exactly_regular/_index|L20]] descent automata can
 close descent for all n: the obstruction is not an artifact of any particular
-construction but an exact property of the survivor tree. Part (ii) pins where
-descent can begin at all — only at Beatty levels floor(a log2 3) + 1, the levels
-where a power of 3 falls inside a dyadic octave — and part (iii) quantifies the
-residual per-class gap, realized already by n = 1. The counts N3(k), exact
+construction but an exact property of the survivor tree. Part (ii), Terras's
+dip law in exact-integer form (see Literature below), pins where descent can
+begin at all — only at Beatty levels floor(a log2 3) + 1, the levels where a
+power of 3 falls inside a dyadic octave — and part (iii), his threshold form
+with explicit integer thresholds, quantifies the residual per-class gap,
+realized already by n = 1. The counts N3(k), exact
 through k = 40, are calibration data for the survivor-growth bounds of the
 sibling cluster (L497's all-k floor and L498's all-k upper bound);
 the density-1 complement itself is Terras 1976, cited as context and
 deliberately not re-derived on this page (see the
 [[research/models_computation/fixed_level_obstruction_l21/doors/survivor_density/_index|survivor_density]]
 door).
+
+**Literature.** Attribution only: the proof re-derives every fact it uses and
+consumes nothing from the source.
+[[../library/terras_1976_stopping_time_problem/_index|Terras 1976 holds the dip
+law, the survivor recursion and the threshold form that this page restates in
+exact integers]]. Clause (ii)'s level set is his Theorem 2.1 in its interval
+form ((a) iff (b), pp. 247-248): a first dip appends 0, the ones-count is the
+integer in [(j - 1) log_3 2, j log_3 2], and his proof's word of that many 1s
+followed by 0s realizes the level. His Table B lists the levels through 111,
+and his Corollary 2.5 gives the same set from a greedy sequence. The proof's
+Step 1 survivor DP is his modified binomial recursion (Theorem 1.14 with
+Corollary 1.16), whose Table A values 2F(k) agree, to the printed digits, with
+2 N3(k - 1)/2^(k - 1) at k = 10, 20, 30 and 40. The threshold form in (iii) is
+his Proposition 1.7, with Theorem 1.9 for the eventual threshold. He also
+records tau(1) = 2 with chi(1) infinite (pp. 241 and 248), which is the n = 1
+obstruction in his notation, and the density-1 complement is his Theorem 1.17.
+This page's own content is three things: the exact integer counts N3(k) for
+k <= 40; the exact-integer dip law with its j = 1 equality case (his printed
+form (c) of Theorem 2.1 is strict and fails at k = 1, where 3^0 = 2^0); and
+the explicit threshold N_p = floor(rho_p/d_p) + 1, with the tight data
+d = rho = 1 at n = 1. The credited statements are claims checked on the Terras
+card; their proofs are not verified there.
 
 **Conventions.** Map convention: shortcut T at step data (3, +1);
 sigma(1) is undefined. Class and word data are read in the cluster
@@ -188,10 +212,18 @@ body, the `verify/` row and `updated:` stamp of `evidence/_index.md`, the
 added `verify/` pages and record, and one wording repair in the Scope
 paragraph: it said the counts N5(k) are recorded as contrast data in the
 evidence output, where the evidence checks only the anchors N5(20) and N5(40);
-the repair names those anchors and leaves the acceptance in force). The wording repair the review recommends for
-F1 ("for every 1 <= j <= k" in the statement field and at the proof's opening
-definition) and the F6 description are not made here; each is an edit to a
-reviewed byte to be disclosed on this line when made. Dependency reading:
+the repair names those anchors and leaves the acceptance in force). The
+wording repairs the review recommends are not made here. F1's repair at the
+proof's opening definition ("for every 1 <= j <= k" in [_proof.md](_proof.md))
+and the F6 description of the `main.py` row are corrections to reviewed bytes
+outside the `statement:` field, which the grade's first condition names; each
+is to be disclosed on this line when made and leaves the acceptance in force.
+The same F1 wording in the `statement:` field would make the repaired
+statement a new frozen subject: the record warrants no tier for it, and the
+card would stay author-recorded, disclosing the repair and the grade's
+condition, until a fresh blind review of the repaired statement. Until then
+the frozen statement stands under the operative reading 1 <= j <= k that the
+grade ruled. Dependency reading:
 `depends_on: [L20]`; L20 read proved, tier 1, no stale mark as of 2026-09-18 and
 reads the same in the live ledger at this filing; the proof takes from L20 the
 Terras bijection (definitional) and the threshold form n d_p > rho_p (a one-line
@@ -219,11 +251,13 @@ proof. No Lean declaration exists for this claim in this tree.
   restatement, attacks and verdict refutation-failed, the reviewer's legs and
   planted controls with recorded outputs, the grader's check, and the grade
   PASS by a grader distinct from author and reviewer.
-- [ ] The review's recommended wording repairs, each an edit to a reviewed
-  byte to be disclosed on the standing line when made: the never-dipped
-  definition should read "for every 1 <= j <= k" in the statement field and
-  at the proof's opening definition (F1); the evidence index's `main.py` row
-  should carry a description (F6). Neither affects the verdict.
+- [ ] The review's recommended wording repairs: the never-dipped definition
+  should read "for every 1 <= j <= k" at the proof's opening definition (F1),
+  and the evidence index's `main.py` row should carry a description (F6),
+  each an edit to a reviewed byte outside the `statement:` field, to be
+  disclosed on the standing line when made. The same F1 wording in the
+  statement field refreezes the statement and needs its own review. None
+  affects the verdict.
 - [x] Machine evidence green in both modes with mutation probes; refutation
   program walled at
   [[research/models_computation/fixed_level_obstruction_l21/doors/refute_beatty_dip_law/_index|refute_beatty_dip_law]].

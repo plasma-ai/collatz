@@ -34,9 +34,10 @@ statement: |
   claimed in general and is machine-witnessed for D <= 6. [map: C]
 status: proved
 tier: 1
-depends_on: [L12, L13]
+lean: Collatz.L14.claim
+depends_on: [L12]
 created: 2026-07-23T20:40:00Z
-updated: 2026-10-07T20:35:06Z
+updated: 2026-11-23T20:33:20Z
 ---
 
 # theory/g2_divergence/c1/L14_odd_children_rotation
@@ -157,13 +158,12 @@ downstream loses its exactness]].
 
 **Standing.** Proved by the self-contained arguments in
 [_proof.md](_proof.md), consuming
-[[theory/g2_divergence/c1/L12_preimage_characterization/_index|L12]] in the
-rigidity clause (R) only, at two sites (the O-edge admissibility rule in
-(R)'s statement and the "odd nodes never branch" step) for one rule (an
-O-preimage exists iff x == 4 (mod 6), is odd, and odd nodes never branch);
-[[theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]] is
-declared in `depends_on` and consumed by no statement sentence or proof
-step (its ray absorption is context in Significance above). Tier 1 on a
+[[theory/g2_divergence/c1/L12_preimage_characterization/_index|L12]], its
+only premise, in the rigidity clause (R) only, at two sites (the O-edge
+admissibility rule in (R)'s statement and the "odd nodes never branch"
+step) for one rule (an O-preimage exists iff x == 4 (mod 6), is odd, and
+odd nodes never branch); L13's ray absorption is context in Significance
+above, consumed by no statement sentence or proof step. Tier 1 on a
 filed record: the whole statement, proof and evidence as of
 2026-09-18T14:25:53Z survived an independent fresh-context
 refutation-charge review (reviewer: fresh-context session, Claude Fable
@@ -194,7 +194,8 @@ report proves (x -> 10x + 1 is also a single 3^h-cycle; no admissible k
 yields an even v). The grader re-derived the two load-bearing steps, reran
 the author evidence, both reviewer legs and six controls, and ran a
 spot-check program of its own. Four findings, none load-bearing, recorded
-on the record page and as a Roadmap item here, none applied: the
+on the record page; Finding 2 is applied and Findings 1, 3 and 4 are a
+Roadmap item here, not applied: the
 statement's "machine-witnessed for D <= 6" is true of the retained
 evidence -- `main.py`'s own witness loop covers D = 2..6, as
 `evidence/_index.md` and the proof's caveat say, and the filed reviewer
@@ -202,7 +203,9 @@ leg (`independent_leg.py`, check E2) witnesses D = 1 through D = 9, the
 D = 1 pair being m = 2 and m = 4 with depth-1 shapes {E} and {E, O} -- so
 the reviewed bytes are kept and the one-token repair the report offers is
 not made (Finding 1, reconciled by the grade's third condition, option
-(a)); L13 is declared but not consumed (Finding 2); for m in {1, 2, 4} the
+(a)); the card as reviewed declared L13 in `depends_on` though no
+statement sentence or proof step consumes it, and `depends_on` lists L12
+alone (Finding 2); for m in {1, 2, 4} the
 backward "tree" as a set of integers contains the cycle 4 -> 1 -> 2 -> 4,
 and the proof and evidence define the shape as the set of typed path
 words, a tree for every m (Finding 3); under a wrong J the author witness
@@ -215,8 +218,8 @@ reading: L12 proved, tier 1, no `standing: stale` mark, load-bearing for
 (R) only, in the frozen rows as of 2026-09-18T14:25:53Z (the reviewer's
 reading), in the live ledger as of 2026-09-18T19:46:23Z (the grader's) and
 at this filing, the reading the grade's first condition requires; L12's
-and L13's tiers each rest on the `evidence/verify/refutation_review/`
-record in their own card folders; L12 consumes nothing, so
+tier rests on the `evidence/verify/refutation_review/` record in its own
+card folder; L12 consumes nothing, so
 there is no cycle. Under the standing rules, if L12 later falls to tier 0
 for want of a retained record rather than by refutation, the acceptance
 stays in force and this card discloses L12's live standing, the grade
@@ -224,14 +227,19 @@ being governed by its condition; a refutation of L12 would make L14
 stale. The acceptance covers the statement field, [_proof.md](_proof.md),
 `evidence/_index.md` and `evidence/main.py` as they stood on
 2026-09-18T14:25:53Z, which are the current text: since that date this
-folder has changed only in this card's `tier:` line, `updated:` stamp and
-body from Standing onward, one Significance sentence on L12's role in
-clause (1), the `verify/` row and `updated:` stamp in
-`evidence/_index.md`, and the added `evidence/verify/` record. Any edit to
-the statement field is a new subject needing its own review. An earlier
-review this paragraph described left no record
-and conferred no tier; the filed acceptance supersedes that description. No
-Lean declaration exists for L14; tier 2 is not asserted.
+folder has changed only in this card's `tier:` and `depends_on:` lines,
+`updated:` stamp and body from Standing onward, one Significance
+sentence on L12's role in clause (1), the `verify/` row and `updated:`
+stamp in `evidence/_index.md`, and the added `evidence/verify/` record.
+Any edit to the statement field is a new subject needing its own review.
+An earlier review this paragraph described left no record and conferred
+no tier; the filed acceptance supersedes that description. The
+declaration named in the `lean:` field, `Collatz.L14.claim`, exists in the
+Lean corpus and passes the axiom audit (propext, Classical.choice, Quot.sound; no
+sorry, no native_decide); it states every clause (0)-(4), the sufficiency of
+(R) and its minimality witnesses for 1 <= D <= 6, and proves them without importing L12's Lean modules. No `Fidelity.lean`
+pins and no independent whole-statement fidelity audit of that declaration are
+retained, so the tier stays as recorded and tier 2 is not asserted.
 
 ## Roadmap
 
@@ -247,16 +255,15 @@ Lean declaration exists for L14; tier 2 is not asserted.
   reviewer's independent leg and cross-check with outputs captured at
   filing, twelve planted controls with transcripts, and the grade PASS
   with tier 1 asserted by a grader distinct from author and reviewer.
-- [ ] Items arising from the review's findings, none applied; an edit to a
-  reviewed byte is disclosed on the standing line when made. The one-token
-  repair the report offers for Finding 1: "2 <= D <= 6" in the statement,
-  which refreezes the statement and needs its own review, or
+- [ ] Items arising from the review's Findings 1, 3 and 4, none applied; an
+  edit to a reviewed byte is disclosed on the standing line when made. The
+  one-token repair the report offers for Finding 1: "2 <= D <= 6" in the
+  statement, which refreezes the statement and needs its own review, or
   `range(1, 7)` in `evidence/main.py`, disclosed in `evidence/_index.md`
-  when made. This card's own follow-ups to the informational findings:
-  dropping L13 from `depends_on` or saying why it is listed (Finding 2);
-  a gloss that the "rooted tree" of (R) is the unfolding of typed path
-  words (Finding 3); a FAIL line in place of the `TypeError` the witness
-  leg raises under a wrong J (Finding 4). None affects the verdict.
+  when made. This card's own follow-ups to the informational findings: a
+  gloss that the "rooted tree" of (R) is the unfolding of typed path words
+  (Finding 3); a FAIL line in place of the `TypeError` the witness leg
+  raises under a wrong J (Finding 4). None affects the verdict.
 
 **Next:**
 

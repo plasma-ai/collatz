@@ -46,7 +46,7 @@ namespace Collatz.L17
 /-- RESTATEMENT PIN (conventions): halted iff length < 2, one step =
 delete two + append the head's production, table P(a) = bc, P(b) = a,
 P(c) = aaa -- transcribed raw. -/
-example : stepLaw ↔
+private theorem pin_1 : stepLaw ↔
     (∀ v : Word, v.length < 2 → tagStep v = none) ∧
     (∀ (s t : Sym) (w : Word),
       tagStep (s :: t :: w) = some (w ++ production s)) ∧
@@ -57,7 +57,7 @@ example : stepLaw ↔
 /-- RESTATEMENT PIN (clause (i)): the even inventory, arrival at
 a^(T(n)) at step n = 2m, and the side conditions -- transcribed
 raw. -/
-example : evenSegment ↔
+private theorem pin_2 : evenSegment ↔
     ∀ m : ℕ, 1 ≤ m →
       (∀ k, k ≤ m →
         run (encode (2 * m)) k = some (encode (2 * m - 2 * k) ++ bcRep k)) ∧
@@ -71,7 +71,7 @@ example : evenSegment ↔
 /-- RESTATEMENT PIN (clause (ii)): the odd inventory through the
 pivot, arrival at a^(T(n)) at step n+1, and the side conditions --
 transcribed raw. -/
-example : oddSegment ↔
+private theorem pin_3 : oddSegment ↔
     ∀ m : ℕ, 1 ≤ m →
       (∀ k, k ≤ m →
         run (encode (2 * m + 1)) k =
@@ -91,7 +91,7 @@ example : oddSegment ↔
 checkpoint inventory at the seg-sum boundary times for minimal r,
 halting word a^1 with the run over strictly after, pure-a exactness,
 and the infinite branch -- transcribed raw. -/
-example : composition ↔
+private theorem pin_4 : composition ↔
     ∀ n : ℕ, 1 ≤ n →
       (HaltsFrom (encode n) ↔ ReachesOne collatzT n) ∧
       (∀ r : ℕ, collatzT^[r] n = 1 → (∀ j, j < r → collatzT^[j] n ≠ 1) →
@@ -109,106 +109,106 @@ example : composition ↔
 
 /-- RESTATEMENT PIN (clause (iv)): 1 in the T-orbit iff 1 in the
 C-orbit, over Core's `ReachesOne` -- transcribed raw. -/
-example : charterBridge ↔
+private theorem pin_5 : charterBridge ↔
     ∀ n : ℕ, 1 ≤ n → (ReachesOne collatzT n ↔ ReachesOne collatzC n) :=
   Iff.rfl
 
 /-- RESTATEMENT PIN (Corollary): D halts from a^n iff the charter
 orbit reaches 1 -- transcribed raw. -/
-example : haltIffCharter ↔
+private theorem pin_6 : haltIffCharter ↔
     ∀ n : ℕ, 1 ≤ n → (HaltsFrom (encode n) ↔ ReachesOne collatzC n) :=
   Iff.rfl
 
 /-! ## Machine-data pins: the rendered machine is the card's D -/
 
 /-- PIN: the production table, entry by entry. -/
-example : production .a = [.b, .c] := rfl
-example : production .b = [.a] := rfl
-example : production .c = [.a, .a, .a] := rfl
+private theorem pin_7 : production .a = [.b, .c] := rfl
+private theorem pin_8 : production .b = [.a] := rfl
+private theorem pin_9 : production .c = [.a, .a, .a] := rfl
 
 /-- PIN: the halting convention on concrete words -- the empty word
 and every one-letter word are halted, two-letter words are not. -/
-example : tagStep [] = none := rfl
-example : tagStep [.a] = none := rfl
-example : tagStep [.b] = none := rfl
-example : tagStep [.c] = none := rfl
-example : tagStep [.a, .a] = some [.b, .c] := rfl
+private theorem pin_10 : tagStep [] = none := rfl
+private theorem pin_11 : tagStep [.a] = none := rfl
+private theorem pin_12 : tagStep [.b] = none := rfl
+private theorem pin_13 : tagStep [.c] = none := rfl
+private theorem pin_14 : tagStep [.a, .a] = some [.b, .c] := rfl
 
 /-- PIN: one step reads the head, deletes TWO symbols, appends the
 head's production at the tail -- on a word whose first two symbols
 differ (the pivot situation of clause (ii)). -/
-example : tagStep [.a, .b, .c] = some [.c, .b, .c] := rfl
+private theorem pin_15 : tagStep [.a, .b, .c] = some [.c, .b, .c] := rfl
 
 /-- PIN: the encoding is a^n. -/
-example : encode 1 = [.a] := rfl
-example : encode 3 = [.a, .a, .a] := rfl
-example : (encode 5).length = 5 := by decide
+private theorem pin_16 : encode 1 = [.a] := rfl
+private theorem pin_17 : encode 3 = [.a, .a, .a] := rfl
+private theorem pin_18 : (encode 5).length = 5 := by decide
 
 /-- PIN: (bc)^k. -/
-example : bcRep 2 = [.b, .c, .b, .c] := rfl
+private theorem pin_19 : bcRep 2 = [.b, .c, .b, .c] := rfl
 
 /-! ## Concrete-run pins: the card's inventories and counts replayed -/
 
 /-- PIN (even segment, n = 2 = 2m, m = 1): T(2) = 1 reached in
 exactly n = 2 steps. -/
-example : run (encode 2) 2 = some (encode 1) := by decide
-example : collatzT 2 = 1 := by decide
+private theorem pin_20 : run (encode 2) 2 = some (encode 1) := by decide
+private theorem pin_21 : collatzT 2 = 1 := by decide
 
 /-- PIN (odd segment, n = 3 = 2m+1, m = 1): the a-phase word
 a^1 (bc)^1 at step 1, the pivot word c (bc)^1 at step m+1 = 2, and
 arrival at a^(T(3)) = a^5 in exactly n+1 = 4 steps. -/
-example : run (encode 3) 1 = some [.a, .b, .c] := by decide
-example : run (encode 3) 2 = some [.c, .b, .c] := by decide
-example : run (encode 3) 4 = some (encode 5) := by decide
-example : collatzT 3 = 5 := by decide
+private theorem pin_22 : run (encode 3) 1 = some [.a, .b, .c] := by decide
+private theorem pin_23 : run (encode 3) 2 = some [.c, .b, .c] := by decide
+private theorem pin_24 : run (encode 3) 4 = some (encode 5) := by decide
+private theorem pin_25 : collatzT 3 = 5 := by decide
 
 /-- PIN (a-phase inventory shape, n = 4): a^2 (bc)^1 after one
 step. -/
-example : run (encode 4) 1 = some (encode 2 ++ bcRep 1) := by decide
+private theorem pin_26 : run (encode 4) 1 = some (encode 2 ++ bcRep 1) := by decide
 
 /-- PIN (composition, n = 3): the T-orbit is 3, 5, 8, 4, 2, 1 --
 r = 5 -- the boundary times are the seg-sums (seg: 4, 6, 8, 4, 2;
 total 24), the halting word is a^1 at time 24, and the run is over
 at 25. -/
-example : collatzT^[5] 3 = 1 := by decide
-example : orbitSteps 3 5 = 24 := by decide
-example : seg 3 = 4 ∧ seg 5 = 6 ∧ seg 8 = 8 ∧ seg 4 = 4 ∧ seg 2 = 2 := by
+private theorem pin_27 : collatzT^[5] 3 = 1 := by decide
+private theorem pin_28 : orbitSteps 3 5 = 24 := by decide
+private theorem pin_29 : seg 3 = 4 ∧ seg 5 = 6 ∧ seg 8 = 8 ∧ seg 4 = 4 ∧ seg 2 = 2 := by
   decide
-example : run (encode 3) 24 = some (encode 1) := by decide
-example : run (encode 3) 25 = none := by decide
+private theorem pin_30 : run (encode 3) 24 = some (encode 1) := by decide
+private theorem pin_31 : run (encode 3) 25 = none := by decide
 
 /-- PIN (halting witness): `HaltsFrom` holds at a^3 through the
 time-24 configuration. -/
-example : HaltsFrom (encode 3) :=
+private theorem pin_32 : HaltsFrom (encode 3) :=
   ⟨24, encode 1, by decide, by show (encode 1).length < 2; decide⟩
 
 /-- PIN (the two orbit conventions diverge in step counts but agree
 on reaching 1): from n = 7 the shortcut orbit reaches 1 in 11
 iterates, the charter orbit in 16 -- clause (iv)'s content in
 miniature. -/
-example : collatzT^[11] 7 = 1 := by decide
-example : collatzC^[16] 7 = 1 := by decide
+private theorem pin_33 : collatzT^[11] 7 = 1 := by decide
+private theorem pin_34 : collatzC^[16] 7 = 1 := by decide
 
 /-- PIN (the maps at odd/even sample points, against Core). -/
-example : collatzT 7 = 11 := by decide
-example : collatzC 7 = 22 := by decide
-example : collatzC 22 = 11 := by decide
+private theorem pin_35 : collatzT 7 = 11 := by decide
+private theorem pin_36 : collatzC 7 = 22 := by decide
+private theorem pin_37 : collatzC 22 = 11 := by decide
 
 /-! ## Vocabulary pins: non-vacuity on both sides -/
 
 /-- PIN: `Halted` holds exactly below length 2. -/
-example : Halted (encode 1) := by show (encode 1).length < 2; decide
-example : ¬ Halted (encode 2) := by
+private theorem pin_38 : Halted (encode 1) := by show (encode 1).length < 2; decide
+private theorem pin_39 : ¬ Halted (encode 2) := by
   show ¬ (encode 2).length < 2; decide
 
 /-- PIN: `PureA` holds on a^5 and fails on a word containing b. -/
-example : PureA (encode 5) := ⟨5, by omega, rfl⟩
-example : ¬ PureA [.a, .b] := not_pureA_of_mem_b (by simp)
+private theorem pin_40 : PureA (encode 5) := ⟨5, by omega, rfl⟩
+private theorem pin_41 : ¬ PureA [.a, .b] := not_pureA_of_mem_b (by simp)
 
 /-! ## Junk-value pins (documented above) -/
 
-example : seg 0 = 0 := by decide
-example : seg 1 = 2 := by decide
-example : encode 0 = [] := rfl
+private theorem pin_42 : seg 0 = 0 := by decide
+private theorem pin_43 : seg 1 = 2 := by decide
+private theorem pin_44 : encode 0 = [] := rfl
 
 end Collatz.L17

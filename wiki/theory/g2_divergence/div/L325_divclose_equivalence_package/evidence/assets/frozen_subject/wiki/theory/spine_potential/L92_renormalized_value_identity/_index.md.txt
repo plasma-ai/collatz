@@ -1,0 +1,24 @@
+---
+id: L92
+statement: |
+  Let Syr_{a,b}(n) = (an + b)/2^{v(n)} on odd n, a and b odd,
+  v(n) = v2(an + b). Along an orbit x_0, x_1, ... write v_j for the
+  j-th block valuation, e_p = v_0 + ... + v_{p-1} (e_0 = 0), and
+  R_j = a^j/2^{e_j} (exact rational; R_0 = 1). Then: (i) the
+  renormalized value y_j = x_j/R_j = x_j 2^{e_j}/a^j satisfies
+  exactly y_p = x_0 + (b/a) sum_{j<p} R_j^{-1}; (i') exactly
+  2^{e_p} x_p = a^p x_0 prod_{j<p} (1 + b/(a x_j)). For
+  (a,b) = (3,1) and x_0 > 0, call a prefix of p blocks level-W
+  marginal when R_j lies in [6^{-W}, 6^{W}] for every j <= p (W a
+  nonnegative real; comparisons are rational for integer W, and the
+  half-integer band is decided exactly by comparing squares, both
+  sides positive). Then: (ii)
+  x_0 + p 6^{-W}/3 <= y_p <= x_0 + p 6^{W}/3, and hence
+  6^{-W}(x_0 + p 6^{-W}/3) <= x_p <= 6^{W}(x_0 + p 6^{W}/3); (iii)
+  sum_{j<p} 1/x_j <= sum_{j<p} 1/(6^{-W}(x_0 + j 6^{-W}/3)).
+  Consequently an orbit that is level-W marginal forever diverges,
+  at exactly linear rate; and no cycle stays in any fixed band [map:
+  Syr]
+---
+
+<!-- Preparer's extraction of wiki/theory/spine_potential/L92_renormalized_value_identity/_index.md at the pinned revision: the id and statement front-matter fields only. -->

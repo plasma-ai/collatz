@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
-updated: 2026-10-07T21:29:31Z
+updated: 2026-11-25T07:28:20Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads
@@ -47,9 +47,10 @@ approximation of the ghost. Tier 0.
 Baker, abc-size and x2x3 repulsion channels are killed at their
 interfaces; so, for L568's every-rung target, is the Artin reservoir
 (claimed unconditionally only as a thin supply by an unrefereed
-preprint, claims checked, proofs not verified; density only under
-GRH), barred by L73 (vi) from E-odd, k-even rungs; abc-radical,
-p-adic two-log and effective S-unit counting stay live, bridges named.
+preprint, claims checked, proofs unverified; density needs
+Kummer-field RH), barred by L73 (vi) from E-odd, k-even rungs;
+abc-radical, p-adic two-log and effective S-unit counting stay live,
+bridges named.
 Never a Collatz reduction.
 
 [[research/spine_potential/reaching_one_iff_kills_l315/leads/coset_minimum_descent_sufficiency/_index|coset_minimum_descent_sufficiency/]]: Tier-0 sufficiency lead.  The orbit-free condition K_cmd asks every

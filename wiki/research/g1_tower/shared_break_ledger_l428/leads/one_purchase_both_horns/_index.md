@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:51:48Z
+updated: 2026-10-31T22:10:48Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/one_purchase_both_horns
@@ -92,11 +92,12 @@ fence (clause d2) prices each funded window at ~ (13/5) eps L3 N pre-banked
 bits at its own start]] and [[theory/g1_tower/L380_theorem_nd/_index|L380's
 deep-arrival rate 861 A_2 > 285 O with the (v,m) price atlas]];
 [[theory/wall/wallb/d1/L242_cascade_or_descend/_index|L242's moving-window
-carrier, priced afresh at each start]] and
-[[theory/wall/wallb/d1/L304_end_to_end_map/_index|L304's exhibit-grade premise
-d1l5_1, the finite anchored dip carrier on the deep-top face]] are the
-recorded discharges. The chain's addition: the converted floors of Links
-1-3 are the rate law's arithmetic leg.
+carrier, priced afresh at each start]] is the recorded discharge, and
+[[theory/wall/wallb/d1/L304_end_to_end_map/_index|L304's H1 horn reduces, by
+its AF(ii) proof of the finite anchored dip carrier (the d1l5_1 scoping
+record), to the deep-top face]] that the law would govern. The chain's
+addition: the converted floors of Links 1-3 are the rate law's arithmetic
+leg.
 
 *Link 5 (break crossing).*
 [[theory/g0_cycles/L351_spine_hover_root_kills/_index|L351's twin-flow

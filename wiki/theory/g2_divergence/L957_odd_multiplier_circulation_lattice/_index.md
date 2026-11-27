@@ -25,9 +25,10 @@ statement: |
   stated boundary balance and connectivity. [map: binary multiplication]
 status: proved
 tier: 0
+lean: Collatz.L957.claim
 depends_on: []
 created: 2026-10-21T11:55:37Z
-updated: 2026-10-21T11:55:37Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g2_divergence/L957_odd_multiplier_circulation_lattice
@@ -60,9 +61,13 @@ infeasibility certificate is a premise.
 
 ## Standing
 
-Proved, tier 0: author-recorded by Plasma AI. Signed lattice freedom
-alone does not supply a Collatz orbit, a termination rank, or a
-divergence exclusion.
+Proved, tier 0: author-recorded by Plasma AI. The declaration named in
+the `lean:` field, `Collatz.L957.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins are retained and no
+independent whole-statement fidelity audit is retained, so the tier
+stays as recorded (tier 0). Signed lattice freedom alone does not supply
+a Collatz orbit, a termination rank, or a divergence exclusion.
 
 ## Roadmap
 

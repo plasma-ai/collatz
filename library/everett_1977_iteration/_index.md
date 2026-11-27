@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-31T20:58:55Z
 ---
 
 # Everett (1977): Iteration of the number-theoretic function
@@ -175,6 +175,19 @@ none as a proof dependency.
   machinery. Theorem 1 supports each of these at the finite level: one
   residue class modulo 2^N per length-N word, every word realized, and the
   affine form of the N-th iterate.
+  [[../wiki/theory/g1_tower/L379_break_rewrite_dissolved/_proof|L379's
+  LEMMA L-dagger, the realization of anchor words with prescribed
+  deficits, is Theorem 1 with its affine iterate law read in anchor
+  coordinates]] (section 7 of that proof); L379 cites the theorem for
+  attribution only and proves the lemma itself, so it is not a consumer.
+  [[../wiki/theory/models_computation/pair_trace/L6000_finite_prefix_reciprocal_bound/_index|L6000's
+  finite-prefix census]],
+  [[../wiki/theory/models_computation/pair_trace/L10429_ordered_pair_energy/_index|L10429's
+  ordinary sources]] and
+  [[../wiki/theory/models_computation/pair_trace/L7778_realizer_harmonic_transport/_index|L7778's
+  realizer lifts]] re-derive the finite bijection in their own proofs and
+  credit this theorem, with Terras's, for attribution only, so none of them
+  is a consumer.
   [[../wiki/theory/g2_divergence/div/L582_finite_word_convergent_completion/_index|L582's
   survey debt]] lists this paper among the parity-vector completion
   literature: the paper contains no completion-to-a-power-of-two

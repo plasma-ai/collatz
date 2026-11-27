@@ -1,0 +1,11 @@
+# Frozen premises
+
+These three statements are explicit inputs, not subjects of this pass.
+Read their exact statement fields and the following standing rows.
+Any use outside those statements is a proof obligation of the target.
+
+| L2310 | [cluster content reduction](wiki/theory/g0_cycles/L2310_cluster_content_reduction/_index.md) | g0_cycles | proved | 0 |  |
+| L2317 | [parity separated block sources](wiki/theory/g0_cycles/L2317_parity_separated_block_sources/_index.md) | g0_cycles | proved | 0 |  |
+| L2319 | [wide height scaled margin](wiki/theory/g0_cycles/L2319_wide_height_scaled_margin/_index.md) | g0_cycles | proved | 0 |  |
+
+The published Matveev corollary is a separate imported premise. Its proof is not commissioned for reconstruction. The target's substitutions and nonvanishing are in scope.

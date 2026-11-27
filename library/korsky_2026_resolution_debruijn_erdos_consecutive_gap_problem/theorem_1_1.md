@@ -8,7 +8,7 @@ desc: |
   resolution of the mean-normalized de Bruijn–Erdős conjecture, unrefereed
   and unreviewed.
 created: 2026-09-28T03:00:00Z
-updated: 2026-10-07T20:33:22Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -63,7 +63,7 @@ Standing: claimed, unreviewed.
 
 ## Proof pointer
 
-The ratio assertion is proved in Section 5 (p. 9) from Proposition 3.1
+The ratio assertion is argued in Section 5 (p. 9) from Proposition 3.1
 (p. 6) and Lemma 4.2 (p. 8): if the ratio stayed below $1+C/r$ with
 $C<A=(\log r)/100$, the normalized span error would be at most $A$ (display
 (2.1)); the cyclic-walk comparison of Lemma 2.1 (p. 4), iterated in
@@ -76,7 +76,7 @@ derived from Larcher's proof, forces at least $\frac1{16}\log\lfloor S\rfloor$;
 as $\log\lfloor S\rfloor=\frac12\log r-O(\log\log r)$, this needs
 $\frac3{100}\ge\frac1{32}-o(1)$, false for large $r$.
 
-The two one-sided assertions are proved in Section 8 (p. 15) from
+The two one-sided assertions are argued in Section 8 (p. 15) from
 Proposition 6.4 (p. 12) and Lemma 7.2 (p. 13): under
 either eventual hypothesis $nM_n^{(r)}-r\le A$ or $r-nm_n^{(r)}\le A$
 (display (6.1)), the identity that the $r$-spans average $r/n$ turns the
@@ -106,7 +106,7 @@ input was checked here.
   $\Lambda_r$, $\lambda_r$, $\mu_r$ over all sequences equal those over
   distinct sequences is not settled in the sources read; the theorem's scope
   is the distinct-point family.
-- The theorem proves the mean-normalized reading of the 1949 conjecture,
+- The theorem claims the mean-normalized reading of the 1949 conjecture,
   $\Lambda_r-r\to\infty$ and $r-\lambda_r\to\infty$, not the note's
   literal first two expressions $r(\Lambda_r-1)$ and $r(1-\lambda_r)$,
   which are defective (see the

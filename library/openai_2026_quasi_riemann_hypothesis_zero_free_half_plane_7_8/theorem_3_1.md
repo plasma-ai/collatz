@@ -4,7 +4,8 @@ title: "Theorem 3.1: the 11/12 half-plane, first stage of the main theorem"
 desc: |
   Part I's claim: no finite-order Hecke L-function over Q(sqrt(-3)) and no
   Dirichlet L-function has a zero in Re s > 11/12, the starting hypothesis
-  of Part II. Claims checked only.
+  of Part II. Claims checked only. Its Dirichlet part holds at
+  Re s > 1/2 by the Riemann hypothesis for Dirichlet L-functions.
 created: 2026-10-06T23:57:54Z
 updated: 2026-10-08T01:29:58Z
 ---
@@ -44,6 +45,16 @@ is described by the release as a different proof of this boundary.
 Proposition 2.1 and Proposition 11.3 were read clause by clause in the TeX
 source; Part I's proof (pp. 10--85) was read for structure only and no step
 was checked. Nothing here is independently reviewed.
+
+**What the theorem gives.** The Riemann hypothesis for Dirichlet
+$L$-functions,
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|a theorem by the 2026 Lean proof]],
+gives the Dirichlet and zeta half of Theorem 3.1 with
+$\operatorname{Re}s>1/2$ in place of $11/12$, and the Hecke half for the
+characters $\chi\circ N$. For the Hecke characters of $F$ not of that form
+the half-plane stays the manuscript's unreviewed claim. The
+[[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/theorem_1_1|Theorem 1.1 page]]
+gives the deduction, which is made here and is not independently reviewed.
 
 ## Proof pointer
 

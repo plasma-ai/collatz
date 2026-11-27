@@ -2,10 +2,10 @@
 name: adamczewski_2026_erdos126/logarithmic_kernel
 title: Conditional negativity of the logarithmic sum kernel
 desc: |
-  Proves that the logarithm of a sum of two positive coordinates defines
+  States that the logarithm of a sum of two positive coordinates defines
   a conditionally negative semidefinite kernel.
 created: 2026-09-05T05:03:38Z
-updated: 2026-10-08T14:43:08Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***

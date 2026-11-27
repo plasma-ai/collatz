@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-12T23:13:55Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # OpenAI (2026): Prime predecessors with an even number of prime factors
@@ -106,11 +106,11 @@ filed at
 [[openai_2026_poisson_dirichlet_law_prime_predecessors/_index|the Poisson--Dirichlet card]],
 is the third member; neither manuscript cites the other. That manuscript states
 the long prime polynomial and logarithmic-phase estimates, in the same ranges as
-Lemmas 3.1 and 3.3 here, as its Lemmas 2.3 and 2.4, and proves them in its own
-Appendix A. The release holds no other dated version of this manuscript, and its
-history file records no change to it. Outside the family, the release's
-Artin-conjecture manuscript, *Primitive roots for every admissible integer
-base* (October 4, 2026), filed at
+Lemmas 3.1 and 3.3 here, as its Lemmas 2.3 and 2.4, and gives its proofs of
+them in its own Appendix A. The release holds no other dated version of this
+manuscript, and its history file records no change to it. Outside the
+family, the release's Artin-conjecture manuscript, *Primitive roots for every
+admissible integer base* (October 4, 2026), filed at
 [[openai_2026_primitive_roots_every_admissible_integer_base/_index|the Artin card]],
 lists this manuscript as its reference [22] with the note "Section 3,
 especially Lemmas 3.1 and 3.3". Its three citations all sit in the proof of
@@ -131,12 +131,14 @@ Proposition 2.1, read clause by clause in the release's TeX source
 `pre:primes` at lines 24--40; `build/sections/02-long-prime.tex`, labels
 `lp:prime-polynomial` at lines 8--21 and `lp:log-phase` at lines 185--197); the
 statements of Theorems 4.1, 6.1 and 7.1 and of the lemmas numbered 3.2,
-3.4--3.6, 5.1--5.3 and 8.1--8.9 were read as statements; all proofs were read
-for their structure only and no step was checked; nothing here is independently
-reviewed. The citing passages of the Artin manuscript were read in its TeX
-source at the same revision (`sections/08-type-ii.tex` lines 321--536,
-`sections/12-construction.tex` lines 83--127, where Lemma 12.1 invokes the proof
-of Proposition 10.3, and `references.tex` lines 148--153). No search was made
+3.4--3.6, 5.1--5.3 and 8.1--8.9 were read as statements; the proofs of
+Theorem 7.1 (pp. 33--36), of Lemmas 3.4--3.6 and of Lemma 3.1 (pp. 8--11) were
+read only for the inputs they use, and the other proofs for their structure
+only; no step was checked; nothing here is independently reviewed. The citing
+passages of the Artin manuscript were read in its TeX source at the same
+revision (`sections/08-type-ii.tex` lines 321--536, `sections/12-construction.tex`
+lines 83--127, where Lemma 12.1 invokes the proof of Proposition 10.3, and
+`references.tex` lines 148--153). No search was made
 for earlier results on the parity of $\Omega(p-1)$.
 
 ## Contents
@@ -170,7 +172,10 @@ counter numbered within sections, and the printed page numbers are the PDF's.
   forms of S's Section 2 (Proposition 2.2 is its Theorem 2.3 and Lemmas
   2.5--2.6, Proposition 2.3 its Lemma 2.7), and Lemma 2.4 (smooth separation
   of variables by Fourier inversion), an elementary version of S's Lemma 2.8
-  proved here.
+  argued in the manuscript. Since no Dirichlet $L$-function has a real zero
+  in $(1/2,1)$, the corpus reads the Siegel--Walfisz constants of
+  Proposition 2.1 as effectively computable in principle; the paragraph on
+  effectivity after this list gives the reading and what it leaves open.
 - Section 3, A long prime polynomial (pp. 4--11). States
   [[openai_2026_prime_predecessors_even_number_prime_factors/lemma_3_1|Lemma 3.1]]
   (p. 4). Lemma 3.2 (p. 5): a Vinogradov mean-value bound uniform in the
@@ -218,7 +223,7 @@ counter numbered within sections, and the printed page numbers are the PDF's.
   group-prime factors, so $A(u)>0$ forces $\Omega(u)$ odd and $\Omega(2u)$
   even ((5.5), p. 23). Lemma 5.1 bounds the group part's tail; Lemma 5.2
   (p. 24) gives the total mass $X_A\asymp(x/L)H_QH_P\gg xL^{-C_A}$; Lemma 5.3
-  (p. 25) shows that $u$ with $2u$ not squarefree carry $o(X_A/L)$.
+  (p. 25) states that $u$ with $2u$ not squarefree carry $o(X_A/L)$.
 - Section 6, Bilinear distribution (pp. 26--33). Theorem 6.1 (p. 26), the
   Type II estimate: for $mn=2u+1$ with $m,n$ in dyadic ranges inside
   $[x^{b_*},x^{1-b_*}]$, bounded-by-$L^C$ coefficients, and the $m$
@@ -252,9 +257,35 @@ counter numbered within sections, and the printed page numbers are the PDF's.
   Lichtman (arXiv:2211.09641v1), S, and Wooley (2012).
 
 The manuscript flags nothing as numerical, computer-assisted or conditional;
-it asserts no effective threshold for $x$, and its Siegel--Walfisz inputs may
-have ineffective constants. The release folder holds only the README, the PDF
-and the TeX build directory; there is no `verification/` folder.
+it asserts no effective threshold for $x$, and it says that the constants of
+its Siegel--Walfisz inputs need not be effective. The release folder holds
+only the README, the PDF and the TeX build directory; there is no
+`verification/` folder.
+
+**Effectivity.** Proposition 2.1 (p. 2) is the manuscript's one stated source
+of ineffective constants. The proof of Theorem 7.1 applies the classical
+Siegel--Walfisz estimate, which it cites to S and which Proposition 2.1
+records, to the primitive characters of conductor $1<f\le2L^K$ (p. 35), and
+notes that this use "includes possible exceptional real characters"
+(p. 36). These are Dirichlet characters, and the only
+obstruction to computing the constants is a possible real zero near $1$ of
+the $L$-function of a real character, which Siegel's theorem bounds
+ineffectively. No Dirichlet $L$-function has a real zero in $(1/2,1)$, by
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the Lean proof of the Riemann hypothesis for Dirichlet L-functions]],
+so Proposition 2.1 holds with constants that are effectively computable in
+principle. The proof of Lemma 3.1, one of the three inputs the Artin
+manuscript takes (with Lemma 3.3 and Proposition 2.1's Siegel--Walfisz
+estimate), involves no real zero: the zero-free strip of Lemma 3.6 (p. 10)
+behind it lies at heights $1\le|\operatorname{Im}s|\le x^3$. Whether the
+threshold for $x$ in Theorem 1.1 is then effectively computable in principle
+cannot be told from what was read. The manuscript imports from S without
+proof the transference and ideal-kernel results of its Propositions 4.2 and
+4.3 (pp. 13--14) and the block sieve and proxy estimates of its Lemmas 8.1
+and 8.2 (pp. 36--37). S's proofs, whose own Siegel--Walfisz input
+[[openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/_index|the weighted-dilation card]]
+records, would have to be read for any other ineffective argument. No
+explicit value is computed here, and this is the corpus's reading of the
+proof, not independently reviewed.
 
 ## Bears on
 

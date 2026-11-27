@@ -7,7 +7,7 @@ desc: |
   enclose a Farey fraction of denominator below 6/x or are more than
   nx(1/12 - o(1)) places apart in the sequence.
 created: 2026-10-08T15:25:14Z
-updated: 2026-10-08T15:25:14Z
+updated: 2026-10-31T21:29:19Z
 ---
 
 ***
@@ -62,8 +62,8 @@ The proof of Theorem 2 and its Lemmas 2--6; Lemma 4 is F. Dress,
 
 ## Bears on
 
-Weak Farey-sequence context for the open cycle statement
-[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]],
-as the
+Weak Farey-sequence context for the cycle statement
+[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]]
+(proved at reviewed tier 1), as the
 [[doorn_2025_improved_bounds_mayer_erdos_phenomenon_similarly/_index|source digest]]
 explains; no claim consumes it.

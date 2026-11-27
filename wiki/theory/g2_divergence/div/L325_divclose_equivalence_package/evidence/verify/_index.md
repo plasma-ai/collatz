@@ -1,18 +1,20 @@
 ---
 name: theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify
 desc: |
-  Independent verification records for L325: refutation_review_2/ holds
-  the second fresh-context refutation-charge whole-claim review, of the
-  statement as corrected on 2026-10-07 -- the reviewer's report (verdict
-  refutation-failed) and the separate grader's grade (PASS; the tier-1
-  acceptance) -- the record the card's tier 1 cites; refutation_review/
-  holds the first, as of 2026-09-18, which warranted the statement as it
-  stood before 2026-10-07; beside them, the earlier log-bracket leg main.py
-  and the kernel_correspondence note, neither a tier record.
+  Independent verification records for L325: refutation_review_3/ holds
+  the third fresh-context refutation-charge whole-claim review, of the
+  statement as frozen at 2026-11-11T00:26:38Z with the base time of (e)
+  fixed -- the reviewer's report (verdict refutation-failed), the separate
+  grader's grade (PASS; the tier-1 acceptance) and an earlier VOID grade of
+  the same record -- the record the card's tier 1 cites; refutation_review_2/
+  and refutation_review/ hold the second and the first, of the statement as
+  it stood on 2026-10-07 and on 2026-09-18, each graded PASS for that text;
+  beside them, the earlier log-bracket leg main.py and the
+  kernel_correspondence note, neither a tier record.
 tags: []
 sources: []
 created: 2026-07-24T04:30:00Z
-updated: 2026-10-07T22:08:35Z
+updated: 2026-11-11T03:04:35Z
 ---
 
 # theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify
@@ -42,19 +44,38 @@ before 2026-10-07.
 corrected on 2026-10-07: the reviewer's report (Opus 5.5; verdict
 refutation-failed, four wording findings) and the separate grader's grade
 (Opus 5.5; PASS, the tier-1 acceptance with s_0 of (e) read as fixed, tier
-2 declined), with the reviewer's legs and the grader's spot-check; the
-record L325's tier 1 cites.
+2 declined), with the reviewer's legs and the grader's spot-check; it
+does not warrant the statement as repaired after it.
+
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review_3/_index|refutation_review_3/]]: Third refutation-charge whole-claim review of L325, of the statement as
+frozen at 2026-11-11T00:26:38Z with the base time of (e) fixed: the
+reviewer's report (Claude Opus 5.5; verdict refutation-failed, five
+findings, none a counterexample or an unproved load-bearing step) with
+its 28 independent checks and its sealed rerun of the author evidence,
+the separate grader's grade (Claude Opus 5.5; PASS, the tier-1
+acceptance L325's tier 1 cites, x_{s_0} and x_k in (e) read as T-clock
+values, the Scope paragraph's tame-face exclusion outside it) with its
+checks, and an earlier VOID grade made before the report was filed.
 
 ***
 
-The verification lane for L325. `refutation_review_2/` is the record of the
-second graded fresh-context review of the whole statement, as corrected on
-2026-10-07, with its proof and author evidence; its filing page names the
-subject by date and paths, states the filing facts and the grade's rulings on
-the three disclosed exposures, and describes each file. Its grade's PASS is
-the tier-1 acceptance of the current statement, read with the base time s_0
-of (e) fixed; the card records that tier citing the grade and asserts none of
-its own. `refutation_review/` is the record of the first graded fresh-context
+The verification lane for L325. `refutation_review_3/` is the record of the
+third graded fresh-context review of the whole statement, as frozen at
+2026-11-11T00:26:38Z with the base time of (e) fixed, with its proof and author
+evidence; its filing page names the subject by time and paths and its snapshot
+under `evidence/assets/frozen_subject/`, states the filing facts, the grade's
+scope, conditions and rulings on the disclosed exposures, and the earlier VOID
+grade of the same record, and describes each file. Its grade's PASS is the
+tier-1 acceptance of the current statement, reading x_{s_0} and x_k in (e) as
+T-clock values, with the Scope paragraph's tame-face exclusion outside it; the
+card records that tier citing the grade and asserts none of its own.
+`refutation_review_2/` is the record of the second graded fresh-context review
+of the whole statement, as corrected on 2026-10-07, with its proof and author
+evidence; its filing page names the subject by date and paths, states the
+filing facts and the grade's rulings on the three disclosed exposures, and
+describes each file. Its grade's PASS was the tier-1 acceptance of that text,
+read with the base time s_0 of (e) fixed, and it does not warrant the repaired
+statement. `refutation_review/` is the record of the first graded fresh-context
 review of the whole statement, proof and author evidence as they stood on
 2026-09-18; its filing page names the
 subject by date and paths, quotes the verdict and the grade, identifies the
@@ -63,7 +84,7 @@ the report read them and as the live ledger reads them at filing, discloses
 the extraction's redactions, gives the rerun line of each leg with the exit
 codes observed, and says which reviewed text changed after the review and
 how. Its grade's PASS was the tier-1 acceptance of the statement as it stood
-before 2026-10-07, and it does not warrant the corrected statement. The two
+before 2026-10-07, and it warrants neither later statement. The two
 files beside those records predate them and confer no tier:
 `main.py` is the retained harness of an earlier fresh-context review whose
 report and grade were not retained, and `kernel_correspondence.md` is the

@@ -1,0 +1,15 @@
+independent_check.py: exit 0; output identical to filed: True
+  ALL CHECKS PASS (28 checks)
+rerun_sealed.py --quick: exit 0
+  sealed: removed 1 checkout root(s) from sys.path
+  ALL CHECKS PASS (8 checks)
+  sealed: tools from extraction: True
+  sealed: modules outside extraction and interpreter paths: []
+rerun_sealed.py full: exit 0
+  sealed: removed 1 checkout root(s) from sys.path
+  ALL CHECKS PASS (8 checks)
+  sealed: tools from extraction: True
+  sealed: modules outside extraction and interpreter paths: []
+sealed reruns: output identical to filed: True
+PASS: reviewer programs rerun and match the filed outputs
+exit 0

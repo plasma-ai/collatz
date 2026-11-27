@@ -34,9 +34,10 @@ statement: |
   of common evaluation zeros preserves the formal contact line.
 status: proved
 tier: 0
+lean: Collatz.L944.claim
 depends_on: []
 created: 2026-10-21T22:35:48Z
-updated: 2026-10-21T22:35:48Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # Uniform coefficient envelopes fail on complete binary contact lines
@@ -88,7 +89,12 @@ finite checks.
 ## Current standing
 
 Proved, tier 0: author-recorded mathematics by Plasma AI.
-No independent review, grade or formal verification is claimed.
+The declaration named in the `lean:` field, `Collatz.L944.claim`,
+exists in the Lean corpus and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity
+audit of that declaration are retained, and no independent review
+or grade is claimed, so the card stays author-recorded (tier 0).
 The arbitrary binary supplier and L527 remain open.
 
 ## Roadmap

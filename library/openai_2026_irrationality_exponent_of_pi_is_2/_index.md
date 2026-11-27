@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-08T13:38:09Z
+updated: 2026-11-25T08:37:39Z
 ---
 
 # OpenAI (2026): The irrationality exponent of π is 2
@@ -91,11 +91,11 @@ thresholds depending only on these data and the earlier weights, not on
 the interpolation points, the map sending a polynomial in
 `Y, X_1, ..., X_m` of `W`-degree at most `H`, `W = (w_0, ..., w_m)`, to its
 jets of `V`-weight below `H`, `V = (v_0, w_1/theta, ..., w_m/theta)`, at
-`K` centres `(1, c_{j1}, ..., c_{jm})` along `Y = 1 + t`,
+`K` centers `(1, c_{j1}, ..., c_{jm})` along `Y = 1 + t`,
 `X_i = c_{ji} + u_i + log(1 + t)` is surjective for all sufficiently large,
-sufficiently divisible `H`, provided the centres' `X_i`-coordinates are
+sufficiently divisible `H`, provided the centers' `X_i`-coordinates are
 pairwise distinct for each `i`. Supposing some fixed `nu > 2` admits
-approximations `|pi - p_i/q_i| <= q_i^(-nu)` with unbounded `q_i`, the centres
+approximations `|pi - p_i/q_i| <= q_i^(-nu)` with unbounded `q_i`, the centers
 `c_{ji} = 2 i j p_i/q_i` approximate the periods `2 pi i j` of the
 exponential function. A nonzero full-row minor of the
 interpolation matrix is bounded below by clearing denominators to a
@@ -120,10 +120,12 @@ in `log 2` and `log 3`; its threshold `Q(nu)` is not effective; it gives no
 and 5/2. The depth law of the G1 tower consumes an effective measure
 `|log2(3) - p/q| > 1/(kappa q^mu)` with every constant in print; this paper
 supplies no such triple `(mu, kappa, q0)` and nothing about `log 2` and
-`log 3`. Whether its construction, whose centres approximate the points where
-`e^z = 1`, yields any exponent for `log2(3)`, even an ineffective one, is not
-addressed in the paper and is recorded as an open question on the ledger
-linked below. The manuscript is an unrefereed release preprint. The release's
+`log 3`. Whether its construction, whose centers approximate the points where
+`e^z = 1`, yields any exponent for `log2(3)` is not addressed in the paper; a
+two-torus version of it is claimed to give one:
+[[chudnovsky_2026_irrationality_exponents_logarithmic_numbers/theorem_11_1|Chudnovsky's
+Theorem 11.1]] states `mu(log2(3)) <= 3`, with no constant or threshold
+computed. The manuscript is an unrefereed release preprint. The release's
 Lean documentation for it describes a formalization of the exponent-two
 statement, with the Flint-Hills consequence outside its scope; that
 development is not held here, the build recorded below covers Theorem 1.1
@@ -150,7 +152,7 @@ development does not state.
 ## Bears on
 
 **Bears on.**
-[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|The L328 source ledger, where this paper is recorded as a non-source for the effective measure the depth law needs and the open log2(3) question is filed]]
+[[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|The L328 source ledger, where this paper is recorded as a non-source for the effective measure the depth law needs and the log2(3) question is filed with a claimed answer]]
 is the one real edge: the depth law
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328, which turns Rhin's 1987 Proposition into the explicit measure 1/(360 q^14.3) and prices its u = 1 kill at X_f >= 2^295]]
 is not sharpened by it, and no corpus claim consumes Theorem 1.1.

@@ -26,9 +26,10 @@ statement: |
   strictly greater than 2^(K-3).
 status: proved
 tier: 0
+lean: Collatz.L763.claim
 depends_on: []
 created: 2026-10-20T21:31:09Z
-updated: 2026-10-20T21:31:09Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g1_tower/L763_single_defect_window_exit
@@ -66,7 +67,12 @@ symbolically; the finite checks are not a word census.
 ## Current standing
 
 Proved, tier 0: an author-recorded result by Plasma AI.
-No independent verification is asserted.
+No independent verification is asserted. The declaration named in
+the `lean:` field, `Collatz.L763.claim`, exists in the Lean corpus
+and passes the axiom audit (propext, Classical.choice, Quot.sound;
+no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the card stays author-recorded (tier 0).
 
 ## Roadmap
 

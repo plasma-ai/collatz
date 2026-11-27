@@ -3,7 +3,8 @@ name: fan_2025_maximal_order_shifted_prime_divisor_function/theorem_1_1
 title: "Theorem 1.1: maximal order of the shifted-prime divisor function"
 desc: |
   Proves the unconditional 0.6736 log 2 lower bound and the golden-ratio
-  lower bound under GRH.
+  lower bound under the Riemann hypothesis for Dirichlet L-functions, a
+  theorem, so both hold.
 created: 2026-09-05T08:30:00Z
 updated: 2026-10-08T14:17:34Z
 ---
@@ -43,6 +44,18 @@ $$
 $$
 
 The $o(1)$ is along the constructed sequence of integers.
+
+**Standing of the second bound.** The paper's GRH, as its introduction
+defines it, is the Riemann hypothesis for Dirichlet $L$-functions, which is
+a theorem:
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the 2026 Lean proof]]
+proves it for every modulus and every character. The second bound therefore
+holds without the hypothesis, on the paper's proof. This transfer is the
+corpus's own reading and is not independently reviewed. The GRH branch below uses
+the hypothesis only through the prime number theorem in progressions of the
+[[fan_2025_maximal_order_shifted_prime_divisor_function/grh_divisor_family|divisor-family page]];
+its classical deduction from the hypothesis is external, cited by the paper
+to Montgomery and Vaughan, and was not read here.
 
 ## Common size estimates
 
@@ -197,7 +210,8 @@ $$
 
 for infinitely many $n$, without GRH. $\square$
 
-**External dependency boundary.** The GRH progression theorem and the three
+**External dependency boundary.** The progression theorem under the
+Riemann hypothesis for Dirichlet $L$-functions and the three
 unconditional analytic inputs are identified on the linked construction
 pages; standard prime-number-theorem and divisor estimates are displayed
 above. All representation, concentration, exceptional-conductor deletion,

@@ -1,0 +1,19 @@
+OK	extract	blob=True	sizes=True	body=True	wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_index.extract.md
+OK	verbatim	blob=True	sizes=True	body=True	lean/Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Statement.lean
+OK	verbatim	blob=True	sizes=True	body=True	lean/Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Proof.lean
+OK	verbatim	blob=True	sizes=True	body=True	lean/Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Constants.lean
+OK	verbatim	blob=True	sizes=True	body=True	lean/Collatz/Core.lean
+OK	verbatim	blob=True	sizes=True	body=True	lean/Collatz/Core/Maps.lean
+OK	verbatim	blob=True	sizes=True	body=True	lean/Collatz/Core/Orbits.lean
+OK	verbatim	blob=True	sizes=True	body=True	lean/Collatz/Core/ParityVec.lean
+OK	verbatim	blob=True	sizes=True	body=True	lean/Collatz/Core/CycleEquation.lean
+OK	extract	blob=True	sizes=True	body=True	lean/Manifest.extract.txt
+OK	verbatim	blob=True	sizes=True	body=True	lean/lean-toolchain
+OK	verbatim	blob=True	sizes=True	body=True	lean/lakefile.toml
+OK	verbatim	blob=True	sizes=True	body=True	lean/lake-manifest.json
+OK	extract	blob=True	sizes=True	body=True	library/mazur_2026_positive_density_log_time/section_8.extract.md
+OK	extract	blob=True	sizes=True	body=True	library/mazur_2026_positive_density_log_time/mazur_2026_positive_density_log_time_v2_1.extract.md
+files on disk not in MANIFEST.tsv: []
+MANIFEST.tsv rows with no file: []
+report.md == returned summary from title line + final newline: True
+failures: 0

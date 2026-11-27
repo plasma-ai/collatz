@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-10-13T12:22:52Z
-updated: 2026-10-13T12:22:52Z
+updated: 2026-11-25T05:30:46Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/sturmian_conjugacy_transcendence
@@ -26,15 +26,31 @@ updated: 2026-10-13T12:22:52Z
 consumed by a claim, and nothing moves standing.
 
 **The deposit.** Elias De Jesús, "Transcendence of the 3x+1 Conjugacy
-Map on Sturmian Words", version 2, Zenodo record
+Map on Sturmian Words", Zenodo concept DOI 10.5281/zenodo.23210794, CC
+BY 4.0, unrefereed. Its Zenodo records are 10.5281/zenodo.23210795
+(2026-10-07),
 [10.5281/zenodo.23241415](https://doi.org/10.5281/zenodo.23241415)
-(concept DOI 10.5281/zenodo.23210794), published 2026-10-08, CC BY
-4.0, 27 pages. It is unrefereed. Version 1 is Zenodo record
-10.5281/zenodo.23210795 of 2026-10-07, and the note's Appendix C says
-version 2 changes nothing mathematical. The note reports Theorem 1.3
-and Corollary 1.4 machine-checked in Lean at the author's repository
-with one axiom, Ridout's theorem; that development was not built
-here.
+(2026-10-08, 27 pages, the version read here), 10.5281/zenodo.23460713
+(2026-10-18) and 10.5281/zenodo.24015456 (2026-11-06). The note's
+Appendix C says that the 2026-10-08 version changes nothing mathematical
+from the first. The same note is posted on Hexagon as
+[hexagon:2611.00108](https://hexagonmath.org/2611.00108v2): version 1 of
+November 4, 2026 (20 pages) and version 2 of November 6, 2026 (21 pages;
+its header gives November 5). It is also on SSRN as
+[10.2139/ssrn.7584439](https://doi.org/10.2139/ssrn.7584439), whose
+Crossref record was created 2026-10-08. The later records' abstracts and
+the Hexagon page, read 2026-11-25, state the same Corollary 1.4 range,
+and the Hexagon page says that AI tools assisted with adversarial
+auditing, literature search, computation and drafting; the later PDFs
+were not read. The note reports Theorem 1.3 and Corollary 1.4
+machine-checked in Lean, with Ridout's theorem as the one assumption, in
+the author's repository innerlightr-wq/number-theory at tag
+sturmian-transcendence-lean-v1.1. Its `lean-toolchain` pins
+`leanprover/lean4:v4.34.0`, outside the range that the advisory of
+2026-08-02 on a Lean 4 kernel soundness defect
+(https://openwall.com/lists/oss-security/2026/08/02/1) states as
+affected (all Lean 4 versions up to and including v4.31.0, with
+nightlies through 2026-07-27). That development was not built here.
 
 **The claim.** Let Φ be the Bernstein–Lagarias conjugacy, which
 [[research/spine_potential/g1_tower_kill_l527/leads/phi_conjugacy_dictionary/_index|the

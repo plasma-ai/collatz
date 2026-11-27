@@ -26,9 +26,10 @@ statement: |
   exceptional roots, no averaging, no convergence input. [map: C]
 status: proved
 tier: 0
+lean: Collatz.L52.claim
 depends_on: [L40]
 created: 2026-07-23T20:35:00Z
-updated: 2026-10-07T22:39:23Z
+updated: 2026-11-06T20:43:05Z
 ---
 
 # theory/g2_divergence/b1/L52_predecessor_floor_sharpened
@@ -61,12 +62,27 @@ counting floor rises from 9/40 = 0.225
 the elementary base rung whose Lemmas A, B, D this proof consumes as
 substrate) to 27/64 = 0.421875, at the price of the constant
 (1/4 -> ~3.74e-3) and of an argument that is certified rather than
-hand-checked. The machinery introduced here — box-closure counts, the
-ray-block recursion, fertile classes mod 9 with min-over-lifts, the
-monotone y-induction, and an exact-rational Perron-style certificate
-at lambda = 2^theta — is the template that the higher rungs L148
-(k = 3, theta = 149/256) and L149 (k = 4, theta = 41/64) instantiate
-at deeper 3-adic levels. Quantifiers are unweakened relative to L40:
+hand-checked. The class system is Krasikov's, re-derived here on C:
+[[../library/krasikov_1989_how_many_numbers/_index|Krasikov 1989, the source of the k = 2 class system --
+attribution and comparison only, not a proof dependency; its card
+reads the statements claims checked and the proofs unread]] defines
+the box-closure counts G(v, x) under the shortcut map T (page 792),
+the infima phi_n^m over the non-cycle roots of a residue class
+(page 794) with their monotonicity (Lemma 3), the mod-9 difference
+inequalities (2.4) of Lemma 4 with the minimum over the three lifts
+(2.5), and solves the n = 2 system by an induction over y in the
+proof of Theorem 1; and the step from a feasible class vector to
+exponential growth (Lemma H) has the shape of
+[[../library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_2_2|Krasikov-Lagarias 2003 Theorem 2.2, the same step for their linear programs --
+consistency only, not a proof dependency; claims checked, proof
+unread]]. This page's own parts are the re-derivation on C
+(C-paths, C-rays, and Lemma F's recursion over any set of ray
+blocks), Step A's seeding at a designated non-cycle child, which
+brings cycle roots in, and the exact-rational certificate at
+lambda = 2^theta with the explicit c_*. That template is what the
+higher rungs L148 (k = 3, theta = 149/256) and L149 (k = 4,
+theta = 41/64) instantiate at deeper 3-adic levels. Quantifiers are
+unweakened relative to L40:
 every root m with 3 nmid m (odd or even, cycle member or not), every
 real x >= m, absolute constants, no convergence input anywhere.
 
@@ -77,19 +93,15 @@ window) of L40's proof page are this argument's elementary substrate
 consumed (the 27/64 floor does not use the 9/40 floor), so the two
 statements stand or fall with the shared lemmas, not with each other.
 
-**Honesty: a repaired defect, disclosed.** An earlier assembly of
-this argument set the y-induction base at [0, smax - alpha] (the
-maximal retardation) instead of [0, smax] (the maximal shift). The
-induction step cannot reach back from the shorter base — the step
-consumes all four certificate terms, which needs the deepest branch
-node (shift 12) inside the box. The defect was caught and fixed
-before this claim was recorded; it moved only the assembled constant
-(candidate ~5.94e-3 -> certified ~3.74e-3, one factor 3^theta) and
-never the exponent, the class vector, or the certificate. The filed
-statement carries the corrected constant. The lesson generalizes to
-every rung: the base interval must cover the maximal SHIFT, and the
-recursion at height y may use only shifts s_i <= y (see the remark
-after Lemma H in [_proof.md](_proof.md)).
+**Induction base.** The y-induction base of Lemma H is [0, smax], the
+maximal SHIFT, not [0, smax - alpha], the maximal retardation. The
+induction step at height y consumes all four certificate terms, and
+Lemma G supplies them only for y > smax, since the deepest branch
+node (shift 12) must lie in the box (Lemma F's s_i <= y); a base
+ending at smax - alpha would leave the step just above it without
+Lemma G. The same holds at every rung: the base interval covers the
+maximal shift, and the recursion at height y uses only shifts
+s_i <= y (see the remark after Lemma H in [_proof.md](_proof.md)).
 
 **Honesty: what is NOT claimed.** 27/64 is not the k = 2 system's
 capacity, let alone the truth. The certified value sits below the
@@ -106,12 +118,27 @@ frontiers and the agreement with gamma_2 are the estimates the
 constant_polish door reports; on the frontier side the retained
 evidence certifies only that this class vector fails at 273/640 and
 28/64. And the true expectation
-for each fixed fertile root is positive density (exponent 1). What
-27/64 buys over the literature ladder is effectivity and scope:
-explicit rational c_*, threshold K = 1 linear in m, charter-map
-native, cycle roots included (the Krasikov-Lagarias infima exclude
-shortcut-map cycle targets; Step A of the proof seats cycle roots
-explicitly). Extensions beyond k = 2 are the ladder's business: k = 3
+for each fixed fertile root is positive density (exponent 1). Nor
+are the root-uniform shape and the linear threshold new at k = 2:
+Krasikov 1989 states on page 792, as what its proof of Theorem 1
+gives, that for every v == 1 or 2 (mod 3) of either parity on no
+T-cycle and every x >= 1, at least c_0 x^{3/7} integers n <= vx
+reach v under T, with c_0 > 0 unspecified and independent of v
+(claims checked, proof unread; the proof records the exponent
+log_2 lambda ~ 0.436 and weakens it to 3/7). As printed the count
+takes steps k >= 1, which leaves v out, and so fails just above
+x = 1 (for v = 7 the least other predecessor is 9); the paper's
+counts |G(v, x)| include v, and this comparison reads the statement
+with v counted. Since Pred_T(v) is contained in Pred_C(v), that is a
+floor of this page's shape, (x/m)^theta for all x >= m, with the
+larger exponent 3/7, for every root m with 3 nmid m on no T-cycle,
+even roots such as 4 included. What 27/64 buys over it is
+effectivity and scope: an explicit certified rational c_*, an exact
+certificate checked end to end, charter-map nativeness, and roots on
+T-cycles included -- 1, 2 and the members of any other T-cycle (the
+Krasikov and Krasikov-Lagarias infima exclude shortcut-map cycle
+targets; Step A of the proof seats cycle roots explicitly).
+Extensions beyond k = 2 are the ladder's business: k = 3
 and k = 4 are filed as
 [[theory/g2_divergence/b1/L148_kl_ladder_rung3/_index|L148]] and
 [[theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149]]; k >= 5 systems
@@ -148,14 +175,20 @@ instantiate deeper]].
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md);
 machine evidence green in quick and full modes. Recorded by its author (tier 0).
+The declaration named in the `lean:` field, `Collatz.L52.claim`, exists in the
+Lean corpus and passes the axiom audit (propext, Classical.choice, Quot.sound;
+no sorry, no native_decide); the Lean proof uses claim L40's ray and
+mod-9 window lemmas. No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the tier
+stays as recorded.
 This card describes a fresh-context refutation review -- the filed statement
 matched digit-for-digit to the registry row (the exact rational c_*,
 theta = 27/64, K = 1, quantifiers unweakened), the depends_on [L40] edge
 confirmed non-circular (proof-level consumption of L40's lemmas, never its
 theorem), every lemma re-derived hostilely (Lemma F's injection/disjointness via
 the forced even descent, Lemma G's term tables by hand for two classes with the
-truncation direction checked, Lemma H's real-y induction with the DECLARED base
-repair scrutinized hardest and found genuinely proved and structurally
+truncation direction checked, Lemma H's real-y induction with the base interval
+[0, smax] scrutinized hardest and found genuinely proved and structurally
 necessary, step A's at-most-one-cycle-child argument including the m = 1 corner,
 and the full exponent arithmetic of steps B-F), both evidence modes green with
 mutation-confirmed teeth (corrupted gamma and corrupted class vector both
@@ -176,8 +209,8 @@ of that review (revision, scope, verdict, grade) is retained.
 
 ## Roadmap
 
-The delivered floor, its disclosed base repair, and the described scrutiny are
-folded into the standing prose. The verification record and the doors:
+The delivered floor and the described scrutiny are folded into the
+standing prose. The verification record and the doors:
 
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
   independent fresh-context refutation review naming its subject revision, paths

@@ -1,0 +1,91 @@
+{
+  "source": 891711488,
+  "lifetime": 18,
+  "smaller_max_lifetime": 14,
+  "last_survivors": [
+    5545023
+  ],
+  "levels": [
+    {
+      "N": 0,
+      "residue_classes": 1,
+      "least": 1
+    },
+    {
+      "N": 1,
+      "residue_classes": 2,
+      "least": 7
+    },
+    {
+      "N": 2,
+      "residue_classes": 4,
+      "least": 7
+    },
+    {
+      "N": 3,
+      "residue_classes": 8,
+      "least": 56
+    },
+    {
+      "N": 4,
+      "residue_classes": 16,
+      "least": 56
+    },
+    {
+      "N": 5,
+      "residue_classes": 32,
+      "least": 1927
+    },
+    {
+      "N": 6,
+      "residue_classes": 64,
+      "least": 3640
+    },
+    {
+      "N": 7,
+      "residue_classes": 128,
+      "least": 9664
+    },
+    {
+      "N": 8,
+      "residue_classes": 256,
+      "least": 63608
+    },
+    {
+      "N": 9,
+      "residue_classes": 512,
+      "least": 198535
+    },
+    {
+      "N": 10,
+      "residue_classes": 830,
+      "least": 2295687
+    },
+    {
+      "N": 11,
+      "residue_classes": 202,
+      "least": 5545023
+    },
+    {
+      "N": 12,
+      "residue_classes": 51,
+      "least": 5545023
+    },
+    {
+      "N": 13,
+      "residue_classes": 12,
+      "least": 5545023
+    },
+    {
+      "N": 14,
+      "residue_classes": 1,
+      "least": 5545023
+    }
+  ],
+  "failed_overheads": [
+    0,
+    1,
+    2,
+    3
+  ]
+}

@@ -58,7 +58,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-10-07T22:43:37Z
+updated: 2026-10-31T21:28:12Z
 ---
 
 # theory/wall/drift/L63_quantified_drift_floor
@@ -72,15 +72,14 @@ packing majorization, with the odd-harmonic rational reduction;
 telescope on the 3n-1 mirror, where the per-odd-step factor
 flips below 1.
 
-[[theory/wall/drift/L63_quantified_drift_floor/evidence/_index|evidence/]]: Machine evidence for L63: the exact identity at every cut of
-long charter rides, the packing cap with its attained tightness
-witness (orbit of 3, C(3) = 128/81), the certified headline cap
-shape P_p^6 <= e^3 k_p on data, the density-edge certificate of
-(iii) at every cut, the odd-harmonic rational reduction, the
-crash certificates with the trivial and
-nontrivial (100)^12 realizers, the corrected 3n-1 mirror floor
-with its attained pure-halving boundary, and a corrupted-data
-probe.
+[[theory/wall/drift/L63_quantified_drift_floor/evidence/_index|evidence/]]: Machine evidence for L63: the exact identity at every cut of long
+charter rides, the packing cap with its tightness witness (orbit of
+3, C(3) = 128/81), the certified headline cap shape
+P_p^6 <= e^3 k_p on data and on the rational cap C(k) to k = 10^4,
+the density-edge certificate of (iii), the odd-harmonic rational
+reduction, the crash certificates with the trivial and nontrivial
+(100)^12 realizers, the corrected 3n-1 mirror floor with its
+attained boundary, and a corrupted-data probe.
 
 ***
 
@@ -104,17 +103,18 @@ door).
 **Conventions.** Everything is stated for the charter map C; step
 counts and discrepancies are C-side (never comparable across maps).
 The identity M_p = 6^{D_p} is the dimensionless form of the window
-multiplier (L44 terrain). Logs are exact reals; every inequality a
-claim depends on carries a rational or integer certificate form, and
-the machine evidence consumes only those forms. The headline cap
-shape E_p <= 1/2 + (1/6) log k_p is what every downstream consumer
-uses; nothing finer is claimed or needed.
+multiplier (L44 terrain). Logs are exact reals; every inequality the
+machine evidence checks carries a rational or integer certificate
+form, and the evidence consumes only those forms; the classical bound
+H_m <= 1 + log m, on which the log form of (ii) rests, is cited, not
+certified. The headline cap shape E_p <= 1/2 + (1/6) log k_p is what
+every downstream consumer uses; nothing finer is claimed or needed.
 
 **Scope.** (i) is an identity for every positive orbit -- no divergence
 hypothesis. (ii)-(iv) consume distinctness only, so they hold verbatim for any
 non-eventually-periodic positive orbit. The squeeze bounds D_p from below only:
-it says nothing about window discrepancy and nothing bounds D_p from above.
-Word-germ realizability is untouched -- and is real: (100)^inf is the full
+it says nothing about window discrepancy and this claim gives no upper bound on
+D_p. Word-germ realizability is untouched -- and is real: (100)^inf is the full
 itinerary of n_0 = 1 (the 1-4-2 cycle), and nontrivial positive realizers of its
 finite prefixes exist at every depth (e.g. n_0 = 2^25 + 1 rides (100)^12
 exactly); the exclusion is of divergent realizations only. The packing is
@@ -134,15 +134,18 @@ realized at finite depth, with the floor holding at every cut as it must); the
 cap (ii) probed on adversarial distinct-value configurations and at the
 small-value seam; the mirror note (v) probed across 3n-1 orbits including the
 pure-halving boundary. All attacks failed, and the review returned structural
-information rather than damage. The cap (ii) is TIGHT: the orbit of 3 has odd
-values {3, 5, 1} -- the three smallest -- so P = C(3) = 128/81 is attained
-exactly; no improvement is possible without a value floor. (The orbit of 3 is
-eventually periodic; its window is distinct until the cycle re-enters, which is
-exactly the per-window hypothesis of (ii) -- the witness attains the cap in
-scope.) The display of (iii) is self-referential in k_p -- legitimately: it is
-equivalent to the certificate 3^{6 k_p} n_0^6 k_p e^3 >= 2^{6 e_p}, integer but
-for the factor e^3, which a rational lower bound decides, and a consumer
-wanting a closed form in p alone iterates it. The log-form
+information rather than damage. The cap (ii) is TIGHT at k_p = 3: the orbit of
+3 has odd values {3, 5, 1} -- the three smallest -- so P = C(3) = 128/81 is
+attained exactly and the cap cannot be lowered there (nor at k_p = 1, where the
+orbit of 1 attains C(1) = 4/3). It is attained at no other k_p >= 1: the value 3
+has only even C-preimages, so a window containing it lies in the orbit of
+3 * 2^a; at k_p = 2 the largest realized value is 64/45 < C(2) = 40/27. (The
+orbit of 3 is eventually periodic; its window is distinct until the cycle
+re-enters, which is exactly the per-window hypothesis of (ii) -- the witness
+attains the cap in scope.) The display of (iii) is self-referential in k_p --
+legitimately: it is equivalent to the certificate 3^{6 k_p} n_0^6 k_p e^3 >=
+2^{6 e_p}, integer but for the factor e^3, which a rational lower bound decides,
+and a consumer wanting a closed form in p alone iterates it. The log-form
 headline constant 1/2 is generous against the rational object: C(k)^6 / k stays
 below 5.62 for all k <= 5000 (attained at k = 1) against e^3 = 20.08..., about
 0.21 nats of room -- the rational cap C(k_p) is the tight object, and downstream
@@ -164,7 +167,8 @@ every crash-stratum exclusion the family grades]].
 **Standing.** Proved at tier 1 (see [_proof.md](_proof.md)). Machine evidence
 green in quick and full modes: the exact identity at every cut of long rides,
 the packing cap with its tightness witness, the certified headline cap
-shape in exact rational form, the odd-harmonic rational reduction, the crash
+shape in exact rational form, the headline constant on the rational cap C(k)
+exactly to k = 10^4, the odd-harmonic rational reduction, the crash
 certificates with the nontrivial realizer, and the mirror floor with its
 attained boundary. The one classical input, the harmonic-integral bound
 H_m <= 1 + log m, is cited, not machine-checked; everything else in the
@@ -188,17 +192,37 @@ proof consumes no ledger row as a premise: `depends_on` is empty, and L44
 (proved, tier 0), L29, L31 and L10 are definitional material (M_p = 6^{D_p}
 follows in one line from 6^alpha = 2), a re-derived aside, a derivation target
 and an unused pointer, so no premise's standing can make this acceptance stale.
-Two minor findings lie outside the statement field and the proof and stay open:
-the `evidence/main.py` docstring calls the cap "unimprovable", but equality
+Two minor findings lie outside the statement field and the proof: the reviewed
+`evidence/main.py` docstring calls the cap "unimprovable", but equality
 P_p = C(k_p) is possible only at k_p in {1, 3}, and at k_p = 2 the largest
-realized value is 64/45 < C(2) = 40/27 (F1); the Scope paragraph's "nothing
-bounds D_p from above" is false read literally, since an odd step of C is
-always followed by a halving, so D_p <= (1/2 - alpha) p + 1/2 (F2). The grade
-permits exactly the repairs listed in the Roadmap, each to be disclosed here as
-a change to reviewed text outside the `statement:` field, with this acceptance
-staying in force; neither is applied yet, and the reviewed text is unchanged
-since its freeze on 2026-10-07. No Lean declaration exists for this claim, so
-tier 2 is not in question.
+realized value is 64/45 < C(2) = 40/27 (F1); the reviewed Scope paragraph's
+"nothing bounds D_p from above" is false read literally, since an odd step of C
+is always followed by a halving, so D_p <= (1/2 - alpha) p + 1/2 (F2). Both are
+repaired exactly as the grade's third condition words them, which leaves this
+acceptance in force. The current text differs from the reviewed text of
+2026-10-07 in these places, none in the `statement:` field or
+[_proof.md](_proof.md): the Scope paragraph reads "and this claim gives no upper
+bound on D_p." in place of "and nothing bounds D_p from above." (F2); docstring
+item 2 of `evidence/main.py` reads "so the cap is attained at k_p = 3 and cannot
+be lowered there." in place of "so the unconditional cap is unimprovable." (F1);
+the Conventions sentence reads "every inequality the machine evidence checks
+carries a rational or integer certificate form, and the evidence consumes only
+those forms; the classical bound H_m <= 1 + log m, on which the log form of (ii)
+rests, is cited, not certified." in place of "every inequality a claim depends
+on carries a rational or integer certificate form, and the machine evidence
+consumes only those forms.", and docstring item 3 calls the density-edge display
+"its certificate ..., integer but for the factor e^3," in place of "its exact
+integer certificate" (the first review's Finding 3); and `evidence/main.py`
+gains one exact leg, C(k)^6 <= LB(e^3) k for every 1 <= k <= 10^4 (10^3 under
+`--quick`), which a constant 1/4 fails at k = 1, so the headline constant 1/2
+has a failing input (the first review's Finding 2), with docstring item 3 and
+the runtime line describing it. The grade does not specify the last two; they
+reword prose and add a check, and touch no statement clause, proof step, input
+or reviewed check -- the first grade calls Findings 2-4 "harness-coverage and
+wording improvements the author may make separately; none changes the reviewed
+mathematics", and the second rules the Conventions point a wording point that
+affects no clause -- so they leave the acceptance in force. No Lean declaration
+exists for this claim, so tier 2 is not in question.
 
 **Earlier record.** The record
 [[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]
@@ -259,22 +283,21 @@ paragraph.
   controls with their transcripts, the grader's spot-check, and the grade
   PASS by a grader distinct from author and reviewer. It does not warrant
   the repaired statement.
-- [ ] The second review's optional repairs, permitted by its grade exactly
-  as worded and each to be disclosed on the standing line when made: in the
-  `evidence/main.py` docstring, replace "so the unconditional cap is
-  unimprovable." with "so the cap is attained at k_p = 3 and cannot be
-  lowered there." (F1); in the Scope paragraph, replace "and nothing bounds
-  D_p from above." with "and this claim gives no upper bound on D_p." (F2).
-- [ ] The first review's non-blocking suggestions, each an edit to a
-  reviewed byte to be disclosed on the standing line when made: give the
-  evidence an exact leg C(k)^6 <= LB(e^3) k over 1 <= k <= 10^4 so the
-  headline constant has a failing input (Finding 2); narrow the Conventions
-  sentence on certificate forms and the "exact integer certificate" wording
-  in `evidence/_index.md` and `main.py` (Finding 3); drop the o(1) from the
-  (iv) slope constant in `_proof.md` (Finding 4).
+- [x] The second review's optional repairs, made exactly as its grade
+  words them and disclosed on the standing line: in the `evidence/main.py`
+  docstring, "so the unconditional cap is unimprovable." reads "so the cap
+  is attained at k_p = 3 and cannot be lowered there." (F1); in the Scope
+  paragraph, "and nothing bounds D_p from above." reads "and this claim
+  gives no upper bound on D_p." (F2).
+- [ ] The first review's remaining non-blocking suggestion, an edit to a
+  reviewed byte to be disclosed on the standing line when made: drop the
+  o(1) from the (iv) slope constant in `_proof.md` (Finding 4). Its
+  Findings 2 (the exact leg C(k)^6 <= LB(e^3) k to k = 10^4) and 3 (the
+  certificate-form wording of the Conventions sentence, `evidence/_index.md`
+  and `main.py`) are made and disclosed on the standing line.
 - [x] Machine evidence green in quick and full modes; the cap (ii) is
-  tight (the orbit of 3 attains C(3) = 128/81 exactly), and the mirror
-  boundary (v) stands as qualified.
+  attained at k_p = 3 (the orbit of 3 attains C(3) = 128/81 exactly), and
+  the mirror boundary (v) stands as qualified.
 - [x] The super-logarithmic strengthening the proof already buys is
   landed as [[theory/wall/drift/L111_superlog_crash_exclusion/_index|L111]].
 - [ ]

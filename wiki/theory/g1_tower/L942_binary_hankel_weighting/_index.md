@@ -52,9 +52,10 @@ statement: |
   q=2^(floor(log_2 D)-2)/D throughout this counterfamily.
 status: proved
 tier: 0
+lean: Collatz.L942.claim
 depends_on: []
 created: 2026-10-21T20:32:53Z
-updated: 2026-10-21T20:32:53Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g1_tower/L942_binary_hankel_weighting
@@ -115,8 +116,12 @@ retained family parameters; it does not use a cached search.
 
 Proved, tier 0: author-recorded mathematics by Plasma AI.
 The proof and executable controls have author checks only.
-No independent review, grade, Lean verification or resolution
-of L527 is asserted.
+The declaration named in the `lean:` field, `Collatz.L942.claim`,
+exists in the Lean corpus and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity
+audit of that declaration are retained, so the tier stays 0.
+No independent review, grade or resolution of L527 is asserted.
 
 ## Roadmap
 

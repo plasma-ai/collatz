@@ -15,7 +15,7 @@ license:
   rozier_2017_lower_bound_hypothesis_arxiv_v4.pdf: reserved
   rozier_2017_lower_bound_hypothesis_journal.pdf: reserved
 created: 2026-09-09T18:03:29Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-11-10T22:11:42Z
 ---
 
 # Rozier (2017): the 3x+1 problem, a lower bound hypothesis
@@ -152,11 +152,18 @@ logarithms b_k^{-1} in base 1/2 modulo 3^k (page 22). Section 6.2's
 numerics (c(n_{85,56}) = 0.865…) support "the idea that LBH may hold
 with C near 1" (page 22).
 
-The corpus consumes the paper at research standing; the one theory
-mention,
+The corpus consumes the paper at research standing, and its three theory
+mentions import nothing:
 [[../wiki/theory/spine_potential/L609_lifetime_occupancy_density/_index|L609]]'s
-survey of the published frontier, names LBH as conjectural and imports
-nothing.
+survey of the published frontier names LBH as conjectural;
+[[../wiki/theory/g2_divergence/L980_divergent_occupation_exponent/_index|L980
+names LBH as the conjectural statement that would carry its occupation exponent
+further]]; and
+[[../wiki/theory/g2_divergence/L984_no_odd_density_one_orbit/_index|L984's
+explicit form follows from any weak form of LBH at ones-ratios near one]].
+[[../wiki/research/g2_divergence/growth_ceiling_l984/_index|The growth-ceiling
+research page]] derives that weak-form consequence and sets LBH among L984's
+reformulations.
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_ceiling_reformulation/_index|L527's deficit_ceiling_reformulation route]]
 lists Hypotheses 2.2/2.3, Theorem 2.6, Lemma 6.1 and display (36) as its
 sources, restates LBH as printed, prices the proved zone r ≤ 0.609 of

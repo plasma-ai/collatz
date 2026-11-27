@@ -1,0 +1,10 @@
+| id | claim | area | status | tier | lean |
+| --- | --- | --- | --- | --- | --- |
+| L29 | [divergence dichotomy](theory/wall/foundations/L29_divergence_dichotomy/_index.md) | wall | proved | 1 |  |
+| L328 | [rhin87 effective measure](theory/g1_tower/L328_rhin87_effective_measure/_index.md) | g1_tower | proved | 1 |  |
+| L379 | [break rewrite dissolved](theory/g1_tower/L379_break_rewrite_dissolved/_index.md) | g1_tower | proved | 1 |  |
+| L579 | [bounded recycling exclusion](theory/g1_tower/L579_bounded_recycling_exclusion/_index.md) | g1_tower | proved | 1 |  |
+| L580 | [bounded bank sunit exclusion](theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index.md) | g1_tower | proved | 0 |  |
+| L591 | [linear forms import row](theory/g1_tower/L591_linear_forms_import_row/_index.md) | g1_tower | proved | 0 |  |
+| L595 | [pd pair three log exclusion](theory/g1_tower/L595_pd_pair_three_log_exclusion/_index.md) | g1_tower | proved | 0 |  |
+| L597 | [saturated flat family](theory/g1_tower/L597_saturated_flat_family/_index.md) | g1_tower | proved | 0 |  |

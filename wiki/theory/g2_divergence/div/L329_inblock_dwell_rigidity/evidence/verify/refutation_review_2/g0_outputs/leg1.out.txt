@@ -1,0 +1,12 @@
+  [ok] (a) dichotomy at b_j by boundary algebra, j = 2..400
+  [ok] (a) dichotomy, direct sweep of every odd x, j = 2..14
+  [ok] (b) no-11 and no-222 boundary algebra, j up to 400
+     22 witness (j, x, x1, x2) = (8, 481, 361, 271)
+  [ok] (b) control: an in-block 22 exists, so 222 is the first exclusion
+  [ok] W: bitmask enumeration == transfer count, m <= 20
+  [ok] W(0..7) = 1,2,3,4,5,7,9,12
+  [ok] W(m) = W(m-2) + W(m-3) for m = 4..300
+  [ok] recurrence fails at m = 3 (scope 'm >= 4' is needed)
+  [ok] W(m) <= 2 (4/3)^m as 3^m W(m) <= 2 4^m, m = 0..1000
+  [ok] (b) E_min and E_max are the exact extremes over admissible words, m <= 20
+ALL CHECKS PASS

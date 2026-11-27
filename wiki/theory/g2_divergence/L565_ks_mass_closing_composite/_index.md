@@ -58,7 +58,7 @@ depends_on:
   - L330
   - L343
 created: 2026-07-27T12:52:50Z
-updated: 2026-10-07T22:39:59Z
+updated: 2026-11-11T03:54:09Z
 ---
 
 # theory/g2_divergence/L565_ks_mass_closing_composite
@@ -136,7 +136,9 @@ this subject, L325, changed after it: the Significance and 'Scope
 and later progress' paragraphs of its card body were rewritten to record that
 L683 supplies the reciprocal-sum floor and that L325(e) composes with it to
 exclude the tame face; L325's statement, proof, evidence and tier were
-unchanged by that rewrite, and that report read the earlier text.
+unchanged by that rewrite, and that report read the earlier text. L325's
+statement field has since been repaired, clause (e) now fixing its base time
+s_0, so that report read an earlier statement.
 
 **Three-way clause-(2) adjudication (candidate proof, tier 0).** Give the
 Lemma-ST class priority, and partition its complement by the exact integer

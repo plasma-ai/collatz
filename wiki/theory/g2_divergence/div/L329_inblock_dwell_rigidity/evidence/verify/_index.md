@@ -1,17 +1,17 @@
 ---
 name: theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify
 desc: |
-  Independent verification records for L329: main.py, the harness of an
-  earlier fresh-context adversarial review, kept as a leg without a
-  report (it confers no tier), and refutation_review/, the
-  graded refutation-charge whole-claim review as of 2026-09-18 (verdict
-  refutation-failed; grade PASS, tier 1) with the reviewer's legs, six
-  planted controls and the grader's spot-check; the record the claim's
-  tier 1 cites.
+  Independent verification records for L329: refutation_review_2/, the
+  graded fresh blind refutation-charge review of the statement as frozen
+  at 2026-11-11T00:27:37Z (verdict refutation-failed; grade PASS, the
+  tier-1 acceptance the claim's tier 1 cites); refutation_review/, the
+  graded review of the statement as of 2026-09-18, whose clause (f)
+  wording differs; and main.py, the harness of an earlier fresh-context
+  review, a leg without a report (it confers no tier).
 tags: []
 sources: []
 created: 2026-07-24T04:45:00Z
-updated: 2026-10-03T01:52:11Z
+updated: 2026-11-11T03:04:35Z
 ---
 
 # theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify
@@ -26,26 +26,45 @@ six findings, one a defect in the written (f) proof with its corrected
 argument, none a disproof) with its legs and six planted controls, and
 the separate grader's grade (PASS, tier 1 for L329 as frozen, with
 filing conditions) with its spot-check, both by fresh-context sessions
-identified by role and model; the record of L329's tier-1 standing.
+identified by role and model; tier 1 for that text, not for the
+statement the card carries.
+
+[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review_2/_index|refutation_review_2/]]: Fresh blind refutation-charge whole-claim review of L329 as frozen at
+2026-11-11T00:27:37Z: the reviewer's report (verdict refutation-failed;
+nine findings, none breaking a statement clause or a proof step) with
+its seven legs, the separate grader's grade (PASS, the tier-1 acceptance
+of the frozen statement under two conditions) with its nine checks, and
+the earlier void grade made before the report was filed; both by
+fresh-context sessions named by role and model; no exposure.
 
 ***
 
-**Standing of this folder.** `refutation_review/` is the
-record of the graded fresh-context refutation-charge review of the
-whole statement, proof and author evidence as they stood on
-2026-09-18: the reviewer's report (verdict refutation-failed, six
-findings, none a disproof), the separate grader's grade (PASS, tier 1
-asserted for L329 as frozen at that revision), the reviewer's runnable
-legs, six planted controls and the grader's spot-check. Its filing
-page names the subject by date and paths, quotes the verdict and the
-grade with its conditions, identifies the reviewer and the grader by
-role and model, records the dependency rows as read and as live,
-gives the rerun line and exit code of each leg, states the one
-proof-text correction made at filing, and lists the filing edits.
-That grade is the tier-1 acceptance the card cites; the card asserts
-no tier of its own. `main.py` is the harness of an earlier
-fresh-context adversarial review of L329 of which no report and no
-grade are retained: a leg without a report, which confers no tier.
+**Standing of this folder.** `refutation_review_2/` is the record of the
+graded fresh blind refutation-charge review of the whole claim as frozen at
+2026-11-11T00:27:37Z, the statement with clause (f)'s perturbed-circle-map
+wording, preserved at the claim's `evidence/assets/frozen_subject/`: the
+reviewer's report (verdict refutation-failed; nine findings, none breaking a
+statement clause or a proof step), the separate grader's grade (PASS, the
+tier-1 acceptance of L329 for the frozen statement under two conditions), the
+reviewer's seven runnable legs with their asset, the grader's nine checks with
+their outputs, and an earlier VOID grade made before the report was filed. Its
+filing page names the subject by paths, freeze time and snapshot, quotes the
+verdict, the grade and its rulings, identifies the reviewer and the grader by
+role and model, records the dependency rows as frozen and as live, gives the
+rerun lines and the results at filing, states the four `_proof.md` corrections
+made at filing, and lists the filing edits. That grade is the tier-1
+acceptance the card cites; the card asserts no tier of its own.
+`refutation_review/` is the record of the graded fresh-context
+refutation-charge review of the whole statement, proof and author evidence as
+they stood on 2026-09-18: the reviewer's report (verdict refutation-failed, six
+findings, none a disproof), the separate grader's grade (PASS, tier 1 asserted
+for L329 as frozen at that revision), the reviewer's runnable legs, six planted
+controls and the grader's spot-check. Its subject's clause (f) called the
+letter sequence the width-1 log2-corridor coding of rotation by log2(3) - 1,
+so it is not a review of the statement the card carries and warrants no tier
+for it. `main.py` is the harness of an earlier fresh-context adversarial
+review of L329 of which no report and no grade are retained: a leg without a
+report, which confers no tier.
 
 **Provenance of `main.py`.** Written by the fresh-context verifier of
 that earlier review, delivered as a complete self-contained script

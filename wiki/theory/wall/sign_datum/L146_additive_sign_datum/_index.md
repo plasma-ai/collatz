@@ -105,9 +105,10 @@ statement: |
   definitions]
 status: proved
 tier: 0
+lean: Collatz.L146.claim
 depends_on: []
 created: 2026-07-23T20:15:00Z
-updated: 2026-10-07T16:43:38Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/wall/sign_datum/L146_additive_sign_datum
@@ -334,7 +335,12 @@ consumption in exactly this claim's truth-flip sense]].
 **Standing.** Proved (see [_proof.md](_proof.md)); all proofs are self-contained
 elementary integer arithmetic; no in-tree claim is load-bearing (the q = 3
 shortcut specialization of P3 is the orbit-affine form long used by the cycle
-program, L2, cited for orientation only). Recorded by its author (tier 0). This
+program, L2, cited for orientation only). The declaration named in the
+`lean:` field, `Collatz.L146.claim`, exists in the Lean corpus and passes the
+axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide); no `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained. Recorded by its author
+(tier 0). This
 card describes a fresh-context refutation review that pressed two attack legs
 without refutation — a symbolic re-derivation treating the chain root as an
 indeterminate, under which the P3 display and the P2 cleared law vanish

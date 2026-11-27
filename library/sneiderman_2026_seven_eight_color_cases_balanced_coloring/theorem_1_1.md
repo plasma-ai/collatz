@@ -7,7 +7,7 @@ desc: |
   every eight-coloring of K_65 nine vertices, whose induced edges omit a color
   (Theorems 3.1 and 5.1), by computer-assisted proofs.
 created: 2026-10-08T14:32:26Z
-updated: 2026-10-08T14:32:26Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -74,12 +74,13 @@ forbids.
   target-color edges, and the floors $P_7(57)\ge235$, $P_6(49)\ge206$,
   $P_5(41)\ge177$ and $P_4(33)\ge149$, obtained by importing
   [[sneiderman_2026_seven_eight_color_cases_balanced_coloring/lemma_5_2|Lemma 5.2]]
-  and the computer-assisted floor $P_3(24)\ge106$ (equation (36), proved on
+  and the computer-assisted floor $P_3(24)\ge106$ (equation (36), argued on
   pp. 13--17) into Proposition 2.4, exceed the bounds $232$, $204$, $176$ and
   $148$ of equation (45), forcing four disjoint target $K_8$'s. The degree-five
   branch of (36) rests on one unsatisfiable formula and the degree-eight
-  branch on $861$ core–shell formulas, each reconstructed by a semantic
-  checker and refuted by a checked LRAT proof (§6, pp. 18--19).
+  branch on $861$ core–shell formulas, each, by the paper's account (§6,
+  pp. 18--19), reconstructed by a semantic checker and refuted by a checked
+  LRAT proof.
 
 Section 7 (p. 19) states the trust boundary: the finite checkers do not
 verify the human implication chains, the Kang–Pikhurko theorem, or the

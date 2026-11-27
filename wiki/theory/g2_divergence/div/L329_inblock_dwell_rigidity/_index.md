@@ -62,11 +62,14 @@ statement: |
   2^{-(18/25) j} against block capacity; an individual hover run's
   dwell is NOT bounded here. (f) WORD-LEVEL FENCE: for every j,
   arbitrarily long in-block letter words have nonempty real-interval
-  realizer sets (greedy region-forced induction; the letter sequence
-  is the width-1 log2-corridor coding of rotation by log2(3) - 1),
-  so NO absolute dwell cap holds at word level -- bounded-dwell
-  results must come from integer realizability, which is exactly
-  what (c) prices. GUARD (carried on the claim): sub-L3
+  realizer sets (greedy region-forced induction; the letter sequence is
+  the width-1 log2-corridor coding of the circle map
+  t -> t + (log2 3 - 1) + log2(1 + 2^{-(j+t)}/3) mod 1, t = log2 x - j:
+  a rotation by log2(3) - 1 perturbed at each step by a positive
+  correction of at most log2(1 + 2^{-j}/3), so not an exact rotation
+  coding), so NO absolute dwell cap holds at word level -- bounded-dwell
+  results must come from integer realizability, which is exactly what
+  (c) prices. GUARD (carried on the claim): sub-L3
   strip-language results for full T-orbits (the L320 lane) do NOT
   cap odd-point block dwells -- the odd-only corridor sits at the
   width-L3 Sturmian boundary stratum, where infinite words exist at
@@ -75,10 +78,10 @@ statement: |
   words per the setting above]
 status: proved
 tier: 1
-depends_on:
-  - L325
+lean: Collatz.L329.claim
+depends_on: []
 created: 2026-07-23T23:30:00Z
-updated: 2026-10-07T20:21:18Z
+updated: 2026-11-23T20:33:20Z
 ---
 
 # theory/g2_divergence/div/L329_inblock_dwell_rigidity
@@ -118,10 +121,11 @@ The consumers in this corpus:
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]] (its
 conditional hover kill (e) spends this claim's hover count cap), and the
 run/entry accounting of the program carried on
-[[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]] (consumed
-here for the ambient distinct-values setup; its clause (b) mod-3 lemma is not
-needed in this claim). The run-count law of (c) was later subsumed for large L
-by the subadditive Sturmian-complexity law of
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]] (context
+here: its clause (a) says which orbits meet the distinct-values hypothesis
+this claim states for itself; nothing here consumes L325). The run-count
+law of (c) was later subsumed for large L by the subadditive
+Sturmian-complexity law of
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335]]
 (p_j(m) <= m + 1, superseding this claim's multiplicative W-form for L >= 6 --
 both stand, and a consumer cites the minimum; at seven small (j, L) points the
@@ -166,7 +170,10 @@ door
 [[research/g2_divergence/div/inblock_dwell_rigidity_l329/doors/r2_via_l320_strip_languages/_index|r2_via_l320_strip_languages]]
 records the route it killed. The registry row's per-class count max(1,
 2^{j+1-E}) is kept as stated (safe; the sharp count is max(1, ceil(2^j/2^E)) --
-a factor two finer, unused downstream).
+a factor two finer, unused downstream). Clause (f)'s parenthetical states the
+letter sequence as the width-1 log2-corridor coding of the perturbed circle map,
+a rotation by log2(3) - 1 with a positive per-step correction of at most
+log2(1 + 2^{-j}/3), not as an exact rotation coding.
 
 **Proof shape.** [_proof.md](_proof.md) proves (a) by exact integer
 bracketing (both parities of j for the complement identity), (b) by
@@ -186,71 +193,96 @@ L329 as the rigidity engine of its floor lane: everything the lane
 knows about in-block dwell -- the word language, the Terras pricing,
 the suppression and hover counts, and the loud realizability fence]].
 
-**Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md), with the two declared refinements (the prefix
-form of the pin, which implies the record's same-word form, and the
-kept-as-stated per-class count) named in the statement notes. Tier 1,
-citing the grade of the independent refutation-charge whole-claim
-review retained under
-[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
-as of 2026-09-18 (the statement field, `_proof.md`,
-`evidence/_index.md` and `evidence/main.py`, with L325's statement
-field and the L325 and L329 standing rows) the reviewer
-(fresh-context session, Claude Fable 5.1; `report.md`) ran twelve
-attacks -- the complement identity at both parities, the (b)
-compositions and count bounds, W by a pair-state dynamic program
-against brute enumeration, the per-class count in its own units over
-every odd x in B_j for j <= 20, Lemma T by inverse construction to
-N = 14, the (d) algebra and constants as exact squared rationals, the
-(e) chain to j = 3000, the (f) induction, the orbit-level law on every
-odd seed below 2^13, the author evidence with six planted controls,
-the consumption of L325 and L320, and the statement's edge cases --
-and returned **refutation-failed** with six findings, none a
-disproof; the grader (separately spawned fresh-context session,
-Claude Fable 5.1; `grade.md`) verified the extraction against the
-frozen bytes, reran both evidence modes and the reviewer's legs,
-re-derived clauses (a) to (f) with its own third-route spot-check
-(`grader_spot.py`), graded the report **PASS** and asserted tier 1
-for L329 as frozen on 2026-09-18. No excluded material reached the
-reviewer; the grade records no exposure. This card records that tier
-citing the grade and asserts none of its own. The strongest attack
-succeeded against the written proof, not the statement: the (f)
-greedy induction as reviewed split the real block at the integer
-threshold b_j, where the real threshold is c_j = (2^{j+2}-1)/3
-(c_j - b_j = 1 for even j, 1/3 for odd j), so every nondegenerate
-real interval inside (b_j, c_j) maps below 2^j (witness j = 2:
-(4, 5) -> (13/4, 4)); the report's Finding 1 specified the corrected
-argument (split at c_j; f_1[2^j, c_j) and f_2[c_j, 2^{j+1}) both land
-in [2^j, 2^{j+1})), verified it exactly (Legs E1-E5), and the grade
-re-derived it. Per the grade's first condition the current (f) text
-of `_proof.md` differs from the reviewed text as of 2026-09-18 by
-exactly this correction, and by nothing else; the statement field,
-`evidence/_index.md`, `evidence/main.py` and the rest of `_proof.md`
-are the reviewed bytes. The wording repairs the grade recommends but
-does not require (Lemma T's omitted injectivity case, Finding 2; the
-rotation-coding parenthetical as holding up to o(1) corrections,
-Finding 3; the literal first conjunct of the evidence leg
-"q/(1-q) < 1 via 8 < 9", Finding 5; the "exceptional prefix" wording,
-Finding 6) are not applied and stand as findings on the record page.
-L325 is not load-bearing (Finding 4 and the grade's section 4): the
-only orbit property any step uses is the pairwise-distinct-values
-hypothesis written into the statement, so `depends_on: [L325]` stays
-as ambient context and this tier does not depend on L325's standing.
-The earlier fresh-context harness retained under
+**Standing.** Proved by the self-contained argument in [_proof.md](_proof.md),
+with the two declared refinements (the prefix form of the pin, which implies the
+record's same-word form, and the kept-as-stated per-class count) named in the
+statement notes. L329 stands at tier 1 on the acceptance at
+`evidence/verify/refutation_review_2/grade.md`
+([[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review_2/_index|the
+record]]): a PASS grade by a fresh-context grader (Claude Opus 5.5) on the
+refutation-charge whole-claim review at
+`evidence/verify/refutation_review_2/report.md` by a fresh-context reviewer
+(Claude Opus 5.5), verdict **refutation-failed**. In the grade's words, "This
+PASS grade, on a whole-claim review under a refutation charge with the verdict
+refutation-failed, is the tier-1 acceptance of L329 for the frozen statement."
+The subject is the claim as frozen at 2026-11-11T00:27:37Z, preserved at
+`evidence/assets/frozen_subject/`: the `statement:` field and the scope
+paragraph "What this claim does NOT assert.", `_proof.md`, `evidence/_index.md`
+(without its `verify/` link row), `evidence/main.py`, the three `tools` modules
+it imports, and the statement fields and standing rows of L320 and L325. The
+scope is the whole claim: every clause (a) to (f) with its consequence
+sentences, the GUARD, the scope paragraph, the proof, and the evidence's
+statements about what it checks and how to rerun it. The grade's two
+conditions hold: the acceptance binds the frozen statement, and this card's
+`statement:` field is that field byte for byte (condition 1); the record names
+the snapshot of the reviewed bytes (condition 2). The acceptance holds under the
+readings the grade states in its section 8: in (d), L_0 ranges over positive
+integers; in (f), "not an exact rotation coding" means not a coding of the
+rotation by log2 3 - 1; in the GUARD, "width-L3" is the log2-width of the value
+corridor [2^j, 3 2^j). The stronger or literal readings the report names
+(findings F5 to F7: the inequality at L_0 = -1, "not the coding of any
+rotation", the width in L320's own coordinate) are false, and in the grade's
+words "These are not refutations." No excluded content reached the reviewer,
+and the grade records no exposure; the reviewer returned its report as text and
+the commissioner filed it verbatim, which the grade rules "does not affect the
+record's validity". No ledger row is consumed: L325 and L320 are not
+load-bearing, and the acceptance depends on no premise's tier. The current text
+differs from the reviewed text in `_proof.md` alone, in four places the grade
+specifies, all outside the `statement:` field: the required correction of its
+two evidence pointers (F1), "(evidence check 6)" to "(evidence check 7)" for
+the exact delta instances in (d) and "(evidence check 7)" to
+"(evidence check 8)" for 2^79 < 3^50 in (e); and three sentences made exactly
+as the grade words them, in (d) on the range of L_0 and the case L_0 = 1 (F5),
+in (f) the wrap-count argument that the letter sequence is not a coding of the
+rotation by log2 3 - 1 (F6), and in the guard remark "strips of log2-width w"
+with the window w - (log2 3 - 1) in place of the log2-width-B wording (F7). The
+grade's optional evidence edits for F2 to F4 are not made (Roadmap). The
+declaration named in the `lean:` field, `Collatz.L329.claim`, exists in the Lean
+corpus and passes the axiom audit (propext, Classical.choice, Quot.sound; no
+sorry, no native_decide); no `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, and the tier
+stays as recorded. L335's
+acceptance requires L325 and L329 at tier 1 first, so L329 is promoted to
+tier 1 before L335. The earlier records under
 [[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/_index|evidence/verify/]]
-(`main.py`) is a leg without a report and confers no tier; the
-standing rests on the proof, the evidence, and the filed record.
+examined earlier statement wording and are not reviews of this statement:
+`refutation_review/` is the graded review of the statement as of 2026-09-18,
+whose clause (f) called the letter sequence the width-1 log2-corridor coding of
+rotation by log2(3) - 1 (grade PASS, tier 1 asserted for that text), and
+`main.py` is the harness of an earlier fresh-context review, a leg without a
+report, which confers no tier.
 
 ## Roadmap
 
-- [x] Tier 1: the independent fresh-context refutation-charge review as of
-  2026-09-18, with its report (subject date, paths, scope, verdict,
-  independence section, parts (a)-(e)) and the distinct
-  grader's grade (PASS, tier 1), is retained under
-  `evidence/verify/refutation_review/` with the reviewer's legs,
-  six planted controls and the grader's spot-check; the earlier reviewer
-  harness under `evidence/verify/` is a leg without a report. The (f) proof
-  text carries the one correction the grade's first condition names.
+- [x] An independent fresh-context refutation-charge review as of 2026-09-18,
+  with its report (subject date, paths, scope, verdict, independence section,
+  parts (a)-(e)) and the distinct grader's grade (PASS, tier 1 for that text),
+  is retained under `evidence/verify/refutation_review/` with the reviewer's
+  legs, six planted controls and the grader's spot-check; the earlier reviewer
+  harness under `evidence/verify/` is a leg without a report. `_proof.md`
+  carries the (f) correction the grade's first condition names and the Lemma T
+  sentence its recommended item 4 names. The review covers the statement as it
+  stood then, not the repaired one.
+- [x] The rotation-coding repair (Finding 3): (f) states the coding of the
+  perturbed circle map, in the statement field and in the proof's log-coordinate
+  computation.
+- [x] A fresh blind refutation-charge whole-claim review of the statement as
+  frozen at 2026-11-11T00:27:37Z, with its report (subject, independence, parts
+  (a)-(e), verdict refutation-failed, nine findings, none breaking a statement
+  clause or a proof step) and the distinct grader's grade (PASS, the tier-1
+  acceptance of the frozen statement under two conditions), is retained under
+  `evidence/verify/refutation_review_2/` with the reviewer's seven legs, the
+  grader's checks and the earlier void grade; the frozen subject is preserved
+  under `evidence/assets/frozen_subject/`. `_proof.md` carries the F1 pointer
+  correction the grade requires and its optional F5, F6 and F7 sentences.
+- [ ] The grade's optional evidence edits (F2 to F4): delete from
+  `evidence/main.py` the constant check "q/(1-q) < 1 via 8 < 9", the pin check
+  "reference orbits: same-word entries pinned mod 2^E_min", which has no
+  failing input on the four reference orbits, and the unused `values` set, and
+  rewrite docstring items 6 and 7 as the grade words them (19 and 20 checks).
+  Made exactly as the grade words them and disclosed here, they leave the
+  acceptance in force; a sampled pin check over prefix classes of whole blocks
+  would be a new check that does not touch it.
 - [ ]
   [[research/g2_divergence/div/inblock_dwell_rigidity_l329/doors/multiblock_pinning/_index|multiblock_pinning]]
   (open, reopened from a scope-bounded kill): extend the single-block pin to

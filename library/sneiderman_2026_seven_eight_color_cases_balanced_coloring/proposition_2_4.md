@@ -7,7 +7,7 @@ desc: |
   at most a and clique number at most r − 1 has at least B_r(a,m) edges, for a
   recursively defined B_r; the value +∞ certifies that no such graph exists.
 created: 2026-10-08T14:32:29Z
-updated: 2026-10-08T14:32:29Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -71,9 +71,10 @@ the complement $R_j$ of $j$ disjoint target copies of $K_r$ in $U$, if it
 holds no further $K_r$, lies in $\mathcal F_r(r-1-j,r^2-d-jr)$ and has at
 most $E_{r,d,j}:=M_r-d-\binom d2-j\binom r2$ edges, with
 $M_r=r(r^2+1)/2$; so $B_r(r-1-j,r^2-d-jr)>E_{r,d,j}$ forces another block.
-By the margin tables on p. 7, this forces three blocks when $d\le5$ at $r=7$
-and four when $d\le6$ at $r=8$, contrary to Proposition 2.3; with (6) this
-gives $\delta(G)=6$ for $r=7$ and $\delta(G)=7$ for $r=8$ (22).
+The paper concludes from the margin tables on p. 7 that this forces three
+blocks when $d\le5$ at $r=7$ and four when $d\le6$ at $r=8$, contrary to
+Proposition 2.3, and with (6) that $\delta(G)=6$ for $r=7$ and
+$\delta(G)=7$ for $r=8$ (22).
 
 **Source.** Robert Sneiderman, The seven- and eight-color cases of an
 Erdős–Gyárfás balanced-coloring problem, preprint dated 20 July 2026;

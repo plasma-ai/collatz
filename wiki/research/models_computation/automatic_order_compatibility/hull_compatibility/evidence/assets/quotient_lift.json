@@ -1,0 +1,225 @@
+[
+  {
+    "source": "8603682561161505841641866617534090087183",
+    "target": 1,
+    "word": "ghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+    "backward_exponents": [
+      133
+    ],
+    "G": 1,
+    "native_clock": 139,
+    "P": "81",
+    "D": "696898287454081973172991196020261297061888",
+    "C": "65"
+  },
+  {
+    "source": "8603682561161505841641866617534090087183",
+    "target": 2,
+    "word": "ghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+    "backward_exponents": [
+      132
+    ],
+    "G": 1,
+    "native_clock": 138,
+    "P": "81",
+    "D": "348449143727040986586495598010130648530944",
+    "C": "65"
+  },
+  {
+    "source": "5128194428182545805956045757254415",
+    "target": 5,
+    "word": "ghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+    "backward_exponents": [
+      110
+    ],
+    "G": 1,
+    "native_clock": 116,
+    "P": "81",
+    "D": "83076749736557242056487941267521536",
+    "C": "65"
+  },
+  {
+    "source": "45613285668796575027394015519836586094940709489423",
+    "target": 79,
+    "word": "ghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+    "backward_exponents": [
+      159
+    ],
+    "G": 1,
+    "native_clock": 165,
+    "P": "81",
+    "D": "46768052394588893382517914646921056628989841375232",
+    "C": "65",
+    "first_g": 101,
+    "quotient_before": 0,
+    "quotient_after": 0,
+    "rank_before": [
+      0,
+      0,
+      1
+    ],
+    "rank_after": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "source": "14884064552441684313240537180109530504004578899502534184047403825172012864162393439855106192586991995771171635997215032628861604906846703323681889772725864356109710638851479504042323857394247156469298326115942685800910452583890546887439",
+    "target": 33884033962703,
+    "word": "ghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+    "backward_exponents": [
+      104,
+      87,
+      53,
+      3,
+      103,
+      149,
+      127,
+      113
+    ],
+    "G": 8,
+    "native_clock": 787,
+    "P": "1853020188851841",
+    "D": "813966605576154086191388158047028539690522256142078632860871314912602201882035164980643579207953404631705311351737456109117285358168867807661542486856790777111225290468019355281137486073219485440547487321275219968468108891293513341206528",
+    "C": "40758709144669089075406115673023449831134237871533797030679534596688607339571222990602079803467202460649947238582715965934357853413449887376470420463051371398031145861290491699590837344910022490717297199985",
+    "first_g": 42884480484047,
+    "quotient_before": 0,
+    "quotient_after": 0,
+    "rank_before": [
+      0,
+      0,
+      0
+    ],
+    "rank_after": [
+      0,
+      34346322809551,
+      3
+    ],
+    "exact_repair_clock": {
+      "incoming_2B": 9,
+      "B": 8,
+      "gB": 7,
+      "exit": 0
+    },
+    "longer_zero_tails": [
+      {
+        "source": "413776960321819616004834991832958515185567926862366443831979803224789365885752387909132180881930399636640397183304156792818260086555301802507904291615519524201630431140065914541080694238911095714136306005745265377524758097751264025997638292869516047",
+        "target": 33884033962703,
+        "word": "ghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+        "backward_exponents": [
+          104,
+          87,
+          53,
+          3,
+          103,
+          149,
+          127,
+          113,
+          45
+        ],
+        "G": 9,
+        "native_clock": 838,
+        "P": "150094635296999121",
+        "D": "1832889850782397517082802171755189663406191307018921761884252780947908096342585866198098193012776216027479008590015982084761399088452696108828481666660133095712823955710669574545075280734654641679682560526831695838459555430831205351382962374814354898944",
+        "C": "91780453658017068650846038122314463427070931366902396409856922615429526149788582232645565470722617233690984602055881242467430334816074718415066861823682054204945108966387699786974286565943027255347907162631139386775690945",
+        "zero_tail_margin": 12
+      },
+      {
+        "source": "171957142894867206692009171245774935405697001668625611692547426568254719162486118167796195414939713648516979266960304538371759410718905281666178819938390921448500229648423511793765880652353445113262703792661069864559303492511167413415629911683162236346272094245817674621732305408160719778690635485836089246468049679",
+        "target": 33884033962703,
+        "word": "ghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+        "backward_exponents": [
+          104,
+          87,
+          53,
+          3,
+          103,
+          149,
+          127,
+          113,
+          45,
+          97,
+          29,
+          93
+        ],
+        "G": 12,
+        "native_clock": 1075,
+        "P": "79766443076872509863361",
+        "D": "404804506614621236704990693437834614099113299528284236713802716054860679135990693783920767402874248990374155728633623822779617474771586953734026799881477019843034848553132722728933815484186432682479535356945490137124014966849385397236206711298319112681620113024717539104666829230461005064372655017292012526615415482186989568",
+        "C": "20270253143711998087135035532568965096494486200671385861841148098065350241071266855288280647245795795229538593592044200343338393870767211137923655765638977827930504902977318001305208321017217356230337892319928247528301782833314724878850150390227963401146643432528235929065403185559352712171185",
+        "zero_tail_margin": 31
+      },
+      {
+        "source": "135037676148552983168130252855247787889441243219868553272137722555069668196904683434556644493245905549510922906262129334962256956394728379470703749984257326933209504072032501471007859945143274698615433454833939726115197525826779094715310210986145294965542585762344166865343720019792233821845225950941861577481119132530498324987476536895473883375971362021140296748427178696135880966273138422911018633969140262745378989884558559474417994953518646837204546507624504624588521877993437495857538991724484222069253633681837562987792906262173871766659836041038771531580080264318163157434026324686250034602680478424497830853266808460556519795728878351",
+        "target": 33884033962703,
+        "word": "ghhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+        "backward_exponents": [
+          104,
+          87,
+          53,
+          3,
+          103,
+          149,
+          127,
+          113,
+          45,
+          97,
+          29,
+          93,
+          129,
+          29,
+          109,
+          71,
+          91,
+          51,
+          105,
+          119,
+          151,
+          131,
+          77,
+          27
+        ],
+        "G": 24,
+        "native_clock": 2237,
+        "P": "6362685441135942358474828762538534230890216321",
+        "D": "25357141861591027780556925472529986216512078977578988833101403768262382856893309131528016295590304538686339465762348294356102013903960105653306044215534431661197583784652245241103759550885138810308198403622002349972536325808212274529005199638894894233634829454841942940538275989818631442318693895550571352383983044352533464224967753810355908904432815924423135938123159873161786754589409927914676529511016804717696728543890872838441436718132490050130661915469764960007530508547508355939412423697968660808267906450197299828842524654509982406805247671099661276906503815493744988302682717245704872853899646239966296147432107036818745953916541562332493248515380458322861827817472",
+        "C": "1269738049198144716947772453738154247252118302418059735668556004572291604313431227461442508931045894637507203519483299854795732053270056224441551645171287208085736867518369820928381377022981381615885665034157981284065470528420322873459185403887614695393552566986252882228111739685760289933036787181237634979886310722093685422524210194966872252593037750403989640116080068316316024388785996296865769758900821636878976343408916099680372318188319544352321783718458014961108309612260808623688586605377872498573947844694686683762646431932808985736109478598726071606207851023831729588140388622410235381022961422985247312610974449278364701120855980145",
+        "zero_tail_margin": 107
+      }
+    ]
+  },
+  {
+    "source": "21209301848996271831862145001848528180584526455078612035409990178295323377681194719248201342231970959463761674833328758221020570440437279863182752634220055267834649749883893115169633219077590933870560017934399009189775130802326032150804137394989992719",
+    "target": 42884480484047,
+    "word": "ghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+    "backward_exponents": [
+      54,
+      19,
+      161,
+      103,
+      121,
+      131,
+      61,
+      139
+    ],
+    "G": 8,
+    "native_clock": 837,
+    "P": "1853020188851841",
+    "D": "916444925391198758541401085877594831703095653509460880942126390473954048171292933099049096506388108013739504295007991042380699544226348054414240833330066547856411977855334787272537640367327320839841280263415847919229777715415602675691481187407177449472",
+    "C": "51667926837227736843699925183908775027290741166014514704103525258042460496391604908330194106667616360475696017861467946623203688676065494498655747000247967864450081053249426396188709527794728656324306316252702931958413740249335884827505",
+    "first_g": 54275670612623,
+    "quotient_before": 0,
+    "quotient_after": 0,
+    "rank_before": [
+      0,
+      34346322809551,
+      3
+    ],
+    "rank_after": [
+      0,
+      34346322809551,
+      2
+    ]
+  }
+]

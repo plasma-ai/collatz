@@ -1,0 +1,178 @@
+[
+  {
+    "map": "collatz",
+    "seed": 27,
+    "m": 8,
+    "metric": "coefficient",
+    "target": [
+      1,
+      4
+    ],
+    "minimum": "8829321044323095"
+  },
+  {
+    "map": "collatz",
+    "seed": 27,
+    "m": 8,
+    "metric": "full_source",
+    "target": [
+      1,
+      4
+    ],
+    "minimum": "777882095813091674798195803839/70368744177664"
+  },
+  {
+    "map": "collatz",
+    "seed": 77671,
+    "m": 4,
+    "metric": "coefficient",
+    "target": [
+      1,
+      53400
+    ],
+    "minimum": "1213929725969646"
+  },
+  {
+    "map": "collatz",
+    "seed": 77671,
+    "m": 4,
+    "metric": "full_source",
+    "target": [
+      1,
+      53400
+    ],
+    "minimum": "128482279704905482975437009/68719476736"
+  },
+  {
+    "map": "collatz",
+    "seed": 77671,
+    "m": 4,
+    "metric": "coefficient",
+    "target": [
+      27,
+      8
+    ],
+    "minimum": "218843796293928"
+  },
+  {
+    "map": "collatz",
+    "seed": 77671,
+    "m": 4,
+    "metric": "full_source",
+    "target": [
+      27,
+      8
+    ],
+    "minimum": "202078429267623553440959067/549755813888"
+  },
+  {
+    "map": "collatz",
+    "seed": 77671,
+    "m": 8,
+    "metric": "coefficient",
+    "target": [
+      1,
+      53400
+    ],
+    "minimum": "9902960709678595477044"
+  },
+  {
+    "map": "collatz",
+    "seed": 77671,
+    "m": 8,
+    "metric": "full_source",
+    "target": [
+      1,
+      53400
+    ],
+    "minimum": "33369916408761114638342478969897568659435/2305843009213693952"
+  },
+  {
+    "map": "collatz",
+    "seed": 77671,
+    "m": 8,
+    "metric": "coefficient",
+    "target": [
+      27,
+      8
+    ],
+    "minimum": "2024851345391221837947"
+  },
+  {
+    "map": "collatz",
+    "seed": 77671,
+    "m": 8,
+    "metric": "full_source",
+    "target": [
+      27,
+      8
+    ],
+    "minimum": "13612266823841818294101805334309010697935/4611686018427387904"
+  },
+  {
+    "map": "V",
+    "seed": 27,
+    "m": 2,
+    "metric": "coefficient",
+    "target": [
+      1,
+      5
+    ],
+    "minimum": "8496009"
+  },
+  {
+    "map": "V",
+    "seed": 27,
+    "m": 2,
+    "metric": "full_source",
+    "target": [
+      1,
+      5
+    ],
+    "minimum": "5755716513/512"
+  },
+  {
+    "map": "V",
+    "seed": 27,
+    "m": 4,
+    "metric": "coefficient",
+    "target": [
+      1,
+      5
+    ],
+    "minimum": "168405182047521513"
+  },
+  {
+    "map": "V",
+    "seed": 27,
+    "m": 4,
+    "metric": "full_source",
+    "target": [
+      1,
+      5
+    ],
+    "minimum": "929122719695966487734793/4194304"
+  },
+  {
+    "map": "V",
+    "seed": 27,
+    "m": 8,
+    "metric": "coefficient",
+    "target": [
+      1,
+      5
+    ],
+    "minimum": "4116508917234753601460472605971086460455"
+  },
+  {
+    "map": "V",
+    "seed": 27,
+    "m": 8,
+    "metric": "full_source",
+    "target": [
+      1,
+      5
+    ],
+    "minimum": "102970458419254115634967765097293625748139454313098163/17592186044416"
+  }
+]

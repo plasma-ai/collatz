@@ -1,0 +1,80 @@
+{
+ "rationality_control": [
+  {
+   "N": 8,
+   "terminal": 41,
+   "partial_E": "3935/2187"
+  },
+  {
+   "N": 16,
+   "terminal": 1065,
+   "partial_E": "8916373/4782969"
+  },
+  {
+   "N": 32,
+   "terminal": 699912,
+   "partial_E": "128119884580679/68630377364883"
+  },
+  {
+   "N": 64,
+   "terminal": 301970036318,
+   "partial_E": "2136680157594412085809166500607/1144561273430837494885949696427"
+  }
+ ],
+ "admission_counterexamples": [
+  {
+   "N": 2,
+   "digit": 0,
+   "source": 64
+  },
+  {
+   "N": 2,
+   "digit": 1,
+   "source": 63
+  },
+  {
+   "N": 4,
+   "digit": 0,
+   "source": 4096
+  },
+  {
+   "N": 4,
+   "digit": 1,
+   "source": 4095
+  },
+  {
+   "N": 8,
+   "digit": 0,
+   "source": 16777216
+  },
+  {
+   "N": 8,
+   "digit": 1,
+   "source": 16777215
+  },
+  {
+   "N": 16,
+   "digit": 0,
+   "source": 281474976710656
+  },
+  {
+   "N": 16,
+   "digit": 1,
+   "source": 281474976710655
+  }
+ ],
+ "padded_recurrence_admission": {
+  "digits": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0
+  ],
+  "Z0": 4111872,
+  "original_m": 8223739
+ }
+}

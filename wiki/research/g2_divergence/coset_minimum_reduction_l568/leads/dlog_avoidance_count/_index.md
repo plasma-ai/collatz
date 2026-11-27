@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-10-07T22:33:21Z
+updated: 2026-11-25T07:28:20Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count
@@ -75,14 +75,69 @@ zero-density statement for dlogs in short anchored windows.
 **Upgrade:** persistent index caps make E explicit. **Kill:** if
 ord/D^theta degrades along rungs, the counts trivialize.
 
+**The Riemann hypothesis for Dirichlet L-functions does not supply
+the bridge through one bound for every character.**  That hypothesis
+is a theorem
+([[../library/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the
+Lean proof of the Riemann hypothesis for every Dirichlet L-function,
+the theorem this paragraph weighs against the bridge]]), and a route
+through the window's character expansion with one bound for every
+nonprincipal character cannot certify a short window.  A window of `W`
+consecutive offsets of a coset `a<2>` mod `D`, with `W` at most the
+order `P` of 2, is not a subgroup and has no `L`-function.  Such a
+route expands the window into the characters mod `D`, whose
+coefficients are `chi-bar(a)/phi(D)` times geometric sums in
+`chi-bar(2)`, and inserts
+bounds for the character sums `S_chi(y)` over `[1, y]` that hold for
+every nonprincipal character alike.  For any one such bound and any
+`y <= (D - 1)/2`, orthogonality over the characters mod `D` puts the
+bound at least at `(c(y) (phi(D) - c(y)) / (phi(D) - 1))^{1/2}`, where
+`c(y)` counts the `n <= y` prime to `D`.  Evaluating the expansion at
+a point of the window, where the window's indicator is 1 and the
+principal coefficient is `W/phi(D)`, puts the total size of the
+nonprincipal coefficients at least at `1 - W/phi(D)`, while the main
+term is `W c(y)/phi(D)`.  So once
+`W^2 (phi(D) - 1) <= (phi(D) - W)^2`, about `W <= phi(D)^{1/2}`, the
+error bound is at least the main term at every such `y`, and main term
+plus error bound is never below 1, so no window is ever certified
+empty.  The Zone-II windows have `W <= rho_k`, and
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/import_triviality_frontier/_index|the
+import-triviality frontier's evidence, which checks this window bound
+at each rung]] finds that `rho_k` and `2 log2 D` both meet it at six
+rungs, from 17 against 81 at `(19,12)` to 218 against about `2.4e21`
+at `(149,94)`; a window longer than about `phi(D)^{1/2}` is not
+covered.  This deduction is the corpus's own and is not independently
+reviewed.  With the theorem's own per-character bound,
+`y^{1/2} D^{o(1)}`, a window count is controlled only for `y` of order
+`(D/W)^2`, up to logarithmic and `D^{o(1)}` factors, which exceeds `D`
+for such `W`.  The barrier binds only arguments that bound the
+nonprincipal terms of the window's expansion one at a time by a bound
+valid for every character mod `D`.
+The zero-density statement the bridge asks for concerns dlogs in
+windows; it shares only its name with zero-density estimates for the
+zeros of `L`-functions.
+
 **Sign-site.** Thinner than the transport routes but placeable: the
 counted objects are the run-closing carry artifacts of the digit
 ledger at the conductor.
 
 **Library note.** The
-conditional-routes market under L315 aims its GRH-ARTIN row at this lead;
-that row assumed Hooley's GRH only to obtain a reservoir of primes with
-ord_p(2) = p - 1. The release preprint
+conditional-routes market under L315 aims its GRH-ARTIN row at this lead
+(the label recalls Hooley's conditional proof of Artin's conjecture);
+that row assumed Hooley's hypothesis, the Riemann hypothesis for the
+Dedekind zeta functions of the Kummer fields Q(zeta_k, 2^(1/k)) with k
+squarefree (as Moree's survey, arXiv:math/0412262v2, § 5, states it;
+[[../library/moree_2012_artin_primitive_root_conjecture_survey/equation_9|the
+library page for the survey's equation (9), Hooley's theorem, records
+that statement]]),
+only to obtain a reservoir of primes with ord_p(2) = p - 1. The Riemann
+hypothesis for Dirichlet L-functions, a theorem
+([[../library/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the
+Lean proof, which settles Hooley's hypothesis only where the Kummer
+field is abelian]]), gives it only for k = 1 and k = 2, whose fields Q
+and Q(sqrt 2) are abelian; for every k with an odd prime factor l the
+field contains Q(zeta_l, 2^(1/l)), which is not abelian over Q, and
+there the hypothesis stays open. The release preprint
 [[../library/openai_2026_primitive_roots_every_admissible_integer_base/_index|OpenAI (2026), primitive roots for every admissible integer base]]
 claims that reservoir unconditionally, with at least c x/(log x)^2 primes
 in every large open dyadic interval (x, 2x) (an unrefereed manuscript;

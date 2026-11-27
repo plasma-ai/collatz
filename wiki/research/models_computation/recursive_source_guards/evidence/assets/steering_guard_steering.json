@@ -1,0 +1,618 @@
+{
+  "grid_states": 4025,
+  "retained_profile_states": 152,
+  "max_profile_steering_length": 1392,
+  "positive_native_replays": 26,
+  "reset_steering": {
+    "state": [
+      2,
+      127
+    ],
+    "source": "1010101000001",
+    "companion": "0001010000100",
+    "length": 13,
+    "bound": 75
+  },
+  "corridors": [
+    {
+      "edges": 1,
+      "gap": 2,
+      "final_length": 8,
+      "k_residue": 95,
+      "k_bits": 7,
+      "source": "01000001",
+      "companion": "01011100",
+      "source_map": [
+        9,
+        134,
+        256
+      ],
+      "companion_map": [
+        81,
+        206,
+        256
+      ],
+      "rows": [
+        {
+          "edge": 0,
+          "prefix_length": 3,
+          "start_state": [
+            -2,
+            -1
+          ],
+          "steering": {
+            "state": [
+              -2,
+              -1
+            ],
+            "source": "00001",
+            "companion": "11100",
+            "length": 5,
+            "bound": 45
+          },
+          "source": "01000001",
+          "companion": "01011100",
+          "length": 8,
+          "k_residue": 95,
+          "k_bits": 7,
+          "source_map": [
+            9,
+            134,
+            256
+          ],
+          "companion_map": [
+            81,
+            206,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "edges": 2,
+      "gap": 4,
+      "final_length": 23,
+      "k_residue": 2771935,
+      "k_bits": 22,
+      "source": "01000001100000000000001",
+      "companion": "01001100001000011001100",
+      "source_map": [
+        81,
+        4196278,
+        8388608
+      ],
+      "companion_map": [
+        6561,
+        4202758,
+        8388608
+      ],
+      "rows": [
+        {
+          "edge": 0,
+          "prefix_length": 3,
+          "start_state": [
+            -2,
+            -1
+          ],
+          "steering": {
+            "state": [
+              -2,
+              -1
+            ],
+            "source": "00001",
+            "companion": "11100",
+            "length": 5,
+            "bound": 45
+          },
+          "source": "01000001",
+          "companion": "01011100",
+          "length": 8,
+          "k_residue": 95,
+          "k_bits": 7,
+          "source_map": [
+            9,
+            134,
+            256
+          ],
+          "companion_map": [
+            81,
+            206,
+            256
+          ]
+        },
+        {
+          "edge": 1,
+          "prefix_length": 9,
+          "start_state": [
+            -4,
+            10
+          ],
+          "steering": {
+            "state": [
+              -4,
+              10
+            ],
+            "source": "00000000000001",
+            "companion": "01000011001100",
+            "length": 14,
+            "bound": 91
+          },
+          "source": "01011100100000000000001",
+          "companion": "01001100001000011001100",
+          "length": 23,
+          "k_residue": 2771935,
+          "k_bits": 22,
+          "source_map": [
+            729,
+            4196926,
+            8388608
+          ],
+          "companion_map": [
+            6561,
+            4202758,
+            8388608
+          ]
+        }
+      ]
+    },
+    {
+      "edges": 3,
+      "gap": 6,
+      "final_length": 29,
+      "k_residue": 267013087,
+      "k_bits": 28,
+      "source": "01000001100000000000001101100",
+      "companion": "01010011000101111011001000001",
+      "source_map": [
+        2187,
+        356569138,
+        536870912
+      ],
+      "companion_map": [
+        1594323,
+        358161274,
+        536870912
+      ],
+      "rows": [
+        {
+          "edge": 0,
+          "prefix_length": 3,
+          "start_state": [
+            -2,
+            -1
+          ],
+          "steering": {
+            "state": [
+              -2,
+              -1
+            ],
+            "source": "00001",
+            "companion": "11100",
+            "length": 5,
+            "bound": 45
+          },
+          "source": "01000001",
+          "companion": "01011100",
+          "length": 8,
+          "k_residue": 95,
+          "k_bits": 7,
+          "source_map": [
+            9,
+            134,
+            256
+          ],
+          "companion_map": [
+            81,
+            206,
+            256
+          ]
+        },
+        {
+          "edge": 1,
+          "prefix_length": 9,
+          "start_state": [
+            -4,
+            10
+          ],
+          "steering": {
+            "state": [
+              -4,
+              10
+            ],
+            "source": "00000000000001",
+            "companion": "01000011001100",
+            "length": 14,
+            "bound": 91
+          },
+          "source": "01011100100000000000001",
+          "companion": "01001100001000011001100",
+          "length": 23,
+          "k_residue": 2771935,
+          "k_bits": 22,
+          "source_map": [
+            729,
+            4196926,
+            8388608
+          ],
+          "companion_map": [
+            6561,
+            4202758,
+            8388608
+          ]
+        },
+        {
+          "edge": 2,
+          "prefix_length": 24,
+          "start_state": [
+            1,
+            -2
+          ],
+          "steering": {
+            "state": [
+              1,
+              -2
+            ],
+            "source": "01100",
+            "companion": "00001",
+            "length": 5,
+            "bound": 22
+          },
+          "source": "01001100001000011001100101100",
+          "companion": "01010011000101111011001000001",
+          "length": 29,
+          "k_residue": 267013087,
+          "k_bits": 28,
+          "source_map": [
+            177147,
+            356744098,
+            536870912
+          ],
+          "companion_map": [
+            1594323,
+            358161274,
+            536870912
+          ]
+        }
+      ]
+    },
+    {
+      "edges": 4,
+      "gap": 8,
+      "final_length": 36,
+      "k_residue": 19057495007,
+      "k_bits": 35,
+      "source": "010000011000000000000011011001010001",
+      "companion": "010001111100011011010000111101100100",
+      "source_map": [
+        59049,
+        55261394246,
+        68719476736
+      ],
+      "companion_map": [
+        387420489,
+        55648755686,
+        68719476736
+      ],
+      "rows": [
+        {
+          "edge": 0,
+          "prefix_length": 3,
+          "start_state": [
+            -2,
+            -1
+          ],
+          "steering": {
+            "state": [
+              -2,
+              -1
+            ],
+            "source": "00001",
+            "companion": "11100",
+            "length": 5,
+            "bound": 45
+          },
+          "source": "01000001",
+          "companion": "01011100",
+          "length": 8,
+          "k_residue": 95,
+          "k_bits": 7,
+          "source_map": [
+            9,
+            134,
+            256
+          ],
+          "companion_map": [
+            81,
+            206,
+            256
+          ]
+        },
+        {
+          "edge": 1,
+          "prefix_length": 9,
+          "start_state": [
+            -4,
+            10
+          ],
+          "steering": {
+            "state": [
+              -4,
+              10
+            ],
+            "source": "00000000000001",
+            "companion": "01000011001100",
+            "length": 14,
+            "bound": 91
+          },
+          "source": "01011100100000000000001",
+          "companion": "01001100001000011001100",
+          "length": 23,
+          "k_residue": 2771935,
+          "k_bits": 22,
+          "source_map": [
+            729,
+            4196926,
+            8388608
+          ],
+          "companion_map": [
+            6561,
+            4202758,
+            8388608
+          ]
+        },
+        {
+          "edge": 2,
+          "prefix_length": 24,
+          "start_state": [
+            1,
+            -2
+          ],
+          "steering": {
+            "state": [
+              1,
+              -2
+            ],
+            "source": "01100",
+            "companion": "00001",
+            "length": 5,
+            "bound": 22
+          },
+          "source": "01001100001000011001100101100",
+          "companion": "01010011000101111011001000001",
+          "length": 29,
+          "k_residue": 267013087,
+          "k_bits": 28,
+          "source_map": [
+            177147,
+            356744098,
+            536870912
+          ],
+          "companion_map": [
+            1594323,
+            358161274,
+            536870912
+          ]
+        },
+        {
+          "edge": 3,
+          "prefix_length": 30,
+          "start_state": [
+            0,
+            3
+          ],
+          "steering": {
+            "state": [
+              0,
+              3
+            ],
+            "source": "010001",
+            "companion": "100100",
+            "length": 6,
+            "bound": 19
+          },
+          "source": "010100110001011110110010000011010001",
+          "companion": "010001111100011011010000111101100100",
+          "length": 36,
+          "k_residue": 19057495007,
+          "k_bits": 35,
+          "source_map": [
+            43046721,
+            55304381918,
+            68719476736
+          ],
+          "companion_map": [
+            387420489,
+            55648755686,
+            68719476736
+          ]
+        }
+      ]
+    },
+    {
+      "edges": 5,
+      "gap": 10,
+      "final_length": 49,
+      "k_residue": 211606326365151,
+      "k_bits": 48,
+      "source": "0100000110000000000000110110010100011000000010001",
+      "companion": "0101100000110001011001110010011111001010101100100",
+      "source_map": [
+        1594323,
+        336362067779170,
+        562949953421312
+      ],
+      "companion_map": [
+        94143178827,
+        336456209363674,
+        562949953421312
+      ],
+      "rows": [
+        {
+          "edge": 0,
+          "prefix_length": 3,
+          "start_state": [
+            -2,
+            -1
+          ],
+          "steering": {
+            "state": [
+              -2,
+              -1
+            ],
+            "source": "00001",
+            "companion": "11100",
+            "length": 5,
+            "bound": 45
+          },
+          "source": "01000001",
+          "companion": "01011100",
+          "length": 8,
+          "k_residue": 95,
+          "k_bits": 7,
+          "source_map": [
+            9,
+            134,
+            256
+          ],
+          "companion_map": [
+            81,
+            206,
+            256
+          ]
+        },
+        {
+          "edge": 1,
+          "prefix_length": 9,
+          "start_state": [
+            -4,
+            10
+          ],
+          "steering": {
+            "state": [
+              -4,
+              10
+            ],
+            "source": "00000000000001",
+            "companion": "01000011001100",
+            "length": 14,
+            "bound": 91
+          },
+          "source": "01011100100000000000001",
+          "companion": "01001100001000011001100",
+          "length": 23,
+          "k_residue": 2771935,
+          "k_bits": 22,
+          "source_map": [
+            729,
+            4196926,
+            8388608
+          ],
+          "companion_map": [
+            6561,
+            4202758,
+            8388608
+          ]
+        },
+        {
+          "edge": 2,
+          "prefix_length": 24,
+          "start_state": [
+            1,
+            -2
+          ],
+          "steering": {
+            "state": [
+              1,
+              -2
+            ],
+            "source": "01100",
+            "companion": "00001",
+            "length": 5,
+            "bound": 22
+          },
+          "source": "01001100001000011001100101100",
+          "companion": "01010011000101111011001000001",
+          "length": 29,
+          "k_residue": 267013087,
+          "k_bits": 28,
+          "source_map": [
+            177147,
+            356744098,
+            536870912
+          ],
+          "companion_map": [
+            1594323,
+            358161274,
+            536870912
+          ]
+        },
+        {
+          "edge": 3,
+          "prefix_length": 30,
+          "start_state": [
+            0,
+            3
+          ],
+          "steering": {
+            "state": [
+              0,
+              3
+            ],
+            "source": "010001",
+            "companion": "100100",
+            "length": 6,
+            "bound": 19
+          },
+          "source": "010100110001011110110010000011010001",
+          "companion": "010001111100011011010000111101100100",
+          "length": 36,
+          "k_residue": 19057495007,
+          "k_bits": 35,
+          "source_map": [
+            43046721,
+            55304381918,
+            68719476736
+          ],
+          "companion_map": [
+            387420489,
+            55648755686,
+            68719476736
+          ]
+        },
+        {
+          "edge": 4,
+          "prefix_length": 37,
+          "start_state": [
+            -3,
+            118
+          ],
+          "steering": {
+            "state": [
+              -3,
+              118
+            ],
+            "source": "000000010001",
+            "companion": "010101100100",
+            "length": 12,
+            "bound": 83
+          },
+          "source": "0100011111000110110100001111011001001000000010001",
+          "companion": "0101100000110001011001110010011111001010101100100",
+          "length": 49,
+          "k_residue": 211606326365151,
+          "k_bits": 48,
+          "source_map": [
+            10460353203,
+            336372526538050,
+            562949953421312
+          ],
+          "companion_map": [
+            94143178827,
+            336456209363674,
+            562949953421312
+          ]
+        }
+      ]
+    }
+  ]
+}

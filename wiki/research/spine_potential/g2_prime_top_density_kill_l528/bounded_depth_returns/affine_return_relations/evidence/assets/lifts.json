@@ -1,0 +1,25 @@
+{
+  "rows": [
+    {
+      "a": 27494725446316,
+      "word": "232323332223",
+      "scope": "modular_prefix_only",
+      "evaluation_bits": 109,
+      "seed_residue": 602987432937341134014579497063004
+    },
+    {
+      "a": 322381802156,
+      "word": "2323223233",
+      "scope": "modular_prefix_only",
+      "evaluation_bits": 102,
+      "seed_residue": 4610846845883344438789396320860
+    },
+    {
+      "a": 305227296673196,
+      "word": "2332332222322",
+      "scope": "modular_prefix_only",
+      "evaluation_bits": 111,
+      "seed_residue": 170688007710540670786348194010204
+    }
+  ]
+}

@@ -16,7 +16,8 @@ certificate in the claim, on real charter orbits:
    the span grid against a germ grid (counts printed; thousands of
    instances in full mode).
 4. Funding caps (iii) on PRE-PERIODIC spans only (t <= 111 on the
-   27-orbit, before cycle entry): the packing majorization
+   27-orbit: before the first repeated value n_112 = n_109 = 4; cycle
+   entry is index 109): the packing majorization
    P_S <= C(k_S) and the floor cap P_S <= (1 + 1/(3 V_S))^{k_S},
    both exact. NEGATIVE CONTROL: a cycle-containing span of the
    same orbit has repeated odd values AND explicitly violates

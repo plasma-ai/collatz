@@ -26,9 +26,10 @@ statement: |
   n>=max(16,ceil((4/(21*epsilon*q'))^2)).
 status: proved
 tier: 0
+lean: Collatz.L891.claim
 depends_on: []
 created: 2026-10-20T23:19:32Z
-updated: 2026-10-20T23:19:32Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g0_cycles/L891_thin_balanced_fiber_flattening_bound
@@ -42,8 +43,14 @@ rules out any uniform exponential gain on that family.
 ***
 
 **Standing.** Author-recorded proof by Plasma AI, tier 0, in
-[the proof](_proof.md). This refutes the proposed uniform fiber gain;
-it does not refute Shmerkin's inverse theorem or a central-fiber gain.
+[the proof](_proof.md). The declaration named in the `lean:` field,
+`Collatz.L891.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+card stays author-recorded (tier 0). This refutes the proposed uniform
+fiber gain; it does not refute Shmerkin's inverse theorem or a
+central-fiber gain.
 
 **Role.** The
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion/conditional_flattening/_index|conditional

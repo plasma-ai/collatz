@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-23T22:30:00Z
-updated: 2026-10-07T20:57:06Z
+updated: 2026-11-25T08:44:18Z
 ---
 
 # research/wall/adelic/adelic_dichotomy_void_l218/doors/two_three_adic_leverage
@@ -78,3 +78,44 @@ laws of [[theory/wall/adelic/L219_halo_law/_index|L219]] and
 packaged forms, and the forcing direction (deep agreement IS a
 cycle, [[theory/wall/adelic/L221_deep_agreement_rigidity/_index|L221]])
 extracts everything the places 2, 3 have to give.
+
+**No new leverage from the formal proof of the Riemann hypothesis.**
+The
+[[../library/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|Lean
+development that proves the Riemann hypothesis and the Riemann
+hypothesis for Dirichlet L-functions, whose source holds the tools
+named here]] defines a discrete l-adic logarithm
+(`GroundTheory.Global.Cyclotomic.padicUnitsLog`) and the analytic
+p-adic logarithm and exponential on characteristic-zero local fields,
+and states and proves their basic properties (statements read at the
+cleanup commit its card names, proofs not read, nothing built here;
+outside the five theorems the card accepts, and no record cited there
+covers them): among them
+`GroundTheory.Global.Cyclotomic.padicUnitsLog_surjective` and
+`GroundTheory.Global.Cyclotomic.ker_padicUnitsLog` for the first, and
+`GroundTheory.LocalField.logSeries_sub_self_mem`,
+`GroundTheory.LocalField.logValBallEquiv` and
+`GroundTheory.LocalField.expSeries_logSeries` for the second, whose
+exact statements the two pages linked below give.
+These are formal counterparts of identities this door already counts
+as spent: the dlog reading of
+[[research/g1_tower/shared_break_ledger_l428/routes/depth_dlog_ruler/_index|the
+depth–dlog ruler's dictionary, whose page names the counterparts]] and
+the logarithmic run law of
+[[theory/g0_cycles/L10338_exact_run_valuation/_index|L10338, whose
+proof names them for its isometry and exponential inverse]]. A search
+of the development's source by the names of the results and of their
+authors, at the cleanup commit its card names, found no lower bound
+for linear forms in logarithms, archimedean or p-adic, no effective
+irrationality measure, no Padé construction and no finiteness theorem
+for S-unit equations; a search by name is not a proof of absence. So
+that search finds no formal counterpart there of the p-adic bounds
+weighed in the calibration above, and the wall, which rests on the
+per-word expansions being exact identities, needs no input of that
+kind. The development's form of Sinnott's lemma (also outside the five
+accepted theorems, statement read only) concerns several l-adic units
+at one prime and needs their pairwise ratios not to be rational, so it
+admits no family of two or more Collatz multipliers;
+[[research/g2_divergence/b1/bad_set_structure_l9/leads/furstenberg_slicing_import/_index|the
+Furstenberg slicing lead states it and records why it carries no digit
+independence]]. The wall stands as stated.

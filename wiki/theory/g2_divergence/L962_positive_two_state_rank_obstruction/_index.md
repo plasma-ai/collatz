@@ -24,9 +24,10 @@ statement: |
   [map: shortcut T]
 status: proved
 tier: 0
+lean: Collatz.L962.claim
 depends_on: []
 created: 2026-10-21T16:02:37Z
-updated: 2026-10-21T16:02:37Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g2_divergence/L962_positive_two_state_rank_obstruction
@@ -67,6 +68,12 @@ linear algebra and exact positive-integer simulation, with no external
 theorem or project-claim premise. The local finite controls supplement
 the proof and do not exhaust its real parameters. No independent review
 or bounded-depth nondivergence theorem is asserted.
+
+The declaration named in the `lean:` field, `Collatz.L962.claim`, exists
+in the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit are retained, so the tier stays
+as recorded (tier 0).
 
 ## How to verify
 

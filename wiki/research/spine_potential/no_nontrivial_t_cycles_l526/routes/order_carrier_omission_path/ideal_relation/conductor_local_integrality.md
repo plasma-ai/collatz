@@ -5,12 +5,14 @@ desc: |
   A primitive positive two-period family has coprime original gcd and
   reduced denominator, bounded balanced witness coordinates, and almost
   full conductor. It is integral at every conductor prime at every
-  precision, yet forbids the required relation margin. Global integrality
+  precision, yet its reduced denominator exceeds 1. Its gcd admits no
+  relation of subquadratic determinant, by (13), and exceeds the bound
+  the small-determinant certificate would give. Global integrality
   cannot be replaced by this localization.
 tags: []
 sources: []
 created: 2026-10-21T04:45:00Z
-updated: 2026-10-21T04:45:00Z
+updated: 2026-11-25T14:15:46Z
 ---
 
 # Integrality at every conductor prime still loses denominator one
@@ -184,7 +186,7 @@ If \(\theta=\log9/\log72<1\), then
 All constants needed in these asymptotic statements are already
 explicit in (11). No estimate of an unknown integer cycle is used.
 
-## The required relation is still impossible on this family
+## No short relation modulo the family's gcd
 
 For a signed relation modulo this original \(g\), put
 \[
@@ -223,6 +225,15 @@ auxiliary degree \(\lceil\sqrt A\rceil\), with \(H<2\),
 would give \(\log g=O(\sqrt A\log A)\), contradicting (12).
 These elementary counterbounds require neither L328 nor a
 published period floor.
+
+These bounds do not separate the family from the integral domain.
+Each holds for any modulus of this size. The
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/integral_lattice/relation_margin|relation-margin
+page]] proves that no primitive integral word other than \((2)\) has
+a relation with the three-quarter margin modulo its gcd either,
+exactly below \(A=2048\) and on qualified L328 beyond. What separates
+the family from the integral domain is its reduced denominator
+\(q_w>1\) in (1).
 
 ## Arbitrarily high conductor precision does not repair the relaxation
 

@@ -1,0 +1,8 @@
+subject_path	repository_path	extraction	role	repository_bytes	subject_bytes
+subject/tools/core/dyadic.py	tools/core/dyadic.py	whole file	required input of tools/core/maps.py (v2)	2313	2313
+subject/tools/core/harness.py	tools/core/harness.py	whole file	required input of evidence/main.py (Checker, evidence_parser)	3382	3382
+subject/tools/core/maps.py	tools/core/maps.py	whole file	required input of evidence/main.py (collatz_c, collatz_t)	4217	4217
+subject/wiki/theory/g0_cycles/L1_cycle_bijection/_index.md	wiki/theory/g0_cycles/L1_cycle_bijection/_index.md	statement field only: lines 13-32 of the card, byte-exact	claim statement	10954	1237
+subject/wiki/theory/g0_cycles/L1_cycle_bijection/_proof.md	wiki/theory/g0_cycles/L1_cycle_bijection/_proof.md	whole file	proof	5473	5473
+subject/wiki/theory/g0_cycles/L1_cycle_bijection/evidence/_index.md	wiki/theory/g0_cycles/L1_cycle_bijection/evidence/_index.md	whole file less lines 19-25 (the verify/ link row, which recounts an earlier review, and its blank separator)	evidence index	1037	560
+subject/wiki/theory/g0_cycles/L1_cycle_bijection/evidence/main.py	wiki/theory/g0_cycles/L1_cycle_bijection/evidence/main.py	whole file	evidence program	7888	7888

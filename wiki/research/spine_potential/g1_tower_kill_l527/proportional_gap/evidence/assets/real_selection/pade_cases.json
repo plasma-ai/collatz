@@ -1,0 +1,182 @@
+[
+ {
+  "h": 6,
+  "a": 3,
+  "d": 20,
+  "ell": 61,
+  "admissible_F_dimension": 6,
+  "shifted_degrees": [
+   288,
+   307,
+   301
+  ]
+ },
+ {
+  "h": 6,
+  "a": 3,
+  "d": 40,
+  "ell": 61,
+  "admissible_F_dimension": 26,
+  "shifted_degrees": [
+   307,
+   307,
+   302
+  ]
+ },
+ {
+  "h": 12,
+  "a": 3,
+  "d": 120,
+  "ell": 216,
+  "admissible_F_dimension": 8,
+  "shifted_degrees": [
+   1271,
+   1270,
+   1238
+  ]
+ },
+ {
+  "h": 12,
+  "a": 3,
+  "d": 180,
+  "ell": 216,
+  "admissible_F_dimension": 79,
+  "shifted_degrees": [
+   1284,
+   1278,
+   1277
+  ]
+ },
+ {
+  "h": 18,
+  "a": 3,
+  "d": 180,
+  "ell": 550,
+  "admissible_F_dimension": 0,
+  "shifted_degrees": [
+   2736,
+   2736,
+   2736
+  ]
+ },
+ {
+  "h": 18,
+  "a": 5,
+  "d": 180,
+  "ell": 550,
+  "admissible_F_dimension": 0,
+  "shifted_degrees": [
+   2736,
+   2736,
+   2736
+  ]
+ },
+ {
+  "h": 24,
+  "a": 3,
+  "d": 240,
+  "ell": 979,
+  "admissible_F_dimension": 0,
+  "shifted_degrees": [
+   4899,
+   4899,
+   4898
+  ]
+ },
+ {
+  "h": 24,
+  "a": 5,
+  "d": 240,
+  "ell": 979,
+  "admissible_F_dimension": 0,
+  "shifted_degrees": [
+   4899,
+   4899,
+   4898
+  ]
+ },
+ {
+  "h": 30,
+  "a": 3,
+  "d": 300,
+  "ell": 1530,
+  "admissible_F_dimension": 0,
+  "shifted_degrees": [
+   7687,
+   7687,
+   7687
+  ]
+ },
+ {
+  "h": 30,
+  "a": 5,
+  "d": 300,
+  "ell": 1530,
+  "admissible_F_dimension": 0,
+  "shifted_degrees": [
+   7687,
+   7687,
+   7687
+  ]
+ },
+ {
+  "h": 60,
+  "a": 3,
+  "d": 600,
+  "ell": 6120,
+  "admissible_F_dimension": 0,
+  "shifted_degrees": [
+   30491,
+   30490,
+   30490
+  ]
+ },
+ {
+  "h": 60,
+  "a": 5,
+  "d": 600,
+  "ell": 6120,
+  "admissible_F_dimension": 0,
+  "shifted_degrees": [
+   30491,
+   30490,
+   30490
+  ]
+ },
+ {
+  "h": 120,
+  "a": 3,
+  "d": 1200,
+  "ell": 24480,
+  "admissible_F_dimension": 0,
+  "shifted_degrees": [
+   121444,
+   121444,
+   121444
+  ]
+ },
+ {
+  "h": 120,
+  "a": 5,
+  "d": 1200,
+  "ell": 24480,
+  "admissible_F_dimension": 0,
+  "shifted_degrees": [
+   121444,
+   121444,
+   121444
+  ]
+ },
+ {
+  "h": 12,
+  "a": 3,
+  "d": 120,
+  "ell": 244,
+  "admissible_F_dimension": 8,
+  "shifted_degrees": [
+   1247,
+   1266,
+   1238
+  ]
+ }
+]

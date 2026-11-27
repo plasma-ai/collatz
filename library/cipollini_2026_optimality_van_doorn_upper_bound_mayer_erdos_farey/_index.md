@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-09-18T16:10:00Z
-updated: 2026-10-16T00:44:01Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # Cipollini (2026): Optimality of Wouter van Doorn's Upper Bound for the Mayer–Erdős Farey Problem
@@ -74,7 +74,7 @@ step; nothing here is independently reviewed.
   $f(n)\le n/4+O(1)$ and conjecture [3]. Theorem 1 (p. 2):
   $f(n)=(\frac14+o(1))n$. The proof "is elementary but somewhat
   delicate" (p. 2): every badly ordered pair is reduced to an elementary
-  interval $(a/b,(a+1)/(b-1))$, shown to contain at least $n/4-o(n)$ Farey
+  interval $(a/b,(a+1)/(b-1))$, argued to contain at least $n/4-o(n)$ Farey
   fractions of order $n$ uniformly in $a,b$; "The key point is a robust
   one-dimensional increment estimate for a weighted totient sum" (p. 2).
 - Section 2 (p. 2): for a badly ordered pair $a/b<c/d$, $1\le a\le b-2$ and
@@ -93,7 +93,7 @@ step; nothing here is independently reviewed.
   whether a rational of small denominator lies inside the interval, ending
   with the uniform bound $N_n(a,b)\ge n/4-o(n)$.
 - Section 5 (pp. 14--15): the upper bound, van Doorn's construction
-  reproved: with $m=\lfloor n/4\rfloor$, $L=(2m-1)/(4m)$ and
+  argued again: with $m=\lfloor n/4\rfloor$, $L=(2m-1)/(4m)$ and
   $R=2m/(4m-1)$ are badly ordered and $\#(\mathcal F_n\cap(L,R))=m+O(1)$,
   so $f(n)\le n/4+O(1)$.
 - Section 6 (p. 15): $f(n)\ge n/4-o(n)$ and $f(n)\le n/4+O(1)$ give
@@ -124,9 +124,10 @@ review exists here.
   `betweenCount n x y` (the number of Farey fractions strictly between),
   `BadlyOrdered n x y` (`x < y`, `x.num < y.num`, `y.den < x.den`) and
   `fVal n` (the infimum of `betweenCount` over badly ordered pairs), and
-  proves at line 2551
+  states at line 2551
   `theorem erdos_1005 : Tendsto (fun n : ℕ => (fVal n : ℝ) / n) atTop (nhds (1 / 4))`
-  from `fVal_upper_bound : ∃ C : ℝ, ∀ n : ℕ, (fVal n : ℝ) ≤ (n : ℝ) / 4 + C`
+  with a proof from
+  `fVal_upper_bound : ∃ C : ℝ, ∀ n : ℕ, (fVal n : ℝ) ≤ (n : ℝ) / 4 + C`
   (line 825) and `fVal_lower_bound` (for every $\varepsilon>0$, eventually
   $(1/4-\varepsilon)n\le$ `fVal n`; line 2530). The file contains no
   `sorry` and no `axiom` declaration; its closing `#print axioms erdos_1005`
@@ -134,12 +135,13 @@ review exists here.
 - The repository `mrricky22/erdos-1005-lean`, head
   `b0b308115cd6502baae120c085b09861e45e7d1e` (4 July 2026): a Lake project
   whose `RequestProject/` folder holds fourteen Lean files; `Statement.lean`
-  gives the same four definitions and `Main.lean` proves the same
-  `erdos_1005` from the same two bounds. Nine of the fourteen files (1,787
-  lines, `Statement`, `Main`, `Assembly`, `Density`, `Farey`, `FareyGap`,
-  `Lower`, `LowerCore`, `LowerFinal`) were read as text and contain no
-  `sorry` and no `axiom` declaration; the five others (`PrimProg`,
-  `Reduction`, `TotientIncrement`, `TotientSum`, `Upper`) were not fetched.
+  gives the same four definitions and `Main.lean` states the same
+  `erdos_1005`, with a proof from the same two bounds. Nine of the fourteen
+  files (1,787 lines, `Statement`, `Main`, `Assembly`, `Density`, `Farey`,
+  `FareyGap`, `Lower`, `LowerCore`, `LowerFinal`) were read as text and
+  contain no `sorry` and no `axiom` declaration; the five others
+  (`PrimProg`, `Reduction`, `TotientIncrement`, `TotientSum`, `Upper`) were
+  not fetched.
   The repository's README attributes its editing to an automated proof
   system (named there).
 

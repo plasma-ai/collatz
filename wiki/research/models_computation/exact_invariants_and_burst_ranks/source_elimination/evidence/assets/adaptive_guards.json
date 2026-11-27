@@ -1,0 +1,578 @@
+[
+  {
+    "packet_length": 3,
+    "extra_bits": 6,
+    "odd_meetings_examined": 46,
+    "integer_cut_leaves_examined": 14760,
+    "binary_guard_partition_weight": "1",
+    "forks": [],
+    "terminals": [
+      {
+        "word": "OOEOOEOOEOEOOEOOOOOOO",
+        "reason": "depth_cap",
+        "guard_residue": 1399803,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOOOOOE",
+        "reason": "depth_cap",
+        "guard_residue": 351227,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOOOOEO",
+        "reason": "depth_cap",
+        "guard_residue": 875515,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOOOOEE",
+        "reason": "depth_cap",
+        "guard_residue": 1924091,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOOOEOO",
+        "reason": "depth_cap",
+        "guard_residue": 613371,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOOOEOE",
+        "reason": "depth_cap",
+        "guard_residue": 1661947,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOOOEEO",
+        "reason": "depth_cap",
+        "guard_residue": 1137659,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOOOEEE",
+        "reason": "depth_cap",
+        "guard_residue": 89083,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOOEOOO",
+        "reason": "depth_cap",
+        "guard_residue": 1268731,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOOEOOE",
+        "reason": "depth_cap",
+        "guard_residue": 220155,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOOEOEO",
+        "reason": "depth_cap",
+        "guard_residue": 1793019,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOOEOEE",
+        "reason": "depth_cap",
+        "guard_residue": 744443,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOOEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 1006587,
+        "guard_bits": 20,
+        "rank_slope": "177147/262144"
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOOEEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 482299,
+        "guard_bits": 21,
+        "rank_slope": "531441/1048576"
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOOEEEE",
+        "reason": "depth_cap",
+        "guard_residue": 1530875,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOEOOOO",
+        "reason": "depth_cap",
+        "guard_residue": 154619,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOEOOOE",
+        "reason": "depth_cap",
+        "guard_residue": 1203195,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOEOOEO",
+        "reason": "depth_cap",
+        "guard_residue": 678907,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOEOOEE",
+        "reason": "depth_cap",
+        "guard_residue": 1727483,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOEOEOO",
+        "reason": "depth_cap",
+        "guard_residue": 1989627,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOEOEOE",
+        "reason": "depth_cap",
+        "guard_residue": 941051,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOEOEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 1465339,
+        "guard_bits": 21,
+        "rank_slope": "177147/524288"
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOEOEEE",
+        "reason": "depth_cap",
+        "guard_residue": 416763,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 285691,
+        "guard_bits": 19,
+        "rank_slope": "59049/131072"
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOEEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 23547,
+        "guard_bits": 20,
+        "rank_slope": "177147/524288"
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOEEEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 1596411,
+        "guard_bits": 21,
+        "rank_slope": "59049/524288"
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOOEEEEE",
+        "reason": "depth_cap",
+        "guard_residue": 547835,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOEOOOOO",
+        "reason": "depth_cap",
+        "guard_residue": 580603,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOEOOOOE",
+        "reason": "depth_cap",
+        "guard_residue": 1629179,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOEOOOEO",
+        "reason": "depth_cap",
+        "guard_residue": 1104891,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOEOOOEE",
+        "reason": "depth_cap",
+        "guard_residue": 56315,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOEOOEOO",
+        "reason": "depth_cap",
+        "guard_residue": 318459,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOEOOEOE",
+        "reason": "depth_cap",
+        "guard_residue": 1367035,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOEOOEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 1891323,
+        "guard_bits": 21,
+        "rank_slope": "177147/524288"
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOEOOEEE",
+        "reason": "depth_cap",
+        "guard_residue": 842747,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOEOE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 187387,
+        "guard_bits": 19,
+        "rank_slope": "177147/262144"
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOEOEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 449531,
+        "guard_bits": 20,
+        "rank_slope": "59049/262144"
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOEOEEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 2022395,
+        "guard_bits": 21,
+        "rank_slope": "177147/1048576"
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOEOEEEE",
+        "reason": "depth_cap",
+        "guard_residue": 973819,
+        "guard_bits": 21
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 252923,
+        "guard_bits": 18,
+        "rank_slope": "19683/65536"
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOEEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 383995,
+        "guard_bits": 19,
+        "rank_slope": "59049/262144"
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOEEEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 646139,
+        "guard_bits": 20,
+        "rank_slope": "6561/131072"
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOEEEEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 1170427,
+        "guard_bits": 21,
+        "rank_slope": "59049/1048576"
+      },
+      {
+        "word": "OOEOOEOOEOEOOEOEEEEEE",
+        "reason": "depth_cap",
+        "guard_residue": 121851,
+        "guard_bits": 21
+      }
+    ]
+  },
+  {
+    "packet_length": 4,
+    "extra_bits": 6,
+    "odd_meetings_examined": 46,
+    "integer_cut_leaves_examined": 35309,
+    "binary_guard_partition_weight": "1",
+    "forks": [],
+    "terminals": [
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOOOOOO",
+        "reason": "depth_cap",
+        "guard_residue": 4972539,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOOOOOE",
+        "reason": "depth_cap",
+        "guard_residue": 13361147,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOOOOEO",
+        "reason": "depth_cap",
+        "guard_residue": 778235,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOOOOEE",
+        "reason": "depth_cap",
+        "guard_residue": 9166843,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOOOEOO",
+        "reason": "depth_cap",
+        "guard_residue": 15458299,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOOOEOE",
+        "reason": "depth_cap",
+        "guard_residue": 7069691,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOOOEEO",
+        "reason": "depth_cap",
+        "guard_residue": 2875387,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOOOEEE",
+        "reason": "depth_cap",
+        "guard_residue": 11263995,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOOEOOO",
+        "reason": "depth_cap",
+        "guard_residue": 12312571,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOOEOOE",
+        "reason": "depth_cap",
+        "guard_residue": 3923963,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOOEOEO",
+        "reason": "depth_cap",
+        "guard_residue": 16506875,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOOEOEE",
+        "reason": "depth_cap",
+        "guard_residue": 8118267,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOOEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 1826811,
+        "guard_bits": 23,
+        "rank_slope": "1594323/2097152"
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOOEEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 6021115,
+        "guard_bits": 24,
+        "rank_slope": "4782969/8388608"
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOOEEEE",
+        "reason": "depth_cap",
+        "guard_residue": 14409723,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOEOOOO",
+        "reason": "depth_cap",
+        "guard_residue": 7593979,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOEOOOE",
+        "reason": "depth_cap",
+        "guard_residue": 15982587,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOEOOEO",
+        "reason": "depth_cap",
+        "guard_residue": 11788283,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOEOOEE",
+        "reason": "depth_cap",
+        "guard_residue": 3399675,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOEOEOO",
+        "reason": "depth_cap",
+        "guard_residue": 5496827,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOEOEOE",
+        "reason": "depth_cap",
+        "guard_residue": 13885435,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOEOEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 1302523,
+        "guard_bits": 24,
+        "rank_slope": "1594323/4194304"
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOEOEEE",
+        "reason": "depth_cap",
+        "guard_residue": 9691131,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 253947,
+        "guard_bits": 22,
+        "rank_slope": "531441/1048576"
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOEEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 6545403,
+        "guard_bits": 23,
+        "rank_slope": "1594323/4194304"
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOEEEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 10739707,
+        "guard_bits": 24,
+        "rank_slope": "531441/4194304"
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOOEEEEE",
+        "reason": "depth_cap",
+        "guard_residue": 2351099,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOEOOOOO",
+        "reason": "depth_cap",
+        "guard_residue": 516091,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOEOOOOE",
+        "reason": "depth_cap",
+        "guard_residue": 8904699,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOEOOOEO",
+        "reason": "depth_cap",
+        "guard_residue": 4710395,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOEOOOEE",
+        "reason": "depth_cap",
+        "guard_residue": 13099003,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOEOOEOO",
+        "reason": "depth_cap",
+        "guard_residue": 15196155,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOEOOEOE",
+        "reason": "depth_cap",
+        "guard_residue": 6807547,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOEOOEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 11001851,
+        "guard_bits": 24,
+        "rank_slope": "1594323/4194304"
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOEOOEEE",
+        "reason": "depth_cap",
+        "guard_residue": 2613243,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOEOE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 1564667,
+        "guard_bits": 22,
+        "rank_slope": "1594323/2097152"
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOEOEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 7856123,
+        "guard_bits": 23,
+        "rank_slope": "531441/2097152"
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOEOEEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 3661819,
+        "guard_bits": 24,
+        "rank_slope": "1594323/8388608"
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOEOEEEE",
+        "reason": "depth_cap",
+        "guard_residue": 12050427,
+        "guard_bits": 24
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 2088955,
+        "guard_bits": 21,
+        "rank_slope": "177147/524288"
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOEEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 3137531,
+        "guard_bits": 22,
+        "rank_slope": "531441/2097152"
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOEEEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 5234683,
+        "guard_bits": 23,
+        "rank_slope": "59049/1048576"
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOEEEEE",
+        "reason": "forward_rank_drop_for_large_d",
+        "guard_residue": 1040379,
+        "guard_bits": 24,
+        "rank_slope": "531441/8388608"
+      },
+      {
+        "word": "OOEOOEOOEOOEOEOOEOEEEEEE",
+        "reason": "depth_cap",
+        "guard_residue": 9428987,
+        "guard_bits": 24
+      }
+    ]
+  }
+]

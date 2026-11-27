@@ -2,7 +2,7 @@
 name: chojecki_2026_truncated_congruence_sieves_erdos_problem_25
 title: "Chojecki (2026): Truncated congruence sieves and Erdős Problem 25"
 desc: |
-  Proves natural density for the set left by infinitely many truncated
+  Claims natural density for the set left by infinitely many truncated
   residue-class exclusions, one class per modulus, when the sum of 1/n_i
   converges or the moduli are pairwise coprime, and logarithmic density in
   general under an unproved harmonic estimate for finite quotient sieves.
@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T15:50:52Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # Chojecki (2026): Truncated congruence sieves and Erdős Problem 25
@@ -81,7 +81,7 @@ B_i=\{n\in\mathbb N:n\geq n_i,\ n\equiv a_i\pmod {n_i}\},\qquad
 A=\mathbb N\setminus\bigcup_iB_i,
 $$
 
-and let $A^{(k)}=\mathbb N\setminus\bigcup_{i\leq k}B_i$. The paper proves two
+and let $A^{(k)}=\mathbb N\setminus\bigcup_{i\leq k}B_i$. The paper claims two
 positive cases and gives a conditional local-to-global reduction for the
 general case. It does **not** claim a solution: its abstract (p. 1) presents
 it as isolating a missing lemma rather than giving a complete proof, and it is
@@ -185,9 +185,9 @@ survivors created by infinitely many such tower compressions cannot synchronize
 strongly enough to make the global logarithmic mass oscillate. Quantitatively,
 one must obtain Conjecture 5.1's uniform estimate for every finite quotient
 sieve while charging all non-entropy tower spikes by $\tau_i$ with
-$\sum_{n_i\leq X}\tau_i/n_i=o(\log X)$. Proposition 6.3 shows why the charge
-cannot simply be omitted; the paper supplies neither this charging theorem nor
-an unconditional replacement.
+$\sum_{n_i\leq X}\tau_i/n_i=o(\log X)$. Proposition 6.3 is the paper's argument
+that the charge cannot simply be omitted; the paper supplies neither this
+charging theorem nor an unconditional replacement.
 
 ## Results
 

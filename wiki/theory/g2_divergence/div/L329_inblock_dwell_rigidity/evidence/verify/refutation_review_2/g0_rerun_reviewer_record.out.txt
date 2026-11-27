@@ -1,0 +1,31 @@
+     leg1: exit 0, 2.7 s
+  [ok] leg1 exits 0 with ALL CHECKS PASS
+     leg2: exit 0, 0.4 s
+  [ok] leg2 exits 0 with ALL CHECKS PASS
+     leg3: exit 0, 1.0 s
+  [ok] leg3 exits 0 with ALL CHECKS PASS
+     leg3_top200: exit 0, 17.6 s
+  [ok] leg3_top200 exits 0 with ALL CHECKS PASS
+     leg4: exit 0, 0.2 s
+  [ok] leg4 exits 0 with ALL CHECKS PASS
+     leg5: exit 0, 0.7 s
+  [ok] leg5 exits 0 with ALL CHECKS PASS
+     leg6: exit 0, 0.0 s
+  [ok] leg6 exits 0 with ALL CHECKS PASS
+     leg7: exit 0, 6.3 s
+  [ok] leg7 exits 0 with ALL CHECKS PASS
+     author_main_quick: exit 0, best of 3 wall time 0.03 s
+  [ok] author_main_quick: exit 0, ALL CHECKS PASS (21 checks)
+     author_main_full: exit 0, best of 3 wall time 0.06 s
+  [ok] author_main_full: exit 0, ALL CHECKS PASS (22 checks)
+     leg 3 printed rows: worst N/cap 0.0833, worst mass/delta 0.0663
+  [ok] report figure: worst N_j(L)/cap 0.0833 (printed rows)
+  [ok] report figure: worst mass/delta 0.0663 (printed rows)
+     leg 3 --top 200, row j = 200: L* 135, max dwell 126, hovers 0
+  [ok] report figure: j = 200 has L* 135, max dwell 126, no hover
+  [ok] report figure: 165 prefix classes with >= 2 entries (leg 2)
+  [ok] report figure: 37 same-word classes, none with modulus >= 4 (leg 6)
+  [ok] report figure: worst reference-orbit law ratio 1/40 (leg 6)
+     leg 7 printed delta ratios: [0.8942, 0.9689, 0.7401]
+  [ok] report figures: delta ratios 0.894, 0.969, 0.740 (leg 7, to 3 places)
+ALL CHECKS PASS

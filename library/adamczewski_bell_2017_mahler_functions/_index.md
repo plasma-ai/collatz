@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-26T06:51:02Z
 ---
 
 # Adamczewski–Bell (2017): A problem about Mahler functions
@@ -52,3 +52,9 @@ powers establish the hypothesis. Rationality here concerns a function over its
 coefficient field; it is not a rational-origin theorem for a Collatz seed. The
 result gives a precise obstruction to a proposed representation, without
 supplying that representation or any missing link to integer dynamics.
+
+The [[../wiki/research/basin_section_rigidity/section_span|exact basin-section
+sketch]] constructs the two equations conditionally on finite joint section
+dimension, without assuming invertible functional-equation matrices. It then
+uses this theorem for the same generating series; the finite-dimensional
+supplier remains open.

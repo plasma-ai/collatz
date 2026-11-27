@@ -1,0 +1,36 @@
+  [ok] X1. subject/ holds exactly the manifest's files
+  [ok] X3. excerpt == whole statement field (next key 'status'): wiki/theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index.md
+  [ok] X2. whole file equals pinned bytes and manifest blob: wiki/theory/g2_divergence/div/L335_circle_pinning_run_count_law/_proof.md
+     evidence page: 3 raw change(s); merged deletion sizes [576, 271] characters
+  [ok] X4. evidence page excerpt = pinned page less two cuts, no insertion
+  [ok] X4. the first cut holds the verify/ link; the second ends the page
+  [ok] X2. whole file equals pinned bytes and manifest blob: wiki/theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/main.py
+  [ok] X3. excerpt == whole statement field (next key 'status'): wiki/theory/g2_divergence/div/L325_divclose_equivalence_package/_index.md
+  [ok] X3. excerpt == whole statement field (next key 'status'): wiki/theory/g2_divergence/div/L327_occupancy_criterion_capacity/_index.md
+  [ok] X3. excerpt == whole statement field (next key 'status'): wiki/theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index.md
+  [ok] X3. excerpt == whole statement field (next key 'status'): wiki/theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index.md
+  [ok] X5. standing excerpt == pinned header and L325/L327/L329/L330 rows
+  [ok] X2. whole file equals pinned bytes and manifest blob: tools/core/harness.py
+  [ok] X2. whole file equals pinned bytes and manifest blob: tools/core/maps.py
+  [ok] X2. whole file equals pinned bytes and manifest blob: tools/core/dyadic.py
+  [ok] X6. every subject file has the blob id the reviewer recorded at its start
+  [ok] X7. the assignment carries nine verbatim blocks
+  [ok] X7. docs/verification.md at the pinned revision, the section "Report contract — void ...: 8/8 paragraph(s) byte-verbatim, 8/8 verbatim up to line breaks; one contiguous span: True
+  [ok] X7. docs/verification.md at the pinned revision, the section "Audit checklist — the c...: 7/7 paragraph(s) byte-verbatim, 7/7 verbatim up to line breaks; one contiguous span: True
+  [ok] X7. docs/verification.md at the pinned revision, section "Collatz-specific", its audi...: 3/3 paragraph(s) byte-verbatim, 3/3 verbatim up to line breaks; one contiguous span: True
+  [ok] X7. docs/verification.md at the pinned revision, section "Grading and claim standing"...: 2/2 paragraph(s) byte-verbatim, 2/2 verbatim up to line breaks; one contiguous span: False
+  [ok] X7. docs/verification.md at the pinned revision, section "Exact subjects and durable ...: 2/2 paragraph(s) byte-verbatim, 2/2 verbatim up to line breaks; one contiguous span: True
+  [ok] X7. docs/verification.md at the pinned revision, section "Exact subjects and durable ...: 1/1 paragraph(s) byte-verbatim, 1/1 verbatim up to line breaks; one contiguous span: True
+  [ok] X7. docs/verification.md at the pinned revision, section "Independence and the assign...: 2/2 paragraph(s) byte-verbatim, 2/2 verbatim up to line breaks; one contiguous span: True
+  [ok] X7. docs/anatomy.md at the pinned revision, section "Evidence"...: 8/8 paragraph(s) byte-verbatim, 8/8 verbatim up to line breaks; one contiguous span: True
+  [ok] X7. docs/approach_vetting.md at the pinned revision, section "Use computations to decide ...: 5/6 paragraph(s) byte-verbatim, 6/6 verbatim up to line breaks; one contiguous span: False
+  [ok] X8. item 1 quotation occurs in the assignment and in verification.md
+  [ok] X8. item 2 quotation occurs in the assignment and in verification.md
+  [ok] X8. item 6 quotation occurs in the assignment and in verification.md
+  [ok] X9. section 2.1's fenced statement == the subject's statement excerpt
+     ids in wiki/theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index.md: ['L3', 'L325', 'L327', 'L329', 'L330']
+     ids in wiki/theory/g2_divergence/div/L335_circle_pinning_run_count_law/_proof.md: ['L325', 'L327', 'L329', 'L330', 'L335']
+     ids in wiki/theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/_index.md: ['L335']
+     ids in wiki/theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/main.py: ['L329', 'L335']
+  [ok] X10. every id cited by the L335 files is L335, L3 (GUARD token) or listed
+ALL CHECKS PASS

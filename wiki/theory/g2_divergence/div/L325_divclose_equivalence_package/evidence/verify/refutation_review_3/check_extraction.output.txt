@@ -1,0 +1,50 @@
+Whole files and cut files against the pinned revision
+  [ok] wiki/theory/g2_divergence/div/L325_divclose_equivalence_package/_index.md: 9 verbatim fragments in source order -- 3 withheld marker(s); kept 4087 of 28215 characters
+  [ok] wiki/theory/g2_divergence/div/L325_divclose_equivalence_package/_proof.md: 35 verbatim fragments in source order -- 1 withheld marker(s); kept 6270 of 6857 characters
+  [ok] wiki/theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/_index.md: 6 verbatim fragments in source order -- 1 withheld marker(s); kept 1000 of 1601 characters
+  [ok] wiki/theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/main.py: byte-identical
+  [ok] tools/__init__.py: byte-identical
+  [ok] tools/cli/__init__.py: byte-identical
+  [ok] tools/cli/cmd/__init__.py: byte-identical
+  [ok] tools/cli/cmd/tools.py: byte-identical
+  [ok] tools/cli/main.py: byte-identical
+  [ok] tools/cli/utils.py: byte-identical
+  [ok] tools/constants.py: byte-identical
+  [ok] tools/core/__init__.py: byte-identical
+  [ok] tools/core/audits.py: byte-identical
+  [ok] tools/core/display_extinction.py: byte-identical
+  [ok] tools/core/dyadic.py: byte-identical
+  [ok] tools/core/evidence.py: byte-identical
+  [ok] tools/core/exactlog.py: byte-identical
+  [ok] tools/core/files.py: byte-identical
+  [ok] tools/core/gate.py: byte-identical
+  [ok] tools/core/harness.py: byte-identical
+  [ok] tools/core/hooks.py: byte-identical
+  [ok] tools/core/ledger.py: byte-identical
+  [ok] tools/core/maps.py: byte-identical
+  [ok] tools/core/orbits.py: byte-identical
+  [ok] tools/core/problem_claims.py: byte-identical
+  [ok] tools/core/reflint.py: byte-identical
+  [ok] tools/core/screen.py: byte-identical
+  [ok] tools/core/words.py: byte-identical
+  [ok] tools/typing.py: byte-identical
+  [ok] wiki/theory/wall/drift/L63_quantified_drift_floor/_index.md: 4 verbatim fragments in source order -- 0 withheld marker(s); kept 2574 of 20721 characters
+  [ok] wiki/theory/spine_potential/L92_renormalized_value_identity/_index.md: 4 verbatim fragments in source order -- 0 withheld marker(s); kept 1086 of 11742 characters
+  [ok] wiki/theory/g2_divergence/div/L326_mod3_sieved_packing_cap/_index.md: 4 verbatim fragments in source order -- 0 withheld marker(s); kept 2112 of 12529 characters
+  [ok] wiki/theory/spine_potential/L683_garcia_tal_floor/_index.md: 4 verbatim fragments in source order -- 0 withheld marker(s); kept 785 of 7523 characters
+  [ok] wiki/standing.md: 6 verbatim fragments in source order -- 0 withheld marker(s); kept 650 of 825704 characters
+Statement field of L325 is whole
+  [ok] L325 statement field verbatim and complete
+Shape of each withheld span inside kept text (lengths only)
+  [ok] L325 card "Scope and later progress.": every marker replaces one in-paragraph span -- span lengths 24, 49
+  [ok] L325 card "Scope and later progress.": spans are parenthetical remarks
+  [ok] L325 card "Conventions.": every marker replaces one in-paragraph span -- span lengths 6
+  [ok] L325 card "Conventions.": spans are parenthetical remarks
+  [ok] L325_divclose_equivalence_package/_proof.md: the marker replaces one paragraph, no heading -- span length 635
+  [ok] evidence/_index.md: the marker replaces one paragraph starting with a wiki link -- span length 648
+Frozen standing rows
+  [ok] header and four rows equal the pinned rows -- 6 lines
+No files outside the manifest
+  [ok] subject/ holds exactly the manifest files -- 35 files present, 35 listed
+ALL EXTRACTION CHECKS PASS
+exit 0

@@ -9,14 +9,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T07:57:12Z
-updated: 2026-07-24T07:57:12Z
+updated: 2026-11-11T19:43:38Z
 ---
 
 # lean_wall_layout
 
 ***
 
-The Wall area (`lean/Collatz/Wall/`) carries eight claim folders and one
+The Wall area (`lean/Collatz/Wall/`) carries nineteen claim folders and one
 area-shared vocabulary module:
 
 - Full rigid triples (pin `Collatz.L###.claim`): `L244_FirstLetterDichotomy`,
@@ -31,6 +31,13 @@ area-shared vocabulary module:
   `towerOK_lastMod_iff`/`rhoSetE`/`muE`/ `blocked_floor_sharp` names stay
   load-bearing for the L224 landing; the census leaf `Census.lean` consumes the
   L224 reflection layer).
+- Claim pairs (Statement/Proof, pin `Collatz.L###.claim`, no `Fidelity.lean`):
+  `L29_DivergenceDichotomy`, `L30_GoldenMeanConjugacy`,
+  `L146_AdditiveSignDatum`, `L182_EngineGaugeTransport` (no Wall imports),
+  `L185_BlindBarAttainment`, `L226_BlockedCornerRead`, `L234_WallDatumPoint`,
+  `L284_DiagonalExactMu` (consume `Wall/Common.lean`), `L262_SlackFrontierLaw`
+  (consumes L212's statement vocabulary), `L214_Vr1Kill` and
+  `L216_DirectionBConfinement` (consume L213's statement and proof).
 - Vocabulary landing without a claim surface (a proved card that discloses a
   kernel scope narrower than its statement; the disclosed fragments land as
   plain `namespace Collatz` decls, the card's `lean:` cell stays empty under the
@@ -41,8 +48,9 @@ area-shared vocabulary module:
   reworks this one folder only.
 - `Wall/Common.lean`: the shared chain-word layer (wE / rho / Realized abbrevs,
   margin identities, completion-congruence bank). It qualifies as area-common
-  because the three chains folders all consume it. Nothing else has been
-  promoted into it.
+  because L176 and L212 import it directly, and L213, L214, L216, L224 and L262
+  reach it through L212's `Tower.lean`; L185, L226, L234 and L284 import it
+  directly too. Nothing else has been promoted into it.
 
 ## Staged shared vocabulary and promotion state
 
@@ -60,6 +68,10 @@ exists, then promotes to `Wall/Common.lean`:
   `L224_C2bTheoremR6/Reflection.lean`, two consumers (L224, and the L213 census
   leaf `L213_LastLetterShift/Census.lean` through `walkV`/`comps`/`rhoL` with
   the class-membership bridges) — promotes at the next consumer.
+- Backward-walk word layer (`sgnB`/`numW`/`stepW`/`rhoW`/`wordOf`/`letF`):
+  declared separately in `L214_Vr1Kill/Proof.lean` and
+  `L216_DirectionBConfinement/Proof.lean`, each in its own claim namespace, two
+  consumers — promotes at the next consumer, merging the two copies.
 - Windowed-format vocabulary: see lean_wall_windows.
 - WallDatum content: consumed by nothing landed; not carried.
 

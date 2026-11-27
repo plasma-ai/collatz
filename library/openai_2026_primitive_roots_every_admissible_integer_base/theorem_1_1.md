@@ -6,13 +6,13 @@ desc: |
   x_a >= 2 such that, for every real x >= x_a, at least c_a x/(log x)^2
   primes p in the open interval (x, 2x), p not dividing a, have a as a
   primitive root; for a = 2 the paper states that the constants are
-  absolute but displays no value. No GRH is assumed; the prime
-  construction takes an input from a companion release preprint. Claims
-  checked; proof not verified; no density is claimed.
+  absolute but displays no value. No Riemann hypothesis is assumed; the
+  prime construction takes an input from a companion release preprint.
+  Claims checked; proof not verified; no density is claimed.
 tags: []
 sources: []
 created: 2026-10-07T00:43:40Z
-updated: 2026-10-07T06:56:10Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # Theorem 1.1: primes with a prescribed primitive root in every large dyadic interval
@@ -73,7 +73,7 @@ Proposition 2.2, the uniform splitting bound
 o(x/(log x)^2). Proposition 2.2 descends from Theorem 1.2, the common
 zero-free width 10^-6 for finite-order Hecke L-functions of cyclotomic
 fields containing the 12th roots of unity (Sections 3-9); Proposition 2.1
-is proved in Sections 10-12 from a marked Type II estimate that the paper
+is argued in Sections 10-12 from a marked Type II estimate that the paper
 takes from a companion release preprint (*The Poisson-Dirichlet law for
 the prime factors of p - 1*, Theorem 3.1). None of these steps is verified
 here.

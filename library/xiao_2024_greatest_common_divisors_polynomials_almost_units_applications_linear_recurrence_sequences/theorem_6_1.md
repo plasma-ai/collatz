@@ -9,7 +9,7 @@ desc: |
   T = |am + bn| << max(log m, log n), and in suitable coordinates F and G then
   have a nontrivial common divisor.
 created: 2026-10-08T17:04:21Z
-updated: 2026-10-08T17:04:21Z
+updated: 2026-10-25T19:20:02Z
 ---
 
 ***
@@ -76,6 +76,12 @@ finitely many values.
 
 [[xiao_2024_greatest_common_divisors_polynomials_almost_units_applications_linear_recurrence_sequences/theorem_4_9|Theorem 4.9]] and its proof (p. 31); Theorem 5.6 (p. 37);
 [[xiao_2024_greatest_common_divisors_polynomials_almost_units_applications_linear_recurrence_sequences/corollary_3_7|Corollary 3.7]] (p. 21); Corollary 2.12 (p. 11).
+
+Theorem 5.6 rests on Theorem 5.5, whose proof applies Corvaja and Zannier's
+Theorem 1, restated as Lemma 5.2 (p. 33), to near-S-unit points. That
+theorem as printed fails for such points, so this result may be affected; the
+[[xiao_2024_greatest_common_divisors_polynomials_almost_units_applications_linear_recurrence_sequences/_index|source card]]
+gives the details. This has not been assessed.
 
 **Source.** Z. Xiao, Greatest common divisors for polynomials in almost units
 and applications to linear recurrence sequences, Math. Z. 306 (2024), no. 4,

@@ -5,9 +5,10 @@ desc: |
   A seven-vertex graph with independence number at most 5 and between 6 and 9
   edges, with nonnegative integer vertex weights summing to Z, has an edge whose
   end degrees and weights sum to at most 6 when edges plus Z is at most 8, and
-  at most 7 when it is at most 9; proved by exhaustive enumeration.
+  at most 7 when it is at most 9; the paper's proof is an exhaustive
+  enumeration.
 created: 2026-10-08T14:25:06Z
-updated: 2026-10-08T14:25:06Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***

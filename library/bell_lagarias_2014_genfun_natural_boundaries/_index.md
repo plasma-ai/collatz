@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-30T03:50:36Z
 ---
 
 # Bell–Lagarias (2014): 3x+1 Inverse Orbit Generating Functions Almost Always Have Natural Boundaries
@@ -100,3 +100,5 @@ harness is retained without a report and so is no verification record, flagged
 the family scope k == +-1 (mod 6) from the quoted passage, with no reading of
 the PDF recorded on its part. Proofs not verified (there is no proof to check
 behind an open problem; C3 supplies the missing implication itself).
+
+The [[../wiki/research/models_computation/source_arithmetic_tools/rigidity/type_refinements/limits|positive-source continuation analysis]] uses the recalled classical Pólya-Carlson Theorem2.2 only for the complex radius-one dichotomy. Its finite-alphabet polynomial-clearing argument is given separately, and neither observation supplies a native ordinary-source exclusion.

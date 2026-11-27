@@ -1,0 +1,7 @@
+{
+  "word": "(A B^13)^k (A B^14)^ell",
+  "k": "268636701236249071400525872415961736365859793212664140643013",
+  "ell": "202731953145716422861108593392723448043497915311229344194415",
+  "log_series_terms": 180,
+  "provenance": "An upper rational approximation to log(3^142/2^225)/log(2^241/3^152), selected by continued fractions and accepted only by exact logarithm interval inequalities."
+}

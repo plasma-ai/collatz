@@ -59,9 +59,9 @@ statement: |
   [map: T-form shortcut]
 status: proved
 tier: 1
-depends_on: [L21, L497, L498]
+depends_on: []
 created: 2026-07-23T17:55:59Z
-updated: 2026-10-07T22:42:31Z
+updated: 2026-10-31T20:25:08Z
 ---
 
 # theory/models_computation/L496_first_dip_automata
@@ -126,12 +126,12 @@ the complement identity]].
 ~3.5 s): it rebuilds the family from the parity-prefix algebra by
 both routes and checks C9-C13, the DC1 sign layers, the exact size
 tables, and the mutation legs. The claim's statement is
-self-contained given
+self-contained: each clause is a per-level machine decision, and
 [[theory/models_computation/L21_fixed_level_obstruction/_index|L21's
 staircase mechanism, the dip law behind the emptiness pattern of
-(C11) at (3, +1)]]; the _proof.md page
-gives the construction and the reasons the checks certify the
-statement.
+(C11) at (3, +1), is context for that pattern, not a consumed
+premise]]; the _proof.md page gives the construction and the
+reasons the checks certify the statement.
 
 **Scope and standing.** Tier 1: the whole statement survived an independent
 fresh-context refutation-charge review as of 2026-09-18 (reviewer:
@@ -184,33 +184,45 @@ index's "three mutation-falsifiability legs" counts one real sensitivity check
 (F6); C9's two routes share the sweep, the level builder and the minimizer, so
 C9 cross-checks the fold algebra rather than "the whole pipeline" as the proof
 says, the isomorphism itself confirmed externally (F7). The repairs the review
-suggests -- boundary probes per class or an exhaustive bound above 2^K in C12,
-N_m computed inside the evidence from L497's definition, "a piece with U >= 1"
-in the h parenthetical, an exact C10c pair-set description, a mutation leg
-that can fail, and softer "whole pipeline" and "certify the semantics" wording
-in the proof -- are separate changes not made here; each is an edit to a
-reviewed byte to be disclosed on this line when made. The statement field,
+suggests outside the statement field -- boundary probes per class or an
+exhaustive bound above 2^K in C12, N_m computed inside the evidence from
+L497's definition, an exact C10c pair-set description, a mutation leg that
+can fail, and softer "whole pipeline" and "certify the semantics" wording in
+the proof -- are separate changes not made here; each is an edit to a
+reviewed byte to be disclosed on this line when made. The remaining repair,
+"a piece with U >= 1" in the h parenthetical (F4), lies in the `statement:`
+field: making it would make the repaired statement a new frozen subject that
+this record does not cover, and the card would stay author-recorded,
+disclosing the repair and the grade's condition, until a fresh blind review
+of the repaired statement. The statement field,
 the Conventions paragraph, the scope sentences below in this paragraph,
 `_proof.md`, `evidence/_index.md` less its generated `verify/` row and
 `updated:` stamp, `evidence/main.py`, `evidence/util/dfa.py` and
-`evidence/util/first_dip.py` are the reviewed bytes, unchanged at this filing
-(apart from path moves, this folder has changed since the review of
-2026-09-18 only in this card's tier line, `updated:` stamp and body, the
-`verify/` pages, the `verify/` row and `updated:` stamp of
-`evidence/_index.md`, and the added record). Dependency reading:
-`depends_on: [L21, L497, L498]`; all three read proved, tier 1, no stale mark
-as of 2026-09-18 and read the same in the live ledger at this filing, each
-having reached tier 1 on its own record before this filing (L497 and L498 at
-`refutation_review/`, L21 at `refutation_review/`), so no acceptance filed
-together with this one is behind them; L21 is consumed as attribution of the
-class-level Beatty mechanism only, L497 and L498 as the definition of N_m,
-well-defined without their bounds. The grade's tier assertion was written
-conditional on that standing (its first condition) and is governed by it:
-should a premise later fall to tier 0 for want of a retained record rather
-than by refutation, the acceptance stays in force, this card discloses the
-premise's live standing, and the tier this card records follows the grade's
-condition. No excluded material reached the reviewer; the grade records no
-exposure. The second-route checker retained under
+`evidence/util/first_dip.py` are the reviewed bytes, and the current text
+except in the last scope sentence below, whose reviewed text ended "and the
+depends_on row declares them (the L68/L21 pinned-table precedent)"; the
+current sentence says the tables are cited for L497 and L498's definition of
+N_m only, as the empty `depends_on:` line records. That correction lies
+outside the statement field the grade's acceptance covers (its fifth
+condition) and leaves the acceptance in force (apart from path moves, this
+folder has changed since the review of 2026-09-18 only in this card's tier
+line, `depends_on:` line, `updated:` stamp and body, the `verify/` pages, the
+`verify/` row and `updated:` stamp of `evidence/_index.md`, and the added
+record). Dependency reading: the card declares no `depends_on` edge. The
+record's dependency reading took L21 as attribution of the class-level Beatty
+mechanism and L497 and L498 as the definition of N_m, well-defined without
+their bounds; none of the three is a consumed result. All three read proved,
+tier 1, no stale mark as of 2026-09-18 and read the same in the live ledger at
+this filing, each having reached tier 1 on its own record before this filing
+(L497 and L498 at `refutation_review/`, L21 at `refutation_review/`), so no
+acceptance filed together with this one is behind them. The grade's tier
+assertion was written conditional on the standing of L21, L497 and L498 (its
+first condition) and is governed by it: should one of them later fall to tier
+0 for want of a retained record rather than by refutation, the acceptance
+stays in force, this card discloses that claim's live standing, and the tier
+this card records follows the grade's condition. No excluded material
+reached the reviewer; the grade records no exposure. The second-route
+checker retained under
 [[theory/models_computation/L496_first_dip_automata/evidence/verify/_index|evidence/verify]]
 (`aut.py`, `l436.py`, `run.py`, with its provenance page) is the leg of an
 earlier fresh-context pass without a report or grade, outside the graded
@@ -229,8 +241,9 @@ of sigma; witness integers of equal minimal length are not unique, so the
 specific recorded integers are data, not part of the statement. The survivor
 tables consumed by C13 are the same N_m data whose growth L497/L498 pin; they
 enter as exact table values, re-checked against the g vector by the complement
-identity, and the depends_on row declares them (the L68/L21 pinned-table
-precedent). No Lean formalization is planned for this claim.
+identity, and are cited for L497 and L498's definition of N_m only,
+consuming neither claim's result. No Lean formalization is planned for this
+claim.
 
 ## Roadmap
 
@@ -249,15 +262,17 @@ precedent). No Lean formalization is planned for this claim.
   reviewer's five legs and seven planted controls with recorded outputs,
   and the grade PASS by a grader distinct from author and reviewer, with
   L21, L497 and L498 at tier 1 without a stale mark at filing.
-- [ ] The review's suggested repairs, each a separate change to a
-  reviewed byte to be disclosed on the standing line when made: boundary
-  probes per class or an exhaustive bound above 2^K in C12 (F1); N_m
-  computed inside the evidence from L497's definition (F2); the proof's
-  C11 paragraph saying the integer-level emptiness is decided by machine
-  (F3); "a piece with U >= 1" in the statement's h parenthetical (F4); an
-  exact description of the C10c pair set (F5); a mutation leg that can
-  fail (F6); softer "whole pipeline" and "certify the semantics" wording
-  in the proof (F7). None affects the verdict.
+- [ ] The review's suggested repairs outside the statement field, each a
+  separate change to a reviewed byte to be disclosed on the standing line
+  when made: boundary probes per class or an exhaustive bound above 2^K in
+  C12 (F1); N_m computed inside the evidence from L497's definition (F2);
+  the proof's C11 paragraph saying the integer-level emptiness is decided
+  by machine (F3); an exact description of the C10c pair set (F5); a
+  mutation leg that can fail (F6); softer "whole pipeline" and "certify the
+  semantics" wording in the proof (F7). The seventh, "a piece with U >= 1"
+  in the statement's h parenthetical (F4), changes the `statement:` field
+  and makes a new frozen subject that holds no tier until a fresh blind
+  review of the repaired statement. None of the findings is load-bearing.
 - [x] The four-layer refutation surface has been run and failed --
   [[research/models_computation/first_dip_automata_l496/doors/refute_the_certification/_index|refute_the_certification]]
   (walled).

@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-22T05:05:05Z
+updated: 2026-10-24T11:18:18Z
 ---
 
 # Levin (2019): Greatest common divisors and Vojta's conjecture for blowups of algebraic tori
@@ -226,18 +226,27 @@ computation (pages 525–526). Page 505 attributes the n = 2 cases to
 Corvaja–Zannier's Theorem 1.5 and names Yasufuku's and McKinnon's
 related results.
 
-**Corpus hooks and how the print compares.** One claim consumes this
-source:
+**Corpus hooks and how the print compares.** Two claims consume statements
+from this source.
 [[../wiki/theory/g2_divergence/L887_farey_source_linear_window_escape/_index|L887]]
 consumes the statement of Theorem 3.2 (page 513), whose proof (pages
 514–517) its author read, at this card's standing, claims checked and
 proof unverified, with the published hypotheses retained; that use gives
-the source no higher standing. Otherwise the corpus consumes this source
-by name and shape only, and no result page is extracted. No other
-consumer transcribes a statement of the paper, so the comparisons below
-are between each consumer's description of the paper's hypotheses and
-the print; each difference is recorded as a fact about two records and
-no consumer is changed.
+the source no higher standing.
+
+[[../wiki/theory/g0_cycles/L1055_proper_prefix_conductor_gcd/_index|L1055]]
+specializes Theorem 1.1 (page 494), with Definition 1.4 (page 496), to
+the fixed polynomials X-1 and Y-1 on pairs of rational S-units. Its
+nonzero determinant hypothesis excludes the identity translates;
+the other exceptional translates contribute a bounded divisor. The
+result is a proper-prefix conductor gcd bound with no effective
+constant, not a bound for the full cycle numerator. The specialization
+has author standing, tier 0, and retains this card's source standing:
+claims checked, proof unverified.
+
+The other consumers below use the name and shape of the gcd theorems.
+The comparisons are between each consumer's description of the paper's
+hypotheses and the print; no separate source result page is extracted.
 
 [[../wiki/research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|L372's
 bcz_gcd_upper_bound door]] reads gcd(2^A − 3^K, ρ(w)), with ρ(w) a sum
@@ -332,4 +341,4 @@ links the slug without a statement. The "Levin-Wang" almost-unit gcd
 bounds named on L527's unexplored_leads_tower door are a different,
 joint paper, not this one; that door is not a consumer of this card.
 
-Read status: claims checked — Theorem 1.1 (page 494) with Definition 1.4 (page 496) and the place, height and S-integer conventions of Section 2.3 (page 508); Theorems 3.1 and 3.2 (page 513) and Theorem 3.3 (page 518); Theorem 1.11 (page 501) and the coprimality convention of page 500 — the print's equivalent of part (a) is Lemma 5.1 (page 526) and its restatement of part (b) is Theorem 5.3 (page 528), both read at statement level below; Theorem 1.14 (page 503) and Theorem 1.16 (page 505), with the general-position, big-divisor, proximity-function and S-integral-point definitions of pages 503, 506 and 511 read from the text layer; and the restated Theorems 1.2 and 1.3 (page 495) and 1.5 and 1.6 (page 497) — each read clause by clause on the page image with the text layer as a check; Remarks 1.15 (pages 503–504) and 2.5 (page 512) read for the effectivity record. Read at statement level only, from the text layer and not against any consumer: Conjectures 1.12–1.13 (page 502), Theorem 2.1 (page 507), Theorems 2.4 and 2.6 (page 512), Theorems 1.7–1.10 (pages 499–500), Theorems 4.1–4.5 (pages 521–524), Lemma 5.1 (page 526), Lemma 5.2 (pages 526–527) and Theorem 5.3 (page 528). Unread: every proof (Sections 3–5 were skimmed only to name their instruments and page ranges), the rest of Sections 2.1–2.2 (pages 505–507) beyond Theorem 2.1 and the definitions named above, and the references (pages 531–533). Apart from L887's use of Theorem 3.2, the corpus consumes only the name and shape of the gcd theorems — on L372's bcz_gcd_upper_bound door, whose first test, the quantifier gap between the paper's gcd theorem and the staircase-sum statement, remains the read this card owes, and as a named member of the family on L526's s_unit_ascent_path route and L527's clearance_carry_perimeter_rail and band_return_seed_floors routes; L372's demand_set_published_frontier lead keeps its Levin row quarantined; no result page is extracted; proofs not verified.
+Read status: claims checked — Theorem 1.1 (page 494) with Definition 1.4 (page 496) and the place, height and S-integer conventions of Section 2.3 (page 508); Theorems 3.1 and 3.2 (page 513) and Theorem 3.3 (page 518); Theorem 1.11 (page 501) and the coprimality convention of page 500 — the print's equivalent of part (a) is Lemma 5.1 (page 526) and its restatement of part (b) is Theorem 5.3 (page 528), both read at statement level below; Theorem 1.14 (page 503) and Theorem 1.16 (page 505), with the general-position, big-divisor, proximity-function and S-integral-point definitions of pages 503, 506 and 511 read from the text layer; and the restated Theorems 1.2 and 1.3 (page 495) and 1.5 and 1.6 (page 497) — each read clause by clause on the page image with the text layer as a check; Remarks 1.15 (pages 503–504) and 2.5 (page 512) read for the effectivity record. Read at statement level only, from the text layer and not against any consumer: Conjectures 1.12–1.13 (page 502), Theorem 2.1 (page 507), Theorems 2.4 and 2.6 (page 512), Theorems 1.7–1.10 (pages 499–500), Theorems 4.1–4.5 (pages 521–524), Lemma 5.1 (page 526), Lemma 5.2 (pages 526–527) and Theorem 5.3 (page 528). Unread: every proof (Sections 3–5 were skimmed only to name their instruments and page ranges), the rest of Sections 2.1–2.2 (pages 505–507) beyond Theorem 2.1 and the definitions named above, and the references (pages 531–533). Apart from L887's use of Theorem 3.2 and L1055's specialization of Theorem 1.1 with Definition 1.4, the other consumers use only the name and shape of the gcd theorems — on L372's bcz_gcd_upper_bound door, whose first test, the quantifier gap between the paper's gcd theorem and the staircase-sum statement, remains the read this card owes, and as a named member of the family on L526's s_unit_ascent_path route and L527's clearance_carry_perimeter_rail and band_return_seed_floors routes; L372's demand_set_published_frontier lead keeps its Levin row quarantined; no result page is extracted; proofs not verified.

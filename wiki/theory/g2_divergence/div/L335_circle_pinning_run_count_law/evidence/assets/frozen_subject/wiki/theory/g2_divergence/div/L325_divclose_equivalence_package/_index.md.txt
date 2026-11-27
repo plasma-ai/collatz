@@ -1,0 +1,33 @@
+statement: |
+  Let T(x) = (3x+1)/2 for odd x, x/2 for even x, on Z_{>=1}; the odd
+  points of a positive T-orbit are its successive odd values
+  x_0, x_1, ..., with x_{j+1} = (3x_j + 1)/2^{v_j} (Syracuse form),
+  e_p = sum_{j<p} v_j, R_p = 3^p/2^{e_p},
+  P_p = prod_{j<p} (1 + 1/(3 x_j)), y_p = x_p/R_p, and
+  V_j = #{p : x_p in [2^j, 2^{j+1})}. Then: (a) a positive T-orbit
+  is unbounded iff x_k -> infinity, and every non-eventually-periodic
+  positive orbit has pairwise distinct values. (b) MOD-3 LEMMA:
+  x_j == (-1)^{v_{j-1}} (mod 3) for every j >= 1; hence at most one
+  odd point of any positive orbit -- necessarily the first -- is
+  divisible by 3, and any forward window not containing the first
+  odd point has none. (c) FIVE-WAY EQUIVALENCE: for any positive
+  orbit with pairwise distinct odd points (in particular any
+  divergent orbit) the following are equivalent, with exact
+  two-sided constants: (1) sum_j 1/x_j < inf; (2) P_inf < inf;
+  (3) y_inf < inf; (4) sum_j 1/R_j < inf; (5) sum_j V_j/2^j < inf.
+  The constants: 3 ln P_p <= sum_{j<p} 1/x_j <= (18/5) ln P_p (via
+  t - t^2/2 >= (5/6) t at 0 <= t <= 1/3), y_p = x_0 P_p,
+  sum_{j<p} 1/R_j = 3(y_p - x_0), and
+  sum_j V_j 2^{-(j+1)} <= sum_j 1/x_j <= sum_j V_j 2^{-j}, the left
+  strict when sum_j 1/x_j < inf.
+  (e) DIV-CLOSE, self-contained form: on the T-clock fix a base time
+  s_0 >= 0 and write, for k > s_0, N = k - s_0, O_k = #odd steps in
+  [s_0, k), and call k W-tame iff 3^{O_k} <= 2^{N+W}. If
+  sum_j 1/x_j < infinity on every divergent positive T-orbit, then every
+  divergent orbit has, for every fixed W, only finitely many W-tame
+  times k (tame values are distinct positive integers below
+  x_{s_0} 2^W P_inf). Contrapositive: a divergent orbit with infinitely
+  many W-tame times has sum_j 1/x_j = infinity and non-summable dyadic
+  occupancy sum_j V_j/2^j = infinity. [map: T; odd points in Syracuse
+  form; clause labels (a)-(e) skip (d) by convention of the source
+  statement, whose (d) was cited context, not claim content]

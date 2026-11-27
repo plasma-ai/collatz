@@ -1,0 +1,14 @@
+# frozen subject for L335, extracted from the repository as committed at 2026-11-11T00:28:46Z
+path	repo_bytes	subject_bytes	extraction
+wiki/theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index.md	28302	6648	excerpt: the front-matter statement field only
+wiki/theory/g2_divergence/div/L335_circle_pinning_run_count_law/_proof.md	14494	14494	whole file
+wiki/theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/_index.md	1867	1021	excerpt: whole file less the verify/ link paragraph and one sentence recounting an earlier review
+wiki/theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/main.py	17411	17411	whole file
+wiki/theory/g2_divergence/div/L325_divclose_equivalence_package/_index.md	28215	2023	excerpt: the front-matter statement field of L325 only
+wiki/theory/g2_divergence/div/L327_occupancy_criterion_capacity/_index.md	10522	1834	excerpt: the front-matter statement field of L327 only
+wiki/theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index.md	17574	4009	excerpt: the front-matter statement field of L329 only
+wiki/theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index.md	24442	3147	excerpt: the front-matter statement field of L330 only
+wiki/standing.md	825704	661	excerpt: table header and the rows of L325, L327, L329, L330 only
+tools/core/harness.py	3382	3382	whole file (required input of evidence/main.py: defines Checker and evidence_parser)
+tools/core/maps.py	4217	4217	whole file (required input of evidence/main.py: defines syr_step)
+tools/core/dyadic.py	2313	2313	whole file (required input of evidence/main.py: defines v2, imported by maps.py)

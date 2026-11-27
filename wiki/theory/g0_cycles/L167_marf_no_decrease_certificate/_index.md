@@ -27,7 +27,7 @@ statement: |
   trailing-ones potentials entering a deep climb), closes at K = 1
   via a compound five-family certificate absorbing the shifted-
   observable coupling nu2(3x+1) = nu2(T(x)) + 1, extends to adaptive
-  window schedules k(x) <= K_max (Proposition 2, prose-level), and
+  window schedules k(x) <= K_max (Proposition 2), and
   mirrors to the 3n-1 twin: the class cannot certify the twin's
   conjectured basin descent either (itself open, observed
   computationally), so this is an expressiveness death of
@@ -44,9 +44,10 @@ statement: |
   [map: honest 2-branch T]
 status: proved
 tier: 0
+lean: Collatz.L167.claim
 depends_on: []
 created: 2026-07-23T17:20:00Z
-updated: 2026-10-22T05:59:52Z
+updated: 2026-11-11T20:14:31Z
 ---
 
 # theory/g0_cycles/L167_marf_no_decrease_certificate
@@ -106,15 +107,12 @@ witness carried on the door).
 grades. (1) The fixed-K kill and the K = 1 compound closure are
 theorem-grade and mechanized: exact Farkas certificates re-derived
 from live orbit members at all 32 template cells. (2) Proposition 2
-(adaptive windows), Annex D (lexicographic stacks) and the extension
-from the certified observable sets to general finite U (the
-genericity argument, and for window-length-tuned forms the per-form
-family augmentation, whose fifth family _proof.md writes out in prose
-but does not mechanize) are prose-level analysis on top of the
-mechanized kill; their supporting identities (the shifted-observable
-coupling, the EVEN3X1 direction, the mod-2^m strong connectivity, the
-scale-tuned exclusion) are mechanized but the case analyses themselves
-are not.
+(adaptive windows) and the extension from the certified observable
+sets to general finite U are stated and proved, for every U, by the
+declaration in the `lean:` field, by a route that needs neither the
+genericity argument nor the per-form family augmentation. Annex D
+(lexicographic stacks) is not part of that declaration and remains
+prose-level analysis on top of the kill.
 (3) The coercivity margin exploration in Annex A is floating-point
 evidence-layer material and carries no claim weight. Nothing here
 asserts anything about the truth of the Collatz conjecture; the
@@ -158,9 +156,18 @@ claims; the order/positivity clause inventory (which atoms of the format
 consume order, which are congruence-only) is recorded in _proof.md's
 penultimate section as standing prose. The survivor axes -- what a
 viable descent format must have that this class lacks -- are the two
-doors. Author-recorded (tier 0): no independent verification record
+doors. The declaration named in the `lean:` field,
+`Collatz.L167.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide); it states and proves the fixed-window kill, its patched
+form and the adaptive-window extension for the honest map and the 3n-1
+twin at every finite legal U, together with the shifted-observable
+coupling and the log2 3 enclosure. No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained. Author-recorded (tier 0): no independent verification record
 (revision, scope, verdict) is retained under `evidence/verify/`; the
-standing rests on the proof and evidence named here.
+standing rests on the proof and evidence named here, and the tier stays
+as recorded.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the MARF fence: the complete expressiveness kill of the
@@ -187,9 +194,9 @@ descent]].
   [[research/g0_cycles/marf_no_decrease_certificate_l167/doors/relaxed_schedules/_index|relaxed_schedules]]
   -- descent semantics outside the killed quantifier shape (unbounded schedules,
   vanishing thresholds, measure-relaxed decrease).
-- [ ] Mechanize the prose-level layers: Proposition 2's case
-  analysis and Annex D (their supporting identities are already
-  mechanized; the case analyses are not).
+- [x] Proposition 2 and the general-U extension proved in Lean
+  (`Collatz.L167.claim`).
+- [ ] Mechanize Annex D's lexicographic-stack case analysis.
 
 **Next:**
 
@@ -197,8 +204,8 @@ descent]].
    climb-entry jump and test it against the priced entry fee.
 2. Relaxed schedules: probe the three surviving relaxations of the
    schedule axis.
-3. Mechanize Proposition 2 and Annex D, lifting the adaptive-window
-   and lexicographic layers from prose grade to certificate grade.
+3. Mechanize Annex D, lifting the lexicographic layer from prose
+   grade to certificate grade.
 
 ## Research
 

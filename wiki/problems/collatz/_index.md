@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T04:31:28Z
-updated: 2026-10-20T12:59:25Z
+updated: 2026-11-25T07:24:21Z
 ---
 
 # problems/collatz
@@ -33,7 +33,8 @@ horns L527 and L528 is the project's shell.
 [[problems/collatz/no_nontrivial_cycles/_index|no_nontrivial_cycles/]]: The only
 cycle of the shortcut map T on the positive integers is {1, 2}. Open; the
 exclusion ladder (Steiner, Simons, Simons–de Weger, Hercher) is the literature,
-L526 the project's kill shell; the negative cycles a clause.
+unrefereed Lean claims reach m ≤ 111, L526 is the project's kill shell; the
+negative cycles a clause.
 
 ***
 

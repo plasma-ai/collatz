@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-10-22T02:27:14Z
+updated: 2026-11-11T03:04:35Z
 ---
 
 # research/verification_obligations
@@ -318,7 +318,7 @@ candidacy is not an open literature target.
 
 | Product | Existing standing | Missing statement check |
 | --- | --- | --- |
-| L325 | Whole row tier 1 on the refutation review filed under its `evidence/verify/refutation_review_2/`, graded 2026-10-07T21:44Z; Lean triple and claim pin present | Non-author whole-statement comparison with the card and correspondence record |
+| L325 | Whole row tier 1 on the refutation review filed under its `evidence/verify/refutation_review_3/`, graded 2026-11-11, with clause (e) read on the T-clock; Lean triple and claim pin present | Non-author whole-statement comparison with the card and correspondence record |
 | L619 | Whole row tier 0; Lean triple and claim pin present | Non-author whole-statement comparison |
 | L581-PI | Kernel fragment, with no separate claim surface; L581 remains tier 0 | Audit the exact fragment and its scope, without promoting the enclosing row |
 | L393(a)+(b) | Two ungraded refutation-failed cycles, no tier; plain-namespace Lean modules; whole row tier 0 | Audit its statement-correspondence record; (c)+(d) are outside the kernel fragment |
@@ -359,8 +359,10 @@ owning page.
   2026-07-31T23:52:51Z.
 - L585 and L586: their verification homes retain the independent report on
   the two subjects frozen on 2026-07-29T15:55:20Z with the verifiers' disjoint
-  legs, and each card's verification record holds the non-author countersign
-  of its tier-1 standing.
+  legs. L585's tier 1 rests on its second refutation review; L586's
+  verification record holds its full-statement report and the non-author
+  countersign, which is not a grade under the tier law, so
+  L586 stands at tier 0.
 - Digit-forcing alignment bridge: its
   [[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/README|verification README]]
   records the six legs, verdicts, dependency audit, rerun commands, and named

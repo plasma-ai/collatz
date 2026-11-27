@@ -1,0 +1,251 @@
+---
+name: research/models_computation/source_arithmetic_tools/rigidity/quotient_transport/finite_comparisons
+title: "Complete finite quotient comparisons"
+desc: "Exact same-source minima, full refunds, vertex transport and grouped costs retain the cofinal metric gap."
+tags: []
+sources: []
+created: 2026-10-30T06:10:00Z
+updated: 2026-10-30T06:10:00Z
+---
+
+# Complete finite quotient comparisons
+
+***
+
+All finite assertions are author-recorded and rerunnable. They supply neither a cofinal bound nor a proof of the fixed-source win.
+
+## The complete quotient
+
+
+At shift0, put
+
+    H_(j,i)=e_(j+i), U=ker_Q H^t,
+    Phi(lambda)=sum lambda_j y_j, W(lambda)=sum |lambda_j| y_j,
+    F_R,k(lambda)=(a sum lambda_j p^j q^(R-j), odd(h)Phi(lambda)/q^k),
+    w_R,k(lambda)=odd(h)W(lambda)/q^k,
+    Q_R,k(u,v)=min {w_R,k(lambda):lambda in U,F_R,k(lambda)=(u,v)},
+    K=(R+k)log2(q)+v2(h), y0=(a n+b)/h.
+
+Every state and endpoint belongs to the same integer n. A rational row's
+full original pair is (u,2^K v-nu). For odd coprime u,v, least coefficient
+clearing D equals the entire affine gcd, so the primitive pair is precisely
+that pair, with actual value2^K v. The ambient guarantee after refund is
+only K-v2(D); the actual valuation is checked from the exact numerator.
+Odd images are targets of the rational quotient, not an assertion that the
+integral coefficient image lattice is all Z^2.
+
+**Complete algorithm, proved.** Vertices of the weighted l1 ball in the
+contact kernel are supported on circuits. Every circuit extends to k+1
+columns of rank k, so enumerating their signed cofactors captures even
+smaller circuits, with zero entries. Normalize by the entire price and
+take the exact rational convex hull of their two images. This is the
+complete quotient unit ball. Facets compute Q, and each vertex retains a
+price-attaining lift. No LLL output or coefficient box is an optimum claim.
+
+The weighted l2 quotient Gram matrix lower-bounds Q^2. Its unimodular
+two-dimensional reduction gives a certified rectangle containing every
+odd image below an explicit feasible price. Exhaustive enumeration with
+the exact facet norm proves the minimum. Homogeneity makes every minimizing
+odd image coprime. Every winning lift has its full pair, gcd, value and
+price checked.
+
+The unchanged native source has word 000010001001010100, endpoint 7429674132,
+then forbidden residue 4 modulo 8. The 12-cut is R8,k4,K37; the 18-cut is
+R12,k6,K55. Both integral image lattices are Z^2.
+
+| Window | Vertices | Exact odd-image minimum | Minimizing(u,v) | Full gcd | Guaranteed / actual K |
+| --- | ---: | --- | --- | ---: | --- |
+| Native 12 | 4 | 58280863/2048 | (2074967,26925) | 648 | 34 / 37 |
+| Native 18 | 8 | 21227076129/76546048 | (585859399,29) | 47304 | 52 / 55 |
+| 3/2 source 1,12 | 16 | 67/64 | (2533,1) | 56 | 9 / 12 |
+| 3/2 source 1,18 | 18 | 4165/3904 | (161581,1) | 122 | 17 / 18 |
+
+The native primitive pairs are(2074967,10366643) and
+(585859399,3597100643). The latter matches the retained minimum. Its
+lift is not unique: the retained clearing37376 and the new clearing47304
+give the same primitive pair and price, with both full refunds checked.
+The native rectangles have half-widths(7,1),(29,2), checking6,54 images;
+the control rectangles(50,2),(492,2) check91,881 images. Exact facets,
+lifts, image lattices and certificates are in `evidence/output/transport.json`.
+
+**Finite gain beyond radial rounding.** Restricting v=1 and choosing the
+best odd u gives44205249307/2048 at12 and70549599913/76546048 at18.
+Optimizing both coordinates is substantially better. Moreover
+
+    mu18/mu12=21227076129/2178305535488 <1/100.
+
+But the radial minimum changes from1 to554623943/129449984>4.
+This is arithmetic image selection at a growing cut, not radial
+contraction or coefficient-induced extra precision relabeled as contact.
+
+## Transport and the tested repair
+
+For the **same physical affine pair**, K'=K+Delta K changes normalized
+images by(u,v)_new=(u,2^(-Delta K)v)_old. At the new price scale the
+old body becomes diag(2^Delta K,1) times its old body. Thus define
+
+    Qtilde_old(u,v)=Qold(2^(-Delta K)u,v).
+
+This map need not preserve the new odd-v coset: an old primitive value
+does not acquire precision by moving the cut. Equal-normalized-image
+comparisons are also retained in the JSON, but are a different map.
+
+**Pointwise contraction is false.** A convex norm maximized on another
+polygon attains its maximum at a vertex. Complete vertex evaluation gives
+these exact operator ratios:
+
+| Comparison | sup Qnew/Qtilde_old | sup Qtilde_old/Qnew |
+| --- | --- | --- |
+| Native 12 to18 | 38406745343/4068433664 | 34127151622951/18173917364224 |
+| 3/2 source 1,12 to18 | 4949/464 | 190497/175112 |
+| Retained native polynomial6 to8 | 1561/256 | 1 |
+
+The last control uses L11293's full polynomial norm, not the state norm
+of the other rows. Its original is 7361771, scalar source 3680888, word 01001010.
+Both full rank-two modules have integral image lattice generated by(9,0),(0,1).
+At K19,25 their complete normalized minima are557615/32 and742127/32;
+the ratio742127/557615>1 reproduces the retained nonmonotonicity.
+Primitive pairs are(217,1229),(12393,72605), full gcds9,1. Both coordinates
+were optimized.
+
+**The lost statistic, proved.** The native old kernel has dimension5;
+its zero-original-image subspace has dimension3. The two next digit
+contacts have rank2 on this subspace. Its full integral residual image
+is generated by(8,7),(0,8). Thus identical old affine images can have
+different future-contact residuals. The least old price alone does not
+determine acquisition of the new contacts. This refutes a claim that the
+two-coordinate quotient is a sufficient exact transition state, not the
+possibility of upper bounds for it.
+
+**First repair: keep the old image and price every correction.** The
+old optimum has next residuals(10/81,1/648). Their complete zero-image
+correction norm is48429005/128. An optimal correction gives the row
+
+    (1/8,-19/64,1/8,1/8,0,19/64,-1/8,-1/8,0),
+
+with old price833144943/2048, unchanged old images and both new contacts
+zero. This correction is a genuine bill, not a precision bonus on the
+old primitive value.
+
+**Second repair: allow every old image and every new direction.** At the
+new K55 normalization, the full old-supported space with all six contacts
+has minimum261043907071/536870912, at(747475785,37).
+Its primitive pair is(747475785,4466409581), clearing/gcd4096.
+The guarantee is only43; actual55 is verified separately. Padding the
+support did not buy twelve native bits. Adding every new boundary
+direction improves this minimum further to21227076129/76546048.
+
+**Complete transition identity, proved in L11326.** Write b=R'-R,d=k'-k. Let G
+contain the k' digit columns on the old rows, J the columns on the added
+boundary rows, and U_b,V_b the new slope and normalized-value boundary
+rows. Keep the augmented old quotient
+
+    Aold(h,u,v)=min {wold(lambda):G^t lambda=h,Fold(lambda)=(u,v)},
+
+equal to+infinity on an infeasible fiber. Then
+
+    Qnew(u,v)=min_z [q^(-d) Aold(-J^t z,
+                               (u-U_b z)/q^b,
+                               q^d(v-V_b z))
+                     +sum_boundary wnew_j |z_j|].               (TQ)
+
+Proof: split a new coefficient row into old and boundary parts. The
+contact equations give its first fiber coordinate; the slope scales by
+q^b, while value and old price scale by q^(-d). Conversely, each feasible
+fiber lift and boundary vector concatenate to a new exact contact.
+Taking both infima proves equality. Departures from the old contact
+kernel, every zero-image correction and all boundary directions remain.
+
+In the native 12/18 case, the augmented old system has rank8 on9
+coefficients. Exact enumeration of its8 nonsingular basic supports
+solves the old fiber for **every new quotient vertex**. The scaled fiber
+minimum plus the full boundary bill equals1 at each vertex. This checks
+the entire finite body, not just the winning image.
+
+**Ratio-specific correction law, proved.** Every zero-original-image
+old contact factors as zeta=(qX-p)M. Put g_i=sum M_j e_(j+i).
+Then g_0=...=g_k=0 and its next d residuals satisfy
+
+    delta_t=q g_(k+t+1)-p g_(k+t),
+    g_(k+t+1)=q^(-t-1)sum_(i=0)^t p^(t-i)delta_i.             (TC)
+
+The integral residuals are constrained by a triangular map of determinant
+q^d. At the actual old window this is exactly the index64 lattice above.
+The computed correction factors with
+
+    M=(0,19/576,5/324,0,0,-19/576,-5/324,0),
+    g_5=-5/324, g_6=-91/5184.
+
+All identities were checked. The valid triangle upper price is
+
+    W(zeta)<=sum |M_j|(q y_(j+1)+p y_j)
+            =sum |M_j|(2p y_j+(p-q)e_j).
+
+But(TC) prescribes future g's without pricing a coefficient preimage M.
+Replacing this cost by the index q^d repeats the false index-to-height
+inference. The repair remains to bound actual augmented fibers or a
+selected useful direction in them.
+
+**Failure point, open.** Neither(TQ),(TC), the finite decrease nor the
+native q^d margin gives an original-only upper metric at cofinal cuts,
+all shifts and growing term count. The 6/8 control refutes every-cut
+monotonicity. Cumulative or source-dependent eventual control remains
+unrefuted.
+
+
+## Grouped cuts
+
+The grouped comparison uses native cuts 9,12,15,18 at scalar
+source 891711488, with the same physical original 1783422971. All full
+quotient bodies and odd primitive images were recomputed by the exact
+circuit/facet algorithm, not by transporting a selected old minimizer.
+
+| Cut R+k | R,k | Native exact minimum | Positive3/2 source 1 minimum |
+| --- | --- | --- | --- |
+| 9 | 6,3 | 1678083/4 | 41/40 |
+| 12 | 8,4 | 58280863/2048 | 67/64 |
+| 15 | 10,5 | 1383706263/1048576 | 7939/7360 |
+| 18 | 12,6 | 21227076129/76546048 | 4165/3904 |
+
+The native minimizing odd v's are365095,26925,255,29; all control v's
+are1. The native radial minima are1,1,2548895/589568,
+554623943/129449984. Thus the native improvement is not a monotone
+radial improvement. The complete full prices, gcds, actual/guaranteed
+conductors, facets and lifts are in `evidence/output/grouped_transport.json`.
+
+Let L(A,B) be the maximum complete norm ratio from cut A to cut B,
+using the **same physical-pair map** of the preceding section. Norm composition proves
+
+    L(A,C)<=L(A,B)L(B,C).
+
+But optimizing the two transitions separately overcharges the direct
+one. At native 9/12/15, the serial value is
+1653669378501043/87456359742592 and the direct value234326479/27865984;
+their ratio is7057117/3138463, greater than2. At native 12/15/18, the
+serial value is683504833040087329/66669540182267152 and the direct
+value38406745343/4068433664; the overcharge is greater than1.
+The positive 3/2 control has corresponding overcharges9853/8658 and
+26786/24745. All are exact vertex maxima, including every direction.
+
+**Attempt and failure point.** An upper bound formed by multiplying
+worst intermediate correction factors loses real cancellation. Keeping
+the complete augmented fibers repairs the equality: grouping(TQ) is
+associative, because it is simply a regrouping of the same coefficient
+variables and their entire additive absolute bill. At each intermediate
+elimination the future contacts needed by the final window must remain.
+Dropping them and keeping only the intermediate two-image norm does not
+give the same variational problem.
+
+This proves the direct grouped transport and diagnoses the product
+overcharge, but does not bound it across unbounded cuts. Neither the
+operator ratio nor its improvement supplies the new odd-v coset: the
+same-physical-pair map usually leaves that coset. The native 6/8 control
+already has complete operator ratio1561/256<64 while its normalized
+odd-image minimum increases by742127/557615. Crediting another64 on top
+of the already normalized physical-pair map would double-count the
+conductor change.
+
+The repaired supplier therefore remains an original-only upper bound
+for selected useful augmented fibers, with complete integer-image coset
+selection. The grouped finite calculation supplies neither such a bound
+nor a method-impossibility theorem.

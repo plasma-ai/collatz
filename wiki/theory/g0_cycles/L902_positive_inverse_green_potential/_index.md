@@ -26,9 +26,10 @@ statement: |
   admits no uniform contraction factor smaller than Lambda.
 status: proved
 tier: 0
+lean: Collatz.L902.claim
 depends_on: []
 created: 2026-10-21T05:29:39Z
-updated: 2026-10-21T05:29:39Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g0_cycles/L902_positive_inverse_green_potential
@@ -48,7 +49,12 @@ is a conclusion. The result has no finite-height cutoff, source
 theorem, or unproved orbit assumption.
 
 **Standing.** Proved here by Plasma AI at author tier 0, without
-independent verification. This is an inverse-transfer estimate and
+independent verification. The declaration named in the `lean:` field,
+`Collatz.L902.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+card stays author-recorded (tier 0). This is an inverse-transfer estimate and
 a constructed positive functional. It does not estimate the full
 coarse kernel `G_q` or settle L526.
 

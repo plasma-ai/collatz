@@ -1,0 +1,64 @@
+{
+  "r": 7,
+  "p": 71,
+  "H": "3612669114632303458/55593",
+  "Z": 9966459953319617216592,
+  "Znext": "131223398404391584874937",
+  "N": "415349367710271268662597896192",
+  "Nnext": "5468697592860249418776070128977",
+  "target": "183203441943986455105183756848859993/71",
+  "target_denominator": 71,
+  "odd_positive_control": {
+    "J": 21,
+    "gcd_D_q": 71
+  },
+  "resonant_aggregate": {
+    "J": 47518826196569,
+    "m": 1398020,
+    "k": 7
+  },
+  "whole_word_p_local": {
+    "prime": 71,
+    "coordinate": "Z",
+    "denominator_valuation": 1,
+    "forcing_valuation": 1,
+    "closed_unit_residue": 50
+  },
+  "other_prime_calibrations": [
+    {
+      "prime": 11,
+      "coordinate": "N",
+      "denominator_valuation": 1,
+      "forcing_valuation": 1,
+      "closed_unit_residue": 7
+    },
+    {
+      "prime": 13,
+      "coordinate": "N",
+      "denominator_valuation": 2,
+      "forcing_valuation": 2,
+      "closed_unit_residue": 6
+    },
+    {
+      "prime": 191,
+      "coordinate": "N",
+      "denominator_valuation": 1,
+      "forcing_valuation": 1,
+      "closed_unit_residue": 37
+    },
+    {
+      "prime": 36791,
+      "coordinate": "N",
+      "denominator_valuation": 1,
+      "forcing_valuation": 1,
+      "closed_unit_residue": 34485
+    },
+    {
+      "prime": 251,
+      "coordinate": "N",
+      "denominator_valuation": 0,
+      "forcing_valuation": 0,
+      "closed_unit_residue": 96
+    }
+  ]
+}

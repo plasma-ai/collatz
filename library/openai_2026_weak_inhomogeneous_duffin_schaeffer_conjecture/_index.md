@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:55Z
-updated: 2026-10-08T01:49:59Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # OpenAI (2026): The Weak Inhomogeneous Duffin–Schaeffer Conjecture
@@ -134,8 +134,8 @@ here.
   (Lemma 4.6) and the cost of soft gcd tests (Lemma 4.7).
 - Section 5, Projected tables and the second-moment reduction (pp. 21--34).
   Defines the adaptive weight updates (Lemma 5.1), states the three inputs
-  the rest of the paper must supply (Propositions 5.2, 5.3, 5.4), proves the
-  variance budget (Lemma 5.5), the broad-energy bound (Proposition 5.6),
+  the rest of the paper must supply (Propositions 5.2, 5.3, 5.4), argues for
+  the variance budget (Lemma 5.5), the broad-energy bound (Proposition 5.6),
   dominating virtual product weights (Proposition 5.7, Corollary 5.8) and
   their equidistribution (Lemma 5.9), and in Proposition 5.10 derives
   Theorem 1.1 from the three inputs.
@@ -146,7 +146,7 @@ here.
   style of Koukoulopoulos–Maynard, Green–Walker and
   Hauke-Treuer–Vazquez–Walker, and a small-scale extraction proposition
   (Proposition 6.4) with a sampling corollary (Corollary 6.5).
-- Section 7, Direct comparisons at simultaneous births (pp. 44--58). Proves
+- Section 7, Direct comparisons at simultaneous births (pp. 44--58). Argues
   the simultaneous-birth part of Proposition 5.2 (Proposition 7.1): ultra
   switching (Lemma 7.2), tag folding (Lemma 7.3), a linear bound for exact
   modeled coincidences (Lemma 7.4), the non-ultra row kernel (Lemma 7.6,
@@ -155,9 +155,9 @@ here.
   (Construction 7.7, Lemma 7.8) and the exclusion of saturated boxes
   (Lemmas 7.9--7.11).
 - Section 8, Alignments in sparse prime steps (pp. 58--65). Proposition 8.1
-  proves Proposition 5.3 and Construction 8.2 defines deterministic interval
+  argues Proposition 5.3 and Construction 8.2 defines deterministic interval
   "trains" that cover every class-joining segment.
-- Section 9, Construction of the operational partitions (pp. 65--74). Proves
+- Section 9, Construction of the operational partitions (pp. 65--74). Argues
   Proposition 5.4 (Lemmas 9.1--9.4): cell boundaries are drawn uniformly at
   random in microintervals and skipped inside inherited class hulls; the
   first-mass loss is bounded in expectation over these draws. This is the
@@ -168,7 +168,7 @@ here.
   backward expansion of the actual weights (Lemmas 10.2--10.6) and the
   closing proof of Theorem 1.1 (pp. 84--85) assembles the inputs in
   chronological order and records the parameter margins (p. 85).
-- Section 11, The Hausdorff-measure consequence (p. 85). Proves
+- Section 11, The Hausdorff-measure consequence (p. 85). Argues
   Corollary 1.2 from Theorem 1.1 and Theorem 2 of Beresnevich–Velani (2006).
 - References (pp. 86--87): nineteen entries, including the three arXiv
   preprints dated 2026 named above and Gou (arXiv, April 2026) for related
@@ -198,6 +198,6 @@ inhomogeneous variant of its cumulative floor, and beside the homogeneous
 theorem of
 [[koukoulopoulos_2020_duffin_schaeffer_conjecture/_index|Koukoulopoulos and Maynard]].
 Beresnevich–Leong bound every irrational $\alpha$; the manuscript's statement
-holds off a null set of $x$ that it does not identify, so it says nothing
-about a specific number such as $\log_23$ and supplies no bound to that route
-or to any claim. Its claims are unrefereed and unverified here.
+is made for almost every $x$, off a null set that it does not identify, so it
+says nothing about a specific number such as $\log_23$ and supplies no bound
+to that route or to any claim. Its claims are unrefereed and unverified here.

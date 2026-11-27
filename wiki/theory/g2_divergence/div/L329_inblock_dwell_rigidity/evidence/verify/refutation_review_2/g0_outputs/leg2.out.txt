@@ -1,0 +1,5 @@
+  [ok] Lemma T: closed-form inverse realizes every parity vector, N = 1..16
+     prefix classes examined: 232; with >= 2 entries: 165
+  [ok] (c) same-block same-prefix entries agree mod 2^{E+1}, j = 2..16
+  [ok] calibration: agreement mod 2^{E+2} fails for some class
+ALL CHECKS PASS

@@ -1,0 +1,43 @@
+---
+name: theory/models_computation/guarded_mod8/L1206_two_block_positive_integrality
+desc: "No positive orbit eventually follows the two expanding blocks."
+tags: []
+sources: []
+id: L1206
+statement: |
+  No positive integer has a shortcut Collatz parity word eventually in
+  {(110)^5 10,(110)^6 10}^N, where 1 denotes an odd source and 0 an even
+  source. The block choices may be aperiodic. [map: shortcut T]
+status: open
+depends_on: []
+created: 2026-10-24T11:22:40Z
+updated: 2026-10-24T17:47:26Z
+---
+
+# theory/models_computation/guarded_mod8/L1206_two_block_positive_integrality
+
+[[theory/models_computation/guarded_mod8/_index|..]]
+
+***
+
+[[research/models_computation/guarded_mod8_termination/integer_subcase|The affine block reduction]] gives
+y_next=a_k*y/b_k+3 for y=2(n+5), with (a_5,b_5)=(3^11,2^17) and
+(a_6,b_6)=(3^13,2^20). Both slopes exceed 1. Eventually periodic block
+codes are excluded by their negative rational fixed point and 2-adic
+integrality. Aperiodic codes remain open. The same reduction gives the exact boundary
+recurrence nu'=(3^(2a+1)*nu+1)/2^(3a'+2), after discarding at most the
+first block, and the inverse attractor dimension determined by
+2^(-17s)+2^(-20s)=1. Neither result excludes a positive integer.
+
+## Standing
+
+Open. No tier is asserted. A real-negative rational-term series can have
+a positive rational 2-adic limit; the research page gives an exact example.
+Its denominators are not powers of 3, so it refutes a general inference
+without refuting this claim.
+
+## Roadmap
+
+Use the powers-of-three denominators and both block maps to exclude a
+positive even-integer 2-adic value for every aperiodic code. A density bound
+or a periodic-code calculation does not settle that requirement.

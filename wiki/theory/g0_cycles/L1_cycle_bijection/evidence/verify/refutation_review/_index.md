@@ -5,13 +5,13 @@ desc: |
   from a frozen extraction: the reviewer's report (verdict
   refutation-failed; four findings, none a counterexample or a defect in a
   load-bearing step) with a set-level independent leg and six planted
-  controls, and the separate grader's grade (PASS; tier 1 asserted, the
-  acceptance L1's tier 1 cites; tier 2 not asserted); both by fresh-context
-  sessions named by role and model, with the outputs captured at filing.
+  controls, and the separate grader's grade (PASS; tier 1 asserted for that
+  statement, whose closing sentence differs from the card's; no tier 2);
+  both by fresh-context sessions named by role and model.
 tags: []
 sources: []
 created: 2026-09-18T13:45:00Z
-updated: 2026-10-03T00:56:27Z
+updated: 2026-11-11T03:01:24Z
 ---
 
 # theory/g0_cycles/L1_cycle_bijection/evidence/verify/refutation_review
@@ -162,11 +162,17 @@ and no dependency standing can affect this acceptance. The live table at
 this filing holds no premise row for L1 to read; the ledger regenerated at
 this landing moves L1's own row to tier 1.
 
-**Standing.** The grade's PASS is the tier-1 acceptance in force,
-self-contained: it is conditioned on no other claim's tier.
+**Standing.** The grade's PASS is the tier-1 acceptance of L1's statement as
+of 2026-09-18, self-contained: it is conditioned on no other claim's tier. The
+card's statement differs from that statement in its closing consequence
+sentence, which states the transfer for every constant B as Finding 1
+recommends; under `docs/verification.md` "Grading and claim standing" that
+statement is a new frozen subject, which this record does not warrant at any
+tier. Its fresh blind review is filed beside this folder at
+`refutation_review_2/`, whose grade is the acceptance the card's tier cites.
 At this filing `wiki/theory/g0_cycles/L1_cycle_bijection/_proof.md`,
 `evidence/_index.md` and `evidence/main.py` were byte-identical to their
-text of 2026-09-18, and the card's `statement:` field is byte-identical to
+text of 2026-09-18, and the card's `statement:` field was byte-identical to
 its text of that date (the card's front matter differs in `tier:` and
 `updated:`, its body from Standing onward; `evidence/_index.md` differs at
 the landing only by its generated `verify/` link row and `updated:` stamp;
@@ -177,8 +183,9 @@ grade's mathematical content is unchanged; the filing edits are the path
 maintenance disclosed below. The acceptance is recorded here at filing by
 the integrator, distinct from the author, the reviewer and the grader,
 against the ledger regenerated at this landing; the author records nothing.
-The card records tier 1 citing `grade.md`, asserts no tier of its own, and
-this filing supplies none. The grade's four conditions are met as follows:
+At this filing the card recorded tier 1 citing `grade.md` and asserted no tier
+of its own, and this filing supplied none. The grade's four conditions were
+met at this filing as follows:
 the report, the grade, `independent_leg.py` and the six planted copies are
 filed here with the outputs captured at filing, the rerun lines rewritten to
 repository-relative paths, the record identified by date (2026-09-18) and
@@ -269,10 +276,10 @@ nontrivial cycle on Z+ being known, the bijection is instantiated on the
 statement's own domain only on the trivial pair; the general case rests on
 the re-derived proof. Finding 1 with the reviewer's suggested wording repair,
 and Findings 3 and 4 with the card's own follow-ups to them (the report
-suggests no repair for these), are recorded on the card's Roadmap and not
-applied; Finding 2 has no source to edit; any edit to the statement field
-moves the bytes off this reviewed subject and is a new subject needing its
-own review.
+suggests no repair for these), were recorded on the card's Roadmap at this
+filing and not applied; Finding 2 has no source to edit; any edit to the
+statement field moves the bytes off this reviewed subject and is a new subject
+needing its own review.
 
 **Filing edits.** `report.md` and `grade.md` are the reviewer's and the
 grader's texts with wiki front matter prepended, each `title` its own

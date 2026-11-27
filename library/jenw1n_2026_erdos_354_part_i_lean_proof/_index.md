@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-28T03:20:00Z
-updated: 2026-10-16T00:44:01Z
+updated: 2026-11-26T21:39:43Z
 ---
 
 # JenW1N (2026): Erdős problem 354 - part i
@@ -137,8 +137,9 @@ on 2026-09-28; formal-conjectures' default branch keeps both parts
 ## Route of the proof file
 
 The final theorem `target : fcTypeOfName% "Erdos354.erdos_354.parts.i"`
-(line 10148) closes by `exact full_target_of_symbolic_digit_criteria`
-applied to `symbolicallyDisjoint_of_boundedZeroRuns` (line 8921) and
+(line 10148) is proved in one line, which applies
+`full_target_of_symbolic_digit_criteria` to
+`symbolicallyDisjoint_of_boundedZeroRuns` (line 8921) and
 `forwardTransport_of_not_symbolicallyDisjoint` (line 10122). Its chain:
 
 - `full_target_of_normalized` (line 346) reduces $\alpha,\beta>0$ to

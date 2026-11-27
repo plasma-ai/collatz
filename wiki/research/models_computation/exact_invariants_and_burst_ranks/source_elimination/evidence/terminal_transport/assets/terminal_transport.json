@@ -1,0 +1,499 @@
+{
+  "qualification": "Finite witnesses and exact algebraic guards only; no universal selector.",
+  "full_source_fixtures": [
+    {
+      "R": 28,
+      "active_q": 14,
+      "deadline": 6,
+      "terminal": 242,
+      "first_full_payment_clock": 57,
+      "paying_q": 16,
+      "donor_head_clock": 1,
+      "meeting": 23,
+      "upper_from_terminal": "EOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEE",
+      "donor_word": "O",
+      "source_prefix": [
+        62,
+        31,
+        47,
+        71,
+        107,
+        161,
+        242
+      ],
+      "all_smaller_states": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        26,
+        29,
+        32,
+        35,
+        38,
+        40,
+        44,
+        53,
+        80
+      ],
+      "all_smaller_traces": [
+        {
+          "q": 2,
+          "path": [
+            1,
+            2
+          ]
+        },
+        {
+          "q": 4,
+          "path": [
+            3,
+            5,
+            8,
+            4,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "q": 8,
+          "path": [
+            7,
+            11,
+            17,
+            26,
+            13,
+            20,
+            10,
+            5,
+            8,
+            4,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "q": 10,
+          "path": [
+            9,
+            14,
+            7,
+            11,
+            17,
+            26,
+            13,
+            20,
+            10,
+            5,
+            8,
+            4,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "q": 14,
+          "path": [
+            13,
+            20,
+            10,
+            5,
+            8,
+            4,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "q": 16,
+          "path": [
+            15,
+            23,
+            35,
+            53,
+            80,
+            40,
+            20,
+            10,
+            5,
+            8,
+            4,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "q": 20,
+          "path": [
+            19,
+            29,
+            44,
+            22,
+            11,
+            17,
+            26,
+            13,
+            20,
+            10,
+            5,
+            8,
+            4,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "q": 22,
+          "path": [
+            21,
+            32,
+            16,
+            8,
+            4,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "q": 26,
+          "path": [
+            25,
+            38,
+            19,
+            29,
+            44,
+            22,
+            11,
+            17,
+            26,
+            13,
+            20,
+            10,
+            5,
+            8,
+            4,
+            2,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "R": 704,
+      "active_q": 352,
+      "deadline": 48,
+      "terminal": 17614,
+      "first_full_payment_clock": 76,
+      "paying_q": 124,
+      "donor_head_clock": 5,
+      "meeting": 314,
+      "upper_from_terminal": "EOOOEOOOOEEEEOOOOOEEEOEOEEEE",
+      "donor_word": "OOEOO"
+    },
+    {
+      "R": 872,
+      "active_q": 436,
+      "deadline": 18,
+      "terminal": 17906,
+      "first_full_payment_clock": 32,
+      "paying_q": 532,
+      "donor_head_clock": 1,
+      "meeting": 797,
+      "upper_from_terminal": "EOEOOEOOEEEOEE",
+      "donor_word": "O"
+    },
+    {
+      "R": 1696,
+      "active_q": 848,
+      "deadline": 20,
+      "terminal": 19592,
+      "first_full_payment_clock": 28,
+      "paying_q": 460,
+      "donor_head_clock": 1,
+      "meeting": 689,
+      "upper_from_terminal": "EEEOEOEE",
+      "donor_word": "O"
+    },
+    {
+      "R": 2752,
+      "active_q": 1376,
+      "deadline": 23,
+      "terminal": 5959,
+      "first_full_payment_clock": 37,
+      "paying_q": 1592,
+      "donor_head_clock": 1,
+      "meeting": 2387,
+      "upper_from_terminal": "OOOEOEOOOEEOEE",
+      "donor_word": "O",
+      "direct_repair_1490": {
+        "source_clock": 94,
+        "donor_clock": 23,
+        "meeting": 11,
+        "upper_word_from_terminal": "OOOEOEOOOEEOEEOOEEOOOOOOEEOOEEOEOOOOEEOEEOOOOOOOOEOEOEEEEEEOEEOEOEOEEEO",
+        "donor_word": "OEOEEOOEEEEOOEOOEEEOOEE"
+      }
+    },
+    {
+      "R": 4256,
+      "active_q": 2128,
+      "deadline": 47,
+      "terminal": 1276901,
+      "first_full_payment_clock": 65,
+      "paying_q": 2368,
+      "donor_head_clock": 1,
+      "meeting": 3551,
+      "upper_from_terminal": "OEEEOOEOOEEEEOEEEE",
+      "donor_word": "O"
+    },
+    {
+      "R": 7936,
+      "active_q": 3968,
+      "deadline": 29,
+      "terminal": 16309,
+      "first_full_payment_clock": 32,
+      "paying_q": 4078,
+      "donor_head_clock": 1,
+      "meeting": 6116,
+      "upper_from_terminal": "OEE",
+      "donor_word": "O"
+    }
+  ],
+  "bounded_clock_obstruction": [
+    {
+      "clock_bound": 2,
+      "k": 833,
+      "valuation_k_minus_one": 6,
+      "max_shadow_difference_v2": 3,
+      "min_perturbation_v2": 6,
+      "upper_word": "EO",
+      "quarter_word": "EO"
+    },
+    {
+      "clock_bound": 4,
+      "k": 257,
+      "valuation_k_minus_one": 8,
+      "max_shadow_difference_v2": 3,
+      "min_perturbation_v2": 6,
+      "upper_word": "EOEO",
+      "quarter_word": "EOEE"
+    },
+    {
+      "clock_bound": 8,
+      "k": 53249,
+      "valuation_k_minus_one": 12,
+      "max_shadow_difference_v2": 3,
+      "min_perturbation_v2": 6,
+      "upper_word": "EOEOEOEO",
+      "quarter_word": "EOEEEEEE"
+    },
+    {
+      "clock_bound": 16,
+      "k": 1048577,
+      "valuation_k_minus_one": 20,
+      "max_shadow_difference_v2": 3,
+      "min_perturbation_v2": 6,
+      "upper_word": "EOEOEOEOEOEOEOEO",
+      "quarter_word": "EOEEEEEEEEEEEEEE"
+    },
+    {
+      "clock_bound": 32,
+      "k": 893353197569,
+      "valuation_k_minus_one": 36,
+      "max_shadow_difference_v2": 3,
+      "min_perturbation_v2": 6,
+      "upper_word": "EOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEO",
+      "quarter_word": "EOEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE"
+    },
+    {
+      "clock_bound": 64,
+      "k": 295147905179352825857,
+      "valuation_k_minus_one": 68,
+      "max_shadow_difference_v2": 3,
+      "min_perturbation_v2": 6,
+      "upper_word": "EOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEO",
+      "quarter_word": "EOEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE"
+    }
+  ],
+  "valuation_macro": [
+    {
+      "v": 1,
+      "k": 23,
+      "clock": 3,
+      "upper_word": "EOE",
+      "lower_word": "EOE",
+      "new_multiplier_exponent": 2,
+      "new_offset": 1,
+      "following_multiplier_exponent": 1,
+      "following_offset": -1,
+      "driver_bits": 32
+    },
+    {
+      "v": 2,
+      "k": 5,
+      "clock": 4,
+      "upper_word": "EOEO",
+      "lower_word": "EOEE",
+      "new_multiplier_exponent": 3,
+      "new_offset": 2,
+      "following_multiplier_exponent": 3,
+      "following_offset": -10,
+      "driver_bits": 3
+    },
+    {
+      "v": 3,
+      "k": 41,
+      "clock": 5,
+      "upper_word": "EOEOE",
+      "lower_word": "EOEEE",
+      "new_multiplier_exponent": 3,
+      "new_offset": 1,
+      "following_multiplier_exponent": 2,
+      "following_offset": -4,
+      "driver_bits": 59
+    },
+    {
+      "v": 4,
+      "k": 113,
+      "clock": 6,
+      "upper_word": "EOEOEO",
+      "lower_word": "EOEEEE",
+      "new_multiplier_exponent": 4,
+      "new_offset": 2,
+      "following_multiplier_exponent": 4,
+      "following_offset": -37,
+      "driver_bits": 172
+    },
+    {
+      "v": 5,
+      "k": 545,
+      "clock": 7,
+      "upper_word": "EOEOEOE",
+      "lower_word": "EOEEEEE",
+      "new_multiplier_exponent": 4,
+      "new_offset": 1,
+      "following_multiplier_exponent": 3,
+      "following_offset": -13,
+      "driver_bits": 856
+    },
+    {
+      "v": 6,
+      "k": 833,
+      "clock": 8,
+      "upper_word": "EOEOEOEO",
+      "lower_word": "EOEEEEEE",
+      "new_multiplier_exponent": 5,
+      "new_offset": 2,
+      "following_multiplier_exponent": 5,
+      "following_offset": -118,
+      "driver_bits": 1311
+    },
+    {
+      "v": 7,
+      "k": 1409,
+      "clock": 9,
+      "upper_word": "EOEOEOEOE",
+      "lower_word": "EOEEEEEEE",
+      "new_multiplier_exponent": 5,
+      "new_offset": 1,
+      "following_multiplier_exponent": 4,
+      "following_offset": -40,
+      "driver_bits": 2223
+    },
+    {
+      "v": 8,
+      "k": 257,
+      "clock": 10,
+      "upper_word": "EOEOEOEOEO",
+      "lower_word": "EOEEEEEEEE",
+      "new_multiplier_exponent": 6,
+      "new_offset": 2,
+      "following_multiplier_exponent": 6,
+      "following_offset": -361,
+      "driver_bits": 396
+    },
+    {
+      "v": 9,
+      "k": 2561,
+      "clock": 11,
+      "upper_word": "EOEOEOEOEOE",
+      "lower_word": "EOEEEEEEEEE",
+      "new_multiplier_exponent": 6,
+      "new_offset": 1,
+      "following_multiplier_exponent": 5,
+      "following_offset": -121,
+      "driver_bits": 4047
+    },
+    {
+      "v": 10,
+      "k": 7169,
+      "clock": 12,
+      "upper_word": "EOEOEOEOEOEO",
+      "lower_word": "EOEEEEEEEEEE",
+      "new_multiplier_exponent": 7,
+      "new_offset": 2,
+      "following_multiplier_exponent": 7,
+      "following_offset": -1090,
+      "driver_bits": 11350
+    },
+    {
+      "v": 11,
+      "k": 34817,
+      "clock": 13,
+      "upper_word": "EOEOEOEOEOEOE",
+      "lower_word": "EOEEEEEEEEEEE",
+      "new_multiplier_exponent": 7,
+      "new_offset": 1,
+      "following_multiplier_exponent": 6,
+      "following_offset": -364,
+      "driver_bits": 55170
+    },
+    {
+      "v": 12,
+      "k": 53249,
+      "clock": 14,
+      "upper_word": "EOEOEOEOEOEOEO",
+      "lower_word": "EOEEEEEEEEEEEE",
+      "new_multiplier_exponent": 8,
+      "new_offset": 2,
+      "following_multiplier_exponent": 8,
+      "following_offset": -3277,
+      "driver_bits": 84383
+    }
+  ],
+  "second_terminal": {
+    "R": 28,
+    "first_companion": 14,
+    "second_companion": 8,
+    "source_word": "EOEOOEOO",
+    "companion_word": "EOEEOEEE",
+    "second_deadline": 8,
+    "second_terminal": 233,
+    "incoming_rank": 104,
+    "smallest_same_unit_rank": 26
+  }
+}

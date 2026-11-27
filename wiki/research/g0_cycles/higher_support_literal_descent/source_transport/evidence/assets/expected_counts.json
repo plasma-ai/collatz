@@ -1,0 +1,129 @@
+{
+  "parity_transport": {
+    "right": {
+      "words": 8947,
+      "changed": 8911,
+      "down": 8911,
+      "up": 0,
+      "equal": 0,
+      "full": 0,
+      "native": 8342,
+      "full_down": 0,
+      "native_down": 8342
+    },
+    "left": {
+      "words": 8947,
+      "changed": 8911,
+      "down": 5767,
+      "up": 3144,
+      "equal": 0,
+      "full": 0,
+      "native": 8342,
+      "full_down": 0,
+      "native_down": 5413
+    }
+  },
+  "gap_transport": {
+    "words": 4630,
+    "changed": 4036,
+    "down": 4036,
+    "up": 0,
+    "equal": 0,
+    "full_zero": 0,
+    "native": 3700
+  },
+  "transport_chain": {
+    "sources": 8947,
+    "proper_native_sources": 616,
+    "changed_steps": 47213,
+    "source_admission_repairs": 198,
+    "full_zero_sources": 0,
+    "full_zero_steps": 0
+  },
+  "block_normalform": {
+    "words": 8947,
+    "proper_native_sources": 616,
+    "steps": 50601,
+    "full_zero_steps": 0,
+    "integral_first_failure_later_repair": 198,
+    "any_lower_native": 8560,
+    "primitive_balanced_gcd_failure": 0
+  },
+  "fold_census": [
+    {
+      "K": 9,
+      "A": 15,
+      "words": 3003,
+      "primitive": 2997,
+      "constant_mass": 198,
+      "positive": 198,
+      "free_denominator": 162,
+      "carry_changes": 18
+    },
+    {
+      "K": 12,
+      "A": 21,
+      "words": 167960,
+      "primitive": 167940,
+      "constant_mass": 1656,
+      "positive": 1656,
+      "free_denominator": 1656,
+      "carry_changes": 216
+    },
+    {
+      "K": 15,
+      "A": 24,
+      "words": 817190,
+      "primitive": 817155,
+      "constant_mass": 3120,
+      "positive": 3120,
+      "free_denominator": 2970,
+      "carry_changes": 420
+    },
+    {
+      "K": 15,
+      "A": 27,
+      "words": 9657700,
+      "primitive": 9657630,
+      "constant_mass": 13545,
+      "positive": 13545,
+      "free_denominator": 13545,
+      "carry_changes": 2310
+    }
+  ],
+  "swap_census": {
+    "kind": "summary",
+    "cells": 13,
+    "sources": 8947,
+    "proper_native_modulus": 616,
+    "two_tests": 327640,
+    "three_tests": 707816,
+    "two_nonrotation": 327578,
+    "three_nonrotation": 707466,
+    "two_delta_zero_fullD": 0,
+    "three_delta_zero_fullD": 2,
+    "two_lower": 153920,
+    "three_lower": 332409,
+    "three_repairs": 118
+  },
+  "auxiliary_graph": {
+    "kind": "summary",
+    "bound": 1000000,
+    "vertices": 250000,
+    "edges": 225437,
+    "back_edges": 1,
+    "nontrivial_back_edges": 0
+  },
+  "alternative_checks": {
+    "auxiliary": {
+      "bound": 1000000,
+      "vertices": 250000,
+      "edges": 225437,
+      "removed": 249999,
+      "core": [
+        1
+      ]
+    },
+    "affine_lemma_cases": 6163
+  }
+}

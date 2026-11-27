@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T04:31:28Z
-updated: 2026-10-07T04:31:55Z
+updated: 2026-11-25T08:37:20Z
 ---
 
 # problems/class_transposition_groups
@@ -31,3 +31,9 @@ contains the Collatz group G_T, which is transitive on the nonnegative integers
 exactly when the conjecture holds, and Collatz's 1932 permutation. The two
 problems here are the Kourovka Notebook's questions on it, carded in
 [[../library/kourovka_2026_notebook_unsolved_problems_group_theory/_index|the notebook card]].
+The notebook's arXiv version 50, of 2 November 2026, still lists both as
+unsolved. Their neighbors 18.48 and 21.75 are marked solved there, citing
+[[../library/iskra_2026_finite_orders_products_two_class_transpositions_divide_840/_index|Iskra's 18.48 preprint]]
+and
+[[../library/iskra_2026_groups_class_transpositions_prescribed_prime_divisors_moduli/_index|Iskra's 21.75 preprint]];
+neither answer settles a part of 18.47 or 21.74.

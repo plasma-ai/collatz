@@ -8,7 +8,7 @@ desc: |
   1-2epsilon for large x; if this holds for every epsilon, then
   C(x) = x^{1-o(1)}.
 created: 2026-10-08T14:32:35Z
-updated: 2026-10-08T14:32:35Z
+updated: 2026-11-25T08:36:51Z
 ---
 
 ***
@@ -32,9 +32,18 @@ $\mathrm C(x)\ge x^{1-2\varepsilon}$ for all $x\ge x'_\varepsilon$. In
 particular, if such an $x_\varepsilon$ exists for each $\varepsilon>0$,
 then $\mathrm C(x)=x^{1-o(1)}$ for $x\to\infty$."
 
-The hypothesis has no exceptional moduli and only the residue class $1$; it
-is a weak form of the conjecture (p. 705) that $\pi(x;d,a)\sim
-\pi(x)/\varphi(d)$ uniformly for coprime $a,d$ with $d\le x^{1-\varepsilon}$.
+The hypothesis allows no exceptional moduli, where the definition of
+$\mathcal B$ (p. 705) leaves out the multiples of a bounded set of them,
+and concerns only the residue class $1$; it is a weak form of the
+conjecture (p. 705) that $\pi(x;d,a)\sim\pi(x)/\varphi(d)$ uniformly for
+coprime $a,d$ with $d\le x^{1-\varepsilon}$.
+The Riemann hypothesis for Dirichlet $L$-functions, which
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the 2026 Lean proof]]
+makes a theorem, does not supply it where it matters: as the paper recalls
+(p. 705), that hypothesis gives the asymptotic only for
+$d\le x^{1/2-\delta}$, so it yields the hypothesis of Theorem 4 only for
+$\varepsilon>1/2$, where the conclusion $C(x)\ge x^{1-2\varepsilon}$ is
+empty. For every $\varepsilon<1/2$ Theorem 4 stays conditional.
 
 **Source.** W. R. Alford, A. Granville and C. Pomerance, *There are
 infinitely many Carmichael numbers*, Ann. of Math. (2) **139** (1994), no. 3,

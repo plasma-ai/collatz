@@ -4,11 +4,11 @@ desc: |
   Adopted candidate verification record for the five component lemmas, the
   explicit boundary between those verdicts and the repaired assembly, the
   charged full-statement pass, and the commissioning parent's non-author
-  countersign that warrants the tier-1 assertion.
+  countersign, which is not a grade under the tier law and warrants no tier.
 tags: []
 sources: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-10-07T20:03:13Z
+updated: 2026-10-31T20:25:41Z
 ---
 
 # theory/wall/foundations/L586_recorded_transport_pair_form/verification_record
@@ -50,10 +50,11 @@ convention 9), with a claim-local driver at `evidence/verify/main.py`.
 The five surviving component verdicts cover the cyclic component claims
 only.  They do **not** verify the pair-form assembly, and they do not touch
 the full-interface clauses (sign purity, itinerary injectivity, tail-class
-completeness) at all.  On their own they warrant no tier: the whole
-full-line statement, including sharpness and scope, required its own
-charged pass and the commissioning parent's countersign, both recorded
-below.
+completeness) at all.  On their own they warrant no tier: a tier for the
+whole full-line statement, including sharpness and scope, needs its own
+charged pass and a valid grade of it.  The charged pass and the
+commissioning parent's countersign are recorded below; the countersign is
+not such a grade.
 
 ## Full-statement second reviewer's disposition
 
@@ -95,28 +96,35 @@ forced to interpolate the original endpoint.  Both normal and optimized
 drivers pass from the staged bytes.
 
 This disposition covers the full L586 statement. Separate D1–D3 sharpness
-questions are outside this audit and are not inputs to its tier warrant.
+questions are outside this audit and are not inputs to its verdicts.
 
 ## Commissioning parent's countersign and the row edit
 
 The commissioning chain's non-author parent countersigned the
-full-statement disposition in its own fresh context, each leg fresh
+full-statement disposition in its own working context, each leg fresh
 there: the reviewer's harness re-run whole with
 the report's pinned arguments (every leg sentinel printed); independence
 re-checked from the committed isolation record (no author communications,
 invariant merge-base, frozen `git archive` reads, resolving
-pins); the owner's grading act read against the report (verdict table
+pins); the author's grading act read against the report (verdict table
 matches; the two evidence-contract defects carry filing-time repairs); the
 repaired primary `evidence/main.py` run fresh to its all-legs sentinel; and
 a fidelity spot-check of clause (ii) against the audited surface.  The
-countersign cures the author-equals-commissioning-manager defect, so the
-tree warrants tier 1 on the whole five-clause statement as stated, subject
-to the owner's full-card fidelity walk at the row edit — executed at that
-edit: the card's clauses (i)–(v) each agree with the report's audited
-restatements (tail classes labeling components with numerical
-reconstruction; sign purity, zero, cyclic mark formula, and the
+countersign asserted that it cured the author-equals-commissioning-manager
+defect and that the tree warranted tier 1 on the whole five-clause
+statement as stated, subject to the author's full-card fidelity walk at the
+row edit — executed at that edit: the card's clauses (i)–(v) each agree
+with the report's audited restatements (tail classes labeling components
+with numerical reconstruction; sign purity, zero, cyclic mark formula, and the
 information-theoretic aperiodic mark; interface-factoring invariants as
 functions of the pair; negation identifying the unmarked twins while the
 recorded orientation stays sharp and global; fixed-sign constancy), with
 clause (iv) walked in full against the report's N T_c N = T_{−c}
 reconstruction argument.
+
+The countersign is not a grade under the tier law and warrants no tier: it
+was made in the commissioning chain's own working context, not by a
+separately spawned fresh-context grader given only its assignment; it took
+the report-contract check from the author's grading act instead of checking
+the whole contract itself; and it records no ruling on the reviewer's read
+of the whole card and of the prior-pass verdicts.

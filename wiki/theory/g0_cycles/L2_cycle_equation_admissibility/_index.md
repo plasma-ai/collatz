@@ -34,7 +34,7 @@ tier: 1
 lean: Collatz.L2.claim
 depends_on: []
 created: 2026-07-23T16:35:50Z
-updated: 2026-10-07T16:44:56Z
+updated: 2026-10-31T21:28:12Z
 ---
 
 # theory/g0_cycles/L2_cycle_equation_admissibility
@@ -169,7 +169,20 @@ statement is the engine of the classical cycle literature --
 [[../library/simons_de_weger_2010_mcycles_bounds/_index|the linear-forms shelf's
 Simons-de Weger card]] hold the arguments that work from equivalent
 forms -- while the derivation here is from scratch to fix
-conventions, with no source on the proof path.
+conventions, with no source on the proof path. The classical printed source
+of the cycle criterion is
+[[../library/bohm_sontacchi_1978_cycles_given_length/proposition_5|Böhm-Sontacchi
+1978, Proposition 5 (claims checked; proof read, not independently
+verified)]], stated for the same shortcut map in both directions. Its
+forward direction is the cycle equation, with their m and v_{i-1} being k
+and q_i here; its converse, that an integer of that form returns along the
+prescribed parity pattern, is what the 2-adic remark in
+[_proof.md](_proof.md) proves. The same note's Proposition 4 is the n-step
+orbit formula of Lemma A, and its proof of Proposition 6 gives the upper
+bound of (c); the printed exponent n - m - k there is a misprint for
+n - m + k, as the result page records. Read as a bare criterion, the
+display also needs v_{m-1} < n. This is provenance only: nothing from the
+note is on L2's proof path.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the foundation stratum's Diophantine engine: the exact

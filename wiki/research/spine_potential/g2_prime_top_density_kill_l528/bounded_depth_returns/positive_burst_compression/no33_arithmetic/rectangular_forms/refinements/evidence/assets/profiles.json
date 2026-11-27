@@ -1,0 +1,134 @@
+[
+  {
+    "n": 4,
+    "name": "center",
+    "L": 16,
+    "M": 32,
+    "method": "hnf",
+    "selected_rank": 5,
+    "max_poly_height": 2,
+    "last_height_bits": 49,
+    "min_margin": 160
+  },
+  {
+    "n": 4,
+    "name": "thue_morse",
+    "L": 16,
+    "M": 32,
+    "method": "hnf",
+    "selected_rank": 5,
+    "max_poly_height": 2,
+    "last_height_bits": 49,
+    "min_margin": 160
+  },
+  {
+    "n": 4,
+    "name": "period10",
+    "L": 16,
+    "M": 32,
+    "method": "hnf",
+    "selected_rank": 5,
+    "max_poly_height": 2,
+    "last_height_bits": 42,
+    "min_margin": 166
+  },
+  {
+    "n": 6,
+    "name": "center",
+    "L": 36,
+    "M": 48,
+    "method": "hnf",
+    "selected_rank": 7,
+    "max_poly_height": 12,
+    "last_height_bits": 116,
+    "min_margin": 341
+  },
+  {
+    "n": 6,
+    "name": "thue_morse",
+    "L": 36,
+    "M": 48,
+    "method": "hnf",
+    "selected_rank": 7,
+    "max_poly_height": 11,
+    "last_height_bits": 116,
+    "min_margin": 341
+  },
+  {
+    "n": 6,
+    "name": "period10",
+    "L": 36,
+    "M": 48,
+    "method": "hnf",
+    "selected_rank": 7,
+    "max_poly_height": 7,
+    "last_height_bits": 115,
+    "min_margin": 342
+  },
+  {
+    "n": 8,
+    "name": "center",
+    "L": 64,
+    "M": 64,
+    "method": "hnf",
+    "selected_rank": 9,
+    "max_poly_height": 66,
+    "last_height_bits": 207,
+    "min_margin": 597
+  },
+  {
+    "n": 8,
+    "name": "thue_morse",
+    "L": 64,
+    "M": 64,
+    "method": "hnf",
+    "selected_rank": 9,
+    "max_poly_height": 110,
+    "last_height_bits": 207,
+    "min_margin": 596
+  },
+  {
+    "n": 8,
+    "name": "period10",
+    "L": 64,
+    "M": 64,
+    "method": "hnf",
+    "selected_rank": 9,
+    "max_poly_height": 68,
+    "last_height_bits": 207,
+    "min_margin": 597
+  },
+  {
+    "n": 8,
+    "name": "thue_morse",
+    "L": 64,
+    "M": 144,
+    "method": "rref",
+    "selected_rank": 9,
+    "max_poly_height": 82130898480325116960682742567261275966977818441099308698665615035849614170068326912422187191435989490101036,
+    "last_height_bits": 553,
+    "min_margin": 676
+  },
+  {
+    "n": 10,
+    "name": "thue_morse",
+    "L": 100,
+    "M": 180,
+    "method": "rref",
+    "selected_rank": 11,
+    "max_poly_height": 18754131558649480161118036177666810451134820693190988180434510499759983124312759499911833884999703429987045762175765260430641603238539282993144788300994250245322582999684216465451012307386541573811225192274874402577513240073705919952689051352189273292355051537536659393,
+    "last_height_bits": 1194,
+    "min_margin": 744
+  },
+  {
+    "n": 12,
+    "name": "thue_morse",
+    "L": 144,
+    "M": 216,
+    "method": "rref",
+    "selected_rank": 13,
+    "max_poly_height": 544524956757943593901199070468996673677147731384016668533263398543591133693342813724856432829396550027794034227359903719089280522138977369290066929308685411212537968982347802556847344711342865046595829733327651703543133650134606628716832498741463131822016931118683035634435235376368267824195959607572537007469149355011829146728713172407090915288662515681752797537705497772181164712558488675601055551580414632154467950915884053630462401396020821138201955243479844462289733531275550709042965979975851732257264436531703132764145630510096710038,
+    "last_height_bits": 2231,
+    "min_margin": 577
+  }
+]

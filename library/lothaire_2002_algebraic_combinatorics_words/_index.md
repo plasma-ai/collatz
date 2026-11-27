@@ -16,7 +16,7 @@ license:
   lothaire_2002_algebraic_combinatorics_words.pdf: reserved
   lothaire_2002_algebraic_combinatorics_words_chapter_1.pdf: unstated
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-28T03:33:43Z
 ---
 
 # Lothaire (2002), chapter 2: Sturmian words
@@ -28,6 +28,8 @@ alpha is balanced of slope alpha, purely periodic if alpha is rational
 and aperiodic if alpha is irrational, for every intercept rho and for
 lower and upper words alike; with Theorem 2.1.5 it gives that a lower
 mechanical word of irrational slope is Sturmian at every intercept.
+
+[[lothaire_2002_algebraic_combinatorics_words/proposition_2_2_24|proposition_2_2_24]]: Proposition 2.2.24: the standard recursion gives characteristic prefixes for n at least one; a published-source word identity, not a gap-floor theorem.
 
 [[lothaire_2002_algebraic_combinatorics_words/theorem_2_1_13|theorem_2_1_13]]: Theorem 2.1.13 (chapter file page 51): for an infinite word s over
 {0, 1}, (i) s is Sturmian, (ii) s is balanced and aperiodic, (iii) s is
@@ -41,6 +43,11 @@ and aperiodic; read as a dichotomy, a balanced infinite word is
 Sturmian or eventually periodic. Uses chapter 1's Theorem 1.3.13, printed in the chapter 1 file, unread.
 
 ***
+
+The separate
+[[lothaire_2002_algebraic_combinatorics_words/proposition_2_2_24|Proposition 2.2.24 result card]]
+records the standard-prefix identity and its own reading scope. The Section
+2.1 digest and reading record below do not cover that result.
 
 ## Source and access
 

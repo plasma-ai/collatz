@@ -1,0 +1,7 @@
+[cut]
+
+# L2319
+
+Suppose a literal positive rational 3x+1 cycle has |log2(x_i/x_j)|>2^-r for distinct labels, r>=1. For an ordinary pair, or an original fixed-phase canonical triangle or original attached bounded pair-plus-triangle member whose active height width exceeds r+7, let H be maximum active floor height and B the largest absolute actual primitive coefficient. Then |Z|>=B*2^(H-r-6). The bounded multipliers are nonzero coprime |p|,|q|<=3; zero-coefficient presentation labels are retained.
+
+[cut]

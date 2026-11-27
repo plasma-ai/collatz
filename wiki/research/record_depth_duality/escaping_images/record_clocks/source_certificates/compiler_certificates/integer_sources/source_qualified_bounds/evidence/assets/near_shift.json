@@ -1,0 +1,61 @@
+{
+  "checked": 19,
+  "cases": [
+    {
+      "case": [
+        "adjacent",
+        false
+      ],
+      "G": 56,
+      "A": 55,
+      "s": 1,
+      "N": 1,
+      "k": 0,
+      "theta": "7/8",
+      "lam": "63/64",
+      "aligned_source": 55
+    },
+    {
+      "case": [
+        "equal",
+        false
+      ],
+      "G": 63,
+      "A": 56,
+      "s": 0,
+      "N": 2,
+      "k": 1,
+      "theta": "71/81",
+      "lam": "71/72",
+      "aligned_source": 63
+    },
+    {
+      "case": [
+        "equal",
+        true
+      ],
+      "G": 63,
+      "A": 56,
+      "s": 0,
+      "N": 2,
+      "k": 1,
+      "theta": "9/10",
+      "lam": "81/80",
+      "aligned_source": 63
+    },
+    {
+      "case": [
+        "adjacent",
+        true
+      ],
+      "G": 71,
+      "A": 64,
+      "s": 0,
+      "N": 2,
+      "k": 1,
+      "theta": "9/10",
+      "lam": "81/80",
+      "aligned_source": 72
+    }
+  ]
+}

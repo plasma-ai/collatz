@@ -1,0 +1,129 @@
+[
+  {
+    "n": 3,
+    "S": 3,
+    "vertices": 7,
+    "edges": 8,
+    "failed": false
+  },
+  {
+    "n": 4,
+    "S": 3,
+    "k": 11,
+    "E": 19,
+    "vertices": 16,
+    "edges": 24,
+    "failed": true,
+    "a": "0012",
+    "b": "2100",
+    "X": 1165825,
+    "Y": 2118727,
+    "input_gap": 952902,
+    "least_interpolated_final_input": 4215879,
+    "native_output_X": 393913,
+    "native_output_Y": 715879,
+    "modulus": 1048576,
+    "shortest_path": [
+      "0012",
+      "0021",
+      "0111",
+      "0201",
+      "1101",
+      "2001",
+      "2010",
+      "2100"
+    ],
+    "best_on_path": [
+      1165825,
+      1336833,
+      1677729,
+      1904993,
+      2293355,
+      2552263,
+      3365319,
+      4215879
+    ],
+    "potential": [
+      {
+        "labels": "0012",
+        "residue": 117249,
+        "least_input": 1165825
+      },
+      {
+        "labels": "0021",
+        "residue": 288257,
+        "least_input": 1336833
+      },
+      {
+        "labels": "0102",
+        "residue": 458145,
+        "least_input": 1506721
+      },
+      {
+        "labels": "0111",
+        "residue": 629153,
+        "least_input": 1677729
+      },
+      {
+        "labels": "0120",
+        "residue": 393633,
+        "least_input": 2490785
+      },
+      {
+        "labels": "0201",
+        "residue": 856417,
+        "least_input": 1904993
+      },
+      {
+        "labels": "0210",
+        "residue": 620897,
+        "least_input": 2718049
+      },
+      {
+        "labels": "1002",
+        "residue": 846507,
+        "least_input": 1895083
+      },
+      {
+        "labels": "1011",
+        "residue": 1017515,
+        "least_input": 2066091
+      },
+      {
+        "labels": "1020",
+        "residue": 781995,
+        "least_input": 2879147
+      },
+      {
+        "labels": "1101",
+        "residue": 196203,
+        "least_input": 2293355
+      },
+      {
+        "labels": "1110",
+        "residue": 1009259,
+        "least_input": 3106411
+      },
+      {
+        "labels": "1200",
+        "residue": 811243,
+        "least_input": 3956971
+      },
+      {
+        "labels": "2001",
+        "residue": 455111,
+        "least_input": 2552263
+      },
+      {
+        "labels": "2010",
+        "residue": 219591,
+        "least_input": 3365319
+      },
+      {
+        "labels": "2100",
+        "residue": 21575,
+        "least_input": 4215879
+      }
+    ]
+  }
+]

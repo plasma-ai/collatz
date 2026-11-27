@@ -1,0 +1,93 @@
+---
+id: L93
+statement: |
+  Let Syr_{a,b}(n) = (an + b)/2^{v(n)} on odd n, a and b odd. Lemma
+  V: for any finite word u = (u_1, ..., u_L) of positive integers
+  with e(u) = sum u_i, (V1) the odd integers whose orbit realizes u
+  exactly form exactly one residue class mod 2^{e(u)+1}, and it is
+  nonempty -- every valuation word occurs; (V2) odd 2-adic integers
+  y, x sharing an exact v-word of e evens over j blocks satisfy
+  Syr^j(y) - Syr^j(x) = a^j (y - x)/2^e; (V3) if their v-words
+  first differ at block j+1 with valuations A != B after e shared
+  evens, then v2(y - x) = e + min(A, B) exactly; (V4) conversely, with
+  e the evens of x's first j blocks, v2(y - x) >= e + 1 forces y to
+  copy x's j-block word. Realizer
+  (stage 1, fixed word): for any expanding periodic word W with
+  v-labels V = (v_1, ..., v_P), sigma = sum v_i (a^P > 2^sigma),
+  periodic point x_W (odd 2-adic unit; for a > 0 negative exactly
+  when b > 0, the sign not load-bearing), and
+  ANY prescribed finite depths 0 <= d_1 < ... < d_N, the
+  concatenated word U = V^{m_1} c V^{m_2} c ... c V^{m_N} with
+  m_i = ceil(d_i/sigma) and connector c = v_1 + 1 is one nonempty
+  class mod 2^{e(U)+1}, and EVERY positive odd n_0 in it enters the
+  x_W-shadow at depth v2(x_{p_i} - x_W) >= m_i sigma + 1 > d_i at
+  block p_i (interior entries exactly m_i sigma + v_1) with exits
+  of depth exactly v_1 between entries -- consecutive re-entries
+  at any finite schedule, genuine (the exit depth below every
+  threshold) when d_1 > v_1; all data -- the class by its residue
+  and modulus, n_0, the block indexes and the certified depth
+  values (m_i sigma + v_1 at interior entries, v_1 at exits, the
+  bound m_N sigma + 1 at the last entry) -- explicit integers
+  computed exactly; the measured last-entry depth is finite unless
+  x_{p_N} = x_W, in which case the orbit has landed on the periodic
+  point and follows W forever; n_0 positive, and for a > 0,
+  a + b > 0 every orbit value a positive integer. Dual contract:
+  finite symbolic chaining is
+  UNOBSTRUCTED (no impossibility claim may bar it; a sound
+  obstruction must read value growth, cross-word handoff, or the
+  infinite horizon); infinite generalized schedules pin unique
+  2-adic limits whose INTEGRALITY question is one-directionally
+  linked to divergence (existence side only; nothing is claimed
+  from nonexistence). Stage 2 (mixed words) open [map: Syr]
+---
+
+**Conventions.** A periodic word W with v-labels V = (v_1, ..., v_P) and
+sigma = sum v_i is expanding iff a^P > 2^sigma; its 2-adic periodic point
+x_W = rho/(2^sigma - a^P) is a rational with odd denominator, hence an odd
+2-adic unit (rho = b(a^{P-1} + even) is odd) -- for a > 0 negative exactly
+when b > 0, since rho = b (a^{P-1} + a^{P-2} 2^{v_1} + ... + 2^{sigma - v_P})
+then shares b's sign while the expanding denominator is negative
+(Syr_{3,-1} with V = (1) gives x_W = +1); for a < 0 that sum can be
+negative and b does not fix the sign (Syr_{-3,1} with V = (1, 2),
+expanding since 9 > 8, gives x_W = +1 with b > 0). Only the unit property
+is load-bearing: for odd n the entry depth
+v2(n - x_W) := v2(n den(x_W) - num(x_W)) is well-defined and sign-blind.
+Here v2(0) = +infinity. x_W's own exact v-word is V repeated: its first
+block valuation is exactly v_1 since a x_W + b = b 2^{v_1} u/(2^sigma - a^P)
+with u odd, and shift invariance of the periodic point handles every later
+block. "n's orbit realizes u exactly" means v(x_j) = u_{j+1} for the first
+|u| blocks. For |a| >= 3, expanding words exist inside every residue class
+(supplied by L62's word constructions; existence context only, not
+load-bearing here).
+
+**The infinite boundary, stated exactly.** Between consecutive V-runs the
+connector may be ANY finite valuation gap word, not just the single letter
+c -- by (V1) every such U is still exactly one nonempty class, so the
+class structure and the entry bounds >= m_i sigma + 1 > d_i run verbatim,
+and the exactness clauses (interior entries exactly m_i sigma + v_1, exits
+exactly v_1) run verbatim when the gap word's first letter exceeds v_1, as
+c = v_1 + 1 does, and fail when it equals v_1 (on Syr_{3,1} with
+V = (1, 2), m = (2, 3) and the gap (1, 1) the first entry has depth 8, not
+7, and the exit depth 2, not 1). For an infinite generalized schedule
+(d_i -> infinity) the classes nest with moduli -> infinity and intersect in
+a SINGLE 2-adic integer n_infty realizing every entry. n_infty is NOT
+claimed to be (and generically is not) a positive integer. A positive
+integer in some intersection has an orbit entering the x_W-shadow at depths
+d_i -> infinity, and conversely any such integer lies in the intersection
+of the generalized-schedule classes read off its own itinerary ((V4) forces
+the V-runs at each entry). About divergence only ONE direction is claimed:
+such an integer, if one exists, is an orbit with unbounded re-entry depth
+at x_W. Nonexistence for all schedules is NOT claimed to prove anything.
+
+**Scope honesty (what stage 1 does not claim).** Mixed word sequences (the word
+varying across entries -- cross-word phase compatibility at handoff) are stage
+2, open: see the
+[[research/spine_potential/entry_sequence_realizer_l93/doors/mixed_word_stage_two/_index|mixed_word_stage_two]]
+door. No value-growth coupling along realized orbits is claimed (the evidence
+tables report exact values as data; no theorem here relates d_i to log x_{p_i}).
+Nothing is claimed about orbits not produced by the construction. The realizer
+needs no joint (v, t)-grammar: Lemma V shows every raw valuation word is
+realized -- the admissibility constraints of L37 bind the joint (v, t) reading;
+valuations alone are free, which is why the connector c = v_1 + 1 needs no
+admissibility check. The construction is map-generic (any odd a, b) and
+certifies REACHABILITY, not decrease; no convergence conclusion transports.

@@ -5,7 +5,7 @@ desc: |
   Bounds the number of vertices by three times the square of the number
   of signed laminar families under a negative-kernel condition.
 created: 2026-09-05T05:03:38Z
-updated: 2026-10-08T14:43:13Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -51,7 +51,7 @@ from the proof's two estimates. Nothing here is independently reviewed.
 ## Proof sketch
 
 Pp. 1–2. With $\Sigma=\sum_{i,j}C(i,j)$ and $T=\sum_p\sum_iM_p(i,i)$, the
-proof shows $\Sigma\ll rT$ and $nT\ll r\Sigma$, displayed as (1). Each $M_p$
+proof argues $\Sigma\ll rT$ and $nT\ll r\Sigma$, displayed as (1). Each $M_p$
 is positive semidefinite, so $Q=R-C$, the sum of the sign-twisted $M_p$, is
 positive semidefinite with negative off-diagonal entries and trace $T$;
 testing $Q$ on the sign vectors of each $p$ bounds the total mass of every

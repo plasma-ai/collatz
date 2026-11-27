@@ -1,0 +1,122 @@
+{
+  "alphabet": [
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      2,
+      2
+    ]
+  ],
+  "packet_block_cap": 5,
+  "candidates": 940,
+  "states": [],
+  "first_test": {
+    "source": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      2,
+      1,
+      2,
+      2
+    ],
+    "states": []
+  },
+  "coverage": [
+    {
+      "K": 3,
+      "A": 5,
+      "words": 1,
+      "primitive_words": 1,
+      "covered": 0,
+      "primitive_covered": 0
+    },
+    {
+      "K": 5,
+      "A": 8,
+      "words": 1,
+      "primitive_words": 1,
+      "covered": 0,
+      "primitive_covered": 0
+    },
+    {
+      "K": 6,
+      "A": 10,
+      "words": 1,
+      "primitive_words": 0,
+      "covered": 0,
+      "primitive_covered": 0
+    },
+    {
+      "K": 8,
+      "A": 13,
+      "words": 1,
+      "primitive_words": 1,
+      "covered": 0,
+      "primitive_covered": 0
+    },
+    {
+      "K": 9,
+      "A": 15,
+      "words": 1,
+      "primitive_words": 0,
+      "covered": 0,
+      "primitive_covered": 0
+    },
+    {
+      "K": 10,
+      "A": 16,
+      "words": 2,
+      "primitive_words": 1,
+      "covered": 0,
+      "primitive_covered": 0
+    },
+    {
+      "K": 11,
+      "A": 18,
+      "words": 1,
+      "primitive_words": 1,
+      "covered": 0,
+      "primitive_covered": 0
+    },
+    {
+      "K": 12,
+      "A": 20,
+      "words": 1,
+      "primitive_words": 0,
+      "covered": 0,
+      "primitive_covered": 0
+    },
+    {
+      "K": 13,
+      "A": 21,
+      "words": 2,
+      "primitive_words": 2,
+      "covered": 0,
+      "primitive_covered": 0
+    },
+    {
+      "K": 14,
+      "A": 23,
+      "words": 1,
+      "primitive_words": 1,
+      "covered": 0,
+      "primitive_covered": 0
+    },
+    {
+      "K": 15,
+      "A": 24,
+      "words": 4,
+      "primitive_words": 3,
+      "covered": 0,
+      "primitive_covered": 0
+    }
+  ],
+  "witnesses": []
+}

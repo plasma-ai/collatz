@@ -149,6 +149,8 @@ $\pi(y)\lfloor K/q_0\rfloor$ plus a straddle correction; an explicit upper bound
 [[dusart_2010_estimates_some_functions_over_primes_without_r_h/theorem_6_9|Theorem 6.9]],
 would make that count a closed form in $y$, and Proposition 6.8 and the
 bounds on $\vartheta$ of Theorem 5.2 control the primes in short intervals.
-No corpus page consumes a statement of this paper, and no claim changes. The
-statements are claims checked; only the reduction of Proposition 6.8 was
-rechecked here.
+The [[../wiki/research/models_computation/ct_finite_orbits/eight_generators|eight-generator
+orbit reduction]] consumes Proposition 6.8 as an external premise for its
+prime choice, using only eventual existence in fixed relative intervals.
+The statements are claims checked; only the reduction of Proposition 6.8 was
+rechecked here. This use changes no claim tier.

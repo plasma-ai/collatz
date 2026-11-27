@@ -129,7 +129,7 @@ checker.check(
 crossing_ok = True
 for seed in REFERENCE_SEEDS:
     points = odd_points(seed)
-    top = points[0].bit_length() + 1
+    top = max(points).bit_length() + 1
     for j in range(2, top):
         threshold = 2**j
         ups = downs = 0

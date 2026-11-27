@@ -1,0 +1,2513 @@
+{
+  "sources": [
+    {
+      "name": "den11",
+      "word": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        3,
+        3
+      ],
+      "f": 11
+    },
+    {
+      "name": "den24917",
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        5,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        1,
+        1,
+        3,
+        2
+      ],
+      "f": 24917
+    },
+    {
+      "name": "den1753",
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        3,
+        1,
+        4
+      ],
+      "f": 1753
+    },
+    {
+      "name": "forcing47",
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        3,
+        2,
+        1,
+        2,
+        5,
+        1,
+        1,
+        3
+      ],
+      "f": 47
+    },
+    {
+      "name": "forcing103427",
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        1,
+        3,
+        2,
+        1,
+        1,
+        1,
+        4
+      ],
+      "f": 103427
+    },
+    {
+      "name": "forcing2617",
+      "word": [
+        3,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        3,
+        2,
+        3,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "f": 2617
+    },
+    {
+      "name": "forcing5063",
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        5,
+        1,
+        1,
+        1,
+        3,
+        1,
+        1,
+        2,
+        4
+      ],
+      "f": 5063
+    },
+    {
+      "name": "forcing59",
+      "word": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        4
+      ],
+      "f": 59
+    },
+    {
+      "name": "forcing2741",
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        1,
+        1,
+        1,
+        4,
+        2,
+        3,
+        3,
+        3,
+        2,
+        1,
+        1,
+        1,
+        4
+      ],
+      "f": 2741
+    },
+    {
+      "name": "W1016",
+      "word": [
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        4,
+        2,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        1
+      ],
+      "f": 6487
+    },
+    {
+      "name": "W2337",
+      "word": [
+        2,
+        1,
+        1,
+        2,
+        3,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        3,
+        2,
+        1,
+        1,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        3,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "f": 43295774645
+    },
+    {
+      "name": "L1077",
+      "word": [
+        1,
+        4,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        7,
+        2,
+        3,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "f": 37338417127
+    },
+    {
+      "name": "sparse62167915",
+      "word": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        4,
+        2,
+        3
+      ],
+      "f": 62167915
+    },
+    {
+      "name": "corridor233",
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        5,
+        1,
+        1,
+        3
+      ],
+      "f": 233
+    },
+    {
+      "name": "projection233",
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        3,
+        2,
+        1,
+        2,
+        4,
+        1,
+        3
+      ],
+      "f": 233
+    },
+    {
+      "name": "closure2617",
+      "word": [
+        1,
+        1,
+        1,
+        3,
+        2,
+        1,
+        1,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        3,
+        5
+      ],
+      "f": 2617
+    }
+  ],
+  "constructions": [
+    {
+      "name": "forcing47",
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        3,
+        2,
+        1,
+        2,
+        5,
+        1,
+        1,
+        3
+      ],
+      "f": 47,
+      "cut": 6,
+      "target_state": [
+        2,
+        146
+      ],
+      "q": [
+        1,
+        1,
+        0,
+        0,
+        2,
+        1,
+        1,
+        0
+      ],
+      "N": 30514,
+      "construction": [
+        {
+          "before": [
+            6,
+            488
+          ],
+          "operation": "double",
+          "after": [
+            6,
+            976
+          ]
+        },
+        {
+          "before": [
+            6,
+            976
+          ],
+          "operation": "double",
+          "after": [
+            6,
+            929
+          ]
+        },
+        {
+          "before": [
+            6,
+            929
+          ],
+          "operation": "double",
+          "after": [
+            6,
+            835
+          ]
+        },
+        {
+          "before": [
+            6,
+            835
+          ],
+          "operation": "literal",
+          "after": [
+            7,
+            638
+          ]
+        },
+        {
+          "before": [
+            7,
+            638
+          ],
+          "operation": "double",
+          "after": [
+            7,
+            403
+          ]
+        },
+        {
+          "before": [
+            7,
+            403
+          ],
+          "operation": "double",
+          "after": [
+            7,
+            806
+          ]
+        },
+        {
+          "before": [
+            7,
+            806
+          ],
+          "operation": "literal",
+          "after": [
+            0,
+            1256
+          ]
+        },
+        {
+          "before": [
+            0,
+            1256
+          ],
+          "operation": "literal",
+          "after": [
+            1,
+            518
+          ]
+        },
+        {
+          "before": [
+            1,
+            518
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            401
+          ]
+        },
+        {
+          "before": [
+            1,
+            401
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            167
+          ]
+        },
+        {
+          "before": [
+            1,
+            167
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            334
+          ]
+        },
+        {
+          "before": [
+            1,
+            334
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            33
+          ]
+        },
+        {
+          "before": [
+            1,
+            33
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            66
+          ]
+        },
+        {
+          "before": [
+            1,
+            66
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            132
+          ]
+        },
+        {
+          "before": [
+            1,
+            132
+          ],
+          "operation": "literal",
+          "after": [
+            2,
+            146
+          ]
+        }
+      ]
+    },
+    {
+      "name": "closure2617",
+      "word": [
+        1,
+        1,
+        1,
+        3,
+        2,
+        1,
+        1,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        3,
+        5
+      ],
+      "f": 2617,
+      "cut": 4,
+      "target_state": [
+        1,
+        12755
+      ],
+      "q": [
+        0,
+        0,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        0
+      ],
+      "N": 63775,
+      "construction": [
+        {
+          "before": [
+            4,
+            64264
+          ],
+          "operation": "literal",
+          "after": [
+            5,
+            53432
+          ]
+        },
+        {
+          "before": [
+            5,
+            53432
+          ],
+          "operation": "literal",
+          "after": [
+            6,
+            90616
+          ]
+        },
+        {
+          "before": [
+            6,
+            90616
+          ],
+          "operation": "literal",
+          "after": [
+            7,
+            146392
+          ]
+        },
+        {
+          "before": [
+            7,
+            146392
+          ],
+          "operation": "literal",
+          "after": [
+            8,
+            57514
+          ]
+        },
+        {
+          "before": [
+            8,
+            57514
+          ],
+          "operation": "double",
+          "after": [
+            8,
+            13085
+          ]
+        },
+        {
+          "before": [
+            8,
+            13085
+          ],
+          "operation": "double",
+          "after": [
+            8,
+            26170
+          ]
+        },
+        {
+          "before": [
+            8,
+            26170
+          ],
+          "operation": "literal",
+          "after": [
+            0,
+            5234
+          ]
+        },
+        {
+          "before": [
+            0,
+            5234
+          ],
+          "operation": "double",
+          "after": [
+            0,
+            10468
+          ]
+        },
+        {
+          "before": [
+            0,
+            10468
+          ],
+          "operation": "double",
+          "after": [
+            0,
+            1331
+          ]
+        },
+        {
+          "before": [
+            0,
+            1331
+          ],
+          "operation": "double",
+          "after": [
+            0,
+            2662
+          ]
+        },
+        {
+          "before": [
+            0,
+            2662
+          ],
+          "operation": "literal",
+          "after": [
+            1,
+            6610
+          ]
+        },
+        {
+          "before": [
+            1,
+            6610
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            13220
+          ]
+        },
+        {
+          "before": [
+            1,
+            13220
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            26440
+          ]
+        },
+        {
+          "before": [
+            1,
+            26440
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            19547
+          ]
+        },
+        {
+          "before": [
+            1,
+            19547
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            5761
+          ]
+        },
+        {
+          "before": [
+            1,
+            5761
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            11522
+          ]
+        },
+        {
+          "before": [
+            1,
+            11522
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            23044
+          ]
+        },
+        {
+          "before": [
+            1,
+            23044
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            12755
+          ]
+        }
+      ]
+    },
+    {
+      "name": "corridor233",
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        5,
+        1,
+        1,
+        3
+      ],
+      "f": 233,
+      "cut": 0,
+      "target_state": [
+        2,
+        7228
+      ],
+      "q": [
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "N": 50596,
+      "construction": [
+        {
+          "before": [
+            0,
+            8120
+          ],
+          "operation": "literal",
+          "after": [
+            1,
+            6556
+          ]
+        },
+        {
+          "before": [
+            1,
+            6556
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            233
+          ]
+        },
+        {
+          "before": [
+            1,
+            233
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            466
+          ]
+        },
+        {
+          "before": [
+            1,
+            466
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            932
+          ]
+        },
+        {
+          "before": [
+            1,
+            932
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            1864
+          ]
+        },
+        {
+          "before": [
+            1,
+            1864
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            3728
+          ]
+        },
+        {
+          "before": [
+            1,
+            3728
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            7456
+          ]
+        },
+        {
+          "before": [
+            1,
+            7456
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            2033
+          ]
+        },
+        {
+          "before": [
+            1,
+            2033
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            4066
+          ]
+        },
+        {
+          "before": [
+            1,
+            4066
+          ],
+          "operation": "literal",
+          "after": [
+            2,
+            6332
+          ]
+        },
+        {
+          "before": [
+            2,
+            6332
+          ],
+          "operation": "double",
+          "after": [
+            2,
+            12664
+          ]
+        },
+        {
+          "before": [
+            2,
+            12664
+          ],
+          "operation": "double",
+          "after": [
+            2,
+            5427
+          ]
+        },
+        {
+          "before": [
+            2,
+            5427
+          ],
+          "operation": "double",
+          "after": [
+            2,
+            10854
+          ]
+        },
+        {
+          "before": [
+            2,
+            10854
+          ],
+          "operation": "double",
+          "after": [
+            2,
+            1807
+          ]
+        },
+        {
+          "before": [
+            2,
+            1807
+          ],
+          "operation": "double",
+          "after": [
+            2,
+            3614
+          ]
+        },
+        {
+          "before": [
+            2,
+            3614
+          ],
+          "operation": "double",
+          "after": [
+            2,
+            7228
+          ]
+        }
+      ]
+    },
+    {
+      "name": "projection233",
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        3,
+        2,
+        1,
+        2,
+        4,
+        1,
+        3
+      ],
+      "f": 233,
+      "cut": 0,
+      "target_state": [
+        3,
+        5918
+      ],
+      "q": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        3,
+        3,
+        2
+      ],
+      "N": 41426,
+      "construction": [
+        {
+          "before": [
+            0,
+            11632
+          ],
+          "operation": "literal",
+          "after": [
+            1,
+            19312
+          ]
+        },
+        {
+          "before": [
+            1,
+            19312
+          ],
+          "operation": "literal",
+          "after": [
+            2,
+            7708
+          ]
+        },
+        {
+          "before": [
+            2,
+            7708
+          ],
+          "operation": "literal",
+          "after": [
+            3,
+            6014
+          ]
+        },
+        {
+          "before": [
+            3,
+            6014
+          ],
+          "operation": "literal",
+          "after": [
+            4,
+            9254
+          ]
+        },
+        {
+          "before": [
+            4,
+            9254
+          ],
+          "operation": "literal",
+          "after": [
+            5,
+            7057
+          ]
+        },
+        {
+          "before": [
+            5,
+            7057
+          ],
+          "operation": "literal",
+          "after": [
+            6,
+            5351
+          ]
+        },
+        {
+          "before": [
+            6,
+            5351
+          ],
+          "operation": "double",
+          "after": [
+            6,
+            699
+          ]
+        },
+        {
+          "before": [
+            6,
+            699
+          ],
+          "operation": "double",
+          "after": [
+            6,
+            1398
+          ]
+        },
+        {
+          "before": [
+            6,
+            1398
+          ],
+          "operation": "double",
+          "after": [
+            6,
+            2796
+          ]
+        },
+        {
+          "before": [
+            6,
+            2796
+          ],
+          "operation": "literal",
+          "after": [
+            7,
+            4660
+          ]
+        },
+        {
+          "before": [
+            7,
+            4660
+          ],
+          "operation": "double",
+          "after": [
+            7,
+            9320
+          ]
+        },
+        {
+          "before": [
+            7,
+            9320
+          ],
+          "operation": "double",
+          "after": [
+            7,
+            3053
+          ]
+        },
+        {
+          "before": [
+            7,
+            3053
+          ],
+          "operation": "double",
+          "after": [
+            7,
+            6106
+          ]
+        },
+        {
+          "before": [
+            7,
+            6106
+          ],
+          "operation": "double",
+          "after": [
+            7,
+            12212
+          ]
+        },
+        {
+          "before": [
+            7,
+            12212
+          ],
+          "operation": "double",
+          "after": [
+            7,
+            8837
+          ]
+        },
+        {
+          "before": [
+            7,
+            8837
+          ],
+          "operation": "literal",
+          "after": [
+            0,
+            13372
+          ]
+        },
+        {
+          "before": [
+            0,
+            13372
+          ],
+          "operation": "literal",
+          "after": [
+            1,
+            20524
+          ]
+        },
+        {
+          "before": [
+            1,
+            20524
+          ],
+          "operation": "literal",
+          "after": [
+            2,
+            7813
+          ]
+        },
+        {
+          "before": [
+            2,
+            7813
+          ],
+          "operation": "literal",
+          "after": [
+            3,
+            5918
+          ]
+        }
+      ]
+    },
+    {
+      "name": "forcing2617",
+      "word": [
+        3,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        3,
+        2,
+        3,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "f": 2617,
+      "cut": 0,
+      "target_state": [
+        7,
+        51058
+      ],
+      "q": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "N": 255290,
+      "construction": [
+        {
+          "before": [
+            0,
+            30314
+          ],
+          "operation": "literal",
+          "after": [
+            1,
+            12022
+          ]
+        },
+        {
+          "before": [
+            1,
+            12022
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            24044
+          ]
+        },
+        {
+          "before": [
+            1,
+            24044
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            21427
+          ]
+        },
+        {
+          "before": [
+            1,
+            21427
+          ],
+          "operation": "literal",
+          "after": [
+            2,
+            33449
+          ]
+        },
+        {
+          "before": [
+            2,
+            33449
+          ],
+          "operation": "literal",
+          "after": [
+            3,
+            51482
+          ]
+        },
+        {
+          "before": [
+            3,
+            51482
+          ],
+          "operation": "double",
+          "after": [
+            3,
+            33163
+          ]
+        },
+        {
+          "before": [
+            3,
+            33163
+          ],
+          "operation": "double",
+          "after": [
+            3,
+            66326
+          ]
+        },
+        {
+          "before": [
+            3,
+            66326
+          ],
+          "operation": "literal",
+          "after": [
+            4,
+            51053
+          ]
+        },
+        {
+          "before": [
+            4,
+            51053
+          ],
+          "operation": "double",
+          "after": [
+            4,
+            43867
+          ]
+        },
+        {
+          "before": [
+            4,
+            43867
+          ],
+          "operation": "double",
+          "after": [
+            4,
+            29495
+          ]
+        },
+        {
+          "before": [
+            4,
+            29495
+          ],
+          "operation": "double",
+          "after": [
+            4,
+            751
+          ]
+        },
+        {
+          "before": [
+            4,
+            751
+          ],
+          "operation": "double",
+          "after": [
+            4,
+            1502
+          ]
+        },
+        {
+          "before": [
+            4,
+            1502
+          ],
+          "operation": "literal",
+          "after": [
+            5,
+            4870
+          ]
+        },
+        {
+          "before": [
+            5,
+            4870
+          ],
+          "operation": "literal",
+          "after": [
+            6,
+            4961
+          ]
+        },
+        {
+          "before": [
+            6,
+            4961
+          ],
+          "operation": "literal",
+          "after": [
+            7,
+            8750
+          ]
+        },
+        {
+          "before": [
+            7,
+            8750
+          ],
+          "operation": "double",
+          "after": [
+            7,
+            17500
+          ]
+        },
+        {
+          "before": [
+            7,
+            17500
+          ],
+          "operation": "double",
+          "after": [
+            7,
+            35000
+          ]
+        },
+        {
+          "before": [
+            7,
+            35000
+          ],
+          "operation": "double",
+          "after": [
+            7,
+            70000
+          ]
+        },
+        {
+          "before": [
+            7,
+            70000
+          ],
+          "operation": "double",
+          "after": [
+            7,
+            25529
+          ]
+        },
+        {
+          "before": [
+            7,
+            25529
+          ],
+          "operation": "double",
+          "after": [
+            7,
+            51058
+          ]
+        }
+      ]
+    },
+    {
+      "name": "W1016",
+      "word": [
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        4,
+        2,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        1
+      ],
+      "f": 6487,
+      "cut": 0,
+      "target_state": [
+        3,
+        348941
+      ],
+      "q": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        2,
+        0,
+        2,
+        1,
+        1
+      ],
+      "N": 348941,
+      "construction": [
+        {
+          "before": [
+            0,
+            433480
+          ],
+          "operation": "double",
+          "after": [
+            0,
+            866960
+          ]
+        },
+        {
+          "before": [
+            0,
+            866960
+          ],
+          "operation": "double",
+          "after": [
+            0,
+            860473
+          ]
+        },
+        {
+          "before": [
+            0,
+            860473
+          ],
+          "operation": "double",
+          "after": [
+            0,
+            847499
+          ]
+        },
+        {
+          "before": [
+            0,
+            847499
+          ],
+          "operation": "double",
+          "after": [
+            0,
+            821551
+          ]
+        },
+        {
+          "before": [
+            0,
+            821551
+          ],
+          "operation": "literal",
+          "after": [
+            1,
+            617785
+          ]
+        },
+        {
+          "before": [
+            1,
+            617785
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            565889
+          ]
+        },
+        {
+          "before": [
+            1,
+            565889
+          ],
+          "operation": "double",
+          "after": [
+            1,
+            462097
+          ]
+        },
+        {
+          "before": [
+            1,
+            462097
+          ],
+          "operation": "literal",
+          "after": [
+            2,
+            696389
+          ]
+        },
+        {
+          "before": [
+            2,
+            696389
+          ],
+          "operation": "double",
+          "after": [
+            2,
+            372039
+          ]
+        },
+        {
+          "before": [
+            2,
+            372039
+          ],
+          "operation": "double",
+          "after": [
+            2,
+            744078
+          ]
+        },
+        {
+          "before": [
+            2,
+            744078
+          ],
+          "operation": "literal",
+          "after": [
+            3,
+            561302
+          ]
+        },
+        {
+          "before": [
+            3,
+            561302
+          ],
+          "operation": "double",
+          "after": [
+            3,
+            348941
+          ]
+        }
+      ]
+    },
+    {
+      "name": "W2337",
+      "word": [
+        2,
+        1,
+        1,
+        2,
+        3,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        3,
+        2,
+        1,
+        1,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        3,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "f": 43295774645,
+      "cut": 0,
+      "target_state": [
+        18,
+        3101371282292
+      ],
+      "q": [
+        2,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "N": 3101371282292,
+      "construction": [
+        {
+          "before": [
+            0,
+            1429572180842
+          ],
+          "operation": "literal",
+          "after": [
+            1,
+            1093827022954
+          ]
+        },
+        {
+          "before": [
+            1,
+            1093827022954
+          ],
+          "operation": "literal",
+          "after": [
+            2,
+            1684036309076
+          ]
+        },
+        {
+          "before": [
+            2,
+            1684036309076
+          ],
+          "operation": "literal",
+          "after": [
+            3,
+            2612646012904
+          ]
+        },
+        {
+          "before": [
+            3,
+            2612646012904
+          ],
+          "operation": "literal",
+          "after": [
+            4,
+            2046076058968
+          ]
+        },
+        {
+          "before": [
+            4,
+            2046076058968
+          ],
+          "operation": "literal",
+          "after": [
+            5,
+            810574296758
+          ]
+        },
+        {
+          "before": [
+            5,
+            810574296758
+          ],
+          "operation": "literal",
+          "after": [
+            6,
+            1259157219782
+          ]
+        },
+        {
+          "before": [
+            6,
+            1259157219782
+          ],
+          "operation": "double",
+          "after": [
+            6,
+            2518314439564
+          ]
+        },
+        {
+          "before": [
+            6,
+            2518314439564
+          ],
+          "operation": "double",
+          "after": [
+            6,
+            2475018664919
+          ]
+        },
+        {
+          "before": [
+            6,
+            2475018664919
+          ],
+          "operation": "literal",
+          "after": [
+            7,
+            3734175884701
+          ]
+        },
+        {
+          "before": [
+            7,
+            3734175884701
+          ],
+          "operation": "literal",
+          "after": [
+            8,
+            5622911714374
+          ]
+        },
+        {
+          "before": [
+            8,
+            5622911714374
+          ],
+          "operation": "literal",
+          "after": [
+            9,
+            8477663346206
+          ]
+        },
+        {
+          "before": [
+            9,
+            8477663346206
+          ],
+          "operation": "literal",
+          "after": [
+            10,
+            6379895396977
+          ]
+        },
+        {
+          "before": [
+            10,
+            6379895396977
+          ],
+          "operation": "double",
+          "after": [
+            10,
+            5946937650527
+          ]
+        },
+        {
+          "before": [
+            10,
+            5946937650527
+          ],
+          "operation": "literal",
+          "after": [
+            11,
+            8942054363113
+          ]
+        },
+        {
+          "before": [
+            11,
+            8942054363113
+          ],
+          "operation": "literal",
+          "after": [
+            12,
+            6717364715996
+          ]
+        },
+        {
+          "before": [
+            12,
+            6717364715996
+          ],
+          "operation": "double",
+          "after": [
+            12,
+            5634970349871
+          ]
+        },
+        {
+          "before": [
+            12,
+            5634970349871
+          ],
+          "operation": "double",
+          "after": [
+            12,
+            3470181617621
+          ]
+        },
+        {
+          "before": [
+            12,
+            3470181617621
+          ],
+          "operation": "double",
+          "after": [
+            12,
+            6940363235242
+          ]
+        },
+        {
+          "before": [
+            12,
+            6940363235242
+          ],
+          "operation": "literal",
+          "after": [
+            13,
+            5226920313754
+          ]
+        },
+        {
+          "before": [
+            13,
+            5226920313754
+          ],
+          "operation": "literal",
+          "after": [
+            14,
+            3941838122638
+          ]
+        },
+        {
+          "before": [
+            14,
+            3941838122638
+          ],
+          "operation": "literal",
+          "after": [
+            15,
+            2978026479301
+          ]
+        },
+        {
+          "before": [
+            15,
+            2978026479301
+          ],
+          "operation": "literal",
+          "after": [
+            16,
+            2244343803137
+          ]
+        },
+        {
+          "before": [
+            16,
+            2244343803137
+          ],
+          "operation": "double",
+          "after": [
+            16,
+            1872811479453
+          ]
+        },
+        {
+          "before": [
+            16,
+            1872811479453
+          ],
+          "operation": "literal",
+          "after": [
+            17,
+            2830865106502
+          ]
+        },
+        {
+          "before": [
+            17,
+            2830865106502
+          ],
+          "operation": "double",
+          "after": [
+            17,
+            1672972360805
+          ]
+        },
+        {
+          "before": [
+            17,
+            1672972360805
+          ],
+          "operation": "double",
+          "after": [
+            17,
+            3345944721610
+          ]
+        },
+        {
+          "before": [
+            17,
+            3345944721610
+          ],
+          "operation": "double",
+          "after": [
+            17,
+            2703131591021
+          ]
+        },
+        {
+          "before": [
+            17,
+            2703131591021
+          ],
+          "operation": "double",
+          "after": [
+            17,
+            1417505329843
+          ]
+        },
+        {
+          "before": [
+            17,
+            1417505329843
+          ],
+          "operation": "double",
+          "after": [
+            17,
+            2835010659686
+          ]
+        },
+        {
+          "before": [
+            17,
+            2835010659686
+          ],
+          "operation": "literal",
+          "after": [
+            18,
+            4295811764174
+          ]
+        },
+        {
+          "before": [
+            18,
+            4295811764174
+          ],
+          "operation": "double",
+          "after": [
+            18,
+            2413655764147
+          ]
+        },
+        {
+          "before": [
+            18,
+            2413655764147
+          ],
+          "operation": "double",
+          "after": [
+            18,
+            4827311528294
+          ]
+        },
+        {
+          "before": [
+            18,
+            4827311528294
+          ],
+          "operation": "double",
+          "after": [
+            18,
+            3476655292387
+          ]
+        },
+        {
+          "before": [
+            18,
+            3476655292387
+          ],
+          "operation": "double",
+          "after": [
+            18,
+            775342820573
+          ]
+        },
+        {
+          "before": [
+            18,
+            775342820573
+          ],
+          "operation": "double",
+          "after": [
+            18,
+            1550685641146
+          ]
+        },
+        {
+          "before": [
+            18,
+            1550685641146
+          ],
+          "operation": "double",
+          "after": [
+            18,
+            3101371282292
+          ]
+        }
+      ]
+    }
+  ],
+  "fixed_cut_failures": [
+    {
+      "name": "forcing47",
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        3,
+        2,
+        1,
+        2,
+        5,
+        1,
+        1,
+        3
+      ],
+      "f": 47,
+      "bad_cut": 6,
+      "binary_order": 10,
+      "good_cut": 5,
+      "good_exponent": 141,
+      "transported_target_at_bad_cut": 302
+    },
+    {
+      "name": "closure2617",
+      "word": [
+        1,
+        1,
+        1,
+        3,
+        2,
+        1,
+        1,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        3,
+        5
+      ],
+      "f": 2617,
+      "bad_cut": 4,
+      "binary_order": 156,
+      "good_cut": 0,
+      "good_exponent": 93,
+      "transported_target_at_bad_cut": 52654
+    }
+  ],
+  "empty_components": [
+    {
+      "name": "den11",
+      "word": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        3,
+        3
+      ],
+      "f": 11,
+      "cut": 0,
+      "states": 230
+    },
+    {
+      "name": "forcing59",
+      "word": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        4
+      ],
+      "f": 59,
+      "cut": 0,
+      "states": 2842
+    },
+    {
+      "name": "least191",
+      "word": [
+        2,
+        3,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2,
+        3,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        5,
+        1,
+        4
+      ],
+      "f": 191,
+      "cut": 0,
+      "states": 31223
+    }
+  ],
+  "dilations": [
+    {
+      "name": "forcing47",
+      "word": [
+        1,
+        2,
+        1,
+        3,
+        2,
+        1,
+        2,
+        5,
+        1,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "f": 47,
+      "exponent": 141,
+      "target": 170
+    },
+    {
+      "name": "forcing2617",
+      "word": [
+        2,
+        1,
+        3,
+        2,
+        3,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        3,
+        1,
+        1,
+        2,
+        1
+      ],
+      "f": 2617,
+      "exponent": 470,
+      "target": 42338
+    },
+    {
+      "name": "corridor233",
+      "word": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        5,
+        1,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1,
+        3,
+        1
+      ],
+      "f": 233,
+      "exponent": 15,
+      "target": 2611
+    },
+    {
+      "name": "projection233",
+      "word": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        3,
+        2,
+        1,
+        2,
+        4,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "f": 233,
+      "exponent": 12,
+      "target": 7414
+    },
+    {
+      "name": "closure2617",
+      "word": [
+        1,
+        1,
+        1,
+        3,
+        2,
+        1,
+        1,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        3,
+        5
+      ],
+      "f": 2617,
+      "exponent": 93,
+      "target": 7073
+    }
+  ],
+  "odd_counts": [
+    {
+      "name": "forcing47",
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        3,
+        2,
+        1,
+        2,
+        5,
+        1,
+        1,
+        3
+      ],
+      "f": 47,
+      "targets": 7
+    },
+    {
+      "name": "odd21",
+      "word": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        3,
+        4
+      ],
+      "f": 233,
+      "targets": 21
+    }
+  ]
+}

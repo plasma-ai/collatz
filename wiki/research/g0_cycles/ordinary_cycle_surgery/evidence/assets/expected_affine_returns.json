@@ -1,0 +1,500 @@
+{
+  "verified_affine_returns": 19,
+  "sources": {
+    "q59": {
+      "source_counts": [
+        6,
+        10
+      ],
+      "source_blocks": 3,
+      "source_minimum": "217/59",
+      "verified_records": 2,
+      "records": [
+        {
+          "cut": 2,
+          "slope": "1/3",
+          "alpha": "1",
+          "target_minimum": "133/59",
+          "target_blocks": 1,
+          "primitive_counts": [
+            6,
+            10
+          ]
+        },
+        {
+          "cut": 1,
+          "slope": "17/9",
+          "alpha": "167/9",
+          "target_minimum": "133/59",
+          "target_blocks": 1,
+          "primitive_counts": [
+            6,
+            10
+          ]
+        }
+      ]
+    },
+    "affine9": {
+      "source_counts": [
+        9,
+        15
+      ],
+      "source_blocks": 3,
+      "source_minimum": "7975/2617",
+      "verified_records": 0,
+      "records": []
+    },
+    "module8": {
+      "source_counts": [
+        8,
+        13
+      ],
+      "source_blocks": 3,
+      "source_minimum": "8833/1631",
+      "verified_records": 0,
+      "records": []
+    },
+    "S1": {
+      "source_counts": [
+        58,
+        92
+      ],
+      "source_blocks": 34,
+      "source_minimum": "6387837085004047873208237527/34518779985039466382127601",
+      "verified_records": 8,
+      "records": [
+        {
+          "cut": 9,
+          "slope": "7/9",
+          "alpha": "227/3",
+          "target_minimum": "1608368296936604355989395951/34518779985039466382127601",
+          "target_blocks": 21,
+          "primitive_counts": [
+            58,
+            92
+          ]
+        },
+        {
+          "cut": 2,
+          "slope": "17/3",
+          "alpha": "3151",
+          "target_minimum": "1847947299009505046529161999/34518779985039466382127601",
+          "target_blocks": 18,
+          "primitive_counts": [
+            58,
+            92
+          ]
+        },
+        {
+          "cut": 4,
+          "slope": "17/3",
+          "alpha": "1787",
+          "target_minimum": "1847947299009505046529161999/34518779985039466382127601",
+          "target_blocks": 18,
+          "primitive_counts": [
+            58,
+            92
+          ]
+        },
+        {
+          "cut": 12,
+          "slope": "17/27",
+          "alpha": "13/9",
+          "target_minimum": "2953299336211144983759307583/34518779985039466382127601",
+          "target_blocks": 15,
+          "primitive_counts": [
+            58,
+            92
+          ]
+        },
+        {
+          "cut": 15,
+          "slope": "17/27",
+          "alpha": "13/9",
+          "target_minimum": "2953299336211144983759307583/34518779985039466382127601",
+          "target_blocks": 15,
+          "primitive_counts": [
+            58,
+            92
+          ]
+        },
+        {
+          "cut": 17,
+          "slope": "17/27",
+          "alpha": "1",
+          "target_minimum": "2953299336211144983759307583/34518779985039466382127601",
+          "target_blocks": 15,
+          "primitive_counts": [
+            58,
+            92
+          ]
+        },
+        {
+          "cut": 18,
+          "slope": "17/27",
+          "alpha": "13/9",
+          "target_minimum": "2953299336211144983759307583/34518779985039466382127601",
+          "target_blocks": 15,
+          "primitive_counts": [
+            58,
+            92
+          ]
+        },
+        {
+          "cut": 19,
+          "slope": "17/27",
+          "alpha": "11/27",
+          "target_minimum": "2953299336211144983759307583/34518779985039466382127601",
+          "target_blocks": 15,
+          "primitive_counts": [
+            58,
+            92
+          ]
+        }
+      ]
+    },
+    "S2": {
+      "source_counts": [
+        58,
+        92
+      ],
+      "source_blocks": 34,
+      "source_minimum": "15234940056089100658945/99230961571191723127",
+      "verified_records": 2,
+      "records": [
+        {
+          "cut": 7,
+          "slope": "7/9",
+          "alpha": "11/3",
+          "target_minimum": "10826289570485800316729/99230961571191723127",
+          "target_blocks": 20,
+          "primitive_counts": [
+            58,
+            92
+          ]
+        },
+        {
+          "cut": 21,
+          "slope": "7/9",
+          "alpha": "11/3",
+          "target_minimum": "10826289570485800316729/99230961571191723127",
+          "target_blocks": 20,
+          "primitive_counts": [
+            58,
+            92
+          ]
+        }
+      ]
+    },
+    "V7": {
+      "source_counts": [
+        58,
+        92
+      ],
+      "source_blocks": 34,
+      "source_minimum": "6560937629413540667099215063/34518779985039466382127601",
+      "verified_records": 7,
+      "records": [
+        {
+          "cut": 6,
+          "slope": "1",
+          "alpha": "199",
+          "target_minimum": "3153209726169581633440058575/34518779985039466382127601",
+          "target_blocks": 24,
+          "primitive_counts": [
+            58,
+            92
+          ]
+        },
+        {
+          "cut": 8,
+          "slope": "1",
+          "alpha": "223",
+          "target_minimum": "3153209726169581633440058575/34518779985039466382127601",
+          "target_blocks": 24,
+          "primitive_counts": [
+            58,
+            92
+          ]
+        },
+        {
+          "cut": 43,
+          "slope": "1",
+          "alpha": "163",
+          "target_minimum": "3153209726169581633440058575/34518779985039466382127601",
+          "target_blocks": 24,
+          "primitive_counts": [
+            58,
+            92
+          ]
+        },
+        {
+          "cut": 45,
+          "slope": "1/3",
+          "alpha": "361/3",
+          "target_minimum": "3153209726169581633440058575/34518779985039466382127601",
+          "target_blocks": 24,
+          "primitive_counts": [
+            58,
+            92
+          ]
+        },
+        {
+          "cut": 21,
+          "slope": "17/27",
+          "alpha": "3",
+          "target_minimum": "4322574786921396671768267231/34518779985039466382127601",
+          "target_blocks": 24,
+          "primitive_counts": [
+            58,
+            92
+          ]
+        },
+        {
+          "cut": 24,
+          "slope": "17/27",
+          "alpha": "3",
+          "target_minimum": "4322574786921396671768267231/34518779985039466382127601",
+          "target_blocks": 24,
+          "primitive_counts": [
+            58,
+            92
+          ]
+        },
+        {
+          "cut": 38,
+          "slope": "17/27",
+          "alpha": "3",
+          "target_minimum": "4322574786921396671768267231/34518779985039466382127601",
+          "target_blocks": 24,
+          "primitive_counts": [
+            58,
+            92
+          ]
+        }
+      ]
+    }
+  },
+  "guarded_returns": [
+    {
+      "start": 63,
+      "K": 34,
+      "A": 54,
+      "endpoint": 61,
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        3,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        1,
+        1,
+        1,
+        4,
+        2,
+        2,
+        4
+      ],
+      "states": [
+        "63",
+        "95",
+        "143",
+        "215",
+        "323",
+        "485",
+        "91",
+        "137",
+        "103",
+        "155",
+        "233",
+        "175",
+        "263",
+        "395",
+        "593",
+        "445",
+        "167",
+        "251",
+        "377",
+        "283",
+        "425",
+        "319",
+        "479",
+        "719",
+        "1079",
+        "1619",
+        "2429",
+        "911",
+        "1367",
+        "2051",
+        "3077",
+        "577",
+        "433",
+        "325",
+        "61"
+      ],
+      "dual_start": "102259057527853129/16677181699666569",
+      "dual_end": "3",
+      "next_A": 72,
+      "next_endpoint": 1,
+      "invariant_initial_candidates": 0,
+      "invariant_pruning_rounds": 0,
+      "invariant_survivors": []
+    },
+    {
+      "start": 71,
+      "K": 32,
+      "A": 51,
+      "endpoint": 61,
+      "word": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        3,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        1,
+        1,
+        1,
+        4,
+        2,
+        2,
+        4
+      ],
+      "states": [
+        "71",
+        "107",
+        "161",
+        "121",
+        "91",
+        "137",
+        "103",
+        "155",
+        "233",
+        "175",
+        "263",
+        "395",
+        "593",
+        "445",
+        "167",
+        "251",
+        "377",
+        "283",
+        "425",
+        "319",
+        "479",
+        "719",
+        "1079",
+        "1619",
+        "2429",
+        "911",
+        "1367",
+        "2051",
+        "3077",
+        "577",
+        "433",
+        "325",
+        "61"
+      ],
+      "dual_start": "3396128130761905/205891132094649",
+      "dual_end": "11",
+      "next_A": 68,
+      "next_endpoint": 1,
+      "invariant_initial_candidates": 0,
+      "invariant_pruning_rounds": 0,
+      "invariant_survivors": []
+    },
+    {
+      "start": 795,
+      "K": 17,
+      "A": 27,
+      "endpoint": 767,
+      "word": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        1,
+        3,
+        2,
+        1,
+        1,
+        1,
+        3,
+        3
+      ],
+      "states": [
+        "795",
+        "1193",
+        "895",
+        "1343",
+        "2015",
+        "3023",
+        "4535",
+        "6803",
+        "10205",
+        "3827",
+        "5741",
+        "2153",
+        "1615",
+        "2423",
+        "3635",
+        "5453",
+        "2045",
+        "767"
+      ],
+      "dual_start": "4170881903/129140163",
+      "dual_end": "29",
+      "next_A": 33,
+      "next_endpoint": 13,
+      "invariant_initial_candidates": 16,
+      "invariant_pruning_rounds": 2,
+      "invariant_survivors": []
+    }
+  ]
+}

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:13:00Z
-updated: 2026-10-08T00:02:50Z
+updated: 2026-10-31T21:28:12Z
 ---
 
 # theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence
@@ -41,3 +41,7 @@ in the unit class, units to orbit end) plus pointwise unit closure; and
 the unit reduction. The cousin legs run on genuinely mixed membership:
 the 5- and 17-cycles are verified as cycles avoiding 1 and the
 non-member count in range is checked positive.
+
+Item 5 of the `main.py` docstring names the unit-reduction check the
+program runs; that item is where `main.py` differs from its text reviewed
+on 2026-09-18, a docstring-only change with no mathematical check altered.

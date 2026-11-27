@@ -1,0 +1,222 @@
+[
+  {
+    "n": 263259,
+    "m": 246527,
+    "source_time": 8,
+    "source_word": "11011101",
+    "output_word": "1111111101010011100",
+    "output_time": 19,
+    "output_odds": 13,
+    "extra_odds": 7,
+    "meet": 749675,
+    "source_binary_residue": 91,
+    "source_binary_modulus": 256,
+    "original_slope": "2048/2187",
+    "original_offset": "117/2187",
+    "combined_numerator_coefficient": 2048,
+    "combined_numerator_constant": 117,
+    "denominator": 2187,
+    "ternary_residue": 819,
+    "ternary_modulus": 2187,
+    "pivot": {
+      "a": "16",
+      "delta": "17",
+      "value": 4212161,
+      "L": 12,
+      "word": "101010011100"
+    }
+  },
+  {
+    "n": 10459,
+    "m": 8263,
+    "source_time": 7,
+    "source_word": "1101110",
+    "source_binary_residue": 91,
+    "source_binary_modulus": 128,
+    "output_word": "1110101101110",
+    "output_time": 13,
+    "output_odds": 9,
+    "extra_odds": 4,
+    "meet": 19858,
+    "original_slope": "64/81",
+    "original_offset": "-73/81",
+    "combined_numerator_coefficient": 64,
+    "combined_numerator_constant": -73,
+    "denominator": 81,
+    "pivot": {
+      "a": "1",
+      "delta": "0",
+      "value": 10459,
+      "L": 7,
+      "word": "1101110"
+    },
+    "ternary_refinements": [
+      {
+        "j": 1,
+        "modulus": 3,
+        "residue": 1
+      },
+      {
+        "j": 2,
+        "modulus": 9,
+        "residue": 1
+      },
+      {
+        "j": 3,
+        "modulus": 27,
+        "residue": 10
+      },
+      {
+        "j": 4,
+        "modulus": 81,
+        "residue": 10
+      }
+    ],
+    "ternary_residue": 10,
+    "ternary_modulus": 81
+  },
+  {
+    "n": 247131,
+    "m": 180391,
+    "source_time": 7,
+    "source_word": "1101110",
+    "source_binary_residue": 91,
+    "source_binary_modulus": 128,
+    "output_word": "1110110111111011101110111010010001011100110",
+    "output_time": 43,
+    "output_odds": 28,
+    "extra_odds": 23,
+    "meet": 469165,
+    "original_slope": "68719476736/94143178827",
+    "original_offset": "-59823257/43046721",
+    "combined_numerator_coefficient": 68719476736,
+    "combined_numerator_constant": -130833463059,
+    "denominator": 94143178827,
+    "pivot": {
+      "a": "2",
+      "delta": "1",
+      "value": 494263,
+      "L": 8,
+      "word": "11100110"
+    },
+    "ternary_refinements": [
+      {
+        "j": 1,
+        "modulus": 3,
+        "residue": 0
+      },
+      {
+        "j": 2,
+        "modulus": 9,
+        "residue": 0
+      },
+      {
+        "j": 3,
+        "modulus": 27,
+        "residue": 0
+      },
+      {
+        "j": 4,
+        "modulus": 81,
+        "residue": 0
+      },
+      {
+        "j": 5,
+        "modulus": 243,
+        "residue": 0
+      },
+      {
+        "j": 6,
+        "modulus": 729,
+        "residue": 0
+      },
+      {
+        "j": 7,
+        "modulus": 2187,
+        "residue": 0
+      },
+      {
+        "j": 8,
+        "modulus": 6561,
+        "residue": 4374
+      },
+      {
+        "j": 9,
+        "modulus": 19683,
+        "residue": 10935
+      },
+      {
+        "j": 10,
+        "modulus": 59049,
+        "residue": 10935
+      },
+      {
+        "j": 11,
+        "modulus": 177147,
+        "residue": 69984
+      },
+      {
+        "j": 12,
+        "modulus": 531441,
+        "residue": 247131
+      },
+      {
+        "j": 13,
+        "modulus": 1594323,
+        "residue": 247131
+      },
+      {
+        "j": 14,
+        "modulus": 4782969,
+        "residue": 247131
+      },
+      {
+        "j": 15,
+        "modulus": 14348907,
+        "residue": 247131
+      },
+      {
+        "j": 16,
+        "modulus": 43046721,
+        "residue": 247131
+      },
+      {
+        "j": 17,
+        "modulus": 129140163,
+        "residue": 247131
+      },
+      {
+        "j": 18,
+        "modulus": 387420489,
+        "residue": 247131
+      },
+      {
+        "j": 19,
+        "modulus": 1162261467,
+        "residue": 247131
+      },
+      {
+        "j": 20,
+        "modulus": 3486784401,
+        "residue": 247131
+      },
+      {
+        "j": 21,
+        "modulus": 10460353203,
+        "residue": 247131
+      },
+      {
+        "j": 22,
+        "modulus": 31381059609,
+        "residue": 247131
+      },
+      {
+        "j": 23,
+        "modulus": 94143178827,
+        "residue": 247131
+      }
+    ],
+    "ternary_residue": 247131,
+    "ternary_modulus": 94143178827
+  }
+]

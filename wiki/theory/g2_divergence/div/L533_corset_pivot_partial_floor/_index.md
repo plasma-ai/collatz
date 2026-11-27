@@ -65,7 +65,7 @@ depends_on:
   - L335
   - L343
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T20:03:03Z
+updated: 2026-11-11T03:04:35Z
 ---
 
 # theory/g2_divergence/div/L533_corset_pivot_partial_floor
@@ -143,9 +143,10 @@ tree.  This filing does not spend that external warrant:
 [_proof.md](_proof.md) re-authors the deduction from in-tree claims and
 `evidence/main.py` recomputes the finite certificates from exact arithmetic.
 L325, L329, L330 and L335 read tier 1 in the live ledger on the refutation
-reviews filed under their `evidence/verify/` (L325 on
-`refutation_review_2/`, L330 and L335 on `refutation_review_3/`; all four
-read tier 1); the four are consumed at the standing on their own cards; so
+reviews filed under their `evidence/verify/` (L325 and L330 on
+`refutation_review_3/`, L329 on `refutation_review_2/`, L335 on
+`refutation_review_4/`); the four are consumed at the standing on their own
+cards; so
 is the directly consumed re-proof of the universal law in L343 (tier 0, like
 this row, for want of a retained report and distinct grade).
 

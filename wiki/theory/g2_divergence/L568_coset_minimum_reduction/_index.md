@@ -49,7 +49,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-27T12:52:50Z
-updated: 2026-10-07T22:40:23Z
+updated: 2026-10-13T14:02:09Z
 ---
 
 # theory/g2_divergence/L568_coset_minimum_reduction
@@ -334,9 +334,13 @@ context, not consumption.
    SECOND CO-TENDING GROUP (adopted into this same
    obligation; same consumption fence):
    [[research/g2_divergence/coset_minimum_reduction_l568/leads/import_triviality_frontier/_index|import_triviality_frontier]]
-   ADOPTED (the Burgess import bar strengthened -- the deepest published
-   selection-shaped control dies before the deep regime; generic-demand
-   refutation at 330 argmin exponents / 475 Zone-II heads;
+   ADOPTED (the import bar strengthened -- on initial intervals the
+   Riemann hypothesis for Dirichlet L-functions, a theorem
+   ([[../library/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the
+   Lean proof that makes the lead's character-sum row unconditional]]),
+   controls character sums below Burgess range, and an orthogonality
+   barrier still keeps per-character counts out of the deep regime;
+   generic-demand refutation at 330 argmin exponents / 475 Zone-II heads;
    decision-relevant to the G3/import frontier, ranked first of the
    four),
    [[research/g2_divergence/coset_minimum_reduction_l568/leads/r_shadow_law/_index|r_shadow_law]]

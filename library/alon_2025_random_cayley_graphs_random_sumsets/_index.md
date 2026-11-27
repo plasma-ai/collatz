@@ -2,16 +2,16 @@
 name: alon_2025_random_cayley_graphs_random_sumsets
 title: "Alon–Pham (2025): Random Cayley graphs and random sumsets"
 desc: |
-  Proves that in a finite abelian group the sumset of every set of small
+  Claims that in a finite abelian group the sumset of every set of small
   doubling contains a whole member of one of few families of large sets,
-  and derives the bound O~(p^(-3/2)) on the independence number of sparse
-  random Cayley graphs. Context for the small-doubling steps of the
+  and derives from it the bound O~(p^(-3/2)) on the independence number of
+  sparse random Cayley graphs. Context for the small-doubling steps of the
   carry-spectrum gap lead and the pin-class Freiman lead.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-16T00:44:01Z
+updated: 2026-11-25T14:49:50Z
 ---
 
 # Alon–Pham (2025): Random Cayley graphs and random sumsets
@@ -35,15 +35,15 @@ F_l of at most exp(C min(2^(2l)(log n)^2, sqrt(2^l s (log n)^(3/2)))) sets,
 each of size at least c 2^l s / l^2, cover every sumset of a set of size s
 and doubling at most K at some scale l <= log_2 K; the input to Theorem 4.
 
-[[alon_2025_random_cayley_graphs_random_sumsets/theorem_7|theorem_7]]: The Alon–Pham answer to Lovett's question: in an abelian group of order n,
-for each delta > 0 there are epsilon, C > 0 and a family of at most
-exp(C(log n)^2) sets of size at least epsilon n such that A+A contains one of
-them whenever |A| >= delta n.
+[[alon_2025_random_cayley_graphs_random_sumsets/theorem_7|theorem_7]]: The answer Alon and Pham state to Lovett's question: in an abelian group of
+order n, for each delta > 0 there are epsilon, C > 0 and a family of at most
+exp(C(log n)^2) sets of size at least epsilon n such that A+A contains one
+of them whenever |A| >= delta n.
 
-[[alon_2025_random_cayley_graphs_random_sumsets/theorem_8|theorem_8]]: Alon and Pham's determination, up to absolute constants, of the typical
-length of the longest arithmetic progression in A+A for a random subset A of
-Z_p, p a large prime, with each element taken independently with probability
-1/sqrt(p): it is Theta(log p) whp.
+[[alon_2025_random_cayley_graphs_random_sumsets/theorem_8|theorem_8]]: Alon and Pham's claimed determination, up to absolute constants, of the
+typical length of the longest arithmetic progression in A+A for a random
+subset A of Z_p, p a large prime, with each element taken independently
+with probability 1/sqrt(p): it is Theta(log p) whp.
 
 ***
 
@@ -57,22 +57,22 @@ $G$ with $|\mathcal F_\ell|\le\exp(C\min(2^{2\ell}(\log n)^2,
 \sqrt{2^\ell s(\log n)^{3/2}}))$ and every member of size at least
 $c2^\ell s/\ell^2$, such that any $A$ of size $s$ with $|A+A|\le K|A|$ has
 $A+A$ fully containing some $F\in\mathcal F_\ell$ with $\ell\le\log_2K$.
-Applying it as a union-bound obstruction gives Theorem 4 (p. 3): for an
-abelian group of size $n$ and $p\le1/2$, the independence number of the
-random Cayley graph $G(p)$ and of the random Cayley sum graph $G^+(p)$ is at
-most $\tilde O(p^{-3/2})$ whp, the first improvement in the exponent over
-Alon's $p^{-2}$ bound (Theorem 1, p. 2). Theorem 5 (p. 3) applies Theorem 4
-to Green's non-sumset function. Theorem 7 (p. 4) answers Lovett's question:
-for each $\delta>0$ there are $\epsilon>0$ and $C>0$ and a collection of at
-most $\exp(C(\log n)^2)$ sets of size at least $\epsilon n$ such that $A+A$
-contains one of them whenever $|A|\ge\delta n$. Theorem 8 (p. 5) shows that
-for a random subset $A$ of $\mathbb Z_p$, $p$ a large prime, of density
-$1/\sqrt p$, the longest arithmetic progression in $A+A$ has length
-$\Theta(\log p)$ whp. Conjecture 2 (p. 2), stated for $G(p)$, is the bound
-$\tilde O(p^{-1})$. Theorem 5 concerns Green's largest $f(n)$ such that every
-subset of $\mathbb Z_n$ of size more than $n-f(n)$ is a sumset $A+A$, for
-which it gives $\tilde O(n^{3/5})$ in place of the earlier
-$\tilde O(n^{2/3})$.
+The paper applies it as a union-bound obstruction to obtain Theorem 4
+(p. 3): for an abelian group of size $n$ and $p\le1/2$, the independence
+number of the random Cayley graph $G(p)$ and of the random Cayley sum graph
+$G^+(p)$ is at most $\tilde O(p^{-3/2})$ whp, the first improvement in the
+exponent over Alon's $p^{-2}$ bound (Theorem 1, p. 2). Theorem 5 (p. 3)
+applies Theorem 4 to Green's non-sumset function. Theorem 7 (p. 4) states
+an answer to Lovett's question: for each $\delta>0$ there are $\epsilon>0$
+and $C>0$ and a collection of at most $\exp(C(\log n)^2)$ sets of size at
+least $\epsilon n$ such that $A+A$ contains one of them whenever
+$|A|\ge\delta n$. Theorem 8 (p. 5) states that for a random subset $A$ of
+$\mathbb Z_p$, $p$ a large prime, of density $1/\sqrt p$, the longest
+arithmetic progression in $A+A$ has length $\Theta(\log p)$ whp. Conjecture 2
+(p. 2), stated for $G(p)$, is the bound $\tilde O(p^{-1})$. Theorem 5
+concerns Green's largest $f(n)$ such that every subset of $\mathbb Z_n$ of
+size more than $n-f(n)$ is a sumset $A+A$, for which it gives
+$\tilde O(n^{3/5})$ in place of the earlier $\tilde O(n^{2/3})$.
 
 The copy read for this card is arXiv:2509.02561v1 (2 September 2025; 19
 pages), the only arXiv version on 2026-09-18, with no journal reference on
@@ -97,7 +97,7 @@ Source: <https://arxiv.org/abs/2509.02561v1>.
 - [[alon_2025_random_cayley_graphs_random_sumsets/theorem_6|Theorem 6]]
   (p. 3): the covering theorem for sumsets of sets with small doubling.
 - [[alon_2025_random_cayley_graphs_random_sumsets/theorem_7|Theorem 7]]
-  (p. 4): the answer to Lovett's question for dense sets.
+  (p. 4): the stated answer to Lovett's question for dense sets.
 - [[alon_2025_random_cayley_graphs_random_sumsets/theorem_8|Theorem 8]]
   (p. 5): arithmetic progressions in random sumsets in $\mathbb Z_p$.
 
@@ -117,8 +117,9 @@ on L528 proposes to measure the doubling and Freiman rank of pin sets.
 Theorem 6 is a candidate input for either step once a doubling bound is in
 hand: a finite set of integers placed in a cyclic group large enough that no
 sum wraps around keeps its size and doubling (an observation of this card), and
-then a set of size $s$ with doubling at most $K$ has a sumset containing a whole
-member of one of the collections $\mathcal F_\ell$, $\ell\le\log_2K$. It is a
+Theorem 6 then states that a set of size $s$ with doubling at most $K$ has a
+sumset containing a whole member of one of the collections
+$\mathcal F_\ell$, $\ell\le\log_2K$. It is a
 covering statement: it gives no generalized arithmetic progression, no
 Freiman rank and no gap structure, and it proves no doubling bound. No claim
 or lead cites the source.

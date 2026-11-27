@@ -44,9 +44,10 @@ statement: |
   retries and does not obstruct the full relative supplier.
 status: proved
 tier: 0
+lean: Collatz.L756.claim
 depends_on: []
 created: 2026-10-21T02:28:09Z
-updated: 2026-10-21T02:28:09Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g1_tower/L756_renewal_degree_price
@@ -108,7 +109,12 @@ upper bounds are the written argument, not a finite census.
 ## Current standing
 
 Proved, tier 0: an author-recorded argument by Plasma AI.
-No independent verification or Lean proof is asserted.
+The declaration named in the `lean:` field, `Collatz.L756.claim`,
+exists in the Lean corpus and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins are retained, and no independent whole-statement
+fidelity audit is retained, so the tier stays as recorded.
+No independent verification is asserted.
 The uniform affordable relative supplier and L527 remain open.
 
 ## Roadmap

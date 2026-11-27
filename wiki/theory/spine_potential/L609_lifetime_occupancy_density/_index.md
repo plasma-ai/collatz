@@ -46,9 +46,10 @@ statement: |
   [map: T]
 status: proved
 tier: 0
-depends_on: [L607, L608]
+lean: Collatz.L609.claim
+depends_on: [L529, L607, L608]
 created: 2026-08-01T06:40:00Z
-updated: 2026-10-07T20:39:10Z
+updated: 2026-11-05T19:32:15Z
 ---
 
 # theory/spine_potential/L609_lifetime_occupancy_density
@@ -127,6 +128,22 @@ warrants no tier; tier 1 needs an independent fresh-context
 adversarial verification with a retained record, and nothing here
 asserts it.
 
+**Kernel proof.** `Collatz.L609.claim` (in
+`lean/Collatz/SpinePotential/L609_LifetimeOccupancyDensity/`) proves the
+Lean rendering of the statement and passes the universal axiom audit on
+the standard trio, with no `sorry` and no `native_decide`; divergence
+is [[theory/spine_potential/L529_no_divergent_orbit/_index|L529]]'s
+notion. The four-piece closure is transcribed from
+`occupancy_bootstrap_check.py` and `lambda_push_check.py` as
+`closureStep`, and the bootstrap is proved once for any factor whose
+closure holds from its base, then applied at `199/200`, `497/500` and
+`993/1000`. The kernel evaluates the closure directly up to one 50-period
+past the first step at which the induction tier is live (`k = 4158`,
+`4168`, `5312` for the three bases), because before that step the dip
+tiers still grow and the 50-step growth law does not apply; from there
+the growth law carries every later step. No independent whole-statement
+fidelity audit is recorded, so the kernel proof moves no tier.
+
 ## Roadmap
 
 - [x] Occupancy bootstrap (N24) with the four-piece 50-period closure
@@ -134,9 +151,17 @@ asserts it.
       constant compulsory (N24.1), plus the computed lambda-push
       thresholds
 - [x] Superlinear running maximum with explicit constants (N24.2)
+- [x] Kernel proof of the whole statement's Lean rendering
+      (`Collatz.L609.claim`)
 - [ ] Independent fresh-context adversarial verification (tier 1 gate)
-- [ ] Any effective-threshold improvement (the `n_4078` regime onset)
-      or a below-threshold companion bound
+- [ ] Independent whole-statement fidelity audit of the Lean rendering
+- [x] A below-threshold companion bound:
+      [[theory/g2_divergence/L980_divergent_occupation_exponent/_index|L980
+      bounds the lifetime occupation below V by 9.03 V^(1-eta*) for every V,
+      with eta* = 1 - H(log_3 2) = 0.0500444...]], by an iterated collision
+      step rather than this bootstrap; its exponent exceeds the 1/58 of the
+      pushed lambda and it needs no n_4078 onset, so N24.1-N24.2 are
+      dominated at every scale
 
 **Next**
 

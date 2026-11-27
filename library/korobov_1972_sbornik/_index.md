@@ -16,7 +16,7 @@ license:
   korobov_1972_sbornik_english.pdf: reserved
   korobov_1972_sbornik_russian.pdf: reserved
 created: 2026-09-09T20:39:32Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-11-25T20:17:54Z
 ---
 
 # Korobov (1972): distribution of digits in periodic fractions
@@ -108,8 +108,9 @@ P ≤ τ (5); the choice is made in the proof of Theorem 1 (657–658 /
 662–664), where 0.δ_1 ⋯ δ_n = t/q^n, h_1 = [tm/q^n], h_2 = [(t + 1)m/q^n]
 and the identity is display (14). Section 1 (656–662 / 661–667): for
 m = p_1^{α_1} ⋯ p_s^{α_s} (printed p_1^{α_1} ⋯ p_1^{α_s} on English p. 661,
-a misprint), m_0 = p_1 ⋯ p_s and τ_0 the exponent of q modulo m_0, the
-exponents β_1, …, β_s are defined by
+a misprint), m_0 = p_1 ⋯ p_s (printed p_1^{α_1} ⋯ p_s^{α_s} on the same
+English page, a misprint for the Russian p_1 ⋯ p_s) and τ_0 the exponent of q
+modulo m_0, the exponents β_1, …, β_s are defined by
 q^{(μ+1)τ_0} − 1 = u_0 p_1^{β_1} ⋯ p_s^{β_s}, (u_0, p_1 ⋯ p_s) = 1 (7),
 with μ = 1 if m ≡ 0 (2), τ_0 ≡ 1 (2) and q ≡ 3 (4), and μ = 0 otherwise;
 m′ = p_1^{β_1} ⋯ p_r^{β_r} p_{r+1}^{α_{r+1}} ⋯ p_s^{α_s} (8) keeps the
@@ -124,10 +125,25 @@ bookkeeping between windows and the shorter period. Theorem 1
 (11), an estimate the introduction calls not further improvable; Theorem
 2 (659 / 664–665) relates the block counts of two fractions with the same
 prime divisors through equality (6). Section 2 (662–670 / 667–676): Lemma
-2 (662 / 667); Theorem 3 (663–664 / 668–669), summarized in the introduction
-(655 / 660–661) as N_P = P/q^n + O(m^{1/2+ε}) for any ε > 0, so that
-blocks are uniformly distributed in the part m^{1/2+ε} < P < τ of the
-period (the theorem's own hypotheses were not read); Lemma 3
+2 (662 / 667): for an integer m ≥ 2, m′ as in (8), (b, m) = d, (q, m) = 1
+and τ the exponent of q modulo m, if P ≤ τ and d < m/m′ then
+|Σ_{x=0}^{P−1} e^{2πi b q^x/m}| < √(m/d) (1 + ln(m/d)) (19). Its proof
+(662–663 / 667–668) bounds the complete sum
+σ(a) = Σ_{x=0}^{τ−1} e^{2πi(a q^x/m + cx/τ)}, (a, m) = 1, by √m, comparing
+τ|σ(a)|², the sum of |σ|² over the τ numerators a q^y, with the sum over all m
+residues, and reaches P < τ by the usual completion (20), which gives
+√m (1 + ln m) when (b, m) = 1 without using d < m/m′. When every α_ν ≤ β_ν,
+in particular for every squarefree m, primes included (each β_ν ≥ 1 by (7)),
+m′ = m and no d satisfies d < m/m′. Theorem 3 (663–664 / 668–669): if every
+α_ν ≥ 2 and P ≤ τ, then for every n ≥ 1, every n-digit block and every
+ε > 0, N_P(δ_1 ⋯ δ_n; a/m) = P/q^n + O(m^{1/2+ε}), the constant depending
+only on ε. Its proof (664–665 / 669–670) writes N_P = T_P(h_1, h_2) by (14)
+and (22), expands it by finite Fourier inversion (23), splits the frequencies
+z by d = (z, m) (24), applies (19) when d < m/m′ and the trivial bound
+otherwise, and uses α_ν ≥ 2 for τ m′/m = τ′ < p_1 ⋯ p_s ≤ √m. The
+introduction (655 / 660–661) states the formula without the hypothesis
+α_ν ≥ 2 and concludes that blocks are uniformly distributed in the part
+m^{1/2+ε} < P < τ of the period. Lemma 3
 (665–666 / 671), a bound for the double sum (26) through the number
 N_{k,n}(P) of solutions of Vinogradov's system; and then, for p prime, m = p^α and β, τ, τ′ as in (7) and (9),
 [[korobov_1972_sbornik/theorem_4|Theorem 4]] (666 / 671–672): if
@@ -148,8 +164,16 @@ P > e^{165 ln^{2/3} τ}).
 N_P(δ_1 ⋯ δ_n; a/p^α) = P/q^n + O(r P^{1−γ/r²} ln P). The bibliography
 has three items.
 
-The corpus consumes the paper on research pages only; it carries no
-standing here.
+The corpus consumes the paper on research pages only; two claim cards credit
+it without consuming it, and it carries no standing here.
+[[../wiki/theory/models_computation/guarded_mod8/L1235_large_order_finite_reader_normality/_index|L1235's
+card]] credits identity (4), Lemma 2 and Theorem 3 as the source of its
+dyadic-window reading of the digits, its complete-sum bound and its composite
+Fourier inversion, and says which moduli the printed hypotheses α_ν ≥ 2 and
+d < m/m′ leave out and that its bound follows there from the proof of
+Lemma 2 by a routine step;
+[[../wiki/theory/models_computation/guarded_mod8/L1225_full_order_tail_group_normality/_index|L1225's
+card]] credits identity (4) for its full-order window count.
 [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/korobov_repetend_reformulation/_index|L528's
 korobov_repetend_reformulation route]] is built on identity (4), read
 backward at q = 2 and odd conductors D as "the windowed ⟨2⟩-coset minimum
@@ -190,14 +214,16 @@ shelf]] beside
 
 **Read status: claims checked.** Identity (4) with its window choice
 (14), the definitions (1)–(3) and (5), displays (7)–(9), properties 1° and
-2°, Theorem 1's statement, Theorem 4 with the remarks following its
-proof, and Theorem 5 were read clause by clause on the page images of
-Russian pages 654–658, 666 and 669 and English pages 659–664, 671–672
-and 674–675. Theorems 2 and 3 and Lemmas 2 and 3 were read only in the
-introduction's summaries and by their headings; the proofs (Russian
-657–659 and 662–670, English 662–664 and 667–676) were not read beyond
-the lines that fix the window choice and the final display of Theorem 4's
-proof, and nothing here verifies a proof.
+2°, Theorem 1's statement, Lemma 2, Theorem 3, Theorem 4 with the remarks
+following its proof, and Theorem 5 were read clause by clause on the page
+images of Russian pages 654–658, 662–664, 666 and 669 and English pages
+659–664, 667–669, 671–672 and 674–675. The proofs of Lemma 2 and Theorem 3
+(Russian 662–665, English 667–670) were read for their steps and the
+hypotheses each step uses. Theorem 2 and Lemma 3 were read only in the
+introduction's summaries and by their headings; the other proofs (Russian
+657–659 and 665–670, English 662–664 and 670–676) were not read beyond the
+lines that fix the window choice and the final display of Theorem 4's proof,
+and nothing here verifies a proof.
 
 ## Extracted results
 

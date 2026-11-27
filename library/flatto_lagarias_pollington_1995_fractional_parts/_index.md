@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-09T15:13:08Z
-updated: 2026-10-07T19:27:55Z
+updated: 2026-10-26T11:30:19Z
 ---
 
 # Flatto–Lagarias–Pollington (1995): the range of {ξ(p/q)^n}
@@ -56,6 +56,15 @@ notice. IMPAN's listing page for the volume, read on 2026-10-02, offers the PDF
 and that page grant decides the term.
 
 ## Digest and reading status
+
+The
+[[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/rational_base_paths/sources|paired-path source comparison]]
+checks Theorems 1.1–1.4 at p=243, q=128, s=106/115, t=1/115.
+Theorem 1.1 fails its width hypothesis; Theorem 1.2 gives at most one
+real seed in each unit interval, not emptiness or a height bound;
+Theorem 1.4's spread 1/243 is smaller than the derived band.
+The statements were checked on page images 127–129.
+The source proofs were not verified for this application.
 
 The paper studies {ξθ^n} := ξθ^n (mod 1) for real ξ > 0 and non-integer
 rational θ = p/q with p > q ≥ 2 coprime. Display (1.1) (page 125) is the

@@ -1,0 +1,21 @@
+{
+  "k": 725,
+  "upper_word": "EEEEEEOOOOOEOEOOE",
+  "lower_word": "EOOOOOOOOOOEOEEEO",
+  "z_guard": 38910,
+  "modulus": 131072,
+  "power_guard": 1245107,
+  "power_modulus": 4194304,
+  "exponent_classes": [
+    725,
+    6292181
+  ],
+  "exponent_period": 9437184,
+  "return_companion_odd_count": 12,
+  "return_power_offset": 42821501,
+  "return_relation": "known z=3*target x-1",
+  "original_source_head_clock": "k+25",
+  "original_companion_head_clock": "k+20",
+  "companion_first_hit_from_curve": 5365,
+  "scope": "Native infinite guarded return, no payment or global occurrence assertion."
+}

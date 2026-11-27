@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T19:37:07Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # OpenAI (2026): Mean-payoff parity games in quasipolynomial time
@@ -82,7 +82,7 @@ and its Corollary 7.1, converting vertex rewards to edge weights w(v, u) =
 r(v). Lemma 2.2 (page 4) gives a uniform prefix bound -(N-1)W_H for one
 positional Max strategy on a nonempty arena of size N on which Max wins
 ordinary mean payoff from every vertex. Theorem 3.2 (page
-7) proves determinacy of the conjunction, with a conjunction-winning Max
+7) states determinacy of the conjunction, with a conjunction-winning Max
 strategy of uniform prefix bounds; Theorem 4.1 (page 10) is a bounded-dominion
 recursion in the reduced-precision style whose labels are correct on every
 dominion of size at most the given bound for its player; Proposition 5.1 (page

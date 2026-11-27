@@ -86,9 +86,10 @@ statement: |
   evidence [map: T + INTO-1 chains, q = 3]
 status: proved
 tier: 0
+lean: Collatz.L226.claim
 depends_on: []
 created: 2026-07-24T02:00:00Z
-updated: 2026-10-07T20:16:51Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/wall/wallb/d1/L226_blocked_corner_read
@@ -169,7 +170,14 @@ replayed t by this claim folder's evidence (167 executed checks full,
 machine refutes that, since the continuation's own small-value depths
 back-propagate through the identity. The claim is the span-structural
 form (back-propagation-only D3, the max(6, D3(bottom) - 2 jend)
-identity). Verification channel (stated so successors can
+identity). The declaration named in the `lean:` field,
+`Collatz.L226.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide); it states the family, transport, undercut, germ,
+staircase and W2(i) legs for every t >= 1 and the span response at
+the replayed members. No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so
+the tier stays as recorded. Verification channel (stated so successors can
 price it): the card is recorded by its author (tier 0), and no
 independent adversarial verification is retained. A fresh-context
 re-verification that re-derived every formula by hand and re-ran the

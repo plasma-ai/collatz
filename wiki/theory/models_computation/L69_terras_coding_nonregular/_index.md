@@ -35,9 +35,10 @@ statement: |
   [map: shortcut T]
 status: proved
 tier: 0
+lean: Collatz.L69.claim
 depends_on: []
 created: 2026-07-23T17:20:00Z
-updated: 2026-10-07T22:43:26Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/models_computation/L69_terras_coding_nonregular
@@ -156,8 +157,11 @@ constructive falsification of the C2 assembly at every target, independent
 recomputation of every published number, and an exhaustive tightness search on
 Lemmas A and B — is walled at the
 [[research/models_computation/terras_coding_nonregular_l69/doors/refute_the_characterization/_index|refute_the_characterization]]
-door (research narrative, not a verification record). No Lean declaration
-exists for this claim in this tree.
+door (research narrative, not a verification record). The declaration named in
+the `lean:` field, `Collatz.L69.claim`, exists in the Lean corpus and passes the
+axiom audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide).
+No `Fidelity.lean` pins and no independent whole-statement fidelity audit of
+that declaration are retained, so the tier stays as recorded (tier 0).
 
 ## Roadmap
 

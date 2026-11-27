@@ -8,7 +8,7 @@ desc: |
   exp(log x/(2(log log x)^2)) <= |v| <= 4x^3; it feeds Lemma 3.1, and the
   release's Artin-conjecture manuscript cites it. Claims checked only.
 created: 2026-10-12T23:13:55Z
-updated: 2026-10-12T23:13:55Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -80,14 +80,14 @@ $\exp(-c_1L/T^{10})$; increasing the exponent to $C_3>10$ absorbs $c_1$.
 
 ## Dependencies
 
-Proved in the manuscript: Lemma 3.2, the degree-uniform Vinogradov
+With a proof in the manuscript: Lemma 3.2, the degree-uniform Vinogradov
 mean-value bound, by Linnik's $p$-adic iteration (Wooley 2012, Section 2,
 cited for an exposition). Used at statement level: the first derivative test
 of Proposition 2.3, recorded in the form of the companion S. None was checked
 here. The Poisson--Dirichlet companion
 ([[openai_2026_poisson_dirichlet_law_prime_predecessors/_index|card]])
-states the same estimate in the same ranges as its Lemma 2.4 and proves it in
-its own Appendix A; that proof was not read or compared.
+states the same estimate in the same ranges as its Lemma 2.4 and gives a
+proof of it in its own Appendix A; that proof was not read or compared.
 
 Uses in the release. Within this manuscript, Lemma 3.3 bounds the long part
 of the truncated Dirichlet series in Lemma 3.4, and so enters

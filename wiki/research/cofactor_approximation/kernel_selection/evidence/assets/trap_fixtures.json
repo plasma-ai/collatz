@@ -1,0 +1,189 @@
+{
+  "alphabet": [
+    {
+      "alphabet": 2,
+      "mode": "random",
+      "m": 12,
+      "max_l1": 8,
+      "rate": 0.17328679513998632,
+      "control_threshold_rate": -0.11778303565638351
+    },
+    {
+      "alphabet": 2,
+      "mode": "random",
+      "m": 20,
+      "max_l1": 20,
+      "rate": 0.14978661367769955,
+      "control_threshold_rate": -0.11778303565638351
+    },
+    {
+      "alphabet": 2,
+      "mode": "random",
+      "m": 32,
+      "max_l1": 45,
+      "rate": 0.11895820280532249,
+      "control_threshold_rate": -0.11778303565638351
+    },
+    {
+      "alphabet": 2,
+      "mode": "ceiling_chain",
+      "m": 12,
+      "max_l1": 11,
+      "rate": 0.19982460606653088,
+      "control_threshold_rate": -0.11778303565638351
+    },
+    {
+      "alphabet": 2,
+      "mode": "ceiling_chain",
+      "m": 20,
+      "max_l1": 19,
+      "rate": 0.14722194895832202,
+      "control_threshold_rate": -0.11778303565638351
+    },
+    {
+      "alphabet": 2,
+      "mode": "ceiling_chain",
+      "m": 32,
+      "max_l1": 46,
+      "rate": 0.11964504364028422,
+      "control_threshold_rate": -0.11778303565638351
+    },
+    {
+      "alphabet": 3,
+      "mode": "random",
+      "m": 12,
+      "max_l1": 16,
+      "rate": 0.23104906018664842,
+      "control_threshold_rate": 0.5232481437645479
+    },
+    {
+      "alphabet": 3,
+      "mode": "random",
+      "m": 20,
+      "max_l1": 31,
+      "rate": 0.1716993602242573,
+      "control_threshold_rate": 0.5232481437645479
+    },
+    {
+      "alphabet": 3,
+      "mode": "random",
+      "m": 32,
+      "max_l1": 68,
+      "rate": 0.13185961578675334,
+      "control_threshold_rate": 0.5232481437645479
+    },
+    {
+      "alphabet": 3,
+      "mode": "ceiling_chain",
+      "m": 12,
+      "max_l1": 678,
+      "rate": 0.5432622739950329,
+      "control_threshold_rate": 0.5232481437645479
+    },
+    {
+      "alphabet": 3,
+      "mode": "ceiling_chain",
+      "m": 20,
+      "max_l1": 40563,
+      "rate": 0.5305305800013433,
+      "control_threshold_rate": 0.5232481437645479
+    },
+    {
+      "alphabet": 3,
+      "mode": "ceiling_chain",
+      "m": 32,
+      "max_l1": 35670415,
+      "rate": 0.5434322559904401,
+      "control_threshold_rate": 0.5232481437645479
+    },
+    {
+      "alphabet": 4,
+      "mode": "random",
+      "m": 12,
+      "max_l1": 26,
+      "rate": 0.27150804483512353,
+      "control_threshold_rate": 0.9400072584914712
+    },
+    {
+      "alphabet": 4,
+      "mode": "random",
+      "m": 20,
+      "max_l1": 52,
+      "rate": 0.19756218592907138,
+      "control_threshold_rate": 0.9400072584914712
+    },
+    {
+      "alphabet": 4,
+      "mode": "random",
+      "m": 32,
+      "max_l1": 96,
+      "rate": 0.14263588098336988,
+      "control_threshold_rate": 0.9400072584914712
+    },
+    {
+      "alphabet": 4,
+      "mode": "ceiling_chain",
+      "m": 12,
+      "max_l1": 71511,
+      "rate": 0.93146721358357,
+      "control_threshold_rate": 0.9400072584914712
+    },
+    {
+      "alphabet": 4,
+      "mode": "ceiling_chain",
+      "m": 20,
+      "max_l1": 129735213,
+      "rate": 0.9340503054098906,
+      "control_threshold_rate": 0.9400072584914712
+    },
+    {
+      "alphabet": 4,
+      "mode": "ceiling_chain",
+      "m": 32,
+      "max_l1": 16697904194616,
+      "rate": 0.9514470103171071,
+      "control_threshold_rate": 0.9400072584914712
+    }
+  ],
+  "recovery": [
+    {
+      "m": 12,
+      "kernel_rank": 15,
+      "short_rank": 14,
+      "annihilator_dimension": 12,
+      "candidate_bases": [
+        [
+          4,
+          3,
+          "1"
+        ]
+      ]
+    },
+    {
+      "m": 20,
+      "kernel_rank": 23,
+      "short_rank": 22,
+      "annihilator_dimension": 20,
+      "candidate_bases": [
+        [
+          4,
+          3,
+          "1"
+        ]
+      ]
+    },
+    {
+      "m": 28,
+      "kernel_rank": 31,
+      "short_rank": 30,
+      "annihilator_dimension": 28,
+      "candidate_bases": [
+        [
+          4,
+          3,
+          "1"
+        ]
+      ]
+    }
+  ]
+}

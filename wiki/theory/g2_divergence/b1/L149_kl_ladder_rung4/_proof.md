@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:50:00Z
-updated: 2026-10-07T22:40:14Z
+updated: 2026-10-31T21:00:00Z
 ---
 
 # theory/g2_divergence/b1/L149_kl_ladder_rung4/_proof
@@ -467,11 +467,11 @@ consumes all eighteen certificate terms of a class, and Lemma G4's
 hypothesis for that is y > smax = 54 (the deepest branch node,
 shift 54, must fit in the box 2^y w -- Lemma F's s_i <= y). This
 system's smax is recomputed from ITS OWN tables and
-machine-asserted; the k = 2 base-interval defect history
-([[theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_proof|L52's proof]]
-Lemma H remark) is the reason for the emphasis -- this is the
-deepest base interval in the ladder, and Delta = lambda^{-54}/c_max
-is where the constant collapses to ~1e-12.
+machine-asserted; the remark after Lemma H in
+[[theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_proof|L52's proof]]
+explains why a shorter base breaks the step, and the emphasis matters
+most here -- this is the deepest base interval in the ladder, and
+Delta = lambda^{-54}/c_max is where the constant collapses to ~1e-12.
 
 Step: S(Y) implies S(Y + delta), for any Y >= smax. Take m in F81
 and y in (Y, Y + delta]. Then y > smax, so Lemma G4 applies:
@@ -801,10 +801,12 @@ theta_4 is a certified lower exponent for that growth, not its rate).
 Unlike at k = 3, where y = 20 > smax = 18 exercised the full
 six-term sum, the k = 4 full-sum case y > 54 has never been
 empirically exercised. The deep-shift rows are covered instead by
-(a) the ground-truth leg -- every table row at every shift <= 54
-verified on the real C-map, both directions, with lift-image
-exactness and forced descent -- and (b) Lemma F's shift-uniformity
-(its proof never cases on s). This is a limitation of the CONTROL,
+(a) the window check on the real C-map -- for every fertile odd
+w <= 1000, the twenty-seven branch nodes (shifts <= 54) hit O81 once
+each, their children's mod-27 residues match the class table of
+w mod 81 row by row, and the lift images are exact -- and (b) Lemma
+F's shift-uniformity (its proof never cases on s). This is a
+limitation of the CONTROL,
 not of the proof; the claim index records it as an honesty item,
 and the open door deep_shift_control holds the design problem.
 

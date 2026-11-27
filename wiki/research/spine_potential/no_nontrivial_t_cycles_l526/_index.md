@@ -10,11 +10,13 @@ desc: |
   recorded walls and untested leads; the leads record the corner
   checks' measured costs, full-modulus reformulations, residual-cell
   statistics, and the group-theoretic reading in Kohl's
-  class-transposition group.
+  class-transposition group; the finite-support cycle route records the
+  Hardy-space transfer obstructions L1130 and L1131, and the body links
+  the cycle front's other attacks with recorded obstructions.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-21T19:30:53Z
+updated: 2026-10-25T21:37:33Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526
@@ -71,3 +73,22 @@ constructions, and obstructions; each entry states its own support and limits.
 The cycle front's own research collections sit in
 [[research/g0_cycles/_index|research/g0_cycles]] and its precise claims in the
 [[theory/g0_cycles/_index|g0_cycles theory chapter]].
+
+**Attacks with recorded obstructions.** Here, the
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/finite_support_cycle_rigidity/_index|finite-support cycle argument keeps exact integer exponents]]
+and meets an analytic obstruction:
+[[theory/g0_cycles/L1130_hardy_cycle_transfer_obstruction/_index|L1130 constructs an infinite Hardy fixed space inside the known trivial basin]],
+so no finite Fredholm index of that transfer bounds the cycle count, and
+[[theory/g0_cycles/L1131_finite_depth_cycle_quotient_obstruction/_index|L1131 extends the obstruction to every closed invariant quotient of fixed finite depth]].
+In the cycle front's collections, the
+[[research/g0_cycles/synchronous_mixing/_index|synchronous orbit-mixture argument meets a mod-7 prefix-module annihilator]]
+on a primitive three-block word in the (K,A)=(8,13) cell;
+[[theory/g0_cycles/L1132_blockwise_fourier_collision_obstruction/_index|L1132's three-block family defeats the rotation-counting argument's]]
+aggregate Fourier bound and centered collision repair;
+[[theory/g0_cycles/L1118_fixed_modulus_auxiliary_completeness/_index|L1118 makes the fixed-modulus phase-auxiliary criterion complete for q>1]]
+without establishing q>1; and the
+[[research/g0_cycles/uniform_gcd_cycle_exclusion/_index|uniform arithmetic sketch]]
+and the [[research/g0_cycles/integer_cycle_divisibility/_index|structural sketch]]
+keep their missing coverage principle and their unconstructed decrease. None of
+them excludes integer cycles. These results are author-recorded at tier 0, and
+[[research/frontiers|the frontier map's G0 section states each one's scope]].

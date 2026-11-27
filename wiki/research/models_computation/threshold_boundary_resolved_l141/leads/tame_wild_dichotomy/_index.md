@@ -17,7 +17,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:34:59Z
+updated: 2026-11-25T05:30:46Z
 ---
 
 # research/models_computation/threshold_boundary_resolved_l141/leads/tame_wild_dichotomy
@@ -119,9 +119,11 @@ so.
 **Release intake note.** Two items from the OpenAI Math
 release of 2026-10-06, both unrefereed, neither changing this lead's
 standing. First, Hilbert's tenth problem over Q (the release manuscript
-`preprints/Hilberts-tenth-problem-over-the-rational-numbers-September-24-2026`
-at <https://github.com/openai/math>, read in the release's source, not
-held in the library, nothing verified) claims that no algorithm decides
+`preprints/Hilberts-tenth-problem-over-the-rational-numbers-October-6-2026`
+at <https://github.com/openai/math>, carded as
+[[../library/openai_2026_hilberts_tenth_problem_rational_numbers/_index|the
+Hilbert-tenth card]], read in the release's source, nothing verified)
+claims that no algorithm decides
 whether an integer polynomial has a rational zero, with Turing degree 0'
 by a Turing reduction from the integer problem and no many-one
 completeness or existential definition of Z in Q; it supplies no new

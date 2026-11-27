@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-11-25T08:37:39Z
 ---
 
 # Rhin (1987): Approximants de Padé et mesures effectives d'irrationalité
@@ -68,6 +68,12 @@ as an existential phase gap ||q log2 3|| >= c q^(-13.3), c in (0, 1]
 (claims checked), and its Lean development reconstructs a weaker
 large-height form rather than assuming the printed statement.
 
+[[../wiki/theory/g0_cycles/L11669_conditional_single_loop_exclusion/_index|The conditional single-loop exclusion]]
+uses (u0,u1,u2)=(0,R,-t), with R>=t>=2, giving
+R log 2-t log 3>=R^(-13.3) when the linear form is positive.
+It keeps this published input explicit and makes no claim to verify
+the Padé construction or to exclude arbitrary ordered loop lists.
+
 Read status: claims checked — the Proposition (p. 160) read directly against the
 pages read by L328 (the provenance grade on its _index and its source ledger),
 hypotheses clause by clause: integers u0, u1, u2 with H = max(|u1|, |u2|) >= 2,
@@ -82,3 +88,17 @@ two_log_second_measure lead prices), and no corpus page checks Rhin's
 construction; the chapter itself prints no proof of (7), saying only (p. 160)
 that it rests on the best simultaneous approximations of log 2 and log 3 for q
 <= 7.32 * 10^12, and the Appendix (p. 162) names the integrals behind (8).
+
+[[../wiki/theory/g0_cycles/L12549_all_context_integer_carries/_index|L12549 consumes the published Proposition]] for the height bound in all-context subset coding, with (u0,u1,u2)=(0,A,-K), K<A<2K. It explicitly retains the claims-checked, proof-not-verified qualification; the finite short-period calculation has no Rhin dependency.
+
+Alick's unrefereed Lean development on cycles assumes, as its hypothesis
+`RhinBound`, Simons–de Weger's Lemma 12 inequality on every nontrivial cycle,
+which that paper derives from this Proposition and its Lemma 8;
+[[../wiki/problems/collatz/no_nontrivial_cycles/claims/2026_09_28_alick|its
+claim page]] records it and reads the two statements without re-deriving the
+step. Marshall's extension and the Palomar-registered development for
+Hercher's bound replace this input by weaker linear-form bounds that, by their
+authors' account, are proved in Lean; neither was built here, and
+[[hercher_2023_no_mcycles_91/_index|Hercher's card]] and
+[[../wiki/problems/collatz/no_nontrivial_cycles/claims/2026_10_24_marshall|the
+Marshall claim page]] describe them.

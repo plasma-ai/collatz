@@ -1,0 +1,378 @@
+{
+  "base_word": "comparison.L2171 in context_words.json",
+  "operation": "48 unequal adjacent exponent swaps, ordered by cyclic distance to the base minimum, then index",
+  "rows": [
+    {
+      "swap_at": 251,
+      "certificate": null
+    },
+    {
+      "swap_at": 250,
+      "certificate": [
+        223,
+        238,
+        276
+      ]
+    },
+    {
+      "swap_at": 249,
+      "certificate": [
+        223,
+        238,
+        276
+      ]
+    },
+    {
+      "swap_at": 248,
+      "certificate": [
+        223,
+        238,
+        276
+      ]
+    },
+    {
+      "swap_at": 256,
+      "certificate": null
+    },
+    {
+      "swap_at": 247,
+      "certificate": [
+        223,
+        238,
+        276
+      ]
+    },
+    {
+      "swap_at": 257,
+      "certificate": [
+        223,
+        238,
+        276
+      ]
+    },
+    {
+      "swap_at": 246,
+      "certificate": [
+        223,
+        238,
+        276
+      ]
+    },
+    {
+      "swap_at": 245,
+      "certificate": [
+        223,
+        238,
+        276
+      ]
+    },
+    {
+      "swap_at": 261,
+      "certificate": [
+        223,
+        238,
+        276
+      ]
+    },
+    {
+      "swap_at": 242,
+      "certificate": [
+        223,
+        238,
+        276
+      ]
+    },
+    {
+      "swap_at": 262,
+      "certificate": null
+    },
+    {
+      "swap_at": 240,
+      "certificate": [
+        223,
+        238,
+        276
+      ]
+    },
+    {
+      "swap_at": 239,
+      "certificate": [
+        223,
+        238,
+        276
+      ]
+    },
+    {
+      "swap_at": 238,
+      "certificate": [
+        223,
+        238,
+        276
+      ]
+    },
+    {
+      "swap_at": 237,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 236,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 235,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 269,
+      "certificate": [
+        253,
+        258,
+        265
+      ]
+    },
+    {
+      "swap_at": 234,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 270,
+      "certificate": [
+        253,
+        258,
+        267
+      ]
+    },
+    {
+      "swap_at": 233,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 232,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 231,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 229,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 228,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 277,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 278,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 279,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 224,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 280,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 223,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 222,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 221,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 218,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 216,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 215,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 214,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 213,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 212,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 211,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 294,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 295,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 207,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 206,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 205,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 299,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    },
+    {
+      "swap_at": 300,
+      "certificate": [
+        254,
+        259,
+        267
+      ]
+    }
+  ]
+}

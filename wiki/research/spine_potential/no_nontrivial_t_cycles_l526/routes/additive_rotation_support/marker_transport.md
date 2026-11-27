@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T00:00:00Z
-updated: 2026-10-21T00:00:00Z
+updated: 2026-11-25T14:43:37Z
 ---
 
 # Collision transport and the cost of retaining every carry
@@ -208,6 +208,11 @@ polynomial component. In particular it exceeds \(2^{7A/8+1}\).
 The combined sketch's proved fixed-margin consumer therefore rules
 out a relation with \(0<|Av+Ku|\le3AK/4\) modulo this original
 \(g\), for either sign. Full-rank transport is not such an extractor.
+The absence of that relation does not separate this control from the
+integral domain: by the
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/integral_lattice/relation_margin|relation-margin
+page]], no word of \(\Omega\) has it modulo its own conductor either,
+exactly below \(A=2048\) and on qualified L328 beyond.
 
 Both controls have \(q>1\) and hence lie outside \(\Omega\).
 They do not refute a theorem with exact \(q=1\), nor an eventual

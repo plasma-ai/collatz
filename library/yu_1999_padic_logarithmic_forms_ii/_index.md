@@ -7,13 +7,14 @@ desc: |
   Theorem 1 (pages 338–339) bounds ord_𝔭 Ξ, Ξ = α_1^{b_1} ⋯ α_n^{b_n} − 1
   ≠ 0, by C(n, d, 𝔭) h′(α_1) ⋯ h′(α_n) log B under (1.2) and (1.9) with
   the constant (1.10), which page 339 says lets part I's n^{n−1} become
-  c_𝔭^{n−1}; Theorem 2 (page 339) is the δ-form. Named only as a series
-  member. Journal PDF held; claims checked, no proof read.
+  c_𝔭^{n−1}; Theorem 2 (page 339) is the δ-form. Theorem 1 supplies
+  native terminal-carry height bounds. Journal PDF held; claims checked,
+  no proof verified.
 tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-22T05:58:28Z
-updated: 2026-10-07T09:32:25Z
+updated: 2026-10-28T08:57:57Z
 ---
 
 # Yu (1999): p-adic logarithmic forms and group varieties II
@@ -204,7 +205,19 @@ Arith. 53 (1989), [9] the Compositio Math. papers II and III (74 (1990), 91
 (1994)) and [10] part I, J. Reine Angew. Math. 502 (1998), 29–92; the paper
 was received on 16 November 1998.
 
-**Hooks.** No page consumes a statement of this paper; six name it.
+**Hooks.**
+[[../wiki/theory/models_computation/source_elimination/L10366_odd_power_three_odd_terminals/_index|The three-odd terminal classification]]
+uses Theorem 1 with F=Q(zeta_3), p=2, d=2, e_𝔭=1, f_𝔭=2,
+q=3, u=1, κ=2 and ϑ=2. Its two units are 3 and a negative
+positive-odd carry, with integer exponents m+2 and -1.
+The field choice meets (1.2); rational valuations are ordinary v2.
+The substitution into (1.10) gives a constant less than 2^31,
+with modified heights log 3 and the logarithm of the carry.
+[[../wiki/theory/models_computation/source_elimination/L10367_fixed_odd_count_terminal_finiteness/_index|The fixed-odd-count finiteness theorem]]
+iterates the same specialization for the native changing carry.
+These are explicit statement-level applications, with no independent
+reconstruction of Yu's proof. The following links are bibliographic
+or comparative uses:
 [[yu_1998_padic_logarithmic_forms_i/_index|The Yu (1998) card]]
 records part I's page-33 announcement that part II replaces the n^{n−1} of
 C(n, d, 𝔭) and C*(n, d, 𝔭) by c_𝔭^{n−1}, with c_𝔭 = 2eθ e_𝔭 f_𝔭 log p and
@@ -236,8 +249,6 @@ the received date 16 November 1998 confirms the order.
 nothing in this print can check. [[diophantine_linear_forms|The
 linear-forms shelf]] lists this card as a series member with a
 parenthetical read status that matches this card's.
-Prospective: no page consumes a statement of this paper.
-
 **Read status: claims checked.** Pages 337–344 and 377–378 were read on the
 page images, with (1.10), (7.4) and the page-339 comparison remark read
 on 400–600 dpi crops; pages 345–376 were located through the text layer's
@@ -254,9 +265,12 @@ page-340 remarks on abc, Matveev and the pigeon-hole idea, the display
 (10.14) that the pigeon-hole remark cites (page 353), the basic
 hypothesis (8.1)–(8.7) (page 344), Lemmas 14.1 and 15.1 with (14.1)–(14.3)
 and the structure of §14 and §15 (pages 377–378), and the references (page
-378). Since no page consumes a statement, the checked statements were
-compared with the 1998 card's transcription of part I's announcement and
-with the bibliographic mentions recorded above. Unread: pages 345–376 apart
+378). The terminal-carry applications use the displayed Theorem 1,
+including (1.2), the modified heights, unit conditions and every factor
+of (1.10); those clauses were checked on the page images at 338–339.
+The series comparisons use the 1998 card's transcription of part I's
+announcement and the bibliographic mentions recorded above.
+Unread: pages 345–376 apart
 from the heading map and (10.14) on page 353; Proposition 9.1 and Lemmas
 8.1, 8.2, 10.1 and 11.1–11.4; every part I item cited with a club, c* of
 (5.24)♣ among them; and the derivation of the page-337 display. No proof is

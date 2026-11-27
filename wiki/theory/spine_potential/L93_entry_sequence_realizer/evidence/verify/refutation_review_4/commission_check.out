@@ -1,0 +1,28 @@
+  [ok] manifest names one pinned revision for every file
+  [ok] extraction: wiki/theory/spine_potential/L93_entry_sequence_realizer/_index.md equals cut 'lines 1,13-52,58-59,120-169'
+  [ok] L93 card: the excerpted statement block is complete (next source line starts a new top-level key)
+  [ok] L93 card: the travelling paragraphs start at **Conventions.** and end at a blank line
+  [ok] extraction: wiki/theory/spine_potential/L93_entry_sequence_realizer/_proof.md equals cut 'whole'
+  [ok] extraction: wiki/theory/spine_potential/L93_entry_sequence_realizer/evidence/_index.md equals cut 'lines 1-20,30-32,33(prefix)'
+  [ok] extraction: wiki/theory/spine_potential/L93_entry_sequence_realizer/evidence/main.py equals cut 'whole'
+  [ok] extraction: tools/core/harness.py equals cut 'whole'
+  [ok] extraction: wiki/theory/spine_potential/L26_schema_v1_reduction/_index.md equals cut 'lines 1,11-32,39'
+  [ok] extraction: wiki/theory/spine_potential/L37_vt_transition_structure/_index.md equals cut 'lines 1,12-31,37'
+  [ok] extraction: wiki/theory/spine_potential/L62_t_gauge_capstone/_index.md equals cut 'lines 1,14-50,56'
+  [ok] extraction: wiki/standing.md equals cut 'lines 17-18,41,52,75'
+  [ok] ledger rows: subject cites exactly L26, L37, L62 (besides L93)
+  [ok] verbatim: Appendix A (report contract) (66 lines) occurs in the pinned doc
+  [ok] verbatim: Appendix B (audit checklist) (96 lines) occurs in the pinned doc
+  [ok] verbatim: Appendix B (Collatz-specific item) (7 lines) occurs in the pinned doc
+  [ok] verbatim: Appendix C (assignment rule) (45 lines) occurs in the pinned doc
+  [ok] verbatim: Appendix D (anatomy Evidence) (80 lines) occurs in the pinned doc
+  [ok] verbatim: Appendix D (approach_vetting computations) (31 lines) occurs in the pinned doc
+  [ok] verbatim: section 8 exclusions (25 lines) occurs in the pinned doc
+  [ok] verbatim: section 1 verdict paragraph 1 occurs in the pinned doc as running text ending at a sentence end
+  [ok] verbatim: section 1 verdict paragraph 2 occurs in the pinned doc as running text ending at a sentence end
+  [ok] verbatim: section 1 verdict paragraph 3 occurs in the pinned doc as running text ending at a sentence end
+  [ok] filing: exactly one BEGIN and one END marker line
+  [ok] filing: report.md equals the returned text between the marker lines, newline-terminated
+  [ok] filing: returned verdict field is refutation-failed, spelled in full
+  [ok] filing: the returned file list is exactly the programs and outputs on disk
+ALL COMMISSION CHECKS PASS

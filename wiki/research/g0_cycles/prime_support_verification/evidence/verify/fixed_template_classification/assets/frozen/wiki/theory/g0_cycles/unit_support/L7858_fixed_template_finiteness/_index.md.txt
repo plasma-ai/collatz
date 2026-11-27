@@ -1,0 +1,6 @@
+# L7858 — frozen statement
+
+  Fix a finite ordinary odd word a_0,...,a_(l-1), all a_i>=1, and its affine state functions n_i(X). Put R_i(X)=(3n_i(X)+1)/(3n_i(X)).
+  For every nonzero h in Z^l, the rational function T_h(X)=1/(product R_i(X)^h_i-1) is polynomial if and only if h is plus or minus the indicator of one nonempty contiguous interval. Every such polynomial is linear.
+  Consequently, if sum h_i=1 and h is not a coordinate vector, only finitely many integer N at which T_h is defined give an integer T_h(N).
+

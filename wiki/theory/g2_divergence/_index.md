@@ -10,12 +10,391 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-10-21T22:35:19Z
+updated: 2026-11-11T03:54:09Z
 ---
 
 # theory/g2_divergence
 
 [[theory/_index|..]]
+
+[[theory/g2_divergence/L1010_quadratic_drift_unbounded_shadows/_index|L1010_quadratic_drift_unbounded_shadows/]]: L1010: an explicit bounded-depth tape has positional divergence and a
+convergent real seed series, while its shadow tends to infinity at every
+time. Its two-adic seed is not classified as a positive integer.
+
+[[theory/g2_divergence/L1011_full_tape_primitive_seed_hankel/_index|L1011_full_tape_primitive_seed_hankel/]]: L1011: full parity tapes admit primitive seed-Hankel forms with exact
+content-adjusted divisibility. A fixed positive divergent integer seed
+gives unbounded nonvanishing; the required height estimate stays open.
+
+[[theory/g2_divergence/L1012_shallow_pd_gap_depth_equivalence/_index|L1012_shallow_pd_gap_depth_equivalence/]]: L1012: an eventual global depth ceiling is equivalent to the existence
+of a bounded-gap shallow-pd induction, with the shallow ceiling allowed
+to change. Deep excursions force long returns but no carry sign.
+
+[[theory/g2_divergence/L1013_finite_pd_positive_completion/_index|L1013_finite_pd_positive_completion/]]: L1013: any finite parity word ending in zero, with finitely certified
+pd positions, has arbitrarily large positive integer completions
+preserving those positions. The all-zero boundary is included.
+
+[[theory/g2_divergence/L1014_seed_certificate_characterization/_index|L1014_seed_certificate_characterization/]]: L1014: arbitrarily strong dyadic linear certificates with no positive
+integer root exist exactly for two-adic seeds outside the positive
+integers. This is a coordinate equivalence, not a certificate supplier.
+
+[[theory/g2_divergence/L1015_order_image_odd_saturation/_index|L1015_order_image_odd_saturation/]]: L1015: evaluated order modules have a rank-one degree threshold; a
+rank-two image of odd index becomes the whole seed lattice after odd
+content division. Neither fact supplies a height bound.
+
+[[theory/g2_divergence/L1016_p5_dyadic_joint_hit_criterion/_index|L1016_p5_dyadic_joint_hit_criterion/]]: L1016: an infinite positive depth-{2,3} unit-gap orbit must meet the
+joint finite-window predicate in every sufficiently large dyadic band.
+Cofinal empty bands suffice for exclusion; no all-scale count is proved.
+
+[[theory/g2_divergence/L1017_quantitative_integer_hankel_nonvanishing/_index|L1017_quantitative_integer_hankel_nonvanishing/]]: An explicit exponential bound on the next nonzero leading Hankel order uses one fixed positive divergent seed. It supplies no primitive-height estimate.
+
+[[theory/g2_divergence/L1018_bounded_repetition_formal_h2/_index|L1018_bounded_repetition_formal_h2/]]: A nonempty class of aperiodic depth-two-or-three tapes has exponential multiplier growth and every raw repetition score below sixty. This refutes a formal H2 repetition supplier, not integer-orbit exclusion.
+
+[[theory/g2_divergence/L1019_original_seed_periodic_certificates/_index|L1019_original_seed_periodic_certificates/]]: Exact affine certificates keep the original seed, lose no dyadic precision on primitive division, and have valuation equal to the first mismatch with a specified periodic continuation.
+
+[[theory/g2_divergence/L1020_complementary_return_certificates/_index|L1020_complementary_return_certificates/]]: Equal-length, equal-odd-count return words have an explicit odd
+cancellation on complementary concatenations, with an original-seed
+height bound that allows unrestricted interior depths.
+
+[[theory/g2_divergence/L1021_raw_primitive_surplus_separation/_index|L1021_raw_primitive_surplus_separation/]]: A hierarchical class of formal P5 tapes separates all raw periodic
+certificates from explicit odd-content-reduced certificates on each
+individual tape, including tapes of positive factor entropy.
+
+[[theory/g2_divergence/L1022_mechanical_p5_seed_bound/_index|L1022_mechanical_p5_seed_bound/]]: Every finite mechanical depth word over two and three forces an
+exponential lower bound on its positive integer seed; no infinite
+mechanical P5 word has such a realizer.
+
+[[theory/g2_divergence/L1023_dense_p5_boundary_family/_index|L1023_dense_p5_boundary_family/]]: An explicit family with maximal rooted past word 3^a 2 meets every
+finite P5 future cylinder while satisfying the first-boundary
+inequality at its own dyadic scale.
+
+[[theory/g2_divergence/L1024_runwise_boundary_future_bound/_index|L1024_runwise_boundary_future_bound/]]: A frozen rational target bounds each constant-depth future run.
+A complete finite cover closes the small-parameter gap, so a scale
+crossing in the explicit family requires at least four runs.
+
+[[theory/g2_divergence/L10253_uniform_paid_four_zero_sections/_index|L10253_uniform_paid_four_zero_sections/]]: Uniform paid four-zero sections across growing levels.
+
+[[theory/g2_divergence/L10254_eight_level_complete_evaluated_images/_index|L10254_eight_level_complete_evaluated_images/]]: Complete evaluated images on eight whole source cylinders.
+
+[[theory/g2_divergence/L10255_bounded_scalar_quadratic_price/_index|L10255_bounded_scalar_quadratic_price/]]: Quadratic bounded-scalar cost and a linear growing-content lift.
+
+[[theory/g2_divergence/L10256_partial_clearing_clock_gate/_index|L10256_partial_clearing_clock_gate/]]: Clock compatibility and the finite left-bank horizon.
+
+[[theory/g2_divergence/L10257_synchronized_binary_paid_sections/_index|L10257_synchronized_binary_paid_sections/]]: Cofinal synchronized paid sections on the binary instance.
+
+[[theory/g2_divergence/L10258_binary_run_precision_and_repetition/_index|L10258_binary_run_precision_and_repetition/]]: Binary run precision, complete content and repeated directions.
+
+[[theory/g2_divergence/L10259_signed_paid_pencil_saturation/_index|L10259_signed_paid_pencil_saturation/]]: Signed paid pencils realize every direction at their fixed precision.
+
+[[theory/g2_divergence/L10260_two_block_binary_four_zero_sections/_index|L10260_two_block_binary_four_zero_sections/]]: Paid four-zero sections on every actual binary two-block segment.
+
+[[theory/g2_divergence/L10261_ordinary_head_paid_sections/_index|L10261_ordinary_head_paid_sections/]]: Paid head sections with any permitted number of genuine zeros.
+
+[[theory/g2_divergence/L10262_ordinary_block_odd_coset_price/_index|L10262_ordinary_block_odd_coset_price/]]: An exact odd-coset price criterion for three ordinary block languages.
+
+[[theory/g2_divergence/L10263_ordinary_first_return_price/_index|L10263_ordinary_first_return_price/]]: Original first-return cosets, exact prices and complete content.
+
+[[theory/g2_divergence/L10264_adjacent_native_bank_transport/_index|L10264_adjacent_native_bank_transport/]]: Actual adjacent-return conductors and complete native bank images.
+
+[[theory/g2_divergence/L10265_ordinary_rational_power_bridge/_index|L10265_ordinary_rational_power_bridge/]]: Three ordinary block languages and exact rational-power instances.
+
+[[theory/g2_divergence/L10266_formal_window_multiplier_barrier/_index|L10266_formal_window_multiplier_barrier/]]: All-length formal-window multiplier and recurrence-clock barriers.
+
+[[theory/g2_divergence/L10267_free_odd_scalar_price_envelope/_index|L10267_free_odd_scalar_price_envelope/]]: Free odd scalar and exact finite original-price envelopes.
+
+[[theory/g2_divergence/L10268_earliest_odd_root_image/_index|L10268_earliest_odd_root_image/]]: Sharp precision floor, least odd scalars, complete coupled return image and signed-quality supremum.
+
+[[theory/g2_divergence/L10269_changing_paid_tail_envelope/_index|L10269_changing_paid_tail_envelope/]]: An all-future changing dual, corrected endpoint relaxation, conditional tail limit and decay of the minimum-height selection rule.
+
+[[theory/g2_divergence/L10270_complete_local_signed_price/_index|L10270_complete_local_signed_price/]]: Exact bidirectional contents, row-to-local cost, bounded residual cores and the cheap-direction asymptotic.
+
+[[theory/g2_divergence/L10271_fullpd_conductor_price_barrier/_index|L10271_fullpd_conductor_price_barrier/]]: Depth-one full-pd sources with finite original floors, maximal return conductors and bounded price improvement despite unbounded scalar collapse.
+
+[[theory/g2_divergence/L10272_complete_primitive_price_body/_index|L10272_complete_primitive_price_body/]]: Exact finite optimization over all eligible odd-leading original rays, including earlier anchors, and a full-pd price increase with a fixed-quality repair.
+
+[[theory/g2_divergence/L10273_finite_pair_weight_search/_index|L10273_finite_pair_weight_search/]]: Explicit two-sided cutoffs contain every dyadic weight whose nonzero original pair reaches a given positive quality.
+
+[[theory/g2_divergence/L10274_dyadic_palette_ceiling/_index|L10274_dyadic_palette_ceiling/]]: Enlarging the dyadic palette still gives a generic residue-collision quality guarantee below two thirds of the original source.
+
+[[theory/g2_divergence/L10275_joint_pair_content_phase/_index|L10275_joint_pair_content_phase/]]: Ternary and prime-to-six content gains require one compatible exponent class and a sufficiently short useful weight.
+
+[[theory/g2_divergence/L10276_pair_content_transport/_index|L10276_pair_content_transport/]]: Intervening deposits and endpoint phase mismatch bound the old odd content that a retuned pair can retain.
+
+[[theory/g2_divergence/L10277_mersenne_pair_reset/_index|L10277_mersenne_pair_reset/]]: A full-pd ordinary witness satisfies the original prefix floor but loses every useful weight after local endpoint advancement.
+
+[[theory/g2_divergence/L10278_fixed_window_pair_collapse/_index|L10278_fixed_window_pair_collapse/]]: On an explicit arithmetic progression of ordinary Mersenne exponents, every fixed-window pair repeats the old row or has exponentially decaying quality.
+
+[[theory/g2_divergence/L10285_higher_order_endpoint_relations/_index|L10285_higher_order_endpoint_relations/]]: Primitive higher-order phase relations distinguish the useful-scale ternary and quinary signs; actual older rows and mixed blocks defeat local accumulation.
+
+[[theory/g2_divergence/L10286_mixed_root_curvature_banks/_index|L10286_mixed_root_curvature_banks/]]: Exact dyadic packet and two-root likelihood telescopes retain endpoints, original weights and every new cell; certified controls isolate the missing cumulative payment.
+
+[[theory/g2_divergence/L10287_anchored_source_transport/_index|L10287_anchored_source_transport/]]: Fixed-point anchoring exposes shallow residue rows and exact successor transport; certified local losses survive at unit scale, while the complete anchor correction is bounded.
+
+[[theory/g2_divergence/L10288_collisions_with_divergent_log_mass/_index|L10288_collisions_with_divergent_log_mass/]]: One fixed integer tape satisfies the shallow and height controls, has divergent logarithmic mass, and has more than quadratic-logarithmic collisions on unbounded cuts, but fails exact forcing.
+
+[[theory/g2_divergence/L10289_original_density_variation/_index|L10289_original_density_variation/]]: A fixed positive cycle defeats unsigned normalization action, weakened integrated curvature charges and absolute cubic-skew payment; full signed amortization stays open.
+
+[[theory/g2_divergence/L10290_true_weight_transport_identity/_index|L10290_true_weight_transport_identity/]]: An exact native reset identity for the complete original density, with a bounded endpoint and all logarithmic curvature retained.
+
+[[theory/g2_divergence/L10291_fixed_time_order_energy_obstruction/_index|L10291_fixed_time_order_energy_obstruction/]]: A sourcewise displacement count forces the time degree of a bounded-energy predictor to grow, even with unrestricted spatial coefficients.
+
+[[theory/g2_divergence/L10292_lexicographic_density_optimizer/_index|L10292_lexicographic_density_optimizer/]]: Two explicit outer factors attain exp of the full logarithmic mass, and give the exact signed refund for an original window.
+
+[[theory/g2_divergence/L10293_finite_signed_refund_charges/_index|L10293_finite_signed_refund_charges/]]: Exact rational Fourier conjugate gradients construct valid logarithmic charges with certified summable slack; their boundedness remains an arithmetic question.
+
+[[theory/g2_divergence/L10294_joint_endpoint_reset_kernel/_index|L10294_joint_endpoint_reset_kernel/]]: A two-endpoint kernel retains the exact native reset and source; an actual full-pd source defeats compression to displacement and endpoint parity.
+
+[[theory/g2_divergence/L10295_cycle_ratio_charge_obstruction/_index|L10295_cycle_ratio_charge_obstruction/]]: A particular time-outer Jensen charge has positive limiting cost on the fixed source-1 cycle, despite a uniform full-density mass bound.
+
+[[theory/g2_divergence/L10296_original_shallow_prediction_gain/_index|L10296_original_shallow_prediction_gain/]]: The open arithmetic gain needed by full signed prediction, with its exact L528 equivalence and retained ordinary-source block restrictions.
+
+[[theory/g2_divergence/L10297_bounded_run_block_z_reductions/_index|L10297_bounded_run_block_z_reductions/]]: Three ordinary-source block families lie in the L528 class; Z numbers at 9/8 or 2187/2048 would give native divergent positive block orbits.
+
+[[theory/g2_divergence/L10298_joint_schur_reset/_index|L10298_joint_schur_reset/]]: Finite time Schur elimination retains both mixed evaluations, the complete changing weight and the original head; cyclic covers preserve scalar compatibility.
+
+[[theory/g2_divergence/L10299_pair_coherence_lifetime/_index|L10299_pair_coherence_lifetime/]]: The valuation of a nonzero displacement counts precisely how many native resets preserve endpoint parity agreement.
+
+[[theory/g2_divergence/L10300_native_block_ceiling_maps/_index|L10300_native_block_ceiling_maps/]]: Exact ordinary-source equivalences identify two complete approximate-multiplication maps and a third map on one invariant residue class.
+
+[[theory/g2_divergence/L10301_head_curve_cancellation/_index|L10301_head_curve_cancellation/]]: The ordinary source 4 has bounded full mass but opposite nonzero Cesaro limits for its separated curve and head increments.
+
+[[theory/g2_divergence/L10302_fixed_source_code_height/_index|L10302_fixed_source_code_height/]]: Integer divisibility forces a quantitative factor-complexity bound and excludes eventual Thue-Morse codes in all three guarded block maps.
+
+[[theory/g2_divergence/L10303_guarded_map_small_window_equivalence/_index|L10303_guarded_map_small_window_equivalence/]]: For coprime q<p<2q, an infinite positive run on residues zero and minus one is equivalent to an all-time nearest-integer window of radius 1/p.
+
+[[theory/g2_divergence/L10304_proper_schur_factors_miss_full_mass/_index|L10304_proper_schur_factors_miss_full_mass/]]: An explicit positive rational polynomial family keeps every proper coordinate Schur factor bounded before and after time elimination while its full Haar determinant grows.
+
+[[theory/g2_divergence/L11065_complete_weighted_source_price/_index|L11065_complete_weighted_source_price/]]: The full contact tail and the same ordinary source are charged together; an actual complete-digit counterexample refutes omitting the tail.
+
+[[theory/g2_divergence/L11066_contact_lattice_source_span/_index|L11066_contact_lattice_source_span/]]: Full digit-window rank forces a nonzero source functional; image gcds give an exact source-zero covolume cascade and periodic examples expose last-vector concentration.
+
+[[theory/g2_divergence/L11067_periodic_prefix_source_bound/_index|L11067_periodic_prefix_source_bound/]]: Positivity and ordinary divisibility bound the length of a periodic prefix and exclude specified Fibonacci and Thue-Morse codes at explicit rates.
+
+[[theory/g2_divergence/L11068_trace_cofactor_content/_index|L11068_trace_cofactor_content/]]: Binary trace matrices have prime-unit determinants with large complete content and primitive cofactors of unit magnitude; nested prefixes give a conditional code exclusion.
+
+[[theory/g2_divergence/L11069_primitive_exterior_transport/_index|L11069_primitive_exterior_transport/]]: Complete exterior coordinates retain singular Hankel cases and every content division; Gram determinants yield exact cumulative weighted projection prices.
+
+[[theory/g2_divergence/L11070_binary_rank_cofactor_content/_index|L11070_binary_rank_cofactor_content/]]: Low binary rank, stable under integer low-rank perturbations, forces cofactor content and an explicit conditional source-price bound.
+
+[[theory/g2_divergence/L11071_evaluation_kernel_charge/_index|L11071_evaluation_kernel_charge/]]: A real-evaluation-zero row retains a geometric integer tail charge; removing that quotient cost cannot supply a paid spanning bank.
+
+[[theory/g2_divergence/L11072_joint_source_class_extension/_index|L11072_joint_source_class_extension/]]: Exact author result with a complete argument and its source-price scope.
+
+[[theory/g2_divergence/L11073_antidiagonal_quotient_saturation/_index|L11073_antidiagonal_quotient_saturation/]]: Exact author result with a complete argument and its source-price scope.
+
+[[theory/g2_divergence/L11074_positive_difference_lifts/_index|L11074_positive_difference_lifts/]]: Exact author result with a complete argument and its source-price scope.
+
+[[theory/g2_divergence/L11075_uniform_positive_filter_width/_index|L11075_uniform_positive_filter_width/]]: Exact author result with a complete argument and its source-price scope.
+
+[[theory/g2_divergence/L11076_variable_multiplier_source_price/_index|L11076_variable_multiplier_source_price/]]: Exact author result with a complete argument and its source-price scope.
+
+[[theory/g2_divergence/L11077_full_tape_normal_source_classes/_index|L11077_full_tape_normal_source_classes/]]: Exact author result with a complete argument and its source-price scope.
+
+[[theory/g2_divergence/L11078_fixed_order_positive_face_barrier/_index|L11078_fixed_order_positive_face_barrier/]]: An exact author result with its full primitive content and source scope.
+
+[[theory/g2_divergence/L11079_primitive_positive_face_projection/_index|L11079_primitive_positive_face_projection/]]: An exact author result with its full primitive content and source scope.
+
+[[theory/g2_divergence/L11080_value_zero_normal_abel_price/_index|L11080_value_zero_normal_abel_price/]]: An exact author result with its full primitive content and source scope.
+
+[[theory/g2_divergence/L11081_value_zero_source_erasure/_index|L11081_value_zero_source_erasure/]]: An exact author result with its full primitive content and source scope.
+
+[[theory/g2_divergence/L11082_anchored_affine_source_price/_index|L11082_anchored_affine_source_price/]]: An exact author result with its full primitive content and source scope.
+
+[[theory/g2_divergence/L11083_periodic_border_basis_obstruction/_index|L11083_periodic_border_basis_obstruction/]]: An exact author result with its full primitive content and source scope.
+
+[[theory/g2_divergence/L11084_finite_source_flatness/_index|L11084_finite_source_flatness/]]: Finite source flatness and transported pins. Exact scope and author standing.
+
+[[theory/g2_divergence/L11085_short_root_free_contacts/_index|L11085_short_root_free_contacts/]]: Short contact polynomials with nonzero real evaluation. Exact scope and author standing.
+
+[[theory/g2_divergence/L11086_all_order_face_obstruction/_index|L11086_all_order_face_obstruction/]]: An all-order face obstruction on one automatic word. Exact scope and author standing.
+
+[[theory/g2_divergence/L11087_automatic_word_paid_repairs/_index|L11087_automatic_word_paid_repairs/]]: Two paid repairs for the automatic obstruction. Exact scope and author standing.
+
+[[theory/g2_divergence/L11088_delayed_diagonal_projection/_index|L11088_delayed_diagonal_projection/]]: Paid delay and integral diagonal projection. Exact scope and author standing.
+
+[[theory/g2_divergence/L11089_ordinary_arc_equivalence/_index|L11089_ordinary_arc_equivalence/]]: Ordinary binary paths and rational-power arcs. Exact scope and author standing.
+
+[[theory/g2_divergence/L11090_trace_price_minima/_index|L11090_trace_price_minima/]]: Two exact minima on one original source. Exact scope and author standing.
+
+[[theory/g2_divergence/L11091_real_image_generator_obstruction/_index|L11091_real_image_generator_obstruction/]]: The smallest real image need not minimize the full price. Exact scope and author standing.
+
+[[theory/g2_divergence/L11092_complete_residue_lift_price/_index|L11092_complete_residue_lift_price/]]: Complete residue lifts retain the source-index cost. Exact scope and author standing.
+
+[[theory/g2_divergence/L11093_two_adic_ordinary_binary_source/_index|L11093_two_adic_ordinary_binary_source/]]: A two-adic criterion for one ordinary binary source. Exact scope and author standing.
+
+[[theory/g2_divergence/L11094_integer_annihilator_length/_index|L11094_integer_annihilator_length/]]: Exact length of a rational-root integer annihilator. Exact scope and author standing.
+
+[[theory/g2_divergence/L11095_ordinary_repetition_complexity/_index|L11095_ordinary_repetition_complexity/]]: Ordinary binary paths force a complexity floor. Exact scope and author standing.
+
+[[theory/g2_divergence/L11096_absolute_fourier_admission_floor/_index|L11096_absolute_fourier_admission_floor/]]: Absolute Fourier admission has an exact unit floor. Exact scope and author standing.
+
+[[theory/g2_divergence/L11328_literal_joint_potential/_index|L11328_literal_joint_potential/]]: A product controls two primitive prices and qualities, while exact triangle, transport and conductor charges allow temporary losses.
+
+[[theory/g2_divergence/L11329_initial_joint_envelope/_index|L11329_initial_joint_envelope/]]: The source 31 has initial literal product 65/512, but every independent pair at a later equal-depth cut exceeds that budget.
+
+[[theory/g2_divergence/L11330_full_depth_shadow_excursions/_index|L11330_full_depth_shadow_excursions/]]: One explicit ordinary family has full depth six, good fixed original rays and small final shadow prices, but unbounded intermediate prices.
+
+[[theory/g2_divergence/L11331_coupled_polynomial_consumer/_index|L11331_coupled_polynomial_consumer/]]: Published S-unit finiteness excludes a sublinear product of two local prices and their residual cores, hence a sublinear paid product on one fixed source.
+
+[[theory/g2_divergence/L11332_linear_growth_envelope/_index|L11332_linear_growth_envelope/]]: The source-31 full-depth cuts 8 and 12 refute even linear state-growth credit, by a complete 207-price box exclusion.
+
+[[theory/g2_divergence/L11333_exact_local_row_census/_index|L11333_exact_local_row_census/]]: All primitive rows with twice price times residual core below the state occur in a finite smooth-number continued-fraction census.
+
+[[theory/g2_divergence/L11334_paid_schedule_compactness/_index|L11334_paid_schedule_compactness/]]: Uniform finite-horizon storage and mixed-switch bounds give an infinite original schedule, which the conditional polynomial consumer excludes on a divergent orbit.
+
+[[theory/g2_divergence/L11335_exact_local_value_price/_index|L11335_exact_local_value_price/]]: The complete pullback gcd retains all local leading factors and every excess native factor of the evaluated value.
+
+[[theory/g2_divergence/L11336_sparse_smooth_height/_index|L11336_sparse_smooth_height/]]: An elementary dyadic upper bound for cheap primitive local rows; it supplies no distribution theorem for a fixed orbit.
+
+[[theory/g2_divergence/L11337_literal_ray_incidence/_index|L11337_literal_ray_incidence/]]: Normalized determinant signatures detect every representation of a target ray in a declared positive partial-clearing pair bank.
+
+[[theory/g2_divergence/L11541_stripped_source_carry_floor/_index|L11541_stripped_source_carry_floor/]]: A fixed stripped source has a positive relative-carry floor on its I/J continuation; bounded positive residual remains possible.
+
+[[theory/g2_divergence/L11542_original_bank_deposit_potential/_index|L11542_original_bank_deposit_potential/]]: Lower original lifts retain their prices and clocks; an absorbing reference region and a finite-bank deposit minimum give exact conditional criteria.
+
+[[theory/g2_divergence/L11543_original_deep_common_futures/_index|L11543_original_deep_common_futures/]]: A fixed original source joins the whole 9/8 graph after specified heads; its exact depth pays initial delays through 61, 76, 92 and 108.
+
+[[theory/g2_divergence/L11544_guarded_return_atlas/_index|L11544_guarded_return_atlas/]]: Two short returns and one all-length family preserve the same affine source; bounded odd-count defect also suffices for divergence and bounded full depth.
+
+[[theory/g2_divergence/L11545_positive_affine_cone/_index|L11545_positive_affine_cone/]]: The cone b>=9a is invariant for actual three-step source transport over I/K and contains no exact-state cycle, without forbidding literal integer joins.
+
+[[theory/g2_divergence/L11546_ordinary_cofactor_cost/_index|L11546_ordinary_cofactor_cost/]]: Paid positive originals with arbitrarily long forward floors have an exact relative deposit tending to a positive cofactor-dependent constant.
+
+[[theory/g2_divergence/L11547_translated_periodic_core/_index|L11547_translated_periodic_core/]]: Two finite periodic cores translated by a ternary power and using only two-odd three-letter blocks must be the singleton pair -6 and -9.
+
+[[theory/g2_divergence/L11548_nearest_integer_dictionary/_index|L11548_nearest_integer_dictionary/]]: For coprime integers p>q>=2, there exists theta>0 with ||theta(p/q)^n||<=1/p for every n>=0 if and only if there is a positive integer h_0 and an entire integer path q h_(n+1)=p h_n+(p-q)s_n with s_n in {0,1}. Consequently, exclusion of positive whole native 3x+1 paths in {110,101} is equivalent to exclusion of that nearest-integer condition at p/q=9/8. The existence equivalence may delete a finite prefix, and asserts no algebraicity of theta.
+
+[[theory/g2_divergence/L11549_unbounded_finite_zero_lifts/_index|L11549_unbounded_finite_zero_lifts/]]: For each of the native shortcut alphabets {110,101}, {1101110,1110110}, and {11110111000,11110110100}, and every H, a positive ordinary integer realizes a finite word with at least H consecutive zero digits in its canonical original-lift expansion. Each witness keeps one original and its complete endpoints throughout. The originals vary with H; no infinite positive realization is asserted.
+
+[[theory/g2_divergence/L11550_signed_newton_carry_family/_index|L11550_signed_newton_carry_family/]]: For a positive integer path 8h_(n+1)=9h_n+s_n, s_n in {0,1}, the Newton carries C_N=(h_0+sum_(m<N)8^m Delta^m s_0)/8^N are integral on each valid prefix and satisfy C_N+sum_(j<L)8^j Delta^(N+j)s_0=8^L C_(N+L). For N=2^r, r>=3, the positive original h_0=8(8^N-1)/17 follows (01)^(N/2), has C_N=(2^N+16)/34, and then follows at least floor((r+6)/3) zero digits. Its native shifted original 2h_0-4 is already less than 8^N. Thus no polynomial-in-N carry bound holds uniformly after the ordinary-origin digit cutoff.
+
+[[theory/g2_divergence/L11551_paid_mersenne_depth_family/_index|L11551_paid_mersenne_depth_family/]]: Let k>=3, a=1 for odd k and a=2 for even k, Z=a*2^(11k)-16, L=11k-10+v_2(a), and M=(Z-752)/256=2^(L+2)-3. The positive native input Z-1 is three-divisible, has depth four, and follows (11110111000)^k. The unchanged original M-1 is strictly J9-cheaper with price ratio <2^-40, has two actual even steps to 2^L-1, whole relative deposit 3/M over them, and complete initial D(M-1)=3L-4. This is a finite-head family and asserts neither infinite input realizability nor a failure of cofinal H2.
+
+[[theory/g2_divergence/L11552_binary_language_tail_separation/_index|L11552_binary_language_tail_separation/]]: Let U={11110111000,11110110100} and V={11101110001,11011101010}. No positive ordinary native 3x+1 orbit whose whole parity word is in U^N can share a literal future, at any pair of clocks, with a positive ordinary orbit whose whole parity word is in V^N. This is specific to these two languages; it does not prohibit cheaper common futures from other original bank members.
+
+[[theory/g2_divergence/L11553_finite_rational_state_depth/_index|L11553_finite_rational_state_depth/]]: A finite set of actual affine states transfers divergence and complete depth between two unchanged positive ordinary orbits, with the dyadic slope offset explicit.
+
+[[theory/g2_divergence/L11554_paid_two_reset_atlas/_index|L11554_paid_two_reset_atlas/]]: A fifteen-state ternary atlas connects even and odd resets with prime-to-six slope part five, allowing both loop lengths to vary without refreshing the original source.
+
+[[theory/g2_divergence/L11555_mixed_reset_depth_floor/_index|L11555_mixed_reset_depth_floor/]]: Ordinary positive originals can retain finite ancestor floors and strict whole credit for thirty-nine sources while one fixed paid source has arbitrary depth at an input cut of complete depth zero.
+
+[[theory/g2_divergence/L11556_input_switch_correction/_index|L11556_input_switch_correction/]]: Positive affine input growth gives a summable signed switch correction, without paying the changing source-to-input gain ratio.
+
+[[theory/g2_divergence/L11557_original_ge_output/_index|L11557_original_ge_output/]]: Every whole GE input has one cheaper original source with its complete depth and original gain ratio explicitly controlled.
+
+[[theory/g2_divergence/L11558_original_large_block_output/_index|L11558_original_large_block_output/]]: A whole eleven-step binary input supplies one unchanged cheaper source with full depth at most twelve and its original gain retained.
+
+[[theory/g2_divergence/L11559_original_excursion_credit/_index|L11559_original_excursion_credit/]]: Exact original-gain normalization bounds all positive relative charges in a repeated contracting excursion by the inverse final entry.
+
+[[theory/g2_divergence/L11560_original_shadow_floor/_index|L11560_original_shadow_floor/]]: A long source odd run at the paid GE graph forces an exact contracting rational input shadow and an original-price drop at the first cut.
+
+[[theory/g2_divergence/L11561_zero_charge_full_depth/_index|L11561_zero_charge_full_depth/]]: Four fixed positive ordinary pairs preserve finite original and ancestor floors through a deep zero-charge source run while complete depths separate.
+
+[[theory/g2_divergence/L11806_paired_ternary_zero_boundary/_index|L11806_paired_ternary_zero_boundary/]]: An exact finite boundary certificate excludes originally smaller inverse words of every length whose ternary source condition contains zero, for all paired prefixes of one through four blocks.
+
+[[theory/g2_divergence/L11807_paired_pure_run_valuation_obstruction/_index|L11807_paired_pure_run_valuation_obstruction/]]: Derived finite bounds decide pure odd-run payment at fixed paired returns; a ternary valuation criterion excludes an infinite ordinary family and mixed branches escape the restriction.
+
+[[theory/g2_divergence/L11808_source_conditioned_paid_joins/_index|L11808_source_conditioned_paid_joins/]]: Three exact binary and ternary source classes have positive smaller originals with literal common futures, including a later pivot and a mixed inverse repair.
+
+[[theory/g2_divergence/L11809_paired_shallow_join_delay/_index|L11809_paired_shallow_join_delay/]]: Complete finite smaller-original orbit unions certify shallow paired returns with no paid ancestor of any inverse length and identify their first later joins.
+
+[[theory/g2_divergence/L11810_inverse_first_passage_mass/_index|L11810_inverse_first_passage_mass/]]: An all-length Haar upper bound for literal inverse first passage, with the compulsory source-conditioning limitation.
+
+[[theory/g2_divergence/L11811_first_merger_costs/_index|L11811_first_merger_costs/]]: All inverse lengths at the first paid endpoints of 247131 and 263259, including exact odd and post-pivot run costs.
+
+[[theory/g2_divergence/L11812_unit_source_unbounded_excess/_index|L11812_unit_source_unbounded_excess/]]: A four-clock source-conditioned reserve and an explicit paid family whose required odd cost exceeds the shifted ternary valuation by arbitrarily much.
+
+[[theory/g2_divergence/L11813_least_ancestor_clean_rises/_index|L11813_least_ancestor_clean_rises/]]: Least ancestors of powers of two give clean rises at every fixed relative height, with full pd depth-zero endpoints and changing convergent originals.
+
+[[theory/g2_divergence/L11814_unit_source_inverse_peak/_index|L11814_unit_source_inverse_peak/]]: Positive integer shadows bound inverse odd counts below a peak cap, excluding every fixed relative-peak closure even for explicit nonempty paid banks before descent.
+
+[[theory/g2_divergence/L11815_minimum_peak_join_selection/_index|L11815_minimum_peak_join_selection/]]: A queue over positive integer inverse or grand-orbit vertices finds a least-peak paid join whenever one exists, with exact source clocks; termination under divergent H2 minimumhood remains open.
+
+[[theory/g2_divergence/L11816_postidentification_clean_checkpoints/_index|L11816_postidentification_clean_checkpoints/]]: Complete smaller-source unions certify 37 clean shallow pd checkpoints for 77671 and 11 depth-zero checkpoints for 94959 after their binary identification clocks.
+
+[[theory/g2_divergence/L11817_half_affine_depth_separation/_index|L11817_half_affine_depth_separation/]]: Two convergent ordinary families keep full input envelopes six and twelve while their strict smaller half-affine outputs have unbounded envelopes, despite arbitrarily long rising prefixes.
+
+[[theory/g2_divergence/L11818_complete_affine_return_languages/_index|L11818_complete_affine_return_languages/]]: Two explicit complete parity languages recode one unchanged ordinary source into a fixed strictly smaller divergent H2 output with full envelope at most thirty-nine or nine.
+
+[[theory/g2_divergence/L11819_synchronous_half_affine_nonjoining/_index|L11819_synchronous_half_affine_nonjoining/]]: A divergent ordinary input and one fixed output cannot share a future if their same-clock values satisfy a nonzero half-affine offset cofinally.
+
+[[theory/g2_divergence/L11820_bounded_gap_affine_palette/_index|L11820_bounded_gap_affine_palette/]]: A divergent ordinary input leaves every exceptional root of a finite bounded-gap affine palette; the particular two-map palette has no divergent tracking with both gaps at most five.
+
+[[theory/g2_divergence/L11821_bounded_half_affine_forbidden_factor/_index|L11821_bounded_half_affine_forbidden_factor/]]: Every finite integer half-affine identity palette with bounded synchronous gaps omits an explicit binary factor, including under the native signed-three and positive-five maps.
+
+[[theory/g2_divergence/L11822_logarithmic_pointwise_exceptions/_index|L11822_logarithmic_pointwise_exceptions/]]: Ordinary reciprocal estimates bound exceptional bounded-offset returns quantitatively; the existing finite-prefix reciprocal bound makes all sufficiently late hit intervals affine identities.
+
+[[theory/g2_divergence/L11823_formal_completion_countermodels/_index|L11823_formal_completion_countermodels/]]: Expanding bounded-run formal tapes can satisfy both half-affine completion identities with persistent mismatches; another bounded-run tape has a growing multiplier but divergent normalized carry and reciprocal sum.
+
+[[theory/g2_divergence/L11824_pure_loop_multiplier_floor/_index|L11824_pure_loop_multiplier_floor/]]: A complete offset-five pure-loop recoding with a positive input multiplier floor at every clock has cofinal output envelope at most 48, without a bound on loop lengths or padding.
+
+[[theory/g2_divergence/L11825_pure_loop_paid_output/_index|L11825_pure_loop_paid_output/]]: A divergent positive original greater than five with a complete offset-five pure-loop input parse yields the smaller ordinary divergent H2 original (n-5)/2.
+
+[[theory/g2_divergence/L11826_finite_paired_tail/_index|L11826_finite_paired_tail/]]: Exact two-path telescoping separates completion matching, count recurrence, and signed tail cancellation without assuming that a selected smaller original survives.
+
+[[theory/g2_divergence/L11827_paired_tail_countermodels/_index|L11827_paired_tail_countermodels/]]: Three positive formal tape constructions separate exact completion matching, recurrent count alignment, bounded signed tails, and bounded individual tails.
+
+[[theory/g2_divergence/L11828_source_shadow_and_price/_index|L11828_source_shadow_and_price/]]: Actual half-offset returns force a congruent source shadow and explicit original-floor costs; pulling a local half-output back through the unchanged input past cannot pay the original once its modulus is too large.
+
+[[theory/g2_divergence/L12988_paid_source_schedule_compactness/_index|L12988_paid_source_schedule_compactness/]]: Exact original-row prices, source-divisor cancellation, and finite branching turn unbounded finite paid extensions into one cofinal schedule.
+
+[[theory/g2_divergence/L12989_fixed_prime_exchange_price/_index|L12989_fixed_prime_exchange_price/]]: With any fixed finite nonnative prime support, complete exchange prices have an effective inverse-polylogarithmic lower bound, even with unbounded prime powers.
+
+[[theory/g2_divergence/L12990_positive_h2_expanding_prefixes/_index|L12990_positive_h2_expanding_prefixes/]]: Explicit positive integers follow arbitrarily many expanding 110 blocks while remaining above their original, then reach a power of two and the 1,2 cycle; full D is at most6.
+
+[[theory/g2_divergence/L12991_positive_gap_row_prices/_index|L12991_positive_gap_row_prices/]]: Rows born from positive differences X_t-n have native denominators and an exact complete pair-price formula, while own-cut periodic centers face uniform expiry.
+
+[[theory/g2_divergence/L12992_paid_source_supported_exchange_paths/_index|L12992_paid_source_supported_exchange_paths/]]: Two seven-edge schedules keep one fixed initial original, use fresh originals and triples, pay complete costs and deadlines, and certify their source-prime support.
+
+[[theory/g2_divergence/L12993_paid_affine_return_blocks/_index|L12993_paid_affine_return_blocks/]]: Two fresh, fully priced three-edge schedules share one paid initial original and one causal affine return-center basis.
+
+[[theory/g2_divergence/L12994_full_pd_anchor_price_floor/_index|L12994_full_pd_anchor_price_floor/]]: Adjacent shallow-anchor rows have linear complete price; comparable variable-window rows require a logarithmic separation for fixed power saving.
+
+[[theory/g2_divergence/L12995_formal_h2_unbounded_real_tail/_index|L12995_formal_h2_unbounded_real_tail/]]: A formal parity word has depth-two full-pd anchors, growing multipliers and finite real completion, but unbounded tails at those anchors.
+
+[[theory/g2_divergence/L12996_recovery_lattice_closure/_index|L12996_recovery_lattice_closure/]]: A different bounded recovery must lose shared native powers or use extra divisor content; recovery and positive-difference closure stays in a fixed rational lattice.
+
+[[theory/g2_divergence/L12997_shifted_carry_price/_index|L12997_shifted_carry_price/]]: An exact signed-carry price identity couples cancellation to both endpoint cores; the plus-one shift has a positive carry floor.
+
+[[theory/g2_divergence/L12998_bounded_defect_h2_controls/_index|L12998_bounded_defect_h2_controls/]]: Two expanding parity blocks have positive center-five defects and arbitrary positive convergent lifts; formal H2 does not force increasingly long pure 110 stretches.
+
+[[theory/g2_divergence/L12999_adaptive_source_exchange_blocks/_index|L12999_adaptive_source_exchange_blocks/]]: Three finite schedules retain one source and initial payment, permit native auxiliary rescaling, and pay new-divisor acquisition and terminal transport.
+
+[[theory/g2_divergence/L13000_paid_original_height_bounds/_index|L13000_paid_original_height_bounds/]]: Paid originals at the same cut have comparable logarithmic heights, obstructing one specific small-moving-target substitution.
+
+[[theory/g2_divergence/L13001_canonical_target_product_limits/_index|L13001_canonical_target_product_limits/]]: Reduced real, dyadic and ternary products give exact birth-row floors and a height-versus-smallness obstruction for lagged canonical targets.
+
+[[theory/g2_divergence/L13002_polynomial_h2_clock_control/_index|L13002_polynomial_h2_clock_control/]]: A deterministic feedback word has depth-two full-pd points, finite real carry and polynomial growth, without an asserted ordinary integer address.
+
+[[theory/g2_divergence/L13003_unit_defect_one_reset_limit/_index|L13003_unit_defect_one_reset_limit/]]: The dyadic valuation of 3^j plus or minus one rules out fixed-power prices for a specific native reset family at unbounded height.
+
+[[theory/g2_divergence/L13004_paid_pair_continued_fraction_windows/_index|L13004_paid_pair_continued_fraction_windows/]]: An exact native-power quotient scan excludes all complete paid pairs on two finite scale intervals; its implication is necessary, not an acquisition converse.
+
+[[theory/g2_divergence/L13005_canonical_native_endpoint_prices/_index|L13005_canonical_native_endpoint_prices/]]: An exact endpoint-content formula replaces a raw ordinary-gcd criterion, with a completely paid positive full-H2 counterexample and scoped canonical-insertion tests.
+
+[[theory/g2_divergence/L13006_full_h2_dead_root_before_descent/_index|L13006_full_h2_dead_root_before_descent/]]: A fixed positive source has full pd depth3 and a long prefix minimum, yet every possible payment of its chosen root lies in a certified empty price window.
+
+[[theory/g2_divergence/L13007_actual_history_support_separation/_index|L13007_actual_history_support_separation/]]: Two positive histories meet at the same value with the same homogeneous multiplier and identical future, but admit different source support for one completely paid comparison.
+
+[[theory/g2_divergence/L13008_protected_content_native_bridge/_index|L13008_protected_content_native_bridge/]]: A complete finite-window bank preserves a large initial divisor and excludes all canonical fibres, while a fresh supported native-assisted block reaches a new point of an actual return-difference fibre.
+
+[[theory/g2_divergence/L13009_dyadic_unit_defect_price_floor/_index|L13009_dyadic_unit_defect_price_floor/]]: The order of2 modulo powers of3 gives the complementary unit-defect obstruction without removing native endpoint factors.
+
+[[theory/g2_divergence/L13010_supported_contraction_preparation/_index|L13010_supported_contraction_preparation/]]: A longer same-payment preparation acquires the previously unavailable joint divisor through actual supported contractions and native placement.
+
+[[theory/g2_divergence/L13011_native_placement_intervals/_index|L13011_native_placement_intervals/]]: Both endpoint denominators give a convex placement interval; real contraction repairs a finite pure-native obstruction without supplying H2 forcing.
+
+[[theory/g2_divergence/L13012_least_source_component_constraints/_index|L13012_least_source_component_constraints/]]: Least divergent H2 sources minimize their weak component; finite inverse searches on two full-H2 controls exclude only their stated depths.
+
+[[theory/g2_divergence/L13013_shallow_anchor_recurrence/_index|L13013_shallow_anchor_recurrence/]]: Every Bernoulli parity law has cofinally many shallow anchors, while finite testing of one positive-integer anchor does not remove H2 recurrence quantifiers.
+
+[[theory/g2_divergence/L13014_modular_recovery_slice_count/_index|L13014_modular_recovery_slice_count/]]: The coupled recovery conditions give a sharp single-slice count, without a deterministic scarcity theorem for jointly selected slices.
+
+[[theory/g2_divergence/L1310_exit_deletion_automaton_mask/_index|L1310_exit_deletion_automaton_mask/]]: Finite-state zeroing restores guarded value comparisons after two
+explicit exit-removal stages of the prefix-labelled mod-8 system.
+A 33-dimensional natural interpretation shows why the unmasked
+residual automaton need not have polynomial growth.
+
+[[theory/g2_divergence/L13250_divergent_adaptive_residue_normalization/_index|L13250_divergent_adaptive_residue_normalization/]]: Archimedean ternary residue levels give bounded integer quotients, full source weights below four and an exact aligned transport on one integer seed; under divergence they give sublinear spread, aperiodic quotient parity and cofinal same-seed odd-next selectors.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally
@@ -36,6 +415,44 @@ eventually); the deep-entry floor (F2), the patched telescope
 are its open part, not proved in this tree. The CARRY program's
 carrier row; the conditional template L566 shares its depth split
 by classical logic and consumes none of its results. Map: T.
+
+[[theory/g2_divergence/L4000_complete_seed_pullback/_index|L4000_complete_seed_pullback/]]: Complete pullback isolates prefix powers of three and pays the exact ancestry of three nonzero family occurrences.
+
+[[theory/g2_divergence/L4001_distinct_depth_primitive_supply/_index|L4001_distinct_depth_primitive_supply/]]: Arbitrary orderings of four distinct linear depths admit nonzero primitive all-odd supply at their common seed.
+
+[[theory/g2_divergence/L4002_phase_selected_primitive_supply/_index|L4002_phase_selected_primitive_supply/]]: Exact phase intervals force cofinal full-prefix primitive supply for the least-offset and adjacent-avoidance selectors.
+
+[[theory/g2_divergence/L4003_distinct_tail_three_content_bound/_index|L4003_distinct_tail_three_content_bound/]]: An all-phase matching removes equal tails; every whole-stage period then has a uniform three-primary surplus deficit.
+
+[[theory/g2_divergence/L4004_slow_thue_morse_primitive_supply/_index|L4004_slow_thue_morse_primitive_supply/]]: Growing repeated blocks in the specified slow Thue-Morse tape pay the entire original prefix even before primitive division.
+
+[[theory/g2_divergence/L4005_stage_resultant_content_bound/_index|L4005_stage_resultant_content_bound/]]: A formal factor and an exact resultant divisor bound the remaining numerical content in a fixed-level two-map alphabet.
+
+[[theory/g2_divergence/L4006_finite_height_coverage/_index|L4006_finite_height_coverage/]]: An exact distinct positive trajectory refutes the proposed growth-to-one-period-height bound with constant eleven.
+
+[[theory/g2_divergence/L4007_unmoved_cut_height_cap/_index|L4007_unmoved_cut_height_cap/]]: A repeated fixed word at one positive seed refutes the height cap that omits backward periodic cut movement.
+
+[[theory/g2_divergence/L4008_equal_increment_content/_index|L4008_equal_increment_content/]]: Two factors in one positive orbit have equal length, odd count and increment but both have content one.
+
+[[theory/g2_divergence/L4009_unrestricted_mismatch_content_cap/_index|L4009_unrestricted_mismatch_content_cap/]]: A terminal-bit mismatch leaves unbounded prefix powers of three outside the depth-two-or-three class.
+
+[[theory/g2_divergence/L4050_signed_terminal_bank_denominator/_index|L4050_signed_terminal_bank_denominator/]]: An exact signed telescope retains its positive endpoint and has a reduced denominator of order three determined by the entire preceding odd count.
+
+[[theory/g2_divergence/L4051_rational_boundary_countermodels/_index|L4051_rational_boundary_countermodels/]]: Positive integer P5 histories with a uniform bound against every rational target violate weakened future bounds when the exact power equality is omitted.
+
+[[theory/g2_divergence/L4100_good_root_boundary_reduction/_index|L4100_good_root_boundary_reduction/]]: Exact greedy roots, the 26 local boundary classes, and a quantitative reformulation of full-boundary emptiness.
+
+[[theory/g2_divergence/L4101_finite_history_boundary_lifting/_index|L4101_finite_history_boundary_lifting/]]: A simultaneous ternary, dyadic and real-phase construction realizes arbitrary finite histories in all 26 P5 boundary classes.
+
+[[theory/g2_divergence/L4150_signed_return_certificates/_index|L4150_signed_return_certificates/]]: Constant weighted deposit columns give an exact original-seed divisibility, with full scalar content and explicit nonvanishing conditions.
+
+[[theory/g2_divergence/L4151_three_return_primitive_gain/_index|L4151_three_return_primitive_gain/]]: Three signed constant-letter windows have a large explicit odd divisor, so a negative raw three-window rate is not a primitive obstruction.
+
+[[theory/g2_divergence/L4152_fixed_row_affine_nonforcing/_index|L4152_fixed_row_affine_nonforcing/]]: An independent finite-alphabet tape almost surely avoids late constant-column configurations with fixed row count, linear start range and sufficiently small exponential weights.
+
+[[theory/g2_divergence/L4153_small_rank_return_repetition/_index|L4153_small_rank_return_repetition/]]: Binary windows of small rational rank repeat early, giving a positive original-macro-seed certificate with an explicit preceding-time cost.
+
+[[theory/g2_divergence/L4154_full_rank_monic_window_completion/_index|L4154_full_rank_monic_window_completion/]]: A full-rank binary window lattice of index two misses an odd-weight target, refuting monic completion from rational rank alone.
 
 [[theory/g2_divergence/L416_ks_mass_closing_composite/_index|L416_ks_mass_closing_composite/]]: L416 — REFUTED AS WRITTEN: its blanket assertion that the
 financing inputs have no claim card of their own here is false
@@ -64,6 +481,991 @@ remain author-recorded premises without cards. Its exact
 bidirectional reduction was also refuted as stated, in L568's
 verification; L568 carries only the elementary coset dictionary and
 a conditional reduction.
+
+[[theory/g2_divergence/L4200_first_arrival_side_branch/_index|L4200_first_arrival_side_branch/]]: L4200: the coalescence class of an injective positive shortcut orbit
+partitions into its strict forward ray, its seed's ancestor basin, and
+the basins of its alternate predecessors. A first arrival uses a side branch.
+
+[[theory/g2_divergence/L4201_capped_early_arrival_obstruction/_index|L4201_capped_early_arrival_obstruction/]]: L4201: the entire shortcut orbit of 23547 has depth at most two, with
+thirteen true pd times before its first descent at step 18; none of
+those earlier endpoints has any ordinary positive ancestor below 23547.
+
+[[theory/g2_divergence/L4250_p5_translation_energy_criterion/_index|L4250_p5_translation_energy_criterion/]]: L4250: subtracting the exact diagonal from the energy of the sum of
+full-window translation counts gives a sufficient subquadratic collision
+criterion for a sublinear P5 scale count. No collision estimate is proved.
+
+[[theory/g2_divergence/L4270_orbit_resolvent_arc_trace/_index|L4270_orbit_resolvent_arc_trace/]]: The integer-exponent orbit resolvent has a locally bounded quadratic time trace at the parity boundary exactly when its positive orbit is bounded.
+
+[[theory/g2_divergence/L4271_shallow_pd_boundary_escape/_index|L4271_shallow_pd_boundary_escape/]]: Complete positive Collatz orbits from (4^j-1)/3 have depth-one pd starts and orbit functions that vanish inside the value disk while their parity traces do not.
+
+[[theory/g2_divergence/L4280_finite_block_positive_integer_rigidity/_index|L4280_finite_block_positive_integer_rigidity/]]: A finite sliding-block Collatz endomorphism that sends every positive
+integer reaching 1 to a positive integer is a forward iterate.
+Variable zero gaps upgrade inverse-chain congruences to exact carry
+identities. Universal finite-window descent therefore gives no new map.
+
+[[theory/g2_divergence/L4281_continuous_positive_integer_commutant/_index|L4281_continuous_positive_integer_commutant/]]: A continuous map on the 2-adic integers that commutes with shortcut
+Collatz and sends its positive basin of 1 to positive integers is a
+forward iterate. Compactness reduces the claim to finite-block rigidity.
+
+[[theory/g2_divergence/L4290_paired_macro_additive_rigidity/_index|L4290_paired_macro_additive_rigidity/]]: An infinite positive integer chain in the paired 32/23 alphabet has unique h-multiset sums for h at most 127; counting gives a finite seed floor.
+
+[[theory/g2_divergence/L4291_short_column_source_deflation/_index|L4291_short_column_source_deflation/]]: A short binary constant-column relation divisible by qX-p can be divided by that factor, extending its valid window and shrinking its coefficient norm.
+
+[[theory/g2_divergence/L4292_short_relation_nonzero_evaluation/_index|L4292_short_relation_nonzero_evaluation/]]: A positive integer paired-macro history with distinct windows has a short constant-column relation of nonzero source coefficient and zero evaluation.
+
+[[theory/g2_divergence/L4293_fixed_filter_source_annihilation/_index|L4293_fixed_filter_source_annihilation/]]: For an expanding real paired-macro trajectory, a fixed integer polynomial filter is bounded exactly when it is divisible by 128X-243.
+
+[[theory/g2_divergence/L4294_p5_profile_descent/_index|L4294_p5_profile_descent/]]: The construction pays the first original input block and produces a separate bounded-depth orbit.
+
+[[theory/g2_divergence/L4295_p5_affine_batching_minimum/_index|L4295_p5_affine_batching_minimum/]]: Allowing arbitrary fixed batches does not improve the slope within the constant dyadic affine class.
+
+[[theory/g2_divergence/L4296_previous_depth_affine_shift_classification/_index|L4296_previous_depth_affine_shift_classification/]]: The complete one-previous-depth, common-slope, matching-clock class gives only ordinary orbit shifts.
+
+[[theory/g2_divergence/L4297_paired_dyadic_filter_descent/_index|L4297_paired_dyadic_filter_descent/]]: Entire binary output, positivity and ordinary integrality turn a conditional real contraction into strict source descent.
+
+[[theory/g2_divergence/L4298_first_image_binary_filter_rigidity/_index|L4298_first_image_binary_filter_rigidity/]]: Every finite real binary-output linear filter on the entire first image language is a shift.
+
+[[theory/g2_divergence/L4299_base_graph_affine_cocycle_rigidity/_index|L4299_base_graph_affine_cocycle_rigidity/]]: A base-state affine repair supplies no second positive contraction on the full first image graph.
+
+[[theory/g2_divergence/L4300_exact_concatenation_content/_index|L4300_exact_concatenation_content/]]: A unimodular coordinate gives exact concatenation content at every prime, separating inherited factors from new determinant divisors.
+
+[[theory/g2_divergence/L4301_bivariate_word_content/_index|L4301_bivariate_word_content/]]: Cyclotomic factors and grouped zero monomials determine the complete formal gcd before numerical specialization.
+
+[[theory/g2_divergence/L4302_neutral_tail_arithmetic_supplier/_index|L4302_neutral_tail_arithmetic_supplier/]]: One coherent formal H2 tape has cofinal nonliteral arithmetic contacts paying the entire prefix, with unbounded primitive surplus.
+
+[[theory/g2_divergence/L4303_full_contact_growth_charge/_index|L4303_full_contact_growth_charge/]]: Complete arithmetic content of a nonzero return difference forces a quantitative growth and gap cost on one integer history.
+
+[[theory/g2_divergence/L4304_random_word_content_tail/_index|L4304_random_word_content_tail/]]: Suffix injectivity gives an exponential content tail and almost-sure sublinear content uniformly over all windows.
+
+[[theory/g2_divergence/L4305_generic_pair_surplus_barrier/_index|L4305_generic_pair_surplus_barrier/]]: An elementary all-window content bound completes the almost-sure negative surplus theorem for individual pair forms.
+
+[[theory/g2_divergence/L4306_three_return_phase_elimination/_index|L4306_three_return_phase_elimination/]]: Endpoint congruence gives an exact lattice enlargement of index q gcd(q,a), while the determinant splits into evaluation and zero-direction scales.
+
+[[theory/g2_divergence/L4307_shallow_pd_lattice_anisotropy/_index|L4307_shallow_pd_lattice_anisotropy/]]: A family of convergent positive orbits with global depth two refutes a depth-only shape bound while retaining its useful full-content form.
+
+[[theory/g2_divergence/L4308_singleton_relation_coset/_index|L4308_singleton_relation_coset/]]: A first split isolating one cut gives an exact affine coset, with integer spacing from minors and complete numerical content.
+
+[[theory/g2_divergence/L4309_cofinal_comb_precision/_index|L4309_cofinal_comb_precision/]]: Every infinite set of distinct integer orbit values supplies chronological nested-contact banks whose genuine first-failure coset has arbitrarily high primitive dyadic precision.
+
+[[theory/g2_divergence/L4310_nested_coset_stabilization/_index|L4310_nested_coset_stabilization/]]: Four integer divisor sequences stabilize; subsequent bank extensions select dyadic tails of one full genuine coset, with an exact limiting primitive optimum.
+
+[[theory/g2_divergence/L4311_primitive_prefix_pullback/_index|L4311_primitive_prefix_pullback/]]: Pulling a primitive local affine form to its original integer source gains only capped two- and three-primary content, with an exact weighted surplus formula.
+
+[[theory/g2_divergence/L4312_normalized_deletion_local_charge/_index|L4312_normalized_deletion_local_charge/]]: An explicit convergent family keeps normalized deletion ratio 249 at globally shallow-pd cuts while the reciprocal cost of its whole fixed prefix tends to zero.
+
+[[theory/g2_divergence/L4313_phase_eliminant_contact/_index|L4313_phase_eliminant_contact/]]: The first mismatch of two periodic binary tapes gives a unit leading term in their two-variable return eliminant, even after formal factors are removed.
+
+[[theory/g2_divergence/L4314_balanced_split_image/_index|L4314_balanced_split_image/]]: Mixed-parity balanced relations have an exact image ideal; zero branch mass yields a four-value form with a full numerical content formula.
+
+[[theory/g2_divergence/L4315_cofinal_genuine_pd_forks/_index|L4315_cofinal_genuine_pd_forks/]]: Full pd transitions force adjacent depth pairs; chronological contact triples yield genuine four-cut forks with exact primitive precision and all source weights retained.
+
+[[theory/g2_divergence/L4316_two_failure_fork_precision/_index|L4316_two_failure_fork_precision/]]: Before internal separation all nonzero rows have one primitive direction; the next row has exactly one less bit of precision and an explicit original-prefix correction.
+
+[[theory/g2_divergence/L4317_fork_content_multiplicities/_index|L4317_fork_content_multiplicities/]]: The prime-to-2p content lies between an explicit near-cycle divisor and that divisor times the exit-difference gcd; a positive ternary example needs the surplus.
+
+[[theory/g2_divergence/L4318_three_row_all_scalar_cost/_index|L4318_three_row_all_scalar_cost/]]: A rank-two preimage lattice gives an exact three-row representation cost, including arbitrarily large output scalars, by Gauss reduction and a finite convex search.
+
+[[theory/g2_divergence/L4319_odd_completion_cost/_index|L4319_odd_completion_cost/]]: A surviving odd factor of alpha forces a congruence on the full three-row weights, while its zero class has an explicit inherited coefficient norm.
+
+[[theory/g2_divergence/L4320_positive_lift_cost_threshold/_index|L4320_positive_lift_cost_threshold/]]: A fully specified convergent lift family retains one genuine pd bank; below an exact coefficient threshold all its normalized ratios are uniformly bounded, and the threshold attains an unbounded ratio.
+
+[[theory/g2_divergence/L4321_joint_zero_completion/_index|L4321_joint_zero_completion/]]: Joint odd completion with all raw zero-row costs.
+
+[[theory/g2_divergence/L4322_coefficient_precision/_index|L4322_coefficient_precision/]]: Coefficient precision at a fixed integer bank.
+
+[[theory/g2_divergence/L4323_three_bank_square_completion/_index|L4323_three_bank_square_completion/]]: Three-bank square completion with full coefficient costs.
+
+[[theory/g2_divergence/L4324_moving_exit_square_content/_index|L4324_moving_exit_square_content/]]: Odd suffixes and content of moving exit squares.
+
+[[theory/g2_divergence/L4325_charged_secant_transfer/_index|L4325_charged_secant_transfer/]]: Charged secant transfer for distinct first and zero rows.
+
+[[theory/g2_divergence/L4326_formal_h2_tail_interval/_index|L4326_formal_h2_tail_interval/]]: An interval of real tails at bounded-depth formal pd times.
+
+[[theory/g2_divergence/L4327_formal_no_h2_zero_liminf/_index|L4327_formal_no_h2_zero_liminf/]]: Formal pd depths can escape with zero lower one-frequency.
+
+[[theory/g2_divergence/L4328_charged_square_completion/_index|L4328_charged_square_completion/]]: Pure square completion and its charged prefix cost.
+
+[[theory/g2_divergence/L4329_common_exit_square_residual/_index|L4329_common_exit_square_residual/]]: Common exit squares with exact residual content.
+
+[[theory/g2_divergence/L4330_fixed_residue_power_classes/_index|L4330_fixed_residue_power_classes/]]: Complete power classes of a fixed residual family.
+
+[[theory/g2_divergence/L4331_unbounded_pd_residual_content/_index|L4331_unbounded_pd_residual_content/]]: Unbounded residual content at shallow positive pd anchors.
+
+[[theory/g2_divergence/L4332_saturated_overlap_precision/_index|L4332_saturated_overlap_precision/]]: Full content and charged precision in saturated overlap kernels.
+
+[[theory/g2_divergence/L4333_double_root_exit_kernels/_index|L4333_double_root_exit_kernels/]]: Double-root exit kernels and their first changed branch.
+
+[[theory/g2_divergence/L4334_cofinal_full_rank_exit_banks/_index|L4334_cofinal_full_rank_exit_banks/]]: Cofinal full-rank exit banks under divergence.
+
+[[theory/g2_divergence/L4335_recurrent_integral_shortcut_orbits/_index|L4335_recurrent_integral_shortcut_orbits/]]: Linearly recurrent integral shortcut orbits are eventually periodic.
+
+[[theory/g2_divergence/L4336_genuine_delayed_exit_failures/_index|L4336_genuine_delayed_exit_failures/]]: Genuine delayed exit failures on a divergent integer orbit.
+
+[[theory/g2_divergence/L4337_overlap_saturation_and_price/_index|L4337_overlap_saturation_and_price/]]: Exact overlap saturation and failure of unchanged-price transport.
+
+[[theory/g2_divergence/L4338_pd_digit_source_roots/_index|L4338_pd_digit_source_roots/]]: Pd digit roots and the complete initial prefix kernel.
+
+[[theory/g2_divergence/L4339_primitive_prefix_pullback_content/_index|L4339_primitive_prefix_pullback_content/]]: Full primitive content under prefix pullback.
+
+[[theory/g2_divergence/L4340_fixed_span_genuine_hankel_banks/_index|L4340_fixed_span_genuine_hankel_banks/]]: Cofinal fixed-span genuine Hankel banks.
+
+[[theory/g2_divergence/L4341_logarithmic_source_period_windows/_index|L4341_logarithmic_source_period_windows/]]: Logarithmic windows for an odd source-period image.
+
+[[theory/g2_divergence/L4342_source_preserving_first_failure_outputs/_index|L4342_source_preserving_first_failure_outputs/]]: Exact primitive outputs for source-preserving first failures.
+
+[[theory/g2_divergence/L4343_linear_exit_first_failures/_index|L4343_linear_exit_first_failures/]]: Genuine delayed linear exit banks and exact first failures.
+
+[[theory/g2_divergence/L4344_constrained_first_shift_conductors/_index|L4344_constrained_first_shift_conductors/]]: Complete first-shift conductors and support divisibility.
+
+[[theory/g2_divergence/L4345_single_c_paid_first_shift_image/_index|L4345_single_c_paid_first_shift_image/]]: Complete single-C return image and minimum original price.
+
+[[theory/g2_divergence/L4346_long_c_paid_first_shift_image/_index|L4346_long_c_paid_first_shift_image/]]: Complete long-C return image and paid canonical reduction.
+
+[[theory/g2_divergence/L4347_delayed_c_boundary_prefix_collapse/_index|L4347_delayed_c_boundary_prefix_collapse/]]: Delayed C-boundary circuits collapse to ordinary prefixes.
+
+[[theory/g2_divergence/L4348_fixed_fraction_return_price/_index|L4348_fixed_fraction_return_price/]]: Moving short-return price at a fixed quality fraction.
+
+[[theory/g2_divergence/L4349_pd_digit_kernel_quality_bound/_index|L4349_pd_digit_kernel_quality_bound/]]: Complete pd digit-window quality bound and delay price.
+
+[[theory/g2_divergence/L4350_arbitrary_profile_integral_alignment/_index|L4350_arbitrary_profile_integral_alignment/]]: An odd-power clock aligns arbitrary starts of one shortcut orbit, with exact next-defect nonvanishing and complete primitive-height accounting.
+
+[[theory/g2_divergence/L4351_paired_modular_nonvanishing_selection/_index|L4351_paired_modular_nonvanishing_selection/]]: A normal binary Hankel order selects an integral paired-window relation whose value cannot vanish at an integer seed; coefficient height remains open.
+
+[[theory/g2_divergence/L4352_unit_defect_integral_window_lift/_index|L4352_unit_defect_integral_window_lift/]]: A first binary unit defect gives an exact triangular lift with a weighted bound; an odd modular pivot can instead demand an exponentially large integral multiplier.
+
+[[theory/g2_divergence/L4353_formal_h2_linear_alignment_lag/_index|L4353_formal_h2_linear_alignment_lag/]]: Formal shallow-pd tapes can have logarithmic repetition length and linear alignment lag even at cofinal odd Hankel normal orders; no integer orbit is supplied.
+
+[[theory/g2_divergence/L4354_weighted_source_filter_deflation/_index|L4354_weighted_source_filter_deflation/]]: Repeated division by 128X-243 has an explicit binomial weighted cost, but source-free images can still lie on the fixed seed's zero line.
+
+[[theory/g2_divergence/L4355_prime_tick_integral_transport/_index|L4355_prime_tick_integral_transport/]]: Backward odd-tick alignment gives exact ternary divisibility only with integral history; joint forward and backward gains occur as full prefix content.
+
+[[theory/g2_divergence/L4356_hidden_prime_levels_bounded_pd/_index|L4356_hidden_prime_levels_bounded_pd/]]: Formal expanding tapes with cofinal depth-two present-dominated starts can hide arbitrarily many ternary levels in backward odd-tick deposits.
+
+[[theory/g2_divergence/L4357_residue_quotient_selectors/_index|L4357_residue_quotient_selectors/]]: Fixed ternary residue levels retain cofinal algebraic selectors; matched interlevel forms have the same primitive image, while near-maximal levels erase the values.
+
+[[theory/g2_divergence/L4358_adaptive_residue_normalization/_index|L4358_adaptive_residue_normalization/]]: Adaptive ternary residue normalization stated with no divergence hypothesis on its parity and selector sentences; on the orbit of 1 the quotients alternate 2,3, so both sentences fail. L13250 states the divergent case.
+
+[[theory/g2_divergence/L4359_flat_weight_selected_height_obstruction/_index|L4359_flat_weight_selected_height_obstruction/]]: A proved-divergent constant-multiplier integer orbit has flat source weights, bounded alignment and cofinal selectors, but every selected coefficient norm is exponential.
+
+[[theory/g2_divergence/L4360_first_failed_shift_primitive_content/_index|L4360_first_failed_shift_primitive_content/]]: The first failure of a seed-zero relation has an exact affine image and gcd; source-zero firing loses every precision bit, and the basic triangle estimate loses all earlier zero columns.
+
+[[theory/g2_divergence/L4361_finite_deposit_shadow_alignment/_index|L4361_finite_deposit_shadow_alignment/]]: Finite total affine deposit gives a rotation shadow outside a density-zero event set and count spread at most two on every sufficiently late bank, without a return-gap bound.
+
+[[theory/g2_divergence/L4362_adaptive_inverse_admissibility/_index|L4362_adaptive_inverse_admissibility/]]: The normalized quotient, clock and digit sequence with its initial positive seed uniquely reconstructs the original Collatz orbit when the residue and level tests hold.
+
+[[theory/g2_divergence/L4363_aligned_residue_correction/_index|L4363_aligned_residue_correction/]]: Raw and adaptively aligned forms differ by an explicit residue constant; matching levels preserves the full pair, while shallow pd cuts need not cancel the correction.
+
+[[theory/g2_divergence/L4364_arbitrary_return_source_selector/_index|L4364_arbitrary_return_source_selector/]]: Dyadic denominator separation preserves a source on any cofinal return set; sparse minor circuits and parity aperiodicity give later odd shifted values, without a height bound.
+
+[[theory/g2_divergence/L4365_small_source_shifted_surplus/_index|L4365_small_source_shifted_surplus/]]: A small normalized source gives an upper bound on actual all-content surplus at every nonzero shift; long unit-coefficient repeated windows therefore cannot be a supplier.
+
+[[theory/g2_divergence/L4366_primitive_direction_quotient_cost/_index|L4366_primitive_direction_quotient_cost/]]: A rank-two integral image contains multiples of every primitive pair; with a rank-one full image kernel, weighted l1 cost over all nonzero scalars has an exact finite minimization.
+
+[[theory/g2_divergence/L4367_clean_pd_bank_extraction/_index|L4367_clean_pd_bank_extraction/]]: Bounded score drops give dense predecessor banks; finite-deposit exception packing gives clean banks, and deep-to-shallow excursions force long consecutive pd blocks.
+
+[[theory/g2_divergence/L4368_full_phase_integral_lattice/_index|L4368_full_phase_integral_lattice/]]: The complete aligned phase-column lattice lies between 3Z^(m+1) and Z^(m+1); adjacent-column differences also bound every r-minor by ceil(9R+4)^r.
+
+[[theory/g2_divergence/L4369_bounded_span_odd_firing/_index|L4369_bounded_span_odd_firing/]]: Under finite deposits each fixed bank span has a uniform finite horizon for an odd aligned value, independent of coefficients and absolute location; no growth rate is asserted.
+
+[[theory/g2_divergence/L4370_last_phase_target_small_source/_index|L4370_last_phase_target_small_source/]]: Two full-phase columns realize 3e_m at coefficient cost at most six, but the corresponding actual sources tend to zero and every later nonzero surplus is bounded above by a quantity tending to zero.
+
+[[theory/g2_divergence/L4371_formal_pd_phase_rank_obstruction/_index|L4371_formal_pd_phase_rank_obstruction/]]: An explicit positive-drift depth-two formal tape has finite deposit and cofinal pd times while its ideal pd columns have rank at most 512 at order 512; it fails fixed-seed branch admissibility.
+
+[[theory/g2_divergence/L4372_deep_pd_genuine_balanced_forks/_index|L4372_deep_pd_genuine_balanced_forks/]]: Unbounded pd depths together with H2 force asymmetric raw forks with nonzero source and nonzero first failure; a positive source formula and fixed-exit invariance isolate the remaining height problem.
+
+[[theory/g2_divergence/L4373_actual_column_source_budget/_index|L4373_actual_column_source_budget/]]: Homogeneous aligned relations obey a uniform coefficient and remaining-deposit source bound, even on unclean banks; small source limits every later nonzero primitive surplus.
+
+[[theory/g2_divergence/L4374_phase_source_amplification_tuning/_index|L4374_phase_source_amplification_tuning/]]: Linear-cost primitive phase annihilators retain a prescribed source, while independent unit-jump combinations tune full primitive height to the fixed-seed consumer boundary.
+
+[[theory/g2_divergence/L4375_inhomogeneous_phase_inverse_cost/_index|L4375_inhomogeneous_phase_inverse_cost/]]: A finite two-jump inverse gives primitive long zero rows and a unit or ternary first failure, but its integer denominator makes complete primitive surplus tend to minus infinity.
+
+[[theory/g2_divergence/L4376_refined_pd_unit_completion/_index|L4376_refined_pd_unit_completion/]]: Finite refinement turns positive pd phase density into unit row interpolation on one orbit; bounded coefficients tune the complete image to critical height only.
+
+[[theory/g2_divergence/L4377_residual_level_source_cost/_index|L4377_residual_level_source_cost/]]: Exact finite tails and source lattices force time-span costs for nonzero bounded-residual completions; formal pd density does not supply level-relative recurrence.
+
+[[theory/g2_divergence/L4378_phase_jump_common_factor/_index|L4378_phase_jump_common_factor/]]: The two R=2 rotation chains share a nonunit Laurent symbol, while isolated local jumps still complete any finite set of rows at linear cost.
+
+[[theory/g2_divergence/L4379_complete_content_weighted_precision/_index|L4379_complete_content_weighted_precision/]]: The exact primitive ratio retains its odd cofactor; one original pd bank has 23 weighted divisibility bits while every pair agrees for at most two bits.
+
+[[theory/g2_divergence/L4380_charged_rational_small_sum/_index|L4380_charged_rational_small_sum/]]: Fixed-dimensional Subspace-Theorem induction controls every nonzero rational linear sum using the minimum coordinate, projective height and the full outside-prime product.
+
+[[theory/g2_divergence/L4381_refined_source_span_price/_index|L4381_refined_source_span_price/]]: Under finite deposits, a fixed-support bounded nonzero refined source must pay in span, refinement spread or outside-prime coefficient content; bounded common-refinement coefficients force h/span to zero.
+
+[[theory/g2_divergence/L4382_sparse_period_compression_failure/_index|L4382_sparse_period_compression_failure/]]: Two literal original-pd banks distinguish rational target membership, integral unit membership and the full primitive source class.
+
+[[theory/g2_divergence/L4383_fixed_bank_source_coset_norm/_index|L4383_fixed_bank_source_coset_norm/]]: The least useful congruence norm grows linearly in its smallest nonzero value, with a fixed-bank additive error; rounding in the complete zero kernel also preserves optimal source tuning.
+
+[[theory/g2_divergence/L4384_ternary_source_circuit_basis/_index|L4384_ternary_source_circuit_basis/]]: Adjacent source circuits have entries at most five and form the whole integer source-and-sum kernel for every legal consecutive ternary clock; the original period becomes a bounded carry row.
+
+[[theory/g2_divergence/L4385_bounded_gap_pd_preconditioning/_index|L4385_bounded_gap_pd_preconditioning/]]: H2 supplies arbitrarily large original-pd banks with an orbit-dependent bounded gap; small source circuits precondition their exact periods, while mask equations repair a real pd index defect.
+
+[[theory/g2_divergence/L4386_repetition_product_excess/_index|L4386_repetition_product_excess/]]: Full projective content and simultaneous divisibility remove the apparent raw ternary gain; a fixed-seed conditional Subspace argument also handles bounded period length.
+
+[[theory/g2_divergence/L4387_finite_shadow_scope/_index|L4387_finite_shadow_scope/]]: Finite floor cylinders preserve specified rows but do not supply original orbit admissibility; event labels depend on the horizon.
+
+[[theory/g2_divergence/L4388_rational_center_clean_lifts/_index|L4388_rational_center_clean_lifts/]]: Positive integer lifts of a negative nonintegral rational center have a uniform finite-horizon residue margin, with their full certificate price retained.
+
+[[theory/g2_divergence/L4389_bounded_gap_source_basis/_index|L4389_bounded_gap_source_basis/]]: Bounded legal gaps admit a saturated source-and-sum basis with an explicit bound independent of bank length; all original rows have bounded carry images.
+
+[[theory/g2_divergence/L4390_selected_primitive_image/_index|L4390_selected_primitive_image/]]: The rank-two value-source image classifies odd-next membership and maximum primitive precision; odd index recovers precisely ordinary prefix pairs.
+
+[[theory/g2_divergence/L4391_fixed_source_surplus/_index|L4391_fixed_source_surplus/]]: Keeping a bounded source while adding source-null corrections forces surplus to zero in the stated regime; varying the source repairs only this limitation.
+
+[[theory/g2_divergence/L4392_normalized_repeat_completion/_index|L4392_normalized_repeat_completion/]]: An actual later normalized repeat supplies an odd-source zero-evaluation companion, giving full odd-saturated membership conditional on one odd-next class.
+
+[[theory/g2_divergence/L4393_event_cluster_full_content/_index|L4393_event_cluster_full_content/]]: A zero-sum completion supported on one common boundary cluster has only its boundary primitive direction; the full content removes every scalar gain.
+
+[[theory/g2_divergence/L4394_fixed_refinement_pd_completion/_index|L4394_fixed_refinement_pd_completion/]]: Every order on a hypothetical divergent H2 orbit has an actual pd-supported odd-next selector at one fixed refinement, with critical coefficient cost and exact full content three.
+
+[[theory/g2_divergence/L4395_binary_sourceful_completeness/_index|L4395_binary_sourceful_completeness/]]: Elementary pigeonholing and integral source-factor descent produce short binary window forms with a linear guaranteed surplus margin, while rational seeds retain the exact zero-line alternative.
+
+[[theory/g2_divergence/L4396_binary_center_source_identity/_index|L4396_binary_center_source_identity/]]: The least legal n-past/n-future center is exactly the n-th image of the least 2n-future source; their normalized growth is equivalent to exclusion of a fixed positive integer binary orbit.
+
+[[theory/g2_divergence/L4397_fixed_pd_critical_tuning/_index|L4397_fixed_pd_critical_tuning/]]: A fully charged odd multiple of the later normalized companion makes the complete primitive height approach the fixed-seed ceiling, uniformly in the selected order.
+
+[[theory/g2_divergence/L4398_binary_two_ended_lifts/_index|L4398_binary_two_ended_lifts/]]: Four integral CRT lifts retain both endpoint carries and the complete original source; infinitely many scale-growth steps suffice, while a proposed finite-state quotient fails.
+
+[[theory/g2_divergence/L4399_binary_confinement_filters/_index|L4399_binary_confinement_filters/]]: An exact fixed-source approximation reformulates binary integer survival; uniform integer filters, including the original conductor quotient, do not supply the narrower confinement.
+
+[[theory/g2_divergence/L4400_localized_original_source_bound/_index|L4400_localized_original_source_bound/]]: Smooth time localization bounds the original-source term in the dyadic quadratic transfer identity uniformly in both time radius and dyadic resolution.
+
+[[theory/g2_divergence/L4401_sparse_integer_resolvent_errors/_index|L4401_sparse_integer_resolvent_errors/]]: One fixed-source integer sequence has every shallow pd restriction and long exact orbit segments, but its nonzero transfer errors have finite weak norms while its parity trace has no regular arc.
+
+[[theory/g2_divergence/L4402_coupled_resolvent_space/_index|L4402_coupled_resolvent_space/]]: A Hilbert norm with bounded shortcut transfer and full dyadic projectors, explicit monomial cost, and proper separation of distinct positive integer monomials.
+
+[[theory/g2_divergence/L4403_finite_orbit_pair_identity/_index|L4403_finite_orbit_pair_identity/]]: A valuation kernel gives an exact parity-energy identity at every finite orbit cut, with source and terminal contributions uniformly bounded after smooth time localization.
+
+[[theory/g2_divergence/L4404_integer_hardy_quotient_rationality/_index|L4404_integer_hardy_quotient_rationality/]]: A bilinear filtered-Hankel identity and logarithmic integer-polynomial separation force rationality from two square-integrable Hardy functions.
+
+[[theory/g2_divergence/L4405_orbit_hardy_interpolation_criterion/_index|L4405_orbit_hardy_interpolation_criterion/]]: For one positive shortcut orbit, a uniform polynomial multiplier energy or bounded subsequential logarithmic mass of prefixes is equivalent to boundedness.
+
+[[theory/g2_divergence/L4406_projected_outer_basin_bounds/_index|L4406_projected_outer_basin_bounds/]]: Every fixed orbit reaching the 1-2 cycle has a uniformly nonzero outer normalization and bounded spatial projection error; the signed 5-7-10 cycle obeys the same control.
+
+[[theory/g2_divergence/L4407_projected_outer_observability/_index|L4407_projected_outer_observability/]]: The complete source 4 has a nonzero spatial outer-projection error at prefix length two, while every selected pd projector annihilates it.
+
+[[theory/g2_divergence/L4408_phase_corrected_graph_projection/_index|L4408_phase_corrected_graph_projection/]]: Two outer factors give a unit-energy graph projection with a positive explicit origin, a positive Schur defect, and a uniform origin bound on every fixed periodic basin.
+
+[[theory/g2_divergence/L4409_spatial_width_prediction_bound/_index|L4409_spatial_width_prediction_bound/]]: A polynomial of spatial span d has origin-normalized graph energy between exp(M) and binomial(2d,d) exp(M), with no time-degree restriction.
+
+[[theory/g2_divergence/L4410_three_row_positive_schur_defect/_index|L4410_three_row_positive_schur_defect/]]: A square-root branch at 3-2sqrt(2) prevents every nonzero spatial Hardy input from making the relaxed time outer factor jointly analytic.
+
+[[theory/g2_divergence/L4411_shallow_support_prediction_countermodel/_index|L4411_shallow_support_prediction_countermodel/]]: One explicit distinct positive integer tape has a fixed initial value, H2(1), the ternary height bound, and vanishing graph-projection fractions; it fails the shortcut forcing at its first step.
+
+[[theory/g2_divergence/L4412_sparse_defect_logmass_countermodel/_index|L4412_sparse_defect_logmass_countermodel/]]: Sparse resets between exact halving runs give one shallow integer tape starting at 20 whose logarithmic mass exceeds any prescribed function of its defect count.
+
+[[theory/g2_divergence/L4413_smooth_shallow_logmass_countermodel/_index|L4413_smooth_shallow_logmass_countermodel/]]: The quadratic tape 4(t+5)^2+1 has depth one, the ternary height margin, smooth spatial Abel sums, and diverging logarithmic mass, but fails the exact successor equation.
+
+[[theory/g2_divergence/L4414_secondary_depth_pd_failure/_index|L4414_secondary_depth_pd_failure/]]: Complete positive Collatz basins have primary pd depth two and secondary depth one at time zero, while the secondary depth at time four is arbitrarily large.
+
+[[theory/g2_divergence/L4500_restricted_return_phase_descent/_index|L4500_restricted_return_phase_descent/]]: Phase descent on two return alphabets.
+
+[[theory/g2_divergence/L4501_original_prefix_phase_pullback/_index|L4501_original_prefix_phase_pullback/]]: Original-source prefix repairs into a transformed tail.
+
+[[theory/g2_divergence/L4502_fixed_tail_dyadic_prefix_bound/_index|L4502_fixed_tail_dyadic_prefix_bound/]]: A fixed dyadic tail map pays only finitely many initial depths.
+
+[[theory/g2_divergence/L4503_finite_prefix_exact_entry_supplier/_index|L4503_finite_prefix_exact_entry_supplier/]]: Finite input data do not supply a smaller ancestor of the entry target.
+
+[[theory/g2_divergence/L4504_minimal_slope_adaptive_filter_barrier/_index|L4504_minimal_slope_adaptive_filter_barrier/]]: Stabilization of minimal-slope moving filters.
+
+[[theory/g2_divergence/L4505_positive_limit_filter_representation/_index|L4505_positive_limit_filter_representation/]]: Bounded-coefficient representation with a positive limiting slope.
+
+[[theory/g2_divergence/L4506_depth_envelope_h2_transfer/_index|L4506_depth_envelope_h2_transfer/]]: A depth-envelope criterion for H2 transfer.
+
+[[theory/g2_divergence/L4507_paired_local_selfmap_rigidity/_index|L4507_paired_local_selfmap_rigidity/]]: Local affine self-maps of the full paired language cannot contract.
+
+[[theory/g2_divergence/L4508_finite_future_affine_recoding/_index|L4508_finite_future_affine_recoding/]]: Whole-cylinder integrality reduces every finite future context to three returns; the only contracting common-slope, same-profile affine recodings are A and B.
+
+[[theory/g2_divergence/L4509_arithmetic_later_target_pullback/_index|L4509_arithmetic_later_target_pullback/]]: Two odd-congruence pullbacks at original depth prefix 5,2,2 reach a later B target; the guard n=558 mod729 includes sources divisible by three.
+
+[[theory/g2_divergence/L4510_residue_clock_source_obstruction/_index|L4510_residue_clock_source_obstruction/]]: Variable slopes and unrestricted edge words still give only the original source in a specified full arithmetic-state model.
+
+[[theory/g2_divergence/L4511_refined_ternary_source_pullbacks/_index|L4511_refined_ternary_source_pullbacks/]]: Two literal pullbacks inside n=0 mod729 reach B-transformed targets and give conditional descent at the original source.
+
+[[theory/g2_divergence/L4512_negative_pole_strip_transport/_index|L4512_negative_pole_strip_transport/]]: An unbounded affine companion transports divergence and bounded output depth under a negative pole strip, subexponential normalized drift and a weighted reset budget.
+
+[[theory/g2_divergence/L4513_fixed_source_shadow_barrier/_index|L4513_fixed_source_shadow_barrier/]]: A transported real shadow crossing above -1 excludes every negative-pole-strip companion and forces leading-order positive offsets; a fixed cylinder defeats 399 initial rules.
+
+[[theory/g2_divergence/L4514_even_reset_certificate_equivalence/_index|L4514_even_reset_certificate_equivalence/]]: Under finite real completion, free even-edge resets give a negative-strip certificate exactly for divergent outputs with eventually bounded odd runs.
+
+[[theory/g2_divergence/L4515_inverse_price_telescope/_index|L4515_inverse_price_telescope/]]: A positive affine potential charges every inverse step and bounds all visits below a fixed source-price ceiling, including returns after expensive excursions.
+
+[[theory/g2_divergence/L4516_paired_affine_prefix_substitution/_index|L4516_paired_affine_prefix_substitution/]]: Every positive rational affine identity on a full paired binary cylinder has a fixed prefix substitution; an ordinary contracting source still needs its odd congruence.
+
+[[theory/g2_divergence/L4517_paired_filter_square_collapse/_index|L4517_paired_filter_square_collapse/]]: The binary constraints for the opening filter and its square have three recurrent simple cycles and no positive ordinary paired realizer.
+
+[[theory/g2_divergence/L4518_asynchronous_negative_shadow_windows/_index|L4518_asynchronous_negative_shadow_windows/]]: A uniformly expanding bounded-run output admits arbitrarily long reset-free rational negative-gap windows against any divergent H2 input.
+
+[[theory/g2_divergence/L4519_paired_single_tape_rigidity/_index|L4519_paired_single_tape_rigidity/]]: Two positive integer paired chains with a rational leading ratio share an endpoint when the input tape contains every finite binary word.
+
+[[theory/g2_divergence/L4520_finite_affine_transport_rigidity/_index|L4520_finite_affine_transport_rigidity/]]: Finite rational-affine anchor palettes with bounded output advances can only join a divergent word-complete input orbit.
+
+[[theory/g2_divergence/L4521_periodic_constant_source_descent/_index|L4521_periodic_constant_source_descent/]]: A literal seventy-step pullback contracts the original source on a specified binary cylinder with 3^38 dividing the source; the exponent is sharp for one uniform inverse word at this endpoint.
+
+[[theory/g2_divergence/L4522_single_phase_acquisition_measure/_index|L4522_single_phase_acquisition_measure/]]: Finite inverse-word dictionaries and their profinite union cover less than 0.769 of the specified source space at final price at most 206/9.
+
+[[theory/g2_divergence/L4523_depth_weighted_source_minimum/_index|L4523_depth_weighted_source_minimum/]]: A coercive integer height makes every hypothetical minimum divergent H2 source pd and admits finite-source extraction without a completion-price bound.
+
+[[theory/g2_divergence/L4524_weighted_original_source_pullbacks/_index|L4524_weighted_original_source_pullbacks/]]: Two original arithmetic guards give larger ordinary sources with strictly smaller depth-weighted height and a literal join to the B companion.
+
+[[theory/g2_divergence/L4525_negative_shadow_pullback_barrier/_index|L4525_negative_shadow_pullback_barrier/]]: A rational negative shadow reduces every lower-height ancestor with no extra odd steps to 21 exact candidates, all excluded.
+
+[[theory/g2_divergence/L4526_profile_change_source_pullbacks/_index|L4526_profile_change_source_pullbacks/]]: Nine finite return profiles admit integral source pullbacks with no ternary guard; the last five require the weighted order.
+
+[[theory/g2_divergence/L4527_guarded_d23_affine_companions/_index|L4527_guarded_d23_affine_companions/]]: Finite exact affine machines give literal divergent bounded-depth companions on two original ternary guards, without a source-coverage conclusion.
+
+[[theory/g2_divergence/L4528_fixed_bank_exit_delay_obstruction/_index|L4528_fixed_bank_exit_delay_obstruction/]]: Positive finite constructions combine a true shallow input pd cut, a long source-minimum history and three cheap outputs with no uniformly prompt full-depth exit.
+
+[[theory/g2_divergence/L4529_changed_phase_pullback_boundary/_index|L4529_changed_phase_pullback_boundary/]]: At the changed depth-three B phase, a smaller weighted source using at most the original odd count exists exactly through the ninth delay.
+
+[[theory/g2_divergence/L4530_guarded_tenth_delay_source/_index|L4530_guarded_tenth_delay_source/]]: An original source in the one-modulo-three class admits a depth-nine literal B pullback with weighted height below one six-thousandth of its own.
+
+[[theory/g2_divergence/L4531_polynomial_transport_cancellation/_index|L4531_polynomial_transport_cancellation/]]: A fixed denominator for polynomial coefficients constrains the input odd count even with unbounded output clocks and coefficients; quadratic transport on a divergent input has only a centered square.
+
+[[theory/g2_divergence/L4532_stable_height_minimum/_index|L4532_stable_height_minimum/]]: One ordinary minimum persists for all sufficiently large height exponents, and exponent twenty-four pays the tenth-delay source on its entire binary cylinder.
+
+[[theory/g2_divergence/L4533_three_divisible_companion_guard/_index|L4533_three_divisible_companion_guard/]]: A depth-eight source on one explicit three-divisible congruence class joins an early B point and pays the original exponent-nine height.
+
+[[theory/g2_divergence/L4534_monotone_normalized_slope_transport/_index|L4534_monotone_normalized_slope_transport/]]: Exact interval selection and nondecreasing bounded normalized slopes give a conditional literal divergent-H2 transport, without changing either integer source.
+
+[[theory/g2_divergence/L4535_paid_shadow_clock_obstruction/_index|L4535_paid_shadow_clock_obstruction/]]: One explicit paid source cylinder defeats every constant real normalized slope of initial width twelve; a full-return-grid obstruction has an ordinary finite witness.
+
+[[theory/g2_divergence/L4536_paid_reset_edge_obstruction/_index|L4536_paid_reset_edge_obstruction/]]: A retained integer pair forces a long odd output run that defeats width-twelve nonpositive resets with four-step edges; an eight-step finite repair preserves the pair.
+
+[[theory/g2_divergence/L4537_selectable_monotone_reset_equivalence/_index|L4537_selectable_monotone_reset_equivalence/]]: Finite completions characterize selectable-bound certificates by bounded output runs and a strict original normalized completion inequality.
+
+[[theory/g2_divergence/L4538_bounded_mean_transport_coasting/_index|L4538_bounded_mean_transport_coasting/]]: A pointwise finite rational palette with a linear cumulative clock on a word-complete divergent orbit forces merger or zero lower exponential growth.
+
+[[theory/g2_divergence/L4539_finite_algebraic_transport_rigidity/_index|L4539_finite_algebraic_transport_rigidity/]]: An exact normalized affine path on a word-complete tape cannot avoid identity inside a fixed finite nonvertical algebraic cover, even at unbounded height.
+
+[[theory/g2_divergence/L4540_depth_deletion_minimum_prefix/_index|L4540_depth_deletion_minimum_prefix/]]: The half-source joins after a multi-even first gap, while arbitrarily long shallow minimum histories permit an immediate unbounded-depth output burst.
+
+[[theory/g2_divergence/L4541_formal_polynomial_h2_tape/_index|L4541_formal_polynomial_h2_tape/]]: A formal tape has polynomial multipliers, finite completion and positive forward-minimum lifts, while forced source bits exclude an ordinary infinite realizer.
+
+[[theory/g2_divergence/L4542_ordinary_readout_prefix_freezing/_index|L4542_ordinary_readout_prefix_freezing/]]: Parity readout recovers the ordinary binary source, and retaining its sufficiently long prefix prevents a cheaper positive source.
+
+[[theory/g2_divergence/L4543_finite_palette_depth_transfer/_index|L4543_finite_palette_depth_transfer/]]: A synchronous exact palette with N positive unit slopes and offsets gives D_Y(t)<=D_X(t)+5N without word completeness.
+
+[[theory/g2_divergence/L4544_no_double_zero_rich_cover/_index|L4544_no_double_zero_rich_cover/]]: Exact normalized transport in a finite nonvertical algebraic cover reaches identity when every word without consecutive zeros occurs arbitrarily late.
+
+[[theory/g2_divergence/L4545_bounded_lag_formal_depth_separation/_index|L4545_bounded_lag_formal_depth_separation/]]: Two explicit formal tapes have bounded count difference and positive exponential multipliers, but opposite full depth-envelope behavior.
+
+[[theory/g2_divergence/L4546_shadow_predecessor_odd_surplus/_index|L4546_shadow_predecessor_odd_surplus/]]: Every cheaper predecessor meeting 8^N-5 during its initial shadow uses extra odd steps; a ternary residue guard gives a literal example beyond that boundary.
+
+[[theory/g2_divergence/L4547_smooth_core_grand_orbit_minimum/_index|L4547_smooth_core_grand_orbit_minimum/]]: A literal all-odd predecessor removes ternary factors from x+1 and identifies the full smooth-core floor with the original odd-part/depth minimum.
+
+[[theory/g2_divergence/L4548_original_inverse_tail_price/_index|L4548_original_inverse_tail_price/]]: An exact normal form includes original ternary divisibility, positivity and source price; each inverse tail has finitely many possible attachment times.
+
+[[theory/g2_divergence/L4549_rational_shadow_completion_charge/_index|L4549_rational_shadow_completion_charge/]]: Ternary denominator correction produces a literal positive predecessor; its smooth-core price and clock merger condition remain separate.
+
+[[theory/g2_divergence/L4550_positive_bank_divergence_transport/_index|L4550_positive_bank_divergence_transport/]]: Positive-bank comparison from bounded odd-count discrepancy.
+
+[[theory/g2_divergence/L4551_count_balanced_formal_horns/_index|L4551_count_balanced_formal_horns/]]: Count-balanced positive-growth formal tapes with different horns.
+
+[[theory/g2_divergence/L4552_bounded_zero_relocation_transport/_index|L4552_bounded_zero_relocation_transport/]]: Divergence and H2 transport under bounded ordered zero relocation.
+
+[[theory/g2_divergence/L4553_finite_affine_h2_transport/_index|L4553_finite_affine_h2_transport/]]: Finite positive affine companions preserve the H2 horn.
+
+[[theory/g2_divergence/L4554_half_pole_excursion_descent/_index|L4554_half_pole_excursion_descent/]]: An original half-source descent with unbounded excursions.
+
+[[theory/g2_divergence/L4555_paid_pole_excursion_descent/_index|L4555_paid_pole_excursion_descent/]]: Paid B-phase entry into an unbounded 17/32-pole excursion language.
+
+[[theory/g2_divergence/L4556_finite_algebraic_asynchronous_companions/_index|L4556_finite_algebraic_asynchronous_companions/]]: Finite literal algebraic companions reduce to rational lines, with exact clock potentials and H2 transport in the nonconstant case.
+
+[[theory/g2_divergence/L4557_separated_pole_gap_transport/_index|L4557_separated_pole_gap_transport/]]: Exact affine transport with separated pole gaps gives H2 preservation without slope bounds, including finite windows with changing gap scales.
+
+[[theory/g2_divergence/L4558_exact_reset_gap_optimization/_index|L4558_exact_reset_gap_optimization/]]: A finite arrangement computes every positive-slope reset optimum, retaining exact zero gaps and the full original pair.
+
+[[theory/g2_divergence/L4559_small_normalized_reset_variation_control/_index|L4559_small_normalized_reset_variation_control/]]: An explicit formal H2/H1 pair admits zero-gap point fits with arbitrarily small total normalized logarithmic variation.
+
+[[theory/g2_divergence/L4560_finite_source_completion_descent/_index|L4560_finite_source_completion_descent/]]: Finite-source extraction under a strict completion budget.
+
+[[theory/g2_divergence/L4561_future_guard_selection_obstruction/_index|L4561_future_guard_selection_obstruction/]]: A future guard defeats every shallow cut inside an excursion.
+
+[[theory/g2_divergence/L4562_completion_size_control/_index|L4562_completion_size_control/]]: Finite completion and size bounds do not force formal H2 transport.
+
+[[theory/g2_divergence/L4563_staggered_completion_extraction/_index|L4563_staggered_completion_extraction/]]: A uniform entrance budget extracts one divergent H2 source even when shallow exits occur arbitrarily later.
+
+[[theory/g2_divergence/L4564_inverse_depth_density/_index|L4564_inverse_depth_density/]]: An exact rational potential bounds the ternary density of high-depth inverse words exponentially.
+
+[[theory/g2_divergence/L4565_full_price_depth_obstruction/_index|L4565_full_price_depth_obstruction/]]: Convergent inverse words defeat complete-price contraction without any price peak above the initial price.
+
+[[theory/g2_divergence/L4566_inverse_depth_credit_bound/_index|L4566_inverse_depth_credit_bound/]]: The reciprocal-price bank bounds full-word depth-potential growth with the price maximum explicit.
+
+[[theory/g2_divergence/L4567_closed_return_completion_charge/_index|L4567_closed_return_completion_charge/]]: Exact two-source charge and arbitrarily deep ordinary excursions with zero signed charge.
+
+[[theory/g2_divergence/L4568_bounded_price_guard_obstruction/_index|L4568_bounded_price_guard_obstruction/]]: Every finite ceiling leaves an unbounded ordinary residue class outside cheap 103-guard acquisition.
+
+[[theory/g2_divergence/L4569_guard_acquisition_unbounded_peaks/_index|L4569_guard_acquisition_unbounded_peaks/]]: An explicit ordinary family separates a uniformly cheap final ancestor from its unbounded intermediate price.
+
+[[theory/g2_divergence/L4570_guarded_binary_block_descent/_index|L4570_guarded_binary_block_descent/]]: Explicit block recodings preserve the original integer class under a complete divisibility guard; contraction can tend to zero, but the guard is invariant along each code and coverage remains open.
+
+[[theory/g2_divergence/L4571_binary_finite_edit_limits/_index|L4571_binary_finite_edit_limits/]]: An aligned finite tape edit has its full odd denominator, while a nonconstant uniform letter morphism of length greater than one cannot act affinely on every binary seed.
+
+[[theory/g2_divergence/L4572_binary_padic_affine_rigidity/_index|L4572_binary_padic_affine_rigidity/]]: An affine embedding of the entire binary digit set for denominator at least four is a prefix map or a complemented prefix map; the full alphabet at denominator two is an exact countercontrol.
+
+[[theory/g2_divergence/L4573_companion_domain_dichotomy/_index|L4573_companion_domain_dichotomy/]]: Bounded integral carries identify both real and 2-adic seed values. Interior accepted tapes give orbit shifts; the remaining domain is a null finite-state boundary, which need not miss an ordinary integer tape.
+
+[[theory/g2_divergence/L4574_integral_temporal_binary_descent/_index|L4574_integral_temporal_binary_descent/]]: An integer linear combination of one source's actual future pays integrality automatically; a positive contracting multiplier and an entirely binary output give a smaller original source. An explicit degree-eight domain has aperiodic tapes.
+
+[[theory/g2_divergence/L4575_affine_six_digit_transfer/_index|L4575_affine_six_digit_transfer/]]: A finite causal transfer bounds every affine character with a legal lowest ternary plateau, uniformly in all higher groups.
+
+[[theory/g2_divergence/L4576_accurate_clock_comparison_cost/_index|L4576_accurate_clock_comparison_cost/]]: Exact adjacent-clock relations and sparse signed resonances force large periods in accurate integer-frequency comparisons.
+
+[[theory/g2_divergence/L4577_coherent_five_row_occupancy/_index|L4577_coherent_five_row_occupancy/]]: Exact sliding averages bound the original three-digit phase occupancy of a resonant five-row support for every scale above 81.
+
+[[theory/g2_divergence/L4578_coherent_moment_occupancy_reduction/_index|L4578_coherent_moment_occupancy_reduction/]]: A centered moment of order comparable to the clock span controls every short-window maximum and pays all logarithmic phase sectors.
+
+[[theory/g2_divergence/L4579_binary_rational_power_equivalence/_index|L4579_binary_rational_power_equivalence/]]: A positive growing binary residue orbit is equivalent to a nearest-integer rational-power window, with its boundary cases explicit.
+
+[[theory/g2_divergence/L4670_negative_carry_renewal/_index|L4670_negative_carry_renewal/]]: Cofinal negative carry transfers divergence; negative-interval returns with a whole-future gap bound transfer H2 without bounded count defect.
+
+[[theory/g2_divergence/L4671_finite_carry_transfer/_index|L4671_finite_carry_transfer/]]: Two conditional depth-envelope estimates for globally finite states or cofinal nonzero-state returns of one fixed pair.
+
+[[theory/g2_divergence/L4672_nonunit_slope_common_future/_index|L4672_nonunit_slope_common_future/]]: Divergent common futures force the actual residual to infinity when the initial slope has a prime factor other than two or three.
+
+[[theory/g2_divergence/L4673_paid_translate_bank_escape/_index|L4673_paid_translate_bank_escape/]]: Exact positive completions and rational cycles refute bounded-state and negative-interval coverage by 1024 paid translates and three original constructions.
+
+[[theory/g2_divergence/L4674_mersenne_carry_box_price/_index|L4674_mersenne_carry_box_price/]]: Every actual slope-43/64 entrance with count defect at most three and carry at most sixteen is unpaid through eleven cuts at Mersenne depth at least 35.
+
+[[theory/g2_divergence/L4675_paid_translate_full_depth_escape/_index|L4675_paid_translate_full_depth_escape/]]: An exact zero-tail completion gives growing full source envelopes while input D stays twelve; the global minimum excludes this specific trap.
+
+[[theory/g2_divergence/L4676_completed_carry_excess/_index|L4676_completed_carry_excess/]]: Reciprocal summability completes the positive carry coordinate and separates a source comparison from the signed tail rate.
+
+[[theory/g2_divergence/L4677_covering_charge_consumer/_index|L4677_covering_charge_consumer/]]: A conditional covering argument converts a sufficiently strong run charge into cofinal bounds for the whole future depth envelope.
+
+[[theory/g2_divergence/L4678_fixed_formula_shadow_bursts/_index|L4678_fixed_formula_shadow_bursts/]]: Arbitrarily long expanding finite bursts retain one paid source formula and full initial depth twelve; their explicit preload cannot be covered by those bursts.
+
+[[theory/g2_divergence/L4679_integer_shadow_contact/_index|L4679_integer_shadow_contact/]]: A two-coordinate arithmetic chart retains the original pair and charges binary contact to defect and full primitive rational height.
+
+[[theory/g2_divergence/L4680_original_center_transport/_index|L4680_original_center_transport/]]: Actual parity words retain the full ternary cancellation, binary contact quotient and whole-word sign surplus.
+
+[[theory/g2_divergence/L4681_guarded_original_center_height/_index|L4681_guarded_original_center_height/]]: The late minimum height is explicit and its normalized logarithm has bounded total variation.
+
+[[theory/g2_divergence/L4682_compensated_center_variation/_index|L4682_compensated_center_variation/]]: Bounded real local centers have finite bare pullback variation, while compensation retains the unresolved output comparison.
+
+[[theory/g2_divergence/L4683_one_block_ancestor_floor/_index|L4683_one_block_ancestor_floor/]]: Ternary discrete-log lifting tests every even exponent for a cheaper ancestor with one consecutive odd block.
+
+[[theory/g2_divergence/L4684_complete_parity_bank_mean/_index|L4684_complete_parity_bank_mean/]]: All parity words give explicit first moments, which bound a finite odd-step progression without selecting a persistent original.
+
+[[theory/g2_divergence/L4685_local_negative_center_height/_index|L4685_local_negative_center_height/]]: The sharp contact estimate needs precision large relative to both shadow coordinates; an integer family refutes the unqualified version.
+
+[[theory/g2_divergence/L4686_guarded_sparse_gap_descent/_index|L4686_guarded_sparse_gap_descent/]]: An exact changing-count recurrence closes eight macro types for one positive original source, including arbitrarily long depth-two stretches.
+
+[[theory/g2_divergence/L4687_sparse_gap_positive_excess/_index|L4687_sparse_gap_positive_excess/]]: A full future input-deposit bound and one actual output-even deposit exclude return to the displayed paid graph over an infinite gap alphabet.
+
+[[theory/g2_divergence/L4688_paid_depth_two_filter/_index|L4688_paid_depth_two_filter/]]: A fixed positive original source transfers divergence and has full output depth at most twelve on the complete depth-two language.
+
+[[theory/g2_divergence/L4689_paid_excursion_atlases/_index|L4689_paid_excursion_atlases/]]: An exact variable-depth reset yields three fixed-source finite graphs with full output depth bounds twelve, fifteen and thirty.
+
+[[theory/g2_divergence/L4690_mixed_excursion_bank_excess/_index|L4690_mixed_excursion_bank_excess/]]: A common forty-five-letter input head gives four fixed paid comparisons strictly positive carry excess over every subsequent sparse-gap continuation.
+
+[[theory/g2_divergence/L4691_carry_valuation_saturation/_index|L4691_carry_valuation_saturation/]]: Shallow input forces the scaled carry valuation independently of output depth; fixed positive originals witness arbitrarily large output depth with full input depth six.
+
+[[theory/g2_divergence/L4692_relative_carry_growth_consumer/_index|L4692_relative_carry_growth_consumer/]]: A sub-three-halves relative growth bound on selected negative carries and a complete gap envelope transfer bounded-depth returns.
+
+[[theory/g2_divergence/L4693_guarded_original_graph_acquisition/_index|L4693_guarded_original_graph_acquisition/]]: A fixed source with depth six pays the depth-four original and reaches the 631/1024 excursion graph on an exact ternary guard.
+
+[[theory/g2_divergence/L4694_word_determined_original_acquisition/_index|L4694_word_determined_original_acquisition/]]: An inverse integrality horizon and a fixed depth-five source pay every original on the P I^6 binary cylinder without a ternary restriction.
+
+[[theory/g2_divergence/L4695_asynchronous_completed_excess/_index|L4695_asynchronous_completed_excess/]]: Positive completed excess obstructs every finite atlas of the naturally propagated affine comparison even when its two clocks vary independently.
+
+[[theory/g2_divergence/L4696_first_passage_source_charge/_index|L4696_first_passage_source_charge/]]: All-step slope records give an exact deposit margin, expose the geometric completion-rate input, and supply a conditional complete-depth envelope.
+
+[[theory/g2_divergence/L4697_guarded_reset_word_programming/_index|L4697_guarded_reset_word_programming/]]: A reset parameter is a binary isometry and produces arbitrarily deep source spikes after genuine defect records while retaining the same originally paid source.
+
+[[theory/g2_divergence/L4698_guarded_reset_original_height/_index|L4698_guarded_reset_original_height/]]: The exact original contact quotient of a guarded reset is at least eleven, while its actual deposit admits a size budget and a negative-power relative bound.
+
+[[theory/g2_divergence/L4699_relative_source_deposit_budget/_index|L4699_relative_source_deposit_budget/]]: Primitive source-center ratios equal completed deposits, while a summable relative-cost envelope supplies a nonnegative budget without a geometric record-rate hypothesis.
+
+[[theory/g2_divergence/L4700_square_band_seed_irrationality/_index|L4700_square_band_seed_irrationality/]]: Every infinite tape in the specified slow-depth square-band family has an irrational two-adic source; a backward ternary carry valuation prevents small macro forms from vanishing.
+
+[[theory/g2_divergence/L4701_finite_abel_carry_certificate/_index|L4701_finite_abel_carry_certificate/]]: Coefficient cancellation yields an exact finite Abel identity, positive-source nonvanishing criteria, and binary precision with full content removal and original-source pullback.
+
+[[theory/g2_divergence/L4702_distinct_orbit_good_windows/_index|L4702_distinct_orbit_good_windows/]]: Distinct positive ternary orbit states bound the normalized additive term by growth of order L^(1/9), giving a quantitative density of windows with small relative increment.
+
+[[theory/g2_divergence/L4703_odd_denominator_cone_lifting/_index|L4703_odd_denominator_cone_lifting/]]: A fixed integer image with a real relative-interior cone preimage and an odd-denominator arithmetic preimage lifts to an integral cone vector with only an odd image multiplier.
+
+[[theory/g2_divergence/L4704_finite_inverse_dictionary_summability/_index|L4704_finite_inverse_dictionary_summability/]]: A finite dictionary with total inverse odd weight below one gives a sublinear count of distinct positive integer endpoints and summable reciprocal states.
+
+[[theory/g2_divergence/L4705_expanding_return_fractional_moments/_index|L4705_expanding_return_fractional_moments/]]: The first strict multiplier-crossing code has subunit inverse pressure and finite fractional forcing moments, but an infinite first moment; the five-map half moment is infinite.
+
+[[theory/g2_divergence/L4706_drop_charged_occupancy/_index|L4706_drop_charged_occupancy/]]: A lower-shell arrival charge and a parity-word count give a uniform power saving and summable reciprocal heights.
+
+[[theory/g2_divergence/L4707_shallow_support_price/_index|L4707_shallow_support_price/]]: Complete depth-one histories force large short-support prices; logarithmic support gives a cheap lift whose primitive quality tends to zero.
+
+[[theory/g2_divergence/L4708_anchored_precision_price/_index|L4708_anchored_precision_price/]]: A fixed rational bank has exact odd-content classes and an anchored price norm; compatible growing valuations admit integer lifts with bounded rounding error.
+
+[[theory/g2_divergence/L4709_nested_integer_columns/_index|L4709_nested_integer_columns/]]: A fixed lattice of three state coordinates forces the full source-zero image step to stabilize at a positive odd integer; fixed selected values retain their odd defect.
+
+[[theory/g2_divergence/L4710_phase_content_loss/_index|L4710_phase_content_loss/]]: Requiring one affine form to vanish modulo a high binary power at two references transfers their early phase mismatch into mandatory scalar content.
+
+[[theory/g2_divergence/L4711_integer_congruence_envelope/_index|L4711_integer_congruence_envelope/]]: Positive forms detect positive rational sources, while excluding only positive integer roots gives an exact ordinary-integer realization criterion.
+
+[[theory/g2_divergence/L4712_two_circuit_lifting/_index|L4712_two_circuit_lifting/]]: Two eligible odd-run endpoints realize every supplied primitive tape-congruence form with exact full content and a source-dependent coefficient bound, without fixing the first coefficient.
+
+[[theory/g2_divergence/L4713_selected_content_return_lift/_index|L4713_selected_content_return_lift/]]: Four original integer columns realize the primitive return form with exact full content, precision and literal price, while its positive unit part bounds quality.
+
+[[theory/g2_divergence/L4714_fixed_odd_inverse_minimum/_index|L4714_fixed_odd_inverse_minimum/]]: An exact relative-carry argument prevents inverse exponent savings on words in 110 and 1110 and forces any smaller positive ancestor to use more odd steps.
+
+[[theory/g2_divergence/L4715_word_carry_saturation/_index|L4715_word_carry_saturation/]]: A finite relative-carry closure certifies saturation over every future block suffix, while a persistent state disproves a source-independent horizon at cap seven.
+
+[[theory/g2_divergence/L4716_source_height_acceptance/_index|L4716_source_height_acceptance/]]: Positivity and divisibility bound every extra tail with a fixed number of nonunit exponents; backwards carry closure eliminates three accepting states at every cap.
+
+[[theory/g2_divergence/L4717_orbit_factor_complexity/_index|L4717_orbit_factor_complexity/]]: Repeated parity factors force distinct positive integer states into one binary residue class and hence give an explicit linear complexity lower bound.
+
+[[theory/g2_divergence/L4718_block_real_attractor/_index|L4718_block_real_attractor/]]: The inverse maps of blocks 110 and 1110 cover a real interval, and the only ordinary integer periodic source realizing such a block word is minus five.
+
+[[theory/g2_divergence/L4719_expanding_run_budget/_index|L4719_expanding_run_budget/]]: For both ternary signs, a fixed number of exponent-one runs bounds the length and height of a positive odd path, including arbitrary intervening nonunit exponents.
+
+[[theory/g2_divergence/L4720_inverse_height_envelope/_index|L4720_inverse_height_envelope/]]: An exact height inequality bounds every exponent and branch of an accepting inverse path of specified odd length, for 3x+1, 3x-1 and 5x+1.
+
+[[theory/g2_divergence/L4721_positive_potential_minimum/_index|L4721_positive_potential_minimum/]]: Proper limiting potential gives an attained positive minimum and a ternary run-trimming restriction on its initial prefix.
+
+[[theory/g2_divergence/L4722_guarded_shadow_dictionary/_index|L4722_guarded_shadow_dictionary/]]: A branch-dependent multiplication map on three scale-64 windows reconstructs every integer block without rounding error.
+
+[[theory/g2_divergence/L4723_positive_source_carry_saturation/_index|L4723_positive_source_carry_saturation/]]: Unique forward relative-carry maps and complete graphs at caps three through seventeen exclude nonperiodic unresolved paths.
+
+[[theory/g2_divergence/L4724_all_length_carry_targets/_index|L4724_all_length_carry_targets/]]: A full-price tail lies below n plus five; complete ordinary histories and a symbolic carry ray decide all tail lengths at sources 27 and 39.
+
+[[theory/g2_divergence/L4725_persistent_carry_potential/_index|L4725_persistent_carry_potential/]]: A positive ordinary coupling transfers the limiting potential without merging; bounded excess also transfers globally bounded odd-run depth.
+
+[[theory/g2_divergence/L4726_actual_carry_h2/_index|L4726_actual_carry_h2/]]: A persistent subunit integer carry forces merging; bounded excess transfers general H2, and a nonmerging bounded normalized carry bounds the original halving exponents.
+
+[[theory/g2_divergence/L4727_signed_carry_transport/_index|L4727_signed_carry_transport/]]: Actual bounded signed carries transport divergence and potential; bounded absolute scale also preserves H2 through arbitrary orientation changes.
+
+[[theory/g2_divergence/L4728_signed_cycle_packet/_index|L4728_signed_cycle_packet/]]: An exact positive-source family has price gain 2^h; source height prevents this packet alone from improving cofinal anchors of a fixed divergent source.
+
+[[theory/g2_divergence/L4729_negative_phase_forcing/_index|L4729_negative_phase_forcing/]]: A bounded actual carry copying a negative reference orbit has a source-dependent length bound determined by the original multiplier minimum.
+
+[[theory/g2_divergence/L4730_ge_inverse_entry_factorization/_index|L4730_ge_inverse_entry_factorization/]]: Equal-odd-count inverse words cannot save halving cost on a GE suffix; all profitable ancestors factor through a bounded-offset dyadic entry.
+
+[[theory/g2_divergence/L4731_bounded_non_one_entry_height/_index|L4731_bounded_non_one_entry_height/]]: A uniform height bound for prefixes with boundedly many exponents at least two forces sublinear normalized gain at late GE heads.
+
+[[theory/g2_divergence/L4732_bounded_inverse_power_banks/_index|L4732_bounded_inverse_power_banks/]]: Positive ancestors obtained with boundedly many changing inverse powers from a fixed finite shortcut-word bank tend uniformly to infinity with their targets.
+
+[[theory/g2_divergence/L4733_mixed_paid_entry_family/_index|L4733_mixed_paid_entry_family/]]: Explicit ordinary words improve the whole finite entry maximum, but their congruence guard cannot recur after an existing normalized GE block.
+
+[[theory/g2_divergence/L4734_rational_arc_integer_dictionary/_index|L4734_rational_arc_integer_dictionary/]]: A symmetric rational-power arc is exactly a positive integer two-branch recurrence; the GE and two additional alphabets select explicit cosets.
+
+[[theory/g2_divergence/L4735_full_price_first_meetings/_index|L4735_full_price_first_meetings/]]: Every ordinary first merger factors through an explicit sibling with the complete original price; a paid merger at price at least one admits gain in (1,3/2].
+
+[[theory/g2_divergence/L4736_first_sibling_and_small_excess_failures/_index|L4736_first_sibling_and_small_excess_failures/]]: Complete small-source maxima certify a second-sibling winner and a unit-source paid entry whose normalized winners all need at least 42 extra odd steps.
+
+[[theory/g2_divergence/L4737_positive_prefix_tie_family/_index|L4737_positive_prefix_tie_family/]]: Two ordinary sources four apart have literal equal-price words with every nonempty prefix price above one; a ternary subclass has a fully paid predecessor of relative gain 3/2.
+
+[[theory/g2_divergence/L4738_equal_price_entry_bound/_index|L4738_equal_price_entry_bound/]]: Positive prefix prices and the equal-odd GE suffix factorization bound a smaller source difference by a forcing sum that is below four through entry length twenty.
+
+[[theory/g2_divergence/L4739_ternary_zero_paid_packet/_index|L4739_ternary_zero_paid_packet/]]: A positive-prefix word without a tape-only supplier admits ordinary suppliers of excess four on the zero ternary class, with full gain 81/64.
+
+[[theory/g2_divergence/L4740_protected_ge_formal_survivors/_index|L4740_protected_ge_formal_survivors/]]: A nonnegative same-count entry comparison and small ordinary positive paths prove formal ternary survivors at every excess and every allowed GE horizon.
+
+[[theory/g2_divergence/L4741_negative_reflection_height_threshold/_index|L4741_negative_reflection_height_threshold/]]: A complete positive-source catalog gives the least negative center needed to encode the extra word by whole or partial repetitions of a literal negative prefix.
+
+[[theory/g2_divergence/L4750_joint_cut_lattice_height/_index|L4750_joint_cut_lattice_height/]]: Exact simultaneous-cut determinants and a lower bound for power-bearing integer row combinations, scoped to the unweighted cut lattice.
+
+[[theory/g2_divergence/L4751_shortcut_joint_count_consumer/_index|L4751_shortcut_joint_count_consumer/]]: A unique exact ternary past and a three-state Haar recurrence turn the open joint distortion bound into exclusion of every infinite positive no-EE/no-EOE orbit.
+
+[[theory/g2_divergence/L4752_shortcut_joint_distortion/_index|L4752_shortcut_joint_distortion/]]: An open polynomial correlation bound for a canonical ternary past and the actual dyadic future of the same positive integer.
+
+[[theory/g2_divergence/L4753_bounded_depth_positive_joint_entropy/_index|L4753_bounded_depth_positive_joint_entropy/]]: An explicit expanding depth-three return alphabet requires more than polynomial distortion relative to its past-word and Haar marginals.
+
+[[theory/g2_divergence/L4754_p5_phase_joint_distortion/_index|L4754_p5_phase_joint_distortion/]]: An open exact-word correlation bound sufficient for cofinal empty P5 joint bands.
+
+[[theory/g2_divergence/L4755_exact_power_repeated_future_bound/_index|L4755_exact_power_repeated_future_bound/]]: A two-logarithm estimate bounds repetitions of any P5 word after an actual prefix, with every prefix and period height charged.
+
+[[theory/g2_divergence/L4756_periodic_endpoint_immediate_exits/_index|L4756_periodic_endpoint_immediate_exits/]]: Uniform low dyadic residues force the first future block out of D in three explicit repeated-past progressions.
+
+[[theory/g2_divergence/L4757_finite_exact_power_cover/_index|L4757_finite_exact_power_cover/]]: A complete parameter-cylinder computation excludes the stronger future threshold on a finite interval and finds the exact maximum future time.
+
+[[theory/g2_divergence/L4758_canonical_boundary_coefficient/_index|L4758_canonical_boundary_coefficient/]]: The first-boundary real inequality fixes the periodic coefficient as a least residue, with its full period height retained.
+
+[[theory/g2_divergence/L4759_literal_233_boundary_exclusion/_index|L4759_literal_233_boundary_exclusion/]]: The canonical coefficient cycle and its fixed low dyadic residues exclude every repetition count in the exact chronological 233 family.
+
+[[theory/g2_divergence/L4760_weighted_cut_lattice/_index|L4760_weighted_cut_lattice/]]: Explicit dyadic weights give an exact covolume and, with the terminal guard, a full congruence lattice and normalized-pair classification.
+
+[[theory/g2_divergence/L4761_finite_register_obstruction/_index|L4761_finite_register_obstruction/]]: An arbitrary nonlinear function of fixed finitely many rational 3-adic centres cannot lower the logarithmic coefficient of a unit inverse-time potential.
+
+[[theory/g2_divergence/L4762_moving_centre_envelope/_index|L4762_moving_centre_envelope/]]: The infinite orbit of the two-block fixed centre has a finite greedy evaluation on positive integers, an exact time penalty and a charged height inequality.
+
+[[theory/g2_divergence/L4763_subcritical_envelope_excess/_index|L4763_subcritical_envelope_excess/]]: A literal ordinary two-run family defeats every constant-error bound at the critical ternary height when the time penalty is subcritical.
+
+[[theory/g2_divergence/L4764_relaxed_envelope_bound/_index|L4764_relaxed_envelope_bound/]]: The proposed 7/10 binary-logarithm upper bound would exclude infinite positive P5 histories; its arbitrary-switch arithmetic input remains open.
+
+[[theory/g2_divergence/L4765_two_run_envelope_bound/_index|L4765_two_run_envelope_bound/]]: Every accepted string of depth-three blocks from 4(3^m-1), m positive odd, satisfies the proposed envelope bound with zero additive constant.
+
+[[theory/g2_divergence/L4766_fixed_run_bank_height/_index|L4766_fixed_run_bank_height/]]: An ordered bank and finite exceptional-space induction charge the source core once; every fixed run class satisfies the relaxed envelope bound.
+
+[[theory/g2_divergence/L4767_exact_power_pair_loss/_index|L4767_exact_power_pair_loss/]]: A nondegenerate three-term bank on actual Z_a boundaries has arbitrarily more dyadic precision than every two-term subsum.
+
+[[theory/g2_divergence/L4768_least_source_coupling/_index|L4768_least_source_coupling/]]: An exact source residue reduces each fixed word and ternary seed order to its least ordinary core; compatible cores can nevertheless stay flat through many switches.
+
+[[theory/g2_divergence/L4769_uniform_run_cost/_index|L4769_uniform_run_cost/]]: A proposed five-bit charge per maximal three run would make the fixed-run height bound uniform and imply the relaxed envelope bound.
+
+[[theory/g2_divergence/L4770_paid_two_coordinate_valuation/_index|L4770_paid_two_coordinate_valuation/]]: A classical Subspace-Theorem specialization charges both parts coprime to six and closes its exceptional rational lines.
+
+[[theory/g2_divergence/L4771_charged_periodic_power_bound/_index|L4771_charged_periodic_power_bound/]]: A repeated literal future has a uniform bound paying its prefix and reduced-period heights; height-reaching exact-power cubes form a finite class.
+
+[[theory/g2_divergence/L4772_switched_run_target_height/_index|L4772_switched_run_target_height/]]: At either run-centre switch, the moving target loses exactly a factor nine and retains the full accumulated ternary height.
+
+[[theory/g2_divergence/L4773_power_exponent_cylinders/_index|L4773_power_exponent_cylinders/]]: Literal power-family prefixes give nested exponent progressions; bounded least exponents characterize one ordinary infinite source.
+
+[[theory/g2_divergence/L4774_fixed_run_original_power/_index|L4774_fixed_run_original_power/]]: An ordered bank retains the original power and yields an all-epsilon bound for each fixed run count, conditional on the classical Subspace Theorem.
+
+[[theory/g2_divergence/L4775_paid_switch_matching/_index|L4775_paid_switch_matching/]]: Adjacent singleton and length-two runs give a paid four-core bank; its matching bound yields a boundary estimate conditional on one uniform price inequality.
+
+[[theory/g2_divergence/L4776_uniform_paid_power_bank/_index|L4776_uniform_paid_power_bank/]]: The open six-bit arithmetic input would give a subcritical exact-power boundary bound; later exceptional mergers still require a global argument.
+
+[[theory/g2_divergence/L4777_contiguous_power_bank/_index|L4777_contiguous_power_bank/]]: Every contiguous switch grouping retains the primitive product, and a literal power witness improves the adjacent-only optimum.
+
+[[theory/g2_divergence/L4778_common_slope_power_bank/_index|L4778_common_slope_power_bank/]]: Equal-count macros retain one denominator and opposite coefficient valuations; an exact digit filter quotients periods with its source and tail costs explicit.
+
+[[theory/g2_divergence/L4779_repeated_word_original_power/_index|L4779_repeated_word_original_power/]]: A two-logarithm estimate bounds a literal power future by its repeated-word factorization, charging each period length and the unchanged original exponent.
+
+[[theory/g2_divergence/L4780_uniform_macro_price/_index|L4780_uniform_macro_price/]]: D12 is the open uniform arithmetic estimate for literal 23/32 macro futures with their original power source.
+
+[[theory/g2_divergence/L4781_uniform_extra_place_price/_index|L4781_uniform_extra_place_price/]]: A formal power-source family with height-one interval forms earns a k log k eleven-adic gain; it refutes a generic price, not the literal supplier.
+
+[[theory/g2_divergence/L4782_fixed_family_boundary_sparsity/_index|L4782_fixed_family_boundary_sparsity/]]: A fixed affine family of powers has sublinear many linearly long futures; constants depend on the full family and do not provide pointwise exclusion.
+
+[[theory/g2_divergence/L4783_thue_morse_macro_exclusion/_index|L4783_thue_morse_macro_exclusion/]]: An explicit rational approximant excludes three Thue-Morse macro languages at a fixed positive ordinary root, with the full source height paid.
+
+[[theory/g2_divergence/L4784_positive_gain_rational_sign/_index|L4784_positive_gain_rational_sign/]]: Unbounded precision minus positive rational height characterizes the two-adic integers that are not negative rationals.
+
+[[theory/g2_divergence/L4785_two_place_macro_lattice/_index|L4785_two_place_macro_lattice/]]: The simultaneous congruences retain the original power as an exact lattice index; positive primitive pairs attain its critical height scale.
+
+[[theory/g2_divergence/L4786_paid_polynomial_sign/_index|L4786_paid_polynomial_sign/]]: A determinant and a real triangle force a nonnegative approximant when both coefficient norms are paid; a fixed positive source then bounds its gain.
+
+[[theory/g2_divergence/L4787_polynomial_approximation_module/_index|L4787_polynomial_approximation_module/]]: Two polynomial generators have complementary row degrees, evaluation rank is the number of degree-eligible rows, and exact zero evaluations factor through aX-b.
+
+[[theory/g2_divergence/L4788_unbounded_balanced_orders/_index|L4788_unbounded_balanced_orders/]]: Every nonrational rational-coefficient series has unbounded approximation orders with two equal row degrees; no coefficient-height or waiting-time bound is supplied.
+
+[[theory/g2_divergence/L4789_paid_auxiliary_values/_index|L4789_paid_auxiliary_values/]]: Independent polynomial values give a sign-free integer source bound; higher auxiliary degree pays the corresponding power of the complete source height.
+
+[[theory/g2_divergence/L4790_power_aligned_support/_index|L4790_power_aligned_support/]]: A diagonal monomial support retains the original power and yields a paid integer bound in its width, coefficients and source core, conditional on nonvanishing.
+
+[[theory/g2_divergence/L4791_binary_macro_paid_exclusion/_index|L4791_binary_macro_paid_exclusion/]]: The literal 23/32 dictionary gives divergent bounded-depth pd paths, an exact ordinary-source coset, and exclusion conditional on two integer approximants of norm at most 8^m.
+
+[[theory/g2_divergence/L4792_ordinary_binary_macro_exclusion/_index|L4792_ordinary_binary_macro_exclusion/]]: Open exclusion of an arbitrary positive ordinary source with a binary macro parity tape.
+
+[[theory/g2_divergence/L4793_weighted_newton_image/_index|L4793_weighted_newton_image/]]: For binary tails and unequal orders, weighted Newton generators give the full formal module and the exact evaluation lattice once the X-degree reaches the maximum order.
+
+[[theory/g2_divergence/L4794_uniform_joint_price_obstruction/_index|L4794_uniform_joint_price_obstruction/]]: For actual positive integer binary-tail cuts in one residue class, contact and source spacing force every common-order polynomial above the uniform absolute price.
+
+[[theory/g2_divergence/L4795_degree_filtered_linear_banks/_index|L4795_degree_filtered_linear_banks/]]: Unequal-order linear banks are exact shifts of one-tail modules, with unchanged coefficient norm and a fully retained power in evaluation.
+
+[[theory/g2_divergence/L4796_original_state_pairing/_index|L4796_original_state_pairing/]]: An exact state pairing retains the integer modulus, bounds all real tails and certifies nonzero values only with actual future guards.
+
+[[theory/g2_divergence/L4797_prime_certified_auxiliaries/_index|L4797_prime_certified_auxiliaries/]]: Principal Hankel indices over an odd prime supply unbounded integer auxiliary rows whose original evaluations are individually nonzero.
+
+[[theory/g2_divergence/L4798_irreducible_paid_zero/_index|L4798_irreducible_paid_zero/]]: A complete-digit source admits a formally irreducible quadratic of contact order 48 whose fully priced original evaluation is zero.
+
+[[theory/g2_divergence/L4800_cycle_tangent_budget_failure/_index|L4800_cycle_tangent_budget_failure/]]: The omitted nonlinear curvature has a positive cost at every period window, even though the logarithmic masses stay bounded.
+
+[[theory/g2_divergence/L4801_dyadic_logarithmic_correlation_identity/_index|L4801_dyadic_logarithmic_correlation_identity/]]: Root pairing expresses graph logarithmic mass as a terminal residue mass minus nonnegative correlated Jensen credits.
+
+[[theory/g2_divergence/L4802_fixed_source_cube_coboundary_failure/_index|L4802_fixed_source_cube_coboundary_failure/]]: The time-averaged transfer debt of the fixed source 16 has zero mean and a nonzero cube-fixed-point obstruction, forcing a nonzero innovation in its additive repair.
+
+[[theory/g2_divergence/L4803_source_preserving_mixed_channel_identity/_index|L4803_source_preserving_mixed_channel_identity/]]: A unitary root-cycle lift retains the antipodal constraint and both forcing endpoints; its minimum-energy solution differs from the actual graph by energy N per root.
+
+[[theory/g2_divergence/L4804_graph_lag_collision_energy/_index|L4804_graph_lag_collision_energy/]]: An exact fourth-moment formula gives a necessary mass condition, while distinct shallow parity words already collide on the complete source 27.
+
+[[theory/g2_divergence/L4805_deterministic_source_phase_lift/_index|L4805_deterministic_source_phase_lift/]]: One extra source phase preserves both forcing endpoints and prefix compatibility; its mass is asymptotic to log N while the original specialization is retained separately.
+
+[[theory/g2_divergence/L4806_signed_source_phase_reversal/_index|L4806_signed_source_phase_reversal/]]: Exact moment and Bernstein certificates on source 18 show C7<C4<0<C8 throughout the full regularization interval, while both forcing endpoints remain fixed.
+
+[[theory/g2_divergence/L4807_positive_mixed_filter_budget/_index|L4807_positive_mixed_filter_budget/]]: A variational identity, a dyadic regularization budget and an exact Gram-matrix window formula retain the signed source correction, curvature and every scale boundary.
+
+[[theory/g2_divergence/L4808_periodic_coherent_filter_bound/_index|L4808_periodic_coherent_filter_bound/]]: A finite period filter belongs to the prescribed shallow-lag support and bounds its cost by (K+2p+1)2^-r, retaining every terminal factor.
+
+[[theory/g2_divergence/L4809_fixed_radial_filter_failure/_index|L4809_fixed_radial_filter_failure/]]: On source 1 the best fixed-degree polynomial resolvent lower bound tends to zero, although the actual resolvent is uniformly positive at each positive scale.
+
+[[theory/g2_divergence/L4810_narrow_time_filter_barrier/_index|L4810_narrow_time_filter_barrier/]]: Distinct actual histories have bounded same-lag multiplicities; even arbitrary spatial coefficients cannot rescue a filter whose time width satisfies 2^H/N tending to zero.
+
+[[theory/g2_divergence/L4811_generic_dyadic_source_barrier/_index|L4811_generic_dyadic_source_barrier/]]: Biased product parity laws satisfy literal-depth H2(0) but have the minimal fourth moment and growing logarithmic mass on sufficiently fine primitive grids; fixed ordinary sources are outside the conclusion.
+
+[[theory/g2_divergence/L4812_coherent_source_schur_bound/_index|L4812_coherent_source_schur_bound/]]: The open arithmetic supplier asks the full inverse Gram block to cancel the diagonal energy along unbounded cuts of each actual H2 history.
+
+[[theory/g2_divergence/L4813_collision_transport_lifetime/_index|L4813_collision_transport_lifetime/]]: Positive integer branch algebra bounds the lifetime of a transported nonzero lag collision; its normalized displacement gain does not imply Gram-norm contraction.
+
+[[theory/g2_divergence/L4814_matched_phase_collapse_failure/_index|L4814_matched_phase_collapse_failure/]]: Collapsing all eligible spatial phases to their autocorrelation-weighted direction leaves a fixed fraction of diagonal energy unpaid on the cycle 1,2.
+
+[[theory/g2_divergence/L4815_centered_birth_collapse_failure/_index|L4815_centered_birth_collapse_failure/]]: On source 1, a centered residual direction captures a vanishing fraction of the exact Schur gain over long windows from cut 4, whereas one separated lag pair keeps positive gain.
+
+[[theory/g2_divergence/L4816_retained_phase_bank_budget/_index|L4816_retained_phase_bank_budget/]]: A nested bank of spatially separated correlation groups has an exact paid-window identity, a complete scale-tail mass bound and a uniform certificate on every bounded H2 history.
+
+[[theory/g2_divergence/L4817_retained_bank_mass_supplier/_index|L4817_retained_bank_mass_supplier/]]: The finite retained-bank scale sum is a precise open arithmetic supplier; its bounded-source converse makes it equivalent to L528 relative to the retained Hardy consumer.
+
+[[theory/g2_divergence/L4818_selected_correlation_energy_requirement/_index|L4818_selected_correlation_energy_requirement/]]: A necessary Schur condition forces order N squared selected autocorrelation energy at critical scale, even for the weaker bounded-sum mass supplier.
+
+[[theory/g2_divergence/L4819_two_endpoint_variational_payment/_index|L4819_two_endpoint_variational_payment/]]: A bounded endpoint perturbation changes a quadratic variational minimum by a summable scale error, paying both original orbit endpoints once at each cut.
+
+[[theory/g2_divergence/L4820_positive_scale_dissipation_budget/_index|L4820_positive_scale_dissipation_budget/]]: Closing retained phase banks under earlier scales yields an exact nonnegative dissipation identity and a finite first-moment criterion for the full original mass.
+
+[[theory/g2_divergence/L4821_persistent_source_mass_lower_bound/_index|L4821_persistent_source_mass_lower_bound/]]: Powers of two and their odd completions have logarithmic mass lower bounds at every later cut, ruling out even delayed seed-uniform mass bounds.
+
+[[theory/g2_divergence/L4822_source_charged_joint_schur_supplier/_index|L4822_source_charged_joint_schur_supplier/]]: The source-dependent missing estimate asks the full mixed Schur credit to pay the constant-bank scale sum up to a permanent finite allowance.
+
+[[theory/g2_divergence/L4823_lag_collision_price_and_finite_lifts/_index|L4823_lag_collision_price_and_finite_lifts/]]: An exact fourth-moment lower bound and finite-cylinder lift lemma distinguish a necessary collision price from a fixed-source supplier.
+
+[[theory/g2_divergence/L4824_signed_scale_tail_and_periodic_payment/_index|L4824_signed_scale_tail_and_periodic_payment/]]: An exact signed-tail criterion, its sharp monotone envelope, and a full-successor periodic trial preserve a permanent source allowance.
+
+[[theory/g2_divergence/L4825_nonzero_return_average_obstruction/_index|L4825_nonzero_return_average_obstruction/]]: Injective positive increments force a linear full-successor energy cost for uniform symmetric averages along any nonzero spatial phase.
+
+[[theory/g2_divergence/L4826_phase_packet_product_ceiling/_index|L4826_phase_packet_product_ceiling/]]: Cosets of the retained frequency lattice give the exact product-weighted form; one mixed source admits a certified all-degree optimization ceiling.
+
+[[theory/g2_divergence/L4827_full_lattice_nonorbit_control/_index|L4827_full_lattice_nonorbit_control/]]: A single height-controlled non-orbit has a full shallow return lattice and divergent original and successor logarithmic masses.
+
+[[theory/g2_divergence/L4828_source_cutoff_signed_supplier/_index|L4828_source_cutoff_signed_supplier/]]: A permanent cutoff determined by the original integer specifies a sufficient signed scale estimate with its exact arithmetic gap retained.
+
+[[theory/g2_divergence/L4829_arbitrary_single_direction_obstruction/_index|L4829_arbitrary_single_direction_obstruction/]]: A packet-count argument excludes arbitrary weights and degrees along one nonzero spatial phase direction, while leaving joint phase algebras open.
+
+[[theory/g2_divergence/L4830_conditional_product_optimum/_index|L4830_conditional_product_optimum/]]: Conditional expectation removes the finite-product-degree gap and gives exact refinement credits, a finite-cover comparison and a sharp limitation of raw-variance payments.
+
+[[theory/g2_divergence/L4831_joint_local_nonincrease/_index|L4831_joint_local_nonincrease/]]: Consecutive full shallow cuts 72 and 74 of the original source 27 refute local non-increase after quadratic products, simultaneous residual directions and old-space reoptimization.
+
+[[theory/g2_divergence/L4832_conditional_source_payment/_index|L4832_conditional_source_payment/]]: A fixed original phase algebra across scales turns the remaining mixed-correlation supplier into a cofinal bound on conditional logarithmic mass.
+
+[[theory/g2_divergence/L4833_integer_window_and_shell_bounds/_index|L4833_integer_window_and_shell_bounds/]]: Exact affine words identify past decoding with a binary size cutoff; a separate ternary entropy charge gives summable reciprocals on distinct positive histories.
+
+[[theory/g2_divergence/L4834_haar_full_pd_probability/_index|L4834_haar_full_pd_probability/]]: A rational run-length recurrence certifies positive full-pd probability in the independent parity model, without substituting that model for one ordinary integer orbit.
+
+[[theory/g2_divergence/L4835_endpoint_pullback_corrector/_index|L4835_endpoint_pullback_corrector/]]: Affine successor equations give a signed endpoint cocycle and integer carry coordinates; distinct positive ternary histories have finite real pullbacks at each fixed time.
+
+[[theory/g2_divergence/L4836_corrector_smallness_controls/_index|L4836_corrector_smallness_controls/]]: An actual all-odd family has bounded carries but unbounded Haar error; a specified shallow formal word has polynomial return products and unbounded future carries.
+
+[[theory/g2_divergence/L4837_complete_product_local_nonincrease/_index|L4837_complete_product_local_nonincrease/]]: The exact all-degree conditional optima on source 27 increase from full-pd cut 72 to 74 at scale seven, even with every original earlier cut retained.
+
+[[theory/g2_divergence/L4838_mixed_residue_rectangle/_index|L4838_mixed_residue_rectangle/]]: Commuting spatial root averages yield exact signed covariance formulas, a finite residue rectangle and an endpoint cost independent of its number of cells.
+
+[[theory/g2_divergence/L4839_residue_fiber_nonpositivity/_index|L4839_residue_fiber_nonpositivity/]]: Source 27 at full-pd cut 72 has a positive logarithmic six-root fiber at scale three and a positive resolvent fiber at scale four.
+
+[[theory/g2_divergence/L4840_integrated_residue_nonpositivity/_index|L4840_integrated_residue_nonpositivity/]]: A four-state forcing-failing graph polynomial has strictly positive integrated logarithmic and resolvent mixed cells, certified with a deterministic quadrature error.
+
+[[theory/g2_divergence/L4841_nonlinear_reset_and_packet_transport/_index|L4841_nonlinear_reset_and_packet_transport/]]: Actual parity resets retain a signed covariance and a nonnegative nonlinear penalty; halving terminals have exact odd-successor identities under the original denominator weights.
+
+[[theory/g2_divergence/L4842_mixed_reset_sign_controls/_index|L4842_mixed_reset_sign_controls/]]: One actual shallow source has positive integrated covariance absorbed by its penalty; another violates a packet count sign, and a forcing-failing tape defeats the strict count-and-halving repair.
+
+[[theory/g2_divergence/L4843_fixed_word_lag_collision/_index|L4843_fixed_word_lag_collision/]]: Every equal lag displacement is an affine integer equation with odd nonzero determinant; this gives a span-dependent size bound without a logarithmic mass converse.
+
+[[theory/g2_divergence/L4844_ternary_full_pd_completions/_index|L4844_ternary_full_pd_completions/]]: A finite ternary word with an even boundary has infinitely many collision-free completions preserving a shallow full-pd cut; the resulting limitation is uniform in the seed only.
+
+[[theory/g2_divergence/L4845_original_joining_and_window_controls/_index|L4845_original_joining_and_window_controls/]]: Exact complete sources violate a local joining sign and two cumulative scale-bank charges, even beyond the decoding horizon with strict prefix counts.
+
+[[theory/g2_divergence/L4846_coherent_lift_relation_counts/_index|L4846_coherent_lift_relation_counts/]]: An exact extra torus coordinate separates the original source from its finite lifts; nonnegative relation counts describe the signed correction without giving a resolvent sign.
+
+[[theory/g2_divergence/L4847_signed_coherent_lift_comparison/_index|L4847_signed_coherent_lift_comparison/]]: The coherent lift correction can be negative: source9 has a certified wrong sign at lambda1/4, and source27 supplies a weak-scale witness with every packet present.
+
+[[theory/g2_divergence/L4848_endpoint_phase_curvature_corrector/_index|L4848_endpoint_phase_curvature_corrector/]]: A uniformly convergent endpoint expansion, positive rational weight approximation and bounded potential corrector retain the exact terminal curvature.
+
+[[theory/g2_divergence/L4849_original_endpoint_curvature_controls/_index|L4849_original_endpoint_curvature_controls/]]: Certified positive source9 windows and persistent cycle curvature refute local or unsigned repairs; a source27 potential joining is also positive.
+
+[[theory/g2_divergence/L4852_two_center_excursion_descent/_index|L4852_two_center_excursion_descent/]]: A positive affine companion joins P5 blocks to arbitrary common even and
+odd runs, with an explicit smaller original source on its token language.
+
+[[theory/g2_divergence/L4853_dyadic_cycle_repair/_index|L4853_dyadic_cycle_repair/]]: A finite positive companion connects zero and odd-run centers to a phase that repairs an explicit long output burst.
+
+[[theory/g2_divergence/L4854_joint_paid_phase_obstruction/_index|L4854_joint_paid_phase_obstruction/]]: One rational shadow yields ordinary convergent inputs with envelope 15 and four smaller original outputs with arbitrarily large envelopes.
+
+[[theory/g2_divergence/L4855_paid_shadow_phase_entry/_index|L4855_paid_shadow_phase_entry/]]: Five ternary factors forced by the actual past pay a negative-cycle phase, followed by an exact return to the dyadic graph.
+
+[[theory/g2_divergence/L4856_actual_proportional_cut_rigidity/_index|L4856_actual_proportional_cut_rigidity/]]: Ternary units force weight conservation at proportional returns; two different two-one gaps force coalescence, and fixed dyadic mantissas reduce to finite states.
+
+[[theory/g2_divergence/L4857_paid_phase_forward_floor_obstruction/_index|L4857_paid_phase_forward_floor_obstruction/]]: Loop insertion yields convergent ordinary sources with full input envelope 15, arbitrarily long noncontracting prefixes and unbounded paid-output envelopes.
+
+[[theory/g2_divergence/L4858_original_coalescent_descent/_index|L4858_original_coalescent_descent/]]: An explicit half-source merger excludes the whole paid phase-entry cylinder, while exact late prices and ternary denominators delimit its extension.
+
+[[theory/g2_divergence/L4859_half_source_paid_anchors/_index|L4859_half_source_paid_anchors/]]: Complete first departures of the fixed half-source and two original-price theorems for positive rational anchors.
+
+[[theory/g2_divergence/L4860_half_source_return_mergers/_index|L4860_half_source_return_mergers/]]: Guarded return words extend a paid original merger through arbitrarily many variable-length expanding loops.
+
+[[theory/g2_divergence/L4861_bounded_difference_renewal_transport/_index|L4861_bounded_difference_renewal_transport/]]: A complete envelope of return gaps transfers divergence and H2 without bounding the intermediate affine states.
+
+[[theory/g2_divergence/L4862_half_source_reset_depth_obstruction/_index|L4862_half_source_reset_depth_obstruction/]]: Positive convergent originals keep full input depth fifteen and a long forward floor while their fixed half-sources have unbounded depth.
+
+[[theory/g2_divergence/L4863_paid_triad_projective_carry_obstruction/_index|L4863_paid_triad_projective_carry_obstruction/]]: An exact fixed-anchor family defeats a carry bound depending only on the paid third original, even with a displayed original forward floor.
+
+[[theory/g2_divergence/L4864_fixed_expanding_phase_budget/_index|L4864_fixed_expanding_phase_budget/]]: Conditional on the rational Subspace Theorem, fixed positive centers and a fixed ordinary lattice bound total expanding phase time by almost the binary size of the original.
+
+[[theory/g2_divergence/L4865_phase_limited_original_anchor_prices/_index|L4865_phase_limited_original_anchor_prices/]]: Complete plus-two exits and conditional sublinear anchor prices retain every original prefix and expose the ineffective finite exceptions.
+
+[[theory/g2_divergence/L4866_finite_clock_bank_renewal/_index|L4866_finite_clock_bank_renewal/]]: Bounded actual differences selected among finitely many offsets transfer divergence and H2 under a complete renewal envelope; uniform same-cut supply still fails.
+
+[[theory/g2_divergence/L4867_terminal_small_center_cutoff/_index|L4867_terminal_small_center_cutoff/]]: A divergent ordinary input and an eventually periodic positive companion force normalized carry centers toward the companion integers from below.
+
+[[theory/g2_divergence/L4868_single_odd_move_original_price/_index|L4868_single_odd_move_original_price/]]: The original prefix permits integral coalescent edits, but their ternary divisibility forces an exponentially long zero tail.
+
+[[theory/g2_divergence/L4869_negative_lag_original_reset/_index|L4869_negative_lag_original_reset/]]: An initial 9Y-1 guard and an actual output clearing word give a zero-lag reset whose signed offset is smaller than the original; the clearing word is not forced.
+
+[[theory/g2_divergence/L4870_recurrent_lag_renewal_transport/_index|L4870_recurrent_lag_renewal_transport/]]: Sharp equal-weight carry bounds select actual returns without an anchor price, and yield conditional full-depth and divergence transport to one fixed half-source.
+
+[[theory/g2_divergence/L4871_original_word_edit_constraints/_index|L4871_original_word_edit_constraints/]]: Exact common-future prices force an early changed bit and an even final displacement; a signature excludes every same-clock same-weight descent from 27.
+
+[[theory/g2_divergence/L4872_half_source_balance_price/_index|L4872_half_source_balance_price/]]: The ordinary-source zero-lag price remains open; first-balance signs, an exact negative-root formulation and rational and quinary controls isolate its missing input.
+
+[[theory/g2_divergence/L4873_half_source_valuation_locking/_index|L4873_half_source_valuation_locking/]]: An actual half-source pair with bounded lag and bounded nonzero shifted-carry valuation transfers H2 with an explicit loss; bounded lag alone transfers divergence.
+
+[[theory/g2_divergence/L4874_half_source_normalized_price/_index|L4874_half_source_normalized_price/]]: An open all-lag source price with exact binary-lift formulas, a proved one-lift inequality and an unresolved zero-lift step.
+
+[[theory/g2_divergence/L4875_closed_return_controls/_index|L4875_closed_return_controls/]]: A paid ordinary closed excursion separates complete depth envelopes; a different finite-state family has arbitrary lag-zero return delays and uniformly short output runs.
+
+[[theory/g2_divergence/L4876_discrepancy_one_depth_separation/_index|L4876_discrepancy_one_depth_separation/]]: Explicit binary words have prefix weight difference in {-1,0}, yet one has cofinal zero depth envelopes and the other has envelopes tending to infinity.
+
+[[theory/g2_divergence/L4877_interior_exit_depth_transport/_index|L4877_interior_exit_depth_transport/]]: A bound on input zeros and on common odd segments that end inside a companion odd run controls the complete future envelope; benign common segments need no bound.
+
+[[theory/g2_divergence/L4878_quiet_cut_carry_transport/_index|L4878_quiet_cut_carry_transport/]]: Conditional on the fixed expanding-phase theorem, bounded lag gives a complete depth-envelope bound from the present carry; cofinal quiet-cut payment suffices for half-source H2 transport.
+
+[[theory/g2_divergence/L4879_unit_carry_depth_rebuilding/_index|L4879_unit_carry_depth_rebuilding/]]: A fixed positive original rebuilds interior unit-minus-one carries of depths 2, 4, 8 and 12 within lag [0,2]; a second source produces an interior entry after all its source bits are fixed.
+
+[[theory/g2_divergence/L4880_completed_signed_quiet_returns/_index|L4880_completed_signed_quiet_returns/]]: Exact completion and mass identities, and a conditional quiet-cut consumer using bounded signed return centers.
+
+[[theory/g2_divergence/L4881_signed_quiet_mass_separation/_index|L4881_signed_quiet_mass_separation/]]: A literal formal half-source history retains H2, positive exponential growth and zero completion defect while every bounded-depth subsequence has unbounded absolute forward mass.
+
+[[theory/g2_divergence/L4882_actual_return_center_correction/_index|L4882_actual_return_center_correction/]]: An exact equal-lag center formula, conditional common-center rigidity, and an ordinary quiet-window counterexample to suppressing changing centers.
+
+[[theory/g2_divergence/L4883_paid_five_thirty_join/_index|L4883_paid_five_thirty_join/]]: An exact positive arithmetic progression admits a smaller ordinary source with the same future at clocks five and thirty.
+
+[[theory/g2_divergence/L4884_returning_carry_h2_transport/_index|L4884_returning_carry_h2_transport/]]: A last-departure selection aligns cofinal bounded carry visits with bounded complete input depth, under the fixed-phase premise.
+
+[[theory/g2_divergence/L4885_escaping_carry_inward_mass/_index|L4885_escaping_carry_inward_mass/]]: An exact signed product separates the inward correction needed for zero completion defect from an all-clock absolute mass bound.
+
+[[theory/g2_divergence/L4886_nonzero_carry_potential_return/_index|L4886_nonzero_carry_potential_return/]]: The zero-defect potential bound requires nonzero carry; locking delay supplies that selection on the bounded-lag least-bad branch.
+
+[[theory/g2_divergence/L4887_bounded_lag_formal_carry_controls/_index|L4887_bounded_lag_formal_carry_controls/]]: An exact finite controller gives zero-defect square-root carry escape and nonzero-defect exponential escape; ordinary infinite realization remains separate.
+
+[[theory/g2_divergence/L4888_formal_h1_potential_growth/_index|L4888_formal_h1_potential_growth/]]: An explicit binary word pays exponential burst debt on every long run while having H1, growing multipliers and finite reciprocal mass.
+
+[[theory/g2_divergence/L4889_original_return_word_price/_index|L4889_original_return_word_price/]]: Whole-prefix binary divisibility bounds fixed-word repetitions, while a negative ternary valuation obstructs inverse insertion.
+
+[[theory/g2_divergence/L4890_coupled_quiet_burst_blocks/_index|L4890_coupled_quiet_burst_blocks/]]: A conditional full-future construction, exact ordinary controls through burst length thirty, and an all-carry preparation bound.
+
+[[theory/g2_divergence/L4891_two_return_operation_domains/_index|L4891_two_return_operation_domains/]]: Exact original-prefix domains, finite ternary resonance tests, and a commutator cylinder obstruction.
+
+[[theory/g2_divergence/L4892_zero_defect_growth_ladder/_index|L4892_zero_defect_growth_ladder/]]: Positive lower exponential growth supplies cofinal bounded carry; the slow branch has long actual windows of bounded multiplier.
+
+[[theory/g2_divergence/L4893_signed_lag_mass_decomposition/_index|L4893_signed_lag_mass_decomposition/]]: An exact signed lag sum retains the completion defect; finite burst and preparation controls isolate the missing ordinary-source estimate.
+
+[[theory/g2_divergence/L4894_one_signed_lag_run_prices/_index|L4894_one_signed_lag_run_prices/]]: Exact one-sign comparisons, a start-of-run carry bound, and excursion counterexamples retain the missing ordinary-source preparation budget.
+
+[[theory/g2_divergence/L4895_binary_block_source_prices/_index|L4895_binary_block_source_prices/]]: Two expanding parity blocks give an exact least-source criterion; periodic addresses are excluded but aperiodic ordinary realization remains open.
+
+[[theory/g2_divergence/L4900_balanced_excursion_two_period_supply/_index|L4900_balanced_excursion_two_period_supply/]]: Variable numbers of repeated deep blocks admit primitive original-seed certificates of unbounded surplus, despite quadratic prefix time.
+
+[[theory/g2_divergence/L4901_formal_tail_minimum_transfer_failures/_index|L4901_formal_tail_minimum_transfer_failures/]]: Balanced excursion tapes refute ordinary and depth-envelope-weighted transfers from shallow pd anchors to shallow future tail minima.
+
+[[theory/g2_divergence/L4902_three_period_banks_slow_depth_limit/_index|L4902_three_period_banks_slow_depth_limit/]]: A formal H2 family has exact complete contents 1, 3 and 9 in three specified banks, with all their surpluses below 16 and tending to minus infinity.
+
+[[theory/g2_divergence/L4903_thue_morse_depth_word_exclusion/_index|L4903_thue_morse_depth_word_exclusion/]]: Pairing consecutive depths in one specified automatic word gives complementary return prefixes with unbounded original-seed precision surplus.
+
+[[theory/g2_divergence/L4904_three_divisible_proper_height_donor/_index|L4904_three_divisible_proper_height_donor/]]: A literal nine-step donor joins the first forward state while reducing a proper integer source height by a factor greater than 512.
+
+[[theory/g2_divergence/L4905_coarsening_primitive_quality_bound/_index|L4905_coarsening_primitive_quality_bound/]]: Complete odd content cannot remove the ternary source floor of an arbitrary signed coarsening bank.
+
+[[theory/g2_divergence/L4906_covered_phase_pair_kernel/_index|L4906_covered_phase_pair_kernel/]]: Every complete ideal phase matrix has rank twice its palette size; its owner-pair kernel has only unit or ternary-unit boundary firings.
+
+[[theory/g2_divergence/L4907_chronological_smooth_pulse_price/_index|L4907_chronological_smooth_pulse_price/]]: Literal eight and nine pulses occur on a positive integer family, but positive original carry bounds both primitive qualities below one.
+
+[[theory/g2_divergence/L4908_chronological_source_correction/_index|L4908_chronological_source_correction/]]: An integral source correction repairs the pulse price but returns an explicit bounded original-completion quotient.
+
+[[theory/g2_divergence/L4909_full_depth_envelope_certificates/_index|L4909_full_depth_envelope_certificates/]]: Positive ternary growth gives a finite full-envelope cutoff and an exact even-head identity.
+
+[[theory/g2_divergence/L4910_nine_paid_companion_envelopes/_index|L4910_nine_paid_companion_envelopes/]]: Nine literal sources paid at one shallow present-dominated original have unbounded minimum full output envelope.
+
+[[theory/g2_divergence/L4911_paid_binary_clearing_selectors/_index|L4911_paid_binary_clearing_selectors/]]: A literal paid full-envelope-zero selector has a convergent high-precision regime and a growing-cofactor regime.
+
+[[theory/g2_divergence/L4912_bounded_edit_common_future/_index|L4912_bounded_edit_common_future/]]: A quantitative ordinary-integer bound makes bounded-edit supply from a fixed proper-height bank equivalent to a cheaper common future.
+
+[[theory/g2_divergence/L4913_original_pair_content/_index|L4913_original_pair_content/]]: Complete primitive content and divergent-orbit nonvanishing for dyadically weighted pairs of actual prefix rows.
+
+[[theory/g2_divergence/L4914_ecce_exit_paid_primitive_image/_index|L4914_ecce_exit_paid_primitive_image/]]: A complete paid primitive image across an ECCE exit.
+
+[[theory/g2_divergence/L4915_unweighted_actual_first_return_images/_index|L4915_unweighted_actual_first_return_images/]]: Paid unweighted images at every positive-depth return.
+
+[[theory/g2_divergence/L4916_arbitrary_exit_delayed_c_image/_index|L4916_arbitrary_exit_delayed_c_image/]]: Complete delayed C-column image with an arbitrary actual exit.
+
+[[theory/g2_divergence/L4917_double_zero_exit_circuit_repair/_index|L4917_double_zero_exit_circuit_repair/]]: Complete double-zero aggregates and a direction-changing circuit.
+
+[[theory/g2_divergence/L4918_formal_pd_future_minimum_countertapes/_index|L4918_formal_pd_future_minimum_countertapes/]]: Formal shallow-pd geometry does not supply two future-minimum bridges.
+
+[[theory/g2_divergence/L4919_exact_primitive_fixed_precision_optimizer/_index|L4919_exact_primitive_fixed_precision_optimizer/]]: Exact l1 optimizer at a fixed primitive dyadic precision.
+
+[[theory/g2_divergence/L4920_balanced_deep_original_transducers/_index|L4920_balanced_deep_original_transducers/]]: Two guarded languages admit a fixed positive cheaper original source and a complete future-depth envelope, even when their input depths are unbounded.
+
+[[theory/g2_divergence/L4921_binary_graph_minimum_acquisition/_index|L4921_binary_graph_minimum_acquisition/]]: Four binary original cuts remove a time-zero ternary restriction for the GE binary language while leaving its unrestricted exclusion open.
+
+[[theory/g2_divergence/L4922_positive_centre_original_run_budget/_index|L4922_positive_centre_original_run_budget/]]: A binary original acquisition and a guarded positive-centre transport give a negative-power relative-deposit estimate through an arbitrary finite run of 110 blocks.
+
+[[theory/g2_divergence/L4923_primitive_relative_carry_criterion/_index|L4923_primitive_relative_carry_criterion/]]: At actual integer cuts the reduced slope fixes the full affine denominator; on unit-gap input returns a bounded relative carry is exactly a summable source-deposit budget.
+
+[[theory/g2_divergence/L4924_guarded_original_graph_acquisition/_index|L4924_guarded_original_graph_acquisition/]]: A literal binary cylinder pays one fixed positive source whose graph has slope 17/36 and follows every subsequent depth-two or depth-three unit gap.
+
+[[theory/g2_divergence/L4925_deep_graph_original_budget/_index|L4925_deep_graph_original_budget/]]: A paid graph crosses any deep unit gap with an explicit relative cost; original present domination restores a weaker power bound but not a uniform full-depth exit.
+
+[[theory/g2_divergence/L4926_original_price_first_integer_anchor/_index|L4926_original_price_first_integer_anchor/]]: After the guarded deep return the rational comparison clears to a positive integer with a strict original J9 price and an explicit nonresetting debit.
+
+[[theory/g2_divergence/L4927_fixed_anchor_full_depth_obstruction/_index|L4927_fixed_anchor_full_depth_obstruction/]]: One positive original family keeps anchor 1, both entrance clocks and input full depth fixed while the retained source landing depth grows without bound.
+
+[[theory/g2_divergence/L4928_finite_representation_prime_anchor_obstruction/_index|L4928_finite_representation_prime_anchor_obstruction/]]: A finite collection of nonzero rational affine representations has a unit-gap pole whose image retains a nonternary denominator under every later transport and source step.
+
+[[theory/g2_divergence/L4929_same_original_reanchoring_factor/_index|L4929_same_original_reanchoring_factor/]]: Resetting the reference to the paid integer 1 can bound the current relative carry, but every reset contributes a necessary factor to the original completion.
+
+[[theory/g2_divergence/L4930_finite_total_contracting_atlas_obstruction/_index|L4930_finite_total_contracting_atlas_obstruction/]]: A total exact affine transducer with all state slopes strictly between zero and one is obstructed by its zero and one input cycles; restricted guarded alphabets remain outside the result.
+
+[[theory/g2_divergence/L4931_original_completion_divergence_equivalence/_index|L4931_original_completion_divergence_equivalence/]]: The finite nonrepeating reciprocal bound identifies bounded source completion with divergence; under divergent input this makes a cofinal relative-carry bound an equivalent divergence instrument.
+
+[[theory/g2_divergence/L4932_binary_2187_original_minimum_exclusion/_index|L4932_binary_2187_original_minimum_exclusion/]]: A literal slope-one-thirty-second graph supplies a cheaper divergent H2 original on the entire two-block language, excluding a global J9 minimum there but not all ordinary realizations.
+
+[[theory/g2_divergence/L4933_paired_even_original_envelope/_index|L4933_paired_even_original_envelope/]]: Actual even-step alignment retains both affine coordinates and every deposit; a finite future displacement charge forces a lower gain bound, and a cofinal bounded charge transfers divergence and complete depth.
+
+[[theory/g2_divergence/L4934_bounded_count_full_depth_obstruction/_index|L4934_bounded_count_full_depth_obstruction/]]: Two explicit infinite formal tapes have count discrepancy at most eleven and growing gains, yet only one has cofinal bounded complete depth; bounded ordered-zero displacement gives a valid stronger transfer.
+
+[[theory/g2_divergence/L4935_buffered_forward_floor_depth_obstruction/_index|L4935_buffered_forward_floor_depth_obstruction/]]: A paid repaired entrance passes an arbitrarily long complete forward J9 floor, yet one fixed-anchor family has unbounded matched source full depth while both complete input depths equal six.
+
+[[theory/g2_divergence/L4936_first_run_paid_sources/_index|L4936_first_run_paid_sources/]]: An expanding block graph pays a depth-five original exactly through delay seventeen; first-run stripping pays an original for every delay but need not preserve divergence.
+
+[[theory/g2_divergence/L4937_state_dependent_original_run_clearing/_index|L4937_state_dependent_original_run_clearing/]]: An exact run recurrence retains the integer comparison term and primitive ternary conductor; cofinal growing guards imply divergence and bounded original normalized deposits.
+
+[[theory/g2_divergence/L4938_three_clearing_full_depth_obstruction/_index|L4938_three_clearing_full_depth_obstruction/]]: A fixed input head and the unchanged stripped source preserve three carry guards and the original forward floor, while complete source depths at those cuts are unbounded.
+
+[[theory/g2_divergence/L4939_rational_clearing_depth_limits/_index|L4939_rational_clearing_depth_limits/]]: Positive shifted rational references with ternary denominator have a finite height bound, but exact exponential congruences refute a proposed sharper logarithmic estimate.
+
+[[theory/g2_divergence/L4950_p5_window_extension/_index|L4950_p5_window_extension/]]: L4950: An infinite positive P5 orbit meets every finite future window and every
+linear past window of slope below 1/(log2(3)-4/3) in all large bands.
+
+[[theory/g2_divergence/L4951_p5_factorial_separated_consumers/_index|L4951_p5_factorial_separated_consumers/]]: L4951: Exact falling-factorial counts and separated original translations give
+alternative sufficient consumers; their uniform estimates remain open.
+
+[[theory/g2_divergence/L4952_p5_prefix_transport_zero_fibre/_index|L4952_p5_prefix_transport_zero_fibre/]]: L4952: A lossless zero-fibre filter and a two-coordinate translation label
+separate all nonzero supports at band ratios at least 5/2, leaving exactly N_b N_c.
+
+[[theory/g2_divergence/L4953_p5_displacement_rigidity/_index|L4953_p5_displacement_rigidity/]]: L4953: Every P5 word has affine fixed-point parameter in [8/11,4]; this gives
+injective same-time displacement within a dyadic band, but fails for general shallow pd returns.
+
+[[theory/g2_divergence/L4954_rooted_shallow_pd_consumer/_index|L4954_rooted_shallow_pd_consumer/]]: L4954: The complete pd guard has a finite exact horizon. Uniformly bounded
+rooted third factorial moments imply L528, without a polynomial excursion premise.
+
+[[theory/g2_divergence/L4955_p5_log_valuation_potential_barrier/_index|L4955_p5_log_valuation_potential_barrier/]]: L4955: Exact ternary replenishment and binary release force every bounded-correction
+pointwise potential in the stated class to retain the elementary logarithmic coefficient.
+
+[[theory/g2_divergence/L4956_p5_first_anchor_collision_equivalence/_index|L4956_p5_first_anchor_collision_equivalence/]]: L4956: Restricting the past to the first anchor of one fixed source gives an exact
+second-factorial criterion, with no strict-weakening claim.
+
+[[theory/g2_divergence/L4957_p5_modular_matching_identities/_index|L4957_p5_modular_matching_identities/]]: L4957: Removing shared-coordinate triples before modular refinement retains
+every zero hit and gives exact binary and ternary signed recurrences.
+
+[[theory/g2_divergence/L4958_p5_matching_path_consumer/_index|L4958_p5_matching_path_consumer/]]: L4958: A uniform quadratic toll along binary/ternary matching refinements
+would give a sublinear P5 hit count; the required path estimate is open.
+
+[[theory/g2_divergence/L4959_p5_uniform_matching_path_bound/_index|L4959_p5_uniform_matching_path_bound/]]: L4959: Open existence of binary/ternary refinement paths with an absolute
+quadratic toll, retaining every original integer translation and guard.
+
+[[theory/g2_divergence/L4962_p5_selected_zero_consumer/_index|L4962_p5_selected_zero_consumer/]]: L4962: Exact selected-phase polynomials and a coarse-cut refinement
+inequality give a conditional sublinear P5 count, with uniformity open.
+
+[[theory/g2_divergence/L4963_p5_selected_block_bound/_index|L4963_p5_selected_block_bound/]]: L4963: Open quadratic allowance for an actual two- or three-ternary-digit
+block, after preserving the selected zero phase and both diagonals.
+
+[[theory/g2_divergence/L4964_p5_selected_inverse_transport/_index|L4964_p5_selected_inverse_transport/]]: L4964: A shared integral inverse branch preserves matching quotients and
+phase polynomials but changes real intervals, windows and moduli.
 
 [[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539_chain_suffix_visit_cap/]]: L539 (the chain-suffix visit cap): on its exact L330/L341(vi)
 import cone, the recorded chain probe caps the short-gap spray
@@ -395,6 +1797,50 @@ density, and there the future reciprocal sum is O(1/z_u) and the real
 shadow error is bounded. With a depth ceiling this splits SAT into
 g=0 and g>0; no orbit is excluded.
 
+[[theory/g2_divergence/L8773_bounded_counter_residual_merger/_index|L8773_bounded_counter_residual_merger/]]: An actual-integer residual lattice and a reset word remove the need for a lower bound on the ternary slope counter.
+
+[[theory/g2_divergence/L8774_lossless_odd_spine_graph/_index|L8774_lossless_odd_spine_graph/]]: Keeping every inverse even port preserves the ordinary Collatz graph and derives a depth bound from a core bound.
+
+[[theory/g2_divergence/L8775_h2_bounded_core_contours/_index|L8775_h2_bounded_core_contours/]]: The complete future-depth envelope forces a forward exit from every fixed core bound; inverse contour bounds then give finite components.
+
+[[theory/g2_divergence/L8776_guarded_n7_original_descent/_index|L8776_guarded_n7_original_descent/]]: One fixed 57-step literal word pays the original odd-part order on an infinite ternary congruence class.
+
+[[theory/g2_divergence/L8777_uniform_core_excursion_lower_bound/_index|L8777_uniform_core_excursion_lower_bound/]]: A closed 23-vertex contour in the family 8^N-5 forces every cheaper grand-orbit connection to exceed twelve times the original core minus two.
+
+[[theory/g2_divergence/L8778_inverse_source_cylinder_cover/_index|L8778_inverse_source_cylinder_cover/]]: Finite ternary source cylinders describe literal inverse contractions with exact precision bounds.
+
+[[theory/g2_divergence/L8779_inverse_peak_ratio_holes/_index|L8779_inverse_peak_ratio_holes/]]: No fixed multiplicative core excursion bound covers inverse descent at all ordinary sources.
+
+[[theory/g2_divergence/L8780_infinitely_many_inverse_price_minima/_index|L8780_infinitely_many_inverse_price_minima/]]: Every fixed proper price has infinitely many positive-depth inverse minima.
+
+[[theory/g2_divergence/L8781_mersenne_pair_strip_obstructions/_index|L8781_mersenne_pair_strip_obstructions/]]: Uniform centered residual bounds fail on positive Mersenne pairs; bounded negative cycles give a separate control.
+
+[[theory/g2_divergence/L8782_mixed_source_cylinder_descent/_index|L8782_mixed_source_cylinder_descent/]]: Exact binary and ternary source guards carry later joins to positive smaller-core ordinary sources.
+
+[[theory/g2_divergence/L8783_mixed_shadow_exponent_cover/_index|L8783_mixed_shadow_exponent_cover/]]: A finite family of checked mixed paths pays the original core on specified shadow exponent classes.
+
+[[theory/g2_divergence/L8784_shadow_original_price_accounting/_index|L8784_shadow_original_price_accounting/]]: Local inverse contractions can undo earlier growth; later departures retain their original excursion cost.
+
+[[theory/g2_divergence/L8785_guarded_signed_edit_height_consumer/_index|L8785_guarded_signed_edit_height_consumer/]]: Guarded signed zero edits transfer complete H2 envelopes; finite positive edit charge supplies literal divergence.
+
+[[theory/g2_divergence/L8786_bounded_odd_lag_h2_loss/_index|L8786_bounded_odd_lag_h2_loss/]]: An expanding formal H2 word becomes H1 under odd-clock lag at most one when deep runs merge.
+
+[[theory/g2_divergence/L8787_formal_growth_infinite_edit_charge/_index|L8787_formal_growth_infinite_edit_charge/]]: A formal zero-insertion pair has growing multipliers and bounded depth but infinite output height charge.
+
+[[theory/g2_divergence/L8788_paid_pure_insertion_deadline/_index|L8788_paid_pure_insertion_deadline/]]: Exact integer mismatch deadlines constrain paid pure insertions by the original input's maximal height.
+
+[[theory/g2_divergence/L8789_shallow_pd_paid_height_selection/_index|L8789_shallow_pd_paid_height_selection/]]: At source 27 a genuine shallow pd cut fails factor-two height selection across every smaller positive source.
+
+[[theory/g2_divergence/L8790_formal_floor_paid_bank/_index|L8790_formal_floor_paid_bank/]]: A whole formal floor does not supply a paid bank member.
+
+[[theory/g2_divergence/L8791_paired_odd_residue_rigidity/_index|L8791_paired_odd_residue_rigidity/]]: Odd residue state does not contract the paired language.
+
+[[theory/g2_divergence/L8792_periodic_shadow_inverse_price_floor/_index|L8792_periodic_shadow_inverse_price_floor/]]: Periodic paired shadows have a positive dyadic inverse-price floor.
+
+[[theory/g2_divergence/L8793_paired_b_forward_minimum/_index|L8793_paired_b_forward_minimum/]]: The complete forward minimum of the paired B construction.
+
+[[theory/g2_divergence/L8794_joined_odd_index_drawdown/_index|L8794_joined_odd_index_drawdown/]]: A finite join can have unbounded canonical drawdown.
+
 [[theory/g2_divergence/L881_bounded_lift_bridge_cells/_index|L881_bounded_lift_bridge_cells/]]: Bounded nonzero integer lifts and bounded bridge defect force at
 least one of four parent exponents to be bounded. The proof handles
 every vanishing subsum using the imported S-unit count. It supplies
@@ -485,6 +1931,128 @@ companion has eventually constant states or affine states preserving
 odd counts up to a bounded state potential. Sparse guards do not evade
 this rigidity. A last-run-marker construction remains unprovided.
 
+[[theory/g2_divergence/L9333_pointwise_transport_variation/_index|L9333_pointwise_transport_variation/]]: A finite positive affine palette has summable logarithmic edge defects on divergent ordinary orbits; a linear output clock bounds their number by o(N^(133/143)) for unit slope ratios.
+
+[[theory/g2_divergence/L9334_completion_quantized_clock/_index|L9334_completion_quantized_clock/]]: Matching finite completion limits constructs a cofinal clock on one fixed ordinary output with offset in (-1,0]; finite slope range would give full H2 transfer.
+
+[[theory/g2_divergence/L9335_shallow_window_transport/_index|L9335_shallow_window_transport/]]: Full H2 transfers along cofinal logarithmic windows with one finite exact palette; summable edge defects give a sufficient quantitative checkpoint count.
+
+[[theory/g2_divergence/L9336_sparse_source_bank/_index|L9336_sparse_source_bank/]]: A full ternary depth envelope has an explicit finite cutoff; cofinal certified hits from one fixed finite bank force one divergent H2 output, and every proper binary prefix is originally paid.
+
+[[theory/g2_divergence/L9337_paid_merger_cylinder/_index|L9337_paid_merger_cylinder/]]: One actual hit of a specified affine cylinder by an original binary prefix transfers the entire divergent H2 future; occurrence of such a hit remains unproved.
+
+[[theory/g2_divergence/L9338_two_pump_reset_exclusion/_index|L9338_two_pump_reset_exclusion/]]: Endpoint integrality and an effective logarithmic bound reduce both orders of the 110 and 10 repeated blocks to finite exact boxes, excluding a specified y=x-1 reset.
+
+[[theory/g2_divergence/L9339_descent_reset_classification/_index|L9339_descent_reset_classification/]]: A reset with two input halvings and an output descent followed by repeated 110 and 10 blocks has exactly one positive integral realization.
+
+[[theory/g2_divergence/L9340_future_floor_clock/_index|L9340_future_floor_clock/]]: The quantitative orbit census gives an upper reciprocal tail in terms of the future minimum, and hence a lower clock cost for changing unit labels.
+
+[[theory/g2_divergence/L9341_biased_pair_merger_bound/_index|L9341_biased_pair_merger_bound/]]: A predictable thinning of one input parity sequence bounds merger probability for a random two-adic half-source pair, with no individual ordinary-source conclusion.
+
+[[theory/g2_divergence/L9342_late_original_merger/_index|L9342_late_original_merger/]]: A fixed ordinary half-prefix pair merges at clocks 7607 and 7606; a literal 713/712-letter certificate gives a conditional gate for arbitrary original prices.
+
+[[theory/g2_divergence/L9343_postbit_defect_growth/_index|L9343_postbit_defect_growth/]]: An actual paid pair has gap four followed by a gap proportional to its state; fixed monomial normalizations cannot make all these ordinary GE return edges decrease.
+
+[[theory/g2_divergence/L9344_finite_postbit_ge_words/_index|L9344_finite_postbit_ge_words/]]: Every finite GE word starting with 1110110 occurs after an odd prehistory of an ordinary source of fixed odd part 61; the chosen original changes with the word.
+
+[[theory/g2_divergence/L9345_growing_paid_ge_return/_index|L9345_growing_paid_ge_return/]]: The actual state y=3x+2 merges inside either GE block and grows over two blocks; short original-source bridges realize this return beyond the bit boundary for infinitely many exponents of every odd part.
+
+[[theory/g2_divergence/L9346_aligned_constant_block_gap/_index|L9346_aligned_constant_block_gap/]]: A rational anchor and two unequal period multipliers bound the actual input-output gap away from zero at every depth of a constant 1110110 episode.
+
+[[theory/g2_divergence/L9347_binary_shadow_span/_index|L9347_binary_shadow_span/]]: The two switch equations force error span at least 2/(p+q), which is wider than 1/p; this is an obstruction to a proposed critical-width restriction, not an ordinary-source exclusion.
+
+[[theory/g2_divergence/L9348_common_future_minimum_conditions/_index|L9348_common_future_minimum_conditions/]]: Original-price descent excludes even sources, depth one, odd parts divisible by three and one immediate source-pair merger residue; these conditions do not characterize a global minimum.
+
+[[theory/g2_divergence/L9349_ge_repetition_index_bound/_index|L9349_ge_repetition_index_bound/]]: Equal past and future GE factors give joint 243- and 128-divisibility, but the growth index cancels the apparent gain over the one-sided complexity bound.
+
+[[theory/g2_divergence/L9350_polynomial_transport_critical_point/_index|L9350_polynomial_transport_critical_point/]]: A rational critical point with negative two-adic valuation acquires one further denominator bit per output step under exact affine word transport, ruling out a finite transported polynomial family.
+
+[[theory/g2_divergence/L9351_ge_two_arc_equivalence/_index|L9351_ge_two_arc_equivalence/]]: Positive ordinary infinite GE paths are equivalent to confinement of a positive geometric progression in two explicit arcs; arbitrary binary labels still have formal real shadows in those arcs.
+
+[[theory/g2_divergence/L9383_sublinear_odd_count_loss/_index|L9383_sublinear_odd_count_loss/]]: An ordinary positive divergent orbit transfers divergence to a positive output whose odd-count deficit is sublinear along a cofinal subsequence.
+
+[[theory/g2_divergence/L9384_bounded_zero_displacement/_index|L9384_bounded_zero_displacement/]]: An eventual ordered matching of parity zeros with bounded displacement controls the entire depth envelope and the odd-count level.
+
+[[theory/g2_divergence/L9385_sparse_odd_deletion/_index|L9385_sparse_odd_deletion/]]: Eventual parity domination controls all future depths; a cofinally sublinear deletion count then transfers divergence.
+
+[[theory/g2_divergence/L9386_formal_bounded_level_depth_separation/_index|L9386_formal_bounded_level_depth_separation/]]: Two word-complete expanding parity tapes have level difference in {0,1}, shallow source envelope returns and output envelope tending to infinity.
+
+[[theory/g2_divergence/L9387_short_insertion_amplitude_transport/_index|L9387_short_insertion_amplitude_transport/]]: A local bound on inserted odd runs controls the whole depth envelope; a cofinal amplitude comparison transfers ordinary divergence.
+
+[[theory/g2_divergence/L9388_fixed_gauge_return_reset/_index|L9388_fixed_gauge_return_reset/]]: A moving positive cone forces cofinal exact poles, and bounded short-insertion strip returns, to revisit bounded levels.
+
+[[theory/g2_divergence/L9389_paid_finite_pole_renewal/_index|L9389_paid_finite_pole_renewal/]]: Two exact ordinary parameter cylinders return a fixed gauge to its pole; one proper non-ancestor output makes a level-raising return before original descent.
+
+[[theory/g2_divergence/L9390_expanding_pole_grammar/_index|L9390_expanding_pole_grammar/]]: Two exact expanding pole branches admit a fixed positive nineteen-block path with a zero extension after seed exhaustion; infinite ordinary completion remains open.
+
+[[theory/g2_divergence/L9391_integer_return_code_complexity/_index|L9391_integer_return_code_complexity/]]: Equal return-code windows force integer separation; positive completion of the two expanding branches has complexity at least 19/(13 log2 3-20) times the window length.
+
+[[theory/g2_divergence/L9392_cofinal_free_extensions_without_completion/_index|L9392_cofinal_free_extensions_without_completion/]]: A negative rational cycle in the expanding pole grammar has cofinally many zero extension digits but no stabilization of its least positive finite seeds.
+
+[[theory/g2_divergence/L9393_valuation_potential_obstruction/_index|L9393_valuation_potential_obstruction/]]: One positive paid no-descent prefix contains a strictly growing counter step with unchanged binary and ternary valuations, defeating every height-plus-valuation potential on the full guarded graph.
+
+[[theory/g2_divergence/L9394_bernoulli_gauge_seven_drift/_index|L9394_bernoulli_gauge_seven_drift/]]: Independent biased input bits force positive linear level drift in the fixed gauge-seven formal chain; no assertion is made about a selected ordinary integer.
+
+[[theory/g2_divergence/L9395_end_insertion_depth_transport/_index|L9395_end_insertion_depth_transport/]]: An eventual bound on the distance of each inserted odd clock from either end of its output run implies a sharp additive full-depth comparison.
+
+[[theory/g2_divergence/L9396_paid_entry_and_adjacent_reset/_index|L9396_paid_entry_and_adjacent_reset/]]: Every hypothetical least divergent H2 source has a proper two-strip entry, while the adjacent output has an exact merger-or-reset after its initial odd run.
+
+[[theory/g2_divergence/L9397_native_carry_reset_bursts/_index|L9397_native_carry_reset_bursts/]]: The adjacent-output reset has a signed 7,10,5 carry cycle, yielding ordinary no-descent prefixes with arbitrarily deep middle insertions at full original cost.
+
+[[theory/g2_divergence/L9398_signed_carry_repayment/_index|L9398_signed_carry_repayment/]]: Integral carry returns at negative level have an exact output-deposit divisibility condition and a length cost; a fixed paid adjacent pair realizes repayment beyond its initial bit length.
+
+[[theory/g2_divergence/L9399_fixed_payment_phase_replenishment/_index|L9399_fixed_payment_phase_replenishment/]]: The single payment m=n-2 has a finite phase entry and an exact guarded seven-clock renewal; one ordinary source replenishes binary reserve after its original bit length.
+
+[[theory/g2_divergence/L9400_binary_macro_ordinary_exclusion/_index|L9400_binary_macro_ordinary_exclusion/]]: Open exclusion of positive ordinary shortcut orbits whose parity tape is an infinite concatenation of 1101110 and 1110110.
+
+[[theory/g2_divergence/L9401_finite_agreement_depth_certificate/_index|L9401_finite_agreement_depth_certificate/]]: A common even endpoint and its height bound control the entire output future; cofinal joint certificates transfer divergent H2.
+
+[[theory/g2_divergence/L9402_fixed_prefix_certificate_price/_index|L9402_fixed_prefix_certificate_price/]]: On a fixed ordinary prefix ray, the original-floor and terminal-height costs bound every nonmerged lift that can pay a common-window certificate.
+
+[[theory/g2_divergence/L9403_binary_macro_filter_width/_index|L9403_binary_macro_filter_width/]]: For the 243/128 binary-tail shadow and its coset normalization, every integer filter preserving the rational power has torus width at least 2/243.
+
+[[theory/g2_divergence/L9404_subexponential_amplitude_criterion/_index|L9404_subexponential_amplitude_criterion/]]: The monotone shifted amplitude has polynomial growth on a divergent positive orbit and positive exponential rate on an eventually periodic one.
+
+[[theory/g2_divergence/L9405_binary_macro_ceiling_dictionary/_index|L9405_binary_macro_ceiling_dictionary/]]: The 243/128 ceiling recurrence retains the ordinary coset, full-depth consequence and exact two-sided real shadow of an infinite binary macro source.
+
+[[theory/g2_divergence/L9406_nonpositive_level_amplitude_trap/_index|L9406_nonpositive_level_amplitude_trap/]]: An integer parity slack traps relative amplitude until positive-level exit, but neither capture coverage nor control after exit follows.
+
+[[theory/g2_divergence/L9407_direct_finite_depth_audit/_index|L9407_direct_finite_depth_audit/]]: Exact finite run scores and a terminal cube bound control the whole future without source parity agreement.
+
+[[theory/g2_divergence/L9408_paid_capture_amplitude_bound/_index|L9408_paid_capture_amplitude_bound/]]: Refuted by an unchanged ordinary adjacent pair that captures at clock 23 and exceeds amplitude two at 114 before its first original descent at 119.
+
+[[theory/g2_divergence/L9409_unbounded_paid_capture_leakage/_index|L9409_unbounded_paid_capture_leakage/]]: An explicit ordinary adjacent-pair family captures at clock 23 and reaches relative amplitude greater than a fixed positive power of its original before descent.
+
+[[theory/g2_divergence/L9433_ternary_refinement_character_law/_index|L9433_ternary_refinement_character_law/]]: Exact two-refinement correlations, a product digit law and an eight-over-twenty-seven bound for three successive digit annihilators.
+
+[[theory/g2_divergence/L9434_quantitative_pd_refinement_banks/_index|L9434_quantitative_pd_refinement_banks/]]: A computable span and four adjacent refinements give full digit parity rank near every sufficiently late shallow pd endpoint without finite deposits.
+
+[[theory/g2_divergence/L9435_source_preserving_digit_completion/_index|L9435_source_preserving_digit_completion/]]: An odd digit minor corrects a prescribed original source with exact full content and critical height; free targets reconstruct the ordinary prefix lattice after the source charge.
+
+[[theory/g2_divergence/L9436_fixed_refinement_near_return_obstruction/_index|L9436_fixed_refinement_near_return_obstruction/]]: At fixed refinement and limiting ratio, two-row rotation near-returns make the simultaneous three-digit annihilator mass tend to one.
+
+[[theory/g2_divergence/L9437_cofinal_pd_bank_schemas/_index|L9437_cofinal_pd_bank_schemas/]]: A minimal limiting phase-and-mask system supplies cofinal finite interpolation schemas at fixed refinement, with uncontrolled span and complete source price.
+
+[[theory/g2_divergence/L9438_past_block_valuation_identity/_index|L9438_past_block_valuation_identity/]]: For the 10/110 block class, an original endpoint difference has exactly one plus the common suffix odd depth as its odd-prime valuation.
+
+[[theory/g2_divergence/L9439_binary_integer_multiset_separation/_index|L9439_binary_integer_multiset_separation/]]: An infinite integral binary recurrence separates every k-multiset of states for k below its denominator, yielding a finite lower bound on the original source.
+
+[[theory/g2_divergence/L9440_sourceful_binary_first_carries/_index|L9440_sourceful_binary_first_carries/]]: Literal positive shortcut macro histories exhibit sourceful equal-mass zero relations with a nonzero next defect, including a fixed witness with every coefficient below 128.
+
+[[theory/g2_divergence/L9441_equal_mass_source_factor_cost/_index|L9441_equal_mass_source_factor_cost/]]: A nonzero integral polynomial with roots 1 and P/Q has positive coefficient mass at least P+Q, sharply.
+
+[[theory/g2_divergence/L9442_binary_strict_order_preservation/_index|L9442_binary_strict_order_preservation/]]: For state sums in one conductor class, a nonzero equal-mass difference preserves its sign at budget below P; this propagates zeros backwards but not forwards.
+
+[[theory/g2_divergence/L9443_bounded_box_source_injectivity/_index|L9443_bounded_box_source_injectivity/]]: Evaluation at P/Q is injective on integer coefficient boxes of radius B with 2B<Q; a local source-null correction has an explicit mass cost.
+
+[[theory/g2_divergence/L9444_integral_kernel_forcing/_index|L9444_integral_kernel_forcing/]]: An image-divisibility and lattice-volume inequality forces an initial state row into the defect row space; binary Hankel windows admit a bordered-sign determinant bound.
+
+[[theory/g2_divergence/L9445_binary_finite_source_exclusion/_index|L9445_binary_finite_source_exclusion/]]: No integer binary trajectory 128y'=243y-115s with 2<=y0<=2^2000 survives 30001 steps; long Hankel gaps replace a small-coefficient propagation assumption.
+
+[[theory/g2_divergence/L9446_affine_ternary_pair_agreement/_index|L9446_affine_ternary_pair_agreement/]]: Distinct integral dilations have three-digit parity agreement at most eight over twenty-seven, uniformly in both affine offsets.
+
+[[theory/g2_divergence/L9447_rotation_charged_sparse_occupancy/_index|L9447_rotation_charged_sparse_occupancy/]]: A computable closest-return budget controls three successive refinement annihilators for every character of support at most two.
+
 [[theory/g2_divergence/L949_integral_defect_position_quotient/_index|L949_integral_defect_position_quotient/]]: L949: a single defect in an exact rational prefix has a complete
 integral parameter lattice with an explicit section. A triangular
 correction transports a supplied selector, with its full height cost.
@@ -540,6 +2108,35 @@ actual-degree allowance, while a larger slice of the same literal
 source has a short full span. A second prefix admits directly paid
 normal-degree outputs. These are finite controls, not forced-line cases.
 
+[[theory/g2_divergence/L980_divergent_occupation_exponent/_index|L980_divergent_occupation_exponent/]]: L980 (divergent occupation exponent): a divergent positive shortcut
+orbit has at most C* V^(1-eta*) values at most V, for every V, where
+eta* = 1 - H(log_3 2) = 0.0500444... and C* = 9.0222...; hence at
+most 10 V^(19/20), every L+1 consecutive values reach
+((L+1)/10)^(20/19), and sum_t 1/x_t < 171. An iterated Garcia-Tal
+collision step with an exact parity-class count; no threshold.
+Proved; map: T.
+
+[[theory/g2_divergence/L982_growth_exponent_odd_density/_index|L982_growth_exponent_odd_density/]]: L982 (growth exponent and odd density): on every positive shortcut
+orbit the growth exponent gamma = limsup (log x_t)/t and the upper odd
+density delta-bar satisfy delta-bar log 3 - log 2 <= gamma <=
+delta-bar log(3/2). Hence gamma = log(3/2) exactly when delta-bar = 1,
+an explicit ceiling on either is an explicit ceiling on the other, and
+delta-bar > log_3 2 forces divergence. Elementary; proved; map: T.
+
+[[theory/g2_divergence/L983_superlogarithmic_even_step_floor/_index|L983_superlogarithmic_even_step_floor/]]: L983 (superlogarithmic even-step floor): on every positive shortcut
+orbit, for every J and eta > 0, every late interval
+(t/(log_2 3 + eta), t] contains at least J starts of maximal odd runs,
+so the number E_t of even steps before time t satisfies
+E_t / log t -> infinity. L823's cluster law applied to an integer
+seed; ineffective. Proved; map: T.
+
+[[theory/g2_divergence/L984_no_odd_density_one_orbit/_index|L984_no_odd_density_one_orbit/]]: L984 (no odd-density-one orbit): every positive shortcut orbit has
+upper odd density below one; by L982 this is the growth ceiling
+limsup (log x_t)/t < log(3/2), the first improvement on the exponent
+of the trivial (3/2)^t ceiling. Its explicit form asks for one
+delta' > 0 for all orbits. Known: L983's superlogarithmic even-step
+floor. Open; map: T.
+
 [[theory/g2_divergence/b1/_index|b1/]]: Structural foundations of the bad set and the predecessor-pressure
 ladder: B's skeleton and floor, the parity-word calculus above it,
 and root-uniform lower bounds on backward-tree growth.
@@ -579,6 +2176,10 @@ record why the transcendence route to divergence stalls.
 [[theory/g2_divergence/kl/_index|kl/]]: The S_W/KL interlock: the full S_W package, the KL-Count
 interlock, Q(KL) routing, KL-profile transport, and the
 positive-density second basin of S_W.
+
+[[theory/g2_divergence/native_remainder/_index|native_remainder/]]: Actual integer clocks, a direct arbitrary-H2 terminal consumer, binary shadow freezing, open original-height suppliers, and scoped native payment obstructions.
+
+[[theory/g2_divergence/pole_excursions/_index|pole_excursions/]]: Guarded returns, controlled carries, endpoint rigidity, depth obstructions and conditional H2 transport.
 
 [[theory/g2_divergence/realization/_index|realization/]]: Realization barriers: windowed-subtree, shunt-ray, and level-2/3
 density barriers, and the joint involution tying one negation
@@ -955,8 +2556,8 @@ its rows hold no filed ids, the summary here is legal at framing grade
 only, and any filing that needs a staircase price at proof-chain grade
 must first mint the row as its own claim.
 
-**The open front.** The area files no open claim; its live programs ride
-open doors on its claims. The
+**The open front.** The area's live programs ride open doors on its
+claims. The
 reciprocal-sum floor lane (DIV-CLOSE) has its equivalence package
 ([[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]])
 anchoring its packing caps and occupancy criterion, its two-sided
@@ -993,19 +2594,20 @@ corner, the certified pinch band, and cofinal supercritical excursions —
 routing the face without closing it — what a composed closure still owes
 is priced on their doors.
 
-**What stands, what remains.** The area's ledger holds 141 claims
-across twelve theme lanes: 128 proved, seven open (L535--L540 and
-L545, of which nothing is proved in this tree) and six refuted as stated
-([[theory/g2_divergence/b1/L161_true_pessimal_exponent/_index|L161]], the
+**What stands, what remains.** The area's ledger holds 1079 claims, at
+its top level and across fourteen theme lanes: 1022 proved, 32 open and
+25 refuted as stated. The open rows include L535--L540 and L545, of
+which nothing is proved in this tree. The refuted rows include
+[[theory/g2_divergence/b1/L161_true_pessimal_exponent/_index|L161]], the
 four registry-defective predecessors L416--L419, each kept on the ledger with
 its refutation and qualified successor, and
 [[theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]],
 kept with its refutation and its remint
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]];
 L161's mathematical successor is
-[[theory/g2_divergence/b1/L173_canonical_pessimal_fence/_index|L173]]).
-Fourteen of them hold at tier 1 — an independent fresh-context verification
-standing — the bad-set structure and parity-word rows
+[[theory/g2_divergence/b1/L173_canonical_pessimal_fence/_index|L173]].
+Sixteen of the area's claims hold at tier 1 — an independent fresh-context
+verification standing — the bad-set structure and parity-word rows
 ([[theory/g2_divergence/b1/L9_bad_set_structure/_index|L9]] and
 [[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]]), the
 ancestry-graph structure and the odd-children rotation
@@ -1032,19 +2634,23 @@ the regular-variation capacity package
 ([[theory/g2_divergence/L585_regular_variation_capacity_package/_index|L585]],
 on its second refutation review, whose fresh-context report and grading
 record are retained under its `evidence/verify/` as
-`refutation_review_2/`), and the circle-pinning
+`refutation_review_2/`), the circle-pinning
 run-count law
 ([[theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335]];
-its graded fresh-context review of the statement as frozen on 2026-10-07 is
-retained under its `evidence/verify/` as `refutation_review_3/`),
+its graded fresh-context review of the statement as frozen on 2026-11-11 is
+retained under its `evidence/verify/` as `refutation_review_4/`),
+the sign-run rational bound
+([[theory/g2_divergence/L797_sign_run_rational_bound/_index|L797]]) and the
+complement-splice modular selection
+([[theory/g2_divergence/L798_complement_splice_modular_selection/_index|L798]]),
+each on the review and grade retained under its `evidence/verify/`,
 and one holds at tier 2 — a kernel proof with an independent, graded
 whole-statement fidelity audit and the non-author clean gate run at
 promotion — the explicit positive-density log-time theorem
 ([[theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]),
-while one hundred nineteen rows hold at tier 0: the six refuted rows
-L161, L416--L419 and L584 named above, and one hundred thirteen
-author-recorded filings. Twenty-one of the one hundred thirteen have
-not been through the verification ceremony — the earlier filings
+while 1030 rows hold at tier 0: the 25 refuted rows and 1005
+author-recorded proved rows. Some of the author-recorded rows have not
+been through the verification ceremony, among them the earlier filings
 [[theory/g2_divergence/b1/L82_sharpened_cycle_window/_index|L82]],
 [[theory/g2_divergence/gf/L174_hankel_first_order_cap/_index|L174]],
 [[theory/g2_divergence/div/L278_welded_lp_feasibility_verdict/_index|L278]],
@@ -1068,15 +2674,15 @@ the later filings
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]],
 [[theory/g2_divergence/div/L651_ks_ledger_power_saving/_index|L651]] and
 [[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]].
-Eighty-nine more are proved rows that stand author-recorded:
+Others are proved rows that stand author-recorded, among them
 L11, L15, L16, L35, L36, L40, L49, L52--L54, L56--L58, L71, L81, L83,
 L87--L89, L95--L107, L113, L130--L133, L148--L152, L156, L162--L164, L169,
 L170, L172, L173, L180, L189--L192, L235--L237, L239, L240, L268--L271,
 L313, L326, L327, L338, L343, L348, L362, L363, L432--L441, L533,
 L534, L547, L548, L557, L561 and L562, whose cards describe an independent
 review of which no report, and no grade by a grader shown distinct from the
-author, is retained, until a record is filed. The remaining three
-hold retained records that warrant no tier in force: the offset-sum
+author, is retained, until a record is filed. Others again hold
+retained records that warrant no tier in force, among them the offset-sum
 telescope
 ([[theory/g2_divergence/c1/L153_offset_sum_telescope/_index|L153]]; a
 kernel proof with a graded whole-statement fidelity audit whose tier-2
@@ -1101,16 +2707,16 @@ the word/zeta instruments; the corner's continued-fraction pins; the
 div lane's dwell, cylinder, and run-count laws; and the z lane's
 fence, lock, routing, and budget theorems. None of it closes G2':
 the divergence face of the conjecture remains open, and the area's
-honest frontier is its doors. One hundred two open doors on the
+honest frontier is its doors. Open doors on the
 live rows name the missing statements exactly — among them the H2
 pinch kill and the corridor closure (wall-owned terrain), the F3
 all-scale lock behind its (R-a)/(R-b) residuals, the DIV-CLOSE
 occupancy criterion, the D2 slow-renewal mechanism, and the
 direction gap of the DIV/CARRY working decomposition. The four
-registry-defective predecessors L416--L419 carry twelve more open
-doors — superseded copies whose live counterparts ride their
-successors L565--L568. Twenty-two walled doors carry proofs that
-their routes cannot work, and thirty-three dormant doors preserve
+registry-defective predecessors L416--L419 carry open doors of
+their own — superseded copies whose live counterparts ride their
+successors L565--L568. Walled doors carry proofs that their routes
+cannot work, and dormant doors preserve
 upgrade paths that lack a handle. A reader asking what a
 divergence proof would need reads the open doors; a reader asking
 what has been ruled out reads the walls and the no-go claims; both

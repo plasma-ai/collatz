@@ -1,0 +1,163 @@
+{
+  "search_bound": 200000000,
+  "witnesses": [
+    {
+      "source": 27310706,
+      "middle": 20483030,
+      "target": 23043410,
+      "Q2_source": 21239,
+      "Q2_target": 20935,
+      "Fplus_return": false
+    },
+    {
+      "source": 162302066,
+      "middle": 121726550,
+      "target": 136942370,
+      "Q2_source": 40395,
+      "Q2_target": 40283,
+      "Fplus_return": false
+    },
+    {
+      "source": 186549362,
+      "middle": 139912022,
+      "target": 157401026,
+      "Q2_source": 27567,
+      "Q2_target": 28063,
+      "Fplus_return": false
+    },
+    {
+      "source": 216554354,
+      "middle": 162415766,
+      "target": 182717738,
+      "Q2_source": 30839,
+      "Q2_target": 31175,
+      "Fplus_return": false
+    },
+    {
+      "source": 366221426,
+      "middle": 274666070,
+      "target": 308999330,
+      "Q2_source": 32300,
+      "Q2_target": 32652,
+      "Fplus_return": false
+    },
+    {
+      "source": 370208114,
+      "middle": 277656086,
+      "target": 312363098,
+      "Q2_source": 35244,
+      "Q2_target": 34556,
+      "Fplus_return": false
+    },
+    {
+      "source": 441016946,
+      "middle": 330762710,
+      "target": 372108050,
+      "Q2_source": 36912,
+      "Q2_target": 39176,
+      "Fplus_return": false
+    },
+    {
+      "source": 449559410,
+      "middle": 337169558,
+      "target": 379315754,
+      "Q2_source": 34876,
+      "Q2_target": 34916,
+      "Fplus_return": false
+    },
+    {
+      "source": 504344690,
+      "middle": 378258518,
+      "target": 425540834,
+      "Q2_source": 38427,
+      "Q2_target": 39755,
+      "Fplus_return": false
+    },
+    {
+      "source": 999414386,
+      "middle": 749560790,
+      "target": 843255890,
+      "Q2_source": 46463,
+      "Q2_target": 46855,
+      "Fplus_return": false
+    },
+    {
+      "source": 1011608690,
+      "middle": 758706518,
+      "target": 853544834,
+      "Q2_source": 32631,
+      "Q2_target": 33391,
+      "Fplus_return": false
+    },
+    {
+      "source": 1475333234,
+      "middle": 1106499926,
+      "target": 1244812418,
+      "Q2_source": 41000,
+      "Q2_target": 42440,
+      "Fplus_return": false
+    },
+    {
+      "source": 2942778482,
+      "middle": 2207083862,
+      "target": 2482969346,
+      "Q2_source": 70632,
+      "Q2_target": 76248,
+      "Fplus_return": false
+    },
+    {
+      "source": 2957972594,
+      "middle": 2218479446,
+      "target": 2495789378,
+      "Q2_source": 38772,
+      "Q2_target": 47444,
+      "Fplus_return": false
+    },
+    {
+      "source": 3042742130,
+      "middle": 2282056598,
+      "target": 2567313674,
+      "Q2_source": 66064,
+      "Q2_target": 60632,
+      "Fplus_return": false
+    },
+    {
+      "source": 4025704562,
+      "middle": 3019278422,
+      "target": 3396688226,
+      "Q2_source": 54584,
+      "Q2_target": 57872,
+      "Fplus_return": false
+    },
+    {
+      "source": 4062455666,
+      "middle": 3046841750,
+      "target": 3427696970,
+      "Q2_source": 44284,
+      "Q2_target": 42836,
+      "Fplus_return": false
+    },
+    {
+      "source": 5855559026,
+      "middle": 4391669270,
+      "target": 4940627930,
+      "Q2_source": 67900,
+      "Q2_target": 74940,
+      "Fplus_return": false
+    },
+    {
+      "source": 6033267314,
+      "middle": 4524950486,
+      "target": 5090569298,
+      "Q2_source": 66836,
+      "Q2_target": 68004,
+      "Fplus_return": false
+    }
+  ],
+  "reported_search_counts": {
+    "tested": 400000000,
+    "eligible": 13151168,
+    "F0_hits": 19,
+    "found": false
+  }
+}

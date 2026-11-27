@@ -1,0 +1,228 @@
+{
+  "T1": {
+    "m": 3,
+    "c": 1,
+    "states": [
+      1
+    ],
+    "word": [
+      2
+    ],
+    "support": [
+      2,
+      3
+    ],
+    "candidate_block_words": 0,
+    "accepted_blocks": 0,
+    "rejected_support": []
+  },
+  "M5": {
+    "m": 3,
+    "c": -1,
+    "states": [
+      5,
+      7
+    ],
+    "word": [
+      1,
+      2
+    ],
+    "support": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "candidate_block_words": 2,
+    "accepted_blocks": 2,
+    "rejected_support": []
+  },
+  "M17": {
+    "m": 3,
+    "c": -1,
+    "states": [
+      17,
+      25,
+      37,
+      55,
+      41,
+      61,
+      91
+    ],
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      4
+    ],
+    "support": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      37,
+      41,
+      61
+    ],
+    "candidate_block_words": 1151,
+    "accepted_blocks": 42,
+    "rejected_support": []
+  },
+  "F1": {
+    "m": 5,
+    "c": 1,
+    "states": [
+      1,
+      3
+    ],
+    "word": [
+      1,
+      4
+    ],
+    "support": [
+      2,
+      3,
+      5
+    ],
+    "candidate_block_words": 2,
+    "accepted_blocks": 2,
+    "rejected_support": []
+  },
+  "F13": {
+    "m": 5,
+    "c": 1,
+    "states": [
+      13,
+      33,
+      83
+    ],
+    "word": [
+      1,
+      1,
+      5
+    ],
+    "support": [
+      2,
+      3,
+      5,
+      11,
+      13,
+      83
+    ],
+    "candidate_block_words": 14,
+    "accepted_blocks": 6,
+    "rejected_support": [
+      {
+        "phase": 1,
+        "length": 2,
+        "new": [
+          4,
+          2
+        ],
+        "states": [
+          99,
+          31,
+          39
+        ]
+      }
+    ]
+  },
+  "F17": {
+    "m": 5,
+    "c": 1,
+    "states": [
+      17,
+      43,
+      27
+    ],
+    "word": [
+      1,
+      3,
+      3
+    ],
+    "support": [
+      2,
+      3,
+      5,
+      17,
+      43
+    ],
+    "candidate_block_words": 14,
+    "accepted_blocks": 6,
+    "rejected_support": []
+  },
+  "O47": {
+    "m": 3,
+    "c": 47,
+    "states": [
+      65,
+      121,
+      205,
+      331
+    ],
+    "word": [
+      1,
+      1,
+      1,
+      4
+    ],
+    "support": [
+      2,
+      3,
+      5,
+      11,
+      13,
+      41,
+      331
+    ],
+    "candidate_block_words": 45,
+    "accepted_blocks": 12,
+    "rejected_support": [
+      {
+        "phase": 2,
+        "length": 2,
+        "new": [
+          2,
+          3
+        ],
+        "states": [
+          287,
+          227,
+          91
+        ]
+      },
+      {
+        "phase": 2,
+        "length": 2,
+        "new": [
+          3,
+          2
+        ],
+        "states": [
+          451,
+          175,
+          143
+        ]
+      },
+      {
+        "phase": 2,
+        "length": 2,
+        "new": [
+          4,
+          1
+        ],
+        "states": [
+          779,
+          149,
+          247
+        ]
+      }
+    ]
+  }
+}

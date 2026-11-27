@@ -1,0 +1,11 @@
+path	blob_bytes	extracted_bytes	kind	kept_lines	role	note
+wiki/theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index.md	17574	4577	excerpt	1,15-78,84-85,154-162	claim statement	excerpt: front-matter delimiters, the statement field, and the scope paragraph "What this claim does NOT assert."; every other front-matter field and every other body paragraph, section and link is cut
+wiki/theory/g2_divergence/div/L329_inblock_dwell_rigidity/_proof.md	11862	11862	verbatim	all	proof	verbatim
+wiki/theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/_index.md	1484	979	excerpt	1-20,29-33	evidence index	excerpt: lines 21-28 cut (the verify/ link line, which recounts earlier verification records, and the blank line after it)
+wiki/theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/main.py	10568	10568	verbatim	all	evidence code	verbatim
+tools/core/harness.py	3382	3382	verbatim	all	code input	verbatim; defines Checker and evidence_parser, imported by evidence/main.py
+tools/core/maps.py	4217	4217	verbatim	all	code input	verbatim; defines syr_step, imported by evidence/main.py
+tools/core/dyadic.py	2313	2313	verbatim	all	code input	verbatim; defines v2, imported by maps.py
+wiki/theory/g2_divergence/div/L325_divclose_equivalence_package/_index.md	28215	2031	excerpt	1,15-47,54	cited row statement	excerpt: front-matter delimiters and the statement field only
+wiki/theory/wall/strips/L320_pinch_width_classification/_index.md	9171	2238	excerpt	1,16-52,58	cited row statement	excerpt: front-matter delimiters and the statement field only
+wiki/standing.md	825704	372	excerpt	17-18,315,320	cited row standing	excerpt: the table header and the rows of L320 and L325 only

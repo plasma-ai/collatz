@@ -20,9 +20,7 @@ What this checks
    orbit end); unit closure is also checked pointwise. Mirror: landing
    class 2 (mod 3) under Cm.
 5. Unit reduction (e): for every 3-multiple n in range, membership of
-   n agrees with membership of the unit 3 oddpart(n) +- 1 (per map);
-   and on the checked ranges Units-membership and full membership
-   agree with the equivalence's two sides.
+   n agrees with membership of the unit 3 oddpart(n) +- 1 (per map).
 6. Mirror mixedness: the cousin cycles of 5 and 17 are verified as
    cycles, and the non-member count in range is positive -- the
    identity legs above run on a genuinely proper Anc_Cm(1).

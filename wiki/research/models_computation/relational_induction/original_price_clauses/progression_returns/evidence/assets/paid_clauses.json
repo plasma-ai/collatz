@@ -1,0 +1,443 @@
+{
+  "first_clock_residuals": [
+    {
+      "n": 1819,
+      "m": 1775,
+      "i": 57,
+      "j": 11,
+      "v": 5690,
+      "F": "OOEOOOOOOOOOOOEOEEOOOOOOEOOOEEOEOEOEOOEOEEOEOOEOOEEEEOOEO",
+      "G": "OOOOEOOOOEE",
+      "later_simple": {
+        "n": 1819,
+        "m": 1067,
+        "i": 61,
+        "j": 0,
+        "v": 1067,
+        "F": "OOEOOOOOOOOOOOEOEEOOOOOOEOOOEEOEOEOEOOEOEEOEOOEOOEEEEOOEOEOEE",
+        "G": ""
+      }
+    },
+    {
+      "n": 3175,
+      "m": 2543,
+      "i": 26,
+      "j": 13,
+      "v": 6113,
+      "F": "OOOEOOOOEOOOOOOOOEEOEEEEEO",
+      "G": "OOOOEOOOEOOEE",
+      "later_simple": {
+        "n": 3175,
+        "m": 2449,
+        "i": 40,
+        "j": 0,
+        "v": 2449,
+        "F": "OOOEOOOOEOOOOOOOOEEOEEEEEOOEOEOOOOEOOEEE",
+        "G": ""
+      }
+    },
+    {
+      "n": 15519,
+      "m": 13983,
+      "i": 37,
+      "j": 21,
+      "v": 861131,
+      "F": "OOOOOEOOOOEOEOOOOOOOOEEOEEEEOOOOOOOEO",
+      "G": "OOOOOEOOOEOOOOOOOOOEE",
+      "later_simple": {
+        "n": 15519,
+        "m": 12772,
+        "i": 51,
+        "j": 0,
+        "v": 12772,
+        "F": "OOOOOEOOOOEOEOOOOOOOOEEOEEEEOOOOOOOEOOOEOEEEOEEOEEE",
+        "G": ""
+      }
+    },
+    {
+      "n": 22687,
+      "m": 21535,
+      "i": 22,
+      "j": 14,
+      "v": 77618,
+      "F": "OOOOOEOOOOOOOEOEEEEOEO",
+      "G": "OOOOOEOEOOOOEE",
+      "later_simple": {
+        "n": 22687,
+        "m": 16373,
+        "i": 29,
+        "j": 0,
+        "v": 16373,
+        "F": "OOOOOEOOOOOOOEOEEEEOEOEOEOOEE",
+        "G": ""
+      }
+    },
+    {
+      "n": 28519,
+      "m": 27071,
+      "i": 25,
+      "j": 17,
+      "v": 109766,
+      "F": "OOOEOOOOOOOOOOEOOEEEOEEEO",
+      "G": "OOOOOOEOOOEOEOOEE",
+      "later_simple": {
+        "n": 28519,
+        "m": 20581,
+        "i": 30,
+        "j": 1,
+        "v": 30872,
+        "F": "OOOEOOOOOOOOOOEOOEEEOEEEOEOOEE",
+        "G": "O"
+      }
+    },
+    {
+      "n": 29935,
+      "m": 28415,
+      "i": 27,
+      "j": 19,
+      "v": 777701,
+      "F": "OOOOEOOOOOOOOOOOEOOEEEEOOEO",
+      "G": "OOOOOOOOEOOOEOOOOEE",
+      "later_simple": {
+        "n": 29935,
+        "m": 20786,
+        "i": 56,
+        "j": 0,
+        "v": 20786,
+        "F": "OOOOEOOOOOOOOOOOEOOEEEEOOEOOEEEOOEOOOOEEOOOEOEEOOEOOEEEE",
+        "G": ""
+      }
+    },
+    {
+      "n": 41919,
+      "m": 28327,
+      "i": 26,
+      "j": 8,
+      "v": 80669,
+      "F": "OOOOOOEOOEOOOOEOEOEOEEOOEE",
+      "G": "OOOEOOEO",
+      "later_simple": {
+        "n": 41919,
+        "m": 30251,
+        "i": 29,
+        "j": 0,
+        "v": 30251,
+        "F": "OOOOOOEOOEOOOOEOEOEOEEOOEEOEE",
+        "G": ""
+      }
+    },
+    {
+      "n": 42855,
+      "m": 40679,
+      "i": 20,
+      "j": 12,
+      "v": 65162,
+      "F": "OOOEOOOOOOOEOOEEEEEO",
+      "G": "OOOEOOOEOOEE",
+      "later_simple": {
+        "n": 42855,
+        "m": 32581,
+        "i": 21,
+        "j": 0,
+        "v": 32581,
+        "F": "OOOEOOOOOOOEOOEEEEEOE",
+        "G": ""
+      }
+    },
+    {
+      "n": 57391,
+      "m": 53743,
+      "i": 16,
+      "j": 27,
+      "v": 155135,
+      "F": "OOOOEOEOOEOOOOEE",
+      "G": "OOOOEOOOEOOOOOOEOEEEOEEOOEO",
+      "later_simple": {
+        "n": 57391,
+        "m": 51711,
+        "i": 27,
+        "j": 11,
+        "v": 1490987,
+        "F": "OOOOEOEOOEOOOOEEOOOOOOOOOEE",
+        "G": "OOOOOOOOOEO"
+      }
+    }
+  ],
+  "capped_search_misses": [
+    {
+      "n": 1567,
+      "m": 1055,
+      "i": 7,
+      "j": 73,
+      "v": 8930,
+      "F": "OOOOOEO",
+      "G": "OOOOOEOEOOOOOOEOOEOEOOOEEOEEEOOOOEOOOOOEOOOEOOOEEOEOEEOOOEOOOOEEEEOOOOOEE"
+    },
+    {
+      "n": 46015,
+      "m": 44783,
+      "i": 0,
+      "j": 38,
+      "v": 46015,
+      "F": "",
+      "G": "OOOOEOOOOEEOOOOEOOEOOOOEOOOEEOOEEEOEEE"
+    },
+    {
+      "n": 54399,
+      "m": 44671,
+      "i": 1,
+      "j": 34,
+      "v": 81599,
+      "F": "O",
+      "G": "OOOOOOOEOOOOOOEOEOOOEEOOEEEOOOEEEE"
+    },
+    {
+      "n": 64287,
+      "m": 45055,
+      "i": 7,
+      "j": 100,
+      "v": 366140,
+      "F": "OOOOOEO",
+      "G": "OOOOOOOOOOOOEOEEOEOEOOEOEOOEOOOOOEOEOEOOEEOOEEOEOEOOOOOOOOEEOEOEOOOOEOOOEEOOEEEOEOOOEEOEOEOEOOOOOOEE"
+    }
+  ],
+  "price_repairs": [
+    {
+      "base": {
+        "a": 239,
+        "r": 8,
+        "j": 2,
+        "branch": "EE",
+        "w": 21794781,
+        "n": 5877953775,
+        "m": 5579463935,
+        "u": 35748889535,
+        "z": 558576399,
+        "helper": 5958148255,
+        "paid": false,
+        "alpha": "531441/524288",
+        "beta": "177665/524288",
+        "F": "OOOOEOOOOOOOOOOOEEOEOOEOEEEEOOEO",
+        "G": "OOOOOEOOOOOEE",
+        "terminal": 42947106491,
+        "first_native_min": 8816930663,
+        "hard": true,
+        "mixed_signature_defect": 17
+      },
+      "repair": {
+        "m": 3821831132,
+        "F": "OOOOEOOOOOOOOOOOEEOEOOEOEEEEOOEOOOEOOEEOOEEEE",
+        "G": "",
+        "i": 45,
+        "j": 0,
+        "alpha": "22876792454961/35184372088832",
+        "beta": "38440479690049/35184372088832",
+        "period": 35184372088832,
+        "incoming_increment": 22876792454961,
+        "all_source_above_n": false,
+        "paid_on_entire_progression": true
+      }
+    },
+    {
+      "base": {
+        "a": 239,
+        "r": 6,
+        "j": 2,
+        "branch": "EO",
+        "w": 25472919,
+        "n": 1717482735,
+        "m": 1630266815,
+        "u": 13927318463,
+        "z": 217614351,
+        "helper": 2321219743,
+        "paid": false,
+        "alpha": "177147/131072",
+        "beta": "97451/131072",
+        "F": "OOOOEOOOOOOOOOEOOEOOEOEEEEOOEO",
+        "G": "OOOOOEOOOOOEE",
+        "terminal": 16731653402,
+        "first_native_min": 2576224103,
+        "hard": true,
+        "mixed_signature_defect": 5
+      },
+      "repair": {
+        "m": 1176444380,
+        "F": "OOOOEOOOOOOOOOEOOEOOEOEEEEOOEOEOEEOEE",
+        "G": "",
+        "i": 37,
+        "j": 0,
+        "alpha": "94143178827/137438953472",
+        "beta": "151825835515/137438953472",
+        "period": 137438953472,
+        "incoming_increment": 94143178827,
+        "all_source_above_n": false,
+        "paid_on_entire_progression": true
+      }
+    },
+    {
+      "base": {
+        "a": 239,
+        "r": 12,
+        "j": 2,
+        "branch": "EE",
+        "w": 120692685,
+        "n": 520804332783,
+        "m": 494357237759,
+        "u": 16035260302271,
+        "z": 250550942223,
+        "helper": 2672543383711,
+        "paid": false,
+        "alpha": "43046721/8388608",
+        "beta": "44209745/8388608",
+        "F": "OOOOEOOOOOOOOOOOOOOOEEOEOOEOEEEEOOEO",
+        "G": "OOOOOEOOOOOEE",
+        "terminal": 19264039827248,
+        "first_native_min": 781206499175,
+        "hard": true,
+        "mixed_signature_defect": 0
+      },
+      "repair": {
+        "m": 451500933451,
+        "F": "OOOOEOOOOOOOOOOOOOOOEEOEOOEOEEEEOOEOEEEEOOEE",
+        "G": "O",
+        "i": 44,
+        "j": 1,
+        "alpha": "7625597484987/8796093022208",
+        "beta": "8362278650987/8796093022208",
+        "period": 17592186044416,
+        "incoming_increment": 15251194969974,
+        "all_source_above_n": true,
+        "paid_on_entire_progression": true
+      }
+    },
+    {
+      "base": {
+        "a": 239,
+        "r": 12,
+        "j": 2,
+        "branch": "EO",
+        "w": 104259567,
+        "n": 449893332207,
+        "m": 427047186431,
+        "u": 41555856409535,
+        "z": 649310256399,
+        "helper": 6925976068255,
+        "paid": false,
+        "alpha": "129140163/8388608",
+        "beta": "147309299/8388608",
+        "F": "OOOOEOOOOOOOOOOOOOOOEOOEOOEOEEEEOOEO",
+        "G": "OOOOOEOOOOOEE",
+        "terminal": 49923335065241,
+        "first_native_min": 674839998311,
+        "hard": true,
+        "mixed_signature_defect": 0
+      },
+      "repair": {
+        "m": 421299288687,
+        "F": "OOOOEO",
+        "G": "OOOOEOOEOEOOOOOEE",
+        "i": 6,
+        "j": 17,
+        "alpha": "2048/2187",
+        "beta": "-163/243",
+        "period": 139968,
+        "incoming_increment": 131072,
+        "all_source_above_n": true,
+        "paid_on_entire_progression": true
+      }
+    }
+  ],
+  "coarse_identity_failures": [
+    {
+      "seed_n": 3175,
+      "alpha": "6561/8192",
+      "beta": "1081/8192",
+      "n": 11367,
+      "m": 9104,
+      "s_n": 7,
+      "s_m": -6,
+      "required_difference": -3,
+      "defect": -10,
+      "source_word_native": false,
+      "head_word_native": false
+    },
+    {
+      "seed_n": 15519,
+      "alpha": "59049/65536",
+      "beta": "8457/65536",
+      "n": 81055,
+      "m": 73032,
+      "s_n": 15,
+      "s_m": -8,
+      "required_difference": -4,
+      "defect": -19,
+      "source_word_native": false,
+      "head_word_native": false
+    },
+    {
+      "seed_n": 22687,
+      "alpha": "243/256",
+      "beta": "19/256",
+      "n": 159,
+      "m": 151,
+      "s_n": 0,
+      "s_m": -6,
+      "required_difference": -2,
+      "defect": -4,
+      "source_word_native": false,
+      "head_word_native": false
+    },
+    {
+      "seed_n": 28519,
+      "alpha": "243/256",
+      "beta": "59/256",
+      "n": 103,
+      "m": 98,
+      "s_n": 6,
+      "s_m": -4,
+      "required_difference": -2,
+      "defect": -8,
+      "source_word_native": false,
+      "head_word_native": false
+    },
+    {
+      "seed_n": 29935,
+      "alpha": "243/256",
+      "beta": "35/256",
+      "n": 239,
+      "m": 227,
+      "s_n": -1,
+      "s_m": -7,
+      "required_difference": -2,
+      "defect": -4,
+      "source_word_native": false,
+      "head_word_native": false
+    },
+    {
+      "seed_n": 42855,
+      "alpha": "243/256",
+      "beta": "59/256",
+      "n": 103,
+      "m": 98,
+      "s_n": 6,
+      "s_m": -4,
+      "required_difference": -2,
+      "defect": -8,
+      "source_word_native": false,
+      "head_word_native": false
+    },
+    {
+      "seed_n": 57391,
+      "alpha": "2048/2187",
+      "beta": "-827/2187",
+      "n": 529,
+      "m": 495,
+      "s_n": -6,
+      "s_m": 5,
+      "required_difference": 3,
+      "defect": 8,
+      "source_word_native": false,
+      "head_word_native": false
+    }
+  ]
+}

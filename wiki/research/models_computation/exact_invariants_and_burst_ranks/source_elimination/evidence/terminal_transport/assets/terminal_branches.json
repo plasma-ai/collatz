@@ -1,0 +1,225 @@
+{
+  "pure_even": [
+    {
+      "e": 1,
+      "i": 2,
+      "R_bits": 3,
+      "terminal_bits": 3,
+      "paid": true
+    },
+    {
+      "e": 3,
+      "i": 3,
+      "R_bits": 4,
+      "terminal_bits": 4,
+      "paid": true
+    },
+    {
+      "e": 5,
+      "i": 2,
+      "R_bits": 6,
+      "terminal_bits": 5,
+      "paid": true
+    },
+    {
+      "e": 7,
+      "i": 2,
+      "R_bits": 8,
+      "terminal_bits": 7,
+      "paid": true
+    },
+    {
+      "e": 9,
+      "i": 4,
+      "R_bits": 9,
+      "terminal_bits": 8,
+      "paid": true
+    },
+    {
+      "e": 11,
+      "i": 2,
+      "R_bits": 12,
+      "terminal_bits": 10,
+      "paid": true
+    },
+    {
+      "e": 13,
+      "i": 2,
+      "R_bits": 14,
+      "terminal_bits": 12,
+      "paid": true
+    },
+    {
+      "e": 15,
+      "i": 3,
+      "R_bits": 15,
+      "terminal_bits": 13,
+      "paid": true
+    },
+    {
+      "e": 17,
+      "i": 2,
+      "R_bits": 18,
+      "terminal_bits": 15,
+      "paid": true
+    },
+    {
+      "e": 19,
+      "i": 2,
+      "R_bits": 20,
+      "terminal_bits": 16,
+      "paid": true
+    },
+    {
+      "e": 21,
+      "i": 3,
+      "R_bits": 21,
+      "terminal_bits": 18,
+      "paid": true
+    },
+    {
+      "e": 23,
+      "i": 2,
+      "R_bits": 24,
+      "terminal_bits": 20,
+      "paid": true
+    },
+    {
+      "e": 25,
+      "i": 2,
+      "R_bits": 26,
+      "terminal_bits": 21,
+      "paid": true
+    },
+    {
+      "e": 27,
+      "i": 5,
+      "R_bits": 26,
+      "terminal_bits": 23,
+      "paid": true
+    },
+    {
+      "e": 81,
+      "i": 6,
+      "R_bits": 80,
+      "terminal_bits": 65,
+      "paid": true
+    },
+    {
+      "e": 243,
+      "i": 7,
+      "R_bits": 241,
+      "terminal_bits": 194,
+      "paid": true
+    },
+    {
+      "e": 729,
+      "i": 8,
+      "R_bits": 726,
+      "terminal_bits": 579,
+      "paid": true
+    }
+  ],
+  "one_odd": [
+    {
+      "i": 2,
+      "k": 5,
+      "R_bits": 5,
+      "waiting_gap": 2,
+      "payment_gap": 1,
+      "terminal_bits": 8,
+      "new_even_gap": 2,
+      "quarter_below_R": true,
+      "quarter_below_old_q": true
+    },
+    {
+      "i": 3,
+      "k": 17,
+      "R_bits": 17,
+      "waiting_gap": 2,
+      "payment_gap": 1,
+      "terminal_bits": 27,
+      "new_even_gap": 2,
+      "quarter_below_R": true,
+      "quarter_below_old_q": true
+    },
+    {
+      "i": 4,
+      "k": 53,
+      "R_bits": 52,
+      "waiting_gap": 3,
+      "payment_gap": 2,
+      "terminal_bits": 85,
+      "new_even_gap": 4,
+      "quarter_below_R": true,
+      "quarter_below_old_q": false
+    },
+    {
+      "i": 5,
+      "k": 161,
+      "R_bits": 160,
+      "waiting_gap": 3,
+      "payment_gap": 2,
+      "terminal_bits": 256,
+      "new_even_gap": 4,
+      "quarter_below_R": true,
+      "quarter_below_old_q": false
+    },
+    {
+      "i": 6,
+      "k": 485,
+      "R_bits": 483,
+      "waiting_gap": 4,
+      "payment_gap": 3,
+      "terminal_bits": 769,
+      "new_even_gap": 4,
+      "quarter_below_R": false,
+      "quarter_below_old_q": false
+    },
+    {
+      "i": 7,
+      "k": 1457,
+      "R_bits": 1454,
+      "waiting_gap": 5,
+      "payment_gap": 4,
+      "terminal_bits": 2310,
+      "new_even_gap": 6,
+      "quarter_below_R": false,
+      "quarter_below_old_q": false
+    },
+    {
+      "i": 8,
+      "k": 4373,
+      "R_bits": 4370,
+      "waiting_gap": 5,
+      "payment_gap": 4,
+      "terminal_bits": 6932,
+      "new_even_gap": 6,
+      "quarter_below_R": false,
+      "quarter_below_old_q": false
+    },
+    {
+      "i": 9,
+      "k": 13121,
+      "R_bits": 13117,
+      "waiting_gap": 6,
+      "payment_gap": 5,
+      "terminal_bits": 20797,
+      "new_even_gap": 6,
+      "quarter_below_R": false,
+      "quarter_below_old_q": false
+    },
+    {
+      "i": 10,
+      "k": 39365,
+      "R_bits": 39361,
+      "waiting_gap": 6,
+      "payment_gap": 5,
+      "terminal_bits": 62393,
+      "new_even_gap": 6,
+      "quarter_below_R": false,
+      "quarter_below_old_q": false
+    }
+  ],
+  "standing": "Exact symbolic branch proofs and finite calibrations; no whole supplier."
+}

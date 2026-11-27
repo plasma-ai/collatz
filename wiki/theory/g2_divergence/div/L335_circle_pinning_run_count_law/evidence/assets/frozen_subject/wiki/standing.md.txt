@@ -1,0 +1,6 @@
+| id | claim | area | status | tier | lean |
+| --- | --- | --- | --- | --- | --- |
+| L325 | [divclose equivalence package](theory/g2_divergence/div/L325_divclose_equivalence_package/_index.md) | g2_divergence | proved | 0 | `Collatz.L325.claim` |
+| L327 | [occupancy criterion capacity](theory/g2_divergence/div/L327_occupancy_criterion_capacity/_index.md) | g2_divergence | proved | 0 |  |
+| L329 | [inblock dwell rigidity](theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index.md) | g2_divergence | proved | 0 |  |
+| L330 | [entry crossing run ledger](theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index.md) | g2_divergence | proved | 1 |  |

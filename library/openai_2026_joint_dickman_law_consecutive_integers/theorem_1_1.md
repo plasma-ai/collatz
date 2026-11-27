@@ -6,7 +6,7 @@ desc: |
   claimed by the OpenAI release through a mixed decorrelation of bin characters
   amplified into a divisor graph.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-07T20:33:22Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -28,7 +28,7 @@ The manuscript adds: "Here the limit is taken over all real $X$, with
 ordinary, unweighted counting." Both thresholds are powers of $n$, not of
 $n+1$, and both comparisons are weak.
 
-Section 11.3 also records two fixed-scale forms proved on the way (p. 80,
+Section 11.3 also records two fixed-scale forms argued on the way (p. 80,
 displays (11.7) and (11.8)): for every $c,d\in(0,1)$ the density of
 $2\le n\le X$ with $P^+(n)\le X^c$ and $P^+(n+1)\le X^d$ tends to
 $\rho(1/c)\rho(1/d)$ through real $X$, and for every $c,d\in[0,1]$ the density
@@ -52,8 +52,10 @@ records the release's provenance and formalization statements.
 $\rho$, the fixed-scale displays (11.7)--(11.8), and the statements of Lemma
 2.1, Proposition 2.2, Lemma 2.3, Theorems 2.4--2.5 and Lemma 11.1 were read
 clause by clause. The proof, which runs through Sections 2--11 (about 75
-pages), was read for its structure only, as summarized below, and no step was
-checked. Nothing here is independently reviewed.
+pages), was read for its structure only, as summarized below, except that
+the proof of Lemma 3.1 (pp. 15--16) and Sections 2.2--2.6 (pp. 9--14) were
+read only for the inputs they use; no step was checked. Nothing here is
+independently reviewed.
 
 ## Proof pointer
 
@@ -80,7 +82,7 @@ n\le X$ the event $P^+(n)\le n^a$ lies between the fixed-scale events at
 exponents $c_-<a<c_+$, the discarded initial segment costs $\varepsilon$, and
 continuity of $D$ finishes (p. 80).
 
-The inner layer (Sections 2.6--10, pp. 13--77) proves Proposition 2.2 by
+The inner layer (Sections 2.6--10, pp. 13--77) argues for Proposition 2.2 by
 contradiction. If the correlation stays away from zero along a sequence of
 scales, a subsequence yields a bounded profile $W(t,w)$ on
 $(0,\infty)\times\widehat{\mathbb Z}$ and a smooth bump $\phi$ with
@@ -145,6 +147,20 @@ and the classical Dickman--Ramaswami--de Bruijn marginal, which the manuscript
 reproves as Lemma 11.1 rather than imports. The idea of interpolating
 large-prime count functions by real multiplicative functions is attributed to
 Teräväinen 2018, Section 4.
+
+Siegel's bound enters only to keep a possible real zero of a real
+character's $L$-function out of the contour in the proof of Lemma 3.1
+(p. 16). No Dirichlet $L$-function has a real zero in $(1/2,1)$, by
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the Lean proof of the Riemann hypothesis for Dirichlet L-functions]],
+so Lemma 3.1's character estimate comes with constants that are effectively
+computable in principle. That does not give the theorem a computable rate:
+it is a limit with no error term, and the manuscript argues for
+Proposition 2.2 by contradiction, through a subsequence and a
+weak-compactness extraction (Section 2.6, pp. 13--14), which gives no
+computable scale for any fixed accuracy. The
+[[openai_2026_joint_dickman_law_consecutive_integers/_index|card]] sets out
+this reading, which is the corpus's own and not independently reviewed; no
+explicit value is computed.
 
 ## Bears on
 

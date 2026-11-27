@@ -1,0 +1,94 @@
+[
+  {
+    "n": 9,
+    "N": 11,
+    "a": 3,
+    "c": 1,
+    "S2": 3776,
+    "S2ref": 3664,
+    "signed_excess": 112,
+    "raw_pair_events": 10,
+    "distinct_primitive_polynomials": 1,
+    "max_polynomial_multiplicity": 10,
+    "profiles": [
+      {
+        "coefficients": [
+          0,
+          1,
+          -9
+        ],
+        "count": 10,
+        "signed_weight": 112
+      }
+    ]
+  },
+  {
+    "n": 27,
+    "N": 20,
+    "a": 3,
+    "c": 1,
+    "S2": 6540,
+    "S2ref": 6540,
+    "signed_excess": 0,
+    "raw_pair_events": 4,
+    "distinct_primitive_polynomials": 1,
+    "max_polynomial_multiplicity": 4,
+    "profiles": [
+      {
+        "coefficients": [
+          0,
+          1,
+          -27
+        ],
+        "count": 4,
+        "signed_weight": 0
+      }
+    ]
+  },
+  {
+    "n": 123,
+    "N": 32,
+    "a": 3,
+    "c": 1,
+    "S2": 18380,
+    "S2ref": 18396,
+    "signed_excess": -16,
+    "raw_pair_events": 25,
+    "distinct_primitive_polynomials": 1,
+    "max_polynomial_multiplicity": 25,
+    "profiles": [
+      {
+        "coefficients": [
+          0,
+          1,
+          -123
+        ],
+        "count": 25,
+        "signed_weight": -16
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "N": 24,
+    "a": 3,
+    "c": -1,
+    "S2": 57792,
+    "S2ref": 14784,
+    "signed_excess": 43008,
+    "raw_pair_events": 2292,
+    "distinct_primitive_polynomials": 1,
+    "max_polynomial_multiplicity": 2292,
+    "profiles": [
+      {
+        "coefficients": [
+          0,
+          1,
+          -5
+        ],
+        "count": 2292,
+        "signed_weight": 43008
+      }
+    ]
+  }
+]

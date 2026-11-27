@@ -76,9 +76,10 @@ statement: |
   L381's proof). [map: T]
 status: proved
 tier: 1
+lean: Collatz.L577.claim
 depends_on: [L527]
 created: 2026-07-29T14:35:00Z
-updated: 2026-10-07T22:39:38Z
+updated: 2026-11-23T20:33:20Z
 ---
 
 # theory/g1_tower/L577_anchor_clearance_reduction
@@ -190,6 +191,14 @@ report's classification of that citation as identification, not consumption, and
 the record page states the alternative reading. The arguments originated on
 L527's ladder (the `anchor_clearance_reduction` route, which points here) and
 were walked whole on independent same-chain implementations before the pass.
+The declaration named in the `lean:` field, `Collatz.L577.claim`, exists in the
+Lean corpus and passes the axiom audit (propext, Classical.choice, Quot.sound;
+no sorry, no native_decide); it states and proves every part (run law, setting,
+anchor structure, (A)-(F) and the seed witnesses) for every positive orbit, and
+its proof uses L527's statement and auxiliary proof modules for `D3`, pd, H1,
+`d3_isGreatest` and `exists_isPd_iterate_ge`. No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are retained, and
+the tier stays as recorded.
 Further independent whole-statement verification remains an open obligation.
 
 **Literature question requiring a primary-source check.** The

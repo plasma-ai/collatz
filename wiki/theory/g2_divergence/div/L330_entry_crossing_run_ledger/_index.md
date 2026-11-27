@@ -66,11 +66,12 @@ statement: |
   per L329's setting]
 status: proved
 tier: 1
+lean: Collatz.L330.claim
 depends_on:
   - L325
   - L329
 created: 2026-07-23T23:30:00Z
-updated: 2026-10-07T22:04:54Z
+updated: 2026-11-23T20:33:20Z
 ---
 
 # theory/g2_divergence/div/L330_entry_crossing_run_ledger
@@ -222,17 +223,22 @@ the six pairs are impossible when residue 0 is counted); F4, (a) attaches the
 label DIV-CLOSE, which L325(e) uses for a global implication, to the
 per-orbit floor, which it names explicitly; F5, docstring item 4 of
 `evidence/main.py` says the crossing calculus is checked at "every threshold
-j", while the code visits only j = 2..bit_length(seed) ((c) is proved
+j", while the reviewed code visits only j = 2..bit_length(seed) ((c) is proved
 analytically, and the reviewer's leg D and the grader's leg R cover every
 threshold). The grade requires no repair; any edit to the statement field,
 F1's suggested setting line included, is a new subject needing its own
-review, and F5's correction, which the grade permits in one of two exact
-forms, is left open (Roadmap). The grade's condition 1: the premises are
+review. F5's correction is made in the first of the two exact forms the
+grade's condition 3 permits: line 132 of `evidence/main.py` reads
+`top = max(points).bit_length() + 1`, so check 4 visits every threshold up
+to the bit length of the orbit's largest odd point. That line is the one
+place where the current text differs from the reviewed text, and the
+acceptance stays in force. The grade's condition 1: the premises are
 L325 (its (a) distinct values and its (b) mod-3 lemma, with the term
 "reciprocal-sum floor (DIV-CLOSE)") and L329 (its setting, its (e) hover
 count cap, and its (f), cited in (e)'s fence). At grading, on
 2026-10-07T21:45Z, the ledger read both proved, tier 1, with no stale mark.
-L329's statement field is the text its tier-1 grade of 2026-09-18 reviewed.
+L329's statement field was then the text its tier-1 grade of 2026-09-18
+reviewed.
 L325's statement field was corrected after its grade of 2026-09-18, so that
 grade warrants no tier for its current text, and its fresh review was
 then ungraded; the grade therefore asserts L330's tier 1 only once L325
@@ -243,8 +249,16 @@ was filed on 2026-10-07 as a PASS asserting tier 1, and the order is L325,
 then L330, recorded on both cards. If L325 later falls to tier 0 only for
 want of a retained record, this acceptance stays in force and this card
 discloses L325's live standing; if L325 or L329 is refuted, or its proof
-fails on a clause consumed here, L330 becomes stale. L343 is named in the
-proof as consumed nowhere, and the review and the grade confirmed it.
+fails on a clause consumed here, L330 becomes stale. Both premises' statement
+fields were repaired after this grade: L325's clause (e) gained a base-time
+phrase, which L330 does not consume, and L329's (f) parenthetical states the
+rotation coding with its per-step correction, a precision that changes nothing
+that the fence in L330's (e) cites. Each reads tier 1 on a graded review of its
+repaired statement, dated 2026-11-11 and filed under its card (L325's as
+`evidence/verify/refutation_review_3/`, L329's as
+`evidence/verify/refutation_review_2/`), so this acceptance stays in force.
+L343 is named in the proof as consumed nowhere, and the review and the grade
+confirmed it.
 After the earlier review, the statement field was corrected at Findings 1 to
 4 of its `report.md` under `evidence/verify/refutation_review_2/`:
 (a)'s left inequality from "<" to "<=", strict when the run mass is finite
@@ -328,8 +342,12 @@ that record left this card author-recorded until the repaired statement was
 reviewed afresh, which `refutation_review_2/` did. The earlier fresh-context
 harness retained under
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/_index|evidence/verify/]]
-(`main.py`) is a leg without a report and confers no tier. No Lean
-declaration exists for this claim in this tree; tier 2 is not in question.
+(`main.py`) is a leg without a report and confers no tier. The
+declaration named in the `lean:` field, `Collatz.L330.claim`, exists in the
+Lean corpus and passes the axiom audit (propext, Classical.choice, Quot.sound;
+no sorry, no native_decide); its proof imports the Lean modules of L325 and L329.
+No `Fidelity.lean` pins and no independent whole-statement fidelity audit of
+that declaration are retained, and the tier stays as recorded (tier 1).
 
 ## Roadmap
 
@@ -346,17 +364,14 @@ declaration exists for this claim in this tree; tier 2 is not in question.
   the one under `evidence/verify/refutation_review/` covers
   the text before the (e) display repair; the retained reviewer harness
   under `evidence/verify/` is a leg, not a report.
-- [ ] The third review's open findings: F5, the optional correction of
-  `evidence/main.py`, in exactly one of the two forms the grade permits
-  (line 132 to `top = max(points).bit_length() + 1`, or docstring item 4 to
-  "every threshold j = 2..bit_length(seed)"), disclosed here when made;
-  F1 to F4 are wording findings, and any edit to the statement field for
-  them, F1's setting line included, is a new subject needing its own
-  review.
+- [ ] The third review's open findings: F1 to F4 are wording findings, and
+  any edit to the statement field for them, F1's setting line included, is
+  a new subject needing its own review.
 - [ ] The second review's remaining findings: Finding 5's sharper supply
-  (about 2^{j-1}/6) is unclaimed; Findings 6 and 7 (two evidence
-  assertions that cannot fail; the `evidence/_index.md` rerun line) are
-  evidence notes. None affects the verdict. Its wording Findings 1 to 4
+  (about 2^{j-1}/6) is unclaimed; Finding 6 (two evidence assertions that
+  cannot fail) is an evidence note; Finding 7 is resolved, the
+  `evidence/_index.md` rerun line running from the repository root through
+  `uv run --no-sync python`. None affects the verdict. Its wording Findings 1 to 4
   were applied to the statement field (Standing).
 - [ ] Mint both bands' entry caps: the walled LP door's positive
   residue is a harness that closes the moment BOTH are minted

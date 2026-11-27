@@ -1,0 +1,5 @@
+  [ok] wrong class residue is caught by leg A
+  [ok] connector c = v_1 is caught by leg D (EXIT and interior)
+  [ok] corrupted periodic point is caught by legs C and D
+  [ok] e + max(A, B) is caught by leg B
+ALL CONTROLS CAUGHT (4 controls)

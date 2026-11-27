@@ -1,0 +1,293 @@
+{
+  "small_summary": [
+    {
+      "width": 1,
+      "rules": 4,
+      "last_source": 3,
+      "survivors": [
+        2
+      ],
+      "stages": [
+        {
+          "source": 1,
+          "rejected": 2,
+          "remaining": 2
+        },
+        {
+          "source": 3,
+          "rejected": 1,
+          "remaining": 1
+        }
+      ]
+    },
+    {
+      "width": 2,
+      "rules": 16,
+      "last_source": 9,
+      "survivors": [
+        10,
+        12
+      ],
+      "stages": [
+        {
+          "source": 1,
+          "rejected": 8,
+          "remaining": 8
+        },
+        {
+          "source": 3,
+          "rejected": 4,
+          "remaining": 4
+        },
+        {
+          "source": 6,
+          "rejected": 1,
+          "remaining": 3
+        },
+        {
+          "source": 9,
+          "rejected": 1,
+          "remaining": 2
+        }
+      ]
+    },
+    {
+      "width": 3,
+      "rules": 256,
+      "last_source": 27,
+      "survivors": [
+        170,
+        204,
+        240
+      ],
+      "stages": [
+        {
+          "source": 1,
+          "rejected": 128,
+          "remaining": 128
+        },
+        {
+          "source": 3,
+          "rejected": 92,
+          "remaining": 36
+        },
+        {
+          "source": 6,
+          "rejected": 10,
+          "remaining": 26
+        },
+        {
+          "source": 7,
+          "rejected": 14,
+          "remaining": 12
+        },
+        {
+          "source": 9,
+          "rejected": 4,
+          "remaining": 8
+        },
+        {
+          "source": 12,
+          "rejected": 1,
+          "remaining": 7
+        },
+        {
+          "source": 18,
+          "rejected": 1,
+          "remaining": 6
+        },
+        {
+          "source": 19,
+          "rejected": 1,
+          "remaining": 5
+        },
+        {
+          "source": 27,
+          "rejected": 2,
+          "remaining": 3
+        }
+      ]
+    },
+    {
+      "width": 4,
+      "rules": 65536,
+      "last_source": 27,
+      "survivors": [
+        43690,
+        52428,
+        61680,
+        65280
+      ],
+      "stages": [
+        {
+          "source": 1,
+          "rejected": 32768,
+          "remaining": 32768
+        },
+        {
+          "source": 3,
+          "rejected": 23552,
+          "remaining": 9216
+        },
+        {
+          "source": 6,
+          "rejected": 2560,
+          "remaining": 6656
+        },
+        {
+          "source": 7,
+          "rejected": 5312,
+          "remaining": 1344
+        },
+        {
+          "source": 9,
+          "rejected": 624,
+          "remaining": 720
+        },
+        {
+          "source": 12,
+          "rejected": 164,
+          "remaining": 556
+        },
+        {
+          "source": 15,
+          "rejected": 322,
+          "remaining": 234
+        },
+        {
+          "source": 16,
+          "rejected": 48,
+          "remaining": 186
+        },
+        {
+          "source": 18,
+          "rejected": 56,
+          "remaining": 130
+        },
+        {
+          "source": 19,
+          "rejected": 53,
+          "remaining": 77
+        },
+        {
+          "source": 24,
+          "rejected": 10,
+          "remaining": 67
+        },
+        {
+          "source": 25,
+          "rejected": 13,
+          "remaining": 54
+        },
+        {
+          "source": 27,
+          "rejected": 50,
+          "remaining": 4
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "separation_cases": 21756,
+    "projection_cases": 3586,
+    "constructed_violations": [
+      {
+        "rule": "run_end_marker",
+        "suffix": "011",
+        "c": "1",
+        "defect": "6",
+        "prefix_repetitions": 1,
+        "witnesses": [
+          {
+            "width": 2,
+            "code": 4,
+            "word": "1000011",
+            "s": 3,
+            "r": 2,
+            "carry": 169,
+            "output_carry": 67,
+            "L": 16,
+            "n_formula": "(2^L-carry)/3^s",
+            "image_numerator": "21823",
+            "image_denominator": "3",
+            "source_numerator_bits": 12
+          }
+        ]
+      },
+      {
+        "rule": "width_five_altered_projection",
+        "suffix": "000011111",
+        "c": "1/4",
+        "defect": "504",
+        "prefix_repetitions": 1,
+        "witnesses": [
+          {
+            "width": 5,
+            "code": 1894838512,
+            "word": "100000000011111",
+            "s": 6,
+            "r": 4,
+            "carry": 216307,
+            "output_carry": 21760,
+            "L": 96,
+            "n_formula": "(2^L-carry)/3^s",
+            "image_numerator": "2200782292062898266487329536",
+            "image_denominator": "9",
+            "source_numerator_bits": 87
+          },
+          {
+            "width": 5,
+            "code": 1894838512,
+            "word": "1000000000011111",
+            "s": 6,
+            "r": 4,
+            "carry": 432371,
+            "output_carry": 43520,
+            "L": 259,
+            "n_formula": "(2^L-carry)/3^s",
+            "image_numerator": "25731575386070265649682441113041757300726663259031236453212796446202917692928",
+            "image_denominator": "9",
+            "source_numerator_bits": 250
+          }
+        ]
+      },
+      {
+        "rule": "width_six_altered_projection",
+        "suffix": "00000111111",
+        "c": "1/16",
+        "defect": "876",
+        "prefix_repetitions": 1,
+        "witnesses": [
+          {
+            "width": 6,
+            "code": 5534023222112865484,
+            "word": "100000000000111111",
+            "s": 7,
+            "r": 5,
+            "carry": 2724569,
+            "output_carry": 58112,
+            "L": 1233,
+            "n_formula": "(2^L-carry)/3^s",
+            "image_numerator": "3081366923001027386042132247042745737357705074326802002495377156777680737460822127719310804670604689442121330823655791595008551034691476676427366796696259843139188652765039324828080487624262540220645991857540542472458160345741759675704715166600025915657434464056277798172094798039523649377424646867886438009244727177324243731811048112214781614686284093136766090001145600",
+            "image_denominator": "81",
+            "source_numerator_bits": 1222
+          },
+          {
+            "width": 6,
+            "code": 5534023222112865484,
+            "word": "1000000000000111111",
+            "s": 7,
+            "r": 5,
+            "carry": 5448409,
+            "output_carry": 116224,
+            "L": 748,
+            "n_formula": "(2^L-carry)/3^s",
+            "image_numerator": "30845763132983623646676132847120415275432388327850830776275238156836250477758584148305225547723898846914127085549256666623981397233701038190608963867846750005174775441901880612974669250480303065484027051800816630341467160064",
+            "image_denominator": "81",
+            "source_numerator_bits": 737
+          }
+        ]
+      }
+    ]
+  }
+}

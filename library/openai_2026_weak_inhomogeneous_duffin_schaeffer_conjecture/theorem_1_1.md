@@ -7,7 +7,7 @@ desc: |
   almost every real number has infinitely many unrestricted-numerator
   approximations; stated as a claim, unverified here.
 created: 2026-10-06T23:57:55Z
-updated: 2026-10-07T20:33:23Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -90,7 +90,7 @@ increasing order the grid is restricted and weights are updated by a
 fractional matching rule that preserves first mass (Lemma 5.1). The
 section then isolates three quantitative inputs (Propositions 5.2, 5.3 and
 5.4: first-sharing comparisons, sparse-step alignments, and the existence
-of chronological partitions), proves a variance budget (Lemma 5.5) and a
+of chronological partitions), argues for a variance budget (Lemma 5.5) and a
 uniform second-moment bound for the resulting weighted sum assuming those
 inputs (Proposition 5.6), constructs dominating "virtual" product weights
 with exact product means (Proposition 5.7, Corollary 5.8) and their
@@ -100,26 +100,26 @@ finite union of intervals, use equidistribution for a lower bound on the
 integral over that union and the second moment for the approximation
 error, and contradict the fact that the sum vanishes on $A$.
 
-Sections 6--10 prove the three inputs. Section 6 supplies the arithmetic:
-a Selberg upper-bound sieve for close grid pairs (Lemma 6.1, proved in
+Sections 6--10 argue for the three inputs. Section 6 supplies the arithmetic:
+a Selberg upper-bound sieve for close grid pairs (Lemma 6.1, argued in
 full), a rotation alternative that converts frequent close returns of
 $n\alpha$ into a rational approximation of $\alpha$ (Lemma 6.2), a weighted
 least-common-multiple bound in the common-pivot style of Green–Walker and
 Hauke-Treuer–Vazquez–Walker (Proposition 6.3) and a small-scale extraction
 proposition (Proposition 6.4, with sampling Corollary 6.5) that either
 gives a summable saving or produces a structured family of denominator
-pairs. Section 7 proves the simultaneous-birth part of Proposition 5.2
+pairs. Section 7 argues the simultaneous-birth part of Proposition 5.2
 (Proposition 7.1): exact coincidences after replacing phases by rational
 models are charged linearly to first mass (Lemma 7.4), and the structured
 families from Section 6 are excluded case by case (Lemmas 7.9--7.11) using
 tag exclusions, a static "hole" discard near low rational grids
-(Construction 7.7, Lemma 7.8) and model recognition. Section 8 proves
+(Construction 7.7, Lemma 7.8) and model recognition. Section 8 argues
 Proposition 5.3 (Proposition 8.1) and builds deterministic interval
 "trains" covering every class-joining segment (Construction 8.2). Section 9
-proves Proposition 5.4 by placing new cell boundaries outside inherited
+argues Proposition 5.4 by placing new cell boundaries outside inherited
 class hulls using those trains (Lemmas 9.1--9.4); boundary candidates are
 drawn uniformly at random, and the loss bound is in expectation over these
-draws. Section 10 proves the remaining first-join comparisons
+draws. Section 10 argues the remaining first-join comparisons
 (Proposition 10.1) by a backward expansion of actual weights (Lemma 10.3)
 and a capacity argument charging covariance terms to successful plus
 entries (Lemma 10.6), then assembles all inputs in chronological order and

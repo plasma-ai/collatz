@@ -1,0 +1,47 @@
+{
+  "authors": [
+    "Pascal Bergstr\\\"a{\\ss}er",
+    "Moses Ganardi",
+    "Anthony W. Lin",
+    "Georg Zetzsche"
+  ],
+  "category": "cs.LO",
+  "date": "2023-02-13",
+  "fetched": "2026-10-26",
+  "html": {
+    "bytes": 1171160,
+    "files": 1,
+    "sha256": "565dcbd28ff825e32bb2c705f33f94b08a9e16bfc2b47810b52395cb70c24fc3",
+    "skipped": [],
+    "url": "https://arxiv.org/html/2205.09015v3"
+  },
+  "id": "2205.09015",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "pdf": {
+    "bytes": 466601,
+    "previous": [
+      {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "version": null
+      }
+    ],
+    "sha256": "532ac66e61d9fdb4d9b9ce04cc52eda24e0eec208f4d4b3f532350616ebfd750",
+    "url": "https://arxiv.org/pdf/2205.09015v3"
+  },
+  "schema": 1,
+  "stamp": null,
+  "tex": {
+    "archive": {
+      "bytes": 71103,
+      "name": "arXiv-2205.09015v3.tar.gz",
+      "sha256": "791f06f47f7b1bd5e9659cd382d1e348ca93d6e42142fb3c77a6532a22f1a611"
+    },
+    "bytes": 276360,
+    "files": 23,
+    "sha256": "abc393256f697c49ad4404126403001b3ab18f087006ac1a47bc8305e40bb07e",
+    "url": "https://arxiv.org/src/2205.09015v3"
+  },
+  "title": "Ramsey Quantifiers over Automatic Structures: Complexity and Applications to Verification",
+  "version": 3
+}

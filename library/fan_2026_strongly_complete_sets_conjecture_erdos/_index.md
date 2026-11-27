@@ -4,14 +4,15 @@ title: "Fan (2026): Strongly complete sets and a conjecture of Erdős"
 desc: |
   A set of positive integers with divergent sums of distances to integers
   and at least five elements in every dyadic interval is strongly complete
-  (Corollary 1.2); Remark 4.2 shows the threshold two would give Hegyvári's
-  conjecture on the floors of 2^k alpha and 2^k beta. Context for the integer
-  parts of x alpha^n and the doubling map behind Mahler's 3/2 problem.
+  (Corollary 1.2); Remark 4.2 argues that the threshold two would give
+  Hegyvári's conjecture on the floors of 2^k alpha and 2^k beta. Context for
+  the integer parts of x alpha^n and the doubling map behind Mahler's 3/2
+  problem.
 tags: []
 sources: []
 license: CC-BY-NC-ND-4.0
 created: 2026-09-28T03:20:00Z
-updated: 2026-10-15T23:27:01Z
+updated: 2026-11-25T15:23:08Z
 ---
 
 # Fan (2026): Strongly complete sets and a conjecture of Erdős
@@ -22,7 +23,7 @@ updated: 2026-10-15T23:27:01Z
 divergent sums of distances to integers were strongly complete, the
 nonzero floors of the doubling multiples of two reals whose ratio is not a
 power of two, one of them not a dyadic rational, would be strongly
-complete; the proved threshold is five.
+complete; the paper's claimed threshold is five.
 
 ***
 
@@ -79,11 +80,11 @@ strongly complete, which the paper presents as confirming Erdős's 1961
 conjecture in a strong form. $M_\rho^*$ (1.8) is the least positive
 integer such that every $A$ with (1.5) and at least $M_\rho^*$ elements
 in every $(\rho^k,\rho^{k+1}]$ for large $k$ is strongly complete, so
-$M_2^*\le5$; v5's expanded Remark 4.1 (pp. 19--20) shows $M_\rho^*\ge u_\rho$
+$M_2^*\le5$; v5's expanded Remark 4.1 (pp. 19--20) states $M_\rho^*\ge u_\rho$
 for $\rho\ge2$ (at $\rho=2$ through $A=\{2^k+1\}$, which satisfies (1.5)
-and is incomplete), so $2\le M_2^*\le5$, and reports that random sets
-with $M$ elements per interval are strongly complete almost surely when
-$M\ge u_\rho$ and incomplete almost surely when $M<u_\rho$.
+and is incomplete), so, if both are right, $2\le M_2^*\le5$; it reports that
+random sets with $M$ elements per interval are strongly complete almost surely
+when $M\ge u_\rho$ and incomplete almost surely when $M<u_\rho$.
 
 The two-ray sets (p. 4): with
 $A_{\alpha,\beta}=\{\lfloor2^k\alpha\rfloor,\lfloor2^k\beta\rfloor:k\ge0\}\setminus\{0\}$
@@ -95,7 +96,7 @@ $A_{\alpha,\beta,\gamma}$ is strongly complete if and only if one of them is not
 a dyadic rational, Hegyvári's conjecture that $A_{\alpha,\beta}$ is complete
 when $\alpha\not\sim\beta$ and one of $\alpha,\beta$ is not a dyadic rational,
 and Hegyvári's proof of the case where exactly one of them is a dyadic rational;
-Remark 4.2 (p. 20) shows that $M_2^*=2$ would imply the full conjecture. The
+Remark 4.2 (p. 20) argues that $M_2^*=2$ would imply the full conjecture. The
 rest of the paper: Theorem 1.3 (p. 5), a partition of a set with Erdős's
 conditions into countably many strongly complete sets with prescribed local
 growth; Theorem 1.4 (p. 6), strong completeness of polynomially perturbed ray
@@ -106,7 +107,7 @@ mixed power sets; all at statement level only here.
 
 - [[fan_2026_strongly_complete_sets_conjecture_erdos/remark_4_2|Remark 4.2]]
   (p. 20; Remark 4.1 in v4): $M_2^*=2$ would imply Hegyvári's conjecture;
-  with Corollary 1.2 and v5's Remark 4.1, $2\le M_2^*\le5$.
+  with Corollary 1.2 and v5's Remark 4.1, $2\le M_2^*\le5$ if both hold.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

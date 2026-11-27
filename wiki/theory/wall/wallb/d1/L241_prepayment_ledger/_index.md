@@ -28,7 +28,9 @@ statement: |
   (OL0) PD-RECURRENCE: (a) every attainment index k* of D3(x)
   (i.e. D3(x) = 3 v_2(x_{k*}+1) - 2k*) has x_{k*} pd; (b) pd times
   recur beyond every index on every orbit; (c) between consecutive
-  pd times the orbit is fd and D3 rises exactly +2 per step.
+  pd times s < e every time j with s < j < e is fd, and
+  D3(x_{j+1}) = D3(x_j) + 2 at each such j; the step out of the pd
+  start obeys only D3(x_{s+1}) <= D3(x_s) + 2.
   (OL1) CHECKPOINT DEPTH BUDGET, unconditional: for pd points x_s
   and x_{s+N} (any N >= 1), 3 (v_2(x_{s+N}+1) - v_2(x_s+1)) <= 2N.
   Equality (a SATURATED span) forces D3(x_j) = D3(x_{j+1}) - 2 at
@@ -41,8 +43,9 @@ statement: |
   prod_{odd j}(3 x_j + 1) as an integer identity; equivalently
   Delta log2 x = O L3 - N + eta~ with
   eta~ = sum_{odd j} log2(1 + 1/(3 x_j)), and
-  0 < eta~ <= O log2((3B+1)/(3B)) on windows whose odd points are
-  >= B. At pd endpoints Delta D3 = 3 Delta v (Delta v the
+  0 <= eta~ <= O log2((3B+1)/(3B)) on windows whose odd points are
+  >= B, with eta~ > 0 exactly when O >= 1. At pd endpoints
+  Delta D3 = 3 Delta v (Delta v the
   checkpoint v_2(.+1) change), so
   24 Delta R_A1 = 24 Delta log2 x + 15 Delta v; and R_A1 = R_M :=
   log2 x + (5/8) v_2(x+1) AT EVERY pd TIME — the mixed-scale
@@ -73,7 +76,7 @@ statement: |
   pd-windows up to density delta*_B > 4/7 — the ledger term buys
   descent through the whole band [4/7, delta*_B) where raw value
   may climb.
-  (OL4) TAIL-LOUD ESCALATION: if the climb from
+  (OL4) TAIL-LOUD ESCALATION: for t >= 1, if the climb from
   x_0 = 2^t (2w+1) - 1 is tail-loud (S3 >= 3t), then every
   S3-witness (k*, v*) has k* >= t + 1 and 3 v* >= 5t + 2, i.e.
   v* >= t + (2/3) k*: the dominant future entry's depth escalates
@@ -103,9 +106,9 @@ statement: |
   evidence [map: T, q = 3]
 status: proved
 tier: 0
-depends_on: []
+depends_on: [L142]
 created: 2026-07-24T00:20:00Z
-updated: 2026-10-07T21:09:12Z
+updated: 2026-10-31T22:10:48Z
 ---
 
 # theory/wall/wallb/d1/L241_prepayment_ledger
@@ -157,9 +160,9 @@ readings inverts the dichotomy's content. D3 evaluation is by the
 backward recurrence or by forward scan under the certified stopping
 rule (3^3 < 2^5 makes the tail terms decay); an evaluator that reaches
 its cap fails loud rather than returning a capped value. S3 in OL4 is
-L194's post-climb tail sup along the climb from x_0 = 2^t (2w+1) - 1,
-S3 = max_{k>=t} (3 v_2(x_k+1) - 2k), and an S3-witness (k*, v*) is an
-index k* attaining it with v* = v_2(x_{k*}+1).
+L194's post-climb tail sup along the climb from x_0 = 2^t (2w+1) - 1
+with t >= 1, S3 = max_{k>=t} (3 v_2(x_k+1) - 2k), and an S3-witness
+(k*, v*) is an index k* attaining it with v* = v_2(x_{k*}+1).
 
 **Scope.** q = 3, integral T-orbits, committed domain of the door-1
 program. The off-base hypothesis (odd points >= 3) in OL3 and the
@@ -168,7 +171,10 @@ base block is the trivial cycle's own arithmetic, and the hop 3 -> 5
 breaks both OL7 horns below the floor. R_A1's definition and its
 admission through the door program's bar are L194's terrain (a sibling
 door-1 claim), consumed here as a definition only; the constant-ladder
-reading consumes exactly the printed clauses (i)-(iii) of L142. The
+reading consumes exactly the printed clauses (i)-(iii) of
+[[theory/spine_potential/L142_syracuse_wedge_price/_index|L142, whose clause
+(ii) 4e <= 7p - 1 supplies the 4/7 value-descent threshold the reading
+compares against]]. The
 frozen statement's machine leg is restated here by content — the
 ledger identity and every certificate above are re-established by this
 claim folder's own evidence — with the anchor re-homed from its
@@ -185,12 +191,14 @@ consume]].
 **Standing.** Proved (see [_proof.md](_proof.md)); every displayed
 constant and inequality is exercised by the evidence in exact integer
 arithmetic (the certificates 3^3 < 2^5, 10^4 < 3^4 2^7, 372 < 410,
-123 < 124, 124^24 < 41^24 2^39; the recurrence, OL0-OL4 and OL7 on
-fresh scans; the saturation and ladder witnesses; the 3 -> 5 necessity
-hop). A bridge from funded windows to tail-loud climbs cannot rest on
-the intermediate "every funding window's odd steps are tail-loud",
-which is false (machine check, ladder witness 121 -> 182 -> 91); the
-two-channel dichotomy OL7 is the mathematically correct sorting and is
+123 < 124, 124^24 < 41^24 2^39 and the OL7 floor certificate
+37^24 < 12^24 2^39, which fails at B = 11; the recurrence, OL0-OL4 and
+OL7 on fresh scans, with OL3(iii) and the OL2 eta~ bracket; the
+saturation and ladder witnesses; the 3 -> 5 necessity hop). A bridge
+from funded windows to tail-loud climbs cannot rest on the intermediate
+"every funding window's odd steps are tail-loud", which is false
+(machine check, ladder witness 121 -> 182 -> 91); the two-channel
+dichotomy OL7 is the mathematically correct sorting and is
 instructive — ladder-mode hops fund depth through a strictly-pd start,
 not through tail-loud approach, so any tower-closure argument must
 handle both channels

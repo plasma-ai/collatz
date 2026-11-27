@@ -36,7 +36,7 @@ status: proved
 tier: 1
 depends_on: [L20, L21]
 created: 2026-07-23T17:00:00Z
-updated: 2026-10-07T22:41:48Z
+updated: 2026-10-31T20:25:08Z
 ---
 
 # theory/models_computation/L22_sigma_chi_agreement
@@ -77,6 +77,21 @@ the same coin is
 never-dipped classes are invisible to this audit by construction,
 and the audit's per-level class counts are L21's DP values
 f_{j-1}(a_j) at the 19 Beatty dip levels.
+
+**Literature.** Comparison only; nothing on the proof path comes from the
+source. [[../library/terras_1976_stopping_time_problem/_index|Terras 1976
+introduced the coefficient stopping time and concluded this page's agreement
+through level 2592]], in swapped notation (his tau is chi here, his chi is
+sigma here). His Proposition 1.8 (p. 244) is Step 1. His Conjecture 2.9
+(p. 251) is the coefficient stopping conjecture the statement names. The
+paragraph after his Table C (pp. 251-252) concludes sigma = chi for every
+n >= 2 with chi(n) <= 2592, from the per-level thresholds of his Corollary
+2.8, Theorem 2.10 and Table C and a machine tabulation of 3 <= n <= 250,000.
+[[../library/lagarias_1985_generalizations/_index|Lagarias 1985 credits the
+conjecture to Terras and later Garner]]. This page is an independent
+exact-integer, per-class re-derivation of the case chi <= 30. The cited
+statements are claims checked on the source cards; Terras's proofs and
+computation are not verified there.
 
 **Conventions.** Map convention: shortcut T at step data (3, +1);
 sigma(1) undefined, chi(1) = 2. Class and word data follow the
@@ -244,17 +259,24 @@ door. No Lean declaration exists for this claim in this tree.
 - [x] Machine evidence green in both modes with mutation probes; refutation
   program walled at
   [[research/models_computation/sigma_chi_agreement_l22/doors/refute_class_audit/_index|refute_class_audit]].
-- [ ] The chi <= 30 boundary: both continuations (compute-only bound raising;
-  the open full coefficient stopping conjecture) held at
+- [ ] The chi <= 30 boundary: both continuations (a larger bounded range,
+  published to chi <= 2592 and proved to chi <= 5754 at author standing by
+  L6003; Terras's open coefficient stopping conjecture) held at
   [[research/models_computation/sigma_chi_agreement_l22/doors/beyond_level_30/_index|beyond_level_30]].
 - [ ] No Lean declaration exists for this claim in this tree.
 
 **Next:**
-1. Raise the bound K past 30 when a consumer needs it (pure compute,
-   ~x2.5 classes per dip level; K = 40 means 1,228,671,536 first-dip
-   classes, about a thousand times the K = 30 audit) — beyond_level_30,
+1. A larger bounded range needs no further audit of this kind: the
+   agreement is published through chi <= 2592 (Literature above), and
+   [[theory/models_computation/pair_trace/L6003_first_dip_agreement_5754/_index|L6003
+   proves it through chi <= 5754 at author standing from L6002's maximal
+   first-dip carry]]. Raising K by this page's per-class enumeration
+   (~x2.5 classes per dip level; K = 40 means 1,228,671,536 first-dip
+   classes, about a thousand times the K = 30 audit) would add an exact
+   per-class certificate, not range; an independent review of L6003 is
+   the route to a reviewed larger range — beyond_level_30,
    continuation 1.
-2. Any attack on the full coefficient stopping conjecture needs an
+2. Any attack on Terras's full coefficient stopping conjecture needs an
    idea beyond per-class audits (infinitely many classes; margin
    positivity at all levels unproven) — beyond_level_30,
    continuation 2.

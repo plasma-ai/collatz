@@ -1,0 +1,74 @@
+[
+  {
+    "den": 16,
+    "depth": 63,
+    "residue": "1122798397065933311788794601211",
+    "sources": 25,
+    "branch_pairs": 253,
+    "nodes": 198
+  },
+  {
+    "den": 16,
+    "depth": 63,
+    "residue": "239787258383939541320142003383",
+    "sources": 25,
+    "branch_pairs": 253,
+    "nodes": 199
+  },
+  {
+    "den": 16,
+    "depth": 64,
+    "residue": "811929903047681152683968757737",
+    "sources": 25,
+    "branch_pairs": 253,
+    "nodes": 200
+  },
+  {
+    "den": 32,
+    "depth": 63,
+    "residue": "948222766745686974527682395318",
+    "sources": 25,
+    "branch_pairs": 190,
+    "nodes": 156
+  },
+  {
+    "den": 32,
+    "depth": 63,
+    "residue": "175013371394798680585511200781",
+    "sources": 25,
+    "branch_pairs": 190,
+    "nodes": 156
+  },
+  {
+    "den": 32,
+    "depth": 63,
+    "residue": "895936088278741537760569767152",
+    "sources": 25,
+    "branch_pairs": 190,
+    "nodes": 156
+  },
+  {
+    "den": 64,
+    "depth": 63,
+    "residue": "948222766745686974527682395318",
+    "sources": 25,
+    "branch_pairs": 190,
+    "nodes": 156
+  },
+  {
+    "den": 64,
+    "depth": 63,
+    "residue": "175013371394798680585511200781",
+    "sources": 25,
+    "branch_pairs": 190,
+    "nodes": 156
+  },
+  {
+    "den": 64,
+    "depth": 63,
+    "residue": "895936088278741537760569767152",
+    "sources": 25,
+    "branch_pairs": 190,
+    "nodes": 156
+  }
+]

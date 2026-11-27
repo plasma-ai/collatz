@@ -1,0 +1,120 @@
+[
+  {
+    "reserve": 2,
+    "least_gap": 2,
+    "chosen_even_gap": 2,
+    "head_length": 8,
+    "k_classes": [
+      95,
+      479
+    ],
+    "k_modulus": 1152,
+    "k_lower_bound": 24,
+    "final_original_exponent": "k-2"
+  },
+  {
+    "reserve": 3,
+    "least_gap": 2,
+    "chosen_even_gap": 2,
+    "head_length": 8,
+    "k_classes": [
+      2015,
+      3167
+    ],
+    "k_modulus": 3456,
+    "k_lower_bound": 24,
+    "final_original_exponent": "k-2"
+  },
+  {
+    "reserve": 4,
+    "least_gap": 3,
+    "chosen_even_gap": 4,
+    "head_length": 23,
+    "k_classes": [
+      57297887,
+      170544095
+    ],
+    "k_modulus": 339738624,
+    "k_lower_bound": 69,
+    "final_original_exponent": "k-4"
+  },
+  {
+    "reserve": 5,
+    "least_gap": 3,
+    "chosen_even_gap": 4,
+    "head_length": 23,
+    "k_classes": [
+      283790303,
+      623528927
+    ],
+    "k_modulus": 1019215872,
+    "k_lower_bound": 69,
+    "final_original_exponent": "k-4"
+  },
+  {
+    "reserve": 6,
+    "least_gap": 4,
+    "chosen_even_gap": 4,
+    "head_length": 23,
+    "k_classes": [
+      963267551,
+      3001699295
+    ],
+    "k_modulus": 3057647616,
+    "k_lower_bound": 69,
+    "final_original_exponent": "k-4"
+  },
+  {
+    "reserve": 9,
+    "least_gap": 6,
+    "chosen_even_gap": 6,
+    "head_length": 29,
+    "k_classes": [
+      1760129862623,
+      3521334889439
+    ],
+    "k_modulus": 5283615080448,
+    "k_lower_bound": 87,
+    "final_original_exponent": "k-6"
+  },
+  {
+    "reserve": 11,
+    "least_gap": 7,
+    "chosen_even_gap": 8,
+    "head_length": 36,
+    "k_classes": [
+      1315619079867359,
+      5373435461651423
+    ],
+    "k_modulus": 6086724572676096,
+    "k_lower_bound": 108,
+    "final_original_exponent": "k-8"
+  },
+  {
+    "reserve": 14,
+    "least_gap": 9,
+    "chosen_even_gap": 10,
+    "head_length": 49,
+    "k_classes": [
+      285519420782361070559,
+      1183043479370887482335
+    ],
+    "k_modulus": 1346286087882789617664,
+    "k_lower_bound": 147,
+    "final_original_exponent": "k-10"
+  },
+  {
+    "actual_instance": {
+      "i": 2,
+      "k": 95,
+      "n": 35212516673006372263797311259,
+      "old_companion": 17606258336503186131898655629,
+      "new_companion": 9903520314283042199192993791,
+      "original_R": 35212516673006372263797311260,
+      "source_clock": 106,
+      "companion_clock": 101,
+      "endpoint": 74562720013311824513376899560998448018244723,
+      "atom": "1/(4*w^2)"
+    }
+  }
+]

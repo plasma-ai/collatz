@@ -5,14 +5,16 @@ desc: |
   (verdict refuted-as-stated on two side clauses; grade PASS, no tier),
   refutation_review_2/ on the text repaired after it (verdict as
   written refutation-failed; grade FAIL on the verdict category only, the
-  explicitness side clause refuted-as-stated; no tier), and
+  explicitness side clause refuted-as-stated; no tier),
   refutation_review_3/ on the text repaired again
-  (refutation-failed; PASS, tier 1 asserted), the acceptance the card's
-  tier cites.
+  (refutation-failed; PASS, tier 1 asserted for that text), and
+  refutation_review_4/ on the statement repaired after it
+  (refutation-failed; PASS, tier 1 accepted under conditions C1 to C3),
+  the acceptance the card's tier cites.
 tags: []
 sources: []
 created: 2026-09-18T21:00:00Z
-updated: 2026-10-03T01:54:24Z
+updated: 2026-11-11T03:04:35Z
 ---
 
 # theory/spine_potential/L93_entry_sequence_realizer/evidence/verify
@@ -41,13 +43,23 @@ and model.
 2026-09-18T23:06:10Z: the reviewer's report (verdict refutation-failed;
 ten findings, none load-bearing) with its leg and six planted controls
 filed as diffs, each caught, and the separate grader's grade (PASS; tier
-1 asserted, the acceptance L93's tier 1 cites; no tier 2) with its
+1 asserted for the text it examined; no tier 2) with its
 check; both by fresh-context sessions named by role and model; no
 exposure disclosed.
 
+[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_4/_index|refutation_review_4/]]: Independent refutation-charge whole-claim review of L93 as of
+2026-11-11T00:49:26Z, the statement as repaired after
+refutation_review_3/: the reviewer's report (verdict
+refutation-failed; ten findings, none a counterexample) with three
+programs, and the separate grader's grade (PASS; tier 1 accepted under
+conditions C1 to C3, the acceptance L93's tier 1 cites; no tier 2)
+with four programs, both by fresh-context sessions named by role and
+model; an earlier VOID grade of the record before its report was
+filed; no exposure disclosed.
+
 ***
 
-Three records are retained here, one per review cycle, each the record of a
+Four records are retained here, one per review cycle, each the record of a
 graded fresh-context refutation-charge review of the whole statement, proof and
 author evidence as they stood at its subject revision.
 `refutation_review/` is the record of the first cycle: the reviewer's
@@ -79,18 +91,30 @@ the third cycle, the fresh blind review of that twice-repaired text: the
 reviewer's report (verdict refutation-failed; twenty-one attacks over sixteen
 maps; ten findings, none load-bearing and none a false statement clause) with
 its leg and six planted controls filed as diffs against the frozen evidence,
-each caught, and the separate grader's grade (PASS; tier 1 asserted, the
-acceptance the card's tier 1 cites; no tier 2) with its check, and the outputs
-captured at filing. Each filing page names the subject by date and paths,
+each caught, and the separate grader's grade (PASS; tier 1 asserted for that
+text; no tier 2) with its check, and the outputs captured at filing; the repair
+of its Findings 1 and 10 in the statement field, the depth domain
+0 <= d_1 < ... < d_N and (V4)'s definition of e, made the statement a new
+frozen text once more. `refutation_review_4/` is the record of the fourth cycle,
+the fresh blind review of that text as frozen at 2026-11-11T00:49:26Z, preserved
+at `../assets/frozen_subject_3/`: the reviewer's report (verdict
+refutation-failed; ten findings, none a counterexample and none a load-bearing
+gap) with its three programs (34 checks, four negative controls and a probe of
+the author's harness), the separate grader's grade (PASS; tier 1 accepted under
+conditions C1 to C3, the acceptance the card's tier 1 cites; no tier 2) with its
+four programs, all with the outputs their authors captured, and an earlier VOID
+grade of the same record, made before its report was filed. Each filing page
+names the subject by date and paths,
 quotes the verdict and the grade with its conditions, identifies the reviewer
 and the grader by role and model, records the dependency rows as read and as
 live, gives the rerun line and exit code of each leg and planted control, states
 the repairs or corrections made at filing and where the current text differs
 from the reviewed text, the consumer check, and the filing edits; the third also
 states the exposure disclosed (none) and the grader's ruling, and the grade's
-six conditions and how each is met. The card records tier 1 citing the third
-record's grade and report and asserts none of its own; its `statement:` field is
-the reviewed text as of 2026-09-19, and the two corrections outside that field
-which the grade required (the evidence docstring's item 1 and the Conventions'
-expanding-words sentence) are disclosed on the card as the places where the
-current text differs from the reviewed text.
+six conditions and how each is met; the fourth states its exposure (none), the
+grade's three conditions and how each is met, the corrections made and those
+left open, and the identity edits made at filing. The card records tier 1
+citing the fourth record's grade and report and asserts none of its own; its
+`statement:` field is the reviewed text as of 2026-11-11T00:49:26Z, and the
+card's Standing lists the places where the current text differs from the
+reviewed text, none in that field: the grade's corrections R1 to R3.

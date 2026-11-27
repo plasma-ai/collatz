@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # OpenAI (2026): The Poisson–Dirichlet law for prime predecessors
@@ -89,7 +89,9 @@ Read status: claims checked for Theorem 1.1, for the fixed-$u$ consequence
 `sections/06-correlations.tex` lines 55--82,
 `sections/07-extraction.tex` lines 3--31 and `sections/08-poisson-dirichlet.tex`
 in full); the proofs were read for their structure only and no step was checked;
-nothing here is independently reviewed.
+nothing here is independently reviewed. The proof of Theorem 3.1 (Sections
+3--5) was also read only for the inputs it cites, in the reading recorded on
+[[openai_2026_uniform_exclusion_landau_siegel_zeros/_index|the Landau-Siegel card]].
 
 ## Contents
 
@@ -130,10 +132,15 @@ appendix, and 28 references on pp. 73--74. Results are numbered by section.
   $W=\exp(L^{0.24})$, $V(W)=\prod_{p\le W}(1-1/p)$; an integer is rough when it
   has no prime factor at most $W$. Lemma 2.1 (prime estimates: the prime
   number theorem with arbitrary logarithmic savings, Mertens, and
-  Siegel--Walfisz for moduli up to $(\log y)^C$, constants not effective) is
-  cited to Tao's lecture notes; the manuscript proves Lemma 2.2 (divisor
-  moments and coefficient-independent Dirichlet-polynomial mean squares) on
-  the page and Lemma 2.3 (long prime polynomial:
+  Siegel--Walfisz for moduli up to $(\log y)^C$, whose constants the
+  manuscript says "need not be effective"; the corpus reads them as
+  effectively computable in principle, since no Dirichlet $L$-function has a
+  real zero in $(1/2,1)$ (see
+  [[openai_2026_uniform_exclusion_landau_siegel_zeros/_index|the Landau-Siegel card]];
+  the corpus's reading, not independently reviewed)) is cited to Tao's
+  lecture notes; the manuscript argues Lemma 2.2 (divisor moments and
+  coefficient-independent Dirichlet-polynomial mean squares) on the page and
+  Lemma 2.3 (long prime polynomial:
   $\sum_{p\in I}\chi(p)p^{-1+it}\ll L^{-A}$ for $x^\tau/2\le N\le x^\eta$,
   $q\le L^C$, $L^{B_0}\le|t|\le x^2$) and Lemma 2.4 (logarithmic phases on
   progressions) in Appendix A, and Lemma 2.5 (rough integers in long
@@ -221,12 +228,12 @@ appendix, and 28 references on pp. 73--74. Results are numbered by section.
   Mellin inversion then yields Lemma A.1.
 
 External inputs the proofs rest on, at statement level: the classical prime
-estimates of Lemma 2.1 (Siegel--Walfisz, so constants are not effective), the
-block sieve and the two dilation-graph operator theorems of the companion S
-(Lemma 2.6, Propositions 6.2 and 6.3), Donnelly--Grimmett and
-Arratia--Kochman--Miller for the probabilistic framing of Section 8, and the
-cited exceptional-time technique of Matomäki--Radziwiłł and Soundararajan in
-Section 6. The manuscript flags nothing as numerical, computer-assisted or
+estimates of Lemma 2.1 (Siegel--Walfisz, stated with constants that "need not
+be effective"), the block sieve and the two dilation-graph operator theorems
+of the companion S (Lemma 2.6, Propositions 6.2 and 6.3), Donnelly--Grimmett
+and Arratia--Kochman--Miller for the probabilistic framing of Section 8, and
+the cited exceptional-time technique of Matomäki--Radziwiłł and Soundararajan
+in Section 6. The manuscript flags nothing as numerical, computer-assisted or
 conditional; it states that all smoothness parameters in (1.3) stay fixed as
 $x$ grows and gives no rate of convergence. The release folder holds only the
 PDF, its build files and the README; there is no verification folder.

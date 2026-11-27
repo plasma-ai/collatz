@@ -4,10 +4,10 @@ title: "Theorem 1.1: r_k(N) ≤ C_k N exp(-c_k (log N)^{ε_k}) for every fixed k
 desc: |
   The claimed stretched-exponential density bound for k-term-progression-free
   subsets of the first N integers, for every fixed k, which the manuscript
-  proves by iterating a density increment on triangular polynomial cells;
+  argues by iterating a density increment on triangular polynomial cells;
   the quantitative source of its claimed reciprocal-sum theorem.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-07T20:33:22Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -85,7 +85,7 @@ the absolute increment there (Lemma 2.2), a degree-$(k-2)$ polynomial patch
 with positive score at target $(1+\xi)a$ and at most $(2+p)^C$ slots
 independent of the box dimension, assembled from the fixed-dimension absolute
 increment of Appendix D (Proposition D.3), the shift comparison of Appendix C
-(Theorem C.1) and the relative lifting of Appendix I (Theorem I.15, proving
+(Theorem C.1) and the relative lifting of Appendix I (Theorem I.15, arguing
 Proposition D.7) with the constant old patch; return of the score
 through the layers from $D$ down to $1$, passively for $j>k-2$ (Section 7)
 and actively, keeping the marked projection $\pi^0g=P_Y$ exact, for
@@ -107,7 +107,7 @@ Green and Tao's quantitative theory of polynomial orbits (Ann. of Math. 175,
 equidistribution theorem (arXiv:2312.10772v5, Theorem 4) and Leng, Sah and
 Sawhney's degree-reduction results (Theorem 5.4 and Corollary 5.5 of the
 inverse-theorem paper) as antecedents of the step-drop lemma the manuscript
-proves itself; the densification method of Conlon, Fox and Zhao (GAFA 25,
+argues itself; the densification method of Conlon, Fox and Zhao (GAFA 25,
 2015, Sections 6.2--6.3), the Kelley--Meka and Bloom--Sisask degree-one
 arguments, and Gowers's Hahn--Banach decompositions as adapted methods.
 Bergelson--Leibman's Theorem A* and Keller--Lifshitz--Marcus's Theorem 5.4 are

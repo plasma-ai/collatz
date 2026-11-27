@@ -3,25 +3,25 @@ name: kourovka_2026_notebook_unsolved_problems_group_theory
 title: "Kourovka Notebook (2026): unsolved problems in group theory, 21st issue"
 desc: |
   Khukhro and Mazurov (eds.), *Unsolved Problems in Group Theory. The Kourovka
-  Notebook*, No. 21, 2026, read as arXiv:1401.0300v47. Entries read, all by
-  S. Kohl: 17.57 (class transpositions, CT(Z)), 17.58, 17.59 (rcwa
-  permutations), 17.60–17.61, 18.47, 18.48 (solved), 21.73, 21.74
-  (partitions and finite cycles in CT(Z), open) and 21.75 (solved); the
-  corpus consumes 21.74 with the definitions of 17.57 and 17.59. Claims
-  checked for those entries; the front matter read for the citation.
+  Notebook*, No. 21, 2026, read as arXiv:1401.0300v47 and read at the same
+  entries in v48 to v50. Kohl's entries read: 17.57 to 17.61, 18.47
+  (open), 18.48 (marked solved), 21.73, 21.74 (partitions and finite
+  cycles in CT(Z), open) and 21.75 (marked solved); the corpus consumes
+  21.74 with the definitions of class transpositions (17.57) and rcwa
+  permutations (17.59). Claims checked; front matter read for the citation.
 tags: []
 sources: []
 license: reserved
 created: 2026-10-07T00:43:40Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-11-25T08:37:39Z
 ---
 
 # Kourovka Notebook (2026): unsolved problems in group theory, 21st issue
 
 [[_index|..]]
 
-[[kourovka_2026_notebook_unsolved_problems_group_theory/problem_21_74|problem_21_74]]: Kohl's problem 21.74 (21st issue, 2026, open in v47 and unchanged in v48):
-is it algorithmically
+[[kourovka_2026_notebook_unsolved_problems_group_theory/problem_21_74|problem_21_74]]: Kohl's problem 21.74 (21st issue, 2026, open and unchanged in v47 to
+v50): is it algorithmically
 decidable whether a given element of the class-transposition group CT(Z)
 (a) permutes a nontrivial partition of Z into residue classes, (b) has only
 finite cycles, (c) has no finite cycles? Stated with the definitions of
@@ -43,27 +43,35 @@ https://arxiv.org/pdf/1401.0300v47 with its arXiv record, TeX source
 317 pages whose printed page numbers equal the file pages. No canonical reading
 copy was made: the converter's TeX pass does not accept the notebook's class
 file, and the entries below were read on the page images and in the TeX source.
-The notebook's later arXiv version
-[arXiv:1401.0300v48](https://arxiv.org/abs/1401.0300v48), dated 6 October 2026,
-is not held; its TeX source was read for entry 21.74 only, which is unchanged
-there. The preface (page 4) describes the issue as the 21st, with 150 new
-problems, comments on problems from earlier issues solved since the 2022
-edition, and an archive of solved problems. The arXiv record
-(https://arxiv.org/abs/1401.0300v47, read 2026-10-06) names arXiv's
-non-exclusive distribution license, every other right reserved, so the term is
-`reserved`; the second page prints the editors' copyright notice. The card's
-folder is named for the notebook, the work every consumer cites, rather than for
-its editors, whom the citation names.
+The notebook's later arXiv versions,
+[v48](https://arxiv.org/abs/1401.0300v48) of 6 October 2026,
+[v49](https://arxiv.org/abs/1401.0300v49) of 20 October 2026 and
+[v50](https://arxiv.org/abs/1401.0300v50) of 2 November 2026, the current
+version when its arXiv record was read on 2026-11-25, are not held. Their TeX
+sources were compared by machine with v47's at the ten entries read below:
+apart from whitespace they agree there, except in the solution footnotes of
+18.48 and 21.75, described below. The v50 PDF (319 pages, its printed page
+numbers equal to the file pages) was read at pages 130 and 190, which carry
+18.47, 18.48, 21.74 and 21.75, and at its title page. The v50 record
+names the same arXiv license as v47's. The preface
+(page 4) describes the issue as the 21st, with 150 new problems, comments on
+problems from earlier issues solved since the 2022 edition, and an archive of
+solved problems. The arXiv record (https://arxiv.org/abs/1401.0300v47, read
+2026-10-06) names arXiv's non-exclusive distribution license, every other right
+reserved, so the term is `reserved`; the second page prints the editors'
+copyright notice. The card's folder is named for the notebook, the work every
+consumer cites, rather than for its editors, whom the citation names.
 
 ## Digest and reading status
 
 The notebook is a problem collection, not a paper: an entry is a question
 posed by a named contributor, sometimes with a short comment, and a solved
 problem carries a star and a footnote naming the solution. This card reads
-ten entries, all contributed by S. Kohl, from three issues; the
-ct_cycle_finiteness_fence lead consumes 21.74 with the definitions of 17.57
-and 17.59 and names 18.47 and 18.48 (the latter only through the
-Bardakov–Iskra and Pan preprints), and no page consumes the rest.
+ten entries, all contributed by S. Kohl, from three issues, and, in v50's TeX
+source only, Bardakov and Iskra's 21.8; the ct_cycle_finiteness_fence lead
+consumes 21.74 with the definitions of 17.57 and 17.59 and names 18.47 and
+18.48 (the latter through Iskra's arXiv:2610.01793, which its prior-art check
+lists as v50's answer to 18.48), and no page consumes the rest.
 
 **17th issue (2010), page 118.** 17.57 defines, for integers 0 ≤ r < m, the
 residue class r(m) = {r + km : k ∈ Z}, and for disjoint classes r1(m1) and
@@ -99,9 +107,16 @@ the G_C of [[kohl_2017_collatz_groups/_index|Kohl 2017]] (Proposition 1.2 a,
 proved as Proposition 2.1, pages 1–2), not that paper's G_T, whose generators
 are τ_{0(2),1(2)}, τ_{1(2),2(4)} and τ_{1(4),2(6)}. The question is tracked at
 [[../wiki/problems/class_transposition_groups/kourovka_18_47_three_class_transpositions/_index|its
-problem page]]. 18.48, marked solved, asked whether only finitely many integers occur as
+problem page]]; it carries no star, no comment and no answer in v47 to v50.
+18.48, marked solved, asked whether only finitely many integers occur as
 orders of products of two class transpositions; the footnote answers yes,
-citing a 2026 preprint of A. Iskra posted on the notebook's site (not read).
+citing a 2026 preprint of A. Iskra, in v47 by a copy on the notebook's site
+and in v48 to v50 by its arXiv posting, arXiv:2610.01793, carded at
+[[iskra_2026_finite_orders_products_two_class_transpositions_divide_840/_index|Iskra's
+card on finite orders]], whose
+[[iskra_2026_finite_orders_products_two_class_transpositions_divide_840/theorem_7_1|Theorem
+7.1]] shows that every finite order of such a product divides 840. In v50 both
+entries stand on page 130.
 
 **21st issue (2026), pages 187–188.** 21.73 asks whether the conjugacy
 problem in CT(Z) is algorithmically decidable. 21.74, carded on
@@ -109,12 +124,17 @@ problem in CT(Z) is algorithmically decidable. 21.74, carded on
 own page]], asks whether it is algorithmically decidable whether a given
 element g of CT(Z) (a) permutes a nontrivial partition of Z into residue
 classes, (b) has only finite cycles, or (c) has no finite cycles; it carries
-no star, no comment and no answer in v47. 21.75, marked solved, asked whether
-for two distinct sets P1, P2 of odd primes neither containing the other the
-group generated by CT_{P1}(Z) and CT_{P2}(Z) is a proper subgroup of
+no star, no comment and no answer in v47 to v50. 21.75, marked solved, asked
+whether for two distinct sets P1, P2 of odd primes neither containing the
+other the group generated by CT_{P1}(Z) and CT_{P2}(Z) is a proper subgroup of
 CT_{P1 ∪ P2}(Z); the footnote answers no, equality holds, citing a 2026
-preprint of A. L. Iskra and a simplified solution by S. Kohl, both posted on
-the notebook's site (neither read).
+preprint of A. L. Iskra, in v47 by a copy on the notebook's site and in v48 to
+v50 by its arXiv posting, arXiv:2610.04274, carded at
+[[iskra_2026_groups_class_transpositions_prescribed_prime_divisors_moduli/_index|Iskra's
+card on CT_P(Z)]] with its
+[[iskra_2026_groups_class_transpositions_prescribed_prime_divisors_moduli/theorem_5_2|Theorem
+5.2]], and a simplified solution by S. Kohl posted on the notebook's site (not
+read). In v50, 21.74 and 21.75 stand on page 190.
 
 **Read status: claims checked** for entries 17.57, 17.58, 17.59, 17.60 and
 17.61 (page 118), 18.47 and 18.48 with its solved mark (page 131), 21.73
@@ -122,10 +142,17 @@ the notebook's site (neither read).
 clause by clause on the page images of the copy and in the TeX source
 (`21tkt.tex`, lines 9911–9951, 10900–10922 and 14462–14494). The title page,
 editors' page, contents and preface (pages 1–4) were read for the
-bibliographic data. Nothing else of the 317 pages was read; the archive of
-solved problems and the index of names were not inspected beyond locating
-these entries; none of the cited solution preprints was read; and a problem
-entry carries no proof, so no proof grade applies.
+bibliographic data. In v50, 18.47 and 18.48 (page 130) and 21.74 and 21.75
+(page 190) were read clause by clause on the page images and in the TeX
+source, and 21.8 (page 179), Bardakov and Iskra's question whether for k > 3
+the class transpositions τ_{r1(j),r2(j)} with 2 ≤ j ≤ k generate a group
+isomorphic to the symmetric group of degree lcm(2, …, k), marked solved, and
+the index of names at Iskra were read in the TeX source only. Nothing else of the 317
+pages of v47 or the 319 of v50 was read; the archive of solved problems and
+the index of names were not inspected beyond locating these entries. Iskra's
+two arXiv preprints are carded on their own cards; Kohl's simplified solution
+of 21.75 and the other solution preprints were not read; and a problem entry
+carries no proof, so no proof grade applies.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
@@ -135,11 +162,17 @@ and the card cites the edition it names above.
 ct_cycle_finiteness_fence lead takes 21.74 (b) and (c) as its target and reads
 the definitions of 17.57 and 17.59; it is a candidate: its source theorem,
 Kari–Ollinger's Theorem 3, is pinned on its card, and its prior-art
-check read the notebook's arXiv version 48 for a comment on 21.74 and found
-the entry unchanged]]. The same lead names 18.47 as the
+check read the notebook's arXiv versions 48 to 50 for a comment on 21.74 and
+found the entry unchanged]]. The same lead names 18.47 as the
 three-generator cousin of the two-involution question its route would decide,
-and 18.48 only through the Bardakov–Iskra and Pan preprints that its prior-art
-check lists.
+and 18.48 in its prior-art check, which lists Iskra's arXiv:2610.01793 as
+v50's answer to 18.48, beside Bardakov and Iskra's preprints and Pan's
+(arXiv:2604.12553), which v50 cites as the answer to 21.8.
+[[../wiki/problems/class_transposition_groups/kourovka_18_47_three_class_transpositions/_index|The
+18.47 problem page]] and
+[[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|the
+21.74 problem page]] take from this card that their problems are open in v50
+and that 18.48 and 21.75 beside them are marked solved.
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|The
 hardness_frontier_register]] carries a prospective
 bijective-fence row, its row (iv), that records 21.74 through that lead and

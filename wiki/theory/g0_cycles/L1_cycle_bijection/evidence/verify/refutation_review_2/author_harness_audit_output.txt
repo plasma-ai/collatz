@@ -1,0 +1,11 @@
+  [ok] baseline program is green under --quick -- exit 0
+  [ok] mutant killed: Psi inserts 3u + 3 -- exit 1
+  [ok] mutant killed: Psi inserts before the odd element -- exit 1
+  [ok] mutant killed: bridge Phi deletes (3u + 1)/2 -- exit 1
+  [ok] mutant killed: C-sweep Phi deletes nothing -- exit 1
+  [ok] mutant killed: charter step uses 3x - 1 -- exit 1
+  [ok] mutant killed: shortcut step uses (3x - 1)/2 -- no termination within 30 s
+  [ok] mutant killed: trivial Phi check deletes 2 -- exit 1
+  [ok] sweep budget 20 stays green although starts are skipped -- exit 0, 2985 of 4000 T-sweep starts exceed the budget
+  [ok] full-window starts all repeat within the budget of 1000 -- largest steps to repeat: shortcut 187, charter 297
+ALL CHECKS PASS (10 checks)

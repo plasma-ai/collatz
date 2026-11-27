@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-07T20:59:58Z
+updated: 2026-11-25T08:44:18Z
 ---
 
 # research/g2_divergence/b1/bad_set_structure_l9/leads/furstenberg_slicing_import
@@ -202,3 +202,37 @@ with no effective scale bound, so it says nothing about the invariance
 transport the bridge obligation names and nothing about the sign-sensitive
 per-root estimate the toll analysis narrowed the import to. The grave
 check is untouched. No verdict changes.
+
+**Sinnott's lemma is not a third shape.** The
+[[../library/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|Lean
+development that proves the Riemann hypothesis and the Riemann
+hypothesis for Dirichlet L-functions, whose source holds the lemma]]
+also proves, as a step of its proof of the Ferrero-Washington theorem,
+a form of Sinnott's lemma: the declaration `UpperTheory.V.FW.sinnott`,
+read together with its one call at the cleanup commit its card names
+(statement and call read, proof not read, nothing built here; it lies
+outside the five theorems the card accepts, and no record cited there
+covers it). It concerns residues mod l^n under several l-adic units,
+so it can look like a digit-independence import. In words: fix a prime l, a nonempty
+finite family of units eta_i of Z_l and an integer N >= 1, and suppose
+that no ratio eta_i/eta_j with i != j is a rational number. Then there
+is n_0 such that for every n >= n_0, every commutative ring k, every
+k-valued P on {0, ..., N-1} and every k-valued alpha on Z/l^n, if
+alpha(y) - alpha(y - N) equals the sum of P(s) over the s < N whose
+residue is y, and sum_i alpha(eta_i^{-1} y) = 0 for every y,
+then P = 0. Three facts make it blind to this lead. The multipliers
+of the Collatz map, and every unit built from them and the sign -1,
+are rational (3 and -3 in Z_2, 2 and -2 in Z_3, for example), so any
+two of them have a rational ratio and fail the hypothesis. For a
+single unit the hypothesis is empty and the lemma is trivial: the
+dilation condition makes alpha zero, and the difference equation then
+makes P zero once l^n >= N. And the development's own
+proof calls it at l = 2 and l = 3 with a single unit, since the family
+it builds there takes one element from each pair +-w of roots of unity
+of order dividing l - 1 (dividing 2 when l = 2), and at those primes
+the only pair is +-1. Whatever the family, the conclusion is a
+vanishing statement about one function at one prime: it carries no
+count, no rate and nothing joint between 2 and 3, so it does nothing
+for the invariance transport the bridge obligation names. This reading
+of the declaration is the corpus's own and has not been independently
+reviewed. No verdict changes.

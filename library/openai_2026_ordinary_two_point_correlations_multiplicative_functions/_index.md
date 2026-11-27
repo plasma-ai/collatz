@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-12T23:13:55Z
-updated: 2026-10-12T23:13:55Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # OpenAI (2026): Ordinary two-point correlations of multiplicative functions
@@ -32,8 +32,8 @@ checked only.
 
 [[openai_2026_ordinary_two_point_correlations_multiplicative_functions/proposition_2_1|proposition_2_1]]: The progression form of the quantitative claim: lambda(n)lambda(n+h)
 restricted to any fixed class b mod l, unit or not, has ordinary average
-O((log X)^(-c)) at every real cutoff, with one absolute c; Theorem 1.1
-follows from it. Claims checked only.
+O((log X)^(-c)) at every real cutoff, with one absolute c; the manuscript
+deduces Theorem 1.1 from it. Claims checked only.
 
 [[openai_2026_ordinary_two_point_correlations_multiplicative_functions/theorem_1_1|theorem_1_1]]: The manuscript's quantitative claim: for fixed nonproportional affine forms
 the Liouville correlation sum up to X is O(X/(log X)^c) at every cutoff,
@@ -179,8 +179,8 @@ step was checked; nothing here is independently reviewed.
 
 The numbering below is the PDF's: theorems, lemmas, propositions, corollaries
 and definitions share one counter within each section. The title, abstract and
-table of contents take pp. 1--3. Part I (Sections 2--9) proves the
-quantitative Liouville estimate; Part II (Sections 10--17) proves the
+table of contents take pp. 1--3. Part I (Sections 2--9) argues the
+quantitative Liouville estimate; Part II (Sections 10--17) argues the
 qualitative theorem with new parameters and prime sets; Part III (Section 18)
 derives the progression and affine forms. Here $\lambda(n)=(-1)^{\Omega(n)}$,
 $\mathbb D$ is the closed unit disk, and a multiplicative function satisfies
@@ -276,7 +276,7 @@ $f(mn)=f(m)f(n)$ for coprime $m,n$.
 - Section 6, Arithmetic savings for exceptional words (pp. 27--33). Lemma 6.1
   (p. 27), a rank estimate for random prime divisors, and Lemma 6.2 discard
   words whose consistency congruences have large rank over $\mathbb R$; the
-  Lemmas numbered 6.3--6.5 show that many singleton primes force many positive
+  Lemmas numbered 6.3--6.5 state that many singleton primes force many positive
   witnesses with private primes, whose congruences are summed in a triangular
   order (adapting Pilatte's Lemmas 11.6, 13.1 and 13.6).
 - Section 7, Counting the remaining words (pp. 33--38). Lemma 7.1 gives the
@@ -293,7 +293,7 @@ $f(mn)=f(m)f(n)$ for coprime $m,n$.
   supplies the last two for the edge matrices; Proposition 8.3 (p. 41) bounds
   the projected edge operator by $K(C_3\sqrt W)^J$ outside a fraction
   $e^{-2k}$ of blocks; Proposition 8.4 (p. 41) turns this into a bound for each
-  retained bin sum. Section 8.4 (pp. 42--43) proves Proposition 2.1, with the
+  retained bin sum. Section 8.4 (pp. 42--43) argues Proposition 2.1, with the
   exponent $c=\delta/(6WA)$.
 - Section 9, The quantitative affine bound (pp. 43--44): the proof of
   Theorem 1.1 from Proposition 2.1.
@@ -351,7 +351,7 @@ $f(mn)=f(m)f(n)$ for coprime $m,n$.
 - Section 17, From high traces to the graph estimate (pp. 79--81). Block
   matrices on intervals of length about $B^{10}H$, a singular-value moment
   averaged over residues, a negligible set of exceptional blocks, and a
-  Cauchy--Schwarz bilinear bound prove Proposition 10.1 and so Theorem 1.2
+  Cauchy--Schwarz bilinear bound argue Proposition 10.1 and so Theorem 1.2
   (p. 81).
 - Section 18, Local factors and affine correlations (pp. 81--86). Lemma 18.1
   (p. 81): twisting by a fixed character off a finite prime set, and
@@ -366,7 +366,7 @@ $f(mn)=f(m)f(n)$ for coprime $m,n$.
   $\frac14\sqrt{\log\log X}-O_\chi(1)$, from Lemma C.1 of
   Matomäki--Radziwiłł--Tao and the prime number theorem in progressions. The
   closing paragraph (p. 86) notes that $\mu$ has the same distances as
-  $\lambda$, so Proposition 18.4 and Corollary 1.3 hold for any
+  $\lambda$ and concludes that Proposition 18.4 and Corollary 1.3 hold for any
   $f_1,f_2\in\{\lambda,\mu\}$, without a rate when $\mu$ is present.
 - References (pp. 86--87), 21 items; five are cited at dated arXiv versions,
   among them Pilatte's paper, cited at arXiv v3 of 25 August 2026 and as

@@ -1,0 +1,27 @@
+---
+name: theory/g2_divergence/div/L325_divclose_equivalence_package/evidence
+desc: |
+  Machine evidence for L325: exhaustive mod-3 congruence sweep,
+  exact renormalization identities (I1)/(I2) on four reference
+  orbits, the pointwise rational inequality behind the equivalence
+  constants, the dyadic occupancy bracket, and the W-tame window
+  ledger. Exact integer/Fraction arithmetic; exit 0 = green.
+tags: []
+sources: []
+created: 2026-07-23T22:55:42Z
+updated: 2026-10-31T21:28:12Z
+---
+
+# theory/g2_divergence/div/L325_divclose_equivalence_package/evidence
+
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|..]]
+
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/main.py|main.py]]: ...
+
+[withheld: one link row outside the review cut]
+
+***
+
+Run `uv run --no-sync python wiki/theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/main.py --quick`
+(or without `--quick` for the full run) from the repository root; both modes
+cover every check.

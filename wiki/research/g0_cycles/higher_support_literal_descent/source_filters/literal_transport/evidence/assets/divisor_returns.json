@@ -1,0 +1,670 @@
+[
+  {
+    "source": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      7
+    ],
+    "returns": [
+      {
+        "n": 3,
+        "cut": 0,
+        "shift": 0,
+        "correction": 1134,
+        "target": [
+          2,
+          3,
+          1,
+          1,
+          1
+        ],
+        "root": "797/13"
+      },
+      {
+        "n": 3,
+        "cut": 1,
+        "shift": 0,
+        "correction": 1800,
+        "target": [
+          1,
+          2,
+          1,
+          3,
+          1
+        ],
+        "root": "383/13"
+      },
+      {
+        "n": 3,
+        "cut": 2,
+        "shift": 0,
+        "correction": 2736,
+        "target": [
+          2,
+          1,
+          3,
+          1,
+          1
+        ],
+        "root": "581/13"
+      },
+      {
+        "n": 3,
+        "cut": 3,
+        "shift": 0,
+        "correction": 2066,
+        "target": [
+          1,
+          1,
+          4,
+          1,
+          1
+        ],
+        "root": "491/13"
+      },
+      {
+        "n": 3,
+        "cut": 4,
+        "shift": 0,
+        "correction": 735,
+        "target": [
+          3,
+          1,
+          2,
+          1,
+          1
+        ],
+        "root": "761/13"
+      },
+      {
+        "n": 3,
+        "cut": 5,
+        "shift": 0,
+        "correction": 1134,
+        "target": [
+          2,
+          3,
+          1,
+          1,
+          1
+        ],
+        "root": "797/13"
+      },
+      {
+        "n": 3,
+        "cut": 6,
+        "shift": 0,
+        "correction": 1800,
+        "target": [
+          1,
+          2,
+          1,
+          3,
+          1
+        ],
+        "root": "383/13"
+      },
+      {
+        "n": 3,
+        "cut": 7,
+        "shift": 0,
+        "correction": 2736,
+        "target": [
+          2,
+          1,
+          3,
+          1,
+          1
+        ],
+        "root": "581/13"
+      },
+      {
+        "n": 3,
+        "cut": 8,
+        "shift": 0,
+        "correction": 2066,
+        "target": [
+          1,
+          1,
+          4,
+          1,
+          1
+        ],
+        "root": "491/13"
+      },
+      {
+        "n": 3,
+        "cut": 9,
+        "shift": 0,
+        "correction": 735,
+        "target": [
+          3,
+          1,
+          2,
+          1,
+          1
+        ],
+        "root": "761/13"
+      },
+      {
+        "n": 3,
+        "cut": 10,
+        "shift": 0,
+        "correction": 1134,
+        "target": [
+          2,
+          3,
+          1,
+          1,
+          1
+        ],
+        "root": "797/13"
+      },
+      {
+        "n": 3,
+        "cut": 11,
+        "shift": 0,
+        "correction": 1800,
+        "target": [
+          1,
+          2,
+          1,
+          3,
+          1
+        ],
+        "root": "383/13"
+      },
+      {
+        "n": 3,
+        "cut": 12,
+        "shift": 0,
+        "correction": 2736,
+        "target": [
+          2,
+          1,
+          3,
+          1,
+          1
+        ],
+        "root": "581/13"
+      },
+      {
+        "n": 3,
+        "cut": 13,
+        "shift": 0,
+        "correction": 2066,
+        "target": [
+          1,
+          1,
+          4,
+          1,
+          1
+        ],
+        "root": "491/13"
+      },
+      {
+        "n": 3,
+        "cut": 14,
+        "shift": 0,
+        "correction": 735,
+        "target": [
+          3,
+          1,
+          2,
+          1,
+          1
+        ],
+        "root": "761/13"
+      }
+    ]
+  },
+  {
+    "source": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      4,
+      4,
+      4
+    ],
+    "returns": [
+      {
+        "n": 3,
+        "cut": 0,
+        "shift": 3,
+        "correction": 83,
+        "target": [
+          3,
+          1,
+          1,
+          2
+        ],
+        "root": "179/47"
+      },
+      {
+        "n": 3,
+        "cut": 1,
+        "shift": 3,
+        "correction": 181,
+        "target": [
+          2,
+          1,
+          3,
+          1
+        ],
+        "root": "151/47"
+      },
+      {
+        "n": 3,
+        "cut": 2,
+        "shift": 1,
+        "correction": 38,
+        "target": [
+          1,
+          3,
+          1,
+          2
+        ],
+        "root": "125/47"
+      },
+      {
+        "n": 3,
+        "cut": 3,
+        "shift": 1,
+        "correction": 61,
+        "target": [
+          3,
+          1,
+          2,
+          1
+        ],
+        "root": "211/47"
+      },
+      {
+        "n": 3,
+        "cut": 4,
+        "shift": 3,
+        "correction": 83,
+        "target": [
+          3,
+          1,
+          1,
+          2
+        ],
+        "root": "179/47"
+      },
+      {
+        "n": 3,
+        "cut": 5,
+        "shift": 3,
+        "correction": 181,
+        "target": [
+          2,
+          1,
+          3,
+          1
+        ],
+        "root": "151/47"
+      },
+      {
+        "n": 3,
+        "cut": 6,
+        "shift": 1,
+        "correction": 38,
+        "target": [
+          1,
+          3,
+          1,
+          2
+        ],
+        "root": "125/47"
+      },
+      {
+        "n": 3,
+        "cut": 7,
+        "shift": 1,
+        "correction": 61,
+        "target": [
+          3,
+          1,
+          2,
+          1
+        ],
+        "root": "211/47"
+      },
+      {
+        "n": 3,
+        "cut": 8,
+        "shift": 3,
+        "correction": 83,
+        "target": [
+          3,
+          1,
+          1,
+          2
+        ],
+        "root": "179/47"
+      },
+      {
+        "n": 3,
+        "cut": 9,
+        "shift": 3,
+        "correction": 181,
+        "target": [
+          2,
+          1,
+          3,
+          1
+        ],
+        "root": "151/47"
+      },
+      {
+        "n": 3,
+        "cut": 10,
+        "shift": 1,
+        "correction": 38,
+        "target": [
+          1,
+          3,
+          1,
+          2
+        ],
+        "root": "125/47"
+      },
+      {
+        "n": 3,
+        "cut": 11,
+        "shift": 1,
+        "correction": 61,
+        "target": [
+          3,
+          1,
+          2,
+          1
+        ],
+        "root": "211/47"
+      }
+    ]
+  },
+  {
+    "source": [
+      1,
+      2,
+      1,
+      1,
+      2,
+      3,
+      1,
+      1,
+      4,
+      1,
+      2,
+      3
+    ],
+    "returns": [
+      {
+        "n": 2,
+        "cut": 0,
+        "shift": 3,
+        "correction": -11,
+        "target": [
+          1,
+          3,
+          2,
+          1,
+          2,
+          2
+        ],
+        "root": "2309/1319"
+      },
+      {
+        "n": 2,
+        "cut": 1,
+        "shift": 3,
+        "correction": -19,
+        "target": [
+          3,
+          2,
+          1,
+          2,
+          2,
+          1
+        ],
+        "root": "4123/1319"
+      },
+      {
+        "n": 2,
+        "cut": 2,
+        "shift": 5,
+        "correction": -31,
+        "target": [
+          2,
+          1,
+          2,
+          2,
+          1,
+          3
+        ],
+        "root": "1711/1319"
+      },
+      {
+        "n": 2,
+        "cut": 3,
+        "shift": 4,
+        "correction": -15,
+        "target": [
+          1,
+          2,
+          2,
+          1,
+          3,
+          2
+        ],
+        "root": "1613/1319"
+      },
+      {
+        "n": 2,
+        "cut": 4,
+        "shift": 4,
+        "correction": -29,
+        "target": [
+          2,
+          2,
+          1,
+          3,
+          2,
+          1
+        ],
+        "root": "3079/1319"
+      },
+      {
+        "n": 2,
+        "cut": 5,
+        "shift": 4,
+        "correction": -25,
+        "target": [
+          2,
+          1,
+          3,
+          2,
+          1,
+          2
+        ],
+        "root": "2639/1319"
+      },
+      {
+        "n": 2,
+        "cut": 6,
+        "shift": 3,
+        "correction": -11,
+        "target": [
+          1,
+          3,
+          2,
+          1,
+          2,
+          2
+        ],
+        "root": "2309/1319"
+      },
+      {
+        "n": 2,
+        "cut": 7,
+        "shift": 3,
+        "correction": -19,
+        "target": [
+          3,
+          2,
+          1,
+          2,
+          2,
+          1
+        ],
+        "root": "4123/1319"
+      },
+      {
+        "n": 2,
+        "cut": 8,
+        "shift": 5,
+        "correction": -31,
+        "target": [
+          2,
+          1,
+          2,
+          2,
+          1,
+          3
+        ],
+        "root": "1711/1319"
+      },
+      {
+        "n": 2,
+        "cut": 9,
+        "shift": 4,
+        "correction": -15,
+        "target": [
+          1,
+          2,
+          2,
+          1,
+          3,
+          2
+        ],
+        "root": "1613/1319"
+      },
+      {
+        "n": 2,
+        "cut": 10,
+        "shift": 4,
+        "correction": -29,
+        "target": [
+          2,
+          2,
+          1,
+          3,
+          2,
+          1
+        ],
+        "root": "3079/1319"
+      },
+      {
+        "n": 2,
+        "cut": 11,
+        "shift": 4,
+        "correction": -25,
+        "target": [
+          2,
+          1,
+          3,
+          2,
+          1,
+          2
+        ],
+        "root": "2639/1319"
+      }
+    ]
+  },
+  {
+    "source": [
+      1,
+      1,
+      2,
+      4
+    ],
+    "returns": [
+      {
+        "n": 2,
+        "cut": 0,
+        "shift": 2,
+        "correction": 1,
+        "target": [
+          1,
+          3
+        ],
+        "root": "5/7"
+      },
+      {
+        "n": 2,
+        "cut": 1,
+        "shift": 1,
+        "correction": 1,
+        "target": [
+          3,
+          1
+        ],
+        "root": "11/7"
+      },
+      {
+        "n": 2,
+        "cut": 2,
+        "shift": 2,
+        "correction": 1,
+        "target": [
+          1,
+          3
+        ],
+        "root": "5/7"
+      },
+      {
+        "n": 2,
+        "cut": 3,
+        "shift": 1,
+        "correction": 1,
+        "target": [
+          3,
+          1
+        ],
+        "root": "11/7"
+      }
+    ]
+  },
+  {
+    "source": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      3
+    ],
+    "returns": []
+  }
+]

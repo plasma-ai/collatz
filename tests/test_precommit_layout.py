@@ -17,7 +17,11 @@ _CONFIG = _ROOT / '.pre-commit-config.yaml'
 
 
 def test_only_the_repository_layout_passes_the_layout_hook() -> None:
-    """Every tracked path passes the layout hook, and a node's records at the root fail it."""
+    """Every tracked path passes the layout hook; a node's records and hook scripts fail it.
+
+    A node's records written at the worktree root fail, and so do its hook
+    scripts written into the root ``scripts/`` instead of its own node folder.
+    """
     # pre-commit hands a path to a hook when the configuration's top-level
     # filters cover it and the hook's own exclude leaves it, and the fail hook
     # rejects every path
@@ -43,5 +47,14 @@ def test_only_the_repository_layout_passes_the_layout_hook() -> None:
         check=True,
     ).stdout.split('\0')
     assert [path for path in filter(None, tracked) if rejected(path)] == []
-    for stray in ('memory/frontier.md', 'plans/grading.md', 'frontier.md'):
+    hooks = ('intake', 'lint', 'setup', 'test', 'validate')
+    strays = [
+        'memory/frontier.md',
+        'plans/grading.md',
+        'frontier.md',
+        *(f'scripts/{name}.sh' for name in hooks),
+    ]
+    for stray in strays:
         assert rejected(stray), stray
+    # the root scripts' own tools pass
+    assert not rejected('scripts/notes.py')

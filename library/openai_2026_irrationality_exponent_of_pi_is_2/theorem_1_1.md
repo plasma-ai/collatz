@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T00:43:40Z
-updated: 2026-10-07T09:07:09Z
+updated: 2026-11-25T08:37:39Z
 ---
 
 # Theorem 1.1: the irrationality exponent of pi is 2
@@ -72,7 +72,7 @@ approximations `|pi - p_i/q_i| <= q_i^(-nu)` with unbounded denominators.
 Lemma 4.1 (page 17) fixes rational parameters from `nu`; a dimension `m` is
 then fixed, then interpolation weights, then `m` approximations with
 `q_1, ..., q_m` successively large, so that the separated-weight
-interpolation theorem (Theorem 2.1, pages 4-5) applies at the `K` centres
+interpolation theorem (Theorem 2.1, pages 4-5) applies at the `K` centers
 `c_{ji} = 2 i j p_i/q_i`, approximations to the periods `2 pi i j` of the
 exponential function. For every large, sufficiently divisible degree `H`
 there is then a nonzero full-row minor of the interpolation matrix. Clearing
@@ -93,8 +93,11 @@ Role in this corpus. No claim consumes the theorem. The depth law
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328 consumes an effective measure for log2(3) with explicit exponent, constant and threshold]],
 and
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|its source ledger records this theorem as a non-source: the threshold is ineffective and the paper says nothing about log 2 and log 3]],
-with the open question whether the interpolation-determinant construction
-yields any exponent for `log2(3)`. The corollaries on the Flint-Hills series
-are on the
+with the question whether the interpolation-determinant construction
+yields any exponent for `log2(3)`, which
+[[chudnovsky_2026_irrationality_exponents_logarithmic_numbers/theorem_11_1|Chudnovsky's
+two-torus Theorem 11.1 (unrefereed; claims checked)]] claims to answer
+with `mu(log2(3)) <= 3`, no constant computed. The corollaries on the
+Flint-Hills series are on the
 [[openai_2026_irrationality_exponent_of_pi_is_2/_index|source digest]] and
 have no corpus consumer.

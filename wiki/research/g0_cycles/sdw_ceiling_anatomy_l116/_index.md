@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:21:07Z
+updated: 2026-10-26T19:44:28Z
 ---
 
 # research/g0_cycles/sdw_ceiling_anatomy_l116
@@ -26,6 +26,10 @@ m-growing cycle-length floor), and the m-aware margin bound N2
 (open -- polynomial-type linear-forms bounds structurally
 reproduce the log; an m-aware margin bound is beyond current
 technology).
+
+[[research/g0_cycles/sdw_ceiling_anatomy_l116/flat_cycle_exclusion/_index|flat_cycle_exclusion/]]: Focused ruling on flat-cycle exclusion: the primitive-cycle form has
+unresolved strict weakness, the traversal form is equivalent to L526,
+and the conditional flat ceiling gives an explicit residual window.
 
 ***
 

@@ -1,0 +1,5323 @@
+{
+  "scope": "Only the fixed shifts1..24; no all-shift theorem.",
+  "rows": [
+    {
+      "shift": 1,
+      "transient": 0,
+      "period": 2,
+      "cycle_odd_difference_drift": -1,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "0",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "0",
+          "odd_difference": 0,
+          "equal": false
+        }
+      ],
+      "upper_word": "EO",
+      "lower_word": "EE",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    },
+    {
+      "shift": 2,
+      "transient": 2,
+      "period": 2,
+      "cycle_odd_difference_drift": -1,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "-2/3",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "-1/3",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 2,
+          "upper": "2",
+          "lower": "0",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 3,
+          "upper": "1",
+          "lower": "0",
+          "odd_difference": 0,
+          "equal": false
+        }
+      ],
+      "upper_word": "EOEO",
+      "lower_word": "EOEE",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    },
+    {
+      "shift": 3,
+      "transient": 5,
+      "period": 2,
+      "cycle_odd_difference_drift": 0,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "-8/9",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "-4/9",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 2,
+          "upper": "2",
+          "lower": "-2/9",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 3,
+          "upper": "1",
+          "lower": "-1/9",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 4,
+          "upper": "2",
+          "lower": "1/3",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 5,
+          "upper": "1",
+          "lower": "1",
+          "odd_difference": 0,
+          "equal": true
+        },
+        {
+          "clock": 6,
+          "upper": "2",
+          "lower": "2",
+          "odd_difference": 0,
+          "equal": true
+        }
+      ],
+      "upper_word": "EOEOEOE",
+      "lower_word": "EEEOOOE",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    },
+    {
+      "shift": 4,
+      "transient": 5,
+      "period": 2,
+      "cycle_odd_difference_drift": 0,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "-26/27",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "-13/27",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 2,
+          "upper": "2",
+          "lower": "-2/9",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 3,
+          "upper": "1",
+          "lower": "-1/9",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 4,
+          "upper": "2",
+          "lower": "1/3",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 5,
+          "upper": "1",
+          "lower": "1",
+          "odd_difference": 1,
+          "equal": true
+        },
+        {
+          "clock": 6,
+          "upper": "2",
+          "lower": "2",
+          "odd_difference": 1,
+          "equal": true
+        }
+      ],
+      "upper_word": "EOEOEOE",
+      "lower_word": "EOEOOOE",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    },
+    {
+      "shift": 5,
+      "transient": 11,
+      "period": 2,
+      "cycle_odd_difference_drift": 0,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "-80/81",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "-40/81",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 2,
+          "upper": "2",
+          "lower": "-20/81",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 3,
+          "upper": "1",
+          "lower": "-10/81",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 4,
+          "upper": "2",
+          "lower": "-5/81",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 5,
+          "upper": "1",
+          "lower": "11/27",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 6,
+          "upper": "2",
+          "lower": "10/9",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 7,
+          "upper": "1",
+          "lower": "5/9",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 8,
+          "upper": "2",
+          "lower": "4/3",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 9,
+          "upper": "1",
+          "lower": "2/3",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 10,
+          "upper": "2",
+          "lower": "1/3",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 11,
+          "upper": "1",
+          "lower": "1",
+          "odd_difference": -1,
+          "equal": true
+        },
+        {
+          "clock": 12,
+          "upper": "2",
+          "lower": "2",
+          "odd_difference": -1,
+          "equal": true
+        }
+      ],
+      "upper_word": "EOEOEOEOEOEOE",
+      "lower_word": "EEEEOOEOEEOOE",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    },
+    {
+      "shift": 6,
+      "transient": 11,
+      "period": 2,
+      "cycle_odd_difference_drift": 0,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "-242/243",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "-121/243",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 2,
+          "upper": "2",
+          "lower": "-20/81",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 3,
+          "upper": "1",
+          "lower": "-10/81",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 4,
+          "upper": "2",
+          "lower": "-5/81",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 5,
+          "upper": "1",
+          "lower": "11/27",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 6,
+          "upper": "2",
+          "lower": "10/9",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 7,
+          "upper": "1",
+          "lower": "5/9",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 8,
+          "upper": "2",
+          "lower": "4/3",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 9,
+          "upper": "1",
+          "lower": "2/3",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 10,
+          "upper": "2",
+          "lower": "1/3",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 11,
+          "upper": "1",
+          "lower": "1",
+          "odd_difference": 0,
+          "equal": true
+        },
+        {
+          "clock": 12,
+          "upper": "2",
+          "lower": "2",
+          "odd_difference": 0,
+          "equal": true
+        }
+      ],
+      "upper_word": "EOEOEOEOEOEOE",
+      "lower_word": "EOEEOOEOEEOOE",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    },
+    {
+      "shift": 7,
+      "transient": 14,
+      "period": 2,
+      "cycle_odd_difference_drift": 0,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "-728/729",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "-364/729",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 2,
+          "upper": "2",
+          "lower": "-182/729",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 3,
+          "upper": "1",
+          "lower": "-91/729",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 4,
+          "upper": "2",
+          "lower": "76/243",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 5,
+          "upper": "1",
+          "lower": "38/243",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 6,
+          "upper": "2",
+          "lower": "19/243",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 7,
+          "upper": "1",
+          "lower": "50/81",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 8,
+          "upper": "2",
+          "lower": "25/81",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 9,
+          "upper": "1",
+          "lower": "26/27",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 10,
+          "upper": "2",
+          "lower": "13/27",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 11,
+          "upper": "1",
+          "lower": "11/9",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 12,
+          "upper": "2",
+          "lower": "7/3",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 13,
+          "upper": "1",
+          "lower": "4",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 14,
+          "upper": "2",
+          "lower": "2",
+          "odd_difference": -1,
+          "equal": true
+        },
+        {
+          "clock": 15,
+          "upper": "1",
+          "lower": "1",
+          "odd_difference": -1,
+          "equal": true
+        }
+      ],
+      "upper_word": "EOEOEOEOEOEOEOEO",
+      "lower_word": "EEEOEEOEOEOOOEEO",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    },
+    {
+      "shift": 8,
+      "transient": 14,
+      "period": 2,
+      "cycle_odd_difference_drift": 0,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "-2186/2187",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "-1093/2187",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 2,
+          "upper": "2",
+          "lower": "-182/729",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 3,
+          "upper": "1",
+          "lower": "-91/729",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 4,
+          "upper": "2",
+          "lower": "76/243",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 5,
+          "upper": "1",
+          "lower": "38/243",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 6,
+          "upper": "2",
+          "lower": "19/243",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 7,
+          "upper": "1",
+          "lower": "50/81",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 8,
+          "upper": "2",
+          "lower": "25/81",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 9,
+          "upper": "1",
+          "lower": "26/27",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 10,
+          "upper": "2",
+          "lower": "13/27",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 11,
+          "upper": "1",
+          "lower": "11/9",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 12,
+          "upper": "2",
+          "lower": "7/3",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 13,
+          "upper": "1",
+          "lower": "4",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 14,
+          "upper": "2",
+          "lower": "2",
+          "odd_difference": 0,
+          "equal": true
+        },
+        {
+          "clock": 15,
+          "upper": "1",
+          "lower": "1",
+          "odd_difference": 0,
+          "equal": true
+        }
+      ],
+      "upper_word": "EOEOEOEOEOEOEOEO",
+      "lower_word": "EOEOEEOEOEOOOEEO",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    },
+    {
+      "shift": 9,
+      "transient": 18,
+      "period": 2,
+      "cycle_odd_difference_drift": 0,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "-6560/6561",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "-3280/6561",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 2,
+          "upper": "2",
+          "lower": "-1640/6561",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 3,
+          "upper": "1",
+          "lower": "-820/6561",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 4,
+          "upper": "2",
+          "lower": "-410/6561",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 5,
+          "upper": "1",
+          "lower": "-205/6561",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 6,
+          "upper": "2",
+          "lower": "991/2187",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 7,
+          "upper": "1",
+          "lower": "860/729",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 8,
+          "upper": "2",
+          "lower": "430/729",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 9,
+          "upper": "1",
+          "lower": "215/729",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 10,
+          "upper": "2",
+          "lower": "229/243",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 11,
+          "upper": "1",
+          "lower": "155/81",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 12,
+          "upper": "2",
+          "lower": "91/27",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 13,
+          "upper": "1",
+          "lower": "50/9",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 14,
+          "upper": "2",
+          "lower": "25/9",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 15,
+          "upper": "1",
+          "lower": "14/3",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 16,
+          "upper": "2",
+          "lower": "7/3",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 17,
+          "upper": "1",
+          "lower": "4",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 18,
+          "upper": "2",
+          "lower": "2",
+          "odd_difference": -1,
+          "equal": true
+        },
+        {
+          "clock": 19,
+          "upper": "1",
+          "lower": "1",
+          "odd_difference": -1,
+          "equal": true
+        }
+      ],
+      "upper_word": "EOEOEOEOEOEOEOEOEOEO",
+      "lower_word": "EEEEEOOEEOOOOEOEOEEO",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    },
+    {
+      "shift": 10,
+      "transient": 18,
+      "period": 2,
+      "cycle_odd_difference_drift": 0,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "-19682/19683",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "-9841/19683",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 2,
+          "upper": "2",
+          "lower": "-1640/6561",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 3,
+          "upper": "1",
+          "lower": "-820/6561",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 4,
+          "upper": "2",
+          "lower": "-410/6561",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 5,
+          "upper": "1",
+          "lower": "-205/6561",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 6,
+          "upper": "2",
+          "lower": "991/2187",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 7,
+          "upper": "1",
+          "lower": "860/729",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 8,
+          "upper": "2",
+          "lower": "430/729",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 9,
+          "upper": "1",
+          "lower": "215/729",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 10,
+          "upper": "2",
+          "lower": "229/243",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 11,
+          "upper": "1",
+          "lower": "155/81",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 12,
+          "upper": "2",
+          "lower": "91/27",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 13,
+          "upper": "1",
+          "lower": "50/9",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 14,
+          "upper": "2",
+          "lower": "25/9",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 15,
+          "upper": "1",
+          "lower": "14/3",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 16,
+          "upper": "2",
+          "lower": "7/3",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 17,
+          "upper": "1",
+          "lower": "4",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 18,
+          "upper": "2",
+          "lower": "2",
+          "odd_difference": 0,
+          "equal": true
+        },
+        {
+          "clock": 19,
+          "upper": "1",
+          "lower": "1",
+          "odd_difference": 0,
+          "equal": true
+        }
+      ],
+      "upper_word": "EOEOEOEOEOEOEOEOEOEO",
+      "lower_word": "EOEEEOOEEOOOOEOEOEEO",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    },
+    {
+      "shift": 11,
+      "transient": 29,
+      "period": 2,
+      "cycle_odd_difference_drift": 0,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "-59048/59049",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "-29524/59049",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 2,
+          "upper": "2",
+          "lower": "-14762/59049",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 3,
+          "upper": "1",
+          "lower": "-7381/59049",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 4,
+          "upper": "2",
+          "lower": "6151/19683",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 5,
+          "upper": "1",
+          "lower": "6356/6561",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 6,
+          "upper": "2",
+          "lower": "3178/6561",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 7,
+          "upper": "1",
+          "lower": "1589/6561",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 8,
+          "upper": "2",
+          "lower": "1888/2187",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 9,
+          "upper": "1",
+          "lower": "944/2187",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 10,
+          "upper": "2",
+          "lower": "472/2187",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 11,
+          "upper": "1",
+          "lower": "236/2187",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 12,
+          "upper": "2",
+          "lower": "118/2187",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 13,
+          "upper": "1",
+          "lower": "59/2187",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 14,
+          "upper": "2",
+          "lower": "394/729",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 15,
+          "upper": "1",
+          "lower": "197/729",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 16,
+          "upper": "2",
+          "lower": "220/243",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 17,
+          "upper": "1",
+          "lower": "110/243",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 18,
+          "upper": "2",
+          "lower": "55/243",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 19,
+          "upper": "1",
+          "lower": "68/81",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 20,
+          "upper": "2",
+          "lower": "34/81",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 21,
+          "upper": "1",
+          "lower": "17/81",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 22,
+          "upper": "2",
+          "lower": "22/27",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 23,
+          "upper": "1",
+          "lower": "11/27",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 24,
+          "upper": "2",
+          "lower": "10/9",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 25,
+          "upper": "1",
+          "lower": "5/9",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 26,
+          "upper": "2",
+          "lower": "4/3",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 27,
+          "upper": "1",
+          "lower": "2/3",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 28,
+          "upper": "2",
+          "lower": "1/3",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 29,
+          "upper": "1",
+          "lower": "1",
+          "odd_difference": -4,
+          "equal": true
+        },
+        {
+          "clock": 30,
+          "upper": "2",
+          "lower": "2",
+          "odd_difference": -4,
+          "equal": true
+        }
+      ],
+      "upper_word": "EOEOEOEOEOEOEOEOEOEOEOEOEOEOEOE",
+      "lower_word": "EEEOOEEOEEEEEOEOEEOEEOEOEOEEOOE",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    },
+    {
+      "shift": 12,
+      "transient": 29,
+      "period": 2,
+      "cycle_odd_difference_drift": 0,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "-177146/177147",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "-88573/177147",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 2,
+          "upper": "2",
+          "lower": "-14762/59049",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 3,
+          "upper": "1",
+          "lower": "-7381/59049",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 4,
+          "upper": "2",
+          "lower": "6151/19683",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 5,
+          "upper": "1",
+          "lower": "6356/6561",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 6,
+          "upper": "2",
+          "lower": "3178/6561",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 7,
+          "upper": "1",
+          "lower": "1589/6561",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 8,
+          "upper": "2",
+          "lower": "1888/2187",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 9,
+          "upper": "1",
+          "lower": "944/2187",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 10,
+          "upper": "2",
+          "lower": "472/2187",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 11,
+          "upper": "1",
+          "lower": "236/2187",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 12,
+          "upper": "2",
+          "lower": "118/2187",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 13,
+          "upper": "1",
+          "lower": "59/2187",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 14,
+          "upper": "2",
+          "lower": "394/729",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 15,
+          "upper": "1",
+          "lower": "197/729",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 16,
+          "upper": "2",
+          "lower": "220/243",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 17,
+          "upper": "1",
+          "lower": "110/243",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 18,
+          "upper": "2",
+          "lower": "55/243",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 19,
+          "upper": "1",
+          "lower": "68/81",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 20,
+          "upper": "2",
+          "lower": "34/81",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 21,
+          "upper": "1",
+          "lower": "17/81",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 22,
+          "upper": "2",
+          "lower": "22/27",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 23,
+          "upper": "1",
+          "lower": "11/27",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 24,
+          "upper": "2",
+          "lower": "10/9",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 25,
+          "upper": "1",
+          "lower": "5/9",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 26,
+          "upper": "2",
+          "lower": "4/3",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 27,
+          "upper": "1",
+          "lower": "2/3",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 28,
+          "upper": "2",
+          "lower": "1/3",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 29,
+          "upper": "1",
+          "lower": "1",
+          "odd_difference": -3,
+          "equal": true
+        },
+        {
+          "clock": 30,
+          "upper": "2",
+          "lower": "2",
+          "odd_difference": -3,
+          "equal": true
+        }
+      ],
+      "upper_word": "EOEOEOEOEOEOEOEOEOEOEOEOEOEOEOE",
+      "lower_word": "EOEOOEEOEEEEEOEOEEOEEOEOEOEEOOE",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    },
+    {
+      "shift": 13,
+      "transient": 27,
+      "period": 2,
+      "cycle_odd_difference_drift": 0,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "-531440/531441",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "-265720/531441",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 2,
+          "upper": "2",
+          "lower": "-132860/531441",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 3,
+          "upper": "1",
+          "lower": "-66430/531441",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 4,
+          "upper": "2",
+          "lower": "-33215/531441",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 5,
+          "upper": "1",
+          "lower": "71966/177147",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 6,
+          "upper": "2",
+          "lower": "35983/177147",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 7,
+          "upper": "1",
+          "lower": "47516/59049",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 8,
+          "upper": "2",
+          "lower": "23758/59049",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 9,
+          "upper": "1",
+          "lower": "11879/59049",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 10,
+          "upper": "2",
+          "lower": "15781/19683",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 11,
+          "upper": "1",
+          "lower": "11171/6561",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 12,
+          "upper": "2",
+          "lower": "6679/2187",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 13,
+          "upper": "1",
+          "lower": "3704/729",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 14,
+          "upper": "2",
+          "lower": "1852/729",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 15,
+          "upper": "1",
+          "lower": "926/729",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 16,
+          "upper": "2",
+          "lower": "463/729",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 17,
+          "upper": "1",
+          "lower": "353/243",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 18,
+          "upper": "2",
+          "lower": "217/81",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 19,
+          "upper": "1",
+          "lower": "122/27",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 20,
+          "upper": "2",
+          "lower": "61/27",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 21,
+          "upper": "1",
+          "lower": "35/9",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 22,
+          "upper": "2",
+          "lower": "19/3",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 23,
+          "upper": "1",
+          "lower": "10",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 24,
+          "upper": "2",
+          "lower": "5",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 25,
+          "upper": "1",
+          "lower": "8",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 26,
+          "upper": "2",
+          "lower": "4",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 27,
+          "upper": "1",
+          "lower": "2",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 28,
+          "upper": "2",
+          "lower": "1",
+          "odd_difference": -1,
+          "equal": false
+        }
+      ],
+      "upper_word": "EOEOEOEOEOEOEOEOEOEOEOEOEOEOE",
+      "lower_word": "EEEEOEOEEOOOOEEEOOOEOOOEOEEEO",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    },
+    {
+      "shift": 14,
+      "transient": 27,
+      "period": 2,
+      "cycle_odd_difference_drift": 0,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "-1594322/1594323",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "-797161/1594323",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 2,
+          "upper": "2",
+          "lower": "-132860/531441",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 3,
+          "upper": "1",
+          "lower": "-66430/531441",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 4,
+          "upper": "2",
+          "lower": "-33215/531441",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 5,
+          "upper": "1",
+          "lower": "71966/177147",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 6,
+          "upper": "2",
+          "lower": "35983/177147",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 7,
+          "upper": "1",
+          "lower": "47516/59049",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 8,
+          "upper": "2",
+          "lower": "23758/59049",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 9,
+          "upper": "1",
+          "lower": "11879/59049",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 10,
+          "upper": "2",
+          "lower": "15781/19683",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 11,
+          "upper": "1",
+          "lower": "11171/6561",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 12,
+          "upper": "2",
+          "lower": "6679/2187",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 13,
+          "upper": "1",
+          "lower": "3704/729",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 14,
+          "upper": "2",
+          "lower": "1852/729",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 15,
+          "upper": "1",
+          "lower": "926/729",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 16,
+          "upper": "2",
+          "lower": "463/729",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 17,
+          "upper": "1",
+          "lower": "353/243",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 18,
+          "upper": "2",
+          "lower": "217/81",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 19,
+          "upper": "1",
+          "lower": "122/27",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 20,
+          "upper": "2",
+          "lower": "61/27",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 21,
+          "upper": "1",
+          "lower": "35/9",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 22,
+          "upper": "2",
+          "lower": "19/3",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 23,
+          "upper": "1",
+          "lower": "10",
+          "odd_difference": 2,
+          "equal": false
+        },
+        {
+          "clock": 24,
+          "upper": "2",
+          "lower": "5",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 25,
+          "upper": "1",
+          "lower": "8",
+          "odd_difference": 2,
+          "equal": false
+        },
+        {
+          "clock": 26,
+          "upper": "2",
+          "lower": "4",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 27,
+          "upper": "1",
+          "lower": "2",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 28,
+          "upper": "2",
+          "lower": "1",
+          "odd_difference": 0,
+          "equal": false
+        }
+      ],
+      "upper_word": "EOEOEOEOEOEOEOEOEOEOEOEOEOEOE",
+      "lower_word": "EOEEOEOEEOOOOEEEOOOEOOOEOEEEO",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    },
+    {
+      "shift": 15,
+      "transient": 40,
+      "period": 2,
+      "cycle_odd_difference_drift": 0,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "-4782968/4782969",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "-2391484/4782969",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 2,
+          "upper": "2",
+          "lower": "-1195742/4782969",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 3,
+          "upper": "1",
+          "lower": "-597871/4782969",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 4,
+          "upper": "2",
+          "lower": "498226/1594323",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 5,
+          "upper": "1",
+          "lower": "249113/1594323",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 6,
+          "upper": "2",
+          "lower": "390277/531441",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 7,
+          "upper": "1",
+          "lower": "283712/177147",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 8,
+          "upper": "2",
+          "lower": "141856/177147",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 9,
+          "upper": "1",
+          "lower": "70928/177147",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 10,
+          "upper": "2",
+          "lower": "35464/177147",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 11,
+          "upper": "1",
+          "lower": "17732/177147",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 12,
+          "upper": "2",
+          "lower": "8866/177147",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 13,
+          "upper": "1",
+          "lower": "4433/177147",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 14,
+          "upper": "2",
+          "lower": "31741/59049",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 15,
+          "upper": "1",
+          "lower": "25712/19683",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 16,
+          "upper": "2",
+          "lower": "12856/19683",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 17,
+          "upper": "1",
+          "lower": "6428/19683",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 18,
+          "upper": "2",
+          "lower": "3214/19683",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 19,
+          "upper": "1",
+          "lower": "1607/19683",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 20,
+          "upper": "2",
+          "lower": "4084/6561",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 21,
+          "upper": "1",
+          "lower": "2042/6561",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 22,
+          "upper": "2",
+          "lower": "1021/6561",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 23,
+          "upper": "1",
+          "lower": "1604/2187",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 24,
+          "upper": "2",
+          "lower": "802/2187",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 25,
+          "upper": "1",
+          "lower": "401/2187",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 26,
+          "upper": "2",
+          "lower": "565/729",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 27,
+          "upper": "1",
+          "lower": "404/243",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 28,
+          "upper": "2",
+          "lower": "202/243",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 29,
+          "upper": "1",
+          "lower": "101/243",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 30,
+          "upper": "2",
+          "lower": "91/81",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 31,
+          "upper": "1",
+          "lower": "59/27",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 32,
+          "upper": "2",
+          "lower": "34/9",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 33,
+          "upper": "1",
+          "lower": "17/9",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 34,
+          "upper": "2",
+          "lower": "10/3",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 35,
+          "upper": "1",
+          "lower": "5/3",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 36,
+          "upper": "2",
+          "lower": "3",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 37,
+          "upper": "1",
+          "lower": "5",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 38,
+          "upper": "2",
+          "lower": "8",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 39,
+          "upper": "1",
+          "lower": "4",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 40,
+          "upper": "2",
+          "lower": "2",
+          "odd_difference": -4,
+          "equal": true
+        },
+        {
+          "clock": 41,
+          "upper": "1",
+          "lower": "1",
+          "odd_difference": -4,
+          "equal": true
+        }
+      ],
+      "upper_word": "EOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEO",
+      "lower_word": "EEEOEOOEEEEEEOOEEEEOEEOEEOOEEOOOEOEOOOEEEO",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    },
+    {
+      "shift": 16,
+      "transient": 40,
+      "period": 2,
+      "cycle_odd_difference_drift": 0,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "-14348906/14348907",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "-7174453/14348907",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 2,
+          "upper": "2",
+          "lower": "-1195742/4782969",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 3,
+          "upper": "1",
+          "lower": "-597871/4782969",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 4,
+          "upper": "2",
+          "lower": "498226/1594323",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 5,
+          "upper": "1",
+          "lower": "249113/1594323",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 6,
+          "upper": "2",
+          "lower": "390277/531441",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 7,
+          "upper": "1",
+          "lower": "283712/177147",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 8,
+          "upper": "2",
+          "lower": "141856/177147",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 9,
+          "upper": "1",
+          "lower": "70928/177147",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 10,
+          "upper": "2",
+          "lower": "35464/177147",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 11,
+          "upper": "1",
+          "lower": "17732/177147",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 12,
+          "upper": "2",
+          "lower": "8866/177147",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 13,
+          "upper": "1",
+          "lower": "4433/177147",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 14,
+          "upper": "2",
+          "lower": "31741/59049",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 15,
+          "upper": "1",
+          "lower": "25712/19683",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 16,
+          "upper": "2",
+          "lower": "12856/19683",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 17,
+          "upper": "1",
+          "lower": "6428/19683",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 18,
+          "upper": "2",
+          "lower": "3214/19683",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 19,
+          "upper": "1",
+          "lower": "1607/19683",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 20,
+          "upper": "2",
+          "lower": "4084/6561",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 21,
+          "upper": "1",
+          "lower": "2042/6561",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 22,
+          "upper": "2",
+          "lower": "1021/6561",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 23,
+          "upper": "1",
+          "lower": "1604/2187",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 24,
+          "upper": "2",
+          "lower": "802/2187",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 25,
+          "upper": "1",
+          "lower": "401/2187",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 26,
+          "upper": "2",
+          "lower": "565/729",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 27,
+          "upper": "1",
+          "lower": "404/243",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 28,
+          "upper": "2",
+          "lower": "202/243",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 29,
+          "upper": "1",
+          "lower": "101/243",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 30,
+          "upper": "2",
+          "lower": "91/81",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 31,
+          "upper": "1",
+          "lower": "59/27",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 32,
+          "upper": "2",
+          "lower": "34/9",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 33,
+          "upper": "1",
+          "lower": "17/9",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 34,
+          "upper": "2",
+          "lower": "10/3",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 35,
+          "upper": "1",
+          "lower": "5/3",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 36,
+          "upper": "2",
+          "lower": "3",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 37,
+          "upper": "1",
+          "lower": "5",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 38,
+          "upper": "2",
+          "lower": "8",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 39,
+          "upper": "1",
+          "lower": "4",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 40,
+          "upper": "2",
+          "lower": "2",
+          "odd_difference": -3,
+          "equal": true
+        },
+        {
+          "clock": 41,
+          "upper": "1",
+          "lower": "1",
+          "odd_difference": -3,
+          "equal": true
+        }
+      ],
+      "upper_word": "EOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEO",
+      "lower_word": "EOEOEOOEEEEEEOOEEEEOEEOEEOOEEOOOEOEOOOEEEO",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    },
+    {
+      "shift": 17,
+      "transient": 52,
+      "period": 2,
+      "cycle_odd_difference_drift": 0,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "-43046720/43046721",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "-21523360/43046721",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 2,
+          "upper": "2",
+          "lower": "-10761680/43046721",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 3,
+          "upper": "1",
+          "lower": "-5380840/43046721",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 4,
+          "upper": "2",
+          "lower": "-2690420/43046721",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 5,
+          "upper": "1",
+          "lower": "-1345210/43046721",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 6,
+          "upper": "2",
+          "lower": "-672605/43046721",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 7,
+          "upper": "1",
+          "lower": "6838151/14348907",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 8,
+          "upper": "2",
+          "lower": "5810560/4782969",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 9,
+          "upper": "1",
+          "lower": "2905280/4782969",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 10,
+          "upper": "2",
+          "lower": "1452640/4782969",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 11,
+          "upper": "1",
+          "lower": "726320/4782969",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 12,
+          "upper": "2",
+          "lower": "363160/4782969",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 13,
+          "upper": "1",
+          "lower": "181580/4782969",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 14,
+          "upper": "2",
+          "lower": "90790/4782969",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 15,
+          "upper": "1",
+          "lower": "45395/4782969",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 16,
+          "upper": "2",
+          "lower": "819859/1594323",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 17,
+          "upper": "1",
+          "lower": "675650/531441",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 18,
+          "upper": "2",
+          "lower": "337825/531441",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 19,
+          "upper": "1",
+          "lower": "257486/177147",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 20,
+          "upper": "2",
+          "lower": "128743/177147",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 21,
+          "upper": "1",
+          "lower": "93896/59049",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 22,
+          "upper": "2",
+          "lower": "46948/59049",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 23,
+          "upper": "1",
+          "lower": "23474/59049",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 24,
+          "upper": "2",
+          "lower": "11737/59049",
+          "odd_difference": -6,
+          "equal": false
+        },
+        {
+          "clock": 25,
+          "upper": "1",
+          "lower": "15710/19683",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 26,
+          "upper": "2",
+          "lower": "7855/19683",
+          "odd_difference": -6,
+          "equal": false
+        },
+        {
+          "clock": 27,
+          "upper": "1",
+          "lower": "7208/6561",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 28,
+          "upper": "2",
+          "lower": "3604/6561",
+          "odd_difference": -6,
+          "equal": false
+        },
+        {
+          "clock": 29,
+          "upper": "1",
+          "lower": "1802/6561",
+          "odd_difference": -6,
+          "equal": false
+        },
+        {
+          "clock": 30,
+          "upper": "2",
+          "lower": "901/6561",
+          "odd_difference": -7,
+          "equal": false
+        },
+        {
+          "clock": 31,
+          "upper": "1",
+          "lower": "1544/2187",
+          "odd_difference": -6,
+          "equal": false
+        },
+        {
+          "clock": 32,
+          "upper": "2",
+          "lower": "772/2187",
+          "odd_difference": -7,
+          "equal": false
+        },
+        {
+          "clock": 33,
+          "upper": "1",
+          "lower": "386/2187",
+          "odd_difference": -7,
+          "equal": false
+        },
+        {
+          "clock": 34,
+          "upper": "2",
+          "lower": "193/2187",
+          "odd_difference": -8,
+          "equal": false
+        },
+        {
+          "clock": 35,
+          "upper": "1",
+          "lower": "461/729",
+          "odd_difference": -7,
+          "equal": false
+        },
+        {
+          "clock": 36,
+          "upper": "2",
+          "lower": "352/243",
+          "odd_difference": -7,
+          "equal": false
+        },
+        {
+          "clock": 37,
+          "upper": "1",
+          "lower": "176/243",
+          "odd_difference": -7,
+          "equal": false
+        },
+        {
+          "clock": 38,
+          "upper": "2",
+          "lower": "88/243",
+          "odd_difference": -8,
+          "equal": false
+        },
+        {
+          "clock": 39,
+          "upper": "1",
+          "lower": "44/243",
+          "odd_difference": -8,
+          "equal": false
+        },
+        {
+          "clock": 40,
+          "upper": "2",
+          "lower": "22/243",
+          "odd_difference": -9,
+          "equal": false
+        },
+        {
+          "clock": 41,
+          "upper": "1",
+          "lower": "11/243",
+          "odd_difference": -9,
+          "equal": false
+        },
+        {
+          "clock": 42,
+          "upper": "2",
+          "lower": "46/81",
+          "odd_difference": -9,
+          "equal": false
+        },
+        {
+          "clock": 43,
+          "upper": "1",
+          "lower": "23/81",
+          "odd_difference": -9,
+          "equal": false
+        },
+        {
+          "clock": 44,
+          "upper": "2",
+          "lower": "25/27",
+          "odd_difference": -9,
+          "equal": false
+        },
+        {
+          "clock": 45,
+          "upper": "1",
+          "lower": "17/9",
+          "odd_difference": -8,
+          "equal": false
+        },
+        {
+          "clock": 46,
+          "upper": "2",
+          "lower": "10/3",
+          "odd_difference": -8,
+          "equal": false
+        },
+        {
+          "clock": 47,
+          "upper": "1",
+          "lower": "5/3",
+          "odd_difference": -8,
+          "equal": false
+        },
+        {
+          "clock": 48,
+          "upper": "2",
+          "lower": "3",
+          "odd_difference": -8,
+          "equal": false
+        },
+        {
+          "clock": 49,
+          "upper": "1",
+          "lower": "5",
+          "odd_difference": -7,
+          "equal": false
+        },
+        {
+          "clock": 50,
+          "upper": "2",
+          "lower": "8",
+          "odd_difference": -7,
+          "equal": false
+        },
+        {
+          "clock": 51,
+          "upper": "1",
+          "lower": "4",
+          "odd_difference": -7,
+          "equal": false
+        },
+        {
+          "clock": 52,
+          "upper": "2",
+          "lower": "2",
+          "odd_difference": -8,
+          "equal": true
+        },
+        {
+          "clock": 53,
+          "upper": "1",
+          "lower": "1",
+          "odd_difference": -8,
+          "equal": true
+        }
+      ],
+      "upper_word": "EOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEO",
+      "lower_word": "EEEEEEOOEEEEEEEOOEOEOEEEOEOEEEOEEEOOEEEEEOEOOOEOOOEEEO",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    },
+    {
+      "shift": 18,
+      "transient": 52,
+      "period": 2,
+      "cycle_odd_difference_drift": 0,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "-129140162/129140163",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "-64570081/129140163",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 2,
+          "upper": "2",
+          "lower": "-10761680/43046721",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 3,
+          "upper": "1",
+          "lower": "-5380840/43046721",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 4,
+          "upper": "2",
+          "lower": "-2690420/43046721",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 5,
+          "upper": "1",
+          "lower": "-1345210/43046721",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 6,
+          "upper": "2",
+          "lower": "-672605/43046721",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 7,
+          "upper": "1",
+          "lower": "6838151/14348907",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 8,
+          "upper": "2",
+          "lower": "5810560/4782969",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 9,
+          "upper": "1",
+          "lower": "2905280/4782969",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 10,
+          "upper": "2",
+          "lower": "1452640/4782969",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 11,
+          "upper": "1",
+          "lower": "726320/4782969",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 12,
+          "upper": "2",
+          "lower": "363160/4782969",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 13,
+          "upper": "1",
+          "lower": "181580/4782969",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 14,
+          "upper": "2",
+          "lower": "90790/4782969",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 15,
+          "upper": "1",
+          "lower": "45395/4782969",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 16,
+          "upper": "2",
+          "lower": "819859/1594323",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 17,
+          "upper": "1",
+          "lower": "675650/531441",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 18,
+          "upper": "2",
+          "lower": "337825/531441",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 19,
+          "upper": "1",
+          "lower": "257486/177147",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 20,
+          "upper": "2",
+          "lower": "128743/177147",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 21,
+          "upper": "1",
+          "lower": "93896/59049",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 22,
+          "upper": "2",
+          "lower": "46948/59049",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 23,
+          "upper": "1",
+          "lower": "23474/59049",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 24,
+          "upper": "2",
+          "lower": "11737/59049",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 25,
+          "upper": "1",
+          "lower": "15710/19683",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 26,
+          "upper": "2",
+          "lower": "7855/19683",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 27,
+          "upper": "1",
+          "lower": "7208/6561",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 28,
+          "upper": "2",
+          "lower": "3604/6561",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 29,
+          "upper": "1",
+          "lower": "1802/6561",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 30,
+          "upper": "2",
+          "lower": "901/6561",
+          "odd_difference": -6,
+          "equal": false
+        },
+        {
+          "clock": 31,
+          "upper": "1",
+          "lower": "1544/2187",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 32,
+          "upper": "2",
+          "lower": "772/2187",
+          "odd_difference": -6,
+          "equal": false
+        },
+        {
+          "clock": 33,
+          "upper": "1",
+          "lower": "386/2187",
+          "odd_difference": -6,
+          "equal": false
+        },
+        {
+          "clock": 34,
+          "upper": "2",
+          "lower": "193/2187",
+          "odd_difference": -7,
+          "equal": false
+        },
+        {
+          "clock": 35,
+          "upper": "1",
+          "lower": "461/729",
+          "odd_difference": -6,
+          "equal": false
+        },
+        {
+          "clock": 36,
+          "upper": "2",
+          "lower": "352/243",
+          "odd_difference": -6,
+          "equal": false
+        },
+        {
+          "clock": 37,
+          "upper": "1",
+          "lower": "176/243",
+          "odd_difference": -6,
+          "equal": false
+        },
+        {
+          "clock": 38,
+          "upper": "2",
+          "lower": "88/243",
+          "odd_difference": -7,
+          "equal": false
+        },
+        {
+          "clock": 39,
+          "upper": "1",
+          "lower": "44/243",
+          "odd_difference": -7,
+          "equal": false
+        },
+        {
+          "clock": 40,
+          "upper": "2",
+          "lower": "22/243",
+          "odd_difference": -8,
+          "equal": false
+        },
+        {
+          "clock": 41,
+          "upper": "1",
+          "lower": "11/243",
+          "odd_difference": -8,
+          "equal": false
+        },
+        {
+          "clock": 42,
+          "upper": "2",
+          "lower": "46/81",
+          "odd_difference": -8,
+          "equal": false
+        },
+        {
+          "clock": 43,
+          "upper": "1",
+          "lower": "23/81",
+          "odd_difference": -8,
+          "equal": false
+        },
+        {
+          "clock": 44,
+          "upper": "2",
+          "lower": "25/27",
+          "odd_difference": -8,
+          "equal": false
+        },
+        {
+          "clock": 45,
+          "upper": "1",
+          "lower": "17/9",
+          "odd_difference": -7,
+          "equal": false
+        },
+        {
+          "clock": 46,
+          "upper": "2",
+          "lower": "10/3",
+          "odd_difference": -7,
+          "equal": false
+        },
+        {
+          "clock": 47,
+          "upper": "1",
+          "lower": "5/3",
+          "odd_difference": -7,
+          "equal": false
+        },
+        {
+          "clock": 48,
+          "upper": "2",
+          "lower": "3",
+          "odd_difference": -7,
+          "equal": false
+        },
+        {
+          "clock": 49,
+          "upper": "1",
+          "lower": "5",
+          "odd_difference": -6,
+          "equal": false
+        },
+        {
+          "clock": 50,
+          "upper": "2",
+          "lower": "8",
+          "odd_difference": -6,
+          "equal": false
+        },
+        {
+          "clock": 51,
+          "upper": "1",
+          "lower": "4",
+          "odd_difference": -6,
+          "equal": false
+        },
+        {
+          "clock": 52,
+          "upper": "2",
+          "lower": "2",
+          "odd_difference": -7,
+          "equal": true
+        },
+        {
+          "clock": 53,
+          "upper": "1",
+          "lower": "1",
+          "odd_difference": -7,
+          "equal": true
+        }
+      ],
+      "upper_word": "EOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEO",
+      "lower_word": "EOEEEEOOEEEEEEEOOEOEOEEEOEOEEEOEEEOOEEEEEOEOOOEOOOEEEO",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    },
+    {
+      "shift": 19,
+      "transient": 41,
+      "period": 2,
+      "cycle_odd_difference_drift": 0,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "-387420488/387420489",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "-193710244/387420489",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 2,
+          "upper": "2",
+          "lower": "-96855122/387420489",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 3,
+          "upper": "1",
+          "lower": "-48427561/387420489",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 4,
+          "upper": "2",
+          "lower": "40356301/129140163",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 5,
+          "upper": "1",
+          "lower": "41701511/43046721",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 6,
+          "upper": "2",
+          "lower": "28025209/14348907",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 7,
+          "upper": "1",
+          "lower": "16404089/4782969",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 8,
+          "upper": "2",
+          "lower": "8999206/1594323",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 9,
+          "upper": "1",
+          "lower": "4499603/1594323",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 10,
+          "upper": "2",
+          "lower": "2515522/531441",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 11,
+          "upper": "1",
+          "lower": "1257761/531441",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 12,
+          "upper": "2",
+          "lower": "717454/177147",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 13,
+          "upper": "1",
+          "lower": "358727/177147",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 14,
+          "upper": "2",
+          "lower": "208888/59049",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 15,
+          "upper": "1",
+          "lower": "104444/59049",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 16,
+          "upper": "2",
+          "lower": "52222/59049",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 17,
+          "upper": "1",
+          "lower": "26111/59049",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 18,
+          "upper": "2",
+          "lower": "22897/19683",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 19,
+          "upper": "1",
+          "lower": "14729/6561",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 20,
+          "upper": "2",
+          "lower": "8458/2187",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 21,
+          "upper": "1",
+          "lower": "4229/2187",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 22,
+          "upper": "2",
+          "lower": "2479/729",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 23,
+          "upper": "1",
+          "lower": "1361/243",
+          "odd_difference": 2,
+          "equal": false
+        },
+        {
+          "clock": 24,
+          "upper": "2",
+          "lower": "721/81",
+          "odd_difference": 2,
+          "equal": false
+        },
+        {
+          "clock": 25,
+          "upper": "1",
+          "lower": "374/27",
+          "odd_difference": 3,
+          "equal": false
+        },
+        {
+          "clock": 26,
+          "upper": "2",
+          "lower": "187/27",
+          "odd_difference": 2,
+          "equal": false
+        },
+        {
+          "clock": 27,
+          "upper": "1",
+          "lower": "98/9",
+          "odd_difference": 3,
+          "equal": false
+        },
+        {
+          "clock": 28,
+          "upper": "2",
+          "lower": "49/9",
+          "odd_difference": 2,
+          "equal": false
+        },
+        {
+          "clock": 29,
+          "upper": "1",
+          "lower": "26/3",
+          "odd_difference": 3,
+          "equal": false
+        },
+        {
+          "clock": 30,
+          "upper": "2",
+          "lower": "13/3",
+          "odd_difference": 2,
+          "equal": false
+        },
+        {
+          "clock": 31,
+          "upper": "1",
+          "lower": "7",
+          "odd_difference": 3,
+          "equal": false
+        },
+        {
+          "clock": 32,
+          "upper": "2",
+          "lower": "11",
+          "odd_difference": 3,
+          "equal": false
+        },
+        {
+          "clock": 33,
+          "upper": "1",
+          "lower": "17",
+          "odd_difference": 4,
+          "equal": false
+        },
+        {
+          "clock": 34,
+          "upper": "2",
+          "lower": "26",
+          "odd_difference": 4,
+          "equal": false
+        },
+        {
+          "clock": 35,
+          "upper": "1",
+          "lower": "13",
+          "odd_difference": 4,
+          "equal": false
+        },
+        {
+          "clock": 36,
+          "upper": "2",
+          "lower": "20",
+          "odd_difference": 4,
+          "equal": false
+        },
+        {
+          "clock": 37,
+          "upper": "1",
+          "lower": "10",
+          "odd_difference": 4,
+          "equal": false
+        },
+        {
+          "clock": 38,
+          "upper": "2",
+          "lower": "5",
+          "odd_difference": 3,
+          "equal": false
+        },
+        {
+          "clock": 39,
+          "upper": "1",
+          "lower": "8",
+          "odd_difference": 4,
+          "equal": false
+        },
+        {
+          "clock": 40,
+          "upper": "2",
+          "lower": "4",
+          "odd_difference": 3,
+          "equal": false
+        },
+        {
+          "clock": 41,
+          "upper": "1",
+          "lower": "2",
+          "odd_difference": 3,
+          "equal": false
+        },
+        {
+          "clock": 42,
+          "upper": "2",
+          "lower": "1",
+          "odd_difference": 2,
+          "equal": false
+        }
+      ],
+      "upper_word": "EOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOE",
+      "lower_word": "EEEOOOOOEOEOEOEEEOOOEOOOOEOEOEOOOOEOEEOEEEO",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    },
+    {
+      "shift": 20,
+      "transient": 41,
+      "period": 2,
+      "cycle_odd_difference_drift": 0,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "-1162261466/1162261467",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "-581130733/1162261467",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 2,
+          "upper": "2",
+          "lower": "-96855122/387420489",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 3,
+          "upper": "1",
+          "lower": "-48427561/387420489",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 4,
+          "upper": "2",
+          "lower": "40356301/129140163",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 5,
+          "upper": "1",
+          "lower": "41701511/43046721",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 6,
+          "upper": "2",
+          "lower": "28025209/14348907",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 7,
+          "upper": "1",
+          "lower": "16404089/4782969",
+          "odd_difference": 2,
+          "equal": false
+        },
+        {
+          "clock": 8,
+          "upper": "2",
+          "lower": "8999206/1594323",
+          "odd_difference": 2,
+          "equal": false
+        },
+        {
+          "clock": 9,
+          "upper": "1",
+          "lower": "4499603/1594323",
+          "odd_difference": 2,
+          "equal": false
+        },
+        {
+          "clock": 10,
+          "upper": "2",
+          "lower": "2515522/531441",
+          "odd_difference": 2,
+          "equal": false
+        },
+        {
+          "clock": 11,
+          "upper": "1",
+          "lower": "1257761/531441",
+          "odd_difference": 2,
+          "equal": false
+        },
+        {
+          "clock": 12,
+          "upper": "2",
+          "lower": "717454/177147",
+          "odd_difference": 2,
+          "equal": false
+        },
+        {
+          "clock": 13,
+          "upper": "1",
+          "lower": "358727/177147",
+          "odd_difference": 2,
+          "equal": false
+        },
+        {
+          "clock": 14,
+          "upper": "2",
+          "lower": "208888/59049",
+          "odd_difference": 2,
+          "equal": false
+        },
+        {
+          "clock": 15,
+          "upper": "1",
+          "lower": "104444/59049",
+          "odd_difference": 2,
+          "equal": false
+        },
+        {
+          "clock": 16,
+          "upper": "2",
+          "lower": "52222/59049",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 17,
+          "upper": "1",
+          "lower": "26111/59049",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 18,
+          "upper": "2",
+          "lower": "22897/19683",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 19,
+          "upper": "1",
+          "lower": "14729/6561",
+          "odd_difference": 2,
+          "equal": false
+        },
+        {
+          "clock": 20,
+          "upper": "2",
+          "lower": "8458/2187",
+          "odd_difference": 2,
+          "equal": false
+        },
+        {
+          "clock": 21,
+          "upper": "1",
+          "lower": "4229/2187",
+          "odd_difference": 2,
+          "equal": false
+        },
+        {
+          "clock": 22,
+          "upper": "2",
+          "lower": "2479/729",
+          "odd_difference": 2,
+          "equal": false
+        },
+        {
+          "clock": 23,
+          "upper": "1",
+          "lower": "1361/243",
+          "odd_difference": 3,
+          "equal": false
+        },
+        {
+          "clock": 24,
+          "upper": "2",
+          "lower": "721/81",
+          "odd_difference": 3,
+          "equal": false
+        },
+        {
+          "clock": 25,
+          "upper": "1",
+          "lower": "374/27",
+          "odd_difference": 4,
+          "equal": false
+        },
+        {
+          "clock": 26,
+          "upper": "2",
+          "lower": "187/27",
+          "odd_difference": 3,
+          "equal": false
+        },
+        {
+          "clock": 27,
+          "upper": "1",
+          "lower": "98/9",
+          "odd_difference": 4,
+          "equal": false
+        },
+        {
+          "clock": 28,
+          "upper": "2",
+          "lower": "49/9",
+          "odd_difference": 3,
+          "equal": false
+        },
+        {
+          "clock": 29,
+          "upper": "1",
+          "lower": "26/3",
+          "odd_difference": 4,
+          "equal": false
+        },
+        {
+          "clock": 30,
+          "upper": "2",
+          "lower": "13/3",
+          "odd_difference": 3,
+          "equal": false
+        },
+        {
+          "clock": 31,
+          "upper": "1",
+          "lower": "7",
+          "odd_difference": 4,
+          "equal": false
+        },
+        {
+          "clock": 32,
+          "upper": "2",
+          "lower": "11",
+          "odd_difference": 4,
+          "equal": false
+        },
+        {
+          "clock": 33,
+          "upper": "1",
+          "lower": "17",
+          "odd_difference": 5,
+          "equal": false
+        },
+        {
+          "clock": 34,
+          "upper": "2",
+          "lower": "26",
+          "odd_difference": 5,
+          "equal": false
+        },
+        {
+          "clock": 35,
+          "upper": "1",
+          "lower": "13",
+          "odd_difference": 5,
+          "equal": false
+        },
+        {
+          "clock": 36,
+          "upper": "2",
+          "lower": "20",
+          "odd_difference": 5,
+          "equal": false
+        },
+        {
+          "clock": 37,
+          "upper": "1",
+          "lower": "10",
+          "odd_difference": 5,
+          "equal": false
+        },
+        {
+          "clock": 38,
+          "upper": "2",
+          "lower": "5",
+          "odd_difference": 4,
+          "equal": false
+        },
+        {
+          "clock": 39,
+          "upper": "1",
+          "lower": "8",
+          "odd_difference": 5,
+          "equal": false
+        },
+        {
+          "clock": 40,
+          "upper": "2",
+          "lower": "4",
+          "odd_difference": 4,
+          "equal": false
+        },
+        {
+          "clock": 41,
+          "upper": "1",
+          "lower": "2",
+          "odd_difference": 4,
+          "equal": false
+        },
+        {
+          "clock": 42,
+          "upper": "2",
+          "lower": "1",
+          "odd_difference": 3,
+          "equal": false
+        }
+      ],
+      "upper_word": "EOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOE",
+      "lower_word": "EOEOOOOOEOEOEOEEEOOOEOOOOEOEOEOOOOEOEEOEEEO",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    },
+    {
+      "shift": 21,
+      "transient": 52,
+      "period": 2,
+      "cycle_odd_difference_drift": 0,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "-3486784400/3486784401",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "-1743392200/3486784401",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 2,
+          "upper": "2",
+          "lower": "-871696100/3486784401",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 3,
+          "upper": "1",
+          "lower": "-435848050/3486784401",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 4,
+          "upper": "2",
+          "lower": "-217924025/3486784401",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 5,
+          "upper": "1",
+          "lower": "472168721/1162261467",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 6,
+          "upper": "2",
+          "lower": "429794605/387420489",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 7,
+          "upper": "1",
+          "lower": "279467384/129140163",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 8,
+          "upper": "2",
+          "lower": "139733692/129140163",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 9,
+          "upper": "1",
+          "lower": "69866846/129140163",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 10,
+          "upper": "2",
+          "lower": "34933423/129140163",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 11,
+          "upper": "1",
+          "lower": "38990072/43046721",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 12,
+          "upper": "2",
+          "lower": "19495036/43046721",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 13,
+          "upper": "1",
+          "lower": "9747518/43046721",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 14,
+          "upper": "2",
+          "lower": "4873759/43046721",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 15,
+          "upper": "1",
+          "lower": "9611333/14348907",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 16,
+          "upper": "2",
+          "lower": "7197151/4782969",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 17,
+          "upper": "1",
+          "lower": "4395737/1594323",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 18,
+          "upper": "2",
+          "lower": "2463589/531441",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 19,
+          "upper": "1",
+          "lower": "1320368/177147",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 20,
+          "upper": "2",
+          "lower": "660184/177147",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 21,
+          "upper": "1",
+          "lower": "330092/177147",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 22,
+          "upper": "2",
+          "lower": "165046/177147",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 23,
+          "upper": "1",
+          "lower": "82523/177147",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 24,
+          "upper": "2",
+          "lower": "70786/59049",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 25,
+          "upper": "1",
+          "lower": "35393/59049",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 26,
+          "upper": "2",
+          "lower": "27538/19683",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 27,
+          "upper": "1",
+          "lower": "13769/19683",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 28,
+          "upper": "2",
+          "lower": "10165/6561",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 29,
+          "upper": "1",
+          "lower": "6176/2187",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 30,
+          "upper": "2",
+          "lower": "3088/2187",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 31,
+          "upper": "1",
+          "lower": "1544/2187",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 32,
+          "upper": "2",
+          "lower": "772/2187",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 33,
+          "upper": "1",
+          "lower": "386/2187",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 34,
+          "upper": "2",
+          "lower": "193/2187",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 35,
+          "upper": "1",
+          "lower": "461/729",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 36,
+          "upper": "2",
+          "lower": "352/243",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 37,
+          "upper": "1",
+          "lower": "176/243",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 38,
+          "upper": "2",
+          "lower": "88/243",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 39,
+          "upper": "1",
+          "lower": "44/243",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 40,
+          "upper": "2",
+          "lower": "22/243",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 41,
+          "upper": "1",
+          "lower": "11/243",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 42,
+          "upper": "2",
+          "lower": "46/81",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 43,
+          "upper": "1",
+          "lower": "23/81",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 44,
+          "upper": "2",
+          "lower": "25/27",
+          "odd_difference": -5,
+          "equal": false
+        },
+        {
+          "clock": 45,
+          "upper": "1",
+          "lower": "17/9",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 46,
+          "upper": "2",
+          "lower": "10/3",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 47,
+          "upper": "1",
+          "lower": "5/3",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 48,
+          "upper": "2",
+          "lower": "3",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 49,
+          "upper": "1",
+          "lower": "5",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 50,
+          "upper": "2",
+          "lower": "8",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 51,
+          "upper": "1",
+          "lower": "4",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 52,
+          "upper": "2",
+          "lower": "2",
+          "odd_difference": -4,
+          "equal": true
+        },
+        {
+          "clock": 53,
+          "upper": "1",
+          "lower": "1",
+          "odd_difference": -4,
+          "equal": true
+        }
+      ],
+      "upper_word": "EOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEO",
+      "lower_word": "EEEEOOOEEEOEEEOOOOOEEEEOEOEOOEEEEEOOEEEEEOEOOOEOOOEEEO",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    },
+    {
+      "shift": 22,
+      "transient": 52,
+      "period": 2,
+      "cycle_odd_difference_drift": 0,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "-10460353202/10460353203",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "-5230176601/10460353203",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 2,
+          "upper": "2",
+          "lower": "-871696100/3486784401",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 3,
+          "upper": "1",
+          "lower": "-435848050/3486784401",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 4,
+          "upper": "2",
+          "lower": "-217924025/3486784401",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 5,
+          "upper": "1",
+          "lower": "472168721/1162261467",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 6,
+          "upper": "2",
+          "lower": "429794605/387420489",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 7,
+          "upper": "1",
+          "lower": "279467384/129140163",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 8,
+          "upper": "2",
+          "lower": "139733692/129140163",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 9,
+          "upper": "1",
+          "lower": "69866846/129140163",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 10,
+          "upper": "2",
+          "lower": "34933423/129140163",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 11,
+          "upper": "1",
+          "lower": "38990072/43046721",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 12,
+          "upper": "2",
+          "lower": "19495036/43046721",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 13,
+          "upper": "1",
+          "lower": "9747518/43046721",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 14,
+          "upper": "2",
+          "lower": "4873759/43046721",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 15,
+          "upper": "1",
+          "lower": "9611333/14348907",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 16,
+          "upper": "2",
+          "lower": "7197151/4782969",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 17,
+          "upper": "1",
+          "lower": "4395737/1594323",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 18,
+          "upper": "2",
+          "lower": "2463589/531441",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 19,
+          "upper": "1",
+          "lower": "1320368/177147",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 20,
+          "upper": "2",
+          "lower": "660184/177147",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 21,
+          "upper": "1",
+          "lower": "330092/177147",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 22,
+          "upper": "2",
+          "lower": "165046/177147",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 23,
+          "upper": "1",
+          "lower": "82523/177147",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 24,
+          "upper": "2",
+          "lower": "70786/59049",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 25,
+          "upper": "1",
+          "lower": "35393/59049",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 26,
+          "upper": "2",
+          "lower": "27538/19683",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 27,
+          "upper": "1",
+          "lower": "13769/19683",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 28,
+          "upper": "2",
+          "lower": "10165/6561",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 29,
+          "upper": "1",
+          "lower": "6176/2187",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 30,
+          "upper": "2",
+          "lower": "3088/2187",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 31,
+          "upper": "1",
+          "lower": "1544/2187",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 32,
+          "upper": "2",
+          "lower": "772/2187",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 33,
+          "upper": "1",
+          "lower": "386/2187",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 34,
+          "upper": "2",
+          "lower": "193/2187",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 35,
+          "upper": "1",
+          "lower": "461/729",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 36,
+          "upper": "2",
+          "lower": "352/243",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 37,
+          "upper": "1",
+          "lower": "176/243",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 38,
+          "upper": "2",
+          "lower": "88/243",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 39,
+          "upper": "1",
+          "lower": "44/243",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 40,
+          "upper": "2",
+          "lower": "22/243",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 41,
+          "upper": "1",
+          "lower": "11/243",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 42,
+          "upper": "2",
+          "lower": "46/81",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 43,
+          "upper": "1",
+          "lower": "23/81",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 44,
+          "upper": "2",
+          "lower": "25/27",
+          "odd_difference": -4,
+          "equal": false
+        },
+        {
+          "clock": 45,
+          "upper": "1",
+          "lower": "17/9",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 46,
+          "upper": "2",
+          "lower": "10/3",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 47,
+          "upper": "1",
+          "lower": "5/3",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 48,
+          "upper": "2",
+          "lower": "3",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 49,
+          "upper": "1",
+          "lower": "5",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 50,
+          "upper": "2",
+          "lower": "8",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 51,
+          "upper": "1",
+          "lower": "4",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 52,
+          "upper": "2",
+          "lower": "2",
+          "odd_difference": -3,
+          "equal": true
+        },
+        {
+          "clock": 53,
+          "upper": "1",
+          "lower": "1",
+          "odd_difference": -3,
+          "equal": true
+        }
+      ],
+      "upper_word": "EOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEO",
+      "lower_word": "EOEEOOOEEEOEEEOOOOOEEEEOEOEOOEEEEEOOEEEEEOEOOOEOOOEEEO",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    },
+    {
+      "shift": 23,
+      "transient": 47,
+      "period": 2,
+      "cycle_odd_difference_drift": 0,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "-31381059608/31381059609",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "-15690529804/31381059609",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 2,
+          "upper": "2",
+          "lower": "-7845264902/31381059609",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 3,
+          "upper": "1",
+          "lower": "-3922632451/31381059609",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 4,
+          "upper": "2",
+          "lower": "3268860376/10460353203",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 5,
+          "upper": "1",
+          "lower": "1634430188/10460353203",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 6,
+          "upper": "2",
+          "lower": "817215094/10460353203",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 7,
+          "upper": "1",
+          "lower": "408607547/10460353203",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 8,
+          "upper": "2",
+          "lower": "1947695974/3486784401",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 9,
+          "upper": "1",
+          "lower": "973847987/3486784401",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 10,
+          "upper": "2",
+          "lower": "1068054727/1162261467",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 11,
+          "upper": "1",
+          "lower": "727737608/387420489",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 12,
+          "upper": "2",
+          "lower": "363868804/387420489",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 13,
+          "upper": "1",
+          "lower": "181934402/387420489",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 14,
+          "upper": "2",
+          "lower": "90967201/387420489",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 15,
+          "upper": "1",
+          "lower": "110053682/129140163",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 16,
+          "upper": "2",
+          "lower": "55026841/129140163",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 17,
+          "upper": "1",
+          "lower": "49036781/43046721",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 18,
+          "upper": "2",
+          "lower": "31692844/14348907",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 19,
+          "upper": "1",
+          "lower": "15846422/14348907",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 20,
+          "upper": "2",
+          "lower": "7923211/14348907",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 21,
+          "upper": "1",
+          "lower": "6353090/4782969",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 22,
+          "upper": "2",
+          "lower": "3176545/4782969",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 23,
+          "upper": "1",
+          "lower": "2385434/1594323",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 24,
+          "upper": "2",
+          "lower": "1192717/1594323",
+          "odd_difference": -3,
+          "equal": false
+        },
+        {
+          "clock": 25,
+          "upper": "1",
+          "lower": "862079/531441",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 26,
+          "upper": "2",
+          "lower": "519613/177147",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 27,
+          "upper": "1",
+          "lower": "289331/59049",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 28,
+          "upper": "2",
+          "lower": "154507/19683",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 29,
+          "upper": "1",
+          "lower": "80534/6561",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 30,
+          "upper": "2",
+          "lower": "40267/6561",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 31,
+          "upper": "1",
+          "lower": "21227/2187",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 32,
+          "upper": "2",
+          "lower": "10978/729",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 33,
+          "upper": "1",
+          "lower": "5489/729",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 34,
+          "upper": "2",
+          "lower": "2866/243",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 35,
+          "upper": "1",
+          "lower": "1433/243",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 36,
+          "upper": "2",
+          "lower": "757/81",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 37,
+          "upper": "1",
+          "lower": "392/27",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 38,
+          "upper": "2",
+          "lower": "196/27",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 39,
+          "upper": "1",
+          "lower": "98/27",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 40,
+          "upper": "2",
+          "lower": "49/27",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 41,
+          "upper": "1",
+          "lower": "29/9",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 42,
+          "upper": "2",
+          "lower": "16/3",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 43,
+          "upper": "1",
+          "lower": "8/3",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 44,
+          "upper": "2",
+          "lower": "4/3",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 45,
+          "upper": "1",
+          "lower": "2/3",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 46,
+          "upper": "2",
+          "lower": "1/3",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 47,
+          "upper": "1",
+          "lower": "1",
+          "odd_difference": -1,
+          "equal": true
+        },
+        {
+          "clock": 48,
+          "upper": "2",
+          "lower": "2",
+          "odd_difference": -1,
+          "equal": true
+        }
+      ],
+      "upper_word": "EOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOE",
+      "lower_word": "EEEOEEEOEOOEEEOEOOEEOEOEOOOOOEOOEOEOOEEEOOEEEEOOE",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    },
+    {
+      "shift": 24,
+      "transient": 47,
+      "period": 2,
+      "cycle_odd_difference_drift": 0,
+      "rows": [
+        {
+          "clock": 0,
+          "upper": "2",
+          "lower": "-94143178826/94143178827",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 1,
+          "upper": "1",
+          "lower": "-47071589413/94143178827",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 2,
+          "upper": "2",
+          "lower": "-7845264902/31381059609",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 3,
+          "upper": "1",
+          "lower": "-3922632451/31381059609",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 4,
+          "upper": "2",
+          "lower": "3268860376/10460353203",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 5,
+          "upper": "1",
+          "lower": "1634430188/10460353203",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 6,
+          "upper": "2",
+          "lower": "817215094/10460353203",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 7,
+          "upper": "1",
+          "lower": "408607547/10460353203",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 8,
+          "upper": "2",
+          "lower": "1947695974/3486784401",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 9,
+          "upper": "1",
+          "lower": "973847987/3486784401",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 10,
+          "upper": "2",
+          "lower": "1068054727/1162261467",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 11,
+          "upper": "1",
+          "lower": "727737608/387420489",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 12,
+          "upper": "2",
+          "lower": "363868804/387420489",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 13,
+          "upper": "1",
+          "lower": "181934402/387420489",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 14,
+          "upper": "2",
+          "lower": "90967201/387420489",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 15,
+          "upper": "1",
+          "lower": "110053682/129140163",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 16,
+          "upper": "2",
+          "lower": "55026841/129140163",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 17,
+          "upper": "1",
+          "lower": "49036781/43046721",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 18,
+          "upper": "2",
+          "lower": "31692844/14348907",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 19,
+          "upper": "1",
+          "lower": "15846422/14348907",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 20,
+          "upper": "2",
+          "lower": "7923211/14348907",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 21,
+          "upper": "1",
+          "lower": "6353090/4782969",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 22,
+          "upper": "2",
+          "lower": "3176545/4782969",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 23,
+          "upper": "1",
+          "lower": "2385434/1594323",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 24,
+          "upper": "2",
+          "lower": "1192717/1594323",
+          "odd_difference": -2,
+          "equal": false
+        },
+        {
+          "clock": 25,
+          "upper": "1",
+          "lower": "862079/531441",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 26,
+          "upper": "2",
+          "lower": "519613/177147",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 27,
+          "upper": "1",
+          "lower": "289331/59049",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 28,
+          "upper": "2",
+          "lower": "154507/19683",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 29,
+          "upper": "1",
+          "lower": "80534/6561",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 30,
+          "upper": "2",
+          "lower": "40267/6561",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 31,
+          "upper": "1",
+          "lower": "21227/2187",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 32,
+          "upper": "2",
+          "lower": "10978/729",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 33,
+          "upper": "1",
+          "lower": "5489/729",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 34,
+          "upper": "2",
+          "lower": "2866/243",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 35,
+          "upper": "1",
+          "lower": "1433/243",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 36,
+          "upper": "2",
+          "lower": "757/81",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 37,
+          "upper": "1",
+          "lower": "392/27",
+          "odd_difference": 2,
+          "equal": false
+        },
+        {
+          "clock": 38,
+          "upper": "2",
+          "lower": "196/27",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 39,
+          "upper": "1",
+          "lower": "98/27",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 40,
+          "upper": "2",
+          "lower": "49/27",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 41,
+          "upper": "1",
+          "lower": "29/9",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 42,
+          "upper": "2",
+          "lower": "16/3",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 43,
+          "upper": "1",
+          "lower": "8/3",
+          "odd_difference": 1,
+          "equal": false
+        },
+        {
+          "clock": 44,
+          "upper": "2",
+          "lower": "4/3",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 45,
+          "upper": "1",
+          "lower": "2/3",
+          "odd_difference": 0,
+          "equal": false
+        },
+        {
+          "clock": 46,
+          "upper": "2",
+          "lower": "1/3",
+          "odd_difference": -1,
+          "equal": false
+        },
+        {
+          "clock": 47,
+          "upper": "1",
+          "lower": "1",
+          "odd_difference": 0,
+          "equal": true
+        },
+        {
+          "clock": 48,
+          "upper": "2",
+          "lower": "2",
+          "odd_difference": 0,
+          "equal": true
+        }
+      ],
+      "upper_word": "EOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOEOE",
+      "lower_word": "EOEOEEEOEOOEEEOEOOEEOEOEOOOOOEOOEOEOOEEEOOEEEEOOE",
+      "verdict": "No affine merger at this rational shadow at any clock."
+    }
+  ]
+}

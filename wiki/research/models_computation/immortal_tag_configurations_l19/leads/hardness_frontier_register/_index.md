@@ -7,13 +7,14 @@ desc: |
   witness the truth-picture says does not exist; the Goedelian
   residual per shell with its verification asymmetry; universality
   frontier rows beyond the modulus band; and the print absences
-  (affine x2x3 at the wild places is virgin terrain).
+  (affine x2x3 at the wild places is virgin terrain). Settled
+  programmed instances give no 3x+1 leverage.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-05T20:35:00Z
-updated: 2026-10-19T01:04:30Z
+updated: 2026-11-25T09:08:08Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register
@@ -159,12 +160,12 @@ their shells; nothing here kills a word or asserts a tier.
   Hilbert's tenth problem over Q is undecidable, of Turing degree 0' by
   a Turing reduction from the integer problem, with no many-one
   completeness and no existential definition of Z in Q claimed (the
-  manuscript
-  `preprints/Hilberts-tenth-problem-over-the-rational-numbers-September-24-2026`
-  at <https://github.com/openai/math>, read in the release's source,
-  not held, nothing verified); it adds no undecidable source problem
-  beyond the halting problem, the integer problem or
-  Conway/Kurtz-Simon. (iv) Prospective bijective fence:
+  manuscript `preprints/Hilberts-tenth-problem-over-the-rational-numbers-October-6-2026`
+  at <https://github.com/openai/math>, carded as
+  [[../library/openai_2026_hilberts_tenth_problem_rational_numbers/_index|the
+  Hilbert-tenth card]], read in the release's source, nothing verified); it
+  adds no undecidable source problem beyond the halting problem, the
+  integer problem or Conway/Kurtz-Simon. (iv) Prospective bijective fence:
   [[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the class-transposition cycle-finiteness fence]]
   records Kourovka 21.74 (Kohl: is it decidable whether a given element
   of CT(Z) has only finite cycles, or no finite cycle?) and proposes an
@@ -175,6 +176,93 @@ their shells; nothing here kills a word or asserts a tier.
   pinned on its card, and its prior-art check found nothing that
   settles the problem) with nothing verified, recorded here so that the
   "no published decidable fragment" line above is read beside it.
+
+- **Settled programmed instances (the Riemann hypothesis).** The
+  Riemann hypothesis is a theorem of a Lean development released on
+  2026-11-20, which the corpus accepts on its public verification
+  record without a rebuild of its own
+  ([[../library/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the
+  card of the Lean proof, whose theorem for the zeta function is the
+  hypothesis that every encoding below assumes]]). Its published
+  encodings as the non-halting of one explicit machine are therefore
+  settled instances: programmed objects whose one run never stops if
+  the machine implements its program. The items below say what is
+  proved, by whom, and what is only an encoding. (i)
+  [[../library/matiyasevich_2020_riemann_hypothesis_computer_science/_index|Matiyasevich
+  (2020)]] gives a register machine with 29 registers and 130
+  instructions, by the published abstract; the published text was not
+  read. In the submitted version, read in full, the step from the
+  hypothesis to non-halting of its 24-register, 128-instruction machine
+  is argued from Schoenfeld's conditional bound on psi and finite checks,
+  and the machine's agreement with the program it implements is
+  asserted, not proved. (ii)
+  [[../library/matiyasevich_2018_riemann_hypothesis_parity_binomial_coefficients/_index|Matiyasevich
+  (2018)]], Theorem 1(A), proves that under the hypothesis nine
+  conditions on nine positive integers, one of them that a binomial
+  coefficient is odd, have no common solution; that part is
+  unconditional at the grade of the paper's proof (statement read,
+  proof not verified). (iii)
+  [[../library/yedidia_aaronson_2016_small_turing_machine_independent_set_theory/_index|Yedidia
+  and Aaronson (2016)]] compile a 5,372-state Turing machine meant to
+  halt iff the hypothesis fails, from a criterion they credit to
+  "Lagarias [5]", where [5] is the volume that holds
+  Davis–Matiyasevich–Robinson (1976); Matiyasevich (2018) traces the
+  criterion to H. Shapiro, as given in that paper, which was not read
+  here. (iv) The
+  [[../library/aaronson_2020_busy_beaver_frontier/_index|busy beaver
+  survey]], Theorem 9, states without proof a 744-state machine of
+  Matiyasevich, O'Rear and Aaronson with the same property, its program
+  in O'Rear's public repository. No compilation or translation into a
+  machine in (i), (iii) or (iv) has a published proof, and none was
+  checked here: (iii) and (iv) are settled only if their compilations
+  are right, and (i) only if its machine implements its program. (v) The corpus's
+  own composition, in no cited
+  source and not independently reviewed:
+  [[../library/conway_1987_fractran/_index|Conway's FRACTRAN chapter]]
+  translates register machines effectively into fraction lists
+  (Sections 6–8) and reads each list as a Collatz function
+  g(N) = f_j N, f_j the first fraction giving an integer, with every
+  additive constant zero (Section 11, pages 25–26, read on the scan the
+  card names). Applied to (i), it yields an
+  explicit but unprinted partial generalized Collatz map whose orbit
+  from the start configuration's code never stops, provided (i)'s
+  machine implements its program; nobody has printed or checked it.
+  Why no such instance gives leverage on the 3x+1 problem is argued
+  next; the argument is the corpus's own reading and has not been
+  independently reviewed. Write the map of (v) as
+  g(x) = (a_i x + b_i)/d for x ≡ i mod d, d the least common multiple of
+  the reduced denominators. First, g is undefined on every class prime
+  to d: the list stops on the code of a halting configuration, so none
+  of its fractions is an integer, and no denominator above 1 divides a
+  number prime to d; the 3x+1 map puts its +1 on exactly its unit class.
+  Second, b_i = 0 on every class where g is defined, so the affine
+  defect that
+  [[research/g2_divergence/carry_four_gap_reduction_l566/leads/complexity_transfer_ledger/_index|L566's
+  complexity_transfer_ledger]] tracks is absent, not relocated. Third,
+  g is not of relatively prime type, gcd(a_0 a_1 ... a_(d-1), d) = 1 in
+  [[../library/lagarias_2010_overview/_index|Lagarias's overview]],
+  (4.3), the class that holds T and on which d-adic Haar measure is
+  invariant: on the class of a denominator q < d the fraction applied
+  has a denominator q' dividing q, and d/q' > 1 divides both a_i and d,
+  while a list whose denominators all equal d stops from every start,
+  each step lowering the l-adic valuation for every prime l dividing d.
+  Fourth, the non-halting proof runs from the hypothesis through the
+  encoded arithmetic and the simulation and never reads g, so it adds
+  no decidable fragment of the family and no method for the instance.
+  Fifth, each settled instance is one Pi01 sentence, for a machine
+  about one run from one start, while the conjecture is Pi02 and the
+  family's question is
+  Pi02-complete
+  ([[../library/kurtz_simon_2007_generalized_collatz_undecidability/_index|Kurtz–Simon's
+  Theorem 1.5, claims checked, unproved in the copy read]]). The
+  binomial-parity language of (ii) carries the conjecture too:
+  [[../library/margenstern_matiyasevich_1999_binomial_representation_3x1/_index|Margenstern
+  and Matiyasevich (1999)]], Corollary 1, state it as a for-all-exists
+  sentence with seven binomial coefficients odd (the authors' copy read
+  prints a misprinted term, recorded on the card). That language holds
+  the polynomial one, so by the DPRM theorem it states every Pi01
+  statement, and sharing it transfers nothing. No print absence above
+  is filled and no row's verdict changes.
 
 **What would upgrade this register.** Any row's absence being filled
 in print (the row then flips to a citation and its fence dissolves),

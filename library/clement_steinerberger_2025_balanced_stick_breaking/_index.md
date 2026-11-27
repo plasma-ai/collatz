@@ -2,16 +2,16 @@
 name: clement_steinerberger_2025_balanced_stick_breaking
 title: "Clément–Steinerberger (2025): Balanced stick breaking"
 desc: |
-  For the golden-ratio Kronecker and base-2 van der Corput sequences and all
-  large n, each interval of length r/n holds r of the first n points up to
-  c log r, so the largest sum of r ≥ 2 consecutive gaps is at most
-  1 + c log r/r times the smallest; unrefereed. Context for the
+  States that, for the golden-ratio Kronecker and base-2 van der Corput
+  sequences and all large n, each interval of length r/n holds r of the first
+  n points up to c log r, so the largest sum of r ≥ 2 consecutive gaps is at
+  most 1 + c log r/r times the smallest; unrefereed. Context for the
   three-distance timing questions on the rotation by 1/log2 3 (L441, L378).
 tags: []
 sources: []
 license: reserved
 created: 2026-09-28T03:00:00Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # Clément–Steinerberger (2025): Balanced stick breaking
@@ -20,7 +20,7 @@ updated: 2026-10-08T01:29:58Z
 
 [[clement_steinerberger_2025_balanced_stick_breaking/theorem_2|theorem_2]]: There is a sequence on the circle and a universal constant c such that for
 every r ≥ 2 and all large n the largest r-span is at most 1 + c log r/r times
-the smallest, so μ_r ≤ 1 + c log r/r; proved for the golden-ratio Kronecker
+the smallest, so μ_r ≤ 1 + c log r/r; claimed for the golden-ratio Kronecker
 and the van der Corput sequences.
 
 ***
@@ -74,7 +74,8 @@ counts $n+1$ pieces after $n$ breaks; Theorem 2 is stated on $S^1$, where
 $n$ points cut $n$ arcs.
 
 Consequence for the de Bruijn--Erdős constants (an authored one-line
-remark): with $\mu_r=\inf_a\limsup_nM_n^r(a)/m_n^r(a)$, Theorem 2 gives
+remark): with $\mu_r=\inf_a\limsup_nM_n^r(a)/m_n^r(a)$, Theorem 2, if
+correct, gives
 $\mu_r\le1+c\log r/r$ for every $r\ge2$ (the printed "for all
 $r\in\mathbb N$" fails at $r=1$, where it would give $\mu_1\le1$ against
 the de Bruijn--Erdős value $\mu_1=2$), hence $r(\mu_r-1)\le c\log r$: the

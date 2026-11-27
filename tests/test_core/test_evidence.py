@@ -15,6 +15,7 @@ import signal
 
 import pytest
 
+import tools.core.evidence
 from tools.constants import MATH_DIR
 from tools.core.evidence import (
     EntryPoint,
@@ -38,6 +39,7 @@ __all__ = [
     'test_args_declaration_supplies_the_documented_arguments',
     'test_stop_file_present_at_start_is_refused',
     'test_stop_file_stops_running_programs_and_skips_pending_ones',
+    'test_a_program_ignoring_sigterm_is_killed_after_the_grace',
     'test_lean_toolchain_is_blocked_without_the_flag',
     'test_owners_run_in_parallel_and_their_programs_in_order',
     'test_children_import_the_checkout_without_optimization',
@@ -475,6 +477,32 @@ def test_stop_file_stops_running_programs_and_skips_pending_ones(
     assert second.detail == 'stop file appeared'
     assert not run.passed
     assert not run.failed
+
+
+def test_a_program_ignoring_sigterm_is_killed_after_the_grace(
+    repository: pathlib.Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Test that a stopped group outliving its SIGTERM grace gets SIGKILL."""
+    monkeypatch.setattr(tools.core.evidence, '_STOP_GRACE_SECONDS', 0.1)
+    stop = repository / 'tmp' / 'STOP'
+    monkeypatch.setenv('EVIDENCE_TEST_STOP', f'{stop}')
+    _program(
+        repository / _OWNER_A / 'evidence' / 'main.py',
+        'import os',
+        'import pathlib',
+        'import signal',
+        'import time',
+        'signal.signal(signal.SIGTERM, signal.SIG_IGN)',
+        "pathlib.Path(os.environ['EVIDENCE_TEST_STOP']).touch()",
+        'time.sleep(30)',
+    )
+    entries, gaps = discover_evidence(repository)
+    run = run_evidence(repository, entries, gaps, jobs=1, stop_file=stop)
+    (result,) = run.results
+    assert result.state == 'STOPPED'
+    assert result.detail == 'stop file (no verdict)'
+    assert result.returncode == -signal.SIGKILL
 
 
 # ------ the environment

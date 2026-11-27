@@ -32,6 +32,17 @@ LIBRARY_CARD_DEPTH = 1
 #: wiki roots checked by the repository gate: the mathematics wiki, the
 #: library and the conventions root docs/
 WIKI_ROOTS = (MATH_DIR, LIBRARY_DIR, DOCS_DIR)
+#: repository paths whose change is a tooling change, for which the light gate
+#: battery keeps the repository tests: a folder ends in a slash, a file is named
+#: whole
+TOOLING_PATHS = (
+    'tools/',
+    'tests/',
+    'scripts/',
+    '.pre-commit-config.yaml',
+    'pyproject.toml',
+    'uv.lock',
+)
 #: lean corpus manifest path, relative to the repository root
 LEAN_MANIFEST = 'lean/Manifest.json'
 #: the tag vocabulary problem pages draw from: the library's subject shelves

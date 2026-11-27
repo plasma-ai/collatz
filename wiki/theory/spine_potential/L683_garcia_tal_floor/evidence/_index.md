@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T08:29:27Z
-updated: 2026-10-02T19:33:49Z
+updated: 2026-10-31T21:28:12Z
 ---
 
 # theory/spine_potential/L683_garcia_tal_floor/evidence
@@ -35,7 +35,7 @@ python3 wiki/theory/spine_potential/L683_garcia_tal_floor/evidence/main.py
 ```
 
 The runner locates the canonical aggregator
-(`../../L528_g2_prime_top_density_kill/leads/garcia_tal_floor_import/evidence/main.py`)
+(`wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import/evidence/main.py`)
 by repo-relative path and requires its aggregate verdict line
 (`OVERALL PASS -- all four verify legs green`). The four legs and their
 pinned arguments, negative controls, and failing-input documentation live

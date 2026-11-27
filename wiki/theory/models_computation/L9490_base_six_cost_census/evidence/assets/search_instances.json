@@ -1,0 +1,59 @@
+[
+  {
+    "method": "full",
+    "states": 3,
+    "timeout_seconds": 180,
+    "observed": "UNKNOWN"
+  },
+  {
+    "method": "cegis",
+    "states": 3,
+    "seed_limit": 80,
+    "retained_path": true,
+    "timeout_seconds": 60,
+    "observed": "SMT_UNSAT"
+  },
+  {
+    "method": "cegis",
+    "states": 4,
+    "seed_limit": 80,
+    "retained_path": true,
+    "added_sources": [
+      110
+    ],
+    "timeout_seconds": 60,
+    "observed": "UNKNOWN"
+  },
+  {
+    "method": "cegis",
+    "states": 4,
+    "seed_limit": 128,
+    "max_weight": 128,
+    "timeout_seconds": 60,
+    "observed": "UNKNOWN"
+  },
+  {
+    "method": "cegis",
+    "states": 4,
+    "seed_limit": 80,
+    "halving": true,
+    "timeout_seconds": 90,
+    "observed": "UNKNOWN"
+  },
+  {
+    "method": "cegis",
+    "states": 6,
+    "seed_limit": 128,
+    "max_weight": 128,
+    "timeout_seconds": 60,
+    "observed": "UNKNOWN"
+  },
+  {
+    "method": "cegis",
+    "states": 6,
+    "seed_limit": 80,
+    "halving": true,
+    "timeout_seconds": 90,
+    "observed": "UNKNOWN"
+  }
+]

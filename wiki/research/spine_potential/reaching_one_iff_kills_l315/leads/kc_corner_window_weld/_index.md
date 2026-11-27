@@ -297,3 +297,12 @@ and no claim's status changes by this review; a lead carries no tier,
 and L714, the one theory page that links this lead, cites the
 identification, which survives with the qualification L714's own
 conclusion already builds in.
+
+Of the dependency texts the review read, the `statement` field of
+[[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183, the Hercher
+Theorem 21 repair]] has since changed: its part A now names the
+printed proof's window and carries a whole-cycle witness, and a new
+part C proves the printed Theorem 21 statement along the author's
+corrigendum. Its part B, the Theorem 21' repair that the review's S18
+cites (whose statement says it reproduces the Theorem 23 ladder), is
+unchanged, so the review's use of L183 stands.

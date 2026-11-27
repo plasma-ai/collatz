@@ -1,0 +1,7 @@
+[cut]
+
+# L2320
+
+There exist proper positive primitive rational 3x+1 cycles of unbounded minimum on which every nonzero ordinary pair, original fixed-dyadic-phase canonical triangle, and original attached bounded pair-plus-triangle member has two-prime norm at least one. The bounded multipliers are nonzero coprime |p|,|q|<=3, attachment includes zero-coefficient presentation labels, and only the actual combined coefficient gcd is removed. On the parity-separated product laws along all sufficiently large upper convergents of log2(3), the probability of any such strict member and the probability of integrality both tend to zero. This conclusion excludes no distinct canonical norm gap below two.
+
+[cut]

@@ -21,16 +21,15 @@ named as such.
 2. The LB certificate: 20 < e^3, via the cube of the exact rational
    partial sum sum_{i<=12} 1/i! (a strict lower bound of e, all
    omitted terms positive).
-3. The insertion step k_p <= p at every cut (the one new
-   monotonicity fact (i) consumes beyond the L63 display).
-4. Teeth probe: the certified display is falsifiable -- manufactured
+3. Teeth probe: the certified display is falsifiable -- manufactured
    non-orbit data (k = 0, e = 18, n_0 = 1, p = 3) violates it, so
    leg 1 is not a tautology of the formula.
 
 NOT machine-checked (calculus with no computational content, per
-the proof): the liminf in (ii), the rational-pivot contradiction
-argument, and the (iii) limit examples. The L63 display this page
-rearranges carries its own machine evidence on the L63 page.
+the proof): the insertion step k_p <= p (a counting fact: k_p counts
+odd steps among the first p), the liminf in (ii), the rational-pivot
+contradiction argument, and the (iii) limit examples. The L63 display
+this page rearranges carries its own machine evidence on the L63 page.
 
 Exact integer/Fraction arithmetic only; no floats. Deterministic.
 Exit 0 iff all checks pass.
@@ -75,8 +74,8 @@ def main():
     args = evidence_parser("Verify L111 (super-logarithmic crash "
                            "exclusion): the floor-in-p display in certified "
                            "exact-rational form on long rides, its e^3 "
-                           "lower-bound certificate, the k_p <= p insertion "
-                           "step, and a teeth probe.").parse_args()
+                           "lower-bound certificate, and a teeth "
+                           "probe.").parse_args()
     checker = Checker()
 
     # leg 2 first: the certificate the leg-1 form consumes
@@ -84,7 +83,7 @@ def main():
     checker.check("certificate LB = 20 < e^3 (exact series cube)",
                   Fraction(LB_E3) < e_lower ** 3)
 
-    # legs 1 + 3: the certified display and the insertion step
+    # leg 1: the certified display
     # 64 exercises the k_p = 0 branch (six pure-halving cuts)
     rides = [(27, 111), (703, 170), (64, 6)]
     if not args.quick:
@@ -98,11 +97,8 @@ def main():
         checker.check(
             f"(i) certified floor in p at every cut, n0={n0}",
             all(floor_in_p_certified(n0, c) for c in data if c[0] >= 1))
-        checker.check(
-            f"insertion step k_p <= p at every cut, n0={n0}",
-            all(c[1] <= c[0] for c in data))
 
-    # leg 4: teeth probes on manufactured non-orbit data, one per branch
+    # leg 3: teeth probes on manufactured non-orbit data, one per branch
     checker.check(
         "teeth probe: manufactured (k=0, e=18, n0=1, p=3) violates the "
         "certified display",

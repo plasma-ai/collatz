@@ -1,0 +1,1615 @@
+[
+  {
+    "name": "phase_benchmark",
+    "source": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "minimum": "325806947/5077565",
+    "offset": 5077565,
+    "preceding_two_run": 6,
+    "charts": [
+      {
+        "r": 1,
+        "b": 1,
+        "status": "accepted",
+        "preperiod": 2508,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "199382923/5077565"
+      },
+      {
+        "r": 2,
+        "b": 1,
+        "status": "accepted",
+        "preperiod": 2509,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "199382923/5077565"
+      },
+      {
+        "r": 2,
+        "b": 2,
+        "status": "accepted",
+        "preperiod": 2509,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "199382923/5077565"
+      },
+      {
+        "r": 2,
+        "b": 3,
+        "status": "accepted",
+        "preperiod": 0,
+        "clock": [
+          34,
+          54
+        ],
+        "minimum": "121630339/5077565"
+      },
+      {
+        "r": 3,
+        "b": 1,
+        "status": "accepted",
+        "preperiod": 2476,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "199382923/5077565"
+      },
+      {
+        "r": 3,
+        "b": 2,
+        "status": "accepted",
+        "preperiod": 2510,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "199382923/5077565"
+      },
+      {
+        "r": 3,
+        "b": 3,
+        "status": "accepted",
+        "preperiod": 2510,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "199382923/5077565"
+      },
+      {
+        "r": 3,
+        "b": 4,
+        "status": "accepted",
+        "preperiod": 0,
+        "clock": [
+          34,
+          54
+        ],
+        "minimum": "121630339/5077565"
+      },
+      {
+        "r": 4,
+        "b": 1,
+        "status": "accepted",
+        "preperiod": 2477,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "199382923/5077565"
+      },
+      {
+        "r": 4,
+        "b": 2,
+        "status": "accepted",
+        "preperiod": 2477,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "199382923/5077565"
+      },
+      {
+        "r": 4,
+        "b": 3,
+        "status": "accepted",
+        "preperiod": 2511,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "199382923/5077565"
+      },
+      {
+        "r": 4,
+        "b": 4,
+        "status": "accepted",
+        "preperiod": 2511,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "199382923/5077565"
+      },
+      {
+        "r": 4,
+        "b": 5,
+        "status": "accepted",
+        "preperiod": 0,
+        "clock": [
+          34,
+          54
+        ],
+        "minimum": "121630339/5077565"
+      },
+      {
+        "r": 4,
+        "b": 6,
+        "status": "accepted",
+        "preperiod": 7,
+        "clock": [
+          34,
+          54
+        ],
+        "minimum": "121630339/5077565"
+      },
+      {
+        "r": 5,
+        "b": 1,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 5,
+        "b": 2,
+        "status": "accepted",
+        "preperiod": 2478,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "199382923/5077565"
+      },
+      {
+        "r": 5,
+        "b": 3,
+        "status": "accepted",
+        "preperiod": 2478,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "199382923/5077565"
+      },
+      {
+        "r": 5,
+        "b": 4,
+        "status": "accepted",
+        "preperiod": 2512,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "199382923/5077565"
+      },
+      {
+        "r": 5,
+        "b": 5,
+        "status": "accepted",
+        "preperiod": 2512,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "199382923/5077565"
+      },
+      {
+        "r": 5,
+        "b": 6,
+        "status": "accepted",
+        "preperiod": 1,
+        "clock": [
+          34,
+          54
+        ],
+        "minimum": "121630339/5077565"
+      },
+      {
+        "r": 5,
+        "b": 7,
+        "status": "accepted",
+        "preperiod": 8,
+        "clock": [
+          34,
+          54
+        ],
+        "minimum": "121630339/5077565"
+      },
+      {
+        "r": 6,
+        "b": 1,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 6,
+        "b": 2,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 6,
+        "b": 3,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 6,
+        "b": 4,
+        "status": "accepted",
+        "preperiod": 2479,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "199382923/5077565"
+      },
+      {
+        "r": 6,
+        "b": 5,
+        "status": "accepted",
+        "preperiod": 2513,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "199382923/5077565"
+      },
+      {
+        "r": 6,
+        "b": 6,
+        "status": "accepted",
+        "preperiod": 2513,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "199382923/5077565"
+      },
+      {
+        "r": 6,
+        "b": 7,
+        "status": "accepted",
+        "preperiod": 2,
+        "clock": [
+          34,
+          54
+        ],
+        "minimum": "121630339/5077565"
+      },
+      {
+        "r": 6,
+        "b": 8,
+        "status": "accepted",
+        "preperiod": 9,
+        "clock": [
+          34,
+          54
+        ],
+        "minimum": "121630339/5077565"
+      },
+      {
+        "r": 6,
+        "b": 9,
+        "status": "accepted",
+        "preperiod": 2530,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "199382923/5077565"
+      }
+    ],
+    "accepted_count": 26,
+    "accepted_example": {
+      "r": 4,
+      "b": 5,
+      "target": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        4,
+        2,
+        5
+      ],
+      "prefix": [],
+      "H": [
+        "32/81",
+        "-113/81"
+      ],
+      "source_repetitions": 2,
+      "target_repetitions": 1,
+      "target_min": "121630339/5077565"
+    }
+  },
+  {
+    "name": "long_run",
+    "source": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "minimum": "3496357/71515",
+    "offset": 71515,
+    "preceding_two_run": 10,
+    "charts": [
+      {
+        "r": 1,
+        "b": 1,
+        "status": "failed",
+        "preperiod": 12,
+        "clock": [
+          3909,
+          7891
+        ],
+        "minimum": "1/71515"
+      },
+      {
+        "r": 2,
+        "b": 1,
+        "status": "failed",
+        "preperiod": 13,
+        "clock": [
+          3909,
+          7891
+        ],
+        "minimum": "1/71515"
+      },
+      {
+        "r": 2,
+        "b": 2,
+        "status": "failed",
+        "preperiod": 13,
+        "clock": [
+          3909,
+          7891
+        ],
+        "minimum": "1/71515"
+      },
+      {
+        "r": 2,
+        "b": 3,
+        "status": "accepted",
+        "preperiod": 10,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 3,
+        "b": 1,
+        "status": "failed",
+        "preperiod": 3,
+        "clock": [
+          3909,
+          7891
+        ],
+        "minimum": "1/71515"
+      },
+      {
+        "r": 3,
+        "b": 2,
+        "status": "failed",
+        "preperiod": 14,
+        "clock": [
+          3909,
+          7891
+        ],
+        "minimum": "1/71515"
+      },
+      {
+        "r": 3,
+        "b": 3,
+        "status": "failed",
+        "preperiod": 14,
+        "clock": [
+          3909,
+          7891
+        ],
+        "minimum": "1/71515"
+      },
+      {
+        "r": 3,
+        "b": 4,
+        "status": "accepted",
+        "preperiod": 11,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 4,
+        "b": 1,
+        "status": "failed",
+        "preperiod": 4,
+        "clock": [
+          3909,
+          7891
+        ],
+        "minimum": "1/71515"
+      },
+      {
+        "r": 4,
+        "b": 2,
+        "status": "failed",
+        "preperiod": 4,
+        "clock": [
+          3909,
+          7891
+        ],
+        "minimum": "1/71515"
+      },
+      {
+        "r": 4,
+        "b": 3,
+        "status": "failed",
+        "preperiod": 15,
+        "clock": [
+          3909,
+          7891
+        ],
+        "minimum": "1/71515"
+      },
+      {
+        "r": 4,
+        "b": 4,
+        "status": "failed",
+        "preperiod": 15,
+        "clock": [
+          3909,
+          7891
+        ],
+        "minimum": "1/71515"
+      },
+      {
+        "r": 4,
+        "b": 5,
+        "status": "accepted",
+        "preperiod": 12,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 4,
+        "b": 6,
+        "status": "accepted",
+        "preperiod": 12,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 5,
+        "b": 1,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 5,
+        "b": 2,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 5,
+        "b": 3,
+        "status": "failed",
+        "preperiod": 5,
+        "clock": [
+          3909,
+          7891
+        ],
+        "minimum": "1/71515"
+      },
+      {
+        "r": 5,
+        "b": 4,
+        "status": "failed",
+        "preperiod": 16,
+        "clock": [
+          3909,
+          7891
+        ],
+        "minimum": "1/71515"
+      },
+      {
+        "r": 5,
+        "b": 5,
+        "status": "failed",
+        "preperiod": 16,
+        "clock": [
+          3909,
+          7891
+        ],
+        "minimum": "1/71515"
+      },
+      {
+        "r": 5,
+        "b": 6,
+        "status": "accepted",
+        "preperiod": 13,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 5,
+        "b": 7,
+        "status": "accepted",
+        "preperiod": 13,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 6,
+        "b": 1,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 6,
+        "b": 2,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 6,
+        "b": 3,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 6,
+        "b": 4,
+        "status": "failed",
+        "preperiod": 6,
+        "clock": [
+          3909,
+          7891
+        ],
+        "minimum": "1/71515"
+      },
+      {
+        "r": 6,
+        "b": 5,
+        "status": "failed",
+        "preperiod": 17,
+        "clock": [
+          3909,
+          7891
+        ],
+        "minimum": "1/71515"
+      },
+      {
+        "r": 6,
+        "b": 6,
+        "status": "failed",
+        "preperiod": 17,
+        "clock": [
+          3909,
+          7891
+        ],
+        "minimum": "1/71515"
+      },
+      {
+        "r": 6,
+        "b": 7,
+        "status": "accepted",
+        "preperiod": 14,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 6,
+        "b": 8,
+        "status": "accepted",
+        "preperiod": 14,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 6,
+        "b": 9,
+        "status": "accepted",
+        "preperiod": 0,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 7,
+        "b": 1,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 7,
+        "b": 2,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 7,
+        "b": 3,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 7,
+        "b": 4,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 7,
+        "b": 5,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 7,
+        "b": 6,
+        "status": "failed",
+        "preperiod": 18,
+        "clock": [
+          3909,
+          7891
+        ],
+        "minimum": "1/71515"
+      },
+      {
+        "r": 7,
+        "b": 7,
+        "status": "failed",
+        "preperiod": 18,
+        "clock": [
+          3909,
+          7891
+        ],
+        "minimum": "1/71515"
+      },
+      {
+        "r": 7,
+        "b": 8,
+        "status": "accepted",
+        "preperiod": 15,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 7,
+        "b": 9,
+        "status": "accepted",
+        "preperiod": 15,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 7,
+        "b": 10,
+        "status": "accepted",
+        "preperiod": 0,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 7,
+        "b": 11,
+        "status": "accepted",
+        "preperiod": 12,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 8,
+        "b": 1,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 8,
+        "b": 2,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 8,
+        "b": 3,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 8,
+        "b": 4,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 8,
+        "b": 5,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 8,
+        "b": 6,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 8,
+        "b": 7,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 8,
+        "b": 8,
+        "status": "failed",
+        "preperiod": 19,
+        "clock": [
+          3909,
+          7891
+        ],
+        "minimum": "1/71515"
+      },
+      {
+        "r": 8,
+        "b": 9,
+        "status": "accepted",
+        "preperiod": 16,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 8,
+        "b": 10,
+        "status": "accepted",
+        "preperiod": 16,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 8,
+        "b": 11,
+        "status": "accepted",
+        "preperiod": 0,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 8,
+        "b": 12,
+        "status": "accepted",
+        "preperiod": 13,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 9,
+        "b": 1,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 9,
+        "b": 2,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 9,
+        "b": 3,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 9,
+        "b": 4,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 9,
+        "b": 5,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 9,
+        "b": 6,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 9,
+        "b": 7,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 9,
+        "b": 8,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 9,
+        "b": 9,
+        "status": "failed",
+        "preperiod": 20,
+        "clock": [
+          3909,
+          7891
+        ],
+        "minimum": "1/71515"
+      },
+      {
+        "r": 9,
+        "b": 10,
+        "status": "accepted",
+        "preperiod": 17,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 9,
+        "b": 11,
+        "status": "accepted",
+        "preperiod": 17,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 9,
+        "b": 12,
+        "status": "accepted",
+        "preperiod": 1,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 9,
+        "b": 13,
+        "status": "accepted",
+        "preperiod": 14,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 9,
+        "b": 14,
+        "status": "accepted",
+        "preperiod": 0,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 10,
+        "b": 1,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 10,
+        "b": 2,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 10,
+        "b": 3,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 10,
+        "b": 4,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 10,
+        "b": 5,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 10,
+        "b": 6,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 10,
+        "b": 7,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 10,
+        "b": 8,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 10,
+        "b": 9,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 10,
+        "b": 10,
+        "status": "nonpositive_native"
+      },
+      {
+        "r": 10,
+        "b": 11,
+        "status": "accepted",
+        "preperiod": 18,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 10,
+        "b": 12,
+        "status": "accepted",
+        "preperiod": 18,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 10,
+        "b": 13,
+        "status": "accepted",
+        "preperiod": 2,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 10,
+        "b": 14,
+        "status": "accepted",
+        "preperiod": 15,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      },
+      {
+        "r": 10,
+        "b": 15,
+        "status": "accepted",
+        "preperiod": 0,
+        "clock": [
+          51,
+          81
+        ],
+        "minimum": "997541/71515"
+      }
+    ],
+    "accepted_count": 27,
+    "accepted_example": {
+      "r": 8,
+      "b": 11,
+      "target": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        8,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        1,
+        3,
+        3,
+        4,
+        1,
+        1,
+        1,
+        2,
+        1,
+        4,
+        5
+      ],
+      "prefix": [],
+      "H": [
+        "2048/6561",
+        "-8609/6561"
+      ],
+      "source_repetitions": 3,
+      "target_repetitions": 1,
+      "target_min": "997541/71515"
+    }
+  },
+  {
+    "name": "failed_minimum",
+    "source": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      2,
+      2
+    ],
+    "minimum": "306124163/5077565",
+    "offset": 5077565,
+    "preceding_two_run": 3,
+    "charts": [
+      {
+        "r": 1,
+        "b": 1,
+        "status": "accepted",
+        "preperiod": 107,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "193345987/5077565"
+      },
+      {
+        "r": 2,
+        "b": 1,
+        "status": "accepted",
+        "preperiod": 108,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "193345987/5077565"
+      },
+      {
+        "r": 2,
+        "b": 2,
+        "status": "accepted",
+        "preperiod": 108,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "193345987/5077565"
+      },
+      {
+        "r": 2,
+        "b": 3,
+        "status": "failed",
+        "preperiod": 1330,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "334381003/5077565"
+      },
+      {
+        "r": 3,
+        "b": 1,
+        "status": "accepted",
+        "preperiod": 92,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "193345987/5077565"
+      },
+      {
+        "r": 3,
+        "b": 2,
+        "status": "accepted",
+        "preperiod": 109,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "193345987/5077565"
+      },
+      {
+        "r": 3,
+        "b": 3,
+        "status": "accepted",
+        "preperiod": 109,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "193345987/5077565"
+      },
+      {
+        "r": 3,
+        "b": 4,
+        "status": "failed",
+        "preperiod": 1331,
+        "clock": [
+          17,
+          27
+        ],
+        "minimum": "334381003/5077565"
+      }
+    ],
+    "accepted_count": 6,
+    "accepted_example": {
+      "r": 3,
+      "b": 1,
+      "target": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        3,
+        1,
+        2,
+        2,
+        2,
+        3
+      ],
+      "prefix": [
+        1,
+        3,
+        3,
+        1,
+        2,
+        2,
+        8,
+        3,
+        3,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        3,
+        2,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        1,
+        2,
+        2,
+        2,
+        3,
+        1,
+        2,
+        2,
+        3,
+        3,
+        1,
+        2,
+        3,
+        1,
+        7,
+        2,
+        3,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3,
+        3,
+        2,
+        1,
+        2,
+        3,
+        1,
+        1,
+        1,
+        3,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        3,
+        1,
+        2,
+        2,
+        2,
+        3
+      ],
+      "H": [
+        "6362685441135942358474828762538534230890216321/6129982163463555433433388108601236734474956488734408704",
+        "233420438682613557621884722087696837824288382801262497985/6129982163463555433433388108601236734474956488734408704"
+      ],
+      "source_repetitions": 1,
+      "target_repetitions": 1,
+      "target_min": "193345987/5077565"
+    }
+  },
+  {
+    "name": "failed_clock",
+    "source": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      2
+    ],
+    "minimum": "931457/14303",
+    "offset": 14303,
+    "preceding_two_run": 2,
+    "charts": [
+      {
+        "r": 1,
+        "b": 1,
+        "status": "failed",
+        "preperiod": 25,
+        "clock": [
+          1092,
+          2155
+        ],
+        "minimum": "101/14303"
+      },
+      {
+        "r": 2,
+        "b": 1,
+        "status": "failed",
+        "preperiod": 26,
+        "clock": [
+          1092,
+          2155
+        ],
+        "minimum": "101/14303"
+      },
+      {
+        "r": 2,
+        "b": 2,
+        "status": "failed",
+        "preperiod": 26,
+        "clock": [
+          1092,
+          2155
+        ],
+        "minimum": "101/14303"
+      },
+      {
+        "r": 2,
+        "b": 3,
+        "status": "failed",
+        "preperiod": 26,
+        "clock": [
+          1092,
+          2155
+        ],
+        "minimum": "101/14303"
+      }
+    ],
+    "accepted_count": 0,
+    "accepted_example": null
+  },
+  {
+    "name": "native499",
+    "source": [
+      1,
+      2,
+      1,
+      1,
+      2,
+      2,
+      2,
+      1,
+      2,
+      2
+    ],
+    "minimum": "10849/499",
+    "offset": 499,
+    "preceding_two_run": 2,
+    "charts": [
+      {
+        "r": 1,
+        "b": 1,
+        "status": "failed",
+        "preperiod": 16,
+        "clock": [
+          109,
+          191
+        ],
+        "minimum": "139/499"
+      },
+      {
+        "r": 2,
+        "b": 1,
+        "status": "accepted",
+        "preperiod": 16,
+        "clock": [
+          30,
+          48
+        ],
+        "minimum": "2381/499"
+      },
+      {
+        "r": 2,
+        "b": 2,
+        "status": "failed",
+        "preperiod": 17,
+        "clock": [
+          109,
+          191
+        ],
+        "minimum": "139/499"
+      },
+      {
+        "r": 2,
+        "b": 3,
+        "status": "failed",
+        "preperiod": 17,
+        "clock": [
+          109,
+          191
+        ],
+        "minimum": "139/499"
+      }
+    ],
+    "accepted_count": 1,
+    "accepted_example": {
+      "r": 2,
+      "b": 1,
+      "target": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        3,
+        1,
+        4,
+        1,
+        1,
+        4,
+        2,
+        5
+      ],
+      "prefix": [
+        1,
+        3,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        5,
+        2,
+        1,
+        1
+      ],
+      "H": [
+        "4782969/67108864",
+        "216223997/67108864"
+      ],
+      "source_repetitions": 3,
+      "target_repetitions": 1,
+      "target_min": "2381/499"
+    }
+  }
+]

@@ -2,9 +2,9 @@
 name: openai_2026_subset_sum_time_2_power_0_49n
 title: "OpenAI (2026): Subset Sum in Time $O(2^{0.49n})$"
 desc: |
-  A uniform randomized classical algorithm deciding worst-case Subset Sum
-  with error at most 1/3 in at most C_c 2^(0.49 n) word operations on every
-  execution, for n >= N_c integers and a target with largest bit length
+  Claims a uniform randomized classical algorithm deciding worst-case Subset
+  Sum with error at most 1/3 in at most C_c 2^(0.49 n) word operations on
+  every execution, for n >= N_c integers and a target with largest bit length
   b <= n^c, on a word RAM with word length about 4(n + b + log n): a fixed
   reduction of the exponential rate below the 2^(n/2) meet-in-the-middle
   scale, decision only.
@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T19:38:48Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # OpenAI (2026): Subset Sum in Time $O(2^{0.49n})$
@@ -80,8 +80,9 @@ are constants C_c > 0 and N_c >= 2 such that every input with n >= N_c and
 b <= n^c is processed in at most C_c 2^(0.49 n) word operations on every
 outcome of the random choices, the program not depending on c. The
 intermediate bound is 2^(0.489995 n) poly(n + b + 2), and the exponent slack
-absorbs the polynomial factor separately for each c; the success probability
-proved is 5/6 (page 26). The algorithm decides; it returns no witness subset.
+absorbs the polynomial factor separately for each c; the proof's success
+probability is 5/6 (page 26). The algorithm decides; it returns no witness
+subset.
 
 Method (Sections 2-6). Random tie-breaking weights and the isolation lemma
 reduce the question to whether some transformed exact bin holds exactly one

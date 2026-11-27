@@ -1,0 +1,494 @@
+{
+  "decoder_controls": [
+    {
+      "name": "minus5",
+      "source": [
+        1,
+        2
+      ],
+      "m": 3,
+      "b": -1,
+      "statistics": {
+        "tested": 21,
+        "smooth_windows": 4,
+        "literal_returns": 2,
+        "coefficient_local": 2,
+        "rank_down": 0,
+        "accepted": 0,
+        "label_collision": 2,
+        "unequal_cores": 17
+      }
+    },
+    {
+      "name": "minus17",
+      "source": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        4
+      ],
+      "m": 3,
+      "b": -1,
+      "statistics": {
+        "tested": 42056,
+        "smooth_windows": 49,
+        "literal_returns": 7,
+        "coefficient_local": 7,
+        "rank_down": 0,
+        "accepted": 0,
+        "label_collision": 42,
+        "unequal_cores": 42007
+      }
+    },
+    {
+      "name": "five13",
+      "source": [
+        1,
+        1,
+        5
+      ],
+      "m": 5,
+      "b": 1,
+      "statistics": {
+        "tested": 211,
+        "smooth_windows": 17,
+        "literal_returns": 9,
+        "coefficient_local": 6,
+        "rank_down": 6,
+        "accepted": 3,
+        "unequal_cores": 194,
+        "label_collision": 8
+      }
+    },
+    {
+      "name": "five17",
+      "source": [
+        1,
+        3,
+        3
+      ],
+      "m": 5,
+      "b": 1,
+      "statistics": {
+        "tested": 211,
+        "smooth_windows": 15,
+        "literal_returns": 6,
+        "coefficient_local": 3,
+        "rank_down": 3,
+        "accepted": 0,
+        "label_collision": 9,
+        "unequal_cores": 196
+      }
+    },
+    {
+      "name": "five1",
+      "source": [
+        1,
+        4
+      ],
+      "m": 5,
+      "b": 1,
+      "statistics": {
+        "tested": 21,
+        "smooth_windows": 6,
+        "literal_returns": 4,
+        "coefficient_local": 2,
+        "rank_down": 2,
+        "accepted": 0,
+        "unequal_cores": 15,
+        "label_collision": 2
+      }
+    },
+    {
+      "name": "offset59",
+      "source": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        3
+      ],
+      "m": 3,
+      "b": 59,
+      "statistics": {
+        "tested": 18896,
+        "smooth_windows": 35,
+        "literal_returns": 6,
+        "coefficient_local": 6,
+        "rank_down": 0,
+        "accepted": 0,
+        "unequal_cores": 18861,
+        "label_collision": 29
+      }
+    },
+    {
+      "name": "V1V2",
+      "source": [
+        1,
+        1,
+        3,
+        1,
+        1,
+        2,
+        1,
+        3
+      ],
+      "m": 3,
+      "b": 1,
+      "statistics": {
+        "tested": 81726,
+        "smooth_windows": 74,
+        "literal_returns": 8,
+        "coefficient_local": 8,
+        "rank_down": 0,
+        "accepted": 0,
+        "unequal_cores": 81652,
+        "label_collision": 66
+      }
+    }
+  ],
+  "decoder_retained": [
+    {
+      "name": "retained",
+      "source": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        7
+      ],
+      "m": 3,
+      "b": 1,
+      "statistics": {
+        "tested": 1488950,
+        "smooth_windows": 15,
+        "literal_returns": 15,
+        "coefficient_local": 15,
+        "rank_down": 0,
+        "accepted": 0,
+        "unequal_cores": 1488935
+      }
+    },
+    {
+      "name": "retained factor",
+      "source": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        7
+      ],
+      "m": 3,
+      "b": 1,
+      "statistics": {
+        "tested": 13651,
+        "unequal_cores": 13651
+      }
+    }
+  ],
+  "height": [
+    {
+      "name": "minus5",
+      "source": [
+        1,
+        2
+      ],
+      "m": 3,
+      "b": -1,
+      "statistics": {
+        "pairs": 10,
+        "positive_cone": 8,
+        "conductor_compatible": 8,
+        "ordinary_pairs": 8
+      }
+    },
+    {
+      "name": "minus17",
+      "source": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        4
+      ],
+      "m": 3,
+      "b": -1,
+      "statistics": {
+        "pairs": 6510,
+        "positive_cone": 56,
+        "conductor_compatible": 21,
+        "ordinary_pairs": 21,
+        "changed_pairs": 35
+      }
+    },
+    {
+      "name": "five13",
+      "source": [
+        1,
+        1,
+        5
+      ],
+      "m": 5,
+      "b": 1,
+      "statistics": {
+        "pairs": 90,
+        "positive_cone": 63,
+        "conductor_compatible": 27,
+        "ordinary_pairs": 27,
+        "changed_pairs": 54,
+        "changed_ordinary_pairs": 18
+      }
+    },
+    {
+      "name": "five17",
+      "source": [
+        1,
+        3,
+        3
+      ],
+      "m": 5,
+      "b": 1,
+      "statistics": {
+        "pairs": 90,
+        "positive_cone": 27,
+        "conductor_compatible": 9,
+        "ordinary_pairs": 9,
+        "changed_pairs": 18
+      }
+    },
+    {
+      "name": "five1",
+      "source": [
+        1,
+        4
+      ],
+      "m": 5,
+      "b": 1,
+      "statistics": {
+        "pairs": 20,
+        "positive_cone": 18,
+        "conductor_compatible": 8,
+        "ordinary_pairs": 8,
+        "changed_pairs": 10
+      }
+    },
+    {
+      "name": "offset59",
+      "source": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        3
+      ],
+      "m": 3,
+      "b": 59,
+      "statistics": {
+        "pairs": 2520,
+        "positive_cone": 18,
+        "conductor_compatible": 18,
+        "ordinary_pairs": 18
+      }
+    },
+    {
+      "name": "rational223",
+      "source": [
+        2,
+        2,
+        3
+      ],
+      "m": 3,
+      "b": 1,
+      "statistics": {
+        "pairs": 90,
+        "positive_cone": 12,
+        "conductor_compatible": 12,
+        "changed_pairs": 3
+      }
+    },
+    {
+      "name": "V1V2",
+      "source": [
+        1,
+        1,
+        3,
+        1,
+        1,
+        2,
+        1,
+        3
+      ],
+      "m": 3,
+      "b": 1,
+      "statistics": {
+        "pairs": 38808,
+        "positive_cone": 24,
+        "conductor_compatible": 24
+      }
+    }
+  ],
+  "height_negative": [
+    {
+      "name": "negative5",
+      "source": [
+        1,
+        2
+      ],
+      "m": 3,
+      "b": 1,
+      "statistics": {
+        "pairs": 10,
+        "positive_cone": 8,
+        "conductor_compatible": 8,
+        "ordinary_pairs": 8
+      }
+    },
+    {
+      "name": "negative17",
+      "source": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        4
+      ],
+      "m": 3,
+      "b": 1,
+      "statistics": {
+        "pairs": 6510,
+        "positive_cone": 56,
+        "conductor_compatible": 21,
+        "ordinary_pairs": 21,
+        "changed_pairs": 35
+      }
+    }
+  ],
+  "lower_rank_search": [
+    {
+      "name": "retained",
+      "K": 15,
+      "A": 24,
+      "D": 2428309,
+      "source_q": 2428309,
+      "carries": 1366,
+      "target_words": 35,
+      "pairs": 47810,
+      "counts": {
+        "cone=False,Dlocal=True,other=False,conductor=True": 47330,
+        "cone=True,Dlocal=True,other=False,conductor=True": 480
+      }
+    },
+    {
+      "name": "minus5",
+      "K": 2,
+      "A": 3,
+      "D": -1,
+      "source_q": 1,
+      "carries": 5,
+      "target_words": 0,
+      "pairs": 0,
+      "counts": {}
+    },
+    {
+      "name": "minus17",
+      "K": 7,
+      "A": 11,
+      "D": -139,
+      "source_q": 1,
+      "carries": 31,
+      "target_words": 154,
+      "pairs": 4774,
+      "counts": {
+        "cone=False,Dlocal=False,other=False,conductor=False": 4725,
+        "cone=False,Dlocal=False,other=True,conductor=False": 14,
+        "cone=True,Dlocal=False,other=False,conductor=False": 35
+      }
+    },
+    {
+      "name": "five13",
+      "K": 3,
+      "A": 7,
+      "D": 3,
+      "source_q": 1,
+      "carries": 6,
+      "target_words": 12,
+      "pairs": 72,
+      "counts": {
+        "cone=True,Dlocal=False,other=False,conductor=False": 18,
+        "cone=False,Dlocal=False,other=False,conductor=False": 18,
+        "cone=True,Dlocal=False,other=True,conductor=False": 18,
+        "cone=True,Dlocal=True,other=False,conductor=True": 12,
+        "cone=True,Dlocal=True,other=True,conductor=True": 6
+      }
+    },
+    {
+      "name": "five17",
+      "K": 3,
+      "A": 7,
+      "D": 3,
+      "source_q": 1,
+      "carries": 6,
+      "target_words": 3,
+      "pairs": 18,
+      "counts": {
+        "cone=True,Dlocal=False,other=True,conductor=False": 18
+      }
+    },
+    {
+      "name": "five1",
+      "K": 2,
+      "A": 5,
+      "D": 7,
+      "source_q": 1,
+      "carries": 5,
+      "target_words": 2,
+      "pairs": 10,
+      "counts": {
+        "cone=True,Dlocal=False,other=True,conductor=False": 10
+      }
+    },
+    {
+      "name": "offset59",
+      "K": 6,
+      "A": 10,
+      "D": 295,
+      "source_q": 1,
+      "carries": 20,
+      "target_words": 18,
+      "pairs": 360,
+      "counts": {
+        "cone=False,Dlocal=False,other=True,conductor=False": 144,
+        "cone=False,Dlocal=False,other=False,conductor=False": 216
+      }
+    }
+  ]
+}

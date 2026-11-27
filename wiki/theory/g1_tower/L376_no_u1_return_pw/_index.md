@@ -35,9 +35,10 @@ statement: |
   X_f >= 2^47, against 2^295 under clause (b) alone. [map: T]
 status: proved
 tier: 1
+lean: Collatz.L376.claim
 depends_on: [L328]
 created: 2026-07-23T20:40:00Z
-updated: 2026-10-13T18:54:03Z
+updated: 2026-11-06T20:43:05Z
 ---
 
 # theory/g1_tower/L376_no_u1_return_pw
@@ -164,6 +165,12 @@ the ~4.25e9 reach as the (N+2)-form return-natural slice rather than
 "at natural E" (Finding 4). Neither is load-bearing, and no ladder
 constant or table value moves. Statement hygiene: the statement needs
 no X_f >= N hypothesis, and E >= 1 is a consequence, not a hypothesis.
+The declaration named in the `lean:` field, `Collatz.L376.claim`, exists
+in the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide); its clause (b) consumes the Lean
+proof of L328's measure. No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+Lean proof warrants no tier of its own and the tier stays as recorded.
 
 **A prospective consumer of the fence facts.** The exact
 continued-fraction inventory certified here below the fence -- max

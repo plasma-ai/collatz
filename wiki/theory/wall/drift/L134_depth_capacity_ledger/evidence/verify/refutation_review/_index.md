@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T21:00:00Z
-updated: 2026-10-03T02:29:25Z
+updated: 2026-10-31T21:40:00Z
 ---
 
 # theory/wall/drift/L134_depth_capacity_ledger/evidence/verify/refutation_review
@@ -300,11 +300,13 @@ plant 4 builds the cap from 2i + 1 instead of 2i - 1 (line 91; only the
 equality-case leg fails, finding 4); plant 5 demands one extra bit,
 `2^{d2 + e_S + 1}`, of the ledger (line 147; the ledger leg fails). Their
 difference from the frozen evidence is reconstructed by
-`diff wiki/theory/wall/drift/L134_depth_capacity_ledger/evidence/main.py <this folder>/plant1_post_step_P.py`
-and likewise for the other four. `grader_check.py` is the grader's own
-check (standard library only, seeded; exact arithmetic except the final log
-scans), written from the frozen statement and proof: (i) and (ii) on random
-spans and germs, the two elementary facts behind (ii), the majorization and
+`diff wiki/theory/wall/drift/L134_depth_capacity_ledger/evidence/assets/frozen_subject/collatz/theory/wall/drift/L134_depth_capacity_ledger/evidence/main.py <this folder>/plant1_post_step_P.py`
+and likewise for the other four. That retained copy is `evidence/main.py` as
+it stood on 2026-09-18T14:25:53Z; the live file differs from it as the card's
+Standing discloses. `grader_check.py` is the grader's own check (standard
+library only, seeded; exact arithmetic except the final log scans), written from
+the frozen statement and proof: (i) and (ii) on random spans and germs, the two
+elementary facts behind (ii), the majorization and
 both caps, the floor cap on multisets with repeats, the odd-harmonic
 reduction exact to a = 500, H_m <= 1 + ln m to m = 100000, the display to
 k = 300000 with the S_k/3 - (ln k)/6 observation, the witnesses of findings
@@ -390,5 +392,9 @@ directly. The machine-local paths removed carried a home-directory user
 name and a scratch prefix; no other name of a person, seat, session or
 harness was present to remove. These edits were made at filing by an
 integrator who is neither the reviewer nor the grader, after the grade was
-written. The report's counts, findings, verdict and the grade's conditions
-are unchanged. Reviewer and grader are identified by role and model only.
+written. Path maintenance after filing: the five planted controls'
+reconstruction line diffs against the retained copy of `evidence/main.py` as it
+stood on 2026-09-18T14:25:53Z, under `evidence/assets/frozen_subject/`, in
+place of the committed `evidence/main.py`; no control, check or verdict
+changed. The report's counts, findings, verdict and the grade's conditions are
+unchanged. Reviewer and grader are identified by role and model only.

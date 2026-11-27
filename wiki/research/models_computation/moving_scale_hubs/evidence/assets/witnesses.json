@@ -1,0 +1,66 @@
+{
+  "sterile_last_low_k": 160,
+  "pairing": {
+    "A": 2048,
+    "target": 2294,
+    "odd_members": [
+      603,
+      679,
+      905,
+      1019,
+      1529
+    ],
+    "leaves": [
+      1810,
+      2038
+    ]
+  },
+  "operator": {
+    "A": 512,
+    "old_label": 689,
+    "upper_label": 1034,
+    "minimum": 459
+  },
+  "minimum_power": {
+    "A": 183,
+    "initial_coefficients": [
+      256,
+      80,
+      68,
+      18
+    ],
+    "transported_coefficients": [
+      1225,
+      16,
+      33,
+      5
+    ]
+  },
+  "phase_residues": [
+    2,
+    5,
+    8,
+    11,
+    14,
+    17,
+    20,
+    23,
+    26
+  ],
+  "phase_weights": [
+    1,
+    1,
+    160,
+    1,
+    1,
+    6,
+    1,
+    1,
+    5
+  ],
+  "initial_mod9_weights": [
+    4024884,
+    5410939,
+    564177
+  ]
+}

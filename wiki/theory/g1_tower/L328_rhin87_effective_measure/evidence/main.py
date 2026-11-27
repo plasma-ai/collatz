@@ -7,8 +7,9 @@ The claim: |log2(3) - p/q| > 1/(360 * q^(143/10)) for ALL integers p
 and ALL q >= 1 -- EIM(mu, kappa, q0) = (14.3, 360, 1), two-sided,
 strict; plus the G1 u=1 consumption threshold T in (294.03, 294.05)
 at N = O = 10^6 (so X_f >= 2^295 kills). This file merges the
-strongest checks of the two independent harness designs the claim has
-survived (the author's and a fresh-context verifier's):
+strongest checks of the author's harness and of an earlier harness
+design, a provenance fact that carries no standing (the retained
+independent verification record is verify/refutation_review/):
 
 1.  Window: 2^79 < 3^50, 3^5 < 2^8, 3^2050 > 2^3249, 3^205 < 2^327,
     the two exact 1/205 floor identities, and 360 > 205 (Case A
@@ -44,9 +45,9 @@ survived (the author's and a fresh-context verifier's):
     the convergent 19/12 after PASSING q = 1, 1, 2, 5; fake
     EIM(10, 1) certified VIOLATED exactly at (p, q) = (2, 1) and
     passing q = 2, 5, 12, 41, 53 (the q0 = 1 edge path).
-9.  Consistency: mu = 14.3 > 2 (Dirichlet floor), mu > 8.6155 (an
-    effective measure must be no stronger than the best asymptotic
-    record), and every certified convergent with q >= 2 has certified
+9.  Consistency: mu = 14.3 > 2 (Dirichlet floor), mu > 8.6155 (a
+    guard: no stronger than the exponent Wu 2003's asymptotic measure
+    gives), and every certified convergent with q >= 2 has certified
     local exponent < 13 (headroom).
 9b. The CF-denominator control form of the statement:
     q_(k+1) < 360 * q_k^(13.3), certified exactly as
@@ -347,7 +348,7 @@ def check_consistency(checker, conv, L3_lo, L3_hi):
         ok = ok and dlb > 0 and dlb * q ** 13 > 1
     checker.check(
         "consistency: mu = 14.3 above the Dirichlet floor 2, weaker than "
-        "the 8.6155 asymptotic record; every certified convergent with "
+        "the 8.6155 asymptotic exponent of Wu 2003; every certified convergent with "
         "q >= 2 has certified local exponent < 13", ok)
 
 

@@ -1,0 +1,61 @@
+{
+  "source_word": "010110000010001",
+  "companion_word": "010010111100100",
+  "odd_checkpoint_constants": [
+    [
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      3,
+      3,
+      7,
+      0
+    ],
+    [
+      4,
+      9,
+      21,
+      1
+    ],
+    [
+      10,
+      27,
+      1055,
+      0
+    ],
+    [
+      14,
+      81,
+      17501,
+      0
+    ],
+    [
+      15,
+      243,
+      52503,
+      1
+    ]
+  ],
+  "strong_k_classes": [
+    87509,
+    136661
+  ],
+  "strong_k_modulus": 147456,
+  "tests": [
+    {
+      "k": 87509,
+      "original_rank_bits": 87509,
+      "new_companion_rank_bits": 87508,
+      "meeting_bits": 138692
+    },
+    {
+      "k": 136661,
+      "original_rank_bits": 136661,
+      "new_companion_rank_bits": 136660,
+      "meeting_bits": 216596
+    }
+  ]
+}

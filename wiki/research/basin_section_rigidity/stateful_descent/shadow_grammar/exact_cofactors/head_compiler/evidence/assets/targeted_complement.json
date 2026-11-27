@@ -1,0 +1,116 @@
+[
+  {
+    "h": 19,
+    "status": "unresolved at tested precision",
+    "binary_budget": 64,
+    "last_checked_binary_cost": 63,
+    "tested_tail": "uooouoopooouopouoooooouopopoouooopoupopopupooo"
+  },
+  {
+    "h": 20,
+    "g": "pooouoopooouopoooopuouuouppooouuppuuuuoop",
+    "H": "UVPPVPUVVVPVUPUVVVVVUVVPPVVVPVVVUUUVVVVVVPVP",
+    "J": "PV",
+    "T": 21,
+    "d": -2,
+    "change": -1,
+    "binary_precision": 62,
+    "shifted_original_ratio": "3/4",
+    "ag": 32,
+    "bg": 62,
+    "aH": 34,
+    "bH": 62,
+    "min_t": 2,
+    "stable_class": {
+      "guard": 4242975489440864222,
+      "bits": 62,
+      "Bmod": 3076484905692346941,
+      "h_residue": 825389635076620308,
+      "h_period": 1152921504606846976,
+      "h_min": 61
+    },
+    "within_stable_precision": false
+  },
+  {
+    "h": 21,
+    "g": "uouuoppoopoopupoopuouoop",
+    "H": "UVPPVPVUUUVVVUUUVVVVVVPVP",
+    "J": "P",
+    "T": 21,
+    "d": -3,
+    "change": -2,
+    "binary_precision": 37,
+    "shifted_original_ratio": "1/2",
+    "ag": 17,
+    "bg": 37,
+    "aH": 20,
+    "bH": 37,
+    "min_t": 3,
+    "stable_class": {
+      "guard": 115721865116,
+      "bits": 37,
+      "Bmod": 106445453885,
+      "h_residue": 1048597,
+      "h_period": 34359738368,
+      "h_min": 36
+    },
+    "within_stable_precision": false
+  },
+  {
+    "h": 22,
+    "status": "unresolved at tested precision",
+    "binary_budget": 64,
+    "last_checked_binary_cost": 64,
+    "tested_tail": "pouuoppoopoopuoooooooopoopoupouopopuouopooup"
+  },
+  {
+    "h": 23,
+    "g": "uoouuppuppu",
+    "H": "PVVPVVPPVUUVU",
+    "J": "PV",
+    "T": 24,
+    "d": -2,
+    "change": -1,
+    "binary_precision": 20,
+    "shifted_original_ratio": "3/4",
+    "ag": 7,
+    "bg": 20,
+    "aH": 9,
+    "bH": 20,
+    "min_t": 2,
+    "stable_class": {
+      "guard": 771204,
+      "bits": 20,
+      "Bmod": 309821,
+      "h_residue": 23,
+      "h_period": 262144,
+      "h_min": 19
+    },
+    "within_stable_precision": true
+  },
+  {
+    "h": 24,
+    "g": "poouuppuppu",
+    "H": "PVVPVVPPVUUVP",
+    "J": "PV",
+    "T": 25,
+    "d": -2,
+    "change": -1,
+    "binary_precision": 20,
+    "shifted_original_ratio": "3/4",
+    "ag": 6,
+    "bg": 20,
+    "aH": 8,
+    "bH": 20,
+    "min_t": 2,
+    "stable_class": {
+      "guard": 216462,
+      "bits": 20,
+      "Bmod": 309821,
+      "h_residue": 24,
+      "h_period": 262144,
+      "h_min": 19
+    },
+    "within_stable_precision": true
+  }
+]

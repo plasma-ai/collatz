@@ -27,9 +27,10 @@ statement: |
   multiple of 2^q. No completeness claim for all nonunit pivots is made.
 status: proved
 tier: 0
+lean: Collatz.L790.claim
 depends_on: []
 created: 2026-10-20T23:44:35Z
-updated: 2026-10-20T23:44:35Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g2_divergence/L790_unit_skip_wall_identity
@@ -48,7 +49,12 @@ refusal of uncovered first-pair parity windows.
 **Standing.** Complete author argument by Plasma AI, tier 0; no independent
 review. The [proof](_proof.md) derives the polynomial identity before any
 specialization. Its symbolic cancellation is not division by an even
-residue.
+residue. The declaration named in the `lean:` field,
+`Collatz.L790.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+card stays author-recorded (tier 0).
 
 This advances the nonunit branch of
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/number_wall_certificates/state_reopen/_index|the carry-sensitive wall sketch]].

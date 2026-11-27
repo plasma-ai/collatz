@@ -1,0 +1,67 @@
+{
+  "window": 4,
+  "moments": [
+    "maximum bit position",
+    "sum of bit positions",
+    "sum of squared bit positions",
+    "sum of pair distances"
+  ],
+  "odd_range": [
+    3,
+    4095
+  ],
+  "rows": 2047,
+  "rank": 12,
+  "base_weight": 1,
+  "extra_weights": [
+    {
+      "n": 2323,
+      "extra": "6169759/43960"
+    },
+    {
+      "n": 2579,
+      "extra": "4"
+    },
+    {
+      "n": 2595,
+      "extra": "500407/43960"
+    },
+    {
+      "n": 2599,
+      "extra": "1494317/43960"
+    },
+    {
+      "n": 2711,
+      "extra": "1662391/43960"
+    },
+    {
+      "n": 3263,
+      "extra": "171"
+    },
+    {
+      "n": 3347,
+      "extra": "1986247/21980"
+    },
+    {
+      "n": 3399,
+      "extra": "1858263/21980"
+    },
+    {
+      "n": 3411,
+      "extra": "263247/4396"
+    },
+    {
+      "n": 3679,
+      "extra": "7130399/43960"
+    },
+    {
+      "n": 3823,
+      "extra": "2245011/43960"
+    },
+    {
+      "n": 4031,
+      "extra": "125145/2198"
+    }
+  ],
+  "exact_zero_sum": true
+}

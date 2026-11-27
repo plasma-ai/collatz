@@ -155,12 +155,12 @@ the certified values. One display difference between row and page is
 harmless and resolved toward the stronger form: the row lower-bounds
 T_flip(m) by delta^(m-1) log_2 X_0, the proof gives
 delta^(m-1) LG >= delta^(m-1) log_2 X_0 (LG > log_2 X_0); Part B
-states the latter. The Hercher Thm 21 input is consumed as
-repaired: L183, the Thm 21' repair, covers this consumer per its
+states the latter. The Hercher Thm 21 input is consumed at printed
+strength, which L183's part C proves (the author's corrigendum,
+re-derived); L183's Thm 21' repair also covers this consumer per its
 machine-checked consumer map (Thm 23 and Cor 24 rows 1-3 are the
-only Thm-21 consumers); the weakening flag stands -- Thm 21' does
-not formally imply printed Thm 21, so coverage is per-consumer
-machine check, never automatic. Two non-blocking display notes from
+only Thm-21 consumers), though Thm 21' alone does not formally imply
+printed Thm 21. Two non-blocking display notes from
 the source review (a Part C display constant; a part-label locus)
 are absorbed here by stating the certified constants directly.
 

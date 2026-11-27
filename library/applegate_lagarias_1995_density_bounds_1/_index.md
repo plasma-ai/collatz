@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-11-25T08:37:39Z
 ---
 
 # Applegate–Lagarias (1995): Density Bounds for the 3x+1 Problem. I. Tree-Search Method
@@ -50,6 +50,12 @@ separate level-count estimates and computational method are not covered by
 this extraction. In particular, the level-count bounds of Theorem 1.1,
 display (1.7) on printed p. 412, are not a transcription of Theorem 1.2.
 
+Conjecture A (printed p. 411, after display (1.2), read on the page image)
+asks, for each a ≢ 0 (mod 3), for a positive constant c_a with
+π_a(x) ≥ c_a x for all x ≥ |a|.
+[[el_jaouhari_2026_applegate_lagarias_conjecture_a/theorem_a|El Jaouhari's
+Theorem A]] claims it (claims checked; proof not verified).
+
 The
 [[../wiki/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index|tree_search_cycle_root research lead proposes a general-target application of this bound]].
 That application still owes the signed-to-positive counting bridge and any
@@ -71,20 +77,20 @@ No proof, effectivity, constant recovery, signed-to-positive bridge,
 re-anchoring, application or claim-tier warrant follows. Consumer lines
 52–60 and the source pages' threshold-sufficiency statements remain unassessed.
 
-The author reading record below is preserved as a historical account.
+The author reading record below is the author's own and is not part of that review.
 The reviewer read complete PDF pages 1 and 3 as context; that broader reading
 does not certify the author's reported upper-page activity or the truth
 of neighboring material.
 
 ## Reading status and limits
 
-Read status: **claims checked for Theorem 1.2 and definitions (1.1)–(1.2)
-only**. The author compared their clauses to the page images read; proofs
+Read status: **claims checked for Theorem 1.2, Conjecture A and definitions
+(1.1)–(1.2) only**. The author compared their clauses to the page images read; proofs
 are not verified and no independent statement-fidelity acceptance is asserted.
 
 | Inspected material | Printed page | PDF page (one-based) | PDF index (zero-based) |
 | --- | --- | --- | --- |
-| Bibliographic header; map (1.1); counted set (1.2); page-number footer | 411 | 1 | 0 |
+| Bibliographic header; map (1.1); counted set (1.2); Conjecture A; page-number footer | 411 | 1 | 0 |
 | Theorem 1.2 and display (1.8); page header | 413 | 3 | 2 |
 
 The relevant upper page portions and p. 411's footer were inspected, not the

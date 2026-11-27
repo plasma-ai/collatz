@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-16T00:44:01Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # OpenAI (2026): The geometric case of the Erdős similarity conjecture
@@ -141,7 +141,7 @@ figure.
   states
   [[openai_2026_geometric_case_erdos_similarity_conjecture/proposition_2_1|Proposition 2.1]]:
   for every $p\in(0,1)$ an open $1$-periodic $H$ with $\rho(H)\le6p$ meets
-  $x+tG_q$ for every real $x$ and every $t\in[1,2]$. Proves Theorem 1.1 from
+  $x+tG_q$ for every real $x$ and every $t\in[1,2]$. Argues Theorem 1.1 from
   it: with $p_k=\eta 4^{-|k|}/64$ and $H_k$ from the proposition, the open
   set $C=\bigcup_{k\in\mathbb Z}(2^kH_k\cup-2^kH_k)$ has
   $m(C\cap[0,1])\le7\eta/16$, $E_{q,\eta}=[0,1]\setminus C$ is compact, and
@@ -162,7 +162,7 @@ figure.
   $\mathcal N$ is the union of the windows. Lemma 3.1: the span of an edge's
   window together with its child subtree is at most $2r_h$ (Figure 1).
   Defines stable centers (no grid point of the predecessor window's grid in
-  $(x,x+2q^{a_e}]$ for any noninitial window) and proves Lemma 3.2: the
+  $(x,x+2q^{a_e}]$ for any noninitial window) and states Lemma 3.2: the
   unstable centers have density at most $4Kcq^{g+1}$, and at a stable center
   a translation by $tq^n$, $n\in W_e$, $t\in[1,2]$, leaves every key of an
   earlier edge unchanged. Lemma 3.3: at any center the center and its $r_h$
@@ -231,14 +231,14 @@ the 1-periodic set $[0,1/2)+\mathbb Z$;
 [[flatto_lagarias_pollington_1995_fractional_parts/_index|Flatto–Lagarias–Pollington (1995)]]
 study the same containment for other ratios and bands.
 [[openai_2026_geometric_case_erdos_similarity_conjecture/proposition_2_1|Proposition 2.1]]
-builds, for every $p\in(0,1)$, an open 1-periodic set of density at most $6p$
-that every progression $x+t(2/3)^n$ with $t\in[1,2]$ meets, so no such
-progression lies inside its complement. That is the shape a proof that no
-Z-number exists would need, every dilate of $(3/2)^n$ meeting the 1-periodic
-set $[1/2,1)+\mathbb Z$, but Mahler's problem fixes that set and only dilates
-the expanding progression $(3/2)^n$, while the manuscript constructs its set
-at will and translates and dilates the contracting progression $(2/3)^n$,
-whose terms tend to 0. No statement transfers: the random routing
-construction is a possible technique, not a consumed result, and the
-manuscript is an unrefereed release preprint whose proofs were not checked
-here.
+states that, for every $p\in(0,1)$, there is an open 1-periodic set of
+density at most $6p$ that every progression $x+t(2/3)^n$ with $t\in[1,2]$
+meets, so that no such progression lies inside its complement. That is
+the shape a proof that no Z-number exists would need, every dilate of
+$(3/2)^n$ meeting the 1-periodic set $[1/2,1)+\mathbb Z$, but Mahler's
+problem fixes that set and only dilates the expanding progression $(3/2)^n$,
+while the manuscript constructs its set at will and translates and dilates the
+contracting progression $(2/3)^n$, whose terms tend to 0. No statement
+transfers: the random routing construction is a possible technique, not a
+consumed result, and the manuscript is an unrefereed release preprint whose
+proofs were not checked here.

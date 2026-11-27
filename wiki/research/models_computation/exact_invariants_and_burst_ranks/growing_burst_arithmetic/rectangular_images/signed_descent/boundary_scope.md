@@ -1,0 +1,124 @@
+---
+name: research/models_computation/exact_invariants_and_burst_ranks/growing_burst_arithmetic/rectangular_images/signed_descent/boundary_scope
+title: "Ordinary-source boundaries and exact failed shortcuts"
+desc: "The realizer ceiling is a consumer; exact floor, Fourier, carry and full-solenoid tests leave specified arithmetic gaps."
+tags: []
+sources: []
+created: "2026-10-28T00:00:00Z"
+updated: 2026-10-28T05:12:07Z
+---
+
+# Ordinary-source boundaries and exact failed shortcuts
+
+***
+
+All statements here retain one ordinary positive original when they concern
+an orbit. A word realized by changing finite sources can refute a finite
+universal estimate, but is not an infinite counterexample. The
+[[research/models_computation/exact_invariants_and_burst_ranks/growing_burst_arithmetic/rectangular_images/signed_descent/weighted_kernels|full weighted-kernel construction]]
+is one surviving arithmetic input; the following elementary boundaries do
+not refute its conditional source-height supplier.
+
+## The integer ceiling is the contradiction's consumer
+
+For F in Z[X], 2^b dividing F(x), and F(x) nonzero,
+
+    2^b<=|F(x)|<=||F||_1 max(1,x)^deg F.
+
+A construction conditional on a hypothetical divergent x that violates
+this inequality would prove that x does not exist. The forbidden conclusion
+is not a counterexample to that conditional construction. Congruence-only
+information holding for every finite realizer cannot itself force excess;
+additional same-source hypotheses might. That input remains unknown.
+Primitive normalization must pay both the coefficient content and its binary
+certificate. A maximum-coefficient norm also pays the factor deg F+1.
+
+[[theory/models_computation/growing_burst_arithmetic/L8190_floor_row_fiber_optimality/_index|L8190]]
+refutes an asserted floor-row optimum, including in the native odd-good
+image. Its exact floor/ceiling replacement applies to one evaluation fiber;
+all evaluation multiples and their lift prices remain distinct choices.
+
+## Qualitative least-realizer growth and its quantifiers
+
+For a complete finite conductor prefix pi with final guard, let rho(pi)
+be its least positive ordinary realizer and D(pi)=(log2(3)-1)A-E.
+Define R_min(D) as the minimum rho(pi) among prefixes with D(pi)>=D,
+with minimum infinity for the empty set. L529 implies R_min(D) tends
+to infinity: otherwise a fixed source in a finite set realizes prefixes
+of unbounded D, and the positive-carry identity makes its orbit unbounded.
+An unbounded deterministic positive integer orbit is divergent, since
+infinitely many visits to a finite set would repeat a state and give a
+bounded periodic future. Conversely, author-standing L6000 makes a
+divergent source have D tending to infinity, so that source would bound
+R_min(D) along arbitrarily large D. Thus the qualitative statement is
+L529-equivalent under that premise, not a new weaker theorem.
+
+For nested source residues modulo 2^N, least positive representatives
+are nondecreasing; each extension adds a nonnegative multiple of 2^N.
+They are bounded exactly when they stabilize at one ordinary positive
+source. Without unbounded D, their divergence is false: the positive
+cycle 1 has the infinite k=e=1 word and least representative 1.
+Nor does a qualitative growth statement alone provide a universal
+quantitative critical-slope bound for every finite prefix.
+
+The positive carry is essential. For the actual 3x-1 map, the cycle
+5,7,10,5 has two odd steps in three literal steps and multiplier 9/8.
+Its homogeneous excess grows through repetitions although the states stay
+bounded. A statement based only on that excess cannot be transported
+verbatim to the signed map. No finite 5x+1 trace is a divergent-orbit
+counterexample.
+
+## Exact Fourier zeros and signed cancellation
+
+For binary paired words of length J, put M=128^J and
+d_k=-115*243^(-1)*(128/243)^k modulo M. The prefix residues are
+distinct, because the first differing digit has a unique smallest binary
+valuation. Their Fourier transform is
+
+    S(h)=product_(k<J)(1+exp(2 pi i h d_k/M)).
+
+When v2(h)=7(J-k)-1 the kth factor is exactly zero. These disjoint
+classes have total (M-1)/127 frequencies. Thus the finite average of
+log|S(h)|, with zero interpreted as minus infinity, is minus infinity;
+a floating cosine near zero cannot replace the exact zero. At J=1,2,3
+the residue support contains no element of [1,2^J], and the actual
+Fourier inversion errors there are -1/32,-1/1024,-1/32768.
+An absolute-value estimate is an upper bound on the signed error, never
+a lower bound. The missing input is a uniform signed interval-count
+estimate strong enough below main term one. These tests neither supply it
+nor refute all Fourier approaches.
+
+## The full solenoid closure is not proper
+
+In Sigma=(R x Q_2 x Q_3)/Z[1/6], the forward trapped set for
+243/128 contains all [(0,0,z)] with z in Z_3, by taking zero
+digit and zero real/two-adic error. Its orbit under the full group
+generated by 2 and 3, including inverses, contains the pure Q_3 subgroup.
+That subgroup is dense in Sigma: Z[1/6] is dense in R x Q_2,
+since after clearing a fixed power of 2 one may choose a numerator in a
+specified binary residue class over denominator 3^b, whose real mesh
+tends to zero. A diagonal shift approximates any real/two-adic target,
+and the free third coordinate matches the three-adic target. Thus this
+full-group closure is all of Sigma. This rules out that particular
+proper-closure premise, not fixed-leaf or positive-semigroup arguments.
+
+## Literal bounded carry and two-sided windows
+
+The full state y_j grows at least as (243/128)^j y_0; it is not a
+bounded carry state. Keeping a fixed b low bits is not a deterministic
+quotient either. For b=7,14,28,56, let y=2176 and
+z=y+115*2^b. Both are 106 modulo 115, have current digit zero and
+the same b low bits. Their next states differ by 115*243*2^(b-7),
+which is nonzero modulo 2^b. Other finite quotients need separate tests.
+
+Equal length-m past and future windows force state differences divisible
+by (PQ)^m. They force equality only when the states lie below that
+modulus. Since log y_j grows linearly in j, this requires windows of
+length proportional to j. Such a no-repeat condition is compatible with
+generic binary words: among positions up to J, the union bound for an
+equal length-L pair is at most J^2 2^(-L), including overlaps by the
+corresponding period constraints. Additional arithmetic structure or a
+same-source occurrence theorem is still missing. The formal nearest-integer
+errors and their alternating nonordinary anchor, and the fully paid repeat
+product, are retained in the
+[[research/models_computation/exact_invariants_and_burst_ranks/growing_burst_arithmetic/rectangular_images/signed_descent/rational_base_limits|rational-base analysis]].

@@ -55,15 +55,17 @@ AF3 the H2 pinch is the rearranged display: on bounded-depth
     holds whenever the display does.
 AF4 the BL4 word family sits in H2's shape: density certificate
     3^2 > 2^3 (2/3 > 1/L3), witness walk 121 -> 182 -> 91 -> 137
-    -> 206 re-verified from scratch, pd-checkpoint depths <= 2
-    with the raw walk visiting depth 3 at 103, value factor 9/8
-    per (1,1,0) period as word calculus.
+    -> 206 re-verified from scratch with depths <= 2 along it (pd
+    at 121 and 91, fd at 182, 137 and 206), the orbit reaching 103
+    past the walk, a pd point of depth 3 whose T-word begins
+    1,1,1,0, value factor 9/8 per (1,1,0) period as word calculus.
 
 Runtime: --quick < 1 s (sweep to 10^4, battery without the
 2^181 member); full < 5 s (sweep to 10^5, full battery).
 Exit 0 = all checks pass.
 """
 
+import sys
 from fractions import Fraction
 
 from tools import Checker, evidence_parser, v2
@@ -319,17 +321,20 @@ def leg_af(worst):
                 total += 1
     check(f'AF3 H2 pinch = rearranged display on depth <= 2 windows '
           f'({total} windows)', ok and total > 0)
-    xs = [121]
-    for _ in range(11):
-        xs.append(t_map(xs[-1]))
+    xs, _d, pd = profile(121, 11)
     depths = [v2(y + 1) for y in xs[:6]]
     check('AF4 BL4 H2-shape: density certificate 3^2 > 2^3 '
           '(2/3 > 1/L3), walk 121 -> 182 -> 91 -> 137 -> 206 '
-          're-verified, raw depth 3 at 103, per-period word factor '
-          '9/8 (word-level shape datum; no integral-tail claim)',
+          're-verified with depths <= 2 (pd at 121 and 91; fd at 182, '
+          '137 and 206), the orbit reaching 103 past the walk, a pd '
+          'point of depth 3 whose T-word begins 1,1,1,0, per-period '
+          'word factor 9/8 (word-level shape datum; no integral-tail '
+          'claim)',
           3 ** 2 > 2 ** 3
           and xs[:6] == [121, 182, 91, 137, 206, 103]
           and depths == [1, 0, 2, 1, 0, 3]
+          and pd[:6] == [True, False, True, False, False, True]
+          and [y % 2 for y in xs[5:9]] == [1, 1, 1, 0]
           and Fraction(3, 2) ** 2 * Fraction(1, 2) == Fraction(9, 8))
 
 
@@ -338,8 +343,8 @@ def main():
     leg_clock_telescope()
     worst = leg_sweep()
     leg_af(worst)
-    checker.summary()
+    return checker.finish()
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

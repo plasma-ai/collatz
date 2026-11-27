@@ -1,0 +1,1346 @@
+[
+  {
+    "E": 3,
+    "h": 1,
+    "certificate": null,
+    "checked_binary_cost": 95,
+    "actual_B": "uopuopooupopuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu",
+    "affine": {
+      "a": 46,
+      "b": 95,
+      "c": 39613682424916784434222658363
+    },
+    "final_zero_heads": [
+      {
+        "a": 45,
+        "b": 95,
+        "word": "popuopooupopuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu",
+        "d": 1
+      },
+      {
+        "a": 46,
+        "b": 95,
+        "word": "uopuopooupopuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 4,
+    "h": 32769,
+    "certificate": null,
+    "checked_binary_cost": 95,
+    "actual_B": "uoopoooooppooopoopoooopouoououooopopupuoouuooopoouuuouopopopooouuop",
+    "affine": {
+      "a": 53,
+      "b": 95,
+      "c": 30558419462014387330800170657
+    },
+    "final_zero_heads": [
+      {
+        "a": 42,
+        "b": 95,
+        "word": "poppoopuuoupppooouopopupuouppooouuouoppooupoooopoupuopooouuop",
+        "d": 11
+      },
+      {
+        "a": 43,
+        "b": 95,
+        "word": "uoppoopuuoupppooouopopupuouppooouuouoppooupoooopoupuopooouuop",
+        "d": 10
+      },
+      {
+        "a": 48,
+        "b": 95,
+        "word": "pooopuuuppppouoooopouoououooopopupuoouuooopoouuuouopopopooouuop",
+        "d": 5
+      },
+      {
+        "a": 49,
+        "b": 95,
+        "word": "uooopuuuppppouoooopouoououooopopupuoouuooopoouuuouopopopooouuop",
+        "d": 4
+      },
+      {
+        "a": 50,
+        "b": 95,
+        "word": "popououuppouoopoooopouoououooopopupuoouuooopoouuuouopopopooouuop",
+        "d": 3
+      },
+      {
+        "a": 51,
+        "b": 95,
+        "word": "uopououuppouoopoooopouoououooopopupuoouuooopoouuuouopopopooouuop",
+        "d": 2
+      },
+      {
+        "a": 52,
+        "b": 95,
+        "word": "poopoooooppooopoopoooopouoououooopopupuoouuooopoouuuouopopopooouuop",
+        "d": 1
+      },
+      {
+        "a": 53,
+        "b": 95,
+        "word": "uoopoooooppooopoopoooopouoououooopopupuoouuooopoouuuouopopopooouuop",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 5,
+    "h": 81921,
+    "certificate": null,
+    "checked_binary_cost": 96,
+    "actual_B": "uoopoooooppouooooopooouooopouooppuooooppooooopupuooouoppuooopuopoooopo",
+    "affine": {
+      "a": 54,
+      "b": 96,
+      "c": 114282647288304603650582488035
+    },
+    "final_zero_heads": [
+      {
+        "a": 51,
+        "b": 96,
+        "word": "popououupupoooouooouooopouooppuooooppooooopupuooouoppuooopuopoooopo",
+        "d": 3
+      },
+      {
+        "a": 52,
+        "b": 96,
+        "word": "uopououupupoooouooouooopouooppuooooppooooopupuooouoppuooopuopoooopo",
+        "d": 2
+      },
+      {
+        "a": 53,
+        "b": 96,
+        "word": "poopoooooppouooooopooouooopouooppuooooppooooopupuooouoppuooopuopoooopo",
+        "d": 1
+      },
+      {
+        "a": 54,
+        "b": 96,
+        "word": "uoopoooooppouooooopooouooopouooppuooooppooooopupuooouoppuooopuopoooopo",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 6,
+    "h": 81921,
+    "certificate": null,
+    "checked_binary_cost": 96,
+    "actual_B": "uoopoooooppouooooopooouooopouooppuooooppooooopupuooouoppuooopuopoooopo",
+    "affine": {
+      "a": 54,
+      "b": 96,
+      "c": 114282647288304603650582488035
+    },
+    "final_zero_heads": [
+      {
+        "a": 51,
+        "b": 96,
+        "word": "popououupupoooouooouooopouooppuooooppooooopupuooouoppuooopuopoooopo",
+        "d": 3
+      },
+      {
+        "a": 52,
+        "b": 96,
+        "word": "uopououupupoooouooouooopouooppuooooppooooopupuooouoppuooopuopoooopo",
+        "d": 2
+      },
+      {
+        "a": 53,
+        "b": 96,
+        "word": "poopoooooppouooooopooouooopouooppuooooppooooopupuooouoppuooopuopoooopo",
+        "d": 1
+      },
+      {
+        "a": 54,
+        "b": 96,
+        "word": "uoopoooooppouooooopooouooopouooppuooooppooooopupuooouoppuooopuopoooopo",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 7,
+    "h": 81921,
+    "certificate": null,
+    "checked_binary_cost": 96,
+    "actual_B": "uoopoooooppouooooopooouooopouooppuooooppooooopupuooouoppuooopuopoooopo",
+    "affine": {
+      "a": 54,
+      "b": 96,
+      "c": 114282647288304603650582488035
+    },
+    "final_zero_heads": [
+      {
+        "a": 51,
+        "b": 96,
+        "word": "popououupupoooouooouooopouooppuooooppooooopupuooouoppuooopuopoooopo",
+        "d": 3
+      },
+      {
+        "a": 52,
+        "b": 96,
+        "word": "uopououupupoooouooouooopouooppuooooppooooopupuooouoppuooopuopoooopo",
+        "d": 2
+      },
+      {
+        "a": 53,
+        "b": 96,
+        "word": "poopoooooppouooooopooouooopouooppuooooppooooopupuooouoppuooopuopoooopo",
+        "d": 1
+      },
+      {
+        "a": 54,
+        "b": 96,
+        "word": "uoopoooooppouooooopooouooopouooppuooooppooooopupuooouoppuooopuopoooopo",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 8,
+    "h": 81921,
+    "certificate": null,
+    "checked_binary_cost": 96,
+    "actual_B": "uoopoooooppouooooopooouooopouooppuooooppooooopupuooouoppuooopuopoooopo",
+    "affine": {
+      "a": 54,
+      "b": 96,
+      "c": 114282647288304603650582488035
+    },
+    "final_zero_heads": [
+      {
+        "a": 51,
+        "b": 96,
+        "word": "popououupupoooouooouooopouooppuooooppooooopupuooouoppuooopuopoooopo",
+        "d": 3
+      },
+      {
+        "a": 52,
+        "b": 96,
+        "word": "uopououupupoooouooouooopouooppuooooppooooopupuooouoppuooopuopoooopo",
+        "d": 2
+      },
+      {
+        "a": 53,
+        "b": 96,
+        "word": "poopoooooppouooooopooouooopouooppuooooppooooopupuooouoppuooopuopoooopo",
+        "d": 1
+      },
+      {
+        "a": 54,
+        "b": 96,
+        "word": "uoopoooooppouooooopooouooopouooppuooooppooooopupuooouoppuooopuopoooopo",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 9,
+    "h": 8044545,
+    "certificate": null,
+    "checked_binary_cost": 96,
+    "actual_B": "uoopoooooppopopopoopooouoouuooouooooppouopououuooppuooouopouppoopou",
+    "affine": {
+      "a": 51,
+      "b": 96,
+      "c": 62031619984307439890313607129
+    },
+    "final_zero_heads": [
+      {
+        "a": 50,
+        "b": 96,
+        "word": "poopoooooppopopopoopooouoouuooouooooppouopououuooppuooouopouppoopou",
+        "d": 1
+      },
+      {
+        "a": 51,
+        "b": 96,
+        "word": "uoopoooooppopopopoopooouoouuooouooooppouopououuooppuooouopouppoopou",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 10,
+    "h": 8044545,
+    "certificate": null,
+    "checked_binary_cost": 96,
+    "actual_B": "uoopoooooppopopopoopooouoouuooouooooppouopououuooppuooouopouppoopou",
+    "affine": {
+      "a": 51,
+      "b": 96,
+      "c": 62031619984307439890313607129
+    },
+    "final_zero_heads": [
+      {
+        "a": 50,
+        "b": 96,
+        "word": "poopoooooppopopopoopooouoouuooouooooppouopououuooppuooouopouppoopou",
+        "d": 1
+      },
+      {
+        "a": 51,
+        "b": 96,
+        "word": "uoopoooooppopopopoopooouoouuooouooooppouopououuooppuooouopouppoopou",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 11,
+    "h": 8044545,
+    "certificate": null,
+    "checked_binary_cost": 96,
+    "actual_B": "uoopoooooppopopopoopooouoouuooouooooppouopououuooppuooouopouppoopou",
+    "affine": {
+      "a": 51,
+      "b": 96,
+      "c": 62031619984307439890313607129
+    },
+    "final_zero_heads": [
+      {
+        "a": 50,
+        "b": 96,
+        "word": "poopoooooppopopopoopooouoouuooouooooppouopououuooppuooouopouppoopou",
+        "d": 1
+      },
+      {
+        "a": 51,
+        "b": 96,
+        "word": "uoopoooooppopopopoopooouoouuooouooooppouopououuooppuooouopouppoopou",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 12,
+    "h": 8044545,
+    "certificate": null,
+    "checked_binary_cost": 96,
+    "actual_B": "uoopoooooppopopopoopooouoouuooouooooppouopououuooppuooouopouppoopou",
+    "affine": {
+      "a": 51,
+      "b": 96,
+      "c": 62031619984307439890313607129
+    },
+    "final_zero_heads": [
+      {
+        "a": 50,
+        "b": 96,
+        "word": "poopoooooppopopopoopooouoouuooouooooppouopououuooppuooouopouppoopou",
+        "d": 1
+      },
+      {
+        "a": 51,
+        "b": 96,
+        "word": "uoopoooooppopopopoopooouoouuooouooooppouopououuooppuooouopouppoopou",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 13,
+    "h": 330530817,
+    "certificate": null,
+    "checked_binary_cost": 96,
+    "actual_B": "uoopoooooppoooooooooppuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+    "affine": {
+      "a": 53,
+      "b": 96,
+      "c": 66793655816817047607723439777
+    },
+    "final_zero_heads": [
+      {
+        "a": 36,
+        "b": 96,
+        "word": "poopppuuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 17
+      },
+      {
+        "a": 37,
+        "b": 96,
+        "word": "uoopppuuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 16
+      },
+      {
+        "a": 38,
+        "b": 96,
+        "word": "pouopoopuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 15
+      },
+      {
+        "a": 39,
+        "b": 96,
+        "word": "uouopoopuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 14
+      },
+      {
+        "a": 46,
+        "b": 96,
+        "word": "poupopuuooooppppuoopooopuupoooouopooouoooupuppuoooopuopouopuooop",
+        "d": 7
+      },
+      {
+        "a": 47,
+        "b": 96,
+        "word": "uoupopuuooooppppuoopooopuupoooouopooouoooupuppuoooopuopouopuooop",
+        "d": 6
+      },
+      {
+        "a": 50,
+        "b": 96,
+        "word": "popououuppoooooooupuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 3
+      },
+      {
+        "a": 51,
+        "b": 96,
+        "word": "uopououuppoooooooupuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 2
+      },
+      {
+        "a": 52,
+        "b": 96,
+        "word": "poopoooooppoooooooooppuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 1
+      },
+      {
+        "a": 53,
+        "b": 96,
+        "word": "uoopoooooppoooooooooppuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 14,
+    "h": 330530817,
+    "certificate": null,
+    "checked_binary_cost": 96,
+    "actual_B": "uoopoooooppoooooooooppuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+    "affine": {
+      "a": 53,
+      "b": 96,
+      "c": 66793655816817047607723439777
+    },
+    "final_zero_heads": [
+      {
+        "a": 36,
+        "b": 96,
+        "word": "poopppuuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 17
+      },
+      {
+        "a": 37,
+        "b": 96,
+        "word": "uoopppuuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 16
+      },
+      {
+        "a": 38,
+        "b": 96,
+        "word": "pouopoopuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 15
+      },
+      {
+        "a": 39,
+        "b": 96,
+        "word": "uouopoopuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 14
+      },
+      {
+        "a": 46,
+        "b": 96,
+        "word": "poupopuuooooppppuoopooopuupoooouopooouoooupuppuoooopuopouopuooop",
+        "d": 7
+      },
+      {
+        "a": 47,
+        "b": 96,
+        "word": "uoupopuuooooppppuoopooopuupoooouopooouoooupuppuoooopuopouopuooop",
+        "d": 6
+      },
+      {
+        "a": 50,
+        "b": 96,
+        "word": "popououuppoooooooupuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 3
+      },
+      {
+        "a": 51,
+        "b": 96,
+        "word": "uopououuppoooooooupuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 2
+      },
+      {
+        "a": 52,
+        "b": 96,
+        "word": "poopoooooppoooooooooppuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 1
+      },
+      {
+        "a": 53,
+        "b": 96,
+        "word": "uoopoooooppoooooooooppuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 15,
+    "h": 330530817,
+    "certificate": null,
+    "checked_binary_cost": 96,
+    "actual_B": "uoopoooooppoooooooooppuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+    "affine": {
+      "a": 53,
+      "b": 96,
+      "c": 66793655816817047607723439777
+    },
+    "final_zero_heads": [
+      {
+        "a": 36,
+        "b": 96,
+        "word": "poopppuuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 17
+      },
+      {
+        "a": 37,
+        "b": 96,
+        "word": "uoopppuuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 16
+      },
+      {
+        "a": 38,
+        "b": 96,
+        "word": "pouopoopuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 15
+      },
+      {
+        "a": 39,
+        "b": 96,
+        "word": "uouopoopuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 14
+      },
+      {
+        "a": 46,
+        "b": 96,
+        "word": "poupopuuooooppppuoopooopuupoooouopooouoooupuppuoooopuopouopuooop",
+        "d": 7
+      },
+      {
+        "a": 47,
+        "b": 96,
+        "word": "uoupopuuooooppppuoopooopuupoooouopooouoooupuppuoooopuopouopuooop",
+        "d": 6
+      },
+      {
+        "a": 50,
+        "b": 96,
+        "word": "popououuppoooooooupuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 3
+      },
+      {
+        "a": 51,
+        "b": 96,
+        "word": "uopououuppoooooooupuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 2
+      },
+      {
+        "a": 52,
+        "b": 96,
+        "word": "poopoooooppoooooooooppuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 1
+      },
+      {
+        "a": 53,
+        "b": 96,
+        "word": "uoopoooooppoooooooooppuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 16,
+    "h": 330530817,
+    "certificate": null,
+    "checked_binary_cost": 96,
+    "actual_B": "uoopoooooppoooooooooppuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+    "affine": {
+      "a": 53,
+      "b": 96,
+      "c": 66793655816817047607723439777
+    },
+    "final_zero_heads": [
+      {
+        "a": 36,
+        "b": 96,
+        "word": "poopppuuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 17
+      },
+      {
+        "a": 37,
+        "b": 96,
+        "word": "uoopppuuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 16
+      },
+      {
+        "a": 38,
+        "b": 96,
+        "word": "pouopoopuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 15
+      },
+      {
+        "a": 39,
+        "b": 96,
+        "word": "uouopoopuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 14
+      },
+      {
+        "a": 46,
+        "b": 96,
+        "word": "poupopuuooooppppuoopooopuupoooouopooouoooupuppuoooopuopouopuooop",
+        "d": 7
+      },
+      {
+        "a": 47,
+        "b": 96,
+        "word": "uoupopuuooooppppuoopooopuupoooouopooouoooupuppuoooopuopouopuooop",
+        "d": 6
+      },
+      {
+        "a": 50,
+        "b": 96,
+        "word": "popououuppoooooooupuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 3
+      },
+      {
+        "a": 51,
+        "b": 96,
+        "word": "uopououuppoooooooupuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 2
+      },
+      {
+        "a": 52,
+        "b": 96,
+        "word": "poopoooooppoooooooooppuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 1
+      },
+      {
+        "a": 53,
+        "b": 96,
+        "word": "uoopoooooppoooooooooppuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 17,
+    "h": 330530817,
+    "certificate": null,
+    "checked_binary_cost": 96,
+    "actual_B": "uoopoooooppoooooooooppuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+    "affine": {
+      "a": 53,
+      "b": 96,
+      "c": 66793655816817047607723439777
+    },
+    "final_zero_heads": [
+      {
+        "a": 36,
+        "b": 96,
+        "word": "poopppuuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 17
+      },
+      {
+        "a": 37,
+        "b": 96,
+        "word": "uoopppuuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 16
+      },
+      {
+        "a": 38,
+        "b": 96,
+        "word": "pouopoopuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 15
+      },
+      {
+        "a": 39,
+        "b": 96,
+        "word": "uouopoopuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 14
+      },
+      {
+        "a": 46,
+        "b": 96,
+        "word": "poupopuuooooppppuoopooopuupoooouopooouoooupuppuoooopuopouopuooop",
+        "d": 7
+      },
+      {
+        "a": 47,
+        "b": 96,
+        "word": "uoupopuuooooppppuoopooopuupoooouopooouoooupuppuoooopuopouopuooop",
+        "d": 6
+      },
+      {
+        "a": 50,
+        "b": 96,
+        "word": "popououuppoooooooupuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 3
+      },
+      {
+        "a": 51,
+        "b": 96,
+        "word": "uopououuppoooooooupuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 2
+      },
+      {
+        "a": 52,
+        "b": 96,
+        "word": "poopoooooppoooooooooppuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 1
+      },
+      {
+        "a": 53,
+        "b": 96,
+        "word": "uoopoooooppoooooooooppuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 18,
+    "h": 330530817,
+    "certificate": null,
+    "checked_binary_cost": 96,
+    "actual_B": "uoopoooooppoooooooooppuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+    "affine": {
+      "a": 53,
+      "b": 96,
+      "c": 66793655816817047607723439777
+    },
+    "final_zero_heads": [
+      {
+        "a": 36,
+        "b": 96,
+        "word": "poopppuuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 17
+      },
+      {
+        "a": 37,
+        "b": 96,
+        "word": "uoopppuuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 16
+      },
+      {
+        "a": 38,
+        "b": 96,
+        "word": "pouopoopuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 15
+      },
+      {
+        "a": 39,
+        "b": 96,
+        "word": "uouopoopuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 14
+      },
+      {
+        "a": 46,
+        "b": 96,
+        "word": "poupopuuooooppppuoopooopuupoooouopooouoooupuppuoooopuopouopuooop",
+        "d": 7
+      },
+      {
+        "a": 47,
+        "b": 96,
+        "word": "uoupopuuooooppppuoopooopuupoooouopooouoooupuppuoooopuopouopuooop",
+        "d": 6
+      },
+      {
+        "a": 50,
+        "b": 96,
+        "word": "popououuppoooooooupuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 3
+      },
+      {
+        "a": 51,
+        "b": 96,
+        "word": "uopououuppoooooooupuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 2
+      },
+      {
+        "a": 52,
+        "b": 96,
+        "word": "poopoooooppoooooooooppuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 1
+      },
+      {
+        "a": 53,
+        "b": 96,
+        "word": "uoopoooooppoooooooooppuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 19,
+    "h": 330530817,
+    "certificate": null,
+    "checked_binary_cost": 96,
+    "actual_B": "uoopoooooppoooooooooppuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+    "affine": {
+      "a": 53,
+      "b": 96,
+      "c": 66793655816817047607723439777
+    },
+    "final_zero_heads": [
+      {
+        "a": 36,
+        "b": 96,
+        "word": "poopppuuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 17
+      },
+      {
+        "a": 37,
+        "b": 96,
+        "word": "uoopppuuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 16
+      },
+      {
+        "a": 38,
+        "b": 96,
+        "word": "pouopoopuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 15
+      },
+      {
+        "a": 39,
+        "b": 96,
+        "word": "uouopoopuooopoooppuuupooupoppupoooopppopopouppuuuuopupoppoou",
+        "d": 14
+      },
+      {
+        "a": 46,
+        "b": 96,
+        "word": "poupopuuooooppppuoopooopuupoooouopooouoooupuppuoooopuopouopuooop",
+        "d": 7
+      },
+      {
+        "a": 47,
+        "b": 96,
+        "word": "uoupopuuooooppppuoopooopuupoooouopooouoooupuppuoooopuopouopuooop",
+        "d": 6
+      },
+      {
+        "a": 50,
+        "b": 96,
+        "word": "popououuppoooooooupuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 3
+      },
+      {
+        "a": 51,
+        "b": 96,
+        "word": "uopououuppoooooooupuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 2
+      },
+      {
+        "a": 52,
+        "b": 96,
+        "word": "poopoooooppoooooooooppuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 1
+      },
+      {
+        "a": 53,
+        "b": 96,
+        "word": "uoopoooooppoooooooooppuouuopuuooooopopooouoooupuppuoooopuopouopuooop",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 20,
+    "h": 705608007681,
+    "certificate": null,
+    "checked_binary_cost": 96,
+    "actual_B": "uoopoooooppopuooupuoopooouooooooooooooopuopuouoooupoouopouooupuuouopo",
+    "affine": {
+      "a": 57,
+      "b": 96,
+      "c": 199959437849428000165426252017
+    },
+    "final_zero_heads": [
+      {
+        "a": 56,
+        "b": 96,
+        "word": "poopoooooppopuooupuoopooouooooooooooooopuopuouoooupoouopouooupuuouopo",
+        "d": 1
+      },
+      {
+        "a": 57,
+        "b": 96,
+        "word": "uoopoooooppopuooupuoopooouooooooooooooopuopuouoooupoouopouooupuuouopo",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 21,
+    "h": 705608007681,
+    "certificate": null,
+    "checked_binary_cost": 96,
+    "actual_B": "uoopoooooppopuooupuoopooouooooooooooooopuopuouoooupoouopouooupuuouopo",
+    "affine": {
+      "a": 57,
+      "b": 96,
+      "c": 199959437849428000165426252017
+    },
+    "final_zero_heads": [
+      {
+        "a": 56,
+        "b": 96,
+        "word": "poopoooooppopuooupuoopooouooooooooooooopuopuouoooupoouopouooupuuouopo",
+        "d": 1
+      },
+      {
+        "a": 57,
+        "b": 96,
+        "word": "uoopoooooppopuooupuoopooouooooooooooooopuopuouoooupoouopouooupuuouopo",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 22,
+    "h": 705608007681,
+    "certificate": null,
+    "checked_binary_cost": 96,
+    "actual_B": "uoopoooooppopuooupuoopooouooooooooooooopuopuouoooupoouopouooupuuouopo",
+    "affine": {
+      "a": 57,
+      "b": 96,
+      "c": 199959437849428000165426252017
+    },
+    "final_zero_heads": [
+      {
+        "a": 56,
+        "b": 96,
+        "word": "poopoooooppopuooupuoopooouooooooooooooopuopuouoooupoouopouooupuuouopo",
+        "d": 1
+      },
+      {
+        "a": 57,
+        "b": 96,
+        "word": "uoopoooooppopuooupuoopooouooooooooooooopuopuouoooupoouopouooupuuouopo",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 23,
+    "h": 38790591758337,
+    "certificate": null,
+    "checked_binary_cost": 96,
+    "actual_B": "uoopoooooppouooooupuoopouououpuoopooooopoppooooououoopooooooopuopuoup",
+    "affine": {
+      "a": 55,
+      "b": 96,
+      "c": 81754881009912754863148952489
+    },
+    "final_zero_heads": [
+      {
+        "a": 54,
+        "b": 96,
+        "word": "poopoooooppouooooupuoopouououpuoopooooopoppooooououoopooooooopuopuoup",
+        "d": 1
+      },
+      {
+        "a": 55,
+        "b": 96,
+        "word": "uoopoooooppouooooupuoopouououpuoopooooopoppooooououoopooooooopuopuoup",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 24,
+    "h": 153045543010305,
+    "certificate": {
+      "B": "uoopoooooppoppopupppuuupouoooooupooop",
+      "binary_cost": 56,
+      "ratio": "3/8",
+      "D_word": "uouoouuopuupuuuouupuooppoopopuuoou",
+      "offset": {
+        "d": -2,
+        "t": 0,
+        "s": -2,
+        "C": "up",
+        "da": 1,
+        "db": 0,
+        "ratio": "3/8",
+        "k_min": 2,
+        "r_min": 1
+      }
+    },
+    "checked_binary_cost": 56,
+    "actual_B": "uoopoooooppoppopupppuuupouoooooupooop",
+    "affine": {
+      "a": 25,
+      "b": 56,
+      "c": 100534808403751537
+    },
+    "final_zero_heads": [
+      {
+        "a": 24,
+        "b": 56,
+        "word": "poopoooooppoppopupppuuupouoooooupooop",
+        "d": 1
+      },
+      {
+        "a": 25,
+        "b": 56,
+        "word": "uoopoooooppoppopupppuuupouoooooupooop",
+        "d": 0
+      },
+      {
+        "a": 26,
+        "b": 56,
+        "word": "pouoouuopuupuuuouupuooppoopopuuoou",
+        "d": -1
+      },
+      {
+        "a": 27,
+        "b": 56,
+        "word": "uouoouuopuupuuuouupuooppoopopuuoou",
+        "d": -2
+      }
+    ]
+  },
+  {
+    "E": 25,
+    "h": 153045543010305,
+    "certificate": {
+      "B": "uoopoooooppoppopupppuuupouoooooupooop",
+      "binary_cost": 56,
+      "ratio": "3/8",
+      "D_word": "uouoouuopuupuuuouupuooppoopopuuoou",
+      "offset": {
+        "d": -2,
+        "t": 0,
+        "s": -2,
+        "C": "up",
+        "da": 1,
+        "db": 0,
+        "ratio": "3/8",
+        "k_min": 2,
+        "r_min": 1
+      }
+    },
+    "checked_binary_cost": 56,
+    "actual_B": "uoopoooooppoppopupppuuupouoooooupooop",
+    "affine": {
+      "a": 25,
+      "b": 56,
+      "c": 100534808403751537
+    },
+    "final_zero_heads": [
+      {
+        "a": 24,
+        "b": 56,
+        "word": "poopoooooppoppopupppuuupouoooooupooop",
+        "d": 1
+      },
+      {
+        "a": 25,
+        "b": 56,
+        "word": "uoopoooooppoppopupppuuupouoooooupooop",
+        "d": 0
+      },
+      {
+        "a": 26,
+        "b": 56,
+        "word": "pouoouuopuupuuuouupuooppoopopuuoou",
+        "d": -1
+      },
+      {
+        "a": 27,
+        "b": 56,
+        "word": "uouoouuopuupuuuouupuooppoopopuuoou",
+        "d": -2
+      }
+    ]
+  },
+  {
+    "E": 26,
+    "h": 667192823644161,
+    "certificate": {
+      "B": "uoopoooooppoouuouuoppuuppupopopopuoouoopooooooooopoppop",
+      "binary_cost": 81,
+      "ratio": "3/8",
+      "D_word": "uouoouuopuoopoouooououpouupppopopoopooopuouououuopopu",
+      "offset": {
+        "d": -2,
+        "t": 0,
+        "s": -2,
+        "C": "up",
+        "da": 1,
+        "db": 0,
+        "ratio": "3/8",
+        "k_min": 2,
+        "r_min": 1
+      }
+    },
+    "checked_binary_cost": 81,
+    "actual_B": "uoopoooooppoouuouuoppuuppupopopopuoouoopooooooooopoppop",
+    "affine": {
+      "a": 39,
+      "b": 81,
+      "c": 1654037877376373295489641
+    },
+    "final_zero_heads": [
+      {
+        "a": 38,
+        "b": 81,
+        "word": "poopoooooppoouuouuoppuuppupopopopuoouoopooooooooopoppop",
+        "d": 1
+      },
+      {
+        "a": 39,
+        "b": 81,
+        "word": "uoopoooooppoouuouuoppuuppupopopopuoouoopooooooooopoppop",
+        "d": 0
+      },
+      {
+        "a": 40,
+        "b": 81,
+        "word": "pouoouuopuoopoouooououpouupppopopoopooopuouououuopopu",
+        "d": -1
+      },
+      {
+        "a": 41,
+        "b": 81,
+        "word": "uouoouuopuoopoouooououpouupppopopoopooopuouououuopopu",
+        "d": -2
+      }
+    ]
+  },
+  {
+    "E": 27,
+    "h": 2209634665545729,
+    "certificate": null,
+    "checked_binary_cost": 96,
+    "actual_B": "uoopoooooppopopuopooouoopouoooupopooooouooopouuuupuopopuoopoppoopp",
+    "affine": {
+      "a": 48,
+      "b": 96,
+      "c": 28856289323216478437904592667
+    },
+    "final_zero_heads": [
+      {
+        "a": 39,
+        "b": 96,
+        "word": "poouoooupouopoopoopopuoooupouoouuppoppppopppooupuopuoopoppoopp",
+        "d": 9
+      },
+      {
+        "a": 40,
+        "b": 96,
+        "word": "uoouoooupouopoopoopopuoooupouoouuppoppppopppooupuopuoopoppoopp",
+        "d": 8
+      },
+      {
+        "a": 47,
+        "b": 96,
+        "word": "poopoooooppopopuopooouoopouoooupopooooouooopouuuupuopopuoopoppoopp",
+        "d": 1
+      },
+      {
+        "a": 48,
+        "b": 96,
+        "word": "uoopoooooppopopuopooouoopouoooupopooooouooopouuuupuopopuoopoppoopp",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 28,
+    "h": 2209634665545729,
+    "certificate": null,
+    "checked_binary_cost": 96,
+    "actual_B": "uoopoooooppopopuopooouoopouoooupopooooouooopouuuupuopopuoopoppoopp",
+    "affine": {
+      "a": 48,
+      "b": 96,
+      "c": 28856289323216478437904592667
+    },
+    "final_zero_heads": [
+      {
+        "a": 39,
+        "b": 96,
+        "word": "poouoooupouopoopoopopuoooupouoouuppoppppopppooupuopuoopoppoopp",
+        "d": 9
+      },
+      {
+        "a": 40,
+        "b": 96,
+        "word": "uoouoooupouopoopoopopuoooupouoouuppoppppopppooupuopuoopoppoopp",
+        "d": 8
+      },
+      {
+        "a": 47,
+        "b": 96,
+        "word": "poopoooooppopopuopooouoopouoooupopooooouooopouuuupuopopuoopoppoopp",
+        "d": 1
+      },
+      {
+        "a": 48,
+        "b": 96,
+        "word": "uoopoooooppopopuopooouoopouoooupopooooouooopouuuupuopopuoopoppoopp",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 29,
+    "h": 29973587819773953,
+    "certificate": null,
+    "checked_binary_cost": 95,
+    "actual_B": "uoopoooooppoupppuuppppupouooouupuuupoouooooooouupoooooouoooupuo",
+    "affine": {
+      "a": 48,
+      "b": 95,
+      "c": 722427041555351330840079216411
+    },
+    "final_zero_heads": [
+      {
+        "a": 47,
+        "b": 95,
+        "word": "poopoooooppoupppuuppppupouooouupuuupoouooooooouupoooooouoooupuo",
+        "d": 1
+      },
+      {
+        "a": 48,
+        "b": 95,
+        "word": "uoopoooooppoupppuuppppupouooouupuuupoouooooooouupoooooouoooupuo",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 30,
+    "h": 71619517551116289,
+    "certificate": null,
+    "checked_binary_cost": 95,
+    "actual_B": "uoopoooooppooouppoppooopoooooopooopouppouuouuouuupupooooooouopopou",
+    "affine": {
+      "a": 50,
+      "b": 95,
+      "c": 60516650702065898419752806387
+    },
+    "final_zero_heads": [
+      {
+        "a": 45,
+        "b": 95,
+        "word": "pooopuuupppoopopooouopoppuopopooopooopuouuouuupupooooooouopopou",
+        "d": 5
+      },
+      {
+        "a": 46,
+        "b": 95,
+        "word": "uooopuuupppoopopooouopoppuopopooopooopuouuouuupupooooooouopopou",
+        "d": 4
+      },
+      {
+        "a": 49,
+        "b": 95,
+        "word": "poopoooooppooouppoppooopoooooopooopouppouuouuouuupupooooooouopopou",
+        "d": 1
+      },
+      {
+        "a": 50,
+        "b": 95,
+        "word": "uoopoooooppooouppoppooopoooooopooopouppouuouuouuupupooooooouopopou",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 31,
+    "h": 321495095939170305,
+    "certificate": null,
+    "checked_binary_cost": 95,
+    "actual_B": "uoopoooooppooupopoooupouuopuoouooupooppupupouuooouoopuouoooouppo",
+    "affine": {
+      "a": 49,
+      "b": 95,
+      "c": 44573535343269721912038002001
+    },
+    "final_zero_heads": [
+      {
+        "a": 46,
+        "b": 95,
+        "word": "popououupppuuppoouuoooouooopuoouppopouoppouuooouoopuouoooouppo",
+        "d": 3
+      },
+      {
+        "a": 47,
+        "b": 95,
+        "word": "uopououupppuuppoouuoooouooopuoouppopouoppouuooouoopuouoooouppo",
+        "d": 2
+      },
+      {
+        "a": 48,
+        "b": 95,
+        "word": "poopoooooppooupopoooupouuopuoouooupooppupupouuooouoopuouoooouppo",
+        "d": 1
+      },
+      {
+        "a": 49,
+        "b": 95,
+        "word": "uoopoooooppooupopoooupouuopuoouooupooppupupouuooouoopuouoooouppo",
+        "d": 0
+      }
+    ]
+  },
+  {
+    "E": 32,
+    "h": 696308463521251329,
+    "certificate": null,
+    "checked_binary_cost": 96,
+    "actual_B": "uoopoooooppoupoopuupopuouoouoppoouupuuooopuoouooooouuooooopuuooup",
+    "affine": {
+      "a": 52,
+      "b": 96,
+      "c": 328274760207727487186017347467
+    },
+    "final_zero_heads": [
+      {
+        "a": 49,
+        "b": 96,
+        "word": "popououupuuoupopuopoopuopouuouuupoppoouuoouooooouuooooopuuooup",
+        "d": 3
+      },
+      {
+        "a": 50,
+        "b": 96,
+        "word": "uopououupuuoupopuopoopuopouuouuupoppoouuoouooooouuooooopuuooup",
+        "d": 2
+      },
+      {
+        "a": 51,
+        "b": 96,
+        "word": "poopoooooppoupoopuupopuouoouoppoouupuuooopuoouooooouuooooopuuooup",
+        "d": 1
+      },
+      {
+        "a": 52,
+        "b": 96,
+        "word": "uoopoooooppoupoopuupopuouoouoppoouupuuooopuoouooooouuooooopuuooup",
+        "d": 0
+      }
+    ]
+  }
+]

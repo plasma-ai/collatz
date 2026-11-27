@@ -1,0 +1,21 @@
+  [ok] (V1) inverse-branch class equals the brute-force realizer set, 3840 (map, word) cases on 120 maps
+  [ok] (V2) at the first difference, every pair of distinct odd x, y in [-255, 255], 228480 pairs on 7 maps
+  [ok] (V3) v2(y - x) = e + min(A, B) on the same pairs, 2036 of them with an infinite valuation (a x + b = 0)
+  [ok] (V4) v2(y - x) >= e + 1 forces the j-block word, and v2(y - x) = e breaks it, 28132 cases
+  [ok] realizer: x_W's exact rational orbit has word V repeated, every word (expanding or not)
+  [ok] realizer: members realize U exactly, 2256 expanding and 3360 non-expanding (word, schedule) runs on 24 maps
+  [ok] realizer: p_i = (m_1 + ... + m_{i-1}) P + (i - 1), 2256 expanding and 3360 non-expanding (word, schedule) runs on 24 maps
+  [ok] realizer: ENTRY v2(x_(p_i) - x_W) >= m_i sigma + 1 > d_i, 2256 expanding and 3360 non-expanding (word, schedule) runs on 24 maps
+  [ok] realizer: interior entries exactly m_i sigma + v_1, 2256 expanding and 3360 non-expanding (word, schedule) runs on 24 maps
+  [ok] realizer: exits exactly v_1, 2256 expanding and 3360 non-expanding (word, schedule) runs on 24 maps
+  [ok] realizer: last entry infinite only on landing, and then the orbit follows W, 2256 expanding and 3360 non-expanding (word, schedule) runs on 24 maps
+  [ok] realizer: a > 0, a + b > 0: orbit of n_0 > 0 positive, 2256 expanding and 3360 non-expanding (word, schedule) runs on 24 maps
+  [ok] F1 witnesses: x_W = 1 and x_W = 5 on Syr_(3,-1) lie in all 30 nested generalized-schedule classes and are periodic, so the limit is a positive integer with a bounded orbit
+  [ok] F1 fiber: 16 distinct generalized schedules on Syr_(3,-1), V = (1), with gap lengths 1 or 2 set by a bit pattern, all keep 1 in every nested class (20 levels): counted by schedules, integral limits are not exceptional
+  [ok] F2 witness: U = (2, 1, 2, 1, 2), class 505 mod 512, p_1 = q_1 = 0, entries (1, 7), exit 1
+  [ok] infinite-boundary example: Syr_(3,1), V = (1, 2), m = (2, 3), gap (1, 1): first entry 8, exit 2
+  [ok] F6 example: Syr_(3,-9), V = (1): x_W = 9, class 1 mod 4, n_0 = 5 enters at depth 2 and its orbit reaches 3 = -b/a, where a x + b = 0
+  [ok] F8: with connector c = v_1 the exit depth is 2 (< d_1 = 10), entry 1 is 14
+  [ok] side clause, periodic-point reading: x_W = b 2^(-v_P) (mod p) is never 0 mod p for a prime p | a, p not | b, 2951 expanding (word, map) cases on 7 maps
+  [ok] side clause, hosting reading: every class mod 3 * 2^k (k <= 5) holds integers that follow an expanding W for 3 periods, 279 (map, class) cases
+ALL CHECKS PASS

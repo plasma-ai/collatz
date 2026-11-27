@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: CC-BY-NC-ND-4.0
 created: 2026-10-19T00:01:06Z
-updated: 2026-10-19T07:38:05Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # Wegner (2021): The Collatz problem generalized to 3x+k
@@ -67,8 +67,9 @@ number of odd steps, solved by (17); pages 4–5 reduce to cycles without
 a shorter period and count ordered partitions (22)–(25). The summation
 limits printed in (13) are garbled; its expanded second line,
 3^{j−i−1} + 3^{j−i−2}2^{a_i} + ... + 2^{a[i,j−2]}, is the sum meant.
-Every orbit computed for k <= 9997 in D, from x_0 in D with
-gcd(x_0, k) = 1 and |x_0| <= 2·10^7, ended in a limit cycle (page 5).
+By the paper's account, every orbit computed for k <= 9997 in D, from x_0
+in D with gcd(x_0, k) = 1 and |x_0| <= 2·10^7, ended in a limit cycle
+(page 5).
 Tables 1–3 (pages 6–8) list the cycles for k <= 149 with x_0, the cycle
 element x_lc, a and b; the supplement lists them to k = 9997. Table 4
 (page 9) gives the k with at least 100 cycles, k = 7153 having 2908
@@ -97,7 +98,7 @@ relation (37):
 
 with k^{−1} the inverse of k modulo 3^n. Table 6 (page 11) lists
 P_{k,n} for n = 1, 2, 3 and k = 1, 5. Displays (38)–(46) (pages 11–12)
-show that the law of Syr_k^l mod 3^n is P_{k,n} for l >= n and
+argue that the law of Syr_k^l mod 3^n is P_{k,n} for l >= n and
 3^{l−n}P_{k,l} for l <= n. Page 13 takes
 [[tao_2019_almost_all_orbits/proposition_1_14|Tao's oscillation
 Osc_{m,n} of Proposition 1.14]] with c_Y = P_{k,n}(Y) (displays

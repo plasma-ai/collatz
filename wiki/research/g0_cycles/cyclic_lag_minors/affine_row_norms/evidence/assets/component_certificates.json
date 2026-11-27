@@ -1,0 +1,294 @@
+[
+  {
+    "name": "1805/1319",
+    "word": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "mu": 3,
+    "c": 1,
+    "q": 1319,
+    "anchor": 0,
+    "ceiling": 55,
+    "best_P": [
+      512,
+      128,
+      96,
+      8,
+      6,
+      2
+    ],
+    "best_native": "31/1319",
+    "input_group": "field_certificates"
+  },
+  {
+    "name": "coprime norm-only",
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      4
+    ],
+    "mu": 3,
+    "c": 1,
+    "q": 233,
+    "anchor": 0,
+    "ceiling": 91,
+    "best_P": [
+      14848,
+      3840,
+      1088,
+      400,
+      120,
+      44,
+      18,
+      6
+    ],
+    "best_native": "7/233",
+    "input_group": "field_certificates"
+  },
+  {
+    "name": "K7 rational",
+    "word": [
+      2,
+      2,
+      1,
+      3,
+      1,
+      2,
+      4
+    ],
+    "mu": 3,
+    "c": 1,
+    "q": 30581,
+    "anchor": 0,
+    "ceiling": 90,
+    "best_P": [
+      -30720,
+      -3584,
+      -256,
+      32,
+      -16,
+      -12,
+      -4
+    ],
+    "best_native": "2773/30581",
+    "input_group": "field_certificates"
+  },
+  {
+    "name": "19/5",
+    "word": [
+      1,
+      1,
+      3
+    ],
+    "mu": 3,
+    "c": 1,
+    "q": 5,
+    "anchor": 0,
+    "ceiling": 10,
+    "best_P": [
+      -60,
+      -18,
+      -6
+    ],
+    "best_native": "1/5",
+    "input_group": "field_certificates"
+  },
+  {
+    "name": "3x-1 through 5",
+    "word": [
+      1,
+      2
+    ],
+    "mu": 3,
+    "c": -1,
+    "q": 1,
+    "anchor": 0,
+    "ceiling": 3,
+    "best_P": [
+      18,
+      6
+    ],
+    "best_native": "1",
+    "input_group": "ordinary_controls"
+  },
+  {
+    "name": "3x-1 through 17",
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      4
+    ],
+    "mu": 3,
+    "c": -1,
+    "q": 1,
+    "anchor": 0,
+    "ceiling": 66,
+    "best_P": [
+      11648,
+      3904,
+      1312,
+      440,
+      148,
+      54,
+      18
+    ],
+    "best_native": "1",
+    "input_group": "ordinary_controls"
+  },
+  {
+    "name": "5x+1 through 13",
+    "word": [
+      1,
+      1,
+      5
+    ],
+    "mu": 5,
+    "c": 1,
+    "q": 1,
+    "anchor": 0,
+    "ceiling": 14,
+    "best_P": [
+      300,
+      50,
+      10
+    ],
+    "best_native": "1",
+    "input_group": "ordinary_controls"
+  },
+  {
+    "name": "5x+1 through 17",
+    "word": [
+      1,
+      3,
+      3
+    ],
+    "mu": 5,
+    "c": 1,
+    "q": 1,
+    "anchor": 0,
+    "ceiling": 14,
+    "best_P": [
+      560,
+      110,
+      22
+    ],
+    "best_native": "1",
+    "input_group": "ordinary_controls"
+  },
+  {
+    "name": "3x+1 through -5",
+    "word": [
+      1,
+      2
+    ],
+    "mu": 3,
+    "c": 1,
+    "q": 1,
+    "anchor": 0,
+    "ceiling": 3,
+    "best_P": [
+      -18,
+      -6
+    ],
+    "best_native": "1",
+    "input_group": "ordinary_controls"
+  },
+  {
+    "name": "3x+1 through -17",
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      4
+    ],
+    "mu": 3,
+    "c": 1,
+    "q": 1,
+    "anchor": 0,
+    "ceiling": 66,
+    "best_P": [
+      -11648,
+      -3904,
+      -1312,
+      -440,
+      -148,
+      -54,
+      -18
+    ],
+    "best_native": "1",
+    "input_group": "ordinary_controls"
+  },
+  {
+    "name": "1805/1319",
+    "word": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "mu": 3,
+    "c": 1,
+    "q": 1319,
+    "anchor": 0,
+    "ceiling": 55,
+    "best_P": [
+      512,
+      128,
+      96,
+      8,
+      6,
+      2
+    ],
+    "best_native": "31/1319",
+    "input_group": "floor_certificates"
+  },
+  {
+    "name": "coprime norm-only",
+    "word": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      4
+    ],
+    "mu": 3,
+    "c": 1,
+    "q": 233,
+    "anchor": 0,
+    "ceiling": 91,
+    "best_P": [
+      18944,
+      4864,
+      2112,
+      528,
+      184,
+      60,
+      18,
+      6
+    ],
+    "best_native": "1/233",
+    "input_group": "floor_certificates"
+  }
+]

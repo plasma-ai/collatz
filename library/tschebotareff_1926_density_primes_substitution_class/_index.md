@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-06T00:03:55Z
-updated: 2026-10-08T18:28:39Z
+updated: 2026-11-25T16:02:27Z
 ---
 
 # Tschebotareff (1926): Die Bestimmung der Dichtigkeit einer Menge von Primzahlen, welche zu einer gegebenen Substitutionsklasse gehören
@@ -108,15 +108,31 @@ $p$ with 2 a primitive root modulo $p^2$, and
 counts primes with primitive root $a$ by discarding, among other steps,
 those that split completely in the Kummer fields $\mathbf Q(\mu_q,a^{1/q})$.
 [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/_index|The L528 orbit-cardinality lead]]
-prices complete splitting in $\mathbf Q(\zeta_S,3^{1/S})$ as a Chebotarev
-class of density $1/(S(S-1))$, and records that this density over all
-primes mis-conditions by a factor $S$ among the prime divisors of
+prices complete splitting in $\mathbf Q(\zeta_S,3^{1/S})$, for prime $S$, as
+a Chebotarev class of density $1/(S(S-1))$, and records that this density
+over all primes mis-conditions by a factor $S$ among the prime divisors of
 $3^\Delta-2^S$.
 [[tschebotareff_1926_density_primes_substitution_class/equation_99|Equation (99)]]
 supplies such class densities over all primes; for complete splitting the
 class is the identity, which is its own Abteilung, so Frobenius's density
-already covers that case. The paper says nothing about the prime divisors
+already covers that case.
+[[mccorvie_2026_lean_formalization_masullo_music_primes/tendsto_split_prime_ideal_zeta_sum_div|A theorem of a community Lean formalization]]
+states the density of complete splitting formally, as a Dirichlet density:
+for the field $\mathbf Q(3^{1/S})$, whose normal closure is
+$\mathbf Q(\zeta_S,3^{1/S})$, the primes that split completely have density
+$1/[\mathbf Q(\zeta_S,3^{1/S}):\mathbf Q]$, which is $1/(S(S-1))$ for prime
+$S$ by a degree count supplied separately; it is an outside Lean proof, not
+built here, it gives no error term and nothing uniform in $S$, it says
+nothing about the prime divisors of $3^\Delta-2^S$, and it supports no claim.
+Tschebotareff's paper says nothing about the prime divisors
 of a prescribed integer, nor about primes with a given primitive root,
 which impose infinitely many Kummer conditions at once; that density
-remains Hooley's GRH-conditional theorem, as the primitive-roots card
-records. No lead or claim consumes it, and no verdict changes.
+remains Hooley's theorem under the Riemann hypothesis for the Dedekind zeta
+functions of the Kummer fields $\mathbf Q(\mu_n,a^{1/n})$ with $n$
+squarefree, as the primitive-roots card records. The Riemann hypothesis
+for Dirichlet $L$-functions, a theorem
+([[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the Lean development whose theorems the corpus takes on the public verification record]]),
+does not supply that hypothesis: once $n$ has an odd prime factor $q$ and
+$a$ is not a $q$-th power, the field is not abelian over $\mathbf Q$, and
+its zeta function carries factors that are not Dirichlet $L$-functions.
+No lead or claim consumes it, and no verdict changes.

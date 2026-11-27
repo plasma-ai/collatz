@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:55Z
-updated: 2026-10-15T23:27:01Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # OpenAI (2026): The dyadic case of the Erdős similarity conjecture
@@ -21,7 +21,7 @@ updated: 2026-10-15T23:27:01Z
 [[openai_2026_dyadic_case_erdos_similarity_conjecture/lemma_2_1|lemma_2_1]]: The periodic hitting lemma that carries the manuscript's construction: for
 every p in (0,1) an open 1-periodic subset of the line of density at most
 6p that meets x+t{2^{-n}} for every real center x and every normalized
-dilation t in [1,2]; proved in Sections 3-5 by random routing on a finite
+dilation t in [1,2]; argued in Sections 3-5 by random routing on a finite
 tree, and rescaled dyadically in Section 6 to give Theorem 1.1.
 
 [[openai_2026_dyadic_case_erdos_similarity_conjecture/openai_2026_dyadic_case_erdos_similarity_conjecture.pdf|openai_2026_dyadic_case_erdos_similarity_conjecture.pdf]]: ...
@@ -138,8 +138,8 @@ Theorems, lemmas and propositions share one counter per section.
   and states
   [[openai_2026_dyadic_case_erdos_similarity_conjecture/lemma_2_1|Lemma 2.1]]:
   for every $p\in(0,1)$ an open $1$-periodic $H$ with $\rho(H)\le6p$ that
-  meets $x+tD$ for every $x\in\mathbb R$ and every $t\in[1,2]$. Sections
-  3--5 prove it.
+  meets $x+tD$ for every $x\in\mathbb R$ and every $t\in[1,2]$. Its proof
+  is in Sections 3--5.
 - Section 3, Separated index windows (`sections/windows.tex`, pp. 4--7).
   Fixes a complete ordered $M$-ary tree of height $d$ with
   $p(M-1)/2\ge10$ and $(1-2^{1-M})^d<p$, a gap $g$ with $K2^{2-g}<p$ ($K$
@@ -149,7 +149,7 @@ Theorems, lemmas and propositions share one counter per section.
   indices in preorder with $g$ unused indices between blocks; $\mathcal N$ is
   their union, and display (5) bounds a child block's span by $2r_h$.
   Subsection 3.2 defines the periodic grid keys $J_b(z)=\lfloor2^{b+2}\{z\}\rfloor$
-  and the stable centers $G$, and Lemma 3.1 proves $\rho(G^c)<p$ and that for
+  and the stable centers $G$, and Lemma 3.1 states $\rho(G^c)<p$ and that for
   a stable center the translates $x+t2^{-n}$, $n$ in a window, keep every
   earlier window's key.
 - Section 4, Random routing and independent tests (`sections/routing.tex`
@@ -180,7 +180,7 @@ Theorems, lemmas and propositions share one counter per section.
   periodic neighborhood $V$ of density at most $\rho(R)+p$ so that the tail
   of $x+tD$ enters $V$; $H=B^+\cup V$.
 - Section 6, The compact avoiding set (`sections/global.tex`, pp. 14--15).
-  Proves Theorem 1.1 from Lemma 2.1 with $p_j=\eta2^{-j}/24$: the open set
+  Argues Theorem 1.1 from Lemma 2.1 with $p_j=\eta2^{-j}/24$: the open set
   $C=\bigcup_j(2^{-j}H_j\cup-2^{-j}H_j)$ has $m(C\cap[0,1])\le\eta/2$, and
   $E=[0,1]\setminus C$ is compact; a positive scale $s$ is normalized to
   $t=2^ks\in[1,2)$ with $j=\max\{1,k\}$, and a negative scale is reflected.

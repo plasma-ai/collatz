@@ -66,6 +66,21 @@ $$
 
 which is the claimed bound after exponentiating. $\square$
 
+**The golden-ratio form.** Theorem 1.1's second bound, stated under the
+Riemann hypothesis for Dirichlet $L$-functions, holds without it, since that
+hypothesis is
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|a theorem]].
+The same substitution along its sequence, where
+$\omega^*(n)>n^{(\log((1+\sqrt5)/2)+o(1))/\log\log n}$, gives
+infinitely many $n$ with
+
+$$
+\log H(n)>n^{(\log((1+\sqrt5)/2)+o(1))/\log\log n}.
+$$
+
+This form is derived here, not stated in the paper, and is not
+independently reviewed.
+
 The statement is a lower bound at this explicit constant along an infinite
 sequence. It neither proves a matching upper bound nor determines the optimal
 constant.

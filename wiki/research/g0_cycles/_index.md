@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-11-05T19:55:59Z
 ---
 
 # research/g0_cycles
@@ -28,6 +28,10 @@ information floor D/3^|T| with no onset of concentration, and
 lattice reduction structurally out; only a structural, non-search
 concentration mechanism would reopen it.
 
+[[research/g0_cycles/affine_reconstruction/_index|affine_reconstruction/]]: Affine reconstruction of positive rational cycles is equivalent to denominator divisibility. Explicit primitive rational cycles defeat block descent at a fixed slope and maximum descent at every slope and period. The integer-only supplier remains equivalent to the open cycle target.
+
+[[research/g0_cycles/all_anchor_near_spacing/_index|all_anchor_near_spacing/]]: Exact counterwords to the uniform near-cell spacing supplier, with primitive coefficient normalization and complete source labels.
+
 [[research/g0_cycles/area1_shell_l372/_index|area1_shell_l372/]]: Approaches past L372's proved area-1 shell: the area-2 two-defect
 frontier (L576, candidate pending audit); the r-free staircase
 cover (Cond_r) for r signed unit seams and the usable depth
@@ -38,6 +42,8 @@ leads reading the two-defect residue and g2_divergence's
 coset-minimum gate as one 4-term S-unit family, a premise the
 two-defect door records as unsupported.
 
+[[research/g0_cycles/base_six_boundary/_index|base_six_boundary/]]: Exact base-six boundaries preserve literal forcing and finite integer support, but the declared single digit and two-column additive laws have no nontrivial boundary observable.
+
 [[research/g0_cycles/c1_kernel_l375/_index|c1_kernel_l375/]]: L375 is proved and kernel-declared but tier 0 (no independent
 fidelity audit is retained), so this collection holds no open
 question: its one entry, the dormant kernel_port door, records the
@@ -46,6 +52,8 @@ coprimality law at every rotation, the loophole cells, and the
 composed cycle word classification, kernel-checked within the
 standard axiom trio -- and the port shape it respected (one
 statement of record per declaration name).
+
+[[research/g0_cycles/changing_mass_trace/_index|changing_mass_trace/]]: A conditional changing-mass trace descent, complete positive-mixture obstructions, and the remaining integer cycle supplier.
 
 [[research/g0_cycles/conditional_cycle_length_floor_l4/_index|conditional_cycle_length_floor_l4/]]: Approaches to L4's two computational hypotheses and its m-vs-K
 correction: re-running Hercher's Corollary-29 computation; a
@@ -70,6 +78,8 @@ counts, and L3's product identity. Records the remaining coverage and
 verification obligations. The bounded-start threshold supplement is
 author-recorded; the repaired L620 phase law remains provisional.
 
+[[research/g0_cycles/coupled_height_excursions/_index|coupled_height_excursions/]]: A coupled selector with exact height-strip transport, boundary-pair order gaps, macro exclusions and forcing controls; ordinary unit-source occupancy remains open.
+
 [[research/g0_cycles/cycle_valuation_balance_l77/_index|cycle_valuation_balance_l77/]]: Turning L77's valuation balance into an exclusion. The one door is the
 imbalance input: a true, sign-explicit statement that the odd parts of
 3y + 1 carry strictly more p-mass than y itself over a putative
@@ -78,6 +88,8 @@ The negative cousin cycles satisfy the balance exactly, so any
 sign-indifferent candidate fails; because the inputs are valuations of
 integers, L5's real relaxation barrier does not apply. No such input
 exists yet.
+
+[[research/g0_cycles/cyclic_lag_minors/_index|cyclic_lag_minors/]]: Selected cyclic minors admit finite joint height and divisibility certificates; uniform closed-source coverage remains open.
 
 [[research/g0_cycles/deficit_ledger_trichotomy_l531/_index|deficit_ledger_trichotomy_l531/]]: Feeding L531's survivor trichotomy a real population. One lead pairs
 it with L369's corner-slice census: a band's first-order candidates
@@ -123,6 +135,8 @@ successive continued-fraction generations. Extending the certified
 atlas past m = 112 is compute with named hazards (per-rung v-box,
 >= 256 fractional bits, real-window versus integer-live counts).
 
+[[research/g0_cycles/dyadic_hole_lifting/_index|dyadic_hole_lifting/]]: An exact scale induction for positive integer cycles, with literal boundary gluing, nonlocal lowbit circuits and a refuted global arithmetic selector.
+
 [[research/g0_cycles/face_b_idempotent_types_l168/_index|face_b_idempotent_types_l168/]]: What survives of Face-B after L168 refutes its orbit-uniform form. The
 single-orbit version (no nonneg-drift idempotent type realized with
 unbounded multiplicity within one orbit) is open: not refuted, not
@@ -131,6 +145,12 @@ order or positivity data per orbit; the tripwire is super-null
 concentration of a fixed type in random orbits at kappa >= 6, none
 seen. Skeleton-only arguments are walled: the exact 3n-1 twin mirror
 makes them sign-blind.
+
+[[research/g0_cycles/full_u_weighted_selection/_index|full_u_weighted_selection/]]: Same-source S/U half-target sketch, positive-triple and weighted-pair obstructions, surviving mixed repairs, and exact structured S-conductor exclusions.
+
+[[research/g0_cycles/global_large_reversal_returns/_index|global_large_reversal_returns/]]: Coupled ordinary returns at constant half-height: family exclusions, signed-sum lattice reductions, and the unresolved global integer return.
+
+[[research/g0_cycles/half_coordinate_integrality/_index|half_coordinate_integrality/]]: The normalized half sum and difference split the original reduced denominator exactly. Inverse binary congruences accept rational words; a height-bounded residue test recovers ordinary integrality but leaves uniform positive-word strictness open.
 
 [[research/g0_cycles/hercher_ladder_stall_l119/_index|hercher_ladder_stall_l119/]]: Past the Hercher ladder's m = 92 stall. No uniform-in-m margin bound
 closes the per-m window (refuted by convergents); what remains:
@@ -142,13 +162,23 @@ confinement of the live tower to K = a q_43 + b q_42 through band
 law, and Theta alone, saturating there.
 
 [[research/g0_cycles/hercher_thm21_repair_l183/_index|hercher_thm21_repair_l183/]]: Exploration around L183's repair of Hercher's Theorem 21. The one
-door asks whether the printed Theorem 21 statement is true despite
-its unjustified proof step: Theorem 21' gives an incomparable width
-(tighter at every measured calibration round, looser at m2 = 2), so
-the repair neither proves nor refutes the printed formula, and the
-question is dormant because every published consumer is covered by
-Theorem 21' (Corollary 24 row 3 at its certified 4.6403e18, not the
-JIS print's 4.68e18).
+door, complete: is the printed Theorem 21 statement true despite
+its unjustified proof step? Yes -- L183 part C proves it along the
+author's corrigendum (window of maximal sum log2(n_i+1), convex
+vertex bound), where Theorem 21' alone gives an incomparable width
+(tighter at every measured calibration round, looser at m2 = 2).
+
+[[research/g0_cycles/higher_support_literal_descent/_index|higher_support_literal_descent/]]: Literal higher-support transport and block descent toward the whole positive cycle statement, with full-conductor selection and source coverage still open.
+
+[[research/g0_cycles/integer_cycle_divisibility/_index|integer_cycle_divisibility/]]: An editable whole-cycle sketch: exact denominator recovery, nonzero actual heads, restricted shell exclusions, and the remaining uniform reduction.
+
+[[research/g0_cycles/integer_return_cells/_index|integer_return_cells/]]: A complete-source return-folding argument using exact defect packing, integer residue cells, simultaneous backward cuts and a positive forcing tail.
+
+[[research/g0_cycles/integer_root_arithmetic/_index|integer_root_arithmetic/]]: Integer-root cycle identities, repeated-factor calibration, and an exact canonical-carry criterion; the uniform exclusion of primitive zero-carry words remains open.
+
+[[research/g0_cycles/integral_conductor_systems/_index|integral_conductor_systems/]]: A full-conductor cycle-exclusion sketch, exact Smith and transfer identities, and the unresolved selection of an integral descent or strict norm certificate.
+
+[[research/g0_cycles/integral_return_folding/_index|integral_return_folding/]]: Literal return folds with compatible target phases, complete finite selection tests, and the unresolved ordinary-source coverage problem.
 
 [[research/g0_cycles/joint_local_blindness_l118/_index|joint_local_blindness_l118/]]: Where a profile constraint on realizable minima can still live after
 L118's blindness verdict: the Archimedean, identity, and
@@ -217,6 +247,18 @@ machinery, and it supplies neither the rung availability nor the
 intercept timing once asked of L261's leg G2'-Z, which L583
 carries with those demands dissolved.
 
+[[research/g0_cycles/nonaffine_words/_index|nonaffine_words/]]: Literal non-affine word descent, positive convolution, exact return dictionaries, and the open ordinary integer selector.
+
+[[research/g0_cycles/nonlinear_supported_generation/_index|nonlinear_supported_generation/]]: Source-conditioned nonlinear unit gaps, accepted half-state blocks and the open ordinary cyclic coverage and support problem.
+
+[[research/g0_cycles/nonone_returns/_index|nonone_returns/]]: Literal non-one returns with source residues, both count phases and the unresolved ordinary cyclic selector.
+
+[[research/g0_cycles/normalized_quotient_coupling/_index|normalized_quotient_coupling/]]: Couple both paid quotient depths, force ordinary balanced relations, and isolate the still-open closed-source carry selector.
+
+[[research/g0_cycles/ordered_gap_transport/_index|ordered_gap_transport/]]: Compares consecutive-rank rounding with residue-filtered integer matching. Explicit cuts reject the prescribed close-gap rational fixtures; a large-gap fixture defeats all bounded-weight row cuts and admits locally exact integer matchings. Value coupling and uniform domain selection remain missing.
+
+[[research/g0_cycles/ordinary_cycle_surgery/_index|ordinary_cycle_surgery/]]: A least-minimum cycle sketch through exact dual returns, sparse-edit rigidity and full-divisor signed-height selection.
+
 [[research/g0_cycles/ostrowski_anchor_dichotomy_l188/_index|ostrowski_anchor_dichotomy_l188/]]: The open Christoffel-cone door uses L188's digit-band confinement as
 coordinates for the residual +1-cycle class: minimality plus a
 verified floor force the minimum's halving word into the one-sided
@@ -225,6 +267,20 @@ kill target. Two dormant programs extend floors past the certified
 202-term ladder and write the below-side mirror theory (even
 anchors); a lead finds that mirror's empirical skeleton in L217's
 geography data.
+
+[[research/g0_cycles/outside_cycle_mechanisms/_index|outside_cycle_mechanisms/]]: Two tested interfaces from finite integer cycles to S-unit finiteness and
+sum-product expansion. Prime inventories telescope; the attempted new
+operations lack support closure or bounds on pair sums and products.
+
+[[research/g0_cycles/paired_input_cylinders/_index|paired_input_cylinders/]]: Exact integer cylinders, band covers, and first-contraction descent in the whole paired positive-cycle branch.
+
+[[research/g0_cycles/phase_sensitive_cycle_counting/_index|phase_sensitive_cycle_counting/]]: An editable cycle argument with exact displacement transport, signed auxiliary constructions, counterexamples to proposed bounds, and an unresolved zero-class estimate.
+
+[[research/g0_cycles/prime_support_verification/_index|prime_support_verification/]]: Independent examinations of integer-neighbor bounds and fixed-template polynomial completion.
+
+[[research/g0_cycles/primitive_norm_selection/_index|primitive_norm_selection/]]: An exact finite-overorder criterion, repeated presentations and a uniform denominator-five factorization distinguish rational norm repairs from the open positive-integer selector.
+
+[[research/g0_cycles/primitive_parity_bridge/_index|primitive_parity_bridge/]]: Quadratic reach, signed transport and literal closure obstructions for the open omitted-parity bridge.
 
 [[research/g0_cycles/primitive_part_effectivity_l80/_index|primitive_part_effectivity_l80/]]: The gap L80 leaves at the g = 1 base points: clause (ii) is silent
 at coprime window pairs, and by clause (iii) every window pair below
@@ -271,6 +327,10 @@ rungs remain. Walled: the S-unit/subspace recast -- the minimum is
 neither an S-unit nor a fixed coefficient; counting cannot reach
 emptiness.
 
+[[research/g0_cycles/recursive_denominator_targets/_index|recursive_denominator_targets/]]: Same-total numerator recursions, signed-tail targets and their exact ordinary-source gaps.
+
+[[research/g0_cycles/rotation_fourier_counting/_index|rotation_fourier_counting/]]: Rotation raises the zero-count exclusion threshold to the period. Exact moments refute the aggregate Fourier bound and its blockwise union with centered collisions; the single-necklace bound is equivalent to integer nonclosure.
+
 [[research/g0_cycles/rotation_identity_catalog_l117/_index|rotation_identity_catalog_l117/]]: Ways to extract exclusion from the rotation identity catalog, which
 on its own is profile-blind. Open: a functional equation making the
 rotations y_j -- dynamical images of one another, not Galois
@@ -297,6 +357,8 @@ m-growing floors are linear), or an m-aware margin bound (N2;
 polynomial-type linear-forms bounds reproduce the log_2 K term, so
 constants cannot help).
 
+[[research/g0_cycles/shared_integer_values/_index|shared_integer_values/]]: One integer shared by incoming and outgoing rows supports adaptive tuple certificates and moment populations; global exact-zero exclusion and a unit-specific recurrence supplier remain open.
+
 [[research/g0_cycles/shift_twisted_symmetrization_identities_l84/_index|shift_twisted_symmetrization_identities_l84/]]: Work around the shift-twisted symmetrization identities; open analytic
 gap: cancellation bounds for the short window sums P_L(c), L <<
 sqrt(p), below every completion threshold, or a non-analytic use of
@@ -305,6 +367,10 @@ equidistribution bounds (Acta Arith. 56, 1990) on the Bohm-Sontacchi
 numerator ensemble, the printed antecedent of this family; they bound
 the whole ensemble only and do not reach the fixed-k slices and
 sub-period windows L84/L85 need.
+
+[[research/g0_cycles/small_seed_return_composition/_index|small_seed_return_composition/]]: Exact expanding and resetting seed returns separate local integer excursion descent from full closed-source numerator divisibility.
+
+[[research/g0_cycles/source_context_carries/_index|source_context_carries/]]: All-context relation coding and literal mean tests leave useful ordinary cycle selection open.
 
 [[research/g0_cycles/spine_hover_root_kills_l351/_index|spine_hover_root_kills_l351/]]: Material past the claim's hover-root kills and identities. One lead
 reads the twin-flow defect recursion mu_{r+1} = (3 mu_r - 1)/2^{v_x(r)},
@@ -315,6 +381,8 @@ not yet arithmetic: open is whether L379's Mersenne carry 2^v - 1
 appears as the shifted carry sum S_y(r) - 2^k S_x(r) along orbits
 through breaks.
 
+[[research/g0_cycles/synchronous_mixing/_index|synchronous_mixing/]]: Literal orbit mixing preserves integrality under a denominator condition. Positive mixing is rigid on adjacent-exponent words. A primitive three-block rational word blocks signed block descent over the full admissible coefficient ring, even under finite composition and repetition. The integer-only supplier remains open.
+
 [[research/g0_cycles/t_equals_f_l371/_index|t_equals_f_l371/]]: Approaches on the T = F strip machinery. Doors: extend the
 determinant-prime certificates to further cells and, dormant, the
 depth-forces-low-m converse as a joint constraint. A lead rewrites the
@@ -323,6 +391,10 @@ corner budget functional as B_k = sum (2/3)^{d_j}; since (3/2)^{c-1} =
 route casts cycle-minimum schedules as Beatty-ballot paths with one
 dip forced at the terminal step, substrate for a Sturmian cocycle and
 a Z/p omission probe.
+
+[[research/g0_cycles/ternary_return_descent/_index|ternary_return_descent/]]: A complete ternary return gives smaller integer coordinates, but every rational simulation with one formula per parity only changes phase. The missing step is an operation producing a different, smaller nontrivial positive cycle of the original map.
+
+[[research/g0_cycles/trace_integrality/_index|trace_integrality/]]: Full-prime-power trace criteria, a partial source-rotation supplier, and open ordinary height/window descent with exact rank controls.
 
 [[research/g0_cycles/two_charge_census_l350/_index|two_charge_census_l350/]]: Observations past the two-charge census identity. One lead reads the
 d-family algebra -- L6's D | rho criterion and this claim's censuses
@@ -342,6 +414,8 @@ evidence.
 None is currently filed: the area_r staircase-cover lead was promoted
 into L372's area_r_usable_depth_collapse door, which keeps its
 research record whole.
+
+[[research/g0_cycles/uniform_gcd_cycle_exclusion/_index|uniform_gcd_cycle_exclusion/]]: An editable uniform cycle-exclusion sketch using admissible carry operations, signed residuals and full conductor divisibility, with the height-specialization limits retained.
 
 [[research/g0_cycles/w92_window_l229/_index|w92_window_l229/]]: Emptying the m = 92 corner window without the brute-force floor raise
 to X*. Target: the residue statement (M92)/(M92+) -- no admissible

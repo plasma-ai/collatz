@@ -1,0 +1,52 @@
+{
+  "certificates": [
+    {
+      "gap": 4,
+      "length": 22,
+      "source_word": "EOEOOEEEEEOEEEOOEOEEEO",
+      "final_word": "EOEOEOOOEOOOOOEEOEEOEE",
+      "source_odds": 8,
+      "shifted_carry": 3318125,
+      "weak_U_guard": 299955,
+      "weak_modulus": 4194304,
+      "strong_U_guard": 4494259,
+      "strong_modulus": 8388608,
+      "power_exponent_class": 988629,
+      "power_exponent_period": 2097152,
+      "largest_reserve_with_final_price": 8,
+      "example_reserve": 6,
+      "example_k": 638522837,
+      "example_k_period": 1528823808,
+      "elementary_price_threshold_k": 142,
+      "waypoint_edge_clocks": [
+        15,
+        22
+      ]
+    },
+    {
+      "gap": 6,
+      "length": 48,
+      "source_word": "EOEOOEEEEEOEEEOOOOEEEEEOOEEEOOOEEEEEOEEEEOEEEEEO",
+      "final_word": "EOEEEEOEOOOEEOEEEOOEEEOOEOOOEOEOOOOEEEOEOEEEOOEE",
+      "source_odds": 16,
+      "shifted_carry": 148128898099853,
+      "weak_U_guard": 80460885889971,
+      "weak_modulus": 281474976710656,
+      "strong_U_guard": 80460885889971,
+      "strong_modulus": 562949953421312,
+      "power_exponent_class": 110615815574997,
+      "power_exponent_period": 140737488355328,
+      "largest_reserve_with_final_price": 11,
+      "example_reserve": 9,
+      "example_k": 2321153273771644373,
+      "example_k_period": 2770135983297921024,
+      "elementary_price_threshold_k": 272,
+      "waypoint_edge_clocks": [
+        15,
+        24,
+        48
+      ]
+    }
+  ],
+  "scope": "Two exact guarded fragments; unbounded gap connectivity and fixed-integer occurrence are open."
+}

@@ -6,7 +6,8 @@ desc: |
   DIV*, strictly sub-critical, and has irrational 2-adic seed by an
   exact one-variable Mahler collapse and L697's degree-one pinch.
   Thus its binary digit support is unbounded.  The g=1 [4/4] proof is
-  retained as the first route. Author-recorded tier 0; no novelty claim.
+  retained as the first route. Author-recorded tier 0; no claim of
+  priority.
 tags: []
 sources: []
 id: L696
@@ -66,7 +67,7 @@ status: proved
 tier: 0
 depends_on: [L577, L601, L697]
 created: 2026-07-31T23:25:09Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-11-26T21:53:56Z
 ---
 
 # theory/g1_tower/L696_doubling_ladder_mahler_class
@@ -121,7 +122,7 @@ theorem rests on the proof.
 
 **Candidate proof awaiting adversarial audit**, author-recorded at tier 0 on
 the digit-forcing door's own chain. The two drivers are preserved
-byte-for-byte from the filed lead. No novelty or priority claim is made.
+byte-for-byte from the filed lead. This page makes no claim of priority.
 Prior-art relations for the whole W/P1/K/NT package are recorded in
 [[theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]]'s prior-art
 section; for this row's word-to-seed half the nearest located art computes

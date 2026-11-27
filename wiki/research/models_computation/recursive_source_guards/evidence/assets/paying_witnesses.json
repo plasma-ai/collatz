@@ -1,0 +1,41 @@
+[
+  {
+    "n": 193275,
+    "m": 180991,
+    "w": "OOEOOEO",
+    "u": "OOOOOOOOEOEOEEOOEE",
+    "meeting": 366923,
+    "ranks": [
+      193276,
+      180992
+    ],
+    "first_forward_rank_descent": 11,
+    "n_mod_6561": 3006
+  },
+  {
+    "n": 12399195,
+    "m": 11611135,
+    "w": "OOEOOOEOOEO",
+    "u": "OOOOOOOOOOEOEOEOEEOOEE",
+    "meeting": 39722231,
+    "ranks": [
+      12399196,
+      11611136
+    ],
+    "first_forward_rank_descent": 19,
+    "n_mod_6561": 5466
+  },
+  {
+    "n": 82011,
+    "m": 76799,
+    "w": "OOEOOOEOOOOEO",
+    "u": "OOOOOOOOOOEOEOEOEEOOOOEE",
+    "meeting": 591158,
+    "ranks": [
+      82012,
+      51200
+    ],
+    "first_forward_rank_descent": 30,
+    "n_mod_6561": 3279
+  }
+]

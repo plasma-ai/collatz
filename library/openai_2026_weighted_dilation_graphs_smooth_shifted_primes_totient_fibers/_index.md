@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-16T00:44:01Z
+updated: 2026-11-25T18:57:10Z
 ---
 
 # OpenAI (2026): Weighted dilation graphs, smooth shifted primes and totient fibers
@@ -146,7 +146,7 @@ uses the printed statement labels.
   effective", cited to Tao's 254A notes) and Theorem 2.3 (multiplicative
   large sieve, Montgomery--Vaughan II, Theorem 19.16), and derives Corollary
   2.4 (harmonic character sums over primes in intervals above $\exp(L^c)$
-  save any power of $L$). Proves Lemma 2.5 (fixed divisor moments), Lemma
+  save any power of $L$). Argues Lemma 2.5 (fixed divisor moments), Lemma
   2.6 (an elementary Dirichlet-polynomial mean square), Lemma 2.8 (Fourier
   separation with log-power frequency truncation) and Lemma 2.9 (a
   Brun--Hooley block sieve with level $z^{4h+2}$ and coefficients bounded by
@@ -168,8 +168,8 @@ uses the printed statement labels.
   most $L^{-EN}$ with $R=\lceil L^{0.52}\rceil$, $N=2R$. The proof replaces
   the integer root by independent residues (Lemma 3.6), builds a memory
   Hilbert space recording prime lifespans (Lemma 3.7, exact identity; Lemma
-  3.8, absolute bounds), shows transfers between memory and active lists are
-  rare (Lemma 3.9), reduces clean edges to the ideal norm by Fourier
+  3.8, absolute bounds), argues that transfers between memory and active
+  lists are rare (Lemma 3.9), reduces clean edges to the ideal norm by Fourier
   analysis (Lemma 3.10), and restores distinct births by an inclusion--
   exclusion over equality rank. Corollary 3.11 converts the moment into a
   pairing bound against a mark-independent endpoint.
@@ -211,7 +211,7 @@ uses the printed statement labels.
   exact determinant identity ($m'-m=2ek$, $h'-h=kn$, $mh'-m'h=k$) and
   reduces to Theorem 5.1; Remark 6.2 records the order of precisions.
 - Section 7, Extracting primes with smooth predecessors (pp. 53--65;
-  `sections/06-prime-extraction.tex`). Proves Theorem 1.2 with
+  `sections/06-prime-extraction.tex`). Argues Theorem 1.2 with
   $0<\delta<1/4$ fixed. Chooses $q=1/2$, $\ell=1$, band constants $c_1=1$,
   $c_2=6/5$, $c_3=3/2$, $c_4=9/5$, $s'=1/(r_0(c_1+c_2))$ with $c_2s'<\delta$,
   so that every prime factor of a supported $u$ lies in $[L^{20},x^\delta]$.
@@ -246,9 +246,24 @@ uses the printed statement labels.
   (Ford--Halberstam 2000, reproved here), the Efron--Stein decomposition lemma
   (1981), Buchstab's identity (1937) and the prime number theorem with log-power
   error. The manuscript flags nothing as numerical, computer-assisted or
-  conditional; its constants are not asserted to be effective, since the
-  Siegel--Walfisz input of Theorem 2.2 is stated with constants that "need not
-  be effective".
+  conditional, and does not assert that its constants are effective.
+
+**Effectivity.** The one input the manuscript calls ineffective is Theorem
+2.2, Siegel--Walfisz for moduli up to $(\log y)^C$, whose constants "need not
+be effective" (`sections/01-preliminaries.tex`, label `thm:sw`); Corollary 2.4
+and the uses in Sections 4 and 7 inherit them. The corpus reads that input as
+effectively computable in principle, since no Dirichlet $L$-function has a
+real zero in $(1/2,1)$ (see
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the Lean proof's card]];
+the corpus's reading, not independently reviewed), as
+[[openai_2026_prime_predecessors_even_number_prime_factors/_index|the prime-predecessors card]]
+reads the same input. Other steps may still be ineffective: Convention 2.1
+fixes every constant in a stated order before $x\to\infty$, and the proof of
+Lemma 7.4 (proxy density bounds) takes a lower limit as $x\to\infty$ and then
+lets an auxiliary $\eta$ decrease to zero; whether these steps give computable
+thresholds was not read. Whether Theorems 1.1 and 1.2 hold with effectively
+computable constants is therefore not determined here, and no value is
+computed.
 
 ## Bears on
 
@@ -258,10 +273,10 @@ can occur. The held
 [[openai_2026_primitive_roots_every_admissible_integer_base/_index|primitive-root preprint]]
 supplies primes with primitive root 2 to the Artin row of
 [[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|the conditional-routes market under L315]],
-and it reproves Lemmas 2.9 and 7.4 of this manuscript (the block sieve and the
-proxy density bounds) for its own sieve. Theorem 1.2 here claims the opposite
-regime, primes whose $p-1$ has no prime factor above $x^\delta$, for every
-fixed $\delta>0$: beyond the exponents of
+and it gives its own proofs of Lemmas 2.9 and 7.4 of this manuscript (the
+block sieve and the proxy density bounds) for its own sieve. Theorem 1.2 here
+claims the opposite regime, primes whose $p-1$ has no prime factor above
+$x^\delta$, for every fixed $\delta>0$: beyond the exponents of
 [[baker_1998_shifted_primes_without_large_prime_factors/_index|Baker and Harman (1998)]]
 and
 [[lichtman_2022_primes_arithmetic_progressions_large_moduli_shifted/_index|Lichtman (2022)]],

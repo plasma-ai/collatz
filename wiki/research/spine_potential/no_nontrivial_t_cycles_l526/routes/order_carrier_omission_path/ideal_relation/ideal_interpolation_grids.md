@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T06:35:00Z
-updated: 2026-10-21T06:35:00Z
+updated: 2026-11-25T14:15:46Z
 ---
 
 # Integral interpolation grids in the original ideal
@@ -287,10 +287,9 @@ These are failures of the displayed constructions. They do not prove
 that every ideal determinant or nonlinear global operation is useless.
 A reopening needs a different word-dependent source of multiplicity
 or a different integer scalar operation with proved transfer and size,
-together with nonvanishing or a useful whole-conductor binomial when
-zero. Merely projecting a norm, increasing the grid, or using ordinary
-factorials in the carrier does not supply it. No controlled replacement
-with the estimate (1) is constructed by these calculations; the hardest
-quantitative link remains open. The
+together with nonvanishing. Merely projecting a norm, increasing the
+grid, or using ordinary factorials in the carrier does not supply it.
+No controlled replacement with the estimate (1) is constructed by
+these calculations; the hardest quantitative link remains open. The
 [evidence documentation](evidence/_index.md) specifies the exact finite
 controls; the general formulas and failure analysis are proved above.

@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-20T19:56:00Z
-updated: 2026-10-20T20:04:11Z
+updated: 2026-10-29T07:59:55Z
 ---
 
 # Massey (1969): Shift-register synthesis and BCH decoding
@@ -64,3 +64,9 @@ selectors. This source controls a jump **conditional on a discrepancy**.
 It proves neither that discrepancies occur infinitely often in a given
 source nor that field recurrences lift to integral vectors of affordable
 height. Those are separate mathematical inputs.
+
+[[../wiki/theory/models_computation/L11233_finite_native_ge_root_credit/_index|L11233's finite-source binary-GE argument]]
+rederives the needed Theorem 1 jump inequality within its own proof.
+It uses that inequality to exclude a specified interval of recurrence
+orders and then bounds an endpoint representation. It does not use
+the synthesis algorithm or claim an integral height bound from this source.

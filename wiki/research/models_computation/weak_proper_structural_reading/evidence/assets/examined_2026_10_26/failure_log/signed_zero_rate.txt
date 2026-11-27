@@ -1,0 +1,5 @@
+A typical tropical rate of zero is not a zero maximum cycle weight. A scalar
+f-weight 1 and t-weight -1 has average rate zero and a positive f cycle.
+The rational tropical repair uses simultaneous return displacements, not
+absence of positive cycles. Nonnegative weights admit the simpler
+[[theory/models_computation/weak_proper_interpretations/L5302_rational_max_plus_properness_obstruction/nonnegative_case|positive-block argument]].

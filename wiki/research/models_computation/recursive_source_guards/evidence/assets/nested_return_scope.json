@@ -1,0 +1,101 @@
+{
+  "return_full_hits": [
+    {
+      "L": 174,
+      "f": 513,
+      "hit": null
+    },
+    {
+      "L": 300,
+      "f": 639,
+      "hit": null
+    },
+    {
+      "L": 600,
+      "f": 939,
+      "hit": null
+    }
+  ],
+  "third_shadow_profiles": [
+    {
+      "d": 23,
+      "exponent": 0,
+      "constant": "-1",
+      "entry": 3,
+      "period": 3,
+      "drift": 1
+    },
+    {
+      "d": 24,
+      "exponent": 0,
+      "constant": "-1",
+      "entry": 3,
+      "period": 3,
+      "drift": 1
+    },
+    {
+      "d": 25,
+      "exponent": 0,
+      "constant": "-1",
+      "entry": 3,
+      "period": 3,
+      "drift": 1
+    },
+    {
+      "d": 26,
+      "exponent": 0,
+      "constant": "-1",
+      "entry": 3,
+      "period": 3,
+      "drift": 1
+    },
+    {
+      "d": 27,
+      "exponent": 0,
+      "constant": "-1",
+      "entry": 3,
+      "period": 3,
+      "drift": 1
+    },
+    {
+      "d": 28,
+      "exponent": 0,
+      "constant": "-1",
+      "entry": 3,
+      "period": 3,
+      "drift": 1
+    },
+    {
+      "d": 31,
+      "exponent": -2,
+      "constant": "-38/9",
+      "entry": 0,
+      "period": 3,
+      "drift": 0
+    },
+    {
+      "d": 32,
+      "exponent": -2,
+      "constant": "-38/9",
+      "entry": 0,
+      "period": 3,
+      "drift": 0
+    },
+    {
+      "d": 39,
+      "exponent": -2,
+      "constant": "-38/9",
+      "entry": 0,
+      "period": 3,
+      "drift": 0
+    },
+    {
+      "d": 40,
+      "exponent": -2,
+      "constant": "-38/9",
+      "entry": 0,
+      "period": 3,
+      "drift": 0
+    }
+  ]
+}

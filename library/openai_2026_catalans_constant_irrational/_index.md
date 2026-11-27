@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-12T23:13:55Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # OpenAI (2026): Catalan's constant is irrational
@@ -188,10 +188,10 @@ within sections.
   through two rows of a fixed rational $49\times48$ matrix $\mathcal B$
   built at $N=1$, and factor the reduced determinant as a power of $2$ times
   $\det\mathcal B_0$, $\det(\mathcal B_0+\mathcal B_1)^{(p-1)/2}$ and
-  $\det(\mathcal B_0-\mathcal B_1)^{(p-1)/2}$. Section 4.4 certifies the
-  three fixed determinants nonzero by Gaussian elimination modulo $101$,
-  with rational recipes for the entries and the full pivot list (Table 1,
-  p. 24).
+  $\det(\mathcal B_0-\mathcal B_1)^{(p-1)/2}$. Section 4.4 presents a
+  certificate, by Gaussian elimination modulo $101$, that the three fixed
+  determinants are nonzero, with rational recipes for the entries and the
+  full pivot list (Table 1, p. 24).
 - Section 5, The real-place determinant estimates (pp. 25--30). Without any
   rationality hypothesis: Andréief's identity, applied twice (cited to
   Forrester), and Cauchy's double alternant (cited to Krattenthaler) write

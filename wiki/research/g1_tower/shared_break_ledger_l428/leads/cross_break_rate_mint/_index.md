@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:03:22Z
+updated: 2026-10-31T22:10:48Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/cross_break_rate_mint
@@ -36,8 +36,7 @@ minted once, carrying both its instruments and its break-crossing
 engine.
 
 *Candidate 1 (the statement home and its instruments).* The missing
-object is filed four times — three as statement, a fourth as an
-exhibit-grade premise. This claim's own named gap — the
+object is filed three times as statement. This claim's own named gap — the
 divergent-side window-ledger demand law, whose missing object IS the
 rate law —
 [[research/g1_tower/shared_break_ledger_l428/doors/demand_rate_law/_index|is
@@ -56,13 +55,14 @@ also in-area:
 [[theory/g1_tower/L380_theorem_nd/_index|L380 supplies the deep-arrival rate
 861 A_2 > 285 O with no Dd condition, plus the (v,m) price atlas, on
 the exact face — Phi = x^24 2^{15 v} at pd points — that L304's
-scoping premise reads]], and
-[[theory/wall/wallb/d1/L304_end_to_end_map/_index|L304's H1 horn rests on
-that face at exhibit grade: d1l5_1, the finite anchored dip carrier
-on the deep-top face, a page-level object with no claim id]]. This
+deep-top clause reads]], and
+[[theory/wall/wallb/d1/L304_end_to_end_map/_index|L304's H1 horn reduces by
+proof to that face: its AF(ii) proves that for every eps > 0 a divergent
+orbit has only finitely many anchored eps-dip windows (the d1l5_1
+scoping record; L521(b)-(c) proves the same at tier 1)]]. This
 half is filed whole as the sibling
 [[research/g1_tower/shared_break_ledger_l428/leads/re_anchoring_nexus/_index|re_anchoring_nexus
-— the four un-cross-wired filings and the one law that discharges
+— the three un-cross-wired filings and the one law that discharges
 them]].
 
 *Candidate 2 (the break-crossing engine).*
@@ -92,11 +92,11 @@ weld]] as one link of a longer two-horn chain. What no entry records
 is the composition as the mint's own shape: the rate law written
 ONCE, in this claim's slot, consuming L521's per-window cost and
 L380's rate and atlas as instruments AND carrying L351's flow as its
-cross-break transport — so the G1 horn's H1 hardening (d1l5_1 lifted
-off exhibit grade) and the break ledger's cross-break pricing land as
-one filing, with the L242 and L304 discharges recorded as
-consumptions of the minted law, never re-derivations on the wall
-side.
+cross-break transport — so the G1 horn's H1 hardening on the deep-top
+face and the break ledger's cross-break pricing land as one filing,
+with the L242 discharge and the law's bearing on L304's deep-top face
+recorded as consumptions of the minted law, never re-derivations on
+the wall side.
 
 **Where it points.** G1 through the area's named missing object:
 [[theory/g1_tower/_index|the g1_tower chapter files L428's divergent-side

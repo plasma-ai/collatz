@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:55:42Z
-updated: 2026-10-07T21:10:00Z
+updated: 2026-10-31T21:28:12Z
 ---
 
 # theory/g2_divergence/div/L325_divclose_equivalence_package/_proof
@@ -97,11 +97,11 @@ where 2^{-(j+1)} < 1/x_p <= 2^{-j}. Distinctness makes every V_j
 finite (B_j holds only finitely many integers), and grouping the sum
 by blocks gives the two-sided bracket
 
-    sum_j V_j 2^{-(j+1)} < sum_p 1/x_p <= sum_j V_j 2^{-j}
+    sum_j V_j 2^{-(j+1)} <= sum_p 1/x_p <= sum_j V_j 2^{-j}
 
-(the left inequality is strict once the orbit is nonempty since
-1/x_p > 2^{-(j+1)} strictly). Finiteness of either side forces the
-other. QED (c)
+(the left inequality is strict when sum_p 1/x_p < infinity, since the
+positive differences 1/x_p - 2^{-(j+1)} then sum to a positive finite
+number). Finiteness of either side forces the other. QED (c)
 
 **Gloss at filing, not part of the reviewed text.** The strictness
 remark above is proved for finite prefixes and for convergent

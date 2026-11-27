@@ -55,9 +55,9 @@ What this checks
     boxes floored exactly via fourth roots; for every fertile odd
     non-cycle w <= W and quarter-grid y, G_w(y) >= sum over usable
     fertile terms (s_i <= y) of G_{u_i}(X_i) with the exact
-    per-term box X_i = 2^{y-s_i}(z_i - 1). Deep spot checks under
-    --full push y to 21 (boxes ~2^21 w), crossing activation
-    thresholds for shifts s <= 21. COVERAGE (honest, as stated in
+    per-term box X_i = 2^{y-s_i}(z_i - 1). Deep spot checks in the
+    default (full) run push y to 21 (boxes ~2^21 w), crossing
+    activation thresholds for shifts s <= 21. COVERAGE (honest, as stated in
     _proof.md Remark 2): thresholds s > 21 of smax = 54 are NOT
     empirically exercised -- the full-sum case needs y > 54, boxes
     ~2^54 w, whose closure counts (~box^0.64) are beyond exact
@@ -673,9 +673,9 @@ def check_recursion(checker, w_top, q4_top, deep):
     y = q4/4 (boxes floored exactly via fourth roots); usable terms
     s_i <= y. 0 violations required. Coverage: activation thresholds
     are crossed for shifts s <= floor(max y) only -- s <= 21 at the
-    --full deep spots; deeper shifts are structurally covered by the
-    window checks and Lemma F's shift-uniformity (_proof.md Remark
-    2)."""
+    deep spots of the default (full) run; deeper shifts are
+    structurally covered by the window checks and Lemma F's
+    shift-uniformity (_proof.md Remark 2)."""
     grid = []
     for w in range(5, w_top + 1, 2):
         if w % 3 == 0 or not is_noncycle(w):

@@ -77,7 +77,7 @@ status: proved
 tier: 1
 depends_on: [L63]
 created: 2026-07-23T21:00:00Z
-updated: 2026-10-07T21:35:02Z
+updated: 2026-10-31T21:28:12Z
 ---
 
 # theory/wall/drift/L259_packing_consumption_cadence
@@ -91,14 +91,12 @@ L63's cap; (ii) by lower-summing j^{-5/6} against the budget;
 identity behind g(lambda), with per-term 6th-power brackets;
 (v) by distinct-value counting. Order/positivity atoms only.
 
-[[theory/wall/drift/L259_packing_consumption_cadence/evidence/_index|evidence/]]: Machine evidence for L259: the schedule base q_0 and e-enclosures
-re-derived and certified, the reciprocal-R and dwell-count
-ledgers at every prefix of long rides (full mode adds a
-2^181-scale anchor), the 6x identity with all four path-cap
-kills at their explicit p*, the band exclusion at M* = 2 and
-every M in [2, 60], the decade comparison with K* = 2, the
-overshoot brackets g(6) > 3 > g(10), and the division-of-labor
-legs.
+[[theory/wall/drift/L259_packing_consumption_cadence/evidence/_index|evidence/]]: Machine evidence for L259: the schedule base q_0 and e-enclosures re-derived
+and certified, the reciprocal-R and dwell-count ledgers at every prefix of
+long rides (full mode adds the anchor 2^180 * 5 - 1, of bit length 183), the
+6x identity with all four path-cap kills at their explicit p*, the band
+exclusion at M* = 2 and every M in [2, 60], the decade comparison with K* = 2,
+the overshoot brackets g(6) > 3 > g(10), and the division-of-labor legs.
 
 ***
 
@@ -127,14 +125,12 @@ the cap reads P_p <= e^{1/2} p^{1/6}. R_j and y_j are exact
 rationals; no real number appears in any certified comparison — the
 e-enclosures are the rational brackets 2718281/10^6 < e <
 2719201/10^6 = (1649/1000)^2, giving 1648/1000 < e^{1/2} <
-1649/1000, each direction used where its sign certifies, save in the
-evidence's not-fired checks: these compare the endpoint-dropped
-consumption with the upper enclosure, which does not certify a
-not-fired verdict, and those verdicts are certified instead by the
-independent legs retained with the 2026-10-07 review (the full
-consumption against the true e^{1/2}; see Standing). The
-telescoping identity behind (i) is L92 terrain, re-derived in one
-line in the proof; the sibling span accounting on the charter side
+1649/1000, each direction used where its sign certifies: a firing
+verdict compares the endpoint-dropped consumption with the upper
+enclosure, and a not-fired verdict compares the full consumption with
+the lower one. The telescoping identity behind (i) is L92 terrain,
+re-derived in one line in the proof; the sibling span accounting on the
+charter side
 is [[theory/wall/drift/L134_depth_capacity_ledger/_index|L134]] (informative
 here; nothing below consumes it).
 
@@ -162,9 +158,10 @@ k_p = p as its one premise. Machine evidence green in quick and full modes:
 the ledger identity at every prefix of long rides including the anchor
 2^180 * 5 - 1, the cap and dwell-count ledgers on data, the 6x identity and
 the path-cap kills at their explicit p*, the band exclusion at M* = 2 and
-every M in [2, 60], the two-marks-ahead sweep with its asymptotic margin
-(through M = 59 and in the non-certifying direction; F3 and F4 below), the
-decade comparison including the K* = 2 firing, the g-brackets, and the
+every M in [2, 60], the two-marks-ahead sweep through M = 60, certified not
+fired by the full consumption against the lower enclosure, with its
+asymptotic margin, the decade comparison including the K* = 2 firing and its
+two-marks-ahead sweep certified the same way, the g-brackets, and the
 division-of-labor legs. The statement as repaired survived an
 independent fresh-context refutation-charge whole-claim review (reviewer:
 fresh-context session, Claude Opus 5.5; verdict **refutation-failed**),
@@ -201,25 +198,33 @@ reproducing M* = 2, K* = 2, every stated kill and the true first kills 2,
 84372 are certified kill points, not first contradiction depths (F1);
 A = 9/10 covers the unrounded one-mark-ahead level 6^{5/6}/c, not the
 bit-rounded peaks, which reach 1.7948 q_m^{5/6} at a stretch start (F2);
-the evidence's two-ahead loop stops at M = 59 (F3); its not-fired checks
-compare the endpoint-dropped consumption with the upper enclosure, which
-does not certify a not-fired verdict (F4); (iv)'s factor is leading order
-(F5); the anchor 2^180 * 5 - 1 has bit length 183, not the docstring's
-2^181 scale (F6); the aggregate `< 245` certifies g(6) < 3.45, not the
-326/100 its label names, though the per-term brackets sum to exactly 226
-(G1); the dwell-count display carries no p >= 1 of its own and is read in
-the range of the display it follows (G2). F1, F2 and G2 (with F5) are
-statement wording, and editing them would make a new frozen subject; F3,
-F4, F6 and G1 are evidence edits the grade permits under this acceptance
-if made exactly as it writes them and disclosed here; none is made (see
-Roadmap). The Conventions sentence on enclosure directions
-and the Scope sentence on value-space shadows were qualified, as the
-grade's fourth condition requires (its G3 and G4), without touching the
-statement field. Dependency reading: L63 proved, tier 1, no
-`standing: stale` mark in the live ledger at this filing (2026-10-07), the
-reading the grade's first condition requires; L63 consumes nothing, so
-there is no cycle. An accepted review is read at its filing, and a grade
-written conditional on a premise's tier is governed by its condition:
+the reviewed evidence's two-ahead loop stops at M = 59 (F3); its not-fired
+checks compare the endpoint-dropped consumption with the upper enclosure,
+which does not certify a not-fired verdict (F4); (iv)'s factor is leading
+order (F5); the anchor 2^180 * 5 - 1 has bit length 183, not the reviewed
+docstring's 2^181 scale (F6); the reviewed aggregate `< 245` certifies
+g(6) < 3.45, not the 326/100 its label names, though the per-term brackets
+sum to exactly 226 (G1); the dwell-count display carries no p >= 1 of its
+own and is read in the range of the display it follows (G2). F1, F2 and G2
+(with F5) are statement wording, and editing them would make a new frozen
+subject; they stay open (see Roadmap). F3, F4, F6 and G1 are made exactly
+as the grade's fifth condition writes them, which leaves this acceptance in
+force, and are the places where `evidence/main.py` differs from the reviewed
+text of 2026-10-07: the two-marks-ahead check runs through M = 60 under its
+label (F3); each not-fired check, the corrected and the decade two-ahead
+sweep, compares the full consumption with the lower enclosure 1648/1000
+through a routine of its own, the firing checks keeping the endpoint-dropped
+consumption against 1649/1000 (F4); the docstring and the anchor's check
+label describe 2^180 * 5 - 1 by its bit length, 183 (F6); and the asymptotic
+check reads `<= 226` in place of `< 245` (G1); docstring items 3 and 4 say
+which comparison each sweep makes. The Conventions sentence on enclosure
+directions, which the F4 repair makes true, and the Scope sentence on
+value-space shadows, qualified, meet the grade's fourth condition (its G3 and
+G4) without touching the statement field. Dependency reading: L63 proved,
+tier 1, no `standing: stale` mark in the live ledger at this filing
+(2026-10-07), the reading the grade's first condition requires; L63 consumes
+nothing, so there is no cycle. An accepted review is read at its filing, and a
+grade written conditional on a premise's tier is governed by its condition:
 should L63 later fall to tier 0 for want of a retained record, this
 acceptance stays in force and this card discloses L63's live standing;
 should L63 be refuted or return to open, this claim becomes stale under
@@ -277,24 +282,20 @@ stands behind the page. No Lean declaration exists for this claim, so tier
   reviewer's leg and twelve planted controls with their transcripts, the
   grader's spot-check with its output, and the grade PASS by a grader
   distinct from author and reviewer.
-- [ ] Open findings of the 2026-10-07 review. Evidence edits its grade
-  permits under the acceptance, each to be made exactly as the grade's
-  fifth condition writes it and disclosed on the standing line: run the
-  two-ahead loop through M = 60, keeping its label (F3); make each
-  not-fired check compare the full consumption with the lower enclosure
-  1648/1000 (F4); describe the anchor 2^180 * 5 - 1 by its bit length, 183
-  (F6); and replace `< 245` by `<= 226` (G1). Statement wording, each edit
+- [ ] Open findings of the 2026-10-07 review, statement wording, each edit
   a new frozen subject that holds no tier until a fresh blind review: the
   p* are certified kill points, not first contradiction depths (F1);
   A = 9/10 covers the unrounded level only (F2); the dwell-count display
   carries no p >= 1 of its own (G2); and (iv)'s factor is leading order
-  (F5). Still open from the 2026-09-18 record: g(10) > 2 has no
+  (F5). Its evidence edits F3, F4, F6 and G1 are made and disclosed on the
+  standing line. Still open from the 2026-09-18 record: g(10) > 2 has no
   certificate in the evidence (its Finding 6), and the 703 exhibit's
   span > 100 relies on the j = 0 term (its Finding 8). Adding L29 to
   `depends_on`, the 2026-09-18 grade's optional editorial disclosure, is not
   made.
 - [x] Machine evidence green in quick and full modes, exact arithmetic
-  in every certificate (full mode adds the 2^181-scale anchor).
+  in every certificate (full mode adds the anchor 2^180 * 5 - 1, of bit
+  length 183).
 - [x] Consumer note stands: near-threshold path-cap kills fire at p*
   growing like the sixth power of the inverse margin — a consumer
   wanting early kills must price its A well below the floor.

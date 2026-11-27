@@ -12,12 +12,18 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-22T02:27:14Z
+updated: 2026-10-30T00:23:03Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528
 
 [[research/spine_potential/_index|..]]
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/_index|bounded_depth_returns/]]: Exact affine returns, primitive Hankel forms and complementary
+cancellation for the whole H2 target. Explicit classes are excluded;
+original-seed certificate coverage remains the central open link.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/coarsening_phase_banks/_index|coarsening_phase_banks/]]: Signed quotient banks retain every original coefficient and decoder; covered-phase kernels and literal smooth pulses have exact bounded quality.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/_index|doors/]]: The top-density front's ranked ways in, per the DIV/CARRY
 working decomposition: the KS-mass composite door, dormant and
@@ -27,6 +33,10 @@ coset-minimum center gate, the zeta splice with its named
 remaining obligations, and the parity and stabilization programs
 on the corner class; beside them two dormant backlogs of
 unexplored approaches and one walled door.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/inverse_unit_descent/_index|inverse_unit_descent/]]: Least-positive-seed inverse coalescence for L528: exact positive guards,
+first-arrival side branches, conditional completeness of fair search,
+and complete-forest counterexamples to greedy endpoint policies.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/_index|leads/]]: Leads of L528: forty-eight on the shelf -- forty open and eight
 closed (five refuted: the E-steady coset-minimum transposition, the
@@ -39,6 +49,12 @@ instruments, reformulations and routing laws, conditional riders,
 and fences, censuses, imports, and baselines recorded against
 re-derivation.
 
+[[research/spine_potential/g2_prime_top_density_kill_l528/orbit_resolvent_trace/_index|orbit_resolvent_trace/]]: Fixed-source local trace and Hardy multiplier routes to L528 retain integer exponents and all shallow-pd projectors; their uniform analytic estimates remain open.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/original_source_selectors/_index|original_source_selectors/]]: Exact source selection, full-depth counterfamilies and word rigidity delimit the remaining fixed-original continuation problem.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/proper_source_descent|proper_source_descent]]: A finite original-source consumer needs no real-completion premise; cheaper-source coverage and actual full-depth exits remain open.
+
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/_index|routes/]]: End-to-end maps and reformulation routes toward the G2' kill (L528):
 the DIV/CARRY face split at the cofinal-tameness clock (the map of
 record), the anchor-stream face freeze, the composition of the g2
@@ -47,6 +63,10 @@ maps, the corner and band kills, and dead or re-scoped routes with
 their obstructions. Every live map converges on the CARRY face
 (PF-H2-minus); the open cells include the high-entropy band words and
 the steady-drift residual.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/seed_residue_carry/_index|seed_residue_carry/]]: Distinct-orbit occupancy supplies summable forcing; exact source phases and paid image lifts isolate the remaining cofinal H2 supplier.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/source_divisor_exchange/_index|source_divisor_exchange/]]: A whole-L528 sketch with exact source cancellation, finite branching, paid finite witnesses, and an open H2-conditioned finite-extension supplier.
 
 ***
 

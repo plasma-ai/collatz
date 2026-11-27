@@ -7,7 +7,7 @@ desc: |
   fixed progression with p-1 = 4rQ, Q > x^0.9 prime and r composed of
   primes in a controlled range. Claims checked only.
 created: 2026-10-12T23:13:55Z
-updated: 2026-10-12T23:13:55Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -80,7 +80,7 @@ $d\ge2$ is $w(d)=\mathbf 1_{d\equiv a\,(M)}\Psi(d/x)F(d-1)\mathcal W(d-1)$
 (4.15). A supported $d$ is uniquely $4rQ+1$ with $r$ a product of group
 primes, so every supported prime has the shape the proposition asks for,
 and the bound on the marks gives $0\le w\le B_K=(2/\log2)^K$. Lemma 4.3
-shows by the prime number theorem modulo the fixed $M$ that the total weight
+argues by the prime number theorem modulo the fixed $M$ that the total weight
 $X_0$ is of order $xJ_0/L$, where
 $J_0=\sum_r\mathcal W(r)/r$ lies between $1$ and a constant depending on
 $K$, and that large $r$ contribute negligibly. Lemma 4.4 bounds the sieve
@@ -122,7 +122,7 @@ base*
 Input 4.1 to the coefficient criterion of its Lemma 10.2 specialized to
 these marks and to the cancellation verified in the proof of its
 Proposition 10.3, Input 5.1 to its Lemma 11.1 and Input 5.2 to its Lemma
-11.2. Proved in the manuscript: Lemmas 4.2--4.4. External results cited at
+11.2. Argued in the manuscript: Lemmas 4.2--4.4. External results cited at
 statement level and not checked here: the prime number theorem for a fixed
 modulus, the Bombieri--Vinogradov theorem (Bombieri 1965, Vinogradov 1965),
 Mertens' theorem and Fourier inversion.

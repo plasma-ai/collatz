@@ -1,0 +1,26 @@
+[
+  {
+    "name": "compressed_test",
+    "head": [
+      3,
+      5,
+      4,
+      0
+    ],
+    "threes": 19163808,
+    "zeroes": 1093595,
+    "candidate": 6718442632655
+  },
+  {
+    "name": "coprime_tail",
+    "head": [
+      3,
+      5,
+      4,
+      0
+    ],
+    "threes": 43672133,
+    "zeroes": 2492178,
+    "candidate": 6718442632655
+  }
+]

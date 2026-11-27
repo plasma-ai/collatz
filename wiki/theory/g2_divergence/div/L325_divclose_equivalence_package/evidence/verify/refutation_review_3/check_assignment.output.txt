@@ -1,0 +1,22 @@
+12 quoted text blocks in the assignment
+Whole sections
+  [ok] report contract block is the whole section
+  [ok] audit checklist block is the whole section
+  [ok] anatomy Evidence block is the whole section
+Every block is verbatim from its source
+  [ok] block 1 ('1. A refutation charge: find a real error, a cou'...) -- docs/verification.md
+  [ok] block 2 ('If only the proposed proof fails, report **proof'...) -- docs/verification.md: 2 paragraphs, each verbatim, in order; NOT adjacent (unmarked omission between them)
+  [ok] block 3 ('Let T(x) = (3x+1)/2 for odd x, x/2 for even x, o'...) -- L325 statement field
+  [ok] block 4 ('## Report contract — void if any part is missing'...) -- docs/verification.md
+  [ok] block 5 ('## Audit checklist — the canonical failure modes'...) -- docs/verification.md
+  [ok] block 6 ('**Audit checklist.** The canonical failure modes'...) -- docs/verification.md
+  [ok] block 7 ('The report identifies who reviewed what: the exa'...) -- docs/verification.md
+  [ok] block 8 ('6. How to check dependency standing at verdict f'...) -- docs/verification.md
+  [ok] block 9 ("**Exclusions.** Do not supply the author's priva"...) -- docs/verification.md
+  [ok] block 10 ('## Evidence'...) -- docs/anatomy.md
+  [ok] block 11 ('Overlapping constructions or repeated observatio'...) -- docs/approach_vetting.md
+  [ok] block 12 ('Orbit ensembles can reuse the same event after t'...) -- docs/approach_vetting.md (line breaks joined)
+Collatz-specific checklist item
+  [ok] Collatz audit-checklist paragraph quoted whole
+ALL ASSIGNMENT CHECKS PASS
+exit 0

@@ -51,7 +51,7 @@ tier: 0
 depends_on:
   - L169
 created: 2026-07-24T01:45:00Z
-updated: 2026-10-07T20:13:50Z
+updated: 2026-11-11T18:08:17Z
 ---
 
 # theory/g2_divergence/div/L170_size_forced_concentration
@@ -203,9 +203,9 @@ retained record of its own.
    the card's own verdict is that all sign/arithmetic content of any rigidity
    program lives there -- driver-distinguishing premises, not letter-level
    non-degeneracy.
-2. Ride L169's lean_port scaffolding when it lands: the source
-   assesses one ZMod (p^j) induction as covering both claims'
-   kernel legs.
+2. Formalize L170 on the scaffolding of L169's Lean proof
+   (`Collatz.L169.claim`): the source assesses one ZMod (p^j)
+   induction as covering both claims' kernel legs.
 3. Any consumption of the bench constant s* must carry its two
    recorded riders (closed drift interval [1, log2 3]; one seed =
    one word) -- enforce at the consumer, not here.

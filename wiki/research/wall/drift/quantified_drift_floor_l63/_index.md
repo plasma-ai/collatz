@@ -7,13 +7,13 @@ desc: |
   above it, or within a bounded offset of the threshold line, need
   an input this floor lacks (a value floor, a window-discrepancy
   statement, or an upper bound on D_p). Dormant:
-  the packing cap is tight unconditionally (the orbit of 3 attains
-  C(3) = 128/81) and improves to E_p <= (1/3) log(1 + k_p/V) only with
-  a verified value floor V as a named conditional input.
+  the packing cap is attained at k_p = 3 (the orbit of 3 attains
+  C(3) = 128/81) and improves to E_p <= (1/3) log(1 + k_p/V) with a
+  verified value floor V as a named conditional input.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:39Z
+updated: 2026-10-31T21:28:12Z
 ---
 
 # research/wall/drift/quantified_drift_floor_l63
@@ -23,8 +23,8 @@ updated: 2026-10-07T21:32:39Z
 [[research/wall/drift/quantified_drift_floor_l63/doors/_index|doors/]]: Doors of L63: the open continuation of the crash-stratum
 squeeze (the full super-logarithmic exclusion graduated to
 L111; the threshold residual stays behind the door) and the
-dormant value-floor sharpening of the packing cap (tight
-unconditionally; improvable only with a verified floor as a
+dormant value-floor sharpening of the packing cap (attained at
+k_p = 3 unconditionally; sharpened by a verified floor as a
 named conditional input).
 
 ***

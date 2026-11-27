@@ -1,0 +1,174 @@
+---
+name: research/models_computation/source_arithmetic_tools/rigidity/evidence
+title: "Exact rigidity evidence"
+desc: "Exact contact lattices, fully paid quotient minima, survivor controls and carry tests, with an optional complete finite word census."
+tags: []
+sources: []
+created: 2026-10-29T04:26:09Z
+updated: 2026-10-29T12:52:21Z
+---
+
+# Exact rigidity evidence
+
+[[research/models_computation/source_arithmetic_tools/rigidity/_index|..]]
+
+[[research/models_computation/source_arithmetic_tools/rigidity/evidence/main.py|main.py]]: ...
+
+***
+
+From the repository root:
+
+    uv run --no-sync python wiki/research/models_computation/source_arithmetic_tools/rigidity/evidence/main.py
+
+The default checks the finite formulas and controls below and exhausts all
+binary words of length 4L at L=4,5. `--quick` omits the L=5 census;
+`--no-census` runs the arithmetic, module and quotient checks without a
+word census. `--quotient-only` runs only the contact-lattice, paid-quotient
+and survivor checks described next. It avoids repeating the unrelated
+large word census.
+Every mathematical check uses an optimization-immune Checker, so the
+focused entry point can also be run under `python -O`.
+
+## Contact, quotient and survivor domains
+
+`--windows-only` checks the
+[[research/models_computation/source_arithmetic_tools/rigidity/window_quotients|paid window and native localized-quotient construction]].
+It performs 793 exact balanced window, norm and full-bank comparisons;
+the complete 65532-input finite threshold scan; 54 native balanced guarded
+minima; 64 unbalanced guarded/unrestricted prices on 32 declared words;
+42 exact native local-index checks; and 12 prices over six windows at one
+unchanged original. The compact nonattainment witness, its exact localized
+approaching rows, the infinite 3/2 control, rational small-mass failure and
+four complete signed/quinary cycles are also checked. The balanced short
+counterexample includes a separate exhaustive 10503-point rectangle.
+
+The required words, original charts and exact target fractions are retained
+in `assets/window_inputs.json`. Their provenance is the deterministic
+least-positive native CRT realization, followed by holding the original
+fixed within each family. `util/window_certificates.py` runs the complete
+focused domain; no cached output is a premise. Unbalanced optimization uses
+all rational LP bases, an exact quadratic quotient bound and every eligible
+integer original image in the resulting finite rectangle. Both image
+coordinates remain free. Minimal coefficient clearing, the whole affine
+gcd including any 2-part, the final conductor and the full original-prefix
+polynomial are checked. Real infima and localized attainment are separate.
+This leg requires python-flint and SymPy and takes less than a minute in
+the prepared environment. It runs in the default and quotient arithmetic
+modes as well; the older standalone modes retain their narrower coverage.
+
+`--integer-intersections-only` checks the
+[[theory/models_computation/fixed_source_rigidity/L11294_integer_intersection_prices/_index|complete CRT, backward and Newton identities]].
+At each native ratio and at 3/2 it exhausts all words for splits
+(m,n)=(1,1),(2,3),(4,4),(6,6): 17552 cylinders in total. Every case retains
+the full two banks, least representative, period, native class, signed
+complement and positive backward history. For 9/8, it checks the 128 least
+positive realizers among all length-16 words and 128 words sampled with seed
+11292, giving 4096 Newton identities. The exact source 891711488 and
+word 0000100010010101 separately certify a negative tenth difference.
+All inputs are declared or regenerated in `util/integer_intersections.py`;
+the full physical charts are retained on the native cylinders. These are
+finite algebraic checks, not a distribution theorem or infinite-source
+construction. Runtime is a few seconds. The default and quotient arithmetic
+modes include this check; the other two standalone modes keep their narrower
+coverage.
+
+`--contact-transitions-only` checks the
+[[theory/models_computation/fixed_source_rigidity/L11293_integral_contact_transitions/_index|integral first frame and fixed-source transition congruence]].
+It exhausts the 4096 length-12 binary words, giving 12288 eligible integral
+frame identities. It also checks 461 complete transitions: 134 at each native
+ratio and 59 on genuine infinite positive 3/2 paths from 1 and 4097. The native
+families are fixed 81-letter random, Thue-Morse and sparse prefixes, and three
+period-three prefixes with a defect at indices 8,16,32; shifts are 0 and 3.
+Every transition checks the full q-adic congruence, exact odd saturation index
+and a primitive original useful row. A small eight-letter example additionally
+checks the two exact fully paid minima and their increased normalized price.
+The written proof gives an elementary lower certificate for those minima.
+All inputs are regenerated by `util/contact_transitions.py`. The default and
+quotient arithmetic modes include this check. The other standalone modes
+keep their narrower coverage.
+
+`--normal-gaps-only` checks the
+[[theory/models_computation/fixed_source_rigidity/L11292_effective_odd_order_gaps/_index|first-discrepancy identity and ordinary-source order bounds]]
+in about a second. It exhausts all 4096 length-12 binary words, with 9558
+eligible first-discrepancy identities and two different continuations where
+needed. It also checks 254 native/control windows, including 27 complete
+ordinary-source repetition inequalities. Native sources are lifted once from
+81-letter random, Thue-Morse, constant-defect and period-three-defect words,
+then frozen over shifts 0,3,7 and orders 1 through 15. Positive 3/2 sources
+1 and 4097 use 201 actual digits and orders 1 through 29 at the same shifts.
+The default and quotient arithmetic modes include this check as well. All inputs
+are regenerated by `util/normal_gaps.py`; no saved output is an input.
+
+The finite checks test indexing, recurrence fitting and full integer endpoint
+prices. The infinite order bound has a written proof; these checks give no
+height supplier, survivor exclusion or independent standing.
+
+The focused entry point recomputes all inputs and exact integer/rational
+results; output JSON is read only after the corresponding computation
+has run. Its domains are:
+
+| Check | Finite domain and result checked |
+| --- | --- |
+| Bordered carry identity | 264 shifted windows; 209 nonzero state determinants and 125 odd normalized determinants; 47 full-module comparisons; all three original charts and four complete signed/quinary control cycles. |
+| Corridors and block carries | 56 integral convolution rows; three 25-state finite corridor recoveries; 147 positive boundary inputs; the 495-letter increasing-run word; all binary blocks of lengths 1,2,3,4,6,8 at each native ratio, with 18 same-source grouping cases. |
+| Solenoid algebra | Every binary cylinder of length 1 through 6 at each native ratio; six separate-invariance counterexamples; exact unit subgroups modulo 3^N for N=3 through 8. |
+| Saturated contact images | 100 windows, 79 rank-two images; all 79 determinant/index identities checked, including 52 nonunit indices. Candidate comparisons in this leg are upper bounds, not minima. |
+| Odd conductor selection | 672 windows, 544 normal orders and 342 odd orders; every odd case checks the full source pullback, odd content and exact valuation. The integral parity-coset minimum is computed exactly. |
+| Fully paid quotient norm | The same 342 odd windows, with rational normalization, least coefficient clearing and the entire original affine gcd. Every result is the exact minimum in its stated odd original-image coset. |
+| Prescribed index-one lifts | The single-impulse family at d=1,2,3,4,8,16,32,64,128, with the complete lift/affine price comparison. These originals grow with d. |
+| Optimizer cross-check | 150 small integral two-dimensional lattices, compared with an independent exhaustive rectangle using both Gram coordinate bounds. |
+
+The parity and fully paid quotient families use a 79-letter seeded binary word and the
+79-letter Thue-Morse prefix at each native ratio, shifts 0,3,7 and
+d=1 through 32. The positive ordinary 3/2 source is included throughout.
+The source is lifted once per finite word, then held fixed across its
+orders and shifts. The exact PRNG seeds, word recipes and charts are
+declared in the corresponding utilities. They do not generate one
+unchanged source as the finite horizon tends to infinity.
+
+The quotient optimizer uses LLL only for a checked unimodular change of
+coordinates. A Gram projection gives an exhaustive bound on one
+coordinate, and convexity gives all needed parity neighbors for the
+other. The integral contact minimum and the fully normalized primitive
+quotient minimum have different admissible sets and are recorded
+separately. Floating-point logarithms are diagnostics only; every
+divisibility, norm comparison and content claim is checked exactly.
+
+## Carry and module domains
+
+The retained inputs are fourteen invertible periods of lengths
+16,32,64,128,256,512,1024, each with c0=0 or 106. Their words and exact
+minimal inverse denominators live in `assets/defect_period.json`. The
+evidence recomputes the modular polynomial inverse and checks its complete
+content, including the two binary d>8^L witnesses. No random search log
+or cached success output is a premise.
+
+The remaining deterministic domains are nonroot peeling, twelve defective
+period controls, six full-digit source-zero rows, quadratic 3/2 controls,
+the specialized source-jet row and five symbolic repairs, fifteen formal
+rational denominator chains, the native denominator thresholds, 236
+continued-fraction/matrix comparisons, nine impulse-aspect lifts, 87 exact
+tail rows, fifteen moving-source Hankel witnesses, and the four complete
+signed/quinary cycles. All mathematical checks use integral or rational
+arithmetic; floating-point logarithms are diagnostics only. No numerical
+rank or minimum-height lower bound is inferred.
+
+The 48 module cases consist of 24 fixed-positive full-digit prefixes,
+18 finite positive binary native lifts, and six signed fixed-source
+prefixes. Thirteen normal orders verify pivot balance and reduced degree;
+21 odd lengths verify the endpoint-aware squared Hadamard inequality.
+Every case checks the full endpoint identity, determinant, useful value,
+denominator, integer content, precision, scalar charge and absolute bill.
+
+The census uses equal pair sums of columns and verified integral kernel
+rows. It does not interpret an incomplete lattice basis as a lower bound.
+Every high-complexity word in its two finite domains receives two checked
+source-image directions with weight below q^L/2. Adding c0=106 shears the
+pair image because those pair relations have coefficient sum zero; fallback
+rows use the actual carries.
+
+Output goes only to the ignored `output/` directory and is disposable.
+The required environment is the repository's Python environment with
+python-flint. The tests provide finite author evidence for the
+[[theory/models_computation/fixed_source_rigidity/_index|claim cluster]], never independent standing or an eventual
+source-specific height supplier.

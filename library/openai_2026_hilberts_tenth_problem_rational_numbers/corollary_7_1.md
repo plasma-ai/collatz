@@ -7,7 +7,7 @@ desc: |
   undecidable for total degree at most four and for sums of squares of
   quadratics. Claims checked only.
 created: 2026-10-12T23:13:55Z
-updated: 2026-10-12T23:13:55Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -66,15 +66,15 @@ Once the fixed arithmetic data are hardcoded, the finite tests are computed
 uniformly from $f$ and each makes finitely many queries, so a single oracle
 machine witnesses
 $\mathrm{H10}(\mathbb Z)\le_{\mathrm T}\mathrm{H10}(\mathbb Q)$.
-Those data are shown to exist, not computed; the text says their existence
-suffices (p. 12), so the proof shows that such a machine exists without
+Those data are asserted to exist, not computed; the text says their existence
+suffices (p. 12), so the proof argues that such a machine exists without
 exhibiting it.
 The Davis--Putnam--Robinson--Matiyasevich theorem in Davis's form
 (Theorem 8.1 of his 1973 survey), with positive-integer unknowns replaced by
 $1+u_1^2+u_2^2+u_3^2+u_4^2$ through the four-square theorem, reduces the
 halting set many-one to $\mathrm{H10}(\mathbb Z)$; since rational
-solvability is computably enumerable, $\mathrm{H10}(\mathbb Q)$ has degree
-exactly $0'$.
+solvability is computably enumerable, the proof concludes that
+$\mathrm{H10}(\mathbb Q)$ has degree exactly $0'$.
 
 For the restricted forms, the proof follows the normalization of Davis's
 Theorem 7.5 over $\mathbb Q$. An arithmetic circuit computing $f$ gets one new
@@ -86,7 +86,8 @@ quadratics has a common rational zero, which over $\mathbb Q$ happens exactly
 when the sum of their squares vanishes. Expanding the sum gives an integral
 polynomial of degree at most four. These are computable many-one reductions
 from $\mathrm{H10}(\mathbb Q)$ to problem (ii) and from (ii) to (i); both
-targets are computably enumerable, so both have degree $0'$.
+targets are computably enumerable, so the proof concludes that both have
+degree $0'$.
 
 ## Dependencies
 

@@ -1,0 +1,111 @@
+{
+  "words": [
+    "1101110",
+    "1110110"
+  ],
+  "block_constants": [
+    287,
+    251
+  ],
+  "block_multiplier": "243/128",
+  "rows": [
+    {
+      "blocks": 1,
+      "cylinders": 2,
+      "least_source": 39,
+      "address": "1",
+      "bits": 6
+    },
+    {
+      "blocks": 2,
+      "cylinders": 4,
+      "least_source": 4699,
+      "address": "00",
+      "bits": 13
+    },
+    {
+      "blocks": 3,
+      "cylinders": 8,
+      "least_source": 244391,
+      "address": "101",
+      "bits": 18
+    },
+    {
+      "blocks": 4,
+      "cylinders": 16,
+      "least_source": 16339547,
+      "address": "0000",
+      "bits": 24
+    },
+    {
+      "blocks": 5,
+      "cylinders": 32,
+      "least_source": 9634151591,
+      "address": "11000",
+      "bits": 34
+    },
+    {
+      "blocks": 6,
+      "cylinders": 64,
+      "least_source": 61570880603,
+      "address": "011110",
+      "bits": 36
+    },
+    {
+      "blocks": 7,
+      "cylinders": 128,
+      "least_source": 8920893012647,
+      "address": "1001101",
+      "bits": 44
+    },
+    {
+      "blocks": 8,
+      "cylinders": 256,
+      "least_source": 123449992893019,
+      "address": "00001011",
+      "bits": 47
+    },
+    {
+      "blocks": 9,
+      "cylinders": 512,
+      "least_source": 9197231643956315,
+      "address": "010011010",
+      "bits": 54
+    },
+    {
+      "blocks": 10,
+      "cylinders": 1024,
+      "least_source": 296413753860756571,
+      "address": "0110011001",
+      "bits": 59
+    },
+    {
+      "blocks": 11,
+      "cylinders": 2048,
+      "least_source": 53224290895479209127,
+      "address": "11110110010",
+      "bits": 66
+    },
+    {
+      "blocks": 12,
+      "cylinders": 4096,
+      "least_source": 4303799675737232407719,
+      "address": "111101010101",
+      "bits": 72
+    },
+    {
+      "blocks": 13,
+      "cylinders": 8192,
+      "least_source": 1000944623572098607512743,
+      "address": "1111110101011",
+      "bits": 80
+    },
+    {
+      "blocks": 14,
+      "cylinders": 16384,
+      "least_source": 59718906902231428199135911,
+      "address": "10011100011110",
+      "bits": 86
+    }
+  ]
+}

@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-22T17:32:03Z
-updated: 2026-10-08T17:04:21Z
+updated: 2026-10-25T19:20:02Z
 ---
 
 # Xiao (2024): Greatest common divisors for polynomials in almost units and applications to linear recurrence sequences
@@ -111,6 +111,21 @@ v3 copy read; the journal version was not compared.
 Read status: claims checked for the results above, read clause by clause on
 the page images of the arXiv v3 print; their proofs were followed in outline
 only. Nothing here is independently reviewed.
+
+**The Corvaja–Zannier input.** Lemma 5.2 (p. 33) restates Theorem 1 of
+[[corvaja_zannier_2005_ens/_index|Corvaja–Zannier (2005), Ann. ENS]] with
+its near-S-unit hypothesis
+$h_{\bar S,0}(x_{ni})+h_{\bar S,0}(x_{ni}^{-1})=o(h(x_{ni}))$. The proof of
+Theorem 5.5 (pp. 36–37) applies it at the complex absolute value to
+$\mathbf x_n=(w_n\gamma_1^{w_n},\gamma_1^{w_n},\ldots,\gamma_r^{w_n})$,
+whose first coordinate is not an $S$-unit: the first two coordinates share
+the growing $S$-unit factor $\gamma_1^{w_n}$ and differ by the integer
+$w_n$, and the proof checks the hypothesis through
+$h(w_n)+h(w_n^{-1})=o(h(w_n\gamma_1^{w_n}))$. Theorem 1 as printed fails
+for near-S-unit points with a growing common factor, as the Corvaja–Zannier
+card records, so this application may be affected, and with it Theorem 5.6
+(p. 37) and Theorem 6.1 (p. 38), which rest on Theorem 5.5. This has not
+been assessed. The results of Sections 3 and 4 do not use Lemma 5.2.
 
 ## Overview
 

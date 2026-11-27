@@ -1,0 +1,17 @@
+L335 independent leg 1 (full); subject: wiki/theory/g2_divergence/div/L335_circle_pinning_run_count_law/{_index.md (statement field), _proof.md, evidence/main.py} as frozen at 2026-11-11T00:28:46Z; examined 2026-11-11 (UTC)
+  [ok] A. circle lemma (a)(i)-(iv) exact, j = 2..200
+  [ok] B1. seam chain = gamma chain shifted by one, j = 2..40
+  [ok] B2. |S_m| <= m+1 and p_j(m) <= m+1, j = 2..40, m <= 60
+  [ok] B3. letter constant on every open arc (exact forward intervals)
+  [ok] B4. cut point itinerary = its right arc's itinerary
+  [ok] B5. adjacent arcs differ (the cut set is exactly S_M)
+  [ok] C1. sharpness datum: p_j(m) = m+1 on 3<=j<=16, m<=20 and at m = L*(j)-1, j = 2..16
+  [ok] C2. j = 2: chain dies at 19/3 in [25/4, 13/2); p_2(m) = 3 for 2 <= m <= 60
+  [ok] D. hand-derived j = 3, m = 3 cut set and itineraries
+  datum: first m with p_j(m) < m+1 (none = equality through m = 60):
+    j=2:3  j=3:51  j=4:none  j=5:47  j=6:none  j=7:none  j=8:none  j=9:none
+    j=10:none  j=11:none  j=12:none  j=13:none  j=14:none  j=15:none  j=16:none  j=17:none
+    j=18:none  j=19:none  j=20:none  j=21:none  j=22:none  j=23:none  j=24:none  j=25:none
+    j=26:none  j=27:none  j=28:none  j=29:none  j=30:none  j=31:none  j=32:none  j=33:none
+    j=34:none  j=35:none  j=36:none  j=37:none  j=38:none  j=39:none  j=40:none
+ALL CHECKS PASS

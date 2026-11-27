@@ -1,0 +1,46 @@
+{
+  "authors": [
+    "M\\'elodie Andrieu",
+    "Shalom Eliahou",
+    "L\\'eo Vivion"
+  ],
+  "category": "math.NT",
+  "date": "2026-04-07",
+  "fetched": "2026-10-26",
+  "html": {
+    "bytes": 1248172,
+    "files": 17,
+    "sha256": "ed5c997bb405bc9fd9e66e5b7e8147b46ef883a81064d2b8b5afb7e2c2bb760d",
+    "skipped": [],
+    "url": "https://arxiv.org/html/2510.11723v2"
+  },
+  "id": "2510.11723",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "pdf": {
+    "bytes": 1239603,
+    "previous": [
+      {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "version": null
+      }
+    ],
+    "sha256": "ef5a2ca8e1fa5c21bbf51a7122cc4331b6aa1e587cdffd6cd845d8f7f2cf99bf",
+    "url": "https://arxiv.org/pdf/2510.11723v2"
+  },
+  "schema": 1,
+  "stamp": null,
+  "tex": {
+    "archive": {
+      "bytes": 511363,
+      "name": "arXiv-2510.11723v2.tar.gz",
+      "sha256": "fb85446b157064b687a771ee310fa60282ea85b2f79229792de545aee0b9667f"
+    },
+    "bytes": 633619,
+    "files": 20,
+    "sha256": "a4b7d733663490b5c9299270a31a71891368f4bf770bfbe47c8328e22da847f8",
+    "url": "https://arxiv.org/src/2510.11723v2"
+  },
+  "title": "A Normality Conjecture on Rational Base Number Systems",
+  "version": 2
+}

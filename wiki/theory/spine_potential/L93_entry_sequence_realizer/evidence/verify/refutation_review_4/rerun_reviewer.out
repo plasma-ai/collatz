@@ -1,0 +1,10 @@
+  [ok] reviewer independent_check.py: exit 0 (ALL CHECKS PASS (34 checks))
+  [ok] reviewer independent_check.py: output equals the filed .out byte for byte
+  [ok] reviewer negative_controls.py: exit 0 (ALL CONTROLS CAUGHT (4 controls))
+  [ok] reviewer negative_controls.py: output equals the filed .out byte for byte
+  [ok] reviewer author_mutation_probe.py: exit 0 (ALL PROBES AS EXPECTED)
+  [ok] reviewer author_mutation_probe.py: output equals the filed .out byte for byte
+  [ok] author main.py --quick: exit 0, ALL CHECKS PASS (19 checks)
+  [ok] author main.py default: exit 0, ALL CHECKS PASS (19 checks)
+  [ok] author main.py python -O: exit 0, ALL CHECKS PASS (19 checks)
+ALL RERUNS AS FILED

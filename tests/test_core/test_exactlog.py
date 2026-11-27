@@ -6,12 +6,14 @@ import fractions
 
 import pytest
 
+import tools.core.exactlog
 from tools.core.exactlog import log2_enclosure, sign_log2_form
 
 __all__ = [
     'test_sign_log2_form_decides_convergents_exactly',
     'test_log2_enclosure_bounds_the_true_value_at_width',
     'test_log2_enclosure_nests_as_precision_grows',
+    'test_log2_enclosure_stays_certified_when_digits_straddle',
     'test_exactlog_rejects_bad_input',
 ]
 
@@ -34,6 +36,10 @@ __all__ = [
         # a negative b flips the comparison
         (19, -12, -1),
         (8, -5, 1),
+        # thresholds -a/b at most 0, where log2(3) always exceeds them
+        (0, 1, 1),
+        (1, 1, 1),
+        (-1, -1, -1),
     ],
     ids=[
         'conv_2_1',
@@ -48,6 +54,9 @@ __all__ = [
         'positive_a',
         'flip_neg',
         'flip_pos',
+        'zero_threshold',
+        'negative_threshold',
+        'negative_threshold_flip',
     ],
 )
 def test_sign_log2_form_decides_convergents_exactly(
@@ -103,6 +112,27 @@ def test_log2_enclosure_nests_as_precision_grows() -> None:
     outer_lo, outer_hi = log2_enclosure(3, 16)
     inner_lo, inner_hi = log2_enclosure(3, 512)
     assert outer_lo <= inner_lo < inner_hi <= outer_hi
+
+
+def test_log2_enclosure_stays_certified_when_digits_straddle(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Test that enclosures stay certified when digit extraction straddles.
+
+    A ladder starting at one guard bit makes extraction intervals straddle
+    digit boundaries often, so the escalation path must run and every
+    enclosure must still contain the true value.
+    """
+    # start the ladder low enough that straddles occur
+    monkeypatch.setattr(
+        tools.core.exactlog, '_GUARD_LADDER', (1, 2, 4, 8, 16, 32, 64, 128)
+    )
+    for n in range(2, 34):
+        for precision in (10, 12):
+            lo, hi = log2_enclosure(n, precision)
+            # verify containment with exact integer power comparisons
+            assert 2**lo.numerator <= n**lo.denominator, (n, precision, lo)
+            assert n**hi.denominator <= 2**hi.numerator, (n, precision, hi)
 
 
 def test_exactlog_rejects_bad_input() -> None:

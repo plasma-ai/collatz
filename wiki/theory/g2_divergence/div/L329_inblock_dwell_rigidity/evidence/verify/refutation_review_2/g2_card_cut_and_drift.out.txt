@@ -1,0 +1,55 @@
+  [ok] statement field at the pinned revision == the excerpt's statement field
+     front-matter keys: ['name', 'desc', 'tags', 'sources', 'id', 'statement', 'status', 'tier', 'depends_on', 'created', 'updated']
+     depends_on: []
+     body headings: ['# theory/g2_divergence/div/L329_inblock_dwell_rigidity', '## Roadmap', '## Research']
+  [ok] no bold Conventions/Scope paragraph label in the card body
+  [ok] the scope paragraph that traveled opens 'What this claim does NOT assert.'
+     claim ids cited in the frozen L329 files (other than L329): ['L320', 'L325']
+  [ok] cited rows are exactly those the assignment lists (L320, L325)
+     declared depends_on ids: []
+     <default branch> statement field == frozen: False
+     statement field diff, frozen -> <default branch>:
+       --- 
+       +++ 
+       @@ -51,8 +51,5 @@
+       -  realizer sets (greedy region-forced induction; the letter sequence is
+       -  the width-1 log2-corridor coding of the circle map
+       -  t -> t + (log2 3 - 1) + log2(1 + 2^{-(j+t)}/3) mod 1, t = log2 x - j:
+       -  a rotation by log2(3) - 1 perturbed at each step by a positive
+       -  correction of at most log2(1 + 2^{-j}/3), so not an exact rotation
+       -  coding), so NO absolute dwell cap holds at word level -- bounded-dwell
+       -  results must come from integer realizability, which is exactly what
+       -  (c) prices. GUARD (carried on the claim): sub-L3
+       +  realizer sets (greedy region-forced induction; the letter sequence
+       +  is the width-1 log2-corridor coding of rotation by log2(3) - 1),
+       +  so NO absolute dwell cap holds at word level -- bounded-dwell
+       +  results must come from integer realizability, which is exactly
+       +  what (c) prices. GUARD (carried on the claim): sub-L3
+     _proof.md diff, frozen -> <default branch>:
+       --- 
+       +++ 
+       @@ -13 +13 @@
+       -updated: 2026-11-11T00:25:16Z
+       +updated: 2026-10-31T21:28:12Z
+       @@ -220,9 +220,6 @@
+       -with a nonempty realizer interval. In log2 coordinates t = log2 x - j,
+       -since (3x+1)/2^v = (3x/2^v)(1 + 1/(3x)), both maps are
+       -t -> t + (log2 3 - 1) + log2(1 + 1/(3x)), wrapping by -1 on the high
+       -region; since x >= 2^j, the correction satisfies
+       -0 < log2(1 + 1/(3x)) <= log2(1 + 2^{-j}/3). The letter sequence is the
+       -width-1 corridor coding of this perturbed rotation. (Explanation, not
+       -a step of the proof: the underlying rotation by log2 3 - 1 is
+       -irrational, which is the structural reason no finite obstruction
+       -appears.) Hence NO absolute dwell cap holds at word level; any
+       +with a nonempty realizer interval. In log2 coordinates
+       +t = log2 x - j both maps are t -> t + (log2 3 - 1) + o(1)
+       +corrections wrapping at the block edge: the letter sequence is the
+       +width-1 corridor coding of the circle rotation by log2 3 - 1
+       +(irrational), which is the structural reason no finite obstruction
+       +appears. Hence NO absolute dwell cap holds at word level; any
+     <default branch> wiki/theory/g2_divergence/div/L329_inblock_dwell_rigidity/_proof.md == frozen: False
+     <default branch> wiki/theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/main.py == frozen: True
+     <default branch> tools/core/harness.py == frozen: True
+     <default branch> tools/core/maps.py == frozen: True
+     <default branch> tools/core/dyadic.py == frozen: True
+ALL CHECKS PASS

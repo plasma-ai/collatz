@@ -7,11 +7,12 @@ desc: |
   argument, none a disproof) with its legs and six planted controls, and
   the separate grader's grade (PASS, tier 1 for L329 as frozen, with
   filing conditions) with its spot-check, both by fresh-context sessions
-  identified by role and model; the record of L329's tier-1 standing.
+  identified by role and model; tier 1 for that text, not for the
+  statement the card carries.
 tags: []
 sources: []
 created: 2026-09-18T11:30:00Z
-updated: 2026-10-03T01:52:11Z
+updated: 2026-11-11T02:55:00Z
 ---
 
 # theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review
@@ -192,6 +193,12 @@ not required, repairs (Findings 2, 3, 5 and 6) are not applied; each would be
 a further edit to a reviewed byte, to be disclosed on the card if made. This
 filing also changes the card's `tier:` line, its Standing paragraph and its
 Roadmap, and `evidence/verify/_index.md`, and adds this folder.
+The statement field and `_proof.md` the card carries are those frozen at
+2026-11-11T00:27:37Z, whose clause (f) states the coding of the perturbed
+circle map: a new frozen subject this record does not warrant, reviewed at
+`refutation_review_2/` beside this folder, whose grade is the acceptance the
+card's tier cites; the card's Standing says where its text differs from that
+record's subject.
 
 **Legs.** `legs.py` is the reviewer's independent check, filed unchanged
 (standard library only; exact integers and Fractions in every verdict): Leg

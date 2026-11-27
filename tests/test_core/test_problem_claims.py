@@ -14,6 +14,7 @@ from .._helpers import write_page
 __all__ = [
     'test_a_problem_with_consistent_claims_passes',
     'test_each_schema_defect_is_one_finding',
+    'test_an_unreadable_frontmatter_is_a_finding',
     'test_the_standing_is_derived_from_the_full_claims',
     'test_named_parts_settle_the_problem_together',
     'test_one_sided_results_settle_only_as_a_pair',
@@ -371,6 +372,26 @@ def test_each_schema_defect_is_one_finding(
     own = [finding for finding in findings if finding.startswith(prefix)]
     assert len(own) == 1, findings
     assert message in own[0]
+
+
+@pytest.mark.parametrize(('page', 'key'), [('problem', 'status'), ('claim', 'scope')])
+def test_an_unreadable_frontmatter_is_a_finding(
+    tmp_path: pathlib.Path, page: str, key: str
+) -> None:
+    """A problem or claim page whose frontmatter does not read is one finding naming it."""
+    if page == 'problem':
+        written = _problem(
+            tmp_path,
+            status='open',
+            claim='none',
+            extra=('status: open',),
+        )
+    else:
+        _problem(tmp_path, status='open', claim='none')
+        written = _claim(tmp_path, frontmatter=(*_CLAIM, 'scope: full'))
+    findings, _ = lint_problem_claims(tmp_path)
+    relative = written.relative_to(tmp_path).as_posix()
+    assert findings == [f"{relative}: duplicate YAML key '{key}'"]
 
 
 @pytest.mark.parametrize(

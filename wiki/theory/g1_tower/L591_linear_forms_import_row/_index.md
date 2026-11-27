@@ -355,7 +355,7 @@ status: proved
 tier: 0
 depends_on: [L381, L328]
 created: 2026-07-30T02:40:00Z
-updated: 2026-10-07T22:49:57Z
+updated: 2026-11-26T21:53:56Z
 ---
 
 # theory/g1_tower/L591_linear_forms_import_row
@@ -442,7 +442,8 @@ report, grade or verification record of either pass is retained in this
 repository, so they confer no tier. The frontmatter carries the
 statement's real consumption: L381's pair ledger,
 consumed in degenerate-ledger item 3, and L328's `u = 1` slice, cited in
-degenerate-ledger item 1. No novelty assertion is made. The carry `c'` of the
+degenerate-ledger item 1. This page makes no claim of priority. The carry `c'`
+of the
 statement's closing sentence is Mersenne only on a single hop: L381's carry
 ledger (`_proof.md`, Lemma D2(iv)) makes it a sum of 3-power-times-2-power
 terms.

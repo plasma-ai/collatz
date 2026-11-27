@@ -1,0 +1,1348 @@
+[
+  {
+    "q": 3,
+    "c": 1,
+    "A": 1024,
+    "cell_weights": [
+      {
+        "residue": 0,
+        "height": 4,
+        "weight": 10699755
+      },
+      {
+        "residue": 4,
+        "height": 4,
+        "weight": 8303010
+      },
+      {
+        "residue": 5,
+        "height": 5,
+        "weight": 10699755
+      },
+      {
+        "residue": 2,
+        "height": 5,
+        "weight": 10232258
+      },
+      {
+        "residue": 0,
+        "height": 5,
+        "weight": 15394478
+      },
+      {
+        "residue": 1,
+        "height": 5,
+        "weight": 15394478
+      },
+      {
+        "residue": 8,
+        "height": 5,
+        "weight": 12912135
+      },
+      {
+        "residue": 8,
+        "height": 6,
+        "weight": 16777216
+      },
+      {
+        "residue": 1,
+        "height": 6,
+        "weight": 16777216
+      },
+      {
+        "residue": 2,
+        "height": 6,
+        "weight": 16777216
+      },
+      {
+        "residue": 4,
+        "height": 6,
+        "weight": 15578843
+      },
+      {
+        "residue": 5,
+        "height": 6,
+        "weight": 16777216
+      },
+      {
+        "residue": 7,
+        "height": 6,
+        "weight": 16777216
+      },
+      {
+        "residue": 0,
+        "height": 6,
+        "weight": 16777216
+      },
+      {
+        "residue": 3,
+        "height": 6,
+        "weight": 730876
+      },
+      {
+        "residue": 3,
+        "height": 7,
+        "weight": 16777216
+      },
+      {
+        "residue": 2,
+        "height": 7,
+        "weight": 16777216
+      },
+      {
+        "residue": 7,
+        "height": 7,
+        "weight": 16777216
+      },
+      {
+        "residue": 8,
+        "height": 7,
+        "weight": 16777216
+      },
+      {
+        "residue": 1,
+        "height": 7,
+        "weight": 16777216
+      },
+      {
+        "residue": 6,
+        "height": 7,
+        "weight": 1
+      },
+      {
+        "residue": 4,
+        "height": 7,
+        "weight": 16777216
+      },
+      {
+        "residue": 5,
+        "height": 7,
+        "weight": 10232258
+      },
+      {
+        "residue": 0,
+        "height": 7,
+        "weight": 14380471
+      }
+    ],
+    "dipped_energy": 57369,
+    "diagonal_square_payoff": 8275,
+    "M": 15,
+    "identical_columns": 15
+  },
+  {
+    "q": 3,
+    "c": 1,
+    "A": 4096,
+    "cell_weights": [
+      {
+        "residue": 0,
+        "height": 4,
+        "weight": 11374092
+      },
+      {
+        "residue": 4,
+        "height": 4,
+        "weight": 10324441
+      },
+      {
+        "residue": 5,
+        "height": 5,
+        "weight": 8525849
+      },
+      {
+        "residue": 2,
+        "height": 5,
+        "weight": 7863088
+      },
+      {
+        "residue": 0,
+        "height": 5,
+        "weight": 10220189
+      },
+      {
+        "residue": 1,
+        "height": 5,
+        "weight": 10220189
+      },
+      {
+        "residue": 8,
+        "height": 5,
+        "weight": 9022623
+      },
+      {
+        "residue": 8,
+        "height": 6,
+        "weight": 8525849
+      },
+      {
+        "residue": 1,
+        "height": 6,
+        "weight": 12374220
+      },
+      {
+        "residue": 2,
+        "height": 6,
+        "weight": 11374092
+      },
+      {
+        "residue": 4,
+        "height": 6,
+        "weight": 10324441
+      },
+      {
+        "residue": 5,
+        "height": 6,
+        "weight": 10324441
+      },
+      {
+        "residue": 7,
+        "height": 6,
+        "weight": 13094412
+      },
+      {
+        "residue": 0,
+        "height": 6,
+        "weight": 9172435
+      },
+      {
+        "residue": 3,
+        "height": 6,
+        "weight": 3682804
+      },
+      {
+        "residue": 3,
+        "height": 7,
+        "weight": 13912813
+      },
+      {
+        "residue": 2,
+        "height": 7,
+        "weight": 12374220
+      },
+      {
+        "residue": 7,
+        "height": 7,
+        "weight": 11374092
+      },
+      {
+        "residue": 8,
+        "height": 7,
+        "weight": 9022623
+      },
+      {
+        "residue": 1,
+        "height": 7,
+        "weight": 16777216
+      },
+      {
+        "residue": 6,
+        "height": 7,
+        "weight": 16777216
+      },
+      {
+        "residue": 4,
+        "height": 7,
+        "weight": 13421773
+      },
+      {
+        "residue": 5,
+        "height": 7,
+        "weight": 13421773
+      },
+      {
+        "residue": 0,
+        "height": 7,
+        "weight": 15140414
+      },
+      {
+        "residue": 5,
+        "height": 8,
+        "weight": 16777216
+      },
+      {
+        "residue": 6,
+        "height": 8,
+        "weight": 16777216
+      },
+      {
+        "residue": 7,
+        "height": 8,
+        "weight": 16777216
+      },
+      {
+        "residue": 2,
+        "height": 8,
+        "weight": 16777216
+      },
+      {
+        "residue": 4,
+        "height": 8,
+        "weight": 16777216
+      },
+      {
+        "residue": 3,
+        "height": 8,
+        "weight": 16777216
+      },
+      {
+        "residue": 0,
+        "height": 8,
+        "weight": 16777216
+      },
+      {
+        "residue": 8,
+        "height": 8,
+        "weight": 16777216
+      },
+      {
+        "residue": 1,
+        "height": 8,
+        "weight": 16777216
+      }
+    ],
+    "dipped_energy": 183189,
+    "diagonal_square_payoff": 10785,
+    "M": 42,
+    "identical_columns": 42
+  },
+  {
+    "q": 3,
+    "c": -1,
+    "A": 1024,
+    "cell_weights": [
+      {
+        "residue": 3,
+        "height": 7,
+        "weight": 16777216
+      },
+      {
+        "residue": 0,
+        "height": 7,
+        "weight": 16777216
+      },
+      {
+        "residue": 8,
+        "height": 7,
+        "weight": 16777216
+      }
+    ],
+    "dipped_energy": 211,
+    "diagonal_square_payoff": 211,
+    "M": 1,
+    "identical_columns": 1
+  },
+  {
+    "q": 3,
+    "c": -1,
+    "A": 4096,
+    "cell_weights": [
+      {
+        "residue": 0,
+        "height": 7,
+        "weight": 11983726
+      },
+      {
+        "residue": 4,
+        "height": 7,
+        "weight": 7190235
+      },
+      {
+        "residue": 5,
+        "height": 8,
+        "weight": 16777216
+      },
+      {
+        "residue": 8,
+        "height": 8,
+        "weight": 16777216
+      },
+      {
+        "residue": 0,
+        "height": 8,
+        "weight": 16777216
+      },
+      {
+        "residue": 6,
+        "height": 8,
+        "weight": 1
+      },
+      {
+        "residue": 1,
+        "height": 8,
+        "weight": 16777216
+      },
+      {
+        "residue": 2,
+        "height": 8,
+        "weight": 16777216
+      },
+      {
+        "residue": 7,
+        "height": 8,
+        "weight": 16777216
+      },
+      {
+        "residue": 3,
+        "height": 8,
+        "weight": 2396745
+      },
+      {
+        "residue": 4,
+        "height": 8,
+        "weight": 1
+      }
+    ],
+    "dipped_energy": 26350,
+    "diagonal_square_payoff": 10440,
+    "M": 8,
+    "identical_columns": 8
+  },
+  {
+    "q": 5,
+    "c": 1,
+    "A": 1024,
+    "cell_weights": [
+      {
+        "residue": 7,
+        "height": 2,
+        "weight": 7270127
+      },
+      {
+        "residue": 9,
+        "height": 3,
+        "weight": 5126372
+      },
+      {
+        "residue": 11,
+        "height": 3,
+        "weight": 12862532
+      },
+      {
+        "residue": 14,
+        "height": 3,
+        "weight": 7270127
+      },
+      {
+        "residue": 18,
+        "height": 4,
+        "weight": 6231537
+      },
+      {
+        "residue": 21,
+        "height": 4,
+        "weight": 1411417
+      },
+      {
+        "residue": 22,
+        "height": 4,
+        "weight": 9586981
+      },
+      {
+        "residue": 23,
+        "height": 4,
+        "weight": 4394033
+      },
+      {
+        "residue": 0,
+        "height": 4,
+        "weight": 1759278
+      },
+      {
+        "residue": 3,
+        "height": 4,
+        "weight": 11025028
+      },
+      {
+        "residue": 4,
+        "height": 4,
+        "weight": 1997288
+      },
+      {
+        "residue": 6,
+        "height": 4,
+        "weight": 2007274
+      },
+      {
+        "residue": 10,
+        "height": 5,
+        "weight": 11983726
+      },
+      {
+        "residue": 11,
+        "height": 5,
+        "weight": 7270127
+      },
+      {
+        "residue": 12,
+        "height": 5,
+        "weight": 2007274
+      },
+      {
+        "residue": 14,
+        "height": 5,
+        "weight": 1464678
+      },
+      {
+        "residue": 16,
+        "height": 5,
+        "weight": 2948377
+      },
+      {
+        "residue": 17,
+        "height": 5,
+        "weight": 1411417
+      },
+      {
+        "residue": 19,
+        "height": 5,
+        "weight": 13981013
+      },
+      {
+        "residue": 20,
+        "height": 5,
+        "weight": 1198373
+      },
+      {
+        "residue": 21,
+        "height": 5,
+        "weight": 5126372
+      },
+      {
+        "residue": 22,
+        "height": 5,
+        "weight": 306584
+      },
+      {
+        "residue": 24,
+        "height": 5,
+        "weight": 5126372
+      },
+      {
+        "residue": 0,
+        "height": 5,
+        "weight": 3034213
+      },
+      {
+        "residue": 3,
+        "height": 5,
+        "weight": 705708
+      },
+      {
+        "residue": 5,
+        "height": 5,
+        "weight": 119227
+      },
+      {
+        "residue": 6,
+        "height": 5,
+        "weight": 12862532
+      },
+      {
+        "residue": 7,
+        "height": 5,
+        "weight": 16777216
+      },
+      {
+        "residue": 8,
+        "height": 5,
+        "weight": 1997288
+      },
+      {
+        "residue": 9,
+        "height": 5,
+        "weight": 204389
+      },
+      {
+        "residue": 13,
+        "height": 5,
+        "weight": 3798175
+      },
+      {
+        "residue": 17,
+        "height": 6,
+        "weight": 12862532
+      },
+      {
+        "residue": 19,
+        "height": 6,
+        "weight": 715362
+      },
+      {
+        "residue": 20,
+        "height": 6,
+        "weight": 16777216
+      },
+      {
+        "residue": 21,
+        "height": 6,
+        "weight": 221366
+      },
+      {
+        "residue": 22,
+        "height": 6,
+        "weight": 7270127
+      },
+      {
+        "residue": 23,
+        "height": 6,
+        "weight": 5126372
+      },
+      {
+        "residue": 24,
+        "height": 6,
+        "weight": 3798175
+      },
+      {
+        "residue": 0,
+        "height": 6,
+        "weight": 3576809
+      },
+      {
+        "residue": 2,
+        "height": 6,
+        "weight": 1997288
+      },
+      {
+        "residue": 3,
+        "height": 6,
+        "weight": 3861423
+      },
+      {
+        "residue": 4,
+        "height": 6,
+        "weight": 3092467
+      },
+      {
+        "residue": 6,
+        "height": 6,
+        "weight": 4939958
+      },
+      {
+        "residue": 7,
+        "height": 6,
+        "weight": 4442855
+      },
+      {
+        "residue": 9,
+        "height": 6,
+        "weight": 2396745
+      },
+      {
+        "residue": 10,
+        "height": 6,
+        "weight": 119227
+      },
+      {
+        "residue": 12,
+        "height": 6,
+        "weight": 16777216
+      },
+      {
+        "residue": 13,
+        "height": 6,
+        "weight": 7190235
+      },
+      {
+        "residue": 14,
+        "height": 6,
+        "weight": 11983726
+      },
+      {
+        "residue": 15,
+        "height": 6,
+        "weight": 16777216
+      },
+      {
+        "residue": 16,
+        "height": 6,
+        "weight": 16777216
+      },
+      {
+        "residue": 18,
+        "height": 6,
+        "weight": 715362
+      },
+      {
+        "residue": 1,
+        "height": 6,
+        "weight": 3576809
+      },
+      {
+        "residue": 5,
+        "height": 6,
+        "weight": 1
+      },
+      {
+        "residue": 11,
+        "height": 6,
+        "weight": 618868
+      },
+      {
+        "residue": 4,
+        "height": 7,
+        "weight": 16777216
+      },
+      {
+        "residue": 6,
+        "height": 7,
+        "weight": 3798175
+      },
+      {
+        "residue": 8,
+        "height": 7,
+        "weight": 4939958
+      },
+      {
+        "residue": 9,
+        "height": 7,
+        "weight": 4442855
+      },
+      {
+        "residue": 10,
+        "height": 7,
+        "weight": 2396745
+      },
+      {
+        "residue": 12,
+        "height": 7,
+        "weight": 285327
+      },
+      {
+        "residue": 13,
+        "height": 7,
+        "weight": 119227
+      },
+      {
+        "residue": 14,
+        "height": 7,
+        "weight": 3490973
+      },
+      {
+        "residue": 15,
+        "height": 7,
+        "weight": 16777216
+      },
+      {
+        "residue": 16,
+        "height": 7,
+        "weight": 12774
+      },
+      {
+        "residue": 17,
+        "height": 7,
+        "weight": 462550
+      },
+      {
+        "residue": 18,
+        "height": 7,
+        "weight": 16777216
+      },
+      {
+        "residue": 19,
+        "height": 7,
+        "weight": 16777216
+      },
+      {
+        "residue": 20,
+        "height": 7,
+        "weight": 66079
+      },
+      {
+        "residue": 21,
+        "height": 7,
+        "weight": 13981013
+      },
+      {
+        "residue": 22,
+        "height": 7,
+        "weight": 16777216
+      },
+      {
+        "residue": 23,
+        "height": 7,
+        "weight": 715362
+      },
+      {
+        "residue": 0,
+        "height": 7,
+        "weight": 306584
+      },
+      {
+        "residue": 1,
+        "height": 7,
+        "weight": 16777216
+      },
+      {
+        "residue": 3,
+        "height": 7,
+        "weight": 1549562
+      },
+      {
+        "residue": 7,
+        "height": 7,
+        "weight": 1
+      },
+      {
+        "residue": 11,
+        "height": 7,
+        "weight": 2296881
+      },
+      {
+        "residue": 24,
+        "height": 7,
+        "weight": 841103
+      },
+      {
+        "residue": 2,
+        "height": 7,
+        "weight": 1198373
+      },
+      {
+        "residue": 5,
+        "height": 7,
+        "weight": 1198373
+      }
+    ],
+    "dipped_energy": 10217,
+    "diagonal_square_payoff": 4385,
+    "M": 8,
+    "identical_columns": 8
+  },
+  {
+    "q": 5,
+    "c": 1,
+    "A": 4096,
+    "cell_weights": [
+      {
+        "residue": 7,
+        "height": 2,
+        "weight": 6213987
+      },
+      {
+        "residue": 9,
+        "height": 3,
+        "weight": 5413802
+      },
+      {
+        "residue": 11,
+        "height": 3,
+        "weight": 12527633
+      },
+      {
+        "residue": 14,
+        "height": 3,
+        "weight": 5532318
+      },
+      {
+        "residue": 18,
+        "height": 4,
+        "weight": 5672119
+      },
+      {
+        "residue": 21,
+        "height": 4,
+        "weight": 2948263
+      },
+      {
+        "residue": 22,
+        "height": 4,
+        "weight": 9098562
+      },
+      {
+        "residue": 23,
+        "height": 4,
+        "weight": 4679366
+      },
+      {
+        "residue": 0,
+        "height": 4,
+        "weight": 10898520
+      },
+      {
+        "residue": 3,
+        "height": 4,
+        "weight": 7663590
+      },
+      {
+        "residue": 4,
+        "height": 4,
+        "weight": 3164125
+      },
+      {
+        "residue": 6,
+        "height": 4,
+        "weight": 5518963
+      },
+      {
+        "residue": 10,
+        "height": 5,
+        "weight": 13569868
+      },
+      {
+        "residue": 11,
+        "height": 5,
+        "weight": 6213987
+      },
+      {
+        "residue": 12,
+        "height": 5,
+        "weight": 8960107
+      },
+      {
+        "residue": 14,
+        "height": 5,
+        "weight": 5561405
+      },
+      {
+        "residue": 16,
+        "height": 5,
+        "weight": 5402660
+      },
+      {
+        "residue": 17,
+        "height": 5,
+        "weight": 3645026
+      },
+      {
+        "residue": 19,
+        "height": 5,
+        "weight": 13595462
+      },
+      {
+        "residue": 20,
+        "height": 5,
+        "weight": 4843618
+      },
+      {
+        "residue": 21,
+        "height": 5,
+        "weight": 5413802
+      },
+      {
+        "residue": 22,
+        "height": 5,
+        "weight": 5273698
+      },
+      {
+        "residue": 24,
+        "height": 5,
+        "weight": 5432817
+      },
+      {
+        "residue": 0,
+        "height": 5,
+        "weight": 15143084
+      },
+      {
+        "residue": 3,
+        "height": 5,
+        "weight": 3053934
+      },
+      {
+        "residue": 5,
+        "height": 5,
+        "weight": 3883805
+      },
+      {
+        "residue": 6,
+        "height": 5,
+        "weight": 12527633
+      },
+      {
+        "residue": 7,
+        "height": 5,
+        "weight": 15006237
+      },
+      {
+        "residue": 8,
+        "height": 5,
+        "weight": 3883805
+      },
+      {
+        "residue": 9,
+        "height": 5,
+        "weight": 4036961
+      },
+      {
+        "residue": 13,
+        "height": 5,
+        "weight": 15382426
+      },
+      {
+        "residue": 17,
+        "height": 6,
+        "weight": 5672119
+      },
+      {
+        "residue": 19,
+        "height": 6,
+        "weight": 4036961
+      },
+      {
+        "residue": 20,
+        "height": 6,
+        "weight": 8714043
+      },
+      {
+        "residue": 21,
+        "height": 6,
+        "weight": 2691307
+      },
+      {
+        "residue": 22,
+        "height": 6,
+        "weight": 5532318
+      },
+      {
+        "residue": 23,
+        "height": 6,
+        "weight": 4947715
+      },
+      {
+        "residue": 24,
+        "height": 6,
+        "weight": 8666442
+      },
+      {
+        "residue": 0,
+        "height": 6,
+        "weight": 10036664
+      },
+      {
+        "residue": 2,
+        "height": 6,
+        "weight": 4959999
+      },
+      {
+        "residue": 3,
+        "height": 6,
+        "weight": 5076302
+      },
+      {
+        "residue": 4,
+        "height": 6,
+        "weight": 10012096
+      },
+      {
+        "residue": 6,
+        "height": 6,
+        "weight": 4959999
+      },
+      {
+        "residue": 7,
+        "height": 6,
+        "weight": 6305653
+      },
+      {
+        "residue": 9,
+        "height": 6,
+        "weight": 3896089
+      },
+      {
+        "residue": 10,
+        "height": 6,
+        "weight": 3883805
+      },
+      {
+        "residue": 12,
+        "height": 6,
+        "weight": 9098562
+      },
+      {
+        "residue": 13,
+        "height": 6,
+        "weight": 10188284
+      },
+      {
+        "residue": 14,
+        "height": 6,
+        "weight": 9918824
+      },
+      {
+        "residue": 15,
+        "height": 6,
+        "weight": 9098562
+      },
+      {
+        "residue": 16,
+        "height": 6,
+        "weight": 9918824
+      },
+      {
+        "residue": 18,
+        "height": 6,
+        "weight": 4036961
+      },
+      {
+        "residue": 1,
+        "height": 6,
+        "weight": 10898520
+      },
+      {
+        "residue": 5,
+        "height": 6,
+        "weight": 2550435
+      },
+      {
+        "residue": 11,
+        "height": 6,
+        "weight": 4959999
+      },
+      {
+        "residue": 4,
+        "height": 7,
+        "weight": 13569868
+      },
+      {
+        "residue": 6,
+        "height": 7,
+        "weight": 5518963
+      },
+      {
+        "residue": 8,
+        "height": 7,
+        "weight": 10012096
+      },
+      {
+        "residue": 9,
+        "height": 7,
+        "weight": 6213987
+      },
+      {
+        "residue": 10,
+        "height": 7,
+        "weight": 13595462
+      },
+      {
+        "residue": 12,
+        "height": 7,
+        "weight": 7369563
+      },
+      {
+        "residue": 13,
+        "height": 7,
+        "weight": 5382614
+      },
+      {
+        "residue": 14,
+        "height": 7,
+        "weight": 8856088
+      },
+      {
+        "residue": 15,
+        "height": 7,
+        "weight": 12246756
+      },
+      {
+        "residue": 16,
+        "height": 7,
+        "weight": 9548367
+      },
+      {
+        "residue": 17,
+        "height": 7,
+        "weight": 4036961
+      },
+      {
+        "residue": 18,
+        "height": 7,
+        "weight": 12246756
+      },
+      {
+        "residue": 19,
+        "height": 7,
+        "weight": 7663590
+      },
+      {
+        "residue": 20,
+        "height": 7,
+        "weight": 6421924
+      },
+      {
+        "residue": 21,
+        "height": 7,
+        "weight": 7651306
+      },
+      {
+        "residue": 22,
+        "height": 7,
+        "weight": 7663590
+      },
+      {
+        "residue": 23,
+        "height": 7,
+        "weight": 9871224
+      },
+      {
+        "residue": 24,
+        "height": 7,
+        "weight": 13595462
+      },
+      {
+        "residue": 0,
+        "height": 7,
+        "weight": 15274153
+      },
+      {
+        "residue": 1,
+        "height": 7,
+        "weight": 13569868
+      },
+      {
+        "residue": 3,
+        "height": 7,
+        "weight": 14886855
+      },
+      {
+        "residue": 7,
+        "height": 7,
+        "weight": 13661757
+      },
+      {
+        "residue": 11,
+        "height": 7,
+        "weight": 15419278
+      },
+      {
+        "residue": 2,
+        "height": 7,
+        "weight": 15143084
+      },
+      {
+        "residue": 5,
+        "height": 7,
+        "weight": 15274153
+      },
+      {
+        "residue": 8,
+        "height": 8,
+        "weight": 15020869
+      },
+      {
+        "residue": 9,
+        "height": 8,
+        "weight": 8702932
+      },
+      {
+        "residue": 11,
+        "height": 8,
+        "weight": 15020869
+      },
+      {
+        "residue": 12,
+        "height": 8,
+        "weight": 16777216
+      },
+      {
+        "residue": 13,
+        "height": 8,
+        "weight": 15020869
+      },
+      {
+        "residue": 15,
+        "height": 8,
+        "weight": 7767578
+      },
+      {
+        "residue": 16,
+        "height": 8,
+        "weight": 16777216
+      },
+      {
+        "residue": 17,
+        "height": 8,
+        "weight": 16624060
+      },
+      {
+        "residue": 18,
+        "height": 8,
+        "weight": 15020869
+      },
+      {
+        "residue": 19,
+        "height": 8,
+        "weight": 16777216
+      },
+      {
+        "residue": 20,
+        "height": 8,
+        "weight": 15006237
+      },
+      {
+        "residue": 21,
+        "height": 8,
+        "weight": 16777216
+      },
+      {
+        "residue": 23,
+        "height": 8,
+        "weight": 15020869
+      },
+      {
+        "residue": 24,
+        "height": 8,
+        "weight": 16777216
+      },
+      {
+        "residue": 1,
+        "height": 8,
+        "weight": 16624060
+      },
+      {
+        "residue": 2,
+        "height": 8,
+        "weight": 15020869
+      },
+      {
+        "residue": 3,
+        "height": 8,
+        "weight": 16777216
+      },
+      {
+        "residue": 4,
+        "height": 8,
+        "weight": 16777216
+      },
+      {
+        "residue": 5,
+        "height": 8,
+        "weight": 15006237
+      },
+      {
+        "residue": 6,
+        "height": 8,
+        "weight": 15020869
+      },
+      {
+        "residue": 7,
+        "height": 8,
+        "weight": 7846848
+      },
+      {
+        "residue": 10,
+        "height": 8,
+        "weight": 16777216
+      },
+      {
+        "residue": 14,
+        "height": 8,
+        "weight": 15020869
+      },
+      {
+        "residue": 22,
+        "height": 8,
+        "weight": 16777216
+      },
+      {
+        "residue": 0,
+        "height": 8,
+        "weight": 16777216
+      }
+    ],
+    "dipped_energy": 77552,
+    "diagonal_square_payoff": 21692,
+    "M": 14,
+    "identical_columns": 13
+  }
+]

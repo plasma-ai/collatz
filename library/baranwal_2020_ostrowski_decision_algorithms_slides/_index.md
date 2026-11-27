@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-22T05:58:28Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # Baranwal (2020): Decision Algorithms for Ostrowski-Automatic Sequences (slides)
@@ -139,7 +139,8 @@ three, and the fourth, properties of Lucas words, has no frame of its own.
   states that the deck resolves the conjecture for k ≤ 8. The method
   asserts, by two first-order predicates over a DFAO for x_k, that a factor
   of exponent (k − 2)/(k − 3) exists and that none of larger exponent does;
-  both evaluate to true for 5 ≤ k ≤ 8 (frame 26, file page 70, Table 1:
+  the deck reports that both evaluate to true for 5 ≤ k ≤ 8 (frame 26, file
+  page 70, Table 1:
   24, 210, 591 and 781 states in a column headed only States, the frame not
   naming the automaton it counts, the k = 8 run taking 360 GB and two
   hours; the k = 9 and k = 10 rows, of 780 and 1458 states, have no
@@ -172,13 +173,13 @@ three, and the fourth, properties of Lucas words, has no frame of its own.
   a binary word x x' with x' the complement of x. With ϕ: 0 ↦ 001, 1 ↦ 01 and
   τ: 0 ↦ 0001, 1 ↦ 01, the deck claims, under the label Claim rather than
   Theorem, that the only antisquares in w = τ(ϕ^ω(0)) are 01 and 10 and its
-  critical exponent is small (frame 44, file page 113); a DFAO over the
-  Fibonacci system produces w (frame 45), the predicate AntisqLengths accepts
-  only p = 1 (its printed form leaves the position variable i unquantified),
-  and E(w) = 2 + φ, φ the deck's symbol for the golden ratio, is reported as
-  computed in Walnut, with the further claim that 2 + φ is the repetition
-  threshold of the infinite binary words having no antisquare longer than 2
-  (frame 46, file page 118).
+  critical exponent is small (frame 44, file page 113); the deck states that
+  a DFAO over the Fibonacci system produces w (frame 45) and that the
+  predicate AntisqLengths accepts only p = 1 (its printed form leaves the
+  position variable i unquantified), and E(w) = 2 + φ, φ the deck's symbol
+  for the golden ratio, is reported as computed in Walnut, with the further
+  claim that 2 + φ is the repetition threshold of the infinite binary words
+  having no antisquare longer than 2 (frame 46, file page 118).
 
 **Consumers.** No page consumes a statement of the deck. Three pages name
 it, each as a catalog reference, and each agrees with the print:

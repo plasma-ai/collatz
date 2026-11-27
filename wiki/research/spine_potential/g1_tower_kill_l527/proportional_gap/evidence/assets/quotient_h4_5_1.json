@@ -1,0 +1,30 @@
+{
+  "record": {
+    "test": "source_image_ordinary_escape",
+    "h": 4,
+    "a": 5,
+    "eta": 1,
+    "K": 614,
+    "image_det_log": 1099.5460062372924,
+    "bad_index_log": 482.96104373657136,
+    "bad_min_log": 791.2164673288314,
+    "bad_deficit": 0.037057658100479784,
+    "conservative_bad_deficit": 0.037057658100479784,
+    "conservative_exact_separation": true,
+    "exact_separation": true,
+    "primitive_lower": 613,
+    "primitive_value": 613,
+    "primitive_norm_bits": 547,
+    "primitive_margin": 66,
+    "primitive_leading_v3": 0,
+    "primitive_constant_v3": 0,
+    "integer_root": false,
+    "outside_leading_filter": true,
+    "raw_content_v2": 1,
+    "raw_content_odd_bits": 3
+  },
+  "primitive_hex": [
+    "0x1f4de100f37d05d8fbf347a78c95e976c342deb38e4ff8d4fa5c03bfeeeb6f3a97819a7a44d598cc3cbc9004f6f324ab717ccd335d76cc5ce62f41d4c4fcb61570c6f903d",
+    "0x2c9fdc5cfe28b61d999d258c374aa595e51570f6d6ca07ba2d51862d71a8399e1f54eea32bb079f156a2458250258da4f525bfae7580794afce0a4dd58a00f0d106c641eb"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "H": [
+    "EEOOOOOOOOOOEEEOOOEOEE",
+    "EEOOOOOOOOOEEOOEOOEOEE"
+  ],
+  "D": [
+    "OOOOOOOOOOOOEOEEEEEEEO",
+    "OOOOOOOOOOOEOOEEEEEEEO"
+  ],
+  "B": [
+    6867833,
+    6886265
+  ],
+  "return_guards": [
+    2469887,
+    4007935
+  ],
+  "F": "OEEOEEEEOEO",
+  "G": "EOEEOEOOOEE",
+  "absorber_guard": 1754,
+  "uncovered_driver_class": [
+    4,
+    8
+  ],
+  "entry_z_class": [
+    956414,
+    1048576
+  ],
+  "U_guard": [
+    30605235,
+    33554432
+  ],
+  "k_classes": [
+    725,
+    25166549
+  ],
+  "k_modulus": 75497472,
+  "uncovered_successor_pair": "(known,target)=(27v-1,v), v odd",
+  "generic_curve_steering": {
+    "state": [
+      1,
+      -1
+    ],
+    "source": "1100",
+    "companion": "0001",
+    "length": 4,
+    "bound": 22
+  }
+}

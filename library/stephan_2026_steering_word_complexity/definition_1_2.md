@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:05:16Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-11-25T05:22:30Z
 ---
 
 # Definition 1.2: the orbit decomposition and the steering word
@@ -41,8 +41,8 @@ far is an integer or a rational, the paper using no real analysis
 before its Section 4. Definition 1.3 (page 3) adds the circuit sum
 W(a, k) := Σ_{i<k} 3^{k−1−i} 2^i t_{a+i} ∈ Z for a, k ∈ N, which
 Lemma 2.1 (page 3) evaluates as W(a, k) = 3^k ε_a − 2^k ε_{a+k}, that
-is, 2^k m_{a+k} = 3^k m_a + W(a, k). In v3 the definition is numbered
-1.4 and the circuit sum 1.5.
+is, 2^k m_{a+k} = 3^k m_a + W(a, k). In v3 and v4 the definition is
+numbered 1.4 and the circuit sum 1.5, with the same wording (page 4 of v4).
 
 ## Proof and use
 

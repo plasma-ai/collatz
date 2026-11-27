@@ -1,0 +1,1688 @@
+[
+  {
+    "name": "eight",
+    "source": [
+      1,
+      1,
+      3,
+      1,
+      1,
+      2,
+      1,
+      3
+    ],
+    "m": 3,
+    "b": 1,
+    "folded": false,
+    "rank_labels": false,
+    "method": "source-only enumeration of full local image lattice",
+    "scope": "canonical c_j=(j-p_j) modulo reduced K; every target rooting",
+    "statistics": {
+      "canonical_words": 99,
+      "compatible_changed_words": 14,
+      "compatible_lower_words": 1,
+      "label_pairs": 322560,
+      "nonnegative": 8,
+      "local": 8
+    },
+    "inverse_D_part": 7,
+    "witnesses": [
+      {
+        "target": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2
+        ],
+        "target_primitive": 8,
+        "carries": [
+          5,
+          7,
+          4,
+          4,
+          3,
+          0,
+          6,
+          3
+        ],
+        "B": [
+          "83/7936",
+          "1437/7936",
+          "507/3968",
+          "12483/992",
+          "177/62",
+          "1731/124",
+          "6957/31",
+          "6412/31"
+        ],
+        "source_q": 233,
+        "target_q": 233,
+        "source_max": "4741/233",
+        "target_max": "4201/233",
+        "rank_down": true,
+        "E": [
+          "-13/54",
+          "-58/81",
+          "0",
+          "0",
+          "1/2",
+          "265/128",
+          "-290/729",
+          "29/72"
+        ],
+        "alpha": "36315392/16474671",
+        "gamma": "-30418057/16474671",
+        "integer_filter": [
+          83,
+          1437,
+          1014,
+          99864,
+          22656,
+          110784,
+          1780992,
+          1641472
+        ],
+        "small_word": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "target": [
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1
+        ],
+        "target_primitive": 8,
+        "carries": [
+          7,
+          4,
+          4,
+          3,
+          0,
+          6,
+          3,
+          5
+        ],
+        "B": [
+          "1437/15872",
+          "507/7936",
+          "12483/1984",
+          "177/124",
+          "1731/248",
+          "6957/62",
+          "3206/31",
+          "1328/31"
+        ],
+        "source_q": 233,
+        "target_q": 233,
+        "source_max": "4741/233",
+        "target_max": "4201/233",
+        "rank_down": true,
+        "E": [
+          "-58/81",
+          "0",
+          "0",
+          "1/2",
+          "265/128",
+          "-290/729",
+          "29/72",
+          "-13/54"
+        ],
+        "alpha": "218433844/148272039",
+        "gamma": "-236131823/148272039",
+        "integer_filter": [
+          1437,
+          1014,
+          99864,
+          22656,
+          110784,
+          1780992,
+          1641472,
+          679936
+        ],
+        "small_word": [
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "target": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "target_primitive": 8,
+        "carries": [
+          4,
+          4,
+          3,
+          0,
+          6,
+          3,
+          5,
+          7
+        ],
+        "B": [
+          "507/31744",
+          "12483/7936",
+          "177/496",
+          "1731/992",
+          "6957/248",
+          "1603/62",
+          "332/31",
+          "5748/31"
+        ],
+        "source_q": 233,
+        "target_q": 233,
+        "source_max": "4741/233",
+        "target_max": "4201/233",
+        "rank_down": true,
+        "E": [
+          "0",
+          "0",
+          "1/2",
+          "265/128",
+          "-290/729",
+          "29/72",
+          "-13/54",
+          "-58/81"
+        ],
+        "alpha": "27694855/14644152",
+        "gamma": "-13096649/14644152",
+        "integer_filter": [
+          507,
+          49932,
+          11328,
+          55392,
+          890496,
+          820736,
+          339968,
+          5885952
+        ],
+        "small_word": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "target": [
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1
+        ],
+        "target_primitive": 8,
+        "carries": [
+          4,
+          3,
+          0,
+          6,
+          3,
+          5,
+          7,
+          4
+        ],
+        "B": [
+          "12483/15872",
+          "177/992",
+          "1731/1984",
+          "6957/496",
+          "1603/124",
+          "166/31",
+          "2874/31",
+          "2028/31"
+        ],
+        "source_q": 233,
+        "target_q": 233,
+        "source_max": "4741/233",
+        "target_max": "4201/233",
+        "rank_down": true,
+        "E": [
+          "0",
+          "1/2",
+          "265/128",
+          "-290/729",
+          "29/72",
+          "-13/54",
+          "-58/81",
+          "0"
+        ],
+        "alpha": "20840051/14644152",
+        "gamma": "-6695869/14644152",
+        "integer_filter": [
+          12483,
+          2832,
+          13848,
+          222624,
+          205184,
+          84992,
+          1471488,
+          1038336
+        ],
+        "small_word": [
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "target": [
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        "target_primitive": 8,
+        "carries": [
+          3,
+          0,
+          6,
+          3,
+          5,
+          7,
+          4,
+          4
+        ],
+        "B": [
+          "177/3968",
+          "1731/7936",
+          "6957/1984",
+          "1603/496",
+          "83/62",
+          "1437/62",
+          "507/31",
+          "49932/31"
+        ],
+        "source_q": 233,
+        "target_q": 233,
+        "source_max": "4741/233",
+        "target_max": "4201/233",
+        "rank_down": true,
+        "E": [
+          "1/2",
+          "265/128",
+          "-290/729",
+          "29/72",
+          "-13/54",
+          "-58/81",
+          "0",
+          "0"
+        ],
+        "alpha": "2887781/1627128",
+        "gamma": "-1606267/1627128",
+        "integer_filter": [
+          354,
+          1731,
+          27828,
+          25648,
+          10624,
+          183936,
+          129792,
+          12782592
+        ],
+        "small_word": [
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "target": [
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ],
+        "target_primitive": 8,
+        "carries": [
+          0,
+          6,
+          3,
+          5,
+          7,
+          4,
+          4,
+          3
+        ],
+        "B": [
+          "1731/15872",
+          "6957/3968",
+          "1603/992",
+          "83/124",
+          "1437/124",
+          "507/62",
+          "24966/31",
+          "5664/31"
+        ],
+        "source_q": 233,
+        "target_q": 233,
+        "source_max": "4741/233",
+        "target_max": "4201/233",
+        "rank_down": true,
+        "E": [
+          "265/128",
+          "-290/729",
+          "29/72",
+          "-13/54",
+          "-58/81",
+          "0",
+          "0",
+          "1/2"
+        ],
+        "alpha": "26182487/11570688",
+        "gamma": "5565263/11570688",
+        "integer_filter": [
+          1731,
+          27828,
+          25648,
+          10624,
+          183936,
+          129792,
+          12782592,
+          2899968
+        ],
+        "small_word": [
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "target": [
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        "target_primitive": 8,
+        "carries": [
+          6,
+          3,
+          5,
+          7,
+          4,
+          4,
+          3,
+          0
+        ],
+        "B": [
+          "6957/15872",
+          "1603/3968",
+          "83/496",
+          "1437/496",
+          "507/248",
+          "12483/62",
+          "1416/31",
+          "6924/31"
+        ],
+        "source_q": 233,
+        "target_q": 233,
+        "source_max": "4741/233",
+        "target_max": "4201/233",
+        "rank_down": true,
+        "E": [
+          "-290/729",
+          "29/72",
+          "-13/54",
+          "-58/81",
+          "0",
+          "0",
+          "1/2",
+          "265/128"
+        ],
+        "alpha": "19872137/16474671",
+        "gamma": "-19277914/16474671",
+        "integer_filter": [
+          6957,
+          6412,
+          2656,
+          45984,
+          32448,
+          3195648,
+          724992,
+          3545088
+        ],
+        "small_word": [
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "target": [
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "target_primitive": 8,
+        "carries": [
+          3,
+          5,
+          7,
+          4,
+          4,
+          3,
+          0,
+          6
+        ],
+        "B": [
+          "1603/15872",
+          "83/1984",
+          "1437/1984",
+          "507/992",
+          "12483/248",
+          "354/31",
+          "1731/31",
+          "27828/31"
+        ],
+        "source_q": 233,
+        "target_q": 233,
+        "source_max": "4741/233",
+        "target_max": "4201/233",
+        "rank_down": true,
+        "E": [
+          "29/72",
+          "-13/54",
+          "-58/81",
+          "0",
+          "0",
+          "1/2",
+          "265/128",
+          "-290/729"
+        ],
+        "alpha": "65225/40176",
+        "gamma": "-36319/40176",
+        "integer_filter": [
+          1603,
+          664,
+          11496,
+          8112,
+          798912,
+          181248,
+          886272,
+          14247936
+        ],
+        "small_word": [
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2
+        ]
+      }
+    ],
+    "all_results": true
+  },
+  {
+    "name": "eight",
+    "source": [
+      1,
+      1,
+      3,
+      1,
+      1,
+      2,
+      1,
+      3
+    ],
+    "m": 3,
+    "b": 1,
+    "folded": false,
+    "rank_labels": true,
+    "method": "source-only enumeration of full local image lattice",
+    "scope": "canonical c_j=(j-p_j) modulo reduced K; every target rooting",
+    "statistics": {
+      "canonical_words": 99,
+      "compatible_changed_words": 14,
+      "compatible_lower_words": 1,
+      "label_pairs": 16
+    },
+    "inverse_D_part": 7,
+    "witnesses": [],
+    "all_results": true
+  },
+  {
+    "name": "five13",
+    "source": [
+      1,
+      1,
+      5
+    ],
+    "m": 5,
+    "b": 1,
+    "folded": false,
+    "rank_labels": false,
+    "method": "source-only enumeration of full local image lattice",
+    "scope": "canonical c_j=(j-p_j) modulo reduced K; every target rooting",
+    "statistics": {
+      "canonical_words": 5,
+      "compatible_changed_words": 1,
+      "compatible_lower_words": 1,
+      "label_pairs": 18,
+      "nonnegative": 18,
+      "local": 18
+    },
+    "inverse_D_part": 3,
+    "witnesses": [
+      {
+        "target": [
+          1,
+          3,
+          3
+        ],
+        "target_primitive": 3,
+        "carries": [
+          0,
+          0,
+          0
+        ],
+        "B": [
+          "4/5",
+          "0",
+          "64/5"
+        ],
+        "source_q": 1,
+        "target_q": 1,
+        "source_max": "83",
+        "target_max": "43",
+        "rank_down": true,
+        "E": [
+          "0",
+          "0",
+          "0"
+        ],
+        "alpha": "164/125",
+        "gamma": "-7/125",
+        "integer_filter": [
+          1,
+          0,
+          16
+        ],
+        "small_word": [
+          1,
+          3,
+          3
+        ]
+      },
+      {
+        "target": [
+          1,
+          3,
+          3
+        ],
+        "target_primitive": 3,
+        "carries": [
+          0,
+          2,
+          1
+        ],
+        "B": [
+          "9/10",
+          "6/5",
+          "4"
+        ],
+        "source_q": 1,
+        "target_q": 1,
+        "source_max": "83",
+        "target_max": "43",
+        "rank_down": true,
+        "E": [
+          "1/8",
+          "-8/25",
+          "0"
+        ],
+        "alpha": "13/10",
+        "gamma": "1/10",
+        "integer_filter": [
+          9,
+          12,
+          40
+        ],
+        "small_word": [
+          1,
+          3,
+          3
+        ]
+      },
+      {
+        "target": [
+          1,
+          3,
+          3
+        ],
+        "target_primitive": 3,
+        "carries": [
+          2,
+          1,
+          0
+        ],
+        "B": [
+          "3/20",
+          "9/2",
+          "32/5"
+        ],
+        "source_q": 1,
+        "target_q": 1,
+        "source_max": "83",
+        "target_max": "43",
+        "rank_down": true,
+        "E": [
+          "-8/25",
+          "0",
+          "1/8"
+        ],
+        "alpha": "10448/3125",
+        "gamma": "-1449/3125",
+        "integer_filter": [
+          3,
+          90,
+          128
+        ],
+        "small_word": [
+          1,
+          3,
+          3
+        ]
+      },
+      {
+        "target": [
+          1,
+          3,
+          3
+        ],
+        "target_primitive": 3,
+        "carries": [
+          2,
+          2,
+          2
+        ],
+        "B": [
+          "0",
+          "5/2",
+          "20"
+        ],
+        "source_q": 1,
+        "target_q": 1,
+        "source_max": "83",
+        "target_max": "43",
+        "rank_down": true,
+        "E": [
+          "0",
+          "0",
+          "0"
+        ],
+        "alpha": "416/125",
+        "gamma": "-33/125",
+        "integer_filter": [
+          0,
+          1,
+          8
+        ],
+        "small_word": [
+          1,
+          3,
+          3
+        ]
+      },
+      {
+        "target": [
+          1,
+          3,
+          3
+        ],
+        "target_primitive": 3,
+        "carries": [
+          1,
+          1,
+          1
+        ],
+        "B": [
+          "1/2",
+          "4",
+          "0"
+        ],
+        "source_q": 1,
+        "target_q": 1,
+        "source_max": "83",
+        "target_max": "43",
+        "rank_down": true,
+        "E": [
+          "0",
+          "0",
+          "0"
+        ],
+        "alpha": "52/25",
+        "gamma": "-1/25",
+        "integer_filter": [
+          1,
+          8,
+          0
+        ],
+        "small_word": [
+          1,
+          3,
+          3
+        ]
+      },
+      {
+        "target": [
+          1,
+          3,
+          3
+        ],
+        "target_primitive": 3,
+        "carries": [
+          1,
+          0,
+          2
+        ],
+        "B": [
+          "1/4",
+          "4/5",
+          "112/5"
+        ],
+        "source_q": 1,
+        "target_q": 1,
+        "source_max": "83",
+        "target_max": "43",
+        "rank_down": true,
+        "E": [
+          "0",
+          "1/2",
+          "-2/25"
+        ],
+        "alpha": "1306/625",
+        "gamma": "-103/625",
+        "integer_filter": [
+          5,
+          16,
+          448
+        ],
+        "small_word": [
+          1,
+          3,
+          3
+        ]
+      },
+      {
+        "target": [
+          3,
+          3,
+          1
+        ],
+        "target_primitive": 3,
+        "carries": [
+          0,
+          0,
+          0
+        ],
+        "B": [
+          "0",
+          "32/5",
+          "256/5"
+        ],
+        "source_q": 1,
+        "target_q": 1,
+        "source_max": "83",
+        "target_max": "43",
+        "rank_down": true,
+        "E": [
+          "0",
+          "0",
+          "0"
+        ],
+        "alpha": "416/125",
+        "gamma": "-33/125",
+        "integer_filter": [
+          0,
+          1,
+          8
+        ],
+        "small_word": [
+          3,
+          3,
+          1
+        ]
+      },
+      {
+        "target": [
+          3,
+          3,
+          1
+        ],
+        "target_primitive": 3,
+        "carries": [
+          0,
+          2,
+          1
+        ],
+        "B": [
+          "2/5",
+          "56/5",
+          "16"
+        ],
+        "source_q": 1,
+        "target_q": 1,
+        "source_max": "83",
+        "target_max": "43",
+        "rank_down": true,
+        "E": [
+          "1/2",
+          "-2/25",
+          "0"
+        ],
+        "alpha": "82/25",
+        "gamma": "9/25",
+        "integer_filter": [
+          1,
+          28,
+          40
+        ],
+        "small_word": [
+          3,
+          3,
+          1
+        ]
+      },
+      {
+        "target": [
+          3,
+          3,
+          1
+        ],
+        "target_primitive": 3,
+        "carries": [
+          2,
+          1,
+          0
+        ],
+        "B": [
+          "3/5",
+          "2",
+          "288/5"
+        ],
+        "source_q": 1,
+        "target_q": 1,
+        "source_max": "83",
+        "target_max": "43",
+        "rank_down": true,
+        "E": [
+          "-8/25",
+          "0",
+          "1/8"
+        ],
+        "alpha": "6608/3125",
+        "gamma": "-1529/3125",
+        "integer_filter": [
+          3,
+          10,
+          288
+        ],
+        "small_word": [
+          3,
+          3,
+          1
+        ]
+      },
+      {
+        "target": [
+          3,
+          3,
+          1
+        ],
+        "target_primitive": 3,
+        "carries": [
+          2,
+          2,
+          2
+        ],
+        "B": [
+          "5/4",
+          "10",
+          "0"
+        ],
+        "source_q": 1,
+        "target_q": 1,
+        "source_max": "83",
+        "target_max": "43",
+        "rank_down": true,
+        "E": [
+          "0",
+          "0",
+          "0"
+        ],
+        "alpha": "52/25",
+        "gamma": "-1/25",
+        "integer_filter": [
+          1,
+          8,
+          0
+        ],
+        "small_word": [
+          3,
+          3,
+          1
+        ]
+      },
+      {
+        "target": [
+          3,
+          3,
+          1
+        ],
+        "target_primitive": 3,
+        "carries": [
+          1,
+          1,
+          1
+        ],
+        "B": [
+          "2",
+          "0",
+          "32"
+        ],
+        "source_q": 1,
+        "target_q": 1,
+        "source_max": "83",
+        "target_max": "43",
+        "rank_down": true,
+        "E": [
+          "0",
+          "0",
+          "0"
+        ],
+        "alpha": "164/125",
+        "gamma": "-7/125",
+        "integer_filter": [
+          1,
+          0,
+          16
+        ],
+        "small_word": [
+          3,
+          3,
+          1
+        ]
+      },
+      {
+        "target": [
+          3,
+          3,
+          1
+        ],
+        "target_primitive": 3,
+        "carries": [
+          1,
+          0,
+          2
+        ],
+        "B": [
+          "9/4",
+          "16/5",
+          "48/5"
+        ],
+        "source_q": 1,
+        "target_q": 1,
+        "source_max": "83",
+        "target_max": "43",
+        "rank_down": true,
+        "E": [
+          "0",
+          "1/8",
+          "-8/25"
+        ],
+        "alpha": "1637/1250",
+        "gamma": "-31/1250",
+        "integer_filter": [
+          45,
+          64,
+          192
+        ],
+        "small_word": [
+          3,
+          3,
+          1
+        ]
+      },
+      {
+        "target": [
+          3,
+          1,
+          3
+        ],
+        "target_primitive": 3,
+        "carries": [
+          0,
+          0,
+          0
+        ],
+        "B": [
+          "4/5",
+          "32/5",
+          "0"
+        ],
+        "source_q": 1,
+        "target_q": 1,
+        "source_max": "83",
+        "target_max": "43",
+        "rank_down": true,
+        "E": [
+          "0",
+          "0",
+          "0"
+        ],
+        "alpha": "52/25",
+        "gamma": "-1/25",
+        "integer_filter": [
+          1,
+          8,
+          0
+        ],
+        "small_word": [
+          3,
+          1,
+          3
+        ]
+      },
+      {
+        "target": [
+          3,
+          1,
+          3
+        ],
+        "target_primitive": 3,
+        "carries": [
+          0,
+          2,
+          1
+        ],
+        "B": [
+          "2/5",
+          "6/5",
+          "36"
+        ],
+        "source_q": 1,
+        "target_q": 1,
+        "source_max": "83",
+        "target_max": "43",
+        "rank_down": true,
+        "E": [
+          "1/8",
+          "-8/25",
+          "0"
+        ],
+        "alpha": "52/25",
+        "gamma": "-1/25",
+        "integer_filter": [
+          1,
+          3,
+          90
+        ],
+        "small_word": [
+          3,
+          1,
+          3
+        ]
+      },
+      {
+        "target": [
+          3,
+          1,
+          3
+        ],
+        "target_primitive": 3,
+        "carries": [
+          2,
+          1,
+          0
+        ],
+        "B": [
+          "7/5",
+          "2",
+          "32/5"
+        ],
+        "source_q": 1,
+        "target_q": 1,
+        "source_max": "83",
+        "target_max": "43",
+        "rank_down": true,
+        "E": [
+          "-2/25",
+          "0",
+          "1/2"
+        ],
+        "alpha": "4112/3125",
+        "gamma": "-331/3125",
+        "integer_filter": [
+          7,
+          10,
+          32
+        ],
+        "small_word": [
+          3,
+          1,
+          3
+        ]
+      },
+      {
+        "target": [
+          3,
+          1,
+          3
+        ],
+        "target_primitive": 3,
+        "carries": [
+          2,
+          2,
+          2
+        ],
+        "B": [
+          "5/4",
+          "0",
+          "20"
+        ],
+        "source_q": 1,
+        "target_q": 1,
+        "source_max": "83",
+        "target_max": "43",
+        "rank_down": true,
+        "E": [
+          "0",
+          "0",
+          "0"
+        ],
+        "alpha": "164/125",
+        "gamma": "-7/125",
+        "integer_filter": [
+          1,
+          0,
+          16
+        ],
+        "small_word": [
+          3,
+          1,
+          3
+        ]
+      },
+      {
+        "target": [
+          3,
+          1,
+          3
+        ],
+        "target_primitive": 3,
+        "carries": [
+          1,
+          1,
+          1
+        ],
+        "B": [
+          "0",
+          "4",
+          "32"
+        ],
+        "source_q": 1,
+        "target_q": 1,
+        "source_max": "83",
+        "target_max": "43",
+        "rank_down": true,
+        "E": [
+          "0",
+          "0",
+          "0"
+        ],
+        "alpha": "416/125",
+        "gamma": "-33/125",
+        "integer_filter": [
+          0,
+          1,
+          8
+        ],
+        "small_word": [
+          3,
+          1,
+          3
+        ]
+      },
+      {
+        "target": [
+          3,
+          1,
+          3
+        ],
+        "target_primitive": 3,
+        "carries": [
+          1,
+          0,
+          2
+        ],
+        "B": [
+          "1/4",
+          "36/5",
+          "48/5"
+        ],
+        "source_q": 1,
+        "target_q": 1,
+        "source_max": "83",
+        "target_max": "43",
+        "rank_down": true,
+        "E": [
+          "0",
+          "1/8",
+          "-8/25"
+        ],
+        "alpha": "2074/625",
+        "gamma": "-87/625",
+        "integer_filter": [
+          5,
+          144,
+          192
+        ],
+        "small_word": [
+          3,
+          1,
+          3
+        ]
+      }
+    ],
+    "all_results": true
+  },
+  {
+    "name": "five17",
+    "source": [
+      1,
+      3,
+      3
+    ],
+    "m": 5,
+    "b": 1,
+    "folded": false,
+    "rank_labels": false,
+    "method": "source-only enumeration of full local image lattice",
+    "scope": "canonical c_j=(j-p_j) modulo reduced K; every target rooting",
+    "statistics": {
+      "canonical_words": 5,
+      "compatible_changed_words": 1,
+      "compatible_lower_words": 0
+    },
+    "inverse_D_part": 3,
+    "witnesses": [],
+    "all_results": true
+  },
+  {
+    "name": "five1",
+    "source": [
+      1,
+      4
+    ],
+    "m": 5,
+    "b": 1,
+    "folded": false,
+    "rank_labels": false,
+    "method": "source-only enumeration of full local image lattice",
+    "scope": "canonical c_j=(j-p_j) modulo reduced K; every target rooting",
+    "statistics": {
+      "canonical_words": 2,
+      "compatible_lower_words": 0
+    },
+    "inverse_D_part": 7,
+    "witnesses": [],
+    "all_results": true
+  },
+  {
+    "name": "minus17",
+    "source": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      4
+    ],
+    "m": 3,
+    "b": -1,
+    "folded": false,
+    "rank_labels": false,
+    "method": "source-only enumeration of full local image lattice",
+    "scope": "canonical c_j=(j-p_j) modulo reduced K; every target rooting",
+    "statistics": {
+      "canonical_words": 30,
+      "compatible_lower_words": 0
+    },
+    "inverse_D_part": 139,
+    "witnesses": [],
+    "all_results": true
+  },
+  {
+    "name": "minus5",
+    "source": [
+      1,
+      2
+    ],
+    "m": 3,
+    "b": -1,
+    "folded": false,
+    "rank_labels": false,
+    "method": "source-only enumeration of full local image lattice",
+    "scope": "canonical c_j=(j-p_j) modulo reduced K; every target rooting",
+    "statistics": {
+      "canonical_words": 1,
+      "compatible_lower_words": 0
+    },
+    "inverse_D_part": 1,
+    "witnesses": [],
+    "all_results": true
+  },
+  {
+    "name": "negative17",
+    "source": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      4
+    ],
+    "m": 3,
+    "b": 1,
+    "folded": false,
+    "rank_labels": false,
+    "method": "source-only enumeration of full local image lattice",
+    "scope": "canonical c_j=(j-p_j) modulo reduced K; every target rooting",
+    "statistics": {
+      "canonical_words": 30,
+      "compatible_lower_words": 0
+    },
+    "inverse_D_part": 139,
+    "witnesses": [],
+    "all_results": true
+  },
+  {
+    "name": "negative5",
+    "source": [
+      1,
+      2
+    ],
+    "m": 3,
+    "b": 1,
+    "folded": false,
+    "rank_labels": false,
+    "method": "source-only enumeration of full local image lattice",
+    "scope": "canonical c_j=(j-p_j) modulo reduced K; every target rooting",
+    "statistics": {
+      "canonical_words": 1,
+      "compatible_lower_words": 0
+    },
+    "inverse_D_part": 1,
+    "witnesses": [],
+    "all_results": true
+  },
+  {
+    "name": "offset59",
+    "source": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      3
+    ],
+    "m": 3,
+    "b": 59,
+    "folded": false,
+    "rank_labels": false,
+    "method": "source-only enumeration of full local image lattice",
+    "scope": "canonical c_j=(j-p_j) modulo reduced K; every target rooting",
+    "statistics": {
+      "canonical_words": 22,
+      "compatible_changed_words": 5,
+      "compatible_lower_words": 0
+    },
+    "inverse_D_part": 5,
+    "witnesses": [],
+    "all_results": true
+  },
+  {
+    "name": "offset59",
+    "source": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      3
+    ],
+    "m": 3,
+    "b": 59,
+    "folded": true,
+    "rank_labels": false,
+    "method": "source-only enumeration of full local image lattice",
+    "scope": "canonical c_j=(j-p_j) modulo reduced K; every target rooting",
+    "statistics": {
+      "canonical_words": 2,
+      "compatible_lower_words": 0
+    },
+    "inverse_D_part": 5,
+    "witnesses": [],
+    "all_results": true
+  },
+  {
+    "name": "retained",
+    "source": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      7
+    ],
+    "m": 3,
+    "b": 1,
+    "folded": true,
+    "rank_labels": false,
+    "method": "source-only enumeration of full local image lattice",
+    "scope": "canonical c_j=(j-p_j) modulo reduced K; every target rooting",
+    "statistics": {
+      "canonical_words": 7,
+      "compatible_changed_words": 7,
+      "compatible_lower_words": 7,
+      "label_pairs": 7,
+      "nonnegative": 1,
+      "local": 1
+    },
+    "inverse_D_part": 1,
+    "witnesses": [
+      {
+        "target": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "target_primitive": 5,
+        "carries": [
+          0,
+          4,
+          1,
+          0,
+          0,
+          0,
+          4,
+          1,
+          0,
+          0,
+          0,
+          4,
+          1,
+          0,
+          0
+        ],
+        "B": [
+          "36608065310/72589770787",
+          "38643295240/72589770787",
+          "66346078048/72589770787",
+          "276634475840/72589770787",
+          "2299052856192/72589770787",
+          "9371664719360/72589770787",
+          "9892683581440/72589770787",
+          "16984595980288/72589770787",
+          "70818425815040/72589770787",
+          "588557531185152/72589770787",
+          "2399146168156160/72589770787",
+          "2532526996848640/72589770787",
+          "4348056570953728/72589770787",
+          "18129517008650240/72589770787",
+          "150670727983398912/72589770787"
+        ],
+        "source_q": 2428309,
+        "target_q": 13,
+        "source_max": "2188171493/2428309",
+        "target_max": "557/13",
+        "rank_down": true,
+        "E": [
+          "9/32",
+          "-74/81",
+          "0",
+          "1/2",
+          "3/8",
+          "9/32",
+          "-74/81",
+          "0",
+          "1/2",
+          "3/8",
+          "9/32",
+          "-74/81",
+          "0",
+          "1/2",
+          "3/8"
+        ],
+        "alpha": "481595518607992354/115731541130442201",
+        "gamma": "-27000592706169755/115731541130442201",
+        "integer_filter": [
+          18304032655,
+          19321647620,
+          33173039024,
+          138317237920,
+          1149526428096,
+          4685832359680,
+          4946341790720,
+          8492297990144,
+          35409212907520,
+          294278765592576,
+          1199573084078080,
+          1266263498424320,
+          2174028285476864,
+          9064758504325120,
+          75335363991699456
+        ],
+        "small_word": [
+          1,
+          2,
+          1,
+          2,
+          2
+        ]
+      }
+    ],
+    "all_results": false
+  }
+]

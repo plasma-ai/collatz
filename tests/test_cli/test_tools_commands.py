@@ -24,10 +24,11 @@ __all__ = [
     'test_ledger_command_writes_checks_and_converges',
     'test_ledger_check_reports_claim_problems_as_findings',
     'test_ledger_command_fails_cleanly_off_a_repository',
-    'test_gate_rejects_lean_with_lean_if_changed',
+    'test_gate_rejects_lean_options_that_cannot_hold_together',
     'test_gate_reports_missing_pytest_configuration_without_a_traceback',
+    'test_gate_reports_an_unreadable_precommit_config_as_a_failed_leg',
     'test_gate_reports_missing_repository_as_command_error',
-    'test_gate_forwards_the_receipt_intake_and_strict_flags',
+    'test_gate_forwards_the_receipt_intake_light_and_strict_flags',
     'test_gate_splits_findings_and_disclosures_between_streams',
     'test_evidence_rejects_bad_options_before_any_program_starts',
     'test_evidence_lists_entry_points_declarations_and_gaps',
@@ -138,11 +139,53 @@ def test_ledger_command_fails_cleanly_off_a_repository(
     assert 'Traceback' not in result.stderr
 
 
-def test_gate_rejects_lean_with_lean_if_changed(tmp_path: pathlib.Path) -> None:
-    """Test that ``--lean`` and ``--lean-if-changed`` together are a usage error."""
-    result = run_collatz(tmp_path, 'gate', '--lean', '--lean-if-changed')
+@pytest.mark.parametrize(
+    argnames=('arguments', 'message'),
+    argvalues=[
+        (
+            ('--lean', '--lean-if-changed'),
+            '--lean and --lean-if-changed are mutually exclusive.',
+        ),
+        (
+            ('--lean-if-changed', '--lean-wrapper', "bash 'with lock.sh"),
+            '--lean-wrapper: No closing quotation.',
+        ),
+        (
+            ('--lean-wrapper', 'bash with-lock.sh'),
+            '--lean-wrapper needs --lean or --lean-if-changed: without a Lean leg'
+            ' nothing would run through the wrapper.',
+        ),
+        (
+            ('--lean-if-changed', '--lean-wrapper', ' '),
+            '--lean-wrapper names no command: the launcher would run without a'
+            ' wrapper.',
+        ),
+        (
+            ('--lean', '--lean-partial'),
+            '--lean-partial needs --lean-if-changed: the partial replay starts'
+            ' from the tree the receipt names.',
+        ),
+    ],
+    ids=[
+        'both lean flags',
+        'unbalanced wrapper',
+        'no lean leg',
+        'empty wrapper',
+        'partial without the conditional leg',
+    ],
+)
+def test_gate_rejects_lean_options_that_cannot_hold_together(
+    tmp_path: pathlib.Path, arguments: tuple[str, ...], message: str
+) -> None:
+    """Test that conflicting Lean flags, or a wrapper that would wrap nothing, are a usage error.
+
+    A wrapper given without a Lean flag, or naming no command, would leave a
+    caller believing the launcher runs through it when it does not.
+    """
+    result = run_collatz(tmp_path, 'gate', *arguments)
     assert result.returncode == 2, (result.stdout, result.stderr)
-    assert '--lean and --lean-if-changed are mutually exclusive.' in result.stderr
+    # the message as the error box shows it, its borders and wrapping removed
+    assert message in ' '.join(result.stderr.replace('│', ' ').split())
     assert 'Traceback' not in result.stderr
 
 
@@ -159,6 +202,23 @@ def test_gate_reports_missing_pytest_configuration_without_a_traceback(
     assert 'FileNotFoundError' not in result.stdout + result.stderr
 
 
+def test_gate_reports_an_unreadable_precommit_config_as_a_failed_leg(
+    tmp_path: pathlib.Path,
+) -> None:
+    """Test a malformed pre-commit config fails its leg while every leg still reports."""
+    write_page(tmp_path / '.pre-commit-config.yaml', 'repos: [')
+    result = run_collatz(tmp_path, 'gate')
+    output = result.stdout + result.stderr
+    assert result.returncode == 1, (result.stdout, result.stderr)
+    assert (
+        '[FAIL] pre-commit  configuration: unreadable .pre-commit-config.yaml: '
+        in result.stdout
+    )
+    legs = [line for line in output.splitlines() if line.startswith('[')]
+    assert f'gate: {len(legs)} legs, ' in output
+    assert 'Traceback' not in output
+
+
 def test_gate_reports_missing_repository_as_command_error(
     tmp_path: pathlib.Path,
 ) -> None:
@@ -170,11 +230,14 @@ def test_gate_reports_missing_repository_as_command_error(
     assert 'Traceback' not in result.stderr
 
 
-def test_gate_forwards_the_receipt_intake_and_strict_flags(
+def test_gate_forwards_the_receipt_intake_light_and_strict_flags(
     tmp_path: pathlib.Path,
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
-    """Test that the conditional Lean, intake and strict flags reach the battery."""
+    """Test that the Lean flags, the wrapper, intake, light and strict reach the battery.
+
+    The wrapper's words are split as a shell splits them.
+    """
     received: dict[str, object] = {}
 
     def run_gate(
@@ -186,15 +249,28 @@ def test_gate_forwards_the_receipt_intake_and_strict_flags(
     # stub only the result boundary; core tests own the gate decisions
     monkeypatch.setattr(tools.core.gate, 'run_gate', run_gate)
     app = gate(typer.Typer())
-    arguments = ['--path', str(tmp_path), '--lean-if-changed', '--intake', '--strict']
+    arguments = [
+        '--path',
+        str(tmp_path),
+        '--lean-if-changed',
+        '--lean-partial',
+        '--lean-wrapper',
+        "bash 'scripts/with lock.sh'",
+        '--intake',
+        '--light',
+        '--strict',
+    ]
     result = CliRunner().invoke(app, arguments)
     assert result.exit_code == 0, result.output
     assert received == {
         'root': tmp_path.resolve(),
         'lean': False,
         'lean_if_changed': True,
+        'lean_partial': True,
+        'lean_wrapper': ('bash', 'scripts/with lock.sh'),
         'precommit': True,
         'intake': True,
+        'light': True,
         'strict': True,
         'settled': False,
     }

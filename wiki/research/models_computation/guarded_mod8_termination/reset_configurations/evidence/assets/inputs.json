@@ -1,0 +1,54 @@
+{
+  "walls": [
+    {
+      "K": 6,
+      "k": 13,
+      "m": 20,
+      "b": 4301599,
+      "D": 545747,
+      "period": 545746
+    },
+    {
+      "K": 8,
+      "k": 17,
+      "m": 26,
+      "b": 410819791,
+      "D": 62031299,
+      "period": 13485010
+    }
+  ],
+  "cycles": [
+    {
+      "multiplier": 3,
+      "offset": -1,
+      "values": [
+        5,
+        7,
+        10
+      ]
+    },
+    {
+      "multiplier": 5,
+      "offset": 1,
+      "values": [
+        17,
+        43,
+        108,
+        54,
+        27,
+        68,
+        34
+      ]
+    }
+  ],
+  "twist_diagnostics": {
+    "seed": 123,
+    "trials": 100,
+    "ancillary_dimension": 2
+  },
+  "direct_column_checks": {
+    "samples_per_wall": 258,
+    "random_samples": 256,
+    "seed_offset": 100
+  }
+}

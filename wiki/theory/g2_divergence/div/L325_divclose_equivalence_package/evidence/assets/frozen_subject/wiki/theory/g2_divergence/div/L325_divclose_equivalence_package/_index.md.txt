@@ -1,0 +1,71 @@
+---
+id: L325
+statement: |
+  Let T(x) = (3x+1)/2 for odd x, x/2 for even x, on Z_{>=1}; the odd
+  points of a positive T-orbit are its successive odd values
+  x_0, x_1, ..., with x_{j+1} = (3x_j + 1)/2^{v_j} (Syracuse form),
+  e_p = sum_{j<p} v_j, R_p = 3^p/2^{e_p},
+  P_p = prod_{j<p} (1 + 1/(3 x_j)), y_p = x_p/R_p, and
+  V_j = #{p : x_p in [2^j, 2^{j+1})}. Then: (a) a positive T-orbit
+  is unbounded iff x_k -> infinity, and every non-eventually-periodic
+  positive orbit has pairwise distinct values. (b) MOD-3 LEMMA:
+  x_j == (-1)^{v_{j-1}} (mod 3) for every j >= 1; hence at most one
+  odd point of any positive orbit -- necessarily the first -- is
+  divisible by 3, and any forward window not containing the first
+  odd point has none. (c) FIVE-WAY EQUIVALENCE: for any positive
+  orbit with pairwise distinct odd points (in particular any
+  divergent orbit) the following are equivalent, with exact
+  two-sided constants: (1) sum_j 1/x_j < inf; (2) P_inf < inf;
+  (3) y_inf < inf; (4) sum_j 1/R_j < inf; (5) sum_j V_j/2^j < inf.
+  The constants: 3 ln P_p <= sum_{j<p} 1/x_j <= (18/5) ln P_p (via
+  t - t^2/2 >= (5/6) t at 0 <= t <= 1/3), y_p = x_0 P_p,
+  sum_{j<p} 1/R_j = 3(y_p - x_0), and
+  sum_j V_j 2^{-(j+1)} <= sum_j 1/x_j <= sum_j V_j 2^{-j}, the left
+  strict when sum_j 1/x_j < inf.
+  (e) DIV-CLOSE, self-contained form: on the T-clock fix a base time
+  s_0 >= 0 and write, for k > s_0, N = k - s_0, O_k = #odd steps in
+  [s_0, k), and call k W-tame iff 3^{O_k} <= 2^{N+W}. If
+  sum_j 1/x_j < infinity on every divergent positive T-orbit, then every
+  divergent orbit has, for every fixed W, only finitely many W-tame
+  times k (tame values are distinct positive integers below
+  x_{s_0} 2^W P_inf). Contrapositive: a divergent orbit with infinitely
+  many W-tame times has sum_j 1/x_j = infinity and non-summable dyadic
+  occupancy sum_j V_j/2^j = infinity. [map: T; odd points in Syracuse
+  form; clause labels (a)-(e) skip (d) by convention of the source
+  statement, whose (d) was cited context, not claim content]
+---
+
+<!-- Preparer's extraction of wiki/theory/g2_divergence/div/L325_divclose_equivalence_package/_index.md at the pinned revision: the id and statement front-matter fields, then the card's Scope and Conventions paragraphs in card order, each verbatim except where a "[withheld: standing remark]" marker replaces a parenthetical. No other text of the card is included. -->
+
+**Scope and later progress.** Clause (e) proves floor => face-emptiness
+(no divergent orbit is cofinally W-tame). L683 supplies its floor
+hypothesis, so the forward composition gives the tame-face exclusion;
+the author-recorded
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post-FLOOR residual]]
+spells out this use of L683 [withheld: standing remark] and L325(e) [withheld: standing remark].
+The CONVERSE remains unproved by this claim: the recorded dip-profile
+caveat concerns an infinite reciprocal sum through dips of size
+~ p log p at odd-step time p while never being W-tame. That hypothetical
+profile is not an exhibited divergent orbit or a counterexample to L683.
+Clause (e) itself is a one-way reduction, not a proof that the two
+conditions are interchangeable; the floor is supplied by the separate
+theorem. Nothing here claims which occupancies orbits realize.
+
+**Conventions.** Blocks are B_j = [2^j, 2^{j+1}); the map convention
+(T with Syracuse odd-point clock) is named in the statement, and the
+identities (I1) 2^{e_p} x_p = 3^p x_0 P_p and (I2) y_p = x_0 +
+(1/3) sum_{j<p} 1/R_j are re-derived self-contained in
+[_proof.md](_proof.md); (I1)/(I2) are the a = 3, b = 1 instance of the
+general renormalized-value identity
+[[theory/spine_potential/L92_renormalized_value_identity/_index|L92]] (frame
+agreement, not a dependency -- the proof here is self-contained).
+The growth-cap context this statement deliberately omits (the old
+clause (d)): an unconditional cap ln P_p <= 1/2 + (1/6) ln p on
+divergent orbits is known separately -- the quantified drift floor
+[[theory/wall/drift/L63_quantified_drift_floor/_index|L63]] (ii) ([withheld: standing remark];
+the filed form is sharper, 1/2 + (1/6) ln k_p in the odd count k_p <= p, on
+pairwise-distinct odd values as divergence supplies) --
+so reciprocal sums grow at most logarithmically and the floor asks
+bounded, not just log;
+[[theory/g2_divergence/div/L326_mod3_sieved_packing_cap/_index|L326]] cuts
+that log rate by a further 1/3.

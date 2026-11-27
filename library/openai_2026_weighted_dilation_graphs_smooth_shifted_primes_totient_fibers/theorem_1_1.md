@@ -7,7 +7,7 @@ desc: |
   Euler's function, derived from Theorem 1.2 by products of smooth-predecessor
   primes and a pigeonhole count; unverified here.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T01:29:58Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -48,7 +48,7 @@ Section 8 (pp. 65--66). The only input is
 together with Lemma 8.1 (each fiber of $\varphi$ is finite, since a prime
 power $p^a\,\|\,m$ forces $p^{a-1}(p-1)\mid\varphi(m)$). The route is the
 product-and-pigeonhole transfer that the manuscript attributes to Erdős and
-Pomerance (Pomerance 1980, Theorem B) and proves in full. With
+Pomerance (Pomerance 1980, Theorem B) and writes out in full. With
 $0<\delta<1/4$ and $4\delta<\varepsilon$, Theorem 1.2 at $x=X/5$ supplies
 more than $X^{1-\delta}$ primes $p\le X$ with $X^\delta$-smooth
 predecessors; products of $k=\lfloor X^{2\delta}\rfloor$ distinct such primes
@@ -65,7 +65,7 @@ $1-\varepsilon>0$; larger $\varepsilon$ follow from smaller ones.
 Theorem 1.2 of the same manuscript (its proof occupies Sections 3--7 and is
 pointed to on
 [[openai_2026_weighted_dilation_graphs_smooth_shifted_primes_totient_fibers/theorem_1_2|its page]]);
-Lemma 8.1, elementary, which the manuscript proves in Section 8; the
+Lemma 8.1, elementary, whose proof the manuscript gives in Section 8; the
 binomial inequality
 $\binom Mk\ge(M/k)^k$, proved inline. Pomerance 1980 (Theorem B) is cited as
 the source of the method, not used as an input. None was checked here.

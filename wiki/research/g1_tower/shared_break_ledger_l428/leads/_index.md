@@ -15,7 +15,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-10-31T22:24:38Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads
@@ -103,12 +103,12 @@ consumption of the orbit-conditioned entry multiset.
 [[research/g1_tower/shared_break_ledger_l428/leads/re_anchoring_nexus/_index|re_anchoring_nexus/]]: Open lead: the named missing object — the divergent-side
 window-ledger demand law — is filed on both sides of the
 wall/g1_tower boundary un-cross-wired: L521's re-anchored
-deficit-window recurrence, L242's moving-window carrier priced
-afresh at each start, L304's exhibit-grade premise d1l5_1 (finite
-anchored dip carrier on the deep-top face). One re-anchored-window
+deficit-window recurrence and L242's moving-window carrier priced
+afresh at each start. L304 proves the finite anchored dip carrier,
+so its H1 horn reduces to the deep-top face. One re-anchored-window
 rate law, to be minted in this claim's slot from L521's [d2] price
-and L380's ND rate/atlas, would discharge all four and pay L527's
-break_ledger_rate door.
+and L380's ND rate/atlas, would discharge all three filings and pay
+L527's break_ledger_rate door.
 
 [[research/g1_tower/shared_break_ledger_l428/leads/record_margin_separation/_index|record_margin_separation/]]: The record margin is not free: a schedule obeying every structural
 law of a shortcut-T depth sequence has anchor depths tending to
@@ -181,10 +181,11 @@ other completion; what would sharpen it to a route is the conversion
 written as one lemma and checked on the realized break census. The
 re-anchoring nexus records the boundary road: the same missing object is
 filed on both sides of the theory/wall/g1_tower boundary un-cross-wired
-(L521's re-anchored deficit-window recurrence, L242's carrier priced
-afresh at each start, L304's exhibit-grade premise d1l5_1), and one
+(L521's re-anchored deficit-window recurrence and L242's carrier priced
+afresh at each start; L304 proves the finite anchored dip carrier, so its
+H1 horn reduces to the deep-top face the law would govern), and one
 re-anchored-window rate law minted in this claim's slot discharges all
-four filings (those three and this claim's own demand_rate_law door) and
+three filings (those two and this claim's own demand_rate_law door) and
 pays L527's break_ledger_rate door; what would sharpen it to a route is
 the cross-wiring recorded as labeled edges. The cross-break rate mint
 records the composition of the nexus with the break-crossing engine: the

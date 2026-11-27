@@ -1,0 +1,2232 @@
+{
+  "F1": {
+    "formal_trace_surviving_subsets": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "inflated_rows": [
+      [
+        122921569,
+        1,
+        307303923
+      ],
+      [
+        175760250627,
+        4,
+        54925078321
+      ]
+    ],
+    "inflated_support": [
+      2,
+      3,
+      5,
+      13,
+      29,
+      43,
+      349,
+      433,
+      11087,
+      234361
+    ],
+    "original_rows": [
+      [
+        1,
+        1,
+        3
+      ],
+      [
+        3,
+        4,
+        1
+      ]
+    ],
+    "original_support": [
+      2,
+      3,
+      5
+    ],
+    "power": 7,
+    "quadratic_signs_checked": 4,
+    "rematching_patterns": [
+      {
+        "can_rematch": true,
+        "choices": [
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "F13": {
+    "formal_trace_surviving_subsets": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "inflated_rows": [
+      [
+        4236768702470317,
+        1,
+        10591921756175793
+      ],
+      [
+        2785922260158701697,
+        1,
+        6964805650396754243
+      ],
+      [
+        1751402800841029400147,
+        5,
+        273656687631410843773
+      ]
+    ],
+    "inflated_support": [
+      2,
+      3,
+      5,
+      11,
+      13,
+      43,
+      83,
+      181,
+      797,
+      22651,
+      37337,
+      98981,
+      123031,
+      106699627,
+      289677961,
+      290554447
+    ],
+    "original_rows": [
+      [
+        13,
+        1,
+        33
+      ],
+      [
+        33,
+        1,
+        83
+      ],
+      [
+        83,
+        5,
+        13
+      ]
+    ],
+    "original_support": [
+      2,
+      3,
+      5,
+      11,
+      13,
+      83
+    ],
+    "power": 7,
+    "quadratic_signs_checked": 8,
+    "rematching_patterns": [
+      {
+        "can_rematch": true,
+        "choices": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "F17": {
+    "formal_trace_surviving_subsets": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "inflated_rows": [
+      [
+        27360671695622513,
+        1,
+        68401679239056283
+      ],
+      [
+        17681405072403913387,
+        3,
+        11050878170252445867
+      ],
+      [
+        686996716571899803,
+        3,
+        429372947857437377
+      ]
+    ],
+    "inflated_support": [
+      2,
+      3,
+      5,
+      17,
+      41,
+      43,
+      83,
+      181,
+      211,
+      503,
+      1693,
+      5531,
+      5573,
+      7027,
+      7211,
+      11789,
+      28517,
+      94219,
+      3039077
+    ],
+    "original_rows": [
+      [
+        17,
+        1,
+        43
+      ],
+      [
+        43,
+        3,
+        27
+      ],
+      [
+        27,
+        3,
+        17
+      ]
+    ],
+    "original_support": [
+      2,
+      3,
+      5,
+      17,
+      43
+    ],
+    "power": 7,
+    "quadratic_signs_checked": 8,
+    "rematching_patterns": [
+      {
+        "can_rematch": true,
+        "choices": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "M17": {
+    "formal_trace_surviving_subsets": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "inflated_rows": [
+      [
+        28023500417,
+        1,
+        42035250625
+      ],
+      [
+        195828375625,
+        1,
+        293742563437
+      ],
+      [
+        1405785260917,
+        1,
+        2108677891375
+      ],
+      [
+        10278818716375,
+        2,
+        7709114037281
+      ],
+      [
+        2353911388121,
+        1,
+        3530867082181
+      ],
+      [
+        17275434518221,
+        1,
+        25913151777331
+      ],
+      [
+        128218123313371,
+        4,
+        24040898121257
+      ]
+    ],
+    "inflated_support": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      29,
+      31,
+      37,
+      41,
+      59,
+      61,
+      101,
+      139,
+      199,
+      479,
+      571,
+      2179,
+      3691,
+      10259,
+      12611,
+      18401,
+      39161,
+      86461,
+      89101,
+      240589,
+      1187009,
+      1189189
+    ],
+    "original_rows": [
+      [
+        17,
+        1,
+        25
+      ],
+      [
+        25,
+        1,
+        37
+      ],
+      [
+        37,
+        1,
+        55
+      ],
+      [
+        55,
+        2,
+        41
+      ],
+      [
+        41,
+        1,
+        61
+      ],
+      [
+        61,
+        1,
+        91
+      ],
+      [
+        91,
+        4,
+        17
+      ]
+    ],
+    "original_support": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      37,
+      41,
+      61
+    ],
+    "power": 5,
+    "quadratic_signs_checked": 128,
+    "rematching_patterns": [
+      {
+        "can_rematch": true,
+        "choices": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "M5": {
+    "formal_trace_surviving_subsets": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "inflated_rows": [
+      [
+        54615125,
+        1,
+        81922687
+      ],
+      [
+        308720167,
+        2,
+        231540125
+      ]
+    ],
+    "inflated_support": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      29,
+      229,
+      311,
+      661,
+      1361
+    ],
+    "original_rows": [
+      [
+        5,
+        1,
+        7
+      ],
+      [
+        7,
+        2,
+        5
+      ]
+    ],
+    "original_support": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "power": 5,
+    "quadratic_signs_checked": 4,
+    "rematching_patterns": [
+      {
+        "can_rematch": true,
+        "choices": [
+          0,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          0,
+          1
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "Q47": {
+    "inflated_denominators": [
+      [
+        4879681,
+        4879681
+      ],
+      [
+        4879681,
+        4879681
+      ],
+      [
+        4879681,
+        4879681
+      ],
+      [
+        4879681,
+        4879681
+      ]
+    ],
+    "power": 5
+  },
+  "R47": {
+    "inflated_denominators": [
+      [
+        229345007,
+        229345007
+      ],
+      [
+        229345007,
+        229345007
+      ],
+      [
+        229345007,
+        229345007
+      ],
+      [
+        229345007,
+        229345007
+      ]
+    ],
+    "power": 5
+  },
+  "T1": {
+    "formal_trace_surviving_subsets": [
+      [
+        0
+      ],
+      [
+        1
+      ]
+    ],
+    "inflated_rows": [
+      [
+        43681,
+        2,
+        32761
+      ]
+    ],
+    "inflated_support": [
+      2,
+      3,
+      11,
+      19,
+      181
+    ],
+    "original_rows": [
+      [
+        1,
+        2,
+        1
+      ]
+    ],
+    "original_support": [
+      2,
+      3
+    ],
+    "power": 5,
+    "quadratic_signs_checked": 2,
+    "rematching_patterns": [
+      {
+        "can_rematch": true,
+        "choices": [
+          0
+        ]
+      },
+      {
+        "can_rematch": false,
+        "choices": [
+          1
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "ratio_first_test": {
+    "N": 1753,
+    "by_lag": [
+      {
+        "p": 1,
+        "unordered_mixed_pairs": 0,
+        "pairs_after_odd_endpoint_chains": 0,
+        "different_odd_counts": 0,
+        "max_coefficient_height": 1,
+        "witnesses": []
+      },
+      {
+        "p": 2,
+        "unordered_mixed_pairs": 197,
+        "pairs_after_odd_endpoint_chains": 0,
+        "different_odd_counts": 0,
+        "max_coefficient_height": 3,
+        "witnesses": []
+      },
+      {
+        "p": 3,
+        "unordered_mixed_pairs": 312,
+        "pairs_after_odd_endpoint_chains": 0,
+        "different_odd_counts": 0,
+        "max_coefficient_height": 9,
+        "witnesses": []
+      },
+      {
+        "p": 4,
+        "unordered_mixed_pairs": 412,
+        "pairs_after_odd_endpoint_chains": 0,
+        "different_odd_counts": 0,
+        "max_coefficient_height": 27,
+        "witnesses": []
+      },
+      {
+        "p": 5,
+        "unordered_mixed_pairs": 456,
+        "pairs_after_odd_endpoint_chains": 0,
+        "different_odd_counts": 0,
+        "max_coefficient_height": 81,
+        "witnesses": []
+      },
+      {
+        "p": 6,
+        "unordered_mixed_pairs": 462,
+        "pairs_after_odd_endpoint_chains": 0,
+        "different_odd_counts": 0,
+        "max_coefficient_height": 81,
+        "witnesses": []
+      },
+      {
+        "p": 7,
+        "unordered_mixed_pairs": 483,
+        "pairs_after_odd_endpoint_chains": 0,
+        "different_odd_counts": 0,
+        "max_coefficient_height": 81,
+        "witnesses": []
+      },
+      {
+        "p": 8,
+        "unordered_mixed_pairs": 488,
+        "pairs_after_odd_endpoint_chains": 0,
+        "different_odd_counts": 0,
+        "max_coefficient_height": 81,
+        "witnesses": []
+      },
+      {
+        "p": 9,
+        "unordered_mixed_pairs": 513,
+        "pairs_after_odd_endpoint_chains": 0,
+        "different_odd_counts": 0,
+        "max_coefficient_height": 81,
+        "witnesses": []
+      },
+      {
+        "p": 10,
+        "unordered_mixed_pairs": 512,
+        "pairs_after_odd_endpoint_chains": 0,
+        "different_odd_counts": 0,
+        "max_coefficient_height": 81,
+        "witnesses": []
+      },
+      {
+        "p": 11,
+        "unordered_mixed_pairs": 501,
+        "pairs_after_odd_endpoint_chains": 0,
+        "different_odd_counts": 0,
+        "max_coefficient_height": 81,
+        "witnesses": []
+      },
+      {
+        "p": 12,
+        "unordered_mixed_pairs": 522,
+        "pairs_after_odd_endpoint_chains": 0,
+        "different_odd_counts": 0,
+        "max_coefficient_height": 81,
+        "witnesses": []
+      }
+    ]
+  },
+  "words": {
+    "staircase_residues": [
+      {
+        "N": 2,
+        "seed_bitlength": 1,
+        "seed": "1",
+        "low_64_bits": 1
+      },
+      {
+        "N": 5,
+        "seed_bitlength": 5,
+        "seed": "25",
+        "low_64_bits": 25
+      },
+      {
+        "N": 9,
+        "seed_bitlength": 7,
+        "seed": "121",
+        "low_64_bits": 121
+      },
+      {
+        "N": 20,
+        "seed_bitlength": 19,
+        "seed": "295033",
+        "low_64_bits": 295033
+      },
+      {
+        "N": 64,
+        "seed_bitlength": 64,
+        "seed": "11911366231023976569",
+        "low_64_bits": 11911366231023976569
+      },
+      {
+        "N": 128,
+        "seed_bitlength": 127,
+        "seed": "119974484453623094367792968710706462841",
+        "low_64_bits": 11911366231023976569
+      },
+      {
+        "N": 256,
+        "seed_bitlength": 255,
+        "seed": null,
+        "low_64_bits": 11911366231023976569
+      },
+      {
+        "N": 512,
+        "seed_bitlength": 511,
+        "seed": null,
+        "low_64_bits": 11911366231023976569
+      },
+      {
+        "N": 1024,
+        "seed_bitlength": 1024,
+        "seed": null,
+        "low_64_bits": 11911366231023976569
+      },
+      {
+        "N": 2048,
+        "seed_bitlength": 2047,
+        "seed": null,
+        "low_64_bits": 11911366231023976569
+      },
+      {
+        "N": 4096,
+        "seed_bitlength": 4095,
+        "seed": null,
+        "low_64_bits": 11911366231023976569
+      }
+    ],
+    "density_countercuts": [
+      {
+        "depth": 7,
+        "next_depth": 343,
+        "next_anchor": 518,
+        "max_depth_gt_2_fraction": "1/74",
+        "clearance_at_exit": 7
+      },
+      {
+        "depth": 343,
+        "next_depth": 40353607,
+        "next_anchor": 60531100,
+        "max_depth_gt_2_fraction": "1/172946",
+        "clearance_at_exit": 343
+      }
+    ],
+    "staircase_small_windows": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        3,
+        7
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        3,
+        6
+      ],
+      [
+        2,
+        1,
+        2
+      ],
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        3,
+        1,
+        1
+      ],
+      [
+        3,
+        2,
+        3
+      ],
+      [
+        3,
+        3,
+        4
+      ],
+      [
+        4,
+        1,
+        1
+      ],
+      [
+        4,
+        2,
+        2
+      ],
+      [
+        4,
+        3,
+        3
+      ],
+      [
+        5,
+        1,
+        3
+      ],
+      [
+        5,
+        2,
+        3
+      ],
+      [
+        5,
+        3,
+        3
+      ],
+      [
+        6,
+        1,
+        2
+      ],
+      [
+        6,
+        2,
+        2
+      ],
+      [
+        6,
+        3,
+        5
+      ],
+      [
+        7,
+        1,
+        1
+      ],
+      [
+        7,
+        2,
+        3
+      ],
+      [
+        7,
+        3,
+        4
+      ],
+      [
+        8,
+        1,
+        1
+      ],
+      [
+        8,
+        2,
+        2
+      ],
+      [
+        8,
+        3,
+        3
+      ]
+    ]
+  }
+}

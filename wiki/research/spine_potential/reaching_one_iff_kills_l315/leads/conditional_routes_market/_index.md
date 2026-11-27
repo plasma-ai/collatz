@@ -5,9 +5,10 @@ desc: |
   Baker, abc-size and x2x3 repulsion channels are killed at their
   interfaces; so, for L568's every-rung target, is the Artin reservoir
   (claimed unconditionally only as a thin supply by an unrefereed
-  preprint, claims checked, proofs not verified; density only under
-  GRH), barred by L73 (vi) from E-odd, k-even rungs; abc-radical,
-  p-adic two-log and effective S-unit counting stay live, bridges named.
+  preprint, claims checked, proofs unverified; density needs
+  Kummer-field RH), barred by L73 (vi) from E-odd, k-even rungs;
+  abc-radical, p-adic two-log and effective S-unit counting stay live,
+  bridges named.
   Never a Collatz reduction.
 tags: []
 sources:
@@ -16,7 +17,7 @@ sources:
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T00:00:00Z
-updated: 2026-10-13T05:32:02Z
+updated: 2026-11-25T07:28:20Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market
@@ -65,9 +66,9 @@ bridge.
   theorem; and, for L568's every-rung target, the Artin prime-order
   reservoir at the order/index lane (a thin reservoir claimed
   unconditionally by an unrefereed release preprint, claims checked,
-  proofs not verified; Hooley's GRH only for positive density), which
-  L73 (vi) bars from the ladder's \(E\)-odd, \(k\)-even rungs (the
-  Artin kill below).
+  proofs not verified; Hooley's Riemann hypothesis for Kummer fields only
+  for positive density), which L73 (vi) bars from the ladder's
+  \(E\)-odd, \(k\)-even rungs (the Artin kill below).
 - `LIVE CARRIER`: abc's radical consequence at L568's divisor/order lane;
   the Bugeaud--Laurent per-prefix cap at L568's exact zero-run site; and
   ESS's explicit solution count at L580's endpoint-only bridge
@@ -103,12 +104,21 @@ inputs are twin-blind; their DL-POSITION bridges must consume the anchored
 carry before either can bear on a kill.
 
 **The Artin row's premise.**  The GRH-ARTIN row (row 5 of
-`market_table.md`) keeps its name for continuity; its hypothesis is not
-GRH.  Hooley's theorem under the Riemann hypothesis for the Kummer fields'
-Dedekind zeta functions enters only for the positive relative density of
-the reservoir \(\mathcal A_2\) of primes with
-\(\operatorname{ord}_p(2)=p-1\), which none of the bridges uses.  The
-reservoir itself is a thin supply the release preprint
+`market_table.md`) keeps its name for continuity; the generalized Riemann
+hypothesis it recalls is Hooley's, for the Dedekind zeta functions of the
+Kummer fields \(\mathbb Q(\zeta_n,2^{1/n})\) with \(n\) squarefree, and
+the row's premise is not a Riemann hypothesis.  Hooley's theorem enters
+only for the positive relative density of the reservoir \(\mathcal A_2\)
+of primes with \(\operatorname{ord}_p(2)=p-1\), which none of the bridges
+uses.  The Riemann Hypothesis and the Riemann hypothesis for Dirichlet
+\(L\)-functions are theorems
+([[../library/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the Lean development whose theorems the corpus takes on the public verification record]]),
+and neither supplies Hooley's hypothesis: they give it only for
+\(n=1,2\), since for \(n\) with an odd prime factor the Kummer field's
+zeta function carries factors that are not Dirichlet \(L\)-functions, and,
+for an odd prime \(l\) dividing \(n\), no residue class within
+\(p\equiv1\pmod l\) decides the Kummer condition (`source_notes.md`,
+Hooley).  The reservoir itself is a thin supply the release preprint
 [[../library/openai_2026_primitive_roots_every_admissible_integer_base/_index|OpenAI (2026), primitive roots for every admissible integer base]]
 claims unconditionally:
 [[../library/openai_2026_primitive_roots_every_admissible_integer_base/theorem_1_1|its Theorem 1.1]]
@@ -153,9 +163,9 @@ a proof not verified) gives at least \(c\,x/(\log x)^2\) primes
 \(p\equiv7\pmod 8\) with primitive root \(-2\) per large dyadic
 interval, which in that class means \(\operatorname{ord}_p(2)=(p-1)/2\)
 (the corpus's own step; the paper claims nothing about index-2 primes);
-GRH is needed only for a positive density, which no bridge uses.  The
-route owes three bridges: an index-2 THIN bridge on the \(E\)-odd,
-\(k\)-even rungs, CRT-ORDER and DL-POSITION; it is not a row, since the
-market consumes its sources at statement level and this supply rests on
-the proof's class.  `market_table.md` row 5 and `bridge_obligations.md`
+a Kummer-field Riemann hypothesis is needed only for a positive density,
+which no bridge uses.  The route owes three bridges: an index-2 THIN
+bridge on the \(E\)-odd, \(k\)-even rungs, CRT-ORDER and DL-POSITION; it
+is not a row, since the market consumes its sources at statement level
+and this supply rests on the proof's class.  `market_table.md` row 5 and `bridge_obligations.md`
 GRH-ARTIN carry the verdict, the proof and the route.

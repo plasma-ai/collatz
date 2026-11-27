@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:11:17Z
-updated: 2026-10-07T19:29:23Z
+updated: 2026-10-30T12:19:35Z
 ---
 
 # Theorem 1: finitely many nondegenerate admissible solutions
@@ -101,3 +101,27 @@ valuation ladder and pins the scaling by the coordinate −1. Its paraphrase
 omits the printed requirement that S contain the infinite places; leg (a)
 lists ∞, leg (b) names its place set by finite primes only, and adjoining ∞
 changes nothing.
+
+[[../wiki/theory/g1_tower/L3582_binary_cost_lookahead_barrier/_index|L3582 uses a projective-invariant ternary valuation]] on a minimal vanishing
+subsum. For each fixed digit-count bound its possible projective ratios are
+finite, which bounds the multiplier exponents qualitatively. The later
+separated-block calculation supplies the binary-cost obstruction. No uniform
+constant as the digit-count bound grows is consumed.
+
+[[../wiki/research/spine_potential/g1_tower_kill_l527/original_source_reciprocals/cyclotomic_norms/resonant_sources|The resonant-source norm argument]]
+uses this same published S-unit case over Q(sqrt(-11)). Its six-term
+equation excludes every proper subsum and recovers the three integer
+parameters from projective ratios. A second application uses a minimal
+subsum containing both conjugate source values; a fixed number of
+deposits gives bounded relation length. Both conclusions are qualitative,
+and neither application requires a uniform constant as length grows.
+The applications are author-recorded; the source read status above is
+unchanged.
+
+[[../wiki/theory/g1_tower/L13138_coherent_source_gain_gaps/_index|The coherent-source gain theorem]]
+uses a different minimal subsum containing two nearby path endpoints.
+At fixed endpoint separation its relation length and prime set are fixed;
+complex convergence then forces equality of the endpoints. The conclusion
+is non-syndeticity of fixed-threshold useful gains, not finiteness or a
+bound for independent growing windows. It consumes the same published
+premise at the read scope recorded here.

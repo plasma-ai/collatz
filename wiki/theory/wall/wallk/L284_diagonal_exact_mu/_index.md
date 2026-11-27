@@ -51,9 +51,10 @@ statement: |
   definitions].
 status: proved
 tier: 0
+lean: Collatz.L284.claim
 depends_on: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-10-07T20:13:07Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/wall/wallk/L284_diagonal_exact_mu
@@ -139,7 +140,12 @@ and mu values (1, 5, 19, 65, 211, 665, 2059, 6305, 19171, 58025 at
 r <= 10), the forced-v_0 uniqueness sweep, the empty +1 diagonal
 with the 48-vs-54 zero-break parity split, both rung forms exact at
 big-integer depth, and the off-diagonal sign-split replay -- all in
-exact integer arithmetic. The grade is the author's (tier 0).
+exact integer arithmetic. The declaration named in the `lean:` field,
+`Collatz.L284.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+card stays author-recorded (tier 0).
 
 ## Roadmap
 

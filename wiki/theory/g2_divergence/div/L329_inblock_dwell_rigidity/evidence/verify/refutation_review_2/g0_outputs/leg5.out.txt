@@ -1,0 +1,25 @@
+     --quick: exit 0, 21 checks, 0.03 s
+  [ok] author main.py --quick: exit 0, 21 checks, ALL CHECKS PASS
+  [ok] author main.py --quick: runtime under 10 s
+     full: exit 0, 22 checks, 0.06 s
+  [ok] author main.py full: exit 0, 22 checks, ALL CHECKS PASS
+  [ok] author main.py full: runtime under 10 s
+     mutant 'census 11 -> 12': exit 1 (check fails)
+  [ok] mutant 'census 11 -> 12' fails as stated
+     mutant '2^79 -> 2^80': exit 1 (check fails)
+  [ok] mutant '2^79 -> 2^80' fails as stated
+     mutant 'delta(10) 8 3^9 -> 7 3^9': exit 1 (check fails)
+  [ok] mutant 'delta(10) 8 3^9 -> 7 3^9' fails as stated
+     mutant 'delta(15) 400^2 -> 500^2': exit 1 (check fails)
+  [ok] mutant 'delta(15) 400^2 -> 500^2' fails as stated
+     mutant 'W bound 2 4^m -> 4^m': exit 1 (check fails)
+  [ok] mutant 'W bound 2 4^m -> 4^m' fails as stated
+     mutant 'b_j - 1': exit 1 (check fails)
+  [ok] mutant 'b_j - 1' fails as stated
+     mutant 'pin modulus + 30 on every class': exit 1 (check fails)
+  [ok] mutant 'pin modulus + 30 on every class' fails as stated
+     mutant 'pin modulus + 30 on words of length >= 2': exit 0 (passes)
+  [ok] mutant 'pin modulus + 30 on words of length >= 2' passes as stated
+     mutant 'law cap / 4': exit 0 (passes)
+  [ok] mutant 'law cap / 4' passes as stated
+ALL CHECKS PASS

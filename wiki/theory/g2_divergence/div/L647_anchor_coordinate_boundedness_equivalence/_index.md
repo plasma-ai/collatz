@@ -83,7 +83,7 @@ depends_on:
   - L577
   - L683
 created: 2026-07-31T09:11:32Z
-updated: 2026-10-07T20:49:42Z
+updated: 2026-11-11T03:04:35Z
 ---
 
 # theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence
@@ -159,7 +159,12 @@ reads tier 0: its statement was corrected, and its fourth review's
 governing grade asserts no tier. The same condition
 therefore takes the acceptance out of force, and this row stands at tier 0,
 asserting nothing of its own, until L683 and L115 both read tier at least 1
-with no stale mark. The statement's mathematics is unchanged since the
+with no stale mark. L325's statement was repaired after that landing, and
+it reads tier 1 on the graded review of its repaired statement filed under
+its card as `evidence/verify/refutation_review_3/`. That acceptance covers
+the L325 clauses the forced package reads, but not their composition with
+L683 FLOOR, which gives the package its NT; that composition rests on L683,
+named above. The statement's mathematics is unchanged since the
 reviewed revision; its text differs from the reviewed text only in its tier
 glosses on L683 and L115(i), and `_proof.md` differs from the reviewed text
 only in its opening standing paragraph, which gives the row's tier-0

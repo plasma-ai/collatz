@@ -1,0 +1,1775 @@
+{
+  "primitive_bodies": [
+    {
+      "p": 3,
+      "x": 27,
+      "cut": 23,
+      "state": 446,
+      "full_pd": true,
+      "complete_all_anchor_price": 2,
+      "current_anchor_price": 4,
+      "first_available_floor": 2,
+      "all_core_slices": 608,
+      "selected": [
+        {
+          "A": 1594323,
+          "B": 1496300,
+          "nu": 22,
+          "core": 11,
+          "local": [
+            2,
+            -1
+          ],
+          "price": 2,
+          "Q": "4194304/3090623",
+          "binary_order": 0,
+          "native_prime_order": 4,
+          "paid_embedding": {
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "actual_endpoint": 3,
+            "scalar": 125,
+            "row_gcd": 1,
+            "row": [
+              -24616000,
+              -11534336,
+              19431237
+            ],
+            "column_certificate": "524288000/1129308611",
+            "endpoint_certificate": "524288000/2167681347"
+          },
+          "local_pullback_content": 162
+        },
+        {
+          "A": 129140163,
+          "B": 142171820,
+          "nu": 29,
+          "core": 7,
+          "local": [
+            1,
+            2
+          ],
+          "price": 2,
+          "Q": "536870912/271311983",
+          "binary_order": 6,
+          "native_prime_order": 0,
+          "paid_embedding": {
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "actual_endpoint": 3,
+            "scalar": 125,
+            "row_gcd": 1,
+            "row": [
+              -2649256000,
+              -939524096,
+              1794131157
+            ],
+            "column_certificate": "67108864000/106028232371",
+            "endpoint_certificate": "67108864000/209933538867"
+          },
+          "local_pullback_content": 1
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "x": 27,
+      "cut": 26,
+      "state": 168,
+      "full_pd": true,
+      "complete_all_anchor_price": 3,
+      "current_anchor_price": 8,
+      "first_available_floor": 2,
+      "all_core_slices": 503,
+      "selected": [
+        {
+          "A": 129140163,
+          "B": 142171820,
+          "nu": 29,
+          "core": 7,
+          "local": [
+            1,
+            0
+          ],
+          "price": 1,
+          "Q": "536870912/271311983",
+          "binary_order": 3,
+          "native_prime_order": 1,
+          "paid_embedding": {
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "actual_endpoint": 3,
+            "scalar": 125,
+            "row_gcd": 1,
+            "row": [
+              -2649256000,
+              -939524096,
+              1794131157
+            ],
+            "column_certificate": "67108864000/106028232371",
+            "endpoint_certificate": "67108864000/209933538867"
+          },
+          "local_pullback_content": 3
+        },
+        {
+          "A": 43046721,
+          "B": 69760228,
+          "nu": 26,
+          "core": 19,
+          "local": [
+            1,
+            3
+          ],
+          "price": 3,
+          "Q": "67108864/112806949",
+          "binary_order": 0,
+          "native_prime_order": 2,
+          "paid_embedding": {
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "actual_endpoint": 3,
+            "scalar": 125,
+            "row_gcd": 1,
+            "row": [
+              -1582136000,
+              -318767104,
+              832924743
+            ],
+            "column_certificate": "8388608000/50867261329",
+            "endpoint_certificate": "8388608000/106619286033"
+          },
+          "local_pullback_content": 9
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "x": 31,
+      "cut": 11,
+      "state": 104,
+      "full_pd": true,
+      "complete_all_anchor_price": 1,
+      "current_anchor_price": 8,
+      "first_available_floor": 5,
+      "all_core_slices": 490,
+      "selected": [
+        {
+          "A": 2187,
+          "B": 1696,
+          "nu": 11,
+          "core": 35,
+          "local": [
+            1,
+            1
+          ],
+          "price": 1,
+          "Q": "2048/3883",
+          "binary_order": 0,
+          "native_prime_order": 1,
+          "paid_embedding": {
+            "support": [
+              4,
+              5,
+              6
+            ],
+            "actual_endpoint": 6,
+            "scalar": 97,
+            "row_gcd": 1,
+            "row": [
+              -4268,
+              -448,
+              1863
+            ],
+            "column_certificate": "198656/2697299",
+            "endpoint_certificate": "198656/5427675"
+          },
+          "local_pullback_content": 3
+        },
+        {
+          "A": 6561,
+          "B": 3040,
+          "nu": 14,
+          "core": 13,
+          "local": [
+            1,
+            0
+          ],
+          "price": 1,
+          "Q": "16384/9601",
+          "binary_order": 3,
+          "native_prime_order": 0,
+          "paid_embedding": {
+            "support": [
+              4,
+              5,
+              6
+            ],
+            "actual_endpoint": 6,
+            "scalar": 485,
+            "row_gcd": 1,
+            "row": [
+              -32980,
+              -6656,
+              17577
+            ],
+            "column_certificate": "1589248/4869113",
+            "endpoint_certificate": "1589248/9440145"
+          },
+          "local_pullback_content": 1
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "x": 31,
+      "cut": 15,
+      "state": 176,
+      "full_pd": true,
+      "complete_all_anchor_price": 2,
+      "current_anchor_price": 16,
+      "first_available_floor": 5,
+      "all_core_slices": 572,
+      "selected": [
+        {
+          "A": 177147,
+          "B": 98464,
+          "nu": 19,
+          "core": 11,
+          "local": [
+            1,
+            0
+          ],
+          "price": 1,
+          "Q": "524288/275611",
+          "binary_order": 4,
+          "native_prime_order": 0,
+          "paid_embedding": {
+            "support": [
+              4,
+              5,
+              6
+            ],
+            "actual_endpoint": 6,
+            "scalar": 485,
+            "row_gcd": 1,
+            "row": [
+              -1138780,
+              -180224,
+              557523
+            ],
+            "column_certificate": "50855936/157248323",
+            "endpoint_certificate": "50855936/309626955"
+          },
+          "local_pullback_content": 1
+        },
+        {
+          "A": 6561,
+          "B": 3040,
+          "nu": 14,
+          "core": 13,
+          "local": [
+            2,
+            -1
+          ],
+          "price": 2,
+          "Q": "16384/9601",
+          "binary_order": 0,
+          "native_prime_order": 3,
+          "paid_embedding": {
+            "support": [
+              4,
+              5,
+              6
+            ],
+            "actual_endpoint": 6,
+            "scalar": 485,
+            "row_gcd": 1,
+            "row": [
+              -32980,
+              -6656,
+              17577
+            ],
+            "column_certificate": "1589248/4869113",
+            "endpoint_certificate": "1589248/9440145"
+          },
+          "local_pullback_content": 54
+        }
+      ]
+    }
+  ],
+  "quality_buffer_repairs": [
+    {
+      "x": 27,
+      "quality": "1/4",
+      "cuts": [
+        {
+          "cut": 23,
+          "price": 2,
+          "selected": [
+            {
+              "A": 1594323,
+              "B": 1496300,
+              "nu": 22,
+              "core": 11,
+              "local": [
+                2,
+                -1
+              ],
+              "price": 2,
+              "Q": "4194304/3090623",
+              "binary_order": 0,
+              "native_prime_order": 4,
+              "paid_embedding": {
+                "support": [
+                  1,
+                  2,
+                  3
+                ],
+                "actual_endpoint": 3,
+                "scalar": 125,
+                "row_gcd": 1,
+                "row": [
+                  -24616000,
+                  -11534336,
+                  19431237
+                ],
+                "column_certificate": "524288000/1129308611",
+                "endpoint_certificate": "524288000/2167681347"
+              }
+            },
+            {
+              "A": 43046721,
+              "B": 36205796,
+              "nu": 25,
+              "core": 37,
+              "local": [
+                1,
+                -2
+              ],
+              "price": 2,
+              "Q": "33554432/79252517",
+              "binary_order": 2,
+              "native_prime_order": 1,
+              "paid_embedding": {
+                "support": [
+                  1,
+                  2,
+                  3
+                ],
+                "actual_endpoint": 3,
+                "scalar": 125,
+                "row_gcd": 1,
+                "row": [
+                  -533560000,
+                  -310378496,
+                  480603207
+                ],
+                "column_certificate": "4194304000/27580485521",
+                "endpoint_certificate": "4194304000/51657126417"
+              }
+            }
+          ]
+        },
+        {
+          "cut": 26,
+          "price": 3,
+          "selected": [
+            {
+              "A": 129140163,
+              "B": 142171820,
+              "nu": 29,
+              "core": 7,
+              "local": [
+                1,
+                0
+              ],
+              "price": 1,
+              "Q": "536870912/271311983",
+              "binary_order": 3,
+              "native_prime_order": 1,
+              "paid_embedding": {
+                "support": [
+                  1,
+                  2,
+                  3
+                ],
+                "actual_endpoint": 3,
+                "scalar": 125,
+                "row_gcd": 1,
+                "row": [
+                  -2649256000,
+                  -939524096,
+                  1794131157
+                ],
+                "column_certificate": "67108864000/106028232371",
+                "endpoint_certificate": "67108864000/209933538867"
+              }
+            },
+            {
+              "A": 43046721,
+              "B": 36205796,
+              "nu": 25,
+              "core": 37,
+              "local": [
+                2,
+                -3
+              ],
+              "price": 3,
+              "Q": "33554432/79252517",
+              "binary_order": 0,
+              "native_prime_order": 2,
+              "paid_embedding": {
+                "support": [
+                  1,
+                  2,
+                  3
+                ],
+                "actual_endpoint": 3,
+                "scalar": 125,
+                "row_gcd": 1,
+                "row": [
+                  -533560000,
+                  -310378496,
+                  480603207
+                ],
+                "column_certificate": "4194304000/27580485521",
+                "endpoint_certificate": "4194304000/51657126417"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "x": 27,
+      "quality": "1/8",
+      "cuts": [
+        {
+          "cut": 23,
+          "price": 2,
+          "selected": [
+            {
+              "A": 1594323,
+              "B": 1496300,
+              "nu": 22,
+              "core": 11,
+              "local": [
+                2,
+                -1
+              ],
+              "price": 2,
+              "Q": "4194304/3090623",
+              "binary_order": 0,
+              "native_prime_order": 4,
+              "paid_embedding": {
+                "support": [
+                  1,
+                  2,
+                  3
+                ],
+                "actual_endpoint": 3,
+                "scalar": 125,
+                "row_gcd": 1,
+                "row": [
+                  -24616000,
+                  -11534336,
+                  19431237
+                ],
+                "column_certificate": "524288000/1129308611",
+                "endpoint_certificate": "524288000/2167681347"
+              }
+            },
+            {
+              "A": 43046721,
+              "B": 36205796,
+              "nu": 25,
+              "core": 37,
+              "local": [
+                1,
+                -2
+              ],
+              "price": 2,
+              "Q": "33554432/79252517",
+              "binary_order": 2,
+              "native_prime_order": 1,
+              "paid_embedding": {
+                "support": [
+                  1,
+                  2,
+                  3
+                ],
+                "actual_endpoint": 3,
+                "scalar": 125,
+                "row_gcd": 1,
+                "row": [
+                  -533560000,
+                  -310378496,
+                  480603207
+                ],
+                "column_certificate": "4194304000/27580485521",
+                "endpoint_certificate": "4194304000/51657126417"
+              }
+            }
+          ]
+        },
+        {
+          "cut": 26,
+          "price": 2,
+          "selected": [
+            {
+              "A": 129140163,
+              "B": 142171820,
+              "nu": 29,
+              "core": 7,
+              "local": [
+                1,
+                0
+              ],
+              "price": 1,
+              "Q": "536870912/271311983",
+              "binary_order": 3,
+              "native_prime_order": 1,
+              "paid_embedding": {
+                "support": [
+                  1,
+                  2,
+                  3
+                ],
+                "actual_endpoint": 3,
+                "scalar": 125,
+                "row_gcd": 1,
+                "row": [
+                  -2649256000,
+                  -939524096,
+                  1794131157
+                ],
+                "column_certificate": "67108864000/106028232371",
+                "endpoint_certificate": "67108864000/209933538867"
+              }
+            },
+            {
+              "A": 387420489,
+              "B": 292297732,
+              "nu": 27,
+              "core": 83,
+              "local": [
+                1,
+                -2
+              ],
+              "price": 2,
+              "Q": "134217728/679718221",
+              "binary_order": 1,
+              "native_prime_order": 0,
+              "paid_embedding": {
+                "support": [
+                  1,
+                  2,
+                  3
+                ],
+                "actual_endpoint": 3,
+                "scalar": 125,
+                "row_gcd": 1,
+                "row": [
+                  -3753464000,
+                  -2785017856,
+                  3973107327
+                ],
+                "column_certificate": "16777216000/224937593881",
+                "endpoint_certificate": "16777216000/409951978137"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "x": 27,
+      "quality": "1/16",
+      "cuts": [
+        {
+          "cut": 23,
+          "price": 1,
+          "selected": [
+            {
+              "A": 43046721,
+              "B": 44594404,
+              "nu": 23,
+              "core": 149,
+              "local": [
+                1,
+                1
+              ],
+              "price": 1,
+              "Q": "8388608/87641125",
+              "binary_order": 0,
+              "native_prime_order": 1,
+              "paid_embedding": {
+                "support": [
+                  1,
+                  2,
+                  3
+                ],
+                "actual_endpoint": 3,
+                "scalar": 125,
+                "row_gcd": 1,
+                "row": [
+                  -795704000,
+                  -312475648,
+                  568683591
+                ],
+                "column_certificate": "1048576000/33402179473",
+                "endpoint_certificate": "1048576000/65397666321"
+              }
+            },
+            {
+              "A": 129140163,
+              "B": 125394604,
+              "nu": 24,
+              "core": 223,
+              "local": [
+                1,
+                0
+              ],
+              "price": 1,
+              "Q": "16777216/254534767",
+              "binary_order": 1,
+              "native_prime_order": 0,
+              "paid_embedding": {
+                "support": [
+                  1,
+                  2,
+                  3
+                ],
+                "actual_endpoint": 3,
+                "scalar": 125,
+                "row_gcd": 1,
+                "row": [
+                  -2124968000,
+                  -935329792,
+                  1617970389
+                ],
+                "column_certificate": "2097152000/94384844467",
+                "endpoint_certificate": "2097152000/182452459059"
+              }
+            }
+          ]
+        },
+        {
+          "cut": 26,
+          "price": 1,
+          "selected": [
+            {
+              "A": 387420489,
+              "B": 359406596,
+              "nu": 26,
+              "core": 167,
+              "local": [
+                1,
+                -1
+              ],
+              "price": 1,
+              "Q": "67108864/746827085",
+              "binary_order": 0,
+              "native_prime_order": 0,
+              "paid_embedding": {
+                "support": [
+                  1,
+                  2,
+                  3
+                ],
+                "actual_endpoint": 3,
+                "scalar": 125,
+                "row_gcd": 1,
+                "row": [
+                  -5850616000,
+                  -2801795072,
+                  4677750399
+                ],
+                "column_certificate": "8388608000/271511145497",
+                "endpoint_certificate": "8388608000/519876297369"
+              }
+            },
+            {
+              "A": 387420489,
+              "B": 493624324,
+              "nu": 26,
+              "core": 169,
+              "local": [
+                1,
+                1
+              ],
+              "price": 1,
+              "Q": "67108864/881044813",
+              "binary_order": 0,
+              "native_prime_order": 0,
+              "paid_embedding": {
+                "support": [
+                  1,
+                  2,
+                  3
+                ],
+                "actual_endpoint": 3,
+                "scalar": 125,
+                "row_gcd": 1,
+                "row": [
+                  -10044920000,
+                  -2835349504,
+                  6087036543
+                ],
+                "column_certificate": "8388608000/364658248729",
+                "endpoint_certificate": "8388608000/739724935833"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "x": 31,
+      "quality": "1/4",
+      "cuts": [
+        {
+          "cut": 11,
+          "price": 1,
+          "selected": [
+            {
+              "A": 2187,
+              "B": 1696,
+              "nu": 11,
+              "core": 35,
+              "local": [
+                1,
+                1
+              ],
+              "price": 1,
+              "Q": "2048/3883",
+              "binary_order": 0,
+              "native_prime_order": 1,
+              "paid_embedding": {
+                "support": [
+                  4,
+                  5,
+                  6
+                ],
+                "actual_endpoint": 6,
+                "scalar": 97,
+                "row_gcd": 1,
+                "row": [
+                  -4268,
+                  -448,
+                  1863
+                ],
+                "column_certificate": "198656/2697299",
+                "endpoint_certificate": "198656/5427675"
+              }
+            },
+            {
+              "A": 6561,
+              "B": 992,
+              "nu": 11,
+              "core": 103,
+              "local": [
+                1,
+                -1
+              ],
+              "price": 1,
+              "Q": "2048/7553",
+              "binary_order": 0,
+              "native_prime_order": 0,
+              "paid_embedding": {
+                "support": [
+                  4,
+                  5,
+                  6
+                ],
+                "actual_endpoint": 6,
+                "scalar": 485,
+                "row_gcd": 1,
+                "row": [
+                  -1940,
+                  -6592,
+                  7209
+                ],
+                "column_certificate": "198656/1646329",
+                "endpoint_certificate": "198656/2597265"
+              }
+            }
+          ]
+        },
+        {
+          "cut": 15,
+          "price": 1,
+          "selected": [
+            {
+              "A": 59049,
+              "B": 43744,
+              "nu": 15,
+              "core": 59,
+              "local": [
+                1,
+                1
+              ],
+              "price": 1,
+              "Q": "32768/102793",
+              "binary_order": 0,
+              "native_prime_order": 1,
+              "paid_embedding": {
+                "support": [
+                  4,
+                  5,
+                  6
+                ],
+                "actual_endpoint": 6,
+                "scalar": 485,
+                "row_gcd": 1,
+                "row": [
+                  -545140,
+                  -60416,
+                  241137
+                ],
+                "column_certificate": "3178496/69604289",
+                "endpoint_certificate": "3178496/139704345"
+              }
+            },
+            {
+              "A": 177147,
+              "B": 98464,
+              "nu": 19,
+              "core": 11,
+              "local": [
+                1,
+                0
+              ],
+              "price": 1,
+              "Q": "524288/275611",
+              "binary_order": 4,
+              "native_prime_order": 0,
+              "paid_embedding": {
+                "support": [
+                  4,
+                  5,
+                  6
+                ],
+                "actual_endpoint": 6,
+                "scalar": 485,
+                "row_gcd": 1,
+                "row": [
+                  -1138780,
+                  -180224,
+                  557523
+                ],
+                "column_certificate": "50855936/157248323",
+                "endpoint_certificate": "50855936/309626955"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "x": 31,
+      "quality": "1/8",
+      "cuts": [
+        {
+          "cut": 11,
+          "price": 1,
+          "selected": [
+            {
+              "A": 2187,
+              "B": 1696,
+              "nu": 11,
+              "core": 35,
+              "local": [
+                1,
+                1
+              ],
+              "price": 1,
+              "Q": "2048/3883",
+              "binary_order": 0,
+              "native_prime_order": 1,
+              "paid_embedding": {
+                "support": [
+                  4,
+                  5,
+                  6
+                ],
+                "actual_endpoint": 6,
+                "scalar": 97,
+                "row_gcd": 1,
+                "row": [
+                  -4268,
+                  -448,
+                  1863
+                ],
+                "column_certificate": "198656/2697299",
+                "endpoint_certificate": "198656/5427675"
+              }
+            },
+            {
+              "A": 6561,
+              "B": 992,
+              "nu": 11,
+              "core": 103,
+              "local": [
+                1,
+                -1
+              ],
+              "price": 1,
+              "Q": "2048/7553",
+              "binary_order": 0,
+              "native_prime_order": 0,
+              "paid_embedding": {
+                "support": [
+                  4,
+                  5,
+                  6
+                ],
+                "actual_endpoint": 6,
+                "scalar": 485,
+                "row_gcd": 1,
+                "row": [
+                  -1940,
+                  -6592,
+                  7209
+                ],
+                "column_certificate": "198656/1646329",
+                "endpoint_certificate": "198656/2597265"
+              }
+            }
+          ]
+        },
+        {
+          "cut": 15,
+          "price": 1,
+          "selected": [
+            {
+              "A": 59049,
+              "B": 43744,
+              "nu": 15,
+              "core": 59,
+              "local": [
+                1,
+                1
+              ],
+              "price": 1,
+              "Q": "32768/102793",
+              "binary_order": 0,
+              "native_prime_order": 1,
+              "paid_embedding": {
+                "support": [
+                  4,
+                  5,
+                  6
+                ],
+                "actual_endpoint": 6,
+                "scalar": 485,
+                "row_gcd": 1,
+                "row": [
+                  -545140,
+                  -60416,
+                  241137
+                ],
+                "column_certificate": "3178496/69604289",
+                "endpoint_certificate": "3178496/139704345"
+              }
+            },
+            {
+              "A": 177147,
+              "B": 65696,
+              "nu": 15,
+              "core": 175,
+              "local": [
+                1,
+                -1
+              ],
+              "price": 1,
+              "Q": "32768/242843",
+              "binary_order": 0,
+              "native_prime_order": 0,
+              "paid_embedding": {
+                "support": [
+                  4,
+                  5,
+                  6
+                ],
+                "actual_endpoint": 6,
+                "scalar": 97,
+                "row_gcd": 1,
+                "row": [
+                  -128428,
+                  -35840,
+                  78327
+                ],
+                "column_certificate": "3178496/105683779",
+                "endpoint_certificate": "3178496/200140875"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "x": 31,
+      "quality": "1/16",
+      "cuts": [
+        {
+          "cut": 11,
+          "price": 1,
+          "selected": [
+            {
+              "A": 2187,
+              "B": 1696,
+              "nu": 11,
+              "core": 35,
+              "local": [
+                1,
+                1
+              ],
+              "price": 1,
+              "Q": "2048/3883",
+              "binary_order": 0,
+              "native_prime_order": 1,
+              "paid_embedding": {
+                "support": [
+                  4,
+                  5,
+                  6
+                ],
+                "actual_endpoint": 6,
+                "scalar": 97,
+                "row_gcd": 1,
+                "row": [
+                  -4268,
+                  -448,
+                  1863
+                ],
+                "column_certificate": "198656/2697299",
+                "endpoint_certificate": "198656/5427675"
+              }
+            },
+            {
+              "A": 6561,
+              "B": 992,
+              "nu": 11,
+              "core": 103,
+              "local": [
+                1,
+                -1
+              ],
+              "price": 1,
+              "Q": "2048/7553",
+              "binary_order": 0,
+              "native_prime_order": 0,
+              "paid_embedding": {
+                "support": [
+                  4,
+                  5,
+                  6
+                ],
+                "actual_endpoint": 6,
+                "scalar": 485,
+                "row_gcd": 1,
+                "row": [
+                  -1940,
+                  -6592,
+                  7209
+                ],
+                "column_certificate": "198656/1646329",
+                "endpoint_certificate": "198656/2597265"
+              }
+            }
+          ]
+        },
+        {
+          "cut": 15,
+          "price": 1,
+          "selected": [
+            {
+              "A": 59049,
+              "B": 43744,
+              "nu": 15,
+              "core": 59,
+              "local": [
+                1,
+                1
+              ],
+              "price": 1,
+              "Q": "32768/102793",
+              "binary_order": 0,
+              "native_prime_order": 1,
+              "paid_embedding": {
+                "support": [
+                  4,
+                  5,
+                  6
+                ],
+                "actual_endpoint": 6,
+                "scalar": 485,
+                "row_gcd": 1,
+                "row": [
+                  -545140,
+                  -60416,
+                  241137
+                ],
+                "column_certificate": "3178496/69604289",
+                "endpoint_certificate": "3178496/139704345"
+              }
+            },
+            {
+              "A": 177147,
+              "B": 65696,
+              "nu": 15,
+              "core": 175,
+              "local": [
+                1,
+                -1
+              ],
+              "price": 1,
+              "Q": "32768/242843",
+              "binary_order": 0,
+              "native_prime_order": 0,
+              "paid_embedding": {
+                "support": [
+                  4,
+                  5,
+                  6
+                ],
+                "actual_endpoint": 6,
+                "scalar": 97,
+                "row_gcd": 1,
+                "row": [
+                  -128428,
+                  -35840,
+                  78327
+                ],
+                "column_certificate": "3178496/105683779",
+                "endpoint_certificate": "3178496/200140875"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "monotonicity_small_box": [
+    {
+      "cut": 23,
+      "box": 1,
+      "rows": [
+        {
+          "local": [
+            1,
+            -1
+          ],
+          "core": 445,
+          "Q": "8388608/246146159"
+        },
+        {
+          "local": [
+            1,
+            0
+          ],
+          "core": 223,
+          "Q": "16777216/254534767"
+        },
+        {
+          "local": [
+            1,
+            1
+          ],
+          "core": 149,
+          "Q": "8388608/87641125"
+        }
+      ]
+    },
+    {
+      "cut": 26,
+      "box": 2,
+      "rows": [
+        {
+          "local": [
+            1,
+            -2
+          ],
+          "core": 83,
+          "Q": "134217728/679718221"
+        },
+        {
+          "local": [
+            1,
+            -1
+          ],
+          "core": 167,
+          "Q": "67108864/746827085"
+        },
+        {
+          "local": [
+            1,
+            0
+          ],
+          "core": 7,
+          "Q": "536870912/271311983"
+        },
+        {
+          "local": [
+            1,
+            1
+          ],
+          "core": 169,
+          "Q": "67108864/881044813"
+        },
+        {
+          "local": [
+            1,
+            2
+          ],
+          "core": 85,
+          "Q": "134217728/948153677"
+        },
+        {
+          "local": [
+            2,
+            -1
+          ],
+          "core": 335,
+          "Q": "33554432/780381517"
+        },
+        {
+          "local": [
+            2,
+            1
+          ],
+          "core": 337,
+          "Q": "33554432/847490381"
+        }
+      ]
+    }
+  ],
+  "native_tail_margin": [
+    {
+      "p": 9,
+      "q": 8,
+      "run_of_ones": 8,
+      "source": 122194470779,
+      "source_bits": 37,
+      "total_paid_parity_length": 37,
+      "native_y_after_warmup": "68734389816",
+      "forced_lower_tail": "26269505/43046721",
+      "product_threshold_interval_float": [
+        0.5622232821409413,
+        0.5622232821409413
+      ],
+      "strictly_above_threshold": true
+    },
+    {
+      "p": 243,
+      "q": 128,
+      "run_of_ones": 3,
+      "source": 555503524347047,
+      "source_bits": 49,
+      "total_paid_parity_length": 50,
+      "native_y_after_warmup": "3368825084174976",
+      "forced_lower_tail": "12251755/14348907",
+      "product_threshold_interval_float": [
+        0.8082834665067793,
+        0.8082834665067793
+      ],
+      "strictly_above_threshold": true
+    },
+    {
+      "p": 2187,
+      "q": 2048,
+      "run_of_ones": 12,
+      "source": 163892517926733497612509980300896997862661844379893743,
+      "source_bits": 177,
+      "total_paid_parity_length": 177,
+      "native_y_after_warmup": "190056526955038055952910409704630207333618782266910720",
+      "forced_lower_tail": "6527997311827004373188746307808755722385/11972515182562019788602740026717047105681",
+      "product_threshold_interval_float": [
+        0.5339214612967941,
+        0.5339214612967941
+      ],
+      "strictly_above_threshold": true
+    }
+  ],
+  "section_minima": [
+    {
+      "depth": 1,
+      "count": 2,
+      "least_positive": 7,
+      "actual_steps_until_exit": 2,
+      "labels": [
+        1,
+        0
+      ],
+      "above_2_to_depth": true
+    },
+    {
+      "depth": 2,
+      "count": 4,
+      "least_positive": 7,
+      "actual_steps_until_exit": 2,
+      "labels": [
+        1,
+        0
+      ],
+      "above_2_to_depth": true
+    },
+    {
+      "depth": 3,
+      "count": 8,
+      "least_positive": 56,
+      "actual_steps_until_exit": 4,
+      "labels": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "above_2_to_depth": true
+    },
+    {
+      "depth": 4,
+      "count": 16,
+      "least_positive": 56,
+      "actual_steps_until_exit": 4,
+      "labels": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "above_2_to_depth": true
+    },
+    {
+      "depth": 5,
+      "count": 32,
+      "least_positive": 1927,
+      "actual_steps_until_exit": 5,
+      "labels": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "above_2_to_depth": true
+    },
+    {
+      "depth": 6,
+      "count": 64,
+      "least_positive": 3640,
+      "actual_steps_until_exit": 6,
+      "labels": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "above_2_to_depth": true
+    },
+    {
+      "depth": 7,
+      "count": 128,
+      "least_positive": 9664,
+      "actual_steps_until_exit": 7,
+      "labels": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "above_2_to_depth": true
+    },
+    {
+      "depth": 8,
+      "count": 256,
+      "least_positive": 63608,
+      "actual_steps_until_exit": 8,
+      "labels": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "above_2_to_depth": true
+    },
+    {
+      "depth": 9,
+      "count": 512,
+      "least_positive": 198535,
+      "actual_steps_until_exit": 9,
+      "labels": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "above_2_to_depth": true
+    },
+    {
+      "depth": 10,
+      "count": 1024,
+      "least_positive": 2295687,
+      "actual_steps_until_exit": 10,
+      "labels": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "above_2_to_depth": true
+    },
+    {
+      "depth": 11,
+      "count": 2048,
+      "least_positive": 5545023,
+      "actual_steps_until_exit": 14,
+      "labels": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "above_2_to_depth": true
+    },
+    {
+      "depth": 12,
+      "count": 4096,
+      "least_positive": 5545023,
+      "actual_steps_until_exit": 14,
+      "labels": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "above_2_to_depth": true
+    },
+    {
+      "depth": 13,
+      "count": 8192,
+      "least_positive": 5545023,
+      "actual_steps_until_exit": 14,
+      "labels": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "above_2_to_depth": true
+    },
+    {
+      "depth": 14,
+      "count": 16384,
+      "least_positive": 5545023,
+      "actual_steps_until_exit": 14,
+      "labels": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "above_2_to_depth": true
+    },
+    {
+      "depth": 15,
+      "count": 32768,
+      "least_positive": 891711488,
+      "actual_steps_until_exit": 18,
+      "labels": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "above_2_to_depth": true
+    },
+    {
+      "depth": 16,
+      "count": 65536,
+      "least_positive": 891711488,
+      "actual_steps_until_exit": 18,
+      "labels": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "above_2_to_depth": true
+    },
+    {
+      "depth": 17,
+      "count": 131072,
+      "least_positive": 891711488,
+      "actual_steps_until_exit": 18,
+      "labels": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "above_2_to_depth": true
+    },
+    {
+      "depth": 18,
+      "count": 262144,
+      "least_positive": 891711488,
+      "actual_steps_until_exit": 18,
+      "labels": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "above_2_to_depth": true
+    },
+    {
+      "depth": 19,
+      "count": 524288,
+      "least_positive": 208527960696,
+      "actual_steps_until_exit": 19,
+      "labels": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "above_2_to_depth": true
+    },
+    {
+      "depth": 20,
+      "count": 1048576,
+      "least_positive": 620739783231,
+      "actual_steps_until_exit": 20,
+      "labels": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "above_2_to_depth": true
+    },
+    {
+      "depth": 21,
+      "count": 2097152,
+      "least_positive": 4281226692487,
+      "actual_steps_until_exit": 22,
+      "labels": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "above_2_to_depth": true
+    },
+    {
+      "depth": 22,
+      "count": 4194304,
+      "least_positive": 4281226692487,
+      "actual_steps_until_exit": 22,
+      "labels": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "above_2_to_depth": true
+    }
+  ]
+}

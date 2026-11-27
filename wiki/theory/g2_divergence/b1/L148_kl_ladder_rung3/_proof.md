@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:00:00Z
-updated: 2026-10-07T20:22:45Z
+updated: 2026-10-31T21:00:00Z
 ---
 
 # theory/g2_divergence/b1/L148_kl_ladder_rung3/_proof
@@ -304,12 +304,11 @@ Remark (the base covers the maximal SHIFT). As at every rung: the
 induction step consumes all six certificate terms, which needs the
 deepest branch node -- shift 18 -- inside the box (Lemma F's
 s_i <= y via Lemma G3's y > smax). A base shorter than [0, smax]
-(e.g. [0, smax - alpha], the maximal retardation) breaks the step;
-the k = 2 rung repaired exactly this defect before it was recorded
-(see the honesty prose of
-[[theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_index|L52]]), and
-this page inherits the corrected discipline: base [0, 18], and the
-recursion at height y uses only shifts s_i <= y.
+(e.g. [0, smax - alpha], the maximal retardation) breaks the step.
+Here the base is [0, 18], and the recursion at height y uses only
+shifts s_i <= y, the discipline
+[[theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_proof|L52's proof]]
+states for the k = 2 rung in its remark after Lemma H.
 
 ## 4. The certificate (exact data)
 

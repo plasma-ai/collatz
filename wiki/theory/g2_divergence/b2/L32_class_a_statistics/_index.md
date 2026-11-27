@@ -35,9 +35,10 @@ statement: |
   anything about the charter map C]
 status: proved
 tier: 1
+lean: Collatz.L32.claim
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-10-07T22:40:54Z
+updated: 2026-11-23T20:33:20Z
 ---
 
 # theory/g2_divergence/b2/L32_class_a_statistics
@@ -173,8 +174,13 @@ when made. `depends_on` is empty and the proof cites no claim, so no
 premise's standing can make this acceptance stale. An earlier review
 described on this card through 2026-09-18 left no retained record and
 conferred no tier; the on-page discharge of the exponential-moment bound it
-described is part of the text this record reviewed. No Lean declaration
-exists for this claim in this tree.
+described is part of the text this record reviewed. The declaration named in the `lean:` field,
+`Collatz.L32.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide); it states
+class A as a structure and both parts for every member, and proves them by
+the steps of [_proof.md](_proof.md). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, and the tier
+stays as recorded.
 
 ## Roadmap
 

@@ -1,0 +1,8 @@
+<!-- Preparer's extraction of wiki/standing.md at the pinned revision: the table header and the rows of L63, L92, L326 and L683, verbatim. No other row is included. -->
+
+| id | claim | area | status | tier | lean |
+| --- | --- | --- | --- | --- | --- |
+| L63 | [quantified drift floor](theory/wall/drift/L63_quantified_drift_floor/_index.md) | wall | proved | 1 |  |
+| L92 | [renormalized value identity](theory/spine_potential/L92_renormalized_value_identity/_index.md) | spine_potential | proved | 0 | `Collatz.L92.claim` |
+| L326 | [mod3 sieved packing cap](theory/g2_divergence/div/L326_mod3_sieved_packing_cap/_index.md) | g2_divergence | proved | 0 | `Collatz.L326.claim` |
+| L683 | [garcia tal floor](theory/spine_potential/L683_garcia_tal_floor/_index.md) | spine_potential | proved | 0 | `Collatz.L683.claim` |

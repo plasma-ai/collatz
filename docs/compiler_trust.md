@@ -114,9 +114,10 @@ axioms:
 `audited N constants in M modules, K claims, C compiler axioms: AUDIT PASS|FAIL`.
 `AUDIT PASS` with a nonzero compiler-axiom count is a pass with a recorded
 assumption. The admission covers compiler axioms only: the audit refuses
-`sorryAx`, custom axioms, unsafe, opaque and partial constants,
-`implemented_by`, `extern`, metaprogramming, a corpus module importing the audit
-library, and claim-shape defects.
+`sorryAx`, custom axioms, unsafe, opaque and partial constants, constants of the
+quotient kind, `implemented_by`, `extern`, metaprogramming, a corpus module
+importing a module from outside the corpus, the toolchain and the dependency
+packages (the audit library among them), and claim-shape defects.
 
 The refusal suite under `lean/scripts/selftest/` carries the admit fixture
 `native_decide_admitted.lean` (`-- MODE: admit`), which must pass with its

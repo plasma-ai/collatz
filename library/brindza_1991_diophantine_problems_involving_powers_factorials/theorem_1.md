@@ -6,7 +6,7 @@ desc: |
   n_1! + ... + n_r! with n_0(r) < n_1 < ... < n_r is powerful; the paper gives
   no explicit value of n_0(r).
 created: 2026-10-08T16:54:58Z
-updated: 2026-10-08T16:54:58Z
+updated: 2026-11-25T18:57:10Z
 ---
 
 ***
@@ -50,11 +50,14 @@ $n_r>n_1(1+c_1/\log n_1)$, display (3), with $c_1$ depending only on $r$.
 The second ingredient is the short-interval prime estimate (4): there is an
 absolute $c_2$ with $\pi(n+d)-\pi(n)>c_2d/\log n$ for large $n$ and
 $d>n^{3/4}$, cited from Motohashi's *Lectures on sieve methods and prime
-number theory* (1989), p. 167, a result the paper describes as having no
-effective proof. For $r=2$ this contradicts (3) directly; for $r\ge3$ the
-proof picks the first large gap among the $n_s$ and exhibits a prime between
-$n_{s-1}/2$ and $\min(n_s/2,n_1)$ that divides the sum to the first power
-only. The ineffectivity of (4) is why no explicit $n_0(r)$ is given.
+number theory* (1989), p. 167, which the paper introduces as "a strong
+theorem on prime numbers for which there is no effective proof (though such a
+proof could be constructed in principle)" (p. 2). For $r=2$ this contradicts (3)
+directly; for $r\ge3$ the proof picks the first large gap among the $n_s$ and
+exhibits a prime between $n_{s-1}/2$ and $\min(n_s/2,n_1)$ that divides the
+sum to the first power only. Estimate (4) is the one input of the proof that
+the paper says has no effective proof, and the paper gives no explicit
+$n_0(r)$.
 
 ## Dependencies
 

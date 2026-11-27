@@ -6,7 +6,7 @@ desc: |
   answer, by a Turing reduction of integer solvability to rational
   solvability. Claims checked only.
 created: 2026-10-12T23:13:55Z
-updated: 2026-10-12T23:13:55Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -21,7 +21,8 @@ whether $f$ has a rational zero.
 **Theorem 1.1.** This problem is undecidable: no algorithm gives the correct
 answer on every input $(n,f)$.
 
-The proof shows more: an algorithm for rational solvability would yield one
+The manuscript claims more: an algorithm for rational solvability would yield
+one
 for integer solvability, which the Davis--Putnam--Robinson--Matiyasevich
 theorem excludes.
 [[openai_2026_hilberts_tenth_problem_rational_numbers/corollary_7_1|Corollary 7.1]]
@@ -42,7 +43,7 @@ release folder
 TeX file `build/sections/01-introduction.tex`, label `thm:main` (lines
 7--11), PDF p. 3; the proof closes at the end of Section 2
 (`build/sections/02-reduction.tex` lines 876--887, PDF p. 17), with its
-inputs proved in Sections 3--6 (pp. 18--56). Provenance and attestations are on
+inputs argued in Sections 3--6 (pp. 18--56). Provenance and attestations are on
 [[openai_2026_hilberts_tenth_problem_rational_numbers/_index|the card]].
 
 **Read depth.** Claims checked: the statement, and the statements of
@@ -71,7 +72,7 @@ truncated formal logarithms of $T_{ha}$ and $T_h$ agrees with $a$ to order
 $K$, and on the conjugate curve the ratio of the formal parameters of
 $T^\sigma_{(h-4)a}$ and $T^\sigma_{j_0}$ is divisible by $r^K$ in the local
 ring. The integers with $T_a=aP$ satisfy $\mathcal T$ (Lemma 2.7); the
-witnesses come from the prime-pattern Lemma 6.1, proved with the
+witnesses come from the prime-pattern Lemma 6.1, argued with the
 Green--Tao--Ziegler theorem on linear equations in primes and a Selberg
 sieve, and the local tests from Proposition 2.2.
 

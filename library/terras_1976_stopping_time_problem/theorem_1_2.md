@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-11T01:29:51Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-10-31T22:10:48Z
 ---
 
 # terras_1976_stopping_time_problem/theorem_1_2
@@ -25,7 +25,9 @@ printed p. 241, PDF page 1, right half.
 checked by the author against page images. In [[terras_1976_stopping_time_problem/evidence/verify/source_fidelity/_index|the separate source-fidelity review]],
 a separately commissioned reader found no required source-fidelity correction
 to the frozen extraction. The source proofs and consumer standing were not
-audited.
+audited. The attribution references to L47, L379, L6000, L10429 and L7778
+under "Proof pointer and use" are not part of that review's frozen extraction
+and change none of its statements or source locations.
 
 ## Conventions
 
@@ -103,3 +105,22 @@ this is an attribution and convention reference; that claim re-derives its
 inputs. The map definition also pins the attribution used by
 [[../wiki/theory/wall/drift/L64_zero_state_carry_defect/_index|L64's shortcut-map convention]],
 whose two-sign state claim is not a theorem of this paper.
+
+For
+[[../wiki/theory/g1_tower/L379_break_rewrite_dissolved/_proof|L379's realization of anchor words with prescribed deficits (LEMMA L-dagger, section 7)]],
+Theorem 1.2 is an attribution reference for the residue coding mod 2^N;
+that lemma is proved there without it.
+
+For
+[[../wiki/theory/models_computation/pair_trace/L6000_finite_prefix_reciprocal_bound/_index|L6000's finite-prefix census]],
+[[../wiki/theory/models_computation/pair_trace/L10429_ordered_pair_energy/_index|L10429's ordinary sources]]
+and
+[[../wiki/theory/models_computation/pair_trace/L7778_realizer_harmonic_transport/_index|L7778's realizer lifts]],
+Theorem 1.2 with Corollary 1.3 is an attribution reference; these claims
+re-derive the bijection.
+
+For
+[[../wiki/theory/models_computation/L47_survival_sturmian_cocycle/_index|L47's encoding bridge (iii)]],
+Theorem 1.2 with Corollary 1.3 is an attribution reference for its
+positive-integer (3, +1) case; that claim re-derives the class-to-word
+bijection over Z for every odd m and b.

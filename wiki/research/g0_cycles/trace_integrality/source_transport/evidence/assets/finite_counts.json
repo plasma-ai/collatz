@@ -1,0 +1,239 @@
+{
+  "blocks": {
+    "sources": 2941,
+    "ordinary_sources": 0,
+    "source_cells": 21,
+    "phases": 105,
+    "zero_blocks": 0,
+    "literal_closures": 0,
+    "period_a_divides_t": 0,
+    "cells_without_zero": 21
+  },
+  "dyadic": {
+    "sources": 2941,
+    "ordinary_sources": 0,
+    "products": 440818,
+    "positive_power_images": 87,
+    "word_images": 51,
+    "new_words": 51,
+    "rank_decreases": 1,
+    "E>1_word_images": 4
+  },
+  "quotients": {
+    "tests": 1346150,
+    "sparse": 525,
+    "word": 290,
+    "integral": 282,
+    "automatic": 280,
+    "lower": 138,
+    "automatic_lower": 136,
+    "E>1_lower": 7,
+    "sources": 2941,
+    "ordinary_sources": 0,
+    "denominator_failure": 8
+  },
+  "traces": {
+    "transports": 138,
+    "full_D_unit": 134,
+    "no_bounded_height_alignment": 43,
+    "E>1_full_D_unit": 5
+  },
+  "cyclotomic": {
+    "sources": 2366,
+    "sparse": 27,
+    "words": 25,
+    "lower": 25
+  },
+  "rank_samples": {
+    "binary_vectors": 174760,
+    "local_admissions": 41862,
+    "word_pairs": 20800,
+    "lower": 20151,
+    "equal": 0,
+    "higher": 649,
+    "near_cell_pairs": 581,
+    "multilevel_samples": 45000
+  },
+  "twisted": {
+    "sources": 3506,
+    "bases": 4384,
+    "sparse": 77,
+    "words": 49,
+    "near_words": 2,
+    "integral": 47,
+    "full_D_unit": 46,
+    "lower": 49,
+    "unit_lower": 46,
+    "noncoprime_words": 15,
+    "noncoprime_unit_lower": 15,
+    "denominator_failures": 2
+  },
+  "families": {
+    "sources": 3506,
+    "cyclo_tests": 26605,
+    "cyclo_sparse": 214,
+    "cyclo_word": 164,
+    "cyclo_integral": 159,
+    "cyclo_unit_lower": 155,
+    "cyclo_full_unit_lower": 142,
+    "cyclo_noncoprime_word": 25,
+    "cyclo_near_word": 2,
+    "positive_tests": 319260,
+    "positive_sparse": 92,
+    "positive_word": 92,
+    "positive_integral": 92,
+    "positive_unit_lower": 91,
+    "positive_full_unit_lower": 91,
+    "positive_noncoprime_word": 34,
+    "positive_near_word": 1,
+    "sources_with_cyclo": 147,
+    "sources_with_positive": 66,
+    "sources_with_positive_first": 66,
+    "sources_with_later_positive_per_operator": 0,
+    "sources_with_later_positive_only": 0
+  },
+  "averages": {
+    "sources": 3506,
+    "products": 88657,
+    "sources_with_mixed": 7,
+    "positive_sparse": 18,
+    "positive_word": 18,
+    "positive_integral": 18,
+    "positive_unit_lower": 16,
+    "positive_full_unit_lower": 16,
+    "positive_noncoprime_word": 2,
+    "positive_near_word": 0,
+    "sources_new_to_single_positive": 0
+  },
+  "products": {
+    "sources": 3506,
+    "products": 115262,
+    "sources_with_double": 34,
+    "sparse": 64,
+    "word": 45,
+    "integral": 45,
+    "unit_lower": 44,
+    "higher": 0,
+    "full_D_unit_lower": 44,
+    "sources_new_to_single_cyclo": 9
+  },
+  "residual": {
+    "w_least_residue": 1431655655,
+    "high_minimum": 1611901092819505566274791,
+    "source_minimum": 14609375450014855200767,
+    "K_lower_bound": 6667214361676,
+    "finite_rows": [
+      {
+        "n": 1,
+        "words": 0,
+        "integer_anchors": 0,
+        "unit_at_331": 0,
+        "minimum_below_ordinary_bound": 0
+      },
+      {
+        "n": 2,
+        "words": 38,
+        "integer_anchors": 0,
+        "unit_at_331": 38,
+        "minimum_below_ordinary_bound": 38
+      },
+      {
+        "n": 3,
+        "words": 5717,
+        "integer_anchors": 0,
+        "unit_at_331": 5717,
+        "minimum_below_ordinary_bound": 5717
+      }
+    ]
+  },
+  "block_family": {
+    "target_residues": [
+      [
+        [
+          1,
+          1,
+          3
+        ],
+        4
+      ],
+      [
+        [
+          1,
+          2,
+          2
+        ],
+        3
+      ],
+      [
+        [
+          1,
+          3,
+          1
+        ],
+        1
+      ],
+      [
+        [
+          2,
+          1,
+          2
+        ],
+        4
+      ],
+      [
+        [
+          2,
+          2,
+          1
+        ],
+        2
+      ],
+      [
+        [
+          3,
+          1,
+          1
+        ],
+        4
+      ]
+    ],
+    "tests": [
+      {
+        "r": 5,
+        "K": 35,
+        "A": 69,
+        "D_mod25": 5,
+        "E_mod5": 0,
+        "b_mod5": 1,
+        "zero_blocks": 10,
+        "admissible_phases": 25,
+        "source_min_bits": 63,
+        "source_max_bits": 70
+      },
+      {
+        "r": 145,
+        "K": 1015,
+        "A": 1889,
+        "D_mod25": 5,
+        "E_mod5": 0,
+        "b_mod5": 1,
+        "zero_blocks": 290,
+        "admissible_phases": 725,
+        "source_min_bits": 1883,
+        "source_max_bits": 1890
+      },
+      {
+        "r": 285,
+        "K": 1995,
+        "A": 3709,
+        "D_mod25": 5,
+        "E_mod5": 0,
+        "b_mod5": 1,
+        "zero_blocks": 570,
+        "admissible_phases": 1425,
+        "source_min_bits": 3703,
+        "source_max_bits": 3710
+      }
+    ]
+  }
+}

@@ -26,9 +26,10 @@ statement: |
   [map: shortcut T]
 status: proved
 tier: 0
+lean: Collatz.L831.claim
 depends_on: []
 created: 2026-10-20T18:50:24Z
-updated: 2026-10-20T18:50:24Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g1_tower/L831_greedy_inverse_trap
@@ -79,7 +80,14 @@ the finite census anew. A finite inverse-depth search miss is not used.
 ## Current standing
 
 Proved, tier 0: author-recorded by Plasma AI, with finite computational
-evidence. No independent review or formalization is asserted.
+evidence. The declaration named in the `lean:` field,
+`Collatz.L831.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained (no
+report, grade or decision record naming its subject date, paths, scope
+and verdict), and no independent review is retained, so the tier stays
+as recorded.
 
 ## Roadmap
 

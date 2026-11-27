@@ -102,7 +102,7 @@ status: proved
 tier: 1
 depends_on: [L29, L30]
 created: 2026-07-23T21:00:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-10-31T20:25:41Z
 ---
 
 # theory/wall/foundations/L31_divergent_boundary_conditions
@@ -385,17 +385,27 @@ covers the statement field with its Conventions and Scope paragraphs,
 `evidence/_index.md` and `evidence/main.py` as they stood on
 2026-09-18T14:25:53Z, which are the current text except for the
 corrections named here: since that date this folder has changed only in
-this card's `tier:` line, `updated:` stamp and body from Standing onward,
-the `verify/` row and `updated:` stamp in `evidence/_index.md`, the added
-`evidence/verify/` record, and the Area frame's "both known
+this card's `tier:` line, `updated:` stamp and body from Standing onward;
+the Conventions paragraph, whose "the proofs carry these exact forms
+inline" is dropped and which names the exceptions log(1 + x) <= x and
+log 6 > 1 that the statement's preamble names (Finding 4, made with the
+preamble correction named above); `evidence/_index.md`, in its `updated:`
+stamp and `verify/` row, in its description (and the card's generated row
+that repeats it), whose "at every C-step" is qualified to the steps before
+arrival at 1 (Finding 1), and in its body, where the same qualifier is
+added and the cycle descriptor reads "the two known nontrivial positive
+3n-1 cycles (through 5 and 17)" (Finding 2), edits to the evidence
+description that touch no examined statement, proof, code or input; the
+added `evidence/verify/` records; and the Area frame's "both known
 positive twin cycles", corrected to "both known nontrivial positive twin
 cycles" (Finding 2's count). The statement's (vi) was
 corrected from "the two known positive 3n-1 cycles" to "the two known
 nontrivial positive 3n-1 cycles", and the Scope paragraph's "both known
 positive cycles" to "both known nontrivial positive cycles" (Finding 2:
-three positive 3n-1 cycles are known, through 1, 5 and 17, `report.md`),
-and the proof's (vi) descriptor and (iii)(b) equality set were corrected as
-named above; any edit to the statement field is a new subject needing its
+three positive 3n-1 cycles are known, through 1, 5 and 17, `report.md`);
+the statement's (iii)(c) refinement and preamble, and the proof's (vi)
+descriptor and (iii)(b) equality set, were corrected as named above; any
+edit to the statement field is a new subject needing its
 own review, and the repairs the review recommends are open Roadmap items,
 each an edit to a reviewed byte disclosed here when made. Tier 2 is not in
 question: no Lean declaration is involved.
@@ -443,11 +453,14 @@ the reviewer's leg does).
   its grade permits, without requiring, replacing the tautological line by
   the orbit of 2^m for m <= 60 checked at k = m + 3j for a few j;
   Finding 5: cap `check_convergent_tail` so a planted defect fails instead
-  of hanging), after which the "at every C-step" of `evidence/_index.md` is
-  true as written; the descriptor repair of Finding 2 ("the two known
-  nontrivial positive 3n-1 cycles", or all three cycles named) in the
-  evidence docstring and index, statement (vi), the Scope paragraph and the
-  proof's matching sentence having been corrected; the
+  of hanging), after which `evidence/_index.md` drops its qualifier "before
+  arrival at 1 (the arrival step itself is not checked)" and its
+  description drops "before arrival at 1"; the descriptor repair of
+  Finding 2 ("the two known nontrivial positive 3n-1 cycles", or all three
+  cycles named) in the docstring of `evidence/main.py`, the one place that
+  still carries the uncorrected descriptor, since statement (vi), the Scope
+  paragraph, the proof's matching sentence and `evidence/_index.md` carry
+  the corrected one; the
   restatement "for a divergent orbit" in the graded refinement of (iii)(c)
   (Finding 3), made in the statement; and Finding 4 (ln 6 > 1
   named as a comparison that is not between integer powers, and 24 > 20

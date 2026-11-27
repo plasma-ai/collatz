@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-28T08:57:57Z
 ---
 
 # Bennett (2001): On Some Exponential Equations of S. S. Pillai
@@ -36,15 +36,14 @@ printed pages 897-922 are file pages 1-26). Results on Pillai's
 equation a^x - b^y = c for fixed a, b >= 2: at most two solutions in
 positive integers x, y for nonzero c (Theorem 1.1, page 898), at most
 one when c >= b^{2a^2 log a}, or c >= b^a for a prime (Theorem 1.3,
-page 899), at most one for 1 <= c <= 100 outside ten listed triples
-(Theorem 1.5, page 899), and at most one for positive c, a prime and
-b == +-1 (mod a) outside three triples (Theorem 1.6, page 900), via
+page 899), and at most one for 1 <= c <= 100 outside ten listed triples
+(Theorem 1.5, page 899), via
 lower bounds for linear forms in two logarithms, an elementary gap
 principle between consecutive solutions and continued-fraction
-computations. The paper states no bound on the size of |2^a - 3^b|. No
-page consumes Bennett: the corpus's dagger thresholds 80/662 are
-self-derived from the in-tree measures (L376/L328), not from this
-paper. The honest hooks are prospective:
+computations. The paper states no bound on the size of |2^a - 3^b|.
+The corpus's dagger thresholds 80/662 are self-derived from the in-tree
+measures (L376/L328), not from this paper. The following older hooks
+remain comparisons rather than consumed premises:
 [[../wiki/research/g1_tower/break_rewrite_dissolved_l379/doors/break_ledger/_index|the
 break-ledger door's extreme m = 1 corner IS the Catalan equation,
 where the door expects no elementary closure; this paper cites Catalan
@@ -55,6 +54,33 @@ conductor ladder D = |2^A - 3^K|, whose rungs are values of the Pillai
 expression at (a, b) = (2, 3); this paper counts the solutions of
 2^x - 3^y = c for fixed c and bounds no gap]].
 
+**Consumed specialization.** Proposition 2.1, printed page 900, implies
+that for every positive integer c other than 5 and 13, the equation
+2^x-3^y=c has at most one solution in positive integers x,y.
+The proposition allows the four exceptional triples (3,2,1), (2,3,5),
+(2,3,13), (2,5,3), and a further alternative requiring a>2;
+at a=2,b=3 only c=5,13 remain. Theorem 1.1 bounds those exceptional
+equations by two pairs. Their complete lists are (3,1),(5,3) for c=5
+and (4,1),(8,5) for c=13.
+
+[[../wiki/theory/models_computation/source_elimination/L10365_negative_offset_terminal_payment/_index|The negative-offset terminal payment]]
+uses Theorem 1.1 at c=13 to identify its sole admissible original.
+[[../wiki/theory/models_computation/source_elimination/L10366_odd_power_three_odd_terminals/_index|The odd-power terminal classification]]
+uses Proposition 2.1 and those two exception lists for its first two
+odd letters; its third-odd step needs additional logarithmic estimates.
+[[../wiki/theory/models_computation/source_elimination/L10368_unpaid_terminal_unique_pillai_pair/_index|The unpaid original terminal]]
+uses Proposition 2.1 at c=808182895 to refute a universal second-pair
+supplier. Each is an author-recorded application, not a reconstruction
+of Bennett's proof or an independent tier.
+
+**Printed qualification.** Theorem 1.6 on page 900 prints an at-most-one
+statement for positive c, prime a and b congruent to either sign of 1
+modulo a, but its three listed exceptions omit (2,5,3).
+The exact identities 2^3-5=2^7-5^3=3 contradict that printed
+generality. Proposition 2.1 includes this exception, and the consumed
+bases-2-and-3 specialization above is unaffected. This is a local
+qualification of the printed statement, not an author-issued correction.
+
 Read status: claims checked — the statement the corpus's hooks rest on, Theorem
 1.1 (with 1.3): a^x - b^y = c has at most two solutions in positive integers for
 fixed a, b >= 2 and nonzero c, essentially sharp in the print's words (the
@@ -62,9 +88,13 @@ eleven known two-solution equations listed as (1.2), page 898), with the
 explicit-Pillai uniqueness clause of Theorem 1.3 (page 899): for positive a, b,
 c with a, b >= 2, at most one solution when c >= b^{2a^2 log a}, or when a is
 prime and c >= b^a — read on the page images of the print, printed pages
-898-899 (file pages 2-3); L579's pillai_source_pass lead transcribed the same
+898-899 (file pages 2-3). Proposition 2.1 and the printed Theorem 1.6
+qualification were checked on page 900 (file page 4), including the
+prime-base alternative and all four exceptions of the proposition.
+Only their stated consequences, not their proofs, support the terminal
+applications above. L579's pillai_source_pass lead transcribed the same
 two theorems from an author PDF, its pages 1-6 (a tier-0 report of facts, every
-transcription sourced). No proof path consumes it: L427's
+transcription sourced). Among the other comparisons, L427's
 bounded_type_hop_ceiling route cites the at-most-two ceiling only as a
 consistency check on its in-vivo type census (max two distinct occurrences),
 L591's import row and L428's route name it as "the sharper Pillai-equation

@@ -1,0 +1,769 @@
+{
+  "canonical_heads": [
+    {
+      "Q": 2,
+      "s": 0,
+      "a": 0,
+      "d": 0,
+      "word": ""
+    },
+    {
+      "Q": 4,
+      "s": 5,
+      "a": 2,
+      "d": 1,
+      "word": "OOEEE"
+    },
+    {
+      "Q": 8,
+      "s": 11,
+      "a": 5,
+      "d": 1,
+      "word": "OOOEOEEOEEE"
+    },
+    {
+      "Q": 10,
+      "s": 13,
+      "a": 6,
+      "d": 1,
+      "word": "OEOOOEOEEOEEE"
+    },
+    {
+      "Q": 14,
+      "s": 7,
+      "a": 2,
+      "d": 3,
+      "word": "OEEOEEE"
+    },
+    {
+      "Q": 16,
+      "s": 12,
+      "a": 5,
+      "d": 2,
+      "word": "OOOOEEEEOEEE"
+    },
+    {
+      "Q": 20,
+      "s": 14,
+      "a": 6,
+      "d": 2,
+      "word": "OOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 22,
+      "s": 6,
+      "a": 1,
+      "d": 4,
+      "word": "OEEEEE"
+    },
+    {
+      "Q": 26,
+      "s": 16,
+      "a": 7,
+      "d": 2,
+      "word": "OEOOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 28,
+      "s": 70,
+      "a": 41,
+      "d": -12,
+      "word": "OOEOOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 32,
+      "s": 67,
+      "a": 39,
+      "d": -11,
+      "word": "OOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 34,
+      "s": 18,
+      "a": 8,
+      "d": 2,
+      "word": "OEOEOOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 38,
+      "s": 15,
+      "a": 6,
+      "d": 3,
+      "word": "OEEEOOOEOEEOEEE"
+    },
+    {
+      "Q": 40,
+      "s": 23,
+      "a": 11,
+      "d": 1,
+      "word": "OOOEOOEEEOOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 44,
+      "s": 20,
+      "a": 9,
+      "d": 2,
+      "word": "OOEOEOEEEOOOEOEEOEEE"
+    },
+    {
+      "Q": 46,
+      "s": 12,
+      "a": 4,
+      "d": 4,
+      "word": "OEEOEOEEOEEE"
+    },
+    {
+      "Q": 50,
+      "s": 17,
+      "a": 7,
+      "d": 3,
+      "word": "OEOEEEOOOEOEEOEEE"
+    },
+    {
+      "Q": 52,
+      "s": 17,
+      "a": 7,
+      "d": 3,
+      "word": "OOEEOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 56,
+      "s": 71,
+      "a": 41,
+      "d": -11,
+      "word": "OOOEEOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 58,
+      "s": 22,
+      "a": 10,
+      "d": 2,
+      "word": "OEOOEOEOEEEOOOEOEEOEEE"
+    },
+    {
+      "Q": 62,
+      "s": 14,
+      "a": 5,
+      "d": 4,
+      "word": "OEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 64,
+      "s": 68,
+      "a": 39,
+      "d": -10,
+      "word": "OOOOOOEEEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 68,
+      "s": 19,
+      "a": 8,
+      "d": 3,
+      "word": "OOEEEOOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 70,
+      "s": 11,
+      "a": 3,
+      "d": 5,
+      "word": "OEEEOEEOEEE"
+    },
+    {
+      "Q": 74,
+      "s": 73,
+      "a": 42,
+      "d": -11,
+      "word": "OEOOOEEOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 76,
+      "s": 11,
+      "a": 3,
+      "d": 5,
+      "word": "OOEOEEEEEEE"
+    },
+    {
+      "Q": 80,
+      "s": 24,
+      "a": 11,
+      "d": 2,
+      "word": "OOOOEEOEEEOOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 82,
+      "s": 16,
+      "a": 6,
+      "d": 4,
+      "word": "OEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 86,
+      "s": 8,
+      "a": 1,
+      "d": 6,
+      "word": "OEEEEEEE"
+    },
+    {
+      "Q": 88,
+      "s": 21,
+      "a": 9,
+      "d": 3,
+      "word": "OOOEEEOEEEOOOEOEEOEEE"
+    },
+    {
+      "Q": 92,
+      "s": 59,
+      "a": 33,
+      "d": -7,
+      "word": "OOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 94,
+      "s": 13,
+      "a": 4,
+      "d": 5,
+      "word": "OEEOOEEEEOEEE"
+    },
+    {
+      "Q": 98,
+      "s": 75,
+      "a": 43,
+      "d": -11,
+      "word": "OEOEOOOEEOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 100,
+      "s": 18,
+      "a": 7,
+      "d": 4,
+      "word": "OOEEEEEOOOEOEEOEEE"
+    },
+    {
+      "Q": 104,
+      "s": 56,
+      "a": 31,
+      "d": -6,
+      "word": "OOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 106,
+      "s": 26,
+      "a": 12,
+      "d": 2,
+      "word": "OEOOOOEEOEEEOOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 110,
+      "s": 72,
+      "a": 41,
+      "d": -10,
+      "word": "OEEOEOOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 112,
+      "s": 45,
+      "a": 24,
+      "d": -3,
+      "word": "OOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 116,
+      "s": 23,
+      "a": 10,
+      "d": 3,
+      "word": "OOEEOEOEOEEEOOOEOEEOEEE"
+    },
+    {
+      "Q": 118,
+      "s": 15,
+      "a": 5,
+      "d": 5,
+      "word": "OEEEEOOEOEEOEEE"
+    },
+    {
+      "Q": 122,
+      "s": 61,
+      "a": 34,
+      "d": -7,
+      "word": "OEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 124,
+      "s": 31,
+      "a": 15,
+      "d": 1,
+      "word": "OOEOOEOEEOOEOOEEEOOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 128,
+      "s": 31,
+      "a": 15,
+      "d": 1,
+      "word": "OOOOOOOEOEEEOEEOEEOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 130,
+      "s": 77,
+      "a": 44,
+      "d": -11,
+      "word": "OEOEOEOOOEEOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 134,
+      "s": 20,
+      "a": 8,
+      "d": 4,
+      "word": "OEEEOEOOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 136,
+      "s": 28,
+      "a": 13,
+      "d": 2,
+      "word": "OOOEOEEEOOEOEOEEEOOOEOEEOEEE"
+    },
+    {
+      "Q": 140,
+      "s": 28,
+      "a": 13,
+      "d": 2,
+      "word": "OOEOEEOOEOOEEEOOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 142,
+      "s": 12,
+      "a": 3,
+      "d": 6,
+      "word": "OEEOEEEEOEEE"
+    },
+    {
+      "Q": 146,
+      "s": 74,
+      "a": 42,
+      "d": -10,
+      "word": "OEOEEOEOOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 148,
+      "s": 74,
+      "a": 42,
+      "d": -10,
+      "word": "OOEEOOEEOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 152,
+      "s": 12,
+      "a": 3,
+      "d": 6,
+      "word": "OOOEEEEEEEEE"
+    },
+    {
+      "Q": 154,
+      "s": 25,
+      "a": 11,
+      "d": 3,
+      "word": "OEOOEEOEOEOEEEOOOEOEEOEEE"
+    },
+    {
+      "Q": 158,
+      "s": 25,
+      "a": 11,
+      "d": 3,
+      "word": "OEEOOEOOEEEOOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 160,
+      "s": 36,
+      "a": 18,
+      "d": 0,
+      "word": "OOOOOEOOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 164,
+      "s": 17,
+      "a": 6,
+      "d": 5,
+      "word": "OOEEEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 166,
+      "s": 71,
+      "a": 40,
+      "d": -9,
+      "word": "OEEEOOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 170,
+      "s": 33,
+      "a": 16,
+      "d": 1,
+      "word": "OEOOOOOOOEOEEEOEEOEEOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 172,
+      "s": 79,
+      "a": 45,
+      "d": -11,
+      "word": "OOEOEOEOEEOEOOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 176,
+      "s": 52,
+      "a": 28,
+      "d": -4,
+      "word": "OOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 178,
+      "s": 22,
+      "a": 9,
+      "d": 4,
+      "word": "OEOEEEOEOOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 182,
+      "s": 14,
+      "a": 4,
+      "d": 6,
+      "word": "OEEEEOEOEEOEEE"
+    },
+    {
+      "Q": 184,
+      "s": 60,
+      "a": 33,
+      "d": -6,
+      "word": "OOOEEOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 188,
+      "s": 30,
+      "a": 14,
+      "d": 2,
+      "word": "OOEOOEEOOOEEOEEEOOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 190,
+      "s": 68,
+      "a": 38,
+      "d": -8,
+      "word": "OEEOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 194,
+      "s": 76,
+      "a": 43,
+      "d": -10,
+      "word": "OEOEOEEOEOOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 196,
+      "s": 76,
+      "a": 43,
+      "d": -10,
+      "word": "OOEEEOOOEEOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 200,
+      "s": 76,
+      "a": 43,
+      "d": -10,
+      "word": "OOOEOEOEEOOOOOEEEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 202,
+      "s": 14,
+      "a": 4,
+      "d": 6,
+      "word": "OEOOOEEEEEEEEE"
+    },
+    {
+      "Q": 206,
+      "s": 19,
+      "a": 7,
+      "d": 5,
+      "word": "OEEOEEOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 208,
+      "s": 57,
+      "a": 31,
+      "d": -5,
+      "word": "OOOOEEOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 212,
+      "s": 27,
+      "a": 12,
+      "d": 3,
+      "word": "OOEEOOOEEOEEEOOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 214,
+      "s": 11,
+      "a": 2,
+      "d": 7,
+      "word": "OEEEEEEOEEE"
+    },
+    {
+      "Q": 218,
+      "s": 19,
+      "a": 7,
+      "d": 5,
+      "word": "OEOOEEEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 220,
+      "s": 35,
+      "a": 17,
+      "d": 1,
+      "word": "OOEOOOEEOEOEEOOEOOEEEOOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 224,
+      "s": 46,
+      "a": 24,
+      "d": -2,
+      "word": "OOOOOEEOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 226,
+      "s": 35,
+      "a": 17,
+      "d": 1,
+      "word": "OEOEOOOOOOOEOEEEOEEOEEOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 230,
+      "s": 24,
+      "a": 10,
+      "d": 4,
+      "word": "OEEEOOEOEOEEEOOOEOEEOEEE"
+    },
+    {
+      "Q": 232,
+      "s": 81,
+      "a": 46,
+      "d": -11,
+      "word": "OOOEOOOEOEEEEEOOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 236,
+      "s": 81,
+      "a": 46,
+      "d": -11,
+      "word": "OOEOEOOOEOEOEEOOOOOEEEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 238,
+      "s": 24,
+      "a": 10,
+      "d": 4,
+      "word": "OEEOEOOEEEOOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 242,
+      "s": 16,
+      "a": 5,
+      "d": 6,
+      "word": "OEOEEEEOEOEEOEEE"
+    },
+    {
+      "Q": 244,
+      "s": 62,
+      "a": 34,
+      "d": -6,
+      "word": "OOEEOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 248,
+      "s": 32,
+      "a": 15,
+      "d": 2,
+      "word": "OOOEEOEOEEOOEOOEEEOOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 250,
+      "s": 32,
+      "a": 15,
+      "d": 2,
+      "word": "OEOOEOOEEOOOEEOEEEOOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 254,
+      "s": 70,
+      "a": 39,
+      "d": -8,
+      "word": "OEEOOOOOEEEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 256,
+      "s": 32,
+      "a": 15,
+      "d": 2,
+      "word": "OOOOOOOOEEEEEOEEOEEOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 260,
+      "s": 78,
+      "a": 44,
+      "d": -10,
+      "word": "OOEEEOEOOOEEOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 262,
+      "s": 21,
+      "a": 8,
+      "d": 5,
+      "word": "OEEEOEOEEEOOOEOEEOEEE"
+    },
+    {
+      "Q": 266,
+      "s": 78,
+      "a": 44,
+      "d": -10,
+      "word": "OEOOOEOEOEEOOOOOEEEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 268,
+      "s": 16,
+      "a": 5,
+      "d": 6,
+      "word": "OOEOEEOEOEEEEEEE"
+    },
+    {
+      "Q": 272,
+      "s": 29,
+      "a": 13,
+      "d": 3,
+      "word": "OOOOEEEEEOOEOEOEEEOOOEOEEOEEE"
+    },
+    {
+      "Q": 274,
+      "s": 21,
+      "a": 8,
+      "d": 5,
+      "word": "OEOEEOEEOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 278,
+      "s": 13,
+      "a": 3,
+      "d": 7,
+      "word": "OEEEEEOEEOEEE"
+    },
+    {
+      "Q": 280,
+      "s": 29,
+      "a": 13,
+      "d": 3,
+      "word": "OOOEEEEOOEOOEEEOOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 284,
+      "s": 40,
+      "a": 20,
+      "d": 0,
+      "word": "OOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 286,
+      "s": 67,
+      "a": 37,
+      "d": -7,
+      "word": "OEEOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 290,
+      "s": 21,
+      "a": 8,
+      "d": 5,
+      "word": "OEOEOOEEEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 292,
+      "s": 75,
+      "a": 42,
+      "d": -9,
+      "word": "OOEEEEOEOOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 296,
+      "s": 37,
+      "a": 18,
+      "d": 1,
+      "word": "OOOEOOEEOEOOEEOOOEEOEEEOOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 298,
+      "s": 48,
+      "a": 25,
+      "d": -2,
+      "word": "OEOOOOOEEOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 302,
+      "s": 13,
+      "a": 3,
+      "d": 7,
+      "word": "OEEOEOEEEEEEE"
+    },
+    {
+      "Q": 304,
+      "s": 29,
+      "a": 13,
+      "d": 3,
+      "word": "OOOOEOEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 308,
+      "s": 26,
+      "a": 11,
+      "d": 4,
+      "word": "OOEEOEEOEOEOEEEOOOEOEEOEEE"
+    },
+    {
+      "Q": 310,
+      "s": 18,
+      "a": 6,
+      "d": 6,
+      "word": "OEEEEOEEOOEOEEOEEE"
+    },
+    {
+      "Q": 314,
+      "s": 83,
+      "a": 47,
+      "d": -11,
+      "word": "OEOOEOEOOOEOEOEEOOOOOEEEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE"
+    },
+    {
+      "Q": 316,
+      "s": 26,
+      "a": 11,
+      "d": 4,
+      "word": "OOEOOEEEEEOEOOEEOOEOEEOEEE"
+    }
+  ],
+  "minimum_charge": -12,
+  "source_charge": 9,
+  "necessary_tau_cap": 3,
+  "preludes": [
+    {
+      "m": 1,
+      "p": 0,
+      "tau": 2,
+      "word": "EO"
+    },
+    {
+      "m": 2,
+      "p": 1,
+      "tau": 5,
+      "word": "EEEOO"
+    },
+    {
+      "m": 3,
+      "p": 1,
+      "tau": 5,
+      "word": "EOEOO"
+    }
+  ]
+}

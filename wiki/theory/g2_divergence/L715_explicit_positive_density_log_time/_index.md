@@ -27,7 +27,7 @@ tier: 2
 lean: Collatz.L715.claim
 depends_on: []
 created: 2026-09-07T00:00:00Z
-updated: 2026-10-22T04:56:13Z
+updated: 2026-11-11T04:14:12Z
 ---
 
 # theory/g2_divergence/L715_explicit_positive_density_log_time
@@ -94,51 +94,62 @@ identify the corrected source release and its retained notices.
 **Standing.** Native Lean proof with independently graded whole-statement
 fidelity at the frozen v2 statement and exact constants; tier 2. The paper's
 source record remains **claims checked**. The Lean build and axiom audit
-establish the formal endpoint under the permitted axioms; the constant
-correspondence rests on independent symbolic comparison, and the retained
-kernel keepers keep their constant-equality hypotheses explicit. No analytical
-proof audit and no successful constant bridge or mutation certificate is
-claimed.
+establish the formal endpoint under the permitted axioms; the fresh grade's Lean
+probe proves the corpus constants equal to a symbol-by-symbol transcription of
+the Section 8 recipe, and the earlier record's kernel keepers keep their
+constant-equality hypotheses explicit. No analytical proof audit is claimed.
 
-The [[theory/g2_divergence/L715_explicit_positive_density_log_time/evidence/verify/fidelity_v2_graded|independently graded whole-statement fidelity assessment]]
-records a pass, and its grader recommends tier 2 together with the successful
-non-author clean-checkout kernel gate; once a non-author ran that gate over
-the default branch's Lean tree as it stood on 2026-09-07T16:43:09Z, the tree
-that landed the native fidelity files, this card applied the grader's
-recommendation as the tier assertion it cites. Its constant comparison is an
-independent symbolic derivation; the retained Lean statement checks keep the
-two constant-equality hypotheses explicit. The assessment and its exact inputs
-are retained, together with the record of that gate. The warrant is bound to the
-non-author clean gate of 2026-10-13 (receipt
-`wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/evidence/verify/clean_gate/clean_gate.json`,
-with the captured log `clean_gate_log.txt` beside it), run from
-2026-10-13T20:24:59Z to 2026-10-13T20:34:43Z over a fresh archive of the whole
-`lean/` tree of the change that moved the project to Lean v4.34.1, as committed
-at 2026-10-13T20:18:11Z, exit 0, which built the claim's modules, reported
-`AUDIT PASS` with 0 compiler axioms over 32 claims and matched the committed
-self-test stamp. A grade decision, by a maintainer who took no part in that
-change, applied the filed grade to the Lean v4.34.1 tree: its surface differs
-only by the boundary entry `PProd`, which Lean v4.34.1 now records from
-projection nodes in three structural-recursion helpers whose bodies are
-unchanged, no definition the statement reaches changed, and the statement and
-its fingerprints in `lean/Manifest.json` are unchanged. The proof is
+The tier-2 warrant rests on the
+[[theory/g2_divergence/L715_explicit_positive_density_log_time/evidence/verify/fidelity_v2_regrade/_index|fresh whole-statement fidelity review and grade]]
+of the default branch as committed at 2026-11-11T00:13:33Z. A fresh-context
+reviewer (Claude Opus 5.5;
+`evidence/verify/fidelity_v2_regrade/report.md`) returned the verdict
+faithful: `Collatz.L715.statement` renders the whole statement clause by
+clause, and `Collatz.L715.claim` has exactly that type. A separate
+fresh-context grader (Claude Opus 5.5;
+`evidence/verify/fidelity_v2_regrade/grade.md`) graded the review PASS and
+asserted tier 2, bound to the non-author clean gate of that tree
+(`evidence/verify/fidelity_v2_regrade/clean_gate.md`), run on 2026-11-11 from
+01:00:38Z to 01:15:30Z: exit 0, `AUDIT PASS` over 55 claims with 0 compiler
+axioms, and the self-test passed. The grader's own Lean probe proved the
+statement equivalent to its transcription of the `statement:` field and the
+corpus constants equal to a symbol-by-symbol transcription of the Section 8
+recipe; six mutation legs, one per clause, each fail. One exposure is
+recorded: listing its commissioning folder showed the reviewer the name of a
+sibling folder, `clean_gate/`, which it did not open. The grader ruled it
+immaterial: nothing in the report could only have come from that name, which
+carries no result and no mathematics, and the report relies on no gate. An
+earlier grade of the same review, made before its report was filed, is void
+and warrants nothing (`void_grade.md` in the same folder). The proof is
 kernel-only: the L715 row of `lean/Manifest.json` lists the axioms `propext`,
-`Classical.choice` and `Quot.sound` and an empty `compiler` list. The warrant is
-keyed to the build inputs under `lean/`. Under the carry-forward rule
-(`docs/verification.md` "Exact subjects and durable evidence"), which overrides
-the grade's own wording about later changes, the warrant carries forward over
-every later change to the build inputs while (a) the ordinary gate passes and
-(b) the claim's statement is unchanged in meaning: its declaration
-`Collatz.L715.statement`, every definition it reaches, its manifest row over
-every field both rows carry except `module`, and the `statement:` field above. A
-later change under `lean/` does not lower this card; only a change that ends
-coverage is listed here, with what it touched, until the claim is re-graded, and
-none is listed. The carry-forward check last ran on 2026-10-22, over that day's
-tree, and found the statement unchanged in meaning. The earlier non-author clean
-gates checked the trees of 2026-09-07T16:43:09Z, the filing gate, and
-2026-10-04T22:49:57Z, on
-Lean v4.32.0-rc1; the grader's clean gate, over the tree of
-2026-09-07T12:32:13Z, is supporting history.
+`Classical.choice` and `Quot.sound` and an empty `compiler` list. The warrant
+is keyed to the build inputs under `lean/`. Under the carry-forward rule
+(`docs/verification.md` "Exact subjects and durable evidence"), the warrant
+carries forward over every later change to the build inputs while (a) the
+ordinary gate passes and (b) the claim's statement is unchanged in meaning:
+its declaration `Collatz.L715.statement`, every definition it reaches, its
+manifest row over every field both rows carry except `module`, and the
+`statement:` field above. A later change under `lean/` does not lower this
+card; a change that ends coverage is listed here, with what it touched, until
+the claim is re-graded. None is listed. The carry-forward check last ran on
+2026-11-11, from the bound tree of 2026-11-11T00:13:33Z to the repair branch as
+committed at 2026-11-11T03:24:55Z, and found the statement unchanged in meaning.
+
+The earlier
+[[theory/g2_divergence/L715_explicit_positive_density_log_time/evidence/verify/fidelity_v2_graded|independently graded whole-statement fidelity assessment]]
+examined the same v2 statement and bound tier 2 to the filing gate over the
+default branch's Lean tree as it stood on 2026-09-07T16:43:09Z. The change
+that moved the project to Lean v4.34.1 changed the toolchain and Mathlib pins
+(`lean/lean-toolchain`, `lean/lake-manifest.json`) and gave the `surface`
+field of the L715 row of `lean/Manifest.json` the boundary entry `PProd`, with
+the row's statement fingerprints unchanged; the carry-forward check of
+2026-10-31 found clause (b) failing on it, which ended that coverage. The tree
+the fresh review examined includes that change. The non-author clean gate of
+2026-10-13 under `evidence/verify/clean_gate/`, over the tree of that change as
+committed at 2026-10-13T20:18:11Z, the non-author clean gate of 2026-10-04,
+over the tree of 2026-10-04T22:49:57Z on Lean v4.32.0-rc1, and the earlier
+grader's clean gate, over the tree of 2026-09-07T12:32:13Z, are supporting
+history.
 
 The paper's version 2.1 (September 6, 2026), the copy named on the
 source card, was read against every statement this card and the fidelity
@@ -169,13 +180,16 @@ separate, unrefereed claim of
 [[../library/mazur_2026_positive_lower_density_predecessors/theorem_1_1|the
 same author's predecessor-density note]], which reuses this construction's
 estimates without the clock; no corpus claim states it.
+[[research/g2_divergence/positive_density_constant/_index|The explicit-constant
+attack]] seeks a constant with fewer exponential levels than these recipe
+values and than Lau's later record; it reduces the needed seed to an open
+averaged coverage bound and claims no improved constant.
 
-- [x] Re-bound to the Lean v4.34.1 tree: the non-author clean gate of
-  2026-10-13, under `evidence/verify/clean_gate/`, ran from
-  2026-10-13T20:24:59Z to 20:34:43Z over the `lean/` tree of the change that
-  moved the project to Lean v4.34.1, as committed at 2026-10-13T20:18:11Z,
-  exit 0, and a grade decision applied the graded account to that tree, whose
-  surface differs only by the boundary entry `PProd`.
+- [x] Re-bind the warrant to the Lean v4.34.1 tree, whose L715 row's surface
+  gained the boundary entry `PProd`: the fresh fidelity review and grade under
+  `evidence/verify/fidelity_v2_regrade/` bind it to the default branch as
+  committed at 2026-11-11T00:13:33Z, which includes that change, citing the
+  non-author clean gate of 2026-11-11 filed there.
 - [x] Closed by the carry-forward rule (`docs/verification.md` "Exact
   subjects and durable evidence"): no fresh non-author clean gate is owed
   after a later change under `lean/`; the warrant carries forward while the

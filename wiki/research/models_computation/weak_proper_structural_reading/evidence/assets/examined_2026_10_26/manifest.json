@@ -1,0 +1,95 @@
+{
+  "examined_date_utc": "2026-10-26",
+  "scope": "Focused structural reading of the conditional L5302 and L5303 implications; no grade or tier assertion",
+  "snapshot_convention": "Original source files are retained byte-for-byte with a final .txt suffix; failure-log records retain the specified lines only. Source paths are identities within this retained subject, not required live files elsewhere in the tree.",
+  "files": [
+    {
+      "source_path": "wiki/theory/models_computation/weak_proper_interpretations/L5300_weak_properness_consumer/_index.md",
+      "snapshot_path": "subject/wiki/theory/models_computation/weak_proper_interpretations/L5300_weak_properness_consumer/_index.md.txt",
+      "reading_depth": "Definitions and simulation read; no whole-claim verification"
+    },
+    {
+      "source_path": "wiki/theory/models_computation/weak_proper_interpretations/L5300_weak_properness_consumer/_proof.md",
+      "snapshot_path": "subject/wiki/theory/models_computation/weak_proper_interpretations/L5300_weak_properness_consumer/_proof.md.txt",
+      "reading_depth": "Definitions and simulation read; no whole-claim verification"
+    },
+    {
+      "source_path": "wiki/theory/models_computation/weak_proper_interpretations/L5302_rational_max_plus_properness_obstruction/_index.md",
+      "snapshot_path": "subject/wiki/theory/models_computation/weak_proper_interpretations/L5302_rational_max_plus_properness_obstruction/_index.md.txt",
+      "reading_depth": "Focused structural reconstruction; source evidence inspected and rerun"
+    },
+    {
+      "source_path": "wiki/theory/models_computation/weak_proper_interpretations/L5302_rational_max_plus_properness_obstruction/_proof.md",
+      "snapshot_path": "subject/wiki/theory/models_computation/weak_proper_interpretations/L5302_rational_max_plus_properness_obstruction/_proof.md.txt",
+      "reading_depth": "Focused structural reconstruction; source evidence inspected and rerun"
+    },
+    {
+      "source_path": "wiki/theory/models_computation/weak_proper_interpretations/L5302_rational_max_plus_properness_obstruction/nonnegative_case.md",
+      "snapshot_path": "subject/wiki/theory/models_computation/weak_proper_interpretations/L5302_rational_max_plus_properness_obstruction/nonnegative_case.md.txt",
+      "reading_depth": "Focused structural reconstruction; source evidence inspected and rerun"
+    },
+    {
+      "source_path": "wiki/theory/models_computation/weak_proper_interpretations/L5302_rational_max_plus_properness_obstruction/evidence/_index.md",
+      "snapshot_path": "subject/wiki/theory/models_computation/weak_proper_interpretations/L5302_rational_max_plus_properness_obstruction/evidence/_index.md.txt",
+      "reading_depth": "Focused structural reconstruction; source evidence inspected and rerun"
+    },
+    {
+      "source_path": "wiki/theory/models_computation/weak_proper_interpretations/L5302_rational_max_plus_properness_obstruction/evidence/main.py",
+      "snapshot_path": "subject/wiki/theory/models_computation/weak_proper_interpretations/L5302_rational_max_plus_properness_obstruction/evidence/main.py.txt",
+      "reading_depth": "Focused structural reconstruction; source evidence inspected and rerun"
+    },
+    {
+      "source_path": "wiki/theory/models_computation/weak_proper_interpretations/L5302_rational_max_plus_properness_obstruction/evidence/util/finite_cases.py",
+      "snapshot_path": "subject/wiki/theory/models_computation/weak_proper_interpretations/L5302_rational_max_plus_properness_obstruction/evidence/util/finite_cases.py.txt",
+      "reading_depth": "Focused structural reconstruction; source evidence inspected and rerun"
+    },
+    {
+      "source_path": "wiki/theory/models_computation/weak_proper_interpretations/L5303_real_min_plus_properness_obstruction/_index.md",
+      "snapshot_path": "subject/wiki/theory/models_computation/weak_proper_interpretations/L5303_real_min_plus_properness_obstruction/_index.md.txt",
+      "reading_depth": "Focused structural reconstruction; source evidence inspected and rerun"
+    },
+    {
+      "source_path": "wiki/theory/models_computation/weak_proper_interpretations/L5303_real_min_plus_properness_obstruction/_proof.md",
+      "snapshot_path": "subject/wiki/theory/models_computation/weak_proper_interpretations/L5303_real_min_plus_properness_obstruction/_proof.md.txt",
+      "reading_depth": "Focused structural reconstruction; source evidence inspected and rerun"
+    },
+    {
+      "source_path": "wiki/theory/models_computation/weak_proper_interpretations/L5303_real_min_plus_properness_obstruction/evidence/_index.md",
+      "snapshot_path": "subject/wiki/theory/models_computation/weak_proper_interpretations/L5303_real_min_plus_properness_obstruction/evidence/_index.md.txt",
+      "reading_depth": "Focused structural reconstruction; source evidence inspected and rerun"
+    },
+    {
+      "source_path": "wiki/theory/models_computation/weak_proper_interpretations/L5303_real_min_plus_properness_obstruction/evidence/main.py",
+      "snapshot_path": "subject/wiki/theory/models_computation/weak_proper_interpretations/L5303_real_min_plus_properness_obstruction/evidence/main.py.txt",
+      "reading_depth": "Focused structural reconstruction; source evidence inspected and rerun"
+    },
+    {
+      "source_path": "wiki/theory/models_computation/weak_proper_interpretations/L5303_real_min_plus_properness_obstruction/evidence/util/path_cases.py",
+      "snapshot_path": "subject/wiki/theory/models_computation/weak_proper_interpretations/L5303_real_min_plus_properness_obstruction/evidence/util/path_cases.py.txt",
+      "reading_depth": "Focused structural reconstruction; source evidence inspected and rerun"
+    },
+    {
+      "source_path": "wiki/theory/models_computation/guarded_mod8/L1201_sparse_arctic_rule_removal_obstruction/_proof.md",
+      "snapshot_path": "subject/wiki/theory/models_computation/guarded_mod8/L1201_sparse_arctic_rule_removal_obstruction/_proof.md.txt",
+      "reading_depth": "Sections B-F inspected as conditional interface statements; upstream proofs not independently verified; A and G incidentally displayed"
+    },
+    {
+      "source_path": "wiki/research/models_computation/weak_proper_interpretations/_index.md",
+      "source_lines": [
+        70,
+        74
+      ],
+      "snapshot_path": "failure_log/signed_zero_rate.txt",
+      "reading_depth": "Narrow failure paragraph read after the deciding tests"
+    },
+    {
+      "source_path": "wiki/research/models_computation/weak_proper_interpretations/_index.md",
+      "source_lines": [
+        91,
+        95
+      ],
+      "snapshot_path": "failure_log/real_normalized_controls.txt",
+      "reading_depth": "Narrow failure paragraph read after the deciding tests"
+    }
+  ]
+}

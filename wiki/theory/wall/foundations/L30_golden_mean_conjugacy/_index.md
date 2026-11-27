@@ -49,9 +49,10 @@ statement: |
   named in the conjugacy factorization]
 status: proved
 tier: 1
+lean: Collatz.L30.claim
 depends_on: []
 created: 2026-07-23T20:30:00Z
-updated: 2026-10-07T20:25:21Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/wall/foundations/L30_golden_mean_conjugacy
@@ -88,7 +89,15 @@ certificate that the chart respects the branch structure of
 the reference statistics the family measures against — the natural
 odd-step frequency for C is 1/3, not the 1/2 a Haar-minded reader
 would guess, because Haar is not C-invariant — and simultaneously
-builds the wall that keeps those statistics honest.
+builds the wall that keeps those statistics honest. Clause (ii) is the
+classical parity-vector theorem:
+[[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras 1976
+Theorem 1.2 and Corollary 1.3 give the level-k bijection between residues
+mod 2^k and length-k shortcut parity words]], and
+[[../library/lagarias_1985_generalizations/_index|Lagarias 1985 Theorem L
+(pp. 16-17) gives the 2-adic parity map Q_infinity as a continuous,
+one-one, onto, measure-preserving map of Z_2]] — attribution only; nothing
+is consumed, and this claim re-proves both on-page.
 
 **Conventions.** C and T are the charter and shortcut maps; the shared
 `tools` package fixes the definitions (`collatz_c`, `collatz_t`) and
@@ -140,6 +149,12 @@ pi = psi o Q on exhaustive and large starters, the preimage-count
 shadow mod 2^k, the exact Markov-measure ledger (stationarity, total
 mass, shift invariance, odd mass 1/3, the nonatomicity bound), and
 the Haar defect counts, all in exact integer and Fraction arithmetic.
+The declaration named in the `lean:` field, `Collatz.L30.claim`, exists
+in the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the tier stays as recorded: tier 1, resting on the
+refutation review and grade recorded below.
 
 The whole statement survived an independent fresh-context refutation-charge
 review as of 2026-09-18 (reviewer: fresh-context session, Claude

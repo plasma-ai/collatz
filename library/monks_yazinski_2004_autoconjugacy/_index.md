@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-28T17:39:56Z
 ---
 
 # Monks–Yazinski (2004): the autoconjugacy of the 3x+1 function
@@ -56,3 +56,9 @@ includes negative numbers and nonintegral fractions with odd denominator;
 it cannot be replaced by positive integers without using the separate
 restricted clause. A conjugacy on the full 2-adic space therefore supplies no
 automatic positive-integer preservation theorem.
+
+The [[../wiki/research/spine_potential/g1_tower_kill_l527/normalized_tail/nonroot_selection/full_prefix/degree_extension/source_shadows|source-shadow comparison]]
+uses the Periodicity Conjecture as a reference for irrationality of
+aperiodic word origins. A separate elementary lattice argument gives
+a cofinal paid rate when the real source has polynomial growth.
+The comparison does not assume the conjecture or claim its converse.

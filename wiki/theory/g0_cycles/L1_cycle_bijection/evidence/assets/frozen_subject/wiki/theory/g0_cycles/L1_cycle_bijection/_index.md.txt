@@ -1,0 +1,20 @@
+statement: |
+  Maps on the positive integers: charter map C(x) = x/2 for x even,
+  3x + 1 for x odd; shortcut map T(x) = x/2 for x even, (3x+1)/2 for
+  x odd. A cycle of a map is a finite nonempty set on which the map
+  restricts to a cyclic permutation; the trivial cycles are
+  {1, 4, 2} for C and {1, 2} for T. Define, for a C-cycle Gamma_C
+  and a T-cycle Gamma_T: Phi(Gamma_C) := Gamma_C \ D with
+  D := {3u + 1 : u in Gamma_C odd}, and Psi(Gamma_T) := Gamma_T
+  union E with E := {3u + 1 : u in Gamma_T odd}. Then Phi maps
+  C-cycles to T-cycles, Psi maps T-cycles to C-cycles, and they are
+  mutually inverse bijections between the two sets of cycles.
+  Corresponding cycles have exactly the same odd elements; a C-cycle
+  of length p with w odd elements corresponds to a T-cycle of length
+  p - w with the same w odd elements; the trivial cycles correspond.
+  Consequently there are no nontrivial T-cycles on Z+ iff there are
+  no nontrivial C-cycles on Z+, and for every constant B, every
+  nontrivial T-cycle on Z+ has at least B odd elements iff every
+  nontrivial C-cycle on Z+ does (a threshold that refers to anything
+  other than the cycle's odd elements, such as its length, need not
+  transfer). [map: C <-> shortcut T]

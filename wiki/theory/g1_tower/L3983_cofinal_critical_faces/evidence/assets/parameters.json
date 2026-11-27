@@ -1,0 +1,118 @@
+{
+  "dyadic_start_zero": [
+    {
+      "args": [
+        2,
+        1,
+        0,
+        -40,
+        32,
+        0
+      ],
+      "H": 237,
+      "k3": -105,
+      "norm_floor": 229,
+      "positive_gain": true
+    },
+    {
+      "args": [
+        4,
+        1,
+        0,
+        -40,
+        32,
+        0
+      ],
+      "H": 1969,
+      "k3": -552,
+      "norm_floor": 2015,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        8,
+        1,
+        0,
+        -40,
+        32,
+        0
+      ],
+      "H": 15041,
+      "k3": -2332,
+      "norm_floor": 16527,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        16,
+        1,
+        0,
+        -40,
+        32,
+        0
+      ],
+      "H": 115457,
+      "k3": -9443,
+      "norm_floor": 134763,
+      "positive_gain": false
+    }
+  ],
+  "paired_start_one": [
+    {
+      "args": [
+        4,
+        1,
+        1,
+        -40,
+        32,
+        0
+      ],
+      "H": 2796,
+      "k3": -713,
+      "norm_floor": 2879,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        6,
+        1,
+        1,
+        -40,
+        32,
+        0
+      ],
+      "H": 8198,
+      "k3": -1529,
+      "norm_floor": 8800,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        10,
+        1,
+        1,
+        -40,
+        32,
+        0
+      ],
+      "H": 33410,
+      "k3": -4049,
+      "norm_floor": 37672,
+      "positive_gain": false
+    },
+    {
+      "args": [
+        18,
+        1,
+        1,
+        -40,
+        32,
+        0
+      ],
+      "H": 177306,
+      "k3": -12641,
+      "norm_floor": 208974,
+      "positive_gain": false
+    }
+  ]
+}

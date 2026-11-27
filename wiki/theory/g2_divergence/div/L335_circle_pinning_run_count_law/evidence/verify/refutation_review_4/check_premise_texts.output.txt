@@ -1,0 +1,50 @@
+  [ok] P1 == P2: L325 text consumed by L335 == text its fresh grade accepted
+  [data] P1 == P3: L325 text consumed by L335 == default-branch text: False
+      --- L325 statement, default branch
+      +++ L325 statement, consumed by L335
+      @@ -22,12 +22,12 @@
+         strict when sum_j 1/x_j < inf.
+      -  (e) DIV-CLOSE, self-contained form: on the T-clock write, for
+      -  s_0 < k, N = k - s_0, O_k = #odd steps in [s_0, k), and call k
+      -  W-tame iff 3^{O_k} <= 2^{N+W}. If sum_j 1/x_j < infinity on every
+      -  divergent positive T-orbit, then every divergent orbit has, for
+      -  every fixed W, only finitely many W-tame times k (tame values are
+      -  distinct positive integers below x_{s_0} 2^W P_inf).
+      -  Contrapositive: a divergent orbit with infinitely many W-tame
+      -  times has sum_j 1/x_j = infinity and non-summable dyadic occupancy
+      -  sum_j V_j/2^j = infinity. [map: T; odd points in Syracuse form;
+      -  clause labels (a)-(e) skip (d) by convention of the source
+      +  (e) DIV-CLOSE, self-contained form: on the T-clock fix a base time
+      +  s_0 >= 0 and write, for k > s_0, N = k - s_0, O_k = #odd steps in
+      +  [s_0, k), and call k W-tame iff 3^{O_k} <= 2^{N+W}. If
+      +  sum_j 1/x_j < infinity on every divergent positive T-orbit, then every
+      +  divergent orbit has, for every fixed W, only finitely many W-tame
+      +  times k (tame values are distinct positive integers below
+      +  x_{s_0} 2^W P_inf). Contrapositive: a divergent orbit with infinitely
+      +  many W-tame times has sum_j 1/x_j = infinity and non-summable dyadic
+      +  occupancy sum_j V_j/2^j = infinity. [map: T; odd points in Syracuse
+      +  form; clause labels (a)-(e) skip (d) by convention of the source
+         statement, whose (d) was cited context, not claim content]
+  [data] P1 == P3: L327 text consumed by L335 == default-branch text: True
+  [ok] P1 == P2: L329 text consumed by L335 == text its fresh grade accepted
+  [data] P1 == P3: L329 text consumed by L335 == default-branch text: False
+      --- L329 statement, default branch
+      +++ L329 statement, consumed by L335
+      @@ -50,7 +50,10 @@
+         arbitrarily long in-block letter words have nonempty real-interval
+      -  realizer sets (greedy region-forced induction; the letter sequence
+      -  is the width-1 log2-corridor coding of rotation by log2(3) - 1),
+      -  so NO absolute dwell cap holds at word level -- bounded-dwell
+      -  results must come from integer realizability, which is exactly
+      -  what (c) prices. GUARD (carried on the claim): sub-L3
+      +  realizer sets (greedy region-forced induction; the letter sequence is
+      +  the width-1 log2-corridor coding of the circle map
+      +  t -> t + (log2 3 - 1) + log2(1 + 2^{-(j+t)}/3) mod 1, t = log2 x - j:
+      +  a rotation by log2(3) - 1 perturbed at each step by a positive
+      +  correction of at most log2(1 + 2^{-j}/3), so not an exact rotation
+      +  coding), so NO absolute dwell cap holds at word level -- bounded-dwell
+      +  results must come from integer realizability, which is exactly what
+      +  (c) prices. GUARD (carried on the claim): sub-L3
+         strip-language results for full T-orbits (the L320 lane) do NOT
+  [data] P1 == P3: L330 text consumed by L335 == default-branch text: True
+ALL CHECKS PASS

@@ -49,10 +49,10 @@ equation (tier 1), the \(+1\) run law, and \(\Theta\) computed at the cell.
 It does not consume:
 
 - the verification floor \(X_0 = 2^{71} - 1\) (C2);
-- Hercher's printed Theorem 21, whose proof
-  [[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]] records as gapped,
-  repaired only as Theorem 21' under a weakening flag with per-consumer
-  machine-checked coverage;
+- Hercher's printed Theorem 21, whose printed proof
+  [[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]] records as gapped
+  and whose statement L183 proves in its part C, alongside the repaired
+  Theorem 21';
 - printed Simons–de Weger Theorem 3(d);
 - the closing price \(X^*\)
   ([[theory/g0_cycles/L230_w92_closing_price/_index|L230]],

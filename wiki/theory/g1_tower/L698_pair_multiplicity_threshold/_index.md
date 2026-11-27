@@ -46,7 +46,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-31T23:25:09Z
-updated: 2026-10-07T20:43:43Z
+updated: 2026-11-26T21:53:56Z
 ---
 
 # theory/g1_tower/L698_pair_multiplicity_threshold
@@ -91,7 +91,7 @@ stated grid; it does not replace the quantified proof.
 ## Current standing
 
 **Candidate proof awaiting adversarial audit**, author-recorded at tier 0 on
-the digit-forcing door's own chain. No novelty or priority claim is made.
+the digit-forcing door's own chain. This page makes no claim of priority.
 Prior-art relations for the whole W/P1/K/NT package are
 recorded in
 [[theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]]'s prior-art

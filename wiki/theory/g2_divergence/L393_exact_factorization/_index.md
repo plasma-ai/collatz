@@ -76,7 +76,7 @@ depends_on:
   - L346
   - L535
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-07T21:44:18Z
+updated: 2026-11-11T03:54:09Z
 ---
 
 # theory/g2_divergence/L393_exact_factorization
@@ -186,28 +186,32 @@ them to integers. Since the reviews, the statement text was reworded to
 remove predecessor identifiers and stale standing glosses; its
 mathematical content is unchanged (see the verification record).
 
-Three changes made since the reviews are disclosed here. The Significance
+Four changes made since the reviews are disclosed here. The Significance
 and 'Scope and later progress' paragraphs of L325's card body, which
 both records under `evidence/verify/` read as the sole substantive
 premise of (a)+(b), were rewritten to record that L683 supplies the
 reciprocal-sum floor and that L325(e) composes with it to exclude the
 tame face; L325's statement, proof, evidence and tier were unchanged by
-that rewrite. This card's Significance paragraph was rewritten to read
-clause (d) as a second route to the floor beside L683, and the post-L683
-reading and the scope paragraph to record that L683 with L325(e) and clause
-(a) empties both factorization cells, a contextual consequence that takes
-no tier from this row; none of those edits touched the statement or the
-proof. The body's descriptions of L565 were corrected from a financing of
-the two bands, and the proof's closing pointer to it in (d) from the
-band-closure target, to the re-scoped conditional cashing lemma its card
-carries; the statement and the proof's mathematics are unchanged.
+that rewrite. L325's statement field has since been repaired, clause (e) now
+fixing a base time s_0 >= 0 before defining W-tame, as its proof already did, so
+both records read an earlier statement; the repair changes the sense of L325(e)
+that this statement's cofinally-tame gloss cites, and no text on this card. This
+card's Significance paragraph was rewritten to read clause (d) as a second route
+to the floor beside L683, and the post-L683 reading and the scope paragraph to
+record that L683 with L325(e) and clause (a) empties both factorization cells, a
+contextual consequence that takes no tier from this row; none of those edits
+touched the statement or the proof. The body's descriptions of L565 were
+corrected from a financing of the two bands, and the proof's closing pointer to
+it in (d) from the band-closure target, to the re-scoped conditional cashing
+lemma its card carries; the statement and the proof's mathematics are unchanged.
 
 **Post-L683 reading.** [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]]
 (tier 0, kernel-checked) gives the reciprocal-sum floor on every
 divergent positive orbit. Combining that theorem with
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
 (tier 1 in the live ledger on the refutation review filed under its
-`evidence/verify/`) empties the whole cofinally-tame side. Hence both the
+`evidence/verify/refutation_review_3/`) empties the whole cofinally-tame
+side. Hence both the
 narrow cell reading of kill(DIV) used in (a) and the whole-side reading
 identified by (b) hold on that chain of one kernel-checked tier-0 row and
 one tier-1 row. L683 read through the factorization (a) also yields

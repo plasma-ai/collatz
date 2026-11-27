@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T11:47:35Z
-updated: 2026-10-21T23:12:59Z
+updated: 2026-10-27T10:28:19Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/outside_methods
@@ -85,6 +85,11 @@ arbitrarily long natural pd controls. Whole-H1 selection remains open.
 content and the positive carrier compose, but edge symbols do not
 telescope. Actual pd triples defeat a symbol-preserving pair lift;
 reanchoring has a fixed conductor. No whole-H1 exclusion follows.
+
+[[research/spine_potential/reaching_one_iff_kills_l315/outside_methods/repetend_localization/_index|repetend_localization/]]: Exact signed repetend and carry dictionary, its identification with the
+tape forecast, and a controlled four-class localization experiment.
+Ten thousand disjoint observed excursions per class show no replicated
+low-layer signal. This rejects the tested finite heuristic only.
 
 [[research/spine_potential/reaching_one_iff_kills_l315/outside_methods/reset_quotient_energy/_index|reset_quotient_energy/]]: Primitive reset quotients admit an exact weighted energy account.
 Keeping every reset leaves a core-height endpoint; eliminating the

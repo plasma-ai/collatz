@@ -11,24 +11,18 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-13T07:26:33Z
+updated: 2026-10-24T09:29:11Z
 ---
 
 # research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads
 
 [[research/g2_divergence/zeta/realized_zeta_atomicity_l269/_index|..]]
 
-[[research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads/neklyudov_index_twin_audit/_index|neklyudov_index_twin_audit/]]: Open lead: the published operator-index bound on cycle count
-(Neklyudov's Theorem 4.4, carded: the index of Id - T on the
-Hardy space; T's adjoint is the operator of a Berg-Meinardus
-functional equation, whose 1994 print has no such bound) sits
-unaudited -- cycle finiteness is open, so the claim is
-conditional, non-effective, or gapped. The twin calibrates the
-audit: any sound reading must output at least 3 on 3n-1; a
-mechanism blind to the difference is vacuous and gets recorded as
-such. An author-recorded reading finds the paper's quantitative
-skeleton sign-covariant throughout, the index never computed a
-priori.
+[[research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads/neklyudov_index_twin_audit/_index|neklyudov_index_twin_audit/]]: Open source audit of Neklyudov's Hardy-space cycle-index bound.
+The author-recorded L1130 construction proves an infinite fixed
+space and nonclosed range for the identity difference, ruling
+out a finite Fredholm index. The whole-paper sign-covariance
+audit remains open; no source theorem is independently verified.
 
 ***
 

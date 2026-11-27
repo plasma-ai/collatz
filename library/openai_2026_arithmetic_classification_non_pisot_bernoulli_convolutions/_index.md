@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T19:36:59Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # OpenAI (2026): Arithmetic classification and non-Pisot singularity for Bernoulli convolutions
@@ -112,7 +112,7 @@ as one conjugate pair α, ᾱ with 1.0002089 < |α|^2 < 1.0002094, all
 fourteen remaining pairs having modulus below 0.994.
 
 Proof architecture and non-claims (pages 1–2, 5–11, 12–25). The criterion's
-forward direction (Section 2.2) shows that a large cluster of coefficient
+forward direction (Section 2.2) argues that a large cluster of coefficient
 vectors forces the measure onto a set of small Lebesgue measure; the
 converse (Section 3) turns concentration into many close prefix sums with
 opposite first bits (Proposition 3.2, page 6), completes each difference

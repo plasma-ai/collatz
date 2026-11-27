@@ -1,0 +1,97 @@
+{
+  "guard": {
+    "i_min": 14,
+    "U_modulus": 65536,
+    "U_residue": 37811
+  },
+  "price_rows": [
+    {
+      "t": 1,
+      "alpha": "1/2",
+      "beta": "1/2"
+    },
+    {
+      "t": 3,
+      "alpha": "3/8",
+      "beta": "7/8"
+    },
+    {
+      "t": 4,
+      "alpha": "3/8",
+      "beta": "7/8"
+    },
+    {
+      "t": 10,
+      "alpha": "27/1024",
+      "beta": "1055/1024"
+    },
+    {
+      "t": 14,
+      "alpha": "81/16384",
+      "beta": "17501/16384"
+    },
+    {
+      "t": 15,
+      "alpha": "81/16384",
+      "beta": "17501/16384"
+    }
+  ],
+  "tests": [
+    {
+      "i": 14,
+      "w": 70027,
+      "rank": 1147322368,
+      "source_clock": 29,
+      "companion_clock": 27
+    },
+    {
+      "i": 14,
+      "w": 135563,
+      "rank": 2221064192,
+      "source_clock": 29,
+      "companion_clock": 27
+    },
+    {
+      "i": 15,
+      "w": 67033,
+      "rank": 2196537344,
+      "source_clock": 30,
+      "companion_clock": 28
+    },
+    {
+      "i": 15,
+      "w": 132569,
+      "rank": 4344020992,
+      "source_clock": 30,
+      "companion_clock": 28
+    },
+    {
+      "i": 21,
+      "w": 80641,
+      "rank": 169116434432,
+      "source_clock": 36,
+      "companion_clock": 34
+    },
+    {
+      "i": 21,
+      "w": 146177,
+      "rank": 306555387904,
+      "source_clock": 36,
+      "companion_clock": 34
+    },
+    {
+      "i": 40,
+      "w": 78163,
+      "rank": 85941127361855488,
+      "source_clock": 55,
+      "companion_clock": 53
+    },
+    {
+      "i": 40,
+      "w": 143699,
+      "rank": 157998721399783424,
+      "source_clock": 55,
+      "companion_clock": 53
+    }
+  ]
+}

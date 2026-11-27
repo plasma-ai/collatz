@@ -1,0 +1,182 @@
+[
+  {
+    "a": 16,
+    "power": 64,
+    "target": "None",
+    "precision": 0,
+    "root": null,
+    "nodes": 1,
+    "max_bits": 0,
+    "leaves": [
+      {
+        "residue": 0,
+        "bits": 0,
+        "kind": "reject",
+        "path": 1,
+        "word": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "valuation": 2,
+        "A": 4536,
+        "C": -1139
+      }
+    ],
+    "unresolved": [],
+    "survivors": [],
+    "capped": false
+  },
+  {
+    "a": 17,
+    "power": 64,
+    "target": "None",
+    "precision": 0,
+    "root": null,
+    "nodes": 1,
+    "max_bits": 0,
+    "leaves": [
+      {
+        "residue": 0,
+        "bits": 0,
+        "kind": "reject",
+        "path": 1,
+        "word": [],
+        "valuation": 2,
+        "A": 896,
+        "C": -243
+      }
+    ],
+    "unresolved": [],
+    "survivors": [],
+    "capped": false
+  },
+  {
+    "a": 18,
+    "power": 64,
+    "target": "None",
+    "precision": 0,
+    "root": null,
+    "nodes": 1,
+    "max_bits": 0,
+    "leaves": [
+      {
+        "residue": 0,
+        "bits": 0,
+        "kind": "reject",
+        "path": 1,
+        "word": [
+          1
+        ],
+        "valuation": 3,
+        "A": 1344,
+        "C": -383
+      }
+    ],
+    "unresolved": [],
+    "survivors": [],
+    "capped": false
+  },
+  {
+    "a": 19,
+    "power": 64,
+    "target": "None",
+    "precision": 0,
+    "root": null,
+    "nodes": 1,
+    "max_bits": 0,
+    "leaves": [
+      {
+        "residue": 0,
+        "bits": 0,
+        "kind": "reject",
+        "path": 1,
+        "word": [],
+        "valuation": 3,
+        "A": 896,
+        "C": -271
+      }
+    ],
+    "unresolved": [],
+    "survivors": [],
+    "capped": false
+  },
+  {
+    "a": 20,
+    "power": 64,
+    "target": "None",
+    "precision": 0,
+    "root": null,
+    "nodes": 1,
+    "max_bits": 0,
+    "leaves": [
+      {
+        "residue": 0,
+        "bits": 0,
+        "kind": "reject",
+        "path": 1,
+        "word": [
+          1,
+          1
+        ],
+        "valuation": 2,
+        "A": 2016,
+        "C": -635
+      }
+    ],
+    "unresolved": [],
+    "survivors": [],
+    "capped": false
+  },
+  {
+    "a": 21,
+    "power": 64,
+    "target": "None",
+    "precision": 0,
+    "root": null,
+    "nodes": 1,
+    "max_bits": 0,
+    "leaves": [
+      {
+        "residue": 0,
+        "bits": 0,
+        "kind": "reject",
+        "path": 1,
+        "word": [],
+        "valuation": 2,
+        "A": 896,
+        "C": -299
+      }
+    ],
+    "unresolved": [],
+    "survivors": [],
+    "capped": false
+  },
+  {
+    "a": 22,
+    "power": 64,
+    "target": "None",
+    "precision": 0,
+    "root": null,
+    "nodes": 1,
+    "max_bits": 0,
+    "leaves": [
+      {
+        "residue": 0,
+        "bits": 0,
+        "kind": "reject",
+        "path": 1,
+        "word": [
+          1
+        ],
+        "valuation": 2,
+        "A": 1344,
+        "C": -467
+      }
+    ],
+    "unresolved": [],
+    "survivors": [],
+    "capped": false
+  }
+]

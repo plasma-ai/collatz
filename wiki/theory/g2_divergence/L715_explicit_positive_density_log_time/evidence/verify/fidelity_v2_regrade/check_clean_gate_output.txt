@@ -1,0 +1,20 @@
+pinned revision committed at: 2026-11-11T00:13:33+00:00
+gate run: 2026-11-11T01:00:38+00:00 to 2026-11-11T01:15:30+00:00
+True	gated revision is the pinned revision
+True	gated tree is the pinned revision's tree
+True	gated lean/ subtree is the pinned revision's lean/
+True	gate ran after the pinned commit landed
+True	worktree at the pinned revision before and after
+True	no tracked changes before or after
+True	gate.sh --clean archives the revision and rebuilds it
+True	log shows Collatz.Core.Maps built
+True	log shows Collatz.Core built
+True	log shows Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Constants built
+True	log shows Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Statement built
+True	log shows Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Proof built
+True	no 'declaration uses sorry' in the log
+True	audit passed
+True	self-test passed
+True	clean gate passed, exit 0
+True	no later lean/ build-input change on origin/main
+failures: 0

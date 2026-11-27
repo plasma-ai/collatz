@@ -2,18 +2,18 @@
 name: openai_2026_primitive_roots_every_admissible_integer_base
 title: "OpenAI (2026): Primitive roots for every admissible integer base"
 desc: |
-  For every integer a other than -1 and the squares, at least
-  c_a x/(log x)^2 primes in every large open dyadic interval (x, 2x) have
-  a as a primitive root (Theorem 1.1; absolute, undisplayed constants for
-  a = 2), from a common zero-free width 10^-6 for finite-order Hecke
-  L-functions of cyclotomic fields containing the 12th roots of unity
-  (Theorem 1.2). No GRH assumed; one input comes from a companion release
+  Claims at least c_a x/(log x)^2 primes in every large open dyadic interval
+  (x, 2x) with primitive root a, for every integer a other than -1 and the
+  squares (Theorem 1.1; absolute, undisplayed constants for a = 2), from a
+  common zero-free width 10^-6 for finite-order Hecke L-functions of
+  cyclotomic fields containing the 12th roots of unity (Theorem 1.2). No
+  Riemann hypothesis assumed; one input comes from a companion release
   preprint. Claims checked, proofs not verified; no density is claimed.
 tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:54:31Z
-updated: 2026-10-07T19:39:13Z
+updated: 2026-11-25T16:02:27Z
 ---
 
 # OpenAI (2026): Primitive roots for every admissible integer base
@@ -26,9 +26,9 @@ updated: 2026-10-07T19:39:13Z
 x_a >= 2 such that, for every real x >= x_a, at least c_a x/(log x)^2
 primes p in the open interval (x, 2x), p not dividing a, have a as a
 primitive root; for a = 2 the paper states that the constants are
-absolute but displays no value. No GRH is assumed; the prime
-construction takes an input from a companion release preprint. Claims
-checked; proof not verified; no density is claimed.
+absolute but displays no value. No Riemann hypothesis is assumed; the
+prime construction takes an input from a companion release preprint.
+Claims checked; proof not verified; no density is claimed.
 
 ***
 
@@ -66,10 +66,14 @@ after the proof of Theorem 1.1, and Remark 2.5: their hypotheses and
 statements were read clause by clause in the converter's reading copy and
 checked against the page images of pages 1-8 of the held PDF. Read, not
 verified: the proofs of Lemmas 2.3 and 2.4 and the proof of Theorem 1.1
-(pages 6-7), and the statement of Lemma 9.1 (page 60). Not read
-beyond their headings and the sentences naming the companion preprints:
-Sections 3-8, Section 9.2, Sections 10-12 and Appendix A (pages 8-90). No
-proof is verified here; Theorem 1.2, Proposition 2.1 and Proposition 2.2
+(pages 6-7), and the statement of Lemma 9.1 (page 60) with the part of
+its proof that transfers the zero-free region, (9.3) and (9.4), read in
+the reading copy only. Not read beyond their headings and the sentences
+naming the companion preprints: Sections 3-8 and Appendix A (pages 8-60 and
+84-90). Sections 2 and 9-12 (pages 5-8 and 60-84) were read only for the
+inputs they use, in the reading recorded on
+[[openai_2026_uniform_exclusion_landau_siegel_zeros/_index|the Landau-Siegel card]].
+No proof is verified here; Theorem 1.2, Proposition 2.1 and Proposition 2.2
 are consumed as claimed, and so are the companion preprints' inputs.
 
 ## Contents
@@ -78,7 +82,7 @@ Objects (Section 1, pages 2 and 5). For an integer a and a prime p not
 dividing a, ord_p(a) is the least positive k with a^k = 1 (mod p); a is a
 primitive root modulo p when ord_p(a) = p - 1; and a is admissible when a is
 neither -1 nor the square of an integer, the two conditions necessary for
-primitive-root behaviour at infinitely many primes. In the prime-counting
+primitive-root behavior at infinitely many primes. In the prime-counting
 arguments log is the natural logarithm and L = log x.
 
 Results.
@@ -124,7 +128,7 @@ Lemma 2.4's class; Euler's criterion makes the index (p - 1)/ord_p(a) odd;
 an index divisor equal to Q forces p to divide the product of |a^j - 1|
 over j <= 2x^{0.1}, which loses O_a(x^{0.2}/L) primes; an index divisor
 dividing r is a complete splitting in a Kummer field, and Proposition 2.2
-summed over q loses o(x/L^2). Sections 3-8 prove Theorem 1.2 over a fixed
+summed over q loses o(x/L^2). Sections 3-8 argue Theorem 1.2 over a fixed
 F through cubic theta coefficients under sextic Kummer twists: a
 reflection step whose quadratic interaction is controlled by the quadratic
 large sieve (Heath-Brown; Goldmakher and Louvel over number fields), a
@@ -133,7 +137,7 @@ target L-function, a conductor large sieve with zero detection, and a
 Mellin continuation across Re s = 1. Section 9 transfers the region to the
 Dedekind zeta function of Q(mu_q, a^{1/q}) through the cyclotomic field
 Q(mu_{12q}) (Lemma 9.1, page 60) and derives Proposition 2.2 by a smooth
-explicit formula. Sections 10-12 prove Proposition 2.1 by a marked Type II
+explicit formula. Sections 10-12 argue Proposition 2.1 by a marked Type II
 estimate, a Brun-Hooley block sieve, Bombieri-Vinogradov distribution and
 Buchstab's least-prime-factor identity.
 
@@ -146,9 +150,10 @@ of that preprint cited in Section 10); two more companion preprints supply
 lemmas there (*Prime Predecessors with an Even Number of Prime Factors*,
 Section 3;
 *Weighted dilation graphs, smooth shifted primes and totient fibers*,
-Lemmas 2.9 and 7.4, reproved here); and Sections 3-8 construct over each
-fixed F the coefficient reflection and additive probe that the companion
-*Quasi-Riemann Hypothesis* preprint develops over Q(sqrt(-3)) (page 3).
+Lemmas 2.9 and 7.4, argued again in this paper); and Sections 3-8 construct
+over each fixed F the coefficient reflection and additive probe that the
+companion *Quasi-Riemann Hypothesis* preprint develops over Q(sqrt(-3))
+(page 3).
 "Unconditional" means that no Riemann hypothesis or other unproved hypothesis is
 assumed, not that the argument stands apart from the rest of the release, every
 part of which is unrefereed. The paper does not prove Artin's conjectured
@@ -161,16 +166,49 @@ prime.
 
 - [[openai_2026_primitive_roots_every_admissible_integer_base/theorem_1_1|Theorem 1.1: at least c_a x/(log x)^2 primes in (x, 2x) with primitive root a]].
 
+Which part of the Hecke input is a theorem. The Riemann hypothesis for Dirichlet
+L-functions, every modulus and every character, is a theorem
+([[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the Lean development whose theorems the corpus takes on the public verification record]]).
+It gives Theorem 1.2, in the stronger half-plane Re s > 1/2, for the
+finite-order Hecke characters eta of F whose field is abelian over Q, and
+directly for no other: these are the characters eta = chi o N_{F/Q} with chi a
+Dirichlet character, and for them L_F(s, eta) is, up to finitely many Euler
+factors whose zeros lie on Re s = 0, the product of the L(s, chi psi) over the
+Dirichlet characters psi of the cyclotomic field F. It does not give the
+q - 1 nonprincipal Kummer characters that the proof of Theorem 1.1 uses. The proof of Lemma 9.1 (page 60; read
+in the reading copy, not verified) places K_q = Q(mu_q, a^{1/q}) under K_q F_q
+with F_q = Q(mu_{12q}) and factors the Dedekind zeta function of K_q F_q, in
+(9.3), as the product of L_{F_q}(s, eta) over the q characters eta of
+Gal(K_q F_q/F_q). Only the principal factor, the Dedekind zeta function of F_q, is a
+product of Dirichlet L-functions, so it has no zeros in Re s > 1/2 for every q.
+The other q - 1 factors belong to Kummer characters, whose field K_q F_q is not
+abelian over Q, since it contains Q(a^{1/q}), which is not normal over Q once a
+is not a q-th power and q is odd. For them Theorem 1.2 keeps the paper's
+standing, and so do Proposition 2.2 and Theorem 1.1, which rest on it at every
+large q. This deduction is the corpus's own and is not independently reviewed.
+A reference Lean form of the hypothesis that would place the zeros of those
+q - 1 factors with 0 < Re s < 1 on Re s = 1/2 is
+[[mccorvie_2026_lean_formalization_masullo_music_primes/dedekind_zeta_zeros_on_line|the definition DedekindZetaZerosOnLine of a community Lean formalization of Masullo's manuscript]],
+a statement and not a proved result, taken at the fields K_q F_q, whose
+Dedekind zeta function factors, by (9.3), into those L-functions and the
+Dedekind zeta function of F_q, for which the theorem above already gives the
+hypothesis. The same formalization's
+[[mccorvie_2026_lean_formalization_masullo_music_primes/hecke_l_zeros_on_line|definition HeckeLZerosOnLine]]
+states it for each factor, at the field F_q and the finite-order, hence
+unitary, Hecke characters that class field theory attaches to the Kummer
+characters eta. Both identifications are the corpus's reading, not
+independently reviewed.
+
 ## Bears on
 
 **Bears on.** The corpus consumes Theorem 1.1 at a = 2 in one place, the
 GRH-ARTIN row of
-[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|the conditional-routes market under L315, whose Artin row assumed Hooley's GRH only to obtain a reservoir of primes with 2 a primitive root]];
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|the conditional-routes market under L315, whose Artin row assumed Hooley's Riemann hypothesis for the Kummer fields only to obtain a reservoir of primes with 2 a primitive root]];
 its
 [[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/bridge_obligations|bridge obligations]]
 state the reservoir as a thin supply the preprint claims unconditionally
-(claims checked, proof not verified) and keep the GRH clause only for
-positive density; the market's row is killed for L568's every-rung target
+(claims checked, proof not verified) and keep Hooley's Kummer-field
+hypothesis only for positive density; the market's row is killed for L568's every-rung target
 by L73 (vi), since that target needs rungs with E odd and k even, none of
 whose prime divisors has primitive root 2, so the three bridges THIN-ARTIN,
 CRT-ORDER and DL-POSITION no longer serve it. The row's target,

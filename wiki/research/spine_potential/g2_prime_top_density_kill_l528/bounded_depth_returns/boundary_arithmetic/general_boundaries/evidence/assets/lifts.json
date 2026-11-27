@@ -1,0 +1,1382 @@
+{
+  "evaluation_extra_bits": 64,
+  "literal_parameter_cap": 50000,
+  "rows": [
+    {
+      "a": 1196,
+      "candidate": null,
+      "cylinder_bits": 10,
+      "cylinder_residue": 604,
+      "evaluation_bits": 74,
+      "history_asset": "lift_a_1196.json",
+      "pullback": null,
+      "raw_seed_bit_lower_bound": 3589,
+      "scope": "full_integer",
+      "seed_residue": 490976764154429443676,
+      "states": [
+        {
+          "E": 0,
+          "O": 0,
+          "T": 0,
+          "bits": 74,
+          "depth": 2,
+          "residue": 490976764154429443676,
+          "terminal_offset": [
+            0,
+            1
+          ]
+        },
+        {
+          "E": 4,
+          "O": 2,
+          "T": 3,
+          "bits": 71,
+          "depth": 3,
+          "residue": 552348859673733124136,
+          "terminal_offset": [
+            4,
+            9
+          ]
+        },
+        {
+          "E": 172,
+          "O": 5,
+          "T": 7,
+          "bits": 67,
+          "depth": 2,
+          "residue": 46644985161366169412,
+          "terminal_offset": [
+            172,
+            243
+          ]
+        }
+      ],
+      "switches": [
+        {
+          "delta": [
+            64,
+            7
+          ],
+          "index": 1,
+          "new": 3,
+          "new_target": [
+            -17,
+            7
+          ],
+          "old": 2,
+          "old_target": [
+            -81,
+            7
+          ]
+        },
+        {
+          "delta": [
+            -1024,
+            189
+          ],
+          "index": 2,
+          "new": 2,
+          "new_target": [
+            -1483,
+            189
+          ],
+          "old": 3,
+          "old_target": [
+            -17,
+            7
+          ]
+        }
+      ],
+      "terminal_depth": 2,
+      "word": "23"
+    },
+    {
+      "a": 4966,
+      "candidate": null,
+      "cylinder_bits": 11,
+      "cylinder_residue": 1192,
+      "evaluation_bits": 75,
+      "history_asset": "lift_a_4966.json",
+      "pullback": null,
+      "raw_seed_bit_lower_bound": 14899,
+      "scope": "full_integer",
+      "seed_residue": 20237578767223924569256,
+      "states": [
+        {
+          "E": 0,
+          "O": 0,
+          "T": 0,
+          "bits": 75,
+          "depth": 3,
+          "residue": 20237578767223924569256,
+          "terminal_offset": [
+            0,
+            1
+          ]
+        },
+        {
+          "E": 8,
+          "O": 3,
+          "T": 4,
+          "bits": 71,
+          "depth": 2,
+          "residue": 1094348789602856214748,
+          "terminal_offset": [
+            8,
+            27
+          ]
+        },
+        {
+          "E": 136,
+          "O": 5,
+          "T": 7,
+          "bits": 68,
+          "depth": 3,
+          "residue": 50550767585801938168,
+          "terminal_offset": [
+            136,
+            243
+          ]
+        }
+      ],
+      "switches": [
+        {
+          "delta": [
+            -128,
+            21
+          ],
+          "index": 1,
+          "new": 2,
+          "new_target": [
+            -155,
+            21
+          ],
+          "old": 3,
+          "old_target": [
+            -9,
+            7
+          ]
+        },
+        {
+          "delta": [
+            1024,
+            189
+          ],
+          "index": 2,
+          "new": 3,
+          "new_target": [
+            -53,
+            27
+          ],
+          "old": 2,
+          "old_target": [
+            -155,
+            21
+          ]
+        }
+      ],
+      "terminal_depth": 3,
+      "word": "32"
+    },
+    {
+      "a": 8876,
+      "candidate": null,
+      "cylinder_bits": 13,
+      "cylinder_residue": 604,
+      "evaluation_bits": 77,
+      "history_asset": "lift_a_8876.json",
+      "pullback": null,
+      "raw_seed_bit_lower_bound": 26629,
+      "scope": "full_integer",
+      "seed_residue": 18916291724638548664924,
+      "states": [
+        {
+          "E": 0,
+          "O": 0,
+          "T": 0,
+          "bits": 77,
+          "depth": 2,
+          "residue": 18916291724638548664924,
+          "terminal_offset": [
+            0,
+            1
+          ]
+        },
+        {
+          "E": 4,
+          "O": 2,
+          "T": 3,
+          "bits": 74,
+          "depth": 3,
+          "residue": 2391362258739786393256,
+          "terminal_offset": [
+            4,
+            9
+          ]
+        },
+        {
+          "E": 172,
+          "O": 5,
+          "T": 7,
+          "bits": 70,
+          "depth": 2,
+          "residue": 493648949471155628348,
+          "terminal_offset": [
+            172,
+            243
+          ]
+        },
+        {
+          "E": 2060,
+          "O": 7,
+          "T": 10,
+          "bits": 67,
+          "depth": 2,
+          "residue": 112633210386020843108,
+          "terminal_offset": [
+            2060,
+            2187
+          ]
+        }
+      ],
+      "switches": [
+        {
+          "delta": [
+            64,
+            7
+          ],
+          "index": 1,
+          "new": 3,
+          "new_target": [
+            -17,
+            7
+          ],
+          "old": 2,
+          "old_target": [
+            -81,
+            7
+          ]
+        },
+        {
+          "delta": [
+            -1024,
+            189
+          ],
+          "index": 2,
+          "new": 2,
+          "new_target": [
+            -1483,
+            189
+          ],
+          "old": 3,
+          "old_target": [
+            -17,
+            7
+          ]
+        }
+      ],
+      "terminal_depth": 2,
+      "word": "232"
+    },
+    {
+      "a": 40806,
+      "candidate": null,
+      "cylinder_bits": 18,
+      "cylinder_residue": 31912,
+      "evaluation_bits": 82,
+      "history_asset": "lift_a_40806.json",
+      "pullback": null,
+      "raw_seed_bit_lower_bound": 122419,
+      "scope": "full_integer",
+      "seed_residue": 3170456321781746112953512,
+      "states": [
+        {
+          "E": 0,
+          "O": 0,
+          "T": 0,
+          "bits": 82,
+          "depth": 3,
+          "residue": 3170456321781746112953512,
+          "terminal_offset": [
+            0,
+            1
+          ]
+        },
+        {
+          "E": 8,
+          "O": 3,
+          "T": 4,
+          "bits": 78,
+          "depth": 2,
+          "residue": 212210309644522573107804,
+          "terminal_offset": [
+            8,
+            27
+          ]
+        },
+        {
+          "E": 136,
+          "O": 5,
+          "T": 7,
+          "bits": 75,
+          "depth": 3,
+          "residue": 12063007172344924488872,
+          "terminal_offset": [
+            136,
+            243
+          ]
+        },
+        {
+          "E": 4696,
+          "O": 8,
+          "T": 11,
+          "bits": 71,
+          "depth": 2,
+          "residue": 1466858671853479220188,
+          "terminal_offset": [
+            4696,
+            6561
+          ]
+        },
+        {
+          "E": 50456,
+          "O": 10,
+          "T": 14,
+          "bits": 68,
+          "depth": 3,
+          "residue": 174476479938399993432,
+          "terminal_offset": [
+            50456,
+            59049
+          ]
+        }
+      ],
+      "switches": [
+        {
+          "delta": [
+            -128,
+            21
+          ],
+          "index": 1,
+          "new": 2,
+          "new_target": [
+            -155,
+            21
+          ],
+          "old": 3,
+          "old_target": [
+            -9,
+            7
+          ]
+        },
+        {
+          "delta": [
+            1024,
+            189
+          ],
+          "index": 2,
+          "new": 3,
+          "new_target": [
+            -53,
+            27
+          ],
+          "old": 2,
+          "old_target": [
+            -155,
+            21
+          ]
+        },
+        {
+          "delta": [
+            -16384,
+            5103
+          ],
+          "index": 3,
+          "new": 2,
+          "new_target": [
+            -26401,
+            5103
+          ],
+          "old": 3,
+          "old_target": [
+            -53,
+            27
+          ]
+        },
+        {
+          "delta": [
+            131072,
+            45927
+          ],
+          "index": 4,
+          "new": 3,
+          "new_target": [
+            -106537,
+            45927
+          ],
+          "old": 2,
+          "old_target": [
+            -26401,
+            5103
+          ]
+        }
+      ],
+      "terminal_depth": 3,
+      "word": "3232"
+    },
+    {
+      "a": 27494725446316,
+      "candidate": "2323332223",
+      "cylinder_bits": 45,
+      "cylinder_residue": 27226963268188,
+      "evaluation_bits": 109,
+      "history_asset": null,
+      "pullback": {
+        "end": 12,
+        "evaluation": null,
+        "evaluation_residue": 572670675563524502943827471892480,
+        "gcd": 27945,
+        "height": 17303534837,
+        "modulus_bits": 109,
+        "precision": 47,
+        "precision_guaranteed": 42,
+        "precision_lower_bound": 47,
+        "primitive": [
+          7068946705,
+          10234588132
+        ],
+        "ratio": [
+          140737488355328,
+          17303534837
+        ],
+        "raw": [
+          197541715671225,
+          286005565348740
+        ],
+        "start": 2
+      },
+      "raw_seed_bit_lower_bound": 82484176338949,
+      "scope": "modular_prefix_only",
+      "seed_residue": 602987432937341134014579497063004,
+      "states": [
+        {
+          "E": 0,
+          "O": 0,
+          "T": 0,
+          "bits": 109,
+          "depth": 2,
+          "residue": 602987432937341134014579497063004,
+          "terminal_offset": [
+            0,
+            1
+          ]
+        },
+        {
+          "E": 4,
+          "O": 2,
+          "T": 3,
+          "bits": 106,
+          "depth": 3,
+          "residue": 29323754737655322200089893043368,
+          "terminal_offset": [
+            4,
+            9
+          ]
+        },
+        {
+          "E": 172,
+          "O": 5,
+          "T": 7,
+          "bits": 102,
+          "depth": 2,
+          "residue": 3848414511577097758770379117148,
+          "terminal_offset": [
+            172,
+            243
+          ]
+        },
+        {
+          "E": 2060,
+          "O": 7,
+          "T": 10,
+          "bits": 99,
+          "depth": 3,
+          "residue": 526514524839546774126566890664,
+          "terminal_offset": [
+            2060,
+            2187
+          ]
+        },
+        {
+          "E": 63812,
+          "O": 10,
+          "T": 14,
+          "bits": 95,
+          "depth": 2,
+          "residue": 16983473009827467809598174300,
+          "terminal_offset": [
+            63812,
+            59049
+          ]
+        },
+        {
+          "E": 639844,
+          "O": 12,
+          "T": 17,
+          "bits": 92,
+          "depth": 3,
+          "residue": 4251126664631337987008455400,
+          "terminal_offset": [
+            639844,
+            531441
+          ]
+        },
+        {
+          "E": 18324364,
+          "O": 15,
+          "T": 21,
+          "bits": 88,
+          "depth": 3,
+          "residue": 55621020674446272406804200,
+          "terminal_offset": [
+            18324364,
+            14348907
+          ]
+        },
+        {
+          "E": 511535044,
+          "O": 18,
+          "T": 25,
+          "bits": 84,
+          "depth": 3,
+          "residue": 16489219932791817505286824,
+          "terminal_offset": [
+            511535044,
+            387420489
+          ]
+        },
+        {
+          "E": 14079881644,
+          "O": 21,
+          "T": 29,
+          "bits": 80,
+          "depth": 2,
+          "residue": 20264785449721021929468,
+          "terminal_offset": [
+            14079881644,
+            10460353203
+          ]
+        },
+        {
+          "E": 128866418444,
+          "O": 23,
+          "T": 32,
+          "bits": 77,
+          "depth": 2,
+          "residue": 22797883630936149670652,
+          "terminal_offset": [
+            128866418444,
+            94143178827
+          ]
+        },
+        {
+          "E": 1176977635180,
+          "O": 25,
+          "T": 35,
+          "bits": 74,
+          "depth": 2,
+          "residue": 6758153153324587524700,
+          "terminal_offset": [
+            1176977635180,
+            847288609443
+          ]
+        },
+        {
+          "E": 10730237670092,
+          "O": 27,
+          "T": 38,
+          "bits": 71,
+          "depth": 3,
+          "residue": 519372573185693144744,
+          "terminal_offset": [
+            10730237670092,
+            7625597484987
+          ]
+        },
+        {
+          "E": 291915440348036,
+          "O": 30,
+          "T": 42,
+          "bits": 67,
+          "depth": 2,
+          "residue": 138571454302475117116,
+          "terminal_offset": [
+            291915440348036,
+            205891132094649
+          ]
+        }
+      ],
+      "switches": [
+        {
+          "delta": [
+            64,
+            7
+          ],
+          "index": 1,
+          "new": 3,
+          "new_target": [
+            -17,
+            7
+          ],
+          "old": 2,
+          "old_target": [
+            -81,
+            7
+          ]
+        },
+        {
+          "delta": [
+            -1024,
+            189
+          ],
+          "index": 2,
+          "new": 2,
+          "new_target": [
+            -1483,
+            189
+          ],
+          "old": 3,
+          "old_target": [
+            -17,
+            7
+          ]
+        },
+        {
+          "delta": [
+            8192,
+            1701
+          ],
+          "index": 3,
+          "new": 3,
+          "new_target": [
+            -5155,
+            1701
+          ],
+          "old": 2,
+          "old_target": [
+            -1483,
+            189
+          ]
+        },
+        {
+          "delta": [
+            -131072,
+            45927
+          ],
+          "index": 4,
+          "new": 2,
+          "new_target": [
+            -270257,
+            45927
+          ],
+          "old": 3,
+          "old_target": [
+            -5155,
+            1701
+          ]
+        },
+        {
+          "delta": [
+            1048576,
+            413343
+          ],
+          "index": 5,
+          "new": 3,
+          "new_target": [
+            -1383737,
+            413343
+          ],
+          "old": 2,
+          "old_target": [
+            -270257,
+            45927
+          ]
+        },
+        {
+          "delta": [
+            -4294967296,
+            8135830269
+          ],
+          "index": 8,
+          "new": 2,
+          "new_target": [
+            -31531062667,
+            8135830269
+          ],
+          "old": 3,
+          "old_target": [
+            -1383737,
+            413343
+          ]
+        },
+        {
+          "delta": [
+            2199023255552,
+            5931020266101
+          ],
+          "index": 11,
+          "new": 3,
+          "new_target": [
+            -20787121428691,
+            5931020266101
+          ],
+          "old": 2,
+          "old_target": [
+            -31531062667,
+            8135830269
+          ]
+        },
+        {
+          "delta": [
+            -35184372088832,
+            160137547184727
+          ],
+          "index": 12,
+          "new": 2,
+          "new_target": [
+            -596436650663489,
+            160137547184727
+          ],
+          "old": 3,
+          "old_target": [
+            -20787121428691,
+            5931020266101
+          ]
+        }
+      ],
+      "terminal_depth": 2,
+      "word": "232323332223"
+    },
+    {
+      "a": 322381802156,
+      "candidate": "23223233",
+      "cylinder_bits": 38,
+      "cylinder_residue": 133594960476,
+      "evaluation_bits": 102,
+      "history_asset": null,
+      "pullback": {
+        "end": 10,
+        "evaluation": null,
+        "evaluation_residue": 2199047690092968220938876223488,
+        "gcd": 90153,
+        "height": 22173559,
+        "modulus_bits": 102,
+        "precision": 39,
+        "precision_guaranteed": 35,
+        "precision_lower_bound": 39,
+        "primitive": [
+          8674795,
+          13498764
+        ],
+        "ratio": [
+          549755813888,
+          22173559
+        ],
+        "raw": [
+          782058793635,
+          1216954070892
+        ],
+        "start": 2
+      },
+      "raw_seed_bit_lower_bound": 967145406469,
+      "scope": "modular_prefix_only",
+      "seed_residue": 4610846845883344438789396320860,
+      "states": [
+        {
+          "E": 0,
+          "O": 0,
+          "T": 0,
+          "bits": 102,
+          "depth": 2,
+          "residue": 4610846845883344438789396320860,
+          "terminal_offset": [
+            0,
+            1
+          ]
+        },
+        {
+          "E": 4,
+          "O": 2,
+          "T": 3,
+          "bits": 99,
+          "depth": 3,
+          "residue": 116600300705844887651258039464,
+          "terminal_offset": [
+            4,
+            9
+          ]
+        },
+        {
+          "E": 172,
+          "O": 5,
+          "T": 7,
+          "bits": 95,
+          "depth": 2,
+          "residue": 38306682412584572724410040924,
+          "terminal_offset": [
+            172,
+            243
+          ]
+        },
+        {
+          "E": 2060,
+          "O": 7,
+          "T": 10,
+          "bits": 92,
+          "depth": 3,
+          "residue": 3480936457025475518189320872,
+          "terminal_offset": [
+            2060,
+            2187
+          ]
+        },
+        {
+          "E": 63812,
+          "O": 10,
+          "T": 14,
+          "bits": 88,
+          "depth": 2,
+          "residue": 303350094446278699898419964,
+          "terminal_offset": [
+            63812,
+            59049
+          ]
+        },
+        {
+          "E": 639844,
+          "O": 12,
+          "T": 17,
+          "bits": 85,
+          "depth": 2,
+          "residue": 31783846430718468660941404,
+          "terminal_offset": [
+            639844,
+            531441
+          ]
+        },
+        {
+          "E": 6282884,
+          "O": 14,
+          "T": 20,
+          "bits": 82,
+          "depth": 3,
+          "residue": 1906904285348660351786152,
+          "terminal_offset": [
+            6282884,
+            4782969
+          ]
+        },
+        {
+          "E": 178026476,
+          "O": 17,
+          "T": 24,
+          "bits": 78,
+          "depth": 2,
+          "residue": 195586432489291406873692,
+          "terminal_offset": [
+            178026476,
+            129140163
+          ]
+        },
+        {
+          "E": 1669347148,
+          "O": 19,
+          "T": 27,
+          "bits": 75,
+          "depth": 3,
+          "residue": 31140077235667024185064,
+          "terminal_offset": [
+            1669347148,
+            1162261467
+          ]
+        },
+        {
+          "E": 46146114820,
+          "O": 22,
+          "T": 31,
+          "bits": 71,
+          "depth": 3,
+          "residue": 602849023622005961640,
+          "terminal_offset": [
+            46146114820,
+            31381059609
+          ]
+        },
+        {
+          "E": 1263124969324,
+          "O": 25,
+          "T": 35,
+          "bits": 67,
+          "depth": 2,
+          "residue": 131864011824076582700,
+          "terminal_offset": [
+            1263124969324,
+            847288609443
+          ]
+        }
+      ],
+      "switches": [
+        {
+          "delta": [
+            64,
+            7
+          ],
+          "index": 1,
+          "new": 3,
+          "new_target": [
+            -17,
+            7
+          ],
+          "old": 2,
+          "old_target": [
+            -81,
+            7
+          ]
+        },
+        {
+          "delta": [
+            -1024,
+            189
+          ],
+          "index": 2,
+          "new": 2,
+          "new_target": [
+            -1483,
+            189
+          ],
+          "old": 3,
+          "old_target": [
+            -17,
+            7
+          ]
+        },
+        {
+          "delta": [
+            8192,
+            1701
+          ],
+          "index": 3,
+          "new": 3,
+          "new_target": [
+            -5155,
+            1701
+          ],
+          "old": 2,
+          "old_target": [
+            -1483,
+            189
+          ]
+        },
+        {
+          "delta": [
+            -131072,
+            45927
+          ],
+          "index": 4,
+          "new": 2,
+          "new_target": [
+            -270257,
+            45927
+          ],
+          "old": 3,
+          "old_target": [
+            -5155,
+            1701
+          ]
+        },
+        {
+          "delta": [
+            8388608,
+            3720087
+          ],
+          "index": 6,
+          "new": 3,
+          "new_target": [
+            -1928887,
+            531441
+          ],
+          "old": 2,
+          "old_target": [
+            -270257,
+            45927
+          ]
+        },
+        {
+          "delta": [
+            -134217728,
+            100442349
+          ],
+          "index": 7,
+          "new": 2,
+          "new_target": [
+            -498777371,
+            100442349
+          ],
+          "old": 3,
+          "old_target": [
+            -1928887,
+            531441
+          ]
+        },
+        {
+          "delta": [
+            1073741824,
+            903981141
+          ],
+          "index": 8,
+          "new": 3,
+          "new_target": [
+            -3415254515,
+            903981141
+          ],
+          "old": 2,
+          "old_target": [
+            -498777371,
+            100442349
+          ]
+        },
+        {
+          "delta": [
+            -274877906944,
+            659002251789
+          ],
+          "index": 10,
+          "new": 2,
+          "new_target": [
+            -2764598448379,
+            659002251789
+          ],
+          "old": 3,
+          "old_target": [
+            -3415254515,
+            903981141
+          ]
+        }
+      ],
+      "terminal_depth": 2,
+      "word": "2323223233"
+    },
+    {
+      "a": 305227296673196,
+      "candidate": "32332222322",
+      "cylinder_bits": 47,
+      "cylinder_residue": 50694068966492,
+      "evaluation_bits": 111,
+      "history_asset": null,
+      "pullback": {
+        "end": 13,
+        "evaluation": null,
+        "evaluation_residue": 1663124347158838412087592057044992,
+        "gcd": 27153,
+        "height": 50862603335,
+        "modulus_bits": 111,
+        "precision": 46,
+        "precision_guaranteed": 44,
+        "precision_lower_bound": 46,
+        "primitive": [
+          21517907067,
+          29344696268
+        ],
+        "ratio": [
+          70368744177664,
+          50862603335
+        ],
+        "raw": [
+          584275730590251,
+          796796537765004
+        ],
+        "start": 2
+      },
+      "raw_seed_bit_lower_bound": 915681890019589,
+      "scope": "modular_prefix_only",
+      "seed_residue": 170688007710540670786348194010204,
+      "states": [
+        {
+          "E": 0,
+          "O": 0,
+          "T": 0,
+          "bits": 111,
+          "depth": 2,
+          "residue": 170688007710540670786348194010204,
+          "terminal_offset": [
+            0,
+            1
+          ]
+        },
+        {
+          "E": 4,
+          "O": 2,
+          "T": 3,
+          "bits": 108,
+          "depth": 3,
+          "residue": 192024008674358254634641718261480,
+          "terminal_offset": [
+            4,
+            9
+          ]
+        },
+        {
+          "E": 172,
+          "O": 5,
+          "T": 7,
+          "bits": 104,
+          "depth": 3,
+          "residue": 19804370583204498336749130276008,
+          "terminal_offset": [
+            172,
+            243
+          ]
+        },
+        {
+          "E": 5668,
+          "O": 8,
+          "T": 11,
+          "bits": 100,
+          "depth": 2,
+          "residue": 460959753223626504349874000988,
+          "terminal_offset": [
+            5668,
+            6561
+          ]
+        },
+        {
+          "E": 59204,
+          "O": 10,
+          "T": 14,
+          "bits": 97,
+          "depth": 3,
+          "residue": 43210747290993791832344549096,
+          "terminal_offset": [
+            59204,
+            59049
+          ]
+        },
+        {
+          "E": 1729580,
+          "O": 13,
+          "T": 18,
+          "bits": 93,
+          "depth": 3,
+          "residue": 3593493853570728322730470056,
+          "terminal_offset": [
+            1729580,
+            1594323
+          ]
+        },
+        {
+          "E": 48795812,
+          "O": 16,
+          "T": 22,
+          "bits": 89,
+          "depth": 2,
+          "residue": 493290701116392807561609212,
+          "terminal_offset": [
+            48795812,
+            43046721
+          ]
+        },
+        {
+          "E": 455939524,
+          "O": 18,
+          "T": 25,
+          "bits": 86,
+          "depth": 2,
+          "residue": 13353271568588038238443516,
+          "terminal_offset": [
+            455939524,
+            387420489
+          ]
+        },
+        {
+          "E": 4237673444,
+          "O": 20,
+          "T": 28,
+          "bits": 83,
+          "depth": 2,
+          "residue": 5351023957744509620599548,
+          "terminal_offset": [
+            4237673444,
+            3486784401
+          ]
+        },
+        {
+          "E": 39212802820,
+          "O": 22,
+          "T": 31,
+          "bits": 80,
+          "depth": 2,
+          "residue": 1184198674004056624349788,
+          "terminal_offset": [
+            39212802820,
+            31381059609
+          ]
+        },
+        {
+          "E": 361505159972,
+          "O": 24,
+          "T": 34,
+          "bits": 77,
+          "depth": 3,
+          "residue": 123297688639934527687336,
+          "terminal_offset": [
+            361505159972,
+            282429536481
+          ]
+        },
+        {
+          "E": 9898078272716,
+          "O": 27,
+          "T": 38,
+          "bits": 73,
+          "depth": 2,
+          "residue": 280724333625126069756,
+          "terminal_offset": [
+            9898078272716,
+            7625597484987
+          ]
+        },
+        {
+          "E": 90182216082220,
+          "O": 29,
+          "T": 41,
+          "bits": 70,
+          "depth": 2,
+          "residue": 315814875328266828476,
+          "terminal_offset": [
+            90182216082220,
+            68630377364883
+          ]
+        },
+        {
+          "E": 820436037762188,
+          "O": 31,
+          "T": 44,
+          "bits": 67,
+          "depth": 2,
+          "residue": 60143829564947356180,
+          "terminal_offset": [
+            820436037762188,
+            617673396283947
+          ]
+        }
+      ],
+      "switches": [
+        {
+          "delta": [
+            64,
+            7
+          ],
+          "index": 1,
+          "new": 3,
+          "new_target": [
+            -17,
+            7
+          ],
+          "old": 2,
+          "old_target": [
+            -81,
+            7
+          ]
+        },
+        {
+          "delta": [
+            -16384,
+            5103
+          ],
+          "index": 3,
+          "new": 2,
+          "new_target": [
+            -4111,
+            729
+          ],
+          "old": 3,
+          "old_target": [
+            -17,
+            7
+          ]
+        },
+        {
+          "delta": [
+            131072,
+            45927
+          ],
+          "index": 4,
+          "new": 3,
+          "new_target": [
+            -127921,
+            45927
+          ],
+          "old": 2,
+          "old_target": [
+            -4111,
+            729
+          ]
+        },
+        {
+          "delta": [
+            -33554432,
+            33480783
+          ],
+          "index": 6,
+          "new": 2,
+          "new_target": [
+            -126808841,
+            33480783
+          ],
+          "old": 3,
+          "old_target": [
+            -127921,
+            45927
+          ]
+        },
+        {
+          "delta": [
+            137438953472,
+            219667417263
+          ],
+          "index": 10,
+          "new": 3,
+          "new_target": [
+            -694553852329,
+            219667417263
+          ],
+          "old": 2,
+          "old_target": [
+            -126808841,
+            33480783
+          ]
+        },
+        {
+          "delta": [
+            -2199023255552,
+            5931020266101
+          ],
+          "index": 11,
+          "new": 2,
+          "new_target": [
+            -20951977268435,
+            5931020266101
+          ],
+          "old": 3,
+          "old_target": [
+            -694553852329,
+            219667417263
+          ]
+        }
+      ],
+      "terminal_depth": 2,
+      "word": "2332332222322"
+    }
+  ],
+  "version": 1
+}

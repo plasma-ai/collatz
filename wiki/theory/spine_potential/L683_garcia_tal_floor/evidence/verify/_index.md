@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T22:07:25Z
-updated: 2026-10-02T19:31:11Z
+updated: 2026-10-31T21:28:12Z
 ---
 
 # theory/spine_potential/L683_garcia_tal_floor/evidence/verify
@@ -60,18 +60,12 @@ non-author clean-checkout gate is recorded and no grader or decider
 asserted a tier, so it warrants no tier under the tier law; the card is
 author-recorded (tier 0).
 
-**Statement rewording after the audit.** The claim's `statement:` field was
-reworded twice after this audit. First, the standing parenthetical on L393(a)
-came to read "(the L393 row is tier 0; clauses (a)+(b) carry a tier-1 fragment
-warrant)" in place of "(tier 0, no independent verification)", the
-clause-level standing L393's card then recorded. On 2026-10-07 that
-clause-level reading was withdrawn, and the parenthetical now reads "(the
-L393 row is tier 0)". The audited text is the statement as it stood on
-2026-07-31 (identical to the statement as of 2026-09-17, the last before the
-first rewording); each reworded statement is mathematically identical to
-it -- no hypothesis, conclusion, quantifier, convention or constant
-changed -- so the audit's object is unchanged, and the Lean statement
-`Collatz.L683.claim` is untouched.
+**Statement rewording after the audit.** The claim's `statement:` field has
+been reworded since this audit. It differs from the text audited on 2026-07-31
+only in the standing parenthetical on L393(a), which now reads "(the L393 row
+is tier 0)". No hypothesis, conclusion, quantifier, convention or constant
+changed, so the audit's object is mathematically unchanged, and the Lean
+statement `Collatz.L683.claim` is untouched.
 
 `docket_check.py`, the audit's static checker, reads a `git archive`
 extraction of the frozen commit and the corrected author record in

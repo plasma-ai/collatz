@@ -1,0 +1,12 @@
+{
+  "blocks": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    3,
+    2
+  ],
+  "description": "Concatenate (1,2,...,2), with the displayed counts of twos."
+}

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T01:20:58Z
-updated: 2026-10-20T01:20:58Z
+updated: 2026-11-25T14:43:37Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/parse_collapse/source_comparison
@@ -229,7 +229,16 @@ number of runs and the word. Then (R) gives the effective bound
 the entire unbounded-run family through a second kernel relation, providing
 an alternative to a bounded-term S-unit representation. The exceptional
 families and the final comparison with the conductor would still need
-their own proofs.
+their own proofs. An integral word of a cell with \(K<A<2K\) cannot
+satisfy (G) once \(A\) passes a threshold that depends only on \(C\) and
+\(\delta\): there \(d_w=2^A-3^K\), and on qualified L328 every signed
+relation modulo the conductor with positive determinant at most \(AK\) has
+determinant above \(AK-(22+28\log_2K)K\), by (9) of the
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/integral_lattice/relation_margin|relation-margin
+page]]. For integral words the content of this interface therefore lies in
+the exceptional classification, as the
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/post_mortem|post-mortem
+of the order-carrier route's relation plan]] records for that plan.
 
 A \(K=3\) argument is useful here only if it reveals a way to obtain
 (G) from the whole carry congruence that can persist under the general

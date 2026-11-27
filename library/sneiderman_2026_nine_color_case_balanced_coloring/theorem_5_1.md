@@ -4,10 +4,10 @@ title: "Theorem 5.1: the residual family P_3(27) is empty"
 desc: |
   The 27-vertex terminal result of the nine-color case of the Erdős–Gyárfás
   problem: no inherited residual graph on 27 vertices has independence number
-  at most three and clique number at most eight; the 10-regular case is
-  refuted by 50 LRAT certificates.
+  at most three and clique number at most eight; the paper reports 50 LRAT
+  certificates refuting the 10-regular case.
 created: 2026-10-08T14:36:14Z
-updated: 2026-10-08T14:36:14Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -51,8 +51,8 @@ four-sets give $d_L(b)+d_L(b')\ge13$ for every edge $bb'$ of $L$, Eq. (15).
 Canonical generation yields $332$ eligible core types, with
 $179,80,39,17,9,4,2,1,1$ at $e(L)=56,\ldots,64$; Eq. (15) rejects $282$ and
 leaves $50$. For each survivor a deterministic CNF encodes a relaxation of
-the configuration, so that a real configuration would satisfy it; all $50$
-are UNSAT, and the paper reports that an independent verifier rebuilt every
+the configuration, so that a real configuration would satisfy it; the paper
+reports that all $50$ are UNSAT and that an independent verifier rebuilt every
 formula and replayed every LRAT refutation (p. 9). The paper notes that an
 UNSAT relaxation excludes a configuration while a SAT one would construct no
 coloring (§8, p. 11).

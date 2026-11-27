@@ -6,7 +6,7 @@ desc: |
   squarefree with an even number of prime factors, that is with mu(p-1)=1.
   Claims checked only.
 created: 2026-10-12T23:13:55Z
-updated: 2026-10-12T23:13:55Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -53,7 +53,7 @@ checked. Nothing here is independently reviewed.
 ## Proof pointer
 
 Write $L=\log x$ and $p=2u+1$. The proof builds nonnegative weights $A(u)$ on
-odd $u$ in $[x,2x]$ whose support forces $\Omega(u)$ to be odd, shows that
+odd $u$ in $[x,2x]$ whose support forces $\Omega(u)$ to be odd, argues that
 the weights are well distributed in two senses, and then runs a sieve on
 $2u+1$ that keeps a positive proportion of the weighted mass on primes.
 
@@ -72,7 +72,7 @@ $u$ counted with multiplicity, $A(u)=W_1(u)a(u_*)(1-\mathcal E(u))/2$, where
 $u_*$ is the part of $u$ prime to the groups; the projection keeps an odd
 number of group-prime factors, so $A(u)>0$ forces $\Omega(u)$ odd and
 $\Omega(2u)$ even ((5.5), p. 23). Lemma 5.2 gives the total mass
-$X_A=\sum_uA(u)\Psi(u/x)\gg xL^{-C_A}$, and Lemma 5.3 shows that the $u$ with
+$X_A=\sum_uA(u)\Psi(u/x)\gg xL^{-C_A}$, and Lemma 5.3 states that the $u$ with
 $2u$ not squarefree carry only $o(X_A/L)$.
 
 Distribution (Sections 6--7). Theorem 6.1 is a Type II estimate: for
@@ -80,7 +80,7 @@ $2u+1=mn$ with $m,n$ in dyadic ranges inside $[x^{b_*},x^{1-b_*}]$, the
 bilinear sum against $A(u)\Psi(u/x)$ is $\ll xL^{-D_*}$ whenever the
 coefficient on $m$ has small discrepancy against characters and phases of
 log-power size, with no condition on the other coefficient. Writing
-$A=A_0(1-\mathcal E)/2$, it is proved for $A_0$ and for $A_0\mathcal E$: one
+$A=A_0(1-\mathcal E)/2$, it is argued for $A_0$ and for $A_0\mathcal E$: one
 band prime in $[x^\tau,x^\eta]$ is designated as a prime slot, the remaining
 band primes are allocated smoothly between two factors $e,h$ of $u$, and after
 Fourier separation and Cauchy--Schwarz a change of variables turns the
@@ -117,7 +117,7 @@ last the proxy precision $S_1>2B+3$, before $x$ grows.
 
 ## Dependencies
 
-Proved in the manuscript: Lemma 2.4 (in an elementary version), the lemmas
+With proofs in the manuscript: Lemma 2.4 (in an elementary version), the lemmas
 of Section 3, Theorem 4.1 given its imported inputs, Lemma 4.4, the lemmas
 of Section 5, Theorems 6.1 and 7.1, and Lemmas 8.3 to 8.9. Imported at
 statement level, without proof, from the companion S, *Weighted dilation

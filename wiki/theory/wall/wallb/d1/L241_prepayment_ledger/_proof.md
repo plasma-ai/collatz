@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:20:00Z
-updated: 2026-10-07T21:09:12Z
+updated: 2026-10-31T20:25:41Z
 ---
 
 # theory/wall/wallb/d1/L241_prepayment_ledger/_proof
@@ -49,8 +49,11 @@ the argument above), and its attainment index is pd by (a); so pd
 times recur beyond every index. (c) If x is fd then the recurrence
 reads D3(x) = D3(Tx) - 2 strictly (the max is not attained at the
 present term), so D3(Tx) = D3(x) + 2: along the orbit D3 rises by
-exactly +2 per step across the fd stretch between consecutive pd
-times. QED.
+exactly +2 at each step out of a point of the fd stretch between
+consecutive pd times. At the pd start s itself the recurrence gives
+only D3(x_s) >= D3(x_{s+1}) - 2, i.e. D3(x_{s+1}) <= D3(x_s) + 2, and
+the change there can be smaller (121 -> 182 rises +1) or negative
+(1 -> 2 falls from 3 to 1). QED.
 
 **OL1 (checkpoint budget).** The recurrence gives
 D3(x_j) >= D3(x_{j+1}) - 2 for every j; iterate N times between s
@@ -73,7 +76,8 @@ all denominators:
 x_N 2^N prod_{odd j} (3 x_j) = x_0 3^O prod_{odd j} (3 x_j + 1),
 every factor a positive integer. Taking log2 gives
 Delta log2 x = O L3 - N + eta~ with
-eta~ = sum_{odd j} log2(1 + 1/(3 x_j)) > 0, and each summand is at
+eta~ = sum_{odd j} log2(1 + 1/(3 x_j)) >= 0 (an empty sum, 0, when
+O = 0; positive when O >= 1), and each summand is at
 most log2(1 + 1/(3B)) when the window's odd points are >= B, giving
 the stated eta~ cap. For the collapse: 24 R_A1 = 24 log2 x + 5 D3,
 and at a pd time D3 = P = 3 v_2(x+1), so
@@ -87,11 +91,11 @@ entire fd contribution between checkpoints is the single exact term
 
 **OL3 (descent criterion and forced ledger).** From OL2,
 24 Delta R_A1 = 24 (O L3 - N + eta~) + 15 Delta v with
-0 < eta~ <= O log2(10/9) at B = 3 (each odd factor
+0 <= eta~ <= O log2(10/9) at B = 3 (each odd factor
 3 x_j + 1 <= (10/3) x_j exactly when x_j >= 3, and
 L3 + log2(10/9) = log2(10/3)); at B = 41 the cap is O log2(124/123)
 and L3 + log2(124/123) = log2(124/41) exactly. So Delta R_A1 sits in
-the exact bracket 24 (O L3 - N) + 15 Delta v < 24 Delta R_A1 <=
+the exact bracket 24 (O L3 - N) + 15 Delta v <= 24 Delta R_A1 <=
 24 (O log2(10/3) - N) + 15 Delta v. (i) and (ii) are the two
 directions of this bracket written as one integer power comparison:
 24 O log2(10/3) - 24 N + 15 Delta v < 0 iff
@@ -105,12 +109,17 @@ delta*_41 the same way. The ladder: 4/7 < delta*_3 iff
 log2(10/3) < 7/4 iff 10^4 < 3^4 2^7 = 10368 (true: 10000 < 10368);
 delta*_3 < delta*_41 iff log2(124/41) < log2(10/3) iff
 3 * 124 = 372 < 410 = 10 * 41; delta*_41 < 1/L3 iff
-L3 < log2(124/41) iff 3 * 41 = 123 < 124. QED.
+L3 < log2(124/41) iff 3 * 41 = 123 < 124. The L142 reading: a Syracuse
+block with v halvings is v T-steps (one odd step, then v - 1 even
+steps), so an L142 span of p odd blocks and e halvings is a T-window
+with O = p and N = e, and L142(ii)'s 4e <= 7p - 1 gives
+O/N >= 4p/(7p - 1) > 4/7 on every off-base non-descending span. QED.
 
-**OL4 (tail-loud escalation).** x_0 = 2^t (2w+1) - 1 has
+**OL4 (tail-loud escalation).** x_0 = 2^t (2w+1) - 1 with t >= 1 has
 v_2(x_0 + 1) = t, and the first t steps are the climb (each odd,
-each stripping one unit of depth), so v_2(x_t + 1) = 0 and no
-S3-witness can sit at k <= t: k* >= t + 1. Tail-loud means the
+each stripping one unit of depth), so v_2(x_t + 1) = 0, the k = t
+term is -2t < 3t (t >= 1), and no S3-witness can sit at k <= t:
+k* >= t + 1. Tail-loud means the
 witness value S3 = 3 v* - 2 k* >= 3t; adding 2 k* >= 2t + 2 gives
 3 v* >= 5t + 2, i.e. v* >= t + (2/3) k* and v*/t >= 5/3 + 2/(3t).
 QED.

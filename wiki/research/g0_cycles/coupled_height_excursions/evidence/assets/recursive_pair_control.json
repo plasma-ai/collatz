@@ -1,0 +1,5 @@
+{
+  "B_runs": [12, 14, 16],
+  "concatenation_positive_control": [13, 14],
+  "power_positive_control": [12, 15, 15]
+}

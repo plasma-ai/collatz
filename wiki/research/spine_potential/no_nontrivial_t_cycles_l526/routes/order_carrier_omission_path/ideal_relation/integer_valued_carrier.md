@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T04:40:00Z
-updated: 2026-10-21T04:40:00Z
+updated: 2026-11-25T14:15:46Z
 ---
 
 # Division on the full carrier and on its marked integral lift
@@ -369,9 +369,8 @@ most \(D\), coefficient sum at most \(B_F\), and
 \]
 A minor of degree \(D=m(m+1)\) with the intended multiplicity
 \(M=D/2\) and \(B_F<g^{D/16}\) would therefore vanish.
-It must instead come with a nonvanishing proof or a useful
-binomial alternative to that vanishing. Equation (20) constructs
-neither expression nor divisibility.
+It must instead come with a nonvanishing proof. Equation (20)
+constructs neither expression nor divisibility.
 
 For the canonical characteristic polynomial, even this stronger
 height does not repair the cost: \(N(P(\gamma_*))\) has degree
@@ -422,10 +421,10 @@ original-conductor primes would lose the target condition, even
 at arbitrarily high precision. A replacement must exploit the
 globally integral marked lift before taking that localization.
 For an auxiliary polynomial it still owes a construction with
-small coefficients and degree, a nonzero certificate or a genuine
-binomial alternative, all-component divisibility, and a saving
-after every height and sign cost. No such supplier is selected
-by these calculations; the hardest quantitative link is unchanged.
+small coefficients and degree, a nonzero certificate, all-component
+divisibility, and a saving after every height and sign cost. No such
+supplier is selected by these calculations; the hardest quantitative
+link is unchanged.
 
 The [evidence description](evidence/_index.md) specifies the exact
 finite controls and their coverage. The general degree and transfer

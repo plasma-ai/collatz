@@ -1,0 +1,42 @@
+[
+  {
+    "h": 2,
+    "precision": 24,
+    "tail": "uouppoopuopppu",
+    "head": "PVVVPUPUUUPVVVVPVVVVV",
+    "ratio": "1/48",
+    "original_steps": 26,
+    "donor_steps": 25
+  },
+  {
+    "h": 14,
+    "precision": 35,
+    "tail": "uouopoopuoopppuooopppp",
+    "head": "PPPPVVVPVVPVUPUPUVVVVVUVVVVVVVVVVVVVVUPV",
+    "ratio": "1/3",
+    "original_steps": 32806,
+    "donor_steps": 32806
+  },
+  {
+    "h": 16,
+    "precision": 18,
+    "tail": "uoopppuuoooo",
+    "top": "VVVVUPVVPVUVU",
+    "bottom": "UPV",
+    "reserve_letters": 16,
+    "ratio": "1/3",
+    "original_steps": 131102,
+    "donor_steps": 131102
+  },
+  {
+    "h": 16,
+    "precision": 18,
+    "tail": "uoopppuuoooo",
+    "top": "VVVVUPVVPVUVP",
+    "bottom": "P",
+    "reserve_letters": 17,
+    "ratio": "2/3",
+    "original_steps": 131102,
+    "donor_steps": 131103
+  }
+]

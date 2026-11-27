@@ -28,9 +28,10 @@ statement: |
   Negative powers are interpreted in the unit group modulo g.
 status: proved
 tier: 0
+lean: Collatz.L725.claim
 depends_on: []
 created: 2026-10-20T19:32:10Z
-updated: 2026-10-20T19:32:10Z
+updated: 2026-11-25T14:43:37Z
 ---
 
 # theory/g0_cycles/L725_primitive_large_gcd_bounded_spread
@@ -99,8 +100,13 @@ at this original modulus satisfies
 The units 2 and 3 make the negative powers well-defined.
 
 **Standing and dependencies.** Proved at tier 0 by Plasma AI, with an
-elementary author-recorded proof and exact finite controls. There is no
-independent-verification or Lean warrant and no external theorem is used.
+elementary author-recorded proof and exact finite controls; no external
+theorem is used. The declaration named in the `lean:` field,
+`Collatz.L725.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of
+that declaration are retained, and no other independent verification record
+is retained, so the card stays author-recorded (tier 0).
 The construction and the group-size argument are proved in the linked
 derivation; they do not assume the existence or nonexistence of an integral
 Collatz cycle.
@@ -128,5 +134,10 @@ boundary controls; the universal statement rests on the proof.
 ## Roadmap
 
 No gap remains in this author-recorded counterfamily statement.
-The effective relation on the original integral complement remains open;
-this family supplies no exclusion from that complement.
+The effective relation on the original integral complement is not an
+intermediate target. On an integral word it is a property of the cell, and
+the
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/post_mortem|post-mortem
+of the order-carrier route's relation plan]] retires it as a link:
+constructing it there is the exclusion itself. This family supplies no
+exclusion from that complement.

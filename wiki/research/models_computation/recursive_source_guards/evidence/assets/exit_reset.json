@@ -1,0 +1,954 @@
+{
+  "start": [
+    8,
+    2415
+  ],
+  "hits": [
+    {
+      "state": [
+        11,
+        5497,
+        1
+      ],
+      "pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "suffix_pairs": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "terminal_height": 2
+    },
+    {
+      "state": [
+        12,
+        7233,
+        0
+      ],
+      "pairs": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "suffix_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "terminal_height": 2
+    },
+    {
+      "state": [
+        11,
+        5847,
+        0
+      ],
+      "pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "suffix_pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "terminal_height": 2
+    },
+    {
+      "state": [
+        11,
+        4913,
+        0
+      ],
+      "pairs": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "suffix_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "terminal_height": 8
+    },
+    {
+      "state": [
+        6,
+        105,
+        0
+      ],
+      "pairs": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "suffix_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "terminal_height": 2
+    },
+    {
+      "state": [
+        6,
+        97,
+        0
+      ],
+      "pairs": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "suffix_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "terminal_height": 2
+    },
+    {
+      "state": [
+        5,
+        91,
+        1
+      ],
+      "pairs": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "suffix_pairs": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "terminal_height": 2
+    },
+    {
+      "state": [
+        6,
+        91,
+        0
+      ],
+      "pairs": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "suffix_pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "terminal_height": 2
+    }
+  ],
+  "witnesses": [
+    {
+      "hit": 0,
+      "n": 237110076291153915,
+      "m": 177832557218365439,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOOEEOEEOOOEOOEOOOEOOOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOOEOOOOOEEOEEEEOOOEEEEEEOEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOOEEOEEOOOEOOEOOOEOOOOEOOEOO",
+      "meeting": 4445063120854235027,
+      "ranks": [
+        237110076291153916,
+        118555038145576960
+      ],
+      "first_forward_rank_drop": 34
+    },
+    {
+      "hit": 0,
+      "n": 669455640518721531,
+      "m": 502091730389041151,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOOEEOEEOOOEOOEOOOEOOOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOOEOOOOOEEOEEEEOOOEEEEEEOEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOOEEOEEOOOEOOEOOOEOOOOEOOEOO",
+      "meeting": 12550173426892187561,
+      "ranks": [
+        669455640518721532,
+        334727820259360768
+      ],
+      "first_forward_rank_drop": 34
+    },
+    {
+      "hit": 0,
+      "n": 1101801204746289147,
+      "m": 826350903559716863,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOOEEOEEOOOEOOEOOOEOOOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOOEOOOOOEEOEEEEOOOEEEEEEOEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOOEEOEEOOOEOOEOOOEOOOOEOOEOO",
+      "meeting": 20655283732930140095,
+      "ranks": [
+        1101801204746289148,
+        550900602373144576
+      ],
+      "first_forward_rank_drop": 34
+    },
+    {
+      "hit": 1,
+      "n": 1514520850416533499,
+      "m": 1135890637812400127,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEOOEOEOEEOOEOOOOEOOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOEOEEEOOEOEEOOEOOOOOEEEEEEOEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEOOEOEOEEOOEOOOOEOOOEOOEOOEOO",
+      "meeting": 21294352658651084093,
+      "ranks": [
+        1514520850416533500,
+        757260425208266752
+      ],
+      "first_forward_rank_drop": null
+    },
+    {
+      "hit": 1,
+      "n": 3243903107326803963,
+      "m": 2432927330495102975,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEOOEOEOEEOOEOOOOEOOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOEOEEEOOEOEEOOEOOOOOEEEEEEOEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEOOEOEOEEOOEOOOOEOOOEOOEOOEOO",
+      "meeting": 45609683576764941695,
+      "ranks": [
+        3243903107326803964,
+        1621951553663401984
+      ],
+      "first_forward_rank_drop": null
+    },
+    {
+      "hit": 1,
+      "n": 4973285364237074427,
+      "m": 3729964023177805823,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEOOEOEOEEOOEOOOOEOOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOEOEEEOOEOEEOOEOOOOOEEEEEEOEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEOOEOEOEEOOEOOOOEOOOEOOEOOEOO",
+      "meeting": 69925014494878799297,
+      "ranks": [
+        4973285364237074428,
+        2486642682118537216
+      ],
+      "first_forward_rank_drop": null
+    },
+    {
+      "hit": 2,
+      "n": 26635413577256665083,
+      "m": 19976560182942498815,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOOOOEEOEOEEOOEOOEOOEOOEOOEOOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOOOEEEOOEEEOOOEEOEOOOEEOOEOEEEEOEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOOOOEEOEOEEOOEOOEOOEOOEOOEOOOEOOEOO",
+      "meeting": 315982052667694207181,
+      "ranks": [
+        26635413577256665084,
+        13317706788628332544
+      ],
+      "first_forward_rank_drop": null
+    },
+    {
+      "hit": 2,
+      "n": 81975645798385319931,
+      "m": 61481734348788989951,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOOOOEEOEOEEOOEOOEOOEOOEOOEOOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOOOEEEOOEEEOOOEEOEOOOEEOOEOEEEEOEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOOOOEEOEOEEOOEOOEOOEOOEOOEOOOEOOEOO",
+      "meeting": 972495987456768362435,
+      "ranks": [
+        81975645798385319932,
+        40987822899192659968
+      ],
+      "first_forward_rank_drop": null
+    },
+    {
+      "hit": 2,
+      "n": 137315878019513974779,
+      "m": 102986908514635481087,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOOOOEEOEOEEOOEOOEOOEOOEOOEOOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOOOEEEOOEEEOOOEEOEOOOEEOOEOEEEEOEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOOOOEEOEOEEOOEOOEOOEOOEOOEOOOEOOEOO",
+      "meeting": 1629009922245842517689,
+      "ranks": [
+        137315878019513974780,
+        68657939009756987392
+      ],
+      "first_forward_rank_drop": null
+    },
+    {
+      "hit": 3,
+      "n": 141019995969683451,
+      "m": 105764996977262591,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEOOEOEOEOEOOEOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOEOEEEOOEEOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEOOEOEOEOEOOEOOEOOEOOEOOEOO",
+      "meeting": 881226128096071103,
+      "ranks": [
+        141019995969683452,
+        70509997984841728
+      ],
+      "first_forward_rank_drop": null
+    },
+    {
+      "hit": 3,
+      "n": 573365560197251067,
+      "m": 430024170147938303,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEOOEOEOEOEOOEOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOEOEEEOOEEOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEOOEOEOEOEOOEOOEOOEOOEOOEOO",
+      "meeting": 3582929563442055281,
+      "ranks": [
+        573365560197251068,
+        286682780098625536
+      ],
+      "first_forward_rank_drop": null
+    },
+    {
+      "hit": 3,
+      "n": 1005711124424818683,
+      "m": 754283343318614015,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEOOEOEOEOEOOEOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOEOEEEOOEEOOEOOOEOOEEEEEEEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEOOEOEOEOEOOEOOEOOEOOEOOEOO",
+      "meeting": 6284632998788039459,
+      "ranks": [
+        1005711124424818684,
+        502855562212409344
+      ],
+      "first_forward_rank_drop": null
+    },
+    {
+      "hit": 4,
+      "n": 12323811353427963,
+      "m": 9242858515070975,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEOEOEEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOEEEEEEOEOOOOOEEEEEEOEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEOEOEEOOEOOEOOEOO",
+      "meeting": 45636037432024601,
+      "ranks": [
+        12323811353427964,
+        6161905676713984
+      ],
+      "first_forward_rank_drop": null
+    },
+    {
+      "hit": 4,
+      "n": 39345409117650939,
+      "m": 29509056838238207,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEOEOEEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOEEEEEEOEOOOOOEEEEEEOEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEOEOEEOOEOOEOOEOO",
+      "meeting": 145699127630024015,
+      "ranks": [
+        39345409117650940,
+        19672704558825472
+      ],
+      "first_forward_rank_drop": null
+    },
+    {
+      "hit": 4,
+      "n": 66367006881873915,
+      "m": 49775255161405439,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEOEOEEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOEEEEEEOEOOOOOEEEEEEOEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEOEOEEOOEOOEOOEOO",
+      "meeting": 245762217828023429,
+      "ranks": [
+        66367006881873916,
+        33183503440936960
+      ],
+      "first_forward_rank_drop": null
+    },
+    {
+      "hit": 5,
+      "n": 14934601713582075,
+      "m": 11200951285186559,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEOEEOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOEEEEEEOEOEOOEEEOEEOOEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEOEEOEOOEOOEOOEOO",
+      "meeting": 55303998356306405,
+      "ranks": [
+        14934601713582076,
+        7467300856791040
+      ],
+      "first_forward_rank_drop": null
+    },
+    {
+      "hit": 5,
+      "n": 41956199477805051,
+      "m": 31467149608353791,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEOEEOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOEEEEEEOEOEOOEEEOEEOOEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEOEEOEOOEOOEOOEOO",
+      "meeting": 155367088554305819,
+      "ranks": [
+        41956199477805052,
+        20978099738902528
+      ],
+      "first_forward_rank_drop": null
+    },
+    {
+      "hit": 5,
+      "n": 68977797242028027,
+      "m": 51733347931521023,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEOEEOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOEEEEEEOEOEOOEEEOEEOOEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEOEEOEOOEOOEOOEOO",
+      "meeting": 255430178752305233,
+      "ranks": [
+        68977797242028028,
+        34488898621014016
+      ],
+      "first_forward_rank_drop": null
+    },
+    {
+      "hit": 6,
+      "n": 215246791157743611,
+      "m": 161435093368307711,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEEOEOOEOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOEEEEEEOOEOOEOEOOEEEOEEOOEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEEOEOOEOOEOOEOOEOOEOO",
+      "meeting": 1345065251581908785,
+      "ranks": [
+        215246791157743612,
+        107623395578871808
+      ],
+      "first_forward_rank_drop": null
+    },
+    {
+      "hit": 6,
+      "n": 647592355385311227,
+      "m": 485694266538983423,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEEOEOOEOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOEEEEEEOOEOOEOEOOEEEOEEOOEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEEOEOOEOOEOOEOOEOOEOO",
+      "meeting": 4046768686927892963,
+      "ranks": [
+        647592355385311228,
+        323796177692655616
+      ],
+      "first_forward_rank_drop": null
+    },
+    {
+      "hit": 6,
+      "n": 1079937919612878843,
+      "m": 809953439709659135,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEEOEOOEOOEOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOEEEEEEOOEOOEOEOOEEEOEEOOEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEEOEOOEOOEOOEOOEOOEOO",
+      "meeting": 6748472122273877141,
+      "ranks": [
+        1079937919612878844,
+        539968959806439424
+      ],
+      "first_forward_rank_drop": null
+    },
+    {
+      "hit": 7,
+      "n": 38583859876462587,
+      "m": 28937894907346943,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEEOEOEOOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOEEEEEEOOEOOOOOEEEEEEOEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEEOEOEOOOEOOEOOEOO",
+      "meeting": 214318576830266165,
+      "ranks": [
+        38583859876462588,
+        19291929938231296
+      ],
+      "first_forward_rank_drop": null
+    },
+    {
+      "hit": 7,
+      "n": 92627055404908539,
+      "m": 69470291553681407,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEEOEOEOOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOEEEEEEOOEOOOOOEEEEEEOEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEEOEOEOOOEOOEOOEOO",
+      "meeting": 514507847424264407,
+      "ranks": [
+        92627055404908540,
+        46313527702454272
+      ],
+      "first_forward_rank_drop": null
+    },
+    {
+      "hit": 7,
+      "n": 146670250933354491,
+      "m": 110002688200015871,
+      "w": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEEOEOEOOOEOOEOOEO",
+      "u": "OOOOOOOOOOOOOOOOOOOOOOOEOOEOEEEEEEOOEOOOOOEEEEEEOEE",
+      "guard": "OOEOOEOOEOOEOOEOOEOOEOOEOEOOOOEEOOOOEEOEOEOOOEOOEOOEOO",
+      "meeting": 814697118018262649,
+      "ranks": [
+        146670250933354492,
+        73335125466677248
+      ],
+      "first_forward_rank_drop": null
+    }
+  ]
+}

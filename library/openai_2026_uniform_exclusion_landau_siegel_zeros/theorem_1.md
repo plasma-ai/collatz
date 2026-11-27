@@ -5,8 +5,10 @@ desc: |
   An absolute constant c>0 such that every real zero beta of every primitive
   nonprincipal real Dirichlet L-function of conductor q>=3 has (1-beta) log q
   at least c, by an interpolation-determinant comparison; claims checked only.
+  It holds with c = (log 3)/2 by the Riemann hypothesis for Dirichlet
+  L-functions, a theorem.
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T03:52:56Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -52,6 +54,19 @@ read clause by clause in the TeX source. The proof was read for its structure
 Lean comparator statement the release lists was read statically and not
 built or audited here.
 
+## What the theorem gives
+
+The statement holds with $c=(\log3)/2$, without the manuscript. The Riemann
+hypothesis for Dirichlet $L$-functions is a theorem:
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the 2026 Lean proof]]
+proves that every zero of $L(s,\chi)$ with $0<\operatorname{Re}s<1$ has real
+part $1/2$, for every modulus and every character. A real zero
+$\beta\in(0,1)$ is then $\beta=1/2$, and for $q\ge3$
+$(1-\beta)\log q=(\log q)/2\ge(\log3)/2=0.5493\ldots$ (computed here). The
+theorem leaves open only whether such a zero at $1/2$ exists, which the
+statement does not ask. This deduction is made here and is not
+independently reviewed.
+
 ## Proof pointer
 
 Sections 2--6 (pp. 2--8). Write $\ell=\log q$ and $\delta=(1-\beta)\ell$.
@@ -66,7 +81,7 @@ attached to $\chi$ (the case $d=2$ is excluded, which the limit $q\to\infty$
 permits), the $N^4$ numbers $\theta_n=n_1+n_2a+n_3b+n_4ab$ and their
 conjugates $\sigma(\theta_n)$, $\sigma\tau(\theta_n)$ furnish monomial rows
 $R_\alpha$ indexed by $\alpha\in\mathbb Z_{\ge0}^3$; Lemma 3, an
-interpolation estimate with separate degree bounds, and its Corollary 4 show
+interpolation estimate with separate degree bounds, and its Corollary 4 state
 that rows with $\alpha_1\le32H^{2/3}U$ and $\alpha_2,\alpha_3\le32H^{-1/3}U$,
 $U=N^{4/3}$, already span, so a greedy selection by the weight
 $\alpha_1+H\alpha_2+H\alpha_3$ yields a nonzero $M\times M$ determinant
@@ -116,8 +131,18 @@ checked here.
 
 ## Bears on
 
-A weak link to the Siegel–Walfisz inputs of the primitive-roots preprint
-behind the GRH-ARTIN row of
-[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|L315's conditional-routes market]],
-as the [[openai_2026_uniform_exclusion_landau_siegel_zeros/_index|card]]
-explains.
+A weak link to the Siegel–Walfisz and Bombieri–Vinogradov inputs of the
+primitive-roots preprint behind the GRH-ARTIN row (named for Hooley's
+theorem on Artin's conjecture, whose Kummer-field hypothesis neither
+Theorem 1 nor the 2026 Lean proof supplies) of
+[[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|L315's conditional-routes market]].
+Theorem 1, whose constant is not explicit, makes none of those inputs
+effective. The 2026 Lean proof makes their constants effectively computable
+in principle, since the Siegel–Walfisz constants fail to be computable only
+through a real zero of a real Dirichlet $L$-function, and the
+Bombieri–Vinogradov estimate follows directly from the Riemann hypothesis
+for Dirichlet $L$-functions; no value is computed, and this is the corpus's
+reading, not independently reviewed. The
+[[openai_2026_uniform_exclusion_landau_siegel_zeros/_index|card]]
+says which of the preprint's other inputs this leaves open, and why its
+base-2 constants are not shown computable here.

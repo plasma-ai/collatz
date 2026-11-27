@@ -120,7 +120,7 @@ $$
 Then (2.6) implies
 
 $$
-(3.2)\quad \widetilde{F}_i=2^{k_i+1}F_{i+1}-2F_i=F_i+M\quad (i\in\mathbb{Z}).
+(3.2)\quad \widetilde{F}_i=2^{k_{i+1}}F_{i+1}-2F_i=F_i+M\quad (i\in\mathbb{Z}).
 $$
 
 Let $\nu$ be the number of indices $i$ such that $1\leq i\leq n$ and $k_i\geq 2$. We assume $\nu\geq 1$. Define strictly ascending numbers $\tau(1),\ldots,\tau(\nu)$ by $1\leq\tau(j)\leq n$ and $k_{\tau(j)}\geq 2$. Put $\tau(0)=\tau(\nu)-n$. For $1\leq j\leq\nu$ let

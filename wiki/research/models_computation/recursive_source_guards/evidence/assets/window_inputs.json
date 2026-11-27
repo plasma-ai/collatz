@@ -1,0 +1,1525 @@
+{
+  "window": {
+    "j0_hit": {
+      "t": 226,
+      "d": -3,
+      "o": 110,
+      "p": 113,
+      "c": 271826567861290009750878216355080319044782823912284750810958311249711,
+      "source_word": "OOOOEEEOOOOEEOOOOEEEEOOOOOOOOEEEOEEEEOEOEOOEEOOEEEOOOEOEOEEEEOEOEOEOEEOEEOEEEOOEEEOEOOOOEOEEOEEOOOOOOOOOEEOEEEEEOEOOEEEEEOEEOOOOEEOEEEOOOEOOOEOOEOEEEEOEEEOOOOOEOOOEOEEOEEEEOOOOEEEEEEEEEEOEEOOEOEEEOEOEOOEEOEOEEEEOOOOOOEOEEOOOEE",
+      "companion_word": "EOEEOEOEOOEOOOOOOEEEOOOEEOOEEOEEOOEOEOOOEOOOOEOEOEOEOOOEEOOEEEEOEOEOEEEOEEOEOEEOEOEOEEEEOOEOEOEEOOEOEOEOOOOOOEEOOEOEEOOOOEOOEOOEEOEEOOEEOOOEEEEEEOEOOOOEOEEEEOOEEOEOEOEOEOEEEEEEOOEOOEEEOOOEOOEEEOOOEOEEOOOEOEEOOEEEEEOEEOEEEOOOEO",
+      "gate": [
+        -1,
+        "-1/3",
+        0
+      ],
+      "last_source_odd": 223
+    },
+    "exact_N_margin": "12101/18550000",
+    "word_guard_bits": 222,
+    "j0_next_odd": 229,
+    "no_drop_guard": "j=0 mod 2**226",
+    "odd_meeting_guard": "j=2**222 mod 2**223",
+    "even_companion_counterexample": "m=4*3**(A-4)-2; clocks 226/228; rho=2**(A-3)",
+    "omitted_gate": [
+      -1,
+      "-1/3",
+      0
+    ],
+    "rational_cycles": [
+      {
+        "k": 4,
+        "period": 5,
+        "x": "-65/49",
+        "Y": "425/49",
+        "bits": 128,
+        "A_residue": 16124774437190138523912265366753136238,
+        "original_j": 7115950008221145003236641027805914942,
+        "all_constants_below_grammar": true
+      },
+      {
+        "k": 5,
+        "period": 6,
+        "x": "-211/179",
+        "Y": "1579/179",
+        "bits": 128,
+        "A_residue": 63777777563907587703379180765998608522,
+        "original_j": 12287551248450656094239262605305782493,
+        "all_constants_below_grammar": true
+      },
+      {
+        "k": 7,
+        "period": 8,
+        "x": "-2059/1931",
+        "Y": "17251/1931",
+        "bits": 128,
+        "A_residue": 49037910958862875219517998476843746082,
+        "original_j": 8480383749159100739733108698183432051,
+        "all_constants_below_grammar": true
+      },
+      {
+        "k": 11,
+        "period": 12,
+        "x": "-175099/173051",
+        "Y": "1555411/173051",
+        "bits": 128,
+        "A_residue": 84357314157288928581523390402982515202,
+        "original_j": 21167181484786759828109389263392567275,
+        "all_constants_below_grammar": true
+      },
+      {
+        "k": 19,
+        "period": 20,
+        "x": "-1161737179/1161212891",
+        "Y": "10450391731/1161212891",
+        "bits": 128,
+        "A_residue": 16700434951120540486331755442734235650,
+        "original_j": 10041769787846620929710243684799510379,
+        "all_constants_below_grammar": true
+      }
+    ],
+    "complete_control_cycles_checked": 4
+  },
+  "exit": {
+    "j": 8,
+    "A": 1125227150678,
+    "first_periodic_exit": 8,
+    "exit_word": "OOOOEEEEE",
+    "exit_state": [
+      4,
+      -745
+    ],
+    "hit": {
+      "t": 536,
+      "d": -13,
+      "o": 254,
+      "p": 267,
+      "c": 123280650223478984853211210652933365135283335513734965783053138267110829141516927250258276762708105230524233501963194856769327934649396663796924242960872199503727,
+      "source_word": "OOOOEEEEEOOEEEEOEEEOOEEEOEOEEEEEEEOEEOOOOEEEEOOEOOEEOEOOEOEEOOEEEEOOEEOEOEOOOOOOEOOOOOEOEEOOEEOOEEOEOOEEOOEOEEEEOOEEEOOOOOEOEEOEEEEEOOOOOEOOEOEEOEEEEOOEEEEOOEEOEOOOEOEOOEEEEEEEEEEOOEEEOEOOOEOOOEEEOEOEEOOEOEOOEEOOEOEEOOEEEOEOOEEOOEEOEEEOEEEOEOEOOOOOOOEEEOOOEOEEOOOOEEOOOOEOEOEOEOOOOEOOEEEEEOEEOOOEOEOEOOEEOEEEOOOEEEOEEEEEEOOEEOEOEEEEEEEEOOOEOEEOOEOEEEEOOOEEOEEOEEEOOEOEEEEEEOEEOEOOEOOEEOOOOEOEOEEEEOEOOOEOOEEEEEOOOOEEEOOEOOEOEOOOEOEOEOEOOEOOOOEEEEEEOEOEEEOEOEOOEEEEOOOEOEOOEOEEOOEEOOOOOOOOEEOOEOOOEEOOOEEOOOOOOEOEEEEEEOEEEEEEEOEOEEOEOOEE",
+      "companion_word": "EOEOEEEEOOOOEEOEEEOEEOEOEEOEOOOOOEOOEEOEOOEOEOOOOOOEOOOEEOEOOOOOOOOOEOOEOEOOOEEOOOOOEEOEOEEEOOOOEOOEOEEEEOEOEEEEOEEEOOOOOEOEEEOEOEEEOEOOEEEEOEEOOOOOOEEEOOEEOOOOOOOEEEEEEEOOOOOEEEOOOEEOOOOOEEOEOOEOOEOOOOEEEOEEEOOEOOOEOEOEOOOEOEOOEOOEOOEOEOEEOEOOOOOEOOOEEOOEEOOEOEEEOEOOEOEEOOEEEEOEEEOOEEOEOOOEEOEEEOEOEOOEOEOEEEEOEEOOEEEOOEEOOEEOOOEOOEOEOOOEOEEEEEOEOOEEOEEEEEEEEOEOOEOEOEOEOEEEOOEOEEEEOEOEEEOEEOOEOEEEEOEOEEEOEOEOEOOEEEOEEEEEOOOOOEOOOEEEEOOOEOEOOEEEOOEEEEOOOEEOEEEEOEOOEOOOOEOEEEOOOOOOEOOEOOEOOEEEEEEOEOEOEEEEOEOEEOOEOOOEEOEOEEOEEOEEEEEO",
+      "gate": [
+        -1,
+        "-1/3",
+        0
+      ],
+      "last_source_odd": 533
+    },
+    "cap": 600,
+    "next_odd": 537
+  },
+  "periodic": [
+    {
+      "period": 7,
+      "source_fixed_point": "65/47",
+      "Y": "535/47",
+      "first_nonnegative": 30,
+      "first_hit": [
+        48,
+        7
+      ],
+      "cap": 600
+    },
+    {
+      "period": 8,
+      "source_fixed_point": "13/35",
+      "Y": "363/35",
+      "first_nonnegative": 19,
+      "first_hit": null,
+      "cap": 600
+    },
+    {
+      "period": 9,
+      "source_fixed_point": "65/431",
+      "Y": "4375/431",
+      "first_nonnegative": 19,
+      "first_hit": [
+        19,
+        1
+      ],
+      "cap": 600
+    },
+    {
+      "period": 10,
+      "source_fixed_point": "65/943",
+      "Y": "9495/943",
+      "first_nonnegative": 14,
+      "first_hit": null,
+      "cap": 600
+    },
+    {
+      "period": 11,
+      "source_fixed_point": "65/1967",
+      "Y": "19735/1967",
+      "first_nonnegative": 13,
+      "first_hit": [
+        149,
+        -33
+      ],
+      "cap": 600
+    },
+    {
+      "period": 12,
+      "source_fixed_point": "13/803",
+      "Y": "8043/803",
+      "first_nonnegative": 13,
+      "first_hit": [
+        54,
+        -9
+      ],
+      "cap": 600
+    },
+    {
+      "period": 13,
+      "source_fixed_point": "65/8111",
+      "Y": "81175/8111",
+      "first_nonnegative": 14,
+      "first_hit": null,
+      "cap": 600
+    },
+    {
+      "period": 14,
+      "source_fixed_point": "65/16303",
+      "Y": "163095/16303",
+      "first_nonnegative": 15,
+      "first_hit": null,
+      "cap": 600
+    },
+    {
+      "period": 15,
+      "source_fixed_point": "65/32687",
+      "Y": "326935/32687",
+      "first_nonnegative": 16,
+      "first_hit": [
+        16,
+        -1
+      ],
+      "cap": 600
+    }
+  ],
+  "return_cases": [
+    {
+      "d": -80,
+      "outcome": "disjoint_cycle",
+      "t": 173,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -79,
+      "outcome": "disjoint_cycle",
+      "t": 194,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "52/35"
+    },
+    {
+      "d": -78,
+      "outcome": "disjoint_cycle",
+      "t": 194,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "52/35"
+    },
+    {
+      "d": -77,
+      "outcome": "disjoint_cycle",
+      "t": 241,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -76,
+      "outcome": "disjoint_cycle",
+      "t": 241,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -75,
+      "outcome": "disjoint_cycle",
+      "t": 163,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "43/35"
+    },
+    {
+      "d": -74,
+      "outcome": "disjoint_cycle",
+      "t": 163,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "43/35"
+    },
+    {
+      "d": -73,
+      "outcome": "disjoint_cycle",
+      "t": 187,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -72,
+      "outcome": "disjoint_cycle",
+      "t": 187,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -71,
+      "outcome": "disjoint_cycle",
+      "t": 187,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -70,
+      "outcome": "disjoint_cycle",
+      "t": 187,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -69,
+      "outcome": "disjoint_cycle",
+      "t": 141,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "43/35"
+    },
+    {
+      "d": -68,
+      "outcome": "disjoint_cycle",
+      "t": 141,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "43/35"
+    },
+    {
+      "d": -67,
+      "outcome": "disjoint_cycle",
+      "t": 141,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "43/35"
+    },
+    {
+      "d": -66,
+      "outcome": "disjoint_cycle",
+      "t": 141,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "43/35"
+    },
+    {
+      "d": -65,
+      "outcome": "disjoint_cycle",
+      "t": 161,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -64,
+      "outcome": "disjoint_cycle",
+      "t": 161,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -63,
+      "outcome": "disjoint_cycle",
+      "t": 141,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "43/35"
+    },
+    {
+      "d": -62,
+      "outcome": "disjoint_cycle",
+      "t": 141,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "43/35"
+    },
+    {
+      "d": -61,
+      "outcome": "disjoint_cycle",
+      "t": 165,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -60,
+      "outcome": "disjoint_cycle",
+      "t": 165,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -59,
+      "outcome": "disjoint_cycle",
+      "t": 141,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "43/35"
+    },
+    {
+      "d": -58,
+      "outcome": "disjoint_cycle",
+      "t": 141,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "43/35"
+    },
+    {
+      "d": -57,
+      "outcome": "disjoint_cycle",
+      "t": 165,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -56,
+      "outcome": "disjoint_cycle",
+      "t": 165,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -55,
+      "outcome": "disjoint_cycle",
+      "t": 165,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -54,
+      "outcome": "disjoint_cycle",
+      "t": 165,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -53,
+      "outcome": "disjoint_cycle",
+      "t": 127,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "37/35"
+    },
+    {
+      "d": -52,
+      "outcome": "disjoint_cycle",
+      "t": 127,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "37/35"
+    },
+    {
+      "d": -51,
+      "outcome": "disjoint_cycle",
+      "t": 96,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "79/35"
+    },
+    {
+      "d": -50,
+      "outcome": "disjoint_cycle",
+      "t": 96,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "79/35"
+    },
+    {
+      "d": -49,
+      "outcome": "disjoint_cycle",
+      "t": 96,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "79/35"
+    },
+    {
+      "d": -48,
+      "outcome": "disjoint_cycle",
+      "t": 96,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "79/35"
+    },
+    {
+      "d": -47,
+      "outcome": "disjoint_cycle",
+      "t": 99,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -46,
+      "outcome": "disjoint_cycle",
+      "t": 99,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -45,
+      "outcome": "disjoint_cycle",
+      "t": 122,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "52/35"
+    },
+    {
+      "d": -44,
+      "outcome": "disjoint_cycle",
+      "t": 122,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "52/35"
+    },
+    {
+      "d": -43,
+      "outcome": "disjoint_cycle",
+      "t": 115,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "43/35"
+    },
+    {
+      "d": -42,
+      "outcome": "disjoint_cycle",
+      "t": 115,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "43/35"
+    },
+    {
+      "d": -41,
+      "outcome": "disjoint_cycle",
+      "t": 125,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -40,
+      "outcome": "disjoint_cycle",
+      "t": 125,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -39,
+      "outcome": "disjoint_cycle",
+      "t": 125,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -38,
+      "outcome": "disjoint_cycle",
+      "t": 125,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -37,
+      "outcome": "disjoint_cycle",
+      "t": 101,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -36,
+      "outcome": "disjoint_cycle",
+      "t": 101,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -35,
+      "outcome": "disjoint_cycle",
+      "t": 101,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -34,
+      "outcome": "disjoint_cycle",
+      "t": 101,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -33,
+      "outcome": "wrong_coefficient_merge",
+      "t": 78,
+      "e": -36
+    },
+    {
+      "d": -32,
+      "outcome": "wrong_coefficient_merge",
+      "t": 78,
+      "e": -36
+    },
+    {
+      "d": -31,
+      "outcome": "wrong_coefficient_merge",
+      "t": 78,
+      "e": -36
+    },
+    {
+      "d": -30,
+      "outcome": "wrong_coefficient_merge",
+      "t": 78,
+      "e": -36
+    },
+    {
+      "d": -29,
+      "outcome": "disjoint_cycle",
+      "t": 67,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "43/35"
+    },
+    {
+      "d": -28,
+      "outcome": "disjoint_cycle",
+      "t": 67,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "43/35"
+    },
+    {
+      "d": -27,
+      "outcome": "disjoint_cycle",
+      "t": 59,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "37/35"
+    },
+    {
+      "d": -26,
+      "outcome": "disjoint_cycle",
+      "t": 59,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "37/35"
+    },
+    {
+      "d": -25,
+      "outcome": "disjoint_cycle",
+      "t": 93,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -24,
+      "outcome": "disjoint_cycle",
+      "t": 93,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -23,
+      "outcome": "disjoint_cycle",
+      "t": 93,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -22,
+      "outcome": "disjoint_cycle",
+      "t": 93,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -21,
+      "outcome": "disjoint_cycle",
+      "t": 93,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -20,
+      "outcome": "disjoint_cycle",
+      "t": 93,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -19,
+      "outcome": "wrong_coefficient_merge",
+      "t": 54,
+      "e": -24
+    },
+    {
+      "d": -18,
+      "outcome": "wrong_coefficient_merge",
+      "t": 54,
+      "e": -24
+    },
+    {
+      "d": -17,
+      "outcome": "disjoint_cycle",
+      "t": 43,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "43/35"
+    },
+    {
+      "d": -16,
+      "outcome": "disjoint_cycle",
+      "t": 43,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "43/35"
+    },
+    {
+      "d": -15,
+      "outcome": "disjoint_cycle",
+      "t": 63,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -14,
+      "outcome": "disjoint_cycle",
+      "t": 63,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -13,
+      "outcome": "disjoint_cycle",
+      "t": 79,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -12,
+      "outcome": "disjoint_cycle",
+      "t": 79,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -11,
+      "outcome": "disjoint_cycle",
+      "t": 67,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -10,
+      "outcome": "disjoint_cycle",
+      "t": 67,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": -9,
+      "outcome": "disjoint_cycle",
+      "t": 23,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "37/35"
+    },
+    {
+      "d": -8,
+      "outcome": "disjoint_cycle",
+      "t": 23,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "37/35"
+    },
+    {
+      "d": -7,
+      "outcome": "wrong_coefficient_merge",
+      "t": 30,
+      "e": -12
+    },
+    {
+      "d": -6,
+      "outcome": "wrong_coefficient_merge",
+      "t": 30,
+      "e": -12
+    },
+    {
+      "d": -5,
+      "outcome": "disjoint_cycle",
+      "t": 19,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "43/35"
+    },
+    {
+      "d": -4,
+      "outcome": "disjoint_cycle",
+      "t": 19,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "43/35"
+    },
+    {
+      "d": -3,
+      "outcome": "disjoint_cycle",
+      "t": 26,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "52/35"
+    },
+    {
+      "d": -2,
+      "outcome": "disjoint_cycle",
+      "t": 26,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "52/35"
+    },
+    {
+      "d": -1,
+      "outcome": "disjoint_cycle",
+      "t": 9,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "43/35"
+    },
+    {
+      "d": 0,
+      "outcome": "disjoint_cycle",
+      "t": 10,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "82/35"
+    },
+    {
+      "d": 1,
+      "outcome": "disjoint_cycle",
+      "t": 53,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 2,
+      "outcome": "disjoint_cycle",
+      "t": 53,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 3,
+      "outcome": "disjoint_cycle",
+      "t": 97,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 4,
+      "outcome": "disjoint_cycle",
+      "t": 97,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 5,
+      "outcome": "disjoint_cycle",
+      "t": 57,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "136/35"
+    },
+    {
+      "d": 6,
+      "outcome": "disjoint_cycle",
+      "t": 57,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "136/35"
+    },
+    {
+      "d": 7,
+      "outcome": "disjoint_cycle",
+      "t": 67,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 8,
+      "outcome": "disjoint_cycle",
+      "t": 67,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 9,
+      "outcome": "disjoint_cycle",
+      "t": 67,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 10,
+      "outcome": "disjoint_cycle",
+      "t": 67,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 11,
+      "outcome": "disjoint_cycle",
+      "t": 119,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 12,
+      "outcome": "disjoint_cycle",
+      "t": 119,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 13,
+      "outcome": "disjoint_cycle",
+      "t": 119,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 14,
+      "outcome": "disjoint_cycle",
+      "t": 119,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 15,
+      "outcome": "disjoint_cycle",
+      "t": 259,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 16,
+      "outcome": "disjoint_cycle",
+      "t": 259,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 17,
+      "outcome": "disjoint_cycle",
+      "t": 259,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 18,
+      "outcome": "disjoint_cycle",
+      "t": 259,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 19,
+      "outcome": "disjoint_cycle",
+      "t": 259,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 20,
+      "outcome": "disjoint_cycle",
+      "t": 259,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 21,
+      "outcome": "disjoint_cycle",
+      "t": 251,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 22,
+      "outcome": "disjoint_cycle",
+      "t": 251,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 23,
+      "outcome": "disjoint_cycle",
+      "t": 196,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "79/35"
+    },
+    {
+      "d": 24,
+      "outcome": "disjoint_cycle",
+      "t": 196,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "79/35"
+    },
+    {
+      "d": 25,
+      "outcome": "disjoint_cycle",
+      "t": 196,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "79/35"
+    },
+    {
+      "d": 26,
+      "outcome": "disjoint_cycle",
+      "t": 196,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "79/35"
+    },
+    {
+      "d": 27,
+      "outcome": "disjoint_cycle",
+      "t": 216,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "52/35"
+    },
+    {
+      "d": 28,
+      "outcome": "disjoint_cycle",
+      "t": 216,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "52/35"
+    },
+    {
+      "d": 29,
+      "outcome": "disjoint_cycle",
+      "t": 251,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 30,
+      "outcome": "disjoint_cycle",
+      "t": 251,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 31,
+      "outcome": "disjoint_cycle",
+      "t": 325,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 32,
+      "outcome": "disjoint_cycle",
+      "t": 325,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 33,
+      "outcome": "disjoint_cycle",
+      "t": 251,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 34,
+      "outcome": "disjoint_cycle",
+      "t": 251,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 35,
+      "outcome": "disjoint_cycle",
+      "t": 259,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 36,
+      "outcome": "disjoint_cycle",
+      "t": 259,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 37,
+      "outcome": "disjoint_cycle",
+      "t": 259,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 38,
+      "outcome": "disjoint_cycle",
+      "t": 259,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 39,
+      "outcome": "disjoint_cycle",
+      "t": 288,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "52/35"
+    },
+    {
+      "d": 40,
+      "outcome": "disjoint_cycle",
+      "t": 288,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "52/35"
+    },
+    {
+      "d": 41,
+      "outcome": "disjoint_cycle",
+      "t": 349,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "37/35"
+    },
+    {
+      "d": 42,
+      "outcome": "disjoint_cycle",
+      "t": 349,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "37/35"
+    },
+    {
+      "d": 43,
+      "outcome": "disjoint_cycle",
+      "t": 333,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 44,
+      "outcome": "disjoint_cycle",
+      "t": 333,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 45,
+      "outcome": "disjoint_cycle",
+      "t": 333,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 46,
+      "outcome": "disjoint_cycle",
+      "t": 333,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 47,
+      "outcome": "disjoint_cycle",
+      "t": 424,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "79/35"
+    },
+    {
+      "d": 48,
+      "outcome": "disjoint_cycle",
+      "t": 424,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "79/35"
+    },
+    {
+      "d": 49,
+      "outcome": "disjoint_cycle",
+      "t": 424,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "79/35"
+    },
+    {
+      "d": 50,
+      "outcome": "disjoint_cycle",
+      "t": 424,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "79/35"
+    },
+    {
+      "d": 51,
+      "outcome": "disjoint_cycle",
+      "t": 424,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "79/35"
+    },
+    {
+      "d": 52,
+      "outcome": "disjoint_cycle",
+      "t": 424,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "79/35"
+    },
+    {
+      "d": 53,
+      "outcome": "disjoint_cycle",
+      "t": 424,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "79/35"
+    },
+    {
+      "d": 54,
+      "outcome": "disjoint_cycle",
+      "t": 424,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "79/35"
+    },
+    {
+      "d": 55,
+      "outcome": "wrong_coefficient_merge",
+      "t": 486,
+      "e": 60
+    },
+    {
+      "d": 56,
+      "outcome": "wrong_coefficient_merge",
+      "t": 486,
+      "e": 60
+    },
+    {
+      "d": 57,
+      "outcome": "wrong_coefficient_merge",
+      "t": 486,
+      "e": 60
+    },
+    {
+      "d": 58,
+      "outcome": "wrong_coefficient_merge",
+      "t": 486,
+      "e": 60
+    },
+    {
+      "d": 59,
+      "outcome": "disjoint_cycle",
+      "t": 487,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 60,
+      "outcome": "disjoint_cycle",
+      "t": 487,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 61,
+      "outcome": "disjoint_cycle",
+      "t": 487,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 62,
+      "outcome": "disjoint_cycle",
+      "t": 487,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 63,
+      "outcome": "disjoint_cycle",
+      "t": 487,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 64,
+      "outcome": "disjoint_cycle",
+      "t": 487,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 65,
+      "outcome": "wrong_coefficient_merge",
+      "t": 486,
+      "e": 60
+    },
+    {
+      "d": 66,
+      "outcome": "wrong_coefficient_merge",
+      "t": 486,
+      "e": 60
+    },
+    {
+      "d": 67,
+      "outcome": "wrong_coefficient_merge",
+      "t": 486,
+      "e": 60
+    },
+    {
+      "d": 68,
+      "outcome": "wrong_coefficient_merge",
+      "t": 486,
+      "e": 60
+    },
+    {
+      "d": 69,
+      "outcome": "wrong_coefficient_merge",
+      "t": 486,
+      "e": 60
+    },
+    {
+      "d": 70,
+      "outcome": "wrong_coefficient_merge",
+      "t": 486,
+      "e": 60
+    },
+    {
+      "d": 71,
+      "outcome": "disjoint_cycle",
+      "t": 597,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 72,
+      "outcome": "disjoint_cycle",
+      "t": 597,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 73,
+      "outcome": "disjoint_cycle",
+      "t": 597,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 74,
+      "outcome": "disjoint_cycle",
+      "t": 597,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 75,
+      "outcome": "disjoint_cycle",
+      "t": 597,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 76,
+      "outcome": "disjoint_cycle",
+      "t": 597,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 77,
+      "outcome": "disjoint_cycle",
+      "t": 921,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 78,
+      "outcome": "disjoint_cycle",
+      "t": 921,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 79,
+      "outcome": "disjoint_cycle",
+      "t": 921,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    },
+    {
+      "d": 80,
+      "outcome": "disjoint_cycle",
+      "t": 921,
+      "period": 8,
+      "e_increment": 0,
+      "representative": "34/35"
+    }
+  ],
+  "return_guard": {
+    "Y_residue": 25,
+    "Y_bits": 8,
+    "original_j": 8,
+    "j_modulus": 16,
+    "calibration_A": 22,
+    "calibration_start": 31381059599,
+    "calibration_end": 9929163389,
+    "return_states_checked": 161
+  },
+  "modular": [
+    {
+      "modulus": 5,
+      "exponent_period": 4,
+      "first_overapproximate_hit": 3,
+      "states_seen": 56
+    },
+    {
+      "modulus": 7,
+      "exponent_period": 6,
+      "first_overapproximate_hit": 1,
+      "states_seen": 22
+    },
+    {
+      "modulus": 11,
+      "exponent_period": 5,
+      "first_overapproximate_hit": 4,
+      "states_seen": 138
+    },
+    {
+      "modulus": 13,
+      "exponent_period": 3,
+      "first_overapproximate_hit": 3,
+      "states_seen": 51
+    },
+    {
+      "modulus": 17,
+      "exponent_period": 16,
+      "first_overapproximate_hit": 6,
+      "states_seen": 783
+    },
+    {
+      "modulus": 19,
+      "exponent_period": 18,
+      "first_overapproximate_hit": 3,
+      "states_seen": 219
+    },
+    {
+      "modulus": 25,
+      "exponent_period": 20,
+      "first_overapproximate_hit": 3,
+      "states_seen": 245
+    },
+    {
+      "modulus": 35,
+      "exponent_period": 12,
+      "first_overapproximate_hit": 7,
+      "states_seen": 1217
+    },
+    {
+      "modulus": 49,
+      "exponent_period": 42,
+      "first_overapproximate_hit": 7,
+      "states_seen": 6426
+    },
+    {
+      "modulus": 121,
+      "exponent_period": 5,
+      "first_overapproximate_hit": 10,
+      "states_seen": 2750
+    }
+  ]
+}

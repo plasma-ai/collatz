@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T21:05:00Z
-updated: 2026-10-03T01:52:11Z
+updated: 2026-11-11T02:59:46Z
 ---
 
 # theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review
@@ -145,7 +145,8 @@ ones (the grade's condition 3); that review is its Roadmap's first item. That
 review is filed beside this folder under
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_2/_index|refutation_review_2/]]
 (subject as of 2026-09-18T23:06:10Z; verdict refutation-failed; grade PASS,
-tier 1 asserted), the record the card's tier 1 cites.
+tier 1 asserted for that text); the review of the current statement is
+filed under `refutation_review_4/`.
 
 **Findings.** Seven, as the report numbers them. (1) Medium; a disproof of
 one statement sentence, load-bearing for itself only, not for the criterion or

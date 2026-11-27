@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-22T04:07:51Z
-updated: 2026-10-22T02:27:14Z
+updated: 2026-10-31T22:10:48Z
 ---
 
 # research/leads
@@ -496,6 +496,9 @@ The shelf folder is
 - [[research/spine_potential/g1_tower_kill_l527/leads/shallow_run_supercritical_annex/_index|shallow_run_supercritical_annex]]:
   Open lead: THEOREM E-U (uss_j0_unified_join, candidate) aimed at the
   digit-forcing bridge's open sub-critical region.
+- [[research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/_index|short_coset_transfer]]:
+  Original-bank geometry reduces the supplier to arithmetic; Gaussian and
+  parameter families have size bounds with cofinal root escape still open.
 - [[research/spine_potential/g1_tower_kill_l527/leads/signed_presentation_inequality/_index|signed_presentation_inequality]]:
   Closed (refuted): the Signed Presentation Inequality (factor complexity vs.
   K^A x log positional height at the appearance horizon x plus-lift storage) is
@@ -826,6 +829,10 @@ its shelf folder is
   set is the explicit self-similar set 8*3^{-M} + 2K with an exact capital
   formula; and a THEOREM lands: no all-odd tail is eventually constant depth 2
   (-1 in <8> mod 3^v kills the digit window).
+- [[research/spine_potential/g2_prime_top_density_kill_l528/leads/sign_run_exclusion/_index|sign_run_exclusion]]:
+  Sign-run exclusion for pair-balanced germs: a realizer z bounds every
+  right-maximal source run, agreement or anti-agreement, by
+  7R - (i_0+k)log_2(243/128) < log_2((3105z+4644)/2) (L797 plus SM0).
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]:
   P5 on unit-gap depth-{2,3} germs: return system, lift criterion, scoped walls
   and conserved-offset window.
@@ -1481,9 +1488,8 @@ its shelf folder is
 - [[research/g1_tower/shared_break_ledger_l428/leads/re_anchoring_nexus/_index|re_anchoring_nexus]]:
   Open lead: the named missing object — the divergent-side window-ledger demand
   law — is filed on both sides of the wall/g1_tower boundary un-cross-wired:
-  L521's re-anchored deficit-window recurrence, L242's moving-window carrier
-  priced afresh at each start, L304's exhibit-grade premise d1l5_1 (finite
-  anchored dip carrier on the deep-top face).
+  L521's re-anchored deficit-window recurrence and L242's moving-window carrier
+  priced afresh at each start.
 - [[research/g1_tower/shared_break_ledger_l428/leads/record_margin_separation/_index|record_margin_separation]]:
   The record margin is not free: a schedule obeying every structural law of a
   shortcut-T depth sequence has anchor depths tending to infinity yet fails H1,
@@ -1841,10 +1847,10 @@ its shelf folder is
   gap g ≥ 3 forces m ≡ 1,3 (mod 8) and pins d in ONE class mod 2^(g−2) ...
 - [[research/g2_divergence/coset_minimum_reduction_l568/leads/import_triviality_frontier/_index|import_triviality_frontier]]:
   The triviality frontier for counting-shaped analytic imports at S-unit
-  conductors, term-matched to published theorems: per-factor Burgess is the
-  deepest published selection-shaped control and still dies strictly before the
-  deep regime at every recorded rung; the p_max^(1/4) display is refuted at
-  mixed cells and the corrected bar is lower, so the import bar strengthens.
+  conductors. On initial intervals the Riemann hypothesis for Dirichlet
+  L-functions, a theorem, controls character sums far below Burgess range, yet
+  an orthogonality barrier keeps per-character counts out of the deep regime at
+  every recorded rung; Burgess's p_max^(1/4) display fails at mixed cells.
 - [[research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/_index|ladder_step_closure]]:
   Open lead: the exact conductor step identity explains the ladder's recurrences
   as step data.
@@ -2306,9 +2312,10 @@ its shelf folder is
 [[research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads/_index|leads/]].
 
 - [[research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads/neklyudov_index_twin_audit/_index|neklyudov_index_twin_audit]]:
-  Open lead: the published operator-index bound on cycle count (Neklyudov's
-  Theorem 4.4, carded: the index of Id - T on the Hardy space; T's adjoint is
-  the operator of a Berg-Meinardus functional equation, whose 1994 ...
+  Open source audit of Neklyudov's Hardy-space cycle-index bound. The
+  author-recorded L1130 construction proves an infinite fixed space and
+  nonclosed range for the identity difference, ruling out a finite
+  Fredholm index. The whole-paper audit remains open.
 
 ## models_computation: machine models of the iteration
 

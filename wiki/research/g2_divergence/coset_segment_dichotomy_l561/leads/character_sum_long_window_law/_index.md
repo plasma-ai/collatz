@@ -6,15 +6,16 @@ desc: |
   Shparlinski (2014) -- here q = 3^n with 2 a primitive root --
   force equidistribution of windowed segments of L561's
   inverse-cube orbit once the window length passes an explicit
-  power of the order, so the windowed minimum goes small above
-  the crossover and L568's missing repulsion localizes to short
-  windows on the kernel branch.  Tier-0 context.
+  power of the order, so above the crossover a floor on a window
+  of M consecutive exponents is at most about q^{3/2+o(1)}/M; a
+  floor that grows more slowly than that is not excluded by this
+  cap.  Tier-0 context.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:34:17Z
+updated: 2026-11-25T18:57:34Z
 ---
 
 # research/g2_divergence/coset_segment_dichotomy_l561/leads/character_sum_long_window_law
@@ -48,10 +49,14 @@ available residues — which
 [[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fiber/_index|the
 full-fiber lead]] pins as exactly the classes \(4,5\bmod9\) below the
 conductor, before asking for precisely a positional statement for this orbit.
-Equidistribution above the crossover length forces the windowed minimum down
-to the discrepancy scale — small, not floor-supporting — so no
-conductor-growing floor can live on a window longer than the crossover.  That
-is a positional visitation law for the long-window side, cited as literature:
+Above the crossover length, display (2) below caps the windowed minimum: the
+count of hits in a residue window \([1,N]\) is positive once \(MN/q\) exceeds
+the error \(q^{1/2+o(1)}\), so a floor on a window of \(M\) consecutive
+exponents is at most about \(q^{3/2+o(1)}/M\).  The cap bounds the size of a
+floor, not its growth, and it grows with \(q\) on every proper window: a
+conductor-growing floor on a window longer than the crossover that grows more
+slowly than \(q^{3/2+o(1)}/M\) is not excluded by this cap.  That is a
+positional visitation law for the long-window side, cited as literature:
 tier-0 context, and nothing here re-proves or grades Korobov's bounds.
 
 **Where it points.** On the kernel branch — where the F1 weld of
@@ -60,9 +65,11 @@ tier-0 context, and nothing here re-proves or grades Korobov's bounds.
 floors for this orbit are the kernel face of the windowed coset-minimum
 genre — the zone split of
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/window_zone_localization/_index|L568's
-window-zone localization]] gains what it lacks from above: an explicit upper
-window-length boundary past which the missing repulsion object cannot live,
-shrinking the genuinely open ground to short windows.  That complements
+window-zone localization]] gains what it lacks from above: past an explicit
+window length, a cap of about \(q^{3/2+o(1)}/M\) on the size of the missing
+repulsion object on a window of \(M\) exponents, which leaves a floor growing
+more slowly than the cap open on long windows as well as short ones.  That
+complements
 [[theory/wall/wallk/L564_backward_walk_duality_certificates/_index|L564]], whose
 monotone least representatives and census certificates are floors from below
 at bounded depth, with a cap from above at long windows.  The consumer is
@@ -95,11 +102,11 @@ modulo \(p\) prime.
 pricing clause, an open row quoted with no proof in this tree, records the
 Fourier, moment, and completion detours as closed away from pointwise
 minima, and this lead does not reopen them: character-sum
-equidistribution buys the long-window side only — it says where the repulsion
-object cannot live, never that it exists — and the short-window clause
-remains the residual, untouched.  Making the crossover explicit is the L545
-fence rendered quantitative at power-of-three conductors, not an evasion of
-it.  Nothing here proves or implies anything about Collatz divergence, and
+equidistribution buys only a cap on the long-window side — it bounds how large
+the repulsion object can be there, never that it exists — and the short-window
+clause is untouched.  Making the crossover explicit is the
+L545 fence rendered quantitative at power-of-three conductors, not an evasion
+of it.  Nothing here proves or implies anything about Collatz divergence, and
 the literature carries no standing in this tree.
 
 **What would upgrade it.** Recompute Korobov's exponents at \(q=3^n\) —
@@ -109,7 +116,9 @@ for this orbit past window length \(q^{1/2+\varepsilon}\) with constants not
 made explicit — and state the crossover window
 length explicitly against the wall-relevant window scale, the scope-fence
 seam window-zone localization names as its load-bearing unknown.  Crossover
-below that scale: this promotes to a route, the long-window half of the
-positional statement the full-fiber lead asks for.  Crossover above it: the
+below that scale: the cap then prices any segment-based approach at the
+windows that matter — a needed floor above about \(q^{3/2+o(1)}/M\) is
+excluded, a smaller one is not — the upper side, on long windows, of the
+two-sided bound the full-fiber lead asks for.  Crossover above it: the
 lead is inert on the windows that matter — an outcome worth recording in its
 own right, as the L545 pricing made explicit at these conductors.

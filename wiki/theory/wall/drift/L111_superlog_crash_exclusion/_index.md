@@ -46,7 +46,7 @@ status: proved
 tier: 1
 depends_on: [L63]
 created: 2026-07-23T20:20:00Z
-updated: 2026-10-07T20:19:50Z
+updated: 2026-10-31T21:28:12Z
 ---
 
 # theory/wall/drift/L111_superlog_crash_exclusion
@@ -62,10 +62,9 @@ L63's distinctness-only hypotheses, with the fence exhibited.
 [[theory/wall/drift/L111_superlog_crash_exclusion/evidence/_index|evidence/]]: Machine evidence for L111: the floor-in-p display in certified
 exact-rational form (LB = 20 < e^3) at every cut of long
 verified-distinct rides including the pure-halving k_p = 0
-branch, the e^3 lower-bound certificate by exact series, the
-k_p <= p insertion step, and per-branch teeth probes on
-manufactured data. The liminf and limit examples are calculus, named as
-unchecked.
+branch, the e^3 lower-bound certificate by exact series, and
+per-branch teeth probes on manufactured data. The liminf and limit
+examples are calculus, named as unchecked.
 
 ***
 
@@ -123,8 +122,8 @@ log monotonicity, division by log p > 0). Machine evidence green in
 quick and full modes: the floor-in-p display checked in certified
 exact-rational form at every cut of long verified-distinct rides
 (both branches, k_p >= 1 and k_p = 0), the certificate for the
-rational lower bound of e^3 it consumes, the k_p <= p insertion
-step, and per-branch teeth probes showing the certified display is
+rational lower bound of e^3 it consumes, and per-branch teeth probes
+showing the certified display is
 falsifiable on manufactured data in both the k_p = 0 and k_p >= 1
 branches. The limits in (ii)-(iii) are calculus with no
 computational content to certify; the evidence page says exactly
@@ -166,28 +165,44 @@ L63's statement, reran the evidence, the legs and the controls, checked
 display (i) itself in the log domain at all 215,066 distinct-value cuts of
 every n_0 <= 3000 by a third route (minimum slack exactly 1/2 nat, on the
 k_p = 0 branch), and confirmed the witness named below. The eight findings,
-none load-bearing and none applied, are recorded on the record page and as
-a Roadmap item here: evidence leg 3 (k_p <= p) has no failing input from
-its own data (Finding 1); (iii)'s example parameters admit vacuous
-instances, the logarithm base is unspecified (natural log, shared with L63,
-is the reading the subject supports, and no standard base makes a sentence
-false) and the fence's one-sided formula also admits words above the line
-(Findings 2, 4, 7, each a statement edit if made); (iv)'s extension is a
-restatement (Finding 5); the rides cannot discriminate the constants 1/2
-and 1/6 (Finding 6); the evidence's `tools` import needs `typer`
-(Finding 8). The current statement field, Conventions and Fence paragraphs,
-`_proof.md`, `evidence/_index.md` (outside its `verify/` row) and
-`evidence/main.py` are the reviewed text of 2026-09-18T23:06:10Z,
-byte-identical: apart from path moves, since that date this folder has
-changed only in this card's `tier:` line, `updated:` stamp, Standing and
-Roadmap; the description, standing prose, two record link rows and
-`updated:` stamp of `evidence/verify/_index.md`; the `verify/` row and
+none load-bearing, are recorded on the record page and as a Roadmap item
+here; Finding 1 is applied and the others are not: evidence leg 3
+(k_p <= p) of the reviewed `evidence/main.py` has no failing input from its
+own data (Finding 1), and the leg is dropped (below); (iii)'s example parameters
+admit vacuous instances, the logarithm base is unspecified (natural log, shared
+with L63, is the reading the subject supports, and no standard base makes a
+sentence false) and the fence's one-sided formula also admits words above the
+line (Findings 2, 4, 7, each a statement edit if made); (iv)'s extension is a
+restatement (Finding 5); the rides cannot discriminate the constants 1/2 and 1/6
+(Finding 6); the evidence's `tools` import needs `typer` (Finding 8). The
+current statement field, Conventions and Fence paragraphs and `_proof.md` are
+the reviewed text of 2026-09-18T23:06:10Z, byte-identical. `evidence/main.py`
+and `evidence/_index.md` (outside its `verify/` row) differ from it by exactly
+the removal of leg 3 and its descriptions: the check "insertion step k_p <= p at
+every cut" with its leg comments, docstring item 3 (the teeth probe renumbered
+3, the insertion step named among the facts not machine-checked) and the
+insertion step's words in the parser description, and the insertion step's words
+in the evidence page's description and body, which name it as a counting fact;
+this changes the examined code and evidence prose, touches no statement, proof
+step or input, and is the repair the grade's ruling on Finding 1 names, a
+disclosed post-review difference that leaves the acceptance in force (its
+condition 4: such evidence edits "are disclosed post-review differences if made.
+None affects this acceptance."). Apart from path moves and that removal, since
+that date this folder has changed only in this card's `tier:` line, `updated:`
+stamp, Standing and Roadmap; the description, standing prose, two record link
+rows and `updated:` stamp of `evidence/verify/_index.md`; the `verify/` row and
 `updated:` stamp of `evidence/_index.md`; the description, one citation, one
 pointer sentence and `updated:` stamp of the earlier record's page, that
-record's folder name and the dating of the identities in its pages; and the
-added record; any edit to those bytes, the wording repairs above included,
-is a new frozen statement that record does not warrant, disclosed here when
-made (the grade's condition 3). The acceptance rests on L63, consumed as the
+record's folder name and the dating of the identities in its pages; a
+retained copy of the reviewed `evidence/main.py` under
+`evidence/assets/frozen_subject/`, which both records' planted-control
+reconstruction reads (path maintenance listed on their pages); and the added
+record. Any further edit to the statement field, the Conventions or Fence
+paragraph, `_proof.md`, `evidence/_index.md` or `evidence/main.py`, the
+wording repairs above included, is a new frozen statement that record does
+not warrant, disclosed here when made (the grade's condition 3), except the
+evidence edits of Findings 1 and 8, which its condition 4 makes disclosed
+post-review differences. The acceptance rests on L63, consumed as the
 record reads it (clauses (i), (ii) with its distinctness parenthetical, and
 (iv)), at tier 1 with no stale mark in the live ledger at this landing (the
 ledger as of 2026-09-19, the tip this filing builds on, regenerated at this
@@ -269,17 +284,19 @@ requirement) are observations recorded on that record page, none applied.
   `evidence/verify/refutation_review/` (verdict
   refutation-failed; grade PASS, tier 1 conditional on the repair made at
   that filing) covers the text before the repair.
-- [ ] The findings of the `refutation_review_2/` review, recorded and not
+- [ ] The findings of the `refutation_review_2/` review: Finding 1 is
+  applied, leg 3 dropped as the grade's ruling allows, a disclosed
+  post-review difference (Standing); the rest are recorded and not
   applied: Findings 2, 4 and 7 are statement wording (the example
   parameters 0 < c <= alpha and 0 < eps < 1 in (iii); the logarithm base;
   the one-sided fence formula against "stays within a bounded offset"),
   each an edit to the statement field that refreezes the statement and
-  needs its own review, disclosed in Standing when made; Findings 1 and 8
-  are evidence edits (a failing input for leg 3, or dropping it; naming
-  `typer` on the evidence page), each a disclosed post-review difference
-  if made; Findings 3, 5 and 6 are observations (the ambiguity of "cannot
-  be sharpened to equality"; the (iv) extension a restatement; the rides'
-  slack of about 50 against the constants). None affects the acceptance.
+  needs its own review, disclosed in Standing when made; Finding 8 is an
+  evidence edit (naming `typer` on the evidence page), a disclosed
+  post-review difference if made; Findings 3, 5 and 6 are observations (the
+  ambiguity of "cannot be sharpened to equality"; the (iv) extension a
+  restatement; the rides' slack of about 50 against the constants). None affects
+  the acceptance.
 - [x] Machine evidence green in quick and full modes; the evidence page
   says exactly what is and is not machine-checked.
 

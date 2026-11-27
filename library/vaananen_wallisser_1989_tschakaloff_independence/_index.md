@@ -11,7 +11,7 @@ license:
   vaananen_wallisser_1989_tschakaloff_independence.pdf: reserved
   vaananen_wallisser_1989_tschakaloff_independence_preview.pdf: reserved
 created: 2026-09-09T15:29:19Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-27T21:07:00Z
 ---
 
 # Väänänen–Wallisser (1989): Skolem's theorem for theta series
@@ -154,6 +154,12 @@ ramp lead's standing. The 1991 companion (J. Number Theory 39,
 that card is claims checked for Theorem 1 (page 226) and carries the
 ramp lead's D = 1 transcription and the zbMATH review's statement, each
 checked against the print.
+
+The [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/positive_burst_compression/no33_arithmetic/weighted_perturbations|periodic perturbation decomposition of the accelerated no-33 source]]
+applies the stated finite-place independence window conditionally through
+period nine, with the normalization and exact parameter comparisons explicit.
+Its aperiodic weighted remainder is outside that application. The separate
+self-contained ramp-window certificate L4468 does not consume this theorem.
 
 **Read status: claims checked.** The SATZ was read whole on the page
 images: its hypothesis clauses through condition (2) on page 200, and

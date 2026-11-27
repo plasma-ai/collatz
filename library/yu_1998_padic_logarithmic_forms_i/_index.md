@@ -7,14 +7,13 @@ desc: |
   (page 31) bounds ord_𝔭 Ξ, Ξ = α_1^{b_1} ⋯ α_n^{b_n} − 1 ≠ 0, by C(n,
   d, 𝔭) h′(α_1) ⋯ h′(α_n) log B with the explicit constant (1.10) under
   (1.2) and (1.9), and Theorem 2 (pages 31–32) is the δ-form with B_n
-  and Ψ; named only as a series member, by four cards, the linear-forms
-  shelf and one L528 route. Publisher's PDF read; claims checked, no
-  proof read.
+  and Ψ. L12989 consumes Theorem 1 for a fixed-prime exchange-price bound.
+  Publisher's PDF read; claims checked, no proof read.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-22T20:21:41Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-30T00:23:12Z
 ---
 
 # Yu (1998): p-adic logarithmic forms and group varieties I
@@ -215,7 +214,16 @@ and smaller a and c than [26], Theorem 2.1's a = 40, c = 199586 (p > 2)
 and a = 48, c = 105204 (p = 2). The modified height (1.5) drops the
 complex-logarithm term of [26], (0.7)* and (0.9)*.
 
-**Hooks.** No page consumes a statement of this paper; six name it.
+**Hooks.**
+[[../wiki/theory/g2_divergence/L12989_fixed_prime_exchange_price/_index|L12989 consumes Theorem 1]]
+to bound the native valuation of a ratio of units supported on a fixed finite
+prime set. It checks the field condition separately over Q at 3 and over
+Q(zeta_3) at 2, the unit hypotheses, the coefficient bound and nonvanishing;
+the result is an inverse-polylogarithmic lower bound for the complete exchange
+price, not an orbit-exclusion or source-recurrence theorem. The setting and
+Theorem 1 on printed pages 30--31 were checked on the page images for this
+specialization on 2026-10-30. No proof of the imported theorem was verified.
+The following pages also name the paper.
 [[diophantine_linear_forms|The linear-forms shelf]] carries a
 hook that transcribes Theorem 1 as a bound on ord_𝔭(α_1^{b_1} ⋯
 α_n^{b_n} − 1) by C(n, d, 𝔭) h′(α_1) ⋯ h′(α_n) log B with the constant
@@ -245,7 +253,7 @@ citation of [24] confirm.
 [[gyory_yu_2006_s_unit_decomposable_form_bounds/_index|The
 Győry–Yu (2006) card]] says that paper cites neither part I nor part II,
 which nothing in this print can check, and records no statement of part
-I. Prospective: no page consumes a statement of this paper.
+I. Theorem 2 and the central Theorem 7.1 have no direct corpus consumer here.
 
 **Read status: claims checked.** Pages 29–34, 39, 41, 42, 48, 50, 51, 54
 and 87–92 were read on the page images. Read clause by clause: the
@@ -260,8 +268,8 @@ part II announcement on pages 32–33, the Schnirelman integral with
 Lemmas 4.1 and 4.2 with (4.2) and (4.3) (pages 41–42), the setting of
 Section 6 and the hypotheses of Proposition 6.1 (page 48), Lemmas 14.1
 and 15.1 with the structure of Sections 14 and 15 (pages 87–91), and the
-references (pages 91–92). Since no page consumes a statement, the
-checked statements were compared with the shelf hook's transcription and
+references (pages 91–92). The checked statements were compared with the
+shelf hook's transcription and
 the bibliographic mentions recorded above. Pages 35–38, 40, 43–47, 49,
 52–53 and 55–86 were scanned at thumbnail resolution only, to map the
 sections; every proof, Lemma 2.2, the alternatives (6.3)–(6.4) of

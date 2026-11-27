@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-19T00:03:16Z
-updated: 2026-10-19T07:38:05Z
+updated: 2026-10-26T14:40:13Z
 ---
 
 # Bruyère–Hansel–Michaux–Villemaire (1994): Logic and p-recognizable sets of integers
@@ -139,6 +139,19 @@ L274 gives the theorem fits the history the print records on page 202, Büchi's
 statement corrected with V_p by Bruyère, and the print's own proof is that of
 Section 6.
 
+The
+[[../wiki/research/models_computation/automatic_order_exploration/_index|automatic-order exploration]]
+uses the same theorem for binary relations on positive integers and for
+finite-automaton checks of strictness, transitivity, and edge inclusion.
+These are definability tools, not an assertion of well-foundedness or of
+the existence of an order orienting Collatz. Section 9, page 230,
+distinguishes recognizability in the free monoid of paired letters from
+recognizability in the product of free monoids; only the latter has the
+stated finite-union-of-products restriction. The exploration's
+[[../wiki/theory/models_computation/L5450_finite_rectangle_height/_index|L5450]]
+re-derives that restriction and its bounded-height consequence directly,
+and numerical order separates it from the synchronous class.
+
 **Read status: claims checked.** The definitions of V_p, of p-definable and of
 p-recognizable sets and sequences (pages 199, 205 and 207), the formula for the
 powers of 2 (page 198), Theorems 4.1 (page 200), 5.1 and 6.1 (page 207) and
@@ -146,5 +159,9 @@ Corollary 6.2 (page 211) were read clause by clause on the page images of the
 file, which were read for printed pages 191–200 and 205–212; the bibliographic
 notes (pages 201–203) were read in the text layer. The proofs of Theorem 6.1
 (pages 207–210) and of Corollary 6.2 were read as exposition and are not
-verified. Sections 7–9 were not read beyond the statements of Theorems 7.3,
-7.4, 7.7, 8.1 and 8.3 in the text layer. This card extracts no result page.
+verified. Sections 7–8 were not read beyond the statements of Theorems 7.3,
+7.4, 7.7, 8.1 and 8.3 in the text layer. Section 9's paragraph distinguishing
+the two monoids on page 230 was checked against the page image,
+with the tuple convention and Theorem 6.1 on pages 205 and 207;
+the remaining Section 9 material is not covered by that reading. This card
+extracts no result page.

@@ -58,7 +58,7 @@ depends_on:
   - L362
   - L583
 created: 2026-07-29T17:20:00Z
-updated: 2026-10-07T16:46:07Z
+updated: 2026-11-11T03:54:09Z
 ---
 
 # theory/g2_divergence/div/L581_supercritical_count_escape
@@ -142,7 +142,9 @@ changed after it: the Significance and 'Scope and later
 progress' paragraphs of its card body were rewritten to record that L683
 supplies the reciprocal-sum floor and that L325(e) composes with it to
 exclude the tame face; L325's statement, proof, evidence and tier were
-unchanged by that rewrite, and that report read the earlier text.
+unchanged by that rewrite, and that report read the earlier text. L325's
+statement field has since been repaired, clause (e) now fixing its base time
+s_0, so that report read an earlier statement.
 
 ## Roadmap
 

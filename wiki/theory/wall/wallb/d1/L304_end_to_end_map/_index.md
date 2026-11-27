@@ -73,11 +73,13 @@ statement: |
   (24 L3 N) = O(log N / N).
   (iii) THE WALL NAMED: BL4's germ-quiet (1,1,0)^R word family
   realizes H2's SHAPE combinatorially — walk 121 -> 182 -> 91 ->
-  137 -> 206, odd density 2/3 > 1/L3 by 3^2 > 2^3, pd-checkpoint
-  depths <= 2 (the raw walk visits depth 3, at 103), value factor
-  9/8 per period — so no ledger/density argument alone kills H2:
-  any G2' kill must read INTEGRAL GERM LOCK-IN against top-density
-  words.
+  137 -> 206, odd density 2/3 > 1/L3 by 3^2 > 2^3, depths <= 2 at
+  every point of the family, so pd-checkpoint depths <= 2 (past the
+  walk the integer orbit reaches 103, whose T-word begins 1,1,1,0,
+  outside the family: a pd point of depth 3, D3(103) = 9 =
+  3 v_2(104)), value factor 9/8 per period — so no ledger/density
+  argument alone kills H2: any G2' kill must read INTEGRAL GERM
+  LOCK-IN against top-density words.
   THE AMORTIZATION LEMMA IS NOT CLAIMED. Exact decomposition:
   AMORTIZATION <=> G0 AND G-div; G-div <=> kill H1 (= G1, the
   cascade/tower gap) and kill H2 (= G2', sharpened here); the G3
@@ -89,16 +91,17 @@ statement: |
   Phi(x_k) < Phi(n); finite for all odd n < 10^5, max m = 137 at
   n = 82411) is a FENCE DATUM, never evidence. H1's live content on
   divergent orbits is exactly its DEEP-TOP sub-face: anchored
-  eps-dip windows there have a FINITE carrier (carrier weight, not
-  truth — the scoping premise is d1l5_1, a page-level object with
-  no claim id, held at exhibit grade), so the dichotomy's H1 horn
-  bites through depth divergence, not through density dips
-  persisting forever [map: honest 2-branch T on Z_{>=1}, q = 3]
+  eps-dip windows there have a FINITE carrier (for every eps > 0
+  only finitely many anchored windows have O/N <= 1/L3 - eps, by
+  AF(i)'s exact telescope with every orbit value >= 1 and
+  eta~_N = o(N)), so the dichotomy's H1 horn bites through depth
+  divergence, not through density dips persisting forever
+  [map: honest 2-branch T on Z_{>=1}, q = 3]
 status: proved
 tier: 0
-depends_on: []
+depends_on: [L24, L63]
 created: 2026-07-24T02:40:00Z
-updated: 2026-10-07T19:25:34Z
+updated: 2026-10-31T20:25:41Z
 ---
 
 # theory/wall/wallb/d1/L304_end_to_end_map
@@ -180,17 +183,22 @@ counts are of executed check lines, never summary banners). Two
 display-hygiene points are part of the record: "D3 >= 1" is false on the even
 side (D3(4) = 0) — the domain is Z_{>=1}, the bound is D3 >= 0, ">= 3 at odd"
 is a separate statement, and no ">= 1" bound exists anywhere; and BL4's
-"depths <= 2" holds AT PD CHECKPOINTS — the raw walk visits depth 3. A
-dedicated adversarial batch verification of this row (refutation attempted
-and failed), with its verdict scoped "modulo the named premise d1l5_1" (the
-premise object held at exhibit grade, never minted as a claim, and carried in
-the statement's deep-top clause), is described here, but no report, grade or
-verification record of that review is retained in this repository, so it
-warrants no tier. The interface source
+"depths <= 2" is a statement about the (1,1,0)^R word family and holds at
+every point of it — past the witness walk the integer orbit reaches 103, a
+pd point of depth 3 outside the family, so the cap does not hold on the
+extended integer walk, at checkpoints or otherwise. A dedicated adversarial
+batch verification of an earlier text of this row (refutation attempted and
+failed), with its verdict scoped "modulo the named premise d1l5_1" (the
+finite anchored dip carrier of the statement's deep-top clause, which
+[_proof.md](_proof.md) proves in AF(ii)), is described here, but no report,
+grade or verification record of that review is retained in this repository,
+so it warrants no tier. The row declares two dependencies:
 [[theory/spine_potential/L24_windowed_descent_schema/_index|L24, the
-windowed-descent interface this row wires the candidate into]] is the one
-in-tree dependency worth a link; L25, L29(i), L63(ii), L315 and the sibling
-engine rows L260/L261 are bare ids, and the amortization shell (see the
+windowed-descent interface this row wires the candidate into]], and
+[[theory/wall/drift/L63_quantified_drift_floor/_index|L63(ii), whose packing
+cap on distinct odd values supplies eta~ = O(log N) in the H1 rate and the H2
+pinch]]. L25, L29(i), L315, L521(b)-(c) and the sibling engine rows L260/L261
+are bare ids, and the amortization shell (see the
 kernel-coverage note above) has no claim of its own; BL4 (wallb_d1_8) and FL3
 (wallb_d1_10) are page-level objects of the old lane with no claim ids — held
 at exhibit grade, cited by alias only.
@@ -204,8 +212,8 @@ at exhibit grade, cited by alias only.
   BL4 naming the wall.
 - [ ] Tier 1: needs a verification record filed under `evidence/verify/`;
   the adversarial batch verification described under Standing (verdict
-  scoped modulo the named premise d1l5_1, exhibit grade, carried in the
-  deep-top clause) left none.
+  scoped modulo the named premise d1l5_1, the deep-top clause's finite dip
+  carrier) left none.
 - [x] Evidence green: 17 executed checks, exact arithmetic in every verdict
   path; the amortization lemma is NOT claimed — its exact decomposition into G0,
   G1, G2' is the committed surface.
@@ -231,8 +239,9 @@ at exhibit grade, cited by alias only.
 1. G2' first: the pinch leaves H2 survivors combinatorially rigid (bounded pd
    depth, density defect O(log N / N)), and the BL4 wall names exactly the read
    a kill must add — integral germ lock-in.
-2. G1's deep-top sub-face — where the rate clause is vacuous; the finite-carrier
-   scoping premise d1l5_1 marks the face's current grade.
+2. G1's deep-top sub-face — where the rate clause is vacuous at every eps,
+   since anchored dip windows are finite on divergent orbits (AF(ii)); what
+   remains is depth divergence at top density.
 3. G0 on its own track — the interface fails at cycle Phi-minima by
    construction, so no potential argument substitutes for it.
 

@@ -1,0 +1,52 @@
+statement: |
+  Setting as in L329: T(x) = (3x+1)/2 for odd x, x/2 for even x; odd
+  points in Syracuse form with step x -> (3x+1)/2^v, v = v_2(3x+1);
+  B_j = [2^j, 2^{j+1}); j-runs, dwell, and j(run) per L329's setting.
+  (a) RUN-MASS IDENTITY, universal on positive orbits (the dyadic
+  bracket needs no value floor):
+  (1/2) sum_runs dwell(run) 2^{-j(run)} <= sum_{odd points} 1/x
+  <= sum_runs dwell(run) 2^{-j(run)}, the left strict when the run
+  mass is finite; hence the reciprocal-sum floor
+  (DIV-CLOSE) holds on an orbit iff its run mass
+  sum_runs dwell 2^{-j(run)} converges. (b) UP-ENTRY LEMMA (exact):
+  if a j-run's entry x_1 has previous odd point x_0 < 2^j ("entry
+  from below"), then v(x_0) = 1, x_0 in [(2^{j+1}-1)/3, 2^j), and
+  x_1 lands in the bottom band [2^j, (3 2^j + 1)/2) (a v >= 2 step
+  from below 2^j stays below 2^j, since 3x_0 + 1 < 2^{j+2}).
+  Corollary (band capacity + distinctness + the mod-3 lemma
+  L325(b)): on a positive orbit with pairwise distinct values the
+  number of entries-from-below into B_j over the whole orbit is
+  U_j <= 2^{j-1}/3 + 4 -- density about 1/6 of block integers
+  against block capacity about 1/3: up-entries carry at most half of
+  a full block. (c) CROSSING CALCULUS: on a divergent orbit (distinct
+  values, hence finitely many odd points below every threshold), for
+  every j both crossing counts of 2^j (crossings between consecutive
+  odd points) are finite and #upward crossings = #downward crossings
+  + 1 when the initial odd point is below 2^j (equal otherwise); an
+  upward crossing never skips: from odd x < 2^j the next odd point is
+  <= (3x+1)/2 < (3 2^j + 1)/2 < 2^{j+1}, so every upward crossing of
+  2^j lands in B_j and IS an entry-from-below (U_j = #excursions
+  below 2^j, an excursion a maximal segment of odd points below 2^j,
+  the initial one included when the initial odd point is below 2^j);
+  descents CAN skip blocks. (d) LANDING PARITY RIGIDITY
+  (mod 3): an entry-from-above x_1 in B_j with drop v >= 2 has odd
+  predecessor x_0 = (2^v x_1 - 1)/3, which requires
+  2^v x_1 == 1 (mod 3), i.e. (-1)^v x_1 == 1 (mod 3): x_1 == 1
+  (mod 3) admits only EVEN drops v and x_1 == 2 (mod 3) only ODD
+  drops (x_1 == 0 (mod 3) is never a landing; multiples of 3 occur
+  only as the initial odd point, at most once, by L325(b)). Half of
+  all (landing residue, drop parity) pairs are arithmetically
+  impossible. (e) CONDITIONAL HOVER KILL (exact exponent gap): if a
+  divergent orbit's hover runs (L329(e)) satisfy the sub-capacity
+  dwell cap dwell <= 2^{beta j} in B_j for all j >= some j_1, with
+  any fixed beta < 18/25, then the hover mass of the blocks j >= j_1
+  is at most
+  sum_{j >= j_1} 6 2^{(7/25)(j+1)} 2^{beta j} 2^{-j} < infinity
+  (exponent 7/25 + beta - 1 < 0; e.g. beta = 7/10 is certified by
+  7/25 + 7/10 = 49/50 < 1), the finitely many blocks j < j_1
+  contribute finitely, and so the total hover mass
+  sum_{hover runs} dwell 2^{-j} is finite. No such cap is proved
+  WITHIN THIS CLAIM; L329(f) shows it cannot come from word
+  combinatorics alone.
+  [map: T; odd points in Syracuse form; runs, dwell, and hover runs
+  per L329's setting]

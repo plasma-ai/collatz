@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T02:20:00Z
-updated: 2026-10-07T20:34:57Z
+updated: 2026-11-25T07:28:20Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import
@@ -475,11 +475,41 @@ such a structured window-projection estimate.
   *ratio* `3^{Δ/h}/2^{S/h}` modulo a prime, not the order of `2^S`,
   and `e ≤ h ≤ S = O(L)`, far below the demand's exponential scale.
 - **Erdős–Murty** (*On the order of a (mod p)*, CRM Proc. 19, 1999),
-  **Kurlberg** (arXiv:math/0202053), **Kurlberg–Pomerance**
-  (arXiv:1108.5209): `p^{1/2+o(1)}` order lower bounds for almost
-  all primes; under GRH `ord_N(b) > N^{1-ε}` on a density-one set of
-  moduli; average-order information. All quantify almost-all or
-  average behavior. The reduced conductors
+  **Kurlberg** (arXiv:math/0202053;
+  [[../library/kurlberg_2003_order_unimodular_matrices_modulo_integers/_index|its
+  source card, which records the read of the statements used here]]),
+  **Kurlberg–Pomerance** (arXiv:1108.5209;
+  [[../library/kurlberg_pomerance_2013_problem_arnold_average_multiplicative_order/_index|its
+  source card, which records the read of Theorem 1 and its hypothesis]]),
+  each under its own hypothesis (Kurlberg read on
+  arXiv:math/0202053v1, §§ 1, 2.1, 2.3 and 4; Kurlberg–Pomerance on
+  arXiv:1108.5209v1, § 1 and its footnote 1; Erdős–Murty's paper not
+  read, its two bounds taken from Kurlberg's § 1). Erdős–Murty: with no
+  hypothesis, `ord_p(b) ≥ p^{1/2} exp((log p)^δ)` for some `δ > 0` and
+  almost all primes `p`, for `b ≠ 0, ±1`; and `ord_p(b) > p/f(p)` for
+  almost all `p`, for any increasing `f` tending to infinity, under
+  what Kurlberg calls GRH, which his § 2.1 defines for the whole paper
+  as the Riemann hypothesis for the Dedekind zeta function of every
+  number field. Kurlberg's Theorem 1: for `b ≠ 0, ±1`,
+  `ord_N(b) ≫ N^{1-ε}` on a density-one set of moduli `N`, under that
+  same hypothesis. Kurlberg–Pomerance's Theorem 1: `T_g(x)`, the sum of
+  `ord_n(g)` over `n ≤ x` prime to `g` divided by `x`, is
+  `(x/log x) exp((B + o(1)) log log x / log log log x)` with an
+  explicit constant `B`, uniformly for `1 < |g| ≤ log x`, under the
+  Riemann hypothesis for the Dedekind zeta functions of the Kummer
+  fields `Q(e^{2πi/n}, g^{1/n})`, `n > 1` (footnote 1); its upper bound
+  holds with no hypothesis. The Riemann hypothesis for Dirichlet
+  `L`-functions, a theorem
+  ([[../library/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the
+  Lean proof, which reaches only the abelian layers of these Kummer
+  families]]), gives neither hypothesis, since both include Kummer
+  fields that are not abelian over `Q`; Erdős–Murty's own statement of
+  its hypothesis was not read, and nothing here derives their
+  conditional bound from the Dirichlet case. For the varying base `2^S`
+  some layers are abelian (for every `n` dividing `2S` the field lies
+  in a cyclotomic field), but every odd prime `ℓ` not dividing `S`
+  gives the layer `Q(ζ_ℓ, 2^{1/ℓ})`, which is not abelian. All three quantify
+  almost-all or average behavior. The reduced conductors
   `(3^Δ - 2^S)/gcd(C_π, 3^Δ - 2^S)` form a thin, sign-dependent
   structured family — a density-zero exceptional set may contain
   every member — and the base `2^S` varies with the pattern:
@@ -498,9 +528,15 @@ small along any sequence with `L → ∞` and `log M ≥ c·L > 0` forces
 
     ord_M(2^S) → ∞    (ineffective, no rate),
 
-under the explicit noncancellation hypothesis `log M ≥ c·L`. This is
-vastly weaker than the demand, says nothing about projection
-capacities, and the passage from the cited height theorem is
+under the explicit noncancellation hypothesis `log M ≥ c·L`. Its
+ineffectivity is that of the Subspace Theorem, on which Corvaja and
+Zannier's height bound rests
+([[../library/corvaja_zannier_2005_height_sunit_points/_index|their
+card, which records the Subspace Theorem as the bound's source]]), not
+that of a possible exceptional zero of an `L`-function, so the
+Riemann hypothesis for Dirichlet `L`-functions, a theorem, leaves it
+ineffective. This is vastly weaker than the demand, says nothing
+about projection capacities, and the passage from the cited height theorem is
 candidate-grade with a fresh-context audit owed; it is not used as
 support for Claim PC. Its shape — an order statement along a
 *sequence of conductors* — matches the per-conductor pose below.
@@ -625,6 +661,21 @@ family for the order import must manufacture primes in these thin
 classes. Any future density statement about how often the residual
 occurs has a principled sieve target; the residual is structurally
 expensive to feed. A fence-shaped fact beside the import, not a kill.
+These class densities come from Chebotarev's density theorem and need
+no hypothesis. A count of the classes with a square-root error term,
+the kind a uniform statement of how often the residual occurs would use,
+comes from the Riemann hypothesis for the Dedekind zeta functions of
+the Kummer fields that cut the classes out (Serre's effective
+Chebotarev theorem, as
+[[../library/kurlberg_2003_order_unimodular_matrices_modulo_integers/theorem_5|Kurlberg's
+Theorem 5 in § 2.3 states it]], assumes it for the field itself). For
+an odd `ℓ` the condition that 3 is an `ℓ^e`-th power residue modulo
+`p ≡ 1 (mod ℓ^e)` is splitting in
+`Q(ζ_{ℓ^e}, 3^{1/ℓ^e})`, which contains `Q(ζ_ℓ, 3^{1/ℓ})` and is not
+abelian over `Q`; its zeta function has factors that are not
+Dirichlet `L`-functions, and the Riemann hypothesis for Dirichlet
+`L`-functions, a theorem, does not give that hypothesis (a deduction
+of this page, not independently reviewed).
 
 **The fingerprint, qualified (tier 0; three survey-read
 corrections, each checkable).** (1) Two exemptions to "hence

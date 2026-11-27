@@ -1,0 +1,13 @@
+title occurrences in summary: 1; offset 2549
+report.md bytes: 26699; expected bytes: 26699
+report.md == summary[title:] + newline: byte-identical
+preamble before title: 2549 characters (not filed; a summary plus the separator line)
+listed file independent_check.py: present
+listed file independent_check.output.txt: present
+listed file rerun_sealed.py: present
+listed file author_evidence_rerun.output.txt: present
+listed file scratch/probe_ln.py: present
+listed file scratch/run2.txt: present
+folder contents: author_evidence_rerun.output.txt, filing_note.md, independent_check.output.txt, independent_check.py, report.md, rerun_sealed.py, reviewer_return.json, scratch/probe_ln.py, scratch/run2.txt
+PASS: filing is verbatim
+exit 0

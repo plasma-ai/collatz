@@ -1,0 +1,14 @@
+[
+  {
+    "modulus": 27,
+    "searched_slopes": 1835,
+    "first_below_B": null,
+    "B_calibration": "pass"
+  },
+  {
+    "modulus": 115,
+    "searched_slopes": 7819,
+    "first_below_B": null,
+    "B_calibration": "pass"
+  }
+]

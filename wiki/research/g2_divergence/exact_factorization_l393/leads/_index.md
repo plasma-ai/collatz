@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:30:00Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-11-25T07:24:21Z
 ---
 
 # research/g2_divergence/exact_factorization_l393/leads
@@ -38,7 +38,7 @@ count. The exact affine mechanism and first full-orbit probe are
 recorded; bounded depth does not supply the run-count bridge,
 and the desired dyadic-block count additionally lacks an
 aggregation injection. Weaker-but-informative for L528 and the
-count-shape programs; no longer a FLOOR route after L683.
+count-shape programs; not a FLOOR route, since L683 proves FLOOR.
 
 ***
 

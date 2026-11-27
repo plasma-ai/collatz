@@ -39,9 +39,10 @@ statement: |
   [map: prescribed shortcut branches on positive rationals]
 status: proved
 tier: 0
+lean: Collatz.L826.claim
 depends_on: []
 created: 2026-10-20T13:12:00Z
-updated: 2026-10-20T13:22:03Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g1_tower/L826_rational_reset_budget_obstruction
@@ -107,8 +108,12 @@ of the enormous later stages is required by the proof.
 ## Current standing
 
 Proved, tier 0: an author-recorded construction by Plasma AI. The
-executable checks are author checks. No independent review or
-formalization is asserted.
+executable checks are author checks. The declaration named in the `lean:`
+field, `Collatz.L826.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide).
+No `Fidelity.lean` pins and no independent whole-statement fidelity audit
+are retained, and no independent review is asserted, so the tier stays
+as recorded.
 
 ## Roadmap
 

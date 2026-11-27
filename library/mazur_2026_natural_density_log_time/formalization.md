@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T23:13:06Z
-updated: 2026-10-07T05:53:17Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # Formalization: the ProofAtlas Lean package
@@ -89,18 +89,34 @@ names cannot be checked from it; the evidence records give only
 `leanToolchain: leanprover/lean4:v4.30.0-rc2` and a dependency-lock digest.
 The file `Tao/AlmostBounded.lean` and the name
 `taoAlmostBoundedColMin_checked` that Section 8 gives for the Tao precursor
-endpoint occur nowhere in the distribution, which is the import closure of
+endpoint occur nowhere in this distribution, which is the import closure of
 `Paper.lean`; the Tao lane it does contain (`Erdos1135/Tao/`: the directories
 `Section3`, `Section5`, `Section6`, `Syracuse`, `Probability`, `Fourier`,
 `Renewal`, `Density` and the files `ColMin.lean`, `Section3.lean`,
 `Statement.lean`, `ThresholdAssembly.lean`) defines
-`TaoAlmostBoundedStatement` only as a `Prop` target, never asserted. The Rhin
-reconstruction of Appendix E is present (`Erdos1135/NumberTheory/Rhin/`,
-fourteen files), and the distributed `RemainderCells.lean` has exactly the
+`TaoAlmostBoundedStatement` only as a `Prop` target, never asserted. The
+endpoint is published separately, in ProofAtlas's
+[Tao release](https://www.proofatlas.ai/formalizations/tao-almost-bounded-orbits/),
+which holds `Erdos1135/Tao/AlmostBounded.lean` with
+`taoAlmostBoundedColMin_checked` at source commit
+`d53c8de00056fb05999e44589f2399d7efa026e4`, neither of the two commits
+discussed below; its evidence record was collected 2026-07-15 and gives the
+toolchain `leanprover/lean4:v4.30.0-rc2`. By the SHA-256 digests that record
+lists, read 2026-11-25, 392 of the release's 397 files are byte-identical to
+the same-named files of this distribution; `Erdos1135/Basic.lean` differs,
+defining the same step locally where this distribution imports it from
+`FormalConjectures`; and four are absent here: `AlmostBounded.lean` and the
+Section 3 modules `ForwardWindowMultiplicity.lean`, `StandardBadMass.lean`
+and `UniformOddBadCover.lean`. Whether the paper's frozen commit holds those
+four files is stated by no record read here.
+[[tao_2019_almost_all_orbits/_index|The Tao card]] records the release, which
+the corpus has not built. The Rhin reconstruction of Appendix E is present
+(`Erdos1135/NumberTheory/Rhin/`, fourteen files), and the distributed
+`RemainderCells.lean` has exactly the
 size and SHA-256 the paper prints, a per-file match that is evidence about
 that one file only. Of the declarations named in the twenty-eight Appendix F
 entries, every one was found in the module the paper names except the
-precursor endpoint of entry (1).
+precursor endpoint of entry (1), which is in the separate Tao release only.
 
 ## Retained archive
 
@@ -398,8 +414,8 @@ and the optimality sentence is prose.
 
 **The fourth conjunct `NDChainStatement`** has no counterpart in Theorems
 1.1–1.2: it is the untimed chain the paper says is recovered by forgetting
-the clocks (pages 4 and 16), proved by
-`ndChainStatement_of_logTimeChainStatement` from
+the clocks (pages 4 and 16), whose proof in the tree applies
+`ndChainStatement_of_logTimeChainStatement` to
 `unconditionalNDLogTimeChain`, whose witnesses are the exponents 1/32000 and
 6993/200000 and the two clocks.
 
@@ -441,6 +457,15 @@ were rerun". The continuation record's `nonClaims` list is the checklist the
 [[mazur_2026_natural_density_log_time/_index|source digest]] follows;
 its Terras item is the publisher's boundary, not a statement of the paper.
 
+Both evidence records give the toolchain `leanprover/lean4:v4.30.0-rc2`, the
+version the paper names for its cold build and `leanchecker` replay, and the
+distribution ships no `lean-toolchain` file to compare. That version lies in
+the range that the advisory of 2026-08-02 on a Lean 4 kernel soundness
+defect (https://openwall.com/lists/oss-security/2026/08/02/1) states as
+affected: all Lean 4 versions up to and including v4.31.0, with nightlies
+through 2026-07-27, fixed in nightly-2026-07-29. A check on an affected
+version does not rule the defect out; no sign of it was looked for here.
+
 This is the publisher's evidence about its own build of the distributed
 commit. It is distinct from any check made here: the Lean sources were read
 as text, no build was attempted (the tree does not build standalone), and no
@@ -479,4 +504,5 @@ the timed statements, the clocks, the Rhin reconstruction and the two
 recorded declarations have no counterpart in L715. A corpus claim built on
 this development would need its own independent whole-statement fidelity
 audit, and the fixed exponent and the never-hit clause above are where such
-an audit should begin.
+an audit should begin. The corpus accepts no claim on this development: the
+paper's claim page stays claimed.

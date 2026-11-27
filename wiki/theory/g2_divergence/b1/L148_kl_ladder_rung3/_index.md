@@ -27,9 +27,10 @@ statement: |
   exceptional roots, no averaging, no convergence input. [map: C]
 status: proved
 tier: 0
+lean: Collatz.L148.claim
 depends_on: [L52, L40]
 created: 2026-07-23T21:00:00Z
-updated: 2026-10-07T19:24:56Z
+updated: 2026-11-06T20:43:05Z
 ---
 
 # theory/g2_divergence/b1/L148_kl_ladder_rung3
@@ -112,9 +113,14 @@ separate mathematical obligation. See the open door
 for the identity conjecture and why the monotone induction cannot consume the
 advanced term. The min-over-lifts penalty is ~zero at spectrum level: the ENTIRE
 effectivity price of explicit constants is the truncation. What 149/256 buys
-over the literature ladder is what every rung buys: effectivity (explicit
-rational c_3, K = 1 linear threshold), charter-map nativeness, and cycle roots
-included (the Krasikov-Lagarias infima exclude shortcut-map cycle targets).
+over the literature ladder is what every rung buys: effectivity (an explicit
+certified rational c_3), charter-map nativeness, and cycle roots included (the
+Krasikov-Lagarias infima exclude shortcut-map cycle targets). A threshold linear
+in the root is not among the gains: given a feasible point of the linear program
+LNT_k(lambda),
+[[../library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_2_2|Krasikov-Lagarias Theorem 2.2 -- comparison only, not a proof dependency; claims checked, proof unread]]
+already bounds phi_k^m(y) for every real y >= 0, which is scale-free in the
+target, for non-cycle targets == 2 (mod 3).
 
 **Honesty: ladder shape.** The certified rung increments decay
 geometrically: 0.421875 -> 0.58203125 -> 0.640625 (L149) steps by
@@ -168,7 +174,13 @@ L148 as the ladder's third rung: the mod-27 class system certifying
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); machine evidence green in quick and full modes.
-Recorded by its author (tier 0). This card describes a fresh-context
+Recorded by its author (tier 0). The declaration named in the `lean:`
+field, `Collatz.L148.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide);
+the Lean proof uses claim L52's Lemma F, box-closure counts and Step A seed
+and claim L40's ray lemmas. No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+tier stays as recorded. This card describes a fresh-context
 refutation review -- the filed statement matched to the row of record
 exactly (c_3 digit for digit, theta_3 = 149/256, K = 1, quantifiers
 unweakened, the [L52, L40] dependency reading confirmed with the

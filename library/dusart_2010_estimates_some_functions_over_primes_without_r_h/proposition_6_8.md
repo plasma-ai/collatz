@@ -65,3 +65,8 @@ threshold is lowered from $3.8\cdot10^6$ to the stated $396\,738$.
   explicit constants for its prime counts, as the
   [[dusart_2010_estimates_some_functions_over_primes_without_r_h/_index|source card]]
   explains; not consumed.
+
+- [[../wiki/research/models_computation/ct_finite_orbits/eight_generators|The
+  eight-generator orbit reduction]] uses only the eventual existence of a
+  prime in each fixed relative interval. The published theorem is an explicit
+  external premise; its proof does not acquire a verification tier from this use.

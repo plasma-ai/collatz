@@ -9,7 +9,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T14:00:00Z
-updated: 2026-10-08T01:49:35Z
+updated: 2026-11-25T07:24:21Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover
@@ -130,8 +130,27 @@ its own claim.
   polynomial time, so the preprints add nothing to the first
   test as written; they would matter only for a two-player arena
   (prover-chosen planks or charts against the adversary), where
-  handling weights of large binary length in quasipolynomial time
-  is what they add. No lead opened.
+  handling weights of large binary length in quasipolynomial
+  time is what they add. A later release preprint, *Strongly
+  polynomial linear programming* (OpenAI, November 24, 2026,
+  folder `preprints/Strongly-polynomial-linear-programming-November-24-2026`
+  at <https://github.com/openai/math>, unrefereed and not carded
+  here), claims in its Theorem 11 (page 42) a deterministic
+  algorithm for discounted and priority mean-payoff games on
+  finite turn-based arenas of perfect information. It computes
+  the values and optimal policies; in a two-player game with
+  binary rational transition probabilities its step bound is
+  polynomial in the size of the arena and the probabilities'
+  bit lengths, with rewards, weights and discount factors
+  arbitrary real scalars, and the paper reads it as strongly
+  polynomial when every action has one outcome. The release's
+  Lean covers that paper's linear-programming results, not
+  Theorem 11. In a two-player plank arena it would replace the
+  quasipolynomial bound by a strongly polynomial one. The
+  one-chooser first test is unchanged, and the mean-payoff
+  parity objective of the div_carry door's source note is a
+  distinct objective that the theorem does not cover. No lead
+  opened.
 - **Lex/ordinal progress-measure synthesis.** Mech: templates --
   tropical polynomials, lex stacks evading the telescoping
   obstruction, progress measures synthesized by lex-LP or

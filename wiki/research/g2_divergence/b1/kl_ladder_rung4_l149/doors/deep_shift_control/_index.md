@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T21:50:00Z
-updated: 2026-10-07T21:02:08Z
+updated: 2026-10-31T20:50:13Z
 ---
 
 # research/g2_divergence/b1/kl_ladder_rung4_l149/doors/deep_shift_control
@@ -27,8 +27,9 @@ k = 4 tables by exact backward box-closure search at real (quarter-integer)
 heights: hundreds of (w, y) pairs, zero violations. But an (s, r27) term only
 ACTIVATES (contributes a child count > trivial) once y crosses its threshold,
 and the feasible y-range crosses thresholds only for s <= 21. The rows
-s = 22..54 of every class table are verified structurally (each row against the
-real C-map, both directions, with lift-image exactness) but the recursion
+s = 22..54 of every class table are verified structurally (each row's child
+residues checked against real ray elements for fertile odd w <= 1000, with
+lift-image exactness) but the recursion
 inequality itself has never been watched to fire through them: at k = 4 the full
 eighteen-term sum needs y > 54, i.e. boxes of size 2^54 w, where the closure
 count itself is at least ~box^0.64 (theta_4 is a floor, not the growth rate) --

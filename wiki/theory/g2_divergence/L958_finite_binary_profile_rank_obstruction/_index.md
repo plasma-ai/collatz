@@ -28,9 +28,10 @@ statement: |
   applies to every larger depth cap as well. [map: shortcut T]
 status: proved
 tier: 0
+lean: Collatz.L958.claim
 depends_on: [L957]
 created: 2026-10-21T11:55:37Z
-updated: 2026-10-21T11:55:37Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g2_divergence/L958_finite_binary_profile_rank_obstruction
@@ -74,7 +75,12 @@ itself does not make a rank a function of these transition counts.
 
 ## Standing
 
-Proved, tier 0: author-recorded by Plasma AI. No independent review,
+Proved, tier 0: author-recorded by Plasma AI. The declaration named in
+the `lean:` field, `Collatz.L958.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins are retained and no
+independent whole-statement fidelity audit is retained, so the tier
+stays as recorded (tier 0). No independent review,
 positive divergent orbit, depth-two nondivergence theorem or all-depth
 SAT exclusion is asserted. The
 [[research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_interface/residue_rank_sat/_index|SAT

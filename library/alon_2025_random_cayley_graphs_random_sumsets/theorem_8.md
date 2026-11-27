@@ -2,12 +2,12 @@
 name: alon_2025_random_cayley_graphs_random_sumsets/theorem_8
 title: "Theorem 8 (p. 5): for a random subset A of Z_p of density 1/sqrt(p), the longest arithmetic progression in A+A has length between c_1 log p and c_2 log p whp"
 desc: |
-  Alon and Pham's determination, up to absolute constants, of the typical
-  length of the longest arithmetic progression in A+A for a random subset A of
-  Z_p, p a large prime, with each element taken independently with probability
-  1/sqrt(p): it is Theta(log p) whp.
+  Alon and Pham's claimed determination, up to absolute constants, of the
+  typical length of the longest arithmetic progression in A+A for a random
+  subset A of Z_p, p a large prime, with each element taken independently
+  with probability 1/sqrt(p): it is Theta(log p) whp.
 created: 2026-10-08T14:54:07Z
-updated: 2026-10-08T14:54:07Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -53,15 +53,15 @@ below but not checked step by step. Nothing here is independently reviewed.
 
 ## Proof pointer
 
-Section 4.1 (pp. 12--13), the upper bound, with $k=c\log p$: a union bound
-shows that whp no $k$-term progression contains $5$ elements of $A$, and
-Talagrand's inequality, applied to the largest part of a fixed $k$-term
-progression covered by sums of pairs from $A$ using no element more than $4$
-times, shows that whp no $k$-term progression is so covered, for suitable
-$c$. Section 4.2 (pp. 13--16), the lower bound, is a second-moment count of
-$k$-term progressions each of whose terms is a sum of two distinct elements
-of $A$, with all $2k$ elements distinct and all their pairwise sums
-distinct; it concludes at $k=0.999\log_2p$ (p. 16).
+Section 4.1 (pp. 12--13), the upper bound, with $k=c\log p$: the argument
+uses a union bound to show that whp no $k$-term progression contains $5$
+elements of $A$, and Talagrand's inequality, applied to the largest part of a
+fixed $k$-term progression covered by sums of pairs from $A$ using no element
+more than $4$ times, to show that whp no $k$-term progression is so covered,
+for suitable $c$. Section 4.2 (pp. 13--16), the lower bound, is a
+second-moment count of $k$-term progressions each of whose terms is a sum of
+two distinct elements of $A$, with all $2k$ elements distinct and all their
+pairwise sums distinct; it concludes at $k=0.999\log_2p$ (p. 16).
 
 ## Dependencies
 

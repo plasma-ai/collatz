@@ -12,12 +12,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-10-29T15:00:36Z
 ---
 
 # research/spine_potential
 
 [[research/_index|..]]
+
+[[research/spine_potential/adjacent_pair_trace/_index|adjacent_pair_trace/]]: Fair-pair absorption, exact actual-integer energy formulations, and the open signed arithmetic transfer, with scoped failed suppliers.
 
 [[research/spine_potential/entry_sequence_realizer_l93/_index|entry_sequence_realizer_l93/]]: Approaches to L93's entry-sequence realizer: what an impossibility
 mechanism for repeated shadow entries can still claim once finite
@@ -35,6 +37,8 @@ return to t = 1 (the intermediate classes are 3 mod 4), and bribing
 the gauge (both endpoints have t = 1, so every gauge cancels) -- and
 the open joint design of gauge with stopping rule, live because
 windows that straddle the excursion can pass.
+
+[[research/spine_potential/fixed_source_phase_discrepancy/_index|fixed_source_phase_discrepancy/]]: Exact source phases, harmonic positive variation and six-weight matching retain ordered arithmetic suppliers; their all-depth payments remain open.
 
 [[research/spine_potential/g1_tower_kill_l527/_index|g1_tower_kill_l527/]]: Approaches to L527, the tower horn of divergence: pd checkpoint depths
 tending to infinity. Doors hold the divergent-side demand rate law on
@@ -69,6 +73,10 @@ extending the episode-budget cap 2^{e(K)} <= 4^p n_0 from orbit
 prefixes to mid-orbit windows. All three are closed: the identities are
 exact ultrametrics, the true handoff obstruction is the halvings
 ledger, and the mid-orbit cap fails on the tail window of 27's orbit.
+
+[[research/spine_potential/integer_flux/_index|integer_flux/]]: An integer-flux proof attempt with exact Green strength and source-specific obstructions to its proposed repairs.
+
+[[research/spine_potential/late_source_green/_index|late_source_green/]]: Fixed-source Green and band-renewal arguments with exact finite boundaries; the complete uniform source suppliers remain open.
 
 [[research/spine_potential/negation_mirror_transfer_l143/_index|negation_mirror_transfer_l143/]]: Work around L143's mirror fixed-point theorem: every valid descent
 certificate over the ingredient dialect carries a check the mirror
@@ -106,7 +114,15 @@ proved barrier theorems, record the p >= 5 isometry wall, and hold
 recorded walls and untested leads; the leads record the corner
 checks' measured costs, full-modulus reformulations, residual-cell
 statistics, and the group-theoretic reading in Kohl's
-class-transposition group.
+class-transposition group; the finite-support cycle route records the
+Hardy-space transfer obstructions L1130 and L1131, and the body links
+the cycle front's other attacks with recorded obstructions.
+
+[[research/spine_potential/paid_excursion/_index|paid_excursion/]]: Original-source coefficient excursion: a primitive predecessor rank, open arithmetic prices and exact certificate barriers.
+
+[[research/spine_potential/pointwise_slack/_index|pointwise_slack/]]: A conditional integer-path exclusion sketch with profile-dependent arithmetic, complete banks and signed indices.
+
+[[research/spine_potential/reachable_pair_potential/_index|reachable_pair_potential/]]: Exact source-record refunds and interval donors isolate an open fixed-source coercivity boundary for the unchanged inverse-square trace.
 
 [[research/spine_potential/reaching_one_iff_kills_l315/_index|reaching_one_iff_kills_l315/]]: Approaches to the three-kill decomposition L315: the cycle, tower,
 and top-density fronts as doors into L526, L527, and L528; three
@@ -149,6 +165,10 @@ prefix-density discharges conditionally on L31, and the parametric
 give-back case closes at L62 -- plus two walled doors, the attempted
 embedding of schema v1 (two exact witnesses) and the finite-model
 refutation search (designs kept for re-attack).
+
+[[research/spine_potential/source_certificate_interfaces/_index|source_certificate_interfaces/]]: Explicit maps compare polynomial values, primitive affine images and weighted carry quotients, with kernel, content, root and height losses retained.
+
+[[research/spine_potential/source_record_rank/_index|source_record_rank/]]: Original-source record cuts, fixed-signature obstructions and the remaining source-conditioned stopping construction.
 
 [[research/spine_potential/syracuse_wedge_price_l142/_index|syracuse_wedge_price_l142/]]: Approaches around L142's quarter-bit halving deficit: the dormant
 refinement of the 7/4 rate toward the off-base constant log2(10/3),

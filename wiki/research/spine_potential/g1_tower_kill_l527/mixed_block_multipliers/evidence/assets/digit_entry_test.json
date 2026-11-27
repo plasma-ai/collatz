@@ -1,0 +1,50 @@
+[
+  {
+    "n": "27",
+    "source_bitlength": 5,
+    "start": 33,
+    "depth": 6,
+    "window_length": 3,
+    "all_shifted_phases_mod16": 1,
+    "normalized_phase_sum_exact": "1",
+    "initial_ternary_exponent": 23,
+    "initial_toll": "198323306519",
+    "domain_note": "The ternary exponent and toll change at every odd step."
+  },
+  {
+    "n": "703",
+    "source_bitlength": 10,
+    "start": 67,
+    "depth": 5,
+    "window_length": 2,
+    "all_shifted_phases_mod16": 1,
+    "normalized_phase_sum_exact": "1",
+    "initial_ternary_exponent": 44,
+    "initial_toll": "1746354794169473285041",
+    "domain_note": "The ternary exponent and toll change at every odd step."
+  },
+  {
+    "n": "65535",
+    "source_bitlength": 16,
+    "start": 33,
+    "depth": 6,
+    "window_length": 3,
+    "all_shifted_phases_mod16": 1,
+    "normalized_phase_sum_exact": "1",
+    "initial_ternary_exponent": 21,
+    "initial_toll": "17662825139",
+    "domain_note": "The ternary exponent and toll change at every odd step."
+  },
+  {
+    "n": "1099511627775",
+    "source_bitlength": 40,
+    "start": 302,
+    "depth": 5,
+    "window_length": 2,
+    "all_shifted_phases_mod16": 1,
+    "normalized_phase_sum_exact": "1",
+    "initial_ternary_exponent": 173,
+    "initial_toll": "22650393803313205435617751065700829346496083884724190109136792657226142541354136596347675987",
+    "domain_note": "The ternary exponent and toll change at every odd step."
+  }
+]

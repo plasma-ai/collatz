@@ -4,14 +4,16 @@ title: "OpenAI (2026): The Quasi-Riemann Hypothesis (zero-free half-plane Re s >
 desc: |
   Claims every finite-order Hecke L-function over Q(sqrt(-3)), hence every
   Dirichlet L-function and zeta, is zero-free for Re s > 11/12, by a mean-square
-  bound for sextic-twisted Möbius sums (Poisson summation, cubic theta, quadratic
-  large sieve): an alternate proof of the 7/8 manuscript's Part I. Context for
-  the analytic rows of L568's import-triviality frontier; unverified.
+  bound for sextic-twisted Möbius sums: an alternate proof of the 7/8
+  manuscript's Part I. The Riemann hypothesis for Dirichlet L-functions, a
+  theorem, gives the Dirichlet claims, the Hecke claims for characters chi o N
+  and the progression corollary with error x^{1/2} log x. Context for L568's
+  import-triviality frontier; unverified.
 tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # OpenAI (2026): The Quasi-Riemann Hypothesis (zero-free half-plane Re s > 11/12)
@@ -21,14 +23,18 @@ updated: 2026-10-15T23:40:39Z
 [[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12/corollary_1_2|corollary_1_2]]: The prime number theorem in arithmetic progressions with an absolute
 effective error term x^{11/12} log x, uniform over all moduli q ≤ x, stated
 as a consequence of Theorem 1.1 by the explicit formula and not proved in
-the manuscript, checked at claims level only and unverified here.
+the manuscript, checked at claims level only and unverified here. The
+Riemann hypothesis for Dirichlet L-functions, a theorem, gives the
+error x^{1/2} log x.
 
 [[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12.pdf|openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12.pdf]]: ...
 
 [[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12/theorem_1_1|theorem_1_1]]: The manuscript's main claim, checked at claims level only and unverified
 here: no finite-order Hecke L-function over Q(sqrt(-3)), hence no Dirichlet
 L-function and not the zeta function, has a zero with real part above 11/12,
-proved from a mean-square bound for sextic-twisted Möbius sums.
+argued from a mean-square bound for sextic-twisted Möbius sums. Its
+Dirichlet part holds at Re s > 1/2 by the Riemann hypothesis for
+Dirichlet L-functions, a theorem.
 
 ***
 
@@ -97,6 +103,28 @@ independently reviewed. Corollary 1.2 has no proof in the manuscript (it is
 referred to a "standard explicit-formula argument" (p. 2) in Davenport), and the
 consequences listed after it in Section 1 are stated with citations and not
 proved there.
+
+**What the Riemann hypothesis for Dirichlet $L$-functions settles.** That
+hypothesis is a theorem:
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the 2026 Lean proof]]
+proves that $L(s,\chi)\ne0$ for $\operatorname{Re}s>1/2$, for every modulus
+and every Dirichlet character, the trivial character at $s=1$ excepted, and
+the Riemann hypothesis for $\zeta$. Theorem 1.1's Dirichlet and zeta claims
+hold with $\operatorname{Re}s>1/2$ in place of $11/12$, and so do its Hecke
+claims for the characters $\chi\circ\mathrm N$, by the factorization its
+Section 3 uses; its Hecke claims for the other characters of $K$, whose
+$L$-functions are those of irreducible two-dimensional representations,
+stay the manuscript's unreviewed claim. Corollary 1.2 holds with error
+$O(x^{1/2}\log x)$ in place of $x^{11/12}\log x$. Of the consequences listed
+in Section 1, the least quadratic nonresidue bound and the deterministic
+square roots hold, as the 7/8 card's
+[[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/corollary_1_2|Corollary 1.2 page]]
+derives; the others were not checked against their cited sources. The
+[[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12/theorem_1_1|Theorem 1.1 page]]
+and the
+[[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_11_12/corollary_1_2|Corollary 1.2 page]]
+give each step; the deductions are made here and are not independently
+reviewed.
 
 ## Contents
 
@@ -237,9 +265,9 @@ TeX labels are given where a page cites them.
   $\ll D^\varepsilon\Sigma\|W\|_{C^{4m+12}(I)}^2(1+\sup\mathcal E'/\Sigma')$
   over mean squares with $\mathcal H'\le\mathcal HL/(\Sigma F)$,
   $\mathcal H'/\Sigma'\le\mathcal H/\Sigma$, $\Sigma'\le L$. Subsection 5.5
-  proves Proposition 5.1 by induction on $j$ with $\mathcal H\le D^{j\kappa}$,
+  argues Proposition 5.1 by induction on $j$ with $\mathcal H\le D^{j\kappa}$,
   the base case by counting and the step by Lemma 5.3 and Proposition 5.4
-  (each step contracts the row range by $D^{-2\kappa}$). Subsection 5.6 proves
+  (each step contracts the row range by $D^{-2\kappa}$). Subsection 5.6 argues
   Proposition 3.1 with $\kappa=\vartheta/2$, $C_0=2$; the heading names "the
   exponent 11/12" (p. 22).
 - Section 6, Proof of the completed mean-square estimate (pp. 22--29). Lemma
@@ -298,9 +326,9 @@ Iwaniec--Kowalski the lattice Poisson formula (Theorem 4.5), the primitive
 Gauss-sum identity (3.12), the Gauss--Jacobi relation (3.18), Stirling's formula
 and Phragmén--Lindelöf (Theorem 5.53). The text flags nothing as numerical,
 computer-assisted or conditional; Corollary 1.2 claims an absolute effective
-constant. The only components the manuscript itself leaves unproved are
-Corollary 1.2 and the consequences paragraph of Section 1, each referred to the
-literature.
+constant. The only components for which the manuscript itself gives no proof
+are Corollary 1.2 and the consequences paragraph of Section 1, each referred
+to the literature.
 
 ## Bears on
 
@@ -309,18 +337,15 @@ literature.
 not a consumed result. Row 7 of that lead's table cites the companion
 manuscript filed at
 [[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/_index|the 7/8 card]]
-as the unconditional Ankeny-type row: a fixed zero-free half-plane makes the
-polylogarithmic control of the GRH row unconditional at the price of a larger
-exponent. Theorem 1.1 here claims the weaker half-plane
+for its Dirichlet half-plane. Theorem 1.1 here claims the weaker half-plane
 $\operatorname{Re}s>11/12$, the boundary the 7/8 manuscript reaches in its
-Part I, by a different proof, so it would back the same row with a larger
-exponent; the manuscript states the least quadratic nonresidue consequence only
-with citations, for prime moduli. Corollary 1.2, primes in progressions with
-error $x^{11/12}\log x$ uniformly for $q\le x$, is a further consequence of
-the same half-plane, about prime counts rather than the short character sums
-the table needs. The lead finds the deep regime's constant-length intervals
-beyond every analytic row, conditional or not, so neither statement would
-change its verdict. The held
+Part I, by a different proof; the Riemann hypothesis for Dirichlet
+$L$-functions, a theorem, gives the Dirichlet half-plane
+$\operatorname{Re}s>1/2$, so the lead needs neither manuscript for it.
+Corollary 1.2, primes in progressions, is about prime counts rather than the
+short character sums the table needs. The lead finds the deep regime's
+constant-length intervals beyond every analytic row, so neither statement
+changes its verdict. The held
 [[openai_2026_primitive_roots_every_admissible_integer_base/_index|primitive-roots preprint]],
 which the corpus consumes for a reservoir of primes with primitive root 2,
 constructs over each fixed field the coefficient reflection and additive probe

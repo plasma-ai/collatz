@@ -1,0 +1,422 @@
+[
+  {
+    "kind": "tm",
+    "N": 200,
+    "n": 100,
+    "guaranteed": 209,
+    "lambda1_bits": 202,
+    "lambda2_bits": 202,
+    "lambda2_gain_floor": 7,
+    "cert1": {
+      "gauss": 18,
+      "kmax": 1
+    },
+    "cert2": {
+      "gauss": 18,
+      "kmax": 1
+    },
+    "selected": [
+      {
+        "z": [
+          -134720584269404632299910528633545197579,
+          59730129588964
+        ],
+        "exact_value_v2": 211,
+        "raw_v2": 213,
+        "content_bits": 5,
+        "odd_content_bits": 3,
+        "primitive_gain_floor": 14,
+        "guaranteed_gain_floor": 7,
+        "root_sign": -1
+      },
+      {
+        "z": [
+          -46644381932258008475110403788826775375,
+          20680395594481
+        ],
+        "exact_value_v2": 213,
+        "raw_v2": 213,
+        "content_bits": 1,
+        "odd_content_bits": 1,
+        "primitive_gain_floor": 11,
+        "guaranteed_gain_floor": 7,
+        "root_sign": -1
+      }
+    ],
+    "intrinsic_precision": 213,
+    "known_precision": 213,
+    "common_two": 0,
+    "intrinsic_cert1": {
+      "gauss": 72,
+      "kmax": 0
+    },
+    "intrinsic_cert2": {
+      "gauss": 72,
+      "kmax": 2
+    },
+    "intrinsic_independent": [
+      {
+        "pair_hex": [
+          "-0x17536fb68cad4cbce6ea2eec2bdbd83e2e8bb22d",
+          "-0x1d4bf6c6e05db8447685f9dfa1e3656fc2c3fffd"
+        ],
+        "lift_content_bits": 84,
+        "lift_content_odd": true,
+        "exact_value_v2": 214,
+        "intrinsic_gain_floor": 55,
+        "actual_gain_floor": 56,
+        "is_actual_root": false,
+        "root_sign": -1
+      },
+      {
+        "pair_hex": [
+          "-0x49c0c196d12544006f800b97e1b425a4bf7c289d",
+          "-0x5ca1b938b2b723d8c65dd6847829e282d735ed6d"
+        ],
+        "lift_content_bits": 85,
+        "lift_content_odd": true,
+        "exact_value_v2": 213,
+        "intrinsic_gain_floor": 54,
+        "actual_gain_floor": 54,
+        "is_actual_root": false,
+        "root_sign": -1
+      }
+    ]
+  },
+  {
+    "kind": "tm",
+    "N": 400,
+    "n": 200,
+    "guaranteed": 414,
+    "lambda1_bits": 461,
+    "lambda2_bits": 461,
+    "lambda2_gain_floor": -47,
+    "cert1": {
+      "gauss": 60,
+      "kmax": 1
+    },
+    "cert2": {
+      "gauss": 60,
+      "kmax": 2
+    },
+    "selected": [
+      {
+        "z": [
+          -747552519665061355355037551780927781217355641232278682982576309848080345947344359469802807454244789564285186438419918007845202535,
+          -81487641507527821113436725281860987758578603
+        ],
+        "exact_value_v2": 419,
+        "raw_v2": 420,
+        "content_bits": 2,
+        "odd_content_bits": 1,
+        "primitive_gain_floor": -41,
+        "guaranteed_gain_floor": -47,
+        "root_sign": -1
+      },
+      {
+        "z": [
+          -856897411601230663518625910952038694886100866016892309174679370571141989690726664428896355878735511628999594670393715493358669318,
+          -93406880785546906785276581185901089701516293
+        ],
+        "exact_value_v2": 418,
+        "raw_v2": 423,
+        "content_bits": 6,
+        "odd_content_bits": 1,
+        "primitive_gain_floor": -38,
+        "guaranteed_gain_floor": -47,
+        "root_sign": -1
+      }
+    ],
+    "intrinsic_precision": 422,
+    "known_precision": 419,
+    "common_two": 1,
+    "intrinsic_cert1": {
+      "gauss": 124,
+      "kmax": 2
+    },
+    "intrinsic_cert2": {
+      "gauss": 124,
+      "kmax": 2
+    },
+    "intrinsic_independent": [
+      {
+        "pair_hex": [
+          "-0x21dab7dd1775c858149c8ba14a85c10ffbbbd564345d0b44546e6d87c5675443dfae6c2b741645d7",
+          "-0x2a852a6a9057ba3385d68cc2c2a4c2891f346e75486610d9e129d3cda2266737ae5d0b9ec2345447"
+        ],
+        "lift_content_bits": 285,
+        "lift_content_odd": false,
+        "exact_value_v2": 419,
+        "intrinsic_gain_floor": 100,
+        "actual_gain_floor": 100,
+        "is_actual_root": false,
+        "root_sign": -1
+      },
+      {
+        "pair_hex": [
+          "-0x613b8bc32d413990636144063be024fe893860aca26e7eed3bc692d378259610304624ae18e99c3",
+          "-0x7a1f1d400d6891d2fe130d42c561f67041aae15fa9e9a293b1a7d79cd277538a3e62a767f939af3"
+        ],
+        "lift_content_bits": 285,
+        "lift_content_odd": false,
+        "exact_value_v2": 419,
+        "intrinsic_gain_floor": 100,
+        "actual_gain_floor": 100,
+        "is_actual_root": false,
+        "root_sign": -1
+      }
+    ]
+  },
+  {
+    "kind": "quadratic",
+    "N": 200,
+    "n": 100,
+    "guaranteed": 206,
+    "lambda1_bits": 180,
+    "lambda2_bits": 180,
+    "lambda2_gain_floor": 26,
+    "cert1": {
+      "gauss": 12,
+      "kmax": 1
+    },
+    "cert2": {
+      "gauss": 12,
+      "kmax": 2
+    },
+    "selected": [
+      {
+        "z": [
+          -2569928278981631136,
+          -12781577
+        ],
+        "exact_value_v2": 207,
+        "raw_v2": 207,
+        "content_bits": 1,
+        "odd_content_bits": 1,
+        "primitive_gain_floor": 27,
+        "guaranteed_gain_floor": 26,
+        "root_sign": -1
+      },
+      {
+        "z": [
+          -678443305978378951,
+          -3374248
+        ],
+        "exact_value_v2": 208,
+        "raw_v2": 208,
+        "content_bits": 1,
+        "odd_content_bits": 1,
+        "primitive_gain_floor": 28,
+        "guaranteed_gain_floor": 26,
+        "root_sign": -1
+      }
+    ],
+    "intrinsic_precision": 207,
+    "known_precision": 207,
+    "common_two": 0,
+    "intrinsic_cert1": {
+      "gauss": 61,
+      "kmax": 2
+    },
+    "intrinsic_cert2": {
+      "gauss": 61,
+      "kmax": 2
+    },
+    "intrinsic_independent": [
+      {
+        "pair_hex": [
+          "-0x713ba2822f0f53b241d040c2034708578123b3c5",
+          "-0x8df48d665ce760bba63747bea5f64e25a0abc315"
+        ],
+        "lift_content_bits": 41,
+        "lift_content_odd": true,
+        "exact_value_v2": 207,
+        "intrinsic_gain_floor": 47,
+        "actual_gain_floor": 47,
+        "is_actual_root": false,
+        "root_sign": -1
+      },
+      {
+        "pair_hex": [
+          "-0x7c8916360d21e445b783f647f50c1245f7c4a4a5",
+          "-0x9c1ff2e1c3294ddbf5c216b5c2f3c8d222abe1f5"
+        ],
+        "lift_content_bits": 41,
+        "lift_content_odd": true,
+        "exact_value_v2": 211,
+        "intrinsic_gain_floor": 47,
+        "actual_gain_floor": 51,
+        "is_actual_root": false,
+        "root_sign": -1
+      }
+    ]
+  },
+  {
+    "kind": "burst",
+    "N": 200,
+    "n": 100,
+    "guaranteed": 237,
+    "lambda1_bits": 520,
+    "lambda2_bits": 523,
+    "lambda2_gain_floor": -286,
+    "cert1": {
+      "gauss": 141,
+      "kmax": 0
+    },
+    "cert2": {
+      "gauss": 141,
+      "kmax": 2
+    },
+    "selected": [
+      {
+        "z": [
+          -16728324679375546994251886372589725332876072551238823327397524734425104698064266797525380531112755574162514169313252892542572605595370530941679399307478024486792593318893152748443465061852187802602020258098803730893717727327662651118731644384095751530696783632624317892849467153015862025504485451397284147071856298861333159380,
+          -117322066405109246996096301087230272410952188882532815385691256580955174269554263433020610096202306023659615883
+        ],
+        "exact_value_v2": 274,
+        "raw_v2": 276,
+        "content_bits": 3,
+        "odd_content_bits": 1,
+        "primitive_gain_floor": -244,
+        "guaranteed_gain_floor": -283,
+        "root_sign": -1
+      },
+      {
+        "z": [
+          -5543806342694984426746372644045058511181860688132897918626583136857374156653909904208245989114013548845601641721031815628533023645330119983828379810461398078358136525113073499903824874836738707949844884911497218343295872381565160041528907371405432227434092118635741718694676421202074175874247811633381452515130546649500402267,
+          -38880810143326679651998476593828960728433187332124720254248245506385628789877113366189162639639272120704967602
+        ],
+        "exact_value_v2": 276,
+        "raw_v2": 276,
+        "content_bits": 3,
+        "odd_content_bits": 3,
+        "primitive_gain_floor": -244,
+        "guaranteed_gain_floor": -286,
+        "root_sign": -1
+      }
+    ],
+    "intrinsic_precision": 276,
+    "known_precision": 276,
+    "common_two": 0,
+    "intrinsic_cert1": {
+      "gauss": 64,
+      "kmax": 2
+    },
+    "intrinsic_cert2": {
+      "gauss": 64,
+      "kmax": 3
+    },
+    "intrinsic_independent": [
+      {
+        "pair_hex": [
+          "-0x7194d7b60d57ee0e120e1dfe530c269aacdb9f",
+          "-0x823c6543261e3aa4aee80174f30e880a0fdb9f"
+        ],
+        "lift_content_bits": 731,
+        "lift_content_odd": true,
+        "exact_value_v2": 277,
+        "intrinsic_gain_floor": 119,
+        "actual_gain_floor": 120,
+        "is_actual_root": false,
+        "root_sign": -1
+      },
+      {
+        "pair_hex": [
+          "-0x14cfaaac5fe9b7da058687c7a31fc4ae007e1db",
+          "-0x17dcdd820c4188d4664cd80966fe92fd5b6e1db"
+        ],
+        "lift_content_bits": 731,
+        "lift_content_odd": true,
+        "exact_value_v2": 276,
+        "intrinsic_gain_floor": 119,
+        "actual_gain_floor": 119,
+        "is_actual_root": false,
+        "root_sign": -1
+      }
+    ]
+  },
+  {
+    "kind": "seed63728127",
+    "N": 152,
+    "n": 76,
+    "guaranteed": 188,
+    "lambda1_bits": 358,
+    "lambda2_bits": 358,
+    "lambda2_gain_floor": -170,
+    "cert1": {
+      "gauss": 102,
+      "kmax": 6
+    },
+    "cert2": {
+      "gauss": 102,
+      "kmax": 6
+    },
+    "selected": [
+      {
+        "z": [
+          -379065899964533926620151788607233992250107539549438631335099725627059920146514801765070274150434025537889672733649586697099768046083887994668612842855405078189804406419220695607679224543081840104422444217239989,
+          3585656248029489517882833135320485291645123065776867904886892330885039287
+        ],
+        "exact_value_v2": 227,
+        "raw_v2": 227,
+        "content_bits": 5,
+        "odd_content_bits": 5,
+        "primitive_gain_floor": -127,
+        "guaranteed_gain_floor": -170,
+        "root_sign": -1
+      },
+      {
+        "z": [
+          -12435112242266186055946938172296954174566617623097082439724223378556368636701173946217606015139662438206706432562026761532795198177331643994944571973715503633745961762486543704036860483728839682274533885627708,
+          117626085360359453462458005784997507312305963335107616718870339716403255
+        ],
+        "exact_value_v2": 226,
+        "raw_v2": 227,
+        "content_bits": 5,
+        "odd_content_bits": 4,
+        "primitive_gain_floor": -127,
+        "guaranteed_gain_floor": -170,
+        "root_sign": -1
+      }
+    ],
+    "intrinsic_precision": 227,
+    "known_precision": 227,
+    "common_two": 0,
+    "intrinsic_cert1": {
+      "gauss": 1,
+      "kmax": 0
+    },
+    "intrinsic_cert2": {
+      "gauss": 1,
+      "kmax": 6
+    },
+    "intrinsic_independent": [
+      {
+        "pair_hex": [
+          "-0x1",
+          "0x3cc69ff"
+        ],
+        "lift_content_bits": 472,
+        "lift_content_odd": true,
+        "exact_value_v2": null,
+        "intrinsic_gain_floor": 187,
+        "actual_gain_floor": null,
+        "is_actual_root": true,
+        "root_sign": 1
+      },
+      {
+        "pair_hex": [
+          "-0x21b2948eb1b8c4d4b7316d0ca0b3c1148f8f0cb2909ba287cb1",
+          "-0x2264b56cd89121503418080118b02a7f1e500de503b867b32b1"
+        ],
+        "lift_content_bits": 472,
+        "lift_content_odd": true,
+        "exact_value_v2": 227,
+        "intrinsic_gain_floor": 22,
+        "actual_gain_floor": 22,
+        "is_actual_root": false,
+        "root_sign": -1
+      }
+    ]
+  }
+]

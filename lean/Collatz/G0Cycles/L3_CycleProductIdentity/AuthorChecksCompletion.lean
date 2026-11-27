@@ -14,7 +14,7 @@ Their computations are in the kernel; no external certificate is consumed.
 namespace Collatz
 
 -- Clause (iii) on the base prefix, its even-start rotation, and a repetition.
-example : 0 < 2 - Real.logb 2 3 ∧
+private theorem pin_1 : 0 < 2 - Real.logb 2 3 ∧
     2 - Real.logb 2 3 < 1 / (3 * Real.log 2) := by
   have h := shortcut_positive_cycle_approximation_of_traversal cycleProductExamplePrefix 2 1
     (by decide) (by decide) (by decide) (by decide)
@@ -22,7 +22,7 @@ example : 0 < 2 - Real.logb 2 3 ∧
   norm_num [hm] at h ⊢
   exact h
 
-example : 0 < 2 - Real.logb 2 3 ∧
+private theorem pin_2 : 0 < 2 - Real.logb 2 3 ∧
     2 - Real.logb 2 3 < 1 / (3 * Real.log 2) := by
   have h := shortcut_positive_cycle_approximation_of_traversal cyclePositiveExampleRotation 2 1
     (by decide) (by decide) (by decide) (by decide)
@@ -30,7 +30,7 @@ example : 0 < 2 - Real.logb 2 3 ∧
   norm_num [hm] at h ⊢
   exact h
 
-example : 0 < 2 - Real.logb 2 3 ∧
+private theorem pin_3 : 0 < 2 - Real.logb 2 3 ∧
     2 - Real.logb 2 3 < 1 / (3 * Real.log 2) := by
   have h := shortcut_positive_cycle_approximation_of_traversal cyclePositiveExampleRepeated 4 2
     (by decide) (by decide) (by decide) (by decide)
@@ -39,10 +39,10 @@ example : 0 < 2 - Real.logb 2 3 ∧
   exact h
 
 -- The simple window has an actual equality case on the base traversal.
-example : (1 : ℤ) ^ 2 = shortcutTraversalMin cycleProductExamplePrefix 2 := by decide
+private theorem pin_4 : (1 : ℤ) ^ 2 = shortcutTraversalMin cycleProductExamplePrefix 2 := by decide
 
 -- A non-vacuous application of the exact real window, including its weak inequality.
-example : ∃ j : ℕ, (2 : ℚ) / 1 = (Real.logb 2 3).convergent j := by
+private theorem pin_5 : ∃ j : ℕ, (2 : ℚ) / 1 = (Real.logb 2 3).convergent j := by
   apply shortcut_positive_cycle_convergent_of_traversal cycleProductExamplePrefix 2 1
     (by decide) (by decide) (by decide) (by decide)
   have hm : shortcutTraversalMin cycleProductExamplePrefix 2 = 1 := by decide
@@ -56,26 +56,26 @@ theorem cycleCompletion_base_convergent :
   simpa using shortcut_positive_cycle_convergent_of_square_le_min cycleProductExamplePrefix 2 1
     (by decide) (by decide) (by decide) (by decide) (by decide)
 
-example : ∃ j : ℕ, (2 : ℚ) / 1 = (Real.logb 2 3).convergent j :=
+private theorem pin_6 : ∃ j : ℕ, (2 : ℚ) / 1 = (Real.logb 2 3).convergent j :=
   shortcut_positive_cycle_convergent_of_square_le_min cyclePositiveExampleRotation 2 1
     (by decide) (by decide) (by decide) (by decide) (by decide)
 
 -- Repetition preserves n/k but can lower its reduced denominator below k.
-example : ((4 : ℚ) / 2).den = 1 ∧ ((4 : ℚ) / 2).den ≠ 2 := by norm_num
+private theorem pin_7 : ((4 : ℚ) / 2).den = 1 ∧ ((4 : ℚ) / 2).den ≠ 2 := by norm_num
 
-example : ((6 : ℚ) / 4).den = 2 ∧ ((6 : ℚ) / 4).den < 4 := by decide +kernel
+private theorem pin_8 : ((6 : ℚ) / 4).den = 2 ∧ ((6 : ℚ) / 4).den < 4 := by decide +kernel
 
 -- The generic reduction bridge is exercised with a genuinely unreduced ratio
 -- and nonzero error. This is a rational-approximation fixture, not a T-cycle.
-example : ∃ j : ℕ, (6 : ℚ) / 4 = ((301 : ℝ) / 200).convergent j := by
+private theorem pin_9 : ∃ j : ℕ, (6 : ℚ) / 4 = ((301 : ℝ) / 200).convergent j := by
   apply shortcut_ratio_eq_convergent_of_abs_lt ((301 : ℝ) / 200) 6 4 (by decide)
   norm_num
 
 -- The repeated positive traversal fails both window hypotheses. Its quotient
 -- nevertheless equals the base fixture's convergent; no false window is assumed.
-example : ¬ ((2 : ℤ) ^ 2 ≤ shortcutTraversalMin cyclePositiveExampleRepeated 4) := by decide
+private theorem pin_10 : ¬ ((2 : ℤ) ^ 2 ≤ shortcutTraversalMin cyclePositiveExampleRepeated 4) := by decide
 
-example : ¬ (2 * (2 : ℝ) ^ 2 ≤
+private theorem pin_11 : ¬ (2 * (2 : ℝ) ^ 2 ≤
     3 * (shortcutTraversalMin cyclePositiveExampleRepeated 4 : ℝ) * Real.log 2) := by
   have hm : shortcutTraversalMin cyclePositiveExampleRepeated 4 = 1 := by decide
   rw [hm]
@@ -84,13 +84,13 @@ example : ¬ (2 * (2 : ℝ) ^ 2 ≤
   norm_num at hlog
   linarith
 
-example : ∃ j : ℕ, (4 : ℚ) / 2 = (Real.logb 2 3).convergent j := by
+private theorem pin_12 : ∃ j : ℕ, (4 : ℚ) / 2 = (Real.logb 2 3).convergent j := by
   norm_num
   exact cycleCompletion_base_convergent
 
 -- Mathlib's real-valued continued-fraction convergents agree with the rational
 -- ones used in the primary theorem; the equality is transported, not assumed.
-example : ∃ j : ℕ, (GenContFract.of (Real.logb 2 3)).convs j = (2 : ℝ) := by
+private theorem pin_13 : ∃ j : ℕ, (GenContFract.of (Real.logb 2 3)).convs j = (2 : ℝ) := by
   obtain ⟨j, hj⟩ := cycleCompletion_base_convergent
   refine ⟨j, ?_⟩
   rw [Real.convs_eq_convergent, ← hj]
@@ -100,7 +100,7 @@ example : ∃ j : ℕ, (GenContFract.of (Real.logb 2 3)).convs j = (2 : ℝ) := 
 def cycleNegativeExampleRotation (j : ℕ) : ℤ :=
   if j = 0 then -7 else if j = 1 then -10 else if j = 2 then -5 else if j = 3 then -7 else 0
 
-example : IsNonzeroTCycleTraversal cycleNegativeExampleRotation 3 ∧
+private theorem pin_14 : IsNonzeroTCycleTraversal cycleNegativeExampleRotation 3 ∧
     (∀ j ≤ 3, cycleNegativeExampleRotation j ≤ -1) ∧
     shortcutTraversalOddPositions cycleNegativeExampleRotation 3 = {0, 2} ∧
     shortcutTraversalOddCount cycleNegativeExampleRotation 3 = 2 ∧
@@ -109,27 +109,27 @@ example : IsNonzeroTCycleTraversal cycleNegativeExampleRotation 3 ∧
     cycleNegativeExampleRotation 4 = 0 := by decide
 
 -- The lower factor endpoint is attained at the negative fixed point.
-example : (1 : ℚ) + 1 / (3 * (-1 : ℚ)) = 2 / 3 := by norm_num
+private theorem pin_15 : (1 : ℚ) + 1 / (3 * (-1 : ℚ)) = 2 / 3 := by norm_num
 
 -- All three genuine negative cycles and the repeated traversal apply to (v)
 -- without supplying a positive count as an extra input.
-example : (2 : ℕ) ^ 1 < 3 ^ 1 :=
+private theorem pin_16 : (2 : ℕ) ^ 1 < 3 ^ 1 :=
   (shortcut_negative_cycle_of_traversal (fun j => collatzTZ^[j] (-1)) 1 1
     (by decide) (by decide) (by decide)).2.2
 
-example : (2 : ℕ) ^ 3 < 3 ^ 2 :=
+private theorem pin_17 : (2 : ℕ) ^ 3 < 3 ^ 2 :=
   (shortcut_negative_cycle_of_traversal (fun j => collatzTZ^[j] (-5)) 3 2
     (by decide) (by decide) (by decide)).2.2
 
-example : (2 : ℕ) ^ 11 < 3 ^ 7 :=
+private theorem pin_18 : (2 : ℕ) ^ 11 < 3 ^ 7 :=
   (shortcut_negative_cycle_of_traversal (fun j => collatzTZ^[j] (-17)) 11 7
     (by decide) (by decide) (by decide)).2.2
 
-example : (2 : ℕ) ^ 6 < 3 ^ 4 :=
+private theorem pin_19 : (2 : ℕ) ^ 6 < 3 ^ 4 :=
   (shortcut_negative_cycle_of_traversal (fun j => collatzTZ^[j] (-5)) 6 4
     (by decide) (by decide) (by decide)).2.2
 
-example : 0 < (2 : ℕ) ∧
+private theorem pin_20 : 0 < (2 : ℕ) ∧
     (∀ j ∈ shortcutTraversalOddPositions cycleNegativeExampleRotation 3,
       (0 : ℝ) < 1 + 1 / (3 * (cycleNegativeExampleRotation j : ℝ)) ∧
         1 + 1 / (3 * (cycleNegativeExampleRotation j : ℝ)) < 1) ∧
@@ -137,17 +137,17 @@ example : 0 < (2 : ℕ) ∧
   shortcut_negative_cycle_of_traversal cycleNegativeExampleRotation 3 2
     (by decide) (by decide) (by decide)
 
-example : ¬ (∀ j ≤ 3, 0 < cycleNegativeExampleRotation j) ∧
+private theorem pin_21 : ¬ (∀ j ≤ 3, 0 < cycleNegativeExampleRotation j) ∧
     ¬ (∀ j ≤ 2, cycleProductExamplePrefix j ≤ -1) := by decide
 
 -- Closing positions and the unconstrained tail cannot alter the actual count.
-example : shortcutTraversalOddCount cycleNegativeExampleRotation 3 ≠ 0 ∧
+private theorem pin_22 : shortcutTraversalOddCount cycleNegativeExampleRotation 3 ≠ 0 ∧
     shortcutTraversalOddCount cycleNegativeExampleRotation 3 ≠ 3 := by decide
 
 -- The statement that positive consequences do not transfer is not a negation
 -- of convergence on every negative cycle: the negative fixed point's ratio 1
 -- is the zeroth convergent of log₂ 3.
-example : IsNonzeroTCycleTraversal (fun j => collatzTZ^[j] (-1)) 1 ∧
+private theorem pin_23 : IsNonzeroTCycleTraversal (fun j => collatzTZ^[j] (-1)) 1 ∧
     shortcutTraversalOddCount (fun j => collatzTZ^[j] (-1)) 1 = 1 ∧
     (1 : ℚ) / 1 = (Real.logb 2 3).convergent 0 := by
   refine ⟨by decide, by decide, ?_⟩
@@ -178,7 +178,7 @@ example : IsNonzeroTCycleTraversal (fun j => collatzTZ^[j] (-1)) 1 ∧
 -- This application transcribes the source hypotheses and every clause.
 -- In particular positivity and k > 0 are local to (ii)–(iv), while (v)
 -- derives its positive count from the actual negative traversal.
-example (X : ℕ → ℤ) (n k : ℕ) (hn : 0 < n)
+private theorem pin_24 (X : ℕ → ℤ) (n k : ℕ) (hn : 0 < n)
     (hnz : ∀ j ≤ n, X j ≠ 0)
     (hstep : ∀ j < n, X (j + 1) = collatzTZ (X j)) (hclose : X n = X 0)
     (hcount : ((Finset.range n).filter fun j => X j % 2 = 1).card = k) :

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:32:25Z
-updated: 2026-10-19T20:42:08Z
+updated: 2026-11-26T04:02:05Z
 ---
 
 # anatomy
@@ -381,6 +381,30 @@ A locally rebuilt, kernel-replayed external formal proof whose whole statement a
 graded fresh-context review found faithful counts as documented independent
 acceptance of that external result. It confers no tier on a repository claim
 unless the proof is landed in the accepted Lean closure under the tier law.
+
+An external Lean proof may also be accepted, as a named exception, on a
+published verification record in place of the local rebuild and kernel replay of
+the preceding paragraph. Its statement still has the graded fresh-context
+review. Its source card states the exception, each record it rests on and what
+that record covers, and that this repository made no rebuild or replay of its
+own. The exception covers exactly the theorems the card lists, not the source's
+other declarations, and it confers no tier. The Lean proof of the Riemann
+hypothesis and of the generalized Riemann hypothesis for Dirichlet $L$-functions
+released on 20 November 2026 is accepted this way
+([its card](../library/alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index.md)).
+
+A declaration of the Lean proof of the Riemann hypothesis and of the generalized
+Riemann hypothesis for Dirichlet $L$-functions other than the five theorems is a
+conditional premise wherever a page uses it: its statement is read and its proof
+is not, until a check of its own accepts it. Such a check accepts one
+declaration at a time, and only when the declaration proves useful for an Erdős
+problem or for the Collatz conjecture: its statement is read clause by clause
+against the Lean at the pinned commit, the axioms its proof depends on are
+listed and checked against those that this section admits, and the record of
+both, with its date, is filed under the Lean proof's card's `evidence/verify/`.
+The acceptance covers that declaration's statement alone, as the record states
+it, and confers no tier; a result that uses an inner declaration not so accepted
+holds only on the condition that the declaration does.
 
 Independent review is commissioned only when pivotal mathematical uncertainty
 plainly threatens substantial wasted downstream effort on a credible route to a

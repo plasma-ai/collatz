@@ -1,0 +1,5403 @@
+{
+  "output_words": [
+    "0011111",
+    "0101111",
+    "0110111",
+    "0111011",
+    "0111101",
+    "0111110",
+    "1001111",
+    "1010111",
+    "1011011",
+    "1011101",
+    "1011110",
+    "1100111",
+    "1101011",
+    "1101101",
+    "1101110",
+    "1110011",
+    "1110101",
+    "1110110",
+    "1111001",
+    "1111010",
+    "1111100"
+  ],
+  "models": [
+    {
+      "M": 1,
+      "states": [
+        {
+          "r": 0,
+          "e": 0,
+          "x_residue": 91,
+          "x_modulus": 128,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 347,
+            "modulus": 384
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 0,
+          "e": 1,
+          "x_residue": 39,
+          "x_modulus": 128,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 295,
+            "modulus": 384
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        }
+      ]
+    },
+    {
+      "M": 3,
+      "states": [
+        {
+          "r": 0,
+          "e": 0,
+          "x_residue": 219,
+          "x_modulus": 384,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 0,
+          "e": 1,
+          "x_residue": 39,
+          "x_modulus": 384,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 1,
+          "e": 0,
+          "x_residue": 91,
+          "x_modulus": 384,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 1,
+          "e": 1,
+          "x_residue": 295,
+          "x_modulus": 384,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 2,
+          "e": 0,
+          "x_residue": 347,
+          "x_modulus": 384,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 2,
+          "e": 1,
+          "x_residue": 167,
+          "x_modulus": 384,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        }
+      ]
+    },
+    {
+      "M": 5,
+      "states": [
+        {
+          "r": 0,
+          "e": 0,
+          "x_residue": 475,
+          "x_modulus": 640,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 1115,
+            "modulus": 1920
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 0,
+          "e": 1,
+          "x_residue": 295,
+          "x_modulus": 640,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 295,
+            "modulus": 1920
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 1,
+          "e": 0,
+          "x_residue": 91,
+          "x_modulus": 640,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 731,
+            "modulus": 1920
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 1,
+          "e": 1,
+          "x_residue": 551,
+          "x_modulus": 640,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 1831,
+            "modulus": 1920
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 2,
+          "e": 0,
+          "x_residue": 347,
+          "x_modulus": 640,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 347,
+            "modulus": 1920
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 2,
+          "e": 1,
+          "x_residue": 167,
+          "x_modulus": 640,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 1447,
+            "modulus": 1920
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 3,
+          "e": 0,
+          "x_residue": 603,
+          "x_modulus": 640,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 1883,
+            "modulus": 1920
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 3,
+          "e": 1,
+          "x_residue": 423,
+          "x_modulus": 640,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 1063,
+            "modulus": 1920
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 4,
+          "e": 0,
+          "x_residue": 219,
+          "x_modulus": 640,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 1499,
+            "modulus": 1920
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 4,
+          "e": 1,
+          "x_residue": 39,
+          "x_modulus": 640,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 679,
+            "modulus": 1920
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        }
+      ]
+    },
+    {
+      "M": 9,
+      "states": [
+        {
+          "r": 0,
+          "e": 0,
+          "x_residue": 603,
+          "x_modulus": 1152,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 0,
+          "e": 1,
+          "x_residue": 423,
+          "x_modulus": 1152,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 1,
+          "e": 0,
+          "x_residue": 91,
+          "x_modulus": 1152,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 1,
+          "e": 1,
+          "x_residue": 1063,
+          "x_modulus": 1152,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 2,
+          "e": 0,
+          "x_residue": 731,
+          "x_modulus": 1152,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 2,
+          "e": 1,
+          "x_residue": 551,
+          "x_modulus": 1152,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 3,
+          "e": 0,
+          "x_residue": 219,
+          "x_modulus": 1152,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 3,
+          "e": 1,
+          "x_residue": 39,
+          "x_modulus": 1152,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 4,
+          "e": 0,
+          "x_residue": 859,
+          "x_modulus": 1152,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 4,
+          "e": 1,
+          "x_residue": 679,
+          "x_modulus": 1152,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 5,
+          "e": 0,
+          "x_residue": 347,
+          "x_modulus": 1152,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 5,
+          "e": 1,
+          "x_residue": 167,
+          "x_modulus": 1152,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 6,
+          "e": 0,
+          "x_residue": 987,
+          "x_modulus": 1152,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 6,
+          "e": 1,
+          "x_residue": 807,
+          "x_modulus": 1152,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 7,
+          "e": 0,
+          "x_residue": 475,
+          "x_modulus": 1152,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 7,
+          "e": 1,
+          "x_residue": 295,
+          "x_modulus": 1152,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 8,
+          "e": 0,
+          "x_residue": 1115,
+          "x_modulus": 1152,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 8,
+          "e": 1,
+          "x_residue": 935,
+          "x_modulus": 1152,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        }
+      ]
+    },
+    {
+      "M": 23,
+      "states": [
+        {
+          "r": 0,
+          "e": 0,
+          "x_residue": 2139,
+          "x_modulus": 2944,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 8027,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 0,
+          "e": 1,
+          "x_residue": 2599,
+          "x_modulus": 2944,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 2599,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 1,
+          "e": 0,
+          "x_residue": 1243,
+          "x_modulus": 2944,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 4187,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 1,
+          "e": 1,
+          "x_residue": 1703,
+          "x_modulus": 2944,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 7591,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 2,
+          "e": 0,
+          "x_residue": 347,
+          "x_modulus": 2944,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 347,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 2,
+          "e": 1,
+          "x_residue": 807,
+          "x_modulus": 2944,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 3751,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 3,
+          "e": 0,
+          "x_residue": 2395,
+          "x_modulus": 2944,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 5339,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 3,
+          "e": 1,
+          "x_residue": 2855,
+          "x_modulus": 2944,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 8743,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 4,
+          "e": 0,
+          "x_residue": 1499,
+          "x_modulus": 2944,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 1499,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 4,
+          "e": 1,
+          "x_residue": 1959,
+          "x_modulus": 2944,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 4903,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 5,
+          "e": 0,
+          "x_residue": 603,
+          "x_modulus": 2944,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 6491,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 5,
+          "e": 1,
+          "x_residue": 1063,
+          "x_modulus": 2944,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 1063,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 6,
+          "e": 0,
+          "x_residue": 2651,
+          "x_modulus": 2944,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 2651,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 6,
+          "e": 1,
+          "x_residue": 167,
+          "x_modulus": 2944,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 6055,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 7,
+          "e": 0,
+          "x_residue": 1755,
+          "x_modulus": 2944,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 7643,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 7,
+          "e": 1,
+          "x_residue": 2215,
+          "x_modulus": 2944,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 2215,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 8,
+          "e": 0,
+          "x_residue": 859,
+          "x_modulus": 2944,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 3803,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 8,
+          "e": 1,
+          "x_residue": 1319,
+          "x_modulus": 2944,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 7207,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 9,
+          "e": 0,
+          "x_residue": 2907,
+          "x_modulus": 2944,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 8795,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 9,
+          "e": 1,
+          "x_residue": 423,
+          "x_modulus": 2944,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 3367,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 10,
+          "e": 0,
+          "x_residue": 2011,
+          "x_modulus": 2944,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 4955,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 10,
+          "e": 1,
+          "x_residue": 2471,
+          "x_modulus": 2944,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 8359,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 11,
+          "e": 0,
+          "x_residue": 1115,
+          "x_modulus": 2944,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 1115,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 11,
+          "e": 1,
+          "x_residue": 1575,
+          "x_modulus": 2944,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 4519,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 12,
+          "e": 0,
+          "x_residue": 219,
+          "x_modulus": 2944,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 6107,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 12,
+          "e": 1,
+          "x_residue": 679,
+          "x_modulus": 2944,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 679,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 13,
+          "e": 0,
+          "x_residue": 2267,
+          "x_modulus": 2944,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 2267,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 13,
+          "e": 1,
+          "x_residue": 2727,
+          "x_modulus": 2944,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 5671,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 14,
+          "e": 0,
+          "x_residue": 1371,
+          "x_modulus": 2944,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 7259,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 14,
+          "e": 1,
+          "x_residue": 1831,
+          "x_modulus": 2944,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 1831,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 15,
+          "e": 0,
+          "x_residue": 475,
+          "x_modulus": 2944,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 3419,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 15,
+          "e": 1,
+          "x_residue": 935,
+          "x_modulus": 2944,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 6823,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 16,
+          "e": 0,
+          "x_residue": 2523,
+          "x_modulus": 2944,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 8411,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 16,
+          "e": 1,
+          "x_residue": 39,
+          "x_modulus": 2944,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 2983,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 17,
+          "e": 0,
+          "x_residue": 1627,
+          "x_modulus": 2944,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 4571,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 17,
+          "e": 1,
+          "x_residue": 2087,
+          "x_modulus": 2944,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 7975,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 18,
+          "e": 0,
+          "x_residue": 731,
+          "x_modulus": 2944,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 731,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 18,
+          "e": 1,
+          "x_residue": 1191,
+          "x_modulus": 2944,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 4135,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 19,
+          "e": 0,
+          "x_residue": 2779,
+          "x_modulus": 2944,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 5723,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 19,
+          "e": 1,
+          "x_residue": 295,
+          "x_modulus": 2944,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 295,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 20,
+          "e": 0,
+          "x_residue": 1883,
+          "x_modulus": 2944,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 1883,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 20,
+          "e": 1,
+          "x_residue": 2343,
+          "x_modulus": 2944,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 5287,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 21,
+          "e": 0,
+          "x_residue": 987,
+          "x_modulus": 2944,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 6875,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 21,
+          "e": 1,
+          "x_residue": 1447,
+          "x_modulus": 2944,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 1447,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 22,
+          "e": 0,
+          "x_residue": 91,
+          "x_modulus": 2944,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 3035,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 22,
+          "e": 1,
+          "x_residue": 551,
+          "x_modulus": 2944,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 6439,
+            "modulus": 8832
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        }
+      ]
+    },
+    {
+      "M": 27,
+      "states": [
+        {
+          "r": 0,
+          "e": 0,
+          "x_residue": 1755,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 0,
+          "e": 1,
+          "x_residue": 2727,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 1,
+          "e": 0,
+          "x_residue": 1243,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 1,
+          "e": 1,
+          "x_residue": 2215,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 2,
+          "e": 0,
+          "x_residue": 731,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 2,
+          "e": 1,
+          "x_residue": 1703,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 3,
+          "e": 0,
+          "x_residue": 219,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 3,
+          "e": 1,
+          "x_residue": 1191,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 4,
+          "e": 0,
+          "x_residue": 3163,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 4,
+          "e": 1,
+          "x_residue": 679,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 5,
+          "e": 0,
+          "x_residue": 2651,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 5,
+          "e": 1,
+          "x_residue": 167,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 6,
+          "e": 0,
+          "x_residue": 2139,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 6,
+          "e": 1,
+          "x_residue": 3111,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 7,
+          "e": 0,
+          "x_residue": 1627,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 7,
+          "e": 1,
+          "x_residue": 2599,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 8,
+          "e": 0,
+          "x_residue": 1115,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 8,
+          "e": 1,
+          "x_residue": 2087,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 9,
+          "e": 0,
+          "x_residue": 603,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 9,
+          "e": 1,
+          "x_residue": 1575,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 10,
+          "e": 0,
+          "x_residue": 91,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 10,
+          "e": 1,
+          "x_residue": 1063,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 11,
+          "e": 0,
+          "x_residue": 3035,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 11,
+          "e": 1,
+          "x_residue": 551,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 12,
+          "e": 0,
+          "x_residue": 2523,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 12,
+          "e": 1,
+          "x_residue": 39,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 13,
+          "e": 0,
+          "x_residue": 2011,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 13,
+          "e": 1,
+          "x_residue": 2983,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 14,
+          "e": 0,
+          "x_residue": 1499,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 14,
+          "e": 1,
+          "x_residue": 2471,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 15,
+          "e": 0,
+          "x_residue": 987,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 15,
+          "e": 1,
+          "x_residue": 1959,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 16,
+          "e": 0,
+          "x_residue": 475,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 16,
+          "e": 1,
+          "x_residue": 1447,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 17,
+          "e": 0,
+          "x_residue": 3419,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 17,
+          "e": 1,
+          "x_residue": 935,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 18,
+          "e": 0,
+          "x_residue": 2907,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 18,
+          "e": 1,
+          "x_residue": 423,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 19,
+          "e": 0,
+          "x_residue": 2395,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 19,
+          "e": 1,
+          "x_residue": 3367,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 20,
+          "e": 0,
+          "x_residue": 1883,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 20,
+          "e": 1,
+          "x_residue": 2855,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 21,
+          "e": 0,
+          "x_residue": 1371,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 21,
+          "e": 1,
+          "x_residue": 2343,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 22,
+          "e": 0,
+          "x_residue": 859,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 22,
+          "e": 1,
+          "x_residue": 1831,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 23,
+          "e": 0,
+          "x_residue": 347,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 23,
+          "e": 1,
+          "x_residue": 1319,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 24,
+          "e": 0,
+          "x_residue": 3291,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 24,
+          "e": 1,
+          "x_residue": 807,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 25,
+          "e": 0,
+          "x_residue": 2779,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 25,
+          "e": 1,
+          "x_residue": 295,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 26,
+          "e": 0,
+          "x_residue": 2267,
+          "x_modulus": 3456,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "all"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 26,
+          "e": 1,
+          "x_residue": 3239,
+          "x_modulus": 3456,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "none"
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        }
+      ]
+    },
+    {
+      "M": 115,
+      "states": [
+        {
+          "r": 0,
+          "e": 0,
+          "x_residue": 13915,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 43355,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 0,
+          "e": 1,
+          "x_residue": 14375,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 29095,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 1,
+          "e": 0,
+          "x_residue": 7131,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 21851,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 1,
+          "e": 1,
+          "x_residue": 7591,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 7591,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 2,
+          "e": 0,
+          "x_residue": 347,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 347,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 2,
+          "e": 1,
+          "x_residue": 807,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 30247,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 3,
+          "e": 0,
+          "x_residue": 8283,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 23003,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 3,
+          "e": 1,
+          "x_residue": 8743,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 8743,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 4,
+          "e": 0,
+          "x_residue": 1499,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 1499,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 4,
+          "e": 1,
+          "x_residue": 1959,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 31399,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 5,
+          "e": 0,
+          "x_residue": 9435,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 24155,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 5,
+          "e": 1,
+          "x_residue": 9895,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 9895,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 6,
+          "e": 0,
+          "x_residue": 2651,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 2651,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 6,
+          "e": 1,
+          "x_residue": 3111,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 32551,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 7,
+          "e": 0,
+          "x_residue": 10587,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 25307,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 7,
+          "e": 1,
+          "x_residue": 11047,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 11047,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 8,
+          "e": 0,
+          "x_residue": 3803,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 3803,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 8,
+          "e": 1,
+          "x_residue": 4263,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 33703,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 9,
+          "e": 0,
+          "x_residue": 11739,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 26459,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 9,
+          "e": 1,
+          "x_residue": 12199,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 12199,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 10,
+          "e": 0,
+          "x_residue": 4955,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 4955,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 10,
+          "e": 1,
+          "x_residue": 5415,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 34855,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 11,
+          "e": 0,
+          "x_residue": 12891,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 27611,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 11,
+          "e": 1,
+          "x_residue": 13351,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 13351,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 12,
+          "e": 0,
+          "x_residue": 6107,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 6107,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 12,
+          "e": 1,
+          "x_residue": 6567,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 36007,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 13,
+          "e": 0,
+          "x_residue": 14043,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 28763,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 13,
+          "e": 1,
+          "x_residue": 14503,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 14503,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 14,
+          "e": 0,
+          "x_residue": 7259,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 7259,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 14,
+          "e": 1,
+          "x_residue": 7719,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 37159,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 15,
+          "e": 0,
+          "x_residue": 475,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 29915,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 15,
+          "e": 1,
+          "x_residue": 935,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 15655,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 16,
+          "e": 0,
+          "x_residue": 8411,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 8411,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 16,
+          "e": 1,
+          "x_residue": 8871,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 38311,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 17,
+          "e": 0,
+          "x_residue": 1627,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 31067,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 17,
+          "e": 1,
+          "x_residue": 2087,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 16807,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 18,
+          "e": 0,
+          "x_residue": 9563,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 9563,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 18,
+          "e": 1,
+          "x_residue": 10023,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 39463,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 19,
+          "e": 0,
+          "x_residue": 2779,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 32219,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 19,
+          "e": 1,
+          "x_residue": 3239,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 17959,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 20,
+          "e": 0,
+          "x_residue": 10715,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 10715,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 20,
+          "e": 1,
+          "x_residue": 11175,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 40615,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 21,
+          "e": 0,
+          "x_residue": 3931,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 33371,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 21,
+          "e": 1,
+          "x_residue": 4391,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 19111,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 22,
+          "e": 0,
+          "x_residue": 11867,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 11867,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 22,
+          "e": 1,
+          "x_residue": 12327,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 41767,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 23,
+          "e": 0,
+          "x_residue": 5083,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 34523,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 23,
+          "e": 1,
+          "x_residue": 5543,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 20263,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 24,
+          "e": 0,
+          "x_residue": 13019,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 13019,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 24,
+          "e": 1,
+          "x_residue": 13479,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 42919,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 25,
+          "e": 0,
+          "x_residue": 6235,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 35675,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 25,
+          "e": 1,
+          "x_residue": 6695,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 21415,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 26,
+          "e": 0,
+          "x_residue": 14171,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 14171,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 26,
+          "e": 1,
+          "x_residue": 14631,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 44071,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 27,
+          "e": 0,
+          "x_residue": 7387,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 36827,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 27,
+          "e": 1,
+          "x_residue": 7847,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 22567,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 28,
+          "e": 0,
+          "x_residue": 603,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 15323,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 28,
+          "e": 1,
+          "x_residue": 1063,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 1063,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 29,
+          "e": 0,
+          "x_residue": 8539,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 37979,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 29,
+          "e": 1,
+          "x_residue": 8999,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 23719,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 30,
+          "e": 0,
+          "x_residue": 1755,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 16475,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 30,
+          "e": 1,
+          "x_residue": 2215,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 2215,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 31,
+          "e": 0,
+          "x_residue": 9691,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 39131,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 31,
+          "e": 1,
+          "x_residue": 10151,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 24871,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 32,
+          "e": 0,
+          "x_residue": 2907,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 17627,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 32,
+          "e": 1,
+          "x_residue": 3367,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 3367,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 33,
+          "e": 0,
+          "x_residue": 10843,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 40283,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 33,
+          "e": 1,
+          "x_residue": 11303,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 26023,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 34,
+          "e": 0,
+          "x_residue": 4059,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 18779,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 34,
+          "e": 1,
+          "x_residue": 4519,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 4519,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 35,
+          "e": 0,
+          "x_residue": 11995,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 41435,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 35,
+          "e": 1,
+          "x_residue": 12455,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 27175,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 36,
+          "e": 0,
+          "x_residue": 5211,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 19931,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 36,
+          "e": 1,
+          "x_residue": 5671,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 5671,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 37,
+          "e": 0,
+          "x_residue": 13147,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 42587,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 37,
+          "e": 1,
+          "x_residue": 13607,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 28327,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 38,
+          "e": 0,
+          "x_residue": 6363,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 21083,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 38,
+          "e": 1,
+          "x_residue": 6823,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 6823,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 39,
+          "e": 0,
+          "x_residue": 14299,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 43739,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 39,
+          "e": 1,
+          "x_residue": 39,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 29479,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 40,
+          "e": 0,
+          "x_residue": 7515,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 22235,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 40,
+          "e": 1,
+          "x_residue": 7975,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 7975,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 41,
+          "e": 0,
+          "x_residue": 731,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 731,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 41,
+          "e": 1,
+          "x_residue": 1191,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 30631,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 42,
+          "e": 0,
+          "x_residue": 8667,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 23387,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 42,
+          "e": 1,
+          "x_residue": 9127,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 9127,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 43,
+          "e": 0,
+          "x_residue": 1883,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 1883,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 43,
+          "e": 1,
+          "x_residue": 2343,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 31783,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 44,
+          "e": 0,
+          "x_residue": 9819,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 24539,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 44,
+          "e": 1,
+          "x_residue": 10279,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 10279,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 45,
+          "e": 0,
+          "x_residue": 3035,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 3035,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 45,
+          "e": 1,
+          "x_residue": 3495,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 32935,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 46,
+          "e": 0,
+          "x_residue": 10971,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 25691,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 46,
+          "e": 1,
+          "x_residue": 11431,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 11431,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 47,
+          "e": 0,
+          "x_residue": 4187,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 4187,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 47,
+          "e": 1,
+          "x_residue": 4647,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 34087,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 48,
+          "e": 0,
+          "x_residue": 12123,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 26843,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 48,
+          "e": 1,
+          "x_residue": 12583,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 12583,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 49,
+          "e": 0,
+          "x_residue": 5339,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 5339,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 49,
+          "e": 1,
+          "x_residue": 5799,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 35239,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 50,
+          "e": 0,
+          "x_residue": 13275,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 27995,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 50,
+          "e": 1,
+          "x_residue": 13735,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 13735,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 51,
+          "e": 0,
+          "x_residue": 6491,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 6491,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 51,
+          "e": 1,
+          "x_residue": 6951,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 36391,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 52,
+          "e": 0,
+          "x_residue": 14427,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 29147,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 52,
+          "e": 1,
+          "x_residue": 167,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 14887,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 53,
+          "e": 0,
+          "x_residue": 7643,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 7643,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 53,
+          "e": 1,
+          "x_residue": 8103,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 37543,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 54,
+          "e": 0,
+          "x_residue": 859,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 30299,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 54,
+          "e": 1,
+          "x_residue": 1319,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 16039,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 55,
+          "e": 0,
+          "x_residue": 8795,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 8795,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 55,
+          "e": 1,
+          "x_residue": 9255,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 38695,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 56,
+          "e": 0,
+          "x_residue": 2011,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 31451,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 56,
+          "e": 1,
+          "x_residue": 2471,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 17191,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 57,
+          "e": 0,
+          "x_residue": 9947,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 9947,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 57,
+          "e": 1,
+          "x_residue": 10407,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 39847,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 58,
+          "e": 0,
+          "x_residue": 3163,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 32603,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 58,
+          "e": 1,
+          "x_residue": 3623,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 18343,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 59,
+          "e": 0,
+          "x_residue": 11099,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 11099,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 59,
+          "e": 1,
+          "x_residue": 11559,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 40999,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 60,
+          "e": 0,
+          "x_residue": 4315,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 33755,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 60,
+          "e": 1,
+          "x_residue": 4775,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 19495,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 61,
+          "e": 0,
+          "x_residue": 12251,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 12251,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 61,
+          "e": 1,
+          "x_residue": 12711,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 42151,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 62,
+          "e": 0,
+          "x_residue": 5467,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 34907,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 62,
+          "e": 1,
+          "x_residue": 5927,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 20647,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 63,
+          "e": 0,
+          "x_residue": 13403,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 13403,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 63,
+          "e": 1,
+          "x_residue": 13863,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 43303,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 64,
+          "e": 0,
+          "x_residue": 6619,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 36059,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 64,
+          "e": 1,
+          "x_residue": 7079,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 21799,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 65,
+          "e": 0,
+          "x_residue": 14555,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 14555,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 65,
+          "e": 1,
+          "x_residue": 295,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 295,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 66,
+          "e": 0,
+          "x_residue": 7771,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 37211,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 66,
+          "e": 1,
+          "x_residue": 8231,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 22951,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 67,
+          "e": 0,
+          "x_residue": 987,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 15707,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 67,
+          "e": 1,
+          "x_residue": 1447,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 1447,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 68,
+          "e": 0,
+          "x_residue": 8923,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 38363,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 68,
+          "e": 1,
+          "x_residue": 9383,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 24103,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 69,
+          "e": 0,
+          "x_residue": 2139,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 16859,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 69,
+          "e": 1,
+          "x_residue": 2599,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 2599,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 70,
+          "e": 0,
+          "x_residue": 10075,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 39515,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 70,
+          "e": 1,
+          "x_residue": 10535,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 25255,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 71,
+          "e": 0,
+          "x_residue": 3291,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 18011,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 71,
+          "e": 1,
+          "x_residue": 3751,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 3751,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 72,
+          "e": 0,
+          "x_residue": 11227,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 40667,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 72,
+          "e": 1,
+          "x_residue": 11687,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 26407,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 73,
+          "e": 0,
+          "x_residue": 4443,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 19163,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 73,
+          "e": 1,
+          "x_residue": 4903,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 4903,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 74,
+          "e": 0,
+          "x_residue": 12379,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 41819,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 74,
+          "e": 1,
+          "x_residue": 12839,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 27559,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 75,
+          "e": 0,
+          "x_residue": 5595,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 20315,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 75,
+          "e": 1,
+          "x_residue": 6055,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 6055,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 76,
+          "e": 0,
+          "x_residue": 13531,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 42971,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 76,
+          "e": 1,
+          "x_residue": 13991,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 28711,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 77,
+          "e": 0,
+          "x_residue": 6747,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 21467,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 77,
+          "e": 1,
+          "x_residue": 7207,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 7207,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 78,
+          "e": 0,
+          "x_residue": 14683,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 44123,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 78,
+          "e": 1,
+          "x_residue": 423,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 29863,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 79,
+          "e": 0,
+          "x_residue": 7899,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 22619,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 79,
+          "e": 1,
+          "x_residue": 8359,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 8359,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 80,
+          "e": 0,
+          "x_residue": 1115,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 1115,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 80,
+          "e": 1,
+          "x_residue": 1575,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 31015,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 81,
+          "e": 0,
+          "x_residue": 9051,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 23771,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 81,
+          "e": 1,
+          "x_residue": 9511,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 9511,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 82,
+          "e": 0,
+          "x_residue": 2267,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 2267,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 82,
+          "e": 1,
+          "x_residue": 2727,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 32167,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 83,
+          "e": 0,
+          "x_residue": 10203,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 24923,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 83,
+          "e": 1,
+          "x_residue": 10663,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 10663,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 84,
+          "e": 0,
+          "x_residue": 3419,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 3419,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 84,
+          "e": 1,
+          "x_residue": 3879,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 33319,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 85,
+          "e": 0,
+          "x_residue": 11355,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 26075,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 85,
+          "e": 1,
+          "x_residue": 11815,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 11815,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 86,
+          "e": 0,
+          "x_residue": 4571,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 4571,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 86,
+          "e": 1,
+          "x_residue": 5031,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 34471,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 87,
+          "e": 0,
+          "x_residue": 12507,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 27227,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 87,
+          "e": 1,
+          "x_residue": 12967,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 12967,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 88,
+          "e": 0,
+          "x_residue": 5723,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 5723,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 88,
+          "e": 1,
+          "x_residue": 6183,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 35623,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 89,
+          "e": 0,
+          "x_residue": 13659,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 28379,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 89,
+          "e": 1,
+          "x_residue": 14119,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 14119,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 90,
+          "e": 0,
+          "x_residue": 6875,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 6875,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 90,
+          "e": 1,
+          "x_residue": 7335,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 36775,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 91,
+          "e": 0,
+          "x_residue": 91,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 29531,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 91,
+          "e": 1,
+          "x_residue": 551,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 15271,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 92,
+          "e": 0,
+          "x_residue": 8027,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 8027,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 92,
+          "e": 1,
+          "x_residue": 8487,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 37927,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 93,
+          "e": 0,
+          "x_residue": 1243,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 30683,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 93,
+          "e": 1,
+          "x_residue": 1703,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 16423,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 94,
+          "e": 0,
+          "x_residue": 9179,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 9179,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 94,
+          "e": 1,
+          "x_residue": 9639,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 39079,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 95,
+          "e": 0,
+          "x_residue": 2395,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 31835,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 95,
+          "e": 1,
+          "x_residue": 2855,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 17575,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 96,
+          "e": 0,
+          "x_residue": 10331,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 10331,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 96,
+          "e": 1,
+          "x_residue": 10791,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 40231,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 97,
+          "e": 0,
+          "x_residue": 3547,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 32987,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 97,
+          "e": 1,
+          "x_residue": 4007,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 18727,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 98,
+          "e": 0,
+          "x_residue": 11483,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 11483,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 98,
+          "e": 1,
+          "x_residue": 11943,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 41383,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 99,
+          "e": 0,
+          "x_residue": 4699,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 34139,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 99,
+          "e": 1,
+          "x_residue": 5159,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 19879,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 100,
+          "e": 0,
+          "x_residue": 12635,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 12635,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 100,
+          "e": 1,
+          "x_residue": 13095,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 42535,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 101,
+          "e": 0,
+          "x_residue": 5851,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 35291,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 101,
+          "e": 1,
+          "x_residue": 6311,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 21031,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 102,
+          "e": 0,
+          "x_residue": 13787,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 13787,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 102,
+          "e": 1,
+          "x_residue": 14247,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 43687,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 103,
+          "e": 0,
+          "x_residue": 7003,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 36443,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 103,
+          "e": 1,
+          "x_residue": 7463,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 22183,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 104,
+          "e": 0,
+          "x_residue": 219,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 14939,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 104,
+          "e": 1,
+          "x_residue": 679,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 679,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 105,
+          "e": 0,
+          "x_residue": 8155,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 37595,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 105,
+          "e": 1,
+          "x_residue": 8615,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 23335,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 106,
+          "e": 0,
+          "x_residue": 1371,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 16091,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 106,
+          "e": 1,
+          "x_residue": 1831,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 1831,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 107,
+          "e": 0,
+          "x_residue": 9307,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 38747,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 107,
+          "e": 1,
+          "x_residue": 9767,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 24487,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 108,
+          "e": 0,
+          "x_residue": 2523,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 17243,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 108,
+          "e": 1,
+          "x_residue": 2983,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 2983,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 109,
+          "e": 0,
+          "x_residue": 10459,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 39899,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 109,
+          "e": 1,
+          "x_residue": 10919,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 25639,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 110,
+          "e": 0,
+          "x_residue": 3675,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 18395,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 110,
+          "e": 1,
+          "x_residue": 4135,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 4135,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 111,
+          "e": 0,
+          "x_residue": 11611,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 41051,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 111,
+          "e": 1,
+          "x_residue": 12071,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 26791,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 112,
+          "e": 0,
+          "x_residue": 4827,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 19547,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 112,
+          "e": 1,
+          "x_residue": 5287,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 5287,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 113,
+          "e": 0,
+          "x_residue": 12763,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 42203,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 113,
+          "e": 1,
+          "x_residue": 13223,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 27943,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        },
+        {
+          "r": 114,
+          "e": 0,
+          "x_residue": 5979,
+          "x_modulus": 14720,
+          "B_offset": "-75/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 20699,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-91/48",
+          "positive_iff": "17*x > 91"
+        },
+        {
+          "r": 114,
+          "e": 1,
+          "x_residue": 6439,
+          "x_modulus": 14720,
+          "B_offset": "-55/32",
+          "extra_condition": {
+            "kind": "source",
+            "residue": 6439,
+            "modulus": 44160
+          },
+          "inverse_slope_at_block": "17/48",
+          "inverse_offset_at_block": "-71/48",
+          "positive_iff": "17*x > 71"
+        }
+      ]
+    }
+  ],
+  "original_slopes": [
+    "17/48",
+    "1377/2048",
+    "334611/262144",
+    "81310473/33554432"
+  ],
+  "common_future": "Impossible for a divergent input by the bounded-offset slope argument; finite inputs not excluded."
+}

@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T15:54:55Z
+updated: 2026-11-25T12:58:45Z
 ---
 
 # Maynard (2020): Primes in arithmetic progressions to large moduli III: Uniform residue classes
@@ -63,9 +63,36 @@ outside a sparse bad set, every primitive residue class modulo q <=
 x^{1/2+delta} with a divisor in [x^{2/5+delta}, x^{3/7}] contains the expected
 order of primes. The technique combines Type II estimates, a de-amplifying
 refinement requiring three conveniently sized factors, and triple divisor
-function bounds; the constants are ineffective because of possible Siegel zeros.
+function bounds. A remark on p. 4 says that the implied constants of Theorems
+1.1-1.3 are ineffective because of a possible Siegel zero. Read here, the one
+ineffective input of the three proofs is the Siegel-Walfisz condition
+(Definition 1, p. 8) that the Type II estimates ask of one factor, and, for
+Theorem 1.2, of both factors (Lemma 6.11, p. 17), and for the sequences the
+proofs use, the condition rests on the Siegel-Walfisz theorem
+for the primes and the Möbius function. No Dirichlet L-function has a real
+zero in (1/2, 1), by
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the Lean proof of the Riemann hypothesis for Dirichlet L-functions]],
+so that theorem holds with effectively computable constants, and the implied
+constants of Theorems 1.1-1.3 are effectively computable in principle. No
+explicit value is computed here. This is the corpus's reading of the proofs,
+set out on the theorem pages and not independently reviewed; it takes the
+lemmas the paper cites from other works, not read apart from the one the read
+status names, to contain no other ineffective step. The Riemann hypothesis
+for Dirichlet L-functions does not give these theorems by itself: for one
+modulus its error term, of order x^{1/2}(log x)^2, exceeds the main term once
+the modulus passes about x^{1/2}/(log x)^2, and the theorems reach moduli up
+to x^{1/2+delta}.
 
 Source: <https://arxiv.org/abs/2006.08250v1>.
+
+Read status: claims checked for Theorems 1.1-1.3 and Corollary 1.4 (arXiv v1,
+pp. 3-4), each recorded on its result page; the proofs of Theorems 1.1, 1.2
+and 1.3 (Sections 7, 8 and 9, pp. 18-25) were read for structure, and the
+lemmas and propositions behind them only for the inputs they use, as each
+result page lists; the lemmas the paper cites from other works were not read,
+except the proof of Part I's Lemma 10.2 (arXiv v2; cited here as
+[May1, Lemma 9.2]), read for its definition of the coefficients alpha_d and
+beta_d; and nothing here is independently reviewed.
 
 **Results.** Labels and pages are those of v1.
 [[maynard_2020_primes_arithmetic_progressions_large_moduli_iii/theorem_1_1|Theorem 1.1]] (p. 3, uniform equidistribution with a weak
@@ -102,7 +129,7 @@ every primitive class modulo every q <= x^{1/2+delta} with a divisor in
 [x^{2/5+delta}, x^{3/7}] outside a sparse exceptional set. That is a possible
 technique for finding primes in prescribed classes to large moduli, not a
 consumed result: the theorems need delta small, allow exceptional moduli and
-have ineffective constants, they say nothing about ord_p(2) or about the prime
+give no explicit constants, they say nothing about ord_p(2) or about the prime
 divisors of a rung 2^E - 3^k, and they advance none of the market's bridges
 THIN-ARTIN, CRT-ORDER and DL-POSITION. The row's kill for L568's every-rung
 target, by

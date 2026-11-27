@@ -6,7 +6,7 @@ desc: |
   has natural density, equal to the limit delta of the truncation densities,
   and hence logarithmic density.
 created: 2026-10-08T15:37:14Z
-updated: 2026-10-08T15:37:14Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -33,7 +33,7 @@ is the logarithmic mass up to $X$.
 **Theorem 3.1** (p. 3). If $\sum_{i\ge1}1/n_i<\infty$, then $A$ has
 natural density; in particular $A$ has logarithmic density.
 
-The proof (p. 4) identifies the value: $d(A)=\delta=\lim_k\delta_k$, with
+The paper's proof (p. 4) gives the value as $d(A)=\delta=\lim_k\delta_k$, with
 $\delta_k$ as in [[chojecki_2026_truncated_congruence_sieves_erdos_problem_25/lemma_2_1|Lemma 2.1]].
 
 ## Proof pointer

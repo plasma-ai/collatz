@@ -1,0 +1,119 @@
+{
+  "numerical_payments": [
+    {
+      "n": 5,
+      "m": 1,
+      "k": 4,
+      "alias": 1,
+      "t": 3,
+      "q": 3,
+      "value": "2",
+      "original_R": 4,
+      "donor": {
+        "odd": 1,
+        "twos": 0,
+        "ternary_divisor": 1,
+        "cofactor": 2,
+        "rank": 2
+      },
+      "source_word": "100",
+      "donor_word": "101",
+      "kind": "atom"
+    },
+    {
+      "n": 27,
+      "m": 1,
+      "k": 26,
+      "alias": 1,
+      "t": 69,
+      "q": 69,
+      "value": "2",
+      "original_R": 28,
+      "donor": {
+        "odd": 1,
+        "twos": 0,
+        "ternary_divisor": 1,
+        "cofactor": 2,
+        "rank": 2
+      },
+      "source_word": "110111110101101110111101001110110111111001111000101010001001110000100",
+      "donor_word": "101010101010101010101010101010101010101010101010101010101010101010101",
+      "kind": "atom"
+    },
+    {
+      "n": 27,
+      "m": 23,
+      "k": 4,
+      "alias": 1,
+      "t": 59,
+      "q": 0,
+      "value": "23",
+      "original_R": 28,
+      "donor": {
+        "odd": 23,
+        "twos": 0,
+        "ternary_divisor": 3,
+        "cofactor": 8,
+        "rank": 16
+      },
+      "source_word": "11011111010110111011110100111011011111100111100010101000100",
+      "donor_word": "",
+      "kind": "atom"
+    },
+    {
+      "n": 27,
+      "m": 92,
+      "k": 4,
+      "alias": 4,
+      "t": 57,
+      "q": 0,
+      "value": "92",
+      "original_R": 28,
+      "donor": {
+        "odd": 23,
+        "twos": 2,
+        "ternary_divisor": 3,
+        "cofactor": 8,
+        "rank": 16
+      },
+      "source_word": "110111110101101110111101001110110111111001111000101010001",
+      "donor_word": "",
+      "kind": "atom"
+    }
+  ],
+  "ineligible_neighbor": {
+    "source": 485,
+    "donor": 484,
+    "source_price": {
+      "odd": 485,
+      "twos": 0,
+      "ternary_divisor": 243,
+      "cofactor": 2,
+      "rank": 64
+    },
+    "donor_price": {
+      "odd": 121,
+      "twos": 2,
+      "ternary_divisor": 1,
+      "cofactor": 122,
+      "rank": 122
+    },
+    "t": 3,
+    "q": 3,
+    "value": "182",
+    "verdict": "reject: Q>=R"
+  },
+  "unequal_clock_power": {
+    "A": 6,
+    "t": 0,
+    "source_odds": 0,
+    "source_R": 320,
+    "source_word": "",
+    "m": 5,
+    "q": 27,
+    "donor_word": "010110111011110100111011011",
+    "value": 719,
+    "donor_rank": 32,
+    "eligible_against_endpoint_original": true
+  }
+}

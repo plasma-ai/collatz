@@ -3,15 +3,16 @@ name: cramer_1936_order_magnitude_difference_between_consecutive_prime
 title: "Cramér (1936): On the order of magnitude of the difference between consecutive prime numbers"
 desc: |
   A random model that treats the primes as one realization of a random
-  sequence and predicts gaps of order (log p)^2, beside proved bounds, many
-  conditional on the Riemann hypothesis, on how often large gaps occur.
+  sequence and predicts gaps of order (log p)^2, beside proved bounds on how
+  often large gaps occur, many proved on the Riemann hypothesis, which is a
+  theorem.
   Context for the stochastic-models shelf on what a probabilistic heuristic
   predicts for a deterministic sequence and what is proved.
 tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-04T09:41:06Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-10-16T00:44:25Z
 ---
 
 # Cramér (1936): On the order of magnitude of the difference between consecutive prime numbers
@@ -69,6 +70,21 @@ Source: <https://matwbn.icm.edu.pl/ksiazki/aa/aa2/aa212.pdf>.
   sum_{p_n <= x} (p_{n+1} - p_n)^2 = O(x (log x)^{3+epsilon}) for every
   epsilon > 0.
 
+**Standing of the conditional results.** Cramér's "R. h." is the Riemann
+hypothesis for the zeta function alone: Section II names the Riemann
+hypothesis "the R. h." and uses it in the form that every complex zero of
+zeta(s) has real part 1/2 (in the proof of Theorem I), and no other
+L-function enters. That hypothesis is a theorem, proved by
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the 2026 Lean proof of the Riemann hypothesis]].
+So Theorem I, p_{n+1} - p_n = O(sqrt(p_n) log p_n), Theorem II, the
+convergence for lambda > 4 in Theorem III(b) and the square-sum bound hold
+without the hypothesis, on the paper's proof. This transfer is the corpus's
+own reading and is not independently reviewed. Conjecture (4), the model's
+prediction, is untouched: the paper derives it from no hypothesis on zeros,
+and it remains open. The statements of Theorems I to III and of the closing
+square sum, with their hypotheses, were read clause by clause in Section II;
+the proofs were not checked here.
+
 ## Bears on
 
 **Bears on.** Context, not a consumed result. Section 1's model treats the
@@ -81,8 +97,8 @@ it is the classical random model for the primes and the pattern that
 model the trajectories and the shelf records that a model's predictions need
 a separate deterministic transfer. The paper shows the same gap: conjecture
 (4) is the model's prediction and is not proved, while Section 2 proves,
-unconditionally or under the Riemann hypothesis, only bounds on how often
-large gaps occur.
+unconditionally or under the Riemann hypothesis (a theorem), only bounds
+on how often large gaps occur.
 [[../wiki/research/models_computation/automatic_certificate_kills_l347/doors/register_avoidance/_index|L347's register-avoidance door]]
 weighs a Cramér-style expected count of divisibility events against its
 measured registers, and records that a naive expectation which ignored

@@ -1,13 +1,15 @@
 ---
 name: theory/g2_divergence/L786_local_row_storage_rigidity/_proof
 desc: |
-  Synchronizing carry graphs, exact reciprocal-power and long-odd
-  families, and finite-top equalization prove boundedness of local
-  row energies satisfying a uniform reciprocal almost-decrease law.
+  On inputs with a long low zero block the two-row energy is a
+  one-row bit-window energy; exact odd-run segments, residues of
+  repunits modulo powers of 3 and maximal cyclic means make its slope
+  weight a coboundary and its linear growth rate nonpositive, which
+  bounds every admissible local energy.
 tags: []
 sources: []
 created: 2026-10-21T00:45:00Z
-updated: 2026-10-21T00:46:17Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/g2_divergence/L786_local_row_storage_rigidity/_proof
@@ -15,7 +17,9 @@ updated: 2026-10-21T00:46:17Z
 [[theory/g2_divergence/L786_local_row_storage_rigidity/_index|L786]]
 is an author-recorded statement about all high finite positive integer
 segments. The proof never assumes that such a segment extends to a
-divergent orbit.
+divergent orbit. It applies the hypotheses only to explicit finite
+segments of two shapes: a run of halvings, and a run of halvings
+followed by a run of odd steps.
 
 ## The exact class
 
@@ -54,291 +58,264 @@ We prove the claim with the notation
 
 \[
  E(T^M x)-E(x)\leq B+C\sum_{\substack{0\leq j<M\\T^j x\ \mathrm{odd}}}
-       \frac1{T^j x}.                                      \tag{2}
+       \frac1{T^j x},                                      \tag{2}
 \]
 
-Every family below stays above any fixed `X` in the limit in which
-(2) is applied.
+for `M>=1` and positive `x` with `T^j x>=X` for `0<=j<=M`, and
+`E(x)>=-D` for `x>=X`.
 
-## The horizontal finite graph
+## Reduction to one row
 
-Fix the parity pair `(e,f)` of `x,y`. Scan the input bits from low to
-high. A bulk state is `(c,p,d,q)`: the incoming carry and previous
-bit for the first row, and the incoming carry and previous bit for
-the second row one column behind. With new input bit `v`, put
+Put `l=k=2r+2`: `l` is a window length and `k` a number of
+halvings. For a bit sequence `f` and `n>=0` let
+`omega_n(f)` be the window `(f_n,...,f_(n+l-1))` of length `l`; for an
+integer `z` it is the window of its bits.
+
+Let `z` be positive with `2^(2r+1) | z`, and let `x=2z`. Both `x` and
+`y=T(x)=z` are even, so all carries in both rows vanish,
+`b_j(x)=b_(j-1)(z)`, `b_j(y)=b_j(z)`, and `h(x)=h(z)+1>=2r+3`. The
+pattern `P_i(x)` is therefore determined by the bits `b_(j-1)(z)` and
+`b_j(z)` for `|j-i|<=r` and by the markers `j=0`, `j=h(z)+1`,
+`j=h(z)`. Split the columns of (1) into three ranges.
+
+* Bottom, `0<=i<=r`. Every observed bit has index at most `2r` and is
+  zero, and no top marker is met. The pattern depends on `i` alone,
+  so these columns contribute a constant `E_bot`.
+* Interior, `i=r+1+n` with `0<=n<=h(z)-l`. The observed bits of `z`
+  form exactly the window `omega_n(z)`, and no marker is met. The
+  column contributes `alpha(omega_n(z))+n*beta(omega_n(z))` for fixed
+  functions `alpha,beta` on windows (`beta` is `b` read on the
+  interior pattern, and `alpha` absorbs `(r+1)*beta`).
+* Top, `i=h(z)-r+d` with `0<=d<=2r+4`. Every observed bit has index at
+  least `h(z)-l` and is read from the top window
+  `tau(z)=omega_(h(z)-l)(z)`, since the bits from `h(z)` upward are
+  zero. The markers depend on `d` alone, and the column index is
+  `h(z)+(d-r)`. These columns contribute `theta(tau(z))+h(z)*eta(tau(z))`
+  for fixed functions `theta,eta`.
+
+Hence, writing
 
 \[
- (u,c')=
- \begin{cases}
- ((v+p+c)\bmod2,\lfloor(v+p+c)/2\rfloor),&e=1,\\
- (v,0),&e=0,
- \end{cases}
- \qquad
- d'=\begin{cases}\lfloor(u+q+d)/2\rfloor,&f=1,\\0,&f=0.
- \end{cases}                                                \tag{3}
+ F(z)=\sum_{n=0}^{h(z)-l}\bigl(\alpha(\omega_n(z))+n\,\beta(\omega_n(z))\bigr)
+      +\theta(\tau(z))+h(z)\,\eta(\tau(z))                    \tag{3}
 \]
 
-The next state is `(c',v,d',u)`. The bit `u` is the bit of `y` one
-column behind the input. Formula (3) therefore also computes the
-second row's carries. Extra finite neighborhoods are represented by
-remembering finitely many edges and delaying the observation.
-
-Before input bit 1, the state is `(e,e,f,0)`. The unique bit that
-makes `u=f` gives the following first bulk states. Each is reachable
-from `0000` by the indicated input word:
-
-| `(e,f)` | First bulk state | Word from `0000` |
-| --- | --- | --- |
-| `00` | `0000` | empty |
-| `01` | `0111` | `11` |
-| `10` | `1000` | `110` |
-| `11` | `1111` | `1111` |
-
-Six zero inputs take every state to `0000`: the first pair of carry
-and bit clears first, and the second pair clears after it. Thus the
-component reachable from `0000` is strongly connected and is exactly
-the component accessible from the actual bottom. Its four sizes are
-`2,4,6,12`. Every finite path in it can be placed between a legal
-bottom prefix and a fixed positive top suffix. The same conclusions
-hold for the graph remembering finite neighborhoods; a longer zero
-block clears that memory too.
-
-Away from a fixed number of boundary columns, (1) is a weighted path
-sum on this graph. A bounded number of bottom and top terms are
-retained separately. Under independent fair input bits, the graph has
-a unique stationary distribution with positive weight on every edge.
-Indeed, a synchronizing zero block couples any two initial states;
-the probability of not seeing such a block in `R` bits is at most
-`(1-2^-s)^floor(R/s)` for a fixed synchronization length `s`.
-This proves exponential convergence, without a statistical assumption
-about Collatz orbits.
-
-For an edge weight `a`, write `mu_p(a)` for this stationary mean in
-parity pair `p`. A free `N`-bit block contributes
-`mu_p(a) N+O(1)` in expectation. All expectations below average
-explicit finite sets of integers; they do not average an orbit.
-
-## Positivity and zero mean
-
-For a constant-weight energy bounded below, every closed walk in a
-bulk graph has nonnegative total weight. Otherwise pump that walk
-between fixed legal bottom and top words. Its negative linear term
-would contradict the lower bound as the height grows.
-
-If its stationary mean is zero, every closed walk has weight zero.
-The stationary edge flow is a positive circulation. Subtract a small
-positive multiple of any prescribed cycle and decompose the remaining
-nonnegative circulation into cycles. Nonnegative cycle weights and
-zero total cost force the prescribed cycle's cost to be zero.
-Consequently the edge weight is a coboundary, `u(s)-u(t)` on an edge
-`s->t`, and every path sum depends only on its endpoints. The energy
-is then uniformly bounded, including its finitely many boundary
-terms.
-
-For affine weights, the same pumping argument first applies to `b`:
-a negative cycle sum in `b` gives a negative quadratic term, whereas
-`a` and the affine boundary terms are only linear in height.
-
-## An averaging estimate with a growing multiplier
-
-We will use `rho=log_2 3`, `N=m^3`, and an integer `z` uniform on
-`[2^N,2^(N+1))`. For a fixed local constant weight with stationary
-mean `mu` in parity pair `11`,
+for every `z` with `h(z)>=l`, we have for every positive integer `y`
 
 \[
- \mathbb E E(4\,3^m z-1)=\mu(N+\rho m)+O(\log m).            \tag{4}
+ E(2^k y)=E_{\mathrm{bot}}+F(2^{k-1}y).                      \tag{4}
 \]
 
-For the affine part with mean `nu`, the analogous estimate is
+## Two segments
+
+**Halving.** For `x>=X` the segment from `2^k x` to `x` consists of
+`k` halvings, stays at least `x`, and has no odd terms. By (2) and (4),
 
 \[
- \frac{\nu}{2}(N+\rho m)^2+O(N\log m+m^2).                  \tag{5}
+ E(x)\leq E_{\mathrm{bot}}+F(2^{k-1}x)+B.                     \tag{5}
 \]
 
-Here and in these formulas only, `E` denotes the indicated local
-sum; the finitely many affine boundary terms add `O(N+m)` to (5).
-The constants depend on the fixed pattern functions, not on `m`.
+The lower bound and (4) give `F(2^(k-1)y)>=-D-E_bot` for `y>=X`.
 
-Here is a quantitative justification of the required uniformity.
-Truncate the carry memory to `R=O(log m)` bits, choosing the constant
-so that `(N+m)` times the synchronization failure probability is
-bounded. Below column `N-R-O(1)`, every required bit window is
-uniform: multiplication by the odd number `3^m` permutes residues
-modulo the relevant power of two. The low fixed bits affect only
-`O(R)` columns.
-
-For higher columns compare the arithmetic progression `4*3^m*z-1`
-with uniform real measure on its interval. For a window of `s`
-bits beginning at column `i`, the total variation error from sampling
-an arithmetic progression of mesh `A=4*3^m` is bounded by
+**Odd run.** Let `t>=0`, `W>=1` and `Y>=1` satisfy
+`9^t W=2^k Y+1`, and put `x'=4^t W-1`. Assume `x'>=X+k+2t`. Starting
+from `2^k x'`, `k` halvings reach `x'`. For `0<=j<=2t` one checks by
+induction that `T^j x'=3^j 2^(2t-j) W-1`, since `T(2A-1)=3A-1`. The
+endpoint is `9^t W-1=2^k Y`. The segment has `M=k+2t` steps, every
+iterate is at least `x'`, and so its odd reciprocal sum is at most
+`M/x'<=1`. By (2) and (4),
 
 \[
- O(A/2^i+2^{s-N}),
+ F(2^{k-1}Y)\leq F(2^{k-1}x')+B+C.                            \tag{6}
 \]
 
-by counting the intervals on which each bit word is constant, with
-an error at most one per interval. The real-interval distribution
-differs from the uniform distribution on bit words by at most
-`O(2^(i+s)/(A*2^N))`. Sum these geometric bounds with `s=O(R)`
-away from the upper `O(R)` columns. The mesh error tends to zero
-because `N=m^3`, while the real-interval error has bounded sum.
-The omitted top columns and memory errors cost `O(R)`. This proves
-(4). Multiplication by the column position bounds the corresponding
-error by `O((N+m)R)`, giving (5). No assertion about normal digits of
-individual powers of 3 is used.
-
-## Constant column weights
-
-Assume first `b=0`. All four stationary means are equal. To see
-this, fix any finite parity word joining a pair `p` to a pair `q`.
-Such words are realized by one residue class modulo a power of two:
-at each step, changing the next input bit changes the next parity,
-since the numerator multiplier is odd. Leave a free middle block of
-length `N` above that prefix. The endpoint is a fixed odd multiple
-of the free integer, with fixed shifts and offsets. At both ends
-the expected energy is `mu_p N+O(1)` or `mu_q N+O(1)`.
-The reciprocal error in (2) tends to zero. Divide by `N` to obtain
-`mu_q<=mu_p`. Reverse the chosen pair connection to get equality.
-Call the common mean `mu`; the lower bound gives `mu>=0`.
-
-Let `lambda` be the constant-weight cost per column of the all-one
-bulk in parity pair `11`, whose two carry streams are one.
-
-**First comparison: `lambda<=mu`.** For large odd `k`, put
-`P_k=2*3^(k-1)`, take `N` to be a positive multiple of `P_k`, and
-set
+Moreover `2^t(x'+1)=8^t W<=9^t W<=2^(k+h(Y))`, hence
 
 \[
- A=\frac{2^N-1}{3^k},\qquad x=2^k(A-1)-1.
+ h(x')+t\leq h(Y)+k+1.                                        \tag{7}
 \]
 
-The first `k` steps are odd, and exactly
+## Cyclic means
+
+For a function `phi` on windows and a bit sequence `u` of period `P`,
+let `S_phi(u)=sum_(0<=n<P) phi(omega_n(u))` be its cyclic sum, and let
+`|phi|=sum_v |phi(v)|`.
+
+The maximal cyclic mean `m(phi)` of `S_phi(u)/P` over all periodic `u`
+exists and is attained. If `P>2^l`, two positions `i<j<P` have equal
+windows. Cutting the cycle there writes `S_phi(u)` as the sum of the
+cyclic sums of two periodic sequences of periods `j-i` and `P-(j-i)`,
+so the mean of `u` is at most the larger of their means. By induction
+the supremum is a maximum over the finitely many words of period at
+most `2^l`.
+
+Closing a finite stretch of length `L>=l` periodically gives, for any
+bit sequence `f`,
 
 \[
- T^k x=3^k(A-1)-1=2^N-3^k-2.                              \tag{6}
+ \sum_{n=0}^{L-l}\phi(\omega_{a+n}(f))\leq m(\phi)\,L+(l-1)|\phi|. \tag{8}
 \]
 
-Both endpoints have parity pair `11`; the last has depth 2 because
-`k` is odd. The finite segment stays high as `N` grows with `k`
-fixed. The integer `A` repeats the `P_k`-bit block
-`(2^P_k-1)/3^k`. For sufficiently large `k` this block has a long
-enough leading zero segment to synchronize the whole observation
-graph. Subtracting the fixed low constant changes only boundedly
-many low columns for fixed `k`. Shifting the block by `k` preserves
-its constant-weight bulk sum after matching translated columns;
-only a bounded boundary cost remains.
+For a sequence `u` of period `P` and any start `a`, a sum of `L`
+consecutive windows equals `L*S_phi(u)/P` up to `2P|phi|`.
 
-Let `mu_k` be the mean cost on that periodic graph path. The input
-energy is `mu_k N+O_k(1)`, and the output in (6) has energy
-`lambda N+O_k(1)`. Applying (2) and sending `N` through multiples
-of `P_k` gives `lambda<=mu_k`.
-
-We have `mu_k->mu`. Indeed 2 has order `P_k` modulo `3^k`:
-induction by cubing gives `v_3(4^(3^j)-1)=j+1`. Thus the real
-binary repetend of `1/3^k` visits all units modulo `3^k`.
-Occurrences of any fixed `s`-bit word are counted by units in an
-interval of length `3^k/2^s`, with an absolute counting error
-bounded independently of `k`. Their frequencies tend to `2^-s`.
-Reversing the cyclic word for the low-to-high scan preserves this
-convergence of finite-block frequencies. Truncate the carry memory,
-pass to the limit in `k`, and then remove the truncation using the
-synchronization bound. Therefore `lambda<=mu`.
-
-**Second comparison: `rho*mu<=lambda`.** Let `m` tend to infinity,
-put `N=m^3`, average over the integers `z` above, and set
+**Families.** For `c>=1`, a `P`-bit word `U`, `J<2^s` and `n>=0`, let
 
 \[
- x=2^{m+2}z-1,
- \qquad T^m x=4\,3^m z-1.                                 \tag{7}
+ \mathrm{fam}(c,s,J,U,n)=2^s\bigl(2^{nP}c+U\,R_n\bigr)+J,
+ \qquad R_n=\sum_{i<n}2^{iP}.
 \]
 
-All `m` steps are odd and increase the value. The input has `m+2`
-low one bits followed by the free block, so its mean energy is
-`mu N+lambda m+O(1)`. By (4), the output mean is
-`mu(N+rho m)+O(log m)`. The reciprocal sum is at most
-`m/(2^(N+m+2)-1)`. Apply (2), divide by `m` and let `m` grow.
-This gives `rho*mu<=lambda`.
+Its bits are `J` in the lowest `s` places, then `n` copies of `U`, then
+`c`, and its length is `s+nP+h(c)`. Windows lying inside the copies of
+`U` are windows of the periodic sequence repeating `U`. Hence, for
+every start `a`, the sum of `phi` over the windows of this number from
+`a` to its top window differs from its number of terms times the mean
+of `U` by at most `2P|phi|+2|phi|(s+h(c)+l)`, uniformly in `n` and `a`.
+Multiplying by `2^(k-1)` only adds `k-1` low zeros to `s`.
 
-Since `rho>1` and `mu>=0`, the two comparisons imply
-`mu=lambda=0`. The cycle argument makes every bulk constant weight
-a coboundary. Hence every constant-weight energy satisfying the
-hypotheses is bounded.
+## Hitting residues modulo powers of three
 
-## Affine column weights
+Write `R_n(Q)=sum_(i<n) Q^i`. If `Q>1` and `Q=1 mod 3`, then
+`v_3(R_d(Q))=v_3(d)` for `d>=1`, by lifting the exponent:
+`(Q-1)R_d(Q)=Q^d-1` and `v_3(Q^d-1)=v_3(Q-1)+v_3(d)`. For
+`0<=i<j<3^M`, `R_j(Q)-R_i(Q)=Q^i R_(j-i)(Q)` is not divisible by `3^M`.
+So `R_0(Q),...,R_(3^M-1)(Q)` are all residues modulo `3^M`, and since
+`3^M | R_(3^M m)(Q)`, every residue is taken by `R_n(Q)` with `n`
+arbitrarily large.
 
-Apply the fixed-parity-prefix comparison to the quadratic leading
-terms. All `mu_p(b)` equal one number `nu`, and the lower bound
-on `E` gives `nu>=0`. Use family (7) again. The input affine
-part has expectation
+**Lemma.** For `c>=1`, a `P`-bit word `U` with `P>=1`, and `k`, there
+are `s` and `J<2^s` such that for all `M` and `n_0` some `n>=n_0`
+satisfies `3^M | 2^k fam(c,s,J,U,n)+1`.
+
+*Proof.* Put `q=2^P` and `Q=q^2=1 mod 3`. The geometric identity gives
+`q^(2n) c+U R_(2n)(q)=c+R_(2n)(q) Delta` with `Delta=c(q-1)+U`, and
+`R_(2n)(q)=(1+q)R_n(Q)`. Let `w=(1+q)Delta=3^f w_1` with `3` not
+dividing `w_1`. Take `s=2f`, so `3^f<=2^s`, and take `J<3^f` with
+`J=-2^(-k)-2^s c mod 3^f`. Then `2^k(2^s c+J)+1=3^f V` for an integer
+`V`, and
 
 \[
- \frac{\nu}{2}N^2+\nu mN+O(m^2+N),
+ 2^k\,\mathrm{fam}(c,s,J,U,2n)+1=3^f\bigl(V+2^{k+s}w_1R_n(Q)\bigr).
 \]
 
-where the cost on its initial one block is included in `O(m^2)`.
-By (5), the difference between output and input is
+Since `2^(k+s) w_1` is a unit modulo `3^M`, a large `n` with
+`R_n(Q)=-V(2^(k+s)w_1)^(-1) mod 3^M` makes the right side divisible by
+`3^M`. Use the family index `2n`.
+
+**Expansion.** Combine the lemma with the odd run. Given `t`, take
+`M=2t` and `n` large, put `Y=fam(c,s,J,U,n)` and `9^t W=2^k Y+1`, and
+`x'=4^t W-1`. Since `Y>n`, `W` is large, so `x'>=X+k+2t`. Then (6)
+holds, and (7) makes `x'` at least `t-k-1` bits shorter than `Y`.
+
+## The slope weight is a coboundary
+
+**Nonnegative cycles.** Suppose `S_beta(u)<0` for some `u` of period
+`P`, with mean `m<0`, and let `U` be the word of one period. Take
+`z=2^(k-1)fam(1,0,0,U,n)` with `n>=X`, and `N=h(z)-l`. By summation by
+parts,
 
 \[
- \nu(\rho-1)mN+O(m^2+N\log m).
+ \sum_{n=0}^{N}n\,\beta(\omega_n(z))
+  =\sum_{t=0}^{N-1}\sum_{n=t+1}^{N}\beta(\omega_n(z)),        \tag{9}
 \]
 
-The constant-weight part and affine boundary terms add `O(N+m)`.
-With `N=m^3`, (2) therefore forces `nu=0`. The quadratic cycle
-argument makes `b` a coboundary on each bulk graph.
+and each inner sum is `m(N-t)+O(1)` by the family estimate. So
+`F(z)=m N^2/2+O(N)`, since the `alpha`, `theta` and `h*eta` terms are
+`O(N)`. This tends to minus infinity as `n` grows, contradicting the
+lower bound on `F`.
 
-Summation by parts now gives
+**Nonpositive maximum.** Let `mu=m(beta)`, attained by a word `U_1`
+of period `P_1`, and suppose `mu>0`. For any `z` with `h(z)>=l`,
+(8) applied to the inner sums in (9) gives
 
 \[
- E(x)=\sum_i a'(P'_i(x))+h(x)\,\kappa(\theta(x))+O(1),       \tag{8}
+ F(z)\leq\mu\,\frac{N(N+1)}2+A N+A_0,\qquad N=h(z)-l,
 \]
 
-where the first term is another constant-weight finite-graph sum,
-`theta` ranges over finitely many genuine terminal states and top
-patterns, and the error is uniformly bounded. This follows directly
-from summing `i*(u(s_i)-u(s_(i+1)))`; its interior terms have constant
-weights and its last term is height times a terminal value. The
-original top-marker terms have exactly the same form. Bottom terms
-remain bounded.
-
-It remains to remove the terminal coefficient in (8); it cannot be
-dropped as a boundary error. Fix a parity pair `p` and a realizable
-terminal state `theta`. That state can be forced by a fixed high
-binary word, independently of lower bits. Take a realizing terminal
-block containing the highest input bit and all top markers, precede
-it by a path from zero to its incoming state, and precede that by a
-synchronizing zero block. All these words are fixed. They specify
-an open dyadic interval of leading mantissas.
-
-Write `mu'_p` for the stationary mean of `a'`. Averaging a free
-middle block of height tending to infinity within this mantissa
-interval gives leading coefficient `mu'_p+kappa(theta)` in (8).
-Any two pairs `(p,theta)` and `(q,eta)` can be connected as follows.
-Choose a fixed initial parity connector, a variable run of `k` odd
-steps, and a fixed ending connector to `q`. The real leading
-multiplier has logarithm modulo 1 equal to
-`k*log_2 3+c`. These rotations meet any prescribed open interval:
-`log_2 3` is irrational by unique prime factorization, and the
-pigeonhole proof of density of irrational rotations applies. Choose
-`k` for which the input and output mantissa intervals overlap, and
-then fix this finite parity word. The exact affine offset is
-negligible compared with input height tending to infinity. The low
-parity cylinder and the high mantissa interval leave an arbitrarily
-long free middle block.
-
-Applying (2) on that family proves
+with constants `A,A_0` depending only on the weights. Apply the
+expansion with `c=1`, `U=U_1` and `t=delta+k+1`. For
+`z_Y=2^(k-1)Y` the family estimate gives
+`F(z_Y)>=mu N(N+1)/2-A' N-A'_0` with `N=h(z_Y)-l`. The constants
+`A',A'_0` depend on neither `n` nor `delta`, since `s` and `J` depend
+only on `U_1` and `k`. The upper bound at
+`z'=2^(k-1)x'` has `N'=h(z')-l<=N-delta` by (7). Then (6) gives
 
 \[
- \mu'_q+\kappa(\eta)\leq\mu'_p+\kappa(\theta).
+ \mu\frac{N(N+1)}2\leq\mu\frac{(N-\delta)(N-\delta+1)}2
+   +(A+A')N+A_0+A'_0+B+C,
 \]
 
-The reverse construction proves equality. In particular, within each
-parity pair `kappa(theta)` is constant. Absorb this constant into
-the weight of every bulk column of that parity pair. Equation (8)
-becomes a constant-weight energy plus a uniformly bounded function.
-Both the lower bound and (2) persist after changing their constants.
-The already-proved constant-weight case makes this energy bounded,
-and hence makes the original `E` bounded.
+so `(mu*delta-A-A')N` is bounded. Choosing `delta` with
+`mu*delta>A+A'+1` and letting `n` grow makes `N` unbounded, a
+contradiction. Hence `0<=S_beta(u)<=mu P<=0`: every cyclic sum of
+`beta` vanishes.
 
-This argument uses only finite bit/carry/top patterns. A global top
-label or pending-certificate register need not be forced by a fixed
-mantissa interval and cannot be inserted into (8) under this proof.
+**Potentials.** For windows `v,w` let `J(v,w)` be the sum of `beta`
+over the first `l` windows of the concatenation `vw`, and put
+`kappa(v)=J(v,0)` with `0` the zero window. For a bit sequence `f`
+and `s<=e`, close the stretch from `s` to `e+l` periodically with
+period `e-s+l`. Its cyclic sum is zero, so
+
+\[
+ \sum_{n=s}^{e-1}\beta(\omega_n(f))=-J(\omega_e(f),\omega_s(f)).
+\]
+
+Applied to the sequences `w0` and `w0v`, this gives
+`J(w,0)=-J(0,w)` and `J(v,w)=J(0,w)+J(v,0)`, so
+`J(v,w)=kappa(v)-kappa(w)`. Every stretch sum of `beta` therefore
+depends only on its end windows.
+
+Insert this into (9) with `N=h(z)-l`. The window
+`omega_(N+1)(z)` is the shift `sigma(tau(z))` of the top window,
+whose top bit is zero, and the inner sums are
+`kappa(omega_(t+1)(z))-kappa(sigma(tau(z)))`. Hence
+
+\[
+ F(z)=\sum_{n=0}^{N}\alpha'(\omega_n(z))-\kappa(\omega_0(z))
+      +h(z)\,\gamma(\tau(z))+\theta'(\tau(z)),                \tag{10}
+\]
+
+with `alpha'=alpha+kappa`, `gamma(v)=eta(v)-kappa(sigma(v))` and
+`theta'(v)=theta(v)+l*kappa(sigma(v))`.
+
+## The linear round
+
+Let `nu=m(alpha')`, attained by a word `U_2` of period `P_2`, and let
+`gamma*` be the maximum of `gamma(v)` over windows `v` whose top bit
+is one, attained at `v*`. The top window of every `z` with
+`h(z)>=l` has top bit one. By (8) and (10),
+
+\[
+ F(z)\leq(\nu+\gamma^*)\,h(z)+C_2                             \tag{11}
+\]
+
+for all such `z`, with `C_2` depending only on the weights.
+
+Suppose `nu+gamma*>0`. Let `c` be the integer whose `l` bits are
+`v*`, so `h(c)=l`. Apply the expansion with this `c`, `U=U_2` and
+`t=delta+k+1`. For `z_Y=2^(k-1)Y` the top window is `v*`, and the
+family estimate bounds the `alpha'` sum in (10) below by
+`nu(h(z_Y)-l+1)` minus a constant independent of `n`. Hence
+`F(z_Y)>=(nu+gamma*)h(z_Y)-C_3`. By (7),
+`h(2^(k-1)x')+delta<=h(z_Y)`, and (11) bounds `F(2^(k-1)x')`. Then
+(6) gives `(nu+gamma*)delta<=C_2+C_3+B+C`. The constant `C_3`
+depends on neither `n` nor `delta`, since `s` and `J` depend only on
+`c`, `U_2` and `k`. A large `delta` gives a contradiction, so
+`nu+gamma*<=0`, and (11) gives
+
+\[
+ F(2^{k-1}y)\leq C_2\qquad(y\geq1).                             \tag{12}
+\]
+
+## Boundedness
+
+For `x>=X`, (5) and (12) give `E(x)<=E_bot+C_2+B`, and the hypothesis
+gives `E(x)>=-D`. The finitely many `1<=x<X` have bounded energy.
+Hence `E` is uniformly bounded on all positive integers.
+
+Only the values of `E` at inputs `2^k y`, where every carry
+vanishes, enter the estimates, so the carry observations play no role.
+A global top label or
+pending-certificate register is not a function of the bit windows in
+(3) and cannot be inserted into (10) under this proof.

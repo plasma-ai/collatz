@@ -79,8 +79,8 @@ statement: |
 
   *Proof.* Let `h = gcd(m,m')`, `a = m/h`, `b = m'/h` — coprime, odd, both
   `<= M`; `h | 2^g - 1` by reducing (0.1) mod `h`, so the reduced equation is
-  integral, and the reduced endpoints are `P`-smooth for
-  `P = max(3, largest prime <= M)` simply because both are `<= M`.  No local
+  integral, and the reduced endpoints are `P_M`-smooth for
+  `P_M = max(3, largest prime <= M)` simply because both are `<= M`.  No local
   cofactor-conditioning claim is made anywhere.
 
   If `a != b`, then `-log f = d log 3 - A log 2 - log(b/a)` is exactly
@@ -288,16 +288,17 @@ statement: |
     cofactor conditioning, no finite-window positional bar, no `x_N - kappa N`
     corridor.
   - **Import exposure, stated as an explicit conditional.** L591 is proved
-    tier 0, read live at its row. The carry cap (1.1), the unequal-face
-    pinch (2.2), the ceilings (3.1)–(3.2) with the §3(c) refinement, the
-    orbit consequence (4.1)–(4.2), and the floors (5.2)–(5.3) are stated
-    as explicit conditionals on repaired L591(A.4) (integer `A_j`,
-    first-power `log(eB)`, the corrected `b/a` sign), (C.2) (the
-    multiplicatively-independent `v_2(3^d m - 1)` face), and (C.3) (the
-    exact power-of-three LTE face), exactly as filed on that row —
+    tier 0, read live at its row. The carry cap (1.1), the §2 Lemma (the
+    two-sided pinch `d log 3 < R_M(d)`), the unequal-face pinch (2.2), the
+    ceilings (3.1)–(3.2) with the §3(c) refinement, the orbit consequence
+    (4.1)–(4.2), the floors (5.2)–(5.3) and the §5 log-d-free cap
+    `g <= 22845 log H_m` are stated as explicit conditionals on repaired
+    L591(A.4) (integer `A_j`, first-power `log(eB)`, the corrected `b/a`
+    sign), (C.2) (the multiplicatively-independent `v_2(3^d m - 1)` face), and
+    (C.3) (the exact power-of-three LTE face), exactly as filed on that row —
     conditional on those clauses and nothing stronger, never a silent
-    citation. The exact displays (0.1)–(0.3), the equal-face (2.3) (L328,
-    tier 1, read live), and the C→T transfer lemma consume nothing from
+    citation. The exact displays (0.1)–(0.3) and (1.2), the equal-face (2.3)
+    (L328, tier 1, read live), and the C→T transfer lemma consume nothing from
     L591 and are asserted outright.
 
   No novelty is claimed (standing embargo pending the scout's prior-art
@@ -306,7 +307,7 @@ status: proved
 tier: 1
 depends_on: [L29, L328, L379, L591]
 created: 2026-07-30T06:40:00Z
-updated: 2026-10-07T23:35:19Z
+updated: 2026-11-26T21:53:56Z
 ---
 
 # theory/g1_tower/L610_two_run_hop_ceiling
@@ -350,48 +351,42 @@ and on a divergent orbit that caps how many such hops there can ever be.
 ## How to verify
 
 `evidence/main.py` exits 0 and certifies, in exact integers and
-`fractions.Fraction` with no floats in any decision: the four elementary
-envelope steps of §3(a) and the fixpoint lemma's threshold inequalities
-`A >= 10` and `v >= log 4 + 2 log v` at `v = 21`; that
-`Psi_0(M)` dominates the envelope's crossover at `M = 1, 3, 31, 10^3, 10^6,
-10^12, 10^30, 10^100`; that the §3(c) refinement is monotone, stays at or
-above the crossover and ends within a factor 2 of it (two checks that, as
-an exception, decide on floats; see below); the §3(b) point
-comparison at `9.5*10^13` for all `M <= 10^100` (it computes the least
-coefficient on a `5*10^11` grid, `9.4*10^13`, without gating it; the
-`9.4*10^13` point and slope certificates behind (3.2) are
-`resolve_recheck.py`'s); the `eps < 2*10^{-8}` (at `d = 10^100`) and tail
-`< 10^{-12}` certificates behind (5.3), the `1.4*10^{-8}` endpoint bounds
-that §5 quotes being `resolve_recheck.py`'s; the (C.2) constant-branch
-coefficient `>= 21300` (its leg compares against the upper enclosure of
+`fractions.Fraction` with no floats in any decision: the `sqrt 3`
+bracket behind `C_A`, by exact squaring; the four elementary envelope
+steps of §3(a) and the fixpoint lemma's threshold inequalities
+`A >= 10`, `c_M >= e^11`, `v = 11 + log lambda_M + log c_M >= 21` and
+`v >= log 4 + 2 log v` at `v = 21`, each lower-bound condition decided
+on a lower enclosure; that `Psi_0(M)` dominates the envelope's crossover
+at `M = 1, 3, 31, 10^3, 10^6, 10^12, 10^30, 10^100`; that the §3(c)
+refinement is monotone, stays at or above the crossover and ends within
+a factor 2 of it; the §3(b) point comparison at `9.5*10^13` for all
+`M <= 10^100` (it computes the least coefficient on a `5*10^11` grid,
+`9.4*10^13`, without gating it; the `9.4*10^13` point and slope
+certificates behind (3.2) are `resolve_recheck.py`'s); the
+`eps < 2*10^{-8}` (at `d = 10^100`) and tail `< 10^{-12}` certificates
+behind (5.3), the `1.4*10^{-8}` endpoint bounds that §5 quotes being
+`resolve_recheck.py`'s; the (C.2) constant-branch coefficient
+`>= 21300` (its leg compares against the upper enclosure of
 `10 - delta`; the correctly directed `theta_at_least_21301` leg is
-`resolve_recheck.py`'s); and negative controls — the
-plan-era coefficient `7.5*10^13` FAILS the same linear certificate, a
-`K/1000` mutation is refuted by the envelope, and every realized
-bounded-bank hop in the door's seed battery respects the displayed ceiling.
+`resolve_recheck.py`'s); and negative controls, each with a named
+failing input: the plan-era coefficient `7.5*10^13` FAILS the same
+linear certificate; the envelope's lower bracket exceeds `t log 3` just
+above the `7.5*10^13` line at `M = 3`; the crossover of the envelope
+with `K/1000` in place of `K` is refuted by the unmutated lower
+envelope, a test that fails with `K` unchanged; and every realized
+bounded-bank hop in the door's seed battery respects the displayed
+ceiling, while the same comparison reports a ceiling one below the
+largest realized `d` as violated.
 
-Certification scope of the fixpoint side conditions, stated exactly:
-`main.py`'s `c_M >= e^11` and `v = 11 + log lambda_M + log c_M >= 21`
-legs evaluate the UPPER enclosure `c_hi_at_1`, and `resolve_recheck.py`'s
-`fixpoint_v_at_least_21` leg the upper `c1_hi`, so those legs certify
-only that the upper enclosure crosses the threshold — an upper enclosure
-crossing a threshold cannot certify that the exact displayed `c_M`
-crosses it. The displayed side conditions themselves are certified with
-LOWER enclosures by the adopted keeper leg `evidence/verify/main.py`
-(its Leg A proves `log c_M >= 11`, hence `v >= 21`, with correct
-interval directions); no more than this is claimed for the committed
-author scripts. The tier-1 record narrows this further (`report.md`, F2
-and F3, confirmed in `grade.md`): `resolve_recheck.py`'s
-`env_step_ln2_times_3_minus_inv_ln3_ge_1` uses `1/LN3HI` where a lower
-bound needs `1/LN3LO`; `main.py`'s `mutation_plan_line_detected` uses the
-upper envelope bracket to claim that the envelope permits a `t`;
-`main.py`'s `realized_hop_control` cannot fail (its largest realized `d`
-is 6) and `mutation_K_over_1000_ceiling_refuted` does not change `K`; and
-its two §3(c) refinement checks decide on floats. Every inequality
-involved is true by a wide margin. The exact certification of the §3(c)
-sub-claim and of the fixpoint side conditions on the correct side rests on
-the record's `evidence/verify/refutation_review/independent_leg.py`
-(checks B1–B12, C5 and C6), not on the author programs.
+The exact certification of the §3(c) sub-claim and of the fixpoint side
+conditions on which the 2026-10-07 record relied rests on its
+`evidence/verify/refutation_review/independent_leg.py` (checks B1–B12,
+C5 and C6); the adopted keeper leg `evidence/verify/main.py` (its Leg A)
+also proves `log c_M >= 11`, hence `v >= 21`, with lower enclosures.
+`evidence/main.py`'s factor-2 gate for §3(c) compares with an upper bound
+on the crossover, so it does not certify that sentence; the legs under
+`evidence/verify/refutation_review_2/` certify it against a certified
+lower crossover.
 The imported theorems [[theory/g1_tower/L591_linear_forms_import_row/_index|L591]](A.4)/(C.2)/(C.3) and [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] are CONSUMED, never
 verified here. The two-run displays, the bit identity (0.3), the run bound,
 the gcd/carry reduction, and all three degenerate faces are additionally
@@ -407,57 +402,158 @@ step, the §5 endpoint bridge, and the supply-channel lead's share-floor
 threshold — 36/36, exit 0. The script calls the last universal, but it
 uses `eps <= 1.4e-8`, which is certified only for `d <= 10^100` (and
 `eps(d)` grows without bound in `log d`), so it holds on that range,
-the range (5.3) itself carries. Its two negative controls fire: the
-`7.5*10^13` line is directly refuted at `M = 3` (envelope's lower bracket exceeds
-`t log 3` just above the line), and `gamma = 5*10^11` fails the point
-comparison. Its `fixpoint_v_at_least_21` leg shares `main.py`'s
-upper-enclosure direction (`c1_hi`) and carries the same narrowed
-certification scope.
+the range (5.3) itself carries. Its comments write out the reduction of
+the share floor to the one inequality it checks. Its two negative
+controls fire: the `7.5*10^13` line is directly refuted at `M = 3`
+(envelope's lower bracket exceeds `t log 3` just above the line), and
+`gamma = 5*10^11` fails the point comparison. Its fixpoint and
+elementary-step legs decide their lower-bound conditions on lower
+brackets.
 
 ## Current standing
 
-Proved, tier 1, for the statement as frozen on 2026-10-07, on the record
-filed under
-[[theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]].
-A fresh-context reviewer (Claude Opus 5.5) ran a refutation-charge review
-of that statement and its three evidence programs
-(`evidence/verify/refutation_review/report.md`). Its verdict is
-refutation-failed, read as an explicit conditional on L591 (A.4) and
-(C.2), with (C.3) discharged independently. Its five findings refute
+Proved, tier 1, on the acceptance filed under
+[[theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]]:
+`evidence/verify/refutation_review_2/grade.md`, a PASS grade by a
+fresh-context grader (Claude Opus 5.5), distinct from the author and the
+reviewer, of the refutation-charge whole-claim review
+`evidence/verify/refutation_review_2/report.md` by a fresh-context reviewer
+(Claude Opus 5.5), verdict refutation-failed. The subject is the statement
+as frozen at 2026-11-11T00:20:14Z: the `statement:` field, the three
+evidence programs and the evidence index less its `verify/` entry and its
+paragraph on the earlier record, with the statement fields and standing
+rows of L29, L328, L379, L591, L579, L580, L595 and L597. The extraction the
+review read is preserved at `evidence/assets/frozen_subject/`. The card
+asserts no tier of its own.
+
+The tier is of the frozen statement, and part of what it warrants is conditional
+on L591. It warrants outright the exact displays (0.1)–(0.3) and (1.2), the
+equal-face bound (2.3) on L328 (tier 1) and the C→T lemma on L29 (tier 1). It
+warrants (1.1), the two-sided pinch of the §2 Lemma, (2.2), (3.1)–(3.2) with the
+§3(c) refinement, (4.1)–(4.2), (5.2)–(5.3) and the §5 log-d-free cap
+`g <= 22845 log H_m` only as an implication from L591 (A.4), (C.2) and (C.3) as
+filed. L591 stands proved, tier 0, so that antecedent is unresolved and the
+acceptance does not certify it. A consumer of those displays carries the L591
+antecedent until L591 itself stands at tier 1 or higher. The antecedent is
+L591's clauses as its statement field reads at 2026-11-11T00:20:14Z, preserved
+in the snapshot; if that field changes in (A.4), (C.2) or (C.3), this card
+discloses it. The acceptance also covers the statement's numeric, consequence
+and positioning sentences as the report's sentence audit and the grade's section
+7 rule on them. It does not decide the sentences that rest on material outside
+the read set: "the post-tape obstruction class", "the door's no-go 1", "the
+near-critical staircase harness", the killed-lanes names outside the subject,
+and "the scout's prior-art verdict".
+
+The review found no counterexample, no invalid step and no unproved
+load-bearing step, and the grade agrees. The report records four wording
+points that change no truth value: §3(c)'s "the largest t" means the
+supremum; §5 credits the 22845 cap to (C.2) alone, though on `m = 3^r` it
+follows from (C.3), also in the antecedent; §6 says L595(4) runs "the same
+fixpoint", though L595's crossover is linear against the first power of the
+log and L610's against its square; and §6's marginal content against L580
+and L579 is, read together, effectivity plus a gap-free form. A fix would
+edit the statement field and so make a new frozen subject; the grade
+requires none. The report also files six evidence-side findings, E1 to E6.
+The grade confirms them, with one correction to E5: the eight `probe_*`
+certificates of `resolve_recheck.py` can fail and are legs outside L610's
+scope, not decoration. No sentence of the statement rests on these
+findings, no checklist failure mode lies in the claim, and the grade rules
+that demotion does not apply.
+
+The acceptance rests on L29, L328 and L379, each proved, tier 1, with no
+stale mark, as the grader read them at 2026-11-11T02:00:22Z. Read again
+live on 2026-11-11 before the record was filed, all three stand at tier 1
+and none is marked stale. The grade orders no promotion. L579, L580, L595
+and L597 appear only in positioning sentences. The statement quotes live
+standing, "L591 is proved tier 0, read live at its row" and "(L328, tier 1,
+read live)"; both quotations match the ledger, and if either row changes
+this card records the change, since an edit of the statement field would
+make a new frozen subject. §4's "L580's visit-once step … is retroactively
+covered" is true as mathematics; this acceptance changes neither L580's
+standing nor its record.
+
+The reviewer's environment refused its write of `report.md`, so the
+reviewer returned the report as text and the commissioner filed it
+verbatim, plus a final newline; the grade rules that this filing does not
+affect the record's validity. The reviewer disclosed no excluded material:
+the subject's own mentions of "the scout", "the plan" and earlier checks
+carry none of those checks' content. The grader disclosed one exposure of
+its own: the first run of its assignment check printed the two passages of
+the evidence index that the extraction omits (the `verify/` entry and the
+paragraph on the 2026-10-07 record) and the front-matter line
+`status: proved`. The grader ruled that this text reached only the grader,
+after the report was filed, so it does not touch the reviewer's
+independence; that the contract does not require a blind grader; and that,
+by the content test, nothing in the grade could only have come from those
+lines. An earlier grade of the same review, made before `report.md` was
+filed, is VOID and warrants nothing; it is filed as `void_grade.md` in the
+same folder.
+
+The statement field and the three evidence programs are the reviewed text.
+The evidence index differs from the reviewed text in two insertions that
+the grade's section 7, item 4 gives in exact words for the findings E3 and
+E4: "(695,100 occurrences of 860 distinct hops)" after "on all 695,100 hops
+with `m' <= 31`", and the sentence that `main.py`'s factor-2 gate for §3(c)
+compares with an upper bound on the crossover, so it does not certify that
+sentence, and that the legs under `verify/refutation_review_2/` certify it
+against a certified lower crossover. They change text only, outside the
+statement field, and were made as the grade specifies, so the acceptance
+stays in force. The docstring corrections of items 1 to 3 are not made
+(Roadmap).
+
+The earlier records under `evidence/verify/` examined earlier statement
+wording and are not reviews of this statement. The record filed under
+[[theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]
+covers the statement as frozen on 2026-10-07. A fresh-context reviewer
+(Claude Opus 5.5) ran a refutation-charge review of that statement and its
+three evidence programs (`evidence/verify/refutation_review/report.md`). Its
+verdict is refutation-failed, read as an explicit conditional on L591 (A.4)
+and (C.2), with (C.3) discharged independently. Its five findings refute
 nothing: F1, the §2 Lemma and the 22845 cap are not named in §6's lists
 (wording); F2, bracket-direction lapses in `main.py` and
-`resolve_recheck.py`; F3, checks in `main.py` that cannot fail and two
-that decide on floats; F4, evidence hygiene (a loose `sqrt 3` bracket,
-colliding default output paths, the absent `RESOLUTION.md`); F5,
-positioning sentences about other rows, outside the read set and not
-audited. A separate fresh-context grader (Claude Opus 5.5), distinct from
-the author and the reviewer, graded the report PASS and asserted tier 1
+`resolve_recheck.py`; F3, checks in `main.py` that cannot fail and two that
+decide on floats; F4, evidence hygiene (a loose `sqrt 3` bracket, colliding
+default output paths, the absent `RESOLUTION.md`); F5, positioning
+sentences about other rows, outside the read set and not audited. A
+separate fresh-context grader (Claude Opus 5.5), distinct from the author
+and the reviewer, graded the report PASS and asserted tier 1 for that text
 under the conditions of its section 9
-(`evidence/verify/refutation_review/grade.md`). The card asserts no tier
-of its own.
+(`evidence/verify/refutation_review/grade.md`). That text differs from the
+statement above only in §6's lists, which name the §2 Lemma and the 22845
+cap among the conditionals on L591 and (1.2) among the displays asserted
+outright, and in the Lemma's smoothness bound, written `P_M`: the F1
+repair, which that grade's section 9, item 5 lists as non-binding. As that
+item states, that record warrants no tier for the statement above.
 
-The tier is conditional on L591. It warrants outright (0.1)–(0.3), (1.2),
-(2.3) and the C→T lemma (a)–(c). It warrants (1.1), the §2 Lemma and
-(2.2), (3.1), (3.2), §3(c), (4.1)–(4.2), (5.2)–(5.3) and the 22845 cap
-only as implications from L591 (A.4) and (C.2) as L591's statement field
-reads on 2026-10-07, with (C.3) the classical lifting-the-exponent law.
-L591 stands proved, tier 0, read live, and this tier does not certify
-those clauses. The tier also covers the finite sub-claim of §3(c) at the
-tested conductors, as the reviewer's check C6 certifies it. It does not
-cover the F5 positioning sentences as claims about other rows. If L591's
-statement field later changes in (A.4), (C.2) or (C.3), this card
-discloses it, and the acceptance then covers the implication from the
-2026-10-07 text only, until a grader rules on the new text.
+Apart from the F1 repair, the statement field, proofs included, is the text
+the 2026-10-07 record reviewed. The three evidence programs differ from the
+text it reviewed in the repairs that its grade's section 9, item 5
+specifies for the findings F2 to F4: they decide the checks that F2 names
+on the correct side of each bracket, `main.py`'s realized-hop and `K/1000`
+controls carry named failing inputs, its refinement checks are decided in
+`fractions.Fraction`, its `sqrt 3` bracket is tight, the three programs
+write distinct ignored outputs, and `resolve_recheck.py` states the
+share-floor reduction it checks in place of citing the absent
+`RESOLUTION.md`. These corrections touch evidence code only and were made
+as that item specifies. The 2026-10-07 acceptance is also conditional on
+L591: it warrants outright (0.1)–(0.3), (1.2),
+(2.3) and the C→T lemma (a)–(c), and (1.1), the §2 Lemma and (2.2), (3.1),
+(3.2), §3(c), (4.1)–(4.2), (5.2)–(5.3) and the 22845 cap only as
+implications from L591 (A.4) and (C.2) as L591's statement field reads on
+2026-10-07, with (C.3) the classical lifting-the-exponent law. It also
+covers the finite sub-claim of §3(c) at the tested conductors, as that
+reviewer's check C6 certifies it, and it does not cover the F5 positioning
+sentences as claims about other rows.
 
-The reviewer wrote the report during the blind cycle and returned it as
-text, and the commissioner filed it verbatim on 2026-10-07T23:24Z, before
-the grade. The reviewer disclosed two exposures: the docstring of
-`resolve_recheck.py`, inside the subject, says its certificates close gaps
-that earlier checks found and cites an absent `RESOLUTION.md`; and one
-directory listing showed the names of the files under `evidence/verify/`,
-unopened, with the header and two unrelated rows of `wiki/standing.md`.
-The grader found nothing in the report that could only have come from
-these texts and ruled both exposures immaterial.
+In that record the reviewer wrote the report during the blind cycle and
+returned it as text, and the commissioner filed it verbatim on
+2026-10-07T23:24Z, before the grade. The reviewer disclosed two exposures:
+the docstring of `resolve_recheck.py`, inside the subject, says its
+certificates close gaps that earlier checks found and cites an absent
+`RESOLUTION.md`; and one directory listing showed the names of the files
+under `evidence/verify/`, unopened, with the header and two unrelated rows
+of `wiki/standing.md`. The grader found nothing in the report that could
+only have come from these texts and ruled both exposures immaterial.
 
 The statement above is the repaired statement. The batch
 dependency-ordered verification pass frozen on 2026-07-30 adjudicated the
@@ -500,7 +596,7 @@ load-bearing step, re-checked every imported constant against L591 as
 filed, and re-ran every computation from digest-proved copies. They are
 verification, not the independent adversarial audit tier 1 requires, and
 the card claims no tier from them. An explicit certificate refutes the
-calibration `7.5*10^13 * ln M`. No novelty assertion is made.
+calibration `7.5*10^13 * ln M`. This page makes no claim of priority.
 
 ## Roadmap
 
@@ -512,20 +608,46 @@ calibration `7.5*10^13 * ln M`. No novelty assertion is made.
   certify; every L591-consuming display an explicit conditional on
   repaired L591(A.4)/(C.2)/(C.3); the pass's keeper harness adopted
   under evidence/verify/.
-- [x] A post-repair re-verification of the repaired row with a retained
-  record: refutation-failed, graded PASS, tier 1 conditional on L591
-  (A.4) and (C.2) as they read on 2026-10-07
+- [x] A post-repair re-verification of the row as it read on 2026-10-07, with a
+  retained record: refutation-failed, graded PASS, tier 1 asserted for that text
+  conditional on L591 (A.4) and (C.2) as they read that day
   (`evidence/verify/refutation_review/`).
-- [ ] The non-binding repairs the tier-1 grade lists (section 9, item 5):
-  name the §2 Lemma, the 22845 cap and (1.2) in §6's lists and rename the
-  smoothness bound `P` in the Lemma's proof (F1; a statement edit, so a
-  new frozen subject with no tier until a fresh blind review); decide the
-  side conditions of `main.py` and `resolve_recheck.py` on the lower
-  bracket (F2); replace `main.py`'s two checks that cannot fail and decide
-  its refinement checks exactly (F3); tighten the `sqrt 3` bracket, give
-  the three programs non-colliding default output paths outside tracked
-  folders, and remove or file the cited `RESOLUTION.md` (F4); correct the
-  reviewer's leg's docstring run time to about four minutes.
+- [x] The evidence repairs that the 2026-10-07 grade lists in section 9,
+  item 5: the author programs decide their side conditions on the lower
+  bracket (F2), their controls have named failing inputs and their
+  refinement checks are exact (F3), and their `sqrt 3` bracket, output
+  paths and share-floor reduction are repaired (F4).
+- [x] The F1 repair that the same item lists as non-binding: §6's lists name the
+  §2 Lemma, the 22845 cap and (1.2), and the Lemma's smoothness bound is written
+  `P_M`.
+- [x] A fresh blind review of the repaired statement, as frozen at
+  2026-11-11T00:20:14Z, under a refutation charge, graded by a distinct
+  grader, with a retained record and snapshot: refutation-failed, graded
+  PASS, the tier-1 acceptance, outright for (0.1)–(0.3), (1.2), (2.3) and
+  the C→T lemma and otherwise only an implication from L591 (A.4), (C.2)
+  and (C.3) as filed, with L591 at tier 0 and that antecedent unresolved
+  (`evidence/verify/refutation_review_2/`). The grade's section 7, item 4
+  corrections to the evidence index (E3, E4) are made as worded.
+- [ ] The grade's section 7, items 1 to 3, text-only corrections it
+  recommends but does not require: in the `resolve_recheck.py` docstring,
+  item N2's range (E2) and item N3's share-floor range (E1); in the
+  `main.py` docstring, item B's relative-error range and the expected
+  runtime (E4, E6). Made as worded and disclosed here, they leave the
+  acceptance in force.
+- [ ] Evidence finding E5, which the grade confirms and leaves open:
+  `two_run_sweep.py`'s carry-sign and planted-third-run mutations and its
+  (C.2) finite shadow, and `main.py`'s realized-hop ceiling and its
+  mutation, have no failing input on the battery; `two_run_sweep.py`'s
+  display checks are identities given `anchor_hop`; and
+  `resolve_recheck.py`'s eight `probe_*` certificates can fail but are
+  legs outside L610's scope.
+- [ ] The four wording points of the 2026-11-11 report (§3(c)'s "largest
+  t", the §5 cap's attribution to (C.2), §6's "the same fixpoint", §6's
+  marginal content against L580 and L579). The grade requires no fix; one
+  would edit the statement field and make a new frozen subject.
+- [ ] The remaining non-binding repair of the 2026-10-07 grade's section 9,
+  item 5: correct the docstring run time of that record's
+  `independent_leg.py` to about four minutes.
 - [ ] Position on L427's `bounded_type_hop_ceiling` route once the
   sharpened route text lands.
 - [ ] The open half: WHEN low landings occur. Nothing here touches it.

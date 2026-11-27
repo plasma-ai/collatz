@@ -1,0 +1,6 @@
+# L7857 — frozen statement
+
+  For positive integer parameters t_i and integers h_i, suppose R=product ((t_i+1)/t_i)^h_i > 1 and T=1/(R-1) is an integer. Every prime dividing T(T+1) then divides some t_i(t_i+1).
+  If t_i=3n_i with all n_i positive odd and prime to 3, sum h_i=1 and E=sum h_i*v_2(t_i+1)>0, then T/3 is positive odd and prime to 3 and 3(T/3)+1=2^E*odd(T+1).
+  The positive integral specializations Psi(a,b)=ab/(a+b+1) and Xi(a,b;c)=ab(c+1)/(c(a+b+1)-ab) satisfy this support conclusion.
+

@@ -1,0 +1,50 @@
+[
+  {
+    "k": 5,
+    "m": 3,
+    "R": 28,
+    "Q": 8,
+    "lower_word": "EOEEOEEE",
+    "lower_length": 8,
+    "lower_odds": 2,
+    "carry": 13,
+    "deadline_head": 16,
+    "terminal_source": 233,
+    "first_meeting": [
+      59,
+      23,
+      [
+        16,
+        1,
+        "O"
+      ]
+    ],
+    "upper_word": "OOEOOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEE",
+    "unpaid_through_deadline": true,
+    "payment_tail": "OEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEE"
+  },
+  {
+    "k": 11,
+    "m": 9,
+    "R": 1820,
+    "Q": 512,
+    "lower_word": "EOEOEEEEEEOEEOEOEOEEEOOOEOEEOEEE",
+    "lower_length": 32,
+    "lower_odds": 11,
+    "carry": 808182895,
+    "deadline_head": 46,
+    "terminal_source": 47942,
+    "first_meeting": [
+      57,
+      5690,
+      [
+        1052,
+        15,
+        "OOEOOOOOEOOOOEE"
+      ]
+    ],
+    "upper_word": "OOEOOOOOOOOOOOEOEEOOOOOOEOOOEEOEOEOEOOEOEEOEOOEOOEEEEOOEO",
+    "unpaid_through_deadline": true,
+    "payment_tail": "EOOEEEEOOEO"
+  }
+]

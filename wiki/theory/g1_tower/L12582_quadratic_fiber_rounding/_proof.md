@@ -1,0 +1,135 @@
+---
+name: theory/g1_tower/L12582_quadratic_fiber_rounding/_proof
+title: "Complete quadratic kernels and paid fiber rounding \u2014 proof"
+desc: |
+  Exact image-kernel division, an ordinary-functional covering lower bound and a chosen-fiber full-price certificate.
+tags: []
+sources: []
+created: 2026-10-30T08:26:28Z
+updated: 2026-10-30T08:26:28Z
+---
+
+# Complete quadratic kernels and paid fiber rounding — proof
+
+***
+
+Put rho=2/3, N=2m-2 and
+
+    A=P0+P1 X+P2 X^2,
+    deg(P0,P1,P2)<=(m-1,m-2,m-2),
+    A(z,F)=O(z^N),
+    ||A||_w=sum_(j,a)|P_j[a]|rho^a.
+
+Write Lambda_m for this native integral contact lattice, and gamma=log2(4/3).
+For a binary word, a complete even block of length r after E earlier even
+letters and at odd ordinal j contributes c_j=2^E(2^r-1); c_j=0 if no block
+occurs there. These are its complete literal coefficients.
+
+These are the native integral contact forms. The fixed positive cone means
+(P0(rho),-P1(rho),P2(rho)) is coordinatewise nonnegative and nonzero.
+It is sufficient for selection at every negative argument -C with C>0.
+
+Let E_m be the image of A under 3^(m-1)(P0(rho),-P1(rho),P2(rho)),
+and Z_m its entire integer kernel. For v in E_m, kappa(v) is the least
+full norm among its integer lifts. The statements below are full-price
+certificates, not claims of cofinal affordable selection.
+
+## Complete image-zero kernel
+
+Gauss division of every coefficient polynomial by the primitive polynomial
+3z-2 gives exactly
+
+    Z_m=(3z-2) Lambda_(m-1)^(+2),
+
+where the latter has caps (m-2,m-3,m-3) and contact 2m-2. Multiplication
+by a series with nonzero constant preserves formal order. No source value
+is made nonzero by this identity. If A=(3z-2)B, weighted coefficient
+sequences obey a_j=2(b_(j-1)-b_j), with zero endpoints. Their total
+variation is at least twice their maximum absolute value, so
+
+    ||B||_w <= (m-1)||A||_w/4,    ||A||_w <=4||B||_w.
+
+For any complete integer basis Z_i, rounding real kernel corrections
+gives kappa(v)<=||r_v||_w+(1/2)sum_i||Z_i||_w, where r_v is the
+weighted Euclidean projection of an integer lift off the kernel span.
+
+## Uniform covers retain an ordinary value functional
+
+Fix an integer C>=1. On the divided module let
+
+    g=gcd{3^(m-2)B(rho,-C): B in Lambda_(m-1)^(+2)}.
+
+If g>0, the primitive integer functional
+ell((3z-2)B)=3^(m-2)B(rho,-C)/g has operator norm at most
+(m-1)3^(m-2)C^2/(4g). A point of its real span with ell=1/2 has
+distance at least 1/(2||ell||_*) from every integer kernel vector. Thus
+
+    cov_w(Z_m)>=2g/((m-1)3^(m-2)C^2).
+
+The same lower bound holds for every basis half-sum certificate. If g=0
+there is no nonzero lower bound from this functional. The worst real
+covering point need not occur among the residues of selected image fibers.
+
+## A certificate for the chosen fiber
+
+Let Z_1,...,Z_s be any COMPLETE integer basis of the image-zero kernel, let L(v) be an integral lift, and let r_v be its weighted Euclidean
+orthogonal representative as above. Write
+
+    r_v=L(v)+sum_i alpha_i(v) Z_i,
+    f_i(v)=alpha_i(v)-floor(alpha_i(v)).
+
+Independently round alpha_i to its floor or ceiling, with probabilities
+1-f_i and f_i. The resulting A is an integral native form with the SAME
+image v. Its coordinate mean is r_v and its coordinate variance is
+sum_i f_i(1-f_i) Z_(i,j)^2. Therefore
+
+    kappa(v) <= E||A||_w <= J_m(v),
+
+    J_m(v)=sum_j w_j sqrt(r_(v,j)^2
+                         +sum_i f_i(1-f_i) Z_(i,j)^2).         (JR)
+
+Here j runs over EVERY original coefficient slot, with its original
+weight. The proof is Cauchy-Schwarz separately in each coordinate,
+followed by summation. In particular
+
+    J_m(v) <= ||r_v||_w+(1/2)sum_i||Z_i||_w.
+
+The lift choice does not affect r_v or the fractional corrections for a
+fixed kernel basis: another lift changes each alpha_i by an integer.
+The certificate can depend on the chosen integer basis. Images remain
+free to vary over the entire positive image; no ray or source value is
+fixed. An empty positive image still has price infinity.
+
+There is also a finite constructive derandomization. After fixing some
+rounding choices, use the sum of square roots of conditional coordinate
+second moments as a potential. Its weighted average over the next two
+choices is no larger than the current potential, by concavity of square
+root. One available choice therefore does not increase it. At the end
+the potential is the actual full norm. This proves an existence result,
+not just a relaxed point-price assertion. The same proof applies to any
+integer linear image of the native module, in particular the original
+source integer at one fixed C, using its entire zero kernel.
+
+## A limitation of the certificate
+
+(JR) must remain a sufficient certificate, not a redefinition of the supplier. Even after jointly choosing images it need not approximate
+the true price within a uniform factor. In the unweighted lattice
+generated by L=(1,1) and Z=(H,0), with integer H>=2, use the second coordinate as
+the positive image. The image1 fiber has minimum2, while its real
+representative is (0,1), correction -1/H and
+
+    J(1)=1+sqrt(H-1).
+
+For image k with 1<=k<=H,
+
+    J(k)=k+sqrt(k(H-k)).
+
+This concave function has its minimum over that interval at an endpoint,
+and the smaller endpoint is k1. For k>H, J(k)>=k>H. Thus the joint
+certificate minimum is 1+sqrt(H-1), while the joint true price is2.
+The ratio is unbounded. Rare large rounding jumps make the second-moment
+bound overpay. Nearest rounding in this example gives the actual cheap
+form, so it is a failure of a proposed generic comparison, not of the
+fiber method. This is an abstract lattice control, not literal H1 data.
+
+The argument is author-recorded. [[research/spine_potential/g1_tower_kill_l527/selected_quadratic_characters/integral_blocks/evidence/_index|The shared evidence checks the finite constructions and exact arithmetic at their stated scope]].

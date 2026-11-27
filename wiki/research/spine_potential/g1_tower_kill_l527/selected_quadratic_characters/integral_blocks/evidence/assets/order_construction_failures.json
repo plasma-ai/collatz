@@ -1,0 +1,58 @@
+[
+  {
+    "name": "dense",
+    "oldm": 29,
+    "m": 37,
+    "Q": 30,
+    "exact_bare_construction_bound_fails": true
+  },
+  {
+    "name": "dense",
+    "oldm": 37,
+    "m": 65,
+    "Q": 94,
+    "exact_bare_construction_bound_fails": true
+  },
+  {
+    "name": "sparse",
+    "oldm": 27,
+    "m": 31,
+    "Q": 22,
+    "exact_bare_construction_bound_fails": true
+  },
+  {
+    "name": "sparse",
+    "oldm": 31,
+    "m": 43,
+    "Q": 50,
+    "exact_bare_construction_bound_fails": true
+  },
+  {
+    "name": "seed2",
+    "oldm": 23,
+    "m": 37,
+    "Q": 22,
+    "exact_bare_construction_bound_fails": true
+  },
+  {
+    "name": "seed2",
+    "oldm": 37,
+    "m": 57,
+    "Q": 26,
+    "exact_bare_construction_bound_fails": true
+  },
+  {
+    "name": "thin",
+    "oldm": 45,
+    "m": 55,
+    "Q": 7,
+    "exact_bare_construction_bound_fails": true
+  },
+  {
+    "name": "thin",
+    "oldm": 55,
+    "m": 65,
+    "Q": 8,
+    "exact_bare_construction_bound_fails": true
+  }
+]

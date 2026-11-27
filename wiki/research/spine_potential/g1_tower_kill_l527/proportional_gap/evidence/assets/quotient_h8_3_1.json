@@ -1,0 +1,30 @@
+{
+  "record": {
+    "test": "source_image_ordinary_escape",
+    "h": 8,
+    "a": 3,
+    "eta": 1,
+    "K": 1670,
+    "image_det_log": 2335.6842503028856,
+    "bad_index_log": 665.6842503028856,
+    "bad_min_log": 1499.6566723774902,
+    "bad_deficit": 1.0275779253954624,
+    "conservative_bad_deficit": 1.0275779253954624,
+    "conservative_exact_separation": true,
+    "exact_separation": true,
+    "primitive_lower": 1670,
+    "primitive_value": 1670,
+    "primitive_norm_bits": 1167,
+    "primitive_margin": 503,
+    "primitive_leading_v3": 419,
+    "primitive_constant_v3": 0,
+    "integer_root": false,
+    "outside_leading_filter": true,
+    "raw_content_v2": 0,
+    "raw_content_odd_bits": 2
+  },
+  "primitive_hex": [
+    "0x3f7f23e5aef11b9b92e54bae02aa0a74c1a60f0ba78c4c55367e2a5a2f89baa8787dd0ddad602170ee6c91934751584cb283d4797280ccf2e02d5049e3fd45b9b5e9e4024d216dba2323604e3332877fdb2eac9bf64003c49e8e5a87d0e4d34b95c11eea59da068d53eb6ee57c94291fbea759866ac20aeb3f04f6a2264d878394eb251d59002691b3482520c44a2fe37b8d",
+    "-0x2a65b7b8b3ea5c19dcfa9d31b479d9c317210e857cfcea136368b92f101967494c51eef58f2a6ebdd79f5ed79650e6a5e17371b471cd371a9a3e0ba387fbf0d0f01a4fc5b8210d9e4d6c6cd5c76923ce10a984ecad4d6cf0d8e3a48c5775b35770bbb8a00bcba48af673370be1afc92b73110d68c2f7f3f978d029ad321afc486238ad63d44525b07e78cbc3961d4c774bf5"
+  ]
+}

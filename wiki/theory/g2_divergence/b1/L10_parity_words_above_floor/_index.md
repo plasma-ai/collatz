@@ -71,7 +71,7 @@ status: proved
 tier: 1
 depends_on: [L9]
 created: 2026-07-23T20:20:00Z
-updated: 2026-10-07T22:11:43Z
+updated: 2026-10-31T20:50:13Z
 ---
 
 # theory/g2_divergence/b1/L10_parity_words_above_floor
@@ -233,15 +233,16 @@ governs: the tier lapses if L9 is lowered or marked stale. This card
 cites the grade and asserts no tier of its own. Apart from mechanical
 maintenance, the `statement:` field, [_proof.md](_proof.md) and
 `evidence/main.py` are the reviewed text, byte-identical to their text of
-2026-09-18 except for the two corrections below; this card and the
+2026-09-18 except for the corrections below; this card and the
 evidence index differ from that text in the prose, fields and generated
 rows that record the filing and in the Significance section's glosses of other
 claims. Since the review, two mechanical corrections were made in
 [_proof.md](_proof.md), changing no step: the citation "L9(0)(i)" reads
 "L9(0)", the grade's citation-label repair, and Remark 2's integer
 inequality "111 > 102" reads "105 > 102", the comparison the Cap 2
-witness uses. The grade's other non-blocking author repairs (a docstring
-in `evidence/main.py`, an optional domain restatement in (d)) are unmade
+witness uses. Docstring item 3 of `evidence/main.py` carries the grade's
+docstring repair: it states what leg 3 computes, and no check, input or
+output changed. The grade's optional domain restatement in (d) is unmade
 and listed in the Roadmap. An earlier fresh-context refutation review,
 described on this card before the filing (the finite-k window
 instantiated on real orbit segments across three floors, adversarially
@@ -281,9 +282,11 @@ door, whose re-aimed invariant is stated in this claim's language.
 - [x] The grade's citation-label repair: [_proof.md](_proof.md) writes
   "L9(0)" for "L9(0)(i)", since L9's clause (0) has no sub-item (i);
   Standing records the change.
-- [ ] Non-blocking repairs the grade names, none needed for the tier: soften
-  `evidence/main.py`'s docstring item 3 to what leg 3 computes (four
-  members of the located class and one excluded neighbor, not "nothing
-  else"); optionally restate "on Z_{>=1}" inside clause (d), a statement
-  edit and so a new frozen statement. Each post-dates the reviewed text,
-  and Standing must then say how the text differs from it.
+- [x] The grade's docstring repair: `evidence/main.py`'s docstring item 3
+  states what leg 3 computes (four members of the located class and one
+  member of a neighboring class checked directly, the rest resting on the
+  Terras bijection); Standing records the change.
+- [ ] Optional, non-blocking and not needed for the tier: restate "on
+  Z_{>=1}" inside clause (d), a statement edit and so a new frozen
+  statement; it would post-date the reviewed text, and Standing must then
+  say how the text differs from it.

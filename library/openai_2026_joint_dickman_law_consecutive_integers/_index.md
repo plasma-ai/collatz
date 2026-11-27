@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-16T00:44:01Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # OpenAI (2026): The joint Dickman law for consecutive integers
@@ -104,8 +104,10 @@ and `cor:comparison`; `sections/labels.tex`, labels `lem:labels-marginal`,
 `prop:mixed`, `lem:labels-short`, `thm:labels-real-MR`,
 `thm:labels-complex-MRT`; `sections/distribution.tex`, label
 `lem:distribution-dickman` and the displays `eq:distribution-fixed` and
-`eq:distribution-upper-tail`); the proofs in Sections 2--11 were read for their
-structure only and no step was checked; nothing here is independently reviewed.
+`eq:distribution-upper-tail`); the proof of Lemma 3.1 (pp. 15--16) and
+Sections 2.2--2.6 (pp. 9--14) were read only for the inputs they use, and the
+other proofs in Sections 2--11 for their structure only; no step was checked;
+nothing here is independently reviewed.
 
 ## Contents
 
@@ -184,7 +186,11 @@ $\rho(u)=1$ on $[0,1]$ and $u\rho'(u)=-\rho(u-1)$ for $u>1$.
   Koukoulopoulos 2019, Theorem 13.2, with the Dirichlet zero-free region and
   Siegel's bound from Koukoulopoulos 2019, Theorems 12.3 and 12.10; the
   manuscript notes that the character-twisted constants "need not be
-  effective", p. 15). Proposition 3.3: local laws for the coefficient weight and
+  effective", p. 15). Siegel's bound serves there only to keep a possible
+  real zero of a real character's $L$-function out of the contour (p. 16);
+  the paragraph on effectivity after this list says what the Riemann
+  hypothesis for Dirichlet $L$-functions changes and what it leaves.
+  Proposition 3.3: local laws for the coefficient weight and
   for random products of primes selected with probability $z/p$. Lemma 3.4:
   upper sieves in intervals and rectangles with reducing local weights, from the
   bounded-dimension fundamental lemma (Ford's sieve lecture notes 2023, Theorems
@@ -197,7 +203,7 @@ $\rho(u)=1$ on $[0,1]$ and $u\rho'(u)=-\rho(u-1)$ for $u>1$.
 - Section 4, Amplifying a mixed correlation (pp. 26--36). Defines the
   nonnegative divisor weight $D_B$ on $\widehat{\mathbb Z}$ from the two
   factorizations $n=am$, $n+1=cl$ with $e^B<c<e^{2B}$ and $Tc<a<2Tc$. Lemma 4.1
-  (mean at least $d_0>0$, bounded $L^2$ norm), proved through a reduction to
+  (mean at least $d_0>0$, bounded $L^2$ norm), argued through a reduction to
   independent fair splits (Lemma 4.2), an addition-product concentration bound
   (Lemma 4.3) and a two-split second-moment calculation. Lemma 4.4: the profile
   survives the weight. Proposition 4.5: after Cauchy--Schwarz removes $g_x$,
@@ -264,6 +270,29 @@ its only self-declared ineffectivity is the Siegel-type constant in Lemma 3.1.
 The release folder holds `paper.pdf`, `README.md` and a `build` directory and
 no `verification/` folder.
 
+**Effectivity.** Lemma 3.1 (p. 15) concerns Dirichlet characters of modulus
+$d\le(\log Y)^C$. Its proof (p. 16) shifts a Perron contour into the
+rectangle $1-c'/\sqrt{\log Y}\le\operatorname{Re}s\le1+1/\log Y$,
+$|\operatorname{Im}s|\le\exp(c\sqrt{\log Y})$, where the classical
+zero-free region leaves only a possible real zero of a real character's
+$L$-function; Siegel's bound, the one ineffective step, keeps that zero out.
+No Dirichlet $L$-function has a real zero in $(1/2,1)$, by
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the Lean proof of the Riemann hypothesis for Dirichlet L-functions]],
+so once $c'/\sqrt{\log Y}<1/2$ the rectangle has no zero without Siegel's
+bound, and the constants and threshold of Lemma 3.1's character estimate are
+effectively computable in principle. This does not make any rate in Theorem
+1.1 computable. The theorem is a limit with no error term, and its proof as
+written is ineffective for another reason: the manuscript's argument for
+Proposition 2.2, on which the theorem rests, runs by contradiction. Section
+2.6 (pp. 13--14) supposes the proposition fails, passes to a subsequence,
+and extracts a limiting profile by weak compactness and a diagonal argument,
+and the later sections take
+$x\to\infty$ before $B\to\infty$. Such an argument gives no computable scale
+beyond which the density lies within a given distance of
+$\rho(1/a)\rho(1/b)$, whatever the constants of the inputs. No explicit value
+is computed here, and this is the corpus's reading of the proof, not
+independently reviewed.
+
 Against the library's cards on the same pair of prime factors:
 
 - [[lu_2025_largest_prime_factors_consecutive_integers/_index|Lü and Wang 2025]]:
@@ -296,14 +325,15 @@ $x_\nu+1$, and names a smooth-moduli multiplicity input as its open hole;
 [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/mcld_start_moment_stratification/evidence/dickman_audit|its Dickman audit]]
 finds that a Dickman product $\rho(u)^r$ over $r$ crossings would need a proved
 survivor-conditioned long-range assembly, since adjacent conductor divisibility
-is strongly anti-correlated. Theorem 1.1 treats one pair $n$, $n+1$: the events
-that $n$ is $n^a$-smooth and that $n+1$ is $n^b$-smooth become independent in
-the limit, with density $\rho(1/a)\rho(1/b)$. Since $x+1$ and its odd part have
-the same largest prime factor once $x+1$ is not a power of 2, it would give the
-joint smoothness law of $x$ and $u$ for $x$ drawn from all integers up to $X$;
-it does not treat odd $x$ alone, conductors along an orbit, conditioning on
-survival or products over many crossings, so it supplies neither the audit's
-assembly nor anything about its anti-correlation. Its method belongs to the same
+is strongly anti-correlated. Theorem 1.1 treats one pair $n$, $n+1$: it states
+that the events that $n$ is $n^a$-smooth and that $n+1$ is $n^b$-smooth become
+independent in the limit, with density $\rho(1/a)\rho(1/b)$. Since $x+1$ and
+its odd part have the same largest prime factor once $x+1$ is not a power of 2,
+it would give the joint smoothness law of $x$ and $u$ for $x$ drawn from all
+integers up to $X$; it does not treat odd $x$ alone, conductors along an
+orbit, conditioning on survival or products over many crossings, so it
+supplies neither the audit's assembly nor anything about its
+anti-correlation. Its method belongs to the same
 family as the release manuscript on ordinary two-point correlations that
 [[../wiki/research/g2_divergence/div/corset_pivot_enemy_form_l534/leads/tao_entropy_decrement/_index|the tao_entropy_decrement lead under L534]]
 cites: Section 4 builds its divisor weight from the factorizations $n=am$,

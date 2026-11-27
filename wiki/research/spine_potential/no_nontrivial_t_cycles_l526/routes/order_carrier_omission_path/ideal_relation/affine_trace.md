@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T01:01:14Z
-updated: 2026-10-21T01:01:14Z
+updated: 2026-11-25T14:15:46Z
 ---
 
 # Affine word traces and the cost of an operator-norm bound
@@ -304,7 +304,9 @@ No such cancellation estimate is proved or made easier here. In
 particular (T), by itself, is a sufficient reformulation and is not
 claimed as tangible progress on the hard link. Increasing the finite
 trace census or changing the norm does not discharge that obligation.
-The commissioned whole-conductor relation remains open.
+The whole-conductor relation is not supplied here. The route's
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/post_mortem|post-mortem]]
+retires it as a link: on an integral word it is a property of the cell.
 
 The [exact evidence](evidence/_index.md) compares independent trace
 calculations, the four controls, and the integer bases of the tail and

@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-04T09:21:15Z
-updated: 2026-10-08T17:47:53Z
+updated: 2026-11-25T12:50:45Z
 ---
 
 # Alexeev–Putterman–Sawhney–Sellke–Valiant (2026): Short proofs in combinatorics, probability and number theory II
@@ -64,9 +64,15 @@ coefficient parameter M(f) < 3 and a positive real root of multiplicity N+1, so
 no sparse Erdos-Turan discrepancy bound of order sqrt(nu(f) log M(f)) can hold.
 Finally Theorem 6.1 proves that for each fixed a >= 1 only finitely many n
 satisfy that n - a k^2 is prime for all k >= 1 with (k,n)=1 and a k^2 < n; the
-proof is a short (ineffective, via Siegel) deduction from Pollack's Theorem 1.3
-on small prime quadratic residues, restated as Theorem 6.3, and Remark 6.2 notes
-computation suggests the largest such n for a = 1 is 1722.
+proof is a short deduction from Pollack's Theorem 1.3 on small prime quadratic
+residues, restated as Theorem 6.3. Remark 6.2 states that the theorem is
+ineffective because Pollack's argument uses Siegel's theorem, and notes
+computation suggests the largest such n for a = 1 is 1722. That ineffectivity
+is that of Pollack's proof as written: on the corpus's reading recorded on
+[[pollack_2017_bounds_first_several_prime_character_nonresidues/theorem_1_3|the Pollack Theorem 1.3 page]],
+Siegel's theorem is that proof's one ineffective input, so its threshold is
+computable in principle (the corpus's reading, not independently reviewed).
+The Theorem 6.1 page lists the other inputs of its proof.
 
 Source: <https://arxiv.org/abs/2604.06609v1>. The arXiv record names arXiv's
 non-exclusive distribution license (arXiv:2604.06609), every other right
@@ -91,7 +97,8 @@ reserved.
   a k^2 < n, with Remark 6.2 and Pollack's theorem as Theorem 6.3 (p. 26).
 
 **Read status.** Claims checked: the statements on the result pages were read
-clause by clause on the printed pages; the proofs were read for structure.
+clause by clause on the printed pages; the proofs were read for structure,
+and the proof of Theorem 6.1 also for the inputs it uses.
 
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.

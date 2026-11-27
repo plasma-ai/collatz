@@ -2,16 +2,17 @@
 name: sneiderman_2026_seven_eight_color_cases_balanced_coloring
 title: "Sneiderman (2026): The seven- and eight-color cases of an Erdős–Gyárfás balanced-coloring problem"
 desc: |
-  An unrefereed computer-assisted proof that every r-coloring of the edges of
-  K_{r^2+1} with r = 7 or 8 has r + 1 vertices missing a color: colored-density
-  floors and clique packing, an exhaustive enumeration for r = 7, and 862
-  finite formulas for r = 8 refuted by replayed LRAT proofs. A certificate
+  An unrefereed preprint claiming a computer-assisted proof that every
+  r-coloring of the edges of K_{r^2+1} with r = 7 or 8 has r + 1 vertices
+  missing a color: colored-density floors and clique packing, an exhaustive
+  enumeration for r = 7, and 862 finite formulas for r = 8 that the author
+  reports refuted by replayed LRAT proofs. A certificate
   technique for the SAT-derived Theorem K4 verdicts of L347.
 tags: []
 sources: []
 license: unstated
 created: 2026-09-21T22:33:41Z
-updated: 2026-10-08T14:36:14Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # Sneiderman (2026): The seven- and eight-color cases of an Erdős–Gyárfás balanced-coloring problem
@@ -21,7 +22,8 @@ updated: 2026-10-08T14:36:14Z
 [[sneiderman_2026_seven_eight_color_cases_balanced_coloring/lemma_3_2|lemma_3_2]]: A seven-vertex graph with independence number at most 5 and between 6 and 9
 edges, with nonnegative integer vertex weights summing to Z, has an edge whose
 end degrees and weights sum to at most 6 when edges plus Z is at most 8, and
-at most 7 when it is at most 9; proved by exhaustive enumeration.
+at most 7 when it is at most 9; the paper's proof is an exhaustive
+enumeration.
 
 [[sneiderman_2026_seven_eight_color_cases_balanced_coloring/lemma_5_2|lemma_5_2]]: In a hypothetical eight-coloring of K_65 in which every nine vertices see all
 eight colors, every induced color graph on 23 vertices with independence
@@ -129,7 +131,7 @@ later are $T_3(r)=1$, $T_4(r)=2$ for $r\ge6$, and $(T_5(7),T_5(8))=(5,4)$
 minimum-degree consequence.
 
 For a vertex $v$ of color-$i$ degree at most $r-1$, let $U$ be its color-$i$
-nonneighborhood. Proposition 2.3 shows that $G_i[U]$ cannot contain $r-4$
+nonneighborhood. Proposition 2.3 states that $G_i[U]$ cannot contain $r-4$
 pairwise vertex-disjoint copies of $K_r$ in color $i$. Its proof maximally packs
 such cliques and applies Theorems 2.1–2.2 to the remainder, using equations
 (13), (14), (15), and (16).
@@ -139,26 +141,26 @@ family $\mathcal F_r(a,m)$ consists of induced target-color graphs on $m$
 vertices with independence number at most $a$ and clique number at most $r-1$,
 retaining their provenance inside a hypothetical full coloring. Equations (17),
 (18), and (19) define a lower edge bound $B_r(a,m)$, with $+\infty$ signifying
-that the family is empty. Proposition 2.4 proves $e(F)\ge B_r(a,m)$. The proof
+that the family is empty. Proposition 2.4 states $e(F)\ge B_r(a,m)$. The proof
 combines Turán and Kang–Pikhurko bounds, the local cap, minimum-degree deletion,
 and the terminal thresholds from Theorem 2.2. Equations (20) and (21) turn these
-floors into a clique-packing extension test. The displayed margin tables imply
-the sharper reductions $\delta(G)=6$ for $r=7$ and $\delta(G)=7$ for $r=8$
-(equation (22)).
+floors into a clique-packing extension test. From the displayed margin tables
+the paper derives the sharper reductions $\delta(G)=6$ for $r=7$ and
+$\delta(G)=7$ for $r=8$ (equation (22)).
 
 For $r=7$, the additional finite input is the weighted seven-vertex Lemma 3.2.
 For a seven-vertex graph $M$ with $\alpha(M)\le5$, $6\le e(M)\le9$, and
 nonnegative integer vertex weights of sum $Z$, it bounds the minimum over edges
 $yy'$ of $d_M(y)+d_M(y')+z_y+z_{y'}$ by 6 when $e(M)+Z\le8$, and by 7 when
-$e(M)+Z\le9$. Section 4 verifies this by exhaustive enumeration of exactly
-12,618,770 weighted labeled cases; a separate unlabelled-graph computation
-reconstructs the counts using automorphism orders. This is a computation, not a
-theorem proved by a detached SAT certificate.
+$e(M)+Z\le9$. Section 4 reports verifying this by exhaustive enumeration of
+exactly 12,618,770 weighted labeled cases; a separate unlabelled-graph
+computation reconstructs the counts using automorphism orders. This is a
+computation, not a theorem proved by a detached SAT certificate.
 
 The star-and-cover argument in §3.2 converts Lemma 3.2 into edge floors.
 Equations (24), (25), (26), and (27) account for a minimum-degree vertex, its
-neighborhood, and its nonneighbors. Lemma 3.3 proves $P_4(28)\ge100$ and
-$P_4(29)\ge113$; Lemma 3.4 proves $P_5(35)\ge122$, $P_5(36)\ge134$, and
+neighborhood, and its nonneighbors. Lemma 3.3 states $P_4(28)\ge100$ and
+$P_4(29)\ge113$; Lemma 3.4 states $P_5(35)\ge122$, $P_5(36)\ge134$, and
 $P_6(43)\ge156$, using the recursive input floors in equation (23). In the proof
 of Theorem 3.1, a degree-six vertex has 43 nonneighbors spanning at most 154
 target-color edges. The successive floors 156, 134, and 113 force three disjoint
@@ -178,11 +180,12 @@ equation (36). Its minimum-degree branches $d=0,\ldots,4,6,7$ are discharged
 arithmetically or by human arguments. The $d=5$ endpoint is encoded by one
 unsatisfiable formula. The $d=8$ branch filters triangle-free 15-vertex core
 graphs and eight-vertex shell graphs via equations (41), (42), (43), and (44),
-leaving 861 core–shell pairs; semantic checkers reconstruct the formulas, and
-LRAT proofs certify all 861 as unsatisfiable. Section 6 reports 862 formulas and
-LRAT replays in total. Section 7 delineates the trust boundary: the finite
-checks cover neither the human implication chains, nor the Kang–Pikhurko
-theorem, nor the completeness of nauty’s unlabelled graph generation.
+leaving 861 core–shell pairs; by the paper's account, semantic checkers
+reconstruct the formulas, and LRAT proofs certify all 861 as unsatisfiable.
+Section 6 reports 862 formulas and LRAT replays in total. Section 7
+delineates the trust boundary: the finite checks cover neither the human
+implication chains, nor the Kang–Pikhurko theorem, nor the completeness of
+nauty’s unlabelled graph generation.
 
 Importing Lemma 5.2 and equation (36) into Proposition 2.4 yields the floors
 listed in §5.1, in particular $P_7(57)\ge235$, $P_6(49)\ge206$, $P_5(41)\ge177$,

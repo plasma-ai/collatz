@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:40:00Z
-updated: 2026-09-18T07:05:00Z
+updated: 2026-10-31T20:25:08Z
 ---
 
 # theory/models_computation/L498_m3_survival_upper_bound/_proof
@@ -89,23 +89,12 @@ are consistency data feeding nothing.
 **Where the slack lives.** Step 1 discards every prefix constraint
 of the survival condition: the relaxation counts words that dip at
 some intermediate level and recover by the endpoint. Step 2's tilt
-is exact for the tail it bounds (the minimizing t is used), and
-Step 3 costs at most the integrality rounding. So any strict
-improvement of the rate bound must re-consume prefix structure --
+t = 41/24 is the exact minimizer for the exponent 41/65 that Step 3
+supplies. Step 3 costs the rational approximation 41/65 < log_3 2 as
+well as the integrality rounding. Running Steps 1-5 at a closer
+rational p/q < log_3 2 with 3^p < 2^q, such as the convergent
+306/485, lowers the rate bound to 2^{H(p/q)}, H the binary entropy.
+That bound decreases toward the entropy floor 2^{H(log_3 2)} and
+never passes it, because the endpoint-relaxed count has that rate.
+Only a bound below that floor must re-consume prefix structure --
 see the tighten_the_relaxation door.
-
-**Gloss at filing, not part of the reviewed text.** The last
-sentence above is false as literally written. The refutation-charge
-review filed under `evidence/verify/refutation_review/`
-(Finding 1, confirmed by the grader) ran Steps 1-5 unchanged with
-the next convergent from below, 306/485, of log_3 2 in place of
-41/65: 3^306 < 2^485, the floor 485 nu3(k) >= 306 k + 1 by the
-Step 3 argument, t' = 306/179, and N3(k)^485 <= R'^k for every
-k >= 1 with R' = 485^485 / (179^179 * 306^306) and
-R'^(1/485) < r3 -- a strict improvement of the rate bound that
-re-consumes no prefix structure. The slack the sentence attributes
-to Steps 2 and 3 is the rational approximation 41/65 < log_3 2;
-the rate the endpoint mechanism cannot pass is the entropy floor
-2^{H(log_3 2)}, the form the card's Roadmap states. Steps 1-5 and
-the statement are unchanged; the review examined this page as it
-stood on 2026-09-18, before this paragraph.

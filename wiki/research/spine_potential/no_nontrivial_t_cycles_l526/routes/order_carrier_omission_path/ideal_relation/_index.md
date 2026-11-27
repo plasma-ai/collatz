@@ -2,16 +2,18 @@
 name: research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/ideal_relation
 title: "Nonlinear extraction from the whole conductor ideal"
 desc: |
-  An open attempt to extract a short binomial from the complete carrier.
-  Moment, cofactor, trace and polynomial tests expose degree, transfer
-  and height costs. Coordinate saturation kills only zero values.
-  Integral grids retain their conductor charge. Ramified substitutions
-  lose multiplicity; two ordered cuts repair it but retain the full
-  norm and height costs. The quantitative supplier remains open.
+  An attempt to extract a short binomial from the complete carrier. On
+  an integral word the binomial is a property of the cell; with the
+  fixed margin no word of Omega has one (on qualified L328); the
+  relation targets are retired. Moment, cofactor, trace and polynomial
+  tests expose degree, transfer and height costs. Coordinate saturation
+  kills only zero values. Integral grids keep their conductor charge.
+  Ordered cuts repair ramified substitutions at full norm and height
+  cost. No supplier is held.
 tags: []
 sources: []
 created: 2026-10-20T19:32:10Z
-updated: 2026-10-21T14:44:51Z
+updated: 2026-11-25T14:15:46Z
 ---
 
 # Nonlinear extraction from the whole conductor ideal
@@ -32,7 +34,9 @@ still cannot supply the strict scalar saving.
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/ideal_relation/conductor_local_integrality|conductor_local_integrality]]: A primitive positive two-period family has coprime original gcd and
 reduced denominator, bounded balanced witness coordinates, and almost
 full conductor. It is integral at every conductor prime at every
-precision, yet forbids the required relation margin. Global integrality
+precision, yet its reduced denominator exceeds 1. Its gcd admits no
+relation of subquadratic determinant, by (13), and exceeds the bound
+the small-determinant certificate would give. Global integrality
 cannot be replaced by this localization.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/ideal_relation/conductor_trace_cancellation|conductor_trace_cancellation]]: Fixed-weight affine traces decompose exactly into Ramanujan sums over
@@ -82,8 +86,9 @@ retains the entire conductor charge.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/ideal_relation/integral_splitting|integral_splitting]]: Denominator one is exactly integral diagonalization of affine monodromy.
 Its centralizer contains the polynomial order with index equal to the
-original gcd. An infinite family of unmarked split matrices forbids the
-required determinant margin; ordinary cut-projector products stay linear.
+original gcd. An infinite family of unmarked split matrices has no
+relation with the determinant margin, as no full-size modulus in its
+cells has one; ordinary cut-projector products stay linear.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/ideal_relation/jet_determinants|jet_determinants]]: Scalar powered jets retain gcd multiplicity but charge it back in
 height. Full bivariate jets have a Jacobian-power determinant that
@@ -158,6 +163,45 @@ The modulus is the original \(g\). On an integral survivor it equals
 \(K<A<2K\). No bound on their circuit count, run lengths, coefficient
 spread, or height is assumed.
 
+At \(g=\Delta\), however, the consumer (M) below and the qualified
+L328 width bound involve only the cell. By the
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/integral_lattice/relation_margin|full-conductor
+comparison]], every signed relation modulo \(\Delta\) with
+\(0<N\le AK\) has \(N>AK-(22+28\log_2K)K\). Since \(K>A/2\),
+(1) fails modulo \(\Delta\) once \(A\) passes a threshold that
+depends only on \(C\) and \(\delta\). Constructing (1) on survivors
+beyond that threshold is the exclusion itself, not an intermediate
+link. This comparison is author-recorded and not independently
+reviewed.
+
+**Post-mortem.** Target (1), and the binomial target (5) below, are
+relations modulo the original gcd. They fail as intermediate outputs
+for the reason just given: on an integral word they concern the cell
+and not the word, and beyond their thresholds the cell does not have
+them. Target (4) below is in the same position. At \(g=\Delta\) a
+nonzero integer divisible by \(\Delta^{m(m+1)/2}\) has logarithm at
+least \(\tfrac{m(m+1)}2\log\Delta\). So on qualified L328, (4) is void
+on the integral complement at every \(m\) where its consumer
+contradicts the width bound, and at \(m=\lceil\sqrt A\rceil\) that is
+the case once \(A\) passes a threshold that depends only on \(C_*\).
+What survives of (4), as of the relation, is a construction
+\(w\mapsto D_m(w)\) proved on a class of words defined without
+integrality. This page poses (4) on the integral point, and the
+constructions it records do not yet have that form. The fallback
+that trades a vanishing certificate for a binomial is unavailable on
+the integral complement: on qualified L328 no binomial of the
+required determinant exists there once \(A\) passes a threshold that
+depends only on \(C_*\), so nonvanishing has to be proved outright. A
+control that forbids the relation margin does not separate a relaxed
+domain from the integral one: no word of the sketch's \(\Omega\), the
+primitive integral words other than \((2)\), has the margin either.
+The controls keep their force against the height, minimum and trace
+consumers. The trace bound (T) of the
+[affine-trace page](affine_trace.md) is not a relation, its bound at
+the cell is open, and it is not affected. The
+[route's post-mortem](../post_mortem.md) records the decision to
+retire the relation targets.
+
 ## The exact object and sufficient certificate targets
 
 The
@@ -217,7 +261,8 @@ been constructed.
 
 ## Proof chains and the decisive extraction gap
 
-A weaker numerical output than (1) would already suffice:
+A numerically weaker output than (1) would also suffice, though at
+\(g=\Delta\) it is the exclusion itself on the range found below:
 a signed relation modulo the original \(g\) with
 \(0<N=|Av+Ku|\le3AK/4\). The
 [relation-margin calculation](integral_splitting.md) gives, for
@@ -232,10 +277,14 @@ The qualified tier-1 L328 lower bound on an integral survivor is
 For \(A\ge2048\), \(K<A\) makes \(A>88+112\log_2K\):
 if \(2^j\le A<2^{j+1}\), \(j\ge11\), then
 \(2^j>88+112(j+1)\), from the base and doubling induction.
-Thus these two bounds contradict one another. The range \(A<2048\)
-still requires the qualified Hercher all-period floor used by the
-combined sketch, or a separate finite argument. No new source
-qualification is removed here.
+Thus these two bounds contradict one another. For this consumer the
+range \(A<2048\) needs no source floor: by the exact computation on
+the relation-margin page, no survivor there has the margin relation.
+L328 keeps its qualification. Both bounds involve only the cell when
+\(g=\Delta\), so the same comparison shows that no relation with this
+margin exists modulo \(\Delta\) at any positive cell with
+\(A\ge88+112\log_2K\), cycle or not; on survivors the margin is the
+exclusion itself on that range.
 
 The common proof chain is therefore explicit:
 
@@ -243,10 +292,10 @@ The common proof chain is therefore explicit:
 | --- | --- |
 | Original word and positive integral itinerary | L2 is tier 1 for its necessary equation; sufficiency uses the author-recorded integer-entrance proof, not L2 alone. |
 | Original whole conductor | The complete rank-\(K\) carrier proves (2), including every torsion and prime-power component, at author standing. |
-| Quantitative extraction at \(q_w=1\) | Open: a relation with (1) or the fixed margin, or a sufficient nonzero divisibility/height certificate. |
+| Quantitative extraction at \(q_w=1\) | Open as an exclusion. At \(q_w=1\), \(g=\Delta\), and a relation with (1) or the fixed margin does not exist modulo \(\Delta\) beyond the stated thresholds, so neither is an intermediate output there. A sufficient nonzero divisibility or height certificate remains a possible last step. |
 | Relation to conductor upper bound | (M), or the earlier lattice consumer below, applies only after a relation is supplied. |
 | Conductor lower bound | L328 is tier 1 for its recorded derivation, with Rhin's source-proof and computation qualification. |
-| Finite remainder | Only the explicitly consumed, claims-checked Hercher period floor closes the stated range; otherwise it remains owed. |
+| Finite remainder | For the fixed margin, no source floor is needed below \(A=2048\): by the exact computation on the relation-margin page, no survivor there has the margin relation. For the other consumers on this page, only the explicitly consumed, claims-checked Hercher period floor closes their stated ranges; otherwise they remain owed. |
 
 The candidate supplier chains considered here have the following
 deciding steps. The table records specified constructions, not every
@@ -257,7 +306,7 @@ possible proof.
 | Complete symmetric moments and scalar jets | Their determinant/denominator powers retain the original congruence but no smaller height; bivariate jets can lose its multiplicity. |
 | Shifted resultants and full integer interpolation | Clearing costs and close-point degree costs prevent the stated quantitative transfer. |
 | Unit-gap and cyclic cofactor elimination | Exact forcing survives the coefficient gaps, but the tested resultants cancel it and projecting away vanishing factors loses original conductor. |
-| Unmarked integral splitting | Denominator one is detected exactly; an infinite formal split family proves it does not imply the fixed determinant margin without the marked word. |
+| Unmarked integral splitting | Denominator one is detected exactly. An infinite formal split family has no relation with the fixed determinant margin, but neither has any modulus of its full size in those cells, so the family does not show that the marked word would supply the margin. |
 | Ordinary marked cut-projector products | Their coordinate dependence remains affine-linear; more products do not construct the nonlinear supplier. |
 | Selected transpose/tensor minors | Nonvanishing is proved, but original-gcd divisibility fails at an integral control. Numerator scaling restores only its own full height cost. |
 | Absolute affine-trace majorants | Even the exact full-period norm makes the tested bound too large. |
@@ -265,7 +314,7 @@ possible proof.
 | Uniform integer-valued polynomials | The full carrier has first odd denominator degree above \(K\). Integer-valued divided differences repair quotient transfer at a still larger, exactly computed degree. |
 | Division chosen for the marked witness | Its minimal polynomial can reduce degree, but division loses an original conductor layer on equal-quotient lifts at every unramified conductor prime. |
 | Global characteristic-polynomial division | It supplies an integral norm divisible by \(g^K\), with that entire factor explicit in its norm identity; coefficient reduction supplies no height saving or useful zero alternative. |
-| Integrality at every original-conductor prime | A primitive positive rational family retains this property at every precision, bounded coordinates and almost full original gcd, yet forbids the relation margin. Global denominator one was lost. |
+| Integrality at every original-conductor prime | A primitive positive rational family retains this property at every precision, bounded coordinates and almost full original gcd, yet its reduced denominator exceeds 1. Global denominator one was lost; the margin is absent here as at the full conductor of a word of \(\Omega\). |
 | Small coordinate polynomials and exact affine saturation | Short polynomials do vanish, and one original \(g\) clears their point ideal in every degree. Their zero values supply neither a nonzero scalar nor a useful binomial. Ideal powers recover the known moment costs. |
 | Affine interpolation grids inside the original ideal class | Their normalized full norm is nonzero and exactly \((-\Delta)^{m(m+1)/2}\). The common marked point cancels, and the height pays the full conductor charge. |
 | Nonlinear interpolation and a scalar integer-valued repair | The power grid retains the word but its factorial division fails at an integral control. The scalar repair uses global integrality and positivity, while its exact positive residual factor leaves the same conductor charge. |
@@ -332,9 +381,10 @@ torsion is annihilated by exactly the original \(g\) in every degree.
 Thus \(gI^{\rm sat}\subseteq I\) for the affine marked ideal.
 This improves degree-dependent clearing, but all these torsion values
 are zero. The degree-independent identity also holds on rational words.
-The coprime-denominator family has exact four-term coordinate zeros
-while forbidding the required relation margin. No implication from a
-short zero to the whole-conductor binomial is established.
+The coprime-denominator family has exact four-term coordinate zeros;
+like the words of \(\Omega\), it has no relation with the margin. No
+implication from a short zero to the whole-conductor binomial is
+established.
 
 The [ideal interpolation grids](ideal_interpolation_grids.md) instead
 keep a determinant in the full algebra before taking its norm. Points
@@ -357,11 +407,13 @@ Specializing the two-period construction to \(r=8^n,s=9^n\)
 gives \(\gcd(g,q_w)=1\), \(q_w>1\), and
 \(\log_2g>A-10(r+s)-1\). Its complete rational lift is integral
 at every original-conductor prime, with spread 1 and all balanced
-coordinates between \(-24\) and 0. Nevertheless the three-quarter
-relation margin is impossible for every \(n\ge2\). Arbitrarily
-high precision at those primes does not recover global denominator
-one; the integer approximations can grow with that precision.
-This refutes the stated local relaxation, not the integral target.
+coordinates between \(-24\) and 0. Its reduced denominator exceeds 1.
+Like any modulus of its size, its gcd also forbids the three-quarter
+margin for every \(n\ge2\), so that failure does not separate it from
+the integral domain. Arbitrarily high precision at those primes does
+not recover global denominator one; the integer approximations can
+grow with that precision. This refutes the stated local relaxation,
+not the integral target.
 
 The [moment calculation](moment_compression.md) gives
 \[
@@ -398,8 +450,9 @@ bounded below by a positive constant times \(A^2\). Thus coefficient compression
 positivity, and even a subexponential witness denominator cannot replace
 the exact condition \(q_w=1\).
 These are rational controls, not members of the integral complement.
-They refute that extension of the estimate, not (1), (4), or (5) on
-their commissioned domain.
+They refute that extension of the estimate. On the integral domain
+(1) and (5) are retired, and (4) is in the same position, by the
+post-mortem above.
 
 ## The integer-root resultant attempt
 
@@ -557,8 +610,9 @@ monodromy. The polynomial order has index \(|\Delta|\) in
 index exactly \(g\). This is an additive quotient, not an
 automatically available ring quotient or a binomial in the original
 carrier. Formal matrices with \(K=n,A=2n-1\), \(n\ge9\), split
-integrally with fixed point 1 and height 1, yet the margin bound proves
-they admit no target relation. Their missing property is the ordered
+integrally with fixed point 1 and height 1. The margin bound proves
+they admit no target relation, as it does for every modulus of their
+size in those cells. Their missing property is the ordered
 unit-forcing factorization. More ordinary marked projector products
 cannot repair it: their only coordinate-dependent entry remains linear.
 
@@ -636,8 +690,8 @@ For the quadratic operation the proved simultaneous height bound pays
 \(2\log g\) plus an order-\(K^2\) term even with a polynomial
 minimum. Neither the other components nor their costs can be replaced
 by that one real value. This repairs multiplicity for the specified
-operation, but supplies no saving in (4), useful zero-to-binomial
-implication, or exclusion from the integral complement.
+operation, but supplies no saving in (4) and no exclusion from the
+integral complement.
 
 ## Composition and the remaining implication
 
@@ -676,30 +730,34 @@ scrutiny. Its exponential cost in the exceptional-circuit count has not
 been removed here. No additional source theorem, rank bound, or exception
 is being inserted into the surviving domain.
 
-The remaining implication is precise: use the **integral** point
-\(\gamma_*\), its sign, and its complete coefficient equations to obtain
-a nonzero original-gcd certificate with the height in (4), a genuine
-binomial with (5), or a sufficient whole-conductor bound. The minimum
-and trace criteria are additional conditional consumers, not estimates
+The remaining implication is precise: construct, on a class of words
+defined without integrality, a nonzero original-gcd certificate with
+the height in (4), or prove a bound on a cell quantity that is still
+open, such as the trace bound (T) of the affine-trace page. A binomial
+with (5) on the integral point is retired, by the post-mortem above.
+The minimum and trace criteria are additional conditional consumers,
+not estimates
 that have been proved. The resultant, interpolation, cofactor, splitting,
 tensor-minor, divided-polynomial, ramified-substitution and trace attempts
 do not supply the missing
 arithmetic coupling. None of these
 failures proves an easier replacement for the hardest link.
 
-The next operation must use global denominator one, positive unit forcing
-and the complete word before replacing them by norm or size information.
+The next operation must retain the exact denominator, positive unit
+forcing and the complete word before replacing them by norm or size
+information.
 Integrality only at primes of \(g\) is insufficient even when every
 prime-power layer is retained. A polynomial chosen for the integral
 lift needs small coefficients beyond characteristic-coefficient reduction,
-and a proved nonzero certificate or useful binomial alternative.
+and a proved nonzero certificate.
 For the trace route it would need a quantitative joint signed sum at the
 exact full conductor; neither a sharper tested norm majorant nor a
-componentwise negativity assertion supplies it. For an auxiliary minor it must prove nonvanishing or a genuine
-binomial alternative. In either case degree, rank, run, height, sign,
-component and exception costs remain explicit obligations. No controlled
-successor is selected here. Increasing degree, extending the finite
-census, or discarding zero components repeats the recorded failures.
+componentwise negativity assertion supplies it. For an auxiliary minor
+it must prove nonvanishing outright. In either case degree, rank, run,
+height, sign, component and exception costs remain explicit obligations.
+No controlled successor is selected here. Increasing degree, extending
+the finite census, or discarding zero components repeats the recorded
+failures.
 The exact coefficient recurrence, ordered-cut cancellation and trace
 representation have not
 turned the integral-cycle constraint into an easier premise.

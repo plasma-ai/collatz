@@ -7,7 +7,7 @@ desc: |
   index distance k are similarly ordered; its proof prints the thresholds
   n > 192k and n > 400k.
 created: 2026-09-18T16:00:00Z
-updated: 2026-10-08T14:49:48Z
+updated: 2026-10-31T21:29:19Z
 ---
 
 ***
@@ -74,7 +74,8 @@ Self-contained otherwise.
 
 ## Bears on
 
-Weak Farey-sequence context for the open cycle statement
-[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]],
-as the [[erdos_1943_note_farey_series/_index|source digest]] explains; no claim
+Weak Farey-sequence context for the cycle statement
+[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]]
+(proved at reviewed tier 1), as the
+[[erdos_1943_note_farey_series/_index|source digest]] explains; no claim
 consumes it.

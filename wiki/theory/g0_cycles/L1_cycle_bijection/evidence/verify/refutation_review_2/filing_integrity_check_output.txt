@@ -1,0 +1,6 @@
+  [ok] title line occurs exactly once in the returned text
+  [ok] report.md equals the returned text from the title on, plus one final newline, byte for byte
+  [ok] returned verdict field is refutation-failed
+  [ok] report verdict section reads refutation-failed in full
+returned text before the title: 1137 characters (preamble to the commissioner, not part of report.md)
+ALL CHECKS PASS

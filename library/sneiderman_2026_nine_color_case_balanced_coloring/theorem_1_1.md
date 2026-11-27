@@ -6,7 +6,7 @@ desc: |
   induced edges some color is absent; the fixed case r = 9 of the
   Erdős–Gyárfás problem, stated with an unrefereed, computer-assisted proof.
 created: 2026-10-08T14:36:14Z
-updated: 2026-10-08T14:36:14Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -77,9 +77,9 @@ $U$, contrary to Lemma 3.2 (p. 10).
 
 The finite parts are the order-26 classification (exact rational duals and
 deterministic solver-free searches) and the order-27 exclusion (50 CNF
-relaxations refuted by replayed LRAT certificates); §8 (p. 11) describes the
-verification layers, and Appendix A, Table 3 (p. 12), gives the dependency
-map.
+relaxations that the paper reports refuted by replayed LRAT certificates); §8
+(p. 11) describes the verification layers, and Appendix A, Table 3 (p. 12),
+gives the dependency map.
 
 ## Dependencies
 

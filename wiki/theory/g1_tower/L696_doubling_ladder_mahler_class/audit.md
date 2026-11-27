@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T21:55:48Z
-updated: 2026-07-31T21:55:48Z
+updated: 2026-11-26T21:53:56Z
 ---
 
 # Adversarial audit of the doubled-pair candidate
@@ -169,7 +169,7 @@ used only to bound novelty claims:
 These are Archimedean/general reference frames, not warrants for the present
 2-adic statement.  Searches for the exact functional equation
 `H=x^2+2x^3+4H(x^2)` found no exact match; that is not evidence of novelty.
-No novelty or priority claim is made.  The specialized proof is written
+This page makes no claim of priority. The specialized proof is written
 self-contained so its validity does not depend on that unresolved question.
 
 ## Executed checks

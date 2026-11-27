@@ -1,0 +1,16 @@
+  [ok] no realized letter >= 3, no 11, no 222, j = 2..300
+  [ok] exactly one 2-adic lift per letter (Lemma T as used in (c)), j = 2..300
+  [ok] tree counts == forward brute counts for every L, j = 2..16
+  [ok] tree counts == reviewer asset rows, j = 2..80
+  [ok] (c) N_j(L) <= W(L-1) max(1, 2^(j+1-E_min(L))), j = 2..300
+  [ok] (d) N_j(L) <= 2^(j+5/2) q^(L-1) in the sub-modulus regime, j = 2..300
+  [ok] (d) 2^-j M_j(L0) <= delta(L0), L0 = 1..40, j = 2..300
+  [ok] (e) hover count <= W(L*(j)-1), j = 2..300
+     blocks with any hover start (dwell >= L*(j)), j <= 300: none
+     j = 50: L* = 35, max dwell = 33
+     j = 100: L* = 69, max dwell = 64
+     j = 150: L* = 102, max dwell = 94
+     j = 200: L* = 135, max dwell = 126
+     j = 250: L* = 169, max dwell = 158
+     j = 300: L* = 202, max dwell = 190
+ALL CHECKS PASS

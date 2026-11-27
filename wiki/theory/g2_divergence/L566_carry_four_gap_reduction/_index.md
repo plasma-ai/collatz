@@ -37,7 +37,7 @@ tier: 0
 depends_on:
   - L325
 created: 2026-07-27T12:52:50Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-11-11T03:54:09Z
 ---
 
 # theory/g2_divergence/L566_carry_four_gap_reduction
@@ -110,7 +110,8 @@ the Significance and 'Scope and later progress' paragraphs of its
 card body were rewritten to record that L683 supplies the reciprocal-sum floor
 and that L325(e) composes with it to exclude the tame face; L325's statement,
 proof, evidence and tier were unchanged by that rewrite, and that report read
-the earlier text.
+the earlier text. L325's statement field has since been repaired, clause (e) now
+fixing its base time s_0, so that report read an earlier statement.
 
 **Defect record (from the batch verification report).** The exact defects of
 the superseded

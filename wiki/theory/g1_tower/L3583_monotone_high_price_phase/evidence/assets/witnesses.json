@@ -1,0 +1,48 @@
+{
+  "renewal": {
+    "h": 256,
+    "length": 896,
+    "depth": 128,
+    "incoming_depth": 32,
+    "gap": 160,
+    "minimum_pd_depth": 13,
+    "pd_steps": 3836,
+    "max_later_score": 379,
+    "high": {
+      "m": [1984, 256, 18887],
+      "source": [12000, 0, 26401],
+      "target": [22592, 128, 18764]
+    },
+    "low_candidate": 128,
+    "residual_lower": "2048/5",
+    "linear_residual_lower": "3072/5",
+    "triangular_residual_lower": "68096/5"
+  },
+  "large_loss": {
+    "h": 1024,
+    "length": 10240,
+    "depth": 1026,
+    "incoming_depth": 128,
+    "gap": 1411,
+    "minimum_pd_depth": 52,
+    "pd_steps": 52843,
+    "max_later_score": 3073,
+    "high": {
+      "m": [676036, 1024, 74306],
+      "source": [676236, 1024, 171706],
+      "target": [840200, 0, 73721]
+    },
+    "low_candidate": 0,
+    "residual_lower": "81569/50",
+    "linear_residual_lower": "-351/50"
+  },
+  "non_pd_control": {
+    "h": 256,
+    "length": 2560,
+    "depth": 128,
+    "incoming_depth": 32,
+    "gap": 160,
+    "witness_t": 1335,
+    "witness_depth": 1353
+  }
+}

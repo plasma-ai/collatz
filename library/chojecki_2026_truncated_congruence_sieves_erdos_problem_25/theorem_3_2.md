@@ -6,7 +6,7 @@ desc: |
   congruence sieve has natural density, whether or not the sum of 1/n_i
   converges, and the density is zero when that sum diverges.
 created: 2026-10-08T15:37:14Z
-updated: 2026-10-08T15:37:14Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -34,7 +34,7 @@ is the logarithmic mass up to $X$.
 coprime, then $A$ has natural density."
 
 No convergence hypothesis on $\sum_i1/n_i$ is made. When the sum diverges
-the proof shows $d(A)=0$, and Remark 3.3 (p. 4) notes that in that case the
+the proof concludes $d(A)=0$, and Remark 3.3 (p. 4) notes that in that case the
 same argument gives $\operatorname{ld}(A)=0$.
 
 ## Proof pointer

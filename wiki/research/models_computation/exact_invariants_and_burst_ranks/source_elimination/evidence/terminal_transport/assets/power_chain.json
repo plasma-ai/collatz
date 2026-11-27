@@ -1,0 +1,8492 @@
+{
+  "rows": [
+    {
+      "seed": "fifteen",
+      "half_gap_count": 1,
+      "tested_lifts": 1,
+      "attempted_guards": [
+        {
+          "residue": 37811,
+          "bits": 24
+        }
+      ],
+      "first_certificate": {
+        "edge_clocks": [
+          15
+        ],
+        "clock": 15,
+        "source_word": "EOEOOEEEEEOEEEO",
+        "final_word": "EOEEOEOOOOEEOEE",
+        "residue": 37811,
+        "bits": 24,
+        "shifted_carry": 19735,
+        "source_odds": 5
+      }
+    },
+    {
+      "seed": "fifteen",
+      "half_gap_count": 2,
+      "tested_lifts": 5,
+      "attempted_guards": [
+        {
+          "residue": 37811,
+          "bits": 24
+        },
+        {
+          "residue": 103347,
+          "bits": 24
+        },
+        {
+          "residue": 168883,
+          "bits": 24
+        },
+        {
+          "residue": 234419,
+          "bits": 24
+        },
+        {
+          "residue": 299955,
+          "bits": 24
+        }
+      ],
+      "first_certificate": {
+        "edge_clocks": [
+          15,
+          22
+        ],
+        "clock": 22,
+        "source_word": "EOEOOEEEEEOEEEOOEOEEEO",
+        "final_word": "EOEOEOOOEOOOOOEEOEEOEE",
+        "residue": 299955,
+        "bits": 24,
+        "shifted_carry": 3318125,
+        "source_odds": 8
+      }
+    },
+    {
+      "seed": "fifteen",
+      "half_gap_count": 3,
+      "tested_lifts": 256,
+      "attempted_guards": [
+        {
+          "residue": 37811,
+          "bits": 24
+        },
+        {
+          "residue": 103347,
+          "bits": 24
+        },
+        {
+          "residue": 168883,
+          "bits": 24
+        },
+        {
+          "residue": 234419,
+          "bits": 24
+        },
+        {
+          "residue": 299955,
+          "bits": 24
+        },
+        {
+          "residue": 365491,
+          "bits": 24
+        },
+        {
+          "residue": 431027,
+          "bits": 24
+        },
+        {
+          "residue": 496563,
+          "bits": 24
+        },
+        {
+          "residue": 562099,
+          "bits": 24
+        },
+        {
+          "residue": 627635,
+          "bits": 24
+        },
+        {
+          "residue": 693171,
+          "bits": 24
+        },
+        {
+          "residue": 758707,
+          "bits": 24
+        },
+        {
+          "residue": 824243,
+          "bits": 24
+        },
+        {
+          "residue": 889779,
+          "bits": 24
+        },
+        {
+          "residue": 955315,
+          "bits": 24
+        },
+        {
+          "residue": 1020851,
+          "bits": 24
+        },
+        {
+          "residue": 1086387,
+          "bits": 24
+        },
+        {
+          "residue": 1151923,
+          "bits": 24
+        },
+        {
+          "residue": 1217459,
+          "bits": 24
+        },
+        {
+          "residue": 1282995,
+          "bits": 24
+        },
+        {
+          "residue": 1348531,
+          "bits": 24
+        },
+        {
+          "residue": 1414067,
+          "bits": 24
+        },
+        {
+          "residue": 1479603,
+          "bits": 24
+        },
+        {
+          "residue": 1545139,
+          "bits": 24
+        },
+        {
+          "residue": 1610675,
+          "bits": 24
+        },
+        {
+          "residue": 1676211,
+          "bits": 24
+        },
+        {
+          "residue": 1741747,
+          "bits": 24
+        },
+        {
+          "residue": 1807283,
+          "bits": 24
+        },
+        {
+          "residue": 1872819,
+          "bits": 24
+        },
+        {
+          "residue": 1938355,
+          "bits": 24
+        },
+        {
+          "residue": 2003891,
+          "bits": 24
+        },
+        {
+          "residue": 2069427,
+          "bits": 24
+        },
+        {
+          "residue": 2134963,
+          "bits": 24
+        },
+        {
+          "residue": 2200499,
+          "bits": 24
+        },
+        {
+          "residue": 2266035,
+          "bits": 24
+        },
+        {
+          "residue": 2331571,
+          "bits": 24
+        },
+        {
+          "residue": 2397107,
+          "bits": 24
+        },
+        {
+          "residue": 2462643,
+          "bits": 24
+        },
+        {
+          "residue": 2528179,
+          "bits": 24
+        },
+        {
+          "residue": 2593715,
+          "bits": 24
+        },
+        {
+          "residue": 2659251,
+          "bits": 24
+        },
+        {
+          "residue": 2724787,
+          "bits": 24
+        },
+        {
+          "residue": 2790323,
+          "bits": 24
+        },
+        {
+          "residue": 2855859,
+          "bits": 24
+        },
+        {
+          "residue": 2921395,
+          "bits": 24
+        },
+        {
+          "residue": 2986931,
+          "bits": 24
+        },
+        {
+          "residue": 3052467,
+          "bits": 24
+        },
+        {
+          "residue": 3118003,
+          "bits": 24
+        },
+        {
+          "residue": 3183539,
+          "bits": 24
+        },
+        {
+          "residue": 3249075,
+          "bits": 24
+        },
+        {
+          "residue": 3314611,
+          "bits": 24
+        },
+        {
+          "residue": 3380147,
+          "bits": 24
+        },
+        {
+          "residue": 3445683,
+          "bits": 24
+        },
+        {
+          "residue": 3511219,
+          "bits": 24
+        },
+        {
+          "residue": 3576755,
+          "bits": 24
+        },
+        {
+          "residue": 3642291,
+          "bits": 24
+        },
+        {
+          "residue": 3707827,
+          "bits": 24
+        },
+        {
+          "residue": 3773363,
+          "bits": 24
+        },
+        {
+          "residue": 3838899,
+          "bits": 24
+        },
+        {
+          "residue": 3904435,
+          "bits": 24
+        },
+        {
+          "residue": 3969971,
+          "bits": 24
+        },
+        {
+          "residue": 4035507,
+          "bits": 24
+        },
+        {
+          "residue": 4101043,
+          "bits": 24
+        },
+        {
+          "residue": 4166579,
+          "bits": 24
+        },
+        {
+          "residue": 4232115,
+          "bits": 24
+        },
+        {
+          "residue": 4297651,
+          "bits": 24
+        },
+        {
+          "residue": 4363187,
+          "bits": 24
+        },
+        {
+          "residue": 4428723,
+          "bits": 24
+        },
+        {
+          "residue": 4494259,
+          "bits": 24
+        },
+        {
+          "residue": 4559795,
+          "bits": 24
+        },
+        {
+          "residue": 4625331,
+          "bits": 24
+        },
+        {
+          "residue": 4690867,
+          "bits": 24
+        },
+        {
+          "residue": 4756403,
+          "bits": 24
+        },
+        {
+          "residue": 4821939,
+          "bits": 24
+        },
+        {
+          "residue": 4887475,
+          "bits": 24
+        },
+        {
+          "residue": 4953011,
+          "bits": 24
+        },
+        {
+          "residue": 5018547,
+          "bits": 24
+        },
+        {
+          "residue": 5084083,
+          "bits": 24
+        },
+        {
+          "residue": 5149619,
+          "bits": 24
+        },
+        {
+          "residue": 5215155,
+          "bits": 24
+        },
+        {
+          "residue": 5280691,
+          "bits": 24
+        },
+        {
+          "residue": 5346227,
+          "bits": 24
+        },
+        {
+          "residue": 5411763,
+          "bits": 24
+        },
+        {
+          "residue": 5477299,
+          "bits": 24
+        },
+        {
+          "residue": 5542835,
+          "bits": 24
+        },
+        {
+          "residue": 5608371,
+          "bits": 24
+        },
+        {
+          "residue": 5673907,
+          "bits": 24
+        },
+        {
+          "residue": 5739443,
+          "bits": 24
+        },
+        {
+          "residue": 5804979,
+          "bits": 24
+        },
+        {
+          "residue": 5870515,
+          "bits": 24
+        },
+        {
+          "residue": 5936051,
+          "bits": 24
+        },
+        {
+          "residue": 6001587,
+          "bits": 24
+        },
+        {
+          "residue": 6067123,
+          "bits": 24
+        },
+        {
+          "residue": 6132659,
+          "bits": 24
+        },
+        {
+          "residue": 6198195,
+          "bits": 24
+        },
+        {
+          "residue": 6263731,
+          "bits": 24
+        },
+        {
+          "residue": 6329267,
+          "bits": 24
+        },
+        {
+          "residue": 6394803,
+          "bits": 24
+        },
+        {
+          "residue": 6460339,
+          "bits": 24
+        },
+        {
+          "residue": 6525875,
+          "bits": 24
+        },
+        {
+          "residue": 6591411,
+          "bits": 24
+        },
+        {
+          "residue": 6656947,
+          "bits": 24
+        },
+        {
+          "residue": 6722483,
+          "bits": 24
+        },
+        {
+          "residue": 6788019,
+          "bits": 24
+        },
+        {
+          "residue": 6853555,
+          "bits": 24
+        },
+        {
+          "residue": 6919091,
+          "bits": 24
+        },
+        {
+          "residue": 6984627,
+          "bits": 24
+        },
+        {
+          "residue": 7050163,
+          "bits": 24
+        },
+        {
+          "residue": 7115699,
+          "bits": 24
+        },
+        {
+          "residue": 7181235,
+          "bits": 24
+        },
+        {
+          "residue": 7246771,
+          "bits": 24
+        },
+        {
+          "residue": 7312307,
+          "bits": 24
+        },
+        {
+          "residue": 7377843,
+          "bits": 24
+        },
+        {
+          "residue": 7443379,
+          "bits": 24
+        },
+        {
+          "residue": 7508915,
+          "bits": 24
+        },
+        {
+          "residue": 7574451,
+          "bits": 24
+        },
+        {
+          "residue": 7639987,
+          "bits": 24
+        },
+        {
+          "residue": 7705523,
+          "bits": 24
+        },
+        {
+          "residue": 7771059,
+          "bits": 24
+        },
+        {
+          "residue": 7836595,
+          "bits": 24
+        },
+        {
+          "residue": 7902131,
+          "bits": 24
+        },
+        {
+          "residue": 7967667,
+          "bits": 24
+        },
+        {
+          "residue": 8033203,
+          "bits": 24
+        },
+        {
+          "residue": 8098739,
+          "bits": 24
+        },
+        {
+          "residue": 8164275,
+          "bits": 24
+        },
+        {
+          "residue": 8229811,
+          "bits": 24
+        },
+        {
+          "residue": 8295347,
+          "bits": 24
+        },
+        {
+          "residue": 8360883,
+          "bits": 24
+        },
+        {
+          "residue": 8426419,
+          "bits": 24
+        },
+        {
+          "residue": 8491955,
+          "bits": 24
+        },
+        {
+          "residue": 8557491,
+          "bits": 24
+        },
+        {
+          "residue": 8623027,
+          "bits": 24
+        },
+        {
+          "residue": 8688563,
+          "bits": 24
+        },
+        {
+          "residue": 8754099,
+          "bits": 24
+        },
+        {
+          "residue": 8819635,
+          "bits": 24
+        },
+        {
+          "residue": 8885171,
+          "bits": 24
+        },
+        {
+          "residue": 8950707,
+          "bits": 24
+        },
+        {
+          "residue": 9016243,
+          "bits": 24
+        },
+        {
+          "residue": 9081779,
+          "bits": 24
+        },
+        {
+          "residue": 9147315,
+          "bits": 24
+        },
+        {
+          "residue": 9212851,
+          "bits": 24
+        },
+        {
+          "residue": 9278387,
+          "bits": 24
+        },
+        {
+          "residue": 9343923,
+          "bits": 24
+        },
+        {
+          "residue": 9409459,
+          "bits": 24
+        },
+        {
+          "residue": 9474995,
+          "bits": 24
+        },
+        {
+          "residue": 9540531,
+          "bits": 24
+        },
+        {
+          "residue": 9606067,
+          "bits": 24
+        },
+        {
+          "residue": 9671603,
+          "bits": 24
+        },
+        {
+          "residue": 9737139,
+          "bits": 24
+        },
+        {
+          "residue": 9802675,
+          "bits": 24
+        },
+        {
+          "residue": 9868211,
+          "bits": 24
+        },
+        {
+          "residue": 9933747,
+          "bits": 24
+        },
+        {
+          "residue": 9999283,
+          "bits": 24
+        },
+        {
+          "residue": 10064819,
+          "bits": 24
+        },
+        {
+          "residue": 10130355,
+          "bits": 24
+        },
+        {
+          "residue": 10195891,
+          "bits": 24
+        },
+        {
+          "residue": 10261427,
+          "bits": 24
+        },
+        {
+          "residue": 10326963,
+          "bits": 24
+        },
+        {
+          "residue": 10392499,
+          "bits": 24
+        },
+        {
+          "residue": 10458035,
+          "bits": 24
+        },
+        {
+          "residue": 10523571,
+          "bits": 24
+        },
+        {
+          "residue": 10589107,
+          "bits": 24
+        },
+        {
+          "residue": 10654643,
+          "bits": 24
+        },
+        {
+          "residue": 10720179,
+          "bits": 24
+        },
+        {
+          "residue": 10785715,
+          "bits": 24
+        },
+        {
+          "residue": 10851251,
+          "bits": 24
+        },
+        {
+          "residue": 10916787,
+          "bits": 24
+        },
+        {
+          "residue": 10982323,
+          "bits": 24
+        },
+        {
+          "residue": 11047859,
+          "bits": 24
+        },
+        {
+          "residue": 11113395,
+          "bits": 24
+        },
+        {
+          "residue": 11178931,
+          "bits": 24
+        },
+        {
+          "residue": 11244467,
+          "bits": 24
+        },
+        {
+          "residue": 11310003,
+          "bits": 24
+        },
+        {
+          "residue": 11375539,
+          "bits": 24
+        },
+        {
+          "residue": 11441075,
+          "bits": 24
+        },
+        {
+          "residue": 11506611,
+          "bits": 24
+        },
+        {
+          "residue": 11572147,
+          "bits": 24
+        },
+        {
+          "residue": 11637683,
+          "bits": 24
+        },
+        {
+          "residue": 11703219,
+          "bits": 24
+        },
+        {
+          "residue": 11768755,
+          "bits": 24
+        },
+        {
+          "residue": 11834291,
+          "bits": 24
+        },
+        {
+          "residue": 11899827,
+          "bits": 24
+        },
+        {
+          "residue": 11965363,
+          "bits": 24
+        },
+        {
+          "residue": 12030899,
+          "bits": 24
+        },
+        {
+          "residue": 12096435,
+          "bits": 24
+        },
+        {
+          "residue": 12161971,
+          "bits": 24
+        },
+        {
+          "residue": 12227507,
+          "bits": 24
+        },
+        {
+          "residue": 12293043,
+          "bits": 24
+        },
+        {
+          "residue": 12358579,
+          "bits": 24
+        },
+        {
+          "residue": 12424115,
+          "bits": 24
+        },
+        {
+          "residue": 12489651,
+          "bits": 24
+        },
+        {
+          "residue": 12555187,
+          "bits": 24
+        },
+        {
+          "residue": 12620723,
+          "bits": 24
+        },
+        {
+          "residue": 12686259,
+          "bits": 24
+        },
+        {
+          "residue": 12751795,
+          "bits": 24
+        },
+        {
+          "residue": 12817331,
+          "bits": 24
+        },
+        {
+          "residue": 12882867,
+          "bits": 24
+        },
+        {
+          "residue": 12948403,
+          "bits": 24
+        },
+        {
+          "residue": 13013939,
+          "bits": 24
+        },
+        {
+          "residue": 13079475,
+          "bits": 24
+        },
+        {
+          "residue": 13145011,
+          "bits": 24
+        },
+        {
+          "residue": 13210547,
+          "bits": 24
+        },
+        {
+          "residue": 13276083,
+          "bits": 24
+        },
+        {
+          "residue": 13341619,
+          "bits": 24
+        },
+        {
+          "residue": 13407155,
+          "bits": 24
+        },
+        {
+          "residue": 13472691,
+          "bits": 24
+        },
+        {
+          "residue": 13538227,
+          "bits": 24
+        },
+        {
+          "residue": 13603763,
+          "bits": 24
+        },
+        {
+          "residue": 13669299,
+          "bits": 24
+        },
+        {
+          "residue": 13734835,
+          "bits": 24
+        },
+        {
+          "residue": 13800371,
+          "bits": 24
+        },
+        {
+          "residue": 13865907,
+          "bits": 24
+        },
+        {
+          "residue": 13931443,
+          "bits": 24
+        },
+        {
+          "residue": 13996979,
+          "bits": 24
+        },
+        {
+          "residue": 14062515,
+          "bits": 24
+        },
+        {
+          "residue": 14128051,
+          "bits": 24
+        },
+        {
+          "residue": 14193587,
+          "bits": 24
+        },
+        {
+          "residue": 14259123,
+          "bits": 24
+        },
+        {
+          "residue": 14324659,
+          "bits": 24
+        },
+        {
+          "residue": 14390195,
+          "bits": 24
+        },
+        {
+          "residue": 14455731,
+          "bits": 24
+        },
+        {
+          "residue": 14521267,
+          "bits": 24
+        },
+        {
+          "residue": 14586803,
+          "bits": 24
+        },
+        {
+          "residue": 14652339,
+          "bits": 24
+        },
+        {
+          "residue": 14717875,
+          "bits": 24
+        },
+        {
+          "residue": 14783411,
+          "bits": 24
+        },
+        {
+          "residue": 14848947,
+          "bits": 24
+        },
+        {
+          "residue": 14914483,
+          "bits": 24
+        },
+        {
+          "residue": 14980019,
+          "bits": 24
+        },
+        {
+          "residue": 15045555,
+          "bits": 24
+        },
+        {
+          "residue": 15111091,
+          "bits": 24
+        },
+        {
+          "residue": 15176627,
+          "bits": 24
+        },
+        {
+          "residue": 15242163,
+          "bits": 24
+        },
+        {
+          "residue": 15307699,
+          "bits": 24
+        },
+        {
+          "residue": 15373235,
+          "bits": 24
+        },
+        {
+          "residue": 15438771,
+          "bits": 24
+        },
+        {
+          "residue": 15504307,
+          "bits": 24
+        },
+        {
+          "residue": 15569843,
+          "bits": 24
+        },
+        {
+          "residue": 15635379,
+          "bits": 24
+        },
+        {
+          "residue": 15700915,
+          "bits": 24
+        },
+        {
+          "residue": 15766451,
+          "bits": 24
+        },
+        {
+          "residue": 15831987,
+          "bits": 24
+        },
+        {
+          "residue": 15897523,
+          "bits": 24
+        },
+        {
+          "residue": 15963059,
+          "bits": 24
+        },
+        {
+          "residue": 16028595,
+          "bits": 24
+        },
+        {
+          "residue": 16094131,
+          "bits": 24
+        },
+        {
+          "residue": 16159667,
+          "bits": 24
+        },
+        {
+          "residue": 16225203,
+          "bits": 24
+        },
+        {
+          "residue": 16290739,
+          "bits": 24
+        },
+        {
+          "residue": 16356275,
+          "bits": 24
+        },
+        {
+          "residue": 16421811,
+          "bits": 24
+        },
+        {
+          "residue": 16487347,
+          "bits": 24
+        },
+        {
+          "residue": 16552883,
+          "bits": 24
+        },
+        {
+          "residue": 16618419,
+          "bits": 24
+        },
+        {
+          "residue": 16683955,
+          "bits": 24
+        },
+        {
+          "residue": 16749491,
+          "bits": 24
+        }
+      ],
+      "first_certificate": null
+    },
+    {
+      "seed": "thirtythree",
+      "half_gap_count": 1,
+      "tested_lifts": 1,
+      "attempted_guards": [
+        {
+          "residue": 5709692851,
+          "bits": 42
+        }
+      ],
+      "first_certificate": {
+        "edge_clocks": [
+          33
+        ],
+        "clock": 33,
+        "source_word": "EOEOOEEEEEEOOOOOEOEOOEEOEEOEOOOEE",
+        "final_word": "EOEEOEOOOOOOOOOOEOEEEOOEEOEEEEOEO",
+        "residue": 5709692851,
+        "bits": 42,
+        "shifted_carry": 11399970445,
+        "source_odds": 16
+      }
+    },
+    {
+      "seed": "thirtythree",
+      "half_gap_count": 2,
+      "tested_lifts": 256,
+      "attempted_guards": [
+        {
+          "residue": 5709692851,
+          "bits": 42
+        },
+        {
+          "residue": 22889562035,
+          "bits": 42
+        },
+        {
+          "residue": 40069431219,
+          "bits": 42
+        },
+        {
+          "residue": 57249300403,
+          "bits": 42
+        },
+        {
+          "residue": 74429169587,
+          "bits": 42
+        },
+        {
+          "residue": 91609038771,
+          "bits": 42
+        },
+        {
+          "residue": 108788907955,
+          "bits": 42
+        },
+        {
+          "residue": 125968777139,
+          "bits": 42
+        },
+        {
+          "residue": 143148646323,
+          "bits": 42
+        },
+        {
+          "residue": 160328515507,
+          "bits": 42
+        },
+        {
+          "residue": 177508384691,
+          "bits": 42
+        },
+        {
+          "residue": 194688253875,
+          "bits": 42
+        },
+        {
+          "residue": 211868123059,
+          "bits": 42
+        },
+        {
+          "residue": 229047992243,
+          "bits": 42
+        },
+        {
+          "residue": 246227861427,
+          "bits": 42
+        },
+        {
+          "residue": 263407730611,
+          "bits": 42
+        },
+        {
+          "residue": 280587599795,
+          "bits": 42
+        },
+        {
+          "residue": 297767468979,
+          "bits": 42
+        },
+        {
+          "residue": 314947338163,
+          "bits": 42
+        },
+        {
+          "residue": 332127207347,
+          "bits": 42
+        },
+        {
+          "residue": 349307076531,
+          "bits": 42
+        },
+        {
+          "residue": 366486945715,
+          "bits": 42
+        },
+        {
+          "residue": 383666814899,
+          "bits": 42
+        },
+        {
+          "residue": 400846684083,
+          "bits": 42
+        },
+        {
+          "residue": 418026553267,
+          "bits": 42
+        },
+        {
+          "residue": 435206422451,
+          "bits": 42
+        },
+        {
+          "residue": 452386291635,
+          "bits": 42
+        },
+        {
+          "residue": 469566160819,
+          "bits": 42
+        },
+        {
+          "residue": 486746030003,
+          "bits": 42
+        },
+        {
+          "residue": 503925899187,
+          "bits": 42
+        },
+        {
+          "residue": 521105768371,
+          "bits": 42
+        },
+        {
+          "residue": 538285637555,
+          "bits": 42
+        },
+        {
+          "residue": 555465506739,
+          "bits": 42
+        },
+        {
+          "residue": 572645375923,
+          "bits": 42
+        },
+        {
+          "residue": 589825245107,
+          "bits": 42
+        },
+        {
+          "residue": 607005114291,
+          "bits": 42
+        },
+        {
+          "residue": 624184983475,
+          "bits": 42
+        },
+        {
+          "residue": 641364852659,
+          "bits": 42
+        },
+        {
+          "residue": 658544721843,
+          "bits": 42
+        },
+        {
+          "residue": 675724591027,
+          "bits": 42
+        },
+        {
+          "residue": 692904460211,
+          "bits": 42
+        },
+        {
+          "residue": 710084329395,
+          "bits": 42
+        },
+        {
+          "residue": 727264198579,
+          "bits": 42
+        },
+        {
+          "residue": 744444067763,
+          "bits": 42
+        },
+        {
+          "residue": 761623936947,
+          "bits": 42
+        },
+        {
+          "residue": 778803806131,
+          "bits": 42
+        },
+        {
+          "residue": 795983675315,
+          "bits": 42
+        },
+        {
+          "residue": 813163544499,
+          "bits": 42
+        },
+        {
+          "residue": 830343413683,
+          "bits": 42
+        },
+        {
+          "residue": 847523282867,
+          "bits": 42
+        },
+        {
+          "residue": 864703152051,
+          "bits": 42
+        },
+        {
+          "residue": 881883021235,
+          "bits": 42
+        },
+        {
+          "residue": 899062890419,
+          "bits": 42
+        },
+        {
+          "residue": 916242759603,
+          "bits": 42
+        },
+        {
+          "residue": 933422628787,
+          "bits": 42
+        },
+        {
+          "residue": 950602497971,
+          "bits": 42
+        },
+        {
+          "residue": 967782367155,
+          "bits": 42
+        },
+        {
+          "residue": 984962236339,
+          "bits": 42
+        },
+        {
+          "residue": 1002142105523,
+          "bits": 42
+        },
+        {
+          "residue": 1019321974707,
+          "bits": 42
+        },
+        {
+          "residue": 1036501843891,
+          "bits": 42
+        },
+        {
+          "residue": 1053681713075,
+          "bits": 42
+        },
+        {
+          "residue": 1070861582259,
+          "bits": 42
+        },
+        {
+          "residue": 1088041451443,
+          "bits": 42
+        },
+        {
+          "residue": 1105221320627,
+          "bits": 42
+        },
+        {
+          "residue": 1122401189811,
+          "bits": 42
+        },
+        {
+          "residue": 1139581058995,
+          "bits": 42
+        },
+        {
+          "residue": 1156760928179,
+          "bits": 42
+        },
+        {
+          "residue": 1173940797363,
+          "bits": 42
+        },
+        {
+          "residue": 1191120666547,
+          "bits": 42
+        },
+        {
+          "residue": 1208300535731,
+          "bits": 42
+        },
+        {
+          "residue": 1225480404915,
+          "bits": 42
+        },
+        {
+          "residue": 1242660274099,
+          "bits": 42
+        },
+        {
+          "residue": 1259840143283,
+          "bits": 42
+        },
+        {
+          "residue": 1277020012467,
+          "bits": 42
+        },
+        {
+          "residue": 1294199881651,
+          "bits": 42
+        },
+        {
+          "residue": 1311379750835,
+          "bits": 42
+        },
+        {
+          "residue": 1328559620019,
+          "bits": 42
+        },
+        {
+          "residue": 1345739489203,
+          "bits": 42
+        },
+        {
+          "residue": 1362919358387,
+          "bits": 42
+        },
+        {
+          "residue": 1380099227571,
+          "bits": 42
+        },
+        {
+          "residue": 1397279096755,
+          "bits": 42
+        },
+        {
+          "residue": 1414458965939,
+          "bits": 42
+        },
+        {
+          "residue": 1431638835123,
+          "bits": 42
+        },
+        {
+          "residue": 1448818704307,
+          "bits": 42
+        },
+        {
+          "residue": 1465998573491,
+          "bits": 42
+        },
+        {
+          "residue": 1483178442675,
+          "bits": 42
+        },
+        {
+          "residue": 1500358311859,
+          "bits": 42
+        },
+        {
+          "residue": 1517538181043,
+          "bits": 42
+        },
+        {
+          "residue": 1534718050227,
+          "bits": 42
+        },
+        {
+          "residue": 1551897919411,
+          "bits": 42
+        },
+        {
+          "residue": 1569077788595,
+          "bits": 42
+        },
+        {
+          "residue": 1586257657779,
+          "bits": 42
+        },
+        {
+          "residue": 1603437526963,
+          "bits": 42
+        },
+        {
+          "residue": 1620617396147,
+          "bits": 42
+        },
+        {
+          "residue": 1637797265331,
+          "bits": 42
+        },
+        {
+          "residue": 1654977134515,
+          "bits": 42
+        },
+        {
+          "residue": 1672157003699,
+          "bits": 42
+        },
+        {
+          "residue": 1689336872883,
+          "bits": 42
+        },
+        {
+          "residue": 1706516742067,
+          "bits": 42
+        },
+        {
+          "residue": 1723696611251,
+          "bits": 42
+        },
+        {
+          "residue": 1740876480435,
+          "bits": 42
+        },
+        {
+          "residue": 1758056349619,
+          "bits": 42
+        },
+        {
+          "residue": 1775236218803,
+          "bits": 42
+        },
+        {
+          "residue": 1792416087987,
+          "bits": 42
+        },
+        {
+          "residue": 1809595957171,
+          "bits": 42
+        },
+        {
+          "residue": 1826775826355,
+          "bits": 42
+        },
+        {
+          "residue": 1843955695539,
+          "bits": 42
+        },
+        {
+          "residue": 1861135564723,
+          "bits": 42
+        },
+        {
+          "residue": 1878315433907,
+          "bits": 42
+        },
+        {
+          "residue": 1895495303091,
+          "bits": 42
+        },
+        {
+          "residue": 1912675172275,
+          "bits": 42
+        },
+        {
+          "residue": 1929855041459,
+          "bits": 42
+        },
+        {
+          "residue": 1947034910643,
+          "bits": 42
+        },
+        {
+          "residue": 1964214779827,
+          "bits": 42
+        },
+        {
+          "residue": 1981394649011,
+          "bits": 42
+        },
+        {
+          "residue": 1998574518195,
+          "bits": 42
+        },
+        {
+          "residue": 2015754387379,
+          "bits": 42
+        },
+        {
+          "residue": 2032934256563,
+          "bits": 42
+        },
+        {
+          "residue": 2050114125747,
+          "bits": 42
+        },
+        {
+          "residue": 2067293994931,
+          "bits": 42
+        },
+        {
+          "residue": 2084473864115,
+          "bits": 42
+        },
+        {
+          "residue": 2101653733299,
+          "bits": 42
+        },
+        {
+          "residue": 2118833602483,
+          "bits": 42
+        },
+        {
+          "residue": 2136013471667,
+          "bits": 42
+        },
+        {
+          "residue": 2153193340851,
+          "bits": 42
+        },
+        {
+          "residue": 2170373210035,
+          "bits": 42
+        },
+        {
+          "residue": 2187553079219,
+          "bits": 42
+        },
+        {
+          "residue": 2204732948403,
+          "bits": 42
+        },
+        {
+          "residue": 2221912817587,
+          "bits": 42
+        },
+        {
+          "residue": 2239092686771,
+          "bits": 42
+        },
+        {
+          "residue": 2256272555955,
+          "bits": 42
+        },
+        {
+          "residue": 2273452425139,
+          "bits": 42
+        },
+        {
+          "residue": 2290632294323,
+          "bits": 42
+        },
+        {
+          "residue": 2307812163507,
+          "bits": 42
+        },
+        {
+          "residue": 2324992032691,
+          "bits": 42
+        },
+        {
+          "residue": 2342171901875,
+          "bits": 42
+        },
+        {
+          "residue": 2359351771059,
+          "bits": 42
+        },
+        {
+          "residue": 2376531640243,
+          "bits": 42
+        },
+        {
+          "residue": 2393711509427,
+          "bits": 42
+        },
+        {
+          "residue": 2410891378611,
+          "bits": 42
+        },
+        {
+          "residue": 2428071247795,
+          "bits": 42
+        },
+        {
+          "residue": 2445251116979,
+          "bits": 42
+        },
+        {
+          "residue": 2462430986163,
+          "bits": 42
+        },
+        {
+          "residue": 2479610855347,
+          "bits": 42
+        },
+        {
+          "residue": 2496790724531,
+          "bits": 42
+        },
+        {
+          "residue": 2513970593715,
+          "bits": 42
+        },
+        {
+          "residue": 2531150462899,
+          "bits": 42
+        },
+        {
+          "residue": 2548330332083,
+          "bits": 42
+        },
+        {
+          "residue": 2565510201267,
+          "bits": 42
+        },
+        {
+          "residue": 2582690070451,
+          "bits": 42
+        },
+        {
+          "residue": 2599869939635,
+          "bits": 42
+        },
+        {
+          "residue": 2617049808819,
+          "bits": 42
+        },
+        {
+          "residue": 2634229678003,
+          "bits": 42
+        },
+        {
+          "residue": 2651409547187,
+          "bits": 42
+        },
+        {
+          "residue": 2668589416371,
+          "bits": 42
+        },
+        {
+          "residue": 2685769285555,
+          "bits": 42
+        },
+        {
+          "residue": 2702949154739,
+          "bits": 42
+        },
+        {
+          "residue": 2720129023923,
+          "bits": 42
+        },
+        {
+          "residue": 2737308893107,
+          "bits": 42
+        },
+        {
+          "residue": 2754488762291,
+          "bits": 42
+        },
+        {
+          "residue": 2771668631475,
+          "bits": 42
+        },
+        {
+          "residue": 2788848500659,
+          "bits": 42
+        },
+        {
+          "residue": 2806028369843,
+          "bits": 42
+        },
+        {
+          "residue": 2823208239027,
+          "bits": 42
+        },
+        {
+          "residue": 2840388108211,
+          "bits": 42
+        },
+        {
+          "residue": 2857567977395,
+          "bits": 42
+        },
+        {
+          "residue": 2874747846579,
+          "bits": 42
+        },
+        {
+          "residue": 2891927715763,
+          "bits": 42
+        },
+        {
+          "residue": 2909107584947,
+          "bits": 42
+        },
+        {
+          "residue": 2926287454131,
+          "bits": 42
+        },
+        {
+          "residue": 2943467323315,
+          "bits": 42
+        },
+        {
+          "residue": 2960647192499,
+          "bits": 42
+        },
+        {
+          "residue": 2977827061683,
+          "bits": 42
+        },
+        {
+          "residue": 2995006930867,
+          "bits": 42
+        },
+        {
+          "residue": 3012186800051,
+          "bits": 42
+        },
+        {
+          "residue": 3029366669235,
+          "bits": 42
+        },
+        {
+          "residue": 3046546538419,
+          "bits": 42
+        },
+        {
+          "residue": 3063726407603,
+          "bits": 42
+        },
+        {
+          "residue": 3080906276787,
+          "bits": 42
+        },
+        {
+          "residue": 3098086145971,
+          "bits": 42
+        },
+        {
+          "residue": 3115266015155,
+          "bits": 42
+        },
+        {
+          "residue": 3132445884339,
+          "bits": 42
+        },
+        {
+          "residue": 3149625753523,
+          "bits": 42
+        },
+        {
+          "residue": 3166805622707,
+          "bits": 42
+        },
+        {
+          "residue": 3183985491891,
+          "bits": 42
+        },
+        {
+          "residue": 3201165361075,
+          "bits": 42
+        },
+        {
+          "residue": 3218345230259,
+          "bits": 42
+        },
+        {
+          "residue": 3235525099443,
+          "bits": 42
+        },
+        {
+          "residue": 3252704968627,
+          "bits": 42
+        },
+        {
+          "residue": 3269884837811,
+          "bits": 42
+        },
+        {
+          "residue": 3287064706995,
+          "bits": 42
+        },
+        {
+          "residue": 3304244576179,
+          "bits": 42
+        },
+        {
+          "residue": 3321424445363,
+          "bits": 42
+        },
+        {
+          "residue": 3338604314547,
+          "bits": 42
+        },
+        {
+          "residue": 3355784183731,
+          "bits": 42
+        },
+        {
+          "residue": 3372964052915,
+          "bits": 42
+        },
+        {
+          "residue": 3390143922099,
+          "bits": 42
+        },
+        {
+          "residue": 3407323791283,
+          "bits": 42
+        },
+        {
+          "residue": 3424503660467,
+          "bits": 42
+        },
+        {
+          "residue": 3441683529651,
+          "bits": 42
+        },
+        {
+          "residue": 3458863398835,
+          "bits": 42
+        },
+        {
+          "residue": 3476043268019,
+          "bits": 42
+        },
+        {
+          "residue": 3493223137203,
+          "bits": 42
+        },
+        {
+          "residue": 3510403006387,
+          "bits": 42
+        },
+        {
+          "residue": 3527582875571,
+          "bits": 42
+        },
+        {
+          "residue": 3544762744755,
+          "bits": 42
+        },
+        {
+          "residue": 3561942613939,
+          "bits": 42
+        },
+        {
+          "residue": 3579122483123,
+          "bits": 42
+        },
+        {
+          "residue": 3596302352307,
+          "bits": 42
+        },
+        {
+          "residue": 3613482221491,
+          "bits": 42
+        },
+        {
+          "residue": 3630662090675,
+          "bits": 42
+        },
+        {
+          "residue": 3647841959859,
+          "bits": 42
+        },
+        {
+          "residue": 3665021829043,
+          "bits": 42
+        },
+        {
+          "residue": 3682201698227,
+          "bits": 42
+        },
+        {
+          "residue": 3699381567411,
+          "bits": 42
+        },
+        {
+          "residue": 3716561436595,
+          "bits": 42
+        },
+        {
+          "residue": 3733741305779,
+          "bits": 42
+        },
+        {
+          "residue": 3750921174963,
+          "bits": 42
+        },
+        {
+          "residue": 3768101044147,
+          "bits": 42
+        },
+        {
+          "residue": 3785280913331,
+          "bits": 42
+        },
+        {
+          "residue": 3802460782515,
+          "bits": 42
+        },
+        {
+          "residue": 3819640651699,
+          "bits": 42
+        },
+        {
+          "residue": 3836820520883,
+          "bits": 42
+        },
+        {
+          "residue": 3854000390067,
+          "bits": 42
+        },
+        {
+          "residue": 3871180259251,
+          "bits": 42
+        },
+        {
+          "residue": 3888360128435,
+          "bits": 42
+        },
+        {
+          "residue": 3905539997619,
+          "bits": 42
+        },
+        {
+          "residue": 3922719866803,
+          "bits": 42
+        },
+        {
+          "residue": 3939899735987,
+          "bits": 42
+        },
+        {
+          "residue": 3957079605171,
+          "bits": 42
+        },
+        {
+          "residue": 3974259474355,
+          "bits": 42
+        },
+        {
+          "residue": 3991439343539,
+          "bits": 42
+        },
+        {
+          "residue": 4008619212723,
+          "bits": 42
+        },
+        {
+          "residue": 4025799081907,
+          "bits": 42
+        },
+        {
+          "residue": 4042978951091,
+          "bits": 42
+        },
+        {
+          "residue": 4060158820275,
+          "bits": 42
+        },
+        {
+          "residue": 4077338689459,
+          "bits": 42
+        },
+        {
+          "residue": 4094518558643,
+          "bits": 42
+        },
+        {
+          "residue": 4111698427827,
+          "bits": 42
+        },
+        {
+          "residue": 4128878297011,
+          "bits": 42
+        },
+        {
+          "residue": 4146058166195,
+          "bits": 42
+        },
+        {
+          "residue": 4163238035379,
+          "bits": 42
+        },
+        {
+          "residue": 4180417904563,
+          "bits": 42
+        },
+        {
+          "residue": 4197597773747,
+          "bits": 42
+        },
+        {
+          "residue": 4214777642931,
+          "bits": 42
+        },
+        {
+          "residue": 4231957512115,
+          "bits": 42
+        },
+        {
+          "residue": 4249137381299,
+          "bits": 42
+        },
+        {
+          "residue": 4266317250483,
+          "bits": 42
+        },
+        {
+          "residue": 4283497119667,
+          "bits": 42
+        },
+        {
+          "residue": 4300676988851,
+          "bits": 42
+        },
+        {
+          "residue": 4317856858035,
+          "bits": 42
+        },
+        {
+          "residue": 4335036727219,
+          "bits": 42
+        },
+        {
+          "residue": 4352216596403,
+          "bits": 42
+        },
+        {
+          "residue": 4369396465587,
+          "bits": 42
+        },
+        {
+          "residue": 4386576334771,
+          "bits": 42
+        }
+      ],
+      "first_certificate": null
+    },
+    {
+      "seed": "thirtythree",
+      "half_gap_count": 3,
+      "tested_lifts": 256,
+      "attempted_guards": [
+        {
+          "residue": 5709692851,
+          "bits": 42
+        },
+        {
+          "residue": 22889562035,
+          "bits": 42
+        },
+        {
+          "residue": 40069431219,
+          "bits": 42
+        },
+        {
+          "residue": 57249300403,
+          "bits": 42
+        },
+        {
+          "residue": 74429169587,
+          "bits": 42
+        },
+        {
+          "residue": 91609038771,
+          "bits": 42
+        },
+        {
+          "residue": 108788907955,
+          "bits": 42
+        },
+        {
+          "residue": 125968777139,
+          "bits": 42
+        },
+        {
+          "residue": 143148646323,
+          "bits": 42
+        },
+        {
+          "residue": 160328515507,
+          "bits": 42
+        },
+        {
+          "residue": 177508384691,
+          "bits": 42
+        },
+        {
+          "residue": 194688253875,
+          "bits": 42
+        },
+        {
+          "residue": 211868123059,
+          "bits": 42
+        },
+        {
+          "residue": 229047992243,
+          "bits": 42
+        },
+        {
+          "residue": 246227861427,
+          "bits": 42
+        },
+        {
+          "residue": 263407730611,
+          "bits": 42
+        },
+        {
+          "residue": 280587599795,
+          "bits": 42
+        },
+        {
+          "residue": 297767468979,
+          "bits": 42
+        },
+        {
+          "residue": 314947338163,
+          "bits": 42
+        },
+        {
+          "residue": 332127207347,
+          "bits": 42
+        },
+        {
+          "residue": 349307076531,
+          "bits": 42
+        },
+        {
+          "residue": 366486945715,
+          "bits": 42
+        },
+        {
+          "residue": 383666814899,
+          "bits": 42
+        },
+        {
+          "residue": 400846684083,
+          "bits": 42
+        },
+        {
+          "residue": 418026553267,
+          "bits": 42
+        },
+        {
+          "residue": 435206422451,
+          "bits": 42
+        },
+        {
+          "residue": 452386291635,
+          "bits": 42
+        },
+        {
+          "residue": 469566160819,
+          "bits": 42
+        },
+        {
+          "residue": 486746030003,
+          "bits": 42
+        },
+        {
+          "residue": 503925899187,
+          "bits": 42
+        },
+        {
+          "residue": 521105768371,
+          "bits": 42
+        },
+        {
+          "residue": 538285637555,
+          "bits": 42
+        },
+        {
+          "residue": 555465506739,
+          "bits": 42
+        },
+        {
+          "residue": 572645375923,
+          "bits": 42
+        },
+        {
+          "residue": 589825245107,
+          "bits": 42
+        },
+        {
+          "residue": 607005114291,
+          "bits": 42
+        },
+        {
+          "residue": 624184983475,
+          "bits": 42
+        },
+        {
+          "residue": 641364852659,
+          "bits": 42
+        },
+        {
+          "residue": 658544721843,
+          "bits": 42
+        },
+        {
+          "residue": 675724591027,
+          "bits": 42
+        },
+        {
+          "residue": 692904460211,
+          "bits": 42
+        },
+        {
+          "residue": 710084329395,
+          "bits": 42
+        },
+        {
+          "residue": 727264198579,
+          "bits": 42
+        },
+        {
+          "residue": 744444067763,
+          "bits": 42
+        },
+        {
+          "residue": 761623936947,
+          "bits": 42
+        },
+        {
+          "residue": 778803806131,
+          "bits": 42
+        },
+        {
+          "residue": 795983675315,
+          "bits": 42
+        },
+        {
+          "residue": 813163544499,
+          "bits": 42
+        },
+        {
+          "residue": 830343413683,
+          "bits": 42
+        },
+        {
+          "residue": 847523282867,
+          "bits": 42
+        },
+        {
+          "residue": 864703152051,
+          "bits": 42
+        },
+        {
+          "residue": 881883021235,
+          "bits": 42
+        },
+        {
+          "residue": 899062890419,
+          "bits": 42
+        },
+        {
+          "residue": 916242759603,
+          "bits": 42
+        },
+        {
+          "residue": 933422628787,
+          "bits": 42
+        },
+        {
+          "residue": 950602497971,
+          "bits": 42
+        },
+        {
+          "residue": 967782367155,
+          "bits": 42
+        },
+        {
+          "residue": 984962236339,
+          "bits": 42
+        },
+        {
+          "residue": 1002142105523,
+          "bits": 42
+        },
+        {
+          "residue": 1019321974707,
+          "bits": 42
+        },
+        {
+          "residue": 1036501843891,
+          "bits": 42
+        },
+        {
+          "residue": 1053681713075,
+          "bits": 42
+        },
+        {
+          "residue": 1070861582259,
+          "bits": 42
+        },
+        {
+          "residue": 1088041451443,
+          "bits": 42
+        },
+        {
+          "residue": 1105221320627,
+          "bits": 42
+        },
+        {
+          "residue": 1122401189811,
+          "bits": 42
+        },
+        {
+          "residue": 1139581058995,
+          "bits": 42
+        },
+        {
+          "residue": 1156760928179,
+          "bits": 42
+        },
+        {
+          "residue": 1173940797363,
+          "bits": 42
+        },
+        {
+          "residue": 1191120666547,
+          "bits": 42
+        },
+        {
+          "residue": 1208300535731,
+          "bits": 42
+        },
+        {
+          "residue": 1225480404915,
+          "bits": 42
+        },
+        {
+          "residue": 1242660274099,
+          "bits": 42
+        },
+        {
+          "residue": 1259840143283,
+          "bits": 42
+        },
+        {
+          "residue": 1277020012467,
+          "bits": 42
+        },
+        {
+          "residue": 1294199881651,
+          "bits": 42
+        },
+        {
+          "residue": 1311379750835,
+          "bits": 42
+        },
+        {
+          "residue": 1328559620019,
+          "bits": 42
+        },
+        {
+          "residue": 1345739489203,
+          "bits": 42
+        },
+        {
+          "residue": 1362919358387,
+          "bits": 42
+        },
+        {
+          "residue": 1380099227571,
+          "bits": 42
+        },
+        {
+          "residue": 1397279096755,
+          "bits": 42
+        },
+        {
+          "residue": 1414458965939,
+          "bits": 42
+        },
+        {
+          "residue": 1431638835123,
+          "bits": 42
+        },
+        {
+          "residue": 1448818704307,
+          "bits": 42
+        },
+        {
+          "residue": 1465998573491,
+          "bits": 42
+        },
+        {
+          "residue": 1483178442675,
+          "bits": 42
+        },
+        {
+          "residue": 1500358311859,
+          "bits": 42
+        },
+        {
+          "residue": 1517538181043,
+          "bits": 42
+        },
+        {
+          "residue": 1534718050227,
+          "bits": 42
+        },
+        {
+          "residue": 1551897919411,
+          "bits": 42
+        },
+        {
+          "residue": 1569077788595,
+          "bits": 42
+        },
+        {
+          "residue": 1586257657779,
+          "bits": 42
+        },
+        {
+          "residue": 1603437526963,
+          "bits": 42
+        },
+        {
+          "residue": 1620617396147,
+          "bits": 42
+        },
+        {
+          "residue": 1637797265331,
+          "bits": 42
+        },
+        {
+          "residue": 1654977134515,
+          "bits": 42
+        },
+        {
+          "residue": 1672157003699,
+          "bits": 42
+        },
+        {
+          "residue": 1689336872883,
+          "bits": 42
+        },
+        {
+          "residue": 1706516742067,
+          "bits": 42
+        },
+        {
+          "residue": 1723696611251,
+          "bits": 42
+        },
+        {
+          "residue": 1740876480435,
+          "bits": 42
+        },
+        {
+          "residue": 1758056349619,
+          "bits": 42
+        },
+        {
+          "residue": 1775236218803,
+          "bits": 42
+        },
+        {
+          "residue": 1792416087987,
+          "bits": 42
+        },
+        {
+          "residue": 1809595957171,
+          "bits": 42
+        },
+        {
+          "residue": 1826775826355,
+          "bits": 42
+        },
+        {
+          "residue": 1843955695539,
+          "bits": 42
+        },
+        {
+          "residue": 1861135564723,
+          "bits": 42
+        },
+        {
+          "residue": 1878315433907,
+          "bits": 42
+        },
+        {
+          "residue": 1895495303091,
+          "bits": 42
+        },
+        {
+          "residue": 1912675172275,
+          "bits": 42
+        },
+        {
+          "residue": 1929855041459,
+          "bits": 42
+        },
+        {
+          "residue": 1947034910643,
+          "bits": 42
+        },
+        {
+          "residue": 1964214779827,
+          "bits": 42
+        },
+        {
+          "residue": 1981394649011,
+          "bits": 42
+        },
+        {
+          "residue": 1998574518195,
+          "bits": 42
+        },
+        {
+          "residue": 2015754387379,
+          "bits": 42
+        },
+        {
+          "residue": 2032934256563,
+          "bits": 42
+        },
+        {
+          "residue": 2050114125747,
+          "bits": 42
+        },
+        {
+          "residue": 2067293994931,
+          "bits": 42
+        },
+        {
+          "residue": 2084473864115,
+          "bits": 42
+        },
+        {
+          "residue": 2101653733299,
+          "bits": 42
+        },
+        {
+          "residue": 2118833602483,
+          "bits": 42
+        },
+        {
+          "residue": 2136013471667,
+          "bits": 42
+        },
+        {
+          "residue": 2153193340851,
+          "bits": 42
+        },
+        {
+          "residue": 2170373210035,
+          "bits": 42
+        },
+        {
+          "residue": 2187553079219,
+          "bits": 42
+        },
+        {
+          "residue": 2204732948403,
+          "bits": 42
+        },
+        {
+          "residue": 2221912817587,
+          "bits": 42
+        },
+        {
+          "residue": 2239092686771,
+          "bits": 42
+        },
+        {
+          "residue": 2256272555955,
+          "bits": 42
+        },
+        {
+          "residue": 2273452425139,
+          "bits": 42
+        },
+        {
+          "residue": 2290632294323,
+          "bits": 42
+        },
+        {
+          "residue": 2307812163507,
+          "bits": 42
+        },
+        {
+          "residue": 2324992032691,
+          "bits": 42
+        },
+        {
+          "residue": 2342171901875,
+          "bits": 42
+        },
+        {
+          "residue": 2359351771059,
+          "bits": 42
+        },
+        {
+          "residue": 2376531640243,
+          "bits": 42
+        },
+        {
+          "residue": 2393711509427,
+          "bits": 42
+        },
+        {
+          "residue": 2410891378611,
+          "bits": 42
+        },
+        {
+          "residue": 2428071247795,
+          "bits": 42
+        },
+        {
+          "residue": 2445251116979,
+          "bits": 42
+        },
+        {
+          "residue": 2462430986163,
+          "bits": 42
+        },
+        {
+          "residue": 2479610855347,
+          "bits": 42
+        },
+        {
+          "residue": 2496790724531,
+          "bits": 42
+        },
+        {
+          "residue": 2513970593715,
+          "bits": 42
+        },
+        {
+          "residue": 2531150462899,
+          "bits": 42
+        },
+        {
+          "residue": 2548330332083,
+          "bits": 42
+        },
+        {
+          "residue": 2565510201267,
+          "bits": 42
+        },
+        {
+          "residue": 2582690070451,
+          "bits": 42
+        },
+        {
+          "residue": 2599869939635,
+          "bits": 42
+        },
+        {
+          "residue": 2617049808819,
+          "bits": 42
+        },
+        {
+          "residue": 2634229678003,
+          "bits": 42
+        },
+        {
+          "residue": 2651409547187,
+          "bits": 42
+        },
+        {
+          "residue": 2668589416371,
+          "bits": 42
+        },
+        {
+          "residue": 2685769285555,
+          "bits": 42
+        },
+        {
+          "residue": 2702949154739,
+          "bits": 42
+        },
+        {
+          "residue": 2720129023923,
+          "bits": 42
+        },
+        {
+          "residue": 2737308893107,
+          "bits": 42
+        },
+        {
+          "residue": 2754488762291,
+          "bits": 42
+        },
+        {
+          "residue": 2771668631475,
+          "bits": 42
+        },
+        {
+          "residue": 2788848500659,
+          "bits": 42
+        },
+        {
+          "residue": 2806028369843,
+          "bits": 42
+        },
+        {
+          "residue": 2823208239027,
+          "bits": 42
+        },
+        {
+          "residue": 2840388108211,
+          "bits": 42
+        },
+        {
+          "residue": 2857567977395,
+          "bits": 42
+        },
+        {
+          "residue": 2874747846579,
+          "bits": 42
+        },
+        {
+          "residue": 2891927715763,
+          "bits": 42
+        },
+        {
+          "residue": 2909107584947,
+          "bits": 42
+        },
+        {
+          "residue": 2926287454131,
+          "bits": 42
+        },
+        {
+          "residue": 2943467323315,
+          "bits": 42
+        },
+        {
+          "residue": 2960647192499,
+          "bits": 42
+        },
+        {
+          "residue": 2977827061683,
+          "bits": 42
+        },
+        {
+          "residue": 2995006930867,
+          "bits": 42
+        },
+        {
+          "residue": 3012186800051,
+          "bits": 42
+        },
+        {
+          "residue": 3029366669235,
+          "bits": 42
+        },
+        {
+          "residue": 3046546538419,
+          "bits": 42
+        },
+        {
+          "residue": 3063726407603,
+          "bits": 42
+        },
+        {
+          "residue": 3080906276787,
+          "bits": 42
+        },
+        {
+          "residue": 3098086145971,
+          "bits": 42
+        },
+        {
+          "residue": 3115266015155,
+          "bits": 42
+        },
+        {
+          "residue": 3132445884339,
+          "bits": 42
+        },
+        {
+          "residue": 3149625753523,
+          "bits": 42
+        },
+        {
+          "residue": 3166805622707,
+          "bits": 42
+        },
+        {
+          "residue": 3183985491891,
+          "bits": 42
+        },
+        {
+          "residue": 3201165361075,
+          "bits": 42
+        },
+        {
+          "residue": 3218345230259,
+          "bits": 42
+        },
+        {
+          "residue": 3235525099443,
+          "bits": 42
+        },
+        {
+          "residue": 3252704968627,
+          "bits": 42
+        },
+        {
+          "residue": 3269884837811,
+          "bits": 42
+        },
+        {
+          "residue": 3287064706995,
+          "bits": 42
+        },
+        {
+          "residue": 3304244576179,
+          "bits": 42
+        },
+        {
+          "residue": 3321424445363,
+          "bits": 42
+        },
+        {
+          "residue": 3338604314547,
+          "bits": 42
+        },
+        {
+          "residue": 3355784183731,
+          "bits": 42
+        },
+        {
+          "residue": 3372964052915,
+          "bits": 42
+        },
+        {
+          "residue": 3390143922099,
+          "bits": 42
+        },
+        {
+          "residue": 3407323791283,
+          "bits": 42
+        },
+        {
+          "residue": 3424503660467,
+          "bits": 42
+        },
+        {
+          "residue": 3441683529651,
+          "bits": 42
+        },
+        {
+          "residue": 3458863398835,
+          "bits": 42
+        },
+        {
+          "residue": 3476043268019,
+          "bits": 42
+        },
+        {
+          "residue": 3493223137203,
+          "bits": 42
+        },
+        {
+          "residue": 3510403006387,
+          "bits": 42
+        },
+        {
+          "residue": 3527582875571,
+          "bits": 42
+        },
+        {
+          "residue": 3544762744755,
+          "bits": 42
+        },
+        {
+          "residue": 3561942613939,
+          "bits": 42
+        },
+        {
+          "residue": 3579122483123,
+          "bits": 42
+        },
+        {
+          "residue": 3596302352307,
+          "bits": 42
+        },
+        {
+          "residue": 3613482221491,
+          "bits": 42
+        },
+        {
+          "residue": 3630662090675,
+          "bits": 42
+        },
+        {
+          "residue": 3647841959859,
+          "bits": 42
+        },
+        {
+          "residue": 3665021829043,
+          "bits": 42
+        },
+        {
+          "residue": 3682201698227,
+          "bits": 42
+        },
+        {
+          "residue": 3699381567411,
+          "bits": 42
+        },
+        {
+          "residue": 3716561436595,
+          "bits": 42
+        },
+        {
+          "residue": 3733741305779,
+          "bits": 42
+        },
+        {
+          "residue": 3750921174963,
+          "bits": 42
+        },
+        {
+          "residue": 3768101044147,
+          "bits": 42
+        },
+        {
+          "residue": 3785280913331,
+          "bits": 42
+        },
+        {
+          "residue": 3802460782515,
+          "bits": 42
+        },
+        {
+          "residue": 3819640651699,
+          "bits": 42
+        },
+        {
+          "residue": 3836820520883,
+          "bits": 42
+        },
+        {
+          "residue": 3854000390067,
+          "bits": 42
+        },
+        {
+          "residue": 3871180259251,
+          "bits": 42
+        },
+        {
+          "residue": 3888360128435,
+          "bits": 42
+        },
+        {
+          "residue": 3905539997619,
+          "bits": 42
+        },
+        {
+          "residue": 3922719866803,
+          "bits": 42
+        },
+        {
+          "residue": 3939899735987,
+          "bits": 42
+        },
+        {
+          "residue": 3957079605171,
+          "bits": 42
+        },
+        {
+          "residue": 3974259474355,
+          "bits": 42
+        },
+        {
+          "residue": 3991439343539,
+          "bits": 42
+        },
+        {
+          "residue": 4008619212723,
+          "bits": 42
+        },
+        {
+          "residue": 4025799081907,
+          "bits": 42
+        },
+        {
+          "residue": 4042978951091,
+          "bits": 42
+        },
+        {
+          "residue": 4060158820275,
+          "bits": 42
+        },
+        {
+          "residue": 4077338689459,
+          "bits": 42
+        },
+        {
+          "residue": 4094518558643,
+          "bits": 42
+        },
+        {
+          "residue": 4111698427827,
+          "bits": 42
+        },
+        {
+          "residue": 4128878297011,
+          "bits": 42
+        },
+        {
+          "residue": 4146058166195,
+          "bits": 42
+        },
+        {
+          "residue": 4163238035379,
+          "bits": 42
+        },
+        {
+          "residue": 4180417904563,
+          "bits": 42
+        },
+        {
+          "residue": 4197597773747,
+          "bits": 42
+        },
+        {
+          "residue": 4214777642931,
+          "bits": 42
+        },
+        {
+          "residue": 4231957512115,
+          "bits": 42
+        },
+        {
+          "residue": 4249137381299,
+          "bits": 42
+        },
+        {
+          "residue": 4266317250483,
+          "bits": 42
+        },
+        {
+          "residue": 4283497119667,
+          "bits": 42
+        },
+        {
+          "residue": 4300676988851,
+          "bits": 42
+        },
+        {
+          "residue": 4317856858035,
+          "bits": 42
+        },
+        {
+          "residue": 4335036727219,
+          "bits": 42
+        },
+        {
+          "residue": 4352216596403,
+          "bits": 42
+        },
+        {
+          "residue": 4369396465587,
+          "bits": 42
+        },
+        {
+          "residue": 4386576334771,
+          "bits": 42
+        }
+      ],
+      "first_certificate": null
+    },
+    {
+      "seed": "fifteen_extended",
+      "half_gap_count": 3,
+      "tested_lifts": 293,
+      "attempted_guards": [
+        {
+          "residue": 1069291836339,
+          "bits": 40
+        },
+        {
+          "residue": 679548851123,
+          "bits": 40
+        },
+        {
+          "residue": 614056432563,
+          "bits": 40
+        },
+        {
+          "residue": 757530727347,
+          "bits": 40
+        },
+        {
+          "residue": 796664763315,
+          "bits": 40
+        },
+        {
+          "residue": 641751552947,
+          "bits": 40
+        },
+        {
+          "residue": 1030678025139,
+          "bits": 40
+        },
+        {
+          "residue": 49952428979,
+          "bits": 40
+        },
+        {
+          "residue": 635788694451,
+          "bits": 40
+        },
+        {
+          "residue": 751712441267,
+          "bits": 40
+        },
+        {
+          "residue": 233247380403,
+          "bits": 40
+        },
+        {
+          "residue": 41336738739,
+          "bits": 40
+        },
+        {
+          "residue": 548932916147,
+          "bits": 40
+        },
+        {
+          "residue": 594497344435,
+          "bits": 40
+        },
+        {
+          "residue": 156081755059,
+          "bits": 40
+        },
+        {
+          "residue": 903622595507,
+          "bits": 40
+        },
+        {
+          "residue": 289011176371,
+          "bits": 40
+        },
+        {
+          "residue": 7944770483,
+          "bits": 40
+        },
+        {
+          "residue": 505086383027,
+          "bits": 40
+        },
+        {
+          "residue": 1067464823731,
+          "bits": 40
+        },
+        {
+          "residue": 256405836723,
+          "bits": 40
+        },
+        {
+          "residue": 655799784371,
+          "bits": 40
+        },
+        {
+          "residue": 909964317619,
+          "bits": 40
+        },
+        {
+          "residue": 237982356403,
+          "bits": 40
+        },
+        {
+          "residue": 643082195891,
+          "bits": 40
+        },
+        {
+          "residue": 721701213107,
+          "bits": 40
+        },
+        {
+          "residue": 854093501363,
+          "bits": 40
+        },
+        {
+          "residue": 809045693363,
+          "bits": 40
+        },
+        {
+          "residue": 852443763635,
+          "bits": 40
+        },
+        {
+          "residue": 1010229547955,
+          "bits": 40
+        },
+        {
+          "residue": 36518269875,
+          "bits": 40
+        },
+        {
+          "residue": 643296039859,
+          "bits": 40
+        },
+        {
+          "residue": 933845898163,
+          "bits": 40
+        },
+        {
+          "residue": 1448776627,
+          "bits": 40
+        },
+        {
+          "residue": 234065400755,
+          "bits": 40
+        },
+        {
+          "residue": 504899605427,
+          "bits": 40
+        },
+        {
+          "residue": 447795991475,
+          "bits": 40
+        },
+        {
+          "residue": 387953365939,
+          "bits": 40
+        },
+        {
+          "residue": 752102446003,
+          "bits": 40
+        },
+        {
+          "residue": 725472744371,
+          "bits": 40
+        },
+        {
+          "residue": 224409129907,
+          "bits": 40
+        },
+        {
+          "residue": 235971187635,
+          "bits": 40
+        },
+        {
+          "residue": 509941355443,
+          "bits": 40
+        },
+        {
+          "residue": 94826959795,
+          "bits": 40
+        },
+        {
+          "residue": 670087353267,
+          "bits": 40
+        },
+        {
+          "residue": 1040234681267,
+          "bits": 40
+        },
+        {
+          "residue": 980597117875,
+          "bits": 40
+        },
+        {
+          "residue": 921482269619,
+          "bits": 40
+        },
+        {
+          "residue": 1018239947699,
+          "bits": 40
+        },
+        {
+          "residue": 230892671923,
+          "bits": 40
+        },
+        {
+          "residue": 907145614259,
+          "bits": 40
+        },
+        {
+          "residue": 41551893427,
+          "bits": 40
+        },
+        {
+          "residue": 749392597939,
+          "bits": 40
+        },
+        {
+          "residue": 91753911219,
+          "bits": 40
+        },
+        {
+          "residue": 215655224243,
+          "bits": 40
+        },
+        {
+          "residue": 536216769459,
+          "bits": 40
+        },
+        {
+          "residue": 62269658035,
+          "bits": 40
+        },
+        {
+          "residue": 719463027635,
+          "bits": 40
+        },
+        {
+          "residue": 1019847938995,
+          "bits": 40
+        },
+        {
+          "residue": 590634652595,
+          "bits": 40
+        },
+        {
+          "residue": 381216527283,
+          "bits": 40
+        },
+        {
+          "residue": 171296854963,
+          "bits": 40
+        },
+        {
+          "residue": 171173909427,
+          "bits": 40
+        },
+        {
+          "residue": 829003502515,
+          "bits": 40
+        },
+        {
+          "residue": 155596395443,
+          "bits": 40
+        },
+        {
+          "residue": 853933986739,
+          "bits": 40
+        },
+        {
+          "residue": 810799567795,
+          "bits": 40
+        },
+        {
+          "residue": 433434694579,
+          "bits": 40
+        },
+        {
+          "residue": 781866079155,
+          "bits": 40
+        },
+        {
+          "residue": 193464341427,
+          "bits": 40
+        },
+        {
+          "residue": 888759358387,
+          "bits": 40
+        },
+        {
+          "residue": 271473873843,
+          "bits": 40
+        },
+        {
+          "residue": 542056485811,
+          "bits": 40
+        },
+        {
+          "residue": 188890846131,
+          "bits": 40
+        },
+        {
+          "residue": 260225471411,
+          "bits": 40
+        },
+        {
+          "residue": 320547558323,
+          "bits": 40
+        },
+        {
+          "residue": 424100467635,
+          "bits": 40
+        },
+        {
+          "residue": 695756034995,
+          "bits": 40
+        },
+        {
+          "residue": 459133785011,
+          "bits": 40
+        },
+        {
+          "residue": 337016624051,
+          "bits": 40
+        },
+        {
+          "residue": 758471693235,
+          "bits": 40
+        },
+        {
+          "residue": 404557566899,
+          "bits": 40
+        },
+        {
+          "residue": 870417011635,
+          "bits": 40
+        },
+        {
+          "residue": 178779820979,
+          "bits": 40
+        },
+        {
+          "residue": 255533487027,
+          "bits": 40
+        },
+        {
+          "residue": 365291606963,
+          "bits": 40
+        },
+        {
+          "residue": 109729059763,
+          "bits": 40
+        },
+        {
+          "residue": 369135424435,
+          "bits": 40
+        },
+        {
+          "residue": 534109000627,
+          "bits": 40
+        },
+        {
+          "residue": 824728261555,
+          "bits": 40
+        },
+        {
+          "residue": 456257934259,
+          "bits": 40
+        },
+        {
+          "residue": 824097280947,
+          "bits": 40
+        },
+        {
+          "residue": 127759717299,
+          "bits": 40
+        },
+        {
+          "residue": 75845047219,
+          "bits": 40
+        },
+        {
+          "residue": 986330207155,
+          "bits": 40
+        },
+        {
+          "residue": 542588113843,
+          "bits": 40
+        },
+        {
+          "residue": 992001954739,
+          "bits": 40
+        },
+        {
+          "residue": 551176803251,
+          "bits": 40
+        },
+        {
+          "residue": 1046459749299,
+          "bits": 40
+        },
+        {
+          "residue": 562090251187,
+          "bits": 40
+        },
+        {
+          "residue": 335711409075,
+          "bits": 40
+        },
+        {
+          "residue": 701932475315,
+          "bits": 40
+        },
+        {
+          "residue": 146555835315,
+          "bits": 40
+        },
+        {
+          "residue": 982129939379,
+          "bits": 40
+        },
+        {
+          "residue": 59137758131,
+          "bits": 40
+        },
+        {
+          "residue": 689543615411,
+          "bits": 40
+        },
+        {
+          "residue": 863645701043,
+          "bits": 40
+        },
+        {
+          "residue": 29834384307,
+          "bits": 40
+        },
+        {
+          "residue": 886144603059,
+          "bits": 40
+        },
+        {
+          "residue": 328690275251,
+          "bits": 40
+        },
+        {
+          "residue": 204891329459,
+          "bits": 40
+        },
+        {
+          "residue": 576787223475,
+          "bits": 40
+        },
+        {
+          "residue": 386716636083,
+          "bits": 40
+        },
+        {
+          "residue": 148312462259,
+          "bits": 40
+        },
+        {
+          "residue": 1035379119027,
+          "bits": 40
+        },
+        {
+          "residue": 328100516787,
+          "bits": 40
+        },
+        {
+          "residue": 14912558003,
+          "bits": 40
+        },
+        {
+          "residue": 937518797747,
+          "bits": 40
+        },
+        {
+          "residue": 120661382067,
+          "bits": 40
+        },
+        {
+          "residue": 285704623027,
+          "bits": 40
+        },
+        {
+          "residue": 444462109619,
+          "bits": 40
+        },
+        {
+          "residue": 797258191795,
+          "bits": 40
+        },
+        {
+          "residue": 918448411571,
+          "bits": 40
+        },
+        {
+          "residue": 461690672051,
+          "bits": 40
+        },
+        {
+          "residue": 865154798515,
+          "bits": 40
+        },
+        {
+          "residue": 361655407539,
+          "bits": 40
+        },
+        {
+          "residue": 950120125363,
+          "bits": 40
+        },
+        {
+          "residue": 806326080435,
+          "bits": 40
+        },
+        {
+          "residue": 619563815859,
+          "bits": 40
+        },
+        {
+          "residue": 888898229171,
+          "bits": 40
+        },
+        {
+          "residue": 811458728883,
+          "bits": 40
+        },
+        {
+          "residue": 809302856627,
+          "bits": 40
+        },
+        {
+          "residue": 734014378931,
+          "bits": 40
+        },
+        {
+          "residue": 419215741875,
+          "bits": 40
+        },
+        {
+          "residue": 600198452147,
+          "bits": 40
+        },
+        {
+          "residue": 304126596019,
+          "bits": 40
+        },
+        {
+          "residue": 915301831603,
+          "bits": 40
+        },
+        {
+          "residue": 680482870195,
+          "bits": 40
+        },
+        {
+          "residue": 1041179186099,
+          "bits": 40
+        },
+        {
+          "residue": 825855284147,
+          "bits": 40
+        },
+        {
+          "residue": 242766025651,
+          "bits": 40
+        },
+        {
+          "residue": 385970705331,
+          "bits": 40
+        },
+        {
+          "residue": 687100367795,
+          "bits": 40
+        },
+        {
+          "residue": 1062714839987,
+          "bits": 40
+        },
+        {
+          "residue": 943801340851,
+          "bits": 40
+        },
+        {
+          "residue": 1036812653491,
+          "bits": 40
+        },
+        {
+          "residue": 169565787059,
+          "bits": 40
+        },
+        {
+          "residue": 13198332851,
+          "bits": 40
+        },
+        {
+          "residue": 388984574899,
+          "bits": 40
+        },
+        {
+          "residue": 871957959603,
+          "bits": 40
+        },
+        {
+          "residue": 169950221235,
+          "bits": 40
+        },
+        {
+          "residue": 1024106599347,
+          "bits": 40
+        },
+        {
+          "residue": 438712439731,
+          "bits": 40
+        },
+        {
+          "residue": 810339308467,
+          "bits": 40
+        },
+        {
+          "residue": 951941829555,
+          "bits": 40
+        },
+        {
+          "residue": 496952972211,
+          "bits": 40
+        },
+        {
+          "residue": 132575957939,
+          "bits": 40
+        },
+        {
+          "residue": 335138165683,
+          "bits": 40
+        },
+        {
+          "residue": 649590117299,
+          "bits": 40
+        },
+        {
+          "residue": 41483604915,
+          "bits": 40
+        },
+        {
+          "residue": 870786306995,
+          "bits": 40
+        },
+        {
+          "residue": 65001395123,
+          "bits": 40
+        },
+        {
+          "residue": 736394908595,
+          "bits": 40
+        },
+        {
+          "residue": 119910273971,
+          "bits": 40
+        },
+        {
+          "residue": 586858533811,
+          "bits": 40
+        },
+        {
+          "residue": 70387864499,
+          "bits": 40
+        },
+        {
+          "residue": 207370621875,
+          "bits": 40
+        },
+        {
+          "residue": 657486091187,
+          "bits": 40
+        },
+        {
+          "residue": 1004188767155,
+          "bits": 40
+        },
+        {
+          "residue": 743152128947,
+          "bits": 40
+        },
+        {
+          "residue": 419091420083,
+          "bits": 40
+        },
+        {
+          "residue": 227611022259,
+          "bits": 40
+        },
+        {
+          "residue": 945550431155,
+          "bits": 40
+        },
+        {
+          "residue": 1017668932531,
+          "bits": 40
+        },
+        {
+          "residue": 389683516339,
+          "bits": 40
+        },
+        {
+          "residue": 690647700403,
+          "bits": 40
+        },
+        {
+          "residue": 894630400947,
+          "bits": 40
+        },
+        {
+          "residue": 775685444531,
+          "bits": 40
+        },
+        {
+          "residue": 308585337779,
+          "bits": 40
+        },
+        {
+          "residue": 828667827123,
+          "bits": 40
+        },
+        {
+          "residue": 880816264115,
+          "bits": 40
+        },
+        {
+          "residue": 441446601651,
+          "bits": 40
+        },
+        {
+          "residue": 307590697907,
+          "bits": 40
+        },
+        {
+          "residue": 1094544233395,
+          "bits": 40
+        },
+        {
+          "residue": 493364876211,
+          "bits": 40
+        },
+        {
+          "residue": 641089049523,
+          "bits": 40
+        },
+        {
+          "residue": 286853272499,
+          "bits": 40
+        },
+        {
+          "residue": 145168896947,
+          "bits": 40
+        },
+        {
+          "residue": 899433337779,
+          "bits": 40
+        },
+        {
+          "residue": 609940771763,
+          "bits": 40
+        },
+        {
+          "residue": 427739157427,
+          "bits": 40
+        },
+        {
+          "residue": 258913899443,
+          "bits": 40
+        },
+        {
+          "residue": 237322015667,
+          "bits": 40
+        },
+        {
+          "residue": 954585355187,
+          "bits": 40
+        },
+        {
+          "residue": 118603027379,
+          "bits": 40
+        },
+        {
+          "residue": 1036332012467,
+          "bits": 40
+        },
+        {
+          "residue": 242010133427,
+          "bits": 40
+        },
+        {
+          "residue": 347941999539,
+          "bits": 40
+        },
+        {
+          "residue": 132463563699,
+          "bits": 40
+        },
+        {
+          "residue": 1005142381491,
+          "bits": 40
+        },
+        {
+          "residue": 565449102259,
+          "bits": 40
+        },
+        {
+          "residue": 947880367027,
+          "bits": 40
+        },
+        {
+          "residue": 1075338580915,
+          "bits": 40
+        },
+        {
+          "residue": 597032735667,
+          "bits": 40
+        },
+        {
+          "residue": 4618621875,
+          "bits": 40
+        },
+        {
+          "residue": 712240436147,
+          "bits": 40
+        },
+        {
+          "residue": 1090028213171,
+          "bits": 40
+        },
+        {
+          "residue": 426870018995,
+          "bits": 40
+        },
+        {
+          "residue": 105923580851,
+          "bits": 40
+        },
+        {
+          "residue": 327438799795,
+          "bits": 40
+        },
+        {
+          "residue": 998793843635,
+          "bits": 40
+        },
+        {
+          "residue": 167193187251,
+          "bits": 40
+        },
+        {
+          "residue": 230751245235,
+          "bits": 40
+        },
+        {
+          "residue": 89737958323,
+          "bits": 40
+        },
+        {
+          "residue": 296247727027,
+          "bits": 40
+        },
+        {
+          "residue": 496585118643,
+          "bits": 40
+        },
+        {
+          "residue": 785061155763,
+          "bits": 40
+        },
+        {
+          "residue": 223342334899,
+          "bits": 40
+        },
+        {
+          "residue": 990469854131,
+          "bits": 40
+        },
+        {
+          "residue": 18215769011,
+          "bits": 40
+        },
+        {
+          "residue": 886090470323,
+          "bits": 40
+        },
+        {
+          "residue": 814941115315,
+          "bits": 40
+        },
+        {
+          "residue": 583546082227,
+          "bits": 40
+        },
+        {
+          "residue": 610564674483,
+          "bits": 40
+        },
+        {
+          "residue": 888849142707,
+          "bits": 40
+        },
+        {
+          "residue": 3949826995,
+          "bits": 40
+        },
+        {
+          "residue": 106535687091,
+          "bits": 40
+        },
+        {
+          "residue": 137107182515,
+          "bits": 40
+        },
+        {
+          "residue": 288037966771,
+          "bits": 40
+        },
+        {
+          "residue": 731668648883,
+          "bits": 40
+        },
+        {
+          "residue": 827726795699,
+          "bits": 40
+        },
+        {
+          "residue": 769574605747,
+          "bits": 40
+        },
+        {
+          "residue": 953989632947,
+          "bits": 40
+        },
+        {
+          "residue": 901651600307,
+          "bits": 40
+        },
+        {
+          "residue": 141630346163,
+          "bits": 40
+        },
+        {
+          "residue": 641509135283,
+          "bits": 40
+        },
+        {
+          "residue": 529260123059,
+          "bits": 40
+        },
+        {
+          "residue": 898874971059,
+          "bits": 40
+        },
+        {
+          "residue": 490644018099,
+          "bits": 40
+        },
+        {
+          "residue": 958366782387,
+          "bits": 40
+        },
+        {
+          "residue": 639634215859,
+          "bits": 40
+        },
+        {
+          "residue": 327806849971,
+          "bits": 40
+        },
+        {
+          "residue": 594984342451,
+          "bits": 40
+        },
+        {
+          "residue": 696860185523,
+          "bits": 40
+        },
+        {
+          "residue": 963511358387,
+          "bits": 40
+        },
+        {
+          "residue": 207192167347,
+          "bits": 40
+        },
+        {
+          "residue": 1036903617459,
+          "bits": 40
+        },
+        {
+          "residue": 748249453491,
+          "bits": 40
+        },
+        {
+          "residue": 252468368307,
+          "bits": 40
+        },
+        {
+          "residue": 88180233139,
+          "bits": 40
+        },
+        {
+          "residue": 201901446067,
+          "bits": 40
+        },
+        {
+          "residue": 603827770291,
+          "bits": 40
+        },
+        {
+          "residue": 973472895923,
+          "bits": 40
+        },
+        {
+          "residue": 374942700467,
+          "bits": 40
+        },
+        {
+          "residue": 729580475315,
+          "bits": 40
+        },
+        {
+          "residue": 808274924467,
+          "bits": 40
+        },
+        {
+          "residue": 42780642318848947,
+          "bits": 56
+        },
+        {
+          "residue": 37629042136028083,
+          "bits": 56
+        },
+        {
+          "residue": 33339405556356019,
+          "bits": 56
+        },
+        {
+          "residue": 338152285836211,
+          "bits": 56
+        },
+        {
+          "residue": 11439083075507123,
+          "bits": 56
+        },
+        {
+          "residue": 25618358258209715,
+          "bits": 56
+        },
+        {
+          "residue": 51084424199771059,
+          "bits": 56
+        },
+        {
+          "residue": 32311830934950835,
+          "bits": 56
+        },
+        {
+          "residue": 53248682058617779,
+          "bits": 56
+        },
+        {
+          "residue": 13073294385320883,
+          "bits": 56
+        },
+        {
+          "residue": 54454569596851123,
+          "bits": 56
+        },
+        {
+          "residue": 64367966160851891,
+          "bits": 56
+        },
+        {
+          "residue": 61449738532328371,
+          "bits": 56
+        },
+        {
+          "residue": 66723073342280627,
+          "bits": 56
+        },
+        {
+          "residue": 36443610662867891,
+          "bits": 56
+        },
+        {
+          "residue": 49263835779863475,
+          "bits": 56
+        },
+        {
+          "residue": 36348616557237171,
+          "bits": 56
+        },
+        {
+          "residue": 23657150926853043,
+          "bits": 56
+        },
+        {
+          "residue": 61901924322350003,
+          "bits": 56
+        },
+        {
+          "residue": 56123531656336307,
+          "bits": 56
+        },
+        {
+          "residue": 64837486752863155,
+          "bits": 56
+        },
+        {
+          "residue": 61877825807618995,
+          "bits": 56
+        },
+        {
+          "residue": 1547480835986355,
+          "bits": 56
+        },
+        {
+          "residue": 67670775119385523,
+          "bits": 56
+        },
+        {
+          "residue": 69089387225060275,
+          "bits": 56
+        },
+        {
+          "residue": 24350938559452083,
+          "bits": 56
+        },
+        {
+          "residue": 34416508502184883,
+          "bits": 56
+        },
+        {
+          "residue": 35765770846704563,
+          "bits": 56
+        },
+        {
+          "residue": 8127343425786803,
+          "bits": 56
+        },
+        {
+          "residue": 65386672220771251,
+          "bits": 56
+        },
+        {
+          "residue": 6109929534493619,
+          "bits": 56
+        },
+        {
+          "residue": 70023572174836659,
+          "bits": 56
+        },
+        {
+          "residue": 6809006079513523,
+          "bits": 56
+        },
+        {
+          "residue": 5102360400204723,
+          "bits": 56
+        },
+        {
+          "residue": 28112140354818995,
+          "bits": 56
+        },
+        {
+          "residue": 27976371303060403,
+          "bits": 56
+        },
+        {
+          "residue": 28509433533666227,
+          "bits": 56
+        }
+      ],
+      "first_certificate": {
+        "edge_clocks": [
+          15,
+          24,
+          48
+        ],
+        "clock": 48,
+        "source_word": "EOEOOEEEEEOEEEOOOOEEEEEOOEEEOOOEEEEEOEEEEOEEEEEO",
+        "final_word": "EOEEEEOEOOOEEOEEEOOEEEOOEOOOEOEOOOOEEEOEOEEEOOEE",
+        "residue": 28509433533666227,
+        "bits": 56,
+        "shifted_carry": 148128898099853,
+        "source_odds": 16
+      }
+    },
+    {
+      "seed": "fifteen_extended",
+      "half_gap_count": 4,
+      "tested_lifts": 512,
+      "attempted_guards": [
+        {
+          "residue": 635306349491,
+          "bits": 40
+        },
+        {
+          "residue": 101813621683,
+          "bits": 40
+        },
+        {
+          "residue": 116412683187,
+          "bits": 40
+        },
+        {
+          "residue": 46655640499,
+          "bits": 40
+        },
+        {
+          "residue": 398292194227,
+          "bits": 40
+        },
+        {
+          "residue": 572948517811,
+          "bits": 40
+        },
+        {
+          "residue": 883939906483,
+          "bits": 40
+        },
+        {
+          "residue": 161363039155,
+          "bits": 40
+        },
+        {
+          "residue": 209978889139,
+          "bits": 40
+        },
+        {
+          "residue": 714179974067,
+          "bits": 40
+        },
+        {
+          "residue": 318884975539,
+          "bits": 40
+        },
+        {
+          "residue": 358422451123,
+          "bits": 40
+        },
+        {
+          "residue": 364900357043,
+          "bits": 40
+        },
+        {
+          "residue": 513832620979,
+          "bits": 40
+        },
+        {
+          "residue": 812079485875,
+          "bits": 40
+        },
+        {
+          "residue": 684032037811,
+          "bits": 40
+        },
+        {
+          "residue": 105011909555,
+          "bits": 40
+        },
+        {
+          "residue": 393002521523,
+          "bits": 40
+        },
+        {
+          "residue": 511389766579,
+          "bits": 40
+        },
+        {
+          "residue": 892338934707,
+          "bits": 40
+        },
+        {
+          "residue": 469596541875,
+          "bits": 40
+        },
+        {
+          "residue": 598450344883,
+          "bits": 40
+        },
+        {
+          "residue": 730237998003,
+          "bits": 40
+        },
+        {
+          "residue": 301207098291,
+          "bits": 40
+        },
+        {
+          "residue": 797355381683,
+          "bits": 40
+        },
+        {
+          "residue": 606204498867,
+          "bits": 40
+        },
+        {
+          "residue": 675061601203,
+          "bits": 40
+        },
+        {
+          "residue": 564684886963,
+          "bits": 40
+        },
+        {
+          "residue": 564375032755,
+          "bits": 40
+        },
+        {
+          "residue": 704274731955,
+          "bits": 40
+        },
+        {
+          "residue": 63639819187,
+          "bits": 40
+        },
+        {
+          "residue": 953603036083,
+          "bits": 40
+        },
+        {
+          "residue": 608935383987,
+          "bits": 40
+        },
+        {
+          "residue": 637722268595,
+          "bits": 40
+        },
+        {
+          "residue": 179448615859,
+          "bits": 40
+        },
+        {
+          "residue": 1085384922035,
+          "bits": 40
+        },
+        {
+          "residue": 381732361139,
+          "bits": 40
+        },
+        {
+          "residue": 358709105587,
+          "bits": 40
+        },
+        {
+          "residue": 486112662451,
+          "bits": 40
+        },
+        {
+          "residue": 931003667379,
+          "bits": 40
+        },
+        {
+          "residue": 624961557427,
+          "bits": 40
+        },
+        {
+          "residue": 844112368563,
+          "bits": 40
+        },
+        {
+          "residue": 363662250931,
+          "bits": 40
+        },
+        {
+          "residue": 374783120307,
+          "bits": 40
+        },
+        {
+          "residue": 207120864179,
+          "bits": 40
+        },
+        {
+          "residue": 851096998835,
+          "bits": 40
+        },
+        {
+          "residue": 426899968947,
+          "bits": 40
+        },
+        {
+          "residue": 338707518387,
+          "bits": 40
+        },
+        {
+          "residue": 142936544179,
+          "bits": 40
+        },
+        {
+          "residue": 770141557683,
+          "bits": 40
+        },
+        {
+          "residue": 588857906099,
+          "bits": 40
+        },
+        {
+          "residue": 177812050867,
+          "bits": 40
+        },
+        {
+          "residue": 898960036787,
+          "bits": 40
+        },
+        {
+          "residue": 561727574963,
+          "bits": 40
+        },
+        {
+          "residue": 372128650163,
+          "bits": 40
+        },
+        {
+          "residue": 46293029811,
+          "bits": 40
+        },
+        {
+          "residue": 457164231603,
+          "bits": 40
+        },
+        {
+          "residue": 324907865011,
+          "bits": 40
+        },
+        {
+          "residue": 284471235507,
+          "bits": 40
+        },
+        {
+          "residue": 297533674419,
+          "bits": 40
+        },
+        {
+          "residue": 644072510387,
+          "bits": 40
+        },
+        {
+          "residue": 812845208499,
+          "bits": 40
+        },
+        {
+          "residue": 247715632051,
+          "bits": 40
+        },
+        {
+          "residue": 163813430195,
+          "bits": 40
+        },
+        {
+          "residue": 503488811955,
+          "bits": 40
+        },
+        {
+          "residue": 791522743219,
+          "bits": 40
+        },
+        {
+          "residue": 739476738995,
+          "bits": 40
+        },
+        {
+          "residue": 607003186099,
+          "bits": 40
+        },
+        {
+          "residue": 946539303859,
+          "bits": 40
+        },
+        {
+          "residue": 1075999839155,
+          "bits": 40
+        },
+        {
+          "residue": 926592832435,
+          "bits": 40
+        },
+        {
+          "residue": 17004467123,
+          "bits": 40
+        },
+        {
+          "residue": 384748458931,
+          "bits": 40
+        },
+        {
+          "residue": 168718275507,
+          "bits": 40
+        },
+        {
+          "residue": 755488494515,
+          "bits": 40
+        },
+        {
+          "residue": 203019424691,
+          "bits": 40
+        },
+        {
+          "residue": 618717352883,
+          "bits": 40
+        },
+        {
+          "residue": 439818687411,
+          "bits": 40
+        },
+        {
+          "residue": 330097529779,
+          "bits": 40
+        },
+        {
+          "residue": 899482620851,
+          "bits": 40
+        },
+        {
+          "residue": 442403886003,
+          "bits": 40
+        },
+        {
+          "residue": 868507227059,
+          "bits": 40
+        },
+        {
+          "residue": 809645478835,
+          "bits": 40
+        },
+        {
+          "residue": 161911731,
+          "bits": 40
+        },
+        {
+          "residue": 719058867123,
+          "bits": 40
+        },
+        {
+          "residue": 847878788019,
+          "bits": 40
+        },
+        {
+          "residue": 341149193139,
+          "bits": 40
+        },
+        {
+          "residue": 1012364907443,
+          "bits": 40
+        },
+        {
+          "residue": 1028501377971,
+          "bits": 40
+        },
+        {
+          "residue": 641940951987,
+          "bits": 40
+        },
+        {
+          "residue": 891029722035,
+          "bits": 40
+        },
+        {
+          "residue": 353103221683,
+          "bits": 40
+        },
+        {
+          "residue": 809248723891,
+          "bits": 40
+        },
+        {
+          "residue": 259690107827,
+          "bits": 40
+        },
+        {
+          "residue": 736876008371,
+          "bits": 40
+        },
+        {
+          "residue": 1074664477619,
+          "bits": 40
+        },
+        {
+          "residue": 15407879091,
+          "bits": 40
+        },
+        {
+          "residue": 392172311475,
+          "bits": 40
+        },
+        {
+          "residue": 122381702067,
+          "bits": 40
+        },
+        {
+          "residue": 1086539338675,
+          "bits": 40
+        },
+        {
+          "residue": 781367874483,
+          "bits": 40
+        },
+        {
+          "residue": 627914871731,
+          "bits": 40
+        },
+        {
+          "residue": 610073482163,
+          "bits": 40
+        },
+        {
+          "residue": 454626153395,
+          "bits": 40
+        },
+        {
+          "residue": 963938718643,
+          "bits": 40
+        },
+        {
+          "residue": 572105266099,
+          "bits": 40
+        },
+        {
+          "residue": 65221530547,
+          "bits": 40
+        },
+        {
+          "residue": 968993248179,
+          "bits": 40
+        },
+        {
+          "residue": 521997292467,
+          "bits": 40
+        },
+        {
+          "residue": 1014181172147,
+          "bits": 40
+        },
+        {
+          "residue": 270421300147,
+          "bits": 40
+        },
+        {
+          "residue": 310833943475,
+          "bits": 40
+        },
+        {
+          "residue": 647618401203,
+          "bits": 40
+        },
+        {
+          "residue": 692457477043,
+          "bits": 40
+        },
+        {
+          "residue": 791454192563,
+          "bits": 40
+        },
+        {
+          "residue": 319257482163,
+          "bits": 40
+        },
+        {
+          "residue": 308589335475,
+          "bits": 40
+        },
+        {
+          "residue": 875992617907,
+          "bits": 40
+        },
+        {
+          "residue": 674786612147,
+          "bits": 40
+        },
+        {
+          "residue": 737527894963,
+          "bits": 40
+        },
+        {
+          "residue": 896139826099,
+          "bits": 40
+        },
+        {
+          "residue": 930370458547,
+          "bits": 40
+        },
+        {
+          "residue": 872072909747,
+          "bits": 40
+        },
+        {
+          "residue": 1086972597171,
+          "bits": 40
+        },
+        {
+          "residue": 489708229555,
+          "bits": 40
+        },
+        {
+          "residue": 121977672627,
+          "bits": 40
+        },
+        {
+          "residue": 827126223795,
+          "bits": 40
+        },
+        {
+          "residue": 1030675665843,
+          "bits": 40
+        },
+        {
+          "residue": 809162937267,
+          "bits": 40
+        },
+        {
+          "residue": 512888116147,
+          "bits": 40
+        },
+        {
+          "residue": 774400283571,
+          "bits": 40
+        },
+        {
+          "residue": 594701226931,
+          "bits": 40
+        },
+        {
+          "residue": 790438450099,
+          "bits": 40
+        },
+        {
+          "residue": 218577605555,
+          "bits": 40
+        },
+        {
+          "residue": 409669243827,
+          "bits": 40
+        },
+        {
+          "residue": 9956135859,
+          "bits": 40
+        },
+        {
+          "residue": 301265687475,
+          "bits": 40
+        },
+        {
+          "residue": 325468591027,
+          "bits": 40
+        },
+        {
+          "residue": 135149884339,
+          "bits": 40
+        },
+        {
+          "residue": 724393890739,
+          "bits": 40
+        },
+        {
+          "residue": 427448505267,
+          "bits": 40
+        },
+        {
+          "residue": 897978307507,
+          "bits": 40
+        },
+        {
+          "residue": 888307684275,
+          "bits": 40
+        },
+        {
+          "residue": 628042077107,
+          "bits": 40
+        },
+        {
+          "residue": 961662260147,
+          "bits": 40
+        },
+        {
+          "residue": 950588445619,
+          "bits": 40
+        },
+        {
+          "residue": 303505445811,
+          "bits": 40
+        },
+        {
+          "residue": 1059170653107,
+          "bits": 40
+        },
+        {
+          "residue": 21113246643,
+          "bits": 40
+        },
+        {
+          "residue": 967535924147,
+          "bits": 40
+        },
+        {
+          "residue": 329196737459,
+          "bits": 40
+        },
+        {
+          "residue": 816011318195,
+          "bits": 40
+        },
+        {
+          "residue": 640921801651,
+          "bits": 40
+        },
+        {
+          "residue": 672268129203,
+          "bits": 40
+        },
+        {
+          "residue": 245239681971,
+          "bits": 40
+        },
+        {
+          "residue": 308801213363,
+          "bits": 40
+        },
+        {
+          "residue": 478335636403,
+          "bits": 40
+        },
+        {
+          "residue": 115233231795,
+          "bits": 40
+        },
+        {
+          "residue": 358575346611,
+          "bits": 40
+        },
+        {
+          "residue": 244588385203,
+          "bits": 40
+        },
+        {
+          "residue": 180074615731,
+          "bits": 40
+        },
+        {
+          "residue": 902324589491,
+          "bits": 40
+        },
+        {
+          "residue": 1069442438067,
+          "bits": 40
+        },
+        {
+          "residue": 512638817203,
+          "bits": 40
+        },
+        {
+          "residue": 1005577212851,
+          "bits": 40
+        },
+        {
+          "residue": 594676847539,
+          "bits": 40
+        },
+        {
+          "residue": 134645257139,
+          "bits": 40
+        },
+        {
+          "residue": 454620058547,
+          "bits": 40
+        },
+        {
+          "residue": 916580373427,
+          "bits": 40
+        },
+        {
+          "residue": 988687209395,
+          "bits": 40
+        },
+        {
+          "residue": 641269928883,
+          "bits": 40
+        },
+        {
+          "residue": 533646644147,
+          "bits": 40
+        },
+        {
+          "residue": 191508026291,
+          "bits": 40
+        },
+        {
+          "residue": 988935787443,
+          "bits": 40
+        },
+        {
+          "residue": 89262166963,
+          "bits": 40
+        },
+        {
+          "residue": 41384907699,
+          "bits": 40
+        },
+        {
+          "residue": 464863990707,
+          "bits": 40
+        },
+        {
+          "residue": 413624210355,
+          "bits": 40
+        },
+        {
+          "residue": 327668110259,
+          "bits": 40
+        },
+        {
+          "residue": 177002681267,
+          "bits": 40
+        },
+        {
+          "residue": 846089524147,
+          "bits": 40
+        },
+        {
+          "residue": 542405530547,
+          "bits": 40
+        },
+        {
+          "residue": 553050280883,
+          "bits": 40
+        },
+        {
+          "residue": 144519173043,
+          "bits": 40
+        },
+        {
+          "residue": 579344372659,
+          "bits": 40
+        },
+        {
+          "residue": 773240951731,
+          "bits": 40
+        },
+        {
+          "residue": 846717162419,
+          "bits": 40
+        },
+        {
+          "residue": 785692529587,
+          "bits": 40
+        },
+        {
+          "residue": 138416919475,
+          "bits": 40
+        },
+        {
+          "residue": 234306835379,
+          "bits": 40
+        },
+        {
+          "residue": 304134001587,
+          "bits": 40
+        },
+        {
+          "residue": 377029825459,
+          "bits": 40
+        },
+        {
+          "residue": 318476686259,
+          "bits": 40
+        },
+        {
+          "residue": 255349789619,
+          "bits": 40
+        },
+        {
+          "residue": 847612122035,
+          "bits": 40
+        },
+        {
+          "residue": 521137656755,
+          "bits": 40
+        },
+        {
+          "residue": 700337787827,
+          "bits": 40
+        },
+        {
+          "residue": 979854332851,
+          "bits": 40
+        },
+        {
+          "residue": 763762348979,
+          "bits": 40
+        },
+        {
+          "residue": 205504680883,
+          "bits": 40
+        },
+        {
+          "residue": 715034629043,
+          "bits": 40
+        },
+        {
+          "residue": 805259940787,
+          "bits": 40
+        },
+        {
+          "residue": 141593646003,
+          "bits": 40
+        },
+        {
+          "residue": 425701708723,
+          "bits": 40
+        },
+        {
+          "residue": 389805937587,
+          "bits": 40
+        },
+        {
+          "residue": 1023024534451,
+          "bits": 40
+        },
+        {
+          "residue": 4376007603,
+          "bits": 40
+        },
+        {
+          "residue": 915376477107,
+          "bits": 40
+        },
+        {
+          "residue": 670354150323,
+          "bits": 40
+        },
+        {
+          "residue": 164743844787,
+          "bits": 40
+        },
+        {
+          "residue": 1085264270259,
+          "bits": 40
+        },
+        {
+          "residue": 71883461555,
+          "bits": 40
+        },
+        {
+          "residue": 332017603507,
+          "bits": 40
+        },
+        {
+          "residue": 933052715955,
+          "bits": 40
+        },
+        {
+          "residue": 193914114995,
+          "bits": 40
+        },
+        {
+          "residue": 919713256371,
+          "bits": 40
+        },
+        {
+          "residue": 528422704051,
+          "bits": 40
+        },
+        {
+          "residue": 498378838963,
+          "bits": 40
+        },
+        {
+          "residue": 399150715827,
+          "bits": 40
+        },
+        {
+          "residue": 905420968883,
+          "bits": 40
+        },
+        {
+          "residue": 373283722163,
+          "bits": 40
+        },
+        {
+          "residue": 896966890419,
+          "bits": 40
+        },
+        {
+          "residue": 876089152435,
+          "bits": 40
+        },
+        {
+          "residue": 458820719539,
+          "bits": 40
+        },
+        {
+          "residue": 377585177523,
+          "bits": 40
+        },
+        {
+          "residue": 476937819059,
+          "bits": 40
+        },
+        {
+          "residue": 1013095109555,
+          "bits": 40
+        },
+        {
+          "residue": 678918132659,
+          "bits": 40
+        },
+        {
+          "residue": 1061786981299,
+          "bits": 40
+        },
+        {
+          "residue": 760718594995,
+          "bits": 40
+        },
+        {
+          "residue": 199102141363,
+          "bits": 40
+        },
+        {
+          "residue": 127130440627,
+          "bits": 40
+        },
+        {
+          "residue": 1003865609139,
+          "bits": 40
+        },
+        {
+          "residue": 24716350387,
+          "bits": 40
+        },
+        {
+          "residue": 66831356851,
+          "bits": 40
+        },
+        {
+          "residue": 1046674379699,
+          "bits": 40
+        },
+        {
+          "residue": 676430255027,
+          "bits": 40
+        },
+        {
+          "residue": 888074834867,
+          "bits": 40
+        },
+        {
+          "residue": 786399728563,
+          "bits": 40
+        },
+        {
+          "residue": 728657925043,
+          "bits": 40
+        },
+        {
+          "residue": 146105406387,
+          "bits": 40
+        },
+        {
+          "residue": 1073500296115,
+          "bits": 40
+        },
+        {
+          "residue": 176570143667,
+          "bits": 40
+        },
+        {
+          "residue": 1002131919795,
+          "bits": 40
+        },
+        {
+          "residue": 207716389811,
+          "bits": 40
+        },
+        {
+          "residue": 926459663283,
+          "bits": 40
+        },
+        {
+          "residue": 545816089523,
+          "bits": 40
+        },
+        {
+          "residue": 783815381939,
+          "bits": 40
+        },
+        {
+          "residue": 365720409011,
+          "bits": 40
+        },
+        {
+          "residue": 40184681395,
+          "bits": 40
+        },
+        {
+          "residue": 31071310771,
+          "bits": 40
+        },
+        {
+          "residue": 161426805683,
+          "bits": 40
+        },
+        {
+          "residue": 222950822835,
+          "bits": 40
+        },
+        {
+          "residue": 653575820211,
+          "bits": 40
+        },
+        {
+          "residue": 719764886451,
+          "bits": 40
+        },
+        {
+          "residue": 193230705587,
+          "bits": 40
+        },
+        {
+          "residue": 35709986600817587,
+          "bits": 56
+        },
+        {
+          "residue": 14705462799537075,
+          "bits": 56
+        },
+        {
+          "residue": 25470431147627443,
+          "bits": 56
+        },
+        {
+          "residue": 7187120452703155,
+          "bits": 56
+        },
+        {
+          "residue": 33514202118525875,
+          "bits": 56
+        },
+        {
+          "residue": 24116712062358451,
+          "bits": 56
+        },
+        {
+          "residue": 59242281544946611,
+          "bits": 56
+        },
+        {
+          "residue": 36813680309605299,
+          "bits": 56
+        },
+        {
+          "residue": 30393276842283955,
+          "bits": 56
+        },
+        {
+          "residue": 9122637170381747,
+          "bits": 56
+        },
+        {
+          "residue": 27513041563653043,
+          "bits": 56
+        },
+        {
+          "residue": 30477519493698483,
+          "bits": 56
+        },
+        {
+          "residue": 43094419560960947,
+          "bits": 56
+        },
+        {
+          "residue": 46292695472968627,
+          "bits": 56
+        },
+        {
+          "residue": 7394189358830515,
+          "bits": 56
+        },
+        {
+          "residue": 30545808400880563,
+          "bits": 56
+        },
+        {
+          "residue": 248013732090803,
+          "bits": 56
+        },
+        {
+          "residue": 36357509557621683,
+          "bits": 56
+        },
+        {
+          "residue": 28705468252984243,
+          "bits": 56
+        },
+        {
+          "residue": 56816128362582963,
+          "bits": 56
+        },
+        {
+          "residue": 34407550439953331,
+          "bits": 56
+        },
+        {
+          "residue": 21723556977546163,
+          "bits": 56
+        },
+        {
+          "residue": 70046044660077491,
+          "bits": 56
+        },
+        {
+          "residue": 59537927549850547,
+          "bits": 56
+        },
+        {
+          "residue": 64854843292029875,
+          "bits": 56
+        },
+        {
+          "residue": 57007657638859699,
+          "bits": 56
+        },
+        {
+          "residue": 17958090991834035,
+          "bits": 56
+        },
+        {
+          "residue": 46002119786599347,
+          "bits": 56
+        },
+        {
+          "residue": 55607781725606835,
+          "bits": 56
+        },
+        {
+          "residue": 26448365142905779,
+          "bits": 56
+        },
+        {
+          "residue": 22999063432172467,
+          "bits": 56
+        },
+        {
+          "residue": 11201115458540467,
+          "bits": 56
+        },
+        {
+          "residue": 39753683678630835,
+          "bits": 56
+        },
+        {
+          "residue": 30365575614862259,
+          "bits": 56
+        },
+        {
+          "residue": 56789742921159603,
+          "bits": 56
+        },
+        {
+          "residue": 42599363371111347,
+          "bits": 56
+        },
+        {
+          "residue": 54334574267306931,
+          "bits": 56
+        },
+        {
+          "residue": 30683371077276595,
+          "bits": 56
+        },
+        {
+          "residue": 51033382546019251,
+          "bits": 56
+        },
+        {
+          "residue": 66818488459170739,
+          "bits": 56
+        },
+        {
+          "residue": 34427008815240115,
+          "bits": 56
+        },
+        {
+          "residue": 3797042395780019,
+          "bits": 56
+        },
+        {
+          "residue": 44573299408671667,
+          "bits": 56
+        },
+        {
+          "residue": 46606942984573875,
+          "bits": 56
+        },
+        {
+          "residue": 59128281551836083,
+          "bits": 56
+        },
+        {
+          "residue": 2492578810467251,
+          "bits": 56
+        },
+        {
+          "residue": 66368298784887731,
+          "bits": 56
+        },
+        {
+          "residue": 62344206042043315,
+          "bits": 56
+        },
+        {
+          "residue": 71213455080395699,
+          "bits": 56
+        },
+        {
+          "residue": 30448949881639859,
+          "bits": 56
+        },
+        {
+          "residue": 63691766755005363,
+          "bits": 56
+        },
+        {
+          "residue": 34496939345482675,
+          "bits": 56
+        },
+        {
+          "residue": 8249253475685299,
+          "bits": 56
+        },
+        {
+          "residue": 37828346395530163,
+          "bits": 56
+        },
+        {
+          "residue": 71100977984279475,
+          "bits": 56
+        },
+        {
+          "residue": 719660733141939,
+          "bits": 56
+        },
+        {
+          "residue": 8254707816698803,
+          "bits": 56
+        },
+        {
+          "residue": 52164289071059891,
+          "bits": 56
+        },
+        {
+          "residue": 56836971717563315,
+          "bits": 56
+        },
+        {
+          "residue": 41590285849301939,
+          "bits": 56
+        },
+        {
+          "residue": 65267418284528563,
+          "bits": 56
+        },
+        {
+          "residue": 7359848877036467,
+          "bits": 56
+        },
+        {
+          "residue": 33759389010006963,
+          "bits": 56
+        },
+        {
+          "residue": 26707730567238579,
+          "bits": 56
+        },
+        {
+          "residue": 43414368010277811,
+          "bits": 56
+        },
+        {
+          "residue": 43719908789949363,
+          "bits": 56
+        },
+        {
+          "residue": 15186642730652595,
+          "bits": 56
+        },
+        {
+          "residue": 48624136129778611,
+          "bits": 56
+        },
+        {
+          "residue": 41120099007959987,
+          "bits": 56
+        },
+        {
+          "residue": 46548817841525683,
+          "bits": 56
+        },
+        {
+          "residue": 56627131388892083,
+          "bits": 56
+        },
+        {
+          "residue": 19595136129799091,
+          "bits": 56
+        },
+        {
+          "residue": 23321575753814963,
+          "bits": 56
+        },
+        {
+          "residue": 15673917041841075,
+          "bits": 56
+        },
+        {
+          "residue": 14171536976024499,
+          "bits": 56
+        },
+        {
+          "residue": 30559388019430323,
+          "bits": 56
+        },
+        {
+          "residue": 27453639243764659,
+          "bits": 56
+        },
+        {
+          "residue": 64391196289307571,
+          "bits": 56
+        },
+        {
+          "residue": 10357499965576115,
+          "bits": 56
+        },
+        {
+          "residue": 6333913744184243,
+          "bits": 56
+        },
+        {
+          "residue": 39143380844188595,
+          "bits": 56
+        },
+        {
+          "residue": 35713819873022899,
+          "bits": 56
+        },
+        {
+          "residue": 15863208528286643,
+          "bits": 56
+        },
+        {
+          "residue": 67883334156391347,
+          "bits": 56
+        },
+        {
+          "residue": 22247724514120627,
+          "bits": 56
+        },
+        {
+          "residue": 41337031303336883,
+          "bits": 56
+        },
+        {
+          "residue": 11949695717184435,
+          "bits": 56
+        },
+        {
+          "residue": 55824315558761395,
+          "bits": 56
+        },
+        {
+          "residue": 42371642578867123,
+          "bits": 56
+        },
+        {
+          "residue": 2782953802601395,
+          "bits": 56
+        },
+        {
+          "residue": 15169909767246771,
+          "bits": 56
+        },
+        {
+          "residue": 2940529836790707,
+          "bits": 56
+        },
+        {
+          "residue": 36766845098038195,
+          "bits": 56
+        },
+        {
+          "residue": 37433781118800819,
+          "bits": 56
+        },
+        {
+          "residue": 22669309815722931,
+          "bits": 56
+        },
+        {
+          "residue": 21677611054633907,
+          "bits": 56
+        },
+        {
+          "residue": 19374446891799475,
+          "bits": 56
+        },
+        {
+          "residue": 69565097069810611,
+          "bits": 56
+        },
+        {
+          "residue": 32914221390402483,
+          "bits": 56
+        },
+        {
+          "residue": 7593450057077683,
+          "bits": 56
+        },
+        {
+          "residue": 56491779164050355,
+          "bits": 56
+        },
+        {
+          "residue": 21595926273561523,
+          "bits": 56
+        },
+        {
+          "residue": 2864609388434355,
+          "bits": 56
+        },
+        {
+          "residue": 67340633345659827,
+          "bits": 56
+        },
+        {
+          "residue": 3129779358569395,
+          "bits": 56
+        },
+        {
+          "residue": 132046431228851,
+          "bits": 56
+        },
+        {
+          "residue": 45885863769838515,
+          "bits": 56
+        },
+        {
+          "residue": 67939617147753395,
+          "bits": 56
+        },
+        {
+          "residue": 57920816721007539,
+          "bits": 56
+        },
+        {
+          "residue": 13504362352513971,
+          "bits": 56
+        },
+        {
+          "residue": 5634288843330483,
+          "bits": 56
+        },
+        {
+          "residue": 66029785673012147,
+          "bits": 56
+        },
+        {
+          "residue": 21077221527622579,
+          "bits": 56
+        },
+        {
+          "residue": 23323734766818227,
+          "bits": 56
+        },
+        {
+          "residue": 13501279394304947,
+          "bits": 56
+        },
+        {
+          "residue": 55349055442817971,
+          "bits": 56
+        },
+        {
+          "residue": 44968163831288755,
+          "bits": 56
+        },
+        {
+          "residue": 11955127454569395,
+          "bits": 56
+        },
+        {
+          "residue": 59401844970132403,
+          "bits": 56
+        },
+        {
+          "residue": 36212133702439859,
+          "bits": 56
+        },
+        {
+          "residue": 2209412828664755,
+          "bits": 56
+        },
+        {
+          "residue": 31063502051513267,
+          "bits": 56
+        },
+        {
+          "residue": 12526712914351027,
+          "bits": 56
+        },
+        {
+          "residue": 71917616936620979,
+          "bits": 56
+        },
+        {
+          "residue": 8293526366360499,
+          "bits": 56
+        },
+        {
+          "residue": 66346489479599027,
+          "bits": 56
+        },
+        {
+          "residue": 51549630076916659,
+          "bits": 56
+        },
+        {
+          "residue": 59135518298117043,
+          "bits": 56
+        },
+        {
+          "residue": 50256491425403827,
+          "bits": 56
+        },
+        {
+          "residue": 23067476274418611,
+          "bits": 56
+        },
+        {
+          "residue": 66868956078642099,
+          "bits": 56
+        },
+        {
+          "residue": 70536271476003763,
+          "bits": 56
+        },
+        {
+          "residue": 53170164990383027,
+          "bits": 56
+        },
+        {
+          "residue": 55481488543749043,
+          "bits": 56
+        },
+        {
+          "residue": 45074603740992435,
+          "bits": 56
+        },
+        {
+          "residue": 34321104446854067,
+          "bits": 56
+        },
+        {
+          "residue": 55900014504088499,
+          "bits": 56
+        },
+        {
+          "residue": 24482879731241907,
+          "bits": 56
+        },
+        {
+          "residue": 35469206698759091,
+          "bits": 56
+        },
+        {
+          "residue": 22540744369542067,
+          "bits": 56
+        },
+        {
+          "residue": 41864361717240755,
+          "bits": 56
+        },
+        {
+          "residue": 50270501652632499,
+          "bits": 56
+        },
+        {
+          "residue": 16754690203947955,
+          "bits": 56
+        },
+        {
+          "residue": 41562230089290675,
+          "bits": 56
+        },
+        {
+          "residue": 20458087973688243,
+          "bits": 56
+        },
+        {
+          "residue": 53215436377002931,
+          "bits": 56
+        },
+        {
+          "residue": 12942308249473971,
+          "bits": 56
+        },
+        {
+          "residue": 38835645427651507,
+          "bits": 56
+        },
+        {
+          "residue": 68675436783309747,
+          "bits": 56
+        },
+        {
+          "residue": 62085317314712499,
+          "bits": 56
+        },
+        {
+          "residue": 34358720705237939,
+          "bits": 56
+        },
+        {
+          "residue": 28624079743914931,
+          "bits": 56
+        },
+        {
+          "residue": 42952210343367603,
+          "bits": 56
+        },
+        {
+          "residue": 66687006272558003,
+          "bits": 56
+        },
+        {
+          "residue": 29465936422212531,
+          "bits": 56
+        },
+        {
+          "residue": 4371215918797747,
+          "bits": 56
+        },
+        {
+          "residue": 25100004447589299,
+          "bits": 56
+        },
+        {
+          "residue": 32132301434033075,
+          "bits": 56
+        },
+        {
+          "residue": 8819386505663411,
+          "bits": 56
+        },
+        {
+          "residue": 28768058774557619,
+          "bits": 56
+        },
+        {
+          "residue": 33042787165705139,
+          "bits": 56
+        },
+        {
+          "residue": 47378853832397747,
+          "bits": 56
+        },
+        {
+          "residue": 42374231265547187,
+          "bits": 56
+        },
+        {
+          "residue": 429789414200243,
+          "bits": 56
+        },
+        {
+          "residue": 11258266862588851,
+          "bits": 56
+        },
+        {
+          "residue": 71077297600566195,
+          "bits": 56
+        },
+        {
+          "residue": 17203028013716403,
+          "bits": 56
+        },
+        {
+          "residue": 1433155647280051,
+          "bits": 56
+        },
+        {
+          "residue": 20937121691177907,
+          "bits": 56
+        },
+        {
+          "residue": 48106601732215731,
+          "bits": 56
+        },
+        {
+          "residue": 11438846499066803,
+          "bits": 56
+        },
+        {
+          "residue": 42555617760809907,
+          "bits": 56
+        },
+        {
+          "residue": 60435247953056691,
+          "bits": 56
+        },
+        {
+          "residue": 60305611395011507,
+          "bits": 56
+        },
+        {
+          "residue": 48227685235856307,
+          "bits": 56
+        },
+        {
+          "residue": 54954219769729971,
+          "bits": 56
+        },
+        {
+          "residue": 9783709234992051,
+          "bits": 56
+        },
+        {
+          "residue": 66462869503251379,
+          "bits": 56
+        },
+        {
+          "residue": 28819795526914995,
+          "bits": 56
+        },
+        {
+          "residue": 66829946891506611,
+          "bits": 56
+        },
+        {
+          "residue": 57971907166704563,
+          "bits": 56
+        },
+        {
+          "residue": 10210156643390387,
+          "bits": 56
+        },
+        {
+          "residue": 20712533081363379,
+          "bits": 56
+        },
+        {
+          "residue": 5396942613418931,
+          "bits": 56
+        },
+        {
+          "residue": 51490886834492339,
+          "bits": 56
+        },
+        {
+          "residue": 37814346688664499,
+          "bits": 56
+        },
+        {
+          "residue": 29164949906363315,
+          "bits": 56
+        },
+        {
+          "residue": 72047463776162739,
+          "bits": 56
+        },
+        {
+          "residue": 45055683788903347,
+          "bits": 56
+        },
+        {
+          "residue": 27914782917497779,
+          "bits": 56
+        },
+        {
+          "residue": 59958993961980851,
+          "bits": 56
+        },
+        {
+          "residue": 31537656028763059,
+          "bits": 56
+        },
+        {
+          "residue": 53745841311814579,
+          "bits": 56
+        },
+        {
+          "residue": 51779902074950579,
+          "bits": 56
+        },
+        {
+          "residue": 11542583939208115,
+          "bits": 56
+        },
+        {
+          "residue": 30317180589675443,
+          "bits": 56
+        },
+        {
+          "residue": 34518473316471731,
+          "bits": 56
+        },
+        {
+          "residue": 59876660098012083,
+          "bits": 56
+        },
+        {
+          "residue": 31824508902347699,
+          "bits": 56
+        },
+        {
+          "residue": 39889113483285427,
+          "bits": 56
+        },
+        {
+          "residue": 30437015048917939,
+          "bits": 56
+        },
+        {
+          "residue": 30782644052923315,
+          "bits": 56
+        },
+        {
+          "residue": 10326891599205299,
+          "bits": 56
+        },
+        {
+          "residue": 46749872478000051,
+          "bits": 56
+        },
+        {
+          "residue": 22406190513886131,
+          "bits": 56
+        },
+        {
+          "residue": 31762687650468787,
+          "bits": 56
+        },
+        {
+          "residue": 27321782837810099,
+          "bits": 56
+        },
+        {
+          "residue": 10208892122076083,
+          "bits": 56
+        },
+        {
+          "residue": 41398714742444979,
+          "bits": 56
+        },
+        {
+          "residue": 43943659459089331,
+          "bits": 56
+        },
+        {
+          "residue": 50015892282381235,
+          "bits": 56
+        },
+        {
+          "residue": 46966142564537267,
+          "bits": 56
+        },
+        {
+          "residue": 23535787653764019,
+          "bits": 56
+        },
+        {
+          "residue": 15924033906578355,
+          "bits": 56
+        },
+        {
+          "residue": 52743768110502835,
+          "bits": 56
+        },
+        {
+          "residue": 65144245593609139,
+          "bits": 56
+        },
+        {
+          "residue": 65765219784823731,
+          "bits": 56
+        },
+        {
+          "residue": 32034228127830963,
+          "bits": 56
+        },
+        {
+          "residue": 55968834002523059,
+          "bits": 56
+        },
+        {
+          "residue": 34171985705210803,
+          "bits": 56
+        },
+        {
+          "residue": 67903352388883379,
+          "bits": 56
+        },
+        {
+          "residue": 31162126454133683,
+          "bits": 56
+        },
+        {
+          "residue": 4634047907533747,
+          "bits": 56
+        },
+        {
+          "residue": 21975837644002227,
+          "bits": 56
+        },
+        {
+          "residue": 47468900966503347,
+          "bits": 56
+        },
+        {
+          "residue": 7127517434581939,
+          "bits": 56
+        },
+        {
+          "residue": 5390502321820595,
+          "bits": 56
+        },
+        {
+          "residue": 29455663204570035,
+          "bits": 56
+        },
+        {
+          "residue": 30598931914789811,
+          "bits": 56
+        },
+        {
+          "residue": 31839149226365875,
+          "bits": 56
+        },
+        {
+          "residue": 3055748174222259,
+          "bits": 56
+        },
+        {
+          "residue": 37272965840212915,
+          "bits": 56
+        },
+        {
+          "residue": 68577611696608179,
+          "bits": 56
+        },
+        {
+          "residue": 28014083213136819,
+          "bits": 56
+        },
+        {
+          "residue": 12105958332535731,
+          "bits": 56
+        },
+        {
+          "residue": 45861347512128435,
+          "bits": 56
+        },
+        {
+          "residue": 39969759279354803,
+          "bits": 56
+        },
+        {
+          "residue": 68424022675723187,
+          "bits": 56
+        },
+        {
+          "residue": 37624103690081203,
+          "bits": 56
+        },
+        {
+          "residue": 61535691104949171,
+          "bits": 56
+        },
+        {
+          "residue": 55814814026666931,
+          "bits": 56
+        },
+        {
+          "residue": 67347688796820403,
+          "bits": 56
+        },
+        {
+          "residue": 481168779285427,
+          "bits": 56
+        },
+        {
+          "residue": 70136577983419315,
+          "bits": 56
+        },
+        {
+          "residue": 45366930609836979,
+          "bits": 56
+        },
+        {
+          "residue": 26440267735471027,
+          "bits": 56
+        },
+        {
+          "residue": 46241475145405363,
+          "bits": 56
+        },
+        {
+          "residue": 41482808875783091,
+          "bits": 56
+        },
+        {
+          "residue": 27535679050781619,
+          "bits": 56
+        },
+        {
+          "residue": 35879471392461747,
+          "bits": 56
+        },
+        {
+          "residue": 61104424952501171,
+          "bits": 56
+        },
+        {
+          "residue": 16396933945332659,
+          "bits": 56
+        },
+        {
+          "residue": 16627486325773235,
+          "bits": 56
+        },
+        {
+          "residue": 3022569715700659,
+          "bits": 56
+        },
+        {
+          "residue": 17574797982471091,
+          "bits": 56
+        },
+        {
+          "residue": 30928135135597491,
+          "bits": 56
+        }
+      ],
+      "first_certificate": null
+    },
+    {
+      "seed": "fifteen_extended",
+      "half_gap_count": 5,
+      "tested_lifts": 512,
+      "attempted_guards": [
+        {
+          "residue": 756748882867,
+          "bits": 40
+        },
+        {
+          "residue": 179032462259,
+          "bits": 40
+        },
+        {
+          "residue": 18071393203,
+          "bits": 40
+        },
+        {
+          "residue": 379311788979,
+          "bits": 40
+        },
+        {
+          "residue": 155132924851,
+          "bits": 40
+        },
+        {
+          "residue": 21365560243,
+          "bits": 40
+        },
+        {
+          "residue": 155361973171,
+          "bits": 40
+        },
+        {
+          "residue": 592813724595,
+          "bits": 40
+        },
+        {
+          "residue": 1084929971123,
+          "bits": 40
+        },
+        {
+          "residue": 413018395571,
+          "bits": 40
+        },
+        {
+          "residue": 296835781555,
+          "bits": 40
+        },
+        {
+          "residue": 14314017715,
+          "bits": 40
+        },
+        {
+          "residue": 807985517491,
+          "bits": 40
+        },
+        {
+          "residue": 102530978739,
+          "bits": 40
+        },
+        {
+          "residue": 695221851059,
+          "bits": 40
+        },
+        {
+          "residue": 334697108403,
+          "bits": 40
+        },
+        {
+          "residue": 423612748723,
+          "bits": 40
+        },
+        {
+          "residue": 444457915315,
+          "bits": 40
+        },
+        {
+          "residue": 796100760499,
+          "bits": 40
+        },
+        {
+          "residue": 581558965171,
+          "bits": 40
+        },
+        {
+          "residue": 205522637747,
+          "bits": 40
+        },
+        {
+          "residue": 375003321267,
+          "bits": 40
+        },
+        {
+          "residue": 892929479603,
+          "bits": 40
+        },
+        {
+          "residue": 793657643955,
+          "bits": 40
+        },
+        {
+          "residue": 223824679859,
+          "bits": 40
+        },
+        {
+          "residue": 624832975795,
+          "bits": 40
+        },
+        {
+          "residue": 271097631667,
+          "bits": 40
+        },
+        {
+          "residue": 713315357619,
+          "bits": 40
+        },
+        {
+          "residue": 505655628723,
+          "bits": 40
+        },
+        {
+          "residue": 353885590451,
+          "bits": 40
+        },
+        {
+          "residue": 1028385903539,
+          "bits": 40
+        },
+        {
+          "residue": 287067378611,
+          "bits": 40
+        },
+        {
+          "residue": 763257066419,
+          "bits": 40
+        },
+        {
+          "residue": 568150758323,
+          "bits": 40
+        },
+        {
+          "residue": 453669852083,
+          "bits": 40
+        },
+        {
+          "residue": 804228666291,
+          "bits": 40
+        },
+        {
+          "residue": 1090809664435,
+          "bits": 40
+        },
+        {
+          "residue": 264684475315,
+          "bits": 40
+        },
+        {
+          "residue": 47065109427,
+          "bits": 40
+        },
+        {
+          "residue": 473361912755,
+          "bits": 40
+        },
+        {
+          "residue": 946634986419,
+          "bits": 40
+        },
+        {
+          "residue": 357194765235,
+          "bits": 40
+        },
+        {
+          "residue": 667300172723,
+          "bits": 40
+        },
+        {
+          "residue": 594305389491,
+          "bits": 40
+        },
+        {
+          "residue": 915404788659,
+          "bits": 40
+        },
+        {
+          "residue": 194741769139,
+          "bits": 40
+        },
+        {
+          "residue": 871220286387,
+          "bits": 40
+        },
+        {
+          "residue": 631369012147,
+          "bits": 40
+        },
+        {
+          "residue": 804284568499,
+          "bits": 40
+        },
+        {
+          "residue": 136719209395,
+          "bits": 40
+        },
+        {
+          "residue": 197797057459,
+          "bits": 40
+        },
+        {
+          "residue": 377703994291,
+          "bits": 40
+        },
+        {
+          "residue": 572861682611,
+          "bits": 40
+        },
+        {
+          "residue": 1042515727283,
+          "bits": 40
+        },
+        {
+          "residue": 735780115379,
+          "bits": 40
+        },
+        {
+          "residue": 475429966771,
+          "bits": 40
+        },
+        {
+          "residue": 868402434995,
+          "bits": 40
+        },
+        {
+          "residue": 862860121011,
+          "bits": 40
+        },
+        {
+          "residue": 215802811315,
+          "bits": 40
+        },
+        {
+          "residue": 379292783539,
+          "bits": 40
+        },
+        {
+          "residue": 951978922931,
+          "bits": 40
+        },
+        {
+          "residue": 367686357939,
+          "bits": 40
+        },
+        {
+          "residue": 463868302259,
+          "bits": 40
+        },
+        {
+          "residue": 855911011251,
+          "bits": 40
+        },
+        {
+          "residue": 707550286771,
+          "bits": 40
+        },
+        {
+          "residue": 233966179251,
+          "bits": 40
+        },
+        {
+          "residue": 157221098419,
+          "bits": 40
+        },
+        {
+          "residue": 887580169139,
+          "bits": 40
+        },
+        {
+          "residue": 40014771,
+          "bits": 40
+        },
+        {
+          "residue": 208775058355,
+          "bits": 40
+        },
+        {
+          "residue": 769851757491,
+          "bits": 40
+        },
+        {
+          "residue": 908867507123,
+          "bits": 40
+        },
+        {
+          "residue": 1001515488179,
+          "bits": 40
+        },
+        {
+          "residue": 915440898995,
+          "bits": 40
+        },
+        {
+          "residue": 901466526643,
+          "bits": 40
+        },
+        {
+          "residue": 589231068083,
+          "bits": 40
+        },
+        {
+          "residue": 1021241430963,
+          "bits": 40
+        },
+        {
+          "residue": 166372283315,
+          "bits": 40
+        },
+        {
+          "residue": 280660710323,
+          "bits": 40
+        },
+        {
+          "residue": 134968677299,
+          "bits": 40
+        },
+        {
+          "residue": 868021605299,
+          "bits": 40
+        },
+        {
+          "residue": 59344720819,
+          "bits": 40
+        },
+        {
+          "residue": 758070416307,
+          "bits": 40
+        },
+        {
+          "residue": 504461038515,
+          "bits": 40
+        },
+        {
+          "residue": 660374393779,
+          "bits": 40
+        },
+        {
+          "residue": 370224960435,
+          "bits": 40
+        },
+        {
+          "residue": 203047211955,
+          "bits": 40
+        },
+        {
+          "residue": 416276714419,
+          "bits": 40
+        },
+        {
+          "residue": 1013019612083,
+          "bits": 40
+        },
+        {
+          "residue": 399836746675,
+          "bits": 40
+        },
+        {
+          "residue": 714249638835,
+          "bits": 40
+        },
+        {
+          "residue": 144695464883,
+          "bits": 40
+        },
+        {
+          "residue": 228397781939,
+          "bits": 40
+        },
+        {
+          "residue": 559649821619,
+          "bits": 40
+        },
+        {
+          "residue": 1031740887987,
+          "bits": 40
+        },
+        {
+          "residue": 583090213811,
+          "bits": 40
+        },
+        {
+          "residue": 521865106355,
+          "bits": 40
+        },
+        {
+          "residue": 172657447859,
+          "bits": 40
+        },
+        {
+          "residue": 494232441779,
+          "bits": 40
+        },
+        {
+          "residue": 657304163251,
+          "bits": 40
+        },
+        {
+          "residue": 739840463795,
+          "bits": 40
+        },
+        {
+          "residue": 180407210931,
+          "bits": 40
+        },
+        {
+          "residue": 908205855667,
+          "bits": 40
+        },
+        {
+          "residue": 308436374451,
+          "bits": 40
+        },
+        {
+          "residue": 489152549811,
+          "bits": 40
+        },
+        {
+          "residue": 289425167283,
+          "bits": 40
+        },
+        {
+          "residue": 376706077619,
+          "bits": 40
+        },
+        {
+          "residue": 693025412019,
+          "bits": 40
+        },
+        {
+          "residue": 197805708211,
+          "bits": 40
+        },
+        {
+          "residue": 187070190515,
+          "bits": 40
+        },
+        {
+          "residue": 1050451678131,
+          "bits": 40
+        },
+        {
+          "residue": 10840150963,
+          "bits": 40
+        },
+        {
+          "residue": 647045485491,
+          "bits": 40
+        },
+        {
+          "residue": 1094619599795,
+          "bits": 40
+        },
+        {
+          "residue": 376890168243,
+          "bits": 40
+        },
+        {
+          "residue": 784367391667,
+          "bits": 40
+        },
+        {
+          "residue": 136609043379,
+          "bits": 40
+        },
+        {
+          "residue": 256295343027,
+          "bits": 40
+        },
+        {
+          "residue": 359206065075,
+          "bits": 40
+        },
+        {
+          "residue": 543151920051,
+          "bits": 40
+        },
+        {
+          "residue": 221912077235,
+          "bits": 40
+        },
+        {
+          "residue": 334907216819,
+          "bits": 40
+        },
+        {
+          "residue": 822230094771,
+          "bits": 40
+        },
+        {
+          "residue": 245569524659,
+          "bits": 40
+        },
+        {
+          "residue": 743783306163,
+          "bits": 40
+        },
+        {
+          "residue": 60568671155,
+          "bits": 40
+        },
+        {
+          "residue": 9604600755,
+          "bits": 40
+        },
+        {
+          "residue": 874430501811,
+          "bits": 40
+        },
+        {
+          "residue": 969689764787,
+          "bits": 40
+        },
+        {
+          "residue": 809599734707,
+          "bits": 40
+        },
+        {
+          "residue": 324666430387,
+          "bits": 40
+        },
+        {
+          "residue": 319486006195,
+          "bits": 40
+        },
+        {
+          "residue": 1074354885555,
+          "bits": 40
+        },
+        {
+          "residue": 858729452467,
+          "bits": 40
+        },
+        {
+          "residue": 880063321011,
+          "bits": 40
+        },
+        {
+          "residue": 839641961395,
+          "bits": 40
+        },
+        {
+          "residue": 75264005043,
+          "bits": 40
+        },
+        {
+          "residue": 750213501875,
+          "bits": 40
+        },
+        {
+          "residue": 615185159091,
+          "bits": 40
+        },
+        {
+          "residue": 944610055091,
+          "bits": 40
+        },
+        {
+          "residue": 493166236595,
+          "bits": 40
+        },
+        {
+          "residue": 44831511475,
+          "bits": 40
+        },
+        {
+          "residue": 746888926131,
+          "bits": 40
+        },
+        {
+          "residue": 1018713183155,
+          "bits": 40
+        },
+        {
+          "residue": 384550605747,
+          "bits": 40
+        },
+        {
+          "residue": 775418909619,
+          "bits": 40
+        },
+        {
+          "residue": 305081258931,
+          "bits": 40
+        },
+        {
+          "residue": 697660314547,
+          "bits": 40
+        },
+        {
+          "residue": 450488210355,
+          "bits": 40
+        },
+        {
+          "residue": 745398113203,
+          "bits": 40
+        },
+        {
+          "residue": 509876147123,
+          "bits": 40
+        },
+        {
+          "residue": 803619443635,
+          "bits": 40
+        },
+        {
+          "residue": 892996654003,
+          "bits": 40
+        },
+        {
+          "residue": 1092500296627,
+          "bits": 40
+        },
+        {
+          "residue": 791693595571,
+          "bits": 40
+        },
+        {
+          "residue": 846247662515,
+          "bits": 40
+        },
+        {
+          "residue": 777558004659,
+          "bits": 40
+        },
+        {
+          "residue": 893357822899,
+          "bits": 40
+        },
+        {
+          "residue": 595459806131,
+          "bits": 40
+        },
+        {
+          "residue": 686340215731,
+          "bits": 40
+        },
+        {
+          "residue": 960244388787,
+          "bits": 40
+        },
+        {
+          "residue": 5387817907,
+          "bits": 40
+        },
+        {
+          "residue": 783910736819,
+          "bits": 40
+        },
+        {
+          "residue": 746223145907,
+          "bits": 40
+        },
+        {
+          "residue": 114916365235,
+          "bits": 40
+        },
+        {
+          "residue": 286416278451,
+          "bits": 40
+        },
+        {
+          "residue": 710528766899,
+          "bits": 40
+        },
+        {
+          "residue": 383202988979,
+          "bits": 40
+        },
+        {
+          "residue": 753235825587,
+          "bits": 40
+        },
+        {
+          "residue": 957002912691,
+          "bits": 40
+        },
+        {
+          "residue": 392565789619,
+          "bits": 40
+        },
+        {
+          "residue": 795607339955,
+          "bits": 40
+        },
+        {
+          "residue": 876522279859,
+          "bits": 40
+        },
+        {
+          "residue": 406255014835,
+          "bits": 40
+        },
+        {
+          "residue": 420548154291,
+          "bits": 40
+        },
+        {
+          "residue": 671511385011,
+          "bits": 40
+        },
+        {
+          "residue": 830440117171,
+          "bits": 40
+        },
+        {
+          "residue": 482055001011,
+          "bits": 40
+        },
+        {
+          "residue": 33235440563,
+          "bits": 40
+        },
+        {
+          "residue": 24226272179,
+          "bits": 40
+        },
+        {
+          "residue": 108106585011,
+          "bits": 40
+        },
+        {
+          "residue": 678223319987,
+          "bits": 40
+        },
+        {
+          "residue": 1069002625971,
+          "bits": 40
+        },
+        {
+          "residue": 195236631475,
+          "bits": 40
+        },
+        {
+          "residue": 54267843507,
+          "bits": 40
+        },
+        {
+          "residue": 167588500403,
+          "bits": 40
+        },
+        {
+          "residue": 843647718323,
+          "bits": 40
+        },
+        {
+          "residue": 867133002675,
+          "bits": 40
+        },
+        {
+          "residue": 711487755187,
+          "bits": 40
+        },
+        {
+          "residue": 448846992307,
+          "bits": 40
+        },
+        {
+          "residue": 740567847859,
+          "bits": 40
+        },
+        {
+          "residue": 185419797427,
+          "bits": 40
+        },
+        {
+          "residue": 139699000243,
+          "bits": 40
+        },
+        {
+          "residue": 747884483507,
+          "bits": 40
+        },
+        {
+          "residue": 1010134782899,
+          "bits": 40
+        },
+        {
+          "residue": 896570004403,
+          "bits": 40
+        },
+        {
+          "residue": 426362835891,
+          "bits": 40
+        },
+        {
+          "residue": 393901478835,
+          "bits": 40
+        },
+        {
+          "residue": 673282167731,
+          "bits": 40
+        },
+        {
+          "residue": 828120798131,
+          "bits": 40
+        },
+        {
+          "residue": 846252839859,
+          "bits": 40
+        },
+        {
+          "residue": 455303467955,
+          "bits": 40
+        },
+        {
+          "residue": 837084091315,
+          "bits": 40
+        },
+        {
+          "residue": 367251723187,
+          "bits": 40
+        },
+        {
+          "residue": 145008202675,
+          "bits": 40
+        },
+        {
+          "residue": 937895891891,
+          "bits": 40
+        },
+        {
+          "residue": 797179220915,
+          "bits": 40
+        },
+        {
+          "residue": 213495026611,
+          "bits": 40
+        },
+        {
+          "residue": 554589066163,
+          "bits": 40
+        },
+        {
+          "residue": 493205492659,
+          "bits": 40
+        },
+        {
+          "residue": 946894902195,
+          "bits": 40
+        },
+        {
+          "residue": 54392624051,
+          "bits": 40
+        },
+        {
+          "residue": 197819863987,
+          "bits": 40
+        },
+        {
+          "residue": 386125632435,
+          "bits": 40
+        },
+        {
+          "residue": 519013962675,
+          "bits": 40
+        },
+        {
+          "residue": 835321631667,
+          "bits": 40
+        },
+        {
+          "residue": 712994886579,
+          "bits": 40
+        },
+        {
+          "residue": 875912663987,
+          "bits": 40
+        },
+        {
+          "residue": 353448137651,
+          "bits": 40
+        },
+        {
+          "residue": 1028697396147,
+          "bits": 40
+        },
+        {
+          "residue": 841816839091,
+          "bits": 40
+        },
+        {
+          "residue": 232511869875,
+          "bits": 40
+        },
+        {
+          "residue": 633108403123,
+          "bits": 40
+        },
+        {
+          "residue": 540671579059,
+          "bits": 40
+        },
+        {
+          "residue": 184138109875,
+          "bits": 40
+        },
+        {
+          "residue": 627251516339,
+          "bits": 40
+        },
+        {
+          "residue": 215621473203,
+          "bits": 40
+        },
+        {
+          "residue": 683653370803,
+          "bits": 40
+        },
+        {
+          "residue": 74121253811,
+          "bits": 40
+        },
+        {
+          "residue": 291006419891,
+          "bits": 40
+        },
+        {
+          "residue": 172996072371,
+          "bits": 40
+        },
+        {
+          "residue": 287598547891,
+          "bits": 40
+        },
+        {
+          "residue": 562889397171,
+          "bits": 40
+        },
+        {
+          "residue": 512216175539,
+          "bits": 40
+        },
+        {
+          "residue": 682256929715,
+          "bits": 40
+        },
+        {
+          "residue": 519644550067,
+          "bits": 40
+        },
+        {
+          "residue": 206443418547,
+          "bits": 40
+        },
+        {
+          "residue": 863233676211,
+          "bits": 40
+        },
+        {
+          "residue": 708010873779,
+          "bits": 40
+        },
+        {
+          "residue": 735767204787,
+          "bits": 40
+        },
+        {
+          "residue": 131434320819,
+          "bits": 40
+        },
+        {
+          "residue": 585501152179,
+          "bits": 40
+        },
+        {
+          "residue": 428656137139,
+          "bits": 40
+        },
+        {
+          "residue": 601372660659,
+          "bits": 40
+        },
+        {
+          "residue": 936706020275,
+          "bits": 40
+        },
+        {
+          "residue": 448894309299,
+          "bits": 40
+        },
+        {
+          "residue": 237965644723,
+          "bits": 40
+        },
+        {
+          "residue": 441895457715,
+          "bits": 40
+        },
+        {
+          "residue": 743854216115,
+          "bits": 40
+        },
+        {
+          "residue": 303657096115,
+          "bits": 40
+        },
+        {
+          "residue": 274064249779,
+          "bits": 40
+        },
+        {
+          "residue": 894236726195,
+          "bits": 40
+        },
+        {
+          "residue": 560320320435,
+          "bits": 40
+        },
+        {
+          "residue": 997909304243,
+          "bits": 40
+        },
+        {
+          "residue": 217665868723,
+          "bits": 40
+        },
+        {
+          "residue": 816699839411,
+          "bits": 40
+        },
+        {
+          "residue": 29100894162097075,
+          "bits": 56
+        },
+        {
+          "residue": 6859321105617843,
+          "bits": 56
+        },
+        {
+          "residue": 23306297860395955,
+          "bits": 56
+        },
+        {
+          "residue": 25444919175975859,
+          "bits": 56
+        },
+        {
+          "residue": 13543395244413875,
+          "bits": 56
+        },
+        {
+          "residue": 2716341296010163,
+          "bits": 56
+        },
+        {
+          "residue": 70450854406362035,
+          "bits": 56
+        },
+        {
+          "residue": 4452800558961587,
+          "bits": 56
+        },
+        {
+          "residue": 67098415551386547,
+          "bits": 56
+        },
+        {
+          "residue": 62854955304588211,
+          "bits": 56
+        },
+        {
+          "residue": 30342399312565171,
+          "bits": 56
+        },
+        {
+          "residue": 70453542541824947,
+          "bits": 56
+        },
+        {
+          "residue": 44701963381150643,
+          "bits": 56
+        },
+        {
+          "residue": 2320832648876979,
+          "bits": 56
+        },
+        {
+          "residue": 23903256955818931,
+          "bits": 56
+        },
+        {
+          "residue": 45988273301918643,
+          "bits": 56
+        },
+        {
+          "residue": 50208272402518963,
+          "bits": 56
+        },
+        {
+          "residue": 25293334400570291,
+          "bits": 56
+        },
+        {
+          "residue": 50466576111408051,
+          "bits": 56
+        },
+        {
+          "residue": 49293018926715827,
+          "bits": 56
+        },
+        {
+          "residue": 48049709811274675,
+          "bits": 56
+        },
+        {
+          "residue": 59126875341427635,
+          "bits": 56
+        },
+        {
+          "residue": 14600875041526707,
+          "bits": 56
+        },
+        {
+          "residue": 39768733494186931,
+          "bits": 56
+        },
+        {
+          "residue": 28275315313841075,
+          "bits": 56
+        },
+        {
+          "residue": 32393929228129203,
+          "bits": 56
+        },
+        {
+          "residue": 47304259449426867,
+          "bits": 56
+        },
+        {
+          "residue": 28907388910539699,
+          "bits": 56
+        },
+        {
+          "residue": 70648304103429043,
+          "bits": 56
+        },
+        {
+          "residue": 2645947574817715,
+          "bits": 56
+        },
+        {
+          "residue": 2831306717565875,
+          "bits": 56
+        },
+        {
+          "residue": 42438619483706291,
+          "bits": 56
+        },
+        {
+          "residue": 1493684899582899,
+          "bits": 56
+        },
+        {
+          "residue": 17459984931460019,
+          "bits": 56
+        },
+        {
+          "residue": 32253502396732339,
+          "bits": 56
+        },
+        {
+          "residue": 68119865705206707,
+          "bits": 56
+        },
+        {
+          "residue": 67873181057586099,
+          "bits": 56
+        },
+        {
+          "residue": 43995555649917875,
+          "bits": 56
+        },
+        {
+          "residue": 11978195859182515,
+          "bits": 56
+        },
+        {
+          "residue": 61218513046311859,
+          "bits": 56
+        },
+        {
+          "residue": 9144131150910387,
+          "bits": 56
+        },
+        {
+          "residue": 53195552611472307,
+          "bits": 56
+        },
+        {
+          "residue": 65631791811761075,
+          "bits": 56
+        },
+        {
+          "residue": 25370061813748659,
+          "bits": 56
+        },
+        {
+          "residue": 16031570472702899,
+          "bits": 56
+        },
+        {
+          "residue": 8325429193446323,
+          "bits": 56
+        },
+        {
+          "residue": 32452307889853363,
+          "bits": 56
+        },
+        {
+          "residue": 2986760292176819,
+          "bits": 56
+        },
+        {
+          "residue": 31072037162095539,
+          "bits": 56
+        },
+        {
+          "residue": 46332383973315507,
+          "bits": 56
+        },
+        {
+          "residue": 29274688490542003,
+          "bits": 56
+        },
+        {
+          "residue": 17445309641102259,
+          "bits": 56
+        },
+        {
+          "residue": 70721753952981939,
+          "bits": 56
+        },
+        {
+          "residue": 18495661840896947,
+          "bits": 56
+        },
+        {
+          "residue": 36872323196621747,
+          "bits": 56
+        },
+        {
+          "residue": 32942150292050867,
+          "bits": 56
+        },
+        {
+          "residue": 4211920146240435,
+          "bits": 56
+        },
+        {
+          "residue": 34138971584041907,
+          "bits": 56
+        },
+        {
+          "residue": 67075593500201907,
+          "bits": 56
+        },
+        {
+          "residue": 35766227745084339,
+          "bits": 56
+        },
+        {
+          "residue": 10044822127350707,
+          "bits": 56
+        },
+        {
+          "residue": 21309616167621555,
+          "bits": 56
+        },
+        {
+          "residue": 40600072136725427,
+          "bits": 56
+        },
+        {
+          "residue": 9530898169107379,
+          "bits": 56
+        },
+        {
+          "residue": 36907725604295603,
+          "bits": 56
+        },
+        {
+          "residue": 35924580040545203,
+          "bits": 56
+        },
+        {
+          "residue": 71146412486202291,
+          "bits": 56
+        },
+        {
+          "residue": 3384826527191987,
+          "bits": 56
+        },
+        {
+          "residue": 29437237510837171,
+          "bits": 56
+        },
+        {
+          "residue": 31294778381407155,
+          "bits": 56
+        },
+        {
+          "residue": 1539518895854515,
+          "bits": 56
+        },
+        {
+          "residue": 70031443230167987,
+          "bits": 56
+        },
+        {
+          "residue": 14276297857733555,
+          "bits": 56
+        },
+        {
+          "residue": 30964487099487155,
+          "bits": 56
+        },
+        {
+          "residue": 71095873768428467,
+          "bits": 56
+        },
+        {
+          "residue": 64990906752209843,
+          "bits": 56
+        },
+        {
+          "residue": 66220122390762419,
+          "bits": 56
+        },
+        {
+          "residue": 25724421279290291,
+          "bits": 56
+        },
+        {
+          "residue": 40248263389582259,
+          "bits": 56
+        },
+        {
+          "residue": 42896403532583859,
+          "bits": 56
+        },
+        {
+          "residue": 24983088636597171,
+          "bits": 56
+        },
+        {
+          "residue": 32666358061175731,
+          "bits": 56
+        },
+        {
+          "residue": 8537298715317171,
+          "bits": 56
+        },
+        {
+          "residue": 41745542955701171,
+          "bits": 56
+        },
+        {
+          "residue": 67641393461826483,
+          "bits": 56
+        },
+        {
+          "residue": 7041455373521843,
+          "bits": 56
+        },
+        {
+          "residue": 7860682040120243,
+          "bits": 56
+        },
+        {
+          "residue": 36275418406622131,
+          "bits": 56
+        },
+        {
+          "residue": 71072758115570611,
+          "bits": 56
+        },
+        {
+          "residue": 23668718712034227,
+          "bits": 56
+        },
+        {
+          "residue": 49091875378009011,
+          "bits": 56
+        },
+        {
+          "residue": 65764990578627507,
+          "bits": 56
+        },
+        {
+          "residue": 37312956650984371,
+          "bits": 56
+        },
+        {
+          "residue": 26824808476218291,
+          "bits": 56
+        },
+        {
+          "residue": 63004384715314099,
+          "bits": 56
+        },
+        {
+          "residue": 53350840342647731,
+          "bits": 56
+        },
+        {
+          "residue": 61291653783589811,
+          "bits": 56
+        },
+        {
+          "residue": 15536323944813491,
+          "bits": 56
+        },
+        {
+          "residue": 16517358668256179,
+          "bits": 56
+        },
+        {
+          "residue": 7875842720895923,
+          "bits": 56
+        },
+        {
+          "residue": 776640364450739,
+          "bits": 56
+        },
+        {
+          "residue": 3123031505998771,
+          "bits": 56
+        },
+        {
+          "residue": 52108240550204339,
+          "bits": 56
+        },
+        {
+          "residue": 5919402656043955,
+          "bits": 56
+        },
+        {
+          "residue": 68839465614939059,
+          "bits": 56
+        },
+        {
+          "residue": 52004720860173235,
+          "bits": 56
+        },
+        {
+          "residue": 2882362724684723,
+          "bits": 56
+        },
+        {
+          "residue": 31071369460552627,
+          "bits": 56
+        },
+        {
+          "residue": 50061441456968627,
+          "bits": 56
+        },
+        {
+          "residue": 63365687910568883,
+          "bits": 56
+        },
+        {
+          "residue": 14916139160933299,
+          "bits": 56
+        },
+        {
+          "residue": 34125165430150067,
+          "bits": 56
+        },
+        {
+          "residue": 55951591839732659,
+          "bits": 56
+        },
+        {
+          "residue": 53068366017303475,
+          "bits": 56
+        },
+        {
+          "residue": 68680094569239475,
+          "bits": 56
+        },
+        {
+          "residue": 64322280819954611,
+          "bits": 56
+        },
+        {
+          "residue": 22681348319187891,
+          "bits": 56
+        },
+        {
+          "residue": 8858197509772211,
+          "bits": 56
+        },
+        {
+          "residue": 13204613993894835,
+          "bits": 56
+        },
+        {
+          "residue": 24625670303355827,
+          "bits": 56
+        },
+        {
+          "residue": 24843400823411635,
+          "bits": 56
+        },
+        {
+          "residue": 60911506682450867,
+          "bits": 56
+        },
+        {
+          "residue": 46830274748912563,
+          "bits": 56
+        },
+        {
+          "residue": 1957143699952563,
+          "bits": 56
+        },
+        {
+          "residue": 30046131176772531,
+          "bits": 56
+        },
+        {
+          "residue": 40282635002483635,
+          "bits": 56
+        },
+        {
+          "residue": 10859281451815859,
+          "bits": 56
+        },
+        {
+          "residue": 67422153203159987,
+          "bits": 56
+        },
+        {
+          "residue": 35680574326412211,
+          "bits": 56
+        },
+        {
+          "residue": 45485030912267187,
+          "bits": 56
+        },
+        {
+          "residue": 46232252263338931,
+          "bits": 56
+        },
+        {
+          "residue": 59779704510649267,
+          "bits": 56
+        },
+        {
+          "residue": 55361028261647283,
+          "bits": 56
+        },
+        {
+          "residue": 50488241985786803,
+          "bits": 56
+        },
+        {
+          "residue": 15653736060457907,
+          "bits": 56
+        },
+        {
+          "residue": 69231758138905523,
+          "bits": 56
+        },
+        {
+          "residue": 14017103349912499,
+          "bits": 56
+        },
+        {
+          "residue": 62215204040119219,
+          "bits": 56
+        },
+        {
+          "residue": 50972914771268531,
+          "bits": 56
+        },
+        {
+          "residue": 69151037384070067,
+          "bits": 56
+        },
+        {
+          "residue": 35565885580350387,
+          "bits": 56
+        },
+        {
+          "residue": 13928919057142707,
+          "bits": 56
+        },
+        {
+          "residue": 20199985561572275,
+          "bits": 56
+        },
+        {
+          "residue": 26490419267933107,
+          "bits": 56
+        },
+        {
+          "residue": 29353449949074355,
+          "bits": 56
+        },
+        {
+          "residue": 31251333529441203,
+          "bits": 56
+        },
+        {
+          "residue": 49859539322442675,
+          "bits": 56
+        },
+        {
+          "residue": 40590332167754675,
+          "bits": 56
+        },
+        {
+          "residue": 34614358398636979,
+          "bits": 56
+        },
+        {
+          "residue": 40897084755907507,
+          "bits": 56
+        },
+        {
+          "residue": 60031379179082675,
+          "bits": 56
+        },
+        {
+          "residue": 64241614902760371,
+          "bits": 56
+        },
+        {
+          "residue": 13002153660748723,
+          "bits": 56
+        },
+        {
+          "residue": 29928771841201075,
+          "bits": 56
+        },
+        {
+          "residue": 63070156890739635,
+          "bits": 56
+        },
+        {
+          "residue": 34883858554262451,
+          "bits": 56
+        },
+        {
+          "residue": 33244970167145395,
+          "bits": 56
+        },
+        {
+          "residue": 24734000524923827,
+          "bits": 56
+        },
+        {
+          "residue": 64561161821000627,
+          "bits": 56
+        },
+        {
+          "residue": 63138647349760947,
+          "bits": 56
+        },
+        {
+          "residue": 50917752161538995,
+          "bits": 56
+        },
+        {
+          "residue": 27998588466140083,
+          "bits": 56
+        },
+        {
+          "residue": 37323662441812915,
+          "bits": 56
+        },
+        {
+          "residue": 68272942973948851,
+          "bits": 56
+        },
+        {
+          "residue": 10839680998151091,
+          "bits": 56
+        },
+        {
+          "residue": 11079350818870195,
+          "bits": 56
+        },
+        {
+          "residue": 55157693889680307,
+          "bits": 56
+        },
+        {
+          "residue": 53230654724543411,
+          "bits": 56
+        },
+        {
+          "residue": 14047510392705971,
+          "bits": 56
+        },
+        {
+          "residue": 44229341001913267,
+          "bits": 56
+        },
+        {
+          "residue": 61182934980793267,
+          "bits": 56
+        },
+        {
+          "residue": 49261399253291955,
+          "bits": 56
+        },
+        {
+          "residue": 71192487829476275,
+          "bits": 56
+        },
+        {
+          "residue": 55993448605848499,
+          "bits": 56
+        },
+        {
+          "residue": 16240722796581811,
+          "bits": 56
+        },
+        {
+          "residue": 23247729241527219,
+          "bits": 56
+        },
+        {
+          "residue": 29246421877298099,
+          "bits": 56
+        },
+        {
+          "residue": 31843343208453043,
+          "bits": 56
+        },
+        {
+          "residue": 71138297668998067,
+          "bits": 56
+        },
+        {
+          "residue": 58442405945709491,
+          "bits": 56
+        },
+        {
+          "residue": 65887181983421363,
+          "bits": 56
+        },
+        {
+          "residue": 18947894432076723,
+          "bits": 56
+        },
+        {
+          "residue": 50045885971010483,
+          "bits": 56
+        },
+        {
+          "residue": 21611413101319091,
+          "bits": 56
+        },
+        {
+          "residue": 12495669100516275,
+          "bits": 56
+        },
+        {
+          "residue": 62685098593129395,
+          "bits": 56
+        },
+        {
+          "residue": 25225091695154099,
+          "bits": 56
+        },
+        {
+          "residue": 62238177885983667,
+          "bits": 56
+        },
+        {
+          "residue": 15542833753658291,
+          "bits": 56
+        },
+        {
+          "residue": 7310227630756787,
+          "bits": 56
+        },
+        {
+          "residue": 20755767542453171,
+          "bits": 56
+        },
+        {
+          "residue": 44572494565381043,
+          "bits": 56
+        },
+        {
+          "residue": 58640384867079091,
+          "bits": 56
+        },
+        {
+          "residue": 6781186536608691,
+          "bits": 56
+        },
+        {
+          "residue": 7881180406649779,
+          "bits": 56
+        },
+        {
+          "residue": 13475291571852211,
+          "bits": 56
+        },
+        {
+          "residue": 3999125155713971,
+          "bits": 56
+        },
+        {
+          "residue": 60644596130485171,
+          "bits": 56
+        },
+        {
+          "residue": 65556291988132787,
+          "bits": 56
+        },
+        {
+          "residue": 45829810444866483,
+          "bits": 56
+        },
+        {
+          "residue": 59832836991914931,
+          "bits": 56
+        },
+        {
+          "residue": 35256170051703731,
+          "bits": 56
+        },
+        {
+          "residue": 49486645451396019,
+          "bits": 56
+        },
+        {
+          "residue": 38442536166986675,
+          "bits": 56
+        },
+        {
+          "residue": 58155455357227955,
+          "bits": 56
+        },
+        {
+          "residue": 69594401862816691,
+          "bits": 56
+        },
+        {
+          "residue": 60875594396505011,
+          "bits": 56
+        },
+        {
+          "residue": 15078871697691571,
+          "bits": 56
+        },
+        {
+          "residue": 2105968824587187,
+          "bits": 56
+        },
+        {
+          "residue": 22352014071141299,
+          "bits": 56
+        },
+        {
+          "residue": 57332852995494835,
+          "bits": 56
+        },
+        {
+          "residue": 36630228313084851,
+          "bits": 56
+        },
+        {
+          "residue": 32813598985393075,
+          "bits": 56
+        },
+        {
+          "residue": 17753151510844339,
+          "bits": 56
+        },
+        {
+          "residue": 41161768130876339,
+          "bits": 56
+        },
+        {
+          "residue": 53071876228813747,
+          "bits": 56
+        },
+        {
+          "residue": 42454416033158067,
+          "bits": 56
+        },
+        {
+          "residue": 39989089052300211,
+          "bits": 56
+        },
+        {
+          "residue": 64754031311295411,
+          "bits": 56
+        },
+        {
+          "residue": 118798248154035,
+          "bits": 56
+        },
+        {
+          "residue": 22705592929850291,
+          "bits": 56
+        },
+        {
+          "residue": 51860782638601139,
+          "bits": 56
+        },
+        {
+          "residue": 70745100006495155,
+          "bits": 56
+        },
+        {
+          "residue": 47745503654876083,
+          "bits": 56
+        },
+        {
+          "residue": 23686282196718515,
+          "bits": 56
+        },
+        {
+          "residue": 40499597920080819,
+          "bits": 56
+        },
+        {
+          "residue": 69130983277826995,
+          "bits": 56
+        },
+        {
+          "residue": 15435252669649843,
+          "bits": 56
+        },
+        {
+          "residue": 41280210012771251,
+          "bits": 56
+        },
+        {
+          "residue": 17620081083650995,
+          "bits": 56
+        },
+        {
+          "residue": 65914641589638067,
+          "bits": 56
+        },
+        {
+          "residue": 28411369713669043,
+          "bits": 56
+        },
+        {
+          "residue": 8094939173327795,
+          "bits": 56
+        },
+        {
+          "residue": 50661770049393587,
+          "bits": 56
+        },
+        {
+          "residue": 70551382007255987,
+          "bits": 56
+        },
+        {
+          "residue": 10426189418107827,
+          "bits": 56
+        },
+        {
+          "residue": 23839808228725683,
+          "bits": 56
+        },
+        {
+          "residue": 29089725895054259,
+          "bits": 56
+        },
+        {
+          "residue": 57729878093894579,
+          "bits": 56
+        },
+        {
+          "residue": 10554932672107443,
+          "bits": 56
+        },
+        {
+          "residue": 63374398146057139,
+          "bits": 56
+        },
+        {
+          "residue": 31566494205186995,
+          "bits": 56
+        },
+        {
+          "residue": 58331447151989683,
+          "bits": 56
+        },
+        {
+          "residue": 30287946427962291,
+          "bits": 56
+        },
+        {
+          "residue": 64989414490739635,
+          "bits": 56
+        },
+        {
+          "residue": 41768485338518451,
+          "bits": 56
+        },
+        {
+          "residue": 66223186533258163,
+          "bits": 56
+        },
+        {
+          "residue": 64305367988212659,
+          "bits": 56
+        },
+        {
+          "residue": 26202279946326963,
+          "bits": 56
+        },
+        {
+          "residue": 18358263512077235,
+          "bits": 56
+        },
+        {
+          "residue": 43018430931899315,
+          "bits": 56
+        },
+        {
+          "residue": 51201734925587379,
+          "bits": 56
+        },
+        {
+          "residue": 24134253594121139,
+          "bits": 56
+        },
+        {
+          "residue": 1939546675712947,
+          "bits": 56
+        },
+        {
+          "residue": 32796338739385267,
+          "bits": 56
+        },
+        {
+          "residue": 10356795527697331,
+          "bits": 56
+        }
+      ],
+      "first_certificate": null
+    }
+  ],
+  "scope": "Finite waypoint first test; failed bounded searches imply no all-word exclusion."
+}

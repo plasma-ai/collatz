@@ -1,0 +1,68 @@
+{
+  "cases": [
+    {
+      "q": "1/2",
+      "beta": "-1/2",
+      "noise": "0",
+      "even_strict": true,
+      "verdict": "unsat",
+      "stage": "linear carry/odd equations"
+    },
+    {
+      "q": "1/2",
+      "beta": "-1/2",
+      "noise": "0",
+      "even_strict": false,
+      "verdict": "unsat",
+      "stage": "linear carry/odd equations"
+    },
+    {
+      "q": "1/2",
+      "beta": "-1/2",
+      "noise": "1/4",
+      "even_strict": true,
+      "verdict": "unsat",
+      "stage": "linear carry/odd equations"
+    },
+    {
+      "q": "1/2",
+      "beta": "-1/2",
+      "noise": "1/4",
+      "even_strict": false,
+      "verdict": "unsat",
+      "stage": "linear carry/odd equations"
+    },
+    {
+      "q": "1/2",
+      "beta": "1/2",
+      "noise": "0",
+      "even_strict": true,
+      "verdict": "unsat",
+      "stage": "linear carry/odd equations"
+    },
+    {
+      "q": "1/2",
+      "beta": "1/2",
+      "noise": "0",
+      "even_strict": false,
+      "verdict": "unsat",
+      "stage": "linear carry/odd equations"
+    },
+    {
+      "q": "1/2",
+      "beta": "1/2",
+      "noise": "1/4",
+      "even_strict": true,
+      "verdict": "unsat",
+      "stage": "linear carry/odd equations"
+    },
+    {
+      "q": "1/2",
+      "beta": "1/2",
+      "noise": "1/4",
+      "even_strict": false,
+      "verdict": "unsat",
+      "stage": "linear carry/odd equations"
+    }
+  ]
+}

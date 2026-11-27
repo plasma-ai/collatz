@@ -7,7 +7,7 @@ desc: |
   fractions satisfies f(n) = (1/4 + o(1)) n; an AI-assisted preprint, not
   refereed, compiled at statement depth only.
 created: 2026-09-18T16:10:00Z
-updated: 2026-10-07T20:53:40Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 ***
@@ -25,7 +25,7 @@ $$
 
 The lower bound $f(n)\ge n/4-o(n)$ is the manuscript's contribution
 (Sections 2--4); the upper bound $f(n)\le n/4+O(1)$ is van Doorn's Theorem 1
-(arXiv:2509.00121), reproved in Section 5 "to make the asymptotic conclusion
+(arXiv:2509.00121), argued again in Section 5 "to make the asymptotic conclusion
 self-contained". The manuscript's $f(n)$ counts fractions strictly between
 the two members of a badly ordered pair; a badly ordered pair is exactly a
 pair that is not similarly ordered in the Mayer–Erdős sense (for
@@ -54,7 +54,7 @@ preprint.
 
 ## Proof pointer
 
-The manuscript's own: Section 2 shows that every badly ordered pair contains
+The manuscript's own: Section 2 argues that every badly ordered pair contains
 the elementary interval $I_{a,b}=(a/b,(a+1)/(b-1))$ with $1\le a\le b-2$,
 $(a,b)=1$, $b\le n$, so that it suffices to prove
 $N_n(a,b)=\#(\mathcal F_n\cap I_{a,b})\ge n/4-o(n)$ uniformly (2.1);
@@ -62,7 +62,7 @@ Section 3 supplies a primitive-progression count (Lemma 2), the uniform
 Farey count $\frac3{\pi^2}|J|n^2+O(n\log n)$ (Lemma 3), the consecutive-gap
 identity (Lemma 4) and the totient-increment inequality
 $S(x+y)-S(x)\ge y/4$ for $S(x)=\sum_{1\le e<x}(1-e/x)\varphi(e)/e$ (Lemma
-5); Section 4 proves (2.1) by cases according to whether a rational of small
+5); Section 4 argues (2.1) by cases according to whether a rational of small
 denominator lies inside $I_{a,b}$; Section 5 gives the upper bound by the pair
 $L=(2m-1)/(4m)$, $R=2m/(4m-1)$ with $m=\lfloor n/4\rfloor$ and the count
 $\#(\mathcal F_n\cap(L,R))=m+O(1)$; Section 6 combines the two. Not

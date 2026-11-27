@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T00:00:00Z
-updated: 2026-10-22T05:35:57Z
+updated: 2026-11-25T14:15:46Z
 ---
 
 # Candidate proofs of unrestricted cycle exclusion
@@ -49,10 +49,10 @@ There are several sufficient outputs, with distinct directions.
 | For the actual cyclic word, \(p=p_w(n)<K\) and closed rational spread \(S<2\,3^n(\lceil K/p\rceil-1)\) | Sorting endpoints of a largest repeated-factor class supplies a nonzero integer \(T\), with \(g\mid T\) and \(|T|<\Delta\). This strengthens a sufficient condition inside class 10 and uses no source floor; the uniform joint complexity/spread estimate remains open. |
 | A nonzero canonical integer half-return defect \(B_{\rm ret}\) | Its unit multiplier gives \(\gcd(\Delta,B_{\rm ret})=g\), and qualified L328 plus a complete finite remainder gives \(|B_{\rm ret}|<\Delta\). Nonvanishing is exactly the missing original integral-cycle exclusion. |
 | \(N\equiv\mu\rho\pmod\Delta\) and \(v_p(N)<v_p(\Delta)\) | Gives \(v_p(\rho)=v_p(N)-v_p(\mu)\); the nonunit multiplier and every complementary component remain in the exact whole-gcd identity. |
-| \(2^u3^v=\pm1\pmod g\), \(0<|Av+Ku|\le3AK/4\) | The fixed-margin argument gives \(\log_2g<7A/8+1\); qualified L328 gives the opposite conductor bound, closing \(A\ge2048\). The smaller actual-cycle range needs the separately qualified period floor or a replacement. |
+| \(2^u3^v=\pm1\pmod g\), \(0<|Av+Ku|\le3AK/4\) | A test for a single word, not an output on the integral complement. The fixed-margin argument gives \(\log_2g<7A/8+1\), so a word with this relation is not integral wherever \(\Delta\ge2^{7A/8+1}\): at every positive cell with \(47\le A<2048\) by exact arithmetic, and for \(A\ge2048\) on qualified L328. At \(g=\Delta\) the relation involves only the cell. On the same inputs it exists modulo \(\Delta\) at exactly four positive cells with \(\Delta>1\), \((K,A)=(1,3),(2,4),(3,5),(5,8)\), which hold no primitive integral word. No primitive integral word can supply it, and the [route's post-mortem](routes/order_carrier_omission_path/post_mortem.md) retires it as a link. |
 | An integer polynomial \(F\) in the marked integral coordinates, of degree at most \(d\) and absolute coefficient sum \(B_F\), with \(g^M\mid F\ne0\) | The qualified coordinate bound below \(g^{7/16}\) for \(K\ge32768\) forces \(M\le7d/16+\log B_F/\log g\). A violation would exclude that case, but construction, divisibility and a nonzero evaluation or useful vanishing alternative remain open. No finite remainder is excluded by this bound. |
 | Actual membership in one of the twelve classes | Its own stated size, primitivity, literal order, coefficient and source conditions give the corresponding exclusion. |
-| \(g\mid 2^A-3^{A-K}\), with the original \(g\) | The paired-conductor comparison gives \(g\le3^{2K-A}-1<\Delta\), using qualified L328 and a complete exact finite remainder, with no Hercher floor. |
+| \(g\mid 2^A-3^{A-K}\), with the original \(g\) | The paired-conductor comparison gives \(g\le3^{2K-A}-1<\Delta\), using qualified L328 and a complete exact finite remainder, with no Hercher floor. This output is the relation \(3^{2K-A}\equiv1\pmod g\), of determinant \(A(2K-A)<3AK/4\), an instance of the relation row above. At \(g=\Delta\) it involves only the cell, and the comparison \(3^{2K-A}-1<\Delta\) above makes it false there, including at \((3,5)\) and \((5,8)\), where other margin relations exist. |
 | An integral complementary fixed point at the complete complementary conductor | Its full endpoint equation gives an actual positive integer complementary cycle. The paired product then forces the trivial cycle, without an external bound. |
 | A same-time word with two extra ones and integral nonnegative surplus \((C_v-C_w)/3^O\), from the least member of a nontrivial cycle basin | Deleting a two-one head gives a smaller positive integer joining the same future. The complete earlier prefix is retained; no period floor is needed. |
 
@@ -351,15 +351,21 @@ A bounded induced window does not control an original-letter factor
 without paying all return lengths and height costs. The fixed integer
 return example has output ranks \((1,0,2)\); no circular-order
 induction is restored. A retry must use exact integer forcing and the
-cyclic seam simultaneously, or supply a different whole-conductor
-relation. Repeating the decoration census or imposing all aligned gaps
-does not bridge this failure. The twelve-class complement is unchanged.
+cyclic seam simultaneously, or supply a different certificate that
+depends on the word. Repeating the decoration census or imposing all
+aligned gaps does not bridge this failure. The twelve-class complement
+is unchanged.
 
 ## E. Original-modulus relations and direct traces
 
 The algebraic branch retains the full torsion algebra,
-the word-specific integral lift, and the original modulus. Its held
-relation consumer is the common fixed-margin implication above.
+the word-specific integral lift, and the original modulus. Its
+relation consumer, the fixed-margin implication above, is held but
+has no supplier on the integral complement: there the relation
+involves only the cell and is absent, on qualified L328 for
+\(A\ge2048\), so the
+[route's post-mortem](routes/order_carrier_omission_path/post_mortem.md)
+retires the branch's relation target.
 The alternative trace consumer excludes a tail if a sufficiently
 small *direct* trace bound at \(\Delta\) is proved. The existing
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/ideal_relation/affine_trace|affine-trace
@@ -372,11 +378,14 @@ The checked
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/ideal_relation/integral_splitting|integral-splitting
 attempt]] detects \(q=1\) exactly. The polynomial order sits in the
 integral centralizer with additive index \(g\); for \(g>1\) this
-proper subring is not an ideal. No carrier binomial is supplied.
-The formal split counterfamily
-has no marked word factorization and forbids the required determinant
-margin. Ordinary actual cut-projector products remain affine-linear.
-Thus unmarked splitting or more such products do not supply the relation.
+proper subring is not an ideal. No carrier binomial is supplied, and
+on the integral complement none with the determinant margin exists,
+on qualified L328 for \(A\ge2048\). The formal split counterfamily
+has no marked word factorization and forbids that determinant
+margin; so does every modulus of its full size in those cells, an
+integral word's included. Ordinary actual cut-projector products
+remain affine-linear. Unmarked splitting or more such products supply
+no certificate that depends on the word.
 
 The
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/ideal_relation/selected_tensor_minors|selected
@@ -435,7 +444,9 @@ at the marked point. Its coordinate ring is
 At \(q=1\) it translates integrally to \(\mathbb Z[T]/(gT)\).
 All the torsion values are zero; this affine ideal is distinct from
 the carrier ideal \(J\). Short linear coordinate zeros already exist
-in the qualified tail, but no useful torus relation follows.
+in the qualified tail, but they give no nonzero certificate, and a
+torus relation with the determinant margin does not exist on the
+integral complement, on qualified L328 for \(A\ge2048\).
 
 The
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/order_carrier_omission_path/ideal_relation/ideal_interpolation_grids|complete-carrier

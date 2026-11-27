@@ -2,16 +2,16 @@
 name: sneiderman_2026_nine_color_case_balanced_coloring
 title: "Sneiderman (2026): The nine-color case of an Erdős–Gyárfás balanced-coloring problem"
 desc: |
-  Every nine-coloring of the edges of K_82 has ten vertices whose induced
-  edges omit a color, the case r = 9 of the Erdős–Gyárfás balanced-coloring
-  problem, by an unrefereed computer-assisted proof with LRAT-certified
-  terminal branches. Its certificate trust boundary is a model for
-  re-establishing the SAT-derived window verdicts of L347's Theorem K4.
+  Claims that every nine-coloring of the edges of K_82 has ten vertices whose
+  induced edges omit a color, the case r = 9 of the Erdős–Gyárfás
+  balanced-coloring problem, by an unrefereed computer-assisted proof with
+  LRAT-certified terminal branches. Its certificate trust boundary is a model
+  for re-establishing the SAT-derived window verdicts of L347's Theorem K4.
 tags: []
 sources: []
 license: unstated
 created: 2026-09-21T22:33:41Z
-updated: 2026-10-16T00:44:01Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # Sneiderman (2026): The nine-color case of an Erdős–Gyárfás balanced-coloring problem
@@ -41,8 +41,8 @@ Proposition 4.3 on which it rests.
 
 [[sneiderman_2026_nine_color_case_balanced_coloring/theorem_5_1|theorem_5_1]]: The 27-vertex terminal result of the nine-color case of the Erdős–Gyárfás
 problem: no inherited residual graph on 27 vertices has independence number
-at most three and clique number at most eight; the 10-regular case is
-refuted by 50 LRAT certificates.
+at most three and clique number at most eight; the paper reports 50 LRAT
+certificates refuting the 10-regular case.
 
 ***
 
@@ -87,7 +87,7 @@ not received external mathematical review (§11, p. 12).
 
 ## Overview
 
-The paper proves the fixed nine-color instance of the Erdős–Gyárfás problem.
+The paper claims the fixed nine-color instance of the Erdős–Gyárfás problem.
 **Theorem 1.1** states that every coloring $\chi:E(K_{82})\to[9]$ has a
 ten-vertex set whose induced edges omit a color. The result is
 computer-assisted: the general reductions are mathematical arguments, while two
@@ -112,7 +112,7 @@ complement.
 their members have $n$ vertices, independence number at most $a$, clique number
 at most eight, and retain all full-color inequalities inherited from the
 hypothetical coloring. Their minimum edge count is denoted $P_a(n)$.
-**Lemma 2.3** proves emptiness thresholds
+**Lemma 2.3** states emptiness thresholds
 
 $$
 (T_2,T_3,T_4,T_5,T_6)=(0,1,2,4,8),\qquad n\ge 9a+T_a,
@@ -120,21 +120,21 @@ $$
 
 using Turán bounds, the Andrásfai–Erdős–Sós theorem in the base layer, and a
 Kang–Pikhurko nonpartite increment in subsequent layers. Equations (4), (5),
-and (6) define a computable lower bound $B(a,n)$; **Proposition 2.4** proves
+and (6) define a computable lower bound $B(a,n)$; **Proposition 2.4** states
 that every $F\in\mathcal F(a,n)$ satisfies $e(F)\ge B(a,n)$ and that
 $B(a,n)=+\infty$ certifies emptiness. The proof combines scalar extremal
 estimates with a minimum-degree decomposition into a vertex neighborhood and
 nonneighborhood.
 
 Section 3 converts these density bounds into a clique-packing argument.
-**Lemma 3.1** shows that a vertex outside a monochromatic $K_9$ has at most one
+**Lemma 3.1** states that a vertex outside a monochromatic $K_9$ has at most one
 edge of that color into the clique and gives a representative-selection rule
 across disjoint monochromatic $K_9$'s. For a least color graph $G$, equation
 (9) gives $e(G)\le369$, and the Brooks-theorem argument following it gives a
 minimum-degree vertex $v$ of degree $d\le8$. If $j$ disjoint monochromatic
 $K_9$'s have been packed in the nonneighborhood of $v$, equation (10) places a
 maximal residual in $\mathcal F(8-j,81-d-9j)$, while equations (11) and (12)
-give the criterion forcing another block. **Lemma 3.2** proves that five such
+give the criterion forcing another block. **Lemma 3.2** states that five such
 blocks cannot occur, using the thresholds of Lemma 2.3 and Lemma 3.1.
 
 The two principal finite terminal results are:
@@ -152,7 +152,8 @@ The two principal finite terminal results are:
   excludes minimum degree nine. The remaining case is a 10-regular 27-vertex
   graph, excluded by **Proposition 5.2**. Equation (15) eliminates 282 of 332
   generated complement cores; deterministic CNF relaxations for the remaining 50
-  are declared UNSAT and supported by independently replayed LRAT proofs.
+  are declared UNSAT, and the paper reports LRAT proofs replayed by an
+  independent verifier.
   Section 8 emphasizes that these CNFs are relaxations: UNSAT is sufficient for
   exclusion, whereas SAT would not construct a coloring.
 
@@ -171,10 +172,10 @@ $$
 B(4,37),B(5,46),B(6,55),B(7,64),B(8,73)=192,227,264,301,338.
 $$
 
-Every entry in Table 2 is positive or represents an empty residual family.
-Repeated application of equation (12) therefore forces five disjoint
-monochromatic $K_9$'s in the chosen nonneighborhood, contradicting Lemma 3.2 and
-proving Theorem 1.1.
+The paper reports every entry in Table 2 as positive or as an empty residual
+family. By its argument, repeated application of equation (12) then forces
+five disjoint monochromatic $K_9$'s in the chosen nonneighborhood,
+contradicting Lemma 3.2, which completes its argument for Theorem 1.1.
 
 Sections 8–9 describe the trust boundary and reproducibility package: canonical
 catalogs, exact-fraction checks, solver-free searches, independently

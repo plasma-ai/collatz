@@ -20,9 +20,12 @@ import yaml
 __all__ = [
     'repository_files',
     'readable_files',
+    'changed_paths',
     'precommit_coverage',
     'is_library_canonical',
     'prospective_tree',
+    'tracked_paths',
+    'untracked_paths',
 ]
 
 #: the pre-commit configuration whose top-level filters decide hook coverage
@@ -71,6 +74,30 @@ def repository_files(root: pathlib.Path) -> list[pathlib.Path]:
     return sorted(result)
 
 
+def changed_paths(root: pathlib.Path) -> list[str]:
+    """Return the repository-relative paths a commit made now would change.
+
+    These are the paths that differ from ``HEAD`` in the index or the working
+    tree, deleted ones included, and the non-ignored untracked files; a rename
+    names both its paths.
+
+    Raises:
+        RuntimeError: If Git is unavailable or the status cannot be read.
+
+    """
+    status = _git(
+        'status',
+        '--porcelain=v1',
+        '-z',
+        '--no-renames',
+        '--untracked-files=all',
+        cwd=root,
+    )
+    # each entry is `XY path`; with no rename detection a rename is two entries,
+    # its source deleted and its destination added, in either column
+    return sorted({entry[3:] for entry in status.stdout.split('\0') if entry})
+
+
 def readable_files(root: pathlib.Path) -> list[pathlib.Path]:
     """Return best-effort source coverage for read-only checks.
 
@@ -112,11 +139,25 @@ def precommit_coverage(root: pathlib.Path) -> Callable[[str], bool]:
     defaults match every file and exclude none. Each hook's own filters
     apply afterwards, inside pre-commit. Reading the configuration keeps a
     mutating leg on the hooks' own coverage without a hand-kept mirror.
+
+    Raises:
+        ValueError: If the configuration is not UTF-8 text, or not a YAML
+            mapping whose top-level ``files`` and ``exclude`` are valid
+            patterns; the message is the reason folded to one line.
+
     """
     text = (root / _PRECOMMIT_CONFIG).read_text(encoding='utf-8')
-    config = yaml.safe_load(text) or {}
-    files = re.compile(config.get('files', ''))
-    exclude = re.compile(config.get('exclude', '^$'))
+    # a configuration pre-commit itself would reject reads as unreadable
+    try:
+        config = yaml.safe_load(text)
+        # an empty file holds no configuration, so the defaults apply
+        if config is None:
+            config = {}
+        files = re.compile(config.get('files', ''))
+        exclude = re.compile(config.get('exclude', '^$'))
+    except (yaml.YAMLError, re.error, AttributeError, TypeError) as e:
+        reason = ' '.join(f'{e}'.split())
+        raise ValueError(f'unreadable {_PRECOMMIT_CONFIG}: {reason}') from e
 
     def covers(name: str) -> bool:
         return bool(files.search(name)) and not exclude.search(name)
@@ -253,6 +294,48 @@ def prospective_tree(
 
 
 # ------ helper functions
+
+
+def tracked_paths(root: pathlib.Path, prefix: str) -> list[str]:
+    """Return the paths Git tracks under ``prefix``, in the index's order.
+
+    A path is given from below ``prefix``, as Git stores it, byte for byte.
+    Outside a Git checkout, or when Git cannot list the index, nothing is
+    tracked and the list is empty.
+    """
+    try:
+        listing = _git(
+            'ls-files', '-z', '--cached', '--', prefix, cwd=root, check=False
+        )
+    except RuntimeError:
+        return []
+    if listing.returncode != 0:
+        return []
+    return [
+        path[len(prefix) + 1 :]
+        for path in listing.stdout.split('\0')
+        if path.startswith(f'{prefix}/')
+    ]
+
+
+def untracked_paths(
+    root: pathlib.Path, prefix: str, *, exclude: tuple[str, ...] = ()
+) -> list[str]:
+    """Return the paths under ``prefix`` that Git does not track, ignored ones included.
+
+    The ``exclude`` pathspecs (runtime content) are left out. Outside a Git
+    checkout, or when Git cannot list them, the list is empty.
+    """
+    excluded = [f':(exclude){path}' for path in exclude]
+    try:
+        listing = _git(
+            'ls-files', '-z', '--others', '--', prefix, *excluded, cwd=root, check=False
+        )
+    except RuntimeError:
+        return []
+    if listing.returncode != 0:
+        return []
+    return [path for path in listing.stdout.split('\0') if path]
 
 
 def _git(

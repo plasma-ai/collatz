@@ -1,0 +1,139 @@
+{
+  "source": 3,
+  "cuts": [
+    2,
+    5
+  ],
+  "dilations": [
+    2,
+    3
+  ],
+  "basis": "cos(2*pi*(k*sigma+ell*theta))",
+  "trial": [
+    {
+      "k": 1,
+      "ell": -12,
+      "coefficient": "-475/4096"
+    },
+    {
+      "k": 1,
+      "ell": -8,
+      "coefficient": "459/4096"
+    },
+    {
+      "k": 1,
+      "ell": -6,
+      "coefficient": "-7/64"
+    },
+    {
+      "k": 1,
+      "ell": -4,
+      "coefficient": "109/1024"
+    },
+    {
+      "k": 1,
+      "ell": 4,
+      "coefficient": "-49/256"
+    },
+    {
+      "k": 1,
+      "ell": 6,
+      "coefficient": "1239/4096"
+    },
+    {
+      "k": 1,
+      "ell": 9,
+      "coefficient": "-429/4096"
+    },
+    {
+      "k": 2,
+      "ell": -18,
+      "coefficient": "-503/4096"
+    },
+    {
+      "k": 2,
+      "ell": -12,
+      "coefficient": "35/256"
+    },
+    {
+      "k": 2,
+      "ell": -3,
+      "coefficient": "-233/2048"
+    },
+    {
+      "k": 2,
+      "ell": -2,
+      "coefficient": "465/4096"
+    },
+    {
+      "k": 2,
+      "ell": 8,
+      "coefficient": "215/4096"
+    },
+    {
+      "k": 2,
+      "ell": 10,
+      "coefficient": "457/4096"
+    },
+    {
+      "k": 2,
+      "ell": 12,
+      "coefficient": "-253/4096"
+    },
+    {
+      "k": 2,
+      "ell": 15,
+      "coefficient": "-445/4096"
+    },
+    {
+      "k": 3,
+      "ell": -9,
+      "coefficient": "-59/512"
+    },
+    {
+      "k": 3,
+      "ell": -6,
+      "coefficient": "401/4096"
+    },
+    {
+      "k": 3,
+      "ell": 2,
+      "coefficient": "489/4096"
+    },
+    {
+      "k": 3,
+      "ell": 3,
+      "coefficient": "-479/4096"
+    },
+    {
+      "k": 3,
+      "ell": 12,
+      "coefficient": "-37/2048"
+    },
+    {
+      "k": 3,
+      "ell": 18,
+      "coefficient": "45/4096"
+    },
+    {
+      "k": 4,
+      "ell": -3,
+      "coefficient": "-237/2048"
+    },
+    {
+      "k": 4,
+      "ell": -2,
+      "coefficient": "61/512"
+    },
+    {
+      "k": 4,
+      "ell": 16,
+      "coefficient": "5/512"
+    },
+    {
+      "k": 4,
+      "ell": 24,
+      "coefficient": "-1/512"
+    }
+  ]
+}

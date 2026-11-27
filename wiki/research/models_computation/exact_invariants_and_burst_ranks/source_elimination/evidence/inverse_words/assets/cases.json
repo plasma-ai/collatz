@@ -1,0 +1,85 @@
+{
+  "families": [
+    {
+      "name": "A",
+      "n": 1317690363,
+      "p": 950880807,
+      "dn": 103079215104,
+      "dp": 74384733888,
+      "w": "OOEOOEOOEOEOOEOOEOOEOOEOOEOEOOOOEE",
+      "u": "OOOEO",
+      "meeting": 2406917045,
+      "meeting_step": 188286357654,
+      "quotient_clocks": [
+        11,
+        1
+      ],
+      "ratio": [
+        8,
+        9
+      ]
+    },
+    {
+      "name": "B",
+      "n": 48127,
+      "p": 48125,
+      "dn": 25165824,
+      "dp": 25165824,
+      "w": "OOOOOOOOOOEOOEEEOEEEO",
+      "u": "OEEOOOOOOOEOOOEOEOOEE",
+      "meeting": 109766,
+      "meeting_step": 57395628,
+      "quotient_clocks": [
+        4,
+        5
+      ],
+      "ratio": [
+        2,
+        3
+      ]
+    }
+  ],
+  "blocks": [
+    [
+      1,
+      "OOEOEEEE",
+      "OEEEOEEO",
+      6
+    ],
+    [
+      2,
+      "OOEEEOEEEE",
+      "OEOEEEEEEO",
+      18
+    ],
+    [
+      3,
+      "OEOOEEOEEEEEE",
+      "OOEEEEEOEEEEO",
+      54
+    ],
+    [
+      4,
+      "OOOEEEOOEEEEEE",
+      "OEEEEOEEEEEOOO",
+      162
+    ]
+  ],
+  "bounded_sources": [
+    [
+      15392350127833709010939,
+      84,
+      86
+    ],
+    [
+      196950514683,
+      32,
+      34
+    ],
+    [
+      800352832096173599005457669115,
+      104,
+      106
+    ]
+  ]
+}

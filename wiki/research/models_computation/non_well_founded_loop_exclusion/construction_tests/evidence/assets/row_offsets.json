@@ -1,0 +1,63 @@
+{
+  "finite_word_count": 8190,
+  "negative_periods": [
+    {
+      "m": 1,
+      "period": 1,
+      "odds": 1,
+      "low": 1,
+      "c": 2,
+      "false_claimed_c": 2
+    },
+    {
+      "m": 5,
+      "period": 3,
+      "odds": 2,
+      "low": 3,
+      "c": 4,
+      "false_claimed_c": 8
+    },
+    {
+      "m": 17,
+      "period": 11,
+      "odds": 7,
+      "low": 2031,
+      "c": 2170,
+      "false_claimed_c": 2186
+    }
+  ],
+  "normalized_offset_samples": [
+    {
+      "k": 2,
+      "low": 3,
+      "odds": 2,
+      "c": 8,
+      "normalized_difference": "5/36",
+      "error_divided_by_three_to_minus_odds": "5/4"
+    },
+    {
+      "k": 4,
+      "low": 15,
+      "odds": 4,
+      "c": 80,
+      "normalized_difference": "65/1296",
+      "error_divided_by_three_to_minus_odds": "65/16"
+    },
+    {
+      "k": 8,
+      "low": 255,
+      "odds": 8,
+      "c": 6560,
+      "normalized_difference": "6305/1679616",
+      "error_divided_by_three_to_minus_odds": "6305/256"
+    },
+    {
+      "k": 16,
+      "low": 65535,
+      "odds": 16,
+      "c": 43046720,
+      "normalized_difference": "42981185/2821109907456",
+      "error_divided_by_three_to_minus_odds": "42981185/65536"
+    }
+  ]
+}

@@ -106,9 +106,10 @@ statement: |
   charter family M_{q,c}, full extraction, both signs]
 status: proved
 tier: 0
+lean: Collatz.L234.claim
 depends_on: []
 created: 2026-07-23T21:25:00Z
-updated: 2026-10-07T21:51:49Z
+updated: 2026-11-05T19:35:16Z
 ---
 
 # theory/wall/chains/L234_wall_datum_point
@@ -196,7 +197,12 @@ the wr2 family's coordinate mint: the pole -c/q whose 2-adic chart the known
 letter-reading exhibits are adjudicated against]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); recorded by its author, tier
-0\. Machine evidence green in quick and full modes. The claim is an assembly
+0\. Machine evidence green in quick and full modes. The declaration named in
+the `lean:` field, `Collatz.L234.claim`, exists in the Lean corpus and passes
+the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, so the tier stays as recorded.
+The claim is an assembly
 with owned legs: the datum equality is L146's, the omega-limit context is L29's,
 and the cell geography read by the calibration is L50's, whose order arithmetic
 (clause (3)) is proved there and whose deviation cells (clause (2)) are open —
@@ -224,12 +230,9 @@ consumption at fixed integers — is recorded as this claim's open door.
 - [ ] Tier 0 — author-recorded; independent fresh-context adversarial
   verification is what a tier-1 assertion would need.
 
-- [ ] No kernel surface — tier-gated: the corpus law (`docs/anatomy.md`) sends a
-  claim to the kernel only after it has earned its tier, and this claim stands
-  at tier 0, so no Lean declaration may be minted for it yet. The gate is the
-  verification above, not the content — though a rendering would also need a
-  2-adic vocabulary layer (Z_2, valuations) beyond the corpus's present
-  integer-arithmetic kernel surfaces.
+- [x] Kernel surface: `Collatz.L234.claim` states and proves the claim in the
+  Lean corpus (`lean/Collatz/Wall/L234_WallDatumPoint/`); no `Fidelity.lean`
+  pins and no independent whole-statement fidelity audit are retained.
 
 **Next:**
 

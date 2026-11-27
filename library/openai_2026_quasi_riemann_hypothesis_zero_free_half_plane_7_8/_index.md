@@ -4,14 +4,16 @@ title: "OpenAI (2026): The Quasi-Riemann Hypothesis: A Zero-Free Half-Plane Re(s
 desc: |
   A 199-page unrefereed manuscript claiming that every finite-order Hecke
   L-function over Q(sqrt(-3)) and every Dirichlet L-function has no zero in
-  Re s > 7/8, by comparing two representations of a completed cubic-theta
-  character sum, with a polylogarithmic least-nonresidue bound as consequence.
-  The unconditional Ankeny-type row of L568's import-triviality frontier.
+  Re s > 7/8, with a polylogarithmic least-nonresidue bound as consequence.
+  The Riemann hypothesis for Dirichlet L-functions, a theorem, gives the
+  Dirichlet claims and the Hecke claims for characters chi o N, with
+  Re s > 1/2; the other Hecke claims stay the manuscript's. Context for L568's
+  import-triviality frontier.
 tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-10-08T17:30:13Z
+updated: 2026-11-25T14:39:13Z
 ---
 
 # OpenAI (2026): The Quasi-Riemann Hypothesis: A Zero-Free Half-Plane Re(s)>7/8
@@ -20,17 +22,22 @@ updated: 2026-10-08T17:30:13Z
 
 [[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/corollary_1_2|corollary_1_2]]: The manuscript's stated arithmetic consequence of its Dirichlet half-plane:
 n(p) <= C (log p)^A for every odd prime p, hence Vinogradov's conjecture,
-and deterministic polynomial-time square roots over F_p. Claims checked only.
+and deterministic polynomial-time square roots over F_p. Claims checked
+only. It holds with A = 2, C = 2, from the Riemann hypothesis for
+Dirichlet L-functions, a theorem.
 
 [[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8.pdf|openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8.pdf]]: ...
 
 [[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/theorem_1_1|theorem_1_1]]: The manuscript's main claim: a zero-free half-plane Re s > 7/8, uniform in
 character, conductor and height, for finite-order Hecke L-functions over
-Q(sqrt(-3)) and for all Dirichlet L-functions. Claims checked only.
+Q(sqrt(-3)) and for all Dirichlet L-functions. Claims checked only. The
+Dirichlet part and the Hecke characters chi o N hold at Re s > 1/2 by
+the Riemann hypothesis for Dirichlet L-functions, a theorem.
 
 [[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/theorem_3_1|theorem_3_1]]: Part I's claim: no finite-order Hecke L-function over Q(sqrt(-3)) and no
 Dirichlet L-function has a zero in Re s > 11/12, the starting hypothesis
-of Part II. Claims checked only.
+of Part II. Claims checked only. Its Dirichlet part holds at
+Re s > 1/2 by the Riemann hypothesis for Dirichlet L-functions.
 
 ***
 
@@ -111,8 +118,10 @@ whose result, as the release's Lean page states it, is a gap
 $1-\beta\ge c/\log q$ for every real zero $0<\beta<1$ of every primitive
 nonprincipal real Dirichlet character of conductor $q\ge3$; Theorem
 1.1 here, if correct, would exclude every real zero in $(7/8,1)$ outright,
-which contains that gap for all large conductors. The companions' arguments
-were not read for this card.
+which contains that gap for all large conductors. The Riemann hypothesis for
+Dirichlet $L$-functions, a theorem, excludes every real zero in $(1/2,1)$
+and so settles both claims. The companions' arguments were not read for this
+card.
 
 Read status: claims checked for Theorem 1.1, Corollary 1.2 and Theorem 3.1,
 together with the statements of Proposition 2.1 (the continuation criterion)
@@ -123,6 +132,37 @@ read clause by clause in the release's TeX source (`paper.tex`, labels
 at lines 400--432 and `prop:hecke-dirichlet-transfer` at lines 6705--6713);
 the proofs were read for their structure only and no step was checked;
 nothing here is independently reviewed.
+
+**What the Riemann hypothesis for Dirichlet $L$-functions settles.** That
+hypothesis is a theorem:
+[[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|the 2026 Lean proof]]
+proves that $L(s,\chi)\ne0$ for $\operatorname{Re}s>1/2$, for every modulus
+and every Dirichlet character, the trivial character at $s=1$ excepted, and
+the Riemann hypothesis for $\zeta$. It settles part of this manuscript with a
+better boundary and leaves the rest as the manuscript's own claim:
+
+- The Dirichlet and zeta claims of Theorem 1.1 and Theorem 3.1 hold with
+  $\operatorname{Re}s>1/2$ in place of $7/8$ and $11/12$.
+- The Hecke claims hold, with the same boundary $1/2$, for the characters
+  $\chi\circ N$ of $F$ obtained from Dirichlet characters through the norm,
+  by the factorization that Proposition 11.3 uses.
+- Corollary 1.2 holds with $A=2$: every odd prime $p$ has
+  $n(p)\le2(\log p)^2$, and square roots modulo $p$ are found in
+  deterministic polynomial time by the manuscript's own algorithm.
+- Not covered are the Hecke characters of $F$ not of the form $\chi\circ N$.
+  Their $L$-functions are those of irreducible two-dimensional
+  representations and are not products of Dirichlet $L$-functions. For them
+  the half-plane $\operatorname{Re}s>7/8$ remains the manuscript's unreviewed
+  claim; through a cubic character it would reach the two-dimensional factor
+  of the Dedekind zeta function of $\mathbb Q(\zeta_3,2^{1/3})$, and only by a
+  half-plane, which is not the Riemann hypothesis for that Kummer field.
+
+The
+[[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/theorem_1_1|Theorem 1.1 page]]
+and the
+[[openai_2026_quasi_riemann_hypothesis_zero_free_half_plane_7_8/corollary_1_2|Corollary 1.2 page]]
+give each step; the deductions are made here and are not independently
+reviewed.
 
 ## Contents
 
@@ -187,13 +227,13 @@ the converter's reading copy beside the PDF numbers them the same way.
   (Lemmas 4.2--4.4), a calculus of smooth norm profiles and kernel seminorms
   (Lemmas 4.5--4.7), growth of Hecke $L$-functions in strips (Lemma 4.8),
   logarithmic control on a zero-free disk (Lemma 4.9) and deleted Euler
-  factors (Lemma 4.10). Section 5 (pp. 24--44) proves the completed cubic
+  factors (Lemma 4.10). Section 5 (pp. 24--44) argues the completed cubic
   reflection, Proposition 5.1, from the Dunn--Radziwiłł cusp expansions, and
   the unmarked reflected energy bounds (Lemmas 5.7--5.8) through the
   Goldmakher--Louvel quadratic large sieve. Section 6 (pp. 45--49) defines
   the base probe $I_\eta(X,Y,Z)$, an average of smoothed cubic-theta
   coefficients at completed indices $cn^3$ against sextic characters and the
-  target, proves a planar additive large sieve over the Eisenstein lattice
+  target, argues a planar additive large sieve over the Eisenstein lattice
   (Lemma 6.1) and the balanced low estimate, Proposition 6.3:
   $|I_\eta(Z^{1/2},Z^{1/2},Z)|\ll Z^{1/4+\epsilon}$. Section 7 (pp. 50--54)
   gives the exact Poisson representation of the probe, whose nonzero
@@ -204,7 +244,7 @@ the converter's reading copy beside the PDF numbers them the same way.
   buffered zero-free rectangle and, when its bin lies above the floor
   $51/100$, produces two large Dirichlet polynomials (an inverse one with
   ideal Möbius coefficients and a plain one) for a common row character
-  (Proposition 8.3). Section 9 (pp. 61--69) proves the sextic large sieve in
+  (Proposition 8.3). Section 9 (pp. 61--69) argues the sextic large sieve in
   the primary convention (Lemma 9.1, with the bound
   $(KD)^\epsilon\{K+D+(KD)^{2/3}\}$, following the Blomer--Goldmakher--Louvel
   recursion) and the row envelope, Proposition 9.2, with exponent
@@ -212,7 +252,7 @@ the converter's reading copy beside the PDF numbers them the same way.
   (pp. 70--81) isolates the principal row, fixes the normalizer $H_\eta$ and
   the scalar $c_S$, moves contours, applies the row envelope and bounds small
   and large row norms. Section 11 (pp. 82--85) tabulates the margins (the
-  smallest, $1/1200$, from the principal remainder), proves the late choice
+  smallest, $1/1200$, from the principal remainder), argues the late choice
   of height (Lemma 11.1) and the balanced high estimate, Proposition 11.2,
   with saving $1/4800$; Proposition 11.3 (p. 84) transfers a strict
   half-plane for primitive Hecke characters over $F$ to all finite-order
@@ -231,23 +271,23 @@ the converter's reading copy beside the PDF numbers them the same way.
   (pp. 87--90) adds coefficient conventions, a fixed-ray prime normalizer
   (Chebotarev in a fixed extension, Thorner--Zaman) and finite Fourier
   correlations. Section 14 (pp. 91--100) extends the reflection to
-  whole-index marks (Corollary 14.1) and proves the reflected energy bound
+  whole-index marks (Corollary 14.1) and argues the reflected energy bound
   (Lemma 14.3) through a quadratic--cubic norm estimate. Section 15
-  (pp. 101--107) proves the additive Gram bound (Proposition 15.2) and the
+  (pp. 101--107) argues the additive Gram bound (Proposition 15.2) and the
   compensated low estimate, Proposition 15.3:
   $|I_{\eta,\mathrm{modified}}(Z)|\ll Z^{3/16+\epsilon}$. Section 16
-  (pp. 108--113) verifies the local compensation identity and bounds its
-  errors (Proposition 16.1). Section 17 (pp. 114--151) proves the marked
+  (pp. 108--113) argues the local compensation identity and a bound on its
+  errors (Proposition 16.1). Section 17 (pp. 114--151) argues the marked
   inverse moment, Lemma 17.1, a second-moment bound for an inverse polynomial
   times disjoint prime-slot sums, by an induction using two masked Poisson
   transformations with reflected energy as terminal bound. Section 18
-  (pp. 152--179) proves the fourth-moment bound with short prime factors,
+  (pp. 152--179) argues the fourth-moment bound with short prime factors,
   Lemma 18.1, for products of two plain polynomials, by an induction over
   row ranges with ordinary Hecke reflection and separate treatment of rows
   whose inducing character lies in the fixed finite group $\Theta$.
   Section 19 (pp. 180--185) combines both moments with prime amplitudes into
   the refined row counts, Proposition 19.2. Section 20 (pp. 186--197) fixes
-  the principal normalizer, proves the compensated high exponent for one
+  the principal normalizer, argues the compensated high exponent for one
   bin (Lemma 20.1), the endpoint inequality (Lemma 20.2), and the order of
   choices, Proposition 20.3 (p. 194): margins $\omega=\Delta/2$ and
   $\sigma=m/2$ fixed before the target, then target-dependent heights and
@@ -266,15 +306,17 @@ is no `verification/` folder.
 **Bears on.** Context for
 [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/import_triviality_frontier/_index|L568's import-triviality frontier]],
 not a consumed result. Row 7 of that lead's table cites this manuscript by name
-as the unconditional Ankeny-type row: the fixed zero-free half-plane of Theorem
-1.1 would make the polylogarithmic control of the GRH row unconditional at the
-price of a larger exponent, and the manuscript states that control only as
-Corollary 1.2, for the least quadratic nonresidue modulo a prime, with the
-unoptimized $A=32$. The lead derives no form for the composite conductors and
-general characters of its ladder, finds that any exponent $A\ge2$ fails below
-the deep cut as the GRH row does and that at every recorded rung the row is
-weaker than the Burgess row, and keeps the deep regime's constant-length
-intervals beyond every analytic row, so the row changes no verdict. The held
+for its Dirichlet half-plane and for Corollary 1.2, the least quadratic
+nonresidue modulo a prime with the unoptimized $A=32$. Both follow, in
+stronger form, from the Riemann hypothesis for Dirichlet $L$-functions, a
+theorem, so nothing the lead takes from the manuscript depends on it; its
+Hecke claims for characters not of the form $\chi\circ N$, the only part
+that stays its own, are not used there. The lead keeps the deep regime beyond
+every analytic row: its row 3 puts the existence onset and fill-in ceiling it
+draws from that theorem above the deep cut at every recorded rung, and by the
+lead's own orthogonality barrier no coset count
+that bounds its character terms one at a time reaches the deep regime, so no
+verdict changes. The held
 [[openai_2026_primitive_roots_every_admissible_integer_base/_index|primitive-roots preprint]],
 which
 [[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/_index|the conditional-routes market under L315]]
