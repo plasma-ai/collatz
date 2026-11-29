@@ -26,9 +26,10 @@ statement: |
   2^w gcd(a,b)_odd/(|a|+|b|) under every scalar transport into Lambda_T.
 status: proved
 tier: 0
+lean: Collatz.L3483.claim
 depends_on: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T19:03:44Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # Primitive cone bounds and the shared evaluation fiber
@@ -53,8 +54,13 @@ The residue ceiling is compatible with unbounded certificates on words that
 have no positive integer realizer; it is not a prohibition on proving that
 the realizer cannot exist.
 
-No independent review or Lean proof is claimed. Nothing remains open in the
-stated elementary proposition. The cofinal estimate needed for L527 is open.
+The declaration named in the `lean:` field, `Collatz.L3483.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are retained,
+and no independent review is claimed, so the tier stays as recorded. Nothing
+remains open in the stated elementary proposition. The cofinal estimate
+needed for L527 is open.
 
 **Verification record.** The complete statement and proof are author-recorded.
 They use elementary integer lattice and quotient arguments, with no imported

@@ -35,7 +35,7 @@ tier: 1
 lean: Collatz.L26.claim
 depends_on: [L24, L25]
 created: 2026-07-23T12:20:00Z
-updated: 2026-10-07T22:04:05Z
+updated: 2026-11-29T03:56:33Z
 ---
 
 # theory/spine_potential/L26_schema_v1_reduction
@@ -63,13 +63,19 @@ mathematics is concentrated here, verified once. The reduction pipeline
 (discretize the rational potential, transfer descent, guard positivity,
 instantiate [[theory/spine_potential/L24_windowed_descent_schema/_index|L24]],
 finish through [[theory/spine_potential/L25_reaching_one_equivalence/_index|L25]])
-is a reusable template for richer certificate spaces.
+is a reusable template for certificate spaces that change (C1) or (C2).
 
 **Honesty: the instance space of this schema is empty.**
 [[theory/spine_potential/L27_schema_v1_impossibility/_index|L27]] proves that no
 schema-v1 certificate exists for the potential family this schema is built
 on -- the trailing-ones classes defeat every finite partition, window
-choice, and bounded-depth gauge. The implication proved here is a theorem
+choice, and bounded-depth gauge. The space is empty before any gauge
+enters: (C1) and (C2) alone cannot hold together, since in a finite
+partition the class of -1/3 mod 2^D, D the largest depth, has no
+determined block, as the graded review under
+[[theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]]
+records; the same holds of any richer space that keeps (C1) and (C2).
+The implication proved here is a theorem
 regardless (a conditional with an unsatisfiable antecedent is still a
 theorem, and the proof derives the conclusion from the certificate, never
 from the conjecture); its standing value is threefold: the block algebra
@@ -77,8 +83,8 @@ from the conjecture); its standing value is threefold: the block algebra
 [[theory/spine_potential/L27_schema_v1_impossibility/_index|L27]] and
 [[theory/spine_potential/L28_excursion_obstruction_105/_index|L28]] consume;
 the reduction
-template, reusable verbatim for certificate spaces with richer gauges or
-stopping rules; and the precise schema definition that makes the emptiness
+template, reusable for certificate spaces that change (C1) or (C2); and
+the precise schema definition that makes the emptiness
 theorem [[theory/spine_potential/L27_schema_v1_impossibility/_index|L27]] possible
 to state and prove at all.
 
@@ -148,7 +154,12 @@ exactly" overstates the checker's input validation; an accepted negative L
 always stands for a genuine window of positive length, so the checker is
 not unsound. The acceptance applies to the statement field,
 [_proof.md](_proof.md) and `evidence/main.py` as they stood on 2026-10-07,
-which are the current text, and not to `evidence/_index.md`. The repairs of
+and not to `evidence/_index.md`. The statement field and `evidence/main.py`
+are the current text. [_proof.md](_proof.md) differs from the reviewed text
+in Remark 2 only, which now also says that (C1) and (C2) alone empty the
+schema, as the grade observes, and limits its sentence on reuse to spaces
+that change (C1) or (C2); that touches no statement, proof step, code or
+input. The repairs of
 F1 and F2 that the grade specifies (ship the probe and say "attained
 (minimum room 0)"; reject any L_c that is not an integer at least 1) leave
 the acceptance in force when made and disclosed here as the place where the

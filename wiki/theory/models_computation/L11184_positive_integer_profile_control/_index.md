@@ -20,9 +20,10 @@ statement: |
   conditions do not exclude a positive ordinary integer original.
 status: proved
 tier: 0
+lean: Collatz.L11184.claim
 depends_on: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T06:25:38Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # A positive-integer source with the quadratic valuation profile
@@ -35,7 +36,12 @@ updated: 2026-10-29T06:25:38Z
 
 **Standing.** Author-recorded, tier 0. The [inductive proof](_proof.md)
 fixes M* once, before choosing any deposit. It does not splice finite
-sources or use a varying positive lift.
+sources or use a varying positive lift. The declaration named in the
+`lean:` field, `Collatz.L11184.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+tier stays as recorded.
 
 **Scope.** The sequence has the valuations used by
 [[theory/models_computation/L11178_quadratic_source_odd_conductor/_index|the quadratic conductor argument]]

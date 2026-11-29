@@ -15,9 +15,10 @@ statement: |
   summability over sources or its necessity for L529.
 status: proved
 tier: 0
+lean: Collatz.L8958.claim
 depends_on: [L8953]
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-31T20:24:32Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/spine_potential/L8958_source_grouped_green_finiteness
@@ -40,7 +41,13 @@ Individual terms indexed by source and finite time are always finite;
 the theorem concerns the whole future grouped by source or head.
 
 **Standing.** Author-recorded, tier 0. This is an equivalence of
-statements, not a proof of any equivalent assertion. The
+statements, not a proof of any equivalent assertion. The declaration
+named in the `lean:` field, `Collatz.L8958.claim`, exists in the Lean
+corpus and passes the axiom audit (propext, Classical.choice, Quot.sound;
+no sorry, no native_decide); its Lean proof uses L8953 for the positivity
+of the incoming measure and for the completed half descents. No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of
+that declaration are retained, so the tier stays as recorded. The
 [[research/spine_potential/late_source_green/labelled_windows/_index|labelled-window route]]
 retains the additional global norm obligation.
 

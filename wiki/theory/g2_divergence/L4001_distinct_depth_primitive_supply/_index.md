@@ -16,9 +16,10 @@ statement: |
   with lower bound (log2(3)-26/17)j+8-log2(7)-400/17.
 status: proved
 tier: 0
+lean: Collatz.L4001.claim
 depends_on: [L1019]
 created: 2026-10-26T07:00:00Z
-updated: 2026-10-26T07:23:42Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # Primitive supply for four distinct linear depths
@@ -29,8 +30,13 @@ updated: 2026-10-26T07:23:42Z
 
 ***
 
-**Standing.** Author-recorded proof by Plasma AI, tier 0. No
-independent examination or Lean warrant is claimed. L528 remains open.
+**Standing.** Author-recorded proof by Plasma AI, tier 0. The declaration
+named in the `lean:` field, `Collatz.L4001.claim`, exists in the Lean corpus
+and passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide); its proof imports the Lean modules of L1019. No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of that
+declaration are retained, so the card stays author-recorded (tier 0). L528
+remains open.
 
 The order may vary at every stage. These are formal tapes with a common seed per tape; no positive integer realizes them.
 

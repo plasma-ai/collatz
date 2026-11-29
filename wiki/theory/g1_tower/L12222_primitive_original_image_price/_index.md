@@ -15,9 +15,10 @@ statement: |
   a strictly positive margin is impossible.
 status: proved
 tier: 0
+lean: Collatz.L12222.claim
 depends_on: []
 created: 2026-10-29T09:29:01Z
-updated: 2026-10-29T09:29:01Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g1_tower/L12222_primitive_original_image_price
@@ -33,7 +34,12 @@ The assertion uses the gcd of **all** original coefficients. A row gcd or
 a gcd of values is a different object. No bound on the coefficient lift is
 asserted.
 
-**Standing.** Author-recorded, tier 0; no independent review or formal warrant.
+**Standing.** Proved by the elementary argument in [_proof.md](_proof.md).
+The declaration named in the `lean:` field, `Collatz.L12222.claim`, exists
+in the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the card stays author-recorded, tier 0.
 
 **How to verify.** Read the proof. The
 [[research/spine_potential/g1_tower_kill_l527/original_source_reciprocals/graded_source/adaptive_contacts/evidence/_index|finite image checks]]

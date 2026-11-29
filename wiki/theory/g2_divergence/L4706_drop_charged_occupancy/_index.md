@@ -15,9 +15,10 @@ statement: >-
   x_L=P_L*(n+S_L), then S_L has a finite limit and P_L tends to infinity.
 status: proved
 tier: 0
+lean: Collatz.L4706.claim
 depends_on: []
 created: 2026-10-27T17:11:09Z
-updated: 2026-10-27T17:19:46Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # Drop-charged occupancy of a distinct ternary orbit
@@ -32,6 +33,11 @@ updated: 2026-10-27T17:19:46Z
 The [proof](_proof.md) uses distinct ordinary positive integers in its
 arrival charge and exact parity-word injectivity in its complementary count.
 It does not require H2 and does not exclude a divergent orbit.
+The declaration named in the `lean:` field, `Collatz.L4706.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are retained,
+so the tier stays as recorded (tier 0).
 
 This is an independent elementary derivation of the summability input
 recorded by [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]],

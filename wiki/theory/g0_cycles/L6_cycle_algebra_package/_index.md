@@ -38,9 +38,10 @@ statement: |
   necessarily for negative ones. [map: shortcut T_d + C bridge]
 status: proved
 tier: 0
+lean: Collatz.L6.claim
 depends_on: []
 created: 2026-07-23T17:15:00Z
-updated: 2026-10-07T20:11:06Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g0_cycles/L6_cycle_algebra_package
@@ -112,9 +113,13 @@ certified, code-backed, formalization-ready package, not novelty. The pinch-only
 frontier question — which columns k the dead test can and cannot kill, and how
 per-rung deadness propagates — graduated to its own claim,
 [[theory/g0_cycles/L46_records_are_rungs/_index|L46]], records are rungs.
-Author-recorded (tier 0): no independent verification record (subject paths,
-date, scope, verdict) is retained under `evidence/verify/`; the standing rests
-on the proof and evidence named here.
+The declaration named in the `lean:` field, `Collatz.L6.claim`, exists in the
+Lean corpus and passes the axiom audit (propext, Classical.choice, Quot.sound;
+no sorry, no native_decide); no `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, and no
+independent verification record (subject paths, date, scope, verdict) is
+retained under `evidence/verify/`, so the card stays author-recorded (tier 0)
+and the standing rests on the proof, the evidence and the Lean declaration.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the foundation's package page: parity-vector composition,

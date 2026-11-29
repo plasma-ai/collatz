@@ -33,9 +33,10 @@ statement: |
   2-adic limit. [map: keyhole coordinate; no orbit content]
 status: proved
 tier: 0
+lean: Collatz.L690.claim
 depends_on: []
 created: 2026-07-31T16:55:23Z
-updated: 2026-10-07T19:54:02Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/spine_potential/L690_keyhole_ladder_rigidity
@@ -77,8 +78,10 @@ and `Collatz.KeyholeRigidity.res_zero_eq_res_one` (the universal adjacent
 collision) in
 `lean/Collatz/SpinePotential/L690_KeyholeLadderRigidity/KeyholeRigidityCore.lean`
 prove the one-step translate law and the unavoidable pair over `N`, with no
-2-adic machinery; the ladder-level statement above is prose-side and carries
-the row's tier.
+2-adic machinery; the whole statement above, Lemma 1 and Theorem 2 for finite
+`J` and for `J = infinity`, is proved in
+`lean/Collatz/SpinePotential/L690_KeyholeLadderRigidity/Proof.lean` over `Z_2`
+itself.
 
 ## Scope and sign-site
 
@@ -103,20 +106,22 @@ The kernel core builds with the corpus: `lake build` and
 Proved, tier 0 — author-recorded. The derivation content survived one
 independent fresh-context adversarial verification cycle (the rigidity
 package's verification report, graded on the record); this card/statement
-pairing has not itself been audited. The kernel core proves the single-rung
-mechanism only, not the ladder statement.
+pairing has not itself been audited. The declaration named in the `lean:`
+field, `Collatz.L690.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide); it
+states Lemma 1 and Theorem 2 (finite `J` and `J = infinity`) in full over
+`Z_2`. No `Fidelity.lean` pins and no independent whole-statement fidelity
+audit of that declaration are retained, so the tier stays as recorded.
 
 ## Roadmap
 
 - [x] Exact statement, candidate proof, exhaustive finite certificates,
   kernel-backed single-rung core.
 - [ ] Fresh-context adversarial audit of this card's statement pairing.
-- [ ] Kernelize Lemma 1 and Theorem 2 (the ladder-level statement) against
+- [x] Kernelize Lemma 1 and Theorem 2 (the ladder-level statement) against
   this row.
 
 **Next:**
 
 1. An independent reviewer adversarially audits the card-to-derivation
    correspondence.
-2. The ladder-level kernel target extends `KeyholeRigidityCore.lean` from the
-   single-rung criterion to the (LC) interval theorem.

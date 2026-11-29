@@ -21,9 +21,10 @@ statement: |
   pd family, or failure of cumulative source-dependent payment is asserted.
 status: proved
 tier: 0
+lean: Collatz.L3743.claim
 depends_on: []
 created: 2026-10-28T07:45:00Z
-updated: 2026-10-28T08:09:37Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g1_tower/L3743_pd_return_local_cost
@@ -40,7 +41,13 @@ updated: 2026-10-28T08:09:37Z
 exact finite orbits with an infinite tail inequality and a causal-row
 mass bound. The [evidence](evidence/_index.md) rechecks the orbit and
 tail obligations, without numerical Haar integration or independent
-verification.
+verification. The declaration named in the `lean:` field,
+`Collatz.L3743.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide); it states and proves every assertion of the claim,
+including the Haar-integral lower bound. No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the tier stays as recorded (tier 0).
 
 **Relation to the construction.**
 [[theory/g1_tower/L3742_zero_row_schur/_index|L3742 retains full mixed corrections and their signed source update]].

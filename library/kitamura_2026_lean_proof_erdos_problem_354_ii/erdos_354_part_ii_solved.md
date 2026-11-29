@@ -6,7 +6,7 @@ desc: |
   with its answer instantiated to true, through the completeness of a single
   floor sequence at the square root of the golden ratio; unreviewed.
 created: 2026-09-28T03:20:00Z
-updated: 2026-11-27T00:32:21Z
+updated: 2026-11-27T03:46:26Z
 ---
 
 ***
@@ -60,7 +60,7 @@ positive with each term at most twice its predecessor, `deficit_bound`
 `extend_interval` (line 40) with `complete_of_interval` (line 84) extend
 the represented interval by each new odd term without a gap. The final
 theorem maps a representation to the even positions of the interleaving
-(`Finset.image (2 * ·)`, `simp` on formal-conjectures' `interleave`) and
+(`t.image (fun n ↦ 2 * n)`, `simp` on formal-conjectures' `interleave`) and
 discards the hypotheses on $\beta$ and on the ratio. `gamma_bounds`
 (line 296) supplies $1<\gamma<2$.
 

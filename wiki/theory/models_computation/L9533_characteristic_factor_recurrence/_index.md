@@ -11,9 +11,10 @@ statement: |
   of slope alpha contains h_k in every window of 2k letters.
 status: proved
 tier: 0
+lean: Collatz.L9533.claim
 depends_on: []
 created: 2026-10-28T03:33:10Z
-updated: 2026-10-28T03:33:10Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/models_computation/L9533_characteristic_factor_recurrence
@@ -26,7 +27,11 @@ updated: 2026-10-28T03:33:10Z
 
 ***
 
-Author-recorded proof, tier 0; no independent examination or formal verification.
+Author-recorded proof, tier 0; no independent examination. The declaration
+named in the `lean:` field, `Collatz.L9533.claim`, exists in the Lean corpus
+and passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, so the tier stays as recorded.
 
 The [[theory/models_computation/L9533_characteristic_factor_recurrence/_proof|proof]] gives the
 complete argument and its scope. The [local executable evidence](evidence/_index.md) reruns its finite checks. Finite checks support their stated

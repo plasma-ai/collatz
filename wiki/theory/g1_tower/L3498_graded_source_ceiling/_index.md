@@ -23,9 +23,10 @@ statement: |
   (2^kappa g/V_1)^(1/D)<=(N+F_L)/(1+F_L).
 status: proved
 tier: 0
+lean: Collatz.L3498.claim
 depends_on: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T03:31:25Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # Graded full-source norms and bank exclusions
@@ -36,8 +37,14 @@ updated: 2026-10-27T03:31:25Z
 
 ***
 
-The [proof](_proof.md) is author-recorded at tier 0. No independent
-review or Lean proof is claimed.
+The [proof](_proof.md) is author-recorded at tier 0. The declaration
+named in the `lean:` field, `Collatz.L3498.claim`, exists in the Lean corpus
+and passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the tier
+stays as recorded. The Lean statement reads a certified order at the 2-adic
+value of `-e f(2/p)` as a 2-adic norm bound on `z` there, as the proof's
+divisibility by `2^kappa` requires.
 
 The [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/full_coefficient_norm/prefix_profiles/_index|paid prefix construction]] states the
 role and limits of this result in the L527 argument. Its

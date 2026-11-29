@@ -18,9 +18,10 @@ statement: |
   0<r<B/16 and 3 not dividing r.
 status: proved
 tier: 0
+lean: Collatz.L10328.claim
 depends_on: []
 created: 2026-10-29T18:27:36Z
-updated: 2026-10-29T18:27:36Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g0_cycles/L10328_three_ascent_residue_energy
@@ -31,7 +32,12 @@ updated: 2026-10-29T18:27:36Z
 
 ***
 
-**Standing.** Author-recorded proof, tier 0. No independent verification is claimed.
+**Standing.** Author-recorded proof, tier 0. The declaration named in the
+`lean:` field, `Collatz.L10328.claim`, exists in the Lean corpus and passes
+the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, and the tier stays as
+recorded. No independent verification is claimed.
 
 [[theory/g0_cycles/L10328_three_ascent_residue_energy/_proof|The argument]] gives the full scope and proof.
 

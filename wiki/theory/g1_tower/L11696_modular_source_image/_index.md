@@ -27,9 +27,10 @@ statement: |
   No assertion that A_r u_0+B_r is nonzero is included.
 status: proved
 tier: 0
+lean: Collatz.L11696.claim
 depends_on: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T09:41:54Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g1_tower/L11696_modular_source_image
@@ -47,6 +48,12 @@ are author proofs, tier 0. The weighted-box step is proved directly by
 pigeonhole in a finite lattice quotient; no unrefereed external premise is used.
 The result repairs a zero-image obstruction while leaving evaluated
 nonvanishing at the integer source open.
+
+**Standing.** The declaration named in the `lean:` field,
+`Collatz.L11696.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of that
+declaration are retained, so the tier stays as recorded (tier 0).
 
 The [[research/spine_potential/g1_tower_kill_l527/fixed_source_windows/evidence/_index|finite evidence]] checks four exact
 common-root inputs, every deflated coefficient condition, complete clearing,

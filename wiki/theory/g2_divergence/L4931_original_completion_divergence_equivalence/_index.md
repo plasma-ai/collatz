@@ -19,9 +19,10 @@ statement: |
   No cofinal complete-depth condition and no original source supplier is asserted.
 status: proved
 tier: 0
+lean: Collatz.L4931.claim
 depends_on: ["L6000"]
 created: 2026-10-28T21:00:00Z
-updated: 2026-10-28T21:00:46Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # Original completion is equivalent to positive ternary divergence
@@ -32,8 +33,12 @@ updated: 2026-10-28T21:00:46Z
 
 ***
 
-The [proof](_proof.md) is author-recorded, tier 0. No independent review or
-formal verification is asserted.
+The [proof](_proof.md) is author-recorded, tier 0. The declaration named in
+the `lean:` field, `Collatz.L4931.claim`, exists in the Lean corpus and passes
+the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide); its Lean proof uses L6000's reciprocal bound. No `Fidelity.lean`
+pins and no independent whole-statement fidelity audit of that declaration are
+retained, so the tier stays as recorded, tier 0.
 
 ## How to verify
 

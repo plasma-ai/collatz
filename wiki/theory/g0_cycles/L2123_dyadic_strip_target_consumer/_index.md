@@ -25,9 +25,10 @@ statement: |
   at every phase. No fixed-point existence is asserted.
 status: proved
 tier: 0
+lean: Collatz.L2123.claim
 depends_on: []
 created: 2026-10-26T22:36:06Z
-updated: 2026-10-26T22:36:06Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g0_cycles/L2123_dyadic_strip_target_consumer
@@ -44,7 +45,12 @@ profile, with no unit-excursion decomposition or zero-height cut.
 
 **Standing.** Author-recorded, tier 0. The source-to-two-cycle implication
 uses both ordinary coordinates of one source. Ordinary S alone supplies
-neither a recurrent strip orbit nor a target.
+neither a recurrent strip orbit nor a target. The declaration named in the
+`lean:` field, `Collatz.L2123.claim`, exists in the Lean corpus and passes
+the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, and the tier stays as
+recorded.
 
 The retained [evidence](../../../research/g0_cycles/coupled_height_excursions/height_strip/evidence/_index.md)
 checks a forcing-47 target, the padded L1077 family, rational controls,

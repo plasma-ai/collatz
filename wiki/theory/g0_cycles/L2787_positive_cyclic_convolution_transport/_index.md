@@ -20,9 +20,10 @@ statement: |
   source and its literal fixed point. This is a source-conditioned inverse.
 status: proved
 tier: 0
+lean: Collatz.L2787.claim
 depends_on: []
 created: 2026-10-27T13:22:00Z
-updated: 2026-10-27T13:45:18Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g0_cycles/L2787_positive_cyclic_convolution_transport
@@ -38,6 +39,11 @@ to be constructed, not consequences of the totals. No coprimality of
 K and A, or even-even restriction on their values, is assumed.
 
 **Standing.** Author-recorded proof, tier 0, in [_proof.md](_proof.md).
+The declaration named in the `lean:` field, `Collatz.L2787.claim`, exists
+in the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the tier stays as recorded.
 The [[research/g0_cycles/nonaffine_words/positive_convolution/evidence/_index|exact evidence checks complete forward, inverse, conductor and valuation rows]]
 on the retained controls. It does not establish a universal supplier.
 

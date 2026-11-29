@@ -4,14 +4,14 @@ desc: "Author-recorded proof of L9533, including its hypotheses, exact scope and
 tags: []
 sources: []
 created: 2026-10-28T03:33:10Z
-updated: 2026-10-28T03:33:10Z
+updated: 2026-11-27T16:49:02Z
 ---
 
 # theory/models_computation/L9533_characteristic_factor_recurrence/_proof
 
 ***
 
-**Verification record.** Author-recorded proof, tier 0; no independent examination or formal verification.
+**Verification record.** Author-recorded proof, tier 0; no independent examination. The card's `lean:` field names the kernel formalization of the statement.
 
 ## Proof
 

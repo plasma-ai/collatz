@@ -16,9 +16,10 @@ statement: |
   H<24*log(m+23/11)/log(4096/729).
 status: proved
 tier: 0
+lean: Collatz.L8997.claim
 depends_on: []
 created: 2026-10-28T04:56:08Z
-updated: 2026-10-28T04:56:08Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/spine_potential/paid_excursion/L8997_original_source_repetition_toll
@@ -35,7 +36,14 @@ structured code and why this does not bound every excursion.
 
 ## Verification
 
-Author-recorded proof; no independent verification tier is asserted. Read [the complete argument](_proof.md). The [[research/spine_potential/paid_excursion/evidence/_index|shared exact evidence]]
+Author-recorded proof; no independent verification tier is asserted. Read [the complete argument](_proof.md).
+The declaration named in the `lean:` field, `Collatz.L8997.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). It states and proves all three
+parts: the repetition toll, the unique irrational 2-adic source of the
+Thue-Morse code, and the agreement bound. No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the tier stays as recorded (tier 0). The [[research/spine_potential/paid_excursion/evidence/_index|shared exact evidence]]
 checks the stated finite witnesses and controls; finite checks do not
 replace the proof. From the repository root run
 `uv run --no-sync python -O wiki/research/spine_potential/paid_excursion/evidence/main.py --quick`.

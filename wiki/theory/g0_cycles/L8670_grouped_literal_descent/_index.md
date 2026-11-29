@@ -19,9 +19,10 @@ statement: >-
   five cannot satisfy these common-odd-part and coprimality hypotheses.
 status: proved
 tier: 0
+lean: Collatz.L8670.claim
 depends_on: []
 created: 2026-10-28T08:32:06Z
-updated: 2026-10-28T08:32:06Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g0_cycles/L8670_grouped_literal_descent
@@ -36,8 +37,12 @@ The [proof](_proof.md) averages only the original matched rows. The
 integer conclusion uses two different denominator restrictions on those
 same averages. It does not follow from an integral matching chosen later.
 
-**Standing.** Author-recorded, tier 0. This is a conditional descent
-construction. It does not prove universal availability of its hypotheses.
+**Standing.** Author-recorded, tier 0. The declaration named in the
+`lean:` field, `Collatz.L8670.claim`, exists in the Lean corpus and passes
+the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, so the tier stays as
+recorded. This is a conditional descent construction. It does not prove universal availability of its hypotheses.
 The least-period premise is needed for the stated countercycle exclusion.
 
 ## How to verify

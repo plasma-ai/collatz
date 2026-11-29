@@ -15,9 +15,10 @@ statement: >-
   T^(N+1201)(R-1)=T^(A+1228)(Q-1)=T^1165(3^A-10)=T^1165(3^(A+63)-1).
 status: proved
 tier: 0
+lean: Collatz.L12433.claim
 depends_on: []
 created: 2026-10-29T11:45:00Z
-updated: 2026-10-29T12:43:32Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # Exit-coalescence payer for the fixed hard original
@@ -59,8 +60,13 @@ post-exit cut 1165, outside L11641's range s<=1024.
 ## Roadmap
 
 The [complete proof](_proof.md) has author standing, tier 0, with no open
-obligation inside its statement. The universal supplier, its barriers and
-the two-track normal form used to find this merger are developed in
+obligation inside its statement. The declaration named in the `lean:` field,
+`Collatz.L12433.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide); no
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of that
+declaration are retained, so the tier stays as recorded. The universal
+supplier, its barriers and the two-track normal form used to find this merger
+are developed in
 [[research/models_computation/exact_invariants_and_burst_ranks/source_elimination/exit_coalescence|the exit-coalescence account]].
 No independent verification is claimed.
 

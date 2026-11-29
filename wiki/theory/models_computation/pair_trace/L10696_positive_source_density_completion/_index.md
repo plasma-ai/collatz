@@ -23,9 +23,10 @@ statement: |
   source-dependent constant, also suffices for the direct orbit consumer.
 status: proved
 tier: 0
-depends_on: [L7778, L10427, L10429, L10692]
+lean: Collatz.L10696.claim
+depends_on: [L7778, L10427, L10429, L10692, L10430, L10432, L6000, L529]
 created: 2026-10-28T19:10:00Z
-updated: 2026-10-28T19:22:03Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/models_computation/pair_trace/L10696_positive_source_density_completion
@@ -42,7 +43,13 @@ The [proof](_proof.md) gives the complete argument.
 
 ## Standing and verification
 
-Author-recorded, tier 0. No independent review or Lean verification is asserted. [[research/spine_potential/fixed_source_phase_discrepancy/harmonic_variation/ordered_transport/pair_energy/phase_density/evidence/_index|The exact evidence record]] states the checked domains, arithmetic and limitations.
+Author-recorded, tier 0. The declaration named in the `lean:` field,
+`Collatz.L10696.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of that
+declaration are retained, and no independent review is asserted, so the tier
+stays as recorded. The Lean proof uses the Lean-backed claims L7778, L10427,
+L10429, L10430 and L10432, and the statements of L6000 and L529. [[research/spine_potential/fixed_source_phase_discrepancy/harmonic_variation/ordered_transport/pair_energy/phase_density/evidence/_index|The exact evidence record]] states the checked domains, arithmetic and limitations.
 
 ## Roadmap
 

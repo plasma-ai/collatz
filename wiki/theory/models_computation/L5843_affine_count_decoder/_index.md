@@ -14,9 +14,10 @@ statement: |
   on the actual forward time needed for a smaller-owner certificate.
 status: proved
 tier: 0
+lean: Collatz.L5843.claim
 depends_on: []
 created: 2026-10-27T22:57:11Z
-updated: 2026-10-27T22:57:11Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/models_computation/L5843_affine_count_decoder
@@ -45,7 +46,15 @@ on the actual forward time needed for a smaller-owner certificate.
 
 ## Standing and verification
 
-Author-recorded, tier 0. No independent review or formal verification is claimed.
+Author-recorded, tier 0. The declaration named in the `lean:` field,
+`Collatz.L5843.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide). It
+states uniqueness of the decoded word, the decoder's acceptance of exactly
+the words of the given form, the complete zero-head spectra, the complete
+reduced cycle-head queries with their charge-capped form and the integer
+inputs. No `Fidelity.lean` pins and no independent whole-statement fidelity
+audit of that declaration are retained, so the tier stays as recorded. No
+independent review is claimed.
 The finite evidence is described in [[research/basin_section_rigidity/stateful_descent/shadow_grammar/exact_cofactors/head_compiler/evidence/_index|the shared evidence contract]].
 
 ```sh

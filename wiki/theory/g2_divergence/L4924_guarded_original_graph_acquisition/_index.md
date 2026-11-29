@@ -18,9 +18,10 @@ statement: |
   No arbitrary-H2 acquisition is asserted.
 status: proved
 tier: 0
+lean: Collatz.L4924.claim
 depends_on: []
 created: 2026-10-28T20:50:00Z
-updated: 2026-10-28T21:00:46Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # An originally paid graph after a depth-three entrance
@@ -31,8 +32,11 @@ updated: 2026-10-28T21:00:46Z
 
 ***
 
-The [proof](_proof.md) is author-recorded, tier 0. No independent review or
-formal verification is asserted.
+The [proof](_proof.md) is author-recorded, tier 0. The declaration named in
+the `lean:` field, `Collatz.L4924.claim`, exists in the Lean corpus and passes
+the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, so the tier stays as recorded.
 
 ## How to verify
 

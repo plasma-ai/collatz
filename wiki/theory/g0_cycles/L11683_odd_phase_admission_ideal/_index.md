@@ -8,9 +8,10 @@ statement: |
   Let w be a positive exponent word of length K and total A, D=2^A-3^K>0, C_i its rotated forcing numerators and g=gcd(D,C_0). For every integer coefficient vector of odd sum, N=sum_i c_i C_i is odd and nonzero; if D divides C_0, then D divides N and core6(N)>=D. Moreover the minimum of core6(N) over all such vectors is exactly g, where core6 removes all factors of 2 and 3 from the absolute value.
 status: proved
 tier: 0
+lean: Collatz.L11683.claim
 depends_on: []
 created: 2026-10-30T00:00:00Z
-updated: 2026-10-30T08:04:40Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g0_cycles/L11683_odd_phase_admission_ideal
@@ -23,7 +24,12 @@ updated: 2026-10-30T08:04:40Z
 
 **Statement.** Let w be a positive exponent word of length K and total A, D=2^A-3^K>0, C_i its rotated forcing numerators and g=gcd(D,C_0). For every integer coefficient vector of odd sum, N=sum_i c_i C_i is odd and nonzero; if D divides C_0, then D divides N and core6(N)>=D. Moreover the minimum of core6(N) over all such vectors is exactly g, where core6 removes all factors of 2 and 3 from the absolute value.
 
-**Standing.** Author-recorded proof, tier 0. No independent review or Lean warrant is claimed.
+**Standing.** Author-recorded proof, tier 0. The declaration named in the
+`lean:` field, `Collatz.L11683.claim`, exists in the Lean corpus and passes
+the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, so the tier stays as
+recorded.
 
 The [proof](_proof.md) retains the full divisor and states where ordinary integrality enters.
 

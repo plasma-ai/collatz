@@ -22,9 +22,10 @@ statement: |
   as does sum_(b=3)^B N_b=o(B). Neither count estimate is asserted.
 status: proved
 tier: 0
+lean: Collatz.L1016.claim
 depends_on: []
 created: 2026-10-24T21:23:56Z
-updated: 2026-10-24T21:31:52Z
+updated: 2026-11-27T16:49:02Z
 ---
 
 # A dyadic joint-hit criterion for P5
@@ -37,10 +38,14 @@ Cofinal empty bands suffice for exclusion; no all-scale count is proved.
 
 ***
 
-**Standing.** Author-recorded proof by Plasma AI, tier 0. The statement and its
-proof have no independent examination or Lean warrant. The finite checks
-calibrate the stated identities and examples; they do not certify an
-asymptotic claim or settle L528.
+**Standing.** Author-recorded proof by Plasma AI, tier 0. The declaration
+named in the `lean:` field, `Collatz.L1016.claim`, exists in the Lean corpus
+and passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, and the statement and its
+proof have no independent examination, so the tier stays as recorded. The
+finite checks calibrate the stated identities and examples; they do not
+certify an asymptotic claim or settle L528.
 
 P5 means the literal parity word is a concatenation of blocks
 `1^d0` with d in {2,3}: there is one even step between odd runs.

@@ -18,9 +18,10 @@ statement: |
   do not assert small primitive height or nonvanishing of lattice combinations.
 status: proved
 tier: 0
+lean: Collatz.L3165.claim
 depends_on: [L3162]
 created: 2026-10-26T12:10:00Z
-updated: 2026-10-26T12:14:41Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g1_tower/L3165_weighted_convex_clock
@@ -31,9 +32,9 @@ updated: 2026-10-26T12:14:41Z
 
 ***
 
-**Standing.** Author-recorded, tier 0. The [argument](_proof.md) has not been independently reviewed or formally verified.
+**Standing.** Author-recorded, tier 0. The [argument](_proof.md) is not independently reviewed. The declaration named in the `lean:` field, `Collatz.L3165.claim`, exists in the Lean corpus and passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no independent whole-statement fidelity audit of that declaration are retained, so the tier stays as recorded.
 
-**Dependency roles.** [[theory/g1_tower/L3162_convex_tail_normalization/_index|L3162 supplies the exact original-bank coordinates and compatible dyadic tail]]. The determinant and Hasse arguments are proved here for arbitrary tapes, including shallow bursts.
+**Dependency roles.** [[theory/g1_tower/L3162_convex_tail_normalization/_index|L3162 supplies the exact original-bank coordinates and compatible dyadic tail]]. The determinant and Hasse arguments are proved here for arbitrary tapes, including shallow bursts. The Lean proof uses L3162 for the coordinates `S`, `T`, `E`, the dyadic bank `rho` and the exact valuations `v2(3^S_j rho+E_j)=T_j`.
 
 **How to verify.** Read the proof and run the [[research/spine_potential/g1_tower_kill_l527/nonperiodic_lattices/evidence/_index|shared exact evidence]] from the repository root as documented there. Finite checks do not prove an asymptotic supplier.
 

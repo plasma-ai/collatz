@@ -27,9 +27,10 @@ statement: |
   margin. [map: Syr]
 status: proved
 tier: 1
+lean: Collatz.L27.claim
 depends_on: [L26]
 created: 2026-07-23T12:35:00Z
-updated: 2026-10-07T19:26:40Z
+updated: 2026-11-29T03:56:33Z
 ---
 
 # theory/spine_potential/L27_schema_v1_impossibility
@@ -59,6 +60,12 @@ their window valuations are forced, their gauge factors cancel, and their
 size ratio grows like (3/2)^L, so the obligation coefficient of the
 class a certificate must use for them turns negative. The kill is structural -- the
 obligation set is infeasible -- not a report that a search found nothing.
+Part (ii)'s emptiness also follows from (C1) and (C2) alone, with no gauge,
+window or margin entering, as the graded review of
+[[theory/spine_potential/L26_schema_v1_reduction/_index|L26]] records
+([[theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review_2/_index|its evidence/verify/refutation_review_2/]]);
+part (i), and the failure of (C4) on the trailing-ones classes, do not
+follow that way.
 
 **What is killed, exactly.** Every potential of the form "size times a
 bounded-depth 2-adic local correction", under every finite adaptive-class
@@ -160,15 +167,24 @@ the report could have come from it, and the attack directions were those of the
 reviewer's own script, written before the controls ran. The acceptance applies
 to the statement field with its scope paragraph, [_proof.md](_proof.md),
 `evidence/_index.md` and `evidence/main.py` as they stood on
-2026-09-18T14:25:53Z, which are the current text: since that date
-this folder has changed only in this card's `tier:` line, `desc:`, `updated:`
+2026-09-18T14:25:53Z, which are the current text but for one bullet added to
+[_proof.md](_proof.md) under "Scope, novelty, and consequences", on the
+shorter route to (ii) by (C1) and (C2) alone, which touches no statement,
+proof step, code or input: since that date
+this folder has otherwise changed only in this card's `tier:` and `lean:`
+lines, `desc:`, `updated:`
 stamp and body, the `verify/` row and `updated:` stamp in `evidence/_index.md` and the
 added `evidence/verify/` pages; the non-blocking repairs the grade leaves to the
 author (Findings 1-4) are open Roadmap items, each an edit to reviewed text
 disclosed here when made. An earlier fresh-context refutation review described
 on this card as of 2026-09-18T14:25:53Z left no record here and is distinct from
-the filed review; nothing above is attributed to it. No Lean declaration for
-this claim exists in this tree, and no tier is asserted on kernel grounds.
+the filed review; nothing above is attributed to it. The declaration named in the `lean:` field, `Collatz.L27.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide); its proof uses the Lean
+formalization of [[theory/spine_potential/L26_schema_v1_reduction/_index|L26]]
+for the certificate conditions and the block algebra. No `Fidelity.lean` pins
+and no independent whole-statement fidelity audit of that declaration are
+retained, and the tier stays as recorded.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the certificate stratum's first emptiness

@@ -17,9 +17,10 @@ statement: |
   if and only if D<infinity. This identity supplies no bound on that budget.
 status: proved
 tier: 0
-depends_on: [L10843]
+lean: Collatz.L10844.claim
+depends_on: [L10835, L10836, L10843]
 created: 2026-10-28T22:37:23Z
-updated: 2026-10-28T22:41:00Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/spine_potential/L10844_killed_head_charge_identities
@@ -30,7 +31,12 @@ updated: 2026-10-28T22:41:00Z
 
 ***
 
-**Standing.** Author-recorded, tier 0. No independent examination or formal verification is claimed.
+**Standing.** Author-recorded, tier 0. The declaration named in the `lean:` field,
+`Collatz.L10844.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide); its Lean proof uses the
+exact renewal identity and the band bounds of L10843. No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are retained, and no
+independent examination is claimed, so the tier stays as recorded.
 
 **Dependency roles.** [[theory/spine_potential/L10843_sampled_half_descent_renewal/_index|L10843 supplies the fixed incoming law and exact head renewal]].
 

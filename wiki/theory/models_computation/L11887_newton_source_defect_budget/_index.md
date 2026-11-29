@@ -18,9 +18,10 @@ statement: |
   order four are nonnegative; fifth-order nonnegativity is false.
 status: proved
 tier: 0
+lean: Collatz.L11887.claim
 depends_on: []
 created: 2026-10-29T22:46:01Z
-updated: 2026-10-29T22:55:03Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/models_computation/L11887_newton_source_defect_budget
@@ -31,7 +32,13 @@ updated: 2026-10-29T22:55:03Z
 
 ***
 
-**Standing.** Author-recorded proof, tier 0. No independent review, E9 exclusion or Collatz boundedness proof is claimed.
+**Standing.** Author-recorded proof, tier 0. The declaration named in the
+`lean:` field, `Collatz.L11887.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+tier stays as recorded. No independent review, E9 exclusion or Collatz
+boundedness proof is claimed.
 
 The complete argument is in [_proof.md](_proof.md).
 

@@ -12,9 +12,10 @@ statement: >-
   b odd divisions with 2^l/3^b<1/K has measure at most K^-2.
 status: proved
 tier: 0
+lean: Collatz.L12437.claim
 depends_on: []
 created: 2026-10-29T20:21:45Z
-updated: 2026-10-29T20:24:54Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # A squared-price bound for inverse ternary cylinders
@@ -41,7 +42,11 @@ have overlapping admission cylinders. The bound is not asserted sharp.
 ## Roadmap
 
 The [complete argument](_proof.md) is author-recorded, tier 0. No independent
-verification is claimed. There is no open obligation inside this statement.
+verification is claimed. The declaration named in the `lean:` field,
+`Collatz.L12437.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide); no
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of that
+declaration are retained, so the tier stays as recorded. There is no open obligation inside this statement.
 The role of this result in the still-open common-future supplier is stated in
 [[research/models_computation/exact_invariants_and_burst_ranks/source_elimination/numerical_completion|the numerical-completion sketch]].
 

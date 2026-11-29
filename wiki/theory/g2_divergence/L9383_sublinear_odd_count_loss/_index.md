@@ -14,9 +14,10 @@ statement: |
   implies that at least one m in S has a divergent orbit.
 status: proved
 tier: 0
+lean: Collatz.L9383.claim
 depends_on: []
 created: 2026-10-28T03:30:00Z
-updated: 2026-10-28T03:55:36Z
+updated: 2026-11-27T16:34:15Z
 ---
 
 # Cofinally sublinear odd-count loss transfers divergence
@@ -27,9 +28,16 @@ updated: 2026-10-28T03:55:36Z
 
 ***
 
-**Standing.** Author-recorded proof, tier 0. No independent examination or
-Lean warrant is claimed. The [argument](_proof.md) is elementary and uses
-ordinary positive integrality twice.
+**Standing.** Author-recorded proof, tier 0. The [argument](_proof.md) is
+elementary and uses ordinary positive integrality twice. The declaration
+named in the `lean:` field, `Collatz.L9383.claim`, exists in the Lean corpus
+and passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, and no independent
+examination is recorded, so the tier stays as recorded (tier 0). The Lean
+proof replaces the prose proof's harmonic product bound by the weaker
+telescoping product bound
+`(t+1)`, which suffices for the sublinear estimate.
 
 **Role.** The
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/infinite_affine_transport/_index|infinite affine transport sketch]]

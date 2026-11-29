@@ -30,9 +30,10 @@ statement: |
   All coefficients and identities used here are truncated through M.
 status: proved
 tier: 0
+lean: Collatz.L3480.claim
 depends_on: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T14:45:53Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # Nonlinear orbit-value certificates without real convergence
@@ -53,7 +54,11 @@ them by independently chosen residues or by values of the real infinite series.
 
 **Standing.** Author-recorded, tier 0. The mathematical proof is elementary;
 finite exact controls check its identities, valuation bound, and denominator
-content. No independent review or Lean proof is claimed.
+content. The declaration named in the `lean:` field, `Collatz.L3480.claim`,
+exists in the Lean corpus and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide). No `Fidelity.lean`
+pins and no independent whole-statement fidelity audit of that declaration are
+retained, and no independent review is recorded, so the tier stays at 0.
 
 **Scope.** The equality and divisibility retain both offset signs and every odd
 multiplier p>=3. The stated positive size estimate uses e=1. A finite prefix is

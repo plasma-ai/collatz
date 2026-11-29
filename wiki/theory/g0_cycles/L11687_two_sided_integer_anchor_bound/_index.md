@@ -8,9 +8,10 @@ statement: |
   Let x_j be a closed odd integer orbit satisfying 2^a_i*x_(i+1)=m*x_i+d, with m in {3,5}, odd d!=0, and primitive positive exponent word w. Let u be a primitive positive exponent word not conjugate to w, with n letters, sum s, D_u=2^s-m^n and carry C_u at the chosen anchor phase. If the next q letters agree with periodic u, with exponent sum f, and the preceding p letters also agree, then M=D_u*x_j-d*C_u is nonzero and divisible by 2^f*m^p, hence 2^f*m^p<=|D_u|*|x_j|+|d*C_u|. For positive ordinary 3x+1, max x<=K*2^Delta*exp(Lambda)/(3 Lambda), where Lambda=A log 2-K log 3 and Delta=range_i(i log2(3)-P_i), and P_i=sum_(j<i) a_j.
 status: proved
 tier: 0
+lean: Collatz.L11687.claim
 depends_on: []
 created: 2026-10-30T00:00:00Z
-updated: 2026-10-30T08:04:40Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g0_cycles/L11687_two_sided_integer_anchor_bound
@@ -23,7 +24,7 @@ updated: 2026-10-30T08:04:40Z
 
 **Statement.** Let x_j be a closed odd integer orbit satisfying 2^a_i*x_(i+1)=m*x_i+d, with m in {3,5}, odd d!=0, and primitive positive exponent word w. Let u be a primitive positive exponent word not conjugate to w, with n letters, sum s, D_u=2^s-m^n and carry C_u at the chosen anchor phase. If the next q letters agree with periodic u, with exponent sum f, and the preceding p letters also agree, then M=D_u*x_j-d*C_u is nonzero and divisible by 2^f*m^p, hence 2^f*m^p<=|D_u|*|x_j|+|d*C_u|. For positive ordinary 3x+1, max x<=K*2^Delta*exp(Lambda)/(3 Lambda), where Lambda=A log 2-K log 3 and Delta=range_i(i log2(3)-P_i), and P_i=sum_(j<i) a_j.
 
-**Standing.** Author-recorded proof, tier 0. No independent review or Lean warrant is claimed.
+**Standing.** Author-recorded proof, tier 0. The declaration named in the `lean:` field, `Collatz.L11687.claim`, exists in the Lean corpus and passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no independent whole-statement fidelity audit of that declaration are retained, so the tier stays as recorded.
 
 The [proof](_proof.md) retains the full divisor and states where ordinary integrality enters.
 

@@ -49,9 +49,10 @@ statement: |
   deliberately not translated]
 status: proved
 tier: 0
-depends_on: [L49, L96, L97, L99]
+lean: Collatz.L100.claim
+depends_on: [L32, L33, L49, L96, L97, L99]
 created: 2026-07-23T21:10:00Z
-updated: 2026-10-07T20:13:46Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g2_divergence/kl/L100_kl_count_interlock
@@ -139,7 +140,14 @@ pipeline making KL-Count satisfiable at every unit root, hypothetical
 cycles covered]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); machine evidence green in
-quick and full modes. Author-recorded (tier 0): the retained verification
+quick and full modes. The declaration named in the `lean:` field,
+`Collatz.L100.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide); it states
+every clause of the statement field, with L49's witnesses, L96's package, L97's
+engine floor and L99's compliance taken from their Lean modules (the Lean proof
+therefore uses L32, L33, L49, L96, L97 and L99). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are retained, and
+the tier stays as recorded. Author-recorded (tier 0): the retained verification
 evidence is the reviewer harness under `evidence/verify/`, a leg without a
 report or grade. This card describes a fresh-context refutation review -- the
 filed statement matched to the registry row of record with the schema

@@ -19,9 +19,10 @@ statement: |
   No assertion of a bound on C_(N,t) uniform in t is made.
 status: proved
 tier: 0
+lean: Collatz.L7000.claim
 depends_on: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T07:43:06Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/models_computation/pair_trace/L7000_quarter_horizon_reference_decay
@@ -42,8 +43,13 @@ It supplies no bound on the actual signed defect.
 
 ## Verification
 
-Author-recorded, tier 0. The complete argument is in
-[_proof.md](_proof.md). The linked research owner's `evidence/main.py`
+**Standing.** Author-recorded, tier 0. The complete argument is in
+[_proof.md](_proof.md). The declaration named in the `lean:` field,
+`Collatz.L7000.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide); no `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of it are retained, so the tier stays as
+recorded. The linked research owner's `evidence/main.py`
 checks the exact drift margin and finite reference enclosures; the
 infinite-horizon assertion is proved analytically, not inferred from
 those computations.

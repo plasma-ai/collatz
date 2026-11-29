@@ -24,9 +24,10 @@ statement: |
   No upper bound on the excess valuations or C6 is asserted.
 status: proved
 tier: 0
+lean: Collatz.L3981.claim
 depends_on: [L3969]
 created: 2026-10-29T03:14:08Z
-updated: 2026-10-29T08:02:11Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g1_tower/L3981_two_prime_complete_price
@@ -40,8 +41,13 @@ updated: 2026-10-29T08:02:11Z
 ***
 
 **Standing.** Author-recorded, tier 0. The [proof](_proof.md)
-states the full scope and remaining gaps. No independent review or
-whole-pillar conclusion is claimed.
+states the full scope and remaining gaps. The declaration named in the
+`lean:` field, `Collatz.L3981.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide); no `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, and the
+tier stays as recorded. The Lean proof uses the source of L3969. No
+independent review or whole-pillar conclusion is claimed.
 
 **Dependency roles.** [[theory/g1_tower/L3969_bounded_defect_coefficient_lift/_index|L3969 supplies the complete original source]]. The prime faces, Schur reduction and price are derived here.
 

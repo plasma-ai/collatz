@@ -31,9 +31,10 @@ statement: |
   that same sequence. No such height bound is asserted.
 status: proved
 tier: 0
+lean: Collatz.L1011.claim
 depends_on: []
 created: 2026-10-24T21:23:56Z
-updated: 2026-10-24T21:31:52Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # Full-tape primitive seed-Hankel forms
@@ -46,10 +47,14 @@ gives unbounded nonvanishing; the required height estimate stays open.
 
 ***
 
-**Standing.** Author-recorded proof by Plasma AI, tier 0. The statement and its
-proof have no independent examination or Lean warrant. The finite checks
-calibrate the stated identities and examples; they do not certify an
-asymptotic claim or settle L528.
+**Standing.** Author-recorded proof by Plasma AI, tier 0. The declaration
+named in the `lean:` field, `Collatz.L1011.claim`, exists in the Lean corpus
+and passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, and the statement and its
+proof have no independent examination, so the card stays author-recorded
+(tier 0). The finite checks calibrate the stated identities and examples;
+they do not certify an asymptotic claim or settle L528.
 
 Matrix indices begin at zero. The formula uses the full shortcut tape,
 with no global ceiling on depth, no bound on pd return gaps, and no

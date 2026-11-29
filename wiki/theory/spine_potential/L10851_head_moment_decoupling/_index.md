@@ -21,9 +21,10 @@ statement: |
   /(1-2^(-(sigma+3/4))).
 status: proved
 tier: 0
-depends_on: [L10843, L10835]
+lean: Collatz.L10851.claim
+depends_on: [L10843, L10835, L10836]
 created: 2026-10-29T00:04:10Z
-updated: 2026-10-29T00:22:06Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/spine_potential/L10851_head_moment_decoupling
@@ -34,7 +35,13 @@ updated: 2026-10-29T00:22:06Z
 
 ***
 
-**Standing.** Author-recorded, tier 0. No independent examination or formal verification is claimed.
+**Standing.** Author-recorded, tier 0. The declaration named in the `lean:` field,
+`Collatz.L10851.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide); its Lean proof uses
+the renewal law and band payments of L10843, the diagonal definitions and consumer of
+L10835, and the orbit calculus of L10836. No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, and no independent
+examination is claimed, so the tier stays as recorded.
 
 The moment condition is sufficient. Its existential form is equivalent to a polynomial head bound, not established as equivalent to L529.
 

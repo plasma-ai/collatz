@@ -28,9 +28,10 @@ statement: |
   assumes finite exact runs and a finite maximal repetition of sigma.
 status: proved
 tier: 0
+lean: Collatz.L865.claim
 depends_on: []
 created: 2026-10-21T04:42:46Z
-updated: 2026-10-21T04:42:46Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g0_cycles/L865_exact_repeated_word_exits
@@ -67,8 +68,12 @@ The executable compares the formulas with literal integer trajectories,
 checks the one-bit endpoint boundary, and includes signed and cyclic controls.
 Its finite checks supplement the proof; they are not a cycle exclusion.
 
-**Standing.** Proved by Plasma AI at author tier 0. No independent review or
-formal verification is asserted.
+**Standing.** Proved by Plasma AI at author tier 0. The declaration named in
+the `lean:` field, `Collatz.L865.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, and no
+independent review is asserted, so the tier stays as recorded (tier 0).
 
 ## Roadmap
 

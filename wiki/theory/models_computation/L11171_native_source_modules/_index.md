@@ -23,9 +23,10 @@ statement: |
   ordinary triangle price pays that divisor whenever this exponent is nonnegative.
 status: proved
 tier: 0
+lean: Collatz.L11171.claim
 depends_on: []
 created: 2026-10-29T06:00:00Z
-updated: 2026-10-29T06:16:00Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # Complete native contact modules and nonzero differentials
@@ -43,7 +44,12 @@ does not exclude a divergent source or a nontrivial cycle.
 **Verification.** Author-recorded, tier 0. The shared
 [[research/models_computation/native_source_modules/evidence/_index|exact finite evidence]]
 checks the retained native interfaces and all four signed/quinary control cycles.
-No independent examination or Lean proof is claimed.
+The declaration named in the `lean:` field, `Collatz.L11171.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are retained,
+and no independent examination is claimed, so the card stays author-recorded
+(tier 0).
 
 ## Roadmap
 

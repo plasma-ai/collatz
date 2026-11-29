@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T23:13:06Z
-updated: 2026-11-27T00:34:15Z
+updated: 2026-11-27T03:46:26Z
 ---
 
 # Formalization: the ProofAtlas Lean package
@@ -287,9 +287,10 @@ def NDM2Bounds (cHit cTr : ℝ) : Prop :=
 
 Its constituents, from `Erdos1135/ND/Conventions.lean` and the Tao lane:
 `Tao.TaoSection5SourceBranch` has the two constructors `alpha` and
-`alphaSq`, and `transportSourceY x` sends them to `x ^ alpha` and
-`x ^ (alpha ^ 2)` with `alpha = Tao.taoAlpha = 1001 / 1000`, the paper's two
-branches y ∈ {x^α, x^{α²}}; `oddBlock y = Tao.taoNyOddWindow y alpha` is the
+`alphaSq`, and `transportSourceY x` sends them to `Real.rpow x alpha` and
+`Real.rpow x (alpha ^ 2)`, the paper's two branches y ∈ {x^α, x^{α²}}, where
+`alpha` is `Tao.taoAlpha`, which is `(1001 : ℝ) / 1000`; `oddBlock y` is
+`Tao.taoNyOddWindow y alpha`, the
 finset of odd naturals in the inclusive interval from `Nat.ceil y` to
 `Nat.floor (y ^ alpha)`, the paper's B_y; `Tao.logFinsetMass S` sums
 `logNatWeight n`, which is 1/n for n ≥ 1 and 0 at n = 0, so `logOddBlockPMF`
@@ -298,8 +299,8 @@ hx` is the first Syracuse iterate at most ⌊x⌋, or 1 when the orbit never
 comes down to ⌊x⌋, the paper's totalized Pass_x; `uniformNoHitProbability x
 y hwindow` is the uniform probability of `¬ Tao.syracuseHitsAtMostReal N x`,
 that is of the Syracuse orbit never reaching x at any time; and `passFullL1`
-is `Tao.taoTV p q = Σ_a |p a − q a|` between the two pushforward laws, the
-full ℓ^1 of display (10).
+is `Tao.taoTV` of the two pushforward laws, where `taoTV p q` is
+`∑ a, |(p a).toReal - (q a).toReal|`, the full ℓ^1 of display (10).
 
 The untimed chain, from `Erdos1135/ND/Statement.lean`: `NDChainStatement` is
 `∃ cHit cTr : ℝ, 0 < cHit ∧ 0 < cTr ∧ NDM2Bounds cHit cTr ∧ ND31Bounds cTr ∧
@@ -327,7 +328,7 @@ the raw clock is 3 · 501501/(5000 log 2) + 5000/(5000 log 2) =
 `ndSyracuseLogTimeConstant_eq_501501_div` and
 `ndCollatzLogTimeConstant_eq_1509503_div` in `Paper.lean`, and the bounds
 `ndSyracuseLogTimeConstant_lt_145` and `ndCollatzLogTimeConstant_lt_436`
-there use `693/1000 < log 2` from Mathlib's `Real.log_two_gt_d9`.
+there use `(693 / 1000 : ℝ) < Real.log 2` from Mathlib's `Real.log_two_gt_d9`.
 
 ## How the formal statement lines up with the paper, and the gaps
 
@@ -343,7 +344,8 @@ unfolded above; its closed form (3) is a separate theorem in `Paper.lean`,
 not a conjunct of the package. Aligned.
 
 **Theorem 1.1 (i) and `ND16LogTimeStatement ndSyracuseLogTimeConstant`.**
-Growth along the odds is `f (2 * m + 1) → ∞`; the odd-relative density is the
+Growth along the odds is `f (2 * m + 1)` tending to infinity; the odd-relative
+density is the
 ambient density 1/2 of the odd members, exactly display (8); the odd guard
 sits in `HasOddRelativeNatDensityOne`, so the values of the total `oddOnly`
 on even inputs are never consumed. Aligned.

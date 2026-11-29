@@ -22,9 +22,10 @@ statement: |
   Every quantity uses the same original and the full endpoint N.
 status: proved
 tier: 0
+lean: Collatz.L11414.claim
 depends_on: ["L11408"]
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T16:46:16Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # L11414: Native positive conic certificates
@@ -36,6 +37,8 @@ updated: 2026-10-29T16:46:16Z
 ***
 
 This author-recorded finite certificate uses [[theory/spine_potential/paid_excursion/L11408_finite_binary_slab_and_carry/_index|the full endpoint slab]]. Its two positive price terms remain arithmetic obligations; neither is an asymptotic upper bound.
+
+The declaration named in the `lean:` field, `Collatz.L11414.claim`, exists in the Lean corpus and passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide). The Lean proof uses the slab part of L11408. No `Fidelity.lean` pins and no independent whole-statement fidelity audit of that declaration are retained, so the tier stays as recorded.
 
 The [complete author argument](_proof.md) has not received independent verification.
 

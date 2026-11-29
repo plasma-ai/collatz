@@ -32,9 +32,10 @@ statement: |
   is asserted. [map: shortcut T; depth v_2(x+1)]
 status: proved
 tier: 0
+lean: Collatz.L917.claim
 depends_on: []
 created: 2026-10-21T06:59:27Z
-updated: 2026-10-21T07:01:59Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g2_divergence/L917_positive_residue_rewrite_simulation
@@ -83,7 +84,14 @@ the rational certificate from finite controls and written proofs.
 ## Current standing
 
 Proved, tier 0: author-recorded by Plasma AI.
-No independent review or formalization is asserted.
+The declaration named in the `lean:` field, `Collatz.L917.claim`, exists
+in the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide); it states every part of the
+claim, the rule count, the simulation and the depth-one rank included, and
+proves it self-contained. No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, and no
+independent review is asserted, so the card stays author-recorded
+(tier 0).
 
 ## Roadmap
 

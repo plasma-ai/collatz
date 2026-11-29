@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-11-23T20:33:20Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # standing
@@ -21,12 +21,12 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L3 | [cycle product identity](theory/g0_cycles/L3_cycle_product_identity/_index.md) | g0_cycles | proved | 0 | `Collatz.L3.claim` |
 | L4 | [conditional cycle length floor](theory/g0_cycles/L4_conditional_cycle_length_floor/_index.md) | g0_cycles | proved | 0 |  |
 | L5 | [real relaxation barrier](theory/g0_cycles/L5_real_relaxation_barrier/_index.md) | g0_cycles | proved | 0 | `Collatz.L5.claim` |
-| L6 | [cycle algebra package](theory/g0_cycles/L6_cycle_algebra_package/_index.md) | g0_cycles | proved | 0 |  |
+| L6 | [cycle algebra package](theory/g0_cycles/L6_cycle_algebra_package/_index.md) | g0_cycles | proved | 0 | `Collatz.L6.claim` |
 | L9 | [bad set structure](theory/g2_divergence/b1/L9_bad_set_structure/_index.md) | g2_divergence | proved | 1 |  |
 | L10 | [parity words above floor](theory/g2_divergence/b1/L10_parity_words_above_floor/_index.md) | g2_divergence | proved | 1 |  |
 | L11 | [divergent aperiodic parity](theory/g2_divergence/b1/L11_divergent_aperiodic_parity/_index.md) | g2_divergence | proved | 0 |  |
 | L12 | [preimage characterization](theory/g2_divergence/c1/L12_preimage_characterization/_index.md) | g2_divergence | proved | 1 | `Collatz.L12.claim` |
-| L13 | [ancestry graph structure](theory/g2_divergence/c1/L13_ancestry_graph_structure/_index.md) | g2_divergence | proved | 1 |  |
+| L13 | [ancestry graph structure](theory/g2_divergence/c1/L13_ancestry_graph_structure/_index.md) | g2_divergence | proved | 1 | `Collatz.L13.claim` |
 | L14 | [odd children rotation](theory/g2_divergence/c1/L14_odd_children_rotation/_index.md) | g2_divergence | proved | 1 | `Collatz.L14.claim` |
 | L15 | [congruence counting class](theory/g2_divergence/c2/L15_congruence_counting_class/_index.md) | g2_divergence | proved | 0 |  |
 | L16 | [negation transfer isomorphism](theory/g2_divergence/c2/L16_negation_transfer_isomorphism/_index.md) | g2_divergence | proved | 0 |  |
@@ -39,7 +39,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L24 | [windowed descent schema](theory/spine_potential/L24_windowed_descent_schema/_index.md) | spine_potential | proved | 1 | `Collatz.L24.claim` |
 | L25 | [reaching one equivalence](theory/spine_potential/L25_reaching_one_equivalence/_index.md) | spine_potential | proved | 1 | `Collatz.L25.claim` |
 | L26 | [schema v1 reduction](theory/spine_potential/L26_schema_v1_reduction/_index.md) | spine_potential | proved | 1 | `Collatz.L26.claim` |
-| L27 | [schema v1 impossibility](theory/spine_potential/L27_schema_v1_impossibility/_index.md) | spine_potential | proved | 1 |  |
+| L27 | [schema v1 impossibility](theory/spine_potential/L27_schema_v1_impossibility/_index.md) | spine_potential | proved | 1 | `Collatz.L27.claim` |
 | L28 | [excursion obstruction 105](theory/spine_potential/L28_excursion_obstruction_105/_index.md) | spine_potential | proved | 0 |  |
 | L29 | [divergence dichotomy](theory/wall/foundations/L29_divergence_dichotomy/_index.md) | wall | proved | 1 | `Collatz.L29.claim` |
 | L30 | [golden mean conjugacy](theory/wall/foundations/L30_golden_mean_conjugacy/_index.md) | wall | proved | 1 | `Collatz.L30.claim` |
@@ -48,7 +48,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L33 | [tminus cycle exclusion kill](theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/_index.md) | g2_divergence | proved | 1 | `Collatz.L33.claim` |
 | L34 | [ghost ray divergence](theory/g2_divergence/b2/L34_ghost_ray_divergence/_index.md) | g2_divergence | proved | 1 | `Collatz.L34.claim` |
 | L35 | [periodic itinerary rigidity](theory/g2_divergence/b2/L35_periodic_itinerary_rigidity/_index.md) | g2_divergence | proved | 0 |  |
-| L36 | [child count identity](theory/g2_divergence/c1/L36_child_count_identity/_index.md) | g2_divergence | proved | 0 |  |
+| L36 | [child count identity](theory/g2_divergence/c1/L36_child_count_identity/_index.md) | g2_divergence | proved | 0 | `Collatz.L36.claim` |
 | L37 | [vt transition structure](theory/spine_potential/L37_vt_transition_structure/_index.md) | spine_potential | proved | 0 | `Collatz.L37.claim` |
 | L38 | [schema v2 reduction](theory/spine_potential/L38_schema_v2_reduction/_index.md) | spine_potential | proved | 0 |  |
 | L39 | [negative cycle shadows](theory/spine_potential/L39_negative_cycle_shadows/_index.md) | spine_potential | proved | 0 |  |
@@ -106,10 +106,10 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L94 | [entry chaining rigidity](theory/wall/foundations/L94_entry_chaining_rigidity/_index.md) | wall | proved | 0 |  |
 | L95 | [level2 phase engine](theory/g2_divergence/bx/L95_level2_phase_engine/_index.md) | g2_divergence | proved | 0 |  |
 | L96 | [backward package bx](theory/g2_divergence/bx/L96_backward_package_bx/_index.md) | g2_divergence | proved | 0 | `Collatz.L96.claim` |
-| L97 | [backward tree floor](theory/g2_divergence/bx/L97_backward_tree_floor/_index.md) | g2_divergence | proved | 0 |  |
+| L97 | [backward tree floor](theory/g2_divergence/bx/L97_backward_tree_floor/_index.md) | g2_divergence | proved | 0 | `Collatz.L97.claim` |
 | L98 | [bx2 ancestry structure](theory/g2_divergence/bx/L98_bx2_ancestry_structure/_index.md) | g2_divergence | proved | 0 |  |
-| L99 | [sw full package](theory/g2_divergence/kl/L99_sw_full_package/_index.md) | g2_divergence | proved | 0 |  |
-| L100 | [kl count interlock](theory/g2_divergence/kl/L100_kl_count_interlock/_index.md) | g2_divergence | proved | 0 |  |
+| L99 | [sw full package](theory/g2_divergence/kl/L99_sw_full_package/_index.md) | g2_divergence | proved | 0 | `Collatz.L99.claim` |
+| L100 | [kl count interlock](theory/g2_divergence/kl/L100_kl_count_interlock/_index.md) | g2_divergence | proved | 0 | `Collatz.L100.claim` |
 | L101 | [kl question routing](theory/g2_divergence/kl/L101_kl_question_routing/_index.md) | g2_divergence | proved | 0 |  |
 | L102 | [kl profile transport](theory/g2_divergence/kl/L102_kl_profile_transport/_index.md) | g2_divergence | proved | 0 |  |
 | L103 | [level3 phase engine](theory/g2_divergence/bx/L103_level3_phase_engine/_index.md) | g2_divergence | proved | 0 |  |
@@ -142,7 +142,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L135 | [difference lattice autocorrelation](theory/g0_cycles/L135_difference_lattice_autocorrelation/_index.md) | g0_cycles | proved | 0 |  |
 | L136 | [q7 ladder anatomy](theory/g0_cycles/L136_q7_ladder_anatomy/_index.md) | g0_cycles | proved | 0 |  |
 | L137 | [macro step cone](theory/models_computation/L137_macro_step_cone/_index.md) | models_computation | proved | 0 |  |
-| L138 | [ms localization theorem](theory/models_computation/L138_ms_localization_theorem/_index.md) | models_computation | proved | 0 |  |
+| L138 | [ms localization theorem](theory/models_computation/L138_ms_localization_theorem/_index.md) | models_computation | proved | 0 | `Collatz.L138.claim` |
 | L139 | [tie forcing theorem](theory/models_computation/L139_tie_forcing_theorem/_index.md) | models_computation | proved | 0 |  |
 | L140 | [nonaffine boundary empty](theory/models_computation/L140_nonaffine_boundary_empty/_index.md) | models_computation | proved | 0 |  |
 | L141 | [threshold boundary resolved](theory/models_computation/L141_threshold_boundary_resolved/_index.md) | models_computation | proved | 0 |  |
@@ -352,7 +352,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L376 | [no u1 return pw](theory/g1_tower/L376_no_u1_return_pw/_index.md) | g1_tower | proved | 1 | `Collatz.L376.claim` |
 | L377 | [u1 residual collapse](theory/g1_tower/L377_u1_residual_collapse/_index.md) | g1_tower | proved | 0 |  |
 | L378 | [consecutive germ empty](theory/g1_tower/L378_consecutive_germ_empty/_index.md) | g1_tower | proved | 0 |  |
-| L379 | [break rewrite dissolved](theory/g1_tower/L379_break_rewrite_dissolved/_index.md) | g1_tower | proved | 1 |  |
+| L379 | [break rewrite dissolved](theory/g1_tower/L379_break_rewrite_dissolved/_index.md) | g1_tower | proved | 1 | `Collatz.L379.claim` |
 | L380 | [theorem nd](theory/g1_tower/L380_theorem_nd/_index.md) | g1_tower | proved | 0 |  |
 | L381 | [u2 collar](theory/g1_tower/L381_u2_collar/_index.md) | g1_tower | proved | 0 |  |
 | L393 | [exact factorization](theory/g2_divergence/L393_exact_factorization/_index.md) | g2_divergence | proved | 0 |  |
@@ -481,7 +481,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L687 | [tape form g1 horn minimal](theory/spine_potential/L687_tape_form_g1_horn_minimal/_index.md) | spine_potential | proved | 0 |  |
 | L688 | [tape form horn partition](theory/spine_potential/L688_tape_form_horn_partition/_index.md) | spine_potential | proved | 0 |  |
 | L689 | [tape form conjecture](theory/spine_potential/L689_tape_form_conjecture/_index.md) | spine_potential | proved | 0 |  |
-| L690 | [keyhole ladder rigidity](theory/spine_potential/L690_keyhole_ladder_rigidity/_index.md) | spine_potential | proved | 0 |  |
+| L690 | [keyhole ladder rigidity](theory/spine_potential/L690_keyhole_ladder_rigidity/_index.md) | spine_potential | proved | 0 | `Collatz.L690.claim` |
 | L691 | [keyhole ladder optimum](theory/spine_potential/L691_keyhole_ladder_optimum/_index.md) | spine_potential | proved | 0 |  |
 | L692 | [two rung decoder](theory/spine_potential/L692_two_rung_decoder/_index.md) | spine_potential | proved | 0 |  |
 | L693 | [bare spine fiber enumeration](theory/spine_potential/L693_bare_spine_fiber_enumeration/_index.md) | spine_potential | proved | 0 |  |
@@ -555,7 +555,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L801 | [residue cover height separation](theory/g2_divergence/L801_residue_cover_height_separation/_index.md) | g2_divergence | proved | 0 |  |
 | L802 | [integral anchor completion](theory/g2_divergence/L802_integral_anchor_completion/_index.md) | g2_divergence | proved | 0 |  |
 | L803 | [actual jump height separation](theory/g2_divergence/L803_actual_jump_height_separation/_index.md) | g2_divergence | proved | 0 |  |
-| L804 | [first failure modular selector](theory/g2_divergence/L804_first_failure_modular_selector/_index.md) | g2_divergence | proved | 0 |  |
+| L804 | [first failure modular selector](theory/g2_divergence/L804_first_failure_modular_selector/_index.md) | g2_divergence | proved | 0 | `Collatz.L804.claim` |
 | L805 | [long prefix first failure selector](theory/g2_divergence/L805_long_prefix_first_failure_selector/_index.md) | g2_divergence | proved | 0 | `Collatz.L805.claim` |
 | L806 | [primitive factor first failure](theory/g2_divergence/L806_primitive_factor_first_failure/_index.md) | g2_divergence | proved | 0 |  |
 | L807 | [principal sum zero supply](theory/g2_divergence/L807_principal_sum_zero_supply/_index.md) | g2_divergence | proved | 0 |  |
@@ -584,7 +584,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L850 | [limiting growth evaluated rows](theory/g1_tower/L850_limiting_growth_evaluated_rows/_index.md) | g1_tower | proved | 0 | `Collatz.L850.claim` |
 | L857 | [binary contact pole product](theory/g1_tower/L857_binary_contact_pole_product/_index.md) | g1_tower | proved | 0 | `Collatz.L857.claim` |
 | L858 | [short binary contact small poles](theory/g1_tower/L858_short_binary_contact_small_poles/_index.md) | g1_tower | proved | 0 | `Collatz.L858.claim` |
-| L865 | [exact repeated word exits](theory/g0_cycles/L865_exact_repeated_word_exits/_index.md) | g0_cycles | proved | 0 |  |
+| L865 | [exact repeated word exits](theory/g0_cycles/L865_exact_repeated_word_exits/_index.md) | g0_cycles | proved | 0 | `Collatz.L865.claim` |
 | L866 | [finite coordinate return loops](theory/g0_cycles/L866_finite_coordinate_return_loops/_index.md) | g0_cycles | proved | 0 |  |
 | L867 | [height selected word exits](theory/g0_cycles/L867_height_selected_word_exits/_index.md) | g0_cycles | proved | 0 |  |
 | L868 | [selected exit digit regeneration](theory/g0_cycles/L868_selected_exit_digit_regeneration/_index.md) | g0_cycles | proved | 0 |  |
@@ -623,7 +623,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L908 | [fixed endpoint inverse transfer](theory/g0_cycles/L908_fixed_endpoint_inverse_transfer/_index.md) | g0_cycles | proved | 0 |  |
 | L913 | [fixed dimension carry compression](theory/g1_tower/L913_fixed_dimension_carry_compression/_index.md) | g1_tower | proved | 0 |  |
 | L914 | [windowed chain finiteness](theory/g1_tower/L914_windowed_chain_finiteness/_index.md) | g1_tower | proved | 0 |  |
-| L917 | [positive residue rewrite simulation](theory/g2_divergence/L917_positive_residue_rewrite_simulation/_index.md) | g2_divergence | proved | 0 |  |
+| L917 | [positive residue rewrite simulation](theory/g2_divergence/L917_positive_residue_rewrite_simulation/_index.md) | g2_divergence | proved | 0 | `Collatz.L917.claim` |
 | L918 | [fixed residue polynomial rank obstruction](theory/g2_divergence/L918_fixed_residue_polynomial_rank_obstruction/_index.md) | g2_divergence | proved | 0 | `Collatz.L918.claim` |
 | L919 | [affine prefix rank rigidity](theory/g2_divergence/L919_affine_prefix_rank_rigidity/_index.md) | g2_divergence | proved | 0 |  |
 | L920 | [capped same horizon predecessor obstruction](theory/g2_divergence/L920_capped_same_horizon_predecessor_obstruction/_index.md) | g2_divergence | proved | 0 |  |
@@ -676,24 +676,24 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L1007 | [generated field smoothing](theory/models_computation/L1007_generated_field_smoothing/_index.md) | models_computation | open |  |  |
 | L1008 | [quadratic branch supplier](theory/models_computation/L1008_quadratic_branch_supplier/_index.md) | models_computation | open |  |  |
 | L1010 | [quadratic drift unbounded shadows](theory/g2_divergence/L1010_quadratic_drift_unbounded_shadows/_index.md) | g2_divergence | proved | 0 |  |
-| L1011 | [full tape primitive seed hankel](theory/g2_divergence/L1011_full_tape_primitive_seed_hankel/_index.md) | g2_divergence | proved | 0 |  |
+| L1011 | [full tape primitive seed hankel](theory/g2_divergence/L1011_full_tape_primitive_seed_hankel/_index.md) | g2_divergence | proved | 0 | `Collatz.L1011.claim` |
 | L1012 | [shallow pd gap depth equivalence](theory/g2_divergence/L1012_shallow_pd_gap_depth_equivalence/_index.md) | g2_divergence | proved | 0 | `Collatz.L1012.claim` |
 | L1013 | [finite pd positive completion](theory/g2_divergence/L1013_finite_pd_positive_completion/_index.md) | g2_divergence | proved | 0 |  |
 | L1014 | [seed certificate characterization](theory/g2_divergence/L1014_seed_certificate_characterization/_index.md) | g2_divergence | proved | 0 |  |
 | L1015 | [order image odd saturation](theory/g2_divergence/L1015_order_image_odd_saturation/_index.md) | g2_divergence | proved | 0 |  |
-| L1016 | [p5 dyadic joint hit criterion](theory/g2_divergence/L1016_p5_dyadic_joint_hit_criterion/_index.md) | g2_divergence | proved | 0 |  |
+| L1016 | [p5 dyadic joint hit criterion](theory/g2_divergence/L1016_p5_dyadic_joint_hit_criterion/_index.md) | g2_divergence | proved | 0 | `Collatz.L1016.claim` |
 | L1017 | [quantitative integer hankel nonvanishing](theory/g2_divergence/L1017_quantitative_integer_hankel_nonvanishing/_index.md) | g2_divergence | proved | 0 |  |
 | L1018 | [bounded repetition formal h2](theory/g2_divergence/L1018_bounded_repetition_formal_h2/_index.md) | g2_divergence | proved | 0 |  |
-| L1019 | [original seed periodic certificates](theory/g2_divergence/L1019_original_seed_periodic_certificates/_index.md) | g2_divergence | proved | 0 |  |
+| L1019 | [original seed periodic certificates](theory/g2_divergence/L1019_original_seed_periodic_certificates/_index.md) | g2_divergence | proved | 0 | `Collatz.L1019.claim` |
 | L1020 | [complementary return certificates](theory/g2_divergence/L1020_complementary_return_certificates/_index.md) | g2_divergence | proved | 0 |  |
 | L1021 | [raw primitive surplus separation](theory/g2_divergence/L1021_raw_primitive_surplus_separation/_index.md) | g2_divergence | proved | 0 |  |
 | L1022 | [mechanical p5 seed bound](theory/g2_divergence/L1022_mechanical_p5_seed_bound/_index.md) | g2_divergence | proved | 0 |  |
-| L1023 | [dense p5 boundary family](theory/g2_divergence/L1023_dense_p5_boundary_family/_index.md) | g2_divergence | proved | 0 |  |
+| L1023 | [dense p5 boundary family](theory/g2_divergence/L1023_dense_p5_boundary_family/_index.md) | g2_divergence | proved | 0 | `Collatz.L1023.claim` |
 | L1024 | [runwise boundary future bound](theory/g2_divergence/L1024_runwise_boundary_future_bound/_index.md) | g2_divergence | proved | 0 |  |
 | L1050 | [small block divisor certificate](theory/g0_cycles/L1050_small_block_divisor_certificate/_index.md) | g0_cycles | proved | 0 |  |
 | L1051 | [repeated motif divisor exclusion](theory/g0_cycles/L1051_repeated_motif_divisor_exclusion/_index.md) | g0_cycles | proved | 0 |  |
 | L1052 | [large minimum nearfull conductor gcd](theory/g0_cycles/L1052_large_minimum_nearfull_conductor_gcd/_index.md) | g0_cycles | proved | 0 |  |
-| L1053 | [coprime cycle norm interface](theory/g0_cycles/L1053_coprime_cycle_norm_interface/_index.md) | g0_cycles | proved | 0 |  |
+| L1053 | [coprime cycle norm interface](theory/g0_cycles/L1053_coprime_cycle_norm_interface/_index.md) | g0_cycles | proved | 0 | `Collatz.L1053.claim` |
 | L1054 | [additive congruence compression obstruction](theory/g0_cycles/L1054_additive_congruence_compression_obstruction/_index.md) | g0_cycles | proved | 0 |  |
 | L1055 | [proper prefix conductor gcd](theory/g0_cycles/L1055_proper_prefix_conductor_gcd/_index.md) | g0_cycles | proved | 0 |  |
 | L1056 | [small raw cycle norm](theory/g0_cycles/L1056_small_raw_cycle_norm/_index.md) | g0_cycles | refuted | 0 |  |
@@ -724,8 +724,8 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L1081 | [integral sum half target supplier](theory/g0_cycles/L1081_integral_sum_half_target_supplier/_index.md) | g0_cycles | refuted | 0 |  |
 | L1082 | [constant magnitude twisted graph exclusion](theory/g0_cycles/L1082_constant_magnitude_twisted_graph_exclusion/_index.md) | g0_cycles | proved | 0 |  |
 | L1083 | [uniform constant height plus exclusion](theory/g0_cycles/L1083_uniform_constant_height_plus_exclusion/_index.md) | g0_cycles | refuted | 0 |  |
-| L1084 | [constant height small return exclusion](theory/g0_cycles/L1084_constant_height_small_return_exclusion/_index.md) | g0_cycles | proved | 0 |  |
-| L1090 | [full tail head nonvanishing](theory/g0_cycles/L1090_full_tail_head_nonvanishing/_index.md) | g0_cycles | proved | 0 |  |
+| L1084 | [constant height small return exclusion](theory/g0_cycles/L1084_constant_height_small_return_exclusion/_index.md) | g0_cycles | proved | 0 | `Collatz.L1084.claim` |
+| L1090 | [full tail head nonvanishing](theory/g0_cycles/L1090_full_tail_head_nonvanishing/_index.md) | g0_cycles | proved | 0 | `Collatz.L1090.claim` |
 | L1091 | [adjacent transform denominators](theory/g0_cycles/L1091_adjacent_transform_denominators/_index.md) | g0_cycles | proved | 0 |  |
 | L1092 | [cycle jump complexity bound](theory/g0_cycles/L1092_cycle_jump_complexity_bound/_index.md) | g0_cycles | proved | 0 |  |
 | L1093 | [one arc coprime shell](theory/g0_cycles/L1093_one_arc_coprime_shell/_index.md) | g0_cycles | proved | 0 |  |
@@ -772,7 +772,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L1140 | [nonnegative carry closure](theory/g0_cycles/L1140_nonnegative_carry_closure/_index.md) | g0_cycles | proved | 0 |  |
 | L1141 | [uniform dyadic cycle criterion](theory/g0_cycles/L1141_uniform_dyadic_cycle_criterion/_index.md) | g0_cycles | proved | 0 |  |
 | L1142 | [shortcut carry automaton](theory/g0_cycles/L1142_shortcut_carry_automaton/_index.md) | g0_cycles | proved | 0 |  |
-| L1143 | [decorated denominator family](theory/g0_cycles/L1143_decorated_denominator_family/_index.md) | g0_cycles | proved | 0 |  |
+| L1143 | [decorated denominator family](theory/g0_cycles/L1143_decorated_denominator_family/_index.md) | g0_cycles | proved | 0 | `Collatz.L1143.claim` |
 | L1144 | [balanced phase split certificates](theory/g0_cycles/L1144_balanced_phase_split_certificates/_index.md) | g0_cycles | proved | 0 |  |
 | L1145 | [canonical window transfer](theory/g0_cycles/L1145_canonical_window_transfer/_index.md) | g0_cycles | proved | 0 |  |
 | L1146 | [rotation collision geometry](theory/g0_cycles/L1146_rotation_collision_geometry/_index.md) | g0_cycles | proved | 0 |  |
@@ -882,7 +882,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L1467 | [three phase primitive margin](theory/g1_tower/L1467_three_phase_primitive_margin/_index.md) | g1_tower | open |  |  |
 | L1540 | [strict pole green classification](theory/spine_potential/L1540_strict_pole_green_classification/_index.md) | spine_potential | proved | 0 |  |
 | L1541 | [resonance pair noncontraction](theory/spine_potential/L1541_resonance_pair_noncontraction/_index.md) | spine_potential | proved | 0 |  |
-| L1542 | [positive source height envelope](theory/spine_potential/L1542_positive_source_height_envelope/_index.md) | spine_potential | proved | 0 |  |
+| L1542 | [positive source height envelope](theory/spine_potential/L1542_positive_source_height_envelope/_index.md) | spine_potential | proved | 0 | `Collatz.L1542.claim` |
 | L1543 | [finite positive inverse spectrum](theory/spine_potential/L1543_finite_positive_inverse_spectrum/_index.md) | spine_potential | proved | 0 |  |
 | L1544 | [inverse conductor obstructions](theory/spine_potential/L1544_inverse_conductor_obstructions/_index.md) | spine_potential | proved | 0 |  |
 | L1545 | [guarded two depth descent](theory/spine_potential/L1545_guarded_two_depth_descent/_index.md) | spine_potential | proved | 0 |  |
@@ -917,7 +917,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L2002 | [height 31 walk classification](theory/g0_cycles/L2002_height_31_walk_classification/_index.md) | g0_cycles | proved | 0 |  |
 | L2003 | [constant height phase bounds](theory/g0_cycles/L2003_constant_height_phase_bounds/_index.md) | g0_cycles | proved | 0 |  |
 | L2004 | [constant height seventeen reversal exclusion](theory/g0_cycles/L2004_constant_height_seventeen_reversal_exclusion/_index.md) | g0_cycles | proved | 0 |  |
-| L2005 | [constant height normalized return ring](theory/g0_cycles/L2005_constant_height_normalized_return_ring/_index.md) | g0_cycles | proved | 0 |  |
+| L2005 | [constant height normalized return ring](theory/g0_cycles/L2005_constant_height_normalized_return_ring/_index.md) | g0_cycles | proved | 0 | `Collatz.L2005.claim` |
 | L2006 | [constant height fiber order](theory/g0_cycles/L2006_constant_height_fiber_order/_index.md) | g0_cycles | proved | 0 |  |
 | L2007 | [reduced twisted graph height exclusion](theory/g0_cycles/L2007_reduced_twisted_graph_height_exclusion/_index.md) | g0_cycles | proved | 0 |  |
 | L2008 | [constant height normal one exclusion](theory/g0_cycles/L2008_constant_height_normal_one_exclusion/_index.md) | g0_cycles | proved | 0 |  |
@@ -937,7 +937,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L2054 | [constant height rational size obstruction](theory/g0_cycles/L2054_constant_height_rational_size_obstruction/_index.md) | g0_cycles | proved | 0 |  |
 | L2055 | [sparse block resultant bound](theory/g0_cycles/L2055_sparse_block_resultant_bound/_index.md) | g0_cycles | proved | 0 |  |
 | L2056 | [constant height one run exclusion](theory/g0_cycles/L2056_constant_height_one_run_exclusion/_index.md) | g0_cycles | proved | 0 |  |
-| L2057 | [constant height digital clock](theory/g0_cycles/L2057_constant_height_digital_clock/_index.md) | g0_cycles | proved | 0 |  |
+| L2057 | [constant height digital clock](theory/g0_cycles/L2057_constant_height_digital_clock/_index.md) | g0_cycles | proved | 0 | `Collatz.L2057.claim` |
 | L2058 | [constant height mixed motif exclusion](theory/g0_cycles/L2058_constant_height_mixed_motif_exclusion/_index.md) | g0_cycles | proved | 0 |  |
 | L2059 | [actual root rotation divisor](theory/g0_cycles/L2059_actual_root_rotation_divisor/_index.md) | g0_cycles | proved | 0 |  |
 | L2060 | [constant height integral residue trap](theory/g0_cycles/L2060_constant_height_integral_residue_trap/_index.md) | g0_cycles | proved | 0 |  |
@@ -959,7 +959,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L2076 | [projective odd period rigidity](theory/g0_cycles/L2076_projective_odd_period_rigidity/_index.md) | g0_cycles | proved | 0 |  |
 | L2077 | [varying primitive itinerary](theory/g0_cycles/L2077_varying_primitive_itinerary/_index.md) | g0_cycles | proved | 0 |  |
 | L2078 | [joint conductor product bound](theory/g0_cycles/L2078_joint_conductor_product_bound/_index.md) | g0_cycles | open |  |  |
-| L2100 | [coupled height decomposition](theory/g0_cycles/L2100_coupled_height_decomposition/_index.md) | g0_cycles | proved | 0 |  |
+| L2100 | [coupled height decomposition](theory/g0_cycles/L2100_coupled_height_decomposition/_index.md) | g0_cycles | proved | 0 | `Collatz.L2100.claim` |
 | L2101 | [excursion affine boundary equation](theory/g0_cycles/L2101_excursion_affine_boundary_equation/_index.md) | g0_cycles | proved | 0 |  |
 | L2102 | [changing height floor return](theory/g0_cycles/L2102_changing_height_floor_return/_index.md) | g0_cycles | proved | 0 |  |
 | L2103 | [positive height small endpoint return](theory/g0_cycles/L2103_positive_height_small_endpoint_return/_index.md) | g0_cycles | proved | 0 |  |
@@ -982,7 +982,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L2120 | [ordered prime half cell countermodel](theory/g0_cycles/L2120_ordered_prime_half_cell_countermodel/_index.md) | g0_cycles | proved | 0 |  |
 | L2121 | [whole block transport lattice](theory/g0_cycles/L2121_whole_block_transport_lattice/_index.md) | g0_cycles | proved | 0 |  |
 | L2122 | [forcing modified macro minimum](theory/g0_cycles/L2122_forcing_modified_macro_minimum/_index.md) | g0_cycles | proved | 0 |  |
-| L2123 | [dyadic strip target consumer](theory/g0_cycles/L2123_dyadic_strip_target_consumer/_index.md) | g0_cycles | proved | 0 |  |
+| L2123 | [dyadic strip target consumer](theory/g0_cycles/L2123_dyadic_strip_target_consumer/_index.md) | g0_cycles | proved | 0 | `Collatz.L2123.claim` |
 | L2124 | [ordinary sum return order](theory/g0_cycles/L2124_ordinary_sum_return_order/_index.md) | g0_cycles | refuted | 0 |  |
 | L2125 | [proper sign twin minimum descent](theory/g0_cycles/L2125_proper_sign_twin_minimum_descent/_index.md) | g0_cycles | refuted | 0 |  |
 | L2126 | [ordinary boundary pair orientation](theory/g0_cycles/L2126_ordinary_boundary_pair_orientation/_index.md) | g0_cycles | open |  |  |
@@ -1066,8 +1066,8 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L2335 | [primitive width valuation ceiling](theory/g0_cycles/L2335_primitive_width_valuation_ceiling/_index.md) | g0_cycles | refuted | 0 |  |
 | L2336 | [uniform height valuation bound](theory/g0_cycles/L2336_uniform_height_valuation_bound/_index.md) | g0_cycles | open |  |  |
 | L2337 | [single two joint clocks](theory/g0_cycles/L2337_single_two_joint_clocks/_index.md) | g0_cycles | proved | 0 |  |
-| L2338 | [reversal unit conductor criterion](theory/g0_cycles/L2338_reversal_unit_conductor_criterion/_index.md) | g0_cycles | proved | 0 |  |
-| L2339 | [full ordinary kernel conductor](theory/g0_cycles/L2339_full_ordinary_kernel_conductor/_index.md) | g0_cycles | proved | 0 |  |
+| L2338 | [reversal unit conductor criterion](theory/g0_cycles/L2338_reversal_unit_conductor_criterion/_index.md) | g0_cycles | proved | 0 | `Collatz.L2338.claim` |
+| L2339 | [full ordinary kernel conductor](theory/g0_cycles/L2339_full_ordinary_kernel_conductor/_index.md) | g0_cycles | proved | 0 | `Collatz.L2339.claim` |
 | L2340 | [rational normalized unit ceiling](theory/g0_cycles/L2340_rational_normalized_unit_ceiling/_index.md) | g0_cycles | refuted | 0 |  |
 | L2341 | [sum denominator height bound](theory/g0_cycles/L2341_sum_denominator_height_bound/_index.md) | g0_cycles | open |  |  |
 | L2342 | [difference conditioned unit ceiling](theory/g0_cycles/L2342_difference_conditioned_unit_ceiling/_index.md) | g0_cycles | open |  |  |
@@ -1159,7 +1159,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L2484 | [finite lap denominator equivalence](theory/g0_cycles/L2484_finite_lap_denominator_equivalence/_index.md) | g0_cycles | proved | 0 |  |
 | L2485 | [cyclic torsion quotient](theory/g0_cycles/L2485_cyclic_torsion_quotient/_index.md) | g0_cycles | proved | 0 |  |
 | L2486 | [consecutive norm pencil content](theory/g0_cycles/L2486_consecutive_norm_pencil_content/_index.md) | g0_cycles | proved | 0 |  |
-| L2487 | [cyclic added norm consumer](theory/g0_cycles/L2487_cyclic_added_norm_consumer/_index.md) | g0_cycles | proved | 0 |  |
+| L2487 | [cyclic added norm consumer](theory/g0_cycles/L2487_cyclic_added_norm_consumer/_index.md) | g0_cycles | proved | 0 | `Collatz.L2487.claim` |
 | L2488 | [foreign factor cover restrictions](theory/g0_cycles/L2488_foreign_factor_cover_restrictions/_index.md) | g0_cycles | proved | 0 |  |
 | L2489 | [literal phase derivative forcing](theory/g0_cycles/L2489_literal_phase_derivative_forcing/_index.md) | g0_cycles | proved | 0 |  |
 | L2490 | [strict cyclic norm supplier](theory/g0_cycles/L2490_strict_cyclic_norm_supplier/_index.md) | g0_cycles | open |  |  |
@@ -1214,7 +1214,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L2539 | [four phase cyclotomic return](theory/g0_cycles/L2539_four_phase_cyclotomic_return/_index.md) | g0_cycles | proved | 0 |  |
 | L2540 | [two level window descent](theory/g0_cycles/L2540_two_level_window_descent/_index.md) | g0_cycles | proved | 0 |  |
 | L2541 | [all cut divisor filter limits](theory/g0_cycles/L2541_all_cut_divisor_filter_limits/_index.md) | g0_cycles | proved | 0 |  |
-| L2542 | [joint source projection transport](theory/g0_cycles/L2542_joint_source_projection_transport/_index.md) | g0_cycles | proved | 0 |  |
+| L2542 | [joint source projection transport](theory/g0_cycles/L2542_joint_source_projection_transport/_index.md) | g0_cycles | proved | 0 | `Collatz.L2542.claim` |
 | L2543 | [local block numerator range](theory/g0_cycles/L2543_local_block_numerator_range/_index.md) | g0_cycles | proved | 0 |  |
 | L2544 | [finite lap projection repair](theory/g0_cycles/L2544_finite_lap_projection_repair/_index.md) | g0_cycles | proved | 0 |  |
 | L2545 | [small carry ordinary descent](theory/g0_cycles/L2545_small_carry_ordinary_descent/_index.md) | g0_cycles | proved | 0 |  |
@@ -1230,7 +1230,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L2555 | [ordinary block spread](theory/g0_cycles/L2555_ordinary_block_spread/_index.md) | g0_cycles | proved | 0 |  |
 | L2556 | [native conductor projection](theory/g0_cycles/L2556_native_conductor_projection/_index.md) | g0_cycles | proved | 0 |  |
 | L2557 | [equal count inversion criterion](theory/g0_cycles/L2557_equal_count_inversion_criterion/_index.md) | g0_cycles | proved | 0 |  |
-| L2558 | [finite return root graph](theory/g0_cycles/L2558_finite_return_root_graph/_index.md) | g0_cycles | proved | 0 |  |
+| L2558 | [finite return root graph](theory/g0_cycles/L2558_finite_return_root_graph/_index.md) | g0_cycles | proved | 0 | `Collatz.L2558.claim` |
 | L2559 | [minimum arc root bound](theory/g0_cycles/L2559_minimum_arc_root_bound/_index.md) | g0_cycles | proved | 0 |  |
 | L2560 | [positive window box obstruction](theory/g0_cycles/L2560_positive_window_box_obstruction/_index.md) | g0_cycles | proved | 0 |  |
 | L2561 | [fresh determinant prime transfer](theory/g0_cycles/L2561_fresh_determinant_prime_transfer/_index.md) | g0_cycles | proved | 0 |  |
@@ -1274,8 +1274,8 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L2599 | [ordered rank carry refinement](theory/g0_cycles/L2599_ordered_rank_carry_refinement/_index.md) | g0_cycles | proved | 0 |  |
 | L2600 | [residue detection height bound](theory/g0_cycles/L2600_residue_detection_height_bound/_index.md) | g0_cycles | proved | 0 |  |
 | L2601 | [rank gap radix terminal](theory/g0_cycles/L2601_rank_gap_radix_terminal/_index.md) | g0_cycles | proved | 0 |  |
-| L2602 | [initial mixed residual area](theory/g0_cycles/L2602_initial_mixed_residual_area/_index.md) | g0_cycles | proved | 0 |  |
-| L2603 | [mixed residual dependence](theory/g0_cycles/L2603_mixed_residual_dependence/_index.md) | g0_cycles | proved | 0 |  |
+| L2602 | [initial mixed residual area](theory/g0_cycles/L2602_initial_mixed_residual_area/_index.md) | g0_cycles | proved | 0 | `Collatz.L2602.claim` |
+| L2603 | [mixed residual dependence](theory/g0_cycles/L2603_mixed_residual_dependence/_index.md) | g0_cycles | proved | 0 | `Collatz.L2603.claim` |
 | L2604 | [constant forcing clearings](theory/g0_cycles/L2604_constant_forcing_clearings/_index.md) | g0_cycles | proved | 0 |  |
 | L2605 | [primitive central exclusion](theory/g0_cycles/L2605_primitive_central_exclusion/_index.md) | g0_cycles | refuted | 0 |  |
 | L2606 | [joint rank residuals](theory/g0_cycles/L2606_joint_rank_residuals/_index.md) | g0_cycles | proved | 0 |  |
@@ -1298,7 +1298,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L2623 | [ordered transport capacity](theory/g0_cycles/L2623_ordered_transport_capacity/_index.md) | g0_cycles | proved | 0 | `Collatz.L2623.claim` |
 | L2624 | [fixed depth ordered shadows](theory/g0_cycles/L2624_fixed_depth_ordered_shadows/_index.md) | g0_cycles | proved | 0 |  |
 | L2625 | [height budget ordered exclusion](theory/g0_cycles/L2625_height_budget_ordered_exclusion/_index.md) | g0_cycles | open |  |  |
-| L2626 | [exact row zones](theory/g0_cycles/L2626_exact_row_zones/_index.md) | g0_cycles | proved | 0 |  |
+| L2626 | [exact row zones](theory/g0_cycles/L2626_exact_row_zones/_index.md) | g0_cycles | proved | 0 | `Collatz.L2626.claim` |
 | L2627 | [forced window injectivity](theory/g0_cycles/L2627_forced_window_injectivity/_index.md) | g0_cycles | proved | 0 |  |
 | L2628 | [least residue scalar nonvanishing](theory/g0_cycles/L2628_least_residue_scalar_nonvanishing/_index.md) | g0_cycles | refuted | 0 |  |
 | L2629 | [literal path gluing](theory/g0_cycles/L2629_literal_path_gluing/_index.md) | g0_cycles | proved | 0 |  |
@@ -1368,7 +1368,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L2729 | [one exception s conductor](theory/g0_cycles/L2729_one_exception_s_conductor/_index.md) | g0_cycles | proved | 0 |  |
 | L2730 | [global bound](theory/g0_cycles/shifted_gcd/L2730_global_bound/_index.md) | g0_cycles | open |  |  |
 | L2731 | [cyclic denominator](theory/g0_cycles/shifted_gcd/L2731_cyclic_denominator/_index.md) | g0_cycles | proved | 0 | `Collatz.L2731.claim` |
-| L2732 | [cyclic block bound](theory/g0_cycles/shifted_gcd/L2732_cyclic_block_bound/_index.md) | g0_cycles | proved | 0 |  |
+| L2732 | [cyclic block bound](theory/g0_cycles/shifted_gcd/L2732_cyclic_block_bound/_index.md) | g0_cycles | proved | 0 | `Collatz.L2732.claim` |
 | L2733 | [one two block exclusion](theory/g0_cycles/shifted_gcd/L2733_one_two_block_exclusion/_index.md) | g0_cycles | proved | 0 |  |
 | L2734 | [rotation defects](theory/g0_cycles/shifted_gcd/L2734_rotation_defects/_index.md) | g0_cycles | proved | 0 |  |
 | L2735 | [raw difference bound](theory/g0_cycles/shifted_gcd/L2735_raw_difference_bound/_index.md) | g0_cycles | refuted | 0 |  |
@@ -1391,7 +1391,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L2752 | [noncoprime amplitude](theory/g0_cycles/shifted_gcd/L2752_noncoprime_amplitude/_index.md) | g0_cycles | proved | 0 |  |
 | L2753 | [integer cell decomposition](theory/g0_cycles/shifted_gcd/L2753_integer_cell_decomposition/_index.md) | g0_cycles | proved | 0 |  |
 | L2754 | [crossing word invariance](theory/g0_cycles/shifted_gcd/L2754_crossing_word_invariance/_index.md) | g0_cycles | proved | 0 |  |
-| L2755 | [general sibling reduction](theory/g0_cycles/shifted_gcd/L2755_general_sibling_reduction/_index.md) | g0_cycles | proved | 0 |  |
+| L2755 | [general sibling reduction](theory/g0_cycles/shifted_gcd/L2755_general_sibling_reduction/_index.md) | g0_cycles | proved | 0 | `Collatz.L2755.claim` |
 | L2756 | [aligned window supplier](theory/g0_cycles/shifted_gcd/L2756_aligned_window_supplier/_index.md) | g0_cycles | refuted | 0 |  |
 | L2757 | [higher pair exclusion](theory/g0_cycles/shifted_gcd/L2757_higher_pair_exclusion/_index.md) | g0_cycles | proved | 0 |  |
 | L2758 | [pair terminal families](theory/g0_cycles/shifted_gcd/L2758_pair_terminal_families/_index.md) | g0_cycles | proved | 0 |  |
@@ -1423,7 +1423,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L2784 | [contextual padding clock obstruction](theory/g0_cycles/L2784_contextual_padding_clock_obstruction/_index.md) | g0_cycles | proved | 0 |  |
 | L2785 | [small error clock rigidity](theory/g0_cycles/L2785_small_error_clock_rigidity/_index.md) | g0_cycles | proved | 0 |  |
 | L2786 | [one arc transfer conductor bound](theory/g0_cycles/L2786_one_arc_transfer_conductor_bound/_index.md) | g0_cycles | proved | 0 |  |
-| L2787 | [positive cyclic convolution transport](theory/g0_cycles/L2787_positive_cyclic_convolution_transport/_index.md) | g0_cycles | proved | 0 |  |
+| L2787 | [positive cyclic convolution transport](theory/g0_cycles/L2787_positive_cyclic_convolution_transport/_index.md) | g0_cycles | proved | 0 | `Collatz.L2787.claim` |
 | L2788 | [integer spacing carry descent](theory/g0_cycles/L2788_integer_spacing_carry_descent/_index.md) | g0_cycles | proved | 0 |  |
 | L2789 | [ternary carry descent family](theory/g0_cycles/L2789_ternary_carry_descent_family/_index.md) | g0_cycles | proved | 0 |  |
 | L2790 | [positive convolution rational maximum](theory/g0_cycles/L2790_positive_convolution_rational_maximum/_index.md) | g0_cycles | refuted | 0 |  |
@@ -1434,7 +1434,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L2795 | [dual clock spacing descent](theory/g0_cycles/L2795_dual_clock_spacing_descent/_index.md) | g0_cycles | proved | 0 |  |
 | L2796 | [prefix matrix local image](theory/g0_cycles/L2796_prefix_matrix_local_image/_index.md) | g0_cycles | proved | 0 |  |
 | L2797 | [polynomial denominator bound](theory/g0_cycles/L2797_polynomial_denominator_bound/_index.md) | g0_cycles | proved | 0 |  |
-| L2798 | [changed count quotient images](theory/g0_cycles/L2798_changed_count_quotient_images/_index.md) | g0_cycles | proved | 0 |  |
+| L2798 | [changed count quotient images](theory/g0_cycles/L2798_changed_count_quotient_images/_index.md) | g0_cycles | proved | 0 | `Collatz.L2798.claim` |
 | L2799 | [quotient window threshold](theory/g0_cycles/L2799_quotient_window_threshold/_index.md) | g0_cycles | proved | 0 |  |
 | L2800 | [denominator 14303 minimum](theory/g0_cycles/L2800_denominator_14303_minimum/_index.md) | g0_cycles | proved | 0 |  |
 | L2801 | [four state closure component](theory/g0_cycles/L2801_four_state_closure_component/_index.md) | g0_cycles | proved | 0 |  |
@@ -1466,7 +1466,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L2827 | [minus linked period minima](theory/g0_cycles/L2827_minus_linked_period_minima/_index.md) | g0_cycles | proved | 0 |  |
 | L2828 | [positive pair conductor obstruction](theory/g0_cycles/L2828_positive_pair_conductor_obstruction/_index.md) | g0_cycles | proved | 0 |  |
 | L2829 | [cyclic barycentric desubstitution](theory/g0_cycles/L2829_cyclic_barycentric_desubstitution/_index.md) | g0_cycles | proved | 0 |  |
-| L2830 | [complementary path lattice](theory/g0_cycles/L2830_complementary_path_lattice/_index.md) | g0_cycles | proved | 0 |  |
+| L2830 | [complementary path lattice](theory/g0_cycles/L2830_complementary_path_lattice/_index.md) | g0_cycles | proved | 0 | `Collatz.L2830.claim` |
 | L2831 | [unit complementary reversal exclusion](theory/g0_cycles/L2831_unit_complementary_reversal_exclusion/_index.md) | g0_cycles | open |  |  |
 | L2832 | [interior signed cut identity](theory/g0_cycles/L2832_interior_signed_cut_identity/_index.md) | g0_cycles | proved | 0 |  |
 | L2833 | [least cycle jacobi selector](theory/g0_cycles/L2833_least_cycle_jacobi_selector/_index.md) | g0_cycles | refuted | 0 |  |
@@ -1556,7 +1556,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L2973 | [constant five pair cover](theory/g0_cycles/L2973_constant_five_pair_cover/_index.md) | g0_cycles | refuted | 0 |  |
 | L2974 | [depth one full norm cover](theory/g0_cycles/L2974_depth_one_full_norm_cover/_index.md) | g0_cycles | refuted | 0 |  |
 | L2975 | [two ended real charge cover](theory/g0_cycles/L2975_two_ended_real_charge_cover/_index.md) | g0_cycles | refuted | 0 |  |
-| L2976 | [closed product depth mass height](theory/g0_cycles/L2976_closed_product_depth_mass_height/_index.md) | g0_cycles | proved | 0 |  |
+| L2976 | [closed product depth mass height](theory/g0_cycles/L2976_closed_product_depth_mass_height/_index.md) | g0_cycles | proved | 0 | `Collatz.L2976.claim` |
 | L2977 | [rotation discrepancy cycle exclusion](theory/g0_cycles/L2977_rotation_discrepancy_cycle_exclusion/_index.md) | g0_cycles | proved | 0 |  |
 | L2978 | [bounded boundary large cycle exclusion](theory/g0_cycles/L2978_bounded_boundary_large_cycle_exclusion/_index.md) | g0_cycles | proved | 0 |  |
 | L2979 | [three component profile exclusion](theory/g0_cycles/L2979_three_component_profile_exclusion/_index.md) | g0_cycles | proved | 0 |  |
@@ -1591,17 +1591,17 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L3102 | [diffuse primitive return bounds](theory/g1_tower/L3102_diffuse_primitive_return_bounds/_index.md) | g1_tower | proved | 0 |  |
 | L3160 | [repeated reset compression](theory/g1_tower/L3160_repeated_reset_compression/_index.md) | g1_tower | proved | 0 |  |
 | L3161 | [contiguous grouping obstruction](theory/g1_tower/L3161_contiguous_grouping_obstruction/_index.md) | g1_tower | proved | 0 |  |
-| L3162 | [convex tail normalization](theory/g1_tower/L3162_convex_tail_normalization/_index.md) | g1_tower | proved | 0 |  |
+| L3162 | [convex tail normalization](theory/g1_tower/L3162_convex_tail_normalization/_index.md) | g1_tower | proved | 0 | `Collatz.L3162.claim` |
 | L3163 | [three phase cofactor content](theory/g1_tower/L3163_three_phase_cofactor_content/_index.md) | g1_tower | proved | 0 |  |
-| L3164 | [two vector squarefree selection](theory/g1_tower/L3164_two_vector_squarefree_selection/_index.md) | g1_tower | proved | 0 |  |
-| L3165 | [weighted convex clock](theory/g1_tower/L3165_weighted_convex_clock/_index.md) | g1_tower | proved | 0 |  |
+| L3164 | [two vector squarefree selection](theory/g1_tower/L3164_two_vector_squarefree_selection/_index.md) | g1_tower | proved | 0 | `Collatz.L3164.claim` |
+| L3165 | [weighted convex clock](theory/g1_tower/L3165_weighted_convex_clock/_index.md) | g1_tower | proved | 0 | `Collatz.L3165.claim` |
 | L3166 | [binary h1 content norm](theory/g1_tower/L3166_binary_h1_content_norm/_index.md) | g1_tower | proved | 0 |  |
 | L3167 | [odd entry term lattice](theory/g1_tower/L3167_odd_entry_term_lattice/_index.md) | g1_tower | proved | 0 |  |
 | L3168 | [short residue covering supply](theory/g1_tower/L3168_short_residue_covering_supply/_index.md) | g1_tower | open |  |  |
 | L3169 | [finite binary pattern drift](theory/g1_tower/L3169_finite_binary_pattern_drift/_index.md) | g1_tower | proved | 0 |  |
 | L3170 | [signed reset packet tradeoff](theory/g1_tower/L3170_signed_reset_packet_tradeoff/_index.md) | g1_tower | proved | 0 |  |
 | L3180 | [equal clock horizon](theory/g1_tower/L3180_equal_clock_horizon/_index.md) | g1_tower | proved | 0 |  |
-| L3181 | [weighted carry ceiling](theory/g1_tower/L3181_weighted_carry_ceiling/_index.md) | g1_tower | proved | 0 |  |
+| L3181 | [weighted carry ceiling](theory/g1_tower/L3181_weighted_carry_ceiling/_index.md) | g1_tower | proved | 0 | `Collatz.L3181.claim` |
 | L3182 | [coordinate lift parity](theory/g1_tower/L3182_coordinate_lift_parity/_index.md) | g1_tower | refuted | 0 |  |
 | L3183 | [growing phase pullback](theory/g1_tower/L3183_growing_phase_pullback/_index.md) | g1_tower | proved | 0 |  |
 | L3184 | [primitive quotient width](theory/g1_tower/L3184_primitive_quotient_width/_index.md) | g1_tower | proved | 0 | `Collatz.L3184.claim` |
@@ -1622,7 +1622,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L3199 | [moving pd window bound](theory/g1_tower/L3199_moving_pd_window_bound/_index.md) | g1_tower | proved | 0 |  |
 | L3200 | [normal cut quotient norm](theory/g1_tower/L3200_normal_cut_quotient_norm/_index.md) | g1_tower | proved | 0 | `Collatz.L3200.claim` |
 | L3201 | [guarded dual comparison](theory/g1_tower/L3201_guarded_dual_comparison/_index.md) | g1_tower | proved | 0 |  |
-| L3202 | [source norm block transport](theory/g1_tower/L3202_source_norm_block_transport/_index.md) | g1_tower | proved | 0 |  |
+| L3202 | [source norm block transport](theory/g1_tower/L3202_source_norm_block_transport/_index.md) | g1_tower | proved | 0 | `Collatz.L3202.claim` |
 | L3203 | [adjacent paired monotonicity](theory/g1_tower/L3203_adjacent_paired_monotonicity/_index.md) | g1_tower | refuted | 0 |  |
 | L3204 | [paid periodic continuation](theory/g1_tower/L3204_paid_periodic_continuation/_index.md) | g1_tower | proved | 0 |  |
 | L3205 | [logarithmic plateau exclusion](theory/g1_tower/L3205_logarithmic_plateau_exclusion/_index.md) | g1_tower | proved | 0 |  |
@@ -1633,7 +1633,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L3210 | [good reset primitive image](theory/g1_tower/L3210_good_reset_primitive_image/_index.md) | g1_tower | proved | 0 |  |
 | L3211 | [complete good window groups](theory/g1_tower/L3211_complete_good_window_groups/_index.md) | g1_tower | proved | 0 |  |
 | L3212 | [rational stretch normal gap](theory/g1_tower/L3212_rational_stretch_normal_gap/_index.md) | g1_tower | proved | 0 |  |
-| L3213 | [source conditioned contact metric](theory/g1_tower/L3213_source_conditioned_contact_metric/_index.md) | g1_tower | proved | 0 |  |
+| L3213 | [source conditioned contact metric](theory/g1_tower/L3213_source_conditioned_contact_metric/_index.md) | g1_tower | proved | 0 | `Collatz.L3213.claim` |
 | L3214 | [rectangular carry moments](theory/g1_tower/L3214_rectangular_carry_moments/_index.md) | g1_tower | proved | 0 |  |
 | L3215 | [endpoint primitive saturation](theory/g1_tower/L3215_endpoint_primitive_saturation/_index.md) | g1_tower | proved | 0 |  |
 | L3216 | [fixed chart polynomial criterion](theory/g1_tower/L3216_fixed_chart_polynomial_criterion/_index.md) | g1_tower | proved | 0 |  |
@@ -1780,7 +1780,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L3451 | [periodic reset image index](theory/g1_tower/L3451_periodic_reset_image_index/_index.md) | g1_tower | proved | 0 |  |
 | L3452 | [nonbank shortest dual](theory/g1_tower/L3452_nonbank_shortest_dual/_index.md) | g1_tower | proved | 0 |  |
 | L3453 | [contact defect image update](theory/g1_tower/L3453_contact_defect_image_update/_index.md) | g1_tower | proved | 0 |  |
-| L3454 | [positive integer root minimum](theory/g1_tower/L3454_positive_integer_root_minimum/_index.md) | g1_tower | proved | 0 |  |
+| L3454 | [positive integer root minimum](theory/g1_tower/L3454_positive_integer_root_minimum/_index.md) | g1_tower | proved | 0 | `Collatz.L3454.claim` |
 | L3455 | [real tail lift bound](theory/g1_tower/L3455_real_tail_lift_bound/_index.md) | g1_tower | proved | 0 |  |
 | L3456 | [integral lift phase bound](theory/g1_tower/L3456_integral_lift_phase_bound/_index.md) | g1_tower | proved | 0 |  |
 | L3457 | [convex reset odd index](theory/g1_tower/L3457_convex_reset_odd_index/_index.md) | g1_tower | proved | 0 |  |
@@ -1805,10 +1805,10 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L3477 | [constant window paid access](theory/g1_tower/L3477_constant_window_paid_access/_index.md) | g1_tower | proved | 0 |  |
 | L3478 | [edge flip paid repair](theory/g1_tower/L3478_edge_flip_paid_repair/_index.md) | g1_tower | proved | 0 |  |
 | L3479 | [paid common factor quotients](theory/g1_tower/L3479_paid_common_factor_quotients/_index.md) | g1_tower | proved | 0 |  |
-| L3480 | [nonlinear orbit certificate](theory/g1_tower/L3480_nonlinear_orbit_certificate/_index.md) | g1_tower | proved | 0 |  |
+| L3480 | [nonlinear orbit certificate](theory/g1_tower/L3480_nonlinear_orbit_certificate/_index.md) | g1_tower | proved | 0 | `Collatz.L3480.claim` |
 | L3481 | [complement phase precision](theory/g1_tower/L3481_complement_phase_precision/_index.md) | g1_tower | proved | 0 |  |
 | L3482 | [unsigned theta value](theory/g1_tower/L3482_unsigned_theta_value/_index.md) | g1_tower | proved | 0 |  |
-| L3483 | [evaluation fiber quotient](theory/g1_tower/L3483_evaluation_fiber_quotient/_index.md) | g1_tower | proved | 0 |  |
+| L3483 | [evaluation fiber quotient](theory/g1_tower/L3483_evaluation_fiber_quotient/_index.md) | g1_tower | proved | 0 | `Collatz.L3483.claim` |
 | L3484 | [triangular tail value](theory/g1_tower/L3484_triangular_tail_value/_index.md) | g1_tower | proved | 0 |  |
 | L3485 | [weighted window saturation](theory/g1_tower/L3485_weighted_window_saturation/_index.md) | g1_tower | proved | 0 |  |
 | L3486 | [positive cone limit](theory/g1_tower/L3486_positive_cone_limit/_index.md) | g1_tower | proved | 0 |  |
@@ -1823,7 +1823,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L3495 | [h1 divergent real series](theory/g1_tower/L3495_h1_divergent_real_series/_index.md) | g1_tower | proved | 0 |  |
 | L3496 | [full coefficient norm](theory/g1_tower/L3496_full_coefficient_norm/_index.md) | g1_tower | proved | 0 |  |
 | L3497 | [critical h1 bounded truncations](theory/g1_tower/L3497_critical_h1_bounded_truncations/_index.md) | g1_tower | proved | 0 |  |
-| L3498 | [graded source ceiling](theory/g1_tower/L3498_graded_source_ceiling/_index.md) | g1_tower | proved | 0 |  |
+| L3498 | [graded source ceiling](theory/g1_tower/L3498_graded_source_ceiling/_index.md) | g1_tower | proved | 0 | `Collatz.L3498.claim` |
 | L3499 | [critical word integer exclusion](theory/g1_tower/L3499_critical_word_integer_exclusion/_index.md) | g1_tower | proved | 0 |  |
 | L3500 | [h1 linear anchor envelope](theory/g1_tower/L3500_h1_linear_anchor_envelope/_index.md) | g1_tower | proved | 0 |  |
 | L3501 | [paid covering families](theory/g1_tower/L3501_paid_covering_families/_index.md) | g1_tower | proved | 0 |  |
@@ -1840,7 +1840,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L3512 | [h1 real tail counterexample](theory/g1_tower/L3512_h1_real_tail_counterexample/_index.md) | g1_tower | proved | 0 |  |
 | L3513 | [paid past congruence pullback](theory/g1_tower/L3513_paid_past_congruence_pullback/_index.md) | g1_tower | proved | 0 |  |
 | L3514 | [modular prescribed source lattice](theory/g1_tower/L3514_modular_prescribed_source_lattice/_index.md) | g1_tower | proved | 0 |  |
-| L3515 | [exact correction images](theory/g1_tower/L3515_exact_correction_images/_index.md) | g1_tower | proved | 0 |  |
+| L3515 | [exact correction images](theory/g1_tower/L3515_exact_correction_images/_index.md) | g1_tower | proved | 0 | `Collatz.L3515.claim` |
 | L3516 | [controlled correction lift](theory/g1_tower/L3516_controlled_correction_lift/_index.md) | g1_tower | proved | 0 |  |
 | L3517 | [fixed support image guard](theory/g1_tower/L3517_fixed_support_image_guard/_index.md) | g1_tower | proved | 0 |  |
 | L3518 | [complete evaluation kernel refinement](theory/g1_tower/L3518_complete_evaluation_kernel_refinement/_index.md) | g1_tower | proved | 0 |  |
@@ -1871,7 +1871,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L3594 | [reciprocal first face budget](theory/g1_tower/L3594_reciprocal_first_face_budget/_index.md) | g1_tower | proved | 0 |  |
 | L3595 | [positive zero center cost](theory/g1_tower/L3595_positive_zero_center_cost/_index.md) | g1_tower | proved | 0 |  |
 | L3596 | [positive gram interval image](theory/g1_tower/L3596_positive_gram_interval_image/_index.md) | g1_tower | proved | 0 |  |
-| L3597 | [positive group clock span](theory/g1_tower/L3597_positive_group_clock_span/_index.md) | g1_tower | proved | 0 |  |
+| L3597 | [positive group clock span](theory/g1_tower/L3597_positive_group_clock_span/_index.md) | g1_tower | proved | 0 | `Collatz.L3597.claim` |
 | L3598 | [short reset phase mass](theory/g1_tower/L3598_short_reset_phase_mass/_index.md) | g1_tower | proved | 0 |  |
 | L3599 | [short reset positive quadratics](theory/g1_tower/L3599_short_reset_positive_quadratics/_index.md) | g1_tower | proved | 0 |  |
 | L3600 | [vanishing rank energy](theory/g1_tower/L3600_vanishing_rank_energy/_index.md) | g1_tower | proved | 0 |  |
@@ -1906,7 +1906,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L3665 | [proportional gap input height](theory/g1_tower/L3665_proportional_gap_input_height/_index.md) | g1_tower | proved | 0 |  |
 | L3666 | [proportional gap newton products](theory/g1_tower/L3666_proportional_gap_newton_products/_index.md) | g1_tower | proved | 0 |  |
 | L3667 | [proportional gap weighted descent](theory/g1_tower/L3667_proportional_gap_weighted_descent/_index.md) | g1_tower | proved | 0 | `Collatz.L3667.claim` |
-| L3668 | [proportional gap weighted escape](theory/g1_tower/L3668_proportional_gap_weighted_escape/_index.md) | g1_tower | proved | 0 |  |
+| L3668 | [proportional gap weighted escape](theory/g1_tower/L3668_proportional_gap_weighted_escape/_index.md) | g1_tower | proved | 0 | `Collatz.L3668.claim` |
 | L3669 | [proportional gap source connection](theory/g1_tower/L3669_proportional_gap_source_connection/_index.md) | g1_tower | proved | 0 |  |
 | L3670 | [proportional gap source local divisors](theory/g1_tower/L3670_proportional_gap_source_local_divisors/_index.md) | g1_tower | proved | 0 |  |
 | L3671 | [proportional gap coupled interpolant](theory/g1_tower/L3671_proportional_gap_coupled_interpolant/_index.md) | g1_tower | proved | 0 |  |
@@ -1917,12 +1917,12 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L3676 | [proportional gap scalar stabilizer](theory/g1_tower/L3676_proportional_gap_scalar_stabilizer/_index.md) | g1_tower | proved | 0 |  |
 | L3677 | [proportional gap local shape countermodel](theory/g1_tower/L3677_proportional_gap_local_shape_countermodel/_index.md) | g1_tower | proved | 0 |  |
 | L3678 | [proportional gap index certificate](theory/g1_tower/L3678_proportional_gap_index_certificate/_index.md) | g1_tower | proved | 0 |  |
-| L3679 | [mixed grid local multiplicity](theory/g1_tower/L3679_mixed_grid_local_multiplicity/_index.md) | g1_tower | proved | 0 |  |
+| L3679 | [mixed grid local multiplicity](theory/g1_tower/L3679_mixed_grid_local_multiplicity/_index.md) | g1_tower | proved | 0 | `Collatz.L3679.claim` |
 | L3680 | [proportional gap subquadratic source index](theory/g1_tower/L3680_proportional_gap_subquadratic_source_index/_index.md) | g1_tower | proved | 0 |  |
 | L3681 | [proportional gap odd saturation](theory/g1_tower/L3681_proportional_gap_odd_saturation/_index.md) | g1_tower | proved | 0 |  |
 | L3682 | [proportional gap real slope](theory/g1_tower/L3682_proportional_gap_real_slope/_index.md) | g1_tower | proved | 0 | `Collatz.L3682.claim` |
 | L3683 | [proportional gap second minimum](theory/g1_tower/L3683_proportional_gap_second_minimum/_index.md) | g1_tower | proved | 0 |  |
-| L3684 | [proportional gap full content certificate](theory/g1_tower/L3684_proportional_gap_full_content_certificate/_index.md) | g1_tower | proved | 0 |  |
+| L3684 | [proportional gap full content certificate](theory/g1_tower/L3684_proportional_gap_full_content_certificate/_index.md) | g1_tower | proved | 0 | `Collatz.L3684.claim` |
 | L3685 | [proportional gap fixed window lift](theory/g1_tower/L3685_proportional_gap_fixed_window_lift/_index.md) | g1_tower | proved | 0 |  |
 | L3686 | [proportional gap fixed rational barrier](theory/g1_tower/L3686_proportional_gap_fixed_rational_barrier/_index.md) | g1_tower | proved | 0 |  |
 | L3687 | [proportional gap reverse pade supplier](theory/g1_tower/L3687_proportional_gap_reverse_pade_supplier/_index.md) | g1_tower | open |  |  |
@@ -1971,7 +1971,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L3740 | [mixed conditional grams](theory/g1_tower/L3740_mixed_conditional_grams/_index.md) | g1_tower | proved | 0 |  |
 | L3741 | [odd window collisions](theory/g1_tower/L3741_odd_window_collisions/_index.md) | g1_tower | proved | 0 |  |
 | L3742 | [zero row schur](theory/g1_tower/L3742_zero_row_schur/_index.md) | g1_tower | proved | 0 |  |
-| L3743 | [pd return local cost](theory/g1_tower/L3743_pd_return_local_cost/_index.md) | g1_tower | proved | 0 |  |
+| L3743 | [pd return local cost](theory/g1_tower/L3743_pd_return_local_cost/_index.md) | g1_tower | proved | 0 | `Collatz.L3743.claim` |
 | L3744 | [causal graph innovations](theory/g1_tower/L3744_causal_graph_innovations/_index.md) | g1_tower | proved | 0 |  |
 | L3745 | [source lag transport](theory/g1_tower/L3745_source_lag_transport/_index.md) | g1_tower | proved | 0 |  |
 | L3746 | [reference cost and outer](theory/g1_tower/L3746_reference_cost_and_outer/_index.md) | g1_tower | proved | 0 |  |
@@ -2100,11 +2100,11 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L3896 | [saturated symmetric powers](theory/g1_tower/L3896_saturated_symmetric_powers/_index.md) | g1_tower | proved | 0 |  |
 | L3897 | [variable degree contact](theory/g1_tower/L3897_variable_degree_contact/_index.md) | g1_tower | proved | 0 |  |
 | L3898 | [actual bank minor chain](theory/g1_tower/L3898_actual_bank_minor_chain/_index.md) | g1_tower | proved | 0 |  |
-| L3899 | [maximal degree shadow quotient](theory/g1_tower/L3899_maximal_degree_shadow_quotient/_index.md) | g1_tower | proved | 0 |  |
+| L3899 | [maximal degree shadow quotient](theory/g1_tower/L3899_maximal_degree_shadow_quotient/_index.md) | g1_tower | proved | 0 | `Collatz.L3899.claim` |
 | L3900 | [odd capped run source minimum](theory/g1_tower/L3900_odd_capped_run_source_minimum/_index.md) | g1_tower | proved | 0 |  |
 | L3901 | [complete bank shadow transport](theory/g1_tower/L3901_complete_bank_shadow_transport/_index.md) | g1_tower | proved | 0 |  |
 | L3902 | [original source head cells](theory/g1_tower/L3902_original_source_head_cells/_index.md) | g1_tower | proved | 0 |  |
-| L3903 | [word conditioned conductor measure](theory/g1_tower/L3903_word_conditioned_conductor_measure/_index.md) | g1_tower | proved | 0 |  |
+| L3903 | [word conditioned conductor measure](theory/g1_tower/L3903_word_conditioned_conductor_measure/_index.md) | g1_tower | proved | 0 | `Collatz.L3903.claim` |
 | L3904 | [equal odd bank prefix transport](theory/g1_tower/L3904_equal_odd_bank_prefix_transport/_index.md) | g1_tower | proved | 0 |  |
 | L3905 | [variable depth seed banks](theory/g1_tower/L3905_variable_depth_seed_banks/_index.md) | g1_tower | proved | 0 |  |
 | L3906 | [seed bank pure price obstruction](theory/g1_tower/L3906_seed_bank_pure_price_obstruction/_index.md) | g1_tower | proved | 0 |  |
@@ -2147,7 +2147,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L3978 | [dyadic defect source irrationality](theory/g1_tower/L3978_dyadic_defect_source_irrationality/_index.md) | g1_tower | proved | 0 |  |
 | L3979 | [guarded image value rank](theory/g1_tower/L3979_guarded_image_value_rank/_index.md) | g1_tower | proved | 0 |  |
 | L3980 | [deformed pencil price bounds](theory/g1_tower/L3980_deformed_pencil_price_bounds/_index.md) | g1_tower | proved | 0 |  |
-| L3981 | [two prime complete price](theory/g1_tower/L3981_two_prime_complete_price/_index.md) | g1_tower | proved | 0 |  |
+| L3981 | [two prime complete price](theory/g1_tower/L3981_two_prime_complete_price/_index.md) | g1_tower | proved | 0 | `Collatz.L3981.claim` |
 | L3982 | [affine mode image](theory/g1_tower/L3982_affine_mode_image/_index.md) | g1_tower | proved | 0 |  |
 | L3983 | [cofinal critical faces](theory/g1_tower/L3983_cofinal_critical_faces/_index.md) | g1_tower | proved | 0 |  |
 | L3984 | [guarded supplier characterization](theory/g1_tower/L3984_guarded_supplier_characterization/_index.md) | g1_tower | proved | 0 |  |
@@ -2163,7 +2163,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L3994 | [aligned critical full content loss](theory/g1_tower/L3994_aligned_critical_full_content_loss/_index.md) | g1_tower | proved | 0 |  |
 | L3995 | [saturated bank toll image](theory/g1_tower/L3995_saturated_bank_toll_image/_index.md) | g1_tower | proved | 0 |  |
 | L4000 | [complete seed pullback](theory/g2_divergence/L4000_complete_seed_pullback/_index.md) | g2_divergence | proved | 0 |  |
-| L4001 | [distinct depth primitive supply](theory/g2_divergence/L4001_distinct_depth_primitive_supply/_index.md) | g2_divergence | proved | 0 |  |
+| L4001 | [distinct depth primitive supply](theory/g2_divergence/L4001_distinct_depth_primitive_supply/_index.md) | g2_divergence | proved | 0 | `Collatz.L4001.claim` |
 | L4002 | [phase selected primitive supply](theory/g2_divergence/L4002_phase_selected_primitive_supply/_index.md) | g2_divergence | proved | 0 |  |
 | L4003 | [distinct tail three content bound](theory/g2_divergence/L4003_distinct_tail_three_content_bound/_index.md) | g2_divergence | proved | 0 |  |
 | L4004 | [slow thue morse primitive supply](theory/g2_divergence/L4004_slow_thue_morse_primitive_supply/_index.md) | g2_divergence | proved | 0 |  |
@@ -2174,7 +2174,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L4009 | [unrestricted mismatch content cap](theory/g2_divergence/L4009_unrestricted_mismatch_content_cap/_index.md) | g2_divergence | refuted | 0 |  |
 | L4050 | [signed terminal bank denominator](theory/g2_divergence/L4050_signed_terminal_bank_denominator/_index.md) | g2_divergence | proved | 0 |  |
 | L4051 | [rational boundary countermodels](theory/g2_divergence/L4051_rational_boundary_countermodels/_index.md) | g2_divergence | proved | 0 |  |
-| L4100 | [good root boundary reduction](theory/g2_divergence/L4100_good_root_boundary_reduction/_index.md) | g2_divergence | proved | 0 |  |
+| L4100 | [good root boundary reduction](theory/g2_divergence/L4100_good_root_boundary_reduction/_index.md) | g2_divergence | proved | 0 | `Collatz.L4100.claim` |
 | L4101 | [finite history boundary lifting](theory/g2_divergence/L4101_finite_history_boundary_lifting/_index.md) | g2_divergence | proved | 0 |  |
 | L4150 | [signed return certificates](theory/g2_divergence/L4150_signed_return_certificates/_index.md) | g2_divergence | proved | 0 |  |
 | L4151 | [three return primitive gain](theory/g2_divergence/L4151_three_return_primitive_gain/_index.md) | g2_divergence | proved | 0 |  |
@@ -2212,9 +2212,9 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L4311 | [primitive prefix pullback](theory/g2_divergence/L4311_primitive_prefix_pullback/_index.md) | g2_divergence | proved | 0 |  |
 | L4312 | [normalized deletion local charge](theory/g2_divergence/L4312_normalized_deletion_local_charge/_index.md) | g2_divergence | proved | 0 |  |
 | L4313 | [phase eliminant contact](theory/g2_divergence/L4313_phase_eliminant_contact/_index.md) | g2_divergence | proved | 0 |  |
-| L4314 | [balanced split image](theory/g2_divergence/L4314_balanced_split_image/_index.md) | g2_divergence | proved | 0 |  |
-| L4315 | [cofinal genuine pd forks](theory/g2_divergence/L4315_cofinal_genuine_pd_forks/_index.md) | g2_divergence | proved | 0 |  |
-| L4316 | [two failure fork precision](theory/g2_divergence/L4316_two_failure_fork_precision/_index.md) | g2_divergence | proved | 0 |  |
+| L4314 | [balanced split image](theory/g2_divergence/L4314_balanced_split_image/_index.md) | g2_divergence | proved | 0 | `Collatz.L4314.claim` |
+| L4315 | [cofinal genuine pd forks](theory/g2_divergence/L4315_cofinal_genuine_pd_forks/_index.md) | g2_divergence | proved | 0 | `Collatz.L4315.claim` |
+| L4316 | [two failure fork precision](theory/g2_divergence/L4316_two_failure_fork_precision/_index.md) | g2_divergence | proved | 0 | `Collatz.L4316.claim` |
 | L4317 | [fork content multiplicities](theory/g2_divergence/L4317_fork_content_multiplicities/_index.md) | g2_divergence | proved | 0 |  |
 | L4318 | [three row all scalar cost](theory/g2_divergence/L4318_three_row_all_scalar_cost/_index.md) | g2_divergence | proved | 0 |  |
 | L4319 | [odd completion cost](theory/g2_divergence/L4319_odd_completion_cost/_index.md) | g2_divergence | proved | 0 |  |
@@ -2294,7 +2294,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L4393 | [event cluster full content](theory/g2_divergence/L4393_event_cluster_full_content/_index.md) | g2_divergence | proved | 0 |  |
 | L4394 | [fixed refinement pd completion](theory/g2_divergence/L4394_fixed_refinement_pd_completion/_index.md) | g2_divergence | proved (stale) | 0 | `Collatz.L4394.claim` |
 | L4395 | [binary sourceful completeness](theory/g2_divergence/L4395_binary_sourceful_completeness/_index.md) | g2_divergence | proved | 0 |  |
-| L4396 | [binary center source identity](theory/g2_divergence/L4396_binary_center_source_identity/_index.md) | g2_divergence | proved | 0 |  |
+| L4396 | [binary center source identity](theory/g2_divergence/L4396_binary_center_source_identity/_index.md) | g2_divergence | proved | 0 | `Collatz.L4396.claim` |
 | L4397 | [fixed pd critical tuning](theory/g2_divergence/L4397_fixed_pd_critical_tuning/_index.md) | g2_divergence | proved (stale) | 0 |  |
 | L4398 | [binary two ended lifts](theory/g2_divergence/L4398_binary_two_ended_lifts/_index.md) | g2_divergence | proved | 0 |  |
 | L4399 | [binary confinement filters](theory/g2_divergence/L4399_binary_confinement_filters/_index.md) | g2_divergence | proved | 0 |  |
@@ -2302,7 +2302,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L4401 | [sparse integer resolvent errors](theory/g2_divergence/L4401_sparse_integer_resolvent_errors/_index.md) | g2_divergence | proved | 0 |  |
 | L4402 | [coupled resolvent space](theory/g2_divergence/L4402_coupled_resolvent_space/_index.md) | g2_divergence | proved | 0 |  |
 | L4403 | [finite orbit pair identity](theory/g2_divergence/L4403_finite_orbit_pair_identity/_index.md) | g2_divergence | proved | 0 |  |
-| L4404 | [integer hardy quotient rationality](theory/g2_divergence/L4404_integer_hardy_quotient_rationality/_index.md) | g2_divergence | proved | 0 |  |
+| L4404 | [integer hardy quotient rationality](theory/g2_divergence/L4404_integer_hardy_quotient_rationality/_index.md) | g2_divergence | proved | 0 | `Collatz.L4404.claim` |
 | L4405 | [orbit hardy interpolation criterion](theory/g2_divergence/L4405_orbit_hardy_interpolation_criterion/_index.md) | g2_divergence | proved | 0 |  |
 | L4406 | [projected outer basin bounds](theory/g2_divergence/L4406_projected_outer_basin_bounds/_index.md) | g2_divergence | proved | 0 |  |
 | L4407 | [projected outer observability](theory/g2_divergence/L4407_projected_outer_observability/_index.md) | g2_divergence | refuted | 0 |  |
@@ -2365,7 +2365,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L4509 | [arithmetic later target pullback](theory/g2_divergence/L4509_arithmetic_later_target_pullback/_index.md) | g2_divergence | proved | 0 |  |
 | L4510 | [residue clock source obstruction](theory/g2_divergence/L4510_residue_clock_source_obstruction/_index.md) | g2_divergence | proved | 0 |  |
 | L4511 | [refined ternary source pullbacks](theory/g2_divergence/L4511_refined_ternary_source_pullbacks/_index.md) | g2_divergence | proved | 0 |  |
-| L4512 | [negative pole strip transport](theory/g2_divergence/L4512_negative_pole_strip_transport/_index.md) | g2_divergence | proved | 0 |  |
+| L4512 | [negative pole strip transport](theory/g2_divergence/L4512_negative_pole_strip_transport/_index.md) | g2_divergence | proved | 0 | `Collatz.L4512.claim` |
 | L4513 | [fixed source shadow barrier](theory/g2_divergence/L4513_fixed_source_shadow_barrier/_index.md) | g2_divergence | proved | 0 |  |
 | L4514 | [even reset certificate equivalence](theory/g2_divergence/L4514_even_reset_certificate_equivalence/_index.md) | g2_divergence | proved | 0 |  |
 | L4515 | [inverse price telescope](theory/g2_divergence/L4515_inverse_price_telescope/_index.md) | g2_divergence | proved | 0 |  |
@@ -2376,7 +2376,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L4520 | [finite affine transport rigidity](theory/g2_divergence/L4520_finite_affine_transport_rigidity/_index.md) | g2_divergence | proved | 0 |  |
 | L4521 | [periodic constant source descent](theory/g2_divergence/L4521_periodic_constant_source_descent/_index.md) | g2_divergence | proved | 0 |  |
 | L4522 | [single phase acquisition measure](theory/g2_divergence/L4522_single_phase_acquisition_measure/_index.md) | g2_divergence | proved | 0 |  |
-| L4523 | [depth weighted source minimum](theory/g2_divergence/L4523_depth_weighted_source_minimum/_index.md) | g2_divergence | proved | 0 |  |
+| L4523 | [depth weighted source minimum](theory/g2_divergence/L4523_depth_weighted_source_minimum/_index.md) | g2_divergence | proved | 0 | `Collatz.L4523.claim` |
 | L4524 | [weighted original source pullbacks](theory/g2_divergence/L4524_weighted_original_source_pullbacks/_index.md) | g2_divergence | proved | 0 |  |
 | L4525 | [negative shadow pullback barrier](theory/g2_divergence/L4525_negative_shadow_pullback_barrier/_index.md) | g2_divergence | proved | 0 |  |
 | L4526 | [profile change source pullbacks](theory/g2_divergence/L4526_profile_change_source_pullbacks/_index.md) | g2_divergence | proved | 0 |  |
@@ -2527,7 +2527,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L4703 | [odd denominator cone lifting](theory/g2_divergence/L4703_odd_denominator_cone_lifting/_index.md) | g2_divergence | proved | 0 |  |
 | L4704 | [finite inverse dictionary summability](theory/g2_divergence/L4704_finite_inverse_dictionary_summability/_index.md) | g2_divergence | proved | 0 |  |
 | L4705 | [expanding return fractional moments](theory/g2_divergence/L4705_expanding_return_fractional_moments/_index.md) | g2_divergence | proved | 0 |  |
-| L4706 | [drop charged occupancy](theory/g2_divergence/L4706_drop_charged_occupancy/_index.md) | g2_divergence | proved | 0 |  |
+| L4706 | [drop charged occupancy](theory/g2_divergence/L4706_drop_charged_occupancy/_index.md) | g2_divergence | proved | 0 | `Collatz.L4706.claim` |
 | L4707 | [shallow support price](theory/g2_divergence/L4707_shallow_support_price/_index.md) | g2_divergence | proved | 0 |  |
 | L4708 | [anchored precision price](theory/g2_divergence/L4708_anchored_precision_price/_index.md) | g2_divergence | proved | 0 |  |
 | L4709 | [nested integer columns](theory/g2_divergence/L4709_nested_integer_columns/_index.md) | g2_divergence | proved | 0 |  |
@@ -2535,7 +2535,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L4711 | [integer congruence envelope](theory/g2_divergence/L4711_integer_congruence_envelope/_index.md) | g2_divergence | proved | 0 |  |
 | L4712 | [two circuit lifting](theory/g2_divergence/L4712_two_circuit_lifting/_index.md) | g2_divergence | proved | 0 |  |
 | L4713 | [selected content return lift](theory/g2_divergence/L4713_selected_content_return_lift/_index.md) | g2_divergence | proved | 0 |  |
-| L4714 | [fixed odd inverse minimum](theory/g2_divergence/L4714_fixed_odd_inverse_minimum/_index.md) | g2_divergence | proved | 0 |  |
+| L4714 | [fixed odd inverse minimum](theory/g2_divergence/L4714_fixed_odd_inverse_minimum/_index.md) | g2_divergence | proved | 0 | `Collatz.L4714.claim` |
 | L4715 | [word carry saturation](theory/g2_divergence/L4715_word_carry_saturation/_index.md) | g2_divergence | proved | 0 |  |
 | L4716 | [source height acceptance](theory/g2_divergence/L4716_source_height_acceptance/_index.md) | g2_divergence | proved | 0 |  |
 | L4717 | [orbit factor complexity](theory/g2_divergence/L4717_orbit_factor_complexity/_index.md) | g2_divergence | proved | 0 |  |
@@ -2575,7 +2575,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L4759 | [literal 233 boundary exclusion](theory/g2_divergence/L4759_literal_233_boundary_exclusion/_index.md) | g2_divergence | proved | 0 |  |
 | L4760 | [weighted cut lattice](theory/g2_divergence/L4760_weighted_cut_lattice/_index.md) | g2_divergence | proved | 0 |  |
 | L4761 | [finite register obstruction](theory/g2_divergence/L4761_finite_register_obstruction/_index.md) | g2_divergence | proved | 0 |  |
-| L4762 | [moving centre envelope](theory/g2_divergence/L4762_moving_centre_envelope/_index.md) | g2_divergence | proved | 0 |  |
+| L4762 | [moving centre envelope](theory/g2_divergence/L4762_moving_centre_envelope/_index.md) | g2_divergence | proved | 0 | `Collatz.L4762.claim` |
 | L4763 | [subcritical envelope excess](theory/g2_divergence/L4763_subcritical_envelope_excess/_index.md) | g2_divergence | proved | 0 |  |
 | L4764 | [relaxed envelope bound](theory/g2_divergence/L4764_relaxed_envelope_bound/_index.md) | g2_divergence | open |  |  |
 | L4765 | [two run envelope bound](theory/g2_divergence/L4765_two_run_envelope_bound/_index.md) | g2_divergence | proved | 0 |  |
@@ -2692,7 +2692,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L4879 | [unit carry depth rebuilding](theory/g2_divergence/L4879_unit_carry_depth_rebuilding/_index.md) | g2_divergence | proved | 0 |  |
 | L4880 | [completed signed quiet returns](theory/g2_divergence/L4880_completed_signed_quiet_returns/_index.md) | g2_divergence | proved | 0 |  |
 | L4881 | [signed quiet mass separation](theory/g2_divergence/L4881_signed_quiet_mass_separation/_index.md) | g2_divergence | proved | 0 |  |
-| L4882 | [actual return center correction](theory/g2_divergence/L4882_actual_return_center_correction/_index.md) | g2_divergence | proved | 0 |  |
+| L4882 | [actual return center correction](theory/g2_divergence/L4882_actual_return_center_correction/_index.md) | g2_divergence | proved | 0 | `Collatz.L4882.claim` |
 | L4883 | [paid five thirty join](theory/g2_divergence/L4883_paid_five_thirty_join/_index.md) | g2_divergence | proved | 0 |  |
 | L4884 | [returning carry h2 transport](theory/g2_divergence/L4884_returning_carry_h2_transport/_index.md) | g2_divergence | proved | 0 |  |
 | L4885 | [escaping carry inward mass](theory/g2_divergence/L4885_escaping_carry_inward_mass/_index.md) | g2_divergence | proved | 0 |  |
@@ -2719,7 +2719,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L4910 | [nine paid companion envelopes](theory/g2_divergence/L4910_nine_paid_companion_envelopes/_index.md) | g2_divergence | proved | 0 |  |
 | L4911 | [paid binary clearing selectors](theory/g2_divergence/L4911_paid_binary_clearing_selectors/_index.md) | g2_divergence | proved | 0 |  |
 | L4912 | [bounded edit common future](theory/g2_divergence/L4912_bounded_edit_common_future/_index.md) | g2_divergence | proved | 0 |  |
-| L4913 | [original pair content](theory/g2_divergence/L4913_original_pair_content/_index.md) | g2_divergence | proved | 0 |  |
+| L4913 | [original pair content](theory/g2_divergence/L4913_original_pair_content/_index.md) | g2_divergence | proved | 0 | `Collatz.L4913.claim` |
 | L4914 | [ecce exit paid primitive image](theory/g2_divergence/L4914_ecce_exit_paid_primitive_image/_index.md) | g2_divergence | proved | 0 |  |
 | L4915 | [unweighted actual first return images](theory/g2_divergence/L4915_unweighted_actual_first_return_images/_index.md) | g2_divergence | proved | 0 |  |
 | L4916 | [arbitrary exit delayed c image](theory/g2_divergence/L4916_arbitrary_exit_delayed_c_image/_index.md) | g2_divergence | proved | 0 |  |
@@ -2730,14 +2730,14 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L4921 | [binary graph minimum acquisition](theory/g2_divergence/L4921_binary_graph_minimum_acquisition/_index.md) | g2_divergence | proved | 0 |  |
 | L4922 | [positive centre original run budget](theory/g2_divergence/L4922_positive_centre_original_run_budget/_index.md) | g2_divergence | proved | 0 |  |
 | L4923 | [primitive relative carry criterion](theory/g2_divergence/L4923_primitive_relative_carry_criterion/_index.md) | g2_divergence | proved | 0 |  |
-| L4924 | [guarded original graph acquisition](theory/g2_divergence/L4924_guarded_original_graph_acquisition/_index.md) | g2_divergence | proved | 0 |  |
+| L4924 | [guarded original graph acquisition](theory/g2_divergence/L4924_guarded_original_graph_acquisition/_index.md) | g2_divergence | proved | 0 | `Collatz.L4924.claim` |
 | L4925 | [deep graph original budget](theory/g2_divergence/L4925_deep_graph_original_budget/_index.md) | g2_divergence | proved | 0 |  |
 | L4926 | [original price first integer anchor](theory/g2_divergence/L4926_original_price_first_integer_anchor/_index.md) | g2_divergence | proved | 0 |  |
 | L4927 | [fixed anchor full depth obstruction](theory/g2_divergence/L4927_fixed_anchor_full_depth_obstruction/_index.md) | g2_divergence | proved | 0 |  |
 | L4928 | [finite representation prime anchor obstruction](theory/g2_divergence/L4928_finite_representation_prime_anchor_obstruction/_index.md) | g2_divergence | proved | 0 |  |
 | L4929 | [same original reanchoring factor](theory/g2_divergence/L4929_same_original_reanchoring_factor/_index.md) | g2_divergence | proved | 0 |  |
 | L4930 | [finite total contracting atlas obstruction](theory/g2_divergence/L4930_finite_total_contracting_atlas_obstruction/_index.md) | g2_divergence | proved | 0 |  |
-| L4931 | [original completion divergence equivalence](theory/g2_divergence/L4931_original_completion_divergence_equivalence/_index.md) | g2_divergence | proved | 0 |  |
+| L4931 | [original completion divergence equivalence](theory/g2_divergence/L4931_original_completion_divergence_equivalence/_index.md) | g2_divergence | proved | 0 | `Collatz.L4931.claim` |
 | L4932 | [binary 2187 original minimum exclusion](theory/g2_divergence/L4932_binary_2187_original_minimum_exclusion/_index.md) | g2_divergence | proved | 0 |  |
 | L4933 | [paired even original envelope](theory/g2_divergence/L4933_paired_even_original_envelope/_index.md) | g2_divergence | proved | 0 |  |
 | L4934 | [bounded count full depth obstruction](theory/g2_divergence/L4934_bounded_count_full_depth_obstruction/_index.md) | g2_divergence | proved | 0 |  |
@@ -2759,7 +2759,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L4962 | [p5 selected zero consumer](theory/g2_divergence/L4962_p5_selected_zero_consumer/_index.md) | g2_divergence | proved | 0 |  |
 | L4963 | [p5 selected block bound](theory/g2_divergence/L4963_p5_selected_block_bound/_index.md) | g2_divergence | open |  |  |
 | L4964 | [p5 selected inverse transport](theory/g2_divergence/L4964_p5_selected_inverse_transport/_index.md) | g2_divergence | proved | 0 |  |
-| L5000 | [cardinality escrow](theory/models_computation/annular_gluing/L5000_cardinality_escrow/_index.md) | models_computation | proved | 0 |  |
+| L5000 | [cardinality escrow](theory/models_computation/annular_gluing/L5000_cardinality_escrow/_index.md) | models_computation | proved | 0 | `Collatz.L5000.claim` |
 | L5001 | [anchored boundary tightness](theory/models_computation/annular_gluing/L5001_anchored_boundary_tightness/_index.md) | models_computation | open |  |  |
 | L5002 | [integral shadow transport](theory/models_computation/annular_gluing/L5002_integral_shadow_transport/_index.md) | models_computation | proved | 0 |  |
 | L5003 | [unbounded additive logarithmic delay](theory/models_computation/annular_gluing/L5003_unbounded_additive_logarithmic_delay/_index.md) | models_computation | proved | 0 |  |
@@ -2819,9 +2819,9 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L5167 | [logarithmic cost transport](theory/models_computation/sparse_transport/L5167_logarithmic_cost_transport/_index.md) | models_computation | proved | 0 | `Collatz.L5167.claim` |
 | L5168 | [adjacent pair cone](theory/models_computation/sparse_transport/L5168_adjacent_pair_cone/_index.md) | models_computation | proved | 0 |  |
 | L5169 | [closed pair return](theory/models_computation/sparse_transport/L5169_closed_pair_return/_index.md) | models_computation | proved | 0 | `Collatz.L5169.claim` |
-| L5170 | [finite original return chains](theory/models_computation/sparse_transport/L5170_finite_original_return_chains/_index.md) | models_computation | proved | 0 |  |
+| L5170 | [finite original return chains](theory/models_computation/sparse_transport/L5170_finite_original_return_chains/_index.md) | models_computation | proved | 0 | `Collatz.L5170.claim` |
 | L5171 | [fixed period binary reserve](theory/models_computation/sparse_transport/L5171_fixed_period_binary_reserve/_index.md) | models_computation | proved | 0 |  |
-| L5172 | [return code seed](theory/models_computation/sparse_transport/L5172_return_code_seed/_index.md) | models_computation | proved | 0 |  |
+| L5172 | [return code seed](theory/models_computation/sparse_transport/L5172_return_code_seed/_index.md) | models_computation | proved | 0 | `Collatz.L5172.claim` |
 | L5173 | [lacunary return codes](theory/models_computation/sparse_transport/L5173_lacunary_return_codes/_index.md) | models_computation | proved | 0 |  |
 | L5174 | [thue morse return codes](theory/models_computation/sparse_transport/L5174_thue_morse_return_codes/_index.md) | models_computation | proved | 0 |  |
 | L5175 | [affine return codes](theory/models_computation/sparse_transport/L5175_affine_return_codes/_index.md) | models_computation | proved | 0 |  |
@@ -2837,12 +2837,12 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L5185 | [mixed group descent limits](theory/models_computation/sparse_transport/L5185_mixed_group_descent_limits/_index.md) | models_computation | proved | 0 |  |
 | L5186 | [full real tail interval](theory/models_computation/sparse_transport/L5186_full_real_tail_interval/_index.md) | models_computation | proved | 0 |  |
 | L5187 | [cycle head saturation](theory/models_computation/sparse_transport/L5187_cycle_head_saturation/_index.md) | models_computation | proved | 0 |  |
-| L5188 | [injective shadow boundary](theory/models_computation/sparse_transport/L5188_injective_shadow_boundary/_index.md) | models_computation | proved | 0 |  |
+| L5188 | [injective shadow boundary](theory/models_computation/sparse_transport/L5188_injective_shadow_boundary/_index.md) | models_computation | proved | 0 | `Collatz.L5188.claim` |
 | L5189 | [positive stopped boundary transport](theory/models_computation/sparse_transport/L5189_positive_stopped_boundary_transport/_index.md) | models_computation | proved | 0 |  |
-| L5190 | [shadow to climb transport](theory/models_computation/sparse_transport/L5190_shadow_to_climb_transport/_index.md) | models_computation | proved | 0 |  |
+| L5190 | [shadow to climb transport](theory/models_computation/sparse_transport/L5190_shadow_to_climb_transport/_index.md) | models_computation | proved | 0 | `Collatz.L5190.claim` |
 | L5191 | [low center terminal mergers](theory/models_computation/sparse_transport/L5191_low_center_terminal_mergers/_index.md) | models_computation | proved | 0 |  |
 | L5192 | [source progression certificates](theory/models_computation/sparse_transport/L5192_source_progression_certificates/_index.md) | models_computation | proved | 0 |  |
-| L5193 | [progression source transfer](theory/models_computation/sparse_transport/L5193_progression_source_transfer/_index.md) | models_computation | proved | 0 |  |
+| L5193 | [progression source transfer](theory/models_computation/sparse_transport/L5193_progression_source_transfer/_index.md) | models_computation | proved | 0 | `Collatz.L5193.claim` |
 | L5194 | [exact tail payment](theory/models_computation/sparse_transport/L5194_exact_tail_payment/_index.md) | models_computation | proved | 0 |  |
 | L5195 | [adaptive block obstructions](theory/models_computation/sparse_transport/L5195_adaptive_block_obstructions/_index.md) | models_computation | proved | 0 |  |
 | L5196 | [fixed burst arithmetic budget](theory/models_computation/sparse_transport/L5196_fixed_burst_arithmetic_budget/_index.md) | models_computation | proved | 0 |  |
@@ -2873,7 +2873,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L5221 | [row rebasing congruence](theory/models_computation/L5221_row_rebasing_congruence/_index.md) | models_computation | proved | 0 |  |
 | L5222 | [least heavy size gate](theory/models_computation/L5222_least_heavy_size_gate/_index.md) | models_computation | refuted | 0 |  |
 | L5250 | [finite source stages](theory/models_computation/source_elimination/L5250_finite_source_stages/_index.md) | models_computation | proved | 0 | `Collatz.L5250.claim` |
-| L5251 | [ternary power incoming barriers](theory/models_computation/source_elimination/L5251_ternary_power_incoming_barriers/_index.md) | models_computation | proved | 0 |  |
+| L5251 | [ternary power incoming barriers](theory/models_computation/source_elimination/L5251_ternary_power_incoming_barriers/_index.md) | models_computation | proved | 0 | `Collatz.L5251.claim` |
 | L5252 | [expanding packet families](theory/models_computation/source_elimination/L5252_expanding_packet_families/_index.md) | models_computation | proved | 0 |  |
 | L5253 | [packet exit inverse reserve](theory/models_computation/source_elimination/L5253_packet_exit_inverse_reserve/_index.md) | models_computation | proved | 0 |  |
 | L5254 | [bounded fractional excess](theory/models_computation/source_elimination/L5254_bounded_fractional_excess/_index.md) | models_computation | proved | 0 |  |
@@ -2883,7 +2883,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L5258 | [shifted exit inverse reserve](theory/models_computation/source_elimination/L5258_shifted_exit_inverse_reserve/_index.md) | models_computation | proved | 0 |  |
 | L5259 | [packet recursion no scalar descent](theory/models_computation/source_elimination/L5259_packet_recursion_no_scalar_descent/_index.md) | models_computation | proved | 0 |  |
 | L5260 | [shifted reserve crossing heads](theory/models_computation/source_elimination/L5260_shifted_reserve_crossing_heads/_index.md) | models_computation | proved | 0 |  |
-| L5261 | [clock charge cut obstructions](theory/models_computation/source_elimination/L5261_clock_charge_cut_obstructions/_index.md) | models_computation | proved | 0 |  |
+| L5261 | [clock charge cut obstructions](theory/models_computation/source_elimination/L5261_clock_charge_cut_obstructions/_index.md) | models_computation | proved | 0 | `Collatz.L5261.claim` |
 | L5262 | [paired packet reset](theory/models_computation/source_elimination/L5262_paired_packet_reset/_index.md) | models_computation | proved | 0 |  |
 | L5263 | [primitive fractional packet head](theory/models_computation/source_elimination/L5263_primitive_fractional_packet_head/_index.md) | models_computation | proved | 0 |  |
 | L5264 | [rank aware inverse normalization](theory/models_computation/source_elimination/L5264_rank_aware_inverse_normalization/_index.md) | models_computation | proved | 0 |  |
@@ -2903,7 +2903,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L5278 | [noncanonical branch and complement](theory/models_computation/source_elimination/L5278_noncanonical_branch_and_complement/_index.md) | models_computation | proved | 0 |  |
 | L5279 | [unbounded inverse tree minima](theory/models_computation/source_elimination/L5279_unbounded_inverse_tree_minima/_index.md) | models_computation | proved | 0 |  |
 | L5280 | [positive ghost minimum bounds](theory/models_computation/source_elimination/L5280_positive_ghost_minimum_bounds/_index.md) | models_computation | proved | 0 |  |
-| L5281 | [constant fiber rescheduling](theory/models_computation/source_elimination/L5281_constant_fiber_rescheduling/_index.md) | models_computation | proved | 0 |  |
+| L5281 | [constant fiber rescheduling](theory/models_computation/source_elimination/L5281_constant_fiber_rescheduling/_index.md) | models_computation | proved | 0 | `Collatz.L5281.claim` |
 | L5282 | [guarded twelve ancestor payment](theory/models_computation/source_elimination/L5282_guarded_twelve_ancestor_payment/_index.md) | models_computation | proved | 0 |  |
 | L5283 | [equal clock capture and obstruction](theory/models_computation/source_elimination/L5283_equal_clock_capture_and_obstruction/_index.md) | models_computation | proved | 0 |  |
 | L5284 | [predecessor size flux](theory/models_computation/moving_scale_hubs/L5284_predecessor_size_flux/_index.md) | models_computation | proved | 0 |  |
@@ -3026,8 +3026,8 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L5415 | [actual weighted entrance tail](theory/models_computation/moving_scale_hubs/L5415_actual_weighted_entrance_tail/_index.md) | models_computation | open |  |  |
 | L5416 | [unit entrance cap](theory/models_computation/moving_scale_hubs/L5416_unit_entrance_cap/_index.md) | models_computation | proved | 0 | `Collatz.L5416.claim` |
 | L5417 | [boxed floor slack](theory/models_computation/moving_scale_hubs/L5417_boxed_floor_slack/_index.md) | models_computation | proved | 0 |  |
-| L5418 | [exit pair distance](theory/models_computation/moving_scale_hubs/L5418_exit_pair_distance/_index.md) | models_computation | proved | 0 |  |
-| L5419 | [branched distance floor](theory/models_computation/moving_scale_hubs/L5419_branched_distance_floor/_index.md) | models_computation | proved | 0 |  |
+| L5418 | [exit pair distance](theory/models_computation/moving_scale_hubs/L5418_exit_pair_distance/_index.md) | models_computation | proved | 0 | `Collatz.L5418.claim` |
+| L5419 | [branched distance floor](theory/models_computation/moving_scale_hubs/L5419_branched_distance_floor/_index.md) | models_computation | proved | 0 | `Collatz.L5419.claim` |
 | L5420 | [masked cut bound](theory/models_computation/moving_scale_hubs/L5420_masked_cut_bound/_index.md) | models_computation | open |  |  |
 | L5421 | [root transfer records](theory/models_computation/moving_scale_hubs/L5421_root_transfer_records/_index.md) | models_computation | proved | 0 |  |
 | L5422 | [unit entrance pair bound](theory/models_computation/moving_scale_hubs/L5422_unit_entrance_pair_bound/_index.md) | models_computation | open |  |  |
@@ -3038,7 +3038,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L5429 | [finite arm fork criterion](theory/models_computation/moving_scale_hubs/L5429_finite_arm_fork_criterion/_index.md) | models_computation | proved | 0 |  |
 | L5430 | [joint masked fork bound](theory/models_computation/moving_scale_hubs/L5430_joint_masked_fork_bound/_index.md) | models_computation | open |  |  |
 | L5431 | [phase escape covariance](theory/models_computation/moving_scale_hubs/L5431_phase_escape_covariance/_index.md) | models_computation | refuted | 0 |  |
-| L5432 | [boxed floor mod243](theory/models_computation/moving_scale_hubs/L5432_boxed_floor_mod243/_index.md) | models_computation | proved | 0 |  |
+| L5432 | [boxed floor mod243](theory/models_computation/moving_scale_hubs/L5432_boxed_floor_mod243/_index.md) | models_computation | proved | 0 | `Collatz.L5432.claim` |
 | L5433 | [single height selected code](theory/models_computation/moving_scale_hubs/L5433_single_height_selected_code/_index.md) | models_computation | proved | 0 |  |
 | L5434 | [single height fork floor](theory/models_computation/moving_scale_hubs/L5434_single_height_fork_floor/_index.md) | models_computation | proved | 0 |  |
 | L5435 | [saturated escape equivalence](theory/models_computation/moving_scale_hubs/L5435_saturated_escape_equivalence/_index.md) | models_computation | proved | 0 |  |
@@ -3046,7 +3046,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L5437 | [linear packet amplification](theory/models_computation/moving_scale_hubs/L5437_linear_packet_amplification/_index.md) | models_computation | refuted | 0 |  |
 | L5438 | [deep return first moment](theory/models_computation/moving_scale_hubs/L5438_deep_return_first_moment/_index.md) | models_computation | proved | 0 |  |
 | L5439 | [complete return defect bound](theory/models_computation/moving_scale_hubs/L5439_complete_return_defect_bound/_index.md) | models_computation | open |  |  |
-| L5440 | [polynomial climber consumer](theory/models_computation/moving_scale_hubs/L5440_polynomial_climber_consumer/_index.md) | models_computation | proved | 0 |  |
+| L5440 | [polynomial climber consumer](theory/models_computation/moving_scale_hubs/L5440_polynomial_climber_consumer/_index.md) | models_computation | proved | 0 | `Collatz.L5440.claim` |
 | L5441 | [doubled parity horizon](theory/models_computation/moving_scale_hubs/L5441_doubled_parity_horizon/_index.md) | models_computation | proved | 0 |  |
 | L5442 | [quarter block transport](theory/models_computation/moving_scale_hubs/L5442_quarter_block_transport/_index.md) | models_computation | proved | 0 |  |
 | L5443 | [arithmetic cell contraction](theory/models_computation/moving_scale_hubs/L5443_arithmetic_cell_contraction/_index.md) | models_computation | proved | 0 |  |
@@ -3055,7 +3055,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L5446 | [block monotonicity](theory/models_computation/moving_scale_hubs/L5446_block_monotonicity/_index.md) | models_computation | refuted | 0 |  |
 | L5447 | [scalar credit maximum](theory/models_computation/moving_scale_hubs/L5447_scalar_credit_maximum/_index.md) | models_computation | proved | 0 |  |
 | L5448 | [quantified record transfer](theory/models_computation/moving_scale_hubs/L5448_quantified_record_transfer/_index.md) | models_computation | proved | 0 |  |
-| L5449 | [spatial escape resolvent](theory/models_computation/moving_scale_hubs/L5449_spatial_escape_resolvent/_index.md) | models_computation | proved | 0 |  |
+| L5449 | [spatial escape resolvent](theory/models_computation/moving_scale_hubs/L5449_spatial_escape_resolvent/_index.md) | models_computation | proved | 0 | `Collatz.L5449.claim` |
 | L5450 | [finite rectangle height](theory/models_computation/L5450_finite_rectangle_height/_index.md) | models_computation | proved | 0 |  |
 | L5451 | [deterministic comb criterion](theory/models_computation/L5451_deterministic_comb_criterion/_index.md) | models_computation | proved | 0 | `Collatz.L5451.claim` |
 | L5460 | [unit shift odd residual](theory/models_computation/L5460_unit_shift_odd_residual/_index.md) | models_computation | proved | 0 |  |
@@ -3090,9 +3090,9 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L5507 | [fixed original shadow precision](theory/models_computation/source_elimination/L5507_fixed_original_shadow_precision/_index.md) | models_computation | proved | 0 |  |
 | L5508 | [uniform packet merger](theory/models_computation/source_elimination/L5508_uniform_packet_merger/_index.md) | models_computation | proved | 0 | `Collatz.L5508.claim` |
 | L5510 | [double packet companion](theory/models_computation/source_elimination/L5510_double_packet_companion/_index.md) | models_computation | proved | 0 | `Collatz.L5510.claim` |
-| L5511 | [terminal companion switch](theory/models_computation/source_elimination/L5511_terminal_companion_switch/_index.md) | models_computation | proved | 0 |  |
+| L5511 | [terminal companion switch](theory/models_computation/source_elimination/L5511_terminal_companion_switch/_index.md) | models_computation | proved | 0 | `Collatz.L5511.claim` |
 | L5512 | [word constant compiler](theory/models_computation/source_elimination/L5512_word_constant_compiler/_index.md) | models_computation | proved | 0 |  |
-| L5513 | [odd companion window](theory/models_computation/source_elimination/L5513_odd_companion_window/_index.md) | models_computation | proved | 0 |  |
+| L5513 | [odd companion window](theory/models_computation/source_elimination/L5513_odd_companion_window/_index.md) | models_computation | proved | 0 | `Collatz.L5513.claim` |
 | L5514 | [terminal window guards](theory/models_computation/source_elimination/L5514_terminal_window_guards/_index.md) | models_computation | proved | 0 |  |
 | L5515 | [finite palette exit](theory/models_computation/source_elimination/L5515_finite_palette_exit/_index.md) | models_computation | proved | 0 |  |
 | L5516 | [nested original guards](theory/models_computation/source_elimination/L5516_nested_original_guards/_index.md) | models_computation | proved | 0 |  |
@@ -3132,7 +3132,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L5772 | [native cube successor](theory/models_computation/cyclic_firings/L5772_native_cube_successor/_index.md) | models_computation | proved | 0 |  |
 | L5820 | [packet shadow reset](theory/models_computation/L5820_packet_shadow_reset/_index.md) | models_computation | proved | 0 |  |
 | L5821 | [center reset obstruction](theory/models_computation/L5821_center_reset_obstruction/_index.md) | models_computation | proved | 0 |  |
-| L5822 | [ranked inverse budget](theory/models_computation/L5822_ranked_inverse_budget/_index.md) | models_computation | proved | 0 |  |
+| L5822 | [ranked inverse budget](theory/models_computation/L5822_ranked_inverse_budget/_index.md) | models_computation | proved | 0 | `Collatz.L5822.claim` |
 | L5823 | [dyadic reset spectrum](theory/models_computation/L5823_dyadic_reset_spectrum/_index.md) | models_computation | proved | 0 |  |
 | L5824 | [negative reserve minima](theory/models_computation/L5824_negative_reserve_minima/_index.md) | models_computation | proved | 0 | `Collatz.L5824.claim` |
 | L5825 | [cycle shadow capture](theory/models_computation/L5825_cycle_shadow_capture/_index.md) | models_computation | proved | 0 |  |
@@ -3153,7 +3153,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L5840 | [rough unit boundary grammar](theory/models_computation/L5840_rough_unit_boundary_grammar/_index.md) | models_computation | proved | 0 |  |
 | L5841 | [rough unit return rank](theory/models_computation/L5841_rough_unit_return_rank/_index.md) | models_computation | open |  |  |
 | L5842 | [fixed row first returns](theory/models_computation/L5842_fixed_row_first_returns/_index.md) | models_computation | proved | 0 |  |
-| L5843 | [affine count decoder](theory/models_computation/L5843_affine_count_decoder/_index.md) | models_computation | proved | 0 |  |
+| L5843 | [affine count decoder](theory/models_computation/L5843_affine_count_decoder/_index.md) | models_computation | proved | 0 | `Collatz.L5843.claim` |
 | L5844 | [long odd head normal form](theory/models_computation/L5844_long_odd_head_normal_form/_index.md) | models_computation | proved | 0 |  |
 | L5845 | [guarded long packet captures](theory/models_computation/L5845_guarded_long_packet_captures/_index.md) | models_computation | proved | 0 |  |
 | L5846 | [zero head coverage failure](theory/models_computation/L5846_zero_head_coverage_failure/_index.md) | models_computation | proved | 0 |  |
@@ -3216,7 +3216,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L6005 | [height model constant obstruction](theory/models_computation/pair_trace/L6005_height_model_constant_obstruction/_index.md) | models_computation | proved | 0 |  |
 | L6006 | [predecessor join obstruction](theory/models_computation/pair_trace/L6006_predecessor_join_obstruction/_index.md) | models_computation | proved | 0 |  |
 | L6007 | [danger height separation](theory/models_computation/pair_trace/L6007_danger_height_separation/_index.md) | models_computation | proved | 0 |  |
-| L6008 | [inverse clock calculus](theory/models_computation/pair_trace/L6008_inverse_clock_calculus/_index.md) | models_computation | proved | 0 |  |
+| L6008 | [inverse clock calculus](theory/models_computation/pair_trace/L6008_inverse_clock_calculus/_index.md) | models_computation | proved | 0 | `Collatz.L6008.claim` |
 | L6009 | [subcritical fresh side budget](theory/models_computation/pair_trace/L6009_subcritical_fresh_side_budget/_index.md) | models_computation | proved | 0 |  |
 | L6010 | [haar inverse clock tail](theory/models_computation/pair_trace/L6010_haar_inverse_clock_tail/_index.md) | models_computation | proved | 0 |  |
 | L6011 | [guarded join composition](theory/models_computation/pair_trace/L6011_guarded_join_composition/_index.md) | models_computation | proved | 0 |  |
@@ -3246,7 +3246,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L6035 | [required excursion height](theory/models_computation/pair_trace/L6035_required_excursion_height/_index.md) | models_computation | proved | 0 |  |
 | L6036 | [projective head transport](theory/models_computation/pair_trace/L6036_projective_head_transport/_index.md) | models_computation | proved | 0 |  |
 | L6037 | [dense relaxed tightness](theory/models_computation/pair_trace/L6037_dense_relaxed_tightness/_index.md) | models_computation | proved | 0 |  |
-| L7000 | [quarter horizon reference decay](theory/models_computation/pair_trace/L7000_quarter_horizon_reference_decay/_index.md) | models_computation | proved | 0 |  |
+| L7000 | [quarter horizon reference decay](theory/models_computation/pair_trace/L7000_quarter_horizon_reference_decay/_index.md) | models_computation | proved | 0 | `Collatz.L7000.claim` |
 | L7001 | [adaptive signed supplier equivalence](theory/models_computation/pair_trace/L7001_adaptive_signed_supplier_equivalence/_index.md) | models_computation | proved | 0 |  |
 | L7500 | [source cylinder boundary identity](theory/models_computation/pair_trace/L7500_source_cylinder_boundary_identity/_index.md) | models_computation | proved | 0 |  |
 | L7501 | [split supplier equivalence](theory/models_computation/pair_trace/L7501_split_supplier_equivalence/_index.md) | models_computation | proved | 0 |  |
@@ -3257,7 +3257,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L7552 | [normalized source trace](theory/models_computation/pair_trace/L7552_normalized_source_trace/_index.md) | models_computation | proved | 0 |  |
 | L7553 | [sublinear profile obstructions](theory/models_computation/pair_trace/L7553_sublinear_profile_obstructions/_index.md) | models_computation | proved | 0 |  |
 | L7554 | [synchronous moment consumer](theory/models_computation/pair_trace/L7554_synchronous_moment_consumer/_index.md) | models_computation | proved | 0 |  |
-| L7600 | [expanding periodic local order](theory/models_computation/L7600_expanding_periodic_local_order/_index.md) | models_computation | proved | 0 |  |
+| L7600 | [expanding periodic local order](theory/models_computation/L7600_expanding_periodic_local_order/_index.md) | models_computation | proved | 0 | `Collatz.L7600.claim` |
 | L7601 | [endpoint window order obstruction](theory/models_computation/L7601_endpoint_window_order_obstruction/_index.md) | models_computation | proved | 0 |  |
 | L7700 | [minimum ancestor separation](theory/models_computation/L7700_minimum_ancestor_separation/_index.md) | models_computation | proved | 0 |  |
 | L7701 | [finite fibre length obstruction](theory/models_computation/L7701_finite_fibre_length_obstruction/_index.md) | models_computation | proved | 0 |  |
@@ -3344,14 +3344,14 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L7785 | [ordered endpoint window](theory/models_computation/pair_trace/L7785_ordered_endpoint_window/_index.md) | models_computation | open |  |  |
 | L7786 | [six weight phase identity](theory/models_computation/pair_trace/L7786_six_weight_phase_identity/_index.md) | models_computation | proved | 0 |  |
 | L7787 | [six weight source tail](theory/models_computation/pair_trace/L7787_six_weight_source_tail/_index.md) | models_computation | proved | 0 |  |
-| L7788 | [height compatible matching](theory/models_computation/pair_trace/L7788_height_compatible_matching/_index.md) | models_computation | proved | 0 |  |
+| L7788 | [height compatible matching](theory/models_computation/pair_trace/L7788_height_compatible_matching/_index.md) | models_computation | proved | 0 | `Collatz.L7788.claim` |
 | L7789 | [six weight window](theory/models_computation/pair_trace/L7789_six_weight_window/_index.md) | models_computation | open |  |  |
 | L7790 | [six weight summary propagation](theory/models_computation/pair_trace/L7790_six_weight_summary_propagation/_index.md) | models_computation | refuted | 0 |  |
 | L7791 | [six weight rate equivalence](theory/models_computation/pair_trace/L7791_six_weight_rate_equivalence/_index.md) | models_computation | proved | 0 |  |
 | L7792 | [ordered source slot price](theory/models_computation/pair_trace/L7792_ordered_source_slot_price/_index.md) | models_computation | proved | 0 |  |
 | L7793 | [bounded scale time budget](theory/models_computation/pair_trace/L7793_bounded_scale_time_budget/_index.md) | models_computation | proved | 0 |  |
 | L7794 | [six weight bounded scale](theory/models_computation/pair_trace/L7794_six_weight_bounded_scale/_index.md) | models_computation | proved | 0 |  |
-| L7795 | [harmonic marking identities](theory/models_computation/pair_trace/L7795_harmonic_marking_identities/_index.md) | models_computation | proved | 0 |  |
+| L7795 | [harmonic marking identities](theory/models_computation/pair_trace/L7795_harmonic_marking_identities/_index.md) | models_computation | proved | 0 | `Collatz.L7795.claim` |
 | L7796 | [harmonic variation witnesses](theory/models_computation/pair_trace/L7796_harmonic_variation_witnesses/_index.md) | models_computation | proved | 0 |  |
 | L7797 | [common conductor exchange](theory/models_computation/pair_trace/L7797_common_conductor_exchange/_index.md) | models_computation | proved | 0 |  |
 | L7798 | [harmonic variation consumer](theory/models_computation/pair_trace/L7798_harmonic_variation_consumer/_index.md) | models_computation | proved | 0 |  |
@@ -3365,7 +3365,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L7806 | [source age bellman](theory/models_computation/pair_trace/L7806_source_age_bellman/_index.md) | models_computation | open |  |  |
 | L7807 | [pair energy balance](theory/models_computation/pair_trace/L7807_pair_energy_balance/_index.md) | models_computation | proved | 0 |  |
 | L7808 | [odd record clock transfer](theory/models_computation/pair_trace/L7808_odd_record_clock_transfer/_index.md) | models_computation | proved | 0 | `Collatz.L7808.claim` |
-| L7809 | [finite record forest](theory/models_computation/pair_trace/L7809_finite_record_forest/_index.md) | models_computation | proved | 0 |  |
+| L7809 | [finite record forest](theory/models_computation/pair_trace/L7809_finite_record_forest/_index.md) | models_computation | proved | 0 | `Collatz.L7809.claim` |
 | L7810 | [exponential record boundary](theory/models_computation/pair_trace/L7810_exponential_record_boundary/_index.md) | models_computation | open |  |  |
 | L7811 | [record discount counterexamples](theory/models_computation/pair_trace/L7811_record_discount_counterexamples/_index.md) | models_computation | proved | 0 |  |
 | L7812 | [carry only record guard](theory/models_computation/pair_trace/L7812_carry_only_record_guard/_index.md) | models_computation | proved | 0 |  |
@@ -3388,13 +3388,13 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L7854 | [balanced source finite completion](theory/g0_cycles/unit_support/L7854_balanced_source_finite_completion/_index.md) | g0_cycles | proved | 0 |  |
 | L7855 | [monotone rematching obstruction](theory/g0_cycles/unit_support/L7855_monotone_rematching_obstruction/_index.md) | g0_cycles | proved | 0 |  |
 | L7856 | [integer neighbor count](theory/g0_cycles/unit_support/L7856_integer_neighbor_count/_index.md) | g0_cycles | proved | 0 |  |
-| L7857 | [signed ratio completion](theory/g0_cycles/unit_support/L7857_signed_ratio_completion/_index.md) | g0_cycles | proved | 0 |  |
+| L7857 | [signed ratio completion](theory/g0_cycles/unit_support/L7857_signed_ratio_completion/_index.md) | g0_cycles | proved | 0 | `Collatz.L7857.claim` |
 | L7858 | [fixed template finiteness](theory/g0_cycles/unit_support/L7858_fixed_template_finiteness/_index.md) | g0_cycles | proved | 0 |  |
 | L7859 | [ratio congruence obstruction](theory/g0_cycles/unit_support/L7859_ratio_congruence_obstruction/_index.md) | g0_cycles | proved | 0 |  |
 | L7860 | [cyclic ratio transport](theory/g0_cycles/unit_support/L7860_cyclic_ratio_transport/_index.md) | g0_cycles | proved | 0 |  |
 | L7861 | [finite signed product comparisons](theory/g0_cycles/unit_support/L7861_finite_signed_product_comparisons/_index.md) | g0_cycles | proved | 0 |  |
 | L7862 | [dense rejected products](theory/g0_cycles/unit_support/L7862_dense_rejected_products/_index.md) | g0_cycles | proved | 0 |  |
-| L7863 | [endpoint contraction](theory/g0_cycles/unit_support/L7863_endpoint_contraction/_index.md) | g0_cycles | proved | 0 |  |
+| L7863 | [endpoint contraction](theory/g0_cycles/unit_support/L7863_endpoint_contraction/_index.md) | g0_cycles | proved | 0 | `Collatz.L7863.claim` |
 | L7864 | [offset homogenization](theory/g0_cycles/unit_support/L7864_offset_homogenization/_index.md) | g0_cycles | proved | 0 |  |
 | L7865 | [period selector height](theory/g0_cycles/unit_support/L7865_period_selector_height/_index.md) | g0_cycles | proved | 0 |  |
 | L7866 | [squareclass neighbor budget](theory/g0_cycles/unit_support/L7866_squareclass_neighbor_budget/_index.md) | g0_cycles | proved | 0 |  |
@@ -3427,7 +3427,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L7894 | [seeded word count](theory/g0_cycles/unit_support/L7894_seeded_word_count/_index.md) | g0_cycles | proved | 0 |  |
 | L7895 | [coupled seed conductors](theory/g0_cycles/unit_support/L7895_coupled_seed_conductors/_index.md) | g0_cycles | proved | 0 |  |
 | L7896 | [primitive offset support](theory/g0_cycles/unit_support/L7896_primitive_offset_support/_index.md) | g0_cycles | proved | 0 |  |
-| L7897 | [equal budget block graph](theory/g0_cycles/unit_support/L7897_equal_budget_block_graph/_index.md) | g0_cycles | proved | 0 |  |
+| L7897 | [equal budget block graph](theory/g0_cycles/unit_support/L7897_equal_budget_block_graph/_index.md) | g0_cycles | proved | 0 | `Collatz.L7897.claim` |
 | L7898 | [unit binary block rigidity](theory/g0_cycles/unit_support/L7898_unit_binary_block_rigidity/_index.md) | g0_cycles | proved | 0 |  |
 | L7899 | [smooth spread rigidity](theory/g0_cycles/unit_support/L7899_smooth_spread_rigidity/_index.md) | g0_cycles | proved | 0 |  |
 | L7900 | [cyclic unit rectification identity](theory/g0_cycles/L7900_cyclic_unit_rectification_identity/_index.md) | g0_cycles | proved | 0 |  |
@@ -3439,7 +3439,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L7906 | [ordinary unit seam nonreversal](theory/g0_cycles/L7906_ordinary_unit_seam_nonreversal/_index.md) | g0_cycles | open |  |  |
 | L7950 | [subrecord word complexity](theory/models_computation/L7950_subrecord_word_complexity/_index.md) | models_computation | proved | 0 |  |
 | L7951 | [wider strip entropy](theory/models_computation/L7951_wider_strip_entropy/_index.md) | models_computation | proved | 0 |  |
-| L7952 | [guarded mechanical blocks](theory/models_computation/L7952_guarded_mechanical_blocks/_index.md) | models_computation | proved | 0 |  |
+| L7952 | [guarded mechanical blocks](theory/models_computation/L7952_guarded_mechanical_blocks/_index.md) | models_computation | proved | 0 | `Collatz.L7952.claim` |
 | L7953 | [pole height obstruction](theory/models_computation/L7953_pole_height_obstruction/_index.md) | models_computation | proved | 0 |  |
 | L7954 | [odd window depth bound](theory/models_computation/L7954_odd_window_depth_bound/_index.md) | models_computation | proved | 0 |  |
 | L7955 | [mechanical window depth](theory/models_computation/L7955_mechanical_window_depth/_index.md) | models_computation | proved | 0 |  |
@@ -3486,7 +3486,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L8173 | [small twisted height full rank example](theory/models_computation/growing_burst_arithmetic/L8173_small_twisted_height_full_rank_example/_index.md) | models_computation | proved | 0 |  |
 | L8174 | [repeated word conductor charge](theory/models_computation/growing_burst_arithmetic/L8174_repeated_word_conductor_charge/_index.md) | models_computation | proved | 0 |  |
 | L8175 | [bezout burst basis](theory/models_computation/growing_burst_arithmetic/L8175_bezout_burst_basis/_index.md) | models_computation | proved | 0 |  |
-| L8176 | [affine hankel source rows](theory/models_computation/growing_burst_arithmetic/L8176_affine_hankel_source_rows/_index.md) | models_computation | proved | 0 |  |
+| L8176 | [affine hankel source rows](theory/models_computation/growing_burst_arithmetic/L8176_affine_hankel_source_rows/_index.md) | models_computation | proved | 0 | `Collatz.L8176.claim` |
 | L8177 | [two place hankel nonvanishing](theory/models_computation/growing_burst_arithmetic/L8177_two_place_hankel_nonvanishing/_index.md) | models_computation | proved | 0 |  |
 | L8178 | [cofinal rectangular image rank](theory/models_computation/growing_burst_arithmetic/L8178_cofinal_rectangular_image_rank/_index.md) | models_computation | proved | 0 |  |
 | L8179 | [paid positive quadratic](theory/models_computation/growing_burst_arithmetic/L8179_paid_positive_quadratic/_index.md) | models_computation | proved | 0 |  |
@@ -3543,7 +3543,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L8240 | [compound refill anchor barrier](theory/models_computation/relational_induction/L8240_compound_refill_anchor_barrier/_index.md) | models_computation | proved | 0 |  |
 | L8241 | [two odd run supplier decision](theory/models_computation/relational_induction/L8241_two_odd_run_supplier_decision/_index.md) | models_computation | proved | 0 |  |
 | L8242 | [paired refill run merger](theory/models_computation/relational_induction/L8242_paired_refill_run_merger/_index.md) | models_computation | proved | 0 | `Collatz.L8242.claim` |
-| L8243 | [seven head refill bank](theory/models_computation/relational_induction/L8243_seven_head_refill_bank/_index.md) | models_computation | proved | 0 |  |
+| L8243 | [seven head refill bank](theory/models_computation/relational_induction/L8243_seven_head_refill_bank/_index.md) | models_computation | proved | 0 | `Collatz.L8243.claim` |
 | L8244 | [unbounded bank separation](theory/models_computation/relational_induction/L8244_unbounded_bank_separation/_index.md) | models_computation | proved | 0 |  |
 | L8245 | [bounded inverse detour exclusion](theory/models_computation/relational_induction/L8245_bounded_inverse_detour_exclusion/_index.md) | models_computation | proved | 0 |  |
 | L8246 | [deep guard inverse clause](theory/models_computation/relational_induction/L8246_deep_guard_inverse_clause/_index.md) | models_computation | proved | 0 |  |
@@ -3558,11 +3558,11 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L8255 | [inverse first crossing code](theory/models_computation/relational_induction/L8255_inverse_first_crossing_code/_index.md) | models_computation | proved | 0 |  |
 | L8256 | [conditioned refill density](theory/models_computation/relational_induction/L8256_conditioned_refill_density/_index.md) | models_computation | proved | 0 |  |
 | L8257 | [three even block exclusion](theory/models_computation/relational_induction/L8257_three_even_block_exclusion/_index.md) | models_computation | proved | 0 |  |
-| L8258 | [even departure run mergers](theory/models_computation/relational_induction/L8258_even_departure_run_mergers/_index.md) | models_computation | proved | 0 |  |
+| L8258 | [even departure run mergers](theory/models_computation/relational_induction/L8258_even_departure_run_mergers/_index.md) | models_computation | proved | 0 | `Collatz.L8258.claim` |
 | L8259 | [departure helper equivalence](theory/models_computation/relational_induction/L8259_departure_helper_equivalence/_index.md) | models_computation | proved | 0 |  |
 | L8260 | [departure return rank obstruction](theory/models_computation/relational_induction/L8260_departure_return_rank_obstruction/_index.md) | models_computation | proved | 0 |  |
-| L8261 | [unpaid return direct merger](theory/models_computation/relational_induction/L8261_unpaid_return_direct_merger/_index.md) | models_computation | proved | 0 |  |
-| L8262 | [first mixed terminal price](theory/models_computation/relational_induction/L8262_first_mixed_terminal_price/_index.md) | models_computation | proved | 0 |  |
+| L8261 | [unpaid return direct merger](theory/models_computation/relational_induction/L8261_unpaid_return_direct_merger/_index.md) | models_computation | proved | 0 | `Collatz.L8261.claim` |
+| L8262 | [first mixed terminal price](theory/models_computation/relational_induction/L8262_first_mixed_terminal_price/_index.md) | models_computation | proved | 0 | `Collatz.L8262.claim` |
 | L8263 | [mixed cycle supplier price](theory/models_computation/relational_induction/L8263_mixed_cycle_supplier_price/_index.md) | models_computation | proved | 0 |  |
 | L8264 | [top bit head reduction](theory/models_computation/relational_induction/L8264_top_bit_head_reduction/_index.md) | models_computation | proved | 0 |  |
 | L8265 | [postprefix center recharge](theory/models_computation/relational_induction/L8265_postprefix_center_recharge/_index.md) | models_computation | proved | 0 |  |
@@ -3625,12 +3625,12 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L8623 | [uniform paired seed drop](theory/g0_cycles/L8623_uniform_paired_seed_drop/_index.md) | g0_cycles | refuted | 0 |  |
 | L8624 | [inverse paired r2 chain](theory/g0_cycles/L8624_inverse_paired_r2_chain/_index.md) | g0_cycles | proved | 0 |  |
 | L8625 | [seeded debt height bound](theory/g0_cycles/L8625_seeded_debt_height_bound/_index.md) | g0_cycles | open |  |  |
-| L8626 | [initial paired high resets](theory/g0_cycles/L8626_initial_paired_high_resets/_index.md) | g0_cycles | proved | 0 |  |
+| L8626 | [initial paired high resets](theory/g0_cycles/L8626_initial_paired_high_resets/_index.md) | g0_cycles | proved | 0 | `Collatz.L8626.claim` |
 | L8627 | [frozen prefix cone families](theory/g0_cycles/L8627_frozen_prefix_cone_families/_index.md) | g0_cycles | proved | 0 |  |
 | L8628 | [ordinary unbounded reset shadows](theory/g0_cycles/L8628_ordinary_unbounded_reset_shadows/_index.md) | g0_cycles | proved | 0 |  |
 | L8629 | [first left one interfaces](theory/g0_cycles/L8629_first_left_one_interfaces/_index.md) | g0_cycles | proved | 0 |  |
 | L8630 | [inverse paired precision stages](theory/g0_cycles/L8630_inverse_paired_precision_stages/_index.md) | g0_cycles | proved | 0 |  |
-| L8631 | [paired first one division budget](theory/g0_cycles/L8631_paired_first_one_division_budget/_index.md) | g0_cycles | proved | 0 |  |
+| L8631 | [paired first one division budget](theory/g0_cycles/L8631_paired_first_one_division_budget/_index.md) | g0_cycles | proved | 0 | `Collatz.L8631.claim` |
 | L8632 | [seeded small carry restart](theory/g0_cycles/L8632_seeded_small_carry_restart/_index.md) | g0_cycles | refuted | 0 |  |
 | L8633 | [paired cover parameter progressions](theory/g0_cycles/L8633_paired_cover_parameter_progressions/_index.md) | g0_cycles | proved | 0 |  |
 | L8634 | [normalized first one residue cover](theory/g0_cycles/L8634_normalized_first_one_residue_cover/_index.md) | g0_cycles | proved | 0 |  |
@@ -3662,7 +3662,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L8667 | [capped floor descent](theory/g0_cycles/L8667_capped_floor_descent/_index.md) | g0_cycles | open |  |  |
 | L8668 | [full cyclic shared algebra](theory/g0_cycles/L8668_full_cyclic_shared_algebra/_index.md) | g0_cycles | proved | 0 |  |
 | L8669 | [admissible interval exclusion](theory/g0_cycles/L8669_admissible_interval_exclusion/_index.md) | g0_cycles | proved | 0 |  |
-| L8670 | [grouped literal descent](theory/g0_cycles/L8670_grouped_literal_descent/_index.md) | g0_cycles | proved | 0 |  |
+| L8670 | [grouped literal descent](theory/g0_cycles/L8670_grouped_literal_descent/_index.md) | g0_cycles | proved | 0 | `Collatz.L8670.claim` |
 | L8671 | [two sheet signed difference](theory/g0_cycles/L8671_two_sheet_signed_difference/_index.md) | g0_cycles | proved | 0 |  |
 | L8672 | [finite signed return exclusion](theory/g0_cycles/L8672_finite_signed_return_exclusion/_index.md) | g0_cycles | proved | 0 |  |
 | L8673 | [unrestricted anchor return](theory/g0_cycles/L8673_unrestricted_anchor_return/_index.md) | g0_cycles | refuted | 0 |  |
@@ -3670,7 +3670,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L8675 | [matched binomial supplier](theory/g0_cycles/L8675_matched_binomial_supplier/_index.md) | g0_cycles | open |  |  |
 | L8676 | [shifted pair transport](theory/g0_cycles/L8676_shifted_pair_transport/_index.md) | g0_cycles | proved | 0 |  |
 | L8677 | [large integral twisted cycles](theory/g0_cycles/L8677_large_integral_twisted_cycles/_index.md) | g0_cycles | proved | 0 |  |
-| L8678 | [localized return descent](theory/g0_cycles/L8678_localized_return_descent/_index.md) | g0_cycles | proved | 0 |  |
+| L8678 | [localized return descent](theory/g0_cycles/L8678_localized_return_descent/_index.md) | g0_cycles | proved | 0 | `Collatz.L8678.claim` |
 | L8679 | [critical return fold](theory/g0_cycles/L8679_critical_return_fold/_index.md) | g0_cycles | proved | 0 |  |
 | L8680 | [cyclic division fold](theory/g0_cycles/L8680_cyclic_division_fold/_index.md) | g0_cycles | proved | 0 |  |
 | L8681 | [translated return folds](theory/g0_cycles/L8681_translated_return_folds/_index.md) | g0_cycles | proved | 0 |  |
@@ -3705,7 +3705,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L8710 | [exact scale return](theory/models_computation/moving_scale_hubs/L8710_exact_scale_return/_index.md) | models_computation | proved | 0 |  |
 | L8711 | [reinforced return bound](theory/models_computation/moving_scale_hubs/L8711_reinforced_return_bound/_index.md) | models_computation | open |  |  |
 | L8712 | [divergence potential obstruction](theory/models_computation/moving_scale_hubs/L8712_divergence_potential_obstruction/_index.md) | models_computation | proved | 0 |  |
-| L8713 | [complete pair potential](theory/models_computation/moving_scale_hubs/L8713_complete_pair_potential/_index.md) | models_computation | proved | 0 |  |
+| L8713 | [complete pair potential](theory/models_computation/moving_scale_hubs/L8713_complete_pair_potential/_index.md) | models_computation | proved | 0 | `Collatz.L8713.claim` |
 | L8714 | [finite pair consumer](theory/models_computation/moving_scale_hubs/L8714_finite_pair_consumer/_index.md) | models_computation | proved | 0 |  |
 | L8715 | [finite heavy pair bound](theory/models_computation/moving_scale_hubs/L8715_finite_heavy_pair_bound/_index.md) | models_computation | open |  |  |
 | L8716 | [quadratic interval envelope](theory/models_computation/moving_scale_hubs/L8716_quadratic_interval_envelope/_index.md) | models_computation | proved | 0 |  |
@@ -3714,7 +3714,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L8721 | [single clock edit redundancy](theory/models_computation/source_elimination/L8721_single_clock_edit_redundancy/_index.md) | models_computation | proved | 0 |  |
 | L8722 | [guarded quarter return absorption](theory/models_computation/source_elimination/L8722_guarded_quarter_return_absorption/_index.md) | models_computation | proved | 0 |  |
 | L8773 | [bounded counter residual merger](theory/g2_divergence/L8773_bounded_counter_residual_merger/_index.md) | g2_divergence | proved | 0 |  |
-| L8774 | [lossless odd spine graph](theory/g2_divergence/L8774_lossless_odd_spine_graph/_index.md) | g2_divergence | proved | 0 |  |
+| L8774 | [lossless odd spine graph](theory/g2_divergence/L8774_lossless_odd_spine_graph/_index.md) | g2_divergence | proved | 0 | `Collatz.L8774.claim` |
 | L8775 | [h2 bounded core contours](theory/g2_divergence/L8775_h2_bounded_core_contours/_index.md) | g2_divergence | proved | 0 |  |
 | L8776 | [guarded n7 original descent](theory/g2_divergence/L8776_guarded_n7_original_descent/_index.md) | g2_divergence | proved | 0 |  |
 | L8777 | [uniform core excursion lower bound](theory/g2_divergence/L8777_uniform_core_excursion_lower_bound/_index.md) | g2_divergence | proved | 0 |  |
@@ -3783,13 +3783,13 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L8939 | [complete small endpoint rows](theory/spine_potential/L8939_complete_small_endpoint_rows/_index.md) | spine_potential | proved | 0 |  |
 | L8940 | [finite green polynomial failures](theory/spine_potential/L8940_finite_green_polynomial_failures/_index.md) | spine_potential | proved | 0 |  |
 | L8941 | [same time lift charge failure](theory/spine_potential/L8941_same_time_lift_charge_failure/_index.md) | spine_potential | proved | 0 |  |
-| L8942 | [maximum envelope source consumer](theory/spine_potential/L8942_maximum_envelope_source_consumer/_index.md) | spine_potential | proved | 0 |  |
+| L8942 | [maximum envelope source consumer](theory/spine_potential/L8942_maximum_envelope_source_consumer/_index.md) | spine_potential | proved | 0 | `Collatz.L8942.claim` |
 | L8943 | [all odd source transport](theory/spine_potential/L8943_all_odd_source_transport/_index.md) | spine_potential | proved | 0 | `Collatz.L8943.claim` |
 | L8944 | [three renewal dyadic half moment](theory/spine_potential/L8944_three_renewal_dyadic_half_moment/_index.md) | spine_potential | proved | 0 |  |
-| L8945 | [dominant stream partition](theory/spine_potential/L8945_dominant_stream_partition/_index.md) | spine_potential | proved | 0 |  |
+| L8945 | [dominant stream partition](theory/spine_potential/L8945_dominant_stream_partition/_index.md) | spine_potential | proved | 0 | `Collatz.L8945.claim` |
 | L8946 | [subcritical maximum consumer](theory/spine_potential/L8946_subcritical_maximum_consumer/_index.md) | spine_potential | proved | 0 |  |
 | L8947 | [short backward domination](theory/spine_potential/L8947_short_backward_domination/_index.md) | spine_potential | refuted | 0 |  |
-| L8948 | [eligible packet retirement](theory/spine_potential/L8948_eligible_packet_retirement/_index.md) | spine_potential | proved | 0 |  |
+| L8948 | [eligible packet retirement](theory/spine_potential/L8948_eligible_packet_retirement/_index.md) | spine_potential | proved | 0 | `Collatz.L8948.claim` |
 | L8949 | [first defect packet identity](theory/spine_potential/L8949_first_defect_packet_identity/_index.md) | spine_potential | proved | 0 |  |
 | L8950 | [three defect flight contraction](theory/spine_potential/L8950_three_defect_flight_contraction/_index.md) | spine_potential | refuted | 0 |  |
 | L8951 | [packet excursion implications](theory/spine_potential/L8951_packet_excursion_implications/_index.md) | spine_potential | proved | 0 |  |
@@ -3799,12 +3799,12 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L8955 | [half descent power rows](theory/spine_potential/L8955_half_descent_power_rows/_index.md) | spine_potential | proved | 0 |  |
 | L8956 | [paid half descent windows](theory/spine_potential/L8956_paid_half_descent_windows/_index.md) | spine_potential | proved | 0 |  |
 | L8957 | [late head summability](theory/spine_potential/L8957_late_head_summability/_index.md) | spine_potential | open |  |  |
-| L8958 | [source grouped green finiteness](theory/spine_potential/L8958_source_grouped_green_finiteness/_index.md) | spine_potential | proved | 0 |  |
+| L8958 | [source grouped green finiteness](theory/spine_potential/L8958_source_grouped_green_finiteness/_index.md) | spine_potential | proved | 0 | `Collatz.L8958.claim` |
 | L8959 | [labelled second window bounds](theory/spine_potential/L8959_labelled_second_window_bounds/_index.md) | spine_potential | proved | 0 |  |
 | L8960 | [full window fourier concentration](theory/spine_potential/L8960_full_window_fourier_concentration/_index.md) | spine_potential | proved | 0 |  |
 | L8961 | [half descent ancestry tail](theory/spine_potential/L8961_half_descent_ancestry_tail/_index.md) | spine_potential | proved | 0 |  |
 | L8962 | [late head moment bound](theory/spine_potential/L8962_late_head_moment_bound/_index.md) | spine_potential | open |  |  |
-| L8963 | [transported seed moment](theory/spine_potential/L8963_transported_seed_moment/_index.md) | spine_potential | proved | 0 |  |
+| L8963 | [transported seed moment](theory/spine_potential/L8963_transported_seed_moment/_index.md) | spine_potential | proved | 0 | `Collatz.L8963.claim` |
 | L8964 | [transported two window identity](theory/spine_potential/L8964_transported_two_window_identity/_index.md) | spine_potential | proved | 0 |  |
 | L8965 | [section source intertwining](theory/spine_potential/L8965_section_source_intertwining/_index.md) | spine_potential | proved | 0 |  |
 | L8966 | [section power profile comparison](theory/spine_potential/L8966_section_power_profile_comparison/_index.md) | spine_potential | refuted | 0 |  |
@@ -3816,7 +3816,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L8972 | [size window walsh identity](theory/spine_potential/L8972_size_window_walsh_identity/_index.md) | spine_potential | proved | 0 | `Collatz.L8972.claim` |
 | L8973 | [calendar window green consumer](theory/spine_potential/L8973_calendar_window_green_consumer/_index.md) | spine_potential | proved | 0 | `Collatz.L8973.claim` |
 | L8974 | [fractional window norm](theory/spine_potential/L8974_fractional_window_norm/_index.md) | spine_potential | proved | 0 |  |
-| L8975 | [source merger capital budgets](theory/spine_potential/L8975_source_merger_capital_budgets/_index.md) | spine_potential | proved | 0 |  |
+| L8975 | [source merger capital budgets](theory/spine_potential/L8975_source_merger_capital_budgets/_index.md) | spine_potential | proved | 0 | `Collatz.L8975.claim` |
 | L8976 | [complete merger renewal](theory/spine_potential/L8976_complete_merger_renewal/_index.md) | spine_potential | proved | 0 |  |
 | L8977 | [merger source band summability](theory/spine_potential/L8977_merger_source_band_summability/_index.md) | spine_potential | open |  |  |
 | L8978 | [critical weak moment](theory/spine_potential/L8978_critical_weak_moment/_index.md) | spine_potential | proved | 0 |  |
@@ -3838,7 +3838,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L8994 | [residue coefficient maximal bound](theory/spine_potential/paid_excursion/L8994_residue_coefficient_maximal_bound/_index.md) | spine_potential | proved | 0 |  |
 | L8995 | [calibrated source core price](theory/spine_potential/paid_excursion/L8995_calibrated_source_core_price/_index.md) | spine_potential | open |  |  |
 | L8996 | [calibrated linear source price](theory/spine_potential/paid_excursion/L8996_calibrated_linear_source_price/_index.md) | spine_potential | open |  |  |
-| L8997 | [original source repetition toll](theory/spine_potential/paid_excursion/L8997_original_source_repetition_toll/_index.md) | spine_potential | proved | 0 |  |
+| L8997 | [original source repetition toll](theory/spine_potential/paid_excursion/L8997_original_source_repetition_toll/_index.md) | spine_potential | proved | 0 | `Collatz.L8997.claim` |
 | L8998 | [computable repetition price avoidance](theory/spine_potential/paid_excursion/L8998_computable_repetition_price_avoidance/_index.md) | spine_potential | proved | 0 |  |
 | L8999 | [survivor future tail bound](theory/spine_potential/paid_excursion/L8999_survivor_future_tail_bound/_index.md) | spine_potential | proved | 0 |  |
 | L9000 | [signed four block endpoint identity](theory/spine_potential/paid_excursion/L9000_signed_four_block_endpoint_identity/_index.md) | spine_potential | proved | 0 |  |
@@ -3858,10 +3858,10 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L9014 | [binary block rank rigidity](theory/spine_potential/paid_excursion/L9014_binary_block_rank_rigidity/_index.md) | spine_potential | proved | 0 |  |
 | L9015 | [calibrated cofactor constant lower bound](theory/spine_potential/paid_excursion/L9015_calibrated_cofactor_constant_lower_bound/_index.md) | spine_potential | proved | 0 |  |
 | L9016 | [rank price cycle envelope](theory/spine_potential/paid_excursion/L9016_rank_price_cycle_envelope/_index.md) | spine_potential | proved | 0 |  |
-| L9017 | [unique primitive ancestry](theory/spine_potential/paid_excursion/L9017_unique_primitive_ancestry/_index.md) | spine_potential | proved | 0 |  |
+| L9017 | [unique primitive ancestry](theory/spine_potential/paid_excursion/L9017_unique_primitive_ancestry/_index.md) | spine_potential | proved | 0 | `Collatz.L9017.claim` |
 | L9018 | [paired block floor dictionary](theory/spine_potential/paid_excursion/L9018_paired_block_floor_dictionary/_index.md) | spine_potential | proved | 0 |  |
 | L9019 | [complete repetition and source payments](theory/spine_potential/paid_excursion/L9019_complete_repetition_and_source_payments/_index.md) | spine_potential | proved | 0 |  |
-| L9020 | [ge carry and complexity dictionary](theory/spine_potential/paid_excursion/L9020_ge_carry_and_complexity_dictionary/_index.md) | spine_potential | proved | 0 |  |
+| L9020 | [ge carry and complexity dictionary](theory/spine_potential/paid_excursion/L9020_ge_carry_and_complexity_dictionary/_index.md) | spine_potential | proved | 0 | `Collatz.L9020.claim` |
 | L9021 | [native gadget inheritance barrier](theory/spine_potential/paid_excursion/L9021_native_gadget_inheritance_barrier/_index.md) | spine_potential | proved | 0 |  |
 | L9022 | [whole prefix copy price](theory/spine_potential/paid_excursion/L9022_whole_prefix_copy_price/_index.md) | spine_potential | proved | 0 |  |
 | L9023 | [long gadget bounded ancestry shadow](theory/spine_potential/paid_excursion/L9023_long_gadget_bounded_ancestry_shadow/_index.md) | spine_potential | proved | 0 |  |
@@ -3914,7 +3914,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L9070 | [complete type chart classification](theory/g0_cycles/L9070_complete_type_chart_classification/_index.md) | g0_cycles | proved | 0 |  |
 | L9071 | [strong size atlas obstruction](theory/g0_cycles/L9071_strong_size_atlas_obstruction/_index.md) | g0_cycles | proved | 0 |  |
 | L9072 | [unrestricted rational carry supplier](theory/g0_cycles/L9072_unrestricted_rational_carry_supplier/_index.md) | g0_cycles | refuted | 0 |  |
-| L9073 | [variable height divisor transport](theory/g0_cycles/L9073_variable_height_divisor_transport/_index.md) | g0_cycles | proved | 0 |  |
+| L9073 | [variable height divisor transport](theory/g0_cycles/L9073_variable_height_divisor_transport/_index.md) | g0_cycles | proved | 0 | `Collatz.L9073.claim` |
 | L9074 | [complete height target language](theory/g0_cycles/L9074_complete_height_target_language/_index.md) | g0_cycles | proved | 0 |  |
 | L9075 | [level two full gcd repairs](theory/g0_cycles/L9075_level_two_full_gcd_repairs/_index.md) | g0_cycles | proved | 0 |  |
 | L9076 | [unit carry repetition rigidity](theory/g0_cycles/L9076_unit_carry_repetition_rigidity/_index.md) | g0_cycles | proved | 0 |  |
@@ -3974,7 +3974,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L9130 | [free minimum run supplier](theory/g0_cycles/nonlinear_supported_generation/L9130_free_minimum_run_supplier/_index.md) | g0_cycles | proved | 0 |  |
 | L9131 | [free isolated one supplier](theory/g0_cycles/nonlinear_supported_generation/L9131_free_isolated_one_supplier/_index.md) | g0_cycles | proved | 0 |  |
 | L9132 | [free double one supplier](theory/g0_cycles/nonlinear_supported_generation/L9132_free_double_one_supplier/_index.md) | g0_cycles | proved | 0 |  |
-| L9133 | [ordinary record product](theory/g2_divergence/native_remainder/L9133_ordinary_record_product/_index.md) | g2_divergence | proved | 0 |  |
+| L9133 | [ordinary record product](theory/g2_divergence/native_remainder/L9133_ordinary_record_product/_index.md) | g2_divergence | proved | 0 | `Collatz.L9133.claim` |
 | L9134 | [zero event dilation](theory/g2_divergence/native_remainder/L9134_zero_event_dilation/_index.md) | g2_divergence | proved | 0 |  |
 | L9135 | [paid variable clocks](theory/g2_divergence/native_remainder/L9135_paid_variable_clocks/_index.md) | g2_divergence | proved | 0 |  |
 | L9136 | [original height zero budget](theory/g2_divergence/native_remainder/L9136_original_height_zero_budget/_index.md) | g2_divergence | open |  |  |
@@ -4008,7 +4008,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L9164 | [fixed remainder recoding barrier](theory/g2_divergence/native_remainder/L9164_fixed_remainder_recoding_barrier/_index.md) | g2_divergence | proved | 0 |  |
 | L9165 | [actual restart obstruction](theory/g2_divergence/native_remainder/L9165_actual_restart_obstruction/_index.md) | g2_divergence | proved | 0 |  |
 | L9166 | [recoding consecutive windows](theory/g2_divergence/native_remainder/L9166_recoding_consecutive_windows/_index.md) | g2_divergence | proved | 0 |  |
-| L9233 | [exact cofactor centers](theory/models_computation/L9233_exact_cofactor_centers/_index.md) | models_computation | proved | 0 |  |
+| L9233 | [exact cofactor centers](theory/models_computation/L9233_exact_cofactor_centers/_index.md) | models_computation | proved | 0 | `Collatz.L9233.claim` |
 | L9234 | [fixed tail capture normal form](theory/models_computation/L9234_fixed_tail_capture_normal_form/_index.md) | models_computation | proved | 0 |  |
 | L9235 | [point separation capture obstruction](theory/models_computation/L9235_point_separation_capture_obstruction/_index.md) | models_computation | proved | 0 |  |
 | L9236 | [dyadic logarithm pade bound](theory/models_computation/L9236_dyadic_logarithm_pade_bound/_index.md) | models_computation | proved | 0 |  |
@@ -4042,7 +4042,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L9287 | [quadratic repeated returns](theory/models_computation/annular_gluing/L9287_quadratic_repeated_returns/_index.md) | models_computation | proved | 0 |  |
 | L9288 | [cubic excursion consumer](theory/models_computation/annular_gluing/L9288_cubic_excursion_consumer/_index.md) | models_computation | proved | 0 |  |
 | L9289 | [censored cubic price](theory/models_computation/annular_gluing/L9289_censored_cubic_price/_index.md) | models_computation | open |  |  |
-| L9290 | [cubic finite horizon](theory/models_computation/annular_gluing/L9290_cubic_finite_horizon/_index.md) | models_computation | proved | 0 |  |
+| L9290 | [cubic finite horizon](theory/models_computation/annular_gluing/L9290_cubic_finite_horizon/_index.md) | models_computation | proved | 0 | `Collatz.L9290.claim` |
 | L9291 | [stopped core payment](theory/models_computation/annular_gluing/L9291_stopped_core_payment/_index.md) | models_computation | proved | 0 |  |
 | L9292 | [finite cubic price](theory/models_computation/annular_gluing/L9292_finite_cubic_price/_index.md) | models_computation | open |  |  |
 | L9293 | [bounded digit descent](theory/models_computation/annular_gluing/L9293_bounded_digit_descent/_index.md) | models_computation | refuted | 0 |  |
@@ -4073,14 +4073,14 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L9349 | [ge repetition index bound](theory/g2_divergence/L9349_ge_repetition_index_bound/_index.md) | g2_divergence | proved | 0 |  |
 | L9350 | [polynomial transport critical point](theory/g2_divergence/L9350_polynomial_transport_critical_point/_index.md) | g2_divergence | proved | 0 |  |
 | L9351 | [ge two arc equivalence](theory/g2_divergence/L9351_ge_two_arc_equivalence/_index.md) | g2_divergence | proved | 0 |  |
-| L9383 | [sublinear odd count loss](theory/g2_divergence/L9383_sublinear_odd_count_loss/_index.md) | g2_divergence | proved | 0 |  |
+| L9383 | [sublinear odd count loss](theory/g2_divergence/L9383_sublinear_odd_count_loss/_index.md) | g2_divergence | proved | 0 | `Collatz.L9383.claim` |
 | L9384 | [bounded zero displacement](theory/g2_divergence/L9384_bounded_zero_displacement/_index.md) | g2_divergence | proved | 0 |  |
 | L9385 | [sparse odd deletion](theory/g2_divergence/L9385_sparse_odd_deletion/_index.md) | g2_divergence | proved | 0 |  |
 | L9386 | [formal bounded level depth separation](theory/g2_divergence/L9386_formal_bounded_level_depth_separation/_index.md) | g2_divergence | proved | 0 |  |
 | L9387 | [short insertion amplitude transport](theory/g2_divergence/L9387_short_insertion_amplitude_transport/_index.md) | g2_divergence | proved | 0 |  |
 | L9388 | [fixed gauge return reset](theory/g2_divergence/L9388_fixed_gauge_return_reset/_index.md) | g2_divergence | proved | 0 |  |
 | L9389 | [paid finite pole renewal](theory/g2_divergence/L9389_paid_finite_pole_renewal/_index.md) | g2_divergence | proved | 0 |  |
-| L9390 | [expanding pole grammar](theory/g2_divergence/L9390_expanding_pole_grammar/_index.md) | g2_divergence | proved | 0 |  |
+| L9390 | [expanding pole grammar](theory/g2_divergence/L9390_expanding_pole_grammar/_index.md) | g2_divergence | proved | 0 | `Collatz.L9390.claim` |
 | L9391 | [integer return code complexity](theory/g2_divergence/L9391_integer_return_code_complexity/_index.md) | g2_divergence | proved | 0 |  |
 | L9392 | [cofinal free extensions without completion](theory/g2_divergence/L9392_cofinal_free_extensions_without_completion/_index.md) | g2_divergence | proved | 0 |  |
 | L9393 | [valuation potential obstruction](theory/g2_divergence/L9393_valuation_potential_obstruction/_index.md) | g2_divergence | proved | 0 |  |
@@ -4115,7 +4115,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L9445 | [binary finite source exclusion](theory/g2_divergence/L9445_binary_finite_source_exclusion/_index.md) | g2_divergence | proved | 0 |  |
 | L9446 | [affine ternary pair agreement](theory/g2_divergence/L9446_affine_ternary_pair_agreement/_index.md) | g2_divergence | proved | 0 |  |
 | L9447 | [rotation charged sparse occupancy](theory/g2_divergence/L9447_rotation_charged_sparse_occupancy/_index.md) | g2_divergence | proved | 0 |  |
-| L9483 | [padding rank increments](theory/models_computation/L9483_padding_rank_increments/_index.md) | models_computation | proved | 0 |  |
+| L9483 | [padding rank increments](theory/models_computation/L9483_padding_rank_increments/_index.md) | models_computation | proved | 0 | `Collatz.L9483.claim` |
 | L9484 | [periodic invariant units](theory/models_computation/L9484_periodic_invariant_units/_index.md) | models_computation | proved | 0 |  |
 | L9485 | [automatic scalar output obstruction](theory/models_computation/L9485_automatic_scalar_output_obstruction/_index.md) | models_computation | proved | 0 |  |
 | L9486 | [no automatic strict extension](theory/models_computation/L9486_no_automatic_strict_extension/_index.md) | models_computation | proved | 0 |  |
@@ -4134,7 +4134,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L9499 | [sparse growth countermodels](theory/models_computation/L9499_sparse_growth_countermodels/_index.md) | models_computation | proved | 0 |  |
 | L9500 | [guarded signed radix product](theory/models_computation/L9500_guarded_signed_radix_product/_index.md) | models_computation | proved | 0 |  |
 | L9501 | [gated reader cone obstructions](theory/models_computation/L9501_gated_reader_cone_obstructions/_index.md) | models_computation | proved | 0 |  |
-| L9533 | [characteristic factor recurrence](theory/models_computation/L9533_characteristic_factor_recurrence/_index.md) | models_computation | proved | 0 |  |
+| L9533 | [characteristic factor recurrence](theory/models_computation/L9533_characteristic_factor_recurrence/_index.md) | models_computation | proved | 0 | `Collatz.L9533.claim` |
 | L9534 | [mechanical gap floor inheritance](theory/models_computation/L9534_mechanical_gap_floor_inheritance/_index.md) | models_computation | proved | 0 |  |
 | L9535 | [priced hard factor transfer](theory/models_computation/L9535_priced_hard_factor_transfer/_index.md) | models_computation | proved | 0 |  |
 | L9536 | [dyadic standard power floor](theory/models_computation/L9536_dyadic_standard_power_floor/_index.md) | models_computation | open |  |  |
@@ -4214,7 +4214,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L9890 | [bounded degree count obstruction](theory/models_computation/L9890_bounded_degree_count_obstruction/_index.md) | models_computation | proved | 0 |  |
 | L9891 | [finite lattice obstructions](theory/models_computation/L9891_finite_lattice_obstructions/_index.md) | models_computation | proved | 0 |  |
 | L9892 | [profile gram obstruction](theory/models_computation/L9892_profile_gram_obstruction/_index.md) | models_computation | proved | 0 |  |
-| L9893 | [complete window odd lift](theory/models_computation/L9893_complete_window_odd_lift/_index.md) | models_computation | proved | 0 |  |
+| L9893 | [complete window odd lift](theory/models_computation/L9893_complete_window_odd_lift/_index.md) | models_computation | proved | 0 | `Collatz.L9893.claim` |
 | L9894 | [window moment balance](theory/models_computation/L9894_window_moment_balance/_index.md) | models_computation | proved | 0 |  |
 | L9895 | [finite peak cone obstruction](theory/models_computation/L9895_finite_peak_cone_obstruction/_index.md) | models_computation | proved | 0 |  |
 | L9896 | [finite profile cone obstructions](theory/models_computation/L9896_finite_profile_cone_obstructions/_index.md) | models_computation | proved | 0 |  |
@@ -4258,7 +4258,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L9959 | [bounded run macro sourceful prices](theory/models_computation/burst_compression/L9959_bounded_run_macro_sourceful_prices/_index.md) | models_computation | proved | 0 |  |
 | L9960 | [three step binary macro exclusion](theory/models_computation/burst_compression/L9960_three_step_binary_macro_exclusion/_index.md) | models_computation | open |  |  |
 | L9961 | [eleven step binary macro exclusion](theory/models_computation/burst_compression/L9961_eleven_step_binary_macro_exclusion/_index.md) | models_computation | open |  |  |
-| L9962 | [paid constant and edge ghosts](theory/models_computation/burst_compression/L9962_paid_constant_and_edge_ghosts/_index.md) | models_computation | proved | 0 |  |
+| L9962 | [paid constant and edge ghosts](theory/models_computation/burst_compression/L9962_paid_constant_and_edge_ghosts/_index.md) | models_computation | proved | 0 | `Collatz.L9962.claim` |
 | L9963 | [point and degree polynomial recovery](theory/models_computation/burst_compression/L9963_point_and_degree_polynomial_recovery/_index.md) | models_computation | proved | 0 |  |
 | L9964 | [same space integral height repair](theory/models_computation/burst_compression/L9964_same_space_integral_height_repair/_index.md) | models_computation | proved | 0 |  |
 | L9965 | [cofinal paid ghost supplier](theory/models_computation/burst_compression/L9965_cofinal_paid_ghost_supplier/_index.md) | models_computation | open |  |  |
@@ -4284,7 +4284,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L10052 | [binary power barrier](theory/models_computation/source_elimination/L10052_binary_power_barrier/_index.md) | models_computation | proved | 0 |  |
 | L10053 | [native pair haar coalescence](theory/models_computation/source_elimination/L10053_native_pair_haar_coalescence/_index.md) | models_computation | proved | 0 |  |
 | L10054 | [binary ceiling survivors](theory/models_computation/source_elimination/L10054_binary_ceiling_survivors/_index.md) | models_computation | open |  |  |
-| L10103 | [common multiplier lattice](theory/g0_cycles/shifted_gcd/L10103_common_multiplier_lattice/_index.md) | g0_cycles | proved | 0 |  |
+| L10103 | [common multiplier lattice](theory/g0_cycles/shifted_gcd/L10103_common_multiplier_lattice/_index.md) | g0_cycles | proved | 0 | `Collatz.L10103.claim` |
 | L10104 | [adjacent swap block exclusion](theory/g0_cycles/shifted_gcd/L10104_adjacent_swap_block_exclusion/_index.md) | g0_cycles | proved | 0 |  |
 | L10105 | [fixed depth near balance](theory/g0_cycles/shifted_gcd/L10105_fixed_depth_near_balance/_index.md) | g0_cycles | proved | 0 |  |
 | L10106 | [two sided length floor](theory/g0_cycles/shifted_gcd/L10106_two_sided_length_floor/_index.md) | g0_cycles | proved | 0 |  |
@@ -4362,7 +4362,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L10325 | [window product surrogate](theory/g0_cycles/L10325_window_product_surrogate/_index.md) | g0_cycles | refuted | 0 |  |
 | L10326 | [least cycle flat record](theory/g0_cycles/L10326_least_cycle_flat_record/_index.md) | g0_cycles | open |  |  |
 | L10327 | [anchored block source capacity](theory/g0_cycles/L10327_anchored_block_source_capacity/_index.md) | g0_cycles | proved | 0 |  |
-| L10328 | [three ascent residue energy](theory/g0_cycles/L10328_three_ascent_residue_energy/_index.md) | g0_cycles | proved | 0 |  |
+| L10328 | [three ascent residue energy](theory/g0_cycles/L10328_three_ascent_residue_energy/_index.md) | g0_cycles | proved | 0 | `Collatz.L10328.claim` |
 | L10329 | [three ascent counterexample cone](theory/g0_cycles/L10329_three_ascent_counterexample_cone/_index.md) | g0_cycles | proved | 0 |  |
 | L10330 | [three ascent first run slice](theory/g0_cycles/L10330_three_ascent_first_run_slice/_index.md) | g0_cycles | proved | 0 |  |
 | L10331 | [initial energy monomial obstruction](theory/g0_cycles/L10331_initial_energy_monomial_obstruction/_index.md) | g0_cycles | proved | 0 |  |
@@ -4392,7 +4392,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L10371 | [quarter companion depth amplification](theory/g2_divergence/pole_excursions/L10371_quarter_companion_depth_amplification/_index.md) | g2_divergence | proved | 0 |  |
 | L10372 | [certified completion return compactness](theory/g2_divergence/pole_excursions/L10372_certified_completion_return_compactness/_index.md) | g2_divergence | proved | 0 |  |
 | L10419 | [harmonic current transport](theory/models_computation/pair_trace/L10419_harmonic_current_transport/_index.md) | models_computation | proved | 0 |  |
-| L10420 | [negative marked coefficients](theory/models_computation/pair_trace/L10420_negative_marked_coefficients/_index.md) | models_computation | proved | 0 |  |
+| L10420 | [negative marked coefficients](theory/models_computation/pair_trace/L10420_negative_marked_coefficients/_index.md) | models_computation | proved | 0 | `Collatz.L10420.claim` |
 | L10421 | [summable marked carry](theory/models_computation/pair_trace/L10421_summable_marked_carry/_index.md) | models_computation | proved | 0 |  |
 | L10422 | [coalesced forcing transport](theory/models_computation/pair_trace/L10422_coalesced_forcing_transport/_index.md) | models_computation | proved | 0 |  |
 | L10423 | [atomic forcing obstructions](theory/models_computation/pair_trace/L10423_atomic_forcing_obstructions/_index.md) | models_computation | proved | 0 |  |
@@ -4487,7 +4487,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L10592 | [closed source clock](theory/g0_cycles/L10592_closed_source_clock/_index.md) | g0_cycles | proved | 0 |  |
 | L10593 | [four phase closed return](theory/g0_cycles/L10593_four_phase_closed_return/_index.md) | g0_cycles | proved | 0 |  |
 | L10594 | [polynomial source reach](theory/g0_cycles/L10594_polynomial_source_reach/_index.md) | g0_cycles | proved | 0 |  |
-| L10595 | [rotation minimum return](theory/g0_cycles/L10595_rotation_minimum_return/_index.md) | g0_cycles | proved | 0 |  |
+| L10595 | [rotation minimum return](theory/g0_cycles/L10595_rotation_minimum_return/_index.md) | g0_cycles | proved | 0 | `Collatz.L10595.claim` |
 | L10596 | [native height obstruction](theory/g0_cycles/L10596_native_height_obstruction/_index.md) | g0_cycles | proved | 0 |  |
 | L10597 | [signed source majorant](theory/g0_cycles/L10597_signed_source_majorant/_index.md) | g0_cycles | proved | 0 |  |
 | L10598 | [four phase minimum return](theory/g0_cycles/L10598_four_phase_minimum_return/_index.md) | g0_cycles | proved | 0 |  |
@@ -4538,7 +4538,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L10693 | [positive cut boundary budget](theory/models_computation/pair_trace/L10693_positive_cut_boundary_budget/_index.md) | models_computation | proved | 0 |  |
 | L10694 | [instantaneous credited cut payment](theory/models_computation/pair_trace/L10694_instantaneous_credited_cut_payment/_index.md) | models_computation | refuted | 0 |  |
 | L10695 | [credited source time arithmetic bound](theory/models_computation/pair_trace/L10695_credited_source_time_arithmetic_bound/_index.md) | models_computation | open |  |  |
-| L10696 | [positive source density completion](theory/models_computation/pair_trace/L10696_positive_source_density_completion/_index.md) | models_computation | proved | 0 |  |
+| L10696 | [positive source density completion](theory/models_computation/pair_trace/L10696_positive_source_density_completion/_index.md) | models_computation | proved | 0 | `Collatz.L10696.claim` |
 | L10697 | [anchored character cascade](theory/models_computation/pair_trace/L10697_anchored_character_cascade/_index.md) | models_computation | proved | 0 |  |
 | L10698 | [pointwise density contraction](theory/models_computation/pair_trace/L10698_pointwise_density_contraction/_index.md) | models_computation | refuted | 0 |  |
 | L10699 | [finite depth complete density bounds](theory/models_computation/pair_trace/L10699_finite_depth_complete_density_bounds/_index.md) | models_computation | proved | 0 |  |
@@ -4582,7 +4582,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L10770 | [bounded spread clock coprimality](theory/g1_tower/L10770_bounded_spread_clock_coprimality/_index.md) | g1_tower | proved | 0 |  |
 | L10771 | [unbounded depth unit toll cycles](theory/g1_tower/L10771_unbounded_depth_unit_toll_cycles/_index.md) | g1_tower | open |  |  |
 | L10772 | [bounded drop depth obstruction](theory/g1_tower/L10772_bounded_drop_depth_obstruction/_index.md) | g1_tower | proved | 0 | `Collatz.L10772.claim` |
-| L10773 | [equal clock small inverse](theory/g1_tower/L10773_equal_clock_small_inverse/_index.md) | g1_tower | proved | 0 |  |
+| L10773 | [equal clock small inverse](theory/g1_tower/L10773_equal_clock_small_inverse/_index.md) | g1_tower | proved | 0 | `Collatz.L10773.claim` |
 | L10774 | [fixed prime run cofactors](theory/g1_tower/L10774_fixed_prime_run_cofactors/_index.md) | g1_tower | proved | 0 |  |
 | L10775 | [square inverse complements](theory/g1_tower/L10775_square_inverse_complements/_index.md) | g1_tower | proved | 0 |  |
 | L10776 | [fixed square class complements](theory/g1_tower/L10776_fixed_square_class_complements/_index.md) | g1_tower | proved | 0 |  |
@@ -4620,14 +4620,14 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L10841 | [undamped window occupation](theory/spine_potential/L10841_undamped_window_occupation/_index.md) | spine_potential | refuted | 0 |  |
 | L10842 | [first progression member flat bound](theory/spine_potential/L10842_first_progression_member_flat_bound/_index.md) | spine_potential | refuted | 0 |  |
 | L10843 | [sampled half descent renewal](theory/spine_potential/L10843_sampled_half_descent_renewal/_index.md) | spine_potential | proved | 0 | `Collatz.L10843.claim` |
-| L10844 | [killed head charge identities](theory/spine_potential/L10844_killed_head_charge_identities/_index.md) | spine_potential | proved | 0 |  |
+| L10844 | [killed head charge identities](theory/spine_potential/L10844_killed_head_charge_identities/_index.md) | spine_potential | proved | 0 | `Collatz.L10844.claim` |
 | L10845 | [sampled late head summability](theory/spine_potential/L10845_sampled_late_head_summability/_index.md) | spine_potential | open |  |  |
 | L10846 | [independent record survival](theory/spine_potential/L10846_independent_record_survival/_index.md) | spine_potential | refuted | 0 |  |
 | L10847 | [half reset contraction cone](theory/spine_potential/L10847_half_reset_contraction_cone/_index.md) | spine_potential | refuted | 0 |  |
 | L10848 | [uniform surviving carry charge](theory/spine_potential/L10848_uniform_surviving_carry_charge/_index.md) | spine_potential | refuted | 0 |  |
 | L10849 | [eventual incoming head contraction](theory/spine_potential/L10849_eventual_incoming_head_contraction/_index.md) | spine_potential | open |  |  |
 | L10850 | [all band head nonexpansion](theory/spine_potential/L10850_all_band_head_nonexpansion/_index.md) | spine_potential | refuted | 0 |  |
-| L10851 | [head moment decoupling](theory/spine_potential/L10851_head_moment_decoupling/_index.md) | spine_potential | proved | 0 |  |
+| L10851 | [head moment decoupling](theory/spine_potential/L10851_head_moment_decoupling/_index.md) | spine_potential | proved | 0 | `Collatz.L10851.claim` |
 | L10852 | [original band adjoint sign](theory/spine_potential/L10852_original_band_adjoint_sign/_index.md) | spine_potential | refuted | 0 |  |
 | L10853 | [one age head moment nonexpansion](theory/spine_potential/L10853_one_age_head_moment_nonexpansion/_index.md) | spine_potential | refuted | 0 |  |
 | L10854 | [polynomial age head reduction](theory/spine_potential/L10854_polynomial_age_head_reduction/_index.md) | spine_potential | proved | 0 |  |
@@ -4672,7 +4672,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L10903 | [light binary window selection](theory/models_computation/L10903_light_binary_window_selection/_index.md) | models_computation | refuted | 0 |  |
 | L10904 | [binary window quotient index](theory/models_computation/L10904_binary_window_quotient_index/_index.md) | models_computation | proved | 0 |  |
 | L10905 | [nonnegative binary window selection](theory/models_computation/L10905_nonnegative_binary_window_selection/_index.md) | models_computation | refuted | 0 |  |
-| L10906 | [boundary run content](theory/models_computation/L10906_boundary_run_content/_index.md) | models_computation | proved | 0 |  |
+| L10906 | [boundary run content](theory/models_computation/L10906_boundary_run_content/_index.md) | models_computation | proved | 0 | `Collatz.L10906.claim` |
 | L10907 | [logarithmic switch compression](theory/models_computation/L10907_logarithmic_switch_compression/_index.md) | models_computation | proved | 0 |  |
 | L10908 | [compressed native source height](theory/models_computation/L10908_compressed_native_source_height/_index.md) | models_computation | open |  |  |
 | L10909 | [bounded run affine codes](theory/models_computation/L10909_bounded_run_affine_codes/_index.md) | models_computation | proved | 0 |  |
@@ -4687,7 +4687,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L10918 | [native aggregate transport price](theory/models_computation/L10918_native_aggregate_transport_price/_index.md) | models_computation | proved | 0 |  |
 | L10919 | [coupled native prefix prices](theory/models_computation/L10919_coupled_native_prefix_prices/_index.md) | models_computation | proved | 0 |  |
 | L10920 | [periodic comparator prices](theory/models_computation/L10920_periodic_comparator_prices/_index.md) | models_computation | proved | 0 |  |
-| L11045 | [complete paired forcing](theory/g1_tower/L11045_complete_paired_forcing/_index.md) | g1_tower | proved | 0 |  |
+| L11045 | [complete paired forcing](theory/g1_tower/L11045_complete_paired_forcing/_index.md) | g1_tower | proved | 0 | `Collatz.L11045.claim` |
 | L11046 | [positive paired cancellation](theory/g1_tower/L11046_positive_paired_cancellation/_index.md) | g1_tower | proved | 0 |  |
 | L11047 | [full source rank prices](theory/g1_tower/L11047_full_source_rank_prices/_index.md) | g1_tower | proved | 0 |  |
 | L11048 | [fixed pencil value criterion](theory/g1_tower/L11048_fixed_pencil_value_criterion/_index.md) | g1_tower | proved | 0 |  |
@@ -4716,7 +4716,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L11071 | [evaluation kernel charge](theory/g2_divergence/L11071_evaluation_kernel_charge/_index.md) | g2_divergence | proved | 0 |  |
 | L11072 | [joint source class extension](theory/g2_divergence/L11072_joint_source_class_extension/_index.md) | g2_divergence | proved | 0 |  |
 | L11073 | [antidiagonal quotient saturation](theory/g2_divergence/L11073_antidiagonal_quotient_saturation/_index.md) | g2_divergence | proved | 0 |  |
-| L11074 | [positive difference lifts](theory/g2_divergence/L11074_positive_difference_lifts/_index.md) | g2_divergence | proved | 0 |  |
+| L11074 | [positive difference lifts](theory/g2_divergence/L11074_positive_difference_lifts/_index.md) | g2_divergence | proved | 0 | `Collatz.L11074.claim` |
 | L11075 | [uniform positive filter width](theory/g2_divergence/L11075_uniform_positive_filter_width/_index.md) | g2_divergence | refuted | 0 |  |
 | L11076 | [variable multiplier source price](theory/g2_divergence/L11076_variable_multiplier_source_price/_index.md) | g2_divergence | proved | 0 |  |
 | L11077 | [full tape normal source classes](theory/g2_divergence/L11077_full_tape_normal_source_classes/_index.md) | g2_divergence | proved | 0 |  |
@@ -4756,7 +4756,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L11168 | [binary quadratic source jets](theory/models_computation/L11168_binary_quadratic_source_jets/_index.md) | models_computation | proved | 0 |  |
 | L11169 | [short source identity filters](theory/models_computation/L11169_short_source_identity_filters/_index.md) | models_computation | proved | 0 |  |
 | L11170 | [native correction filters](theory/models_computation/L11170_native_correction_filters/_index.md) | models_computation | proved | 0 |  |
-| L11171 | [native source modules](theory/models_computation/L11171_native_source_modules/_index.md) | models_computation | proved | 0 |  |
+| L11171 | [native source modules](theory/models_computation/L11171_native_source_modules/_index.md) | models_computation | proved | 0 | `Collatz.L11171.claim` |
 | L11172 | [native unit hankel orders](theory/models_computation/L11172_native_unit_hankel_orders/_index.md) | models_computation | proved | 0 |  |
 | L11173 | [native contact saturation](theory/models_computation/L11173_native_contact_saturation/_index.md) | models_computation | proved | 0 |  |
 | L11174 | [native hankel primitive price](theory/models_computation/L11174_native_hankel_primitive_price/_index.md) | models_computation | proved | 0 |  |
@@ -4769,7 +4769,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L11181 | [constant quadratic calibrations](theory/models_computation/L11181_constant_quadratic_calibrations/_index.md) | models_computation | proved | 0 |  |
 | L11182 | [quadratic odd coset height](theory/models_computation/L11182_quadratic_odd_coset_height/_index.md) | models_computation | open |  |  |
 | L11183 | [common root height contraction](theory/models_computation/L11183_common_root_height_contraction/_index.md) | models_computation | proved | 0 |  |
-| L11184 | [positive integer profile control](theory/models_computation/L11184_positive_integer_profile_control/_index.md) | models_computation | proved | 0 |  |
+| L11184 | [positive integer profile control](theory/models_computation/L11184_positive_integer_profile_control/_index.md) | models_computation | proved | 0 | `Collatz.L11184.claim` |
 | L11185 | [weighted odd dual distance](theory/models_computation/L11185_weighted_odd_dual_distance/_index.md) | models_computation | proved | 0 |  |
 | L11186 | [quadratic kernel flag](theory/models_computation/L11186_quadratic_kernel_flag/_index.md) | models_computation | proved | 0 |  |
 | L11187 | [quadratic vertical line](theory/models_computation/L11187_quadratic_vertical_line/_index.md) | models_computation | proved | 0 |  |
@@ -4783,7 +4783,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L11195 | [quadratic congruence lattice price](theory/models_computation/L11195_quadratic_congruence_lattice_price/_index.md) | models_computation | proved | 0 |  |
 | L11196 | [source content geometry](theory/models_computation/L11196_source_content_geometry/_index.md) | models_computation | proved | 0 |  |
 | L11197 | [finite alphabet qdifference](theory/models_computation/L11197_finite_alphabet_qdifference/_index.md) | models_computation | proved | 0 |  |
-| L11198 | [paired quadratic conductor](theory/models_computation/L11198_paired_quadratic_conductor/_index.md) | models_computation | proved | 0 |  |
+| L11198 | [paired quadratic conductor](theory/models_computation/L11198_paired_quadratic_conductor/_index.md) | models_computation | proved | 0 | `Collatz.L11198.claim` |
 | L11199 | [periodic thue contact](theory/models_computation/L11199_periodic_thue_contact/_index.md) | models_computation | proved | 0 |  |
 | L11200 | [finite paired correction images](theory/models_computation/L11200_finite_paired_correction_images/_index.md) | models_computation | proved | 0 |  |
 | L11201 | [left image odd saturation](theory/models_computation/L11201_left_image_odd_saturation/_index.md) | models_computation | proved | 0 |  |
@@ -4792,7 +4792,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L11204 | [complete interval nonunit banks](theory/models_computation/L11204_complete_interval_nonunit_banks/_index.md) | models_computation | proved | 0 |  |
 | L11205 | [quadratic carry radical](theory/models_computation/L11205_quadratic_carry_radical/_index.md) | models_computation | proved | 0 |  |
 | L11206 | [thue separable support price](theory/models_computation/L11206_thue_separable_support_price/_index.md) | models_computation | proved | 0 |  |
-| L11207 | [polynomial quadratic kernel](theory/models_computation/L11207_polynomial_quadratic_kernel/_index.md) | models_computation | proved | 0 |  |
+| L11207 | [polynomial quadratic kernel](theory/models_computation/L11207_polynomial_quadratic_kernel/_index.md) | models_computation | proved | 0 | `Collatz.L11207.claim` |
 | L11208 | [polynomial specialization](theory/models_computation/L11208_polynomial_specialization/_index.md) | models_computation | proved | 0 |  |
 | L11209 | [polynomial value consumer](theory/models_computation/L11209_polynomial_value_consumer/_index.md) | models_computation | proved | 0 |  |
 | L11210 | [useful polynomial selection](theory/models_computation/L11210_useful_polynomial_selection/_index.md) | models_computation | open |  |  |
@@ -4841,7 +4841,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L11289 | [index one lift overhead](theory/models_computation/fixed_source_rigidity/L11289_index_one_lift_overhead/_index.md) | models_computation | proved | 0 |  |
 | L11290 | [solenoid saturation](theory/models_computation/fixed_source_rigidity/L11290_solenoid_saturation/_index.md) | models_computation | proved | 0 |  |
 | L11291 | [native odd quotient height](theory/models_computation/fixed_source_rigidity/L11291_native_odd_quotient_height/_index.md) | models_computation | open |  |  |
-| L11292 | [effective odd order gaps](theory/models_computation/fixed_source_rigidity/L11292_effective_odd_order_gaps/_index.md) | models_computation | proved | 0 |  |
+| L11292 | [effective odd order gaps](theory/models_computation/fixed_source_rigidity/L11292_effective_odd_order_gaps/_index.md) | models_computation | proved | 0 | `Collatz.L11292.claim` |
 | L11293 | [integral contact transitions](theory/models_computation/fixed_source_rigidity/L11293_integral_contact_transitions/_index.md) | models_computation | proved | 0 |  |
 | L11294 | [integer intersection prices](theory/models_computation/fixed_source_rigidity/L11294_integer_intersection_prices/_index.md) | models_computation | proved | 0 |  |
 | L11295 | [paid window contacts](theory/models_computation/fixed_source_rigidity/L11295_paid_window_contacts/_index.md) | models_computation | proved | 0 | `Collatz.L11295.claim` |
@@ -4923,7 +4923,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L11411 | [positive periodic source price](theory/spine_potential/paid_excursion/L11411_positive_periodic_source_price/_index.md) | spine_potential | proved | 0 |  |
 | L11412 | [source paid binary surjectivity](theory/spine_potential/paid_excursion/L11412_source_paid_binary_surjectivity/_index.md) | spine_potential | proved | 0 |  |
 | L11413 | [positive difference price obstruction](theory/spine_potential/paid_excursion/L11413_positive_difference_price_obstruction/_index.md) | spine_potential | proved | 0 |  |
-| L11414 | [native positive conic certificate](theory/spine_potential/paid_excursion/L11414_native_positive_conic_certificate/_index.md) | spine_potential | proved | 0 |  |
+| L11414 | [native positive conic certificate](theory/spine_potential/paid_excursion/L11414_native_positive_conic_certificate/_index.md) | spine_potential | proved | 0 | `Collatz.L11414.claim` |
 | L11415 | [finite native cone existence](theory/spine_potential/paid_excursion/L11415_finite_native_cone_existence/_index.md) | spine_potential | proved | 0 |  |
 | L11416 | [native primitive conic price](theory/spine_potential/paid_excursion/L11416_native_primitive_conic_price/_index.md) | spine_potential | open |  |  |
 | L11417 | [nonzero rational evaluation transfer](theory/spine_potential/paid_excursion/L11417_nonzero_rational_evaluation_transfer/_index.md) | spine_potential | refuted | 0 |  |
@@ -4942,7 +4942,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L11430 | [eventual odd image](theory/models_computation/burst_compression/L11430_eventual_odd_image/_index.md) | models_computation | proved | 0 |  |
 | L11431 | [period ten image index](theory/models_computation/burst_compression/L11431_period_ten_image_index/_index.md) | models_computation | proved | 0 |  |
 | L11432 | [paid anchor interval](theory/models_computation/burst_compression/L11432_paid_anchor_interval/_index.md) | models_computation | proved | 0 |  |
-| L11433 | [complete scalar gluing](theory/models_computation/burst_compression/L11433_complete_scalar_gluing/_index.md) | models_computation | proved | 0 |  |
+| L11433 | [complete scalar gluing](theory/models_computation/burst_compression/L11433_complete_scalar_gluing/_index.md) | models_computation | proved | 0 | `Collatz.L11433.claim` |
 | L11434 | [simultaneous minor degree correction](theory/models_computation/burst_compression/L11434_simultaneous_minor_degree_correction/_index.md) | models_computation | proved | 0 |  |
 | L11435 | [finite complete native images](theory/models_computation/burst_compression/L11435_finite_complete_native_images/_index.md) | models_computation | proved | 0 |  |
 | L11436 | [constant word scalar divisor](theory/models_computation/burst_compression/L11436_constant_word_scalar_divisor/_index.md) | models_computation | proved | 0 |  |
@@ -5030,7 +5030,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L11665 | [local run carry obstruction](theory/g0_cycles/L11665_local_run_carry_obstruction/_index.md) | g0_cycles | proved | 0 |  |
 | L11666 | [conditional two swap exclusion](theory/g0_cycles/L11666_conditional_two_swap_exclusion/_index.md) | g0_cycles | proved | 0 |  |
 | L11667 | [eight swap norm counterexample](theory/g0_cycles/L11667_eight_swap_norm_counterexample/_index.md) | g0_cycles | proved | 0 |  |
-| L11668 | [antiperiod fold coalescence](theory/g0_cycles/L11668_antiperiod_fold_coalescence/_index.md) | g0_cycles | proved | 0 |  |
+| L11668 | [antiperiod fold coalescence](theory/g0_cycles/L11668_antiperiod_fold_coalescence/_index.md) | g0_cycles | proved | 0 | `Collatz.L11668.claim` |
 | L11669 | [conditional single loop exclusion](theory/g0_cycles/L11669_conditional_single_loop_exclusion/_index.md) | g0_cycles | proved | 0 |  |
 | L11670 | [single phase conductor invariant](theory/g0_cycles/L11670_single_phase_conductor_invariant/_index.md) | g0_cycles | proved | 0 |  |
 | L11671 | [christoffel conductor transfer](theory/g0_cycles/L11671_christoffel_conductor_transfer/_index.md) | g0_cycles | proved | 0 |  |
@@ -5039,17 +5039,17 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L11674 | [balanced twisted family exclusion](theory/g0_cycles/L11674_balanced_twisted_family_exclusion/_index.md) | g0_cycles | proved | 0 |  |
 | L11675 | [three interval pair product](theory/g0_cycles/L11675_three_interval_pair_product/_index.md) | g0_cycles | refuted | 0 |  |
 | L11676 | [paired loop four monomials](theory/g0_cycles/L11676_paired_loop_four_monomials/_index.md) | g0_cycles | proved | 0 |  |
-| L11677 | [binomial source phase quotient](theory/g0_cycles/L11677_binomial_source_phase_quotient/_index.md) | g0_cycles | proved | 0 |  |
+| L11677 | [binomial source phase quotient](theory/g0_cycles/L11677_binomial_source_phase_quotient/_index.md) | g0_cycles | proved | 0 | `Collatz.L11677.claim` |
 | L11678 | [isolated defect full divisor exclusion](theory/g0_cycles/L11678_isolated_defect_full_divisor_exclusion/_index.md) | g0_cycles | proved | 0 |  |
 | L11679 | [binomial triangle bound obstruction](theory/g0_cycles/L11679_binomial_triangle_bound_obstruction/_index.md) | g0_cycles | proved | 0 |  |
 | L11680 | [binary phase difference valuations](theory/g0_cycles/L11680_binary_phase_difference_valuations/_index.md) | g0_cycles | proved | 0 |  |
 | L11681 | [native reduced phase pair supplier](theory/g0_cycles/L11681_native_reduced_phase_pair_supplier/_index.md) | g0_cycles | refuted | 0 |  |
 | L11682 | [single farey lag supplier](theory/g0_cycles/L11682_single_farey_lag_supplier/_index.md) | g0_cycles | refuted | 0 |  |
-| L11683 | [odd phase admission ideal](theory/g0_cycles/L11683_odd_phase_admission_ideal/_index.md) | g0_cycles | proved | 0 |  |
+| L11683 | [odd phase admission ideal](theory/g0_cycles/L11683_odd_phase_admission_ideal/_index.md) | g0_cycles | proved | 0 | `Collatz.L11683.claim` |
 | L11684 | [balanced unit phase boundary](theory/g0_cycles/L11684_balanced_unit_phase_boundary/_index.md) | g0_cycles | proved | 0 |  |
 | L11685 | [small odd weight phase supplier](theory/g0_cycles/L11685_small_odd_weight_phase_supplier/_index.md) | g0_cycles | refuted | 0 |  |
 | L11686 | [mixed clock parity transport](theory/g0_cycles/L11686_mixed_clock_parity_transport/_index.md) | g0_cycles | proved | 0 |  |
-| L11687 | [two sided integer anchor bound](theory/g0_cycles/L11687_two_sided_integer_anchor_bound/_index.md) | g0_cycles | proved | 0 |  |
+| L11687 | [two sided integer anchor bound](theory/g0_cycles/L11687_two_sided_integer_anchor_bound/_index.md) | g0_cycles | proved | 0 | `Collatz.L11687.claim` |
 | L11688 | [seam paid window separation](theory/g0_cycles/L11688_seam_paid_window_separation/_index.md) | g0_cycles | proved | 0 |  |
 | L11689 | [conditional narrow strip tail](theory/g0_cycles/L11689_conditional_narrow_strip_tail/_index.md) | g0_cycles | proved | 0 |  |
 | L11690 | [clock one successor supplier](theory/g0_cycles/L11690_clock_one_successor_supplier/_index.md) | g0_cycles | refuted | 0 |  |
@@ -5058,8 +5058,8 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L11693 | [complete window source separation](theory/g1_tower/L11693_complete_window_source_separation/_index.md) | g1_tower | proved | 0 |  |
 | L11694 | [slow phase source escape](theory/g1_tower/L11694_slow_phase_source_escape/_index.md) | g1_tower | proved | 0 |  |
 | L11695 | [affine patch source cost](theory/g1_tower/L11695_affine_patch_source_cost/_index.md) | g1_tower | proved | 0 |  |
-| L11696 | [modular source image](theory/g1_tower/L11696_modular_source_image/_index.md) | g1_tower | proved | 0 |  |
-| L11697 | [ternary guarded source coset](theory/g1_tower/L11697_ternary_guarded_source_coset/_index.md) | g1_tower | proved | 0 |  |
+| L11696 | [modular source image](theory/g1_tower/L11696_modular_source_image/_index.md) | g1_tower | proved | 0 | `Collatz.L11696.claim` |
+| L11697 | [ternary guarded source coset](theory/g1_tower/L11697_ternary_guarded_source_coset/_index.md) | g1_tower | proved | 0 | `Collatz.L11697.claim` |
 | L11698 | [sharp coset cover](theory/g1_tower/L11698_sharp_coset_cover/_index.md) | g1_tower | refuted | 0 |  |
 | L11699 | [eventual coset price](theory/g1_tower/L11699_eventual_coset_price/_index.md) | g1_tower | open |  |  |
 | L11700 | [binary triangular profile](theory/g1_tower/L11700_binary_triangular_profile/_index.md) | g1_tower | proved | 0 |  |
@@ -5073,7 +5073,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L11708 | [literal polynomial source forms](theory/g1_tower/L11708_literal_polynomial_source_forms/_index.md) | g1_tower | proved | 0 |  |
 | L11743 | [two window contact grade](theory/g1_tower/L11743_two_window_contact_grade/_index.md) | g1_tower | proved | 0 | `Collatz.L11743.claim` |
 | L11744 | [cheap trace contact space](theory/g1_tower/L11744_cheap_trace_contact_space/_index.md) | g1_tower | proved | 0 |  |
-| L11745 | [one flip partner defect](theory/g1_tower/L11745_one_flip_partner_defect/_index.md) | g1_tower | proved | 0 |  |
+| L11745 | [one flip partner defect](theory/g1_tower/L11745_one_flip_partner_defect/_index.md) | g1_tower | proved | 0 | `Collatz.L11745.claim` |
 | L11746 | [subfield contact transport](theory/g1_tower/L11746_subfield_contact_transport/_index.md) | g1_tower | proved | 0 |  |
 | L11747 | [expensive contact escape](theory/g1_tower/L11747_expensive_contact_escape/_index.md) | g1_tower | proved | 0 |  |
 | L11748 | [parity coset transference](theory/g1_tower/L11748_parity_coset_transference/_index.md) | g1_tower | proved | 0 |  |
@@ -5141,7 +5141,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L11864 | [uniform filtered arc obstruction](theory/models_computation/L11864_uniform_filtered_arc_obstruction/_index.md) | models_computation | proved | 0 |  |
 | L11865 | [critical pascal boundary system](theory/models_computation/L11865_critical_pascal_boundary_system/_index.md) | models_computation | proved | 0 |  |
 | L11866 | [filtered repetition strict extension](theory/models_computation/L11866_filtered_repetition_strict_extension/_index.md) | models_computation | proved | 0 |  |
-| L11867 | [sharp native difference threshold](theory/models_computation/L11867_sharp_native_difference_threshold/_index.md) | models_computation | proved | 0 |  |
+| L11867 | [sharp native difference threshold](theory/models_computation/L11867_sharp_native_difference_threshold/_index.md) | models_computation | proved | 0 | `Collatz.L11867.claim` |
 | L11868 | [mixed native difference price](theory/models_computation/L11868_mixed_native_difference_price/_index.md) | models_computation | proved | 0 |  |
 | L11869 | [integral mixed difference cone](theory/models_computation/L11869_integral_mixed_difference_cone/_index.md) | models_computation | proved | 0 |  |
 | L11870 | [strict mixed difference extension](theory/models_computation/L11870_strict_mixed_difference_extension/_index.md) | models_computation | proved | 0 |  |
@@ -5161,7 +5161,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L11884 | [integral native gram floor](theory/models_computation/L11884_integral_native_gram_floor/_index.md) | models_computation | proved | 0 |  |
 | L11885 | [two minority native floor](theory/models_computation/L11885_two_minority_native_floor/_index.md) | models_computation | proved | 0 |  |
 | L11886 | [uv finite gram cutoff](theory/models_computation/L11886_uv_finite_gram_cutoff/_index.md) | models_computation | refuted | 0 |  |
-| L11887 | [newton source defect budget](theory/models_computation/L11887_newton_source_defect_budget/_index.md) | models_computation | proved | 0 |  |
+| L11887 | [newton source defect budget](theory/models_computation/L11887_newton_source_defect_budget/_index.md) | models_computation | proved | 0 | `Collatz.L11887.claim` |
 | L11888 | [cubic native zero trap](theory/models_computation/L11888_cubic_native_zero_trap/_index.md) | models_computation | proved | 0 |  |
 | L11889 | [negative newton source reduction](theory/models_computation/L11889_negative_newton_source_reduction/_index.md) | models_computation | proved | 0 |  |
 | L11890 | [negative newton termination](theory/models_computation/L11890_negative_newton_termination/_index.md) | models_computation | open |  |  |
@@ -5180,7 +5180,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L11903 | [cheap informative filter reduction](theory/models_computation/L11903_cheap_informative_filter_reduction/_index.md) | models_computation | proved | 0 |  |
 | L11904 | [native integer state certificates](theory/models_computation/L11904_native_integer_state_certificates/_index.md) | models_computation | proved | 0 |  |
 | L11905 | [periodic modular source price](theory/models_computation/L11905_periodic_modular_source_price/_index.md) | models_computation | proved | 0 |  |
-| L11906 | [adjacent source coordinates](theory/g0_cycles/shifted_gcd/L11906_adjacent_source_coordinates/_index.md) | g0_cycles | proved | 0 |  |
+| L11906 | [adjacent source coordinates](theory/g0_cycles/shifted_gcd/L11906_adjacent_source_coordinates/_index.md) | g0_cycles | proved | 0 | `Collatz.L11906.claim` |
 | L11907 | [geometric matching counterfamily](theory/g0_cycles/shifted_gcd/L11907_geometric_matching_counterfamily/_index.md) | g0_cycles | proved | 0 |  |
 | L11908 | [unbounded height difference pairs](theory/g0_cycles/shifted_gcd/L11908_unbounded_height_difference_pairs/_index.md) | g0_cycles | proved | 0 |  |
 | L11909 | [short square payment](theory/g0_cycles/shifted_gcd/L11909_short_square_payment/_index.md) | g0_cycles | proved | 0 |  |
@@ -5188,7 +5188,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L11911 | [repeated reference cost](theory/g0_cycles/shifted_gcd/L11911_repeated_reference_cost/_index.md) | g0_cycles | proved | 0 |  |
 | L11912 | [native coast embedding](theory/g0_cycles/shifted_gcd/L11912_native_coast_embedding/_index.md) | g0_cycles | proved | 0 |  |
 | L11913 | [actual offset divisor split](theory/g0_cycles/shifted_gcd/L11913_actual_offset_divisor_split/_index.md) | g0_cycles | proved | 0 |  |
-| L11914 | [feasible discrepancy profiles](theory/g0_cycles/shifted_gcd/L11914_feasible_discrepancy_profiles/_index.md) | g0_cycles | proved | 0 |  |
+| L11914 | [feasible discrepancy profiles](theory/g0_cycles/shifted_gcd/L11914_feasible_discrepancy_profiles/_index.md) | g0_cycles | proved | 0 | `Collatz.L11914.claim` |
 | L11915 | [fixed prime filter control](theory/g0_cycles/shifted_gcd/L11915_fixed_prime_filter_control/_index.md) | g0_cycles | proved | 0 |  |
 | L11916 | [minimum reference continuation control](theory/g0_cycles/shifted_gcd/L11916_minimum_reference_continuation_control/_index.md) | g0_cycles | proved | 0 |  |
 | L11917 | [localized repetition changes](theory/g0_cycles/shifted_gcd/L11917_localized_repetition_changes/_index.md) | g0_cycles | proved | 0 |  |
@@ -5212,7 +5212,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L11959 | [dyadic band horizon windows](theory/spine_potential/L11959_dyadic_band_horizon_windows/_index.md) | spine_potential | proved | 0 |  |
 | L11960 | [finite band renewal certificates](theory/spine_potential/L11960_finite_band_renewal_certificates/_index.md) | spine_potential | proved | 0 |  |
 | L11961 | [shorter clock positive band cover](theory/spine_potential/L11961_shorter_clock_positive_band_cover/_index.md) | spine_potential | refuted | 0 |  |
-| L11962 | [fourier absolute norm obstructions](theory/spine_potential/L11962_fourier_absolute_norm_obstructions/_index.md) | spine_potential | proved | 0 |  |
+| L11962 | [fourier absolute norm obstructions](theory/spine_potential/L11962_fourier_absolute_norm_obstructions/_index.md) | spine_potential | proved | 0 | `Collatz.L11962.claim` |
 | L11963 | [signed band defect and coalescence](theory/spine_potential/L11963_signed_band_defect_and_coalescence/_index.md) | spine_potential | proved | 0 |  |
 | L11964 | [shallow coalescence obstruction](theory/spine_potential/L11964_shallow_coalescence_obstruction/_index.md) | spine_potential | proved | 0 |  |
 | L11965 | [delayed band renewal consumer](theory/spine_potential/L11965_delayed_band_renewal_consumer/_index.md) | spine_potential | proved | 0 |  |
@@ -5248,7 +5248,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L12072 | [toll one finite persistence](theory/g1_tower/L12072_toll_one_finite_persistence/_index.md) | g1_tower | proved | 0 |  |
 | L12073 | [local toll one loss increment](theory/g1_tower/L12073_local_toll_one_loss_increment/_index.md) | g1_tower | refuted | 0 |  |
 | L12106 | [sharp edge profile cutoffs](theory/models_computation/burst_compression/L12106_sharp_edge_profile_cutoffs/_index.md) | models_computation | proved | 0 |  |
-| L12107 | [unimodular profile boundary charts](theory/models_computation/burst_compression/L12107_unimodular_profile_boundary_charts/_index.md) | models_computation | proved | 0 |  |
+| L12107 | [unimodular profile boundary charts](theory/models_computation/burst_compression/L12107_unimodular_profile_boundary_charts/_index.md) | models_computation | proved | 0 | `Collatz.L12107.claim` |
 | L12108 | [narrow original rectangle rank](theory/models_computation/burst_compression/L12108_narrow_original_rectangle_rank/_index.md) | models_computation | proved | 0 |  |
 | L12109 | [paid constant block original pairs](theory/models_computation/burst_compression/L12109_paid_constant_block_original_pairs/_index.md) | models_computation | proved | 0 |  |
 | L12110 | [universal slack one pair rank](theory/models_computation/burst_compression/L12110_universal_slack_one_pair_rank/_index.md) | models_computation | refuted | 0 |  |
@@ -5267,7 +5267,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L12175 | [paid bb return grammar](theory/models_computation/minimum_heads/L12175_paid_bb_return_grammar/_index.md) | models_computation | proved | 0 |  |
 | L12176 | [cofinite b run entrances](theory/models_computation/minimum_heads/L12176_cofinite_b_run_entrances/_index.md) | models_computation | proved | 0 |  |
 | L12177 | [admitted rational scaling chains](theory/models_computation/minimum_heads/L12177_admitted_rational_scaling_chains/_index.md) | models_computation | proved | 0 |  |
-| L12222 | [primitive original image price](theory/g1_tower/L12222_primitive_original_image_price/_index.md) | g1_tower | proved | 0 |  |
+| L12222 | [primitive original image price](theory/g1_tower/L12222_primitive_original_image_price/_index.md) | g1_tower | proved | 0 | `Collatz.L12222.claim` |
 | L12223 | [isolated gap image](theory/g1_tower/L12223_isolated_gap_image/_index.md) | g1_tower | proved | 0 |  |
 | L12224 | [coupled reset images](theory/g1_tower/L12224_coupled_reset_images/_index.md) | g1_tower | proved | 0 |  |
 | L12225 | [local length price obstruction](theory/g1_tower/L12225_local_length_price_obstruction/_index.md) | g1_tower | proved | 0 |  |
@@ -5294,7 +5294,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L12278 | [positive quadratic native selection](theory/g0_cycles/L12278_positive_quadratic_native_selection/_index.md) | g0_cycles | proved | 0 |  |
 | L12279 | [fixed total carry supplier equivalence](theory/g0_cycles/L12279_fixed_total_carry_supplier_equivalence/_index.md) | g0_cycles | proved | 0 |  |
 | L12280 | [mixed circuit native coefficient bound](theory/g0_cycles/L12280_mixed_circuit_native_coefficient_bound/_index.md) | g0_cycles | proved | 0 |  |
-| L12281 | [closed cofactor scope](theory/g0_cycles/L12281_closed_cofactor_scope/_index.md) | g0_cycles | proved | 0 |  |
+| L12281 | [closed cofactor scope](theory/g0_cycles/L12281_closed_cofactor_scope/_index.md) | g0_cycles | proved | 0 | `Collatz.L12281.claim` |
 | L12282 | [preserved affine row norm](theory/g0_cycles/L12282_preserved_affine_row_norm/_index.md) | g0_cycles | proved | 0 |  |
 | L12283 | [cofactor norm denominator](theory/g0_cycles/L12283_cofactor_norm_denominator/_index.md) | g0_cycles | proved | 0 |  |
 | L12284 | [component forcing lattice](theory/g0_cycles/L12284_component_forcing_lattice/_index.md) | g0_cycles | proved | 0 |  |
@@ -5303,7 +5303,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L12287 | [native jet modular exponent](theory/g1_tower/L12287_native_jet_modular_exponent/_index.md) | g1_tower | proved | 0 |  |
 | L12288 | [native dyadic profile content](theory/g1_tower/L12288_native_dyadic_profile_content/_index.md) | g1_tower | proved | 0 |  |
 | L12289 | [native isolated burst image price](theory/g1_tower/L12289_native_isolated_burst_image_price/_index.md) | g1_tower | proved | 0 |  |
-| L12290 | [native image jet cokernel](theory/g1_tower/L12290_native_image_jet_cokernel/_index.md) | g1_tower | proved | 0 |  |
+| L12290 | [native image jet cokernel](theory/g1_tower/L12290_native_image_jet_cokernel/_index.md) | g1_tower | proved | 0 | `Collatz.L12290.claim` |
 | L12291 | [native escape source quantifier](theory/g1_tower/L12291_native_escape_source_quantifier/_index.md) | g1_tower | proved | 0 |  |
 | L12292 | [formal h1 native allowance counterexample](theory/g1_tower/L12292_formal_h1_native_allowance_counterexample/_index.md) | g1_tower | proved | 0 |  |
 | L12293 | [native scalar product escape](theory/g1_tower/L12293_native_scalar_product_escape/_index.md) | g1_tower | proved | 0 |  |
@@ -5332,7 +5332,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L12359 | [finite native source norm controls](theory/g0_cycles/L12359_finite_native_source_norm_controls/_index.md) | g0_cycles | proved | 0 |  |
 | L12360 | [binary first floor coverage](theory/g0_cycles/L12360_binary_first_floor_coverage/_index.md) | g0_cycles | refuted | 0 |  |
 | L12361 | [paid orbit band descent](theory/g0_cycles/L12361_paid_orbit_band_descent/_index.md) | g0_cycles | proved | 0 |  |
-| L12372 | [literal root triple content](theory/g1_tower/L12372_literal_root_triple_content/_index.md) | g1_tower | proved | 0 |  |
+| L12372 | [literal root triple content](theory/g1_tower/L12372_literal_root_triple_content/_index.md) | g1_tower | proved | 0 | `Collatz.L12372.claim` |
 | L12373 | [useful root quotient](theory/g1_tower/L12373_useful_root_quotient/_index.md) | g1_tower | proved | 0 |  |
 | L12374 | [literal zero border price](theory/g1_tower/L12374_literal_zero_border_price/_index.md) | g1_tower | proved | 0 |  |
 | L12375 | [filtered value coset border](theory/g1_tower/L12375_filtered_value_coset_border/_index.md) | g1_tower | proved | 0 |  |
@@ -5381,11 +5381,11 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L12424 | [sharp polynomial conductor](theory/g0_cycles/nonlinear_supported_generation/L12424_sharp_polynomial_conductor/_index.md) | g0_cycles | proved | 0 |  |
 | L12425 | [block dip conductor charge](theory/g0_cycles/nonlinear_supported_generation/L12425_block_dip_conductor_charge/_index.md) | g0_cycles | proved | 0 |  |
 | L12432 | [whole excursion inverse limits](theory/models_computation/source_elimination/L12432_whole_excursion_inverse_limits/_index.md) | models_computation | proved | 0 |  |
-| L12433 | [exit coalescence payer](theory/models_computation/source_elimination/L12433_exit_coalescence_payer/_index.md) | models_computation | proved | 0 |  |
+| L12433 | [exit coalescence payer](theory/models_computation/source_elimination/L12433_exit_coalescence_payer/_index.md) | models_computation | proved | 0 | `Collatz.L12433.claim` |
 | L12434 | [positive affine power obstruction](theory/models_computation/source_elimination/L12434_positive_affine_power_obstruction/_index.md) | models_computation | proved | 0 |  |
 | L12435 | [negative exponent ordinary extraction](theory/models_computation/source_elimination/L12435_negative_exponent_ordinary_extraction/_index.md) | models_computation | proved | 0 |  |
 | L12436 | [nonpower packet payer](theory/models_computation/source_elimination/L12436_nonpower_packet_payer/_index.md) | models_computation | proved | 0 |  |
-| L12437 | [inverse price measure](theory/models_computation/source_elimination/L12437_inverse_price_measure/_index.md) | models_computation | proved | 0 |  |
+| L12437 | [inverse price measure](theory/models_computation/source_elimination/L12437_inverse_price_measure/_index.md) | models_computation | proved | 0 | `Collatz.L12437.claim` |
 | L12438 | [conditioned packet measure](theory/models_computation/source_elimination/L12438_conditioned_packet_measure/_index.md) | models_computation | proved | 0 |  |
 | L12439 | [first crossing separation](theory/models_computation/source_elimination/L12439_first_crossing_separation/_index.md) | models_computation | proved | 0 |  |
 | L12440 | [cycle prefix wait exclusion](theory/models_computation/source_elimination/L12440_cycle_prefix_wait_exclusion/_index.md) | models_computation | proved | 0 |  |
@@ -5413,7 +5413,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L12547 | [minimal predecessor retraction](theory/g0_cycles/L12547_minimal_predecessor_retraction/_index.md) | g0_cycles | proved | 0 |  |
 | L12548 | [native all height inverse separation](theory/g0_cycles/L12548_native_all_height_inverse_separation/_index.md) | g0_cycles | proved | 0 |  |
 | L12549 | [all context integer carries](theory/g0_cycles/L12549_all_context_integer_carries/_index.md) | g0_cycles | proved | 0 |  |
-| L12550 | [short ordinary cycle exclusion](theory/g0_cycles/L12550_short_ordinary_cycle_exclusion/_index.md) | g0_cycles | proved | 0 |  |
+| L12550 | [short ordinary cycle exclusion](theory/g0_cycles/L12550_short_ordinary_cycle_exclusion/_index.md) | g0_cycles | proved | 0 | `Collatz.L12550.claim` |
 | L12551 | [charged pair mean transport](theory/g0_cycles/L12551_charged_pair_mean_transport/_index.md) | g0_cycles | proved | 0 |  |
 | L12552 | [raw unit gcd relation mass](theory/g0_cycles/L12552_raw_unit_gcd_relation_mass/_index.md) | g0_cycles | proved | 0 |  |
 | L12553 | [normal head boundary reduction](theory/g1_tower/L12553_normal_head_boundary_reduction/_index.md) | g1_tower | proved | 0 |  |
@@ -5497,7 +5497,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L12724 | [column module head ideal](theory/models_computation/burst_compression/L12724_column_module_head_ideal/_index.md) | models_computation | proved | 0 |  |
 | L12725 | [unpaid original coordinate axes](theory/models_computation/burst_compression/L12725_unpaid_original_coordinate_axes/_index.md) | models_computation | proved | 0 |  |
 | L12726 | [finite saturated original image fixtures](theory/models_computation/burst_compression/L12726_finite_saturated_original_image_fixtures/_index.md) | models_computation | proved | 0 |  |
-| L12727 | [one row original tail consumer](theory/models_computation/burst_compression/L12727_one_row_original_tail_consumer/_index.md) | models_computation | proved | 0 |  |
+| L12727 | [one row original tail consumer](theory/models_computation/burst_compression/L12727_one_row_original_tail_consumer/_index.md) | models_computation | proved | 0 | `Collatz.L12727.claim` |
 | L12728 | [explicit terminal profile character](theory/models_computation/burst_compression/L12728_explicit_terminal_profile_character/_index.md) | models_computation | proved | 0 |  |
 | L12729 | [symbolic zero image descent](theory/models_computation/burst_compression/L12729_symbolic_zero_image_descent/_index.md) | models_computation | proved | 0 |  |
 | L12730 | [zero slack mixed original kernel](theory/models_computation/burst_compression/L12730_zero_slack_mixed_original_kernel/_index.md) | models_computation | proved | 0 |  |
@@ -5556,7 +5556,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L12942 | [nonrational survivor powers](theory/spine_potential/paid_excursion/L12942_nonrational_survivor_powers/_index.md) | spine_potential | proved | 0 |  |
 | L12943 | [eventual polynomial rank](theory/spine_potential/paid_excursion/L12943_eventual_polynomial_rank/_index.md) | spine_potential | proved | 0 |  |
 | L12944 | [derivative invariant quadratic source](theory/spine_potential/paid_excursion/L12944_derivative_invariant_quadratic_source/_index.md) | spine_potential | proved | 0 |  |
-| L12945 | [bounded analytic cost consumer](theory/spine_potential/paid_excursion/L12945_bounded_analytic_cost_consumer/_index.md) | spine_potential | proved | 0 |  |
+| L12945 | [bounded analytic cost consumer](theory/spine_potential/paid_excursion/L12945_bounded_analytic_cost_consumer/_index.md) | spine_potential | proved | 0 | `Collatz.L12945.claim` |
 | L12946 | [weighted overlap correction](theory/spine_potential/paid_excursion/L12946_weighted_overlap_correction/_index.md) | spine_potential | proved | 0 |  |
 | L12947 | [bounded analytic source supplier](theory/spine_potential/paid_excursion/L12947_bounded_analytic_source_supplier/_index.md) | spine_potential | open |  |  |
 | L12948 | [analytic source distance](theory/spine_potential/paid_excursion/L12948_analytic_source_distance/_index.md) | spine_potential | proved | 0 |  |
@@ -5576,7 +5576,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L12962 | [automatic negative fitted source](theory/spine_potential/paid_excursion/L12962_automatic_negative_fitted_source/_index.md) | spine_potential | refuted | 0 |  |
 | L12963 | [negative roots without energy payment](theory/spine_potential/paid_excursion/L12963_negative_roots_without_energy_payment/_index.md) | spine_potential | proved | 0 |  |
 | L12964 | [forced offset coding](theory/spine_potential/paid_excursion/L12964_forced_offset_coding/_index.md) | spine_potential | proved | 0 |  |
-| L12965 | [bounded offset expansion](theory/spine_potential/paid_excursion/L12965_bounded_offset_expansion/_index.md) | spine_potential | proved | 0 |  |
+| L12965 | [bounded offset expansion](theory/spine_potential/paid_excursion/L12965_bounded_offset_expansion/_index.md) | spine_potential | proved | 0 | `Collatz.L12965.claim` |
 | L12966 | [forced offset integer escape](theory/spine_potential/paid_excursion/L12966_forced_offset_integer_escape/_index.md) | spine_potential | open |  |  |
 | L12967 | [local phase stall charge](theory/spine_potential/paid_excursion/L12967_local_phase_stall_charge/_index.md) | spine_potential | refuted | 0 |  |
 | L12968 | [primitive offset ancestry](theory/spine_potential/paid_excursion/L12968_primitive_offset_ancestry/_index.md) | spine_potential | proved | 0 |  |
@@ -5645,7 +5645,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13054 | [unit carry past windows](theory/g0_cycles/L13054_unit_carry_past_windows/_index.md) | g0_cycles | proved | 0 |  |
 | L13055 | [later cut power factorization](theory/models_computation/source_elimination/L13055_later_cut_power_factorization/_index.md) | models_computation | proved | 0 |  |
 | L13056 | [paired band dwell](theory/g0_cycles/L13056_paired_band_dwell/_index.md) | g0_cycles | proved | 0 |  |
-| L13057 | [paired subcritical height](theory/g0_cycles/L13057_paired_subcritical_height/_index.md) | g0_cycles | proved | 0 |  |
+| L13057 | [paired subcritical height](theory/g0_cycles/L13057_paired_subcritical_height/_index.md) | g0_cycles | proved | 0 | `Collatz.L13057.claim` |
 | L13058 | [paired cycle prefix count](theory/g0_cycles/L13058_paired_cycle_prefix_count/_index.md) | g0_cycles | proved | 0 |  |
 | L13059 | [paired aggregate run budget](theory/g0_cycles/L13059_paired_aggregate_run_budget/_index.md) | g0_cycles | open |  |  |
 | L13060 | [paired digit hulls](theory/g0_cycles/L13060_paired_digit_hulls/_index.md) | g0_cycles | proved | 0 |  |
@@ -5687,8 +5687,8 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13144 | [native repeated minima](theory/g0_cycles/L13144_native_repeated_minima/_index.md) | g0_cycles | proved | 0 |  |
 | L13145 | [finite affine simulation obstruction](theory/models_computation/source_elimination/L13145_finite_affine_simulation_obstruction/_index.md) | models_computation | proved | 0 |  |
 | L13146 | [adjacent one block minimum](theory/models_computation/source_elimination/L13146_adjacent_one_block_minimum/_index.md) | models_computation | proved | 0 |  |
-| L13250 | [divergent adaptive residue normalization](theory/g2_divergence/L13250_divergent_adaptive_residue_normalization/_index.md) | g2_divergence | proved | 0 |  |
-| L13280 | [quadratic source full spark](theory/models_computation/L13280_quadratic_source_full_spark/_index.md) | models_computation | proved | 0 |  |
+| L13250 | [divergent adaptive residue normalization](theory/g2_divergence/L13250_divergent_adaptive_residue_normalization/_index.md) | g2_divergence | proved | 0 | `Collatz.L13250.claim` |
+| L13280 | [quadratic source full spark](theory/models_computation/L13280_quadratic_source_full_spark/_index.md) | models_computation | proved | 0 | `Collatz.L13280.claim` |
 | L13350 | [distinct prefix carry bound](theory/spine_potential/L13350_distinct_prefix_carry_bound/_index.md) | spine_potential | proved | 0 | `Collatz.L13350.claim` |
 | L13430 | [orbit pair relation cycles](theory/models_computation/L13430_orbit_pair_relation_cycles/_index.md) | models_computation | proved | 0 |  |
 | L13480 | [eight transposition finite orbit completeness](theory/models_computation/L13480_eight_transposition_finite_orbit_completeness/_index.md) | models_computation | proved | 0 |  |

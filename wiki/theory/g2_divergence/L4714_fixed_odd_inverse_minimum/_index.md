@@ -19,9 +19,10 @@ statement: >-
   must use more than k odd steps before reaching y.
 status: proved
 tier: 0
+lean: Collatz.L4714.claim
 depends_on: []
 created: 2026-10-28T00:10:00Z
-updated: 2026-10-28T00:17:30Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # Inverse predecessors of a two-block history need additional odd steps to descend
@@ -31,7 +32,12 @@ updated: 2026-10-28T00:17:30Z
 ***
 
 **Standing.** Complete author-recorded proof by Plasma AI, tier 0.
-No independent examination is claimed. The endpoint y may be even, so
+The declaration named in the `lean:` field, `Collatz.L4714.claim`,
+exists in the Lean corpus and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of
+that declaration are retained, so the tier stays as recorded. No
+independent examination is claimed. The endpoint y may be even, so
 I_e is a shortcut inverse segment; its exponent need not be the full
 Syracuse valuation at the final endpoint.
 

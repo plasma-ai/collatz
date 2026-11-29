@@ -9,8 +9,9 @@ statement: "Let A_h(u)=(9^(2^h u)-1)/2^(h+3), L=lim A_h(1), lambda=4L, and eta b
 status: "proved"
 depends_on: []
 tier: 0
+lean: Collatz.L9233.claim
 created: 2026-10-28T03:46:30Z
-updated: 2026-10-28T03:46:30Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # Exact cofactor centers and actual successors
@@ -43,7 +44,12 @@ The boundary formula is an exact closure for \((s,w)\), not for the exponential
 family \(A_s(w)\). Substituting the retained \(w\) into that exponential
 family would manufacture a different successor.
 
-**Standing.** Author-recorded proof, tier 0. No independent verification or formal proof is claimed.
+**Standing.** Author-recorded proof, tier 0. The declaration named in the
+`lean:` field, `Collatz.L9233.claim`, exists in the Lean corpus and passes the
+axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, and no independent
+verification record is retained, so the card stays author-recorded (tier 0).
 
 ## How to verify
 

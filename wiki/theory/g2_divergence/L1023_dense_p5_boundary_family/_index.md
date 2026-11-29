@@ -28,9 +28,10 @@ statement: |
   counted. The parameter may depend on the prescribed word.
 status: proved
 tier: 0
+lean: Collatz.L1023.claim
 depends_on: []
 created: 2026-10-25T02:11:14Z
-updated: 2026-10-25T02:13:31Z
+updated: 2026-11-29T00:56:32Z
 ---
 
 # A dense family of exact P5 past-boundary states
@@ -43,7 +44,15 @@ updated: 2026-10-25T02:13:31Z
 
 **Standing.** Author-recorded proof by Plasma AI, tier 0. The
 [proof](_proof.md) is elementary and supplies actual finite positive
-integer histories. It supplies no fixed positive infinite realizer.
+integer histories. It supplies no fixed positive infinite realizer. The
+declaration named in the `lean:` field, `Collatz.L1023.claim`, exists in the
+Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are retained,
+so the tier stays as recorded (tier 0). The Lean statement is narrower than
+this card in one clause: it asserts the bounds on s and kappa only in the
+case Z_a in D, while the statement above and the [proof](_proof.md) give
+them for every a>=6 with a=1 mod 5.
 
 The construction sharpens the obstruction in
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/joint_transitions|the full-joint boundary reduction]]:

@@ -22,9 +22,10 @@ statement: |
   No escape estimate or exclusion of nontrivial cycles is asserted.
 status: proved
 tier: 0
+lean: Collatz.L1542.claim
 depends_on: [L6000]
 created: 2026-10-26T10:05:00Z
-updated: 2026-10-26T10:21:39Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/spine_potential/L1542_positive_source_height_envelope
@@ -40,8 +41,12 @@ coercivity remains an equivalent no-divergence problem, with cycle
 exclusion still required for the full conjecture.
 
 **Standing.** Author-recorded, tier 0. The complete argument is in
-[_proof.md](_proof.md). No independent review or Lean verification is
-claimed.
+[_proof.md](_proof.md). The declaration named in the `lean:` field,
+`Collatz.L1542.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide); its
+proof imports the Lean proof of L6000. No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the tier stays as recorded (tier 0).
 
 **Dependency roles.**
 [[theory/models_computation/pair_trace/L6000_finite_prefix_reciprocal_bound/_index|L6000 supplies finite normalized completion on each divergent positive orbit]].

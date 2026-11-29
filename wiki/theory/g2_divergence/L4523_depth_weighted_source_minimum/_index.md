@@ -21,9 +21,10 @@ statement: |
   supplied data are impossible when n minimizes J_p on S.
 status: proved
 tier: 0
+lean: Collatz.L4523.claim
 depends_on: [L4506]
 created: 2026-10-27T08:00:00Z
-updated: 2026-10-27T08:09:05Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # A depth-weighted minimum for ordinary H2 sources
@@ -34,9 +35,15 @@ updated: 2026-10-27T08:09:05Z
 
 ***
 
-**Standing.** Author-recorded proof, tier 0. No independent review or
-formal verification is asserted. The [argument](_proof.md) proves the
-height and conditional extraction statements.
+**Standing.** Author-recorded proof, tier 0. The [argument](_proof.md)
+proves the height and conditional extraction statements. The declaration
+named in the `lean:` field, `Collatz.L4523.claim`, exists in the Lean
+corpus and passes the axiom audit (propext, Classical.choice, Quot.sound;
+no sorry, no native_decide); the Lean proof imports the Lean proof of
+L4506 for the full-envelope equivalence. No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained (no report, grade or decision record naming its subject date,
+paths, scope and verdict), so the card stays author-recorded (tier 0).
 
 **Dependency role.**
 [[theory/g2_divergence/L4506_depth_envelope_h2_transfer/_index|L4506 identifies cofinal bounded full depth envelopes with H2]].

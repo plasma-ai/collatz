@@ -20,9 +20,10 @@ statement: |
   with its unchanged prices. These are unweighted injection budgets, not Green bounds.
 status: proved
 tier: 0
+lean: Collatz.L8975.claim
 depends_on: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-31T20:24:32Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/spine_potential/L8975_source_merger_capital_budgets
@@ -33,7 +34,12 @@ updated: 2026-10-31T20:24:32Z
 
 ***
 
-**Standing.** Author-recorded, tier 0. No independent examination or formal verification is asserted.
+**Standing.** Author-recorded, tier 0. The declaration named in the
+`lean:` field, `Collatz.L8975.claim`, exists in the Lean corpus and passes
+the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, so the tier stays as
+recorded.
 
 The [complete argument](_proof.md) supplies the stated hypotheses, boundaries and scope.
 

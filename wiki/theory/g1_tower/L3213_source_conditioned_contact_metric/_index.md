@@ -21,9 +21,10 @@ statement: |
   contribute zero correction.
 status: proved
 tier: 0
+lean: Collatz.L3213.claim
 depends_on: []
 created: 2026-10-27T15:55:00Z
-updated: 2026-10-27T16:08:00Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g1_tower/L3213_source_conditioned_contact_metric
@@ -36,6 +37,11 @@ updated: 2026-10-27T16:08:00Z
 
 **Standing.** Author-recorded proof, tier 0. The statement is finite-dimensional
 linear algebra; it supplies no conditioning or asymptotic decay estimate.
+The declaration named in the `lean:` field, `Collatz.L3213.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are retained,
+so the tier stays as recorded.
 Here the metric of a quotient means the minimum of $c^tGc$, and the
 coefficient coordinates used for the final l1 comparison have Euclidean
 squared norm equal to that quadratic cost.

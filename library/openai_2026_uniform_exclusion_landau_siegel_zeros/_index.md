@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-06T23:57:54Z
-updated: 2026-11-25T14:39:13Z
+updated: 2026-11-27T03:02:09Z
 ---
 
 # OpenAI (2026): Uniform exclusion of Landau–Siegel zeros
@@ -75,11 +75,13 @@ the same bound as Theorem 1, for both parities of the character, with no
 explicit constant and no statement about real zeros elsewhere in $(0,1)$;
 the same page lists the $7/8$ half-plane results of the companion
 manuscript. The comparator statement file it names,
-`lean/ComparatorChallenges/SiegelZeros.lean`, states two challenge theorems
-with `sorry` placeholders, quantified over `DirichletCharacter ℂ q` with
-`χ.IsPrimitive`, `χ ≠ 1`, every value of zero imaginary part, and
-`χ.LFunction β = 0` for `0 < β < 1`, concluding
-`c ≤ (1 - β) * Real.log q`; its configuration permits the axioms `propext`,
+`lean/ComparatorChallenges/SiegelZeros.lean`, read at revision `adc7f124`,
+states two challenge theorems with `sorry` placeholders, quantified over
+`DirichletCharacter ℂ q` with `χ.IsPrimitive`, `χ ≠ 1`, every value of zero
+imaginary part, and, for real $\beta$ with $0<\beta<1$,
+`χ.LFunction (β : ℂ) = 0` (the first theorem's form; the second writes
+`DirichletCharacter.LFunction χ (β : ℂ) = 0`), concluding
+`c ≤ (1 - β) * Real.log (q : ℝ)`; its configuration permits the axioms `propext`,
 `Classical.choice` and `Quot.sound`. All of this is read statically from the
 release's catalog; not built, replayed or audited for fidelity in this
 repository. The release presents this comparator statement as its

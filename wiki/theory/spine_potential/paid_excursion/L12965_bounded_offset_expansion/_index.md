@@ -18,9 +18,10 @@ statement: |
   lambda_(u+k)/lambda_u>=C rho^k for all u,k>=0.
 status: proved
 tier: 0
+lean: Collatz.L12965.claim
 depends_on: []
 created: 2026-10-30T00:00:00Z
-updated: 2026-10-30T07:04:49Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # L12965: Bounded offsets and uniform coefficient expansion
@@ -31,7 +32,12 @@ updated: 2026-10-30T07:04:49Z
 
 ***
 
-The [complete author argument](_proof.md) is recorded at tier 0. There is no independent review or formal verification.
+The [complete author argument](_proof.md) is recorded at tier 0. The
+declaration named in the `lean:` field, `Collatz.L12965.claim`, exists in the
+Lean corpus and passes the axiom audit (propext, Classical.choice, Quot.sound;
+no sorry, no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, and the tier
+stays as recorded. There is no independent review.
 
 ## Verification
 

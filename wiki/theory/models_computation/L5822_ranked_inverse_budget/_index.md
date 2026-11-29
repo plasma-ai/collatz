@@ -23,9 +23,10 @@ statement: |
   is made.
 status: proved
 tier: 0
+lean: Collatz.L5822.claim
 depends_on: []
 created: 2026-10-27T09:40:00Z
-updated: 2026-10-27T09:51:26Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/models_computation/L5822_ranked_inverse_budget
@@ -54,7 +55,12 @@ original threshold.
 
 ## Standing and evidence
 
-Author-recorded proof, tier 0. Run:
+Author-recorded proof, tier 0. The declaration named in the `lean:`
+field, `Collatz.L5822.claim`, exists in the Lean corpus and passes the
+axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, so the tier stays as
+recorded. Run:
 
 ```sh
 uv run --no-sync python wiki/theory/models_computation/L5822_ranked_inverse_budget/evidence/main.py

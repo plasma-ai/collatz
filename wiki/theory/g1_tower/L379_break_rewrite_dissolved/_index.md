@@ -70,9 +70,10 @@ statement: |
   nothing here claims anything about divergent orbits. [map: T]
 status: proved
 tier: 1
+lean: Collatz.L379.claim
 depends_on: [L376, L328]
 created: 2026-07-23T21:10:00Z
-updated: 2026-10-31T21:28:12Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g1_tower/L379_break_rewrite_dissolved
@@ -245,6 +246,15 @@ reviewed byte and is disclosed here when made. The statement's scope
 discipline is deliberate: S/K-dagger, the thresholds, and E1/E2/E3 are
 cycle or mantissa-return statements — no claim about divergent orbits
 rides this row.
+
+The declaration named in the `lean:` field, `Collatz.L379.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). Its proof draws the fenced measure
+of L376 and the unfenced measure of L328 from their Lean-backed claims
+(`Collatz.L376.claim`, `Collatz.L328.claim`) rather than taking them as
+hypotheses, so the Lean proof uses both. No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are retained,
+and the tier stays as recorded above.
 
 **Area frame.** [[theory/g1_tower/_index|The g1_tower chapter frames this
 claim as the depth side's identity theorem: what depth production is

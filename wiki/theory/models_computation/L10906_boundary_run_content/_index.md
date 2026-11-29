@@ -20,9 +20,10 @@ statement: |
   where ell=log2(p/q).
 status: proved
 tier: 0
+lean: Collatz.L10906.claim
 depends_on: []
 created: 2026-10-29T05:20:00Z
-updated: 2026-10-29T05:20:33Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # Exact boundary content and completed-run price
@@ -62,4 +63,4 @@ An effective absolute bound for Z or W is still missing; see
 
 ## Verification
 
-Author-recorded, tier 0. No independent examination or Lean proof is claimed. The [complete argument](_proof.md) records its exact scope. The [[research/models_computation/source_sensitive_nonvanishing/evidence/_index|shared evidence]] retains the finite inputs and checks. From the repository root run `uv run --no-sync python wiki/research/models_computation/source_sensitive_nonvanishing/evidence/main.py`. Finite sources at different lengths are not one infinite ordinary source.
+Author-recorded, tier 0. The [complete argument](_proof.md) records its exact scope. The declaration named in the `lean:` field, `Collatz.L10906.claim`, exists in the Lean corpus and passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no independent whole-statement fidelity audit of that declaration are retained, and no independent examination is claimed, so the tier stays as recorded. The [[research/models_computation/source_sensitive_nonvanishing/evidence/_index|shared evidence]] retains the finite inputs and checks. From the repository root run `uv run --no-sync python wiki/research/models_computation/source_sensitive_nonvanishing/evidence/main.py`. Finite sources at different lengths are not one infinite ordinary source.

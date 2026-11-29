@@ -24,9 +24,10 @@ statement: |
   and every d. Here oddpart is the positive odd part.
 status: proved
 tier: 0
+lean: Collatz.L4913.claim
 depends_on: []
 created: 2026-10-28T01:05:00Z
-updated: 2026-10-28T05:00:54Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # Exact content of a pair of original orbit rows
@@ -38,8 +39,12 @@ updated: 2026-10-28T05:00:54Z
 ***
 
 **Standing.** Author-recorded, tier 0. The [proof](_proof.md) is
-elementary and self-contained. No independent examination or formal
-verification is asserted.
+elementary and self-contained. The declaration named in the `lean:`
+field, `Collatz.L4913.claim`, exists in the Lean corpus and passes the
+axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, and no
+independent examination is asserted, so the tier stays as recorded.
 
 **Role.** The
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/terminal_phase_content/_index|terminal-phase construction]]

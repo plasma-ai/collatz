@@ -23,9 +23,10 @@ statement: |
   is uniformly tight. The uniform bound is not proved.
 status: proved
 tier: 0
-depends_on: [L7808, L6000]
+lean: Collatz.L7809.claim
+depends_on: [L7808, L6000, L7800]
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T11:03:58Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/models_computation/pair_trace/L7809_finite_record_forest
@@ -36,7 +37,13 @@ updated: 2026-10-27T11:03:58Z
 
 ***
 
-The [proof](_proof.md) establishes the stated result at author standing. No independent review or formal verification is claimed.
+The [proof](_proof.md) establishes the stated result at author standing.
+The declaration named in the `lean:` field, `Collatz.L7809.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide); its Lean proof uses the Lean proofs of
+L7808, L7800 and L6000. No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the card
+stays author-recorded (tier 0).
 
 This recurrence resums full first-exit segments. Its auxiliary weight
 \(2^{-y}\) does not change the initial trace measure.

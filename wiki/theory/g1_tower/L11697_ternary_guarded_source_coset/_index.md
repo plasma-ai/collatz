@@ -26,9 +26,10 @@ statement: |
   No cofinal upper bound on W in this specified coset is asserted.
 status: proved
 tier: 0
+lean: Collatz.L11697.claim
 depends_on: [L11696]
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T09:41:54Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g1_tower/L11697_ternary_guarded_source_coset
@@ -44,6 +45,14 @@ by binary interpolation and ternary CRT, then removes the entire common
 content. The condition 3|A and 3 not dividing B is a literal use of
 ordinary integer arithmetic. It does not exclude a rational source whose
 denominator is divisible by three.
+
+**Standing.** The declaration named in the `lean:` field,
+`Collatz.L11697.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of that
+declaration are retained, so the tier stays as recorded (tier 0). The Lean
+proof uses the 2-adic tail bound and the size bounds of
+[[theory/g1_tower/L11696_modular_source_image/_index|L11696]].
 
 **Dependency roles.** [[theory/g1_tower/L11696_modular_source_image/_index|L11696]] supplies the coefficient
 module, automatic tail conditions beyond degree m+n, and the complete

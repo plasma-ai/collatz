@@ -8,9 +8,10 @@ id: L11914
 statement: "For a positive-closing binary word of length m with n B letters and gcd(m,n)=1, normalized discrepancy levels satisfy (1) exactly. With the closing extension k(m)=-1, one jump means k=0 and gcd(D,S)=1; two jumps are impossible; three jumps occur exactly for k=1 on [h,l) and zero elsewhere, where 1<=h<l<=min(n,m-n). In the last case gcd(D,S) divides the nonzero resultant Res(2X^m-3,1-X^h+X^l), whose absolute value is less than 5^m."
 status: proved
 tier: 0
+lean: Collatz.L11914.claim
 depends_on: []
 created: 2026-10-29T13:25:00Z
-updated: 2026-10-29T13:27:53Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # L11914: Feasible discrepancy profiles with few jumps
@@ -79,7 +80,12 @@ in that class. No estimate of D is a premise of the gcd conclusion.
 
 The [complete proof](_proof.md) establishes the stated result. It is
 author-recorded, tier 0; it does not prove the general ordinary-cycle
-target. The [[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/same_radius_switching/_index|source-conditioned sketch]]
+target. The declaration named in the `lean:` field,
+`Collatz.L11914.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide); no `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+tier stays as recorded. The [[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/same_radius_switching/_index|source-conditioned sketch]]
 keeps the remaining selection and closure obligations explicit.
 
 From the repository root, run:

@@ -21,9 +21,10 @@ statement: |
   These identities do not require integrality of the rational source.
 status: proved
 tier: 0
+lean: Collatz.L2100.claim
 depends_on: []
 created: 2026-10-26T06:48:30Z
-updated: 2026-10-26T06:48:30Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g0_cycles/L2100_coupled_height_decomposition
@@ -39,7 +40,12 @@ updated: 2026-10-26T06:48:30Z
 The [proof](_proof.md) gives the exact hypotheses and scope.
 The [[research/g0_cycles/coupled_height_excursions/_index|coupled excursion argument]] uses this result at its indicated link.
 
-**Standing.** Author-recorded, tier 0. No independent verification is claimed.
+**Standing.** Author-recorded, tier 0. The declaration named in the
+`lean:` field, `Collatz.L2100.claim`, exists in the Lean corpus and passes the
+axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, and the tier stays as
+recorded. No independent verification is claimed.
 
 **Evidence.** From the repository root run
 `uv run --no-sync python wiki/theory/g0_cycles/L2100_coupled_height_decomposition/evidence/main.py`.

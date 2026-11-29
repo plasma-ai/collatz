@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T12:35:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-11-29T03:56:33Z
 ---
 
 # theory/spine_potential/L27_schema_v1_impossibility/_proof
@@ -132,6 +132,14 @@ instances, as they must be.
   n^alpha, and all corrections that read only finitely many low bits of
   n. The kill is not "a search found nothing" -- the obligation set is
   infeasible, with the all-ones classes as the uniform witness family.
+- **A shorter route to (ii).** A finite partition (C1) cannot satisfy (C2)
+  at all: the class of -1/3 mod 2^D, D the largest depth, has no
+  determined block. So no certificate exists whatever the gauge, the
+  windows or the margin, and the same holds of any richer space that
+  keeps (C1) and (C2). The graded review of L26 records the observation
+  ([[theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review_2/_index|L26's evidence/verify/refutation_review_2/]]).
+  The proof of (ii) above does not use it: it fails (C4) on the all-ones
+  classes, and part (i) is independent of it.
 - **Calibration corollary.** At uniform shortcut depth k the same wall
   appears classically as the ascent classes with 3^a > 2^k (the residue
   classes mod 2^k whose determined windows multiply by more than they

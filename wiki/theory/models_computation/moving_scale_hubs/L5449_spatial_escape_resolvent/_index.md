@@ -6,9 +6,10 @@ id: "L5449"
 statement: "For T_c(n)=n/2 on even n and (3n+c)/2 on odd n, c in {-1,1}, let f_H(n) indicate eventual hitting of [H,infinity), H>=3, and let F(x)=sum_{1<=n<=x}f_H(n), Delta(x)=3 sum_{1<=n<=x,n=(3+c)/2 mod 3} f_H(n)-F(x). Set a=floor(x/2), b=floor((3x+1)/2), g(x)=x(x+1). Then F(x)=F(a)+F(b)/3+Delta(b)/3 and 3g(a)+g(b)=3g(x) for 1<=x<H. The auxiliary chain with probabilities g(a)/g(x),g(b)/(3g(x)), stopped at 1 or >=H, has expected duration <=36 log(floor((3(H-1)+1)/2)) and gives F(x)/g(x)=B+U_+-U_-, with B<=1/H and U_+/- the complete expected sums of +/-Delta(b)_+/(3g(x)). Hence N(R,H)<=R(R-1)/H+R(R-1)U_+(R-1,H) for 3<=R<=H. On 3x+1, cofinal U_+(R-1,R^3)=o(R^(-43/32)) on dyadic R implies boundedness."
 status: "proved"
 tier: 0
+lean: Collatz.L5449.claim
 depends_on: ["L5440"]
 created: 2026-10-27T08:45:00Z
-updated: 2026-10-27T09:15:07Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # An exact spatial resolvent for complete ternary escape masks
@@ -46,6 +47,14 @@ uv run --no-sync python wiki/research/models_computation/moving_scale_hubs/evide
 
 The infinite implication is a prose argument. Finite tests establish no
 asymptotic upper estimate.
+
+**Standing.** The declaration named in the `lean:` field,
+`Collatz.L5449.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide); the
+Lean proof of the boundedness implication uses
+[[theory/models_computation/moving_scale_hubs/L5440_polynomial_climber_consumer/_index|L5440]].
+No `Fidelity.lean` pins and no independent whole-statement fidelity audit of
+that declaration are retained, so the card stays author-recorded (tier 0).
 
 ## Roadmap
 

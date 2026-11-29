@@ -28,9 +28,10 @@ statement: |
   gcd(alpha+beta*(l*v_A+m*v_B), beta*D).
 status: proved
 tier: 0
+lean: Collatz.L4314.claim
 depends_on: []
 created: 2026-10-26T22:00:00Z
-updated: 2026-10-26T22:11:59Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # Exact evaluation ideal and content of a balanced branch split
@@ -42,6 +43,11 @@ updated: 2026-10-26T22:11:59Z
 ***
 
 **Standing.** Author-recorded proof, tier 0; see [the proof](_proof.md).
+The declaration named in the `lean:` field, `Collatz.L4314.claim`, exists
+in the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the tier stays as recorded.
 The arithmetic image and the full coefficient gcd are separate quantities.
 The relation need not be genuine as a polynomial in its source.
 

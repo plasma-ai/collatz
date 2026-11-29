@@ -32,9 +32,10 @@ statement: |
   general bound is Phi<=N-b_m+2 log2(g*), with no internal-gap term.
 status: proved
 tier: 0
+lean: Collatz.L3597.claim
 depends_on: []
 created: 2026-10-27T10:20:00Z
-updated: 2026-10-27T11:12:00Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g1_tower/L3597_positive_group_clock_span
@@ -50,8 +51,12 @@ updated: 2026-10-27T11:12:00Z
 **Standing.** Author-recorded proof, tier 0. The
 [complete argument](_proof.md) is elementary and conditional on the exact
 ordered integer and prefix-valuation hypotheses. It has not received an
-independent whole-statement review. It does not prove L527 or assert that
-every H1 normalized clock mesh is diffuse.
+independent whole-statement review. The declaration named in the `lean:`
+field, `Collatz.L3597.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of that
+declaration are retained, so the tier stays as recorded. It does not prove L527
+or assert that every H1 normalized clock mesh is diffuse.
 
 **Scope.** The groups may be nonconsecutive and the source may join tolls.
 The common outside factor remains in the first bound. For example, an actual

@@ -26,9 +26,10 @@ statement: |
   fixed-source eventual obstruction is asserted.
 status: proved
 tier: 0
+lean: Collatz.L12290.claim
 depends_on: []
 created: 2026-10-29T12:15:00Z
-updated: 2026-10-29T12:27:02Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # The complete native image as a contact-jet cokernel
@@ -51,7 +52,14 @@ the integral correction within a complete original-image fiber.
 The [evidence](evidence/_index.md) recomputes the literal factor-75 witness,
 small-order whole-image controls and selected complete-prefix representatives.
 It certifies finite upper prices, not an asymptotic price or optimality of a
-lattice basis.
+lattice basis. The declaration named in the `lean:` field,
+`Collatz.L12290.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide):
+it states every clause of the statement, the algebraic identities for an
+arbitrary integral series and the literal factor-75 example, and proves
+them without hypotheses. No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+tier stays as recorded.
 
 The rank criterion complements
 [[theory/g1_tower/L12285_native_contact_cofinal_image_rank/_index|L12285's cofinal rank-five result]];

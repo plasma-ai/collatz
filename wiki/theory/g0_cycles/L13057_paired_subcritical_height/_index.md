@@ -15,9 +15,10 @@ statement: |
   9RGamma<24.
 status: proved
 tier: 0
+lean: Collatz.L13057.claim
 depends_on: []
 created: 2026-10-30T06:00:00Z
-updated: 2026-10-30T06:08:37Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g0_cycles/L13057_paired_subcritical_height
@@ -32,8 +33,16 @@ updated: 2026-10-30T06:08:37Z
 
 **Standing.** Author-recorded proof with exact computational evidence,
 tier 0. Neither the reduction nor its implementation has independent
-verification. The conclusion is a band restriction, not an exclusion of
-every paired positive cycle.
+verification. The declaration named in the `lean:` field,
+`Collatz.L13057.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide); it states the ratio bound, the computable height, the
+existence of the explicit parameters and the explicit height bound, and
+proves the rotation cover, the height bound and the integer minimum check
+inside the Lean tree. No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+tier stays as recorded. The conclusion is a band restriction, not an
+exclusion of every paired positive cycle.
 
 The [_proof.md](_proof.md) makes the rotation cover and its height bound
 explicit. For $R=5333/2000$, it gives $m<548000000$. A cycle minimum

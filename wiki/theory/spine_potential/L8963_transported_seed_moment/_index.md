@@ -19,9 +19,10 @@ statement: |
   theta>=log_3(2^(3/2)-1)-1/4, sum_y nu(y)y^theta=infinity.
 status: proved
 tier: 0
+lean: Collatz.L8963.claim
 depends_on: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T16:50:37Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/spine_potential/L8963_transported_seed_moment
@@ -32,8 +33,12 @@ updated: 2026-10-28T16:50:37Z
 
 ***
 
-**Standing.** Author-recorded, tier 0. No independent examination,
-formal verification, or solution of L529 is asserted.
+**Standing.** Author-recorded, tier 0. The declaration named in the
+`lean:` field, `Collatz.L8963.claim`, exists in the Lean corpus and passes
+the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, so the tier stays as
+recorded. No independent examination or solution of L529 is asserted.
 
 **Dependency roles.** The proof uses elementary finite integer parity and progression identities, with no unproved Green premise.
 

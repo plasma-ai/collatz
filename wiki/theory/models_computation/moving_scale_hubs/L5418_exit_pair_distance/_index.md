@@ -6,9 +6,10 @@ id: "L5418"
 statement: "Use the lower support S_A^- and J(A) of L5416, retaining only endpoints with an upper exit. Put H=2A, K=log_2 H, and let N_s count those surviving endpoints. Compress each path to odd vertices, stopping before the first ordinary upper exit. For same-exit endpoints b,c let d_A(b,c) sum omega(v)=2^(-floor(log_2 v)) over the two odd prefixes before their first common odd vertex, and let Z(A) be the sum over ordered same-exit pairs. If h(v) counts these sources reaching v and g(v) counts all sources with v's upper label, then Z=2 sum_v omega(v)h(v)(g(v)-h(v))<=(K+1)(J-N_s)/2. For 0<eta<=1/4, J<=(3A/4)(1+4A eta)(1+2A eta)+Z/eta. Consequently J<=(25/4)A(1+Z)^(2/3)."
 status: "proved"
 tier: 0
-depends_on: ["L5416"]
+lean: Collatz.L5418.claim
+depends_on: ["L5405", "L5412", "L5413", "L5416"]
 created: "2026-10-26T20:59:22Z"
-updated: 2026-10-26T21:08:04Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # Complete entrance-pair distance and integer spacing
@@ -55,5 +56,13 @@ verification tier.
 
 ## Roadmap
 
-No mathematical obligation remains in the stated reduction. It is
-author-recorded, tier 0; independent verification is not claimed.
+No mathematical obligation remains in the stated reduction.
+
+**Standing.** Author-recorded, tier 0. The proof is in
+[_proof.md](_proof.md). The declaration named in the `lean:` field,
+`Collatz.L5418.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide); its
+proof uses the Lean proofs of L5405, L5412, L5413 and L5416. No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of
+that declaration are retained, so the tier stays as recorded. Independent
+verification is not claimed.

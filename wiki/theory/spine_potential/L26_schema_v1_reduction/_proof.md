@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T12:20:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-11-29T03:56:33Z
 ---
 
 # theory/spine_potential/L26_schema_v1_reduction/_proof
@@ -133,10 +133,16 @@ charter conclusion for every n >= 1. QED.
    [[theory/spine_potential/L27_schema_v1_impossibility/_index|L27]]
    shows no certificate satisfies (C1)-(C4) for
    Phi(n) = n * gamma(n mod 2^tau) -- any bounded-depth gauge, any finite
-   adaptive partition, any window lengths. The present claim is therefore
+   adaptive partition, any window lengths. It is empty already by (C1)
+   and (C2), with no gauge or margin entering: in a finite partition the
+   class of -1/3 mod 2^D, D the largest depth, has no determined block.
+   The graded review of this page records the observation
+   ([[theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]]),
+   and it holds of any richer space that keeps (C1) and (C2). The present
+   claim is therefore
    the *template*: the reduction pattern (discretization, thresholds,
-   base cases, L24 instantiation) is reusable verbatim for richer
-   certificate spaces, and stating the empty schema precisely is what
+   base cases, L24 instantiation) is reusable for certificate spaces that
+   change (C1) or (C2), and stating the empty schema precisely is what
    makes the emptiness proof possible at all.
 3. **Audit self-check.** Base cases are our own finite computation, never
    an external verification record; all obligations are pointwise

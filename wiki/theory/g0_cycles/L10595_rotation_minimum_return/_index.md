@@ -23,9 +23,10 @@ statement: |
   dividing t and t-step total a, without asserting its integrality.
 status: proved
 tier: 0
+lean: Collatz.L10595.claim
 depends_on: []
 created: 2026-10-28T21:01:12Z
-updated: 2026-10-28T21:01:12Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g0_cycles/L10595_rotation_minimum_return
@@ -39,6 +40,11 @@ updated: 2026-10-28T21:01:12Z
 **Standing.** Author-recorded, tier 0. The [proof](_proof.md) has
 not received independent whole-statement review. Its scope is the statement
 above; no ordinary unit-source supplier or solution of L526 is asserted.
+The declaration named in the `lean:` field, `Collatz.L10595.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are retained,
+so the tier stays as recorded.
 
 The argument supplies a rational rank bound from actual source
 phases before target values are decoded. It applies to positive 3x-1 and

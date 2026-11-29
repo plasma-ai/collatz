@@ -27,9 +27,10 @@ statement: |
   every input state through clock 275 is at least n.
 status: proved
 tier: 0
+lean: Collatz.L4882.claim
 depends_on: []
 created: 2026-10-28T01:00:00Z
-updated: 2026-10-28T01:16:09Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # Actual return centers and their boundary correction
@@ -44,7 +45,12 @@ updated: 2026-10-28T01:16:09Z
 
 **Standing.** Author-recorded, tier 0. The algebra is conditional on
 actual words. The ordinary counterexample refutes the common-center
-shortcut, not the existence of another useful pair of windows.
+shortcut, not the existence of another useful pair of windows. The
+declaration named in the `lean:` field, `Collatz.L4882.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the card stays author-recorded (tier 0).
 
 The [proof](_proof.md) gives the exact guards and both ordinary witnesses.
 [[theory/g2_divergence/L4880_completed_signed_quiet_returns/_index|The signed quiet-return consumer]] retains the changing

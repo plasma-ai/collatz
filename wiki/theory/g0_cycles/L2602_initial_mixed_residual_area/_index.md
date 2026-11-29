@@ -20,9 +20,10 @@ statement: |
   J=||F2||^2*||F3||^2-<F2,F3>^2 is a strictly positive integer.
 status: proved
 tier: 0
+lean: Collatz.L2602.claim
 depends_on: []
 created: 2026-10-27T20:20:00Z
-updated: 2026-10-27T20:26:26Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g0_cycles/L2602_initial_mixed_residual_area
@@ -44,8 +45,12 @@ floors, by the coordinate description in
 description explains the application; the present proof uses the displayed
 coordinate inequality directly and is self-contained.
 
-**Standing.** Complete author-recorded proof, tier 0. No independent review
-or formal verification is claimed, and no external theorem is consumed.
+**Standing.** Complete author-recorded proof, tier 0. The declaration named
+in the `lean:` field, `Collatz.L2602.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, and no independent review is
+recorded, so the tier stays at 0. No external theorem is consumed.
 The actual minimum, its outgoing unit row, the incoming unit row at every
 intermediate rank, and the physical gaps are essential. The offset-five
 cycle (19,31,49) has initial area zero and shows why positive forcing alone

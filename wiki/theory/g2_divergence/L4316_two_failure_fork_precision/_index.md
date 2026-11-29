@@ -26,9 +26,10 @@ statement: |
   No useful primitive-height bound follows from these assertions.
 status: proved
 tier: 0
-depends_on: [L4315]
+lean: Collatz.L4316.claim
+depends_on: [L4314, L4315]
 created: 2026-10-26T22:00:00Z
-updated: 2026-10-26T22:11:59Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # Two original-source failures of a canonical balanced fork
@@ -44,6 +45,13 @@ The hypotheses and genuineness are those of
 [[theory/g2_divergence/L4315_cofinal_genuine_pd_forks/_index|L4315]].
 The finite identities also hold for any actual bank meeting its stated
 contacts, without an infinite divergence assumption.
+The declaration named in the `lean:` field, `Collatz.L4316.claim`,
+exists in the Lean corpus and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of
+that declaration are retained, so the tier stays as recorded. The Lean
+statement quantifies over every canonical bank, with no divergence
+assumption, and its proof uses L4315.
 
 The [balanced-fork analysis](../../../research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/fixed_seed_content/cross_level/relation_cosets/balanced_forks/_index.md)
 retains examples where the second row, and bounded mixtures of both

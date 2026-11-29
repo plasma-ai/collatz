@@ -28,9 +28,10 @@ statement: |
   [map: C]
 status: proved
 tier: 1
+lean: Collatz.L13.claim
 depends_on: [L12]
 created: 2026-07-23T20:20:00Z
-updated: 2026-10-07T19:47:56Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g2_divergence/c1/L13_ancestry_graph_structure
@@ -104,7 +105,12 @@ template the exact-cover program hunts positive-density analogs of]].
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), consuming
 [[theory/g2_divergence/c1/L12_preimage_characterization/_index|L12]] for
-every preimage computation. Tier 1 on a filed record: the whole statement,
+every preimage computation. The declaration named in the `lean:` field, `Collatz.L13.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide); its Lean proof does not import the
+Lean modules of L12 and proves the few preimage facts it needs directly. No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of
+that declaration are retained, and the tier stays as recorded. Tier 1 on a filed record: the whole statement,
 proof and evidence as of 2026-09-18 survived an independent
 fresh-context refutation-charge review (reviewer: fresh-context session,
 Claude Fable 5.1; verdict **refutation-failed**), graded **PASS** with

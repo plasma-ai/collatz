@@ -13,9 +13,10 @@ statement: |
   No claim is made that the list classifies later internal resets.
 status: proved
 tier: 0
+lean: Collatz.L8626.claim
 depends_on: []
 created: 2026-10-29T07:15:00Z
-updated: 2026-10-29T07:31:06Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g0_cycles/L8626_initial_paired_high_resets
@@ -29,6 +30,11 @@ updated: 2026-10-29T07:31:06Z
 ***
 
 **Standing.** Author-recorded proof, tier 0, in [_proof.md](_proof.md).
+The declaration named in the `lean:` field, `Collatz.L8626.claim`, exists
+in the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the tier stays as recorded.
 The scope is the stated native ordinary families or symbolic inverse stage.
 No universal seeded bound or nontrivial-cycle exclusion is asserted.
 

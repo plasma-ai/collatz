@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-06T00:00:00Z
-updated: 2026-11-25T08:15:44Z
+updated: 2026-11-27T03:46:26Z
 ---
 
 # Formalization: explicit positive-density logarithmic-time convergence
@@ -43,7 +43,7 @@ theorem positive_density (X : ℕ) (hX : cutoff ≤ X) :
 The public constants are fixed definitions, with separately exported proofs
 `densityConstant_pos` and `cutoff_pos`. Their arithmetic recipes are implemented
 under `Erdos1135.ND.PositiveDensity`; in particular the density is
-`3 / (256 * M_bound * 2^m)` for explicitly defined natural numbers `M_bound` and `m`.
+3/(256 · M_bound · 2^m) for explicitly defined natural numbers `M_bound` and `m`.
 Here `M_bound` is the explicit upper bound on the seed root, rather than the
 particular chosen convergent seed.
 The facade does not accept a mixing, seed, or convergence hypothesis from its
@@ -199,8 +199,8 @@ assumed mixing theorem is not an input to the public claim.
 
 The source and corpus use different mathlib revisions. The interpretation of
 their arithmetic functions rests on the specifications at those pins:
-`Nat.clog 2 u` is the least natural `k` with `u <= 2^k`, and `Nat.nthRoot 6 a`
-is the natural `r` with `r^6 <= a < (r+1)^6`. The relevant mathlib lemmas are
+`Nat.clog 2 u` is the least natural k with u ≤ 2^k, and `Nat.nthRoot 6 a`
+is the natural r with r^6 ≤ a < (r+1)^6. The relevant mathlib lemmas are
 `Nat.clog_le_iff_le_pow`, `Nat.pow_nthRoot_le` and
 `Nat.lt_pow_nthRoot_add_one`. They specify the ceiling logarithm and floor
 sixth root in the [[mazur_2026_positive_density_log_time/section_8|Section 8 recipe]];

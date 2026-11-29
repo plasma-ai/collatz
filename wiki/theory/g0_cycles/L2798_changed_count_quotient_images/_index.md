@@ -21,9 +21,10 @@ statement: |
   accepted cycle is asserted.
 status: proved
 tier: 0
+lean: Collatz.L2798.claim
 depends_on: []
 created: 2026-10-27T18:23:55Z
-updated: 2026-10-27T18:30:11Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g0_cycles/L2798_changed_count_quotient_images
@@ -54,8 +55,13 @@ include positive multiplier-five cycles, signed unit cycles, changed
 forcing, and full cancellation of the factor 186793 on a rational source.
 The [[research/g0_cycles/nonaffine_words/quotient_images/evidence/_index|exact evidence replays all literal edges, inverse rows and conductors]].
 
-**Standing.** Author-recorded proof and exact evidence, tier 0. No
-independent review, Lean verification or proof of ordinary coverage.
+**Standing.** Author-recorded proof and exact evidence. The declaration
+named in the `lean:` field, `Collatz.L2798.claim`, exists in the Lean corpus
+and passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, so the tier stays as
+recorded (tier 0). No independent review or proof of ordinary coverage is
+retained.
 
 ## Roadmap
 

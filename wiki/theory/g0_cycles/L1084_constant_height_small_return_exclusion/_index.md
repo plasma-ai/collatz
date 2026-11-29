@@ -17,9 +17,10 @@ statement: |
   the output W_(i+1) is positive and 3W_(i+1)>=c.
 status: proved
 tier: 0
+lean: Collatz.L1084.claim
 depends_on: [L1069]
 created: 2026-10-25T02:39:00Z
-updated: 2026-10-25T02:43:02Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g0_cycles/L1084_constant_height_small_return_exclusion
@@ -40,7 +41,13 @@ give integral differences, the two recurrences and the inverse source values.
 The proof supplies the additional exponent-word estimate and uses positivity
 and ordinary integrality of the reconstructed source value explicitly.
 
-**Standing and remaining gap.** Author-recorded, tier 0. This does not exclude
+**Standing and remaining gap.** Author-recorded, tier 0. The declaration
+named in the `lean:` field, `Collatz.L1084.claim`, exists in the Lean
+corpus and passes the axiom audit (propext, Classical.choice, Quot.sound;
+no sorry, no native_decide); the Lean proof uses the coordinates of
+L1069. No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, so the card stays
+author-recorded (tier 0). This does not exclude
 a source with a large positive reversal output, and it does not apply to
 changing height magnitudes. It repairs
 [[theory/g0_cycles/L1083_uniform_constant_height_plus_exclusion/_index|the height-31 difference-only counterexample]]

@@ -25,9 +25,10 @@ statement: |
   D3'=32binom(J,2)+53(J+d-n-1)+53. This image has rational rank two.
 status: proved
 tier: 0
+lean: Collatz.L11198.claim
 depends_on: [L11178]
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T17:23:08Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # Complete paired Thue source and its exact conductor
@@ -38,7 +39,13 @@ updated: 2026-10-29T17:23:08Z
 
 ***
 
-**Standing.** Author-recorded, tier 0. All constants and the original
+**Standing.** Author-recorded, tier 0. The declaration named in the `lean:`
+field, `Collatz.L11198.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of that
+declaration are retained, so the card stays author-recorded (tier 0). The Lean
+proof uses the Lean modules of L11178 for its deposit valuations and its
+summation and determinant lemmas. All constants and the original
 S, xi=-(35+cS)/27 are those of
 [[theory/models_computation/L11178_quadratic_source_odd_conductor/_index|the complete source definition and its individual deposit valuations]].
 The [[theory/models_computation/L11198_paired_quadratic_conductor/_proof|proof]]

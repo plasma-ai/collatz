@@ -8,9 +8,10 @@ id: L9290
 statement: "For every positive odd integer p>1, with odd 3n+1 orbit n_t, cumulative valuation A_t, and first-descent time sigma(p) in the positive integers or infinity, p^3-(2^A_t/3^t)*min(p,n_t)^3>=p*t for every integer 0<=t<=min(2965,sigma(p)). The first-descent endpoint is included when it lies in this interval."
 status: proved
 tier: 0
+lean: Collatz.L9290.claim
 depends_on: []
 created: 2026-10-28T05:15:58Z
-updated: 2026-10-28T05:27:32Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # Censored cubic inequality through a uniform finite horizon
@@ -33,7 +34,13 @@ The [[research/models_computation/annular_gluing/coupled_payment/return_interact
 
 ## Standing and verification
 
-Author-recorded, tier 0. No independent review or Lean warrant is claimed.
+Author-recorded, tier 0. The declaration named in the `lean:` field,
+`Collatz.L9290.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of that
+declaration are retained, so the tier stays as recorded. The Lean proof
+evaluates the small-original scan and the two integer inequalities in the
+kernel.
 From the repository root run:
 
 ```sh

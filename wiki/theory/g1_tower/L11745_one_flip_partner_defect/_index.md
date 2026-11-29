@@ -21,9 +21,10 @@ statement: |
    the Q-coordinate contact space.
 status: proved
 tier: 0
+lean: Collatz.L11745.claim
 depends_on: [L10758]
 created: 2026-10-29T06:20:51Z
-updated: 2026-10-29T06:20:51Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g1_tower/L11745_one_flip_partner_defect
@@ -34,9 +35,9 @@ updated: 2026-10-29T06:20:51Z
 
 ***
 
-**Standing.** Author-recorded, tier 0. The [proof](_proof.md) gives the stated scope. No independent examination is claimed.
+**Standing.** Author-recorded, tier 0. The [proof](_proof.md) gives the stated scope. No independent examination is claimed. The declaration named in the `lean:` field, `Collatz.L11745.claim`, exists in the Lean corpus and passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide); its statement includes the finite T=255 clauses, proved there by kernel-checked certificates modulo 3. No `Fidelity.lean` pins and no independent whole-statement fidelity audit of that declaration are retained, so the tier stays as recorded (tier 0).
 
-**Dependency roles.** [[theory/g1_tower/L10758_one_flip_contact_border/_index|L10758 supplies full contact-row rank]]. Character summation and complete metric costs are proved here.
+**Dependency roles.** [[theory/g1_tower/L10758_one_flip_contact_border/_index|L10758 supplies full contact-row rank]]; the Lean proof uses its contact-rank and kernel-rank results. Character summation and complete metric costs are proved here.
 
 **How to verify.** Read the [proof](_proof.md) and the [[research/spine_potential/g1_tower_kill_l527/trace_contact_balance/evidence/_index|finite evidence and its declared limitations]]. Run `uv run --no-sync python wiki/research/spine_potential/g1_tower_kill_l527/trace_contact_balance/evidence/main.py` from the repository root. Finite evidence does not establish a cofinal assertion.
 

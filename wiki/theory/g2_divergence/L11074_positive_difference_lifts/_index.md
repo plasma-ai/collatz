@@ -23,9 +23,10 @@ statement: |
   unbounded K would contradict the nonzero ordinary integer charge.
 status: proved
 tier: 0
-depends_on: ["L11065"]
+lean: Collatz.L11074.claim
+depends_on: ["L4796", "L11065"]
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T03:44:45Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # Source-positive differences and a fully paid integer lift
@@ -36,9 +37,14 @@ updated: 2026-10-29T03:44:45Z
 
 ***
 
-**Standing.** Complete author argument by Plasma AI, tier 0. No independent review or Lean warrant is claimed.
+**Standing.** Complete author argument by Plasma AI, tier 0. The declaration
+named in the `lean:` field, `Collatz.L11074.claim`, exists in the Lean corpus
+and passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, and no independent review is
+retained, so the card stays author-recorded (tier 0).
 
-**Dependency roles.** [[theory/g2_divergence/L11065_complete_weighted_source_price/_index|L11065 supplies the complete source price and integer consumer]].
+**Dependency roles.** [[theory/g2_divergence/L11065_complete_weighted_source_price/_index|L11065 supplies the complete source price and integer consumer]]. The Lean proof uses L11065 for the divisibility and the tail bound of the unbounded-`K` part.
 
 **How to verify.** Read the [complete argument](_proof.md). The [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/power_separation/joint_residue_transfer/power_banks/common_slope/positive_approximants/polynomial_selection/balanced_auxiliaries/weighted_content/source_classes/evidence/_index|exact finite evidence]] checks the stated constructions and witnesses. Finite checks do not certify an infinite source-selection theorem.
 

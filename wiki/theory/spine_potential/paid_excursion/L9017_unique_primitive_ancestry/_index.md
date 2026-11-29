@@ -13,9 +13,10 @@ statement: |
   count obeys A(z)=1+sum_p A(p)<=z. No exponential rank price is asserted.
 status: proved
 tier: 0
+lean: Collatz.L9017.claim
 depends_on: [L9003]
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T13:08:58Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/spine_potential/paid_excursion/L9017_unique_primitive_ancestry
@@ -28,7 +29,12 @@ updated: 2026-10-28T13:08:58Z
 
 Author-recorded result; no independent verification is asserted.
 Read [the proof](_proof.md). The statement does not supply the open
-uniform source price.
+uniform source price. The declaration named in the `lean:` field,
+`Collatz.L9017.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide); no
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of that
+declaration are retained, so the tier stays as recorded (tier 0). The Lean
+proof uses L9003.
 
 ## Verification
 

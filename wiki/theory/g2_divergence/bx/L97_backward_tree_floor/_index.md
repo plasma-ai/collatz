@@ -49,9 +49,10 @@ statement: |
   genuine T and T_minus in shortcut form as in L96]
 status: proved
 tier: 0
-depends_on: [L96, L32, L33]
+lean: Collatz.L97.claim
+depends_on: [L96, L32, L33, L34]
 created: 2026-07-23T21:05:00Z
-updated: 2026-10-08T01:49:14Z
+updated: 2026-11-27T16:34:15Z
 ---
 
 # theory/g2_divergence/bx/L97_backward_tree_floor
@@ -140,13 +141,24 @@ x^(1/4) tree floor the BX axioms buy]].
 against the registry-of-record row; dependencies recorded as L96 (the
 package),
 [[theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]] (the class-A
-interface), and L33 (T_minus membership
+interface) and L33 (T_minus membership
 constants and its three cycles), the latter two consumed by the
-applications in (iii). Author-recorded (tier 0): the retained
+applications in (iii), and
+[[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]], which the
+Lean proof reaches through L96. Author-recorded (tier 0): the retained
 evidence is the proof, the primary harness, and the reviewer's
 harness under
 [[theory/g2_divergence/bx/L97_backward_tree_floor/evidence/verify/_index|evidence/verify/]]
--- a leg, not a report. This card describes a fresh-context
+-- a leg, not a report. The declaration named in the `lean:` field,
+`Collatz.L97.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide); its proof
+uses the Lean modules of
+[[theory/g2_divergence/bx/L96_backward_package_bx/_index|L96]],
+[[theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]],
+[[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/_index|L33]] and
+[[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]]. No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of that
+declaration are retained, and the tier stays as recorded. This card describes a fresh-context
 refutation review -- the filed statement confirmed a faithful precise
 expansion of the row (the engine floor, the axiom subset, gamma = 1/4
 from the mod-9 doubling 6-cycle at worst steering distance 3, the

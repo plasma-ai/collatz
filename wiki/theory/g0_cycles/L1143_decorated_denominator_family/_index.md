@@ -19,9 +19,10 @@ statement: |
   2a(p+s)+O_base(1), whereas its odd count is 2bps.
 status: proved
 tier: 0
+lean: Collatz.L1143.claim
 depends_on: []
 created: 2026-10-24T00:00:00Z
-updated: 2026-10-24T18:50:08Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g0_cycles/L1143_decorated_denominator_family
@@ -35,8 +36,12 @@ updated: 2026-10-24T18:50:08Z
 ***
 
 **Standing.** Author-recorded proof, tier 0.
-No independent mathematical review or Lean warrant is claimed.
-The exact argument is in [_proof.md](_proof.md).
+The exact argument is in [_proof.md](_proof.md). The declaration named in
+the `lean:` field, `Collatz.L1143.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, and no
+independent mathematical review is claimed, so the tier stays as recorded.
 
 
 

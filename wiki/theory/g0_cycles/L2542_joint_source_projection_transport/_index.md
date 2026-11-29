@@ -26,9 +26,10 @@ statement: |
   does not require every beta_t denominator to be coprime to D.
 status: proved
 tier: 0
+lean: Collatz.L2542.claim
 depends_on: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T18:56:55Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g0_cycles/L2542_joint_source_projection_transport
@@ -42,7 +43,12 @@ updated: 2026-10-27T18:56:55Z
 **Standing.** Author-recorded proof, tier 0. The
 [_proof.md](_proof.md) proves the source relation, both incident
 identities, complete affine closure and the denominator intersection.
-This is a conditional construction, not a target-selection theorem.
+This is a conditional construction, not a target-selection theorem. The
+declaration named in the `lean:` field, `Collatz.L2542.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the tier stays as recorded (tier 0).
 
 **Verification.** From the repository root run
 `uv run --no-sync python wiki/research/g0_cycles/higher_support_literal_descent/source_filters/literal_transport/evidence/main.py`.

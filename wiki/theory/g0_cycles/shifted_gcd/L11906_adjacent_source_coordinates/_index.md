@@ -8,9 +8,10 @@ id: L11906
 statement: "For the affine binary system and full CRT contexts defined in Conventions, compatible rational reference coordinates satisfy the adjacent identity (A2). At a changed wrap letter the two raw wrap divisors are coprime, and the least common multiple of the two adjacent coordinate denominators of a closed rational itinerary is its phase denominator. For C=K and C=K/5, 5*rho_(K/5)=rho_K+mu*M with 0<=mu<=4, and 5 divides rho_K exactly when mu=0. At radius m-1 of a closed word, the raw wrap coordinate is (Z_(i+1)-Z_i)/(2*3^266); the denominators of the two adjacent scaled coordinates at an A/B turn have least common multiple equal to the denominator of Y=Z/5. All identities include ordinary closure and assert no exclusion of it."
 status: proved
 tier: 0
+lean: Collatz.L11906.claim
 depends_on: []
 created: 2026-10-29T07:59:09Z
-updated: 2026-10-29T07:59:09Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # L11906: Adjacent full-context source coordinates
@@ -95,8 +96,13 @@ rational compatibility alone cannot substitute for an ordinary source.
 ## Standing and verification
 
 The [proof](_proof.md) specifies the adjacent identity and every context
-obligation. Author-recorded, tier 0. Its finite replay, including changed-offset
-and native controls, is part of the shared evidence command below.
+obligation. The declaration named in the `lean:` field,
+`Collatz.L11906.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of that
+declaration are retained, so the tier stays as recorded: author-recorded,
+tier 0. Its finite replay, including changed-offset and native controls, is
+part of the shared evidence command below.
 
 ```sh
 uv run --no-sync python wiki/research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/same_radius_switching/evidence/main.py

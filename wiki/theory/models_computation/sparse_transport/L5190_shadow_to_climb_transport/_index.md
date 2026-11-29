@@ -8,9 +8,10 @@ id: L5190
 statement: "For every p,q>=1 and K>=4, the r=2 branch of L5188 has positive originals with boundary X=2^K v-1 and Y=2^(q+2)3^q u+1, where u=(1+2^(K-2)v)/3^(2q) and v lies in the ternary class specified in the proof. Both are positive odd 3-units. The next K literal source steps preserve pi(X) and reach 3^K v-1 before its even tail is stripped. For the six parameter triples in the proof, exact seed and slope inequalities certify no original-rank descent on the entire original progression through the last odd state of that climb. No payment after its variable even tail is asserted."
 status: proved
 tier: 0
-depends_on: ["L5188"]
+lean: Collatz.L5190.claim
+depends_on: ["L5188", "L5184", "L5150", "L5167"]
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T07:59:04Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # L5190: Compatible transport from a shadow into a new climb
@@ -27,8 +28,16 @@ For every p,q>=1 and K>=4, the r=2 branch of L5188 has positive originals with b
 
 ## Standing and verification
 
-The [proof](_proof.md) is author-recorded, tier 0. No independent
-review or formal verification is claimed. The [[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/evidence/exits/_index|exact exit and boundary evidence]] reconstructs the stated finite certificates;
+The [proof](_proof.md) is author-recorded, tier 0. The declaration named
+in the `lean:` field, `Collatz.L5190.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide); its proof uses the Lean modules of L5188 (the exit family,
+its boundary and its original condition) and, through them, those of L5184,
+L5150 and L5167. The six whole-progression
+certificates are decided by the kernel on the exact seed and slope
+inequalities. No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, so the tier stays as
+recorded and no independent review is claimed. The [[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/evidence/exits/_index|exact exit and boundary evidence]] reconstructs the stated finite certificates;
 the universal conclusions use the written reductions, not sampling.
 
 ```sh

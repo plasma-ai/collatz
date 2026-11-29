@@ -4,7 +4,7 @@ desc: "Combining the unit divisibility and the propagated grid, with the exact d
 tags: []
 sources: []
 created: 2026-10-27T02:00:00Z
-updated: 2026-10-27T02:00:00Z
+updated: 2026-11-27T16:34:15Z
 ---
 
 # theory/g0_cycles/L2339_full_ordinary_kernel_conductor/_proof
@@ -139,8 +139,9 @@ $fD>0$; the minus-map controls must not be discarded by retaining the
 plus-map sign restriction. The underlying algebra is not specific to an
 exclusion for multiplier three.
 
-This full proof is author-recorded, tier 0; no independent or Lean
-verification is claimed. The linked evidence compares actual full and
+This full proof is author-recorded, tier 0; no independent verification
+is claimed, and the card's `lean:` field names the kernel formalization of
+the statement. The linked evidence compares actual full and
 separate plane denominators at every cut on 1209 positive rational
 returns, three named controls, and a second literal affine implementation
 on 2000 patterns. These finite tests do not prove the general identities

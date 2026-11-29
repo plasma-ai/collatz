@@ -21,9 +21,10 @@ statement: |
   det(g_(a+i+j-1)) for every N>=1 and a>=3.
 status: proved
 tier: 0
+lean: Collatz.L11045.claim
 depends_on: []
 created: 2026-10-28T23:02:30Z
-updated: 2026-10-28T23:02:30Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g1_tower/L11045_complete_paired_forcing
@@ -35,7 +36,12 @@ updated: 2026-10-28T23:02:30Z
 ***
 
 **Standing.** Author-recorded, tier 0. The complete
-[[theory/g1_tower/L11045_complete_paired_forcing/_proof|proof]] has no independent whole-statement review or formal warrant.
+[[theory/g1_tower/L11045_complete_paired_forcing/_proof|proof]] has no independent whole-statement review. The declaration named in the
+`lean:` field, `Collatz.L11045.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide); no `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, and the
+tier stays as recorded.
 
 **Significance.** The [[research/spine_potential/g1_tower_kill_l527/original_source_reciprocals/source_rank/_index|complete-source construction sketch]]
 uses only the stated scope. The cofinal gain and arbitrary-H1 acquisition

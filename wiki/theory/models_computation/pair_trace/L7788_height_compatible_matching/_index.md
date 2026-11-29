@@ -19,9 +19,10 @@ statement: |
   integral_0^infinity (|A_u|-D(A_u))du, where A_u={v:a(v)>=u}.
 status: proved
 tier: 0
+lean: Collatz.L7788.claim
 depends_on: []
 created: 2026-10-28T04:29:02Z
-updated: 2026-10-28T04:29:02Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/models_computation/pair_trace/L7788_height_compatible_matching
@@ -34,9 +35,18 @@ updated: 2026-10-28T04:29:02Z
 
 The [proof](_proof.md) derives the rank formula by augmenting paths and
 initial-segment neighborhoods. It is author-recorded, tier 0.
+
 The [[research/spine_potential/fixed_source_phase_discrepancy/six_weight/ordered_matching|arithmetic application]]
 uses $\delta_j=2^{n-1}/3^{j+1}$ and preceding prefixes of the same ordinary
 integer sources. The rank identity alone gives no uniform Collatz budget.
+
+**Standing.** The declaration named in the `lean:` field,
+`Collatz.L7788.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide). The Lean
+proof obtains the rank formula from Hall's theorem with dummy slots rather
+than augmenting paths. No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the card
+stays author-recorded (tier 0).
 
 ## Verification
 

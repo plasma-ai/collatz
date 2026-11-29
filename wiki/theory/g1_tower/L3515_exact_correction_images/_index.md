@@ -20,9 +20,10 @@ statement: |
   No small-height assertion follows from this module identity alone.
 status: proved
 tier: 0
+lean: Collatz.L3515.claim
 depends_on: []
 created: 2026-10-27T14:37:41Z
-updated: 2026-10-27T14:35:40Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # Exact images of high-degree correction sources
@@ -33,7 +34,12 @@ updated: 2026-10-27T14:35:40Z
 
 ***
 
-The [proof](_proof.md) is author-recorded at tier 0. The
+The [proof](_proof.md) is author-recorded at tier 0. The declaration
+named in the `lean:` field, `Collatz.L3515.claim`, exists in the Lean corpus
+and passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, so the tier stays as
+recorded. The
 [[theory/g1_tower/L3516_controlled_correction_lift/_index|controlled lift theorem]] supplies the separate cost estimate.
 The [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/modular_contact/image_lifts|image construction]] explains its place in the open L527 argument.
 

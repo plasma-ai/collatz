@@ -19,9 +19,10 @@ statement: >-
   mu=3,c=1,w=(1,1,1,1,2,2,1,4) is a primitive positive rational counterexample.
 status: proved
 tier: 0
+lean: Collatz.L12281.claim
 depends_on: []
 created: 2026-10-29T13:16:33Z
-updated: 2026-10-29T13:16:33Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g0_cycles/L12281_closed_cofactor_scope
@@ -35,6 +36,12 @@ updated: 2026-10-29T13:16:33Z
 Author-recorded, tier 0. The [proof](_proof.md) retains the closing row,
 the formal algebra at noncoprime totals and the sign of the full determinant.
 It does not identify arbitrary selected minors with that determinant.
+
+The declaration named in the `lean:` field, `Collatz.L12281.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are retained, so
+the card stays author-recorded (tier 0).
 
 ## How to verify
 

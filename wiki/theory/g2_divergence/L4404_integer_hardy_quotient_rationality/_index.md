@@ -16,9 +16,10 @@ statement: |
   then F belongs to Q(u)(s).
 status: proved
 tier: 0
+lean: Collatz.L4404.claim
 depends_on: []
 created: 2026-10-26T18:20:00Z
-updated: 2026-11-26T21:53:56Z
+updated: 2026-11-27T17:30:59Z
 ---
 
 # Integer polynomial series with a Hardy numerator and denominator
@@ -29,7 +30,12 @@ updated: 2026-11-26T21:53:56Z
 
 ***
 
-**Standing.** Author-recorded proof, tier 0. This is a rationality
+**Standing.** Author-recorded proof, tier 0. The declaration named in
+the `lean:` field, `Collatz.L4404.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+tier stays as recorded. This is a rationality
 criterion, not an estimate producing its numerator and denominator.
 The [[research/spine_potential/g2_prime_top_density_kill_l528/orbit_resolvent_trace/hardy_multiplier/evidence/verify/consumer_review/_index|focused
 examination of the frozen statement and proof]] on 2026-10-26

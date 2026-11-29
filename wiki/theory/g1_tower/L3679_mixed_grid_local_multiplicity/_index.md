@@ -14,9 +14,10 @@ statement: Let R be the valuation ring of a finite unramified extension of Q_p f
   its last attaining Taylor degree.
 status: proved
 tier: 0
+lean: Collatz.L3679.claim
 depends_on: []
 created: '2026-10-27T21:40:00Z'
-updated: 2026-10-27T21:54:36Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g1_tower/L3679_mixed_grid_local_multiplicity
@@ -29,8 +30,13 @@ updated: 2026-10-27T21:54:36Z
 
 **Standing and verification.** Author-recorded, tier 0. The
 [proof](_proof.md) establishes exactly the displayed statement, with its
-external premises and limitations. No independent review or Lean proof
-is claimed. The fixed proportional-gap tape exclusion remains open.
+external premises and limitations. The declaration named in the `lean:`
+field, `Collatz.L3679.claim`, exists in the Lean corpus and passes the
+axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+tier stays as recorded (tier 0). The fixed proportional-gap tape
+exclusion remains open.
 
 **Dependency roles.** The proof is self-contained apart from elementary unramified lifting the exponent and finite Fourier inversion, both used with their hypotheses stated.
 

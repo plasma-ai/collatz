@@ -17,9 +17,10 @@ statement: |
   bounded-core set is therefore finite, with no word-length cutoff.
 status: proved
 tier: 0
+lean: Collatz.L8774.claim
 depends_on: []
 created: 2026-10-28T01:20:09Z
-updated: 2026-10-28T01:28:41Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # Lossless odd-spine quotient and finite inverse contours
@@ -31,7 +32,11 @@ updated: 2026-10-28T01:28:41Z
 ***
 
 **Standing.** Author-recorded by Plasma AI, tier 0. This is a complete
-argument at its stated scope, with no independent review or formal verification.
+argument at its stated scope, with no independent review. The declaration
+named in the `lean:` field, `Collatz.L8774.claim`, exists in the Lean corpus
+and passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, so the tier stays as recorded.
 It is not a proof of L528.
 
 ## How to verify

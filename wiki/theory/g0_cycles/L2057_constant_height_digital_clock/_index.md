@@ -20,9 +20,10 @@ statement: |
   If every mu>0, such an edge is positive to positive.
 status: proved
 tier: 0
+lean: Collatz.L2057.claim
 depends_on: [L2051]
 created: 2026-10-26T13:00:00Z
-updated: 2026-10-26T13:12:16Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g0_cycles/L2057_constant_height_digital_clock
@@ -36,11 +37,17 @@ updated: 2026-10-26T13:12:16Z
 The [proof](_proof.md) establishes precisely the statement in the card.
 
 **Dependency roles.** [[theory/g0_cycles/L2051_constant_height_integer_difference_return/_index|L2051 supplies the normalized antipodal reconstruction]].
+The Lean proof uses L2051's block equations and its Lean modules.
 
 
 
 **Verification.** Author-recorded, tier 0. Neither the complete argument nor
-its statement has independent adversarial verification. The shared
+its statement has independent adversarial verification. The declaration named
+in the `lean:` field, `Collatz.L2057.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, so the tier stays as
+recorded. The shared
 [[research/g0_cycles/global_large_reversal_returns/evidence/_index|exact evidence page]] identifies the finite
 checks, arithmetic model and replay command. Those checks corroborate the
 displayed proof; they are not an exhaustive proof of its unbounded scope.

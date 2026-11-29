@@ -6,9 +6,10 @@ id: "L5419"
 statement: "Use Z(A) from L5418, theta=41/64, c=236623599/222935164968095780060, C0=2^40, and B0=9330. For a positive odd integer w not divisible by 3, choose e0 in {1,...,6} with 2^e0 w=7 mod 9, set r_i=(2^(e0+6i)w-1)/3 for i=0,1,2, R0=max_i r_i, and delta0=min_i 2^(-floor(log_2 r_i)). If A>=4 is dyadic, X=(A/2-1)/C0>=64R0, and w reaches 4A, then Z(A)+Z(2A)>=delta0*[c(X/R0)^theta/(B0*(2+floor(log_2 X)))]^2. Consequently an eventual dyadic upper bound Z(A)=O(A^beta) for any beta<41/32 implies boundedness of every positive integer Collatz orbit."
 status: "proved"
 tier: 0
-depends_on: ["L5400", "L5416", "L5418"]
+lean: Collatz.L5419.claim
+depends_on: ["L40", "L52", "L149", "L5400", "L5405", "L5412", "L5413", "L5414", "L5416", "L5418"]
 created: "2026-10-26T20:59:22Z"
-updated: 2026-10-26T21:08:04Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # Three inverse branches force entrance-pair distance
@@ -57,5 +58,13 @@ verification tier.
 
 ## Roadmap
 
-No mathematical obligation remains in the stated reduction. It is
-author-recorded, tier 0; independent verification is not claimed.
+No mathematical obligation remains in the stated reduction.
+
+**Standing.** Author-recorded, tier 0. The proof is in
+[_proof.md](_proof.md). The declaration named in the `lean:` field,
+`Collatz.L5419.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide); its
+proof uses the Lean proofs of L40, L52, L149, L5400, L5405, L5412, L5413,
+L5414, L5416 and L5418. No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the tier
+stays as recorded. Independent verification is not claimed.

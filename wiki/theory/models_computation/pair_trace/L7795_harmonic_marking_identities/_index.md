@@ -27,9 +27,10 @@ statement: |
   same-positive-source sum, with theta_n=T^n(m)/(3^{o_n(m)}/2^n).
 status: proved
 tier: 0
+lean: Collatz.L7795.claim
 depends_on: [L7778]
 created: 2026-10-28T10:00:00Z
-updated: 2026-10-28T10:17:10Z
+updated: 2026-11-29T03:22:49Z
 ---
 
 # theory/models_computation/pair_trace/L7795_harmonic_marking_identities
@@ -54,6 +55,15 @@ Author-recorded, tier 0. The
 checks the marking combinatorics, coefficients and loss sums on its declared
 domains, with complete rational tail bounds. It does not independently verify
 the analytic proof.
+
+The declaration named in the `lean:` field, `Collatz.L7795.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are retained,
+so the card stays author-recorded (tier 0). The Lean proof uses L7778's
+harmonic finite part of $D_0$ and its definitions, and through the L7778
+modules imports the statement modules of L6000 and L529, neither of whose
+results it uses.
 
 ## Roadmap
 

@@ -22,9 +22,10 @@ statement: |
   every column A_j, j>=0.
 status: proved
 tier: 0
+lean: Collatz.L13280.claim
 depends_on: []
 created: 2026-10-31T20:25:57Z
-updated: 2026-10-31T21:28:12Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # Nonzero minors and the binary pivot of the quadratic source matrix
@@ -37,7 +38,12 @@ updated: 2026-10-31T21:28:12Z
 
 **Standing.** Author-recorded, tier 0. The [proof](_proof.md) is uniform
 in every binary tape and every J>=0. No real or ternary size of these
-minors is asserted.
+minors is asserted. The declaration named in the `lean:` field,
+`Collatz.L13280.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, so the tier stays as
+recorded.
 
 **Role.** [[theory/models_computation/L11178_quadratic_source_odd_conductor/_index|L11178]]
 builds its local kernel basis from the same assignment argument inside its

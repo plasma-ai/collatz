@@ -20,9 +20,10 @@ statement: |
   literal inverse rows.
 status: proved
 tier: 0
+lean: Collatz.L2626.claim
 depends_on: [L2623]
 created: 2026-10-28T06:45:00Z
-updated: 2026-10-28T09:45:22Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g0_cycles/L2626_exact_row_zones
@@ -33,11 +34,15 @@ updated: 2026-10-28T09:45:22Z
 
 ***
 
-**Standing.** Author-recorded proof, tier 0. No independent review or formal
-verification is claimed. The [proof](_proof.md) states the exact bounds and
-their implication directions.
+**Standing.** Author-recorded proof, tier 0. The declaration named in the
+`lean:` field, `Collatz.L2626.claim`, exists in the Lean corpus and passes the
+axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, and no independent review is
+claimed, so the tier stays as recorded. The [proof](_proof.md) states the
+exact bounds and their implication directions.
 
-**Dependency role.** [[theory/g0_cycles/L2623_ordered_transport_capacity/_index|L2623 supplies the transported intervals, shared CRT classes and overlap row bounds]].
+**Dependency role.** [[theory/g0_cycles/L2623_ordered_transport_capacity/_index|L2623 supplies the transported intervals, shared CRT classes and overlap row bounds]]; the Lean proof uses its modules.
 
 The [[research/g0_cycles/shared_integer_values/weighted_thresholds/ordered_capacity/record_zones/_index|record-zone sketch]]
 separates the remaining flat integrality question from the steep excursion

@@ -20,9 +20,10 @@ statement: |
   No all-time supply of the sufficient division budget is asserted.
 status: proved
 tier: 0
+lean: Collatz.L8631.claim
 depends_on: []
 created: 2026-10-29T10:40:00Z
-updated: 2026-10-29T10:53:49Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g0_cycles/L8631_paired_first_one_division_budget
@@ -36,6 +37,11 @@ updated: 2026-10-29T10:53:49Z
 ***
 
 **Standing.** Author-recorded proof, tier 0, in [_proof.md](_proof.md). No independent verification, universal seeded bound or nontrivial-cycle exclusion is claimed.
+The declaration named in the `lean:` field, `Collatz.L8631.claim`, exists
+in the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the tier stays as recorded.
 
 The proof derives the paired suffix bound directly from the four-state grammar; it imports no universal order or seed-confinement premise.
 

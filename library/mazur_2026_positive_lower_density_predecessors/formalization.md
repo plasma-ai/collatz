@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-13T12:01:07Z
-updated: 2026-11-27T00:34:15Z
+updated: 2026-11-27T03:28:16Z
 ---
 
 # Formalization: positive lower density of Collatz predecessors
@@ -22,7 +22,9 @@ updated: 2026-11-27T00:34:15Z
 The public interface module is `CollatzPredecessorDensity.lean`, in the
 source supplement revision 1.1 (a 55,103-byte ZIP linked from the
 [formalization page](https://www.proofatlas.ai/formalizations/positive-lower-density-collatz-predecessors/),
-read 2026-10-13). It states three theorems:
+read 2026-10-13). The supplement's `LICENSE` file puts its Lean code under
+the Apache License 2.0; this card's term is the paper's. The module states
+three theorems:
 
 ```lean
 theorem predecessors_positive_lower_density
@@ -38,8 +40,8 @@ theorem universal_reaches_one_of_arbitrarily_dense_convergence
     ∀ n : ℕ, 0 < n → Reaches n 1
 ```
 
-The definitions they unfold to are direct. The step is
-`if Even n then n / 2 else 3 * n + 1`, the ordinary map, one application per
+The definitions they unfold to are direct. The step sends an even n to n/2
+and an odd n to 3n + 1, the ordinary map, one application per
 step. `Reaches a b` is `∃ m, collatzStep^[m] a = b`, so zero steps are
 allowed. `predecessors a` is `{n | 0 < n ∧ Erdos1135.Reaches n a}` and
 `nonconvergentStarts` is `{n : ℕ | 0 < n ∧ ¬ Erdos1135.Reaches n 1}`. The
@@ -53,9 +55,9 @@ strictly below `X`. `HasPositiveLowerDensity s` is
 ```
 
 so the target is fixed first, then `c` and `X0`, then every cutoff from `X0`
-on. `ArbitrarilyDenseConvergence` says that for every real `ε > 0` and every
-natural `N` some natural `X >= N` with `X > 0` has
-`(1 - ε) X <= countBelow (predecessors 1) X`.
+on. `ArbitrarilyDenseConvergence` says that for every real ε > 0 and every
+natural N some natural X ≥ N with X > 0 has at least (1 − ε)X elements of
+`predecessors 1` below X.
 
 These are [[mazur_2026_positive_lower_density_predecessors/theorem_1_1|Theorem 1.1]]
 and the two assertions of

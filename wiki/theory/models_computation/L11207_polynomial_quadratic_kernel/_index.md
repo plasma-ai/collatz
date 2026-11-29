@@ -25,9 +25,10 @@ statement: |
   No useful binary coordinate or nonzero source value is asserted.
 status: proved
 tier: 0
+lean: Collatz.L11207.claim
 depends_on: [L11178]
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T22:36:21Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # Polynomial kernels for the complete quadratic source
@@ -38,7 +39,12 @@ updated: 2026-10-29T22:36:21Z
 
 ***
 
-**Standing.** Author-recorded, tier 0; no independent whole-statement review.
+**Standing.** Author-recorded, tier 0. The declaration named in the `lean:`
+field, `Collatz.L11207.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of that
+declaration are retained, so the card stays author-recorded (tier 0). The Lean
+statement is stated over the source definitions of L11178.
 
 The [proof](_proof.md) uses
 [[theory/models_computation/L11178_quadratic_source_odd_conductor/_index|the complete two-component source and its rational normalization]].

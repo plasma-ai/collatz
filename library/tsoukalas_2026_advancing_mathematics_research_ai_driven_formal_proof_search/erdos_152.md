@@ -6,7 +6,7 @@ desc: |
   A+A with s-1 and s+1 outside A+A, so the minimum f(n) tends to infinity;
   proved by counting adjacent pairs in the sumset and the difference set.
 created: 2026-10-13T10:06:04Z
-updated: 2026-11-27T00:34:15Z
+updated: 2026-11-27T03:46:26Z
 ---
 
 ***
@@ -34,7 +34,7 @@ so $f(n)\ge(n^2-100n-16)/16$, and in particular $f(n)\to\infty$ (p. 42).
 (517 lines; Apache License 2.0, the repository's license for its software; this
 card's term is the paper's), cited at the repository commit of 2026-05-19, as
 the Lean proof.
-It defines `f n` as the infimum, over Sidon sets `A ⊆ ℕ` with `A.ncard = n`, of
+It defines `f n` as the infimum, over Sidon sets $A\subseteq\mathbb N$ with `A.ncard = n`, of
 the number of $s$ with $s-1\notin A+A$, $s\in A+A$ and $s+1\notin A+A$
 (natural-number subtraction), proves `f_lower_bound_div`,
 `f n ≥ (n * n - 100 * n - 16) / 16` in natural-number arithmetic, and from it

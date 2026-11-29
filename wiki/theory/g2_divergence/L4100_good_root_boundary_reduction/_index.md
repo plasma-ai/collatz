@@ -33,9 +33,10 @@ statement: |
   suffices for that absence. No unconditional future bound is asserted.
 status: proved
 tier: 0
+lean: Collatz.L4100.claim
 depends_on: []
 created: 2026-10-26T05:59:18Z
-updated: 2026-10-26T05:59:18Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # Good roots and the full P5 boundary condition
@@ -46,10 +47,14 @@ updated: 2026-10-26T05:59:18Z
 
 ***
 
-**Standing.** Author-recorded proof by Plasma AI, tier 0. The
-[proof](_proof.md) is self-contained and has no independent review or
-Lean warrant. It proves a reduction and conditional bounds, not the
-absence of full boundary hits.
+**Standing.** Author-recorded proof by Plasma AI, tier 0. The declaration
+named in the `lean:` field, `Collatz.L4100.claim`, exists in the Lean corpus
+and passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, and the statement and its
+proof have no independent examination, so the tier stays as recorded. The
+[proof](_proof.md) is self-contained. It proves a reduction and conditional
+bounds, not the absence of full boundary hits.
 
 Use the definitions in the statement, and exclude the first exit block
 from future time. A good root is a point with no admissible inverse,

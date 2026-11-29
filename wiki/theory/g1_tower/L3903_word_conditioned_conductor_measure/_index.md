@@ -19,9 +19,10 @@ statement: |
   with conditional guard mass one although A_w tends to infinity.
 status: proved
 tier: 0
+lean: Collatz.L3903.claim
 depends_on: []
 created: 2026-10-27T20:16:18Z
-updated: 2026-10-27T20:22:25Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g1_tower/L3903_word_conditioned_conductor_measure
@@ -33,7 +34,12 @@ updated: 2026-10-27T20:22:25Z
 ***
 
 **Standing.** Author-recorded, tier 0. The [proof](_proof.md)
-is not independently reviewed or formally verified.
+is not independently reviewed. The declaration named in the `lean:`
+field, `Collatz.L3903.claim`, exists in the Lean corpus and passes the
+axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+tier stays as recorded.
 
 This corrects the scope of endpoint counting. The valid unconditional
 bound does not yield a cofinal admission estimate for a fixed original.

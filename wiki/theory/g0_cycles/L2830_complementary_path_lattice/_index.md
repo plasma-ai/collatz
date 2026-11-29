@@ -23,9 +23,10 @@ statement: |
   strictly between zero and its modulus.
 status: proved
 tier: 0
+lean: Collatz.L2830.claim
 depends_on: []
 created: 2026-10-27T10:00:13Z
-updated: 2026-10-27T10:21:25Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g0_cycles/L2830_complementary_path_lattice
@@ -67,6 +68,11 @@ the prefix recursion. The unit parametrization itself is already
 held in L2127; it supplies no new orientation exclusion.
 
 **Standing.** Complete author-recorded arithmetic proof, tier 0. The
+declaration named in the `lean:` field, `Collatz.L2830.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the tier stays as recorded. The
 [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/unit_weighted_counts/evidence/_index|finite evidence]]
 checks the formulas against direct ordinary trajectories, including
 inhabited unit pairs and a changed-forcing reversal that is not a cycle.

@@ -20,9 +20,10 @@ statement: |
   w(3/2)^(qn), which diverges. These norm statements do not refute FF.
 status: proved
 tier: 0
+lean: Collatz.L11962.claim
 depends_on: []
 created: 2026-10-29T07:10:00Z
-updated: 2026-10-29T07:27:25Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/spine_potential/L11962_fourier_absolute_norm_obstructions
@@ -33,7 +34,12 @@ updated: 2026-10-29T07:27:25Z
 
 ***
 
-**Standing.** Proved, author tier 0. No independent review or formal verification is claimed.
+**Standing.** Proved, author tier 0. The declaration named in the `lean:`
+field, `Collatz.L11962.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of that
+declaration are retained, and no independent review is claimed, so the tier
+stays as recorded.
 
 The complete argument is [[theory/spine_potential/L11962_fourier_absolute_norm_obstructions/_proof|the author proof]].
 

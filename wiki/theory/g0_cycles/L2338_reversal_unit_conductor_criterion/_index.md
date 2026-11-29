@@ -26,9 +26,10 @@ statement: |
   conclusion is included.
 status: proved
 tier: 0
+lean: Collatz.L2338.claim
 depends_on: []
 created: 2026-10-26T23:00:00Z
-updated: 2026-10-27T02:28:26Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g0_cycles/L2338_reversal_unit_conductor_criterion
@@ -54,6 +55,12 @@ interface for
 [[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/sum_fold_complement/full_return/valuation_order/source_clocks/_index|the open full-conductor cancellation problem]].
 The actual-source use of this interface retains the original primitive
 word, all inverse phases, both ordinary conductors, and both residual guards.
+The declaration named in
+the `lean:` field, `Collatz.L2338.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide); no `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, and the
+tier stays as recorded.
 
 **How to verify.** From the repository root run
 `uv run --no-sync python -O wiki/research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/sum_fold_complement/full_return/valuation_order/source_clocks/evidence/main.py`.

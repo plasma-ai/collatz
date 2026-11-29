@@ -15,9 +15,10 @@ statement: |
   unbounded along the positions immediately before the even T steps.
 status: proved
 tier: 0
+lean: Collatz.L9133.claim
 depends_on: []
 created: 2026-10-28T04:18:10Z
-updated: 2026-10-28T04:18:10Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # L9133 Ordinary record heights force unbounded homogeneous products
@@ -32,10 +33,13 @@ This estimate uses the spacing of distinct ordinary integers. It does not
 assert that the homogeneous product tends to infinity, or that a divergent
 orbit has a strictly supercritical limiting odd-step density.
 
-**Standing.** Author-recorded proof, tier 0; no independent review or formal
-verification. The
+**Standing.** Author-recorded proof, tier 0. The
 [[theory/g2_divergence/native_remainder/L9133_ordinary_record_product/_proof|proof]]
-is elementary. The
+is elementary. The declaration named in the `lean:` field,
+`Collatz.L9133.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of
+that declaration are retained, so the tier stays as recorded. The
 [[research/g2_native_remainder/evidence/_index|finite evidence]] replays its
 identities at the record heights of source 27 and a positive-forcing control;
 the finite check is not its infinite warrant.

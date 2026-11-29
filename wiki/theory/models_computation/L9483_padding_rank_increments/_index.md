@@ -24,9 +24,10 @@ statement: |
   the orbit-pair hypothesis.
 status: proved
 tier: 0
+lean: Collatz.L9483.claim
 depends_on: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-31T21:28:12Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # Padding forces repeated omega rank increments
@@ -65,12 +66,18 @@ Neither result excludes all regular forward invariants, and neither excludes
 a synchronous comparison that omits some halted orbit pair.
 
 **Standing and verification.** The elementary argument in
-[the proof](_proof.md) is author-recorded, tier 0. There is no independent
-review or Lean warrant. Its quantified conclusion has no computational or
-external mathematical premise; finite arithmetic calibrations do not replace
-the pumping argument. By L13430 no relation meets the hypotheses, so the
-conclusion holds only vacuously; the block and pumping sections of the proof
-carry the substantive content that L9486 and L13430 consume.
+[the proof](_proof.md) is author-recorded, tier 0. Its quantified conclusion
+has no computational or external mathematical premise; finite arithmetic
+calibrations do not replace the pumping argument. The declaration named in
+the `lean:` field, `Collatz.L9483.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). It states the claim for Mathlib nondeterministic automata
+over both padding conventions, least-significant-first, and proves it by
+the card's route. No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, so the tier stays as
+recorded. By L13430 no relation meets the hypotheses, so the conclusion
+holds only vacuously; the block and pumping sections of the proof carry the
+substantive content that L9486 and L13430 consume.
 
 ## Roadmap
 

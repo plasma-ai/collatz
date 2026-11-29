@@ -37,9 +37,10 @@ statement: |
   complexity hypothesis holds over5.
 status: proved
 tier: 0
-depends_on: []
+lean: Collatz.L804.claim
+depends_on: [L805]
 created: 2026-10-20T23:49:06Z
-updated: 2026-10-20T23:51:59Z
+updated: 2026-11-27T16:49:02Z
 ---
 
 # theory/g2_divergence/L804_first_failure_modular_selector
@@ -60,7 +61,16 @@ No small real inverse, lattice basis, or coefficient-height theorem is
 assumed.
 
 **Standing.** Elementary author proof by Plasma AI, tier 0, in
-[_proof.md](_proof.md). No independent verification is recorded.
+[_proof.md](_proof.md). No independent verification is recorded. The
+declaration named in the `lean:` field, `Collatz.L804.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit are retained, so the tier stays
+as recorded. The Lean proof uses
+[[theory/g2_divergence/L805_long_prefix_first_failure_selector/_index|L805]]
+for the jump, the ranks, the integral selector and its `2^((9/2)r)` bound,
+and proves the explicit height bounds of cases (A) and (B), the existence
+of the first failure and the unbounded-level consequence itself.
 The general argument uses only finite recurrence algebra, integer
 convolution and a triangular recurrence bound. In particular it does
 not invoke a linear-complexity update theorem from an external source.

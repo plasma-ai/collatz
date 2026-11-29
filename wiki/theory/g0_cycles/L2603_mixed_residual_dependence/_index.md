@@ -24,9 +24,10 @@ statement: |
   and q<=max_i|(B*t)_i|<=max(m,2^max(e_i))*S<=2K*max(m,2^max(e_i)).
 status: proved
 tier: 0
+lean: Collatz.L2603.claim
 depends_on: []
 created: 2026-10-27T21:10:00Z
-updated: 2026-10-27T23:37:07Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g0_cycles/L2603_mixed_residual_dependence
@@ -42,8 +43,13 @@ exclusion theorem. The denominator bound allows q=1. Equality of profiles
 also occurs on positive integer offset cycles, so that alternative requires
 an additional argument specific to the literal unit.
 
-**Standing.** Complete author-recorded proof, tier 0. No independent review,
-formal verification or weaker-keystone ruling is claimed. The proof uses
+**Standing.** Complete author-recorded proof, tier 0. The declaration named
+in the `lean:` field, `Collatz.L2603.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, and the tier stays as
+recorded; no independent review or weaker-keystone ruling is claimed. The
+proof uses
 integral constant forcing and the same actual vertex in both incident rows;
 it does not use that the forcing is exactly one.
 

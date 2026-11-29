@@ -9,8 +9,9 @@ statement: "For the odd 3n+1 map, on the domain where the required annular chart
 status: "proved"
 depends_on: []
 tier: 0
+lean: Collatz.L5000.claim
 created: 2026-10-26T06:28:43Z
-updated: 2026-10-26T06:28:43Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # Cardinality escrow for non-return excursions
@@ -58,9 +59,13 @@ These definitions concern one actual positive integer trajectory.
 
 ## Standing
 
-Author-recorded, tier 0. No independent review or Lean proof is claimed.
-The exact finite checks support the displayed witnesses and checked ranges;
-the mathematical conclusion rests on the written argument.
+Author-recorded, tier 0. The declaration named in the `lean:` field,
+`Collatz.L5000.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of
+that declaration are retained, and the tier stays as recorded. The exact
+finite checks support the displayed witnesses and checked ranges; the
+mathematical conclusion rests on the written argument.
 
 ## How to verify
 

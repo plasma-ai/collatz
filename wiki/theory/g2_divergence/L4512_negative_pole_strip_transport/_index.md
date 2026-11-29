@@ -29,9 +29,10 @@ statement: |
   and no sign restriction on b_j.
 status: proved
 tier: 0
+lean: Collatz.L4512.claim
 depends_on: [L683, L1012]
 created: 2026-10-26T20:22:08Z
-updated: 2026-10-26T20:28:12Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # Negative pole strips transfer divergence and H2
@@ -46,7 +47,12 @@ updated: 2026-10-26T20:28:12Z
 version and its logarithmic-clock alternative are proved directly. The
 unrestricted ordinary-input corollary uses the retained tier-0 conclusion
 of [[theory/spine_potential/L683_garcia_tal_floor/_index|L683 that the reciprocal sum over the odd input values is finite]].
-No new verification standing for that premise is asserted.
+No new verification standing for that premise is asserted. The declaration
+named in the `lean:` field, `Collatz.L4512.claim`, exists in the Lean corpus
+and passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide); its proof uses the Lean proofs of L683 and L1012. No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of that
+declaration are retained, so the card stays author-recorded (tier 0).
 
 The number of affine rules, their denominators, and their positive slopes
 need not be bounded. Offsets may have either sign. The hypotheses control

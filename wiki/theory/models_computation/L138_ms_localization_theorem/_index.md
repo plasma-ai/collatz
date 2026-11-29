@@ -54,9 +54,10 @@ statement: |
   [map: shortcut T]
 status: proved
 tier: 0
+lean: Collatz.L138.claim
 depends_on: [L17, L18]
 created: 2026-07-23T17:20:00Z
-updated: 2026-10-07T20:13:35Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/models_computation/L138_ms_localization_theorem
@@ -194,7 +195,14 @@ per-residue-affine impossibility
 ([[theory/models_computation/L51_per_residue_affine_impossibility/_index|L51]]) is
 superseded: L139's Corollary S gives the unconditional kill, and
 [[theory/models_computation/L140_nonaffine_boundary_empty/_index|L140]] decides the
-shapes through it. No Lean declaration exists for this claim in this tree.
+shapes through it. The declaration named in the `lean:` field, `Collatz.L138.claim`, exists in the
+Lean corpus and passes the axiom audit (propext, Classical.choice, Quot.sound; no
+sorry, no native_decide); its statement carries every part of the statement field,
+the rows of D and D' read as the named sub-rows, and its proof uses the Lean
+modules of [[theory/models_computation/L17_tag_system_equivalence/_index|L17]] and
+[[theory/models_computation/L18_regular_over_approximation/_index|L18]]. No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of that
+declaration are retained, so the tier stays as recorded.
 
 ## Roadmap
 

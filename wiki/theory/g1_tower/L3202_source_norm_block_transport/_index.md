@@ -22,9 +22,10 @@ statement: |
   image z by L gives full image gcd L and primitive cost h_j(z).
 status: proved
 tier: 0
+lean: Collatz.L3202.claim
 depends_on: [L3200]
 created: 2026-10-27T03:12:32Z
-updated: 2026-10-27T03:17:24Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g1_tower/L3202_source_norm_block_transport
@@ -37,7 +38,15 @@ updated: 2026-10-27T03:17:24Z
 
 **Standing.** Author-recorded proof, tier 0. The [proof](_proof.md)
 retains primitive odd slopes, complete content and independent replacement.
-It asserts a conditional finite comparison, not cofinal contraction.
+It asserts a conditional finite comparison, not cofinal contraction. The
+declaration named in the `lean:` field, `Collatz.L3202.claim`, exists in the
+Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). It states every part of the claim,
+the attained minimum and maximum, the gain inequality, submultiplicativity
+across three cuts, the vertex formula and the Gram bound, and the clearing
+clause, and its proof uses L3200 through the Lean declaration of that claim.
+No `Fidelity.lean` pins and no independent whole-statement fidelity audit of
+that declaration are retained, so the tier stays as recorded.
 
 **Dependency roles.**
 [[theory/g1_tower/L3200_normal_cut_quotient_norm/_index|L3200 supplies the unique rational lift and its complete coefficient norm]].

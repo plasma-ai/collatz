@@ -17,9 +17,10 @@ statement: |
   all g_i=1 and sigma is the original successor permutation.
 status: proved
 tier: 0
+lean: Collatz.L7863.claim
 depends_on: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T14:25:51Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g0_cycles/unit_support/L7863_endpoint_contraction
@@ -31,7 +32,12 @@ updated: 2026-10-27T14:25:51Z
 ***
 
 **Standing.** Author-recorded, tier 0. The [proof](_proof.md) has not
-been independently reviewed. This is an intermediate result, not a
+been independently reviewed. The declaration named in the `lean:` field,
+`Collatz.L7863.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+tier stays as recorded. This is an intermediate result, not a
 cycle-exclusion theorem.
 
 The proposition concerns natural permutation matching. It does not exclude arbitrary matching among newly created quotient vertices.

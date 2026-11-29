@@ -17,9 +17,10 @@ statement: |
   imply the squarefree-gcd hypothesis.
 status: proved
 tier: 0
+lean: Collatz.L3164.claim
 depends_on: []
 created: 2026-10-26T08:39:05Z
-updated: 2026-10-26T08:46:58Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g1_tower/L3164_two_vector_squarefree_selection
@@ -31,9 +32,13 @@ updated: 2026-10-26T08:46:58Z
 ***
 
 **Standing.** Author-recorded, tier 0. The [complete argument](_proof.md)
-is not independently reviewed or formally verified. The finite exact checks
-exercise the formulas and their controls; no asymptotic conclusion is inferred
-from a finite table.
+is not independently reviewed. The declaration named in the `lean:` field,
+`Collatz.L3164.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide); no
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of
+that declaration are retained, so the tier stays as recorded. The finite
+exact checks exercise the formulas and their controls; no asymptotic
+conclusion is inferred from a finite table.
 
 **Application.** The [[research/spine_potential/g1_tower_kill_l527/normalized_tail/aligned_squarefree|aligned-lattice argument]]
 uses this criterion with the volume bound of L3000 and first-derivative

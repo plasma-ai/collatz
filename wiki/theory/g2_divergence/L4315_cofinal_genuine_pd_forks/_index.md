@@ -28,9 +28,10 @@ statement: |
   ||kappa||_1>=2^(s-r)+2. There is no primitive-height conclusion.
 status: proved
 tier: 0
+lean: Collatz.L4315.claim
 depends_on: [L4314]
 created: 2026-10-26T22:00:00Z
-updated: 2026-10-26T22:11:59Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # Cofinal genuine balanced forks on a divergent H2 history
@@ -45,6 +46,12 @@ updated: 2026-10-26T22:11:59Z
 [proof](_proof.md) establishes occurrence and genuineness under the
 hypothetical divergent-H2 assumptions. It supplies neither useful
 primitive height nor a proof of L528.
+The declaration named in the `lean:` field, `Collatz.L4315.claim`,
+exists in the Lean corpus and passes the axiom audit (propext,
+Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of
+that declaration are retained, so the tier stays as recorded. The Lean
+proof uses the four-value form of L4314.
 
 The exact split evaluation uses
 [[theory/g2_divergence/L4314_balanced_split_image/_index|L4314]].

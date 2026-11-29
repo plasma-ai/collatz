@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:32:25Z
-updated: 2026-11-26T04:02:05Z
+updated: 2026-11-29T03:22:09Z
 ---
 
 # anatomy
@@ -139,16 +139,21 @@ under [[compiler_trust]].
 
 `depends_on` declares substantive consumption, no more and no less. A claim
 declares an edge to another claim exactly when its statement or proof uses that
-claim's result. It declares none for prose context, and none in the reverse
-direction, where the cited claim carries out this claim's construction. The
-frontmatter graph is therefore an index, not a complete census. When a claim is
-refuted, the search for the claims it affects (its blast radius) runs over prose
-citations: the statement and proof sites that cite it. Declared edges are an
-entry point into that search, never its boundary. Lineage or context recorded in
-`depends_on` is a defect for the same reason: it marks claims as exposed when
-the cited sites do not warrant it. Record lineage with labeled links or a bare
-ID in prose instead. Before treating any declared edge as exposed, a
-blast-radius assessment audits the cited statement and proof sites.
+claim's result, or when its statement is written in terms of that claim's
+statement or definitions: a conditional claim names the other's statement as a
+hypothesis or a conclusion, and the standing prose says which. A Lean proof uses
+every result its proof closure reaches, one reached only through another claim's
+Lean proof included. It declares none for prose context, none for a Lean import
+alone, and none in the reverse direction, where the cited claim carries out this
+claim's construction. The frontmatter graph is therefore an index, not a
+complete census. When a claim is refuted, the search for the claims it affects
+(its blast radius) runs over prose citations: the statement and proof sites that
+cite it. Declared edges are an entry point into that search, never its boundary.
+Lineage or context recorded in `depends_on` is a defect for the same reason: it
+marks claims as exposed when the cited sites do not warrant it. Record lineage
+with labeled links or a bare ID in prose instead. Before treating any declared
+edge as exposed, a blast-radius assessment audits the cited statement and proof
+sites.
 
 Every claim's body carries a `## Roadmap` section describing its current
 mathematical obligations and linking relevant research. Checkbox items may mark

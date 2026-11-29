@@ -20,9 +20,10 @@ statement: |
   log2(g/M)>=(2-log2(3))n-O_C(log(n+1)).
 status: proved
 tier: 0
+lean: Collatz.L12372.claim
 depends_on: []
 created: 2026-10-29T12:20:23Z
-updated: 2026-10-29T12:20:23Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g1_tower/L12372_literal_root_triple_content
@@ -34,8 +35,12 @@ updated: 2026-10-29T12:20:23Z
 ***
 
 **Standing.** Author-recorded, tier 0. The [proof](_proof.md) and exact
-finite evidence support the stated scope. No independent examination or
-whole-L527 conclusion is claimed.
+finite evidence support the stated scope. The declaration named in the
+`lean:` field, `Collatz.L12372.claim`, exists in the Lean corpus and passes
+the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, so the tier stays as
+recorded. No independent examination or whole-L527 conclusion is claimed.
 
 **How to verify.** Read the proof and the
 [[research/spine_potential/g1_tower_kill_l527/direct_confluence/evidence/_index|declared exact evidence coverage]]. From the repository root run

@@ -18,9 +18,10 @@ statement: |
   integrality condition. Primitive rank and global minimality are separate.
 status: proved
 tier: 0
+lean: Collatz.L2339.claim
 depends_on: ["L2338"]
 created: 2026-10-27T02:00:00Z
-updated: 2026-10-27T02:28:26Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g0_cycles/L2339_full_ordinary_kernel_conductor
@@ -34,7 +35,13 @@ updated: 2026-10-27T02:28:26Z
 **Dependency roles.** [[theory/g0_cycles/L2338_reversal_unit_conductor_criterion/_index|L2338 supplies the positive kernel, complete ordinary reconstruction, and propagated grid]].
 The [proof](_proof.md) combines its two conditions and separates the two actual plane denominators. It also gives the equivalent positive half-word formulas.
 
-**Standing.** Author-recorded, tier 0. This is an exact integrality criterion, not a source exclusion. The kernel, the full $S$ and $W$, all ordinary inverse phases and the original literal word belong to the same closed return. No collection of separately chosen local lifts is substituted for that source.
+**Standing.** Author-recorded, tier 0. The declaration named in the `lean:`
+field, `Collatz.L2339.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide); no
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of that
+declaration are retained, and the tier stays as recorded. The Lean proof uses
+L2338's Lean proof for the positive kernel, the propagated grid and the integer
+return. This is an exact integrality criterion, not a source exclusion. The kernel, the full $S$ and $W$, all ordinary inverse phases and the original literal word belong to the same closed return. No collection of separately chosen local lifts is substituted for that source.
 
 **Significance.** If the actual difference condition holds, $q_M\mid K_i$ and $J_i=K_i/q_M$ is an integer. The remaining units are $v_i=J_i/q_D$. This isolates the missing ordinary sum cancellation in [[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/sum_fold_complement/full_return/valuation_order/full_conductor/_index|the source-conditioned exclusion sketch]].
 

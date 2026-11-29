@@ -6,9 +6,10 @@ id: "L5440"
 statement: "Let T be the positive integer shortcut 3x+1 map, theta=21/32, and N(R,H)=#{1<=u<R: T^t(u)>=H for some t>=0}. If a fertile odd integer w has an unbounded orbit, then N(R,H)>=2^(-46-theta)(R/w)^theta for every R>=128w and every finite H. Consequently, for any fixed kappa>1, a cofinal N(R,ceil(R^kappa))=o(R^theta) along dyadic R implies that every orbit is bounded. If 0<=beta<theta and N(R,ceil(R^kappa))=O(R^beta) eventually on dyadic R, then the full shortcut record satisfies M(n)=O(n^(kappa theta/(theta-beta)))."
 status: "proved"
 tier: 0
-depends_on: ["L5432"]
+lean: Collatz.L5440.claim
+depends_on: ["L5432", "L149", "L5428", "L5412", "L5416", "L40", "L52", "L5405", "L5413"]
 created: "2026-10-27T03:37:00Z"
-updated: 2026-10-27T04:00:45Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # A complete polynomial-climber criterion for boundedness
@@ -44,3 +45,11 @@ Finite checks do not prove an asymptotic upper estimate or independent standing.
 ## Roadmap
 
 The argument is author-recorded at tier 0, without independent verification. No proof of boundedness is claimed.
+
+**Standing.** The declaration named in the `lean:` field, `Collatz.L5440.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide); its proof uses the Lean declaration of
+L5432, and through it those of L149 and L5428 and, beneath them, L40, L52,
+L5405, L5412, L5413 and L5416. No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the card
+stays author-recorded (tier 0).

@@ -38,9 +38,10 @@ statement: |
   is assumed.
 status: proved
 tier: 0
+lean: Collatz.L3899.claim
 depends_on: []
 created: 2026-10-28T17:00:00Z
-updated: 2026-10-28T17:39:50Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g1_tower/L3899_maximal_degree_shadow_quotient
@@ -57,8 +58,13 @@ updated: 2026-10-28T17:39:50Z
 the entire specialized image and uses elementary two-dimensional lattice
 reduction. The [evidence](evidence/_index.md) tests the image independently
 against the complete coefficient map, both multiplier/sign controls, the
-shadow minimum, and the finite inequalities. No independent verification
-or all-H1 arithmetic estimate is asserted.
+shadow minimum, and the finite inequalities. The declaration named in the
+`lean:` field, `Collatz.L3899.claim`, exists in the Lean corpus and passes
+the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, so the card stays at the
+recorded tier. No independent verification or all-H1 arithmetic estimate is
+asserted.
 
 This is the H=N-1 endpoint of
 [[theory/g1_tower/L3897_variable_degree_contact/_index|the variable-degree full-contact construction]].

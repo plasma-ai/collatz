@@ -22,9 +22,10 @@ statement: |
   contains no accepted pair x<y.
 status: proved
 tier: 0
+lean: Collatz.L7600.claim
 depends_on: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T23:10:52Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # Expanding periodic points obstruct locally numerical Collatz orders
@@ -49,11 +50,16 @@ in the
 The density conclusion supplies the expanding pair used in
 [[theory/models_computation/L7601_endpoint_window_order_obstruction/_index|L7601's endpoint-window obstruction]].
 
-**Standing and verification.** Author-recorded proof, tier 0. No independent
-review or Lean warrant is asserted. Read the residue argument and the choice
-of a sufficiently large positive representative in the proof. The linked
-research evidence exercises periodic-prefix constructions for the target
-and both cousin maps; those finite checks are diagnostics, not a premise.
+**Standing and verification.** Author-recorded proof, tier 0. The
+declaration named in the `lean:` field, `Collatz.L7600.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, and the tier stays as recorded. Read the residue argument and
+the choice of a sufficiently large positive representative in the proof.
+The linked research evidence exercises periodic-prefix constructions for
+the target and both cousin maps; those finite checks are diagnostics, not
+a premise.
 
 ## Roadmap
 

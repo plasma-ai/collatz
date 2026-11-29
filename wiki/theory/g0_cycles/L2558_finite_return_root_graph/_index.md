@@ -18,9 +18,10 @@ statement: |
   unless it actually returns after d steps.
 status: proved
 tier: 0
+lean: Collatz.L2558.claim
 depends_on: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T02:41:47Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g0_cycles/L2558_finite_return_root_graph
@@ -31,7 +32,7 @@ updated: 2026-10-28T02:41:47Z
 
 ***
 
-**Standing.** Author-recorded proof, tier 0, in [[theory/g0_cycles/L2558_finite_return_root_graph/_proof|the complete scoped argument]]. No independent verification is asserted.
+**Standing.** Author-recorded proof, tier 0, in [[theory/g0_cycles/L2558_finite_return_root_graph/_proof|the complete scoped argument]]. The declaration named in the `lean:` field, `Collatz.L2558.claim`, exists in the Lean corpus and passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no independent whole-statement fidelity audit of that declaration are retained, and the tier stays as recorded. No independent verification is asserted.
 
 **Verification.** Run `uv run --no-sync python -O wiki/research/g0_cycles/higher_support_literal_descent/source_refinement/evidence/main.py` for the exact witnesses and finite controls. Universal implications rest on the written proof.
 

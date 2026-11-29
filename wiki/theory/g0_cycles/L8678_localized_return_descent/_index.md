@@ -18,9 +18,10 @@ statement: >-
   alpha(C+D)-sD, where D=2^B-3^l.
 status: proved
 tier: 0
+lean: Collatz.L8678.claim
 depends_on: []
 created: 2026-10-28T11:35:00Z
-updated: 2026-10-28T11:49:59Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g0_cycles/L8678_localized_return_descent
@@ -35,7 +36,12 @@ The [proof](_proof.md) gives the exact scope.
 The [[research/g0_cycles/shared_integer_values/cyclic_return_decoders/_index|return-decoder sketch]] explains its role in literal period descent.
 
 **Standing.** Author-recorded, tier 0. No independent review or proof of L526
-is asserted. The uniform source and decoder suppliers remain open.
+is asserted. The uniform source and decoder suppliers remain open. The
+declaration named in the `lean:` field, `Collatz.L8678.claim`, exists in the
+Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are retained,
+so the tier stays as recorded.
 
 ## How to verify
 

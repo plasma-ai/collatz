@@ -24,9 +24,10 @@ statement: |
   realization.
 status: proved
 tier: 0
+lean: Collatz.L9390.claim
 depends_on: []
 created: 2026-10-28T10:12:00Z
-updated: 2026-10-28T10:24:48Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # Expanding pole returns and a paid zero extension
@@ -38,7 +39,12 @@ updated: 2026-10-28T10:24:48Z
 ***
 
 **Standing.** Author-recorded proof, tier 0. The
-[argument](_proof.md) has no independent examination or Lean warrant.
+[argument](_proof.md) has no independent examination. The declaration named
+in the `lean:` field, `Collatz.L9390.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the tier
+stays as recorded.
 
 **Scope.** The infinite conclusion is conditional. The positive witness pays nineteen blocks and then leaves the grammar; it is not a divergent example.
 

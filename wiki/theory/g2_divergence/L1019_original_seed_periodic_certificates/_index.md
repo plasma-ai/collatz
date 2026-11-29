@@ -20,9 +20,10 @@ statement: |
   The raw height obeys |A_0|+|B_0|<=2*3^(a+p).
 status: proved
 tier: 0
+lean: Collatz.L1019.claim
 depends_on: []
 created: 2026-10-24T23:20:58Z
-updated: 2026-10-24T23:24:20Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # Periodic-continuation certificates at the original seed
@@ -33,8 +34,12 @@ updated: 2026-10-24T23:24:20Z
 
 ***
 
-**Standing.** Author-recorded proof by Plasma AI, tier 0. No independent
-examination or Lean warrant is claimed. The whole L528 target remains open.
+**Standing.** Author-recorded proof by Plasma AI, tier 0. The declaration
+named in the `lean:` field, `Collatz.L1019.claim`, exists in the Lean corpus
+and passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, so the card stays
+author-recorded (tier 0). The whole L528 target remains open.
 
 These forms explain the large sparse-source witnesses in
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/return_minors|the bordered-minor construction]]. They are one

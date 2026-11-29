@@ -18,9 +18,10 @@ statement: |
   max(kappa(x_s)/A_s,1/A_(s+1),beta_s).
 status: proved
 tier: 0
+lean: Collatz.L6008.claim
 depends_on: []
 created: 2026-10-26T10:34:14Z
-updated: 2026-10-26T17:20:19Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/models_computation/pair_trace/L6008_inverse_clock_calculus
@@ -40,7 +41,12 @@ The [proof](_proof.md) gives the recurrence and the maximizing-prefix lemma.
 
 ## Verification
 
-Author-recorded proof, with no independent review or formal verification.
+Author-recorded proof, with no independent review. The declaration named
+in the `lean:` field, `Collatz.L6008.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide); no `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the tier
+stays as recorded (tier 0).
 The [executable evidence](evidence/_index.md) completes the small-source
 orbits used for its finite examples, so those examples have no inverse-depth
 cutoff. It also checks the full incoming conductor, the 39-symbol join,

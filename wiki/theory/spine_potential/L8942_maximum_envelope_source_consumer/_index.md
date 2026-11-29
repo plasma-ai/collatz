@@ -8,9 +8,10 @@ statement: |
   Use R, v and L_j from L8933. For N>=1 put S=R^N and H_N(y)=sup{v(m)L_(Nj)(m): m>=1, j>=0, S^j(m)=y}. Then H_N is pointwise finite and is the least h>=v satisfying L_N(m)h(m)<=h(S(m)) for every positive integer m. If sum_y H_N(y)<infinity, every positive integer m has sum_(j>=0)L_(Nj)(m)<infinity; the qualified bridge L6001 therefore gives L529. If sigma_N(m)=min{j>=1:v(S^j(m))>=v(m)L_(Nj)(m)}, with infinity allowed, and Gamma_N=sum_m v(m)sum_(0<=j<sigma_N(m))L_(Nj)(m), then sum_y H_N(y)<=Gamma_N as extended nonnegative sums. No finiteness of either global sum is asserted.
 status: proved
 tier: 0
+lean: Collatz.L8942.claim
 depends_on: [L8933, L6001]
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T05:32:25Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/spine_potential/L8942_maximum_envelope_source_consumer
@@ -40,7 +41,16 @@ Author-recorded, tier 0. The argument is analytic. The
 [[research/spine_potential/late_source_green/maximum_envelope|finite construction and its limits]]
 explain how sparse corrections can be paid without adding contributions
 that meet at the same endpoint. Finite constructions do not certify the
-global norm, and no independent review or Lean warrant is asserted.
+global norm.
+
+**Standing.** Proved by the argument in [_proof.md](_proof.md). The
+declaration named in the `lean:` field, `Collatz.L8942.claim`, exists in the
+Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide); its proof uses the Lean modules of
+L8933 and L6001, the second for the final no-divergence implication. No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of
+that declaration are retained, and no independent review record is
+retained, so the card is author-recorded (tier 0).
 
 ## Roadmap
 

@@ -22,9 +22,10 @@ statement: |
   and each primitive boundary cycle uses each block at most once.
 status: proved
 tier: 0
+lean: Collatz.L7897.claim
 depends_on: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T03:34:50Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g0_cycles/unit_support/L7897_equal_budget_block_graph
@@ -39,7 +40,16 @@ updated: 2026-10-28T03:34:50Z
 
 **Standing.** Author-recorded, tier 0. The [proof](_proof.md) gives the
 all-length reduction. Exact finite controls do not imply a source-forced
-cycle, and no independent verification is claimed.
+cycle, and no independent verification is claimed. The declaration named
+in the `lean:` field, `Collatz.L7897.claim`, exists in the Lean corpus and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
+no native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit of that declaration are retained, so the
+tier stays as recorded. Its residue-class clause reads "ordinary" as the
+exact odd step with no sign condition on the states, the positive
+endpoints entering through the graph's edges; with positivity built into
+"ordinary" and `q<0` the clause fails (multiplier 5, offset -7, blocks
+(1,1,1,4) and (3,1,2,1), input 3).
 
 **How to verify.** Read the proof and run, from the repository root:
 

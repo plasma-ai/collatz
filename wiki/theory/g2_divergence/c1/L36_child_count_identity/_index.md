@@ -51,9 +51,10 @@ statement: |
   to 3n-1 stated in (V)]
 status: proved
 tier: 0
+lean: Collatz.L36.claim
 depends_on: [L12, L14]
 created: 2026-07-23T21:00:00Z
-updated: 2026-10-07T19:36:44Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g2_divergence/c1/L36_child_count_identity
@@ -150,7 +151,14 @@ obstruction that forces the phase to be carried as a coordinate]].
 [[theory/g2_divergence/c1/L14_odd_children_rotation/_index|L14]]
 (parameterization, rotation, single cycle) and, through it,
 [[theory/g2_divergence/c1/L12_preimage_characterization/_index|L12]].
-Recorded by its author (tier 0). This card describes a fresh-context
+Recorded by its author (tier 0). The declaration named in the `lean:`
+field, `Collatz.L36.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide);
+it states clauses (I)-(V) for both signs, including the setup facts taken
+from L14, and re-derives those facts for both signs itself. No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of
+that declaration are retained, and the tier stays as recorded. This card
+describes a fresh-context
 refutation review -- the filed clauses (I)-(V) diffed against the
 registry row of record (faithful expansion, both prior wording repairs
 retained, the (IV)(a) every-K quantifier warranted by the uniform size

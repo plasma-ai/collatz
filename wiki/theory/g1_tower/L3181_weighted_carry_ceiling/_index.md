@@ -18,9 +18,10 @@ statement: |
   to infinity are impossible. [map: positive shortcut 3x+1]
 status: proved
 tier: 0
+lean: Collatz.L3181.claim
 depends_on: []
 created: 2026-10-26T12:16:26Z
-updated: 2026-10-26T12:16:26Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g1_tower/L3181_weighted_carry_ceiling
@@ -34,7 +35,12 @@ updated: 2026-10-26T12:16:26Z
 **Standing.** Author-recorded proof, tier 0. The
 [proof](_proof.md) derives the norm from positive orbit values and keeps
 the original integer fixed. It does not assert existence of certificates
-with the required margin.
+with the required margin. The declaration named in the `lean:` field,
+`Collatz.L3181.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent
+whole-statement fidelity audit are retained, so the tier stays as
+recorded (tier 0).
 
 The
 [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/primitive_image/_index|primitive-image sketch]]

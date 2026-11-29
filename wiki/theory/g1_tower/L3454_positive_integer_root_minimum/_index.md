@@ -23,9 +23,10 @@ statement: |
   residue guard. [map: shortcut T]
 status: proved
 tier: 0
+lean: Collatz.L3454.claim
 depends_on: [L3444]
 created: 2026-10-27T11:51:44Z
-updated: 2026-10-27T14:58:22Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g1_tower/L3454_positive_integer_root_minimum
@@ -38,7 +39,12 @@ updated: 2026-10-27T14:58:22Z
 
 ***
 
-**Standing.** Author-recorded proof and finite exact tests, tier 0.
+**Standing.** Author-recorded proof and finite exact tests, tier 0. The
+declaration named in the `lean:` field, `Collatz.L3454.claim`, exists in the
+Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are
+retained, so the tier stays as recorded.
 
 **Dependency role.** [[theory/g1_tower/L3444_parameter_polynomial_suppliers/_index|L3444 supplies the original-bank identity and valuation consumer]]. The
 [_proof.md](_proof.md) proves the minimum rule directly by the angle of

@@ -43,9 +43,10 @@ statement: |
   No selected-vector height estimate follows from these conclusions.
 status: proved
 tier: 0
+lean: Collatz.L13250.claim
 depends_on: []
 created: 2026-10-31T20:26:15Z
-updated: 2026-10-31T21:28:12Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # Adaptive residue normalization under divergence
@@ -56,8 +57,13 @@ updated: 2026-10-31T21:28:12Z
 
 ***
 
-**Standing.** Author-recorded proof, tier 0. No independent examination or
-Lean warrant is claimed. The whole L528 statement remains open.
+**Standing.** Author-recorded proof, tier 0. The declaration named in the
+`lean:` field, `Collatz.L13250.claim`, exists in the Lean corpus and passes
+the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide). No `Fidelity.lean` pins and no independent whole-statement
+fidelity audit of that declaration are retained, and no independent
+examination is retained, so the card stays at tier 0. The whole L528
+statement remains open.
 
 [[theory/g2_divergence/L4358_adaptive_residue_normalization/_index|L4358 states the same normalization with its divergence hypothesis on D(T)=o(T) alone and is refuted as stated]].
 This statement places divergence on each conclusion that needs it and

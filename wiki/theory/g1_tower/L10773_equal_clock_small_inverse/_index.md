@@ -11,9 +11,10 @@ statement: |
   Let Q be an odd integer, Q>A=2^h>=2, s in {-1,1}, u,E>=1, H=2^E, X=A^u H, Y=Q^u and g=X-Y, with s*g>0. Suppose U=(h repeated u-1 times,h+E) and a length-u word V with the same total hu+E and every letter at least h form a positive odd integer unit-toll cycle for multiplier Q and toll s. Assume the transformed banks (Q-A)m+s are positive. At the start of U put z=((Q-A)m+s)/A^u. Then z is a positive odd integer, Yz=s+H modulo 2H, A^u z=s modulo Q-A, and z<=(H-1)Q^(u-1)(Q+AH)/abs(X^2-Y^2)<(Q/A)^(2u-1). If Q=3^d and d>=256, then u>d^2 and 0<z/H<1/(Q*2^((h-1/2)(u-1)))<1; in particular z is the least positive residue of s*Y^(-1) modulo H and no larger inverse lift can occur.
 status: proved
 tier: 0
+lean: Collatz.L10773.claim
 depends_on: [L10762, L10772, L328]
 created: 2026-10-28T23:23:54Z
-updated: 2026-10-28T23:23:54Z
+updated: 2026-11-24T18:27:42Z
 ---
 
 # theory/g1_tower/L10773_equal_clock_small_inverse
@@ -67,7 +68,12 @@ the run-start integer valuation lemma]];
 three-map clock separation used for (2)]].
 
 **Standing.** Proved, tier 0, by the author argument in
-[_proof.md](_proof.md). No independent examination or Lean proof is claimed.
+[_proof.md](_proof.md). The declaration named in the `lean:` field,
+`Collatz.L10773.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide); the Lean
+proof uses the Lean modules of L10762 and L328. No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are retained,
+and the tier stays as recorded.
 
 **How to verify.** Read the proof, then run from the repository root:
 

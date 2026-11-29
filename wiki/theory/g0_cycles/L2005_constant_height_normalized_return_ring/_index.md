@@ -28,9 +28,10 @@ statement: |
   paired difference and v_2(l_k-sigma_k)=E_k at each run start.
 status: proved
 tier: 0
+lean: Collatz.L2005.claim
 depends_on: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T07:35:09Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g0_cycles/L2005_constant_height_normalized_return_ring
@@ -45,10 +46,14 @@ The [proof](_proof.md) keeps the sum and difference of the same source.
 Its inverse congruences are automatic once a normalized return is integral;
 they are not a second unresolved condition.
 
-**Standing.** Author-recorded, tier 0. This is an exact reformulation of
-source integrality in this family, not an exclusion of such sources.
-It makes no claim that the remaining integrality problem is strictly weaker
-than a cycle-exclusion target.
+**Standing.** Author-recorded, tier 0. The declaration named in the `lean:`
+field, `Collatz.L2005.claim`, exists in the Lean corpus and passes the axiom
+audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of that
+declaration are retained, so the tier stays as recorded. This is an exact
+reformulation of source integrality in this family, not an exclusion of such
+sources. It makes no claim that the remaining integrality problem is strictly
+weaker than a cycle-exclusion target.
 
 **Evidence.** The
 [[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/sum_fold_complement/evidence/_index|shared exact evidence]]

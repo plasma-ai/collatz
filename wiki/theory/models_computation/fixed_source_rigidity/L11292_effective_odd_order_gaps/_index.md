@@ -8,9 +8,10 @@ id: L11292
 statement: "Let 2<=q<p<2q be coprime integers and suppose one positive ordinary integer y0 has an infinite integral path q*y_(j+1)=p*y_j+(p-q)*e_j with e_j in {0,1}. Put B=bitlen(y0), and for s>=0 let D_(s,d)=det(e_(s+i+j+1))_(0<=i,j<d). At each s the positive orders with D_(s,d) odd are unbounded. Their first order is at most B+s+1. If d is such an order, the next such order is at most 2^(d+1)+B+s+2. The bounds retain one unchanged original source and all its endpoints. They bound locations of odd orders, not locations of orders satisfying an additional height estimate, and give no survivor exclusion."
 status: proved
 tier: 0
+lean: Collatz.L11292.claim
 depends_on: []
 created: 2026-10-29T08:54:35Z
-updated: 2026-10-29T08:54:35Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # L11292: effective gaps between odd digit Hankel orders
@@ -23,7 +24,11 @@ updated: 2026-10-29T08:54:35Z
 
 **Standing.** Author-recorded proof, tier 0. No independent verification or
 survivor-exclusion conclusion is claimed. The argument is self-contained in
-[_proof.md](_proof.md).
+[_proof.md](_proof.md). The declaration named in the `lean:` field,
+`Collatz.L11292.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of that
+declaration are retained, so the tier stays as recorded.
 
 The [[research/models_computation/source_arithmetic_tools/rigidity/quotient_height|paid quotient sketch]]
 uses the bound to locate ordinary odd contact orders. A height-good subsequence

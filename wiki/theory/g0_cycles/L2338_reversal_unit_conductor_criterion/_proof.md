@@ -4,7 +4,7 @@ desc: "Closed three-adic reset, exact binary clocks, the positive skip-two kerne
 tags: []
 sources: []
 created: 2026-10-26T23:00:00Z
-updated: 2026-10-26T23:03:59Z
+updated: 2026-11-27T16:34:15Z
 ---
 
 # theory/g0_cycles/L2338_reversal_unit_conductor_criterion/_proof
@@ -164,4 +164,5 @@ the original reversal tags, belong to this same return.
 
 **Verification record.** Complete author argument. Finite rational controls
 check the identities and distinguish the missing ordinary integrality.
-There is no independent review, kernel formalization, or exclusion theorem.
+There is no independent review or exclusion theorem; the card's `lean:`
+field names the kernel formalization of the statement.

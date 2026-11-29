@@ -24,9 +24,10 @@ statement: |
   is therefore preserved when the complete source has actual delta=1.
 status: proved
 tier: 0
+lean: Collatz.L9073.claim
 depends_on: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T05:57:06Z
+updated: 2026-11-25T01:24:40Z
 ---
 
 # theory/g0_cycles/L9073_variable_height_divisor_transport
@@ -38,8 +39,12 @@ updated: 2026-10-29T05:57:06Z
 ***
 
 **Standing.** Author-recorded, tier 0. The [proof](_proof.md)
-gives the argument. No independent review or ordinary-source existence theorem
-is asserted.
+gives the argument. The declaration named in the `lean:` field,
+`Collatz.L9073.claim`, exists in the Lean corpus and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide). No
+`Fidelity.lean` pins and no independent whole-statement fidelity audit of that
+declaration are retained, so the tier stays as recorded. No independent review
+or ordinary-source existence theorem is asserted.
 
 **Role.** [[research/g0_cycles/recursive_denominator_targets/complete_source_carries/variable_height_carries/_index|The complete-source carry sketch]]
 places this result against the binary and nonbinary ordinary selection gaps.
