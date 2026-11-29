@@ -5,7 +5,7 @@ desc: "A nonzero kernel direction must pay the fixed source; eventual noncollisi
 tags: []
 sources: []
 created: 2026-10-28T22:54:28Z
-updated: 2026-10-29T02:16:28Z
+updated: 2026-11-29T08:31:40Z
 ---
 
 # Window selection with an original source price
@@ -140,6 +140,9 @@ that same source, depth 4096 and switch count 2102. The selected ordinary
 form N is nonzero and divisible by 128^3842. Its exact weighted price gives
 a source bound of about 26658.63 bits. There is no contradiction because
 the actual source price is larger.
+
+[[research/models_computation/guarded_mod8_termination/pade_degenerate_windows/_index|Through a balanced block code the same interleaving reaches the 8/9 two-block model]],
+where it refutes a repeat lemma for degenerate windows.
 
 At the unchanged physical integer n=36t0-5, write
 

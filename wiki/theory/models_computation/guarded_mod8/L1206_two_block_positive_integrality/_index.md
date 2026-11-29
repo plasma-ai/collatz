@@ -11,7 +11,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-24T11:22:40Z
-updated: 2026-10-24T17:47:26Z
+updated: 2026-11-29T08:26:14Z
 ---
 
 # theory/models_computation/guarded_mod8/L1206_two_block_positive_integrality
@@ -41,3 +41,7 @@ without refuting this claim.
 Use the powers-of-three denominators and both block maps to exclude a
 positive even-integer 2-adic value for every aperiodic code. A density bound
 or a periodic-code calculation does not settle that requirement.
+[[research/models_computation/guarded_mod8_termination/pade_degenerate_windows/_index|A reduction of the aperiodic case to Padé windows of the block word]]
+fails in its degenerate branch as first stated: a degenerate window need
+not repeat a long factor. Its corrected lemma and its bound for
+nondegenerate windows are open.

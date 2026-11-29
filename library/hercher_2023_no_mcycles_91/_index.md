@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-07-25T02:24:57Z
-updated: 2026-11-25T08:37:39Z
+updated: 2026-11-29T10:34:43Z
 ---
 
 # Hercher (2023): There are no Collatz m-cycles with m <= 91
@@ -85,6 +85,10 @@ published at this card's claims-checked standing by
 [[../wiki/theory/g0_cycles/L717_one_defect_uck_exclusion/_index|L717's one-defect
 family exclusion]], for its actual-hit branch at m <= 91 only; the m >= 92
 branch there uses none of this source.
+[[../wiki/theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|A remark on L13501's page uses the first row of Corollary 24's Table 1 as printed in v3]],
+K >= 7.76 * 10^19 for m <= 98, against a ceiling on K at m = 92 that it
+derives from finite checks; the remark is outside that claim, and the
+version of record's row was not read for it.
 
 The journal's corrigendum finds an error in the derivation of the individual
 inequalities T(n_{m−m2+1+ℓ}) < 3/(2^v − 1)^δ in the proof of Theorem 21 (the

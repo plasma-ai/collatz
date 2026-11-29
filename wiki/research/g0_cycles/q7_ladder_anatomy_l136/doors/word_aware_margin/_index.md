@@ -7,12 +7,12 @@ desc: |
   so it enters the family F and the witness theorem swallows it.
   Any true bound Lambda >= f(K, word data) coupling the margin to m
   or to run structure is outside F and would re-open per-m transfer.
-  The one lane the no-go does not touch.
+  A lane the no-go does not touch.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T16:50:00Z
-updated: 2026-10-07T21:00:46Z
+updated: 2026-11-29T12:32:27Z
 ---
 
 # research/g0_cycles/q7_ladder_anatomy_l136/doors/word_aware_margin
@@ -55,8 +55,8 @@ K > ~14.3 m log_2 K and (N2) an m-aware margin lower bound.
 
 **What entering here buys.**
 [[theory/g0_cycles/L136_q7_ladder_anatomy/_index|L136 Part D]] shows every
-m-free input weakens monotonically; a word-aware margin bound is the
-unique input class
+m-free input weakens monotonically; a word-aware margin bound is, of
+the two escapes named, the one
 whose strength can GROW with m. Even a weak coupling -- any true
 f(K, m) increasing in m on admissible words -- breaks the monotone
 weakening at item 5 and re-opens uniform-in-m transfer at fixed

@@ -6,7 +6,7 @@ tags: []
 sources:
 - Evertse and Schlickewei, A quantitative version of the Absolute Subspace Theorem, 105-page author preprint linked with the 2002 publication.
 created: 2026-10-27T17:25:42Z
-updated: 2026-10-29T03:14:36Z
+updated: 2026-11-29T13:45:39Z
 ---
 
 # Theorem 20.1: simultaneous absolute inequalities
@@ -76,6 +76,16 @@ $r,D,H$ and the actual local systems still have to be supplied.
 The source writes the domain without excluding zero, but its ratios have
 nonzero denominators only for $x\ne0$; adjoining zero to the covered set
 has no effect.
+
+[[../wiki/theory/g1_tower/L13494_pd_depth_lnln_rate/_index|L13494's proof page consumes this theorem in a section outside its claim]],
+for a fallback rate that does not use the 2013 theorem: over
+$\mathbb Q$ with $S=\{\infty,2,3\}$, $r=n+1$, $D=1$, $H=\sqrt n$ and
+$\delta=1/200$.
+
+[[../wiki/theory/g1_tower/L13502_depth_change_deviation_count/_index|L13502's proof page consumes this theorem in a section outside its claim]],
+for a fallback count that does not use the 2013 theorem: over
+$\mathbb Q$ with $S=\{\infty,2,3\}$, in every dimension $n$ from 2 to
+$k+2$, with $r=n+1$, $D=1$, $H=\sqrt n$ and $\delta=1/400$.
 
 ## Coverage and version boundary
 

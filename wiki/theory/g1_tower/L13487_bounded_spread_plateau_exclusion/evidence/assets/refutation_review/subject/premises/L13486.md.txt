@@ -1,0 +1,54 @@
+# Premise L13486: statement field and standing row
+
+The `statement:` field of `wiki/theory/g1_tower/L13486_consecutive_convergent_criterion/_index.md`, exactly as it stands:
+
+```text
+statement: |
+  For the shortcut map T(x) = x/2 (x even), (3x+1)/2 (x odd), fix an
+  integer d >= 7 and put a = floor(d log2 3) - 2, G = a - d, D = 3^d,
+  q = 2^a/D and u = 2^d/D, so that 1/8 < q < 1/4. A window of n >= 1
+  blocks is a word b_0, ..., b_(n-1) in {0, 1}; put
+  s_i = b_0 + ... + b_(i-1), c_i = 2^(s_i) and
+  H(z) = sum_{i=0}^{n} c_i z^i. A positive integer y follows the window
+  when its T-orbit begins with the parity word
+  1^d 0^(G+b_0) 1^d 0^(G+b_1) ... 1^d 0^(G+b_(n-1)), and y_i is its
+  value after the first i blocks (y_0 = y). A pair (Q, P) of polynomials
+  with rational coefficients, not both zero, has degree
+  max(deg Q, deg P), and for N <= n+1 it has contact at least N when
+  QH - P has no term of degree below N. For 2m <= n, a convergent of
+  degree m is a pair of degree m with gcd(Q, P) = 1 and contact at
+  least 2m+1; two convergents of degrees m < m' are consecutive when no
+  convergent has a degree strictly between them. Fix rho in [0, 1], put
+  e_i = s_i - rho i, let Delta >= max e_i - min e_i over 0 <= i <= n,
+  and put ht(m) = 1 + (m/2) log2 m + (m+1) Delta, with 0 log2 0 = 0.
+  (i) (1, 1) is a convergent of degree 0. If (Q, P) is a convergent of
+  degree m >= 1, every pair of degree at most m and contact at least
+  2m+1 is a rational multiple of it, the m x (m+1) matrix
+  T_m = (c_(r-k)), m+1 <= r <= 2m, 0 <= k <= m, has rank m, and Q is a
+  rational multiple of qhat, qhat_k = (-1)^k det(T_m without column k).
+  If (Q, P) is a convergent of degree m >= 0 and (Q', P') a consecutive
+  convergent of degree m' > m with 2m' <= n, then (Q, P) has contact
+  exactly m + m' and QP' - Q'P = kappa z^(m+m') with kappa != 0. A
+  convergent of degree m with 2m+1 <= n such that no convergent has a
+  degree m' > m with 2m'+1 <= n has contact at least
+  min(m + ceil(n/2), n).
+  (ii) For a convergent of degree m >= 1, let E+ and E- be the largest
+  and the least e_i over 1 <= i <= 2m. Then every k has
+  |qhat_k| <= m^(m/2) 2^(rho (m^2+k) + m E+), and, with v2 the 2-adic
+  valuation, v2(qhat_k) >= rho (m^2+k) + m E- when qhat_k != 0.
+  (iii) Let y >= 2^8 follow the window, let (Q, P) be a convergent of
+  degree m >= 0, and let N be an integer with 2m+1 <= N <= n such that
+  (Q, P) has contact at least N. If
+  (A) d log2(3) (N - m - 1) > log2(y_N) + ht(m) + 1/100,
+  then y Q(q) + (1 - u) P(q) = 0.
+  (iv) For such a y, two consecutive convergents of degrees m < m' with
+  2m'+1 <= n do not both satisfy (A), each at some N as in (iii).
+  [map: T]
+```
+
+The row of L13486 in `wiki/standing.md`, under the table's header
+(the fifth column is the tier):
+
+| id | claim | area | status | tier | lean |
+| --- | --- | --- | --- | --- | --- |
+| L13486 | [consecutive convergent criterion](theory/g1_tower/L13486_consecutive_convergent_criterion/_index.md) | g1_tower | proved | 1 |  |

@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T17:10:00Z
-updated: 2026-10-07T21:00:56Z
+updated: 2026-11-29T10:34:35Z
 ---
 
 # research/g0_cycles/sdw_ceiling_anatomy_l116/doors/tower_kill
@@ -59,3 +59,8 @@ closure-coupled profile constraint door]]; this door is the ceiling-side reading
 of the same opening, not a second object. A partial kill (R <= f(m) for any
 subexponential f) already improves the family ceiling proportionally -- the
 flat-case proof runs verbatim with log_2 R = log_2 f(m).
+
+[[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501 (tier 0) removes the exponential base from the ceiling without a tower kill]]:
+it gives ln K < 1070 m / ln(2 + m), and for the spread only
+log_2 R <= exp(O(m / ln m)), which is not a partial kill in the sense
+above.

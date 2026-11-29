@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-11-11T03:04:35Z
+updated: 2026-11-29T12:32:27Z
 ---
 
 # theory/g0_cycles
@@ -655,6 +655,68 @@ sign-blind by the wall's batteries. Map: cycle-equation side.
 
 [[theory/g0_cycles/L13144_native_repeated_minima/_index|L13144_native_repeated_minima/]]: Exact native minima at counts (17,27) coexist with thirty-nine smaller returns at two through four laps.
 
+[[theory/g0_cycles/L13483_equal_run_cycle_occupancy_floor/_index|L13483_equal_run_cycle_occupancy_floor/]]: A positive cycle whose circuits all have k odd steps and one of the two
+gap lengths nearest the critical one has a large least element: its
+least circuit start has more than about j floor(k log2 3) bits for
+every j with 2^j below the number of circuits. The proof counts circuit
+starts by the residues that their next j gaps determine.
+
+[[theory/g0_cycles/L13484_equal_run_cycle_kernel_floor/_index|L13484_equal_run_cycle_kernel_floor/]]: A positive cycle whose circuits all have k odd steps and one of the two
+gap lengths nearest the critical one has a least element of more than
+about r floor(k log2 3) bits, for every level r up to about a quarter
+of floor(k log2 3). The proof evaluates a 2-adic series at one short
+kernel vector; a no-carry valuation argument and the periodicity of
+the cycle word make the evaluation nonzero.
+
+[[theory/g0_cycles/L13485_equal_run_cycle_run_length_ceiling/_index|L13485_equal_run_cycle_run_length_ceiling/]]: A positive cycle whose circuits all have k >= 13 odd steps and one of
+the two gap lengths nearest the critical one must be long: its number K
+of odd steps satisfies an explicit inequality that fails once k passes
+about five times the square root of log2 K. The proof sets the kernel
+floor of L13484 against the ceiling that L3 and L328 give for the least
+element, and uses L13483 with Hercher's count of at least 92 local
+minima where the numbers of circuits and of long gaps share a large
+factor.
+
+[[theory/g0_cycles/L13496_collective_cycle_margin/_index|L13496_collective_cycle_margin/]]: The periodic points of the shortcut map below V number at most
+10 V^(19/20), and the margins n - K log2 3 of the nontrivial cycles with
+least point at least Z sum to at most (50/ln 2) Z^(-1/20); given the
+published verification below 2^68 they sum to less than 1/4, so every
+nontrivial cycle has n = ceil(K log2 3). A flat cycle has margin below
+an explicit B(K) that tends to 0.
+
+[[theory/g0_cycles/L13497_odd_step_count_sparsity/_index|L13497_odd_step_count_sparsity/]]: Given the published verification below 2^68, the odd-step counts K of
+the nontrivial cycles of the shortcut map are sparse: an interval of
+length H contains at most 1 + 180^(10/143) H^(133/143) of them. The
+proof sets the effective irrationality measure of L328 against the
+collective margin of L13496.
+
+[[theory/g0_cycles/L13498_nonconvergent_rational_flat_cycles/_index|L13498_nonconvergent_rational_flat_cycles/]]: For every upper convergent p/q of log2 3 from 8/5 on, an explicit
+primitive positive rational cycle of the shortcut map: floor(log2 K)
+blocks (1, 2) and a balanced suffix, at a reduced cell n/K just above
+p/q that is not a convergent, with K eta^2 between 1 and 9/2 and
+tending to 1, run-start spread unbounded but below the number of runs,
+and no integer point.
+
+[[theory/g0_cycles/L13499_few_circuit_cycle_finiteness/_index|L13499_few_circuit_cycle_finiteness/]]: For positive cycles of the shortcut map, ln K = o(m): for every c > 0
+only finitely many have fewer than c ln K circuits, K counting odd
+steps. The proof applies Evertse's 1984 theorem on sums of S-units to
+a fixed number r of consecutive odd runs, whose total depth it bounds
+by lam h + C(r, lam), and is ineffective.
+
+[[theory/g0_cycles/L13500_fast_height_crossing_count/_index|L13500_fast_height_crossing_count/]]: On any segment of a positive orbit of the shortcut map, at most
+e^(95 r/2) of the crossings of successive factors 16 in the bit height
+of circuit starts take at most r circuits each. The proof applies the
+2013 quantitative Subspace Theorem of Evertse and Ferretti to the deep
+runs of each crossing, counts exponent profiles of bounded variation,
+and shows that crossings at separated scales give independent vectors.
+
+[[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501_subexponential_odd_step_ceiling/]]: Every positive cycle of the shortcut map with K odd steps and m
+circuits has ln K < 1070 m / ln(2 + m), and on every orbit segment of
+M circuits the bit height of circuit starts grows by a factor at most
+exp(530 M / ln(2 + M)). The proof counts crossings of factors 16 with
+L13500 and bounds the least element of a cycle with L328. The bound
+is asymptotic: it beats the published ceiling only above e^2323.
+
 [[theory/g0_cycles/L135_difference_lattice_autocorrelation/_index|L135_difference_lattice_autocorrelation/]]: L135 (difference lattice autocorrelation): the 2-adic difference
 lattice of a T-cycle IS the parity-word rotation autocorrelation;
 run starts of runs of length >= k all lie in the single class
@@ -667,9 +729,10 @@ ladder -- epsilon floor, flip threshold exponential in m,
 unconditional per-round cap, monotone weakening of every per-m
 input -- plus the R4 no-go in witness form (explicit convergents of
 log_2 3 satisfy the entire published input family for EVERY
-m >= 92, exceptions empty; escapes exactly floor growth or
-word-aware margin), the m = 92 stall postdiction, and the
-certified exponential floor-growth law. Proved; map: T.
+m >= 92, exceptions empty; the two escapes it names are floor
+growth and inputs that see the parity word), the m = 92 stall
+postdiction, and the certified exponential floor-growth law.
+Proved; map: T.
 
 [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167_marf_no_decrease_certificate/]]: L167 (MARF no-decrease certificate): the MARF potential class
 R(x) = alpha*log2 x + sum_j beta_j nu2(u_j(x)) + gamma_{x mod 2^m}

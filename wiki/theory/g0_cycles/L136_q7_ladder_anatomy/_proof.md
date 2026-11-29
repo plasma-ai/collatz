@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:50:00Z
-updated: 2026-10-07T20:09:14Z
+updated: 2026-11-29T12:32:27Z
 ---
 
 # theory/g0_cycles/L136_q7_ladder_anatomy/_proof
@@ -376,7 +376,7 @@ i.e. verification cost ~ delta^m = 2^{0.66 m} per unit m of
 frontier, matching the actual record (m = 91 at X_0 ~ 2^{69.4}).
 Certified required-floor samples log10 X_0_req(m) at m = 10^3..10^6
 are printed by the evidence's full mode. Both forms are floor growth
--- escape (N1); the alternative escape is (N2), word-aware margin
+-- escape (N1); the other escape named is (N2), word-aware margin
 bounds, which no linear-forms statement provides (Part D, item 5).
 The o(1) is effective. Cousin log: negative statement, sign-safe as
 in Part E.

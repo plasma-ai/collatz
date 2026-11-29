@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-11-26T23:05:51Z
+updated: 2026-11-29T09:40:00Z
 ---
 
 # library
@@ -4635,6 +4635,15 @@ of c, and each target y with 3 not dividing y gets an effective constant;
 its mixing coefficient C has log2 log2 log2 C below 176, against more than
 2^172 for Mazur's. Statements checked against the print; proof not
 verified here.
+
+[[sharpe_2026_collatz_critical_line/_index|sharpe_2026_collatz_critical_line/]]: An unrefereed public repository with Lean formalizations. Two of its
+papers exclude infinite parity itineraries for the shortcut map: the
+fixed point of the substitution 1 -> 110, 0 -> 011, by one Padé pair
+of the word's series at 8/9 carried along a functional equation of
+Mahler type; and the mechanical word of slope 1/sqrt 2, by a
+congruence between two orbit points on a periodic stretch. Prior work
+for the Padé mechanism of L13486. Papers read; claims checked, proofs
+not verified, nothing built.
 
 [[shirandami_2023_dense_forests_constructed_grids/_index|shirandami_2023_dense_forests_constructed_grids/]]: Characterizes when finite unions of translated lattices are dense forests,
 and shows that, for almost all rotations, unions of enough rotated lattices

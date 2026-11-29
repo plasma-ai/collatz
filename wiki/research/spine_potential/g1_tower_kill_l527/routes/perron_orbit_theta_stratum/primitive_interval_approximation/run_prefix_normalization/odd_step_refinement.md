@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T00:00:00Z
-updated: 2026-10-20T00:00:00Z
+updated: 2026-11-29T11:30:44Z
 ---
 
 # Odd-step refinement and an ordered discrepancy price
@@ -173,6 +173,11 @@ these weight sizes, or a row whose sign excludes a
 positive literal value, would finish that window's
 certificate. The present argument does not supply
 either additional property.
+[[theory/g1_tower/L13486_consecutive_convergent_criterion/_index|L13486 (tier 1) supplies the first]]
+in a narrower setting: windows of one depth in the two
+near-critical blocks, for two consecutive convergents
+that both pass a height test priced by the spread of
+the word. It supplies no sign certificate.
 
 A finite limiting zero-gap average at a fixed start
 implies (4), by the uniform-prefix form of convergence

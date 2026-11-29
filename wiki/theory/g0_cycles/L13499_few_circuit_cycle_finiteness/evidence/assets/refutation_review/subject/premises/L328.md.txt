@@ -1,0 +1,41 @@
+# Premise L328: statement field and standing row
+
+The `statement:` field of `wiki/theory/g1_tower/L328_rhin87_effective_measure/_index.md`, exactly as it stands:
+
+```text
+statement: |
+  The named effective irrationality measure for L3 = log2(3): for ALL
+  integers p and ALL integers q >= 1,
+  |log2(3) - p/q| > 1 / (360 * q^(143/10)),
+  i.e. EIM(mu, kappa, q0) = (14.3, 360, 1) -- TWO-SIDED, STRICT,
+  EFFECTIVE (every constant explicit), no exceptional q. Exactness
+  convention: 14.3 = 143/10, and x^(14.3) is the positive real t with
+  t^10 = x^143, so every verification comparison is a 10th-power
+  exact-rational comparison; no floats anywhere in the chain. Derived
+  from Rhin's 1987 Proposition (p. 160: for rational integers u0, u1,
+  u2 with H = max(|u1|, |u2|) >= 2,
+  |u0 + u1 ln 2 + u2 ln 3| >= H^(-13.3)) via the certified window
+  79/50 < log2(3) < 8/5 with strict 1/205 floors: Case A (outside the
+  window, including all p <= 0 and all q = 1) never uses Rhin and
+  closes by 1/205 > 1/(360 q^(14.3)); Case B (inside the window) has
+  H = p >= 2 with (u0, u1, u2) = (0, -p, q), and closes via the
+  certified kappa bracket (8/5)^133 * ln2_hi^10 < 360^10.
+  CF-denominator control form (equivalent consumption interface):
+  the continued-fraction denominators of log2(3) satisfy
+  q_(k+1) < 360 * q_k^(133/10) for all k >= 0 -- from the measure
+  against the Dirichlet bracket |log2(3) - p_k/q_k| < 1/(q_k q_(k+1)).
+  Consumption (the G1 u=1 lane / door G2'-Z): under the u=1
+  depth-reduction formula, kill at log2 X_f > (133/10) log2 O +
+  log2 360 + log2(N + 2) + 53/100; at N = O = 10^6 the right side is
+  certified to lie in (294.03, 294.05), so any X_f >= 2^295
+  comfortably kills. [map: none consumed -- pure diophantine
+  approximation; the consumption line is stated for the G1 u=1 lane,
+  whose own provenance rides with the reduction, not with this claim]
+```
+
+The row of L328 in `wiki/standing.md`, under the table's header
+(the fifth column is the tier):
+
+| id | claim | area | status | tier | lean |
+| --- | --- | --- | --- | --- | --- |
+| L328 | [rhin87 effective measure](theory/g1_tower/L328_rhin87_effective_measure/_index.md) | g1_tower | proved | 1 | `Collatz.L328.claim` |

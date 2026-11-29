@@ -1,16 +1,16 @@
 ---
 name: research/g0_cycles/q7_ladder_anatomy_l136/doors
 desc: |
-  Doors on L136: the two escapes of the Part E no-go, exactly the
-  (N1)/(N2) pair -- floor_growth (dormant: works in principle, but
+  Doors on L136: the two escapes that the Part E no-go names, (N1)
+  and (N2) -- floor_growth (dormant: works in principle, but
   the F' law makes its cost exponential, verification work 2^(0.66 m)
   per unit of frontier) and word_aware_margin (open: margin lower bounds
-  that see the parity word, the one input class outside the family F
-  and the unique one whose strength can grow with m).
+  that see the parity word, an input class outside the family F
+  and, of the two, the one whose strength can grow with m).
 tags: []
 sources: []
 created: 2026-07-23T17:02:57Z
-updated: 2026-10-07T21:20:56Z
+updated: 2026-11-29T12:32:27Z
 ---
 
 # research/g0_cycles/q7_ladder_anatomy_l136/doors
@@ -31,14 +31,17 @@ every linear-forms-in-two-logs statement is a function of K alone,
 so it enters the family F and the witness theorem swallows it.
 Any true bound Lambda >= f(K, word data) coupling the margin to m
 or to run structure is outside F and would re-open per-m transfer.
-The one lane the no-go does not touch.
+A lane the no-go does not touch.
 
 ***
 
 The Part E witness theorem proves the published per-m input family
 cannot exclude any m >= 92 at the published floor (X_0 = 695 * 2^60,
 the journal floor L183 attributes; the held arXiv v3 prints
-704 * 2^60), and that its escapes are exactly this pair. Each door
-records one escape with its status and cost; the pairing itself (no
-third escape) is Part D's monotone-weakening chain plus the witness
-construction.
+704 * 2^60). Each door records one escape with its status and cost.
+Part D's monotone-weakening chain and the witness construction show
+that an exclusion must leave the family; they do not show that these
+two doors are the only ways out.
+[[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|A remark on L13501's page]]
+leaves it by a lower ceiling on K at m = 92, obtained from finite
+checks on pairs of consecutive runs.

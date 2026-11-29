@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T02:02:21Z
-updated: 2026-11-10T20:48:19Z
+updated: 2026-11-29T08:26:14Z
 ---
 
 # An integral entrance bound for any fixed number of defects
@@ -495,7 +495,10 @@ does not address that gap.
 
 A further attack must retain arithmetic that the scalar height iteration
 discards, or supply a restriction on actual circuit itineraries strong
-enough to compose with (G). Neither is supplied here. The earlier
+enough to compose with (G). Neither is supplied here.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/defect_count_dependence/_index|An attempt to remove the factor `(64/25)^r` is recorded on its own page]]:
+it failed its own test, on non-integral tower words that meet every
+integrality input of this proof through `r = 8`. The earlier
 Wronskian exclusion through three defects remains a separate, stronger
 statement at its own antecedent. The [whole-conclusion review and passing grade](evidence/verify/integral_cycle_bound/_index.md)
 cover (G), the finite reduction and the seventeen-defect corollary with

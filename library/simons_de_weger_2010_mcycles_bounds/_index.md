@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-11-29T10:34:43Z
 ---
 
 # Simons–de Weger (2010): Theoretical and computational bounds for m-cycles of the 3n+1 problem
@@ -54,5 +54,14 @@ anatomy dissects the printed chain -- Lemma 4/Corollary 5, Lemmas 6, 7, and
 certificate consumes printed Theorem 3(d)'s entry bound and ceiling]].
 On the wall,
 [[../wiki/theory/wall/adelic/L221_deep_agreement_rigidity/_index|L221's deep-agreement pin imports Theorem 3(d)'s x_min ceiling 5.1825e7 m^2 delta^m for 91 <= m <= 515619, instantiated at m = 92 as x_max(92) = 5.1825e7 * 92^2 * (log2 3)^92, as a stated hypothesis]], and [[../wiki/theory/wall/adelic/L218_adelic_dichotomy_void/_index|L218's word-repulsion corollary instantiates its literature ceiling on cycle minima from Theorem 3(d)]] -- instantiation inputs, not proof dependencies.
+
+In g0,
+[[../wiki/theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501 compares its ceiling ln K < 1070 m / ln(2 + m) with Theorem 3(d)]]
+and is weaker than it wherever ln(2 + m) <= 2323; a remark on the same
+page, outside that claim, uses the printed x_min ceiling at m = 92 to
+start a chain of finite checks.
+[[../wiki/theory/g0_cycles/L13499_few_circuit_cycle_finiteness/_index|L13499 states what Theorem 3(d) with Theorem 3(a) already gives of its conclusion]],
+finiteness of the cycles with m < c ln K for every c below
+1 / ln(log2 3).
 
 Read status: claims checked — the consumed statements read against v1.44: the Lemma 12 proof line (p. 11, below the lemma's statement on p. 10: "We apply the Proposition on p. 160 of [Rh] with u0 = 0, H = u1 = K + L, and u2 = -K") by L328's source ledger for the page number, the proposition's constant term u0 (set to 0 in the application), and height convention; Lemma 4 / Corollary 5, Lemma 6, Lemma 7, Lemma 8's floor-dependent fudge, Lemma 12, Theorem 3(d) with its four range ceilings and floors, the Sec. 2.1 m >= 2 convention, and the Sec. 8 (p. 16) border commentary by L116 (_proof.md part A, constants carried as printed, two errata folded in, one of them restoring Theorem 3(d)'s printed range 91 <= m <= 515619 for the constant 1.4784; no independent verification record is retained under its `evidence/verify/`); Theorem 3(d)'s entry bound K > 7.5311e11 and ceiling 1.4784 m delta^m by L119. Proofs consumed at printed strength, not verified — L116 re-derives inline only the run-condition step (C2) and the L2/L3 fragments, and the two-log step rides Rhin's measure through Lemma 12 as printed.

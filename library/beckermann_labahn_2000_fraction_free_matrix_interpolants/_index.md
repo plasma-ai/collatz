@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-20T00:00:00Z
-updated: 2026-10-20T10:41:42Z
+updated: 2026-11-29T09:40:00Z
 ---
 
 # Beckermann–Labahn (2000): fraction-free matrix interpolation
@@ -43,10 +43,26 @@ interpolation and one-sided matrix greatest common divisors, using
 fraction-free arithmetic and structured linear systems to control
 intermediate coefficient growth.
 
-**Read status: unread.** The bibliographic page and abstract were read.
-The prospective consumer needs Table 2, Definitions 2.1 and 7.1, and
-Theorems 7.2–7.3; those statements and their proofs have not been checked
-for this card. No theorem from the paper is yet imported.
+**Read status: claims checked, selected scope.** Displays (3.2) and
+(3.3) on printed page 120, Lemma 5.3 on page 126, and Theorem 6.2 with
+its proof on pages 131 and 132 were compared with page images on
+2026-11-29. Display (3.2) writes the solution of the interpolation
+system that Cramer's rule gives, whose coefficients are determinants
+and lie in the integral domain. Display (3.3) is Hadamard's inequality,
+quoted there to bound the size of such a solution. Lemma 5.3 lists five
+equivalent conditions at a multi-index, among them that the point is
+paranormal and that a solution of the stated type is unique up to a
+rational factor. The proof of Theorem 6.2 bounds the size of the
+coefficients of the system of order k by `O(k kappa)`, from the
+determinantal representation and (3.3). The proofs on these pages were
+read and are not recorded as verified. The bibliographic page and the
+abstract were also read. The prospective consumer below needs Table 2,
+Definitions 2.1 and 7.1, and Theorems 7.2–7.3; those statements and
+their proofs have not been checked for this card. No theorem from the
+paper is imported.
+
+[[../wiki/theory/g1_tower/L13486_consecutive_convergent_criterion/_index|L13486 names displays (3.2) and (3.3) as the standard determinantal form of a Padé solution and its size bound]];
+it proves what it uses and imports nothing.
 
 ## Prospective use
 

@@ -1,0 +1,28 @@
+Research pages of the corpus given as context, each whole, with ".txt"
+added to its name. They are not premises and not part of the claim.
+
+All repository paths begin with
+wiki/research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_interval_approximation/
+
+odd_step_refinement.md.txt
+    run_prefix_normalization/odd_step_refinement.md
+    (read its section 3 above all)
+
+tending_controls.md.txt
+    chronological_contact/tending_controls.md
+
+affordable_lattice_width.md.txt
+    affordable_lattice_width/_index.md
+
+affordable_lattice_width_numerator_width_interface.md.txt
+    affordable_lattice_width/numerator_width_interface.md
+
+affordable_lattice_width_projected_binary_selection.md.txt
+    affordable_lattice_width/projected_binary_selection/_index.md
+    (the other pages of that sub-folder are not included)
+
+j2_substitution.md.txt
+    whole_plateau_poles/j2_substitution.md
+
+Links inside these pages point to other pages of the corpus, which are not
+given. Follow none of them.

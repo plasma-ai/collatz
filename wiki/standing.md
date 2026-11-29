@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-11-25T01:24:40Z
+updated: 2026-11-29T13:45:13Z
 ---
 
 # standing
@@ -5694,3 +5694,18 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13480 | [eight transposition finite orbit completeness](theory/models_computation/L13480_eight_transposition_finite_orbit_completeness/_index.md) | models_computation | proved | 0 |  |
 | L13481 | [two transposition finite orbit decision](theory/models_computation/L13481_two_transposition_finite_orbit_decision/_index.md) | models_computation | proved | 0 |  |
 | L13482 | [four thirds triple equivalence](theory/models_computation/L13482_four_thirds_triple_equivalence/_index.md) | models_computation | proved | 0 |  |
+| L13483 | [equal run cycle occupancy floor](theory/g0_cycles/L13483_equal_run_cycle_occupancy_floor/_index.md) | g0_cycles | proved | 1 |  |
+| L13484 | [equal run cycle kernel floor](theory/g0_cycles/L13484_equal_run_cycle_kernel_floor/_index.md) | g0_cycles | proved | 1 |  |
+| L13485 | [equal run cycle run length ceiling](theory/g0_cycles/L13485_equal_run_cycle_run_length_ceiling/_index.md) | g0_cycles | proved | 0 |  |
+| L13486 | [consecutive convergent criterion](theory/g1_tower/L13486_consecutive_convergent_criterion/_index.md) | g1_tower | proved | 1 |  |
+| L13487 | [bounded spread plateau exclusion](theory/g1_tower/L13487_bounded_spread_plateau_exclusion/_index.md) | g1_tower | proved | 1 |  |
+| L13493 | [increasing hop window count](theory/g1_tower/L13493_increasing_hop_window_count/_index.md) | g1_tower | proved | 1 |  |
+| L13494 | [pd depth lnln rate](theory/g1_tower/L13494_pd_depth_lnln_rate/_index.md) | g1_tower | proved | 1 |  |
+| L13495 | [h1 residence exponent](theory/g1_tower/L13495_h1_residence_exponent/_index.md) | g1_tower | proved | 0 |  |
+| L13496 | [collective cycle margin](theory/g0_cycles/L13496_collective_cycle_margin/_index.md) | g0_cycles | proved | 1 |  |
+| L13497 | [odd step count sparsity](theory/g0_cycles/L13497_odd_step_count_sparsity/_index.md) | g0_cycles | proved | 0 |  |
+| L13498 | [nonconvergent rational flat cycles](theory/g0_cycles/L13498_nonconvergent_rational_flat_cycles/_index.md) | g0_cycles | proved | 0 |  |
+| L13499 | [few circuit cycle finiteness](theory/g0_cycles/L13499_few_circuit_cycle_finiteness/_index.md) | g0_cycles | proved | 1 |  |
+| L13500 | [fast height crossing count](theory/g0_cycles/L13500_fast_height_crossing_count/_index.md) | g0_cycles | proved | 0 |  |
+| L13501 | [subexponential odd step ceiling](theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index.md) | g0_cycles | proved | 0 |  |
+| L13502 | [depth change deviation count](theory/g1_tower/L13502_depth_change_deviation_count/_index.md) | g1_tower | proved | 0 |  |

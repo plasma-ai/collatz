@@ -6,7 +6,7 @@ tags: []
 sources:
 - Evertse and Ferretti, A further improvement of the Quantitative Subspace Theorem, Annals of Mathematics 177 (2013), 513-590.
 created: 2026-10-27T17:25:42Z
-updated: 2026-10-27T17:25:42Z
+updated: 2026-11-29T13:45:39Z
 ---
 
 # Theorem 3.1: absolute simultaneous inequalities
@@ -89,6 +89,24 @@ The bound has no separate $|S|$ or $[K:\mathbb Q]$ term, but retaining a
 bounded $R,D,H^*$ and satisfying the local exponents are obligations.
 The number of spaces is not a bound for all solution heights or for
 unknown constants in a consumer's exceptional-space descent.
+
+[[../wiki/theory/g1_tower/L13493_increasing_hop_window_count/_index|L13493 consumes this theorem for the number of spaces alone]],
+over $\mathbb Q$ with $S=\{\infty,2,3\}$, $R=n+1$, $H^*=1$, $D=1$ and
+$\varepsilon=1/200$; its proof page checks each hypothesis against the
+statement above.
+
+[[../wiki/theory/g0_cycles/L13500_fast_height_crossing_count/_index|L13500 consumes this theorem for the number of spaces alone]],
+over $\mathbb Q$ with $S=\{\infty,2,3\}$, $R=n+1$, $H^*=1$, $D=1$ and
+$\varepsilon=1/16$, to count the fast crossings of a factor 16 in bit
+height on an orbit; its proof page checks each hypothesis against the
+statement above.
+
+[[../wiki/theory/g1_tower/L13502_depth_change_deviation_count/_index|L13502 consumes this theorem for the number of spaces alone]],
+over $\mathbb Q$ with $S=\{\infty,2,3\}$, in every dimension $n$ from 2
+to $k+2$ for a budget $k$, with $R=n+1$, $H^*=1$, $D=1$ and
+$\varepsilon=1/400$, to count the changes of depth at which two windows
+of a word stay within $k$ deviations of constant words; its proof page
+checks each hypothesis against the statement above.
 
 ## Coverage and source reduction
 

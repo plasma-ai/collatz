@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-11-25T08:37:20Z
+updated: 2026-11-29T12:42:37Z
 ---
 
 # No nontrivial cycle of the 3x+1 map
@@ -115,6 +115,20 @@ order-carrier omission);
 leads shelf]] holds the attacks, among them the class-transposition leads that
 read the problem inside Kohl's group G_T. The conjecture itself is
 [[problems/collatz/collatz_conjecture/_index|the Collatz conjecture problem]].
+
+Beside L526, the project's claims on cycles are these.
+[[theory/g0_cycles/L13496_collective_cycle_margin/_index|L13496 (tier 1, with the verification below 2^68 assumed) bounds the margins of all nontrivial cycles together]],
+with
+[[theory/g0_cycles/L13497_odd_step_count_sparsity/_index|L13497, the sparsity of the odd-step counts,]]
+and
+[[theory/g0_cycles/L13498_nonconvergent_rational_flat_cycles/_index|L13498, the rational flat cycles at cells that are not convergents,]]
+beside it.
+[[theory/g0_cycles/L13499_few_circuit_cycle_finiteness/_index|L13499 (tier 1, as a theorem conditional on a published theorem) shows that only finitely many cycles have fewer than c ln K circuits, for every c]].
+[[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501 (tier 0) gives the ceiling ln K < 1070 m / ln(2 + m)]],
+through
+[[theory/g0_cycles/L13500_fast_height_crossing_count/_index|L13500, the count of fast height crossings]],
+and its page carries a remark with a finite certificate at m = 92. None
+of them excludes a cycle.
 
 ## Sources
 

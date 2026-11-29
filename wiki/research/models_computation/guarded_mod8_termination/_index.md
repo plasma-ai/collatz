@@ -4,7 +4,7 @@ desc: "A guarded rewriting route to Conjecture 4.13, scalar matrix obstructions 
 tags: []
 sources: []
 created: 2026-10-24T11:22:40Z
-updated: 2026-10-25T02:39:20Z
+updated: 2026-11-29T08:26:14Z
 ---
 
 # research/models_computation/guarded_mod8_termination
@@ -32,6 +32,8 @@ updated: 2026-10-25T02:39:20Z
 [[research/models_computation/guarded_mod8_termination/joint_configurations/_index|joint_configurations/]]: Exact reader fibers, nonnegative component comparisons and their remaining interfaces.
 
 [[research/models_computation/guarded_mod8_termination/lexicographic_resets|lexicographic_resets]]: Triangular priorities are obstructed; matrix priorities remain open at compatible heavy support.
+
+[[research/models_computation/guarded_mod8_termination/pade_degenerate_windows/_index|pade_degenerate_windows/]]: A degenerate Padé window of the two-block model need not repeat a factor of half its level: an exact level-21 counterexample, a balanced-code family, the levels where the lemma holds, and the open repair.
 
 [[research/models_computation/guarded_mod8_termination/reset_configurations/_index|reset_configurations/]]: Curvature and finite reset columns control specified nonlocal Rees readers; general actual support remains open.
 

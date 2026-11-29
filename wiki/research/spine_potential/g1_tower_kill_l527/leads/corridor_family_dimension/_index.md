@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-31T10:45:00Z
-updated: 2026-10-08T01:54:39Z
+updated: 2026-11-29T09:34:00Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension
@@ -221,6 +221,11 @@ Let `A(ℓ,c)` be all length-`ℓ` binary words with exactly `c` ones **ending i
 > **(iv)** As `ℓ → ∞`, `c/ℓ → ρ*`: entropy floor `→ H(ρ*) = 0.961418`,
 > `dim_H → λ·H(ρ*)/(λ + 1 − ρ*·log₂3) = 0.576851`. Both approached, neither
 > attained; at `ρ*` the anchors occupy exactly `2/5` of the tape.
+
+[[theory/g1_tower/L13495_h1_residence_exponent/_index|L13495 (tier 0) proves the limit in (iv) as an upper bound for the residence exponent of divergent `H1` orbits]]:
+below a ceiling `X` such an orbit makes at most `X^(0.576850… + o(1))`
+consecutive steps. There the number is a ceiling on an orbit; here it is
+the value of a construction.
 
 **Why `ρ*`, and what it means.** The binding constraint is *not* the height
 band (`3^c < 2^ℓ`, i.e. `ρ < 1/log₂3 = 0.6309`). It is `H1`'s strong reading:

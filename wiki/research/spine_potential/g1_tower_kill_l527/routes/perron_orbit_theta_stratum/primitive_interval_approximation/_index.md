@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T00:00:00Z
-updated: 2026-10-21T22:20:35Z
+updated: 2026-11-29T13:20:03Z
 ---
 
 # Primitive approximation on arbitrary depth plateaus
@@ -557,6 +557,10 @@ size inequality for both. They cannot both give I=0.
 A primitive order basis can retain a nonzero monomial determinant,
 but its two coefficient heights need separate control. Formal
 independence alone is insufficient.
+[[theory/g1_tower/L13486_consecutive_convergent_criterion/_index|L13486 (tier 1) gives that control for consecutive diagonal convergents]],
+in terms of the spread of the window's word, and
+[[theory/g1_tower/L13487_bounded_spread_plateau_exclusion/_index|L13487 (tier 1) uses it on whole plateaus of bounded spread]]
+entered below an explicit height.
 
 One exact construction starts with rows (1,0),(0,1). At order n,
 let delta_i be the coefficient of z^n in Q_i H_M-P_i. The

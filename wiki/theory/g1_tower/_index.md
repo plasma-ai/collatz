@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-11-26T21:53:56Z
+updated: 2026-11-29T13:45:13Z
 ---
 
 # theory/g1_tower
@@ -688,6 +688,48 @@ whose planar correction lattice is severely skewed.
 [[theory/g1_tower/L13138_coherent_source_gain_gaps/_index|L13138_coherent_source_gain_gaps/]]: A paid infinite nearest-CRT path has a fixed nineteen-point correction alphabet; each fixed-threshold good-gain set is not eventually syndetic.
 
 [[theory/g1_tower/L13139_complete_norm_secant_transport/_index|L13139_complete_norm_secant_transport/]]: Full affine norm differences have an exact content price; odd-index completion recovers the ordinary source congruence floor at common contact.
+
+[[theory/g1_tower/L13486_consecutive_convergent_criterion/_index|L13486_consecutive_convergent_criterion/]]: On a window of the two near-critical blocks of depth d, two consecutive
+diagonal convergents of the window's series that both pass an explicit
+height test exclude every positive integer that follows the window.
+The determinant of consecutive convergents is a nonzero monomial, and
+Hadamard's inequality bounds their heights by the spread of the word.
+
+[[theory/g1_tower/L13487_bounded_spread_plateau_exclusion/_index|L13487_bounded_spread_plateau_exclusion/]]: A plateau of 2^(d-6) near-critical blocks of depth d whose choice word
+has small spread about a slope is followed by no integer entering below
+an explicit height, near g 2^(d-6) bits at the computed depths. Two
+consecutive convergents exclude normal windows (L13486); otherwise a
+forced rational shadow of low degree persists across the windows, and
+the orbit it forces stays too small.
+
+[[theory/g1_tower/L13493_increasing_hop_window_count/_index|L13493_increasing_hop_window_count/]]: At most exp(1000 k) admissible windows of k hops (anchors of positive
+orbits, the gap rule 2G < 3d, a total hop length large against the
+starting height) can have every hop length strictly increasing from one
+window to the next. Windows with increasing hops are linearly
+independent, and a quantitative Subspace Theorem with a
+bounded-variation count of exponent profiles covers all window vectors
+by fewer than exp(98(k+1)) subspaces.
+
+[[theory/g1_tower/L13494_pd_depth_lnln_rate/_index|L13494_pd_depth_lnln_rate/]]: Every divergent positive orbit of the shortcut map has liminf, over
+present-dominated times, of a_t ln ln h_t / h_t at most 10^7, with a_t
+the depth v2(x_t + 1) and h_t = log2(x_t + 1): a first rate on the deep
+side of L527. Windows of consecutive pd anchors at height scales up to
+exp(exp(2000k)) have increasing hops, and L13493 bounds their number
+by exp(1000k).
+
+[[theory/g1_tower/L13495_h1_residence_exponent/_index|L13495_h1_residence_exponent/]]: A divergent shortcut orbit satisfying H1 stays at most X^(s* + o(1))
+consecutive steps at values up to X, where s* = (3/5) H2(q) =
+0.5768506779..., q = (p - 2/5)/(3/5) and p = 1/log2 3; so its window
+maxima grow at least like L^(1/s* - o(1)). A collision count of parity
+windows weighted by their frequencies, with the pd count and H1 putting
+all-one blocks at two fifths of the times.
+
+[[theory/g1_tower/L13502_depth_change_deviation_count/_index|L13502_depth_change_deviation_count/]]: At most 2^(160(k+2)) depths d >= max(1024, k) admit two windows of L
+choices within k deviations of constant words and an integer of the
+boundary interval that violate the boundary inequality at a change of
+depth. So a logarithmic-depth word followed by a positive integer meets
+each budget k at no more than that many late depths. The proof applies
+Evertse and Ferretti's Theorem 3.1 in every dimension up to k + 2.
 
 [[theory/g1_tower/L1450_unequal_toll_pair_exclusion/_index|L1450_unequal_toll_pair_exclusion/]]: The fixed-gap schedule d_next = ceil(6d/5), g = ceil(3d/10)
 has no nonnegative integer realizer. An unequal-toll determinant

@@ -1,0 +1,31 @@
+# Premise L13493: statement field and standing row
+
+The `statement:` field of `wiki/theory/g1_tower/L13493_increasing_hop_window_count/_index.md`, exactly as it stands:
+
+```text
+statement: |
+  For the shortcut map T(x) = x/2 (x even), (3x+1)/2 (x odd) on the
+  positive integers, write x_t = T^t(x) for the orbit of a positive
+  integer x. An anchor of the orbit is a time c >= 0 with x_c odd and
+  either c = 0 or x_(c-1) even; its depth is v2(x_c + 1), the exponent of
+  2 in x_c + 1. Fix an integer k >= 1 and put n = k + 1. A window of k
+  hops is a positive integer x together with anchors c_0 < c_1 < ... < c_k
+  of its orbit; for it put d_i = v2(x_(c_i) + 1), G_i = c_(i+1) - c_i - d_i
+  and K_i = G_i + d_(i+1) (the i-th hop length, 0 <= i < k),
+  N = K_0 + ... + K_(k-1) and h = log2(x_(c_0) + 1), with log2 the
+  base-2 logarithm. The window is admissible if 2 G_i < 3 d_(i+1) for
+  every i < k, N >= 100 h and N >= 1000 n log2(2n). Then every finite
+  sequence W_1, ..., W_M of admissible windows of k hops, taken on the
+  orbits of any positive integers, in which for every i < k the i-th hop
+  length increases strictly from W_r to W_(r+1) (1 <= r < M), has
+  M <= exp(1000 k), with exp the natural exponential. For k = 1 no window
+  is admissible. The proof uses Evertse and Ferretti (2013), Theorem 3.1,
+  as published. [map: T]
+```
+
+The row of L13493 in `wiki/standing.md`, under the table's header
+(the fifth column is the tier):
+
+| id | claim | area | status | tier | lean |
+| --- | --- | --- | --- | --- | --- |
+| L13493 | [increasing hop window count](theory/g1_tower/L13493_increasing_hop_window_count/_index.md) | g1_tower | proved | 1 |  |

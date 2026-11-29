@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-28T04:58:45Z
-updated: 2026-10-28T08:51:00Z
+updated: 2026-11-29T11:44:49Z
 ---
 
 # research/spine_potential/pointwise_slack/segments
@@ -131,6 +131,17 @@ infinity does not force N/d to dominate log d. In the large-height
 regime a count of exceptional spaces does not bound their normals
 or their solution heights. Changing dimension at each prefix does
 not produce one fixed covering list.
+
+[[theory/g1_tower/L13493_increasing_hop_window_count/_index|L13493 (tier 1, conditional on the published theorem) takes this specialization further at each fixed dimension]].
+It counts the exponent profiles by their bounded variation, which makes
+the number of covering spaces single-exponential in the dimension, and
+it uses that number alone: windows at separated heights whose hop
+lengths increase are linearly independent, so each space holds few of
+them. It gives no bound for normals or solution heights, and none that
+is uniform in the dimension.
+[[theory/g0_cycles/L13500_fast_height_crossing_count/_index|L13500 (tier 0) uses the same count of profiles for the fast crossings of a factor 16 in bit height]],
+on windows that may contain shallow runs and long stretches of even
+steps.
 
 ## Remaining link and controls
 

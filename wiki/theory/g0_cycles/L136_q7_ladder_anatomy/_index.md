@@ -6,9 +6,10 @@ desc: |
   unconditional per-round cap, monotone weakening of every per-m
   input -- plus the R4 no-go in witness form (explicit convergents of
   log_2 3 satisfy the entire published input family for EVERY
-  m >= 92, exceptions empty; escapes exactly floor growth or
-  word-aware margin), the m = 92 stall postdiction, and the
-  certified exponential floor-growth law. Proved; map: T.
+  m >= 92, exceptions empty; the two escapes it names are floor
+  growth and inputs that see the parity word), the m = 92 stall
+  postdiction, and the certified exponential floor-growth law.
+  Proved; map: T.
 tags: []
 sources: []
 id: L136
@@ -41,8 +42,10 @@ statement: |
   margin upper bounds; floor; m-free entry; SdW ceiling with range
   anatomy; CF/denominator quantization; the L5 real chain layer}.
   Hence NO derivation within F excludes ANY m >= 92 at this floor --
-  a fortiori "all but finitely many m" is unreachable; escapes are
-  exactly (N1) floor growth or (N2) word-aware margin. Rhin-tail
+  a fortiori "all but finitely many m" is unreachable within F. Two
+  kinds of input outside F are named: (N1) floor growth and (N2)
+  inputs that see the parity word or the run profile. The list is
+  not claimed to be complete. Rhin-tail
   corollary: witnesses exist unconditionally (no CF computation) for
   all m >= 18823 at this floor. Part F, postdiction (exact runs):
   the ladder STALLS at m = 92 at the published floor -- rounds 1-5
@@ -60,7 +63,7 @@ status: proved
 tier: 0
 depends_on: [L2, L3, L5, L116, L183]
 created: 2026-07-23T16:50:00Z
-updated: 2026-10-22T05:59:49Z
+updated: 2026-11-29T12:32:27Z
 ---
 
 # theory/g0_cycles/L136_q7_ladder_anatomy
@@ -111,9 +114,17 @@ no-go: an explicit pair of 20- and 21-digit convergents of delta satisfies
 every constraint the published family F can bring to bear, simultaneously for
 every m >= 92, so NO derivation inside F -- including one using any future
 improvement of two-log margin constants -- excludes any single m >= 92 at the
-published floor. The exceptions are empty, and the escapes are exactly the
-pair (N1) floor growth or (N2) word-aware margin, proved unavoidable for the
-whole transfer family rather than for the flat case only. Part F closes the loop with a
+published floor. The exceptions are empty. So an exclusion of any m >= 92 at
+this floor must use an input outside F, for the whole transfer family and not
+for the flat case only. The page names two kinds of such input, (N1) floor
+growth and (N2) inputs that see the parity word or the run profile, and does
+not show that there is no other.
+[[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|A remark on L13501's page]]
+uses one: a ceiling on K at m = 92, about 5.29 * 10^19, from exhaustive
+finite checks on pairs of consecutive runs, in place of the published ceiling
+that F contains. It lies below both witnesses of Part E. It sees the run
+profile, so it is of kind (N2) as the proof page defines it, though it is a
+ceiling on K and not a bound on the margin. Part F closes the loop with a
 postdiction: the published frontier m <= 91 is reproduced to the round as the
 mechanism's exact stall boundary, one continued-fraction cell of delta from the
 wall. F' prices escape (N1): certified exponential floor growth, with the exact
@@ -212,12 +223,12 @@ verification record (revision, scope, verdict) is retained under
 
 ## Roadmap
 
-The delivered anatomy and no-go are recorded in Standing. Its two
-escapes remain:
+The delivered anatomy and no-go are recorded in Standing. The two
+escapes it names remain:
 
 - [ ]
   [[research/g0_cycles/q7_ladder_anatomy_l136/doors/word_aware_margin/_index|word_aware_margin]]
-  -- escape (N2): margin lower bounds that see the parity word, the one input
+  -- escape (N2): margin lower bounds that see the parity word, an input
   class outside the family F.
 - [ ]
   [[research/g0_cycles/q7_ladder_anatomy_l136/doors/floor_growth/_index|floor_growth]]
@@ -227,7 +238,8 @@ escapes remain:
 
 1. Word-aware margin: any true bound coupling Lambda to run
    structure rather than K alone is outside F and re-opens per-m
-   transfer -- the unique lane whose strength can grow with m.
+   transfer -- of the two lanes named, the one whose strength can
+   grow with m.
 2. Leave floor growth dormant at its recorded price: verification
    cost 2^(0.66 m) per unit of frontier.
 

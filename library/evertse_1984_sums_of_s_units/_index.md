@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:11:17Z
-updated: 2026-10-31T21:29:19Z
+updated: 2026-11-29T12:43:37Z
 ---
 
 # Evertse (1984): sums of S-units and linear recurrences
@@ -29,6 +29,13 @@ subsum vanishing; the S-unit case is c = 1, d = 0. Qualitative as printed (no
 count, no height bound); ineffective by its proof method, Schlickewei's p-adic
 Thue–Siegel–Roth–Schmidt theorem, which the paper names on page 225 without
 any effectivity remark.
+
+[[evertse_1984_sums_of_s_units/theorem_2|theorem_2]]: Over a number field K with a finite place set S containing the infinite
+places: for every eps > 0 there is a constant C, depending only on eps,
+S, K and n, such that every vector of n + 1 integers of K with no
+vanishing nonempty subsum satisfies the lower bound (14) at every
+nonempty subset T of S. The constant is asserted to exist and is not
+computed.
 
 ***
 
@@ -170,6 +177,7 @@ recursion.
 
 - [[evertse_1984_sums_of_s_units/theorem_1|Theorem 1: finitely many nondegenerate admissible solutions]].
 - [[evertse_1984_sums_of_s_units/corollary_1|Corollary 1: the integer form over Q]].
+- [[evertse_1984_sums_of_s_units/theorem_2|Theorem 2: a lower bound for a sum with no vanishing subsum]].
 
 [[../wiki/theory/g1_tower/L3580_priced_resonance_resource/_index|L3580 consumes Theorem 2 at fixed dimension]] to prove finiteness of priced
 positive-offset records and rational-pole asymptotics. Its specialization
@@ -208,6 +216,15 @@ It keeps every coordinate's factor outside 2 and 3 and charges the heights
 of those factors. Its constants depend on that number, and no bound uniform
 as the number of summands grows is inferred. L1452 has author standing only,
 and the source read status is unchanged.
+
+[[../wiki/theory/g0_cycles/L13499_few_circuit_cycle_finiteness/_index|L13499 consumes Theorem 2, display (14), for the total depth of a fixed number of consecutive odd runs]],
+over Q with S={infinity,2,3} and T={2}, at each fixed number r of runs,
+and derives that only finitely many positive cycles have fewer than
+c ln K circuits, K counting odd steps. Its constants depend on r and are
+not computed, so its proof is ineffective. It reads the theorem with the
+constant positive, which the print does not state. L13499 stands at tier 1
+as a theorem conditional on Theorem 2 so read, and the source read status
+is unchanged.
 
 [[../wiki/theory/g1_tower/L3817_source_path_height_account/_index|L3817 applies Theorem 2 to the two primitive children of each positive packet merge with binary excess]]. It uses K=Q, n=1, S={infinity,2,3}, T={2}, and the same fixed constant at every such merge. The sum of these point heights is bounded separately by an exact positive source-path identity, so no constant uniform in growing support is inferred. The statement on printed page 228, displays (13)-(14), was checked against the page image for this application. Its proof re-derives the specialization only; the published theorem and its underlying Subspace Theorem remain external premises, with this source's read status unchanged.
 

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-11-25T14:15:46Z
+updated: 2026-11-29T13:45:13Z
 ---
 
 # research/frontiers
@@ -1591,6 +1591,10 @@ and separate passing grade preserve that conditional source use and the
 L328 qualification. The remaining hard
 link is the exponential dependence on `r`; the finite reduction for each
 count does not bound a count that grows with the cycle.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/defect_count_dependence/_index|A direct attempt on that dependence failed its own test]]:
+a subexponential dependence would give a subexponential ceiling for every
+m-cycle, and non-integral tower words meet every integrality input of the
+argument through `r=8`.
 
 The [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion/_index|balanced
 phase-exclusion sketch]] takes a separate counting route to the whole
@@ -1732,6 +1736,25 @@ the common coordinate bridge for the approaches
 [[research/spine_potential/g1_tower_kill_l527/routes/fixed_point_return_composition/_index|fixed-point return composition]],
 and
 [[research/spine_potential/g1_tower_kill_l527/routes/record_financing_map/_index|record financing]].
+
+The deep face of the horn is empty, and what remains is its slow face.
+[[theory/g1_tower/L3863_future_minimum_state_scale/_index|L3863 (tier 0) proves that on an H1 orbit the depth is of smaller order than the height along the present-dominated anchors whose depth is a future minimum]].
+So no H1 orbit keeps its depth comparable to its height at all late
+present-dominated times, and L527 is equivalent to its slow face: the
+exclusion of H1 orbits whose depth is of smaller order than the height
+along those anchors.
+[[theory/g1_tower/L13494_pd_depth_lnln_rate/_index|L13494 (tier 1, conditional on a published quantitative Subspace Theorem) adds the first rate]]:
+on every divergent orbit the lower limit of `a_t ln ln h_t / h_t` over
+present-dominated times is at most `10^7`. It rests on
+[[theory/g1_tower/L13493_increasing_hop_window_count/_index|L13493, a bound on sequences of windows whose hop lengths increase]].
+The rate says nothing about orbits whose depths are of smaller order
+than `h_t / ln ln h_t`: the logarithmic-depth family and the other hard
+cases named in this section are untouched.
+[[theory/g1_tower/L13502_depth_change_deviation_count/_index|L13502 (tier 0, conditional on the same published theorem) counts, on the logarithmic-depth family, the changes of depth at which a followed word's two windows stay within k deviations of constant words]]:
+at most `2^(160 (k+2))` late depths for each k. It excludes in
+frequency only, and it says nothing about a word whose windows have
+more than `(log2 d)/160` deviations at every late depth, which is every
+word with balanced windows.
 
 The
 [[research/spine_potential/g1_tower_kill_l527/mixed_block_multipliers/dilation_transport|original-graph dilation and return comparison]]

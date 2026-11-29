@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-09-21T18:14:34Z
-updated: 2026-10-20T17:44:40Z
+updated: 2026-11-29T08:26:14Z
 ---
 
 # Two-defect circuit words: candidate uniform exclusion
@@ -27,6 +27,12 @@ with its published-source qualifications.
 cyclic chain matrix. Its Smith form has only one nontrivial
 invariant factor, the full conductor. Linear elimination alone
 supplies no independent congruence to remove the defect-count loss.
+
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/defect_count_dependence/_index|defect_count_dependence/]]: A closed attempt to make the integral r-defect cycle bound subexponential
+in r. The target implies a subexponential m-cycle ceiling. Non-integral
+tower words meet every integrality input of the bound's proof, and the
+two-point separation through r = 8, with K near alpha^(2r). A short-defect
+bound and a two-point inequality survive.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/evidence/_index|evidence/]]: Exact circuit-word transfers, depth and sign tests, the complete
 finite width certificate, cyclic Wronskian identities, and actual

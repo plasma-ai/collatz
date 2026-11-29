@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-11-05T19:55:59Z
+updated: 2026-11-29T12:32:27Z
 ---
 
 # research/g0_cycles
@@ -291,14 +291,14 @@ definite share of ln D(1) in prescribed prime classes, or a
 superpolynomial largest-prime-factor bound with extracted constants;
 the known tools do not close it.
 
-[[research/g0_cycles/q7_ladder_anatomy_l136/_index|q7_ladder_anatomy_l136/]]: The two escapes from L136's Part E no-go, which shows the published
+[[research/g0_cycles/q7_ladder_anatomy_l136/_index|q7_ladder_anatomy_l136/]]: The two escapes named by L136's Part E no-go, which shows the published
 per-m input family F cannot exclude any m >= 92 at the published
 floor. Floor growth (N1) works in principle, but the F' law makes
 its cost exponential -- verification work 2^(0.66 m) per unit of
 frontier -- so it is dormant. Word-aware margins (N2), lower bounds
-on Lambda that see the parity word rather than K alone, are the one
-input class outside F and the only one whose strength can grow with
-m; that door is open.
+on Lambda that see the parity word rather than K alone, are an
+input class outside F and, of the two, the one whose strength can
+grow with m; that door is open.
 
 [[research/g0_cycles/ray_zsygmondy_l75/_index|ray_zsygmondy_l75/]]: The g = 1 residual of L75: the coprime directions, including every
 principal convergent of log2 3, lie outside the ray mechanism.

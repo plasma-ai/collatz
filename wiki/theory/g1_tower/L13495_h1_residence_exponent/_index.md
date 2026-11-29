@@ -1,0 +1,242 @@
+---
+name: theory/g1_tower/L13495_h1_residence_exponent
+desc: |
+  A divergent shortcut orbit satisfying H1 stays at most X^(s* + o(1))
+  consecutive steps at values up to X, where s* = (3/5) H2(q) =
+  0.5768506779..., q = (p - 2/5)/(3/5) and p = 1/log2 3; so its window
+  maxima grow at least like L^(1/s* - o(1)). A collision count of parity
+  windows weighted by their frequencies, with the pd count and H1 putting
+  all-one blocks at two fifths of the times.
+tags: []
+sources: []
+id: L13495
+statement: |
+  For the shortcut map T(x) = x/2 (x even), (3x+1)/2 (x odd) on the
+  positive integers, let n >= 1, x_t = T^t(n) for t >= 0, and let log2
+  be the logarithm to base 2. Put d_t = v2(x_t + 1), the checkpoint
+  depth, and D3(x) = max_{h >= 0} (3 v2(T^h(x) + 1) - 2h), an attained
+  maximum; a time t is present-dominated (pd) when D3(x_t) = 3 d_t.
+  Suppose that the orbit is divergent (x_t -> infinity as t -> infinity)
+  and satisfies H1: for every integer V >= 0 there is K such that every
+  pd time t >= K has d_t > V. For real X >= 1 let R_n(X) be the largest
+  integer N >= 0 such that x_s, ..., x_(s+N-1) are all at most X for
+  some s >= 0 (N = 0 always qualifies, and R_n(X) <= X since the values
+  of a divergent orbit are distinct). Put p = 1/log2 3,
+  q = (p - 2/5)/(3/5), H2(z) = -z log2 z - (1-z) log2(1-z) and
+  s* = (3/5) H2(q) = 0.5768506779.... Then (a) for every eps > 0 there
+  is X_0 such that R_n(X) <= X^(s* + eps) for every real X >= X_0;
+  equivalently, since R_n(X) >= 1 for X >= n,
+  limsup_{X -> infinity} log2 R_n(X) / log2 X <= s*. (b) For every
+  eps > 0 there is an integer L_0 such that for all integers L >= L_0
+  and s >= 0, max_{s <= t <= s+L} x_t >= (L + 1)^(1/(s* + eps)); here
+  1/s* = 1.7335508792.... X_0 and L_0 depend on the orbit. [map: T]
+status: proved
+tier: 0
+depends_on: []
+created: 2026-11-29T09:14:54Z
+updated: 2026-11-29T09:31:46Z
+---
+
+# theory/g1_tower/L13495_h1_residence_exponent
+
+[[theory/g1_tower/_index|..]]
+
+[[theory/g1_tower/L13495_h1_residence_exponent/_proof|_proof]]: Proof of the H1 residence exponent: three facts that hold on every
+orbit (the product formula with its congruence, the run law, the pd
+count on an interval), a price bound for parity windows under a product
+law with an all-one atom, the collision of distinct windows, and the
+limit; then the remark on the weight of the score, a finite lemma that
+would give the quadratic statement, and a formal word on which H1 holds.
+
+[[theory/g1_tower/L13495_h1_residence_exponent/evidence/_index|evidence/]]: Certified constants and finite checks for the residence exponent: the
+constants the pages print, the steps of the proof that hold on every
+orbit, the collision chain on stretches of real orbits, the H1 step on
+a formal word that satisfies H1, and controls that fail when a
+hypothesis is dropped.
+
+***
+
+## Statement
+
+Use the shortcut map `T(x) = x/2` for even x and `T(x) = (3x+1)/2` for
+odd x, on the positive integers. Fix `n >= 1`, write `x_t = T^t(n)`, and
+let log2 be the logarithm to base 2. The definitions below are those of
+the statement of
+[[theory/spine_potential/L527_g1_tower_kill/_index|L527, the open kill of the tower horn, which fixes D3, pd times and H1]],
+written out. The **checkpoint depth** at time t is `d_t = v2(x_t + 1)`;
+
+    D3(x) = max_{h >= 0} (3 v2(T^h(x) + 1) - 2h)
+
+is an attained maximum; and a time t is **present-dominated** (pd) when
+`D3(x_t) = 3 d_t`. The orbit satisfies **H1** when for every integer
+`V >= 0` there is K such that every pd time `t >= K` has `d_t > V`. It
+is **divergent** when `x_t -> infinity`.
+
+For real `X >= 1`, `R_n(X)` is the largest integer `N >= 0` such that
+`x_s, ..., x_(s+N-1)` are all at most X for some `s >= 0`: the length of
+the longest run of consecutive values at most X. Put
+
+    p = 1/log2 3,    q = (p - 2/5)/(3/5),
+    H2(z) = -z log2 z - (1 - z) log2(1 - z),
+    s* = (3/5) H2(q) = 0.5768506779...
+
+**Claim.** Let the orbit be divergent and satisfy H1.
+
+(a) For every `eps > 0` there is `X_0` such that `R_n(X) <= X^(s* + eps)`
+for every real `X >= X_0`. Equivalently,
+
+    limsup_{X -> infinity} log2 R_n(X) / log2 X <= s*.
+
+(b) For every `eps > 0` there is an integer `L_0` such that for all
+integers `L >= L_0` and `s >= 0`,
+
+    max_{s <= t <= s+L} x_t >= (L + 1)^(1/(s* + eps)),    1/s* = 1.7335508792...
+
+`X_0` and `L_0` depend on the orbit, through the index that H1 supplies
+for a depth bound, so the claim is not effective.
+
+**Reading.** Once X is large, such an orbit makes fewer than `X^0.577`
+consecutive steps at values up to X, and the largest value in a long
+window of length L exceeds `L^1.733`. Here `p = 0.6309297535...` and
+`q = 0.3848829226...`.
+
+**Standing and dependencies.** Proved, tier 0 (author-recorded). No
+independent review has been filed, and no Lean declaration covers the
+claim. The proof uses no other claim's result and no published theorem:
+the [proof page](_proof.md) proves each ingredient in the form it needs,
+so `depends_on` is empty. The statement uses the definitions of L527,
+written out above; L527 is open, and its result is neither used nor
+affected. One lemma, that two positive integers with the same parity
+word of length L are congruent modulo `2^L`, is one direction of
+[[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras's Theorem 1.2, cited for attribution only]].
+The library card holds that theorem at read status claims checked; the
+proof page proves the direction it uses and checks the printed statement
+against that use, hypothesis by hypothesis.
+
+**Novelty: modest.** The claim is a corollary-level assembly of
+ingredients the corpus already holds, joined by a standard coding
+inequality (Gibbs' inequality for a product law). On file already:
+
+- [[theory/g2_divergence/L980_divergent_occupation_exponent/_index|L980, the occupation exponent of divergent orbits]],
+  at tier 0, is the H1-free form, and without H1 it is stronger. Its
+  clause (b) bounds every visit below X, not only consecutive ones, by
+  `10 X^(19/20)`, with the sharper exponent `H2(p) = 0.9499555271...`;
+  its clause (c) gives window maxima at least `((L+1)/10)^(20/19)` for
+  every L. Its Lemma 1 contains the congruence lemma used here. `H2(p)`
+  is the value at 0 of the function g of the remark below, whose value
+  at 2/5 is s*.
+- The two-fifths density of pd times.
+  [[theory/g1_tower/L11125_present_dominated_density/_index|L11125]], at
+  tier 0, proves the telescoping of the pd count from time 0, with lower
+  density `kappa/5`; the proof page runs the same telescoping on an
+  interval below a ceiling, keeping the endpoint term, which gives two
+  fifths there.
+  [[research/spine_potential/g1_tower_kill_l527/leads/pd_ladder_and_h1_reach/_index|The COROLLARY of the pd ladder page]], marked
+  proved on an author-recorded research page, gives
+  `#pd(N) >= (2/5) N - (3/5) log2 Phi(N) + O(1)` under H1 and a height
+  envelope Phi.
+  [[theory/g1_tower/L1453_pd_exit_mass_uniformity/_index|L1453]], at
+  tier 0, gives the two-fifths share of pd runs between pd exits under
+  H1.
+- The constant.
+  [[research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension/_index|THEOREM D of the corridor family page]], derived
+  on an author-recorded research page and not marked proved there, has
+  s* as the limit of the Hausdorff dimensions of a family of constructed
+  H1 words. There it is a lower value for the dimension of a class of
+  words, reached by a construction, not a ceiling on any quantity of an
+  orbit. Its `rho*`
+  equals q, and section 10 of the proof page shows that its limit
+  formula equals s*.
+  [[research/spine_potential/g2_prime_top_density_kill_l528/leads/hecke_diagonal_path_rigidity/g1_statement_draft|A draft statement on the top-density front]] names
+  the same decimal as an entropy ceiling, without a derivation.
+- The nearest collision argument on file,
+  [[research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence/_index|the positional height and complexity fence]], compares
+  a height with the number of distinct factors of a parity word.
+  It does not weigh the factors by their frequencies.
+
+Not on file, and new here: a residence or occupation exponent that uses
+H1, and the collision argument weighted by frequencies, which prices the
+distinct parity windows of one stretch below a ceiling under a product
+law with an all-one atom.
+
+**Significance.** For an orbit satisfying H1 the corpus had the
+two-fifths density of pd times but no bound on how long the orbit can
+stay low. This claim turns that density into an exponent: below a
+ceiling X an H1 orbit makes at most `X^(s* + o(1))` consecutive steps,
+against `10 X^(19/20)` visits in all from L980 without H1. So for every
+`c < 1/s*`, every long enough window of length L of such an orbit
+reaches a value above `L^c`.
+
+**What the result is not.** It does not prove the quadratic statement,
+that every divergent orbit satisfying H1 has `R_n(X)/sqrt(X) -> 0`, and
+it says nothing about L527 beyond the stated exponent. No divergent
+orbit is known, with or without H1. It bounds runs of consecutive
+values only, not the total time spent below X, and its constants are not
+effective.
+
+**Remark: the weight of the score.** The pd condition compares
+`3 d_(t+h) - 2h`, a weight 3/2 on the depth against the time. Take a
+weight mu
+instead, with `log2 3 - 1 < mu < 1/(log2 3 - 1)`: call t mu-dominated
+when `mu d_t >= mu d_(t+h) - h` for every `h >= 0`, and suppose that the
+depths tend to infinity along the mu-dominated times. Then the same
+proof gives the exponent `g(1/(1 + mu))` in clause (a), where
+
+    g(f) = (1 - f) H2((p - f)/(1 - f))    (0 <= f < p),
+
+so that `g(2/5) = s*`. g is strictly decreasing, and `g(1/(1 + mu))` is
+below 1/2 exactly when `mu < mu* = 1.2141918...`. So, for this method,
+the gap between the claim and the quadratic statement is the gap between
+the weights 3/2 and mu*. For `mu <= 3/2` every pd time is mu-dominated,
+so the hypothesis implies H1 and is stronger. This is a statement about
+what the proof would give under a hypothesis that is not known to hold
+for any orbit, not a result about orbits. Section 7 of the proof page
+derives it.
+
+**Where the argument stops.** The quadratic statement is open. Section 8
+of the proof page states a finite lemma about the integers in
+`[1, 2^B]`, with no orbit hypothesis. It tests each such x against
+pairs (u, v) of binary words of length k, with `k` about `5B/8`: x
+passes when, for some pair whose score `J(u, v)`, defined there from a
+product law, is at least `(41/100) 2k`, x satisfies a congruence modulo
+a power of 3 set by u, as if u were the k parity letters before x, and a
+congruence modulo `2^k` set by v, as if v were the k letters from x on.
+The lemma bounds the number of x that pass by `2^((1/2 - eta) B)`, with
+the quantifier: there exist `eta > 0` and `B_0` such that the bound
+holds for all `B >= B_0`. The proof page shows that the lemma would
+imply the quadratic statement. The lemma is open, and it could be false.
+It fails
+for every `B < 205`, so `B_0` is needed, and eta must not depend on B.
+
+**How to verify.** Read [_proof.md](_proof.md): three lemmas that hold
+on every orbit, a price bound in which H1 is used once, and a collision
+bound. Then rerun the evidence from the repository root:
+
+    uv run --no-sync python \
+        wiki/theory/g1_tower/L13495_h1_residence_exponent/evidence/main.py
+
+The run takes a few seconds; `--quick` reads fewer orbits and shorter
+formal words. It
+encloses every constant these pages print in ball arithmetic. On real
+orbits it checks, in exact integers, the steps of the proof that hold on
+every orbit and the midpoint congruences of the finite lemma. It builds
+a formal word that satisfies H1 at base depth 4000 and checks its pd
+positions, with the same word at base depth 1000 as a control on which
+the H1 step fails; further controls fail when divergence or the form of
+the map is dropped. No divergent orbit is known, and H1 fails on every
+orbit a computer can follow, so the run does not test the claim: its
+finite checks accompany the proof and do not replace it. No published
+theorem is rerun.
+
+## Roadmap
+
+- [ ] The quadratic statement: every divergent orbit satisfying H1 has
+  `R_n(X)/sqrt(X) -> 0`. Open. This claim gives the exponent s*, above
+  1/2; the remark shows that the same proof gives an exponent below 1/2
+  under H1_mu for `mu < mu*`, a hypothesis stronger than H1.
+- [ ] The finite lemma of section 8 of the proof page, with the
+  quantifier "there exist `eta > 0` and `B_0` such that for all
+  `B >= B_0`". Open, and it could be false; the proof page shows that
+  it would give the quadratic statement.
+
+The standing is author-recorded: no independent review has been filed.

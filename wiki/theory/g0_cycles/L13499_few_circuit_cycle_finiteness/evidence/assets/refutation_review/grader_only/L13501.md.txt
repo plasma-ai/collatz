@@ -1,0 +1,24 @@
+# Premise L13501: statement field and standing row
+
+The `statement:` field of `wiki/theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index.md`, exactly as it stands:
+
+```text
+statement: |
+  For the shortcut map T(x) = x/2 (x even), (3x+1)/2 (x odd) on the
+  positive integers, with h(x) = log2(x + 1) and ln the natural
+  logarithm: (i) if z_0, ..., z_M (M >= 1) are the first terms of
+  M + 1 consecutive maximal odd runs (maximal blocks of consecutive odd
+  terms) of the T-orbit of a positive integer, then
+  ln(max_(0 <= i <= M) h(z_i) / h(z_0)) <= 530 M / ln(2 + M);
+  (ii) every positive T-cycle with K odd elements and m circuits in one
+  least period, a circuit being a maximal block of consecutive odd
+  elements together with the even elements that follow it, satisfies
+  ln K < 1070 m / ln(2 + m). [map: T]
+```
+
+The row of L13501 in `wiki/standing.md`, under the table's header
+(the fifth column is the tier):
+
+| id | claim | area | status | tier | lean |
+| --- | --- | --- | --- | --- | --- |
+| L13501 | [subexponential odd step ceiling](theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index.md) | g0_cycles | proved | 0 |  |

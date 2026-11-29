@@ -69,14 +69,14 @@ working files: the root `.gitignore` ignores them, so a clone has none, and the
 tools that fetch and convert sources rebuild them in the checkout where they
 run. The converter's records there, each work's state file and ledger
 (`_state.json`, `_history.jsonl`), review notes (`_notes.md`) and repair page
-payloads (`_execution/*/pages/*.md`), stay local to that checkout, so
-`mdconvert diff`, `state`, `check` and `status` need a local pass first. A pass
-in a clone finds no record for a canonical, so it treats a tracked canonical as
-curated and never replaces it without a deliberate re-conversion. The `.arxiv/`
-record beside a held arXiv PDF is tracked, since the license audit reads it
-(`docs/tools.md` "License audit contract"). The canonical conversions and the
-`.arxiv/` records land byte-exact, since pre-commit's rewriting hooks skip them,
-and the converter's tree lock (`library/.mdconvert.lock`) is git-ignored.
+payloads (`_execution/*/pages/*.md`), stay local to that checkout, so the
+converter's `diff`, `state`, `check` and `status` commands need a local pass
+first. A pass in a clone finds no record for a canonical, so it treats a tracked
+canonical as curated and never replaces it without a deliberate re-conversion.
+The `.arxiv/` record beside a held arXiv PDF is tracked, since the license audit
+reads it (`docs/tools.md` "License audit contract"). The canonical conversions
+and the `.arxiv/` records land byte-exact, since pre-commit's rewriting hooks
+skip them, and the converter's tree lock under `library/` is git-ignored.
 Install Git LFS and run `git lfs install` once before cloning, so the clone
 fetches the PDFs. In a clone whose PDFs are still pointer text, run
 `git lfs install` inside the clone and then `git lfs pull`; `git lfs pull` alone

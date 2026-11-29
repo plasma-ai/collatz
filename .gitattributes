@@ -32,7 +32,7 @@
 # Git LFS
 *.[pP][dD][fF] filter=lfs diff=lfs merge=lfs -text
 
-# Mdconvert sidecars: pulled source bytes, never normalized
+# Conversion sidecars: pulled source bytes, never normalized
 **/.tex/** -text
 **/.html/** -text
 **/.arxiv/** -text

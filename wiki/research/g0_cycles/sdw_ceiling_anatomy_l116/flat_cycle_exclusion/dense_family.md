@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-26T19:44:28Z
-updated: 2026-10-26T19:44:28Z
+updated: 2026-11-29T10:07:53Z
 ---
 
 # research/g0_cycles/sdw_ceiling_anatomy_l116/flat_cycle_exclusion/dense_family
@@ -124,6 +124,10 @@ The smaller case records that the eventual asymptotic exclusion need not
 start at the first tested parameter. All three checked cycle quotients are
 nonintegral. No universal nonintegrality assertion about this whole
 constructed family is needed or established here.
+[[theory/g0_cycles/L13498_nonconvergent_rational_flat_cycles/_index|L13498 (tier 0) proves non-integrality for a related family]]:
+with `floor(log2 K)` copies of the first circuit in place of about
+`sqrt K`, at cells whose quotient is reduced and is not a convergent,
+every member is flat and no point of it is an integer.
 
 The flat t=64 instance also tests a proposed structural bridge. It has
 4096 circuits of type A and 1677 of type B, so more than seventeen
