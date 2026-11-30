@@ -73,7 +73,11 @@ _PAREN_EQ = re.compile(
 
 # Suppress a prefix operator only when it genuinely continues arithmetic.
 # In particular, the final ``*`` in ``**Bold lead-in.**`` is not enough.
-_ARITH_CONT = re.compile(r'[\d)\}\w]\s*[+\-*/^]\s*$')
+# The sign of an exponent, as in ``10^-4``, continues arithmetic too: the
+# number after it is the exponent, not the first term of a display.
+_ARITH_CONT = re.compile(r'(?:[\d)\}\w]\s*[+\-*/^]|\^\s*[+\-])\s*$')
+# The typographic minus sign is read as the ASCII one.
+_MINUS_SIGN = '\N{MINUS SIGN}'
 _LOG_PREFIX = re.compile(r'(?:log\d*|log_\d+|ln)\s*$')
 _TRUNC_MARKER = re.compile(
     r'\(\s*truncated\s*\)|truncated to|lower bound', re.IGNORECASE
@@ -556,6 +560,8 @@ def _direction(exact: Fraction, printed: Fraction) -> str:
 def scan_text(relative: str, text: str) -> ScanResult:
     """Parse all in-scope rational displays in one source string."""
     normalized, offsets = _normalized_with_offsets(text)
+    # One character replaces one, so the offsets stand.
+    normalized = normalized.replace(_MINUS_SIGN, '-')
     hits: list[DisplayHit] = []
     issues: list[Diagnostic] = []
     for pattern in (_BARE_EQ, _PAREN_EQ):

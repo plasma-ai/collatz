@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-11-30T02:13:44Z
+updated: 2026-11-30T04:06:03Z
 ---
 
 # research/frontiers
@@ -1361,6 +1361,17 @@ and opposes distinct original integer endpoints to L2921 and the finite
 continued-fraction certificate of L2920. There is no coprimality or
 restricted return-alphabet hypothesis. Arbitrary wider sources still
 need the full clock or ordinary-source fold supplier.
+[[theory/g0_cycles/L13505_cycle_spread_five_halves/_index|L13505 (tier 0, importing a published bound on primes and two textbook theorems on continued fractions) raises the factor to 5/2]]:
+every nontrivial cycle has an odd element above `5/2` of its least
+element. Its proof is separate from L2439's. In order of size the odd
+elements, doubled where they are below twice the least, rotate; above
+the fourth power of their number they form a strictly convex list, which
+has few equal pair sums, while paths with a binary choice at each
+available step have many. The same claim sharpens the one-sided bound of
+L2921 to `n ln 2 - K ln 3 > 2^(-53) K^(-25/6)`, using the published
+bound on primes where L2919 is elementary. The method stops near the
+factor 2.5056; a cycle whose odd elements lie in `[z, 4z)` is not
+excluded.
 
 [[theory/g0_cycles/L2440_two_state_return_fold/_index|Compatible target
 phase changes]] give a two-state literal fold on arbitrary U,V
@@ -2012,7 +2023,7 @@ orbit that rises faster, or that leaves the bands more often, is not
 touched. Its threshold is not effective, so it says nothing at any
 explicit size, and its proof does not reach wider bands or another
 clock.
-[[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504 (tier 0, conditional on the same theorem and on an exact finite count) reaches bands `[L, 5L)` by a longer argument]]:
+[[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504 (tier 1, conditional on the same theorem and on an exact finite count) reaches bands `[L, 5L)` by a longer argument]]:
 with a third octave label, coincidences of sums no longer split
 position by position, and the proof counts them exactly, over carries,
 on blocks of 120 steps. Its margin below the square root is about

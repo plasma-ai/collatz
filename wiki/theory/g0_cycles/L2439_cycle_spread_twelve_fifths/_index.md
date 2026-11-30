@@ -13,7 +13,7 @@ status: proved
 tier: 0
 depends_on: [L2920, L2921]
 created: 2026-10-27T10:58:02Z
-updated: 2026-10-27T10:58:02Z
+updated: 2026-11-30T02:56:24Z
 ---
 
 # theory/g0_cycles/L2439_cycle_spread_twelve_fifths
@@ -47,6 +47,8 @@ The construction supplies a complete restricted language for the
 argument]], using original physical vertices so that normalized aliases
 need not be removed. It excludes the whole height class, rather than
 only cycles chosen minimal in a descent rank. Wider cycles remain open.
+[[theory/g0_cycles/L13505_cycle_spread_five_halves/_index|L13505 (tier 0, importing a published bound on primes) raises the factor 12/5 to 5/2 by another proof]],
+which uses neither premise of this claim.
 
 Run from the repository root:
 

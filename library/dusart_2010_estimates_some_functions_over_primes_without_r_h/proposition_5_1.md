@@ -5,7 +5,7 @@ desc: |
   Dusart's one-sided bound for the Chebyshev function theta, valid for every
   positive x.
 created: 2026-10-08T16:09:39Z
-updated: 2026-10-08T16:09:39Z
+updated: 2026-11-30T02:57:01Z
 ---
 
 ***
@@ -46,4 +46,8 @@ Table 6.3 (p. 15) at $b=28$.
 - [[../wiki/theory/g0_cycles/_index|The cycle area]]: a possible source of
   explicit constants for its prime counts, as the
   [[dusart_2010_estimates_some_functions_over_primes_without_r_h/_index|source card]]
-  explains; not consumed.
+  explains.
+- [[../wiki/theory/g0_cycles/L13505_cycle_spread_five_halves/_proof|L13505's proof, Lemma 4.1]],
+  consumes the proposition as stated, in the weaker form
+  $\vartheta(y)<1.000081y$ for $y>0$, to bound
+  $\operatorname{lcm}(1,\ldots,h)$ for $h\ge2^{18}$.

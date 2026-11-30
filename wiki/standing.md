@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-11-30T02:13:44Z
+updated: 2026-11-30T02:56:24Z
 ---
 
 # standing
@@ -5710,4 +5710,5 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13501 | [subexponential odd step ceiling](theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index.md) | g0_cycles | proved | 0 |  |
 | L13502 | [depth change deviation count](theory/g1_tower/L13502_depth_change_deviation_count/_index.md) | g1_tower | proved | 0 |  |
 | L13503 | [fourfold band endpoint count](theory/g2_divergence/L13503_fourfold_band_endpoint_count/_index.md) | g2_divergence | proved | 1 |  |
-| L13504 | [wide band endpoint count](theory/g2_divergence/L13504_wide_band_endpoint_count/_index.md) | g2_divergence | proved | 0 |  |
+| L13504 | [wide band endpoint count](theory/g2_divergence/L13504_wide_band_endpoint_count/_index.md) | g2_divergence | proved | 1 |  |
+| L13505 | [cycle spread five halves](theory/g0_cycles/L13505_cycle_spread_five_halves/_index.md) | g0_cycles | proved | 0 |  |

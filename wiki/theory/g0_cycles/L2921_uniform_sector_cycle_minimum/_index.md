@@ -17,7 +17,7 @@ tier: 0
 lean: Collatz.L2921.claim
 depends_on: [L2919, L2920]
 created: 2026-10-26T00:00:00Z
-updated: 2026-11-06T20:43:05Z
+updated: 2026-11-30T02:56:24Z
 ---
 
 # theory/g0_cycles/L2921_uniform_sector_cycle_minimum
@@ -56,6 +56,9 @@ global maximum or a bound on K. The
 [[research/g0_cycles/dyadic_hole_lifting/complete_returns|complete-return
 sketch]] states the remaining context and height suppliers needed for the
 whole cycle target.
+[[theory/g0_cycles/L13505_cycle_spread_five_halves/_index|L13505 (tier 0) proves a one-sided bound with exponent 25/6 and constant 2^(-53)]],
+at the price of a published bound on primes, which this claim and L2919
+do not need.
 
 ## Roadmap
 

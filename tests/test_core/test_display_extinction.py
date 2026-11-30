@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import pathlib
+from fractions import Fraction
 
 import pytest
 
@@ -23,6 +24,8 @@ __all__ = [
     'test_exact_arithmetic_and_policy',
     'test_every_wrap_boundary_retains_original_line',
     'test_emphasis_parenthesized_equals_and_false_prefixes',
+    'test_signed_exponent_hides_its_display',
+    'test_typographic_minus_reads_as_minus',
     'test_fixture_exclusion_is_path_and_content_pinned',
     'test_eval_failure_is_a_diagnostic_not_a_traceback',
     'test_irrational_certificates_reject_perturbed_digits',
@@ -96,6 +99,37 @@ def test_emphasis_parenthesized_equals_and_false_prefixes() -> None:
         '1/2 == 0.5\n'
         '1/2 = 5.0e-1\n',
     )
+    assert hidden.hits == ()
+
+
+@pytest.mark.parametrize(
+    'source',
+    [
+        '3 * 10^-4 * 7/10 = 0.00021',
+        '10^-4 * 7/10 = 0.00007',
+        '2^+3 * 1/2 = 4.0',
+        '10^ - 4 * 7/10 = 0.00007',
+        '10^\N{MINUS SIGN}4 * 7/10 = 0.00007',
+    ],
+)
+def test_signed_exponent_hides_its_display(source: str) -> None:
+    """Test that the number after an exponent's sign starts no display."""
+    result = scan_text('fixture.md', source + '\n')
+    assert result.issues == ()
+    assert result.hits == ()
+
+
+@pytest.mark.parametrize('minus', ['-', '\N{MINUS SIGN}'])
+def test_typographic_minus_reads_as_minus(minus: str) -> None:
+    """Test that U+2212 parses, hides and signs exactly as the ASCII minus."""
+    visible = scan_text('fixture.md', f'1/2 {minus} 3/1000 = 0.497\n')
+    assert visible.issues == ()
+    assert [hit.exact for hit in visible.hits] == [Fraction(497, 1000)]
+    assert visible.hits[0].direction == 'EXACT'
+    assert visible.hits[0].offending is False
+    negative = scan_text('fixture.md', f'1/4 {minus} 1/2 = {minus}0.25\n')
+    assert [hit.direction for hit in negative.hits] == ['EXACT']
+    hidden = scan_text('fixture.md', f'Lambda{minus}1/3 = 0.3333\n')
     assert hidden.hits == ()
 
 

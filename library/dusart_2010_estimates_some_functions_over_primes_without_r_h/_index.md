@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-18T02:00:29Z
-updated: 2026-10-16T00:44:01Z
+updated: 2026-11-30T02:57:01Z
 ---
 
 # Dusart (2010): Estimates of some functions over primes without R.H.
@@ -154,3 +154,8 @@ orbit reduction]] consumes Proposition 6.8 as an external premise for its
 prime choice, using only eventual existence in fixed relative intervals.
 The statements are claims checked; only the reduction of Proposition 6.8 was
 rechecked here. This use changes no claim tier.
+[[../wiki/theory/g0_cycles/L13505_cycle_spread_five_halves/_index|L13505, the cycle spread five halves,]]
+consumes
+[[dusart_2010_estimates_some_functions_over_primes_without_r_h/proposition_5_1|Proposition 5.1]]
+as stated, to bound least common multiples; its card says that the
+proposition's proof is not verified in the corpus.

@@ -41,7 +41,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-11-29T23:41:52Z
-updated: 2026-11-30T02:13:44Z
+updated: 2026-11-30T04:06:03Z
 ---
 
 # theory/g2_divergence/L13503_fourfold_band_endpoint_count
@@ -239,7 +239,7 @@ about `1.25 r` bits.
 - **Not unconditional.** The published theorem is imported as stated.
 
 **Relation to the corpus.**
-[[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504 (tier 0, conditional on the same published theorem and on an exact finite count) carries the count to bands of width five, and with the weaker exponent 0.6204 to width eight]],
+[[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504 (tier 1, conditional on the same published theorem and on an exact finite count) carries the count to bands of width five, and with the weaker exponent 0.6204 to width eight]],
 by a longer argument at another clock, with the intermediate values
 kept near the height of the endpoint.
 [[theory/g2_divergence/L980_divergent_occupation_exponent/_index|L980 (tier 0) bounds the number of values at most V of a divergent orbit by a multiple of V^(19/20)]],

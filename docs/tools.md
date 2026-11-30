@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T12:10:08Z
-updated: 2026-11-26T17:09:24Z
+updated: 2026-11-30T03:05:56Z
 ---
 
 # tools
@@ -654,15 +654,17 @@ and `REGISTERED_IRRATIONAL` in `tools/core/display_extinction.py`, so
 registering a site is a tools change covered by the tools test suite. Exit 0
 means those checks pass and the required sites remain present. Exponent
 expressions and unregistered irrational displays are outside that coverage and
-need separate justification. The scan skips a converter canonical -- the `.md`
-at a held PDF's stem in its `library/<folder>/`, the paper's own words in full
-and never edited to satisfy a check -- and the predicate is
-`is_library_canonical` in `tools/core/files.py`, so the exemption is a tools
-change covered by the tools test suite. The scan also skips any path with a
-dot-directory part, such as the converter's record files under `.convert/`. It
-skips every file under an `assets` folder below an `evidence` folder too: those
-evidence assets, which the wiki's settings also exclude, hold inputs and
-byte-exact copies that are never edited to satisfy a check.
+need separate justification. A number that follows the sign of an exponent, as
+in `10^-4`, belongs to that exponent and starts no display, and the typographic
+minus sign (U+2212) is read as the ASCII one. The scan skips a converter
+canonical -- the `.md` at a held PDF's stem in its `library/<folder>/`, the
+paper's own words in full and never edited to satisfy a check -- and the
+predicate is `is_library_canonical` in `tools/core/files.py`, so the exemption
+is a tools change covered by the tools test suite. The scan also skips any path
+with a dot-directory part, such as the converter's record files under
+`.convert/`. It skips every file under an `assets` folder below an `evidence`
+folder too: those evidence assets, which the wiki's settings also exclude, hold
+inputs and byte-exact copies that are never edited to satisfy a check.
 
 ### Gate battery command
 

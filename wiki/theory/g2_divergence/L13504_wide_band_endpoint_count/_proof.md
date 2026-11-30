@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-30T02:06:34Z
-updated: 2026-11-30T02:06:34Z
+updated: 2026-11-30T04:06:03Z
 ---
 
 # theory/g2_divergence/L13504_wide_band_endpoint_count/_proof
@@ -175,7 +175,8 @@ of the arc that follows. So the record is constant on each cell, taken
 with its left end and without its right end.
 
 Let `gamma_m > 0` be the least distance modulo 1 between two distinct
-cuts of length m, and fix a real `Z_m >= 1` with
+cuts of length m, which depends on m and on R, and fix a real
+`Z_m >= 1` with
 `m / (3 Z_m ln 2) < gamma_m`.
 
 **Lemma 3.2 (the record of a clean block).** Let edges
@@ -283,7 +284,8 @@ residue `tau` modulo `3^m`, the ordered quadruples of words with
 
 Equality of integers cannot replace the congruence in what follows,
 because carries pass from one block of sites to the next. Already on two
-sites with first advance 1 and both caps 2: the words with labels `00`
+sites with first advance 1 and both caps 2, a record that occurs only at
+width 8: the words with labels `00`
 and `22` have toll sums `(5, 5)`, the words `10` and `20` have toll sums
 `(3, 8)`, and the two chart sums are equal, `3 * 5 + 2 * 5 = 3 * 3 +
 2 * 8 = 25`.
@@ -726,9 +728,11 @@ For `R = 8` clause (b) excludes residence only for `sigma` above that.
 
 **Other widths.** A band `[L, R' L)` with `R' <= 5` lies in `[L, 5L)`,
 and a value outside the wider band is outside the narrower one. So
-clause (b) for `R = 5`, with `5X` in place of X, covers every union of
+clause (b) for `R = 5`, with `5X` in place of X and `c 5^(-sigma)` in
+place of c, covers every union of
 such bands below X whose lower edges are a factor 10 apart. Likewise
-`R = 8` covers `R' <= 8` with a factor 16.
+`R = 8`, with `8X` in place of X and `c 8^(-sigma)` in place of c,
+covers `R' <= 8` with a factor 16.
 
 **The hypotheses differ from those of L13503.** There the clock is
 `ceil(0.7 log2 X)` for all endpoints below X, and the intermediate

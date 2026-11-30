@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-11-29T12:32:27Z
+updated: 2026-11-30T03:17:22Z
 ---
 
 # theory/g0_cycles
@@ -716,6 +716,13 @@ M circuits the bit height of circuit starts grows by a factor at most
 exp(530 M / ln(2 + M)). The proof counts crossings of factors 16 with
 L13500 and bounds the least element of a cycle with L328. The bound
 is asymptotic: it beats the published ceiling only above e^2323.
+
+[[theory/g0_cycles/L13505_cycle_spread_five_halves/_index|L13505_cycle_spread_five_halves/]]: Every nontrivial cycle of the shortcut map has an odd element above
+five halves of its least element, at every length; and for all positive
+integers, n ln 2 - K ln 3 > 2^(-53) K^(-25/6) whenever it is positive.
+Explicit. It raises the factor 12/5 of L2439 and sharpens the bound of
+L2921, using a published bound on primes, two textbook theorems on
+continued fractions and four exact finite computations.
 
 [[theory/g0_cycles/L135_difference_lattice_autocorrelation/_index|L135_difference_lattice_autocorrelation/]]: L135 (difference lattice autocorrelation): the 2-adic difference
 lattice of a T-cycle IS the parity-word rotation autocorrelation;

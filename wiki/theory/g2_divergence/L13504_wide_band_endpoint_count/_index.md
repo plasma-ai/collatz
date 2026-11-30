@@ -42,10 +42,10 @@ statement: |
   exact finite computation.
   [map: odd-point Syracuse map]
 status: proved
-tier: 0
+tier: 1
 depends_on: []
 created: 2026-11-30T02:06:34Z
-updated: 2026-11-30T02:13:44Z
+updated: 2026-11-30T04:06:03Z
 ---
 
 # theory/g2_divergence/L13504_wide_band_endpoint_count
@@ -121,9 +121,19 @@ No threshold is effective, and nothing is asserted at any explicit size.
 The proof uses one published theorem and one exact finite computation,
 both named under Standing.
 
-**Standing and dependencies.** Proved, tier 0 (author-recorded), as a
-theorem conditional on one published theorem whose own proof the
-library has not verified. No independent review is on file, and no Lean
+**Standing and dependencies.** Proved, tier 1, as a theorem conditional
+on one published theorem whose own proof the library has not verified.
+On 2026-11-30 a fresh-context reviewer (Claude Opus 5.5), not the
+author and given only its assignment, the review contract and a frozen
+extraction of this claim, was charged to refute it and returned the
+verdict **refutation-failed**. A separate fresh-context grader (Claude
+Opus 5.5), distinct from the author and the reviewer, graded the report
+**pass**, accepted that verdict and asserted tier 1 as of 2026-11-30 on
+the conditions its grade lists.
+[[theory/g2_divergence/L13504_wide_band_endpoint_count/evidence/verify/refutation_review/_index|The filed record]]
+holds the report, the grade and their programs. The reviewer and the
+grader were each shown, unasked, a general instruction file for agents
+that carries no mathematics and nothing about this claim. No Lean
 declaration covers the claim. The proof uses no claim of the corpus:
 every identity it needs is proved on the [proof page](_proof.md). It
 rests on two things outside its own text.
@@ -142,7 +152,44 @@ rests on two things outside its own text.
   eight, on every one of the 242 and 121 cases that can occur. The
   [evidence program](evidence/main.py) computes it in exact integers.
   The exponents `d_5` and `d_8` are these two bounds divided by
-  `360 alpha`.
+  `360 alpha`. The reviewer and the grader each recomputed it by a
+  program of a different structure; the grader's agrees with the
+  evidence program on every case, value by value.
+
+**What the tier does not cover.** The published theorem is assumed as
+the library states it; neither the review nor the grade verified its
+proof. The tier covers the reviewed text only: the statement field, the
+Statement section, the proof page and the evidence as they were read.
+It does not cover the other paragraphs of this page, among them the
+paragraphs on the corpus and on the literature. Neither the reviewer
+nor the grader could check what section 12 of the proof page says about
+L13503 and about seeds that are not integers; those remarks are marked
+there as outside the claim. The tier says nothing at any explicit size:
+the review found that one step of the proof fails at `Y = 3^27`, which
+the proof allows below its threshold, and that one explicit inequality
+of the proof, at the most favourable tolerance it allows, first holds
+only near `log2 Y = 6080`. The threshold that is not effective comes on
+top of that.
+
+**Where the text differs from the reviewed text.** The review read the
+statement field and the Statement section of this page, the proof page,
+the evidence index and the evidence program as they stood on
+2026-11-30; the record keeps a snapshot. The statement field is
+unchanged. The grade gave five corrections, each word for word and none
+in the statement field, and called all of them optional. All five are
+made, and no other reviewed text has changed:
+
+- proof page, section 3: the least gap between cuts is said to depend
+  on the width as well as on the length;
+- proof page, section 4: the two-site example of carries is said to
+  have a record that occurs only at width 8;
+- proof page, section 12, "Other widths": the constant c is rescaled to
+  `c 5^(-sigma)`, and for width eight X becomes `8X` and c becomes
+  `c 8^(-sigma)`;
+- evidence index, item 6: the paths are said to start in a band of one
+  of the two band systems.
+
+No line of the evidence program changes.
 
 **What it says.** L13503 counts endpoints for bands that cover two
 octaves. This claim does the same for bands of width five, which reach a
@@ -229,10 +276,9 @@ show.
 
 ## Roadmap
 
-No mathematical gap is known in the proof as written. Four things stay
-on record. The claim stands at tier 0 until an independent review of
-this text is filed. It is conditional on a published theorem whose
-proof the corpus has not verified. Its thresholds are not effective.
-And at width eight the exponent 0.6204 is above `1/2`: whether
-residence of length about `sqrt(X)` in bands of width eight can be
-excluded is open.
+No mathematical gap is known in the proof as written, and the review
+found none. Three things stay on record. The claim is conditional on a
+published theorem whose proof the corpus has not verified. Its
+thresholds are not effective. And at width eight the exponent 0.6204 is
+above `1/2`: whether residence of length about `sqrt(X)` in bands of
+width eight can be excluded is open.

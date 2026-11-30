@@ -18,7 +18,7 @@ status: open
 lean: Collatz.L528.statement
 depends_on: [L527, L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-11-30T02:13:44Z
+updated: 2026-11-30T04:06:03Z
 ---
 
 # theory/spine_potential/L528_g2_prime_top_density_kill
@@ -70,7 +70,7 @@ subsequence escapes it by rising above X before about `sqrt(X)` odd
 steps have passed, or by leaving the bands more often than the
 tolerance allows. The result is asymptotic, its threshold is not
 effective, and it gives nothing at any explicit size.
-[[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504 (tier 0, conditional on the same theorem and on an exact finite count) gives the same exclusion for bands of width five]],
+[[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504 (tier 1, conditional on the same theorem and on an exact finite count) gives the same exclusion for bands of width five]],
 with the same limits, and for bands of width eight only for stretches
 longer than about `X^0.6204`.
 

@@ -1,0 +1,31 @@
+# Finite-place rational Subspace Theorem
+
+***
+
+## Statement and conventions
+
+The source is [[corvaja_zannier_2005_continued_fractions_power_sums/_index|Corvaja–Zannier (2005)]], printed page 741,
+the displayed theorem between the proof of Lemma 1 and Lemma 2. Let $S$ be a finite set
+of places of $\mathbb Q$ containing infinity. For each $v\in S$ let
+$L_{1,v},\ldots,L_{r,v}$ be linearly independent linear forms in $r$
+variables with rational coefficients. Given $\delta>0$, the nonzero integer
+vectors $x$ satisfying
+
+$$\prod_{v\in S}\prod_{i=1}^r|L_{i,v}(x)|_v
+ \leq\|x\|_\infty^{-\delta}$$
+
+are contained in finitely many proper rational subspaces. Use the usual real
+absolute value, $|p|_p=p^{-1}$, and the maximum of the real coordinate
+absolute values for $\|x\|_\infty$. The formulation does not require $x$ to
+be primitive. A strict inequality in place of the displayed weak inequality
+has the same consequence after decreasing the exponent and handling bounded
+height separately.
+
+**Scope:** the dimension, set of places, forms, and exponent are fixed. The
+statement alone supplies no estimate uniform in a dimension growing with an
+external parameter. No effectivity of the exceptional subspaces or thresholds
+is asserted in the application here.
+
+## Read status
+
+The page-image statement was checked; the classical theorem is imported.

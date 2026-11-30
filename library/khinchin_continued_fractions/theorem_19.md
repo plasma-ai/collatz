@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T20:42:29Z
-updated: 2026-10-07T07:21:33Z
+updated: 2026-11-30T02:57:01Z
 ---
 
 # Theorem 19: Legendre's criterion
@@ -51,3 +51,7 @@ quotes Borda's restatement "If ||n alpha|| < 1/(2n), then ... we have
 q_k | n" for q_k <= n < q_{k+1} with the pointer "Khinchin, Continued
 Fractions, p. 30"; that divisibility form is Borda's, and the pointer
 lands on the page where Theorem 19 begins.
+[[../wiki/theory/g0_cycles/L13505_cycle_spread_five_halves/_proof|L13505's proof, Lemma 6.1]],
+uses the theorem in this form for alpha = log_2 3, with
+[[khinchin_continued_fractions/theorem_13|Theorem 13]] for the
+convergents themselves.

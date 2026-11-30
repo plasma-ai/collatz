@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-27T04:03:35Z
-updated: 2026-11-25T12:30:42Z
+updated: 2026-11-30T02:57:01Z
 ---
 
 # Wu–Wang (2014): On the irrationality measure of log 3
@@ -76,3 +76,6 @@ ledger lists the paper among the non-sources of
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328]],
 since H_0(ε) is not printed and L328 needs every constant in print. No
 claim consumes the paper.
+[[../wiki/theory/g0_cycles/L13505_cycle_spread_five_halves/_index|L13505's one-sided bound]]
+starts from the two integrals of Salikhov that the introduction
+reproduces, and derives its own constants; it does not use Theorem 1.

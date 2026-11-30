@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-30T02:06:34Z
-updated: 2026-11-30T02:06:34Z
+updated: 2026-11-30T04:06:03Z
 ---
 
 # theory/g2_divergence/L13504_wide_band_endpoint_count/evidence
@@ -18,6 +18,12 @@ updated: 2026-11-30T02:06:34Z
 [[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|..]]
 
 [[theory/g2_divergence/L13504_wide_band_endpoint_count/evidence/main.py|main.py]]: ...
+
+[[theory/g2_divergence/L13504_wide_band_endpoint_count/evidence/verify/_index|verify/]]: Independent verification records for L13504: refutation_review/ holds
+the fresh-context refutation-charge whole-claim review of the claim as
+frozen on 2026-11-30 (verdict refutation-failed; grade pass, tier 1
+asserted as a theorem conditional on a published Subspace theorem), the
+record L13504's tier 1 cites.
 
 ***
 
@@ -63,7 +69,8 @@ page.
    between 0.6204 and 0.6205; and the numerical comparisons used in
    sections 7, 9 and 11.
 6. Lemma 2.1 with three labels on every path of 12 steps from an odd
-   start below `2^13` in two band systems, one of each width: the
+   start below `2^13` that lies in a band of one of two band systems,
+   one of each width: the
    identity on every edge, `a_i >= -1`, inequality (2.1), the facts of
    Lemma 3.1 on clean edges, the integer identity (2.2), and the least
    residue of Lemma 2.2. One path with a negative advance is pinned:

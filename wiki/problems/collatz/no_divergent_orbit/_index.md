@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-11-30T02:13:44Z
+updated: 2026-11-30T04:06:03Z
 ---
 
 # No divergent orbit of the 3x+1 map
@@ -84,7 +84,7 @@ spend about sqrt(X) consecutive odd steps almost wholly in separated bands
 [L, 4L) below X]]; it too excludes no orbit, and its threshold is not
 effective, so it says nothing at any explicit size.
 [[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504, proved
-at tier 0 on the same theorem and an exact finite count, gives the same
+at tier 1 on the same theorem and an exact finite count, gives the same
 condition for bands [L, 5L)]], with the same limits.
 [[research/frontiers|The frontiers page's G1 and G2 prime sections]] map the
 approaches and obstructions, and the research areas

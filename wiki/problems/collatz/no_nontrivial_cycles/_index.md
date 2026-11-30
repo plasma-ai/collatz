@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-11-29T12:42:37Z
+updated: 2026-11-30T02:56:24Z
 ---
 
 # No nontrivial cycle of the 3x+1 map
@@ -124,6 +124,9 @@ and
 [[theory/g0_cycles/L13498_nonconvergent_rational_flat_cycles/_index|L13498, the rational flat cycles at cells that are not convergents,]]
 beside it.
 [[theory/g0_cycles/L13499_few_circuit_cycle_finiteness/_index|L13499 (tier 1, as a theorem conditional on a published theorem) shows that only finitely many cycles have fewer than c ln K circuits, for every c]].
+[[theory/g0_cycles/L13505_cycle_spread_five_halves/_index|L13505 (tier 0, importing two published results) shows that every nontrivial cycle has an odd element above 5/2 of its least element]],
+which raises the factor of
+[[theory/g0_cycles/L2439_cycle_spread_twelve_fifths/_index|L2439 (tier 0), the spread 12/5]].
 [[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501 (tier 0) gives the ceiling ln K < 1070 m / ln(2 + m)]],
 through
 [[theory/g0_cycles/L13500_fast_height_crossing_count/_index|L13500, the count of fast height crossings]],
