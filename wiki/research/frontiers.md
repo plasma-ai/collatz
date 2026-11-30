@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-11-30T04:06:03Z
+updated: 2026-11-30T19:01:03Z
 ---
 
 # research/frontiers
@@ -1550,6 +1550,12 @@ asserts no claim tier; the independent report and decisive harness are in the
 corner approach's
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify/_index|verification evidence]].
 
+[[theory/g0_cycles/L13509_no_cycle_with_92_circuits/_index|L13509 (tier 0) excludes the cycles with exactly 92 circuits, conditional on two published statements]].
+Its ceiling on the odd elements comes from exhaustive finite checks on
+pairs of consecutive runs and lies outside the published inputs, which
+by L136 cannot reach 92. The published record is 91 circuits, and the
+same chain does not reach 93.
+
 The end-to-end approaches are
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/corner_integrality_path/_index|corner integrality]],
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/_index|S-unit ascent]],
@@ -1767,6 +1773,27 @@ frequency only, and it says nothing about a word whose windows have
 more than `(log2 d)/160` deviations at every late depth, which is every
 word with balanced windows.
 
+The logarithmic-depth family would follow from a hop bound: at
+infinitely many depths d, every positive integer that follows
+`2^(d-6)` near-critical blocks of depth d has more than three bits for
+each block.
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/_index|The page on the log-depth case]]
+states the chain, what is proved, and the routes tried with the reason
+each stopped.
+[[theory/g1_tower/L13507_plateau_contact_row_lattice/_index|L13507 (tier 0) bounds the followers of a window through the last successive minimum of its lattice of contact rows, through one row whose value at `A/D` is not tiny, and through the sign when the word has a rational series]].
+It also proves two limits of the first form: a periodic family whose
+last minimum has about `N^2/64` bits, and a word at every depth from 17
+on which neither full rank nor periodic windows give the bound. The
+family would follow from one short row, on a window of n letters of
+every word, whose value at `A/D` is at least `2 (2A/D)^n` times its sup
+norm; no such row is known for a general word. Every
+mechanism on file prices a word only up to a length that is a power of
+d, or only when the word has a regularity; the plateau has `2^(d-6)`
+letters. A bound that is unchanged when the set of followers is
+multiplied by a unit cannot work, a bound that holds for rational
+followers cannot work, and no tool on file handles a number of terms
+that grows with the depth. The family is open.
+
 The
 [[research/spine_potential/g1_tower_kill_l527/mixed_block_multipliers/dilation_transport|original-graph dilation and return comparison]]
 instead constructs growing normalized analytic corrections at one integer
@@ -1961,6 +1988,13 @@ its sources are not proved divergent H2. The
 [[theory/g2_divergence/L9400_binary_macro_ordinary_exclusion/_index|GE_bin ordinary exclusion for infinite $1101110,1110110$ block tapes]]
 is explicitly open; their bounded source depth does not supply the
 required paid output.
+[[theory/models_computation/guarded_mod8/L13508_two_block_first_stage_obstruction/_index|L13508 (tier 0) excludes a first stage of a termination certificate by affine maps over the naturals or the arctic semiring, in every dimension, for this pair of blocks and for the pair `110`, `101` of L9960]].
+So that route is closed for both, and what is left is an arithmetic
+statement: infinitely many lengths j at which no positive integer below
+`2^(qj)` starts 2j blocks, q the length of a block.
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/infinite_affine_transport/ge_bin|The research page on the block problem states it, with what was computed and what was only reported]].
+It is open, and it would give two cases of
+[[theory/spine_potential/L10884_aligned_language_small_representative/_index|L10884]].
 
 L683 and L582 are author-recorded (tier 0); L647's equivalence is tier 0
 while L683 and L115 read below tier 1. L581 is tier 0 as a whole, despite its
@@ -2484,7 +2518,17 @@ density threshold `3/(2 log_2 3) = 0.9463...` of the single-value
 Tschakaloff–Padé pair of L774's shape; the Siegel-lemma pairs of L777–L779 are
 untested at density one. The attack records a separate reason for each of the
 other methods, and conditional reformulations through Rozier's Lower Bound
-Hypothesis and Mazur's predecessor theorem. No link toward L984 has moved.
+Hypothesis and Mazur's predecessor theorem.
+[[theory/g2_divergence/L13506_paid_move_game_even_step_floor/_index|L13506]]
+(tier 0) reduces the explicit form to the growth of one sequence of integers,
+the largest state `M_k` of a finite game with k paid moves: a bound
+`M_k <= A^(k+1)` gives a linear floor on even steps uniform in the seed, and
+it is equivalent to power decay at the integers of the Fourier transform of
+one self-similar measure. Neither is proved; the only bound proved for `M_k`
+is doubly exponential and returns a logarithmic floor. The estimate is at
+least as strong as the link it replaces, and it asks for the same thing, a
+2-adic bound for ordered sums of terms `2^a 3^b` that is uniform in the number
+of terms. No link toward L984 has moved.
 
 ## Scope barriers and kernel work
 

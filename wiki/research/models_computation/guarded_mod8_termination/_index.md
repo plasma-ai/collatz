@@ -4,7 +4,7 @@ desc: "A guarded rewriting route to Conjecture 4.13, scalar matrix obstructions 
 tags: []
 sources: []
 created: 2026-10-24T11:22:40Z
-updated: 2026-11-29T08:26:14Z
+updated: 2026-11-30T18:09:09Z
 ---
 
 # research/models_computation/guarded_mod8_termination
@@ -129,6 +129,15 @@ invariant. The natural comparison then closes this specified
 scalar arm. Its constant-value construction also obstructs carry deletion
 under contextual unit drop. Neither obstruction supplies termination, and
 neither covers a processor with a different strictness interface.
+
+The same comparison of growth along matched positive segments carries
+over to two systems without labels, each with two block rules that
+expand:
+[[theory/models_computation/guarded_mod8/L13508_two_block_first_stage_obstruction/_index|L13508 (tier 0) excludes a first natural or arctic stage for the block pairs of L9960 and L9400]].
+There the arithmetic inputs are supplied again, from rational
+pullbacks of a fixed point and from packets of blocks, and what is left
+is an arithmetic statement on
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/infinite_affine_transport/ge_bin|the research page for those block problems]].
 
 The rational-term series in the integer subcase has different real and
 2-adic interpretations. A negative real sum is no obstruction to a positive

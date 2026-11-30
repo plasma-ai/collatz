@@ -4,14 +4,12 @@ desc: |
   Proof of the subexponential ceiling: the crossings of factors 16 on a
   segment, split into fast ones counted by L13500 and slow ones counted
   by their circuits, the segment bound in two cases, the least element
-  of a cycle from the cycle identity and L328, the ceiling, the limits
-  of the bound in numbers, and a remark outside the claim: a finite
-  certificate that, on two published statements, no cycle has 92
-  circuits.
+  of a cycle from the cycle identity and L328, the ceiling, and the
+  limits of the bound in numbers.
 tags: []
 sources: []
 created: 2026-11-29T09:42:17Z
-updated: 2026-11-29T09:42:17Z
+updated: 2026-11-30T19:01:03Z
 ---
 
 # theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_proof
@@ -198,92 +196,7 @@ then `m < 1070 c m / ln(2 + m)`, so `ln(2 + m) < 1070 c`, and then
 `ln K < 1070 m / ln(2 + m)` bounds K. This is the conclusion of L13499
 with explicit bounds.
 
-## 5. Remark: a finite certificate at m = 92
-
-This remark is not part of the claim and uses none of Sections 2 to 4.
-It uses (F1) to (F4), two published statements as printed, and a finite
-exhaustive computation.
-
-**The published statements.** Both sources count the local minima of a
-cycle, which are its circuit starts.
-
-- [[../library/simons_de_weger_2010_mcycles_bounds/_index|Simons and de Weger, Theorem 3]],
-  in its range `91 <= m <= 515619` (version 1.44): the least element of
-  a nontrivial cycle with m circuits satisfies
-  `x_min < 5.1825 * 10^7 m^2 (log2 3)^m`.
-- [[../library/hercher_2023_no_mcycles_91/_index|Hercher, Corollary 24]],
-  Table 1, first row (arXiv version 3): a nontrivial cycle with at most
-  98 circuits has at least `7.76 * 10^19` odd elements. The library's
-  card records that the journal's version of record differs from the
-  arXiv text in the intermediate rows of this table. That version is
-  not held, and its row was not read.
-
-**Lemma (two runs).** Let `(h, b)` be one of the five pairs
-`(100, 124)`, `(173, 197)`, `(289, 313)`, `(473, 497)`, `(764, 788)`.
-For every odd positive integer z with `z + 1 <= 2^h`, the maximal odd
-run beginning at z and the next maximal odd run of its orbit have at
-most b odd terms together.
-
-*Proof.* Write `z + 1 = 2^d u` with u odd, so `1 <= d <= h` and
-`u <= 2^(h-d)`. By (F1) the run has d terms and its exit is
-`3^d u - 1`. Let `g = v2(3^d u - 1)`; then `g >= 1`, the next run
-starts at `z' = (3^d u - 1)/2^g`, and `2^g <= 3^d u - 1 < 2^(h+d)`, so
-`g < h + d`. Let e be the depth of `z'`, so that `2^e` divides
-`z' + 1 = (3^d u + 2^g - 1)/2^g`. Suppose `d + e > b`. Then
-`e >= b + 1 - d >= 1`, and `2^(g + b + 1 - d)` divides
-`3^d u + 2^g - 1`: u lies in the residue class of
-
-    (1 - 2^g) 3^(-d)    modulo 2^(g + b + 1 - d).
-
-The members of this class are odd, so its least nonnegative member is
-positive, and u is at least that member. So the lemma holds for
-`(h, b)` once, for every `1 <= d <= h` and `1 <= g <= h + d`, the least
-nonnegative member of the class exceeds `2^(h-d)`. The evidence checks
-this for every pair `(d, g)`: 15050, 44980, 125426, 335830 and 875926
-pairs for the five `(h, b)`, with no exception. It also compares the
-test with direct iteration over every odd z with `z + 1 <= 2^14`. ∎
-
-**The ceiling at m = 92.** Let a positive cycle have exactly 92
-circuits, with starts `z_0 = x_min, z_1, ..., z_91` in the order of the
-cycle and depths `d_i`. It is nontrivial, since the cycle `{1, 2}` has
-one circuit. Since `3^200 < 2^317`, `log2 3 < 317/200`, and the first
-published statement gives
-
-    z_0 + 1 < 5.1825 * 10^7 * 92^2 * (317/200)^92 + 1 < 2^100.
-
-By the Lemma with `h = 100`, `d_0 + d_1 <= 124`. By (F2),
-`h(z_2) <= h(z_0) + log2(3/2) (d_0 + d_1) < 100 + (117/200) 124 < 173`,
-so `z_2 + 1 < 2^173`, and the Lemma applies again with `h = 173`. Each
-cutoff below is the one before plus `(117/200) b`, rounded up:
-
-| Circuits | Start: `z + 1 <=` | Odd elements at most | Next start: `z + 1 <=` |
-| --- | --- | --- | --- |
-| 0 and 1 | `2^100` | 124 | `2^173` |
-| 2 and 3 | `2^173` | 197 | `2^289` |
-| 4 and 5 | `2^289` | 313 | `2^473` |
-| 6 and 7 | `2^473` | 497 | `2^764` |
-| 8 and 9 | `2^764` | 788 | `2^1225` |
-
-So the first ten circuits have at most
-`124 + 197 + 313 + 497 + 788 = 1919` odd elements, and
-`h(z_10) <= 1225`. For `10 <= i <= 91`, (F3) and (F4) give
-`d_i <= h(z_i) <= 1225 (317/200)^(i-10)`. Hence
-
-    K <= 1919 + 1225 sum_(j=0)^(81) (317/200)^j < 52890793184393570555,
-
-an exact rational comparison; the right side is below `5.29 * 10^19`.
-
-**Conclusion.** The second published statement gives
-`K >= 7.76 * 10^19` for the same cycle. So, on the two published
-statements, no positive cycle has exactly 92 circuits.
-
-This is an independent certificate of a rung others claim; the
-published record is `m <= 91`. The ceiling used here is not the
-published ceiling `K < 1.4784 m (log2 3)^m`, which at `m = 92` is above
-`3.4 * 10^20`; it comes from the five finite checks. Claim (ii) plays no
-part in it.
-
-## 6. What the proof uses
+## 5. What the proof uses
 
 Claim (i) uses L13500, which needs integrality and positivity, and
 (F4), which needs them too: for the rational cycles of the words
@@ -294,6 +207,4 @@ the odd-run identity (F1): a map affine on residues modulo 30 without
 it has cycles with one circuit and `k + 1` odd elements for every k,
 so no bound on K by m holds for it. The evidence checks both controls,
 the constants of Sections 2 to 4 and the thresholds, in ball
-arithmetic, and the finite checks and the chain of Section 5 in exact
-integer and rational arithmetic; it does not rerun the evidence of
-L13500 or L328.
+arithmetic; it does not rerun the evidence of L13500 or L328.

@@ -19,7 +19,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-10T22:11:33Z
+updated: 2026-11-30T17:00:43Z
 ---
 
 # theory/g2_divergence/L984_no_odd_density_one_orbit
@@ -89,6 +89,14 @@ predecessor-density theorem]] (claims checked, unrefereed), the set of
 starts whose orbit has upper odd density one is either empty or of positive
 lower natural density, so the claim is equivalent to that set having lower
 natural density zero.
+
+A third reformulation is proved in the corpus.
+[[theory/g2_divergence/L13506_paid_move_game_even_step_floor/_index|L13506 (tier 0) reaches the shifted endpoint of every orbit in a finite game, with at most as many paid moves as the orbit has even steps plus the number of decimal digits of the seed]].
+If the largest state `M_k` reachable with k paid moves satisfies
+`M_k <= A^(k+1)`, the explicit form holds with
+`delta' = ln(3/2) / (ln 3 + ln A)`. That bound on `M_k` is equivalent to
+power decay, at the integers, of one explicit Fourier transform. Neither
+is proved, and the implication is not known to reverse.
 
 ## Current standing
 

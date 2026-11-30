@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-11-29T22:05:19Z
+updated: 2026-11-30T17:55:14Z
 ---
 
 # theory/g1_tower
@@ -730,6 +730,18 @@ boundary interval that violate the boundary inequality at a change of
 depth. So a logarithmic-depth word followed by a positive integer meets
 each budget k at no more than that many late depths. The proof applies
 Evertse and Ferretti's Theorem 3.1 in every dimension up to k + 2.
+
+[[theory/g1_tower/L13507_plateau_contact_row_lattice/_index|L13507_plateau_contact_row_lattice/]]: For a window of N near-critical blocks of one depth, the integer rows of
+degree at most m and contact N form a lattice on which every integer
+follower forces a divisibility. If a Hankel matrix has full column rank
+the forced value cannot vanish on the whole lattice, so a positive
+integer follower y has (m+1)(y+2) lambda D^(m+1) >= A^N, lambda the
+last successive minimum; one row whose value at A/D is not tiny gives
+the same bound with its own norm and no rank condition. A rational
+series gives a further bound by the sign. Two limits: a periodic
+family whose last minimum has about N^2/64 bits, and a word at every
+depth from 17 on which neither full rank nor periodic windows give
+the bound.
 
 [[theory/g1_tower/L1450_unequal_toll_pair_exclusion/_index|L1450_unequal_toll_pair_exclusion/]]: The fixed-gap schedule d_next = ceil(6d/5), g = ceil(3d/10)
 has no nonnegative integer realizer. An unequal-toll determinant

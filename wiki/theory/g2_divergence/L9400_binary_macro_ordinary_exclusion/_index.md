@@ -15,7 +15,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-28T13:45:00Z
-updated: 2026-10-28T17:10:19Z
+updated: 2026-11-30T18:09:09Z
 ---
 
 # GE_bin: exclude an ordinary infinite binary macro path
@@ -34,6 +34,9 @@ three and a pd clock in every block, and hence contradict
 [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]].
 That is the relationship to the target, not a premise establishing
 this exclusion. No strictly weaker-keystone status is asserted.
+
+[[theory/models_computation/guarded_mod8/L13508_two_block_first_stage_obstruction/_index|L13508 (tier 0) excludes one way to prove this: a termination certificate by affine maps over the naturals or the arctic semiring has no first stage for the two block rules]].
+That leaves the exclusion open and removes only that route.
 
 ## Roadmap
 

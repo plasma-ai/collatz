@@ -10,7 +10,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-28T20:00:00Z
-updated: 2026-10-28T20:12:04Z
+updated: 2026-11-30T18:09:09Z
 ---
 
 # Three-step binary macro exclusion
@@ -23,6 +23,9 @@ updated: 2026-10-28T20:12:04Z
 This is therefore a necessary exclusion for L528. It is not covered by
 the increasing binary-ramp supplier, and no source-preserving reduction
 to that supplier is held.
+
+[[theory/models_computation/guarded_mod8/L13508_two_block_first_stage_obstruction/_index|L13508 (tier 0) excludes one way to prove this: in the coordinate `(x + 5)/2` the two blocks are the rules `fffR -> 00R` and `tttR -> 22R`, and a termination certificate by affine maps over the naturals or the arctic semiring has no first stage for them]].
+That leaves the exclusion open and removes only that route.
 
 ## Roadmap
 

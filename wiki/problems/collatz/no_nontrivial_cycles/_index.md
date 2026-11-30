@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-11-30T02:56:24Z
+updated: 2026-11-30T19:01:03Z
 ---
 
 # No nontrivial cycle of the 3x+1 map
@@ -129,9 +129,11 @@ which raises the factor of
 [[theory/g0_cycles/L2439_cycle_spread_twelve_fifths/_index|L2439 (tier 0), the spread 12/5]].
 [[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501 (tier 0) gives the ceiling ln K < 1070 m / ln(2 + m)]],
 through
-[[theory/g0_cycles/L13500_fast_height_crossing_count/_index|L13500, the count of fast height crossings]],
-and its page carries a remark with a finite certificate at m = 92. None
-of them excludes a cycle.
+[[theory/g0_cycles/L13500_fast_height_crossing_count/_index|L13500, the count of fast height crossings]].
+None of these excludes a cycle.
+[[theory/g0_cycles/L13509_no_cycle_with_92_circuits/_index|L13509 (tier 0, conditional on two published statements) excludes the cycles with exactly 92 circuits]],
+one rung above the published record, by a ceiling on the number of odd
+elements that comes from exhaustive finite checks.
 
 ## Sources
 

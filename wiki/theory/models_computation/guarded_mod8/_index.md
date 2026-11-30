@@ -4,7 +4,7 @@ desc: "Guarded mod-8 rewriting, automaton obstructions, and their exact remainin
 tags: []
 sources: []
 created: 2026-10-24T11:22:40Z
-updated: 2026-10-25T02:39:20Z
+updated: 2026-11-30T18:09:09Z
 ---
 
 # theory/models_computation/guarded_mod8
@@ -86,6 +86,14 @@ updated: 2026-10-25T02:39:20Z
 [[theory/models_computation/guarded_mod8/L1236_fixed_denominator_joint_bracket_failure/_index|L1236_fixed_denominator_joint_bracket_failure/]]: All cyclic 111-free words with 16 ones and length 25 fail the specified joint reset bracket.
 
 [[theory/models_computation/guarded_mod8/L1237_conditional_finite_rees_comparison/_index|L1237_conditional_finite_rees_comparison/]]: Finite nonabelian Rees components admit a guarded comparison under explicit ideal-entry, boundary-relevance and joint-bracket hypotheses.
+
+[[theory/models_computation/guarded_mod8/L13508_two_block_first_stage_obstruction/_index|L13508_two_block_first_stage_obstruction/]]: For the two block pairs behind L9960 and L9400, written as rewriting
+rules beside the nine transports: no affine interpretation over the
+naturals or the arctic semiring, in any dimension and with any
+entries, that is weak on all eleven rules makes a block rule strict.
+So no certificate of this kind, in any number of stages, proves
+either exclusion. An author-recorded argument; the card says what was
+checked by program and what was read without being derived again.
 
 ***
 

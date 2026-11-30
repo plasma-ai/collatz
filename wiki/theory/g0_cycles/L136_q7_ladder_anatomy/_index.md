@@ -63,7 +63,7 @@ status: proved
 tier: 0
 depends_on: [L2, L3, L5, L116, L183]
 created: 2026-07-23T16:50:00Z
-updated: 2026-11-29T12:32:27Z
+updated: 2026-11-30T19:01:03Z
 ---
 
 # theory/g0_cycles/L136_q7_ladder_anatomy
@@ -119,7 +119,7 @@ this floor must use an input outside F, for the whole transfer family and not
 for the flat case only. The page names two kinds of such input, (N1) floor
 growth and (N2) inputs that see the parity word or the run profile, and does
 not show that there is no other.
-[[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|A remark on L13501's page]]
+[[theory/g0_cycles/L13509_no_cycle_with_92_circuits/_index|L13509 (tier 0)]]
 uses one: a ceiling on K at m = 92, about 5.29 * 10^19, from exhaustive
 finite checks on pairs of consecutive runs, in place of the published ceiling
 that F contains. It lies below both witnesses of Part E. It sees the run

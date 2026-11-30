@@ -1,11 +1,11 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/infinite_affine_transport/ge_bin
 title: "GE_bin: the ordinary binary macro exclusion remains open"
-desc: "The ordinary binary macro exclusion is a restricted 243/128 ceiling stopping problem; exact shadows and paid-window tests leave it open."
+desc: "The ordinary binary macro exclusion is a restricted 243/128 ceiling stopping problem; exact shadows and paid-window tests leave it open, a route through termination certificates is excluded, and an arithmetic form is stated."
 tags: []
 sources: []
 created: 2026-10-28T13:45:00Z
-updated: 2026-10-28T17:10:19Z
+updated: 2026-11-30T18:25:42Z
 ---
 
 # GE_bin: the ordinary binary macro exclusion remains open
@@ -91,6 +91,135 @@ but no depth certificate before source descent. Unit-carry windows
 cannot supply this consumer cofinally on an infinite GE_bin source.
 No ordinary exclusion, actual-source recurrence rule or bound on the
 cost of proving one is supplied.
+
+## The route through termination certificates, and where it stopped
+
+GE_bin, and the like exclusion
+[[theory/models_computation/burst_compression/L9960_three_step_binary_macro_exclusion/_index|L9960]]
+for the blocks `110` and `101`, can each be written as the termination
+of a rewriting system on numerals: nine rules that move ternary digits
+to the left, and two rules for the two blocks. A certificate of the
+usual kind interprets the letters by matrices over the naturals or the
+arctic semiring so that every rule is weak and one block rule is
+strict, deletes that rule, and repeats.
+
+**Proved obstruction.**
+[[theory/models_computation/guarded_mod8/L13508_two_block_first_stage_obstruction/_index|L13508 (tier 0) proves that no first stage exists, for either pair, in either semiring, in any dimension and with any entries]].
+Both pairs expand, and for every interpretation the proof finds actual
+positive segments along which the value cannot drop by one at each use
+of a block rule. The claim is author-recorded and its proof is
+condensed; its card says which parts were checked by program and which
+were read without being derived again. Searching larger dimensions
+under the same hypotheses cannot repair the route.
+
+**A second class, closed by a short argument.** Interpret each of the
+seven symbols by a strictly increasing map g of the naturals for which
+there are an integer `P >= 1` and a number s with
+`g(x + P) = g(x) + s P` for every x. Interpret a string by composing
+the maps of its symbols, in either order. Call a rule weak when
+`[l](x) >= [r](x)` for every x, and strict when the inequality is
+strict for every x.
+
+> **Lemma.** If the rules `t0 -> 1t`, `f2 -> 1f`, `f1 -> 0t`,
+> `t1 -> 2f`, `L1 -> Lff` and one block rule of either pair are weak,
+> then the maps of `f, t, 0, 1, 2` are the identity. So no block rule
+> is strict.
+
+*Proof.* The number s is the slope `lim g(x)/x`. A strictly increasing
+map of the naturals has slope at least 1, slopes multiply under
+composition, and a weak rule needs the slope of its left side to be at
+least that of its right side. Write `s_a` for the slope of the symbol
+a. The rule `t0 -> 1t` gives `s_0 >= s_1` and `f2 -> 1f` gives
+`s_2 >= s_1`. The product of `f1 -> 0t` and `t1 -> 2f` gives
+`s_1^2 >= s_0 s_2`. So the three digits have one slope `tau`, and then
+those two rules give `s_f = s_t`, say `beta`. The rule `L1 -> Lff`
+gives `tau >= beta^2`. The block rule gives `beta^3 >= tau^2` for the
+first pair and `beta^7 >= tau^5` for the second. So `beta^3 >= beta^4`
+or `beta^7 >= beta^10`, and since `beta >= 1` both slopes are 1.
+
+A strictly increasing map with `g(x + P) = g(x) + P` is a translation
+`x -> x + c` with `c >= 0`: its P increments over one period are each
+at least 1 and sum to P. So the five letters are translations, by
+`c_f, c_t, c_0, c_1, c_2`. The same rules give `c_0 >= c_1`,
+`c_2 >= c_1` and `2 c_1 >= c_0 + c_2`, so the digits have one weight
+`tau'`, and then `c_f = c_t`, say `beta'`. The rule `L1 -> Lff` gives
+`tau' >= 2 beta'`, because the map of `L` is strictly increasing. The
+block rule gives `3 beta' >= 2 tau'` or `7 beta' >= 5 tau'`, because
+the map of `R` is. So `3 beta' >= 4 beta'` or `7 beta' >= 10 beta'`,
+and all five weights are 0. Both sides of a block rule are then the
+map of `R`. ∎
+
+The reason is the one behind L13508: three binary letters are worth
+less than two ternary digits, so a block raises the value and no
+measure of this kind can fall. Two remarks on scope. The lemma uses
+one block rule, where the affine interpretations of L13508 need both.
+And it treats both markers as maps. If the left marker is a constant,
+so that only well-formed numerals are compared, the rule `L1 -> Lff`
+no longer gives `tau >= beta^2`, and the case is not closed here.
+*Report:* this is the class of the quasi-periodic interpretations of
+Zantema and Waldmann (2007); the corpus has not read that paper, and
+the lemma is about the class as defined above.
+
+*Report:* the dichotomy preprint held in the library
+([[../library/nashida_2026_termination_certificate_dichotomy/_index|its card]])
+was reported to class both pairs as entangled and to exclude
+certificates for such maps under positivity hypotheses that L13508
+does not need. The corpus has not read that preprint, and L13508 does
+not use it.
+
+**What is left is arithmetic.** Take one pair, with blocks
+`z -> (a z + b_j)/Q` on one residue class each, `Q = 2^q`. A word u of
+j blocks is followed by one residue `r_u` modulo `Q^j`, and the start
+`r_u + Q^j t` ends at `c_u + a^j t`. That end follows a second word v
+of j blocks exactly when `t` is `a^(-j) (r_v - c_u)` modulo `Q^j`. So
+the least positive start of the 2j blocks `uv` is below `Q^j` exactly
+when `c_u = r_v` modulo `Q^j`. Call j a **disjoint cut** when no two
+words of j blocks have `c_u = r_v` modulo `Q^j`. At a disjoint cut no
+positive integer below `Q^j` starts 2j blocks.
+
+> **Disjoint cuts (open).** For each of the two pairs, infinitely many
+> j are disjoint cuts.
+
+For a pair, infinitely many disjoint cuts give its case of
+[[theory/spine_potential/L10884_aligned_language_small_representative/_index|L10884]],
+with the constant 2 and `H = q j - 1`, and so exclude its infinite
+positive paths. For the pair of L9960 the cuts are taken in the native
+coordinate, with the maps `(9x + 5)/8` and `(9x + 7)/8`.
+
+*Computed*
+([[theory/models_computation/guarded_mod8/L13508_two_block_first_stage_obstruction/evidence/_index|check 9 of L13508's evidence]]):
+every `j <= 14` is a disjoint cut for both pairs. The least start of 2j
+blocks, divided by `Q^j`, is not monotone in j: for the pair of L9960
+it is 113, 42 and 5 at `j = 5, 6, 7`, the same start 11090041 serving
+12 and 14 blocks. So an induction on j that carries a growing margin
+is not available.
+
+A fixed periodic word gives no small starts at large j. For a period
+with map `(A x + B)/M`, the identity for `J_j` in the next section
+shows that h repetitions force `M^h` to divide `(A - M) x + B`.
+
+*Reports,* none verified by the corpus:
+
+- the cuts were found disjoint at every j up to 53 for the pair of
+  L9960 and up to 59 for the pair of GE_bin;
+- a sufficient condition was stated in terms of a count of near
+  collisions between the two residue sets, with a signed exponential
+  sum that would give it. The same sum with absolute values was
+  reported to grow exponentially, so an estimate would have to use
+  cancellation; and the counts were reported to fit a model of random
+  translates with a thin margin.
+
+**What would reopen the route through certificates.** A certificate
+outside the scope of L13508: one that is not weak on all nine
+transports, that labels the letters by more context, that uses another
+ordered algebra, or that orients the system differently. Within the
+scope there is nothing left to search.
+
+**What would settle the arithmetic form.** A proof of infinitely many
+disjoint cuts for one pair, which would need an estimate with
+cancellation; or, for one pair, words u and v of j blocks with
+`c_u = r_v` modulo `Q^j` at every large j, which would show that this
+form is the wrong one while leaving the exclusion open.
 
 ## Recognized conjectures and exact implication directions
 

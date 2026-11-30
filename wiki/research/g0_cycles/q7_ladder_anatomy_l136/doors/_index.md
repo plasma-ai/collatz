@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:02:57Z
-updated: 2026-11-29T12:32:27Z
+updated: 2026-11-30T19:01:03Z
 ---
 
 # research/g0_cycles/q7_ladder_anatomy_l136/doors
@@ -42,6 +42,7 @@ the journal floor L183 attributes; the held arXiv v3 prints
 Part D's monotone-weakening chain and the witness construction show
 that an exclusion must leave the family; they do not show that these
 two doors are the only ways out.
-[[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|A remark on L13501's page]]
+[[theory/g0_cycles/L13509_no_cycle_with_92_circuits/_index|L13509 (tier 0)]]
 leaves it by a lower ceiling on K at m = 92, obtained from finite
-checks on pairs of consecutive runs.
+checks on pairs of consecutive runs, and excludes that one rung on two
+published statements.

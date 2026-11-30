@@ -33,27 +33,10 @@ Checks:
    x by 5/3 when 3 | x and by 2 otherwise, and an even x by 3/5 when 5 | x
    and by 1/2 otherwise, has for k = 1..29 a cycle through 3^k with one
    circuit and k + 1 odd elements, so no bound on K by m holds for it.
-6. The remark of the proof's Section 5, a finite certificate at m = 92.
-   The two-run lemma, exhaustively: for each (h, b) of (100, 124),
-   (173, 197), (289, 313), (473, 497), (764, 788) and every depth d and
-   gap g, the least positive odd u with
-   2^(g + b + 1 - d) | 3^d u + 2^g - 1 exceeds 2^(h - d), so no odd z with
-   z + 1 <= 2^h has more than b odd terms in its first two runs. The same
-   test is compared with direct iteration over every odd z with
-   z + 1 <= 2^14: it passes at the largest two-run depth found there and
-   finds a violation one below it. Then the chain: 3^200 < 2^317; the
-   printed bound on the least element at m = 92 is below 2^100; each
-   cutoff is the one before plus ceil(117 b / 200); the first ten circuits
-   have at most 1919 odd elements; and
-   1919 + 1225 sum_(j <= 81) (317/200)^j < 52890793184393570555, which is
-   below 5.29 * 10^19 and below the printed 7.76 * 10^19.
-
 What the run does not check: Theorem 3.1 of Evertse and Ferretti, L13500
-and L328, consumed as recorded; the two published statements the remark
-of Section 5 uses; and the claim for every orbit and cycle, which the
-proof establishes. Finite checks accompany the proof and do not replace
-it, except in check 6, where the exhaustive test is the proof of the
-two-run lemma.
+and L328, consumed as recorded; and the claim for every orbit and cycle,
+which the proof establishes. Finite checks accompany the proof and do not
+replace it.
 
 Run from the repository root:
 
@@ -77,17 +60,6 @@ RATIO_M = 10**5
 QUICK_RATIO_M = 10**4
 SAMPLE_LOG_M = (190, 191, 200, 500, 1000, 5000, 20000)
 SAMPLE_CROSS_LOG_M = (5, 50, 100, 101, 1000, 2000, 2322)
-# the remark at m = 92: (bit cutoff h, two-run bound b, pairs (d, g) tested)
-TWO_RUN_PAIRS = (
-    (100, 124, 15050),
-    (173, 197, 44980),
-    (289, 313, 125426),
-    (473, 497, 335830),
-    (764, 788, 875926),
-)
-LAST_CUTOFF = 1225
-SMALL_CUTOFF = 14
-K_CEILING_92 = 52890793184393570555
 
 
 def check_segment(checker: Checker) -> None:
@@ -243,110 +215,6 @@ def check_controls(checker: Checker) -> None:
     )
 
 
-def two_run_test(bits: int, budget: int) -> tuple[int, tuple[int, int, int] | None]:
-    """Test that two runs from any odd z with z + 1 <= 2^bits fit in budget.
-
-    Returns the number of pairs (d, g) tested and the first violation
-    found, as (d, g, u) with z = 2^d u - 1, or None. For depth d and gap
-    g, more than ``budget`` odd terms in the two runs force u into the
-    class of (1 - 2^g) 3^(-d) modulo 2^(g + budget + 1 - d); the class
-    holds odd numbers only, so its least positive member is its least
-    nonnegative residue, and a violation needs that residue to be at most
-    2^(bits - d).
-    """
-    modulus = 1 << (bits + budget + 1)
-    inverse_three = pow(3, -1, modulus)
-    inverse = 1
-    tested = 0
-    for depth in range(1, bits + 1):
-        inverse = inverse * inverse_three % modulus
-        limit = 1 << (bits - depth)
-        for gap in range(1, bits + depth + 1):
-            mask = (1 << (gap + budget + 1 - depth)) - 1
-            bank = (inverse - (inverse << gap)) & mask
-            tested += 1
-            if bank <= limit:
-                return tested, (depth, gap, bank)
-    return tested, None
-
-
-def two_run_depth(z: int) -> int:
-    """Return the number of odd terms in the first two runs from odd z."""
-    total = 0
-    for _ in range(2):
-        while z & 1:
-            z = (3 * z + 1) // 2
-            total += 1
-        while not z & 1:
-            z //= 2
-    return total
-
-
-def check_m92(checker: Checker) -> None:
-    """Check 6: the finite certificate at m = 92 of the proof's Section 5."""
-    # the residue test against direct iteration at a small cutoff
-    largest = max(two_run_depth(z) for z in range(1, 1 << SMALL_CUTOFF, 2))
-    _, at_largest = two_run_test(SMALL_CUTOFF, largest)
-    _, below = two_run_test(SMALL_CUTOFF, largest - 1)
-    confirmed = False
-    if below is not None:
-        depth, _, bank = below
-        z = (bank << depth) - 1
-        confirmed = (z + 1 <= 1 << SMALL_CUTOFF) and two_run_depth(z) >= largest
-    checker.check(
-        f"the residue test agrees with direct iteration over odd z with"
-        f" z + 1 <= 2^{SMALL_CUTOFF}: it passes at the largest two-run depth"
-        f" {largest} and finds a true violation at {largest - 1}",
-        (largest >= SMALL_CUTOFF) and (at_largest is None) and confirmed,
-        f"at {largest}: {at_largest}; at {largest - 1}: {below}",
-    )
-    # the two-run lemma at the five cutoffs, and the chain of cutoffs
-    theta = Fraction(317, 200)
-    checker.check("3^200 < 2^317, so log2 3 < 317/200", 3**200 < 2**317)
-    cap = 51825000 * 92**2 * theta**92 + 1
-    first = TWO_RUN_PAIRS[0][0]
-    checker.check(
-        f"the printed bound on the least element at m = 92, plus 1, is below"
-        f" 2^{first}",
-        cap < 2**first,
-    )
-    steps = 0
-    for index, (bits, budget, pairs) in enumerate(TWO_RUN_PAIRS):
-        tested, violation = two_run_test(bits, budget)
-        checker.check(
-            f"two runs from any odd z with z + 1 <= 2^{bits} have at most"
-            f" {budget} odd terms: {pairs} pairs (d, g), no violation",
-            (violation is None) and (tested == pairs),
-            f"{tested} pairs tested; violation {violation}",
-        )
-        following = bits + -(-117 * budget // 200)
-        expected = (
-            TWO_RUN_PAIRS[index + 1][0]
-            if index + 1 < len(TWO_RUN_PAIRS)
-            else LAST_CUTOFF
-        )
-        checker.check(
-            f"the cutoff after this pair is {bits} + ceil(117 * {budget} / 200)"
-            f" = {expected}",
-            following == expected,
-            f"got {following}",
-        )
-        steps += budget
-    checker.check("the first ten circuits have at most 1919 odd elements",
-                  steps == 1919)
-    total = steps + LAST_CUTOFF * sum(theta**j for j in range(82))
-    checker.check(
-        f"1919 + 1225 sum_(j <= 81) (317/200)^j < {K_CEILING_92}, the least"
-        " integer above it",
-        K_CEILING_92 - 1 <= total < K_CEILING_92,
-    )
-    checker.check(
-        "that ceiling is below 5.29 * 10^19 and below the printed lower bound"
-        " 7.76 * 10^19",
-        K_CEILING_92 < 529 * 10**17 < 776 * 10**17,
-    )
-
-
 def main() -> int:
     """Run every check and return the exit status."""
     args = evidence_parser(__doc__.split("\n")[0]).parse_args()
@@ -356,7 +224,6 @@ def main() -> int:
     check_ceiling(checker, QUICK_RATIO_M if args.quick else RATIO_M)
     check_thresholds(checker)
     check_controls(checker)
-    check_m92(checker)
     return checker.finish()
 
 

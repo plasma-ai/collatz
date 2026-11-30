@@ -5,7 +5,7 @@ desc: "Direct audits and an integer trap separate two cofinal suppliers; unbound
 tags: []
 sources: []
 created: 2026-10-28T03:30:00Z
-updated: 2026-10-28T20:56:13Z
+updated: 2026-11-30T18:09:09Z
 ---
 
 # Infinite affine transport with one ordinary output
@@ -30,7 +30,7 @@ updated: 2026-10-28T20:56:13Z
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/infinite_affine_transport/gauge_returns|gauge_returns]]: Short insertions and cofinal amplitude suffice for transport; literal budget returns are paid, but an ordinary all-source recurrence supplier remains open.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/infinite_affine_transport/ge_bin|ge_bin]]: The ordinary binary macro exclusion is a restricted 243/128 ceiling stopping problem; exact shadows and paid-window tests leave it open.
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/infinite_affine_transport/ge_bin|ge_bin]]: The ordinary binary macro exclusion is a restricted 243/128 ceiling stopping problem; exact shadows and paid-window tests leave it open, a route through termination certificates is excluded, and an arithmetic form is stated.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/infinite_affine_transport/ge_bin_shadows|ge_bin_shadows]]: The exact 243/128 shadow misses the small-interval threshold; local complexity and fixed integer filters do not supply ordinary exclusion.
 

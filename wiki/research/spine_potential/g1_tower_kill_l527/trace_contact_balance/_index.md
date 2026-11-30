@@ -4,7 +4,7 @@ desc: Complete trace-contact separation has quotient, Padé and fixed-fiber redu
 tags: []
 sources: []
 created: 2026-10-29T06:20:51Z
-updated: 2026-10-29T16:01:14Z
+updated: 2026-11-30T18:25:42Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/trace_contact_balance
@@ -103,6 +103,14 @@ up to a dimension factor, without charging a rational character order.
 remain open. At T=1023, exact finite certificates leave fewer than five bits
 between the lower and constructed upper price in either fiber; this is no
 cofinal lower obstruction or upper bound.
+
+In the chart with one coefficient for each block of a plateau, GAP 1
+has a sufficient form in one inequality.
+[[theory/g1_tower/L13507_plateau_contact_row_lattice/_index|L13507 (tier 0) shows that a row whose value at `A/D` is at least `2 (2A/D)^N` times its sup norm is off the forced line at every non-negative follower]],
+with no condition on the rank. It also proves that the last minimum of
+that lattice has no bound uniform in the word, and that full rank
+together with periodic windows does not cover every word.
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/_index|The research page on the logarithmic-depth family says why no short row is known to pass for a general word]].
 
 ## Failure log
 

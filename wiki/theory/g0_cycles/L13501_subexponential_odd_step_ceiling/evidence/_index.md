@@ -2,12 +2,12 @@
 name: theory/g0_cycles/L13501_subexponential_odd_step_ceiling/evidence
 desc: |
   Certified arithmetic for the subexponential ceiling: the constants 530
-  and 1070, the thresholds against the published ceiling, two controls,
-  and the exhaustive finite checks of the remark at m = 92.
+  and 1070, the thresholds against the published ceiling, and two
+  controls.
 tags: []
 sources: []
 created: 2026-11-29T10:34:35Z
-updated: 2026-11-29T10:34:35Z
+updated: 2026-11-30T19:01:03Z
 ---
 
 # theory/g0_cycles/L13501_subexponential_odd_step_ceiling/evidence
@@ -47,18 +47,6 @@ number in the balls.
 5. A control with the odd-run identity dropped: a map affine on residue
    classes modulo 30 has cycles with one circuit and `k + 1` odd
    elements for `k = 1..29`.
-6. The remark of the proof's Section 5. For each of the five pairs
-   `(h, b)` of its lemma and every depth and gap, the least odd u that
-   would give more than b odd terms in two runs exceeds `2^(h - d)`;
-   the pairs tested number 15050, 44980, 125426, 335830 and 875926. The
-   same test is compared with direct iteration over every odd z with
-   `z + 1 <= 2^14`: it passes at the largest two-run depth found there
-   and finds a true violation one below it. Then the chain of cutoffs,
-   the total 1919, and the exact comparison that gives
-   `K < 52890793184393570555`.
-
-**What is not checked.** L13500, L328, the published theorem behind
-L13500 and the two published statements of the remark are inputs and
-are not rerun. In check 6 the exhaustive test is the proof of the
-remark's lemma. The other finite checks accompany the proof and do not
-replace it.
+**What is not checked.** L13500, L328 and the published theorem behind
+L13500 are inputs and are not rerun. The finite checks accompany the
+proof and do not replace it.

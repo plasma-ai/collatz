@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-11-30T02:56:24Z
+updated: 2026-11-30T19:01:03Z
 ---
 
 # standing
@@ -5712,3 +5712,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13503 | [fourfold band endpoint count](theory/g2_divergence/L13503_fourfold_band_endpoint_count/_index.md) | g2_divergence | proved | 1 |  |
 | L13504 | [wide band endpoint count](theory/g2_divergence/L13504_wide_band_endpoint_count/_index.md) | g2_divergence | proved | 1 |  |
 | L13505 | [cycle spread five halves](theory/g0_cycles/L13505_cycle_spread_five_halves/_index.md) | g0_cycles | proved | 0 |  |
+| L13506 | [paid move game even step floor](theory/g2_divergence/L13506_paid_move_game_even_step_floor/_index.md) | g2_divergence | proved | 0 |  |
+| L13507 | [plateau contact row lattice](theory/g1_tower/L13507_plateau_contact_row_lattice/_index.md) | g1_tower | proved | 0 |  |
+| L13508 | [two block first stage obstruction](theory/models_computation/guarded_mod8/L13508_two_block_first_stage_obstruction/_index.md) | models_computation | proved | 0 |  |
+| L13509 | [no cycle with 92 circuits](theory/g0_cycles/L13509_no_cycle_with_92_circuits/_index.md) | g0_cycles | proved | 0 |  |

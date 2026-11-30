@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-11-30T03:17:22Z
+updated: 2026-11-30T19:01:03Z
 ---
 
 # theory/g0_cycles
@@ -723,6 +723,12 @@ integers, n ln 2 - K ln 3 > 2^(-53) K^(-25/6) whenever it is positive.
 Explicit. It raises the factor 12/5 of L2439 and sharpens the bound of
 L2921, using a published bound on primes, two textbook theorems on
 continued fractions and four exact finite computations.
+
+[[theory/g0_cycles/L13509_no_cycle_with_92_circuits/_index|L13509_no_cycle_with_92_circuits/]]: On two published statements, no positive cycle of the shortcut map
+has exactly 92 circuits. Unconditionally: a lemma on two consecutive
+odd runs, proved by an exhaustive finite test, and from it a ceiling
+K < 5.29 * 10^19 on the odd elements of a 92-circuit cycle whose
+least element is below 2^100. The published record is 91 circuits.
 
 [[theory/g0_cycles/L135_difference_lattice_autocorrelation/_index|L135_difference_lattice_autocorrelation/]]: L135 (difference lattice autocorrelation): the 2-adic difference
 lattice of a T-cycle IS the parity-word rotation autocorrelation;

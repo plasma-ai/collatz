@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-11-30T02:13:44Z
+updated: 2026-11-30T17:00:43Z
 ---
 
 # theory/g2_divergence
@@ -411,6 +411,15 @@ endpoints near Y, so an orbit with distinct values cannot spend about
 sqrt(X) consecutive odd steps almost wholly in such bands; for bands
 [L, 8L) the exponent is 0.6204. Asymptotic and not effective; it rests
 on a published Subspace theorem and on an exact finite count.
+
+[[theory/g2_divergence/L13506_paid_move_game_even_step_floor/_index|L13506_paid_move_game_even_step_floor/]]: A finite game on the positive integers, with a free move x -> 27x/8 and
+a paid move within 44 of 3^b x / 8, reaches the shifted endpoint of
+every orbit with at most as many paid moves as the orbit has even
+steps, plus the number of decimal digits of the seed. So exponential
+growth of the game's maximum gives a linear floor on even steps that
+is uniform in the seed, the explicit form of L984; and that growth is
+equivalent to power decay, at the integers, of one explicit Fourier
+transform. Neither is proved. Exact maxima through seven paid moves.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally

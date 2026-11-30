@@ -27,7 +27,7 @@ depends_on:
   - L328
   - L13500
 created: 2026-11-29T09:42:17Z
-updated: 2026-11-29T22:05:19Z
+updated: 2026-11-30T19:01:03Z
 ---
 
 # theory/g0_cycles/L13501_subexponential_odd_step_ceiling
@@ -37,14 +37,12 @@ updated: 2026-11-29T22:05:19Z
 [[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_proof|_proof]]: Proof of the subexponential ceiling: the crossings of factors 16 on a
 segment, split into fast ones counted by L13500 and slow ones counted
 by their circuits, the segment bound in two cases, the least element
-of a cycle from the cycle identity and L328, the ceiling, the limits
-of the bound in numbers, and a remark outside the claim: a finite
-certificate that, on two published statements, no cycle has 92
-circuits.
+of a cycle from the cycle identity and L328, the ceiling, and the
+limits of the bound in numbers.
 
 [[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/evidence/_index|evidence/]]: Certified arithmetic for the subexponential ceiling: the constants 530
-and 1070, the thresholds against the published ceiling, two controls,
-and the exhaustive finite checks of the remark at m = 92.
+and 1070, the thresholds against the published ceiling, and two
+controls.
 
 ***
 
@@ -129,27 +127,10 @@ nothing to the published per-m exclusions, and it leaves
 [[theory/g0_cycles/L136_q7_ladder_anatomy/_index|L136 (tier 0), whose no-go covers every m >= 92 within the published inputs]],
 untouched.
 
-**Remark: a finite certificate at m = 92.** This remark is outside the
-claim and is not a consequence of claim (ii). Section 5 of the
-[proof page](_proof.md) shows that a positive cycle with exactly 92
-circuits has `K < 52890793184393570555`, below `5.29 * 10^19`. It uses
-[[../library/simons_de_weger_2010_mcycles_bounds/_index|the bound of Simons and de Weger on the least element of a cycle]],
-`x_min < 5.1825 * 10^7 m^2 (log2 3)^m` in the range
-`91 <= m <= 515619` of their Theorem 3 (version 1.44), and five
-exhaustive finite checks on pairs of consecutive runs, which the
-evidence reruns.
-[[../library/hercher_2023_no_mcycles_91/_index|Hercher's Corollary 24]],
-Table 1, first row (arXiv version 3), gives `K >= 7.76 * 10^19` for
-every nontrivial cycle with at most 98 circuits; the journal's version
-of record differs in the intermediate rows of that table and its row
-was not read. So, on these two published statements, no positive cycle
-has exactly 92 circuits. This is an independent certificate of a rung
-others claim:
-[[problems/collatz/no_nontrivial_cycles/_index|the problem page lists the unrefereed claims that reach m = 92 and beyond]].
-The published record is `m <= 91`. The remark is
-consistent with L136's no-go, which concerns derivations from the
-published inputs: its ceiling on K is an input outside them, and it lies below
-the witness `K = 77692117359936589403` of that no-go.
+A different argument does reach 92, and it uses nothing of this claim:
+[[theory/g0_cycles/L13509_no_cycle_with_92_circuits/_index|L13509 (tier 0) shows, on two published statements, that no positive cycle has exactly 92 circuits]],
+through a ceiling on K from exhaustive finite checks on pairs of
+consecutive runs.
 
 **It gives nothing for the tower kill of cycles.** For the ratio R of
 the largest to the least circuit start of a positive cycle with
@@ -193,14 +174,10 @@ checks, in ball arithmetic, the constants 530 and 1070 and every
 number in the limits above, and two controls: the rational cycles of
 the words `1^k 0 1 0^(n-k-2)`, on which one circuit more than doubles
 the bit height and m stays 2 while K grows, and a map without the
-odd-run identity whose cycles have one circuit and K unbounded. It also
-runs, in exact integer arithmetic, the five exhaustive checks and the
-chain of the remark at `m = 92`, and compares the test they use with
-direct iteration at a small cutoff. It does not rerun the evidence of
-L13500 or L328, the published theorem behind L13500, or the two
-published statements of the remark. Apart from the exhaustive checks of
-the remark, which are the proof of its lemma, its finite checks
-accompany the proof; they do not replace it.
+odd-run identity whose cycles have one circuit and K unbounded. It does
+not rerun the evidence of L13500 or L328, or the published theorem
+behind L13500. Its finite checks accompany the proof; they do not
+replace it.
 
 ## Roadmap
 

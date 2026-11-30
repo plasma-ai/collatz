@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-30T15:45:24Z
+updated: 2026-11-30T17:24:16Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527
@@ -62,6 +62,11 @@ construction; one directory per idea.
 [[research/spine_potential/g1_tower_kill_l527/linear_loss_strength/_index|linear_loss_strength/]]: The full actual-chain linear-loss supplier implies L527. Its converse
 requires extracting one integer H1 orbit from unbounded normalized finite
 losses and remains unresolved; no strict weakening or counterexample is proved.
+
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/_index|log_depth_case/]]: The logarithmic-depth family of L527: the target, the hop bound that
+would give it, what is proved, and the routes tried with the reason
+each stopped. Proved obstructions are separated from reports that the
+corpus has not verified. The family is open.
 
 [[research/spine_potential/g1_tower_kill_l527/mixed_block_multipliers/_index|mixed_block_multipliers/]]: Original-graph mixed corrections and exact causal innovations retain the literal source and complete costs; the all-level H1 upper estimate remains open.
 
@@ -173,6 +178,12 @@ and separate passing grades. Their cards retain the exact acceptance
 limits, L823's polynomial-boundary correction and the dependency order.
 The residual approximation sketch remains author work with its uniform
 height and nonvanishing inputs open.
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/_index|The page on the log-depth case]]
+states the hop bound that would exclude that family, what is proved
+toward it, and the routes tried with the reason each stopped,
+including the lattice of contact rows of
+[[theory/g1_tower/L13507_plateau_contact_row_lattice/_index|L13507]].
+The family is open.
 
 The
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/moving_threshold_recurrence/_index|exit-price recurrence account]]

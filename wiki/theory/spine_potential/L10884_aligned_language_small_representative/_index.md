@@ -14,7 +14,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-29T04:27:30Z
-updated: 2026-10-29T04:43:46Z
+updated: 2026-11-30T18:25:42Z
 ---
 
 # theory/spine_potential/L10884_aligned_language_small_representative
@@ -51,6 +51,14 @@ uv run --no-sync python wiki/research/spine_potential/late_source_green/source_p
 ```
 
 Finite diagnostics do not prove uniform suppliers or confer independent standing.
+
+For the pairs `{1101110, 1110110}` and `{110, 101}` a sufficient
+condition is stated on
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/infinite_affine_transport/ge_bin|the research page on the block problem of L9400]]:
+infinitely many lengths j at which no end of a word of j blocks is
+congruent, modulo `2^(qj)`, to the least start of a word of j blocks.
+It gives the estimate with `c = 2`. It is open, and it is checked there
+at every `j <= 14`.
 
 ## Roadmap
 

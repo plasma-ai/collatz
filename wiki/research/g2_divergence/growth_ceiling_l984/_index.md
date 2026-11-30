@@ -4,14 +4,15 @@ desc: |
   Attack on L984 (no positive shortcut orbit has upper odd density one,
   the growth ceiling below log(3/2)): held links L982 and L983, the
   words the corpus excludes, the surviving density-one words with
-  unboundedly many runs per bit-length window, six methods with
+  unboundedly many runs per bit-length window, seven methods with
   post-mortems, the base mismatch behind the log_2 3 and 0.9463...
-  thresholds, and reformulations through Rozier's hypothesis and
-  Mazur's predecessor theorem. No link toward the target moved.
+  thresholds, and reformulations through Rozier's hypothesis, Mazur's
+  predecessor theorem and the finite game of L13506. No link toward the
+  target moved.
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-10T22:11:33Z
+updated: 2026-11-30T18:25:42Z
 ---
 
 # research/g2_divergence/growth_ceiling_l984
@@ -280,7 +281,11 @@ most the fixed-cluster laws, and every word of `S` satisfies those.
 By Terras's bijection, exactly `sum_(i <= e) binomial(L, i)` residues mod
 `2^L` have at most `e` even steps among their first `L`. This controls
 prefixes of length about `log_2 x_0` and gives density statements, never
-emptiness.
+emptiness. In numbers: at odd density 0.99 at most `2^(0.0808 t)`
+residues modulo `2^t` qualify, so the starts below x with such a prefix
+of some length t between `t_0` and `12 log_2 x` number
+`O(x 2^(-0.9 t_0) + x^0.97)`. For `t > 12.4 log_2 x` the count exceeds
+x and says nothing.
 
 **Zero-one law (conditional).** By
 [[../library/mazur_2026_positive_lower_density_predecessors/theorem_1_1|Mazur's
@@ -335,6 +340,142 @@ window long enough to pin down `y_t` holds unboundedly many even steps on a
 word of `S`. Baker-type and Subspace-type bounds degrade with the number of
 terms, and Stewart's own bound grows only like `log log n`.
 
+### A finite game, and the Fourier transform of a self-similar measure
+
+[[theory/g2_divergence/L13506_paid_move_game_even_step_floor/_index|L13506]]
+(tier 0) takes the orbit out of the problem. Three odd steps multiply
+`y` by `27/8` exactly, and three steps with an even one among them
+multiply it by `9/8`, `3/8` or `1/8` and add at most `9/8`. Read as
+moves on the positive integers, the first is a free move
+`x -> 27x/8` and the others, after rescaling by a power of 3 and rounding,
+are paid moves to a `y` with `|8y - 9x| <= 26`. L13506 allows more: a
+paid move to any `y` with `|8y - 3^b x| <= 44`, `b` in `{2, 3, 4}`. With
+`M_k` the largest state reachable from 1 with k paid moves, it proves
+three things.
+
+- Every shifted endpoint `x_T + 1`, `T = 3N`, is reachable with at most
+  `E_T + ceil(log10(n + 1))` paid moves, so it is at most `M_k` for that
+  k.
+- A bound `M_k <= A^(k+1)` therefore gives
+  `E_t >= c t - C (1 + ln n)` with `c = ln(3/2) / (ln 3 + ln A)`: the
+  explicit form of L984.
+- That bound holds exactly when `phi(m) <= C m^(-gamma)` at every
+  positive integer m, where `phi` is the Fourier transform of the
+  self-similar measure with the nine maps `x -> (8/3^b) x + d`,
+  `d` in `{-1, 0, 1}`, and weights `1/4, 1/2, 1/4` on b and
+  `1/8, 3/4, 1/8` on d.
+
+In the game, the bound says one thing about walks. A paid move
+multiplies the state by a factor between `9/52` and `125/8`, and a free
+move by `27/8`, so `M_k <= A^(k+1)` for some A exactly when the number
+of free moves on a walk is at most a constant times its number of paid
+moves, plus a constant. A free move spends three units of the 2-adic
+valuation, and only paid moves supply it. So the bound says: over k
+paid moves the valuation gained is `O(k + 1)`. A paid landing is an
+ordered sum of terms `2^a 3^b` with coefficients at most 44, one for
+each paid move so far. This is the second item of "What would reopen
+the target" below, with the orbit removed and the sum given an order
+and bounded coefficients.
+
+**Data.** `M_0, ..., M_7` are 1, 27, 1458, 531441, 18160335, 704848230,
+80517031587 and 9286060974642, by exhaustive search, and walks give
+lower bounds through `k = 14`, where `ln M_k / (k + 1)` is at least
+4.22. Along those values the ratio rises from 1.65 to about 4.2 and is
+not yet flat. At the values with `k >= 1`, `-ln phi(m) / ln m` is at
+least 0.15.
+
+**Post-mortem.** The route replaces the link and does not shorten it.
+The estimate is at least as strong as the explicit form of L984: it
+bounds every walk of the game, and orbits give only a thin set of
+walks; no converse is known. It carries the same arithmetic as the
+staircase inequality. The proved bound for `M_k` is doubly exponential
+(a free run after a landing y has at most `log_8 y` moves) and returns
+the logarithmic floor of the run bound. For general sums of terms
+`2^a 3^b`,
+[[theory/g1_tower/L1457_positive_sunit_uniformity_obstruction/_index|L1457 shows that no constant linear in the number of terms can hold]],
+so a proof must use the order of the terms and the bound on the
+coefficients. The same kind of estimate, exponential decay of a mean of
+positive products over a random sequence of powers of 2 and 3, is the
+open step of
+[[research/models_computation/tao_power_rate/_index|the line on a power rate for the Syracuse offsets]],
+where a model obeying that line's recursion decays faster than every
+power of the depth but not exponentially
+([[theory/models_computation/tao_power_rate/L1164_height_transfer_countermodel/_index|L1164]]).
+Retrying this angle needs a mechanism for ordered sums with bounded
+coefficients that fails for the sums of L1457. None is known.
+
+**Four limits of the route, each with the object that shows it.**
+
+- *One paid move at a time is exhausted.* Remark 4.3 of L13506's proof
+  gives `ln M_(k+1) <= log2(3) ln((81 M_k + 44)/8)`: after a landing y,
+  at most `log_8 y` free moves follow. That exponent is attained. For
+  `L >= 1` let d be the residue of `8^(L+1)` modulo 27 of least
+  absolute value, so `|d| <= 13`, and put `x = (8^(L+1) - d)/27`. The
+  paid move with `b = 3` takes x to `8^L`, because
+  `8 * 8^L - 27 x = d`, and L free moves then reach `27^L`, which is
+  about `(27x/8)^(log2 3)`. So no inequality on one paid move and the
+  free run after it improves the recursion. A better bound must act on
+  two consecutive paid moves, or use how x was reached.
+- *abc lowers the base of the double exponential and no more.* Assume
+  the abc conjecture, and put `alpha = log2 3`. Write a state after its
+  free moves as `2^e 3^beta u`, with u prime to 6 and `e <= 2`, and the
+  next paid landing as `8y = 3^b x + d = 2^N 3^gamma u'`. Here d is not
+  0, and `gamma <= 3` once `beta >= 2`. The conjecture, applied after
+  the common factor
+  is removed, gives
+  `N <= (1 + 2 eps) log2 u + eps alpha beta + C_eps`: the valuation
+  gained is at most about the bits of the cofactor u. After the free
+  run, `beta' = N + O(1)` and
+  `log2 u' = alpha beta + log2 u - N + O(1)`. For
+  `Psi = sqrt(alpha) beta + log2 u` this gives
+  `Psi' <= sqrt(alpha) Psi + O(1)` when `N <= log2 u`, with equality at
+  `N = log2 u`. So abc gives `ln M_k <= C (sqrt(alpha) + eps)^k`: the
+  base drops from 1.585 to 1.259. The inequality at each paid move
+  allows no more, because the choice `N = log2 u` at every move is
+  consistent with it and multiplies both `beta` and `log2 u` by `alpha`
+  every two moves.
+- *The floor reaches only words with few even steps.* The floor that
+  the game would give has slope `c = ln(3/2)/(ln 3 + ln A)`, and clause
+  (e) of L13506 shows `A > 70`. So `c < 0.076`, whatever is proved
+  later about `M_k`. A word whose even steps have density above 0.076
+  satisfies the floor trivially. The blocks of
+  [[theory/models_computation/burst_compression/L9960_three_step_binary_macro_exclusion/_index|L9960]]
+  have even density `1/3`, those of
+  [[theory/g2_divergence/L9400_binary_macro_ordinary_exclusion/_index|L9400]]
+  have `2/7`, and the plateau blocks of
+  [[research/spine_potential/g1_tower_kill_l527/log_depth_case/_index|the log-depth family]]
+  have between `1/5` and 0.37. The game says nothing about those
+  classes.
+- *The game does not see the sign.* The blocks of L9960 in the native
+  coordinate, `x -> (9x + 5)/8` and `x -> (9x + 7)/8`, are paid moves
+  with `b = 2`. So are `x -> (9x - 15)/8` and `x -> (9x - 21)/8`, which
+  fix 15 and 21. A run of either pair is a walk with no free move, and
+  the bound on `M_k` constrains only free moves. So no statement about
+  `M_k` separates the blocks of L9960 from a pair of maps with positive
+  integer fixed points.
+
+*Report,* not checked here: the reduction of a statement on orbits to
+the decay of a transform does not extend to a class of words of
+positive entropy. For entropy h and growth `lam` a step, the reduction
+needs a decay exponent `gamma` with `gamma lam > h`, while the
+dimension of the matching measure is at most `h/lam` and a decay
+exponent is at most half the dimension. It works for L984 because the
+words near `1^t` have entropy 0.
+
+*Report,* with proofs that have had no independent reading: the
+polynomial form of the bound has a statement with no choices in it. Put
+`S(n) = floor((8n + 13)/27)`, the nearest integer to `8n/27`. For
+`m >= 1` divide repeatedly, `q_0 = m` and `q_(j+1) = S(q_j)`, until 0,
+and let `D(m)` be the number of non-zero digits `8 q_j - 27 q_(j+1)`,
+which lie between -13 and 13. Then `ln M_k <= C (k + 1)^d` for some C
+and d exactly when `ln(1 + m) <= C' (1 + D(m))^s` for some `C'` and s.
+Equivalently, the 2-adic valuation of `P(8/27)` is bounded by a
+polynomial in the number of non-zero coefficients of P, for every
+integer polynomial P with non-zero constant term and coefficients at
+most 13 in absolute value, whatever its exponents. This is a statement
+about every positive integer and one division. It is open, and it is a
+restatement of the polynomial bound, not a step toward it.
+
 ## What would reopen the target
 
 - An approximation scheme for rational 2-adic seeds whose precision per bit
@@ -349,6 +490,10 @@ terms, and Stewart's own bound grows only like `log log n`.
   `delta' = 1/C`; it restates the target in Diophantine form rather than
   reducing it. The missing ingredient is uniformity in the number of
   terms, which Subspace-type results do not give.
+- A bound `M_k <= A^(k+1)` for the game of L13506, or the power decay of
+  its transform at the integers. Either gives the explicit form. A bound
+  `ln M_k <= C (k + 1)^D` gives `E_t > t^delta` for every
+  `delta < 1/D`, which would already move the proved floor.
 - A density-zero theorem for `B`, through the zero-one law.
 - An archimedean confinement of the shadow `rho_t`, which would let the
   Flatto–Lagarias–Pollington spread argument in.
