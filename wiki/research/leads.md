@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-22T04:07:51Z
-updated: 2026-11-29T13:20:03Z
+updated: 2026-11-29T22:05:19Z
 ---
 
 # research/leads
@@ -296,7 +296,7 @@ The collection is
 [[theory/g1_tower/L3863_future_minimum_state_scale/_index|L3863 (tier 0) reduces the horn to its slow face]],
 H1 orbits whose depth is of smaller order than the height along
 present-dominated anchors, and
-[[theory/g1_tower/L13494_pd_depth_lnln_rate/_index|L13494 (tier 1) gives a first rate for depth against height]],
+[[theory/g1_tower/L13494_pd_depth_lnln_rate/_index|L13494 (tier 1) gives a rate for depth against height]],
 conditional on a published theorem; the leads below concern the slow
 face.
 

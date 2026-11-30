@@ -3,7 +3,7 @@ name: theory/g1_tower/L13494_pd_depth_lnln_rate
 desc: |
   Every divergent positive orbit of the shortcut map has liminf, over
   present-dominated times, of a_t ln ln h_t / h_t at most 10^7, with a_t
-  the depth v2(x_t + 1) and h_t = log2(x_t + 1): a first rate on the deep
+  the depth v2(x_t + 1) and h_t = log2(x_t + 1): a rate on the deep
   side of L527. Windows of consecutive pd anchors at height scales up to
   exp(exp(2000k)) have increasing hops, and L13493 bounds their number
   by exp(1000k).
@@ -30,7 +30,7 @@ tier: 1
 depends_on:
   - L13493
 created: 2026-11-29T09:40:00Z
-updated: 2026-11-29T13:20:03Z
+updated: 2026-11-29T22:05:19Z
 ---
 
 # theory/g1_tower/L13494_pd_depth_lnln_rate
@@ -175,12 +175,24 @@ at tier 0, so depth over height tends to 0 along them; and a divergent
 orbit without H1 has a bounded-depth pd subsequence, along which the
 same holds;
 [[theory/g1_tower/L11706_complete_window_bank_budget/_index|L11706 gives the same for fixed windows with an ineffective constant]],
-at tier 0. New here is a rate.
+at tier 0. What this claim adds to them is a rate.
 
-**Significance.** This is the first rate on the deep side of L527, the
-open claim that no divergent orbit has pd depths tending to infinity.
-It excludes every divergent orbit whose pd depths stay above
-`10^7 h_t / ln ln h_t` from some time on.
+**Significance.** This is the first rate in the corpus on the deep side
+of L527, the open claim that no divergent orbit has pd depths tending
+to infinity. It excludes every divergent orbit whose pd depths stay
+above `10^7 h_t / ln ln h_t` from some time on.
+
+**Relation to the literature.** A literature search on 2026-11-29 did
+not find a rate for depth against height at the present-dominated times
+of a divergent orbit. That is a statement about the search, not a claim
+that no one has such a rate. The nearest recent work that was read:
+Verger-Gaugry, *Divergent trajectories in the 3x + 1 problem and a
+S-units equation* (arXiv:2611.14569v1, 9 November 2026), considers the
+same depths `v2(x + 1)` at the starts of the odd runs of a hypothetical
+divergent trajectory. Its Theorem 1.2 (iii) shows that if those depths
+are bounded, the set of primes that the run starts generate, in its
+sense, is infinite, from a finiteness theorem of Bennett and Billerey
+on an S-unit equation. It gives no rate and counts no subspaces.
 
 **What the result is not.** It says nothing about orbits whose pd
 depths fall below the rate at infinitely many pd times. The
@@ -191,8 +203,9 @@ L527 stays open. The method has its own limit. With depths only of size
 `sqrt(h)`, a window at height scale U is guaranteed only a total hop
 length of `k sqrt(U)`, which reaches the needed 100 times its starting
 height only when `U <= k^2 / 10^4`. But for the hops to increase from
-one scale to the next, the next scale must exceed `(25/4) 16^(2k+2)`,
-so not even two scales fit (proof page, section 9).
+one scale to the next, the next scale must exceed `(25/4) 16^(2k+2)`
+times the square of the present one, so not even two scales fit (proof
+page, section 9).
 
 **The constant.** The proof uses `10^7` only in one lower bound for the
 hops; the same proof works with any constant at least `3.2 * 10^6`

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-11-29T13:45:13Z
+updated: 2026-11-29T22:05:19Z
 ---
 
 # theory/g1_tower
@@ -712,7 +712,7 @@ by fewer than exp(98(k+1)) subspaces.
 
 [[theory/g1_tower/L13494_pd_depth_lnln_rate/_index|L13494_pd_depth_lnln_rate/]]: Every divergent positive orbit of the shortcut map has liminf, over
 present-dominated times, of a_t ln ln h_t / h_t at most 10^7, with a_t
-the depth v2(x_t + 1) and h_t = log2(x_t + 1): a first rate on the deep
+the depth v2(x_t + 1) and h_t = log2(x_t + 1): a rate on the deep
 side of L527. Windows of consecutive pd anchors at height scales up to
 exp(exp(2000k)) have increasing hops, and L13493 bounds their number
 by exp(1000k).

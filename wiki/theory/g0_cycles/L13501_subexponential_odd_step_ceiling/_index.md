@@ -27,7 +27,7 @@ depends_on:
   - L328
   - L13500
 created: 2026-11-29T09:42:17Z
-updated: 2026-11-29T10:37:32Z
+updated: 2026-11-29T22:05:19Z
 ---
 
 # theory/g0_cycles/L13501_subexponential_odd_step_ceiling
@@ -148,7 +148,7 @@ others claim:
 [[problems/collatz/no_nontrivial_cycles/_index|the problem page lists the unrefereed claims that reach m = 92 and beyond]].
 The published record is `m <= 91`. The remark is
 consistent with L136's no-go, which concerns derivations from the
-published inputs: its ceiling on K is a new input, and it lies below
+published inputs: its ceiling on K is an input outside them, and it lies below
 the witness `K = 77692117359936589403` of that no-go.
 
 **It gives nothing for the tower kill of cycles.** For the ratio R of

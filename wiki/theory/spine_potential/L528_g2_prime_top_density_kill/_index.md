@@ -18,7 +18,7 @@ status: open
 lean: Collatz.L528.statement
 depends_on: [L527, L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-11-11T03:04:35Z
+updated: 2026-11-30T02:13:44Z
 ---
 
 # theory/spine_potential/L528_g2_prime_top_density_kill
@@ -57,6 +57,22 @@ corpus this shell names as its target.
 frames this claim as the decomposition's top-density front (G2'): a
 kill shell open by design, whose mathematics lives in the divergence
 corpus it names]].
+
+**A residence pattern excluded for every divergent orbit.**
+[[theory/g2_divergence/L13503_fourfold_band_endpoint_count/_index|L13503 (tier 1, conditional on a published Subspace theorem) bounds how long an orbit with distinct values can stay in separated bands of width a factor 4]]:
+for large X, not for about `sqrt(X)` consecutive odd steps of which all
+but a fraction `10^-10` have their value in such bands below X. This
+holds for every divergent orbit, whatever its depths, so it applies to
+the bounded-depth shape of this claim and to the other shape alike. It
+is not a conjunct of this claim, and no reduction of this claim to
+residence in bands is on file. A divergent orbit with a bounded-depth pd
+subsequence escapes it by rising above X before about `sqrt(X)` odd
+steps have passed, or by leaving the bands more often than the
+tolerance allows. The result is asymptotic, its threshold is not
+effective, and it gives nothing at any explicit size.
+[[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504 (tier 0, conditional on the same theorem and on an exact finite count) gives the same exclusion for bands of width five]],
+with the same limits, and for bands of width eight only for stretches
+longer than about `X^0.6204`.
 
 ## Roadmap
 

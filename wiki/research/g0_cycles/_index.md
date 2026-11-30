@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-11-29T12:32:27Z
+updated: 2026-11-29T22:49:48Z
 ---
 
 # research/g0_cycles
@@ -79,6 +79,12 @@ verification obligations. The bounded-start threshold supplement is
 author-recorded; the repaired L620 phase law remains provisional.
 
 [[research/g0_cycles/coupled_height_excursions/_index|coupled_height_excursions/]]: A coupled selector with exact height-strip transport, boundary-pair order gaps, macro exclusions and forcing controls; ordinary unit-source occupancy remains open.
+
+[[research/g0_cycles/cycle_margin_block_balances/_index|cycle_margin_block_balances/]]: The margins of all nontrivial cycles of the shortcut map sum to less
+than 0.085 once no cycle point lies at or below a floor under 2^65, by
+the block-balance counting of a 2026 preprint, which treats one path,
+carried to the union of all cycles by two short steps. A complete
+argument with its finite count, not reviewed.
 
 [[research/g0_cycles/cycle_valuation_balance_l77/_index|cycle_valuation_balance_l77/]]: Turning L77's valuation balance into an exclusion. The one door is the
 imbalance input: a true, sign-explicit statement that the odd parts of

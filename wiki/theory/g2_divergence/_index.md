@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-11-11T03:54:09Z
+updated: 2026-11-30T02:13:44Z
 ---
 
 # theory/g2_divergence
@@ -395,6 +395,22 @@ A 33-dimensional natural interpretation shows why the unmasked
 residual automaton need not have polynomial growth.
 
 [[theory/g2_divergence/L13250_divergent_adaptive_residue_normalization/_index|L13250_divergent_adaptive_residue_normalization/]]: Archimedean ternary residue levels give bounded integer quotients, full source weights below four and an exact aligned transport on one integer seed; under divergence they give sublinear spread, aperiodic quotient parity and cofinal same-seed odd-next selectors.
+
+[[theory/g2_divergence/L13503_fourfold_band_endpoint_count/_index|L13503_fourfold_band_endpoint_count/]]: For large X, the odd-clock paths of length ceil(0.7 log2 X) that start
+and end in a union of separated bands [L, 4L) below X, with few steps
+outside one band, have at most X^0.499 distinct endpoints. So an orbit
+with distinct values cannot spend about sqrt(X) consecutive odd steps
+almost wholly in such bands, and a cycle inside one band [z, 4z) has at
+most (4z)^0.499 odd values. Asymptotic, with a threshold that is not
+effective; it rests on a published Subspace theorem.
+
+[[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504_wide_band_endpoint_count/]]: The endpoint count of L13503 for wider bands. For bands [L, 5L) the
+odd-clock paths of length ceil((4/3) log3 Y) that stay near height Y,
+with few steps outside one band, have at most Y^(0.4995 + eta) distinct
+endpoints near Y, so an orbit with distinct values cannot spend about
+sqrt(X) consecutive odd steps almost wholly in such bands; for bands
+[L, 8L) the exponent is 0.6204. Asymptotic and not effective; it rests
+on a published Subspace theorem and on an exact finite count.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally

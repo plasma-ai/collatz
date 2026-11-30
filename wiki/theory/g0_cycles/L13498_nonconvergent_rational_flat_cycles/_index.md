@@ -39,7 +39,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-29T09:08:06Z
-updated: 2026-11-29T10:07:53Z
+updated: 2026-11-29T22:05:19Z
 ---
 
 # theory/g0_cycles/L13498_nonconvergent_rational_flat_cycles
@@ -147,7 +147,7 @@ balanced suffix of A and B, at a first-positive cell. That family takes
 a number of copies of A of order `sqrt(K)`, so `log R` is of order
 `sqrt(K)`; of its three computed instances one is flat, at `t = 64`;
 and the page states that no nonintegrality of the whole family is
-established there. New here are the choice `t = floor(log2 K)`, which
+established there. Not on that page, and added here, are the choice `t = floor(log2 K)`, which
 keeps every member flat (`R < m`) while R is unbounded; the
 non-convergent cells, with `K eta^2` tending to 1; and the proof of
 non-integrality for every member, from the repeated prefix block. For `j >= 5` every member also

@@ -50,7 +50,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-29T13:46:00Z
-updated: 2026-11-29T13:45:13Z
+updated: 2026-11-29T22:05:19Z
 ---
 
 # theory/g1_tower/L13502_depth_change_deviation_count
@@ -211,16 +211,20 @@ dimension, only a count of exceptional depths in each dimension up to
 premises. No other claim of the corpus treats the two windows at a
 change of depth of this family.
 
-**What is new.** An explicit rate, in frequency, at which the two
-windows of a followed word must leave the constant words: each budget k
-is met at no more than `2^(160(k+2))` late depths, so the budget
-`floor(c log2 d)` with `c < 1/160` fails at all but a vanishing fraction
-of the depths of each late dyadic block. And an exclusion on this
-family with a number of correction terms that grows with the depth (the
-example below). At a fixed budget k, the same proof with the qualitative
+**What was not found elsewhere.** A literature search on 2026-11-29
+found precedents for the method, in the use of the Subspace Theorem on
+digit problems, and did not find these statements. That is a statement
+about the search, not a claim that no one has them. Not found: an
+explicit rate, in frequency, at which the two windows of a followed
+word must leave the constant words: each budget k is met at no more
+than `2^(160(k+2))` late depths, so the budget `floor(c log2 d)` with
+`c < 1/160` fails at all but a vanishing fraction of the depths of each
+late dyadic block. And not found: an exclusion on this family with a
+number of correction terms that grows with the depth (the example
+below). At a fixed budget k, the same proof with the qualitative
 Subspace Theorem in place of the count would give only that finitely
-many depths are bad; the new content at a fixed budget is the explicit
-number `2^(160(k+2))`.
+many depths are bad; what the count adds at a fixed budget is the
+explicit number `2^(160(k+2))`.
 
 **It excludes in frequency only.** Part (ii) bounds how many late depths
 meet each budget, not where they lie. A word that meets each budget k at

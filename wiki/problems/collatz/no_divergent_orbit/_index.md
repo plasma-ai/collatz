@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-11-25T07:24:21Z
+updated: 2026-11-30T02:13:44Z
 ---
 
 # No divergent orbit of the 3x+1 map
@@ -77,6 +77,15 @@ eta* = 1 - H(log_3 2) = 0.0500444..., so its running maximum outgrows
 ((T+1)/10)^{20/19}]]; it constrains a divergent orbit and excludes none. The
 [[research/g2_divergence/occupation_exponent_l980/_index|occupation-exponent
 page]] holds the sketch toward a larger exponent.
+[[theory/g2_divergence/L13503_fourfold_band_endpoint_count/_index|L13503,
+proved at tier 1 conditionally on a published Subspace theorem, is a
+necessary condition of the same kind: for large X a divergent orbit does not
+spend about sqrt(X) consecutive odd steps almost wholly in separated bands
+[L, 4L) below X]]; it too excludes no orbit, and its threshold is not
+effective, so it says nothing at any explicit size.
+[[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504, proved
+at tier 0 on the same theorem and an exact finite count, gives the same
+condition for bands [L, 5L)]], with the same limits.
 [[research/frontiers|The frontiers page's G1 and G2 prime sections]] map the
 approaches and obstructions, and the research areas
 [[research/g1_tower/_index|g1_tower]] and

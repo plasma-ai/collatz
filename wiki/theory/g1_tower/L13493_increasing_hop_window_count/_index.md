@@ -33,7 +33,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-11-29T09:40:00Z
-updated: 2026-11-29T13:45:13Z
+updated: 2026-11-29T22:05:19Z
 ---
 
 # theory/g1_tower/L13493_increasing_hop_window_count
@@ -152,10 +152,12 @@ at inf and 3, the prefix sums at 2, all of determinant one,
 exponents. Its grid count is `binomial(600 d^2 + 6d - 1, 3d - 1)`, of
 order `d log d` in the exponent, and it stops at the remark that a count
 of exceptional spaces does not bound their normals or their solution
-heights. New here are three things: the count of exponent profiles of
-bounded variation, fewer than `e^(16 n)` at each place; the linear
-independence of windows whose hops increase strictly; and the lemma
-that combines them.
+heights. Three things were not on file in the corpus before this
+claim: the count of exponent profiles of bounded variation, fewer than
+`e^(16 n)` at each place; the linear independence of windows whose hops
+increase strictly; and the lemma that combines them. A literature
+search on 2026-11-29 did not find the lemma stated; that is a statement
+about the search, not a claim that no one has it.
 
 **Significance.** The quantitative Subspace Theorem bounds the number of
 exceptional subspaces and gives no effective bound for the heights of

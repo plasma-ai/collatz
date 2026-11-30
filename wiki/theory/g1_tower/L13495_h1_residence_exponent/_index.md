@@ -34,7 +34,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-29T09:14:54Z
-updated: 2026-11-29T09:31:46Z
+updated: 2026-11-29T22:05:19Z
 ---
 
 # theory/g1_tower/L13495_h1_residence_exponent
@@ -154,10 +154,26 @@ inequality (Gibbs' inequality for a product law). On file already:
   a height with the number of distinct factors of a parity word.
   It does not weigh the factors by their frequencies.
 
-Not on file, and new here: a residence or occupation exponent that uses
-H1, and the collision argument weighted by frequencies, which prices the
-distinct parity windows of one stretch below a ceiling under a product
-law with an all-one atom.
+Not on file in the corpus before this claim: a residence or occupation
+exponent that uses H1, and the collision argument weighted by
+frequencies, which prices the distinct parity windows of one stretch
+below a ceiling under a product law with an all-one atom.
+
+**Relation to the literature.** A power saving for the visits of an
+orbit to an interval is prior, and it needs no H1.
+[[../library/garcia_tal_1999_dossier/_index|Garcia and Tal's Theorem 1]]
+bounds, in display (6) of its proof, the number of points in any window
+of a complete set of representatives of the relation
+`H^k(a) = H^k(b)` by a power saving whose constants are shown only to
+exist; the library holds that window bound at `(M, d) = (3, 2)` at read
+status proof verified. Two values of an orbit that does not repeat
+never share an iterate at equal times, so its values lie in such a set.
+Hence the number of all its visits to an interval of length X,
+consecutive or not, is at most a power of X below 1, with an exponent
+that is not explicit; L980 makes the exponent 19/20 explicit. What this
+claim adds is the exponent `s*` for consecutive visits under H1. That
+exponent was not found in the literature searched on 2026-11-29, which
+is not a claim that no one has it.
 
 **Significance.** For an orbit satisfying H1 the corpus had the
 two-fifths density of pd times but no bound on how long the orbit can

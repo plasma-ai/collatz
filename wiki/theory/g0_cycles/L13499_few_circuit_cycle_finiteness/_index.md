@@ -32,7 +32,7 @@ tier: 1
 depends_on:
   - L328
 created: 2026-11-29T09:42:17Z
-updated: 2026-11-29T12:42:37Z
+updated: 2026-11-29T22:05:19Z
 ---
 
 # theory/g0_cycles/L13499_few_circuit_cycle_finiteness
@@ -266,23 +266,25 @@ to 1.5 and Theorem 3), gives `K < 15.109 m (log2 3)^m` in every range
 m-cycles with `m < 2 log K`, and their Theorem 3(a) credits him with
 finiteness for each m. Together these give the conclusion of claim
 (ii) for every `c < 1 / ln(log2 3)`, about 2.17, effectively. For the
-larger c, claim (ii) is new as far as the following search found. A
-search on
-2026-11-29 of the held library and of the web found no source that
-bounds K, the cycle length or the least element of a cycle by
-`exp(o(m))`, or states claim (ii) for every c. Read for it: the
-annotated bibliography of the 3x+1 problem for 2000-2009 by Lagarias
-(arXiv math/0608208, version 6, full text searched), whose annotations
-of Brox (2000) and of Luca (2005) are the nearest results. Luca's
-paper, known here only through that annotation, gives at least
-`C_1 log n` ascents in every nontrivial positive cycle of length n,
-with an absolute `C_1`; an ascent is a maximal block of consecutive
-steps from an odd element to an odd element, so there are at most m of
-them, and this is a statement of Brox's shape. The abstract of
-Kaneda's preprint arXiv:1010.6206 (version 2) bounds positive cycles by
-their length. Not read: Luca's and Mimuro's papers, Steiner's 1977
-paper, the bibliography for 1963-1999, and the 2005 journal version of
-Simons and de Weger.
+larger c, claim (ii) was not found, which is not a claim that no one
+has it. Searches on 2026-11-29 of the held library and of the web found
+no source that bounds K, the cycle length or the least element of a
+cycle by `exp(o(m))`, or states claim (ii) for every c. Read for it:
+the annotated bibliography of the 3x+1 problem for 2000-2009 by
+Lagarias (arXiv math/0608208, version 6, full text searched), whose
+annotations of Brox (2000) and of Luca (2005) are the nearest results.
+Luca, *On the non-trivial cycles in Collatz's problem* (SUT Journal of
+Mathematics 41 (2005), 31-41), read in the journal's text: its
+Theorem 2.1 gives `t >> log n` with an absolute constant, where the
+exponents of 2 along the odd elements of a cycle are grouped into
+maximal constant blocks, t is the number of blocks of exponent 1 and n
+is the sum of the exponents. A maximal odd run of at least two terms
+gives exactly one such block, so `t <= m`, and this is a statement of
+Brox's shape, with a constant that is not made explicit. The abstract
+of Kaneda's preprint arXiv:1010.6206 (version 2) bounds positive cycles
+by their length. Not read: Mimuro's paper, Steiner's 1977 paper, the
+bibliography for 1963-1999, and the 2005 journal version of Simons and
+de Weger.
 
 **How to verify.** Read [_proof.md](_proof.md). Then rerun the
 evidence from the repository root:

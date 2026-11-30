@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-11-29T13:45:13Z
+updated: 2026-11-30T02:13:44Z
 ---
 
 # research/frontiers
@@ -1743,7 +1743,7 @@ So no H1 orbit keeps its depth comparable to its height at all late
 present-dominated times, and L527 is equivalent to its slow face: the
 exclusion of H1 orbits whose depth is of smaller order than the height
 along those anchors.
-[[theory/g1_tower/L13494_pd_depth_lnln_rate/_index|L13494 (tier 1, conditional on a published quantitative Subspace Theorem) adds the first rate]]:
+[[theory/g1_tower/L13494_pd_depth_lnln_rate/_index|L13494 (tier 1, conditional on a published quantitative Subspace Theorem) adds a rate]]:
 on every divergent orbit the lower limit of `a_t ln ln h_t / h_t` over
 present-dominated times is at most `10^7`. It rests on
 [[theory/g1_tower/L13493_increasing_hop_window_count/_index|L13493, a bound on sequences of windows whose hop lengths increase]].
@@ -2001,6 +2001,24 @@ length stop at `eta*`. The
 [[research/g2_divergence/occupation_exponent_l980/_index|occupation-exponent
 page]] records that barrier and the multi-window non-descent link `(K_kappa)`
 that would pass it.
+
+[[theory/g2_divergence/L13503_fourfold_band_endpoint_count/_index|L13503 (tier 1, conditional on a published Subspace theorem) excludes one residence pattern for every orbit with distinct values]]:
+for large X, no such orbit has about `sqrt(X)` consecutive odd steps of
+which all but a fraction `10^-10` lie in separated bands `[L, 4L)` below
+X. The count behind it is at most `X^0.499` endpoints of odd-clock paths
+of length `ceil(0.7 log2 X)` that start and end in the bands. It needs
+no hypothesis on depths. It does not prove L528 or a conjunct of it: an
+orbit that rises faster, or that leaves the bands more often, is not
+touched. Its threshold is not effective, so it says nothing at any
+explicit size, and its proof does not reach wider bands or another
+clock.
+[[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504 (tier 0, conditional on the same theorem and on an exact finite count) reaches bands `[L, 5L)` by a longer argument]]:
+with a third octave label, coincidences of sums no longer split
+position by position, and the proof counts them exactly, over carries,
+on blocks of 120 steps. Its margin below the square root is about
+0.0005 in the exponent. For bands `[L, 8L)` the same count gives the
+exponent 0.6204, so residence of length about `sqrt(X)` in bands of
+width eight is not excluded.
 
 The residual consists of never-cofinally-tame orbits with cofinal bounded-depth
 pd times. The

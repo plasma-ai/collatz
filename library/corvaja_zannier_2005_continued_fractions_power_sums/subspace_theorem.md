@@ -5,7 +5,7 @@ desc: "Rational independent linear forms at finitely many places confine suffici
 tags: []
 sources: []
 created: 2026-10-24T10:51:30Z
-updated: 2026-10-27T10:40:33Z
+updated: 2026-11-30T02:14:07Z
 ---
 
 # Finite-place rational Subspace Theorem
@@ -50,3 +50,13 @@ to exclude exceptional hyperplanes, and
 [[../wiki/theory/models_computation/sparse_transport/L5197_adjacent_return_count_budget/_index|L5197's adjacent D/P count bound]],
 which uses two forms. Neither application asserts a growing-dimension
 version or changes the source theorem's imported status.
+
+It supplies the two-variable input for
+[[../wiki/theory/g2_divergence/L13503_fourfold_band_endpoint_count/_index|L13503's endpoint count in fourfold bands]],
+whose proof takes the forms `x` and `x - y` at infinity and `x` and `y`
+at two and at three, applies them to integer vectors that need not be
+primitive, and excludes each exceptional line by a bound on its slope.
+That application treats its threshold as not effective and leaves the
+source theorem's imported status unchanged.
+[[../wiki/theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504's count in bands of width five and eight]]
+uses the theorem in the same way, with the same forms.

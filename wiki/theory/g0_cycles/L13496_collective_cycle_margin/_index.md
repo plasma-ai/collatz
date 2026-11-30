@@ -40,7 +40,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-11-29T09:08:06Z
-updated: 2026-11-29T11:17:03Z
+updated: 2026-11-29T22:49:48Z
 ---
 
 # theory/g0_cycles/L13496_collective_cycle_margin
@@ -189,8 +189,13 @@ on K. The bounds for one cycle do not give this: L3's clause (ii) gives
 `eta_C < K / (3 z_C ln 2)`, below 1 only when `K < 3 z_C ln 2`, and the
 circuit form recorded in L116, `n ln 2 - K ln 3 < m / z_C`, gives
 `eta_C < 1` only when `m < z_C ln 2`. No result was found that bounds K
-or m above in terms of the least point. Claim (c) says that flat cycles
-have margins tending to 0.
+or m above in terms of the least point. Neither the ceiling for a single
+cycle nor the bound on the sum is beyond prior work, as the paragraph on
+the literature records. A preprint of 2026 states the ceiling by another
+route. Its counting treats one path; carried to all cycles by a short
+extension, it gives the sum below 0.085, a smaller constant than the
+`1/4` here, from a lower floor. Claim (c) says that flat cycles have
+margins tending to 0.
 
 **Relation to the literature.**
 
@@ -205,18 +210,62 @@ have margins tending to 0.
   in such a set, and a power saving for F follows in two lines, with an
   exponent that is not explicit. Only the explicit form
   `F(V) <= 10 V^(19/20)` was not found stated anywhere.
-- Claim (b) was not found in the literature, neither the collective sum
-  nor the conclusion `n = ceil(K theta)` for every cycle. One paper was
-  not read: Oliveri and Vella (1998, in Italian).
-  [[../library/lagarias_2003_annotated_bibliography_1/_index|Lagarias's
-  annotated bibliography]],
-  entry 137 (not among the entries the library card records as
-  checked), summarizes it as finding that the total number k of steps
-  of a cycle with n odd steps must be `1 + floor(n log2 3)`, from the
-  product over the odd elements and a verification bound D. The
-  inequality the summary reports gives that only when
-  `n log2(1 + 1/(3D)) < 1`, that is for n below about `3 D ln 2`; what
-  the paper itself proves is not known here.
+- Claim (b): its conclusion for one cycle, `n = ceil(K theta)`, is
+  prior. Three sources state it, in whole or in part.
+  - A preprint of Nikzad, Frinkle and Bagherzadeh, *On Bounds for
+    Reciprocal Sums and Residues in Collatz Orbits, and Their
+    Consequences* (hexagon:2611.00033v1, dated 26 October 2026,
+    unrefereed; read at its address on 2026-11-29). Its Theorem 3.7
+    states that a shortcut path from a to z whose input states are
+    distinct and greater than 1, with O odd steps, has exactly
+    `ceil(log2(3^O a / z))` steps. The endpoint may repeat an input, so
+    one lap of a nontrivial cycle gives `n = ceil(K theta)`. Its
+    Lemma 2.20 bounds the sum of `1/x` over the odd inputs of such a
+    path above `D = 28019077177231758495` by 9/50, which gives each
+    nontrivial cycle a margin below `9 / (150 ln 2)`, about 0.087: for
+    one cycle that is stronger than the `1/4` here. Like claim (b) it
+    rests on published computations, of which it assumes two: a record
+    of delays up to D and a record of residues below `2^32`. Its
+    Appendix 1, which proves Lemma 2.20 without those records, was read
+    on 2026-11-29. The proof of Theorem 3.7, which uses the two records
+    through its Theorem 2.22, was not checked here.
+  - A preprint of Riche, *3X+1 cycles having length
+    k = ceil(i log2 3)* (Cambridge Open Engage, 2026, unrefereed; read
+    on 2026-11-29), states the ceiling for every positive cycle as a
+    conjecture and proves it when `K < 304 x_min`.
+  - Oliveri and Vella (1998, in Italian), which was not read.
+    [[../library/lagarias_2003_annotated_bibliography_1/_index|Lagarias's
+    annotated bibliography]],
+    entry 137 (read on 2026-11-29; not among the entries the library
+    card records as checked), summarizes it as finding that the total
+    number k of steps of a cycle with n odd steps must be
+    `1 + floor(n log2 3)`, from the product over the odd elements and a
+    verification bound D. The inequality the summary reports gives that
+    only when `n log2(1 + 1/(3D)) < 1`, that is for n below about
+    `3 D ln 2`; what the paper itself proves is not known here.
+
+  None of the three states a bound on the sum of the margins over all
+  cycles; the first preprint's text was searched for one on 2026-11-29.
+  The bound follows from that preprint's counting all the same, by a
+  short extension and with a smaller constant. Its Appendix 1 bounds the
+  reciprocals of the odd inputs of one path. Two steps carry it to the
+  union of all nontrivial cycles: a count of block endpoints that holds
+  across cycles, and the closing of its block rule around each cycle.
+  The margins of all nontrivial cycles then sum to less than 0.085 once
+  no point of a nontrivial cycle is at most D. D is below `2^65`, so
+  (H68) gives that condition.
+  [[research/g0_cycles/cycle_margin_block_balances/_index|A research page writes this extension out in full, with its finite count recomputed]].
+  It is recorded there without independent review, and this claim does
+  not use it.
+
+  What this claim adds beyond that extension: the collective bound as a
+  stated result, proved without block balances by counting all periodic
+  points, the even ones included, as claim (a) does; and the tail of
+  claim (b) with the exponent `1/20` and an explicit constant, where the
+  same extension of the preprint's counts gives an exponent of about
+  0.029. The search did not find these stated, which is not a claim that
+  no one has them.
+
 - Claim (c) is a short corollary of (a) and (b), not found elsewhere.
 
 **Limits.** The `1/4` rests on the published `2^68` computation, with
@@ -245,6 +294,11 @@ The decimals are truncated.
   the same method.
 - The certificate is needed. The first sentence of (b) at `Z = 2^68`
   bounds the total margin only by a number between 6 and 7.
+- The floors in the table are those of this proof's certificate, not of
+  the collective bound itself.
+  [[research/g0_cycles/cycle_margin_block_balances/_index|The block-balance route to the bound]]
+  gives a total margin below 0.085 from the floor
+  `D = 28019077177231758495`, between `2^64` and `2^65`.
 - Claim (c) has no effect at any K that can be reached. `B(K) < 1/4`
   exactly when K exceeds a number `K_*` between `4 * 10^958` and
   `5 * 10^958`; for smaller K the flat clause says no more than (b).
