@@ -6,16 +6,17 @@ desc: |-
   type this claim's capacity-honesty leg demands -- persistent
   correlation priced as a telescoping mutual-information cost,
   forcing sparse scales of near-independence with no counting
-  ceiling. Both
-  footings exist in-tree: the return-gap pin (L341/L338) prices
-  each entry in pinned 2-adic bits; L31 frames the single-orbit
-  entropy ledger. Tier-0 lead material.
+  ceiling. The budget half of the argument transfers to one orbit,
+  and L31 frames the single-orbit entropy ledger; the per-scale
+  cost has no source in-tree: the return-gap pin (L341/L338)
+  prices an entry in pinned 2-adic bits, which is not yet a cost
+  in the ledger's currency. Tier-0 lead material.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:08:53Z
+updated: 2026-12-01T13:50:11Z
 ---
 
 # research/g2_divergence/div/corset_pivot_enemy_form_l534/leads/tao_entropy_decrement
@@ -98,10 +99,9 @@ between scales and makes the divisor graph -- is exactly the multiplicative
 transport the fence says Collatz orbit data lacks. No import and no standing
 change; a card would be needed before any adaptation is scoped.
 
-**What it rests on.** The two in-tree footings an adaptation would stand on,
-both recorded:
+**What it rests on.** Two in-tree records bear on an adaptation:
 
-- **Entries are information-expensive — the per-scale cost input.**
+- **Entries are expensive in pinned 2-adic bits.**
   [[theory/g2_divergence/div/L341_spray_window_census/_index|L341's census core:
   the pin `2^{E+1} > 3^g` and word rigidity — same-word exits congruent mod
   `2^E`, per-word count `<= 2^{max(j-E,0)} + 1`]], with its in-run
@@ -112,9 +112,8 @@ both recorded:
   of `B_j` congruent mod `2^E` and at most one entry per word once
   `L >= L**(j) ~ log_3(2) j ~ 0.63 j`]], prices each dwell-`L` block entry
   at `E_dyn(L)` bits of pinned 2-adic data — reaching full block pinning at
-  the unique-rep threshold. This is the per-entry information cost a
-  decrement ledger needs: the structural analog of the entropy cost that
-  multiplicativity supplies in the Chowla argument.
+  the unique-rep threshold. This prices an entry in 2-adic bits. It is not
+  yet a cost in the ledger's own currency: see the fence below.
 - **A frame in which the ledger can be posed.**
   [[theory/wall/foundations/L31_divergent_boundary_conditions/_index|L31's
   empirical-limit measures — the weak-* limit frame of a single divergent
@@ -123,14 +122,38 @@ both recorded:
   scale `j` is a defined quantity, so a cross-scale mutual-information
   ledger for one orbit can be written down at all.
 
-**Fence, carried.** The published argument leans on multiplicativity: the
-correlation between scales is transported by sampling along primes, and that
-transport is what the decrement charges. No Collatz analog of that
-transport is recorded anywhere in this tree; the pin is a candidate
-replacement input, not a proved one, and the adaptation from
-logarithmically averaged multiplicative ensembles to the empirical
-window-word measures of a single orbit is genuinely new mathematics. This
-lead asserts the shape match and the two footings — nothing more.
+**Fence, carried.** A decrement argument has two halves, and only one of
+them is missing here.
+
+- **The budget half transfers to one orbit.** Let `t` be uniform on a long
+  interval of times of one orbit, `W_L(t)` its next `L` parity letters, and
+  `Q_j(t) = x_t mod m_j` for nested odd moduli `m_1 | m_2 | ...`. Modulo an
+  odd `m`, `x_(t+1)` is `x_t / 2` or `(3 x_t + 1) / 2`, so `Q_j(t + a)` is a
+  function of `Q_j(t)` and the letters between. Additivity of conditional
+  entropy, and the near invariance of the law of `t` under shifts, then
+  give, for dyadic lengths `L_j`, that the sum over `j` of
+  `I(Q_j; W_(L_j) | Q_(j-1)) / L_j` is at most `log 2 + o(1)`. Nothing
+  multiplicative is used: one deterministic sequence and a uniform time are
+  enough. Residues modulo powers of 2 are not admissible data, since
+  `x_(t+1) mod 2^k` needs `x_t mod 2^(k+1)`.
+- **The cost half has no source.** A contradiction needs
+  `I(Q_j; W_(L_j) | Q_(j-1)) >= c L_j / l_j` along scales with
+  `sum 1/l_j` divergent. In the published argument multiplicativity
+  supplies it: the dilation `n -> pn` turns a correlation at the scale `p`
+  into information between the word and `n mod p`. No Collatz source is
+  recorded in this tree. The return-gap pin is not one as it stands. The
+  bound `2^(E+1) > 3^g` restricts which words occur, which lowers the
+  entropy of the words and raises no conditional information. And "same
+  word, exits congruent mod `2^E`" is the bijection between parity words
+  and residues modulo powers of 2, which are the inadmissible data. The
+  pin would have to be turned into information about a residue at an odd
+  modulus. Only the class 0 modulo 3 is known to be avoided, and
+  `x_t mod 3^k` is a function of the letters back to the `k`-th last odd
+  step; so with powers of 3 the cost is a correlation between the past and
+  the future of the parity word itself.
+
+This lead asserts the shape match, the frame of L31 and this narrowed
+fence, and nothing more.
 
 **What the record lacks.** The corpus's Tao mechanism-reconstruction
 presence is the b2 Tao-grade cluster centered on
@@ -179,6 +202,7 @@ cost; L30's own quarantine is carried — the shift-side Markov measure is
 bookkeeping, and the toy calibrates the ledger's shape without certifying
 anything pointwise. (iii) The real object: an in-tree lemma adapting the
 decrement to the empirical window-word measures of a single divergent orbit
-in L31's frame, with the return-gap pin as the per-entry information cost,
-whose conclusion is an entry-sparsity bound of the closing-cap shape. Any
+in L31's frame, with a per-scale cost at odd moduli, which the return-gap
+pin does not yet supply, whose conclusion is an entry-sparsity bound of
+the closing-cap shape. Any
 such lemma files as its own claim; this lead only navigates to it.

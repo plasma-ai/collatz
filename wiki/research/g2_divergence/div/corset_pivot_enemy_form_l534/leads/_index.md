@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T10:50:23Z
-updated: 2026-10-07T22:33:43Z
+updated: 2026-12-01T13:50:11Z
 ---
 
 # research/g2_divergence/div/corset_pivot_enemy_form_l534/leads
@@ -22,10 +22,11 @@ is a published non-counting cross-scale mechanism of exactly the
 type this claim's capacity-honesty leg demands -- persistent
 correlation priced as a telescoping mutual-information cost,
 forcing sparse scales of near-independence with no counting
-ceiling. Both
-footings exist in-tree: the return-gap pin (L341/L338) prices
-each entry in pinned 2-adic bits; L31 frames the single-orbit
-entropy ledger. Tier-0 lead material.
+ceiling. The budget half of the argument transfers to one orbit,
+and L31 frames the single-orbit entropy ledger; the per-scale
+cost has no source in-tree: the return-gap pin (L341/L338)
+prices an entry in pinned 2-adic bits, which is not yet a cost
+in the ledger's currency. Tier-0 lead material.
 
 ***
 

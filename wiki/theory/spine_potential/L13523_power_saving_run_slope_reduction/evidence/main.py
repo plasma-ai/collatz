@@ -44,12 +44,23 @@ Checks:
    the divergent orbit, and the seven definitions of the statement file of
    L527) are, from the `def` line to the next blank line, the same text as
    in the tree; and the file has no `sorry`.
+8. The Lean file of clauses (a), (b) and (d). In assets/Joined.lean the
+   same nine definitions are the text of the tree; assets/Slope.lean,
+   after its import line and its head comment and without its closing
+   commands, is a prefix of the file after its own; the definitions of
+   assets/CountStatement.lean are in the file verbatim and its two
+   theorems have the same signatures there; no line uses, outside a
+   comment, `sorry`, `admit`, `axiom`, `native_decide`, `unsafe`,
+   `implemented_by`, `extern`, `opaque`, `#eval`, `open Lean`, `elab` or
+   `macro`; and the only options set are two limits on the number of
+   elaboration steps, each on one theorem, and two printing options for
+   the closing `#print` commands.
 
 What the run cannot show: the power saving, which is open, and the
 asymptotic statements of the theorem. The census of the full reading, over
 every odd start below 2^35, is not rerun. The program does not run Lean:
-check 7 compares text only. It reads the Lean files named in check 7 and
-writes no file. Exit status 0 means every check passed.
+checks 7 and 8 compare text only. It reads the Lean files named in those
+checks and writes no file. Exit status 0 means every check passed.
 
 Run from the repository root:
 
@@ -66,6 +77,7 @@ from fractions import Fraction
 from pathlib import Path
 
 from flint import arb, ctx
+from util import lean_text
 
 from tools import Checker, evidence_parser
 
@@ -420,6 +432,52 @@ def check_copies(checker: Checker) -> None:
     )
 
 
+OPTIONS = (
+    'set_option maxHeartbeats 1600000 in',
+    'set_option maxHeartbeats 6400000 in',
+    'set_option pp.numericTypes true',
+    'set_option pp.coercions.types true',
+)
+
+
+def check_joined(checker: Checker) -> None:
+    """Check the text of the Lean file of clauses (a), (b) and (d)."""
+    here = Path(__file__).resolve().parent
+    path = here / 'assets' / 'Joined.lean'
+    joined = path.read_text(encoding='utf-8')
+    tree = here.parents[4] / 'lean'
+    same = True
+    for name, source in COPIED:
+        ours = definition(path, name)
+        theirs = definition(tree / source, name)
+        same = same and ours is not None and ours == theirs
+    checker.check(
+        'the nine definitions copied into assets/Joined.lean are the text of the Lean tree',
+        same,
+    )
+    slope = (here / 'assets' / 'Slope.lean').read_text(encoding='utf-8')
+    checker.check(
+        'assets/Slope.lean is a prefix of assets/Joined.lean',
+        lean_text.prefix_difference(slope, joined) is None,
+    )
+    statement = (here / 'assets' / 'CountStatement.lean').read_text(encoding='utf-8')
+    checker.check(
+        'the definitions and the two signatures of assets/CountStatement.lean are in '
+        'assets/Joined.lean',
+        lean_text.statement_differences(statement, joined) == [],
+    )
+    checker.check(
+        'assets/Joined.lean uses no sorry, axiom, native_decide or other forbidden word '
+        'outside a comment',
+        lean_text.forbidden_lines(joined) == {},
+    )
+    checker.check(
+        'the only options set in assets/Joined.lean are two step limits and two '
+        'printing options',
+        tuple(lean_text.option_lines(joined)) == OPTIONS,
+    )
+
+
 def main() -> int:
     """Run every check and return the exit status."""
     args = evidence_parser(__doc__.split('\n')[0]).parse_args()
@@ -431,6 +489,7 @@ def main() -> int:
     check_scores(checker, 400 if args.quick else 3000)
     check_padding(checker, 400 if args.quick else 3000)
     check_copies(checker)
+    check_joined(checker)
     return checker.finish()
 
 

@@ -38,7 +38,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13522]
 created: 2026-12-01T07:38:08Z
-updated: 2026-12-01T11:19:41Z
+updated: 2026-12-01T14:08:27Z
 ---
 
 # theory/spine_potential/L13523_power_saving_run_slope_reduction
@@ -56,8 +56,10 @@ argument uses.
 arithmetic, the definition of the count in two forms, the start
 63,728,127, a census below 2^17, the inequality of one stretch on
 110,123 stretches of real orbits, and the padding and parents of
-section 3. The asymptotic statements and the power saving cannot be
-tested.
+section 3. Two Lean files are kept with Lean's output: clause (a) on
+Mathlib alone, and clauses (a), (b) and (d) on an outside
+development; the run compares their text and runs no Lean. The power
+saving cannot be tested.
 
 ***
 
@@ -113,10 +115,10 @@ Nothing is asserted at the slope `a_c` itself. The proof is on the
 ## Standing
 
 Proved, tier 0: author-recorded. No independent review is filed. No
-Lean declaration of the corpus covers the claim; clause (a) has a Lean
-check outside the corpus's tree, described below. The power saving of
-clause (d) is not proved: the claim is a reduction, and L527 stays
-open.
+Lean declaration of the corpus covers the claim; clauses (a), (b) and
+(d) have a Lean check outside the corpus's tree, described below, and
+clauses (c) and (e) have none. The power saving of clause (d) is not
+proved: the claim is a reduction, and L527 stays open.
 
 **Dependency roles.**
 
@@ -127,6 +129,8 @@ open.
   It is used in section 2 of the proof, for clause (b) only. It is at
   tier 0, checked by Lean against an outside development and not in the
   corpus's Lean tree, so clause (b) and clause (d) rest on that check.
+  The Lean file of clauses (b) and (d) contains its Lean file and uses
+  its last theorem.
 - [[theory/g0_cycles/L118_joint_local_blindness/_index|L118, clause (A), supplies the bijection between parity words and residue classes]],
   at tier 0. It is used in section 1 to pass from independent geometric
   letters to the odd starts of one bit length.
@@ -150,7 +154,9 @@ open.
 **Read once and not derived again.** Sections 1, 3 and 4 of the proof
 page: the clock down to a small odd value with its exceptional set, the
 record and the attachment of its predecessors, and the opposite
-inequality. They have the independent reading named below.
+inequality. They have the independent reading named below. The Lean
+check of clause (b) covers what sections 1 to 3 give to that clause;
+section 4, which gives clauses (c) and (e), has no Lean check.
 
 **A Lean check of clause (a).** The file
 [`evidence/assets/Slope.lean`](evidence/assets/Slope.lean) proves
@@ -179,12 +185,77 @@ route, which is shorter than section 5.
   `Set.ncard`, `Set.InjOn`, `Real.logb`) were compared on 2026-12-01
   and are the same text in both. Lean's own core was not compared
   between the two versions.
-- **No tier.** The check is outside the corpus's Lean tree, and no
-  independent audit of `Reduction.Admissible` against this card is
-  filed.
+- **No tier.** The check is outside the corpus's Lean tree. The
+  reading named under "On record" compared `Reduction.Admissible` and
+  the counts with this card; it is not a filed review.
 
-**On record.** Four readings, each in a fresh session, on 2026-12-01:
-three by one outside model and one by another. None is a filed review,
+**A Lean check of clauses (b) and (d).** The file
+[`evidence/assets/Joined.lean`](evidence/assets/Joined.lean) proves
+
+    Reduction.admissible_of_powerSaving : ∀ {A : ℝ} {L : ℕ},
+      1 < A → A < 7 / 3 → 3 ≤ L → Reduction.PowerSaving A L →
+        ∀ {a : ℝ}, Reduction.criticalSlope A L < a → Reduction.Admissible a
+
+    Reduction.l527_of_powerSaving :
+      Reduction.PowerSaving (9 / 4) 32 → Collatz.L527.statement
+
+on the axioms `propext`, `Classical.choice` and `Quot.sound`, with no
+`sorry`. The first is clause (b); the second is clause (d). The file
+was compiled on 2026-12-01 at 14:13 UTC with the same Lean and Mathlib
+as the file of clause (a). It imports Mathlib and the outside
+development of L13522, contains the Lean file of L13522, and has the
+text of `evidence/assets/Slope.lean` as its first part. The
+[[theory/spine_potential/L13523_power_saving_run_slope_reduction/evidence/_index|evidence page]]
+has the command of the run and its sandbox profile, the file's
+definitions of the count, its contents in order, the terms of the
+adapted lines, and the places where the Lean proof takes another road
+than the proof page. No gap of the proof page was met in sections 1 to
+3.
+
+- **Not in the corpus's Lean tree.** The corpus's tree is on another
+  Lean version and does not depend on the outside development. This
+  file needs that development, the one that L13522's check uses, on
+  its Lean version. So no declaration of the tree covers clause (b) or
+  (d).
+- **Clauses (c) and (e) are not checked by Lean.**
+- **Same text.** The conclusion is the corpus's statement of L527: the
+  evidence compares the nine copied definitions with the tree at every
+  run, as for clause (a). The statements of the two theorems and the
+  definitions of the count are the text of
+  [`evidence/assets/CountStatement.lean`](evidence/assets/CountStatement.lean),
+  which was fixed and compiled before the proofs existed; the evidence
+  compares them at every run.
+- **Same meaning.** An independent reading of the file against this
+  card's statement and the Setting of the proof page, named under "On
+  record" below, gave the verdict "same meaning, with notes": every
+  definition has the page's meaning on the range the theorems use.
+  Four points stand beside that verdict.
+  - `Reduction.Admissible` does not require `a >= 0`. The two forms
+    are equivalent: `N_t(n) >= 0`, so a negative admissible slope
+    makes 0 admissible.
+  - The output prints the seventeen definitions as Lean elaborated
+    them, with the type of every numeral and of every coercion: the
+    subtractions of the suffix test and the power of 2 in the power
+    saving are real.
+  - The corpus's Lean tree is on Lean `v4.34.1` and this file on
+    `v4.35.0-rc2`. The comparison of Mathlib definitions named under
+    the check of clause (a) covers what the conclusion reaches. The
+    hypothesis, the power saving, is stated in this file only, so
+    nothing of it has to agree with the corpus's tree. Lean's own core
+    was not compared between the two versions.
+  - Whether the corpus's formal statement of L527 is faithful to
+    L527's card is a matter of the corpus's Lean tree. This file takes
+    that statement as it is.
+- **One changed name.** The text of L13522's Lean file is in the file
+  with one name qualified in two places, `conductor` written
+  `CollatzPosDens.conductor`, because Mathlib has a `conductor` of its
+  own.
+- **No tier.** The check is outside the corpus's Lean tree, and the
+  reading of the definitions is not a filed review. The check is one
+  run of Lean's own kernel on one machine.
+
+**On record.** Five readings, each in a fresh session, on 2026-12-01:
+three by one outside model and two by another. None is a filed review,
 so none gives a tier.
 
 - **A short reading at the end of the step** judged what the step
@@ -217,8 +288,42 @@ so none gives a tier.
   order of the choices in section 3. It also found that
   `b(t) <= b(y) + 11`, that the padding has `s >= 15`, that clause (b)
   does not use `A > 1` and that clause (e) does not use `A < 7/3`. It
-  took L13522 as given. The asymptotic steps are still checked by hand
-  only.
+  took L13522 as given. The asymptotic steps of section 4 are checked
+  by hand only; those of sections 1 to 3 also have the Lean check of
+  clause (b).
+- **A reading of the meaning of the Lean file**, by the model Claude
+  Fable 5.2, which is also the model that wrote the file. It worked in
+  a fresh session, saw neither the author's notes nor the author's
+  checking programs, and did not run Lean. It read
+  `evidence/assets/Joined.lean` against this card's statement and the
+  Setting of the proof page. Its verdict: same meaning, with notes.
+  - **The definitions.** Each has the page's meaning on the range the
+    theorems use: an odd first term starts a run; both ends of the
+    window of q are inclusive; the subtractions of the suffix test are
+    real; the constant of the power saving is fixed before H. One
+    nominal difference: `Reduction.Admissible` does not require
+    `a >= 0`, which is equivalent.
+  - **A test by program.** Its own transliteration of the count, line
+    by line, agreed with the census of the
+    [[research/g1_tower/power_saving_count_l13523/_index|research page on the count]]
+    in all 576 cells compared (six slopes, sixteen horizons, `H` from 5
+    to 24; 226 of them not zero), with the least counted start in each.
+    It found 63,728,127 counted at `L = 12` and not at `L = 16`.
+  - **The conclusion.** It is the corpus's statement of L527 character
+    for character, and nothing later in the file touches it.
+  - **Ways to prove less than stated.** None found: one instance, on a
+    predicate of the file; two limits on elaboration steps; four uses
+    of classical decidability, none in a definition of the statements;
+    three uses of `decide`; 74 axiom reports for 74 commands.
+  - **Not vacuous.** The hypothesis is neither true nor false by a
+    quirk of the definitions.
+  - **Left open by the reading.** The command of the compile, which
+    the output records. The elaborated definitions, which the output
+    prints. The two Lean versions. The fidelity of the corpus's formal
+    statement of L527 to L527's card, which it did not examine.
+  - **The text it read.** The file as it stood before two comments
+    were corrected and before the closing `#print` commands were added.
+    Nothing else differs from the file kept here.
 
 **What it says.** Suppose the slope `23/10` fails. Then some orbit
 segments have a surplus of odd terms over runs that no multiple of the

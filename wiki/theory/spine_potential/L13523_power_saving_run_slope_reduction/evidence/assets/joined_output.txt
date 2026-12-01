@@ -1,0 +1,418 @@
+start 2026-12-01T14:12:12Z
+directory: <build>/CollatzPositiveDensity
+command: sandbox-exec -f <build>/build.sb <toolchain>/bin/lake env <toolchain>/bin/lean <file>
+environment: LEAN_NUM_THREADS=6 TMPDIR=<build>/tmp
+lean: Lean (version 4.35.0-rc2, arm64-apple-darwin24.6.0, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
+development revision: c2e1f71e5ac8f54292d633cda70d23853c4e2c42
+development working tree: 0 changed files
+@Reduction.l527_of_admissible : ∀ {a : ℝ}, a ≤ 7 / 3 → Reduction.Admissible a → Collatz.L527.statement
+'Reduction.l527_of_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Reduction.criticalSlope_lt : Reduction.criticalSlope (9 / 4) 32 < 23 / 10
+'Reduction.l527_of_powerSaving_of_clauseB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.syr_add_two_pow_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.padicValNat_two_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.inCyl_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.inCyl_dvd_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.exists_inCyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.ncard_inCyl_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+Reduction.ncard_expo_shell : ∀ (es : List ℕ),
+  (∀ e ∈ es, 1 ≤ e) →
+    ∀ {h : ℕ},
+      es.sum + 2 ≤ h →
+        {y | 2 ^ (h - 1) ≤ y ∧ y < 2 ^ h ∧ ¬2 ∣ y ∧ ∀ (i : ℕ) (hi : i < es.length), Reduction.expo y i = es[i]}.ncard =
+          2 ^ (h - 2 - es.sum)
+'Reduction.ncard_expo_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.inCyl_iff_expo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.collatzT_iterate_expo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.collatzT_iterate_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.mem_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.sum_words_pow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.one_sub_sum_words_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.sum_words_gaps_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.card_shell_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.gapCount_eq_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.sum_expo_eq_sum_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.tail_sum_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.tail_sum_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.tail_gaps_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.tail_gaps_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.card_shell_words_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.card_shell_nonfit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.card_shell_le_sum : ∀ {l h M m : ℕ},
+  M + 2 ≤ h →
+    m ≤ M →
+      ∀ {x : ℝ},
+        1 ≤ x →
+          x < 2 →
+            ↑{y ∈ Reduction.shell h | m ≤ (Reduction.word l y).sum}.card * x ^ m ≤ 2 * (2 ^ (h - 2) * (x / (2 - x)) ^ l)
+@Reduction.card_shell_sum_le : ∀ {l h M m : ℕ},
+  M + 2 ≤ h →
+    m ≤ M →
+      ∀ {x : ℝ},
+        0 < x →
+          x ≤ 1 → ↑{y ∈ Reduction.shell h | (Reduction.word l y).sum ≤ m}.card * x ^ m ≤ 2 ^ (h - 2) * (x / (2 - x)) ^ l
+@Reduction.card_shell_le_gaps : ∀ {l h M a : ℕ},
+  M + 2 ≤ h →
+    ∀ {z x : ℝ},
+      1 ≤ z →
+        1 ≤ x →
+          x < 2 →
+            ↑{y ∈ Reduction.shell h | a ≤ Reduction.gaps (Reduction.word l y)}.card ≤
+              2 ^ (h - 2) * (((1 + z) / 2) ^ l / z ^ a + (x / (2 - x)) ^ l / x ^ M)
+@Reduction.card_shell_gaps_le : ∀ {l h M a : ℕ},
+  M + 2 ≤ h →
+    ∀ {z x : ℝ},
+      0 < z →
+        z ≤ 1 →
+          1 ≤ x →
+            x < 2 →
+              ↑{y ∈ Reduction.shell h | Reduction.gaps (Reduction.word l y) ≤ a}.card ≤
+                2 ^ (h - 2) * (((1 + z) / 2) ^ l / z ^ a + (x / (2 - x)) ^ l / x ^ M)
+'Reduction.card_shell_le_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.card_shell_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.card_shell_le_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.card_shell_gaps_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.card_shell_not_good_le : ∀ {N h l : ℕ},
+  4 ≤ N →
+    4 ≤ h →
+      8 * l ≤ h →
+        ↑{y ∈ Reduction.shell h |
+                ¬((Reduction.word l y).sum < 2 * l + h / N ∧
+                    2 * l < (Reduction.word l y).sum + h / N ∧
+                      2 * Reduction.gaps (Reduction.word l y) < l + 2 * (h / N) ∧
+                        l < 2 * Reduction.gaps (Reduction.word l y) + 2 * (h / N))}.card ≤
+          2 ^ (h - 2) *
+            (3 * ((1 + 1 / ↑N) ^ (l / (N / 4) + 1) / (1 + 1 / ↑N) ^ (h / N)) +
+              2 *
+                ((1 + 1 / ↑N) ^ (l / (N / 4) + 1) / (1 + 1 / ↑N) ^ (2 * (h / N)) +
+                  (1 + 1 / ↑N) ^ (2 * l + (l / (N / 4) + 1)) / (1 + 1 / ↑N) ^ (h - 2)))
+'Reduction.card_shell_not_good_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.card_shell_le_gaps_decay : ∀ {l h t k s : ℕ},
+  2 ≤ h →
+    ∀ {u : ℝ},
+      0 < u →
+        u < 1 →
+          ↑k * u * (1 + u) ≤ 1 →
+            l ≤ k * s →
+              ↑{y ∈ Reduction.shell h | l + 2 * t ≤ 2 * Reduction.gaps (Reduction.word l y)}.card ≤
+                2 ^ (h - 2) * ((1 + u) ^ s / (1 + u) ^ (2 * t) + (1 + u) ^ (2 * l + s) / (1 + u) ^ (h - 2))
+@Reduction.card_shell_gaps_le_decay : ∀ {l h t k s : ℕ},
+  2 ≤ h →
+    ∀ {u : ℝ},
+      0 < u →
+        u < 1 →
+          ↑k * u * (1 + u) ≤ 1 →
+            l ≤ k * s →
+              ↑{y ∈ Reduction.shell h | 2 * Reduction.gaps (Reduction.word l y) + 2 * t ≤ l}.card ≤
+                2 ^ (h - 2) * ((1 + u) ^ s / (1 + u) ^ (2 * t) + (1 + u) ^ (2 * l + s) / (1 + u) ^ (h - 2))
+'Reduction.card_shell_le_gaps_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.card_shell_gaps_le_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.card_shell_sum_le_decay : ∀ {l h t k s : ℕ},
+  2 * l + 2 ≤ h →
+    t ≤ 2 * l →
+      ∀ {u : ℝ},
+        0 < u →
+          u < 1 →
+            ↑k * u * (1 + u) ≤ 1 →
+              l ≤ k * s →
+                ↑{y ∈ Reduction.shell h | (Reduction.word l y).sum + t ≤ 2 * l}.card * (1 + u) ^ t ≤
+                  2 ^ (h - 2) * (1 + u) ^ s
+'Reduction.card_shell_sum_le_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.one_le_pow_mul_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.moment_upper_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.card_shell_le_sum_decay : ∀ {l h t k s : ℕ},
+  2 * l + t + 2 ≤ h →
+    ∀ {u : ℝ},
+      0 < u →
+        u < 1 →
+          ↑k * u * (1 + u) ≤ 1 →
+            l ≤ k * s →
+              ↑{y ∈ Reduction.shell h | 2 * l + t ≤ (Reduction.word l y).sum}.card * (1 + u) ^ t ≤
+                2 * 2 ^ (h - 2) * (1 + u) ^ s
+'Reduction.card_shell_le_sum_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+Reduction.two_pow_mul_iterate : ∀ (y l : ℕ),
+  2 ^ Reduction.expoSum y l * Reduction.syr^[l] y = 3 ^ l * y + Reduction.offset y l
+Reduction.two_pow_mul_iterate_le : ∀ (y Y l : ℕ),
+  (∀ k < l, Y ≤ Reduction.syr^[k] y) → 2 ^ Reduction.expoSum y l * Reduction.syr^[l] y * Y ^ l ≤ y * (3 * Y + 1) ^ l
+'Reduction.card_shell_not_goodBlock_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.goodBlock_drop_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.goodBlock_end_lt : ∀ {N h v Y : ℕ},
+  v < 2 ^ h →
+    Reduction.GoodBlock N h v →
+      (∀ k < h / 8, Y ≤ Reduction.syr^[k] v) →
+        1 ≤ Y → h / 8 ≤ Y → Reduction.syr^[h / 8] v * 8 ^ (h / 8 / 8) < 2 ^ (h + h / N + 1)
+'Reduction.goodBlock_end_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.goodBlock_end : ∀ {N h v : ℕ},
+  4 ≤ N →
+    8 ≤ h →
+      v ∈ Reduction.shell h →
+        Reduction.GoodBlock N h v → Reduction.syr^[h / 8] v < 2 ^ (h + h / N + 1 - 3 * (h / 8 / 8))
+'Reduction.goodBlock_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.goodBlock_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.goodBlock_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.three_pow_mul_le_of_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.two_pow_mul_iterate_le_of_le_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.two_pow_mul_iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.three_pow_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.two_pow_mul_iterate_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.blockStart_le_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.bitLength_blockStart_succ_le : ∀ {N n j : ℕ},
+  4 ≤ N →
+    ¬2 ∣ n →
+      8 ≤ Reduction.bitLength (Reduction.syr^[Reduction.blockPos n j] n) →
+        Reduction.GoodBlock N (Reduction.bitLength (Reduction.syr^[Reduction.blockPos n j] n))
+            (Reduction.syr^[Reduction.blockPos n j] n) →
+          Reduction.bitLength (Reduction.syr^[Reduction.blockPos n (j + 1)] n) ≤
+            Reduction.bitLength (Reduction.syr^[Reduction.blockPos n j] n) +
+                  Reduction.bitLength (Reduction.syr^[Reduction.blockPos n j] n) / N +
+                1 -
+              3 * (Reduction.bitLength (Reduction.syr^[Reduction.blockPos n j] n) / 8 / 8)
+'Reduction.bitLength_blockStart_succ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.path_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.path_clock_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.path_clock_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.two_pow_half_le_blockStart_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.goodPath_descent : ∀ {N T n : ℕ},
+  64 ≤ N →
+    64 ≤ T →
+      ¬2 ∣ n →
+        Reduction.GoodPath N T n →
+          Reduction.blockBits n (Reduction.stopIndex T n) ≤ T ∧
+            (∀ j < Reduction.stopIndex T n, T < Reduction.blockBits n j) ∧
+              ∑ j ∈ Finset.range (Reduction.stopIndex T n), Reduction.blockBits n j ≤ 128 * Reduction.bitLength n ∧
+                8 * Reduction.blockPos n (Reduction.stopIndex T n) ≤ 128 * Reduction.bitLength n ∧
+                  N * Reduction.tolSum N n (Reduction.stopIndex T n) ≤ 128 * Reduction.bitLength n ∧
+                    ∀ k ≤ Reduction.blockPos n (Reduction.stopIndex T n),
+                      Reduction.blockStart n (Reduction.stopIndex T n) ≤ Reduction.syr^[k] n
+'Reduction.goodPath_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.path_bounds : ∀ {N T n : ℕ},
+  Reduction.GoodPath N T n →
+    ∀ (J : ℕ),
+      (∀ j < J, T < Reduction.blockBits n j) →
+        ∀ l ≤ Reduction.blockPos n J,
+          Reduction.expoSum n l ≤ 2 * l + Reduction.tolSum N n J ∧
+            2 * l ≤ Reduction.expoSum n l + Reduction.tolSum N n J ∧
+              2 * Reduction.gaps (Reduction.word l n) ≤ l + 2 * Reduction.tolSum N n J ∧
+                l ≤ 2 * Reduction.gaps (Reduction.word l n) + 2 * Reduction.tolSum N n J
+@Reduction.goodPath_clock : ∀ {N T n : ℕ},
+  64 ≤ N →
+    64 ≤ T →
+      ¬2 ∣ n →
+        Reduction.GoodPath N T n →
+          T < Reduction.bitLength n →
+            16 * Reduction.bitLength n ≤ 2 ^ (T / 2) →
+              |(2 - Real.logb 2 3) * ↑(Reduction.blockPos n (Reduction.stopIndex T n)) - ↑(Reduction.bitLength n)| <
+                ↑(Reduction.tolSum N n (Reduction.stopIndex T n)) + ↑T + 1
+'Reduction.goodPath_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.fail_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.card_badPaths_le : ∀ {N T B : ℕ},
+  64 ≤ N →
+    64 ≤ T →
+      16 * B ≤ 2 ^ T →
+        (Reduction.badPaths N T B).card ≤
+          ∑ h ∈ Finset.Ioc T B,
+            (Reduction.badStarts N h).card * ((16 * B + 1) * ((34 * B + 1) * (16 * B * 2 ^ (B - h) + 1)))
+'Reduction.card_badPaths_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.card_badPaths_le_decay : ∀ {N T B : ℕ},
+  64 ≤ N →
+    64 ≤ T →
+      16 * B ≤ 2 ^ T →
+        ↑(Reduction.badPaths N T B).card ≤
+          ↑(34 * B + 1) ^ 5 * (7 * ((1 + 1 / ↑N) ^ 2 / (1 + 1 / ↑N) ^ (T / N / 4))) * 2 ^ B
+'Reduction.card_badPaths_le_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.exists_card_badPaths_le : ∀ {N M : ℕ},
+  64 ≤ N → 1 ≤ M → ∃ C δ, 0 < δ ∧ ∀ (B : ℕ), ↑(Reduction.badPaths N (B / M) B).card ≤ C * 2 ^ ((1 - δ) * ↑B)
+'Reduction.exists_card_badPaths_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.section_two : ∀ {N M : ℕ} {D : ℝ},
+  64 ≤ N →
+    2 ≤ M →
+      0 < D →
+        Reduction.Link D →
+          ∃ C δ,
+            0 < C ∧
+              0 < δ ∧
+                ∀ (t B : ℕ),
+                  ¬2 ∣ t →
+                    ¬3 ∣ t →
+                      256 * M * M + 4 ≤ B →
+                        D * ↑t ≤ 2 ^ B →
+                          10 * C * (↑t ^ (25 / 11) * D) ≤ 2 ^ (δ * ↑B) →
+                            t < 2 ^ ((B - 4) / M / 2) →
+                              ∃ S,
+                                2 ^ B / (2 * (↑t ^ (25 / 11) * D)) ≤ ↑S.card ∧
+                                  ∀ x ∈ S,
+                                    ¬2 ∣ x ∧
+                                      2 ^ B ≤ 32 * x ∧
+                                        x < 2 ^ B ∧
+                                          ∃ p,
+                                            Reduction.syr^[p] x = t ∧
+                                              |(2 - Real.logb 2 3) * ↑p - ↑B| ≤ ↑(128 * B / N) + 69 * ↑(B / M) + 5 ∧
+                                                ∀ l ≤ p,
+                                                  2 * Reduction.gaps (Reduction.word l x) ≤
+                                                      l + (2 * (128 * B / N) + 68 * (B / M)) ∧
+                                                    l ≤
+                                                      2 * Reduction.gaps (Reduction.word l x) +
+                                                        (2 * (128 * B / N) + 68 * (B / M))
+'Reduction.section_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.noRepeatBefore_consumedTime : ∀ {y q : ℕ},
+  ¬2 ∣ y →
+    (∀ k < q, ∀ k' < q, Reduction.syr^[k] y = Reduction.syr^[k'] y → k = k') →
+      1 ≤ q → Reduction.NoRepeatBefore y (Reduction.consumedTime y q)
+'Reduction.noRepeatBefore_consumedTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.exists_record : ∀ {n t : ℕ},
+  1 ≤ n →
+    Reduction.NoRepeatBefore n t →
+      2 ≤ Reduction.oddCount n t →
+        ∃ y F',
+          ¬2 ∣ y ∧
+            ¬3 ∣ y ∧
+              y ≤ 2 * n ∧
+                1 ≤ F' ∧
+                  Reduction.oddCount n t ≤ F' + 1 ∧
+                    1 + Reduction.gapCount y (F' - 1) ≤ Reduction.runCount n t ∧
+                      ∀ k < F', ∀ k' < F', Reduction.syr^[k] y = Reduction.syr^[k'] y → k = k'
+'Reduction.exists_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.exists_nonperiodic_parent : ∀ {y : ℕ},
+  ¬2 ∣ y →
+    ¬3 ∣ y → ∃ t, ¬2 ∣ t ∧ ¬3 ∣ t ∧ Reduction.syr t = y ∧ t < 2 ^ 6 * y ∧ ∀ (k : ℕ), 1 ≤ k → Reduction.syr^[k] t ≠ t
+'Reduction.exists_nonperiodic_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.exists_padding : ∀ {v h : ℕ},
+  ¬2 ∣ v →
+    ¬3 ∣ v →
+      Reduction.bitLength v + 12 ≤ h → ∃ u, ¬2 ∣ u ∧ Reduction.bitLength u = h ∧ Reduction.syr (Reduction.syr u) = v
+'Reduction.exists_padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.exists_first_maximizer : ∀ {G : ℕ → ℕ},
+  G 0 = 0 →
+    (∀ (i : ℕ), G i ≤ G (i + 1)) →
+      ∀ {A a : ℝ},
+        1 < A →
+          A < a →
+            ∀ {F : ℕ},
+              1 ≤ F →
+                a * (1 + ↑(G (F - 1))) < ↑F + 1 →
+                  1 ≤ (1 - A / a) * ↑F →
+                    ∃ j,
+                      1 ≤ j ∧
+                        j ≤ F ∧
+                          (∀ i < j, A * (↑(G (j - 1)) - ↑(G i)) < ↑j - ↑i) ∧
+                            (1 - A / a) * ↑j - 1 + A < ↑j - A * ↑(G (j - 1)) ∧ (1 - A / a) * ↑F - 1 < ↑j
+'Reduction.exists_first_maximizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.isCounted_of_path : ∀ {A : ℝ} {L y j t x p u W : ℕ},
+  1 < A →
+    1 ≤ j →
+      (∀ k < j, ∀ k' < j, Reduction.syr^[k] y = Reduction.syr^[k'] y → k = k') →
+        (∀ i < j, A * (↑(Reduction.gapCount y (j - 1)) - ↑(Reduction.gapCount y i)) < ↑j - ↑i) →
+          Reduction.syr t = y →
+            (∀ (k : ℕ), 1 ≤ k → Reduction.syr^[k] t ≠ t) →
+              1 ≤ p →
+                Reduction.syr^[p] x = t →
+                  (∀ l ≤ p,
+                      2 * Reduction.gaps (Reduction.word l x) ≤ l + W ∧
+                        l ≤ 2 * Reduction.gaps (Reduction.word l x) + W) →
+                    ¬2 ∣ u →
+                      Reduction.syr (Reduction.syr u) = Reduction.syr x →
+                        L * Reduction.bitLength u ≤ j + p + 2 →
+                          j + p + 2 ≤ L * (Reduction.bitLength u + 1) →
+                            A * ↑W + 3 * A - 3 + max (A / 2 - 1) 0 * ↑p < ↑j - A * ↑(Reduction.gapCount y (j - 1)) →
+                              Reduction.IsCounted A L u
+'Reduction.isCounted_of_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.card_le_mul_exceptionalCount : ∀ {A : ℝ} {L B H : ℕ} (S : Finset ℕ),
+  (∀ x ∈ S, ¬2 ∣ x ∧ x < 2 ^ B) →
+    (∀ x ∈ S, ∃ u < 2 ^ H, Reduction.IsCounted A L u ∧ Reduction.syr (Reduction.syr u) = Reduction.syr x) →
+      S.card ≤ (B + 2) * Reduction.exceptionalCount A L H
+'Reduction.card_le_mul_exceptionalCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.section_three_numerics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.exists_mul_lt_two_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.clauseB_of_link : ∀ {D : ℝ}, 0 < D → Reduction.Link D → Reduction.ClauseB
+'Reduction.clauseB_of_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.section_two_link : ∀ {N M : ℕ},
+  64 ≤ N →
+    2 ≤ M →
+      ∃ C δ,
+        0 < C ∧
+          0 < δ ∧
+            ∀ (t B : ℕ),
+              ¬2 ∣ t →
+                ¬3 ∣ t →
+                  256 * M * M + 4 ≤ B →
+                    2 ^ 2 ^ 2 ^ 163 * ↑t ≤ 2 ^ B →
+                      10 * C * (↑t ^ (25 / 11) * 2 ^ 2 ^ 2 ^ 163) ≤ 2 ^ (δ * ↑B) →
+                        t < 2 ^ ((B - 4) / M / 2) →
+                          ∃ S,
+                            2 ^ B / (2 * (↑t ^ (25 / 11) * 2 ^ 2 ^ 2 ^ 163)) ≤ ↑S.card ∧
+                              ∀ x ∈ S,
+                                ¬2 ∣ x ∧
+                                  2 ^ B ≤ 32 * x ∧
+                                    x < 2 ^ B ∧
+                                      ∃ p,
+                                        Reduction.syr^[p] x = t ∧
+                                          |(2 - Real.logb 2 3) * ↑p - ↑B| ≤ ↑(128 * B / N) + 69 * ↑(B / M) + 5 ∧
+                                            ∀ l ≤ p,
+                                              2 * Reduction.gaps (Reduction.word l x) ≤
+                                                  l + (2 * (128 * B / N) + 68 * (B / M)) ∧
+                                                l ≤
+                                                  2 * Reduction.gaps (Reduction.word l x) +
+                                                    (2 * (128 * B / N) + 68 * (B / M))
+'Reduction.section_two_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Reduction.admissible_of_powerSaving : ∀ {A : ℝ} {L : ℕ},
+  1 < A →
+    A < 7 / 3 → 3 ≤ L → Reduction.PowerSaving A L → ∀ {a : ℝ}, Reduction.criticalSlope A L < a → Reduction.Admissible a
+'Reduction.admissible_of_powerSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+Reduction.l527_of_powerSaving : Reduction.PowerSaving (9 / 4) 32 → Collatz.L527.statement
+'Reduction.l527_of_powerSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Collatz.collatzT : ℕ → ℕ :=
+fun n => if n % (2 : ℕ) = (0 : ℕ) then n / (2 : ℕ) else ((3 : ℕ) * n + (1 : ℕ)) / (2 : ℕ)
+def Collatz.L527.statement : Prop :=
+∀ (n : ℕ), (1 : ℕ) ≤ n → Collatz.L529.DivergentOrbit n → ¬Collatz.L527.PdDepthsTendToInfinity n
+def Reduction.oddCount : ℕ → ℕ → ℕ :=
+fun n t => {s | s < t ∧ Odd (Collatz.collatzT^[s] n)}.ncard
+def Reduction.IsRunStart : ℕ → ℕ → Prop :=
+fun n s => Odd (Collatz.collatzT^[s] n) ∧ (s = (0 : ℕ) ∨ ¬Odd (Collatz.collatzT^[s - (1 : ℕ)] n))
+def Reduction.runCount : ℕ → ℕ → ℕ :=
+fun n t => {s | s < t ∧ Reduction.IsRunStart n s}.ncard
+def Reduction.NoRepeatBefore : ℕ → ℕ → Prop :=
+fun n t => Set.InjOn (fun s => Collatz.collatzT^[s] n) (Set.Iio t)
+def Reduction.Admissible : ℝ → Prop :=
+fun a =>
+  ∃ Λ B,
+    ∀ (n : ℕ),
+      (1 : ℕ) ≤ n →
+        ∀ (t : ℕ),
+          Reduction.NoRepeatBefore n t →
+            (↑(Reduction.oddCount n t) : ℝ) ≤
+              a * (↑(Reduction.runCount n t) : ℝ) + Λ * Real.logb (2 : ℝ) ((↑n : ℝ) + (1 : ℝ)) + B
+def Reduction.syr : ℕ → ℕ :=
+fun y => ((3 : ℕ) * y + (1 : ℕ)) / (2 : ℕ) ^ padicValNat (2 : ℕ) ((3 : ℕ) * y + (1 : ℕ))
+def Reduction.expo : ℕ → ℕ → ℕ :=
+fun y i => padicValNat (2 : ℕ) ((3 : ℕ) * Reduction.syr^[i] y + (1 : ℕ))
+def Reduction.gapCount : ℕ → ℕ → ℕ :=
+fun y i => {k | k < i ∧ (1 : ℕ) < Reduction.expo y k}.ncard
+def Reduction.consumedTime : ℕ → ℕ → ℕ :=
+fun y q => (1 : ℕ) + ∑ k ∈ Finset.range (q - (1 : ℕ)), Reduction.expo y k
+def Reduction.bitLength : ℕ → ℕ :=
+fun y => Nat.log (2 : ℕ) y + (1 : ℕ)
+def Reduction.IsCounted : ℝ → ℕ → ℕ → Prop :=
+fun A L y =>
+  Odd y ∧
+    ∃ q,
+      L * Reduction.bitLength y ≤ q ∧
+        q ≤ L * (Reduction.bitLength y + (1 : ℕ)) ∧
+          Reduction.NoRepeatBefore y (Reduction.consumedTime y q) ∧
+            ∀ i < q,
+              A * ((↑(Reduction.gapCount y (q - (1 : ℕ))) : ℝ) - (↑(Reduction.gapCount y i) : ℝ)) < (↑q : ℝ) - (↑i : ℝ)
+def Reduction.exceptionalCount : ℝ → ℕ → ℕ → ℕ :=
+fun A L H => {y | y < (2 : ℕ) ^ H ∧ Reduction.IsCounted A L y}.ncard
+def Reduction.PowerSaving : ℝ → ℕ → Prop :=
+fun A L =>
+  ∃ δ,
+    (0 : ℝ) < δ ∧ ∃ C, ∀ (H : ℕ), (↑(Reduction.exceptionalCount A L H) : ℝ) ≤ C * (2 : ℝ) ^ (((1 : ℝ) - δ) * (↑H : ℝ))
+def Reduction.kappa : ℝ :=
+(1 : ℝ) / ((2 : ℝ) - Real.logb (2 : ℝ) (3 : ℝ))
+def Reduction.criticalSlope : ℝ → ℕ → ℝ :=
+fun A L =>
+  A * ((↑L : ℝ) - Reduction.kappa) /
+    ((↑L : ℝ) - Reduction.kappa - Reduction.kappa * max (A / (2 : ℝ) - (1 : ℝ)) (0 : ℝ))
+lean exit: 0
+seconds: 68
+end 2026-12-01T14:13:21Z

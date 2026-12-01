@@ -27,7 +27,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-01T07:38:08Z
-updated: 2026-12-01T07:38:08Z
+updated: 2026-12-01T14:08:27Z
 ---
 
 # theory/g2_divergence/L13522_counted_predecessor_paths_arc_bound
@@ -162,7 +162,11 @@ are the paths of the preprint, which the claim does not assert.
   other target.
 - [[theory/spine_potential/L13523_power_saving_run_slope_reduction/_index|L13523 uses this claim]]
   to give one long orbit segment many true predecessors whose incoming
-  paths are short where their values are small.
+  paths are short where their values are small. The Lean statement of
+  this claim is used there by a second Lean file:
+  `evidence/assets/Joined.lean` of L13523 contains the text of this
+  claim's Lean file, with one name qualified in two places, and proves
+  clauses (b) and (d) of L13523 from its last theorem.
 
 **What must not be concluded.**
 
