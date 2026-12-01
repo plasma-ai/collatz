@@ -25,7 +25,7 @@ status: proved
 tier: 0
 depends_on: [L823]
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-03T19:56:55Z
+updated: 2026-11-30T21:36:18Z
 ---
 
 # theory/g2_divergence/L983_superlogarithmic_even_step_floor
@@ -52,7 +52,9 @@ whether every positive orbit has `E_t >= delta' t` along all large `t`,
 for some `delta' > 0` depending on the orbit (for an absolute `delta'`
 in its explicit form). This card records the strongest unconditional
 lower bound on `E_t` that the corpus supports: `E_t` grows faster than
-every multiple of `log t`. The size bound on single odd runs (a run
+every multiple of `log t`.
+[[theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512 proves the same floor by another route, with one constant for every seed: E_t >= A log t - C_A (1 + log(n + 2)) for every A]].
+It does not give part (i) below. The size bound on single odd runs (a run
 starting at value `x` has length at most `log_2(x + 1)`, together with
 the trivial ceiling of
 [[theory/g2_divergence/L982_growth_exponent_odd_density/_index|L982(i)]])

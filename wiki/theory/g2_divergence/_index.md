@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-11-30T17:00:43Z
+updated: 2026-11-30T22:54:33Z
 ---
 
 # theory/g2_divergence
@@ -420,6 +420,36 @@ growth of the game's maximum gives a linear floor on even steps that
 is uniform in the seed, the explicit form of L984; and that growth is
 equivalent to power decay, at the integers, of one explicit Fourier
 transform. Neither is proved. Exact maxima through seven paid moves.
+
+[[theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512_uniform_seed_even_step_floor/]]: On every positive shortcut orbit the even steps before time t exceed
+every multiple of ln t, up to a constant times the logarithm of the
+seed: for every A > 0, E_t(n) >= A ln t - C_A (1 + ln(n + 2)) for all
+n >= 1 and t >= 2. The floor of L983 with a constant that is uniform
+in the seed. It comes from a bound for the paid-move game of L13506:
+ln ln M_k = o(k). The constants are not effective, and L984 stays
+open.
+
+[[theory/g2_divergence/L13515_game_bound_digit_forms/_index|L13515_game_bound_digit_forms/]]: Equivalent forms of the two open bounds for the paid-move game of
+L13506. The exponential bound M_k <= A^(k+1) holds exactly when one
+explicit integer recursion grows at least like log n, and exactly
+when 2-adic valuations of sparse sums at 8/27 are linear in a cost.
+The polynomial bound ln M_k <= C (k+1)^d holds exactly when the
+number of non-zero digits of one division by 27/8 is at least a power
+of log m, and exactly when valuations of polynomials with few terms
+and small coefficients are polynomial in the number of terms. A
+bound for polynomials with increasing partial valuations would
+suffice. None of the bounds is proved.
+
+[[theory/g2_divergence/L13516_one_ratio_digit_hypothesis/_index|L13516_one_ratio_digit_hypothesis/]]: One unconditional inequality bounds the transform of L13506 at the
+shifted endpoint of an orbit from below by the number of even steps;
+so decay exp(-a (ln m)^beta) of the transform gives a floor
+t^beta / ln t on even steps. The hypothesis (T), that m (2/3)^j is
+far from the integers for at least c ln m indices j, is equivalent to
+a bound on paths of the map x -> (3x + a)/2 with few non-zero a, to
+a bound on 2-adic valuations, and to power Fourier decay for biased
+digits at ratio 2/3. It implies a floor of order sqrt(t) on even
+steps, uniform in the seed, and it follows from power decay of the
+transform. Neither hypothesis is proved.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally

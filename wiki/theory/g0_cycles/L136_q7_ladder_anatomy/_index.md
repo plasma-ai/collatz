@@ -63,7 +63,7 @@ status: proved
 tier: 0
 depends_on: [L2, L3, L5, L116, L183]
 created: 2026-07-23T16:50:00Z
-updated: 2026-11-30T19:01:03Z
+updated: 2026-11-30T19:38:10Z
 ---
 
 # theory/g0_cycles/L136_q7_ladder_anatomy
@@ -124,7 +124,9 @@ uses one: a ceiling on K at m = 92, about 5.29 * 10^19, from exhaustive
 finite checks on pairs of consecutive runs, in place of the published ceiling
 that F contains. It lies below both witnesses of Part E. It sees the run
 profile, so it is of kind (N2) as the proof page defines it, though it is a
-ceiling on K and not a bound on the margin. Part F closes the loop with a
+ceiling on K and not a bound on the margin.
+[[theory/g0_cycles/L13510_no_cycle_with_at_most_98_circuits/_index|L13510 (tier 0)]]
+has such ceilings, all below 5.55 * 10^19, for every m from 92 to 98. Part F closes the loop with a
 postdiction: the published frontier m <= 91 is reproduced to the round as the
 mechanism's exact stall boundary, one continued-fraction cell of delta from the
 wall. F' prices escape (N1): certified exponential floor growth, with the exact

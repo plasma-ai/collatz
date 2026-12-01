@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-11-30T17:55:14Z
+updated: 2026-11-30T22:04:39Z
 ---
 
 # theory/g1_tower
@@ -742,6 +742,24 @@ series gives a further bound by the sign. Two limits: a periodic
 family whose last minimum has about N^2/64 bits, and a word at every
 depth from 17 on which neither full rank nor periodic windows give
 the bound.
+
+[[theory/g1_tower/L13513_fixed_depth_hop_bounds/_index|L13513_fixed_depth_hop_bounds/]]: Lower bounds for a positive integer X that follows k near-critical
+blocks of one depth d. For every word, log2 X > 4(k - d) through
+k <= a^2/8 blocks at large depth. For words made of the pairs 01 and
+10, the same through 2^(5d/3) blocks, which covers the plateau length
+2^(d-6). For plateau words of locally bounded spread, a bound above
+the plateau's own multiplier; for plateau words of width below one,
+4(k - 1 - d). So no positive integer follows a member of the
+logarithmic-depth family whose plateaus are paired at unbounded
+depths, or of locally bounded spread at all large depths.
+
+[[theory/g1_tower/L13514_finite_entry_price_and_box_capacity/_index|L13514_finite_entry_price_and_box_capacity/]]: Every positive integer that follows enough near-critical blocks of
+one depth d, of the order of d^2 of them, has about a^2 bits,
+whatever the word. The proof counts a box of digits chosen without
+the word; no such box holds more than a^2 bits, so the method stops
+there. Grouping the blocks does not help: an explicit word passes
+many exact contacts and the next divisibility with a wrong next
+coefficient.
 
 [[theory/g1_tower/L1450_unequal_toll_pair_exclusion/_index|L1450_unequal_toll_pair_exclusion/]]: The fixed-gap schedule d_next = ceil(6d/5), g = ceil(3d/10)
 has no nonnegative integer realizer. An unequal-toll determinant

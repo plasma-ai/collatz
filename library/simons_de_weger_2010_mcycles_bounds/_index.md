@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-11-30T19:01:27Z
+updated: 2026-11-30T19:38:42Z
 ---
 
 # Simons–de Weger (2010): Theoretical and computational bounds for m-cycles of the 3n+1 problem
@@ -59,7 +59,8 @@ In g0,
 [[../wiki/theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501 compares its ceiling ln K < 1070 m / ln(2 + m) with Theorem 3(d)]]
 and is weaker than it wherever ln(2 + m) <= 2323.
 [[../wiki/theory/g0_cycles/L13509_no_cycle_with_92_circuits/_index|L13509 takes the printed x_min ceiling of Theorem 3 at m = 92 as a stated hypothesis]],
-to start a chain of finite checks.
+to start a chain of finite checks, and
+[[../wiki/theory/g0_cycles/L13510_no_cycle_with_at_most_98_circuits/_index|L13510 takes it at every m from 92 to 98]].
 [[../wiki/theory/g0_cycles/L13499_few_circuit_cycle_finiteness/_index|L13499 states what Theorem 3(d) with Theorem 3(a) already gives of its conclusion]],
 finiteness of the cycles with m < c ln K for every c below
 1 / ln(log2 3).

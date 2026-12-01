@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:11:17Z
-updated: 2026-10-29T14:34:45Z
+updated: 2026-11-30T21:36:57Z
 ---
 
 # Corollary 1: the integer form over Q
@@ -86,3 +86,15 @@ endpoint coordinates whose non-{2,3} parts need not be 1. Finiteness
 therefore yields an ineffective height inequality, with constants
 depending on the fixed switch bound; it gives no uniform estimate as
 the dimension grows.
+
+[[../wiki/theory/models_computation/tao_power_rate/L13511_rational_ratio_every_log_power/_index|L13511 uses the corollary as a lower bound for the left side of (12)]]:
+at c = 1, a tuple with (9), (10) and (11) has that product at least
+kappa ‖x‖^d, where kappa > 0 is the least of 1 and the finitely many
+exceptional ratios. It applies this at each number of coordinates from
+2 to R + 2, with S_0 the primes of the denominator and the numerators
+of a recurrence q x' = m x + d, to the unfolded relation of a chain
+with at most R non-zero d, after a largest vanishing set of terms is
+removed. The two end coordinates have parts outside S_0 that need not
+be 1. The constants depend on the number of coordinates and are not
+computed. For this use the statement was read again on the page image
+of page 227; the proof of the corollary was not checked.

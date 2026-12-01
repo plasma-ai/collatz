@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-11-30T19:01:03Z
+updated: 2026-11-30T21:40:20Z
 ---
 
 # standing
@@ -5716,3 +5716,10 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13507 | [plateau contact row lattice](theory/g1_tower/L13507_plateau_contact_row_lattice/_index.md) | g1_tower | proved | 0 |  |
 | L13508 | [two block first stage obstruction](theory/models_computation/guarded_mod8/L13508_two_block_first_stage_obstruction/_index.md) | models_computation | proved | 0 |  |
 | L13509 | [no cycle with 92 circuits](theory/g0_cycles/L13509_no_cycle_with_92_circuits/_index.md) | g0_cycles | proved | 0 |  |
+| L13510 | [no cycle with at most 98 circuits](theory/g0_cycles/L13510_no_cycle_with_at_most_98_circuits/_index.md) | g0_cycles | proved | 0 |  |
+| L13511 | [rational ratio every log power](theory/models_computation/tao_power_rate/L13511_rational_ratio_every_log_power/_index.md) | models_computation | proved | 0 |  |
+| L13512 | [uniform seed even step floor](theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index.md) | g2_divergence | proved | 0 |  |
+| L13513 | [fixed depth hop bounds](theory/g1_tower/L13513_fixed_depth_hop_bounds/_index.md) | g1_tower | proved | 0 |  |
+| L13514 | [finite entry price and box capacity](theory/g1_tower/L13514_finite_entry_price_and_box_capacity/_index.md) | g1_tower | proved | 0 |  |
+| L13515 | [game bound digit forms](theory/g2_divergence/L13515_game_bound_digit_forms/_index.md) | g2_divergence | proved | 0 |  |
+| L13516 | [one ratio digit hypothesis](theory/g2_divergence/L13516_one_ratio_digit_hypothesis/_index.md) | g2_divergence | proved | 0 |  |

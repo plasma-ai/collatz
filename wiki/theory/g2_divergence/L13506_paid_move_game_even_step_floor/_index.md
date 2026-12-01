@@ -52,7 +52,7 @@ status: proved
 tier: 0
 depends_on: [L982]
 created: 2026-11-30T16:57:06Z
-updated: 2026-11-30T17:00:43Z
+updated: 2026-11-30T22:54:33Z
 ---
 
 # theory/g2_divergence/L13506_paid_move_game_even_step_floor
@@ -156,8 +156,10 @@ the growth of one sequence of integers, or to one analytic estimate. It
 does not prove either, and so it does not move the proved floor, which
 is
 [[theory/g2_divergence/L983_superlogarithmic_even_step_floor/_index|L983's: the even steps outgrow every multiple of log t]].
-The only upper bound proved for `M_k` is doubly exponential (Remark 4.3
-of the proof page) and returns a logarithmic floor.
+The only upper bound proved here for `M_k` is doubly exponential
+(Remark 4.3 of the proof page) and returns a logarithmic floor.
+[[theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512 proves ln ln M_k = o(k), with constants that are not effective, and from it L983's floor with a constant that is uniform in the seed]].
+That is still a multiple of `log t`, and (iii) stays open.
 [[research/g2_divergence/growth_ceiling_l984/_index|The research page on L984 places this route among the others and says where it stops]].
 
 **What must not be concluded.**
@@ -221,6 +223,8 @@ compatible with (iii) and with (i), and decide neither.
   defects, which the sums of L1457 lack. Assertion (iii) is the
   statement that the order and the bounds restore the linear constant.
   It is open.
+- [[theory/g2_divergence/L13515_game_bound_digit_forms/_index|L13515 gives equivalent forms of (iii), and of the polynomial bound of clause (c), in terms of one integer recursion, of the digits of one division, and of 2-adic valuations of polynomials with few terms]].
+- [[theory/g2_divergence/L13516_one_ratio_digit_hypothesis/_index|L13516 bounds phi at the shifted endpoint of an orbit from below by the number of even steps, with no game in between, and shows that (i) implies a hypothesis on the single ratio 2/3 that would give a floor of order sqrt(t)]].
 
 **How to verify.** Read the [proof page](_proof.md): clauses (a) to (c)
 are its sections 2 to 4, clause (d) its sections 5 to 8, clause (e) its

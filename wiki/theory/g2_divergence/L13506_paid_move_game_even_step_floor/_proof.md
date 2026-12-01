@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-30T16:57:06Z
-updated: 2026-11-30T16:57:06Z
+updated: 2026-11-30T21:36:18Z
 ---
 
 # theory/g2_divergence/L13506_paid_move_game_even_step_floor/_proof
@@ -183,6 +183,9 @@ gives only `E_t >= c ln t`. That is the floor from the length of an odd
 run.
 [[theory/g2_divergence/L983_superlogarithmic_even_step_floor/_index|L983]]
 is stronger, and nothing in this claim improves on it.
+[[theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512]]
+replaces this bound by `ln ln M_k = o(k)`, from the chain lemma of
+L13511.
 
 ## 5. The transform
 
@@ -454,13 +457,18 @@ paid moves that the program replays. From `k = 13`,
 ## 10. What the proof does not give
 
 - **None of (i) to (iv).** The growth of `M_k` is open in both
-  directions. Remark 4.3 is the only upper bound proved, and the walks
-  of clause (e) the only lower bounds.
+  directions. Remark 4.3 is the only upper bound proved on this page,
+  and the walks of clause (e) the only lower bounds.
+  [[theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512 (a) improves the upper bound to ln ln M_k = o(k)]],
+  with constants that are not effective. That is still far from (iii).
 - **No converse.** Proposition 4.1 is one-way. The explicit form of L984
   is not known to give (iii): the game has many more walks than there
   are orbits, since a paid move may land on any integer of an interval.
-- **No improvement of the floor.** The unconditional consequence of
-  Proposition 3.2 is Remark 4.3.
+- **No improvement of the floor on this page.** Here the unconditional
+  consequence of Proposition 3.2 is Remark 4.3. With the bound of
+  L13512 (a), Proposition 3.2 gives L13512 (b): the floor of L983,
+  every multiple of `ln t`, with a constant that is uniform in the
+  seed.
 - **The seed must be a positive integer.** For `n = -1` every step is
   odd and `y_s = 0`, which is not a state. For a rational seed the
   scaled states of Proposition 3.2 are not integers when `s_i = 0`, and

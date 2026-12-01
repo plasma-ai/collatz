@@ -27,7 +27,7 @@ depends_on:
   - L328
   - L13500
 created: 2026-11-29T09:42:17Z
-updated: 2026-11-30T19:01:03Z
+updated: 2026-11-30T19:38:10Z
 ---
 
 # theory/g0_cycles/L13501_subexponential_odd_step_ceiling
@@ -130,7 +130,8 @@ untouched.
 A different argument does reach 92, and it uses nothing of this claim:
 [[theory/g0_cycles/L13509_no_cycle_with_92_circuits/_index|L13509 (tier 0) shows, on two published statements, that no positive cycle has exactly 92 circuits]],
 through a ceiling on K from exhaustive finite checks on pairs of
-consecutive runs.
+consecutive runs, and
+[[theory/g0_cycles/L13510_no_cycle_with_at_most_98_circuits/_index|L13510 (tier 0) carries it through 98 circuits]].
 
 **It gives nothing for the tower kill of cycles.** For the ratio R of
 the largest to the least circuit start of a positive cycle with

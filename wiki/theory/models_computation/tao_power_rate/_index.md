@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-10-25T02:14:24Z
+updated: 2026-11-30T21:36:18Z
 ---
 
 # Power rates in the density frame
@@ -75,6 +75,15 @@ updated: 2026-10-25T02:14:24Z
 [[theory/models_computation/tao_power_rate/L1180_shadow_return_counterexample/_index|L1180_shadow_return_counterexample/]]: An explicit small-core family has deep maximal returns inside a preceding shadow and long local segments with bounded white cost.
 
 [[theory/models_computation/tao_power_rate/L1181_fixed_height_core_restart/_index|L1181_fixed_height_core_restart/]]: A cut-set bijection makes the residual depth hypergeometric and reduces one endpoint coefficient to one remaining-height band.
+
+[[theory/models_computation/tao_power_rate/L13511_rational_ratio_every_log_power/_index|L13511_rational_ratio_every_log_power/]]: A chain of positive integers with q x' = m x + d, bounded d and a fixed
+number of non-zero d is at most (1 + eta) log_q of its start long, up
+to a constant. Two consequences for a rational non-integer base p/q:
+the number of j with x (q/p)^j at distance at least eps from the
+integers outgrows every multiple of ln ln x, and the measure of a
+random series with integer digits in that base has Fourier decay
+faster than every power of the logarithm. The constants are not
+effective. Proved from one published theorem on sums of S-units.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
@@ -160,6 +169,13 @@ triangle. The
 keeps the endpoint and narrows the actual overlap continuation to a
 single-height coefficient band. Finite integer certificates test this
 family, but its uniform rate and the global mixing estimate remain open.
+
+Outside the density frame,
+[[theory/models_computation/tao_power_rate/L13511_rational_ratio_every_log_power/_index|the chain lemma for a rational ratio]]
+uses the fixed-number mechanism of L1151 on the real line. It gives the
+measure of a random series in a rational non-integer base Fourier decay
+faster than every power of the logarithm. Its constant is not uniform in
+the number of defects either, so it stops short of power decay.
 
 [[theory/models_computation/tao_power_rate/notation|Shared notation]] defines every random variable and chain.
 The [[research/models_computation/tao_power_rate/_index|research sketch]] states the remaining implication,

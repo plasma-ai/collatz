@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:11:17Z
-updated: 2026-11-29T12:43:37Z
+updated: 2026-11-30T21:36:57Z
 ---
 
 # Evertse (1984): sums of S-units and linear recurrences
@@ -242,3 +242,13 @@ S_0={2,3}. Polynomial leading bounds and a fixed power saving in the complete
 price imply its weighted size hypothesis. This is a conditional contradiction
 consumer with no effective cutoff; the H2-conditioned schedule supplier
 remains open.
+
+[[../wiki/theory/models_computation/tao_power_rate/L13511_rational_ratio_every_log_power/_index|L13511 consumes Corollary 1 as a lower bound for the product of the parts prime to S_0]],
+at each number of coordinates from 2 to R + 2, for the unfolded relation
+of a chain q x' = m x + d with at most R non-zero d. It derives the bound
+from the printed finiteness at c = 1, keeps every outside factor, and
+proves the absence of vanishing subsums on its own page. Its constants
+depend on R and are not computed.
+[[../wiki/theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512 consumes it through L13511]]
+for a floor on the even steps of an orbit that is uniform in the seed.
+Both have author standing only, and the source read status is unchanged.

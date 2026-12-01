@@ -32,7 +32,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-30T18:57:34Z
-updated: 2026-11-30T19:14:07Z
+updated: 2026-11-30T19:38:10Z
 ---
 
 # theory/g0_cycles/L13509_no_cycle_with_92_circuits
@@ -132,7 +132,7 @@ multiplies by `log2 3` at each circuit.
   above `8.3 * 10^19`, which is more than the floor of (P2). Each
   further use of the lemma, at a cutoff about `log2 3` times larger,
   lowers the ceiling by about that factor, so a longer chain can reach
-  further. This claim does not include one.
+  further. This claim does not include one; L13510 does.
 - **Not a method for every m.** Each use of the lemma needs an
   exhaustive test whose size grows like the square of its cutoff, and
   the cutoff grows by the factor `log2 3` at each use. The floor of
@@ -167,8 +167,6 @@ until an independent review is filed. A review should rerun the test
 of clause (a) with a program of its own and read (P1) and (P2) in
 print, the version of record of (P2) included.
 
-The chain can be made longer. One more use of the lemma for each
-further circuit, at cutoffs that grow by the factor `log2 3`, would
-carry clause (c) from 92 toward 98 circuits, the range of the first
-row of (P2)'s table. The tests it needs are finite. They are not part
-of this claim.
+The chain can be made longer, with one more use of the lemma for each
+further circuit, at cutoffs that grow by the factor `log2 3`.
+[[theory/g0_cycles/L13510_no_cycle_with_at_most_98_circuits/_index|L13510 (tier 0) does this, with one chain of eleven cutoffs, and excludes 92 to 98 circuits on the same two published statements]].

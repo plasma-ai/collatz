@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-11-30T19:01:03Z
+updated: 2026-11-30T22:58:20Z
 ---
 
 # research/frontiers
@@ -1553,8 +1553,14 @@ corner approach's
 [[theory/g0_cycles/L13509_no_cycle_with_92_circuits/_index|L13509 (tier 0) excludes the cycles with exactly 92 circuits, conditional on two published statements]].
 Its ceiling on the odd elements comes from exhaustive finite checks on
 pairs of consecutive runs and lies outside the published inputs, which
-by L136 cannot reach 92. The published record is 91 circuits, and the
-same chain does not reach 93.
+by L136 cannot reach 92.
+[[theory/g0_cycles/L13510_no_cycle_with_at_most_98_circuits/_index|L13510 (tier 0) runs the same checks at eleven cutoffs up to `2^12832` and excludes 92 to 98 circuits on the same statements]].
+The published record is 91 circuits. The method stops at 98 because the
+published floor on the odd elements drops there; each circuit beyond
+costs about four times the work of the one before. An explicit bound on
+two consecutive runs at every height, which
+[[theory/g0_cycles/L13499_few_circuit_cycle_finiteness/_index|L13499 (tier 1) has only with a constant that is not effective]],
+would replace the finite checks by a theorem.
 
 The end-to-end approaches are
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/corner_integrality_path/_index|corner integrality]],
@@ -1786,7 +1792,13 @@ last minimum has about `N^2/64` bits, and a word at every depth from 17
 on which neither full rank nor periodic windows give the bound. The
 family would follow from one short row, on a window of n letters of
 every word, whose value at `A/D` is at least `2 (2A/D)^n` times its sup
-norm; no such row is known for a general word. Every
+norm; no such row is known for a general word.
+[[theory/g1_tower/L13513_fixed_depth_hop_bounds/_index|L13513 (tier 0) proves the hop bound with four bits a block for every word through a^2/8 blocks, for words made of the pairs 01 and 10 through 2^(5d/3) blocks, and for plateau words of width below one, and a bound above the plateau's multiplier for plateau words of locally bounded spread]].
+So no positive integer follows a member of the family whose plateau
+words are paired at an unbounded set of depths, or of locally bounded
+spread at all large depths.
+[[theory/g1_tower/L13514_finite_entry_price_and_box_capacity/_index|L13514 (tier 0) gives about a^2 bits for every word of at least about 2 a^2 blocks, and shows that a box of digits chosen without the word holds no more]].
+Every
 mechanism on file prices a word only up to a length that is a power of
 d, or only when the word has a regularity; the plateau has `2^(d-6)`
 letters. A bound that is unchanged when the set of followers is
@@ -2524,8 +2536,23 @@ Hypothesis and Mazur's predecessor theorem.
 the largest state `M_k` of a finite game with k paid moves: a bound
 `M_k <= A^(k+1)` gives a linear floor on even steps uniform in the seed, and
 it is equivalent to power decay at the integers of the Fourier transform of
-one self-similar measure. Neither is proved; the only bound proved for `M_k`
-is doubly exponential and returns a logarithmic floor. The estimate is at
+one self-similar measure. Neither is proved.
+[[theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512]]
+(tier 0) proves `ln ln M_k = o(k)`, with constants that are not effective, and
+from it the floor of L983 with one constant for every seed:
+`E_t >= A log t - C_A (1 + log(n + 2))` for every `A`. That is still a
+multiple of `log t`.
+[[theory/g2_divergence/L13515_game_bound_digit_forms/_index|L13515]]
+(tier 0) gives equivalent forms of the exponential bound and of the
+polynomial bound `ln M_k <= C (k+1)^d`, in terms of one integer recursion,
+the digits of one division by `27/8`, and 2-adic valuations of polynomials
+with few terms.
+[[theory/g2_divergence/L13516_one_ratio_digit_hypothesis/_index|L13516]]
+(tier 0) isolates a hypothesis on the single ratio `2/3`, that `m (2/3)^j` is
+far from the integers for at least `c log m` indices: it follows from the
+exponential bound, is equivalent to power Fourier decay of a biased Bernoulli
+convolution of ratio `2/3`, and would give `E_t >= c' sqrt(t)` up to a term
+in the seed. Neither hypothesis is proved. The estimate `M_k <= A^(k+1)` is at
 least as strong as the link it replaces, and it asks for the same thing, a
 2-adic bound for ordered sums of terms `2^a 3^b` that is uniform in the number
 of terms. No link toward L984 has moved.

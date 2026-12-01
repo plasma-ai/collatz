@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-11-30T19:01:03Z
+updated: 2026-11-30T19:38:10Z
 ---
 
 # theory/g0_cycles
@@ -729,6 +729,13 @@ has exactly 92 circuits. Unconditionally: a lemma on two consecutive
 odd runs, proved by an exhaustive finite test, and from it a ceiling
 K < 5.29 * 10^19 on the odd elements of a 92-circuit cycle whose
 least element is below 2^100. The published record is 91 circuits.
+
+[[theory/g0_cycles/L13510_no_cycle_with_at_most_98_circuits/_index|L13510_no_cycle_with_at_most_98_circuits/]]: On published statements, no positive cycle of the shortcut map has 92
+to 98 circuits, and so none has at most 98. Unconditionally: the lemma
+on two consecutive odd runs at eleven cutoffs up to 2^12832, proved
+by an exhaustive finite test, and a ceiling K < 5.55 * 10^19 on the
+odd elements of a cycle with 92 to 98 circuits whose least element is
+below 2^104. The published record is 91 circuits.
 
 [[theory/g0_cycles/L135_difference_lattice_autocorrelation/_index|L135_difference_lattice_autocorrelation/]]: L135 (difference lattice autocorrelation): the 2-adic difference
 lattice of a T-cycle IS the parity-word rotation autocorrelation;

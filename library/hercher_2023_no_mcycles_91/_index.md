@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-07-25T02:24:57Z
-updated: 2026-11-30T19:01:27Z
+updated: 2026-11-30T19:38:42Z
 ---
 
 # Hercher (2023): There are no Collatz m-cycles with m <= 91
@@ -89,6 +89,7 @@ branch there uses none of this source.
 K >= 7.76 * 10^19 for m <= 98, against a ceiling on K at m = 92 that it
 derives from finite checks; the version of record's row was not read
 for it.
+[[../wiki/theory/g0_cycles/L13510_no_cycle_with_at_most_98_circuits/_index|L13510 takes the same row for every m from 92 to 98, and Theorem 23 for m <= 91, as stated hypotheses]].
 
 The journal's corrigendum finds an error in the derivation of the individual
 inequalities T(n_{m−m2+1+ℓ}) < 3/(2^v − 1)^δ in the proof of Theorem 21 (the

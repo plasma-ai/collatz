@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-11-30T19:01:03Z
+updated: 2026-11-30T19:38:10Z
 ---
 
 # No nontrivial cycle of the 3x+1 map
@@ -134,6 +134,10 @@ None of these excludes a cycle.
 [[theory/g0_cycles/L13509_no_cycle_with_92_circuits/_index|L13509 (tier 0, conditional on two published statements) excludes the cycles with exactly 92 circuits]],
 one rung above the published record, by a ceiling on the number of odd
 elements that comes from exhaustive finite checks.
+[[theory/g0_cycles/L13510_no_cycle_with_at_most_98_circuits/_index|L13510 (tier 0, conditional on the same statements) carries the same argument through 98 circuits]],
+the whole first row of the published table of floors, and with the
+published exclusion up to 91 leaves no nontrivial cycle with at most
+98 circuits.
 
 ## Sources
 

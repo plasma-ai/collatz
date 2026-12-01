@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-30T18:25:42Z
+updated: 2026-11-30T22:54:33Z
 ---
 
 # research/g2_divergence/growth_ceiling_l984
@@ -75,7 +75,9 @@ proof). In `y`-coordinates the same seed reads
    method reaches; no reduction of it to an easier statement was found.
 
 No link toward the target has moved. L983 is a proved floor that the target
-would improve from `omega(log t)` to linear; the rest of the page is the
+would improve from `omega(log t)` to linear, and
+[[theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512 gives that floor with one constant for every seed]];
+the rest of the page is the
 obstruction map below, with the reason each method stops, and two
 reformulations.
 
@@ -384,13 +386,50 @@ lower bounds through `k = 14`, where `ln M_k / (k + 1)` is at least
 not yet flat. At the values with `k >= 1`, `-ln phi(m) / ln m` is at
 least 0.15.
 
+**Forms of the estimate.**
+[[theory/g2_divergence/L13515_game_bound_digit_forms/_index|L13515 (tier 0)]]
+removes the choices from the game. The bound `M_k <= A^(k+1)` holds
+exactly when one explicit integer recursion, which rounds `8n/3^b` to
+the nearest integer, is at least `c ln n - C`; and exactly when sparse
+sums of terms `a 3^h (8/27)^e` have 2-adic valuation linear in a cost.
+The weaker bound `ln M_k <= C (k+1)^d` holds exactly when an integer
+with D non-zero digits in the division by `27/8` has at most
+`C' (1 + D)^s` bits; and exactly when a polynomial with k terms and
+coefficients within 13 has valuation at most `C (1 + k)^s` at `8/27`,
+with no bound on its degree. A bound for polynomials whose partial
+sums have strictly increasing valuations would suffice for the weaker
+one.
+
+**One ratio.**
+[[theory/g2_divergence/L13516_one_ratio_digit_hypothesis/_index|L13516 (tier 0)]]
+isolates the hypothesis (T): for every integer m, the phases
+`m (2/3)^j` are at distance at least `eps` from the integers for at
+least `c ln m` indices j. It is equivalent to a bound on the length of
+a sequence `x -> (3x + a)/2` from 1 with few non-zero a, and to power
+Fourier decay of the Bernoulli convolution of ratio `2/3` with a
+biased coin. It follows from the bound `M_k <= A^(k+1)`, and it gives
+`E_t >= c' sqrt(t) - C' sqrt(1 + ln(n + 2))`: a floor below the linear
+one of L984 and far above the proved one. The same claim bounds `phi`
+at the shifted endpoint of an orbit directly, so that decay
+`exp(-a (ln m)^beta)` of `phi` at the integers gives a floor
+`t^beta / ln t`. What is proved towards (T) is
+[[theory/models_computation/tao_power_rate/L13511_rational_ratio_every_log_power/_index|L13511 (c)]]:
+`A ln ln m` far phases, for every A. (T) is not known to give the bound
+for the game.
+
 **Post-mortem.** The route replaces the link and does not shorten it.
 The estimate is at least as strong as the explicit form of L984: it
 bounds every walk of the game, and orbits give only a thin set of
 walks; no converse is known. It carries the same arithmetic as the
-staircase inequality. The proved bound for `M_k` is doubly exponential
-(a free run after a landing y has at most `log_8 y` moves) and returns
-the logarithmic floor of the run bound. For general sums of terms
+staircase inequality. The elementary bound for `M_k` is doubly
+exponential (a free run after a landing y has at most `log_8 y` moves)
+and returns the logarithmic floor of the run bound. The Subspace
+theorem at a fixed number of terms does better:
+[[theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512 proves ln ln M_k = o(k), and from it E_t >= A ln t - C_A (1 + ln(n + 2)) for every A]],
+the floor of L983 with a constant that is uniform in the seed. Its
+constants are not effective, and it stops at every multiple of `ln t`:
+the argument takes R paid moves at a time, for any fixed R, and has no
+control of its constant as R grows. For general sums of terms
 `2^a 3^b`,
 [[theory/g1_tower/L1457_positive_sunit_uniformity_obstruction/_index|L1457 shows that no constant linear in the number of terms can hold]],
 so a proof must use the order of the terms and the bound on the
@@ -401,8 +440,11 @@ open step of
 where a model obeying that line's recursion decays faster than every
 power of the depth but not exponentially
 ([[theory/models_computation/tao_power_rate/L1164_height_transfer_countermodel/_index|L1164]]).
-Retrying this angle needs a mechanism for ordered sums with bounded
-coefficients that fails for the sums of L1457. None is known.
+Retrying this angle needs a bound for ordered sums with bounded
+coefficients whose constant is linear in the number of terms, and by
+L1457 its proof must fail for general sums. For a fixed number of terms
+[[theory/models_computation/tao_power_rate/L13511_rational_ratio_every_log_power/_index|the chain lemma of L13511]]
+gives the bound. With a linear constant, none is known.
 
 **Four limits of the route, each with the object that shows it.**
 
@@ -415,7 +457,8 @@ coefficients that fails for the sums of L1457. None is known.
   `8 * 8^L - 27 x = d`, and L free moves then reach `27^L`, which is
   about `(27x/8)^(log2 3)`. So no inequality on one paid move and the
   free run after it improves the recursion. A better bound must act on
-  two consecutive paid moves, or use how x was reached.
+  two consecutive paid moves, or use how x was reached. L13512 acts on
+  any fixed number of them and reaches `ln ln M_k = o(k)`.
 - *abc lowers the base of the double exponential and no more.* Assume
   the abc conjecture, and put `alpha = log2 3`. Write a state after its
   free moves as `2^e 3^beta u`, with u prime to 6 and `e <= 2`, and the

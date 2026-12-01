@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-30T17:19:08Z
-updated: 2026-11-30T18:25:42Z
+updated: 2026-11-30T22:04:39Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/log_depth_case
@@ -104,6 +104,18 @@ needs and should be distrusted first.
   the bound through the last minimum of the lattice of rows, the bound
   through one row that passes a real test, and the bound for a word
   with a rational series.
+- [[theory/g1_tower/L13513_fixed_depth_hop_bounds/_index|L13513 (tier 0)]]:
+  `HB(d, N, 4)`, in the form `log2 y > 4 (N - d)`, for every word
+  through `N <= a^2/8` at depths from `2^14`, and through `a^2/256`
+  from depth 256; the same for every word made of the pairs 01 and 10
+  through `N <= 2^(5d/3)` at depths from `10^7`; a bound above the
+  plateau's own multiplier for plateau words whose ones are evenly
+  spread on every short window; and `4 (M_d - 1 - d)` for plateau
+  words of width below one. So Theorem A holds for the choices of the
+  `b_j` whose plateau words are paired at an unbounded set of depths,
+  and for those of locally bounded spread at all large depths.
+- [[theory/g1_tower/L13514_finite_entry_price_and_box_capacity/_index|L13514 (tier 0)]]:
+  about `a^2` bits for every word of at least about `2 a^2` letters.
 
 Every one of these prices a word only up to a length that is a power of
 d, or only when the word has a regularity. The plateau has `2^(d-6)`
@@ -126,11 +138,11 @@ order d at most. **Why it stops:** the height bound is the Hadamard
 bound for a determinant of the coefficients, and no smaller bound is
 known for a word of large spread. *Report:* on random words the heights
 of the convergents were found to be about half of `m Delta`, so the
-bound is sharp up to a constant there. *Report:* a box of coefficients
-chosen without regard to the word, which keeps every record below `2^a`
-on the constant words, holds at most `a^2` bits; so a criterion of this
-kind needs coefficients that depend on the word to pass a length of
-order `d^2`.
+bound is sharp up to a constant there.
+[[theory/g1_tower/L13514_finite_entry_price_and_box_capacity/_index|L13514 (b) proves that a box of coefficients chosen without regard to the word, which keeps every record below 2^a on the two constant words, holds at most a^2 bits]];
+so a criterion of this kind needs coefficients that depend on the word
+to pass a length of order `d^2`. L13514 (c) shows that taking several
+blocks as one step does not help.
 
 ### Counting exceptional subspaces
 

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:02:57Z
-updated: 2026-11-30T19:01:03Z
+updated: 2026-11-30T19:38:10Z
 ---
 
 # research/g0_cycles/q7_ladder_anatomy_l136/doors
@@ -46,3 +46,5 @@ two doors are the only ways out.
 leaves it by a lower ceiling on K at m = 92, obtained from finite
 checks on pairs of consecutive runs, and excludes that one rung on two
 published statements.
+[[theory/g0_cycles/L13510_no_cycle_with_at_most_98_circuits/_index|L13510 (tier 0)]]
+does the same for every m from 92 to 98.
