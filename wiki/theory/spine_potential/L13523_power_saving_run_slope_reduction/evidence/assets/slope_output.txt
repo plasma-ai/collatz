@@ -1,0 +1,6 @@
+start 2026-12-01T08:01:17Z
+@Reduction.l527_of_admissible : ∀ {a : ℝ}, a ≤ 7 / 3 → Reduction.Admissible a → Collatz.L527.statement
+'Reduction.l527_of_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean exit: 0
+seconds: 5
+end 2026-12-01T08:01:22Z

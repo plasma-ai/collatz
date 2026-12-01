@@ -7,8 +7,8 @@ desc: |
   inequality, no orbit is unbounded. Conditional on Theorem 1.3 of
   Lau's preprint, whose formal statement a local Lean build checked.
   The part of the count with witness time below (3/(2 log 2)) log n
-  saves a power unconditionally. The converses are not part of the
-  claim.
+  saves a power unconditionally. The converses are the separate claims
+  L13525 and L13526.
 tags: []
 sources:
   - Kenny Lau, Explicit positive lower density for the Collatz Conjecture,
@@ -37,7 +37,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-01T07:38:08Z
-updated: 2026-12-01T07:38:08Z
+updated: 2026-12-01T09:38:07Z
 ---
 
 # theory/g2_divergence/L13524_finite_horizon_criterion
@@ -171,6 +171,23 @@ has m letters and ends at the ordinary time `m + o_m`, which is near
 further letters. Carrying the equidistribution to later times is a
 separate input, and the count runs to `10.46 log n`.
 
+**A floor for the counts.** Put `M = ceil((kappa/2) log X)` and take
+`n = 2^M m - 1` with `m >= 1`. For `0 <= i < M`,
+
+    C^(2i)(n) = 3^i 2^(M-i) m - 1,    C^(2i+1)(n) = 3^(i+1) 2^(M-i) m - 2,
+
+and `C^(2M)(n) = 3^M m - 1`. So `C^k(n) > n` for every
+`1 <= k <= 2M`, and `2M >= kappa log X >= kappa log n` when `n <= X`.
+Each such `n >= 3` is therefore counted, with the witness `y = n` at
+the time `s = 0`. There are `floor((X + 1) / 2^M)` of them up to X, of
+which at most one is below 3. Hence
+
+    N'_kappa(X) >= N_kappa(X) >= floor((X + 1) / 2^M) - 1 >= X^(1 - (kappa log 2)/2) / 2 - 2.
+
+So neither count is `O(X^(1 - delta))` for a `delta` above
+`(kappa log 2)/2`, and the saving of clause (c) can never exceed that
+value. For `kappa >= 2/log 2 = 2.885...` the floor says nothing.
+
 ## Standing
 
 Proved, tier 0: author-recorded. No independent review is filed, and no
@@ -208,29 +225,19 @@ positive proportion of all starts through it within the clock. So a
 single orbit that fails would be seen in the count as a positive
 density.
 
-**The converses, which are not part of the claim.** They are on record
-from the same reading, at the level of statements of three further
-preprints whose proofs are not verified here.
+**The converses are separate claims.**
 
-- **For clause (b), the converse holds on those statements:** if every
-  orbit reaches 1, then `N'_kappa(X) = o(X)` for every `kappa > 0`.
-  For `kappa > 436` it follows from
-  [[../library/mazur_2026_natural_density_log_time/theorem_1_1|part (ii) of Mazur's natural-density theorem in logarithmic time]].
-  For every `kappa` the reading uses two inputs. For witness times up
-  to `(d - eta) log n`, with `d = 3/log(4/3) = 10.428...`, it uses
-  Theorem 3.7 of Inselmann (arXiv:2402.03276, version 3), a two-sided
-  bound for every iterate of almost every start; the library has no
-  card for it. For the later times it uses
-  [[../library/allikvere_2026_almost_bounded_natural_density/theorem_1_3|Allikvere's timed estimate at a fixed target]],
-  with a conversion of its clock to ordinary steps that the reading
-  derives. What is left is the finite set of values on the orbits of
-  `1, ..., B`, each of which drops below itself in a fixed time.
-- **For clause (a), the converse has a gap.** Suppose no orbit is
-  unbounded. Then `N_kappa(X) = o(X)` holds exactly when no y that is
-  not divisible by 3 and is smaller than every term of a cycle other
-  than that of 1 reaches that cycle. Boundedness gives no comparison
-  between the terms of an orbit before its cycle and the cycle. A
-  counterexample would need a cycle other than that of 1.
+- [[theory/g2_divergence/L13525_finite_horizon_converse/_index|L13525 is the converse of clause (b)]]:
+  if every orbit reaches 1, then `N'_kappa(X) = o(X)` for every
+  `kappa > 0`. It is conditional on two further preprint statements, a
+  theorem of Inselmann on every iterate of almost every start and
+  Allikvere's timed estimate at a fixed target. With clause (b) it
+  makes the smallness of the weak count, for any one `kappa`,
+  equivalent to the conjecture on those statements.
+- [[theory/g2_divergence/L13526_strict_finite_horizon_converse/_index|L13526 is the converse of clause (a), and it is open]]:
+  on the same statements the strict count is `o(X)` under boundedness
+  exactly when no number below a cycle other than that of 1 falls into
+  that cycle, and boundedness alone gives no such comparison.
 - **A height bound is not enough.**
   [[../library/shaik_2026_polylogarithmic_descent_natural_density/corollary_1_2|Shaik's Corollary 1.2]]
   bounds the height of almost every orbit through the whole clock. A
@@ -258,9 +265,9 @@ corpus count other things:
 - **Nothing is proved about the counts.** No bound `o(X)` is known for
   `N_kappa` or `N'_kappa`. Clause (c) covers witness times up to
   `2.164 log n`; the count runs to `10.46 log n`.
-- **The claim is not an equivalence.** The converse of clause (b)
-  rests on unverified preprints, and the converse of clause (a) has
-  the gap stated above.
+- **The claim is not an equivalence.** The converse of clause (b) is
+  L13525, which rests on two further preprint statements; the converse
+  of clause (a) is open, as L13526.
 - **The threshold is not reachable by computation.** The density that
   a failing orbit forces is `t^(-25/11) / D`, with D a tower of three
   exponents. A census shows nothing either way.
@@ -280,7 +287,6 @@ repository root:
 Open: a bound `N'_kappa(X) = o(X)` along one sequence, for one
 `kappa`, which by clause (b) is the conjecture. The part of the count
 beyond clause (c), witness times between `2.164 log n` and
-`10.46 log n`, is where the question lies. Also open: whether the
-converse of clause (a) holds without the condition on cycles. To settle
-the standing of the converse of clause (b), the three statements it
-uses need to be checked.
+`10.46 log n`, is where the question lies. By the floor above, no
+bound better than `X^(1 - (kappa log 2)/2)` is possible. The converse
+of clause (a) is open, as L13526.

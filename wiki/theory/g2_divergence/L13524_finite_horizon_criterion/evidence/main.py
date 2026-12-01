@@ -35,6 +35,13 @@ Checks:
    count is 8; for the map with 3n + 1 both counts are 396, less than
    X/10.
 
+8. The floor for the counts. For X = 4096 and kappa = 1 and 2, with
+   M = ceil((kappa/2) log X) = 5 and 9: every n = 2^M m - 1 <= X has
+   C^(2i)(n) = 3^i 2^(M-i) m - 1 and C^(2i+1)(n) = 3^(i+1) 2^(M-i) m - 2
+   for i < M, all above n, and 2M >= kappa log n; there are
+   floor((X + 1) / 2^M) = 128 and 8 of them; and the strict count at X is
+   at least that number.
+
 What the run cannot show: clauses (a) and (b) rest on a theorem on
 predecessors whose density constant is 1/2^(2^(2^163)), and no computation
 reaches it; clause (c) is asymptotic. The counts of check 7 are data at one
@@ -237,6 +244,36 @@ def check_control(checker: Checker) -> None:
     )
 
 
+def check_floor(checker: Checker) -> None:
+    """Check the floor for the counts given by the starts 2^M m - 1."""
+    bound = 4096
+    good = True
+    numbers = []
+    for kappa in (1, 2):
+        rises = math.ceil(kappa / 2 * math.log(bound))
+        starts = [
+            2**rises * m - 1 for m in range(1, bound) if 2**rises * m - 1 <= bound
+        ]
+        numbers.append((rises, len(starts)))
+        good = good and len(starts) == (bound + 1) // 2**rises
+        for n in starts:
+            m = (n + 1) // 2**rises
+            x = n
+            for i in range(rises):
+                good = good and x == 3**i * 2 ** (rises - i) * m - 1
+                x = ordinary(x)
+                good = good and x == 3 ** (i + 1) * 2 ** (rises - i) * m - 2 and x > n
+                x = ordinary(x)
+                good = good and x > n
+            good = good and x == 3**rises * m - 1 and 2 * rises >= kappa * math.log(n)
+        good = good and count(bound, kappa, 1, True) >= len(starts)
+    checker.check(
+        'X = 4096, kappa = 1 and 2: the 128 and 8 starts 2^M m - 1 (M = 5 and 9) rise for'
+        ' 2M steps, and the strict count is at least their number',
+        good and numbers == [(5, 128), (9, 8)],
+    )
+
+
 def main() -> int:
     """Run every check and return the exit status."""
     args = evidence_parser(__doc__.split('\n')[0]).parse_args()
@@ -247,6 +284,7 @@ def main() -> int:
     check_windows(checker)
     check_skipped(checker)
     check_control(checker)
+    check_floor(checker)
     return checker.finish()
 
 

@@ -39,10 +39,16 @@ Checks:
    second accelerated image is v. And every odd y prime to 3 below 3000
    has at least two distinct parents (2^e y - 1)/3, e <= 12, that are
    prime to 3, each with at most b(y) + 12 bits.
+7. The Lean file of clause (a). The nine definitions that
+   assets/Slope.lean copies from the corpus's Lean tree (the shortcut map,
+   the divergent orbit, and the seven definitions of the statement file of
+   L527) are, from the `def` line to the next blank line, the same text as
+   in the tree; and the file has no `sorry`.
 
 What the run cannot show: the power saving, which is open, and the
 asymptotic statements of the theorem. The census of the full reading, over
-every odd start below 2^35, is not rerun. The program reads no input and
+every odd start below 2^35, is not rerun. The program does not run Lean:
+check 7 compares text only. It reads the Lean files named in check 7 and
 writes no file. Exit status 0 means every check passed.
 
 Run from the repository root:
@@ -57,6 +63,7 @@ from __future__ import annotations
 
 import sys
 from fractions import Fraction
+from pathlib import Path
 
 from flint import arb, ctx
 
@@ -361,6 +368,58 @@ def check_padding(checker: Checker, bound: int) -> None:
     )
 
 
+COPIED = (
+    ('collatzT', 'Collatz/Core/Maps.lean'),
+    ('DivergentOrbit', 'Collatz/SpinePotential/L529_NoDivergentOrbit/Statement.lean'),
+    ('pdVal', 'Collatz/SpinePotential/L527_G1TowerKill/Statement.lean'),
+    ('d3Term', 'Collatz/SpinePotential/L527_G1TowerKill/Statement.lean'),
+    ('d3TermSet', 'Collatz/SpinePotential/L527_G1TowerKill/Statement.lean'),
+    ('d3', 'Collatz/SpinePotential/L527_G1TowerKill/Statement.lean'),
+    ('IsPd', 'Collatz/SpinePotential/L527_G1TowerKill/Statement.lean'),
+    (
+        'PdDepthsTendToInfinity',
+        'Collatz/SpinePotential/L527_G1TowerKill/Statement.lean',
+    ),
+    ('statement', 'Collatz/SpinePotential/L527_G1TowerKill/Statement.lean'),
+)
+
+
+def definition(path: Path, name: str) -> str | None:
+    """Return the text of a definition, from its `def` line to the next blank line."""
+    lines = path.read_text(encoding='utf-8').split('\n')
+    starts = [
+        i
+        for i, line in enumerate(lines)
+        if line.startswith((f'def {name} ', f'noncomputable def {name} '))
+    ]
+    if len(starts) != 1:
+        return None
+    end = starts[0]
+    while end < len(lines) and lines[end].strip():
+        end += 1
+    return '\n'.join(lines[starts[0] : end])
+
+
+def check_copies(checker: Checker) -> None:
+    """Check that the Lean file of clause (a) copies the corpus's definitions verbatim."""
+    here = Path(__file__).resolve().parent
+    copy = here / 'assets' / 'Slope.lean'
+    tree = here.parents[4] / 'lean'
+    same = True
+    for name, source in COPIED:
+        ours = definition(copy, name)
+        theirs = definition(tree / source, name)
+        same = same and ours is not None and ours == theirs
+    checker.check(
+        'the nine definitions copied into assets/Slope.lean are the text of the Lean tree',
+        same,
+    )
+    checker.check(
+        'assets/Slope.lean has no sorry',
+        'sorry' not in copy.read_text(encoding='utf-8'),
+    )
+
+
 def main() -> int:
     """Run every check and return the exit status."""
     args = evidence_parser(__doc__.split('\n')[0]).parse_args()
@@ -371,6 +430,7 @@ def main() -> int:
     check_census(checker, args.quick)
     check_scores(checker, 400 if args.quick else 3000)
     check_padding(checker, 400 if args.quick else 3000)
+    check_copies(checker)
     return checker.finish()
 
 

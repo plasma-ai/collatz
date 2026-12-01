@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-01T07:37:59Z
+updated: 2026-12-01T09:38:07Z
 ---
 
 # theory/g2_divergence
@@ -465,8 +465,22 @@ is o(X) along one sequence, every orbit reaches 1; with strict
 inequality, no orbit is unbounded. Conditional on Theorem 1.3 of
 Lau's preprint, whose formal statement a local Lean build checked.
 The part of the count with witness time below (3/(2 log 2)) log n
-saves a power unconditionally. The converses are not part of the
-claim.
+saves a power unconditionally. The converses are the separate claims
+L13525 and L13526.
+
+[[theory/g2_divergence/L13525_finite_horizon_converse/_index|L13525_finite_horizon_converse/]]: The converse of clause (b) of L13524: if every orbit reaches 1, the
+count N'_kappa(X) of L13524 is o(X) for every kappa > 0. Conditional
+on two preprint statements, Theorem 3.7 of Inselmann and Theorem 1.3
+of Allikvere. With L13524 the smallness of that count, for any one
+kappa, is then equivalent to the conjecture, on three preprints. The
+count itself is not estimated.
+
+[[theory/g2_divergence/L13526_strict_finite_horizon_converse/_index|L13526_strict_finite_horizon_converse/]]: The converse of clause (a) of L13524: if no orbit is unbounded, is the
+strict count N_kappa(X) of L13524 o(X) for every kappa? Open. On the
+preprint statements behind L13524 and L13525 it holds exactly when no
+number below a cycle other than that of 1 falls into that cycle, and
+boundedness alone gives no such comparison. A counterexample would
+need a cycle other than that of 1.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally

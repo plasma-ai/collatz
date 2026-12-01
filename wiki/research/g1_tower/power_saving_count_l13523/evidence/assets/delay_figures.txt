@@ -1,0 +1,35 @@
+# Figures cited from the table of confirmed delay records of the ordinary
+# map (n/2 for even n, 3n + 1 for odd n) on Eric Roosendaal's pages "On the
+# 3x + 1 problem", http://www.ericr.nl/wondrous/delrecs.html, as read on
+# 2026-12-01. A delay record is a number whose delay, the number of steps to
+# the first 1, exceeds the delay of every smaller number. The table is not
+# held here. A line "b N" gives the last record N of the table below 2^b, for
+# b from 41 to 65; the line "last N" gives the last record of the table, and
+# the record of the line 65 is the one before it. The delays are not listed:
+# the program that reads this file recomputes them.
+41 2081751768559
+42 3743559068799
+43 7887663552367
+44 14022512981985
+45 27667550250351
+46 60650353197163
+47 134345724286089
+48 223656998090055
+49 530149921398649
+50 942488749153153
+51 2234047405400065
+52 4320515538764287
+53 7579309213675935
+54 17026512240355369
+55 22702016320473825
+56 46785696846401151
+57 104899295810901231
+58 279731455495736617
+59 539483373894066267
+60 931386509544713451
+61 1339302163616345727
+62 3571472436310255273
+63 5977996304343501855
+64 14727207461063895711
+65 28019077177231758495
+last 46645791847966786687

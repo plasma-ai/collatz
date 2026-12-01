@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T07:38:08Z
-updated: 2026-12-01T07:38:08Z
+updated: 2026-12-01T09:38:07Z
 ---
 
 # theory/g2_divergence/L13524_finite_horizon_criterion/evidence
@@ -54,6 +54,11 @@ With `--quick` the bijection is checked on the shells up to 13 bits.
    never goes below itself. At `X = 4096` and `kappa = 12` its weak
    count is 2,394, more than half of the starts, and its strict count
    is 8. For the map with `3n + 1` both counts are 396.
+8. **The floor for the counts.** At `X = 4096` and `kappa = 1` and 2,
+   with `M = 5` and 9: each of the 128 and 8 starts `2^M m - 1` up to X
+   follows the two formulas of the card, stays above itself for `2M`
+   steps, and `2M >= kappa log n`; and the strict count at X is at
+   least their number.
 
 The figures of checks 3 to 5 agree with those of the reading named on
 the card, which this program does not use.

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-12-01T07:37:59Z
+updated: 2026-12-01T11:19:41Z
 ---
 
 # theory/spine_potential
@@ -180,6 +180,14 @@ saving for the count E_(9/4,32)(H) of exceptional odd starts below
 2^H gives such a bound with slope 23/10, while a slope below
 2.27313... gives the saving back. The count itself is not estimated:
 the power saving is open.
+
+[[theory/spine_potential/L13527_exceptional_starts_logarithmic_density/_index|L13527_exceptional_starts_logarithmic_density/]]: The exceptional starts of L13523 in logarithmic density: if their
+lower logarithmic density is zero, L527 holds, and a positive upper
+logarithmic density forces one integer with a divergent orbit and
+long cores at the critical score. The counted starts whose orbits
+repeat have logarithmic density zero. With an exact threshold for the
+power saving and a bound on one bit shell. The density of the whole
+set is not estimated.
 
 [[theory/spine_potential/L142_syracuse_wedge_price/_index|L142_syracuse_wedge_price/]]: L142 (Syracuse wedge price): on 3n+1, every off-base
 non-descending span of p odd steps has total halvings

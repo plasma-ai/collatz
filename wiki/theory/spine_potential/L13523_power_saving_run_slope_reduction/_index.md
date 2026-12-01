@@ -38,7 +38,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13522]
 created: 2026-12-01T07:38:08Z
-updated: 2026-12-01T07:38:08Z
+updated: 2026-12-01T11:19:41Z
 ---
 
 # theory/spine_potential/L13523_power_saving_run_slope_reduction
@@ -112,9 +112,11 @@ Nothing is asserted at the slope `a_c` itself. The proof is on the
 
 ## Standing
 
-Proved, tier 0: author-recorded. No independent review is filed, and no
-Lean declaration covers the claim. The power saving of clause (d) is
-not proved: the claim is a reduction, and L527 stays open.
+Proved, tier 0: author-recorded. No independent review is filed. No
+Lean declaration of the corpus covers the claim; clause (a) has a Lean
+check outside the corpus's tree, described below. The power saving of
+clause (d) is not proved: the claim is a reduction, and L527 stays
+open.
 
 **Dependency roles.**
 
@@ -148,10 +150,42 @@ not proved: the claim is a reduction, and L527 stays open.
 **Read once and not derived again.** Sections 1, 3 and 4 of the proof
 page: the clock down to a small odd value with its exceptional set, the
 record and the attachment of its predecessors, and the opposite
-inequality.
+inequality. They have the independent reading named below.
 
-**On record.** Three readings by one outside model, each in a fresh
-session, on 2026-12-01. None is a filed review, so none gives a tier.
+**A Lean check of clause (a).** The file
+[`evidence/assets/Slope.lean`](evidence/assets/Slope.lean) proves
+
+    Reduction.l527_of_admissible :
+      ∀ {a : ℝ}, a ≤ 7 / 3 → Reduction.Admissible a → Collatz.L527.statement
+
+on the axioms `propext`, `Classical.choice` and `Quot.sound`, with no
+`sorry`. It was compiled on 2026-12-01 at 08:01 UTC with Lean
+`leanprover/lean4:v4.35.0-rc2` and the Mathlib revision named on the
+[[theory/g2_divergence/L13522_counted_predecessor_paths_arc_bound/evidence/_index|evidence page of L13522]];
+it imports Mathlib and nothing else. The
+[[theory/spine_potential/L13523_power_saving_run_slope_reduction/evidence/_index|evidence page]]
+has its definitions of the counts and of an admissible slope, and its
+route, which is shorter than section 5.
+
+- **Same text.** The file copies, from the corpus's Lean tree, the
+  shortcut map, the definition of a divergent orbit and the whole
+  statement file of L527. The evidence compares the nine definitions
+  with the tree, character by character, at every run.
+- **Same meaning, as far as checked.** The corpus's tree is on another
+  Lean and another Mathlib. The Mathlib definitions that the statement
+  reaches (`padicValNat` and the function it is defined by, iterates,
+  `IsGreatest`, the supremum on the integers, `Set.range`,
+  `Filter.Tendsto`, `Filter.atTop`, and for the hypothesis `Odd`,
+  `Set.ncard`, `Set.InjOn`, `Real.logb`) were compared on 2026-12-01
+  and are the same text in both. Lean's own core was not compared
+  between the two versions.
+- **No tier.** The check is outside the corpus's Lean tree, and no
+  independent audit of `Reduction.Admissible` against this card is
+  filed.
+
+**On record.** Four readings, each in a fresh session, on 2026-12-01:
+three by one outside model and one by another. None is a filed review,
+so none gives a tier.
 
 - **A short reading at the end of the step** judged what the step
   changed. Its finding: the sufficient condition on the same count went
@@ -170,6 +204,21 @@ session, on 2026-12-01. None is a filed review, so none gives a tier.
   inequality of one stretch after a repair, the split at `A = 1`, and
   the step from a bound on orbits without repeat to L527, and it found
   that a bounded surplus at the slope `7/3` already suffices.
+- **An independent reading of sections 1 to 4**, by the model Claude
+  Fable 5.2, which wrote none of them. It was given the proof page up
+  to section 4 and the statement of L13522, not the other readings, and
+  was charged to find an error. Its verdict: clauses (b), (c) and (e)
+  stand. It derived each step again and ran exact programs on small
+  cases, among them the exact proportion of a cylinder among the odd
+  starts of one bit length and the whole construction of section 3 on
+  real orbits. It supplied lines the page lacked, which the proof page
+  now carries: the bound on `eps` in section 1, the condition on the
+  size of the target in section 2, the line for `b(y) = o(j)` and the
+  order of the choices in section 3. It also found that
+  `b(t) <= b(y) + 11`, that the padding has `s >= 15`, that clause (b)
+  does not use `A > 1` and that clause (e) does not use `A < 7/3`. It
+  took L13522 as given. The asymptotic steps are still checked by hand
+  only.
 
 **What it says.** Suppose the slope `23/10` fails. Then some orbit
 segments have a surplus of odd terms over runs that no multiple of the
@@ -214,6 +263,13 @@ the corpus's route at `21/32` would all remain.
   admissible.
 - [[theory/g2_divergence/L984_no_odd_density_one_orbit/_index|L984 would follow from any admissible slope]]:
   the runs before time t number at most one more than the even terms.
+- [[theory/spine_potential/L13527_exceptional_starts_logarithmic_density/_index|L13527 shows that L527 needs less than the saving]]:
+  a lower logarithmic density zero for the starts counted at
+  `(9/4, 32)` is enough. It also sharpens clauses (b) and (c) at that
+  pair: the saving holds if and only if some slope below `a_c` is
+  admissible.
+- [[research/g1_tower/power_saving_count_l13523/_index|A research page records the count as measured]],
+  on every odd start below `2^40`, with a model of it.
 
 **What must not be concluded.**
 

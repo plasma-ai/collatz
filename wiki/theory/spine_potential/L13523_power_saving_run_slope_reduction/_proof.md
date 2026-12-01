@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T07:27:01Z
-updated: 2026-12-01T07:28:25Z
+updated: 2026-12-01T09:38:07Z
 ---
 
 # theory/spine_potential/L13523_power_saving_run_slope_reduction/_proof
@@ -102,7 +102,9 @@ $$
  \end{split}                                                          \tag{2}
 $$
 
-Here $y_i=S^i(n)$, $e_i=v_2(3y_i+1)$; every $y_i$ through $p_0$ is at least $2^{\varepsilon B/2}$ for large $B$. The implicit constants in these error terms are absolute.
+Here $y_i=S^i(n)$, $e_i=v_2(3y_i+1)$; every $y_i$ through $p_0$ is at least $2^{\varepsilon B/2}$ for large $B$. The implicit constants in these error terms are absolute for $B\ge B_0(\varepsilon)$.
+It suffices that $\varepsilon\le1/50$: the drop of a block below needs
+$\varepsilon<\nu/8=0.0518\ldots$.
 
 For an odd $h$-bit start, take $r=\lfloor h/8\rfloor$. Require at every $l\le r$ that
 
@@ -145,7 +147,10 @@ remaining, $2^{3i}\le v^{202}$. The targets used below are odd and
 prime to 3, so the endpoint is $t$ itself, and the remaining clock is
 $i\le(202/3)\log_2 v$.
 
-In particular, if $b(t)=o(B)$ and $X=2^B$, these are $2^{B-o(B)}$ true predecessors. Removing the exceptions to (2) on their at most six bit shells costs exponentially fewer points. The descent (2) occurs before reaching $t$, since $t<2^{\varepsilon B/2}$. By the bound just proved there are only $O(\varepsilon B)$ odd arcs left at that descent. For the retained sources the full incoming clock $p$ is therefore $\kappa B+O(\varepsilon B)$; every subinterval of it has half its length in positive gaps up to $O(\varepsilon B)$. All constants are uniform in $b(t)=o(B)$ for each fixed $\varepsilon$.
+In particular, if $b(t)=o(B)$ and $X=2^B$, these are $2^{B-o(B)}$ true predecessors. Removing the exceptions to (2) on their five bit shells costs exponentially fewer points:
+with $C_\varepsilon$ the implied constant of the exceptional set of (2), at least half of the
+sources are retained as soon as
+$(25/11)\,b(t)+\log_2D+\log_2(6C_\varepsilon)\le\delta_\varepsilon B$. The descent (2) occurs before reaching $t$, since $t<2^{\varepsilon B/2}$. By the bound just proved there are only $O(\varepsilon B)$ odd arcs left at that descent. For the retained sources the full incoming clock $p$ is therefore $\kappa B+O(\varepsilon B)$; every subinterval of it has half its length in positive gaps up to $O(\varepsilon B)$. All constants are uniform in $b(t)=o(B)$ for each fixed $\varepsilon$.
 
 ## 3. An actual record and its true predecessors
 
@@ -155,11 +160,16 @@ $$
                   D_j\ge\gamma F-O(1)\ge\gamma j-O(1),\qquad b(y)=o(j).
 $$
 
+Here $\gamma>0$ because $a>a_c\ge A$, and
+$j\ge D_j\ge\gamma F-1>\gamma m(\log_2(n+1)+1)-1$ while $b(y)\le\log_2(n+1)+2$.
 Thus $j\to\infty$. Every suffix ending at $j$ has positive score (odd sources minus $A$ times internal gaps), since it has score at least $D_j-D_i>0$ when it starts at index $i<j$. The entire core has score at least $\gamma j-O(1)$.
 
 Attach a nonperiodic odd ternary-unit parent $t$ of $y$ with $b(t)\le b(y)+12$. Indeed the positive parents are $(2^e y-1)/3$ for $e$ of a prescribed parity. Each three successive such exponents give all three parent residues modulo 3 since 4 has order 3 modulo 9. There are at least two distinct unit choices through $e=12$, and at most one parent on a cycle. Every path reaching $t$, followed by $y$ and the stated core, has distinct odd sources. Any repeat involving an ancestor before or at $t$ would force $t$ to be periodic. A consumed segment starting and ending at odd sources has distinct shortcut states whenever its odd sources are distinct: two equal evens in different strings would lead to equal next odds, and a single even string strictly decreases.
 
-Write $d=(A/2-1)_+$. The strict assumption $a>a_c$ gives $\gamma(L-\kappa)>d\kappa$. Fix small $\xi>0$ and take $B=\lfloor j/(L-\kappa+\xi)\rfloor$. Apply section 2 to $t$ and $X=2^B$. Choose $\varepsilon>0$ sufficiently small relative to $\xi$ and to the strict margin. For all the retained sources $x$, all suffixes survive on attaching their incoming paths to the core. Indeed a suffix of their $p$ incoming arcs costs at most $d\kappa B+O_A(\varepsilon B)$ in boundary cost minus new odd sources, while $\gamma j$ exceeds this by a fixed positive multiple of $B$. A bounded number of extra arcs also fits that margin.
+Write $d=(A/2-1)_+$. The strict assumption $a>a_c$ gives $\gamma(L-\kappa)>d\kappa$. Fix small $\xi>0$ and take $B=\lfloor j/(L-\kappa+\xi)\rfloor$.
+The order of the choices is: $\delta$ from the hypothesis; then $\xi$ with
+$(1-\delta)(1+2\xi/L)<1$; then $\varepsilon$, from $(\xi,a,A,L)$ alone; then the record;
+then $B$. Apply section 2 to $t$ and $X=2^B$. Choose $\varepsilon>0$ sufficiently small relative to $\xi$ and to the strict margin. For all the retained sources $x$, all suffixes survive on attaching their incoming paths to the core. Indeed a suffix of their $p$ incoming arcs costs at most $d\kappa B+O_A(\varepsilon B)$ in boundary cost minus new odd sources, while $\gamma j$ exceeds this by a fixed positive multiple of $B$. A bounded number of extra arcs also fits that margin.
 
 It remains to hit the exact bit horizon. For any odd ternary unit $v$ and integer $h\ge b(v)+12$, there is a positive odd $u$ of $h$ bits with $S^2u=v$. Set $k=\lfloor\log_2(v/9)\rfloor,\;s=h-1-k\ge12$. Among $3\le e\le8$ of the required parity the intermediate $(2^e v-1)/3$ attains both unit residues. Pick the one permitting a second reverse exponent $s-e$, whose parity is prescribed independently of that choice. Then
 

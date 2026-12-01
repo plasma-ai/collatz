@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-11-25T08:37:39Z
+updated: 2026-12-01T11:20:35Z
 ---
 
 # Tao (2019): Almost All Orbits of the Collatz Map Attain Almost Bounded Values
@@ -24,6 +24,8 @@ separated from the corpus's class variables and unresolved imports.
 [[tao_2019_almost_all_orbits/evidence/_index|evidence/]]: Exact inputs and scoped assessments for the Tao source.
 
 [[tao_2019_almost_all_orbits/lemma_1_12|lemma_1_12]]: Tao Lemma 1.12: exact finite recursion for the Syracuse random-variable distribution, including depth zero.
+
+[[tao_2019_almost_all_orbits/proposition_1_11|proposition_1_11]]: Tao Proposition 1.11: stabilisation of the first passage of the Syracuse orbit below a threshold, for logarithmically distributed starts, with the convention for an orbit that never passes.
 
 [[tao_2019_almost_all_orbits/proposition_1_14|proposition_1_14]]: Tao Proposition 1.14: fine-scale oscillation of Syracuse offsets, with the source total-variation convention.
 
@@ -54,8 +56,8 @@ and agreement with the 2022 publisher edition has not been checked. The folder's
 No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
 
-The selected statement-and-definition pages are printed pages 1–6 and 9–14,
-which are also file pages 1–6 and 9–14 (one-based). Their page images support
+The selected statement-and-definition pages are printed pages 1–6 and 8–14,
+which are also file pages 1–6 and 8–14 (one-based). Their page images support
 the canonical statements and definitions listed below; the result pages
 specify the exact checked clauses. This is not whole-paper coverage.
 
@@ -68,6 +70,7 @@ specify the exact checked clauses. This is not whole-paper coverage.
 | Offset map F_n, (1.5); summation notation, (1.6) | 5 / 5 |
 | Definition 1.7, iid tuples and equality in distribution | 5–6 / 5–6 |
 | Total variation convention, (1.9), and uniform sampling | 6 / 6 |
+| First passage time and location, (1.18); Proposition 1.11, (1.19)–(1.20) | 8–9 / 8–9 |
 | Modular reduction and Syracuse random variable, (1.22) | 9 / 9 |
 | Lemma 1.12: recursive distribution formula | 10 / 10 |
 | Proposition 1.14 and oscillation definition, (1.26)–(1.27) | 11 / 11 |
@@ -142,7 +145,7 @@ C_Coll = 1509503/(5000 log 2) < 436; the paper reuses Tao's first-passage
 architecture and is consumed by no corpus page.
 
 Read status: **claims checked; proofs not verified** for Theorem 1.3,
-Propositions 1.14 and 1.17, Lemma 1.12, and the displayed inequality and
+Propositions 1.11, 1.14 and 1.17, Lemma 1.12, and the displayed inequality and
 equivalence assertion of Remark 1.18, with the definitions and coverage
 specified on their canonical pages. The statements were compared clause by
 clause with the v7 read page images: quantifiers, domains, maps, time,

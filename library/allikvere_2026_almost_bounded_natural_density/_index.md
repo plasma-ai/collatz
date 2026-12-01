@@ -7,7 +7,8 @@ desc: |
   2026); version 2 (July 22) adds a witness within fewer than 12 ln N
   ordinary steps for large N and, at a fixed target N_0, a timed exceptional
   proportion O((log N_0)^(-1/29) + x^(-1/2000)). Statements checked against
-  the print; proof not verified here.
+  the print. One independent reading of the proof of Theorem 1.3 is on
+  record; the proof is not otherwise verified here.
 tags: []
 sources:
 - Jaan Allikvere, Almost all Collatz orbits attain almost bounded values in
@@ -17,7 +18,7 @@ sources:
   doi:10.5281/zenodo.21340151, 25 pages.
 license: CC-BY-4.0
 created: 2026-11-25T08:35:25Z
-updated: 2026-11-25T14:39:13Z
+updated: 2026-12-01T09:38:34Z
 ---
 
 # Allikvere (2026): almost all Collatz orbits attain almost bounded values in natural density
@@ -86,6 +87,46 @@ or a related work, and the paper describes no formal proof.
 No file of this source is held. The CC BY 4.0 license that the Zenodo
 records state is open, but no file is held, and the card cites the editions
 it names above.
+
+## Checks on record
+
+**An independent reading of Theorem 1.3 and its proof, 2026-12-01.** It was
+made by the model Claude Fable 5.2 in a fresh session, from the version 2 PDF
+and TeX source as Zenodo serves them. It is not a review filed under the
+corpus's verification rules.
+
+- **The statement.** Theorem 1.3 is as
+  [[allikvere_2026_almost_bounded_natural_density/theorem_1_3|its page here]]
+  states it: absolute constants, every real x ≥ 2 and every integer N_0 ≥ 2,
+  a clock that depends on N only.
+- **The proof.** The reading went through the TeX source in full and checked
+  Sections 2, 5, 6 and 8, and the paper's own steps in Sections 3 and 4, line
+  by line. It found no defect in them. The proof is not self-contained. It
+  rests on results of
+  [[tao_2019_almost_all_orbits/_index|Tao's paper]] (the decay estimate of
+  its Proposition 7.3 with Section 7.1, its Proposition 1.9, and the
+  definitions and Corollary 6.3 of its Section 6) and on Rhin's 1987 measure
+  for linear forms in log 2 and log 3 with exponent 7.616. The reading did not
+  open those sources and states them from memory.
+- **The exponent 1/29** uses the value of the irrationality measure,
+  μ = 8.616, and survives for every μ < 13.5. Rhin's explicit bound with
+  exponent 13.3 for all heights, the form used for cycles, would not give it.
+  The paper's sentence that only the finiteness of μ is used is true of
+  Theorem 1.2 and not of Theorem 1.3.
+- **A constant taken from Tao's paper.** The paper calls the coefficient in
+  Tao's range (6.7)–(6.8) immaterial. The reading finds that the injectivity
+  step needs it above about 0.603; the paper takes the value 0.99 from arXiv
+  versions of Tao's paper dated July 2026, which the reading could not
+  confirm, and the published version has 1/2. The reading derives the larger
+  coefficient from the stopping rule, so the step holds on its account.
+- **What the statement gives in numbers:** nothing. The constants are not
+  computed, the argument needs N_0 above exp(3 · 10^19), and the bound falls
+  below the trivial one only for log N_0 of the order of 10^129.
+- **The clock's second term is needed.** With C_K = 0 and N_0 fixed, the
+  share of odd N without a witness tends to one half in the reading's data.
+
+A later reader should open Tao's Sections 6 and 7 and Rhin's paper, and read
+Lemma 6.3 and the remainder bounds of Section 6.2 a second time.
 
 ## Digest and reading status
 

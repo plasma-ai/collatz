@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T07:38:08Z
-updated: 2026-12-01T07:38:08Z
+updated: 2026-12-01T09:38:07Z
 ---
 
 # theory/g2_divergence/L13522_counted_predecessor_paths_arc_bound/evidence
@@ -48,6 +48,38 @@ kernel landing and not tier 2.
   no Lean.
 
 The development itself is not kept. It has 1,050 Lean files.
+
+## Source attribution
+
+`assets/LinkDeduction.lean` adapts lines of three files of the outside
+development, which is Copyright (c) 2026 Axiom Math and released under
+the Apache License, Version 2.0. The folder `assets/Attribution/` holds
+the terms:
+
+- [`LICENSE`](assets/Attribution/LICENSE): the outside repository's
+  `LICENSE` file at the revision named below, unchanged. That
+  repository has no `NOTICE` file.
+- [`UPSTREAM_LICENSES/Apache-2.0.txt`](assets/Attribution/UPSTREAM_LICENSES/Apache-2.0.txt):
+  the text of the license as the corpus holds it for its other adapted
+  sources.
+- [`license.json`](assets/Attribution/license.json): the license, the
+  holder, the repository, the revision and the scope.
+
+Each adapted declaration has a new name in the namespace
+`LinkDeduction`; the head of the file states the same list.
+
+| Declaration in `LinkDeduction.lean` | File of the outside development | Its declaration | Change |
+|---|---|---|---|
+| `le_two_pow_mul_inverseOrbit` | `CollatzPosDens/OrdinaryTime/OrbitLarge.lean` | `orbitLarge_le_two_pow_mul_inverseOrbit` (private) | Renamed; statement and proof kept |
+| `two_pow_le_inverseOrbit_append` | the same file | `orbitLarge_append` (private) | The constant lower bound is replaced by `2^(3 (i + 1)) ≤ R_i^202`, with the lengths of the blocks as new hypotheses |
+| `two_pow_le_inverseOrbit_fullWord` | the same file | `four_thousand_ninety_six_le_inverseOrbit_fullWord` | The induction on the blocks is kept; the conclusion `4096 ≤ R_i` is replaced by `2^(3 (i + 1)) ≤ R_i^202`, and the induction carries the length of the prefix |
+| `exists_path_of_isSelectedPair`, and the end of the proof of `exists_odd_starts_arc_bound` | `CollatzPosDens/OrdinaryTime/CkAccelTime.lean` | `collatzAccelOneWithin_of_mem_sources` | Lines on the admissibility of the full word, on its source and on the step from the seed to the odd part of the target are reused |
+| `two_pow_le_tower`, `two_pow_le_three_pow`, `tower_bounds`, `exists_seedFactor` | `CollatzPosDens/Main/MnInternal.lean` | `mnInternal_two_pow_le_tower`, `mnInternal_two_pow_le_three_pow`, `mnInternal_tower_bounds`, `mnInternal_exists_seedFactor` (all private) | Renamed; statements and proofs kept |
+| `exists_goodSeed_sources` | the same file | `div_rpow_mul_towerConstant_le_ncard_reach` | The first part of its proof is kept; the conclusion keeps the set of sources and its window |
+
+The other declarations of the file are not adapted from the outside
+development. These are notes on the source of the text, not an audit of
+the statements.
 
 ## The outside development
 

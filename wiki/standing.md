@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-01T07:37:59Z
+updated: 2026-12-01T11:19:41Z
 ---
 
 # standing
@@ -5731,3 +5731,6 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13522 | [counted predecessor paths arc bound](theory/g2_divergence/L13522_counted_predecessor_paths_arc_bound/_index.md) | g2_divergence | proved | 0 |  |
 | L13523 | [power saving run slope reduction](theory/spine_potential/L13523_power_saving_run_slope_reduction/_index.md) | spine_potential | proved | 0 |  |
 | L13524 | [finite horizon criterion](theory/g2_divergence/L13524_finite_horizon_criterion/_index.md) | g2_divergence | proved | 0 |  |
+| L13525 | [finite horizon converse](theory/g2_divergence/L13525_finite_horizon_converse/_index.md) | g2_divergence | proved | 0 |  |
+| L13526 | [strict finite horizon converse](theory/g2_divergence/L13526_strict_finite_horizon_converse/_index.md) | g2_divergence | open |  |  |
+| L13527 | [exceptional starts logarithmic density](theory/spine_potential/L13527_exceptional_starts_logarithmic_density/_index.md) | spine_potential | proved | 0 |  |

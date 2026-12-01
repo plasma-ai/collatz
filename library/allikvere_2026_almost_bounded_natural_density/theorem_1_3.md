@@ -13,7 +13,7 @@ sources:
   natural density, Zenodo preprint, version 2 (July 22, 2026), Theorem 1.3,
   Remark 6.7 and Section 8.
 created: 2026-11-25T08:35:25Z
-updated: 2026-11-25T14:39:13Z
+updated: 2026-12-01T09:38:34Z
 ---
 
 # Theorem 1.3: a timed fixed-target rate
@@ -101,9 +101,18 @@ These steps were read on the page images and are not verified here; the
 estimates of Sections 3–6, Section 6.1 among them, were not read. Claims
 checked against the print.
 
+An independent reading of 2026-12-01, recorded on the
+[[allikvere_2026_almost_bounded_natural_density/_index|source digest]] under
+"Checks on record", went through Sections 2 to 6 and 8 line by line and found
+no defect in the paper's own argument. The results the proof imports from
+Tao's paper and from Rhin were not opened.
+
 ## Corpus use
 
-No corpus page consumes this theorem. An odd start that never reaches 1
+[[../wiki/theory/g2_divergence/L13525_finite_horizon_converse/_index|L13525
+uses the theorem as stated]], for the converse of a finite-horizon criterion:
+it needs only that the bound tends to 0 as N_0 grows, not the exponent. An
+odd start that never reaches 1
 lies in the event of (1) for every N_0 up to which all starts are known to
 reach 1, but C_0 is not computed, so no numerical bound on such starts
 follows.

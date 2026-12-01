@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-01T07:37:59Z
+updated: 2026-12-01T11:19:41Z
 ---
 
 # research/frontiers
@@ -1993,10 +1993,18 @@ which is checked by Lean against the preprint's public formal
 development and is outside the corpus's Lean tree. What is proved for
 every orbit is unchanged:
 [[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501 bounds the bit heights of run starts subexponentially in the number of runs]],
-and no slope is known to hold. The open step is the power saving. The
-count is zero for every start below `2^35`, which decides nothing: no
-start that small has 32 odd terms per bit before a repeat. No case of
-L527 is removed.
+and no slope is known to hold.
+[[theory/spine_potential/L13527_exceptional_starts_logarithmic_density/_index|L13527 (tier 0) weakens the open step for L527 itself]]:
+it is enough that the counted starts have lower logarithmic density
+zero, and a positive upper logarithmic density would give one integer
+with a divergent orbit and long stretches at a critical score. The
+counted starts whose orbits repeat have logarithmic density zero, with
+no hypothesis. The open step is that density, or the power saving for
+the slope. The count is zero for every start below `2^40`, which
+decides nothing: no start that small has 32 odd terms per bit before a
+repeat.
+[[research/g1_tower/power_saving_count_l13523/_index|A research page records the count as measured and a model of it]].
+No case of L527 is removed.
 
 ## G2 prime: no bounded-depth horn
 

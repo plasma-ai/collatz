@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-12-01T07:38:10Z
+updated: 2026-12-01T11:20:35Z
 ---
 
 # library
@@ -181,7 +181,8 @@ Col_min(N) < f(N) on a set of natural density one (version 1, July 13,
 2026); version 2 (July 22) adds a witness within fewer than 12 ln N
 ordinary steps for large N and, at a fixed target N_0, a timed exceptional
 proportion O((log N_0)^(-1/29) + x^(-1/2000)). Statements checked against
-the print; proof not verified here.
+the print. One independent reading of the proof of Theorem 1.3 is on
+record; the proof is not otherwise verified here.
 
 [[allouche_davison_queffelec_zamboni_2001_sturmian_continued_fractions/_index|allouche_davison_queffelec_zamboni_2001_sturmian_continued_fractions/]]: Allouche–Davison–Queffélec–Zamboni (2001): a continued fraction whose
 partial quotients take two values and begin with arbitrarily long almost
@@ -4501,6 +4502,8 @@ with a systematic evaluator that searches for programs rather than
 solutions; it finds cap set constructions beyond the best known, in finite
 dimension and asymptotically, and better online bin-packing heuristics.
 Refereed; unread.
+
+[[roosendaal_2026_delay_records/_index|roosendaal_2026_delay_records/]]: Web tables of a distributed exhaustive search on the 3x + 1 problem: 149 confirmed delay records of the ordinary map, the last near 4.66 x 10^19, the class records, and the records of completeness and gamma. No paper and no verification record; no file held.
 
 [[roth_1964_remark_concerning_integer_sequences/_index|roth_1964_remark_concerning_integer_sequences/]]: Shows every set of integers up to N of density eta has, at some m <= N and
 some modulus q <= N^{1/2}, mean squared discrepancy over the residue

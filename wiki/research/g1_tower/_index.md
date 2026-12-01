@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-13T12:47:47Z
+updated: 2026-12-01T11:19:41Z
 ---
 
 # research/g1_tower
@@ -75,6 +75,14 @@ evidence for m < 2^16, open beyond), and the walled attempt to
 extend it to long-range germ returns, where per-return Diophantine
 floors bound only a rate (X^{-1/2}) and cannot give emptiness
 against growing words.
+
+[[research/g1_tower/power_saving_count_l13523/_index|power_saving_count_l13523/]]: The measured state of the count E_(A,L)(H) of L13523, whose power
+saving at one pair (A, L) would give L527: an exact census of every
+odd start below 2^40 on a grid of slopes and horizons, the bound that
+the confirmed delay records give up to 4.66 x 10^19, and the
+independent-letter model, which is the random-walk model of Lagarias
+and Weiss read for this count. The census and the model agree; no
+bound for the count is proved.
 
 [[research/g1_tower/recycling_funnel_l427/_index|recycling_funnel_l427/]]: Approaches around L427's reduction of G1's return side to
 fiber-threading plus (t1): its own gap (leg (b)'s discreteness glue and the
