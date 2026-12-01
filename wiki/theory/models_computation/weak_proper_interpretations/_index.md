@@ -4,12 +4,19 @@ desc: "Weak values on finite numerals: the boundedness consumer, certificate bar
 tags: []
 sources: []
 created: 2026-10-26T16:30:00Z
-updated: 2026-10-27T18:13:17Z
+updated: 2026-12-01T02:13:10Z
 ---
 
 # theory/models_computation/weak_proper_interpretations
 
 [[theory/models_computation/_index|..]]
+
+[[theory/models_computation/weak_proper_interpretations/L13518_signed_affine_low_dimension_obstruction/_index|L13518_signed_affine_low_dimension_obstruction/]]: In dimensions one, two and three, no value of the form L(n) plus the
+squared norm of a real affine binary state is non-increasing along the
+shortcut map: for every start and every pair of real affine maps the
+value rises at some integer. So the signed affine construction with
+its four invariant sets has no instance in dimension at most three.
+Dimension four and higher are open.
 
 [[theory/models_computation/weak_proper_interpretations/L5300_weak_properness_consumer/_index|L5300_weak_properness_consumer/]]: Weak proper values on finite mixed-base numerals imply bounded positive shortcut orbits.
 

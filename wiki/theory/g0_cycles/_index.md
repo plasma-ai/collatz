@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-11-30T19:38:10Z
+updated: 2026-12-01T02:37:04Z
 ---
 
 # theory/g0_cycles
@@ -736,6 +736,20 @@ on two consecutive odd runs at eleven cutoffs up to 2^12832, proved
 by an exhaustive finite test, and a ceiling K < 5.55 * 10^19 on the
 odd elements of a cycle with 92 to 98 circuits whose least element is
 below 2^104. The published record is 91 circuits.
+
+[[theory/g0_cycles/L13519_cycle_repeat_separation/_index|L13519_cycle_repeat_separation/]]: On a rational cycle of the shortcut map whose word has least period n,
+two different positions that begin with the same l letters have states
+whose difference, times the common denominator q, is at least 2^l. So
+the longest repeat of the word is below log2 of q times the spread of
+the cycle, and the word of an integer cycle has no repeat as long as
+log2 of its largest element.
+
+[[theory/g0_cycles/L13520_saturated_words_below_linear_denominator_floor/_index|L13520_saturated_words_below_linear_denominator_floor/]]: Among the primitive words in the narrow window whose longest repeat is
+at most log2 of the largest state of their rational cycle, the reduced
+denominator q has no lower bound linear in the length n. One explicit
+word of 6,843,900 letters has log2 q below n/25 - 4 log2(2n), and an
+infinite family has log2 q = o(n) with q not dividing the least common
+multiple of the proper cell denominators. No word with q = 1 is built.
 
 [[theory/g0_cycles/L135_difference_lattice_autocorrelation/_index|L135_difference_lattice_autocorrelation/]]: L135 (difference lattice autocorrelation): the 2-adic difference
 lattice of a T-cycle IS the parity-word rotation autocorrelation;

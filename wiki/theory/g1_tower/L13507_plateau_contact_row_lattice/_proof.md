@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-30T17:19:08Z
-updated: 2026-11-30T17:49:51Z
+updated: 2026-12-01T02:19:48Z
 ---
 
 # theory/g1_tower/L13507_plateau_contact_row_lattice/_proof
@@ -384,6 +384,27 @@ A full-rank set of rows holds a row with `[z^m]P_Q` not 0, by Lemma
 6.2. For it `L <= |[z^m]P_Q| <= (m + 1) ||Q|| c_m`, and
 `c_m = 2^(3u)`. For the last claim, `L >= 2^(uv-u-v)`, and
 `uv - u - v - 3u = p^2/4 - 5p/2 + 2`. ∎
+
+**Remark 6.4 (a sharper constant).** For `u >= 2` the factor `m + 1`
+of Proposition 6.3 can be replaced by 2. For a row Q put
+`e_k = sum_g Q_g c_(k-g)`. Then `e_m = [z^m]P_Q`, and
+`e_(m+1) = e_(m+2) = 0`, since both are equations of the row. So
+
+    2 [z^m]P_Q = e_(m+2) - 3 e_(m+1) + 2 e_m
+               = sum_g Q_g (c_(m+2-g) - 3 c_(m+1-g) + 2 c_(m-g)).
+
+The combination `c_(i+2) - 3 c_(i+1) + 2 c_i` is 0 when the letters
+`b_i` and `b_(i+1)` are equal, `c_i` when they are 0 and then 1, and
+`-2 c_i` when they are 1 and then 0. For `0 <= i <= m` the word w has
+six such places: `i = kp - 1` for `k = 1, 2, 3`, where
+`c_i = 2^(ku)`, and `i = u - 1 + kp` for `k = 0, 1, 2`, where
+`2 c_i = 2^((k+1)u)`. With `t = 2^u`,
+
+    |[z^m]P_Q| <= (t + t^2 + t^3) ||Q||,
+    lambda(R) >= L / (t + t^2 + t^3) > L / 2^(3u+1).
+
+For `u = p/2 - 1` and `v = p/2 + 1`, with `p >= 8` a multiple of 4,
+this gives `log2 lambda(R) > N^2/64 - 5N/8 + 1`.
 
 So the last minimum has about `N^2/64` bits, while Corollary 4.2
 applies to w. The bound it gives is then far weaker than Corollary

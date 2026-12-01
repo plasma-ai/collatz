@@ -71,7 +71,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-30T17:19:08Z
-updated: 2026-11-30T17:55:14Z
+updated: 2026-12-01T02:19:48Z
 ---
 
 # theory/g1_tower/L13507_plateau_contact_row_lattice
@@ -165,6 +165,15 @@ independent review is on file, and no Lean declaration covers the
 claim. The proof uses no claim of the corpus and no published result;
 it is on the [proof page](_proof.md), and every clause is checked on
 exact data by the [evidence program](evidence/main.py).
+
+**On record:** one adversarial reading, made on 2026-12-01, accepted
+both assertions of clause (c), for every `0 <= m < N`, after deriving
+again the block law and the divisibility they rest on, and accepted
+clause (e). For clause (e) it gave the sharper constant that is now
+Remark 6.4 of the proof page: `log2 lambda(R) > N^2/64 - 5N/8 + 1`
+for the family with `u = p/2 - 1`. The reader wrote its own checkers.
+Clauses (d) and (f) were not in its charge. That reading is not a
+filed review, so it gives no tier.
 
 **What is new and what is not.** The mechanism of clauses (a) to (c) is
 the corpus's.

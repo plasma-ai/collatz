@@ -4,12 +4,21 @@ desc: "Finite interpretation obstructions and exact certificates for excluding r
 tags: []
 sources: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-27T14:14:25Z
+updated: 2026-12-01T02:13:10Z
 ---
 
 # theory/models_computation/non_well_founded_loop_exclusion
 
 [[theory/models_computation/_index|..]]
+
+[[theory/models_computation/non_well_founded_loop_exclusion/L13517_signed_loop_certificate_obstruction/_index|L13517_signed_loop_certificate_obstruction/]]: No signed affine assignment for the mixed binary and ternary numeral
+system, in any finite dimension, is weak on all eleven rules and has a
+larger constant on the left side of any rule: weakness forces the
+constants of the two sides of every rule to be equal, for natural
+entries of any size and integer constants of any sign. So the signed
+loop certificate for the cycles of the shortcut map does not exist.
+Dimensions two, three and four also have direct proofs by finite orbit
+segments.
 
 [[theory/models_computation/non_well_founded_loop_exclusion/L5350_affine_arctic_dimension_obstruction/_index|L5350_affine_arctic_dimension_obstruction/]]: A finite orbit-comparison graph excludes affine max-plus Lyapunov interpretations in dimensions one, two and three.
 

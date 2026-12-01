@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-27T14:14:25Z
+updated: 2026-12-01T02:13:10Z
 ---
 
 # research/models_computation/non_well_founded_loop_exclusion
@@ -205,6 +205,23 @@ comparisons, not premises of L5350. Likewise,
 [[theory/g2_divergence/L1310_exit_deletion_automaton_mask/_index|the residual automaton mask]]
 explains why a value after rule deletion needs its own transfer argument;
 it supplies no certificate for this undeleted system.
+
+The signed affine certificate over the natural numbers, strict in its
+constant, is closed in every dimension.
+[[theory/models_computation/non_well_founded_loop_exclusion/L13517_signed_loop_certificate_obstruction/_index|L13517 shows that a weak assignment has equal constants on the two sides of every rule]],
+for natural matrices, rows and vectors of any size and integer
+constants of any sign on the first coordinate. This is a class with
+signed affine constants, which the trace reduction below leaves aside,
+and it includes right markers that read the natural coordinates. The
+argument is author-recorded and has one adversarial reading on record;
+it goes through the proofs of L1202 and L1205 and uses L5354 as stated,
+and dimensions two, three and four also have direct proofs by finite
+orbit segments. What remains for a certificate lies outside that
+format: strictness carried by a row and required only at the states
+reached, as in the positive class of the last section from dimension
+three; entries that are not integers; negative entries off the first
+row; cones that are not the natural orthant; nonlinear maps; and
+max-plus values with no uniform margin.
 
 ## Ordinary real carry representations
 

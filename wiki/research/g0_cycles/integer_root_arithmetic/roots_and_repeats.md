@@ -4,7 +4,7 @@ desc: "Exact integer-root identities and repeated-factor separation, with a far 
 tags: []
 sources: []
 created: 2026-10-24T00:00:00Z
-updated: 2026-10-24T15:33:02Z
+updated: 2026-12-01T02:37:04Z
 ---
 
 # research/g0_cycles/integer_root_arithmetic/roots_and_repeats
@@ -126,6 +126,7 @@ retain the same pair-spacing information. They are not independent
 constraints. For common odd denominator \(D\), the corresponding lattice
 is \(D^{-1}\mathbb Z\), so the lower bound becomes \(1/D\).
 This is the exact place literal integer roots matter.
+[[theory/g0_cycles/L13519_cycle_repeat_separation/_index|L13519 records the separation as a claim, for a cycle of least period and its common denominator]].
 
 If the same two phases also agree backwards through letters containing
 \(b\) ones, then \(3^b\mid D_0\). Together with the forward

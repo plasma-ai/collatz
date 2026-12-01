@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-11-05T21:15:47Z
+updated: 2026-12-01T02:13:10Z
 ---
 
 # research/models_computation
@@ -469,7 +469,7 @@ one L494 names.
 
 [[research/models_computation/unit_return_trace/_index|unit_return_trace/]]: A complete construction and repair account ending at the open uniform dyadic height-boundary correction.
 
-[[research/models_computation/weak_proper_interpretations/_index|weak_proper_interpretations/]]: Weak proper numeral values, a general length-plus-counter obstruction, and the open signed affine invariant construction.
+[[research/models_computation/weak_proper_interpretations/_index|weak_proper_interpretations/]]: Weak proper numeral values, a general length-plus-counter obstruction, and the signed affine invariant construction, excluded through dimension three and open from dimension four.
 
 [[research/models_computation/weak_proper_structural_reading/_index|weak_proper_structural_reading/]]: Focused conditional reconstruction of rational max-plus and real min-plus weak-properness exclusions.
 

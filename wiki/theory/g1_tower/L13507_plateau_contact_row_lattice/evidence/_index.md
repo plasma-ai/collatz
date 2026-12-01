@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-30T17:19:08Z
-updated: 2026-11-30T17:20:16Z
+updated: 2026-12-01T02:19:48Z
 ---
 
 # theory/g1_tower/L13507_plateau_contact_row_lattice/evidence
@@ -84,7 +84,9 @@ that a general word has a short row that passes the test of clause
    Lemma 6.2 holds on every basis row as an equality of polynomials,
    the divisor L divides `[z^m]P_Q` on every basis row, some basis row
    has it non-zero, each such row has sup norm at least the floor of
-   Proposition 6.3, and the largest sup norm of the reduced basis lies
+   Proposition 6.3 and the sharper floor of Remark 6.4, whose six
+   weights have the stated total, and the largest sup norm of the
+   reduced basis lies
    in `[2^3, 2^4)`, `[2^33, 2^34)` and `[2^97, 2^98)`. For equal runs of
    length 4, 8 and 12 the largest sup norm is exactly `2^u`.
 6. **Section 7.** At depths 17, 18 and 20: the numbers P, Q, R; the

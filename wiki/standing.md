@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-11-30T21:40:20Z
+updated: 2026-12-01T02:13:10Z
 ---
 
 # standing
@@ -5723,3 +5723,8 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13514 | [finite entry price and box capacity](theory/g1_tower/L13514_finite_entry_price_and_box_capacity/_index.md) | g1_tower | proved | 0 |  |
 | L13515 | [game bound digit forms](theory/g2_divergence/L13515_game_bound_digit_forms/_index.md) | g2_divergence | proved | 0 |  |
 | L13516 | [one ratio digit hypothesis](theory/g2_divergence/L13516_one_ratio_digit_hypothesis/_index.md) | g2_divergence | proved | 0 |  |
+| L13517 | [signed loop certificate obstruction](theory/models_computation/non_well_founded_loop_exclusion/L13517_signed_loop_certificate_obstruction/_index.md) | models_computation | proved | 0 |  |
+| L13518 | [signed affine low dimension obstruction](theory/models_computation/weak_proper_interpretations/L13518_signed_affine_low_dimension_obstruction/_index.md) | models_computation | proved | 0 |  |
+| L13519 | [cycle repeat separation](theory/g0_cycles/L13519_cycle_repeat_separation/_index.md) | g0_cycles | proved | 0 |  |
+| L13520 | [saturated words below linear denominator floor](theory/g0_cycles/L13520_saturated_words_below_linear_denominator_floor/_index.md) | g0_cycles | proved | 0 |  |
+| L13521 | [low depth stretch defect bound](theory/models_computation/tao_power_rate/L13521_low_depth_stretch_defect_bound/_index.md) | models_computation | proved | 0 |  |

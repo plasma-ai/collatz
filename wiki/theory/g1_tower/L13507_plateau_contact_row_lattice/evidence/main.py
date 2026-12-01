@@ -40,7 +40,9 @@ What is checked (section numbers are those of the proof page):
     (11, 13) the matrix has full column rank, the identity
     Q U - P B = 2^u [z^m]P z^N holds on every basis row, the divisor
     divides [z^m]P, some row has it non-zero, and the reduced basis has a
-    row of sup norm between the floor and the pinned value. With equal
+    row of sup norm between the floor and the pinned value. The six
+    weights of Remark 6.4 have the stated total, and each row with
+    [z^m]P non-zero has sup norm at least the sharper floor. With equal
     runs the last minimum is exactly 2^u.
  6. Section 7, the two-stream word. At depths 17, 18 and 20 the
     coefficients obey the recurrence of order R, no factor of length R
@@ -396,7 +398,9 @@ def check_one_row(checker: Checker, cases: list[tuple]) -> None:
             for start in (least, least + 5 * modulus, least - 2 * modulus):
                 values = heads(depth, word, start)
                 left = ratio ** (m + 1) * forced(row, sums, values, m)
-                identity = identity and left == value * (start + share * series) - share * tail
+                identity = (
+                    identity and left == value * (start + share * series) - share * tail
+                )
                 if passes and start >= 0:
                     nonzero = nonzero and left != 0
             if passes:
@@ -519,6 +523,7 @@ def multiply(left: list[int], right: list[int]) -> list[int]:
 def check_periodic(checker: Checker, quick: bool) -> None:
     """Check 5: the periodic family with coprime runs."""
     rank_ok, identity, divides, floor_ok, pinned = True, True, True, True, True
+    sharp = True
     for u, v in QUICK_PERIODIC if quick else PERIODIC:
         p = u + v
         length, m = 4 * p, 3 * p
@@ -531,6 +536,13 @@ def check_periodic(checker: Checker, quick: bool) -> None:
         denominator = [1] + [0] * (p - 1) + [-(2**u)]
         divisor = (2 ** (u * v) - 1) // ((2**u - 1) * (2**v - 1))
         floor = Fraction(divisor, (m + 1) * 2 ** (3 * u))
+        weights = [
+            2 ** sums[m + 2 - g] - 3 * 2 ** sums[m + 1 - g] + 2 * 2 ** sums[m - g]
+            for g in range(m + 1)
+        ]
+        total = 2**u + 2 ** (2 * u) + 2 ** (3 * u)
+        sharp = sharp and sum(1 for weight in weights if weight) == 6
+        sharp = sharp and sum(abs(weight) for weight in weights) == 2 * total
         tops = []
         for row in rows:
             head = [
@@ -547,9 +559,13 @@ def check_periodic(checker: Checker, quick: bool) -> None:
             ][: length + 1]
             identity = identity and difference == [0] * length + [2**u * head[m]]
             divides = divides and head[m] % divisor == 0
+            sharp = sharp and 2 * head[m] == sum(
+                q * weight for q, weight in zip(row, weights, strict=True)
+            )
             tops.append((head[m], max(abs(q) for q in row)))
         floor_ok = floor_ok and any(top for top, _ in tops)
         floor_ok = floor_ok and all(norm >= floor for top, norm in tops if top)
+        sharp = sharp and all(norm * total >= divisor for top, norm in tops if top)
         largest = max(norm for _, norm in tops)
         pinned = pinned and largest.bit_length() - 1 == PERIODIC_BITS[(u, v)]
         pinned = pinned and gcd(u, v) == 1
@@ -564,6 +580,10 @@ def check_periodic(checker: Checker, quick: bool) -> None:
     checker.check(
         'some basis row has [z^m]P non-zero, and each such row has sup norm at least the floor',
         floor_ok,
+    )
+    checker.check(
+        'Remark 6.4: six weights of total 2 (t + t^2 + t^3), and each such row has sup norm at least L / (t + t^2 + t^3)',
+        sharp,
     )
     checker.check(
         'the largest sup norm of the reduced basis has the pinned bit length', pinned

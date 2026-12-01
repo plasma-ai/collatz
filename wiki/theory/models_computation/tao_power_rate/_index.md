@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-11-30T21:36:18Z
+updated: 2026-12-01T02:37:04Z
 ---
 
 # Power rates in the density frame
@@ -84,6 +84,12 @@ integers outgrows every multiple of ln ln x, and the measure of a
 random series with integer digits in that base has Fourier decay
 faster than every power of the logarithm. The constants are not
 effective. Proved from one published theorem on sums of S-units.
+
+[[theory/models_computation/tao_power_rate/L13521_low_depth_stretch_defect_bound/_index|L13521_low_depth_stretch_defect_bound/]]: A stretch of a shortcut orbit that parses into the blocks 110, 10 and
+0, with at most k blocks other than 110, has at most
+(1 + eta) log2(x_0 + 5) + C(k, eta) steps. It follows from clause (a)
+of L13511 by one change of variable. The constant is not effective
+and nothing is said on its growth with k.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

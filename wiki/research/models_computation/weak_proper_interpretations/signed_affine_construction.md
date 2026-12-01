@@ -1,10 +1,10 @@
 ---
 name: research/models_computation/weak_proper_interpretations/signed_affine_construction
-desc: "Signed affine states make properness structural; all four actual comparison invariants and full odd slack remain open."
+desc: "Signed affine states make properness structural; the construction is excluded through dimension three, and the four comparison invariants and full odd slack remain open from dimension four."
 tags: []
 sources: []
 created: 2026-10-27T18:00:00Z
-updated: 2026-10-27T18:00:00Z
+updated: 2026-12-01T02:13:10Z
 ---
 
 # research/models_computation/weak_proper_interpretations/signed_affine_construction
@@ -55,6 +55,10 @@ Finite unions of semialgebraic sets are one concrete certificate language.
 An invariant cone on the quadratic lift is another. Neither certificate is
 constructed here. Choosing maps and proving all four actual-row conditions
 is the exact remaining gap, not a stand-in involving independent rows.
+
+[[theory/models_computation/weak_proper_interpretations/L13518_signed_affine_low_dimension_obstruction/_index|L13518 excludes every start and every pair of maps in dimensions one, two and three]]:
+there the value rises at some integer, so no four sets exist. The gap is
+in dimension four and higher.
 
 
 ## Exact failures and the surviving boundary
