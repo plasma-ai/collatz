@@ -3,14 +3,15 @@ name: research/g1_tower/mixed_mass_past_bit_length/evidence
 desc: |
   The program for the histograms of the odd count at the horizons 1 to
   21, its retained histograms for the intervals [0, 2^h) and
-  [-2^h, -1] from 16 to 36 bits, and a checker that replays the
-  definition at 16 bits, reruns the program up to 24 bits, and
-  recomputes the tables and the other figures of the page from exact
-  integers.
+  [-2^h, -1] from 16 to 36 bits, a second program that splits the sum
+  at the horizon 3 by the size of the endpoint, with its outputs from
+  16 to 30 bits, and a checker that replays the definition at 16 bits,
+  reruns both programs at small sizes, and recomputes the tables and
+  the other figures of the page from exact integers.
 tags: []
 sources: []
 created: 2026-12-01T19:08:23Z
-updated: 2026-12-01T19:08:23Z
+updated: 2026-12-01T21:55:00Z
 ---
 
 # research/g1_tower/mixed_mass_past_bit_length/evidence
@@ -49,6 +50,15 @@ at 200 bits. The run takes a few seconds.
   range, which is 0 in every file. Then, for each horizon, a line
   `L <L> values <k>` and k lines `<a> <count>`: the number of starts
   with a odd terms among the first `L h`.
+- [`util/high_end.c`](util/high_end.c): a second program, written
+  apart from the first. For `0 <= n < 2^h` it follows `3h` steps one at
+  a time, in unsigned 128-bit integers, and counts the starts by their
+  number of odd terms twice: all of them, and those whose endpoint is
+  above a threshold given on the command line.
+- `assets/high_end_<h>.txt`, for `h = 16, 20, 22, 24, 26, 28, 30`: its
+  output with the threshold `floor(2^(v_0 h))`. The first line gives
+  h, the threshold and the number of orbits out of range, which is 0;
+  then lines `<a> <all> <high>`.
 
 ## What the checker does
 
@@ -83,12 +93,29 @@ at 200 bits. The run takes a few seconds.
    `21 eta* - 1` and `20 eta* - 1`; Remark 2 of the page for every
    start below `2^12`; the constants at the horizon 3, with the
    exponent `0.94685...`; and the cycles through `-5` and `-17`.
+9. **The two limits**: `kappa/(1 - p*) = 6.52835...`,
+   `kappa log2(4/3) = 1`, the horizons `3.995...` and `3.502...` at the
+   two tilts, and the two identities that place them: the loss forced
+   by the start `-1`, and the loss forced by the merging starts, each
+   equal to the critical saving at its horizon. Also the critical
+   saving at `z = 8/5` and the horizons `133/100` and `181/100`,
+   against the losses of the two bounds of clause (e) of L13533.
+10. **The endpoint and the starts that end high**: the inequality
+   `k 3^a <= T^h(r + 2^h k) < (k + 1) 3^a` for `h <= 10`; the bound
+   `3^(a_q(n)) n <= 2^q T^q(n)` below `2^12`; the cutoff `v_0`; and
+   the files of the second program: their thresholds, the shares and
+   numbers of the page, their agreement with the first program at the
+   horizon 3, a replay step by step at 16 bits, and a rerun of the
+   program at 16, 20 and 22 bits.
 
-**What is not recomputed.** The files from 28 to 36 bits are retained
-output of the same program. To reproduce one, compile the program and
-run `mixed <h> <m> <threads>`. On twelve threads one interval took
-about a minute at 32 bits, five minutes at 34 and, on a loaded
-machine, 25 minutes at 36.
+**What is not recomputed.** The files `mixed_<h>_<m>.txt` from 28 to
+36 bits and `high_end_<h>.txt` from 24 to 30 bits are retained output
+of the two programs. To reproduce one, compile the program and run
+`mixed <h> <m> <threads>` or `high_end <h> <threshold> <threads>`,
+with the threshold of the file's first line. On twelve threads one
+interval of the first program took about a minute at 32 bits, five
+minutes at 34 and, on a loaded machine, 25 minutes at 36; the second
+program takes seconds at 30 bits.
 
 **What the run cannot show.** The tables are data up to 36 bits. They
 bound the mass at no other size. The remarks of the page are proved

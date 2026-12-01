@@ -16,7 +16,10 @@ Checks:
    denominator of a_c, and the margin 0.342095855 at slope 23/10. And
    the plane of slope and horizon: 9 kappa/8 = 2.71059... and
    9 kappa/2 = 10.84239...; for A = 2.01, ..., 2.32, a_c(A, L) < 7/3
-   exactly for real L above kappa A/(14 - 6A), which is above kappa A/2.
+   exactly for real L above kappa A/(14 - 6A), which is above kappa A/2;
+   and on that edge the quantitative form of clause (b),
+   L > (1 - delta) kappa (1 + (A/2 - 1)/(1 - A/a)), holds for some
+   a < 7/3 at delta = 1/100 and 1/10.
 2. The definition, two ways. For every odd start below 4000 and every q
    up to its number of odd terms: the test "q - A G_(q-1) exceeds every
    i - A G_i" agrees with a direct count, on the orbit itself, of the odd
@@ -214,6 +217,23 @@ def check_constants(checker: Checker) -> None:
     checker.check(
         'for A = 2.01, ..., 2.32: a_c(A, L) < 7/3 exactly for L > kappa A/(14 - 6A), which is above kappa A/2',
         plane,
+    )
+    edge = True
+    for numerator in range(201, 233):
+        slope = arb(numerator) / 100
+        deficit = slope / 2 - 1
+        horizon = kappa * slope / (14 - 6 * slope)
+        for saving in (arb(1) / 100, arb(1) / 10):
+            # a slope a with 1 + d/gamma = (1 + d/gamma_0)/(1 - saving/2), gamma_0 = 1 - 3A/7
+            ratio = (1 + deficit / (1 - 3 * slope / 7)) / (1 - saving / 2)
+            gamma = deficit / (ratio - 1)
+            target = slope / (1 - gamma)
+            edge = edge and bool(target > slope) and bool(target < arb(7) / 3)
+            edge = edge and bool(horizon > (1 - saving) * kappa * (1 + deficit / (1 - slope / target)))
+    checker.check(
+        'on the edge L = kappa A/(14 - 6A), A = 2.01, ..., 2.32, a saving 1/100 or 1/10 gives a slope below 7/3'
+        ' by the quantitative form',
+        edge,
     )
 
 

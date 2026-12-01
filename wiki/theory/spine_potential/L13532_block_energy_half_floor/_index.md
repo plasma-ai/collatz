@@ -39,7 +39,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13528, L13531]
 created: 2026-12-01T20:02:03Z
-updated: 2026-12-01T20:03:03Z
+updated: 2026-12-01T21:55:00Z
 ---
 
 # theory/spine_potential/L13532_block_energy_half_floor
@@ -203,6 +203,7 @@ exponent above. The bound `0.96927697` is `0.00264` above it. This
 limits the calculation, not `N(H)`: it comes from the source and its
 reading, was derived here in outline only, and is no claim of the
 corpus.
+[[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533 (tier 0) proves the exponent `0.9654`, below this value, by charging the pieces of the word together]].
 
 **What it says.** L13531 read more parities of a head than the head
 has bits, and paid for the interval of residues with the additive
@@ -214,7 +215,11 @@ its steps, as listed above. The exponent moves from `0.9739` to
 
 - [[theory/spine_potential/L13530_no_long_core_above_half_floor/_index|L13530]]
   is the open statement that no start has a long core above the half
-  floor; its ladder of exponents has this bound as the proved row.
+  floor; its ladder of exponents has this bound in its first row,
+  after the `0.9654` of L13533.
+- [[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533 (tier 0) lowers the exponent to `0.9654`]].
+  Its moments of a block are the energy of clause (a) here at the
+  order 2, and its clause (b) is clause (a) here for every order.
 - [[theory/spine_potential/L13529_core_above_floor_slope/_index|L13529 (tier 0)]]
   needs an exponent below `21/64 = 0.328125`. This claim is far from
   it.
@@ -246,4 +251,4 @@ To raise the standing: an independent review of the proof page under
 the corpus's rules, which must include Lemma 4.1 of L13531. To lower
 the exponent by this calculation there is room down to `0.96664` and
 no further; below that a bound must keep the phases between the
-chunks.
+chunks, as L13533 does.

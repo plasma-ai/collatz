@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-01T20:05:53Z
+updated: 2026-12-01T21:55:00Z
 ---
 
 # research/frontiers
@@ -2023,6 +2023,10 @@ the same argument bounds the terms of one orbit below X by
 [[theory/spine_potential/L13532_block_energy_half_floor/_index|L13532 (tier 0) brings the exponent of the count to `0.96928`]],
 with the energy of the parity words taken on blocks of letters; a
 calculation of that kind cannot go below `0.96663...`.
+[[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533 (tier 0) brings it to `0.9654`]],
+below that value, by separating many pieces of the word at once and
+charging them together; its estimate holds on every set of `2^h`
+consecutive integers.
 [[research/g1_tower/starts_above_floor_l13528/_index|A research page records the measured shells, the two closed routes and a barrier]].
 No case of L527 is removed.
 

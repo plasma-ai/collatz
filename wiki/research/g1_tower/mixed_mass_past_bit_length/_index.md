@@ -6,13 +6,18 @@ desc: |
   exact tables at two tilts up to 36 bits on [0, 2^h) and on the mirror
   interval [-2^h, -1]; the lower bound that the start -1 gives on the
   mirror interval, which stops an argument that treats every interval
-  alike at the horizon 1/log2(2z/(1+z)); what a bound at the horizons 3
-  and 21 would give; and the claims on file about the same sum. No
-  bound past the horizon 1 is proved.
+  alike at the horizon 1/log2(2z/(1+z)); the two limits of such
+  arguments for the starts that do not descend, 3.995 at the tilt 8/5
+  from the start -1 and 6.528 at every tilt from starts that merge;
+  where the interval [0, 2^h) differs, in the endpoint after h steps;
+  what a bound at the horizons 3 and 21 would give; and the claims on
+  file about the same sum, of which one bounds it on every interval at
+  the horizons 133/100 and 181/100. No bound at the horizon 2 or
+  beyond is proved.
 tags: []
 sources: []
 created: 2026-12-01T19:08:23Z
-updated: 2026-12-01T20:05:53Z
+updated: 2026-12-01T21:55:00Z
 ---
 
 # research/g1_tower/mixed_mass_past_bit_length
@@ -21,10 +26,11 @@ updated: 2026-12-01T20:05:53Z
 
 [[research/g1_tower/mixed_mass_past_bit_length/evidence/_index|evidence/]]: The program for the histograms of the odd count at the horizons 1 to
 21, its retained histograms for the intervals [0, 2^h) and
-[-2^h, -1] from 16 to 36 bits, and a checker that replays the
-definition at 16 bits, reruns the program up to 24 bits, and
-recomputes the tables and the other figures of the page from exact
-integers.
+[-2^h, -1] from 16 to 36 bits, a second program that splits the sum
+at the horizon 3 by the size of the endpoint, with its outputs from
+16 to 30 bits, and a checker that replays the definition at 16 bits,
+reruns both programs at small sizes, and recomputes the tables and
+the other figures of the page from exact integers.
 
 ***
 
@@ -34,17 +40,21 @@ These notes concern one sum and the claims around it.
 [[theory/models_computation/pair_trace/L7777_fixed_source_moment_supplier/_index|L7777 is the weakest open form of that bound]].
 [[theory/spine_potential/L11962_fourier_absolute_norm_obstructions/_index|L11962 (tier 0) shows that a bound through absolute values of Fourier coefficients loses the factor `(2z/(1+z))^n`]].
 [[theory/spine_potential/L13531_two_parity_windows_half_floor/_index|L13531 (tier 0) proves a saving past the bit length, at a horizon just above 1 and for words with four regular chunks]].
+[[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533 (tier 0) bounds the sum on every set of `2^h` consecutive integers, at the tilt `8/5` and the horizons `133/100` and `181/100`]].
 [[theory/spine_potential/L529_no_divergent_orbit/_index|L529 is the open statement that no positive orbit tends to infinity]].
 The cards own the statements. This page records the exact values of
 the sum at computed sizes, one lower bound, and what an upper bound
-would give. It proves no upper bound for the sum past the horizon 1.
+would give. It proves no upper bound for the sum past the horizon 1;
+the two that are proved are clause (e) of L13533.
 
 **Standing of what is here.** The tables are data, computed for this
-page by the program under `evidence/`. The lower bound of "The mirror
+page by the programs under `evidence/`. The lower bound of "The mirror
 interval", the remarks and the two consequences of "What a bound would
-give" and the remark of "Separation far past the bit length" are
-proved on this page, in a few lines each; they are elementary and no
-review of them is filed.
+give", the two lower bounds of "Two limits for a bound on every
+interval", the two facts of "Where the first interval differs" and the
+remark of "Separation far past the bit length" are proved on this
+page, in a few lines each; no review of them is filed. One statement
+of "Two limits" is read once and marked so there.
 The readings named under "Arguments that treat every interval alike"
 are not filed reviews. Nothing on this page has a tier.
 
@@ -72,7 +82,9 @@ The tables below give `log2 (S/F)`. Write
   `L = 3` it loses `0.599 h` bits.
 - **The estimate.** For `eps >= 0`, call `M(z, L, eps)` the statement:
   there is a constant C with `S([0, 2^h)) <= C h^C 2^(eps h) F` for
-  every h. No claim on file proves it for any `L > 1` with `eps`
+  every h.
+  [[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533 (tier 0), clause (e), proves `M(8/5, 133/100, 0.009701)` and `M(8/5, 181/100, 0.069494)`, on every set of `2^h` consecutive integers]].
+  No claim on file proves it at a horizon 2 or beyond with `eps`
   small; "The claims on file" lists the nearest.
 
 **The two tilts of the tables.** Under the weight `z^a` the letters of
@@ -120,9 +132,9 @@ every cycle, by a bound that depends on C; nothing here computes C.
 **At the horizon 3.** A bound at a short horizon already moves a
 filed count. `N(H)` is the number of odd starts of H bits whose first
 16H odd terms are at least `2^(floor(H/2))`, as in L13531. The best
-bound proved is `N(H) <= C H^c 2^(0.96928 H)`,
-[[theory/spine_potential/L13532_block_energy_half_floor/_index|by L13532 (tier 0)]],
-and the calculation that gives it cannot go below `0.96663...`.
+bound proved is `N(H) <= C H^c 2^(0.9654 H)`,
+[[theory/spine_potential/L13533_joint_projection_half_floor/_index|by L13533 (tier 0)]],
+from an estimate at the horizon `5/3` that holds on every interval.
 Suppose `M(8/5, 3, eps)` holds and
 put `p = 8/13`, `beta = log2 3`. By Remark 1 with `tau = p`, at most
 `C h^C 2^((3 H_2(p) - 2 + eps) h)` of the `n < 2^h` have more than
@@ -271,6 +283,9 @@ it must use something that tells the two intervals apart. On
 `[0, 2^h)` the class of `-1` modulo `2^h` is held by `2^h - 1`, whose
 first h letters are odd and whose next term is `3^h - 1`; on the mirror
 interval it is held by `-1` itself, whose letters are odd for ever.
+"Two limits for a bound on every interval" gives the horizons at which
+such an argument stops for the starts that do not descend, and "Where
+the first interval differs" says what an argument can use.
 
 **The same factor in L11962.** There a fixed atom of mass w forces the
 sum of the absolute values of the Fourier coefficients to be at least
@@ -311,6 +326,139 @@ integers, through `-5` and `-17`, have 2 odd terms in 3 and 7 in 11. A
 start in one of them gains `0.074` and `0.053` bits per step over the
 free-letter value at `z = 8/5`, against `0.300` at `-1`, and does not
 show.
+
+## Two limits for a bound on every interval
+
+Write `beta = log2 3`, `p* = 1/beta`, `D(z) = log2((1 + z)/2)` and
+`kappa = 1/(2 - beta) = 2.40942...`. By Remark 1, the estimate
+`M(z, L, eps)` bounds the starts with at least `p* L h` odd terms by
+`C h^C 2^((1 + eps - L (p* log2 z - D(z))) h)`. So it says something
+about the starts that do not descend only when its loss is below the
+*critical saving*: `eps < L (p* log2 z - D(z))`. The saving per step,
+`p* log2 z - D(z)`, is `0.0493...` at `z = 8/5` and largest at
+`z = theta/(1 - theta)`, where it is `eta*`. Call a bound *uniform*
+when it holds, with one constant, on every set of `2^h` consecutive
+integers. Two families of starts limit the uniform bounds.
+
+**The start `-1`, at a fixed tilt.** On an interval that holds `-1`
+the sum is at least `z^(L h)`. A uniform bound therefore has
+`eps >= L g(z) - 1`, and its loss is not below the critical saving once
+
+    L >= 1/((1 - p*) log2 z),
+
+which is `3.995...` at `z = 8/5` and `3.502...` at `z = 3419/2000`.
+This horizon grows without bound as z tends to 1.
+
+**Starts that merge, at every tilt.** Fix `z > 1` and `L > 2 kappa`.
+For every `eta > 0` and every large h there is a set of `2^h`
+consecutive positive integers on which the sum is at least
+`2^((1 - eta) h) z^((L - kappa) h)`.
+
+*Proof.* Take the odd starts of h bits. By the typical path of the
+proof of clause (c) of
+[[theory/g2_divergence/L13524_finite_horizon_criterion/_index|L13524]],
+which is section 1 of the proof of L13523, all of them outside a set of
+`O(2^((1 - delta) h))` reach their l-th odd term, for
+`l = floor((kappa - eta') h)`, after `2 l + O(eps h)` steps of T, at a
+value of at most `2 eta' h/kappa` bits. So at least
+`2^((1 - 2 eta'/kappa) h)/h^2` of them share one time s, one value
+`y = T^s(n)` and the number `a = l` of odd terms before it. Choose
+`K >= 0` with `y + 3^a K = -1` modulo `2^(q - s)`, `q = floor(L h)`.
+The starts `n + 2^s K` keep their first s letters, by the lift of
+Lemma 1.2 of the proof of L13531, and reach `y + 3^a K` at the time s;
+its next `q - s` letters are odd, like those of `-1`. So each of these
+starts has `a + q - s >= (L - kappa) h` odd terms among its first q,
+for `eps` small against `eta'`, and they lie in one set of `2^h`
+consecutive integers. ∎
+
+A uniform bound therefore has `eps >= L g(z) - kappa log2 z` for
+`L > 2 kappa`, and its loss is not below the critical saving once
+`L (1 - p*) >= kappa`:
+
+    L >= kappa/(1 - p*) = 6.52835...,
+
+whatever the tilt.
+
+**The two side by side.** The start `-1` gives the sum the exponent
+`L log2 z`, and the merging starts give `1 + (L - kappa) log2 z`. The
+second is the larger exactly when `kappa log2 z < 1`, that is for
+tilts below `4/3`; at `z = 4/3` the two horizons coincide. For a tilt
+above `4/3` the single start `-1` stops a uniform bound first, at
+`3.995...` for `8/5`. For a tilt near 1 the start `-1` weighs little,
+and what stops a uniform bound is the family, at `6.528...`. The
+consequence for L529 in "What a bound would give" needs the horizon 20
+or more. So no bound that holds on every set of `2^h` consecutive
+integers gives it, at any tilt. The merging starts are positive: what
+a proof must use is not the sign of the starts but that the interval
+is the first one.
+
+**Below `6.528...` there is a uniform bound with a loss below the
+critical saving, at a tilt close to 1.** This half comes from work by
+the outside model `gpt-6.2-astra` on the open step of L13523, with one
+adversarial reading by that model on 2026-12-01, whose verdict was
+that it stands; the reading is not independent in the sense of the
+corpus. It rests on an estimate that is not on file: on every set of
+`2^h` consecutive integers the letters up to `(2 kappa - eta) h` are
+odd half the time, within a tolerance, outside a power saving. It was
+read once and is not derived here. The limit `6.528...` itself, which
+is the half derived above, is from the same work.
+
+**Two uniform bounds at the tilt `8/5` are proved.**
+[[theory/spine_potential/L13533_joint_projection_half_floor/_index|Clause (e) of L13533 (tier 0)]]
+gives `M(8/5, 133/100, 0.009701)` and `M(8/5, 181/100, 0.069494)` on
+every set of `2^h` consecutive integers. Each loss is below its
+critical saving, which is `0.0655...` at the first horizon and
+`0.0892...` at the second. The second loss is also below
+`L (1 - H_2(8/13)) = 0.0701...`, the saving of free letters at the
+frequency `8/13` that the tilt favours. They come from one estimate,
+clause (c) of that claim, which bounds the sum at every horizon and
+every tilt by a rate that a finite program bounds from above; the
+program was run at these two horizons. By the first limit above, at
+the tilt `8/5` no estimate of that kind keeps a loss below the
+critical saving from the horizon `3.995...` on.
+
+## Where the first interval differs
+
+**The endpoint.** Let `0 <= r < 2^h`, `a = a_h(r)` and `n = r + 2^h k`
+with k an integer. Then
+
+    k 3^a <= T^h(n) < (k + 1) 3^a.
+
+*Proof.* By the lift, `T^h(r + 2^h k) = T^h(r) + 3^a k`. And
+`T^h(r) >= 0`, while `T^h(r - 2^h) = T^h(r) - 3^a < 0`, because T
+sends a negative integer to a negative integer. ∎
+
+So the h letters of a start fix its endpoint modulo `3^a`, and the
+interval fixes which representative it is: on `[0, 2^h)` the least
+nonnegative one, `0 <= T^h(n) < 3^(a_h(n))`; on the mirror interval,
+that one minus `3^a`. A bound that reads the interval only through
+phases on a circle keeps the class and forgets the representative,
+and it then holds on every interval.
+
+**The low endpoints are free.** Let `1 < z < 3`, `xi = log_3 z` and
+`n >= 1`. Since `2^q T^q(n) >= 3^(a_q(n)) n`,
+
+    z^(a_q(n)) <= (2^q T^q(n)/n)^xi,
+
+and the sum of `n^(-xi)` over `1 <= n < 2^h` is at most
+`2^((1 - xi) h)/(1 - xi)`. So the starts of `[0, 2^h)` whose value
+after `3h` steps is at most `2^(v h)` contribute at most a constant
+times `2^((1 + xi (2 + v)) h)`. At `z = 8/5` this is within the bound
+of `M(8/5, 3, 1/100)` for
+
+    v <= v_0 = (3 D(8/5) + 1/100)/xi - 2 = 0.67763....
+
+What is left of that estimate is the sum over the starts that end
+above `2^(v_0 h)`. They carry most of the sum at computed sizes:
+
+| h | 16 | 20 | 22 | 24 | 26 | 28 | 30 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Share of the sum from starts that end above `2^(v_0 h)` | `0.606` | `0.672` | `0.704` | `0.737` | `0.755` | `0.777` | `0.791` |
+| Number of those starts | 8,317 | 117,464 | 436,329 | 1,711,645 | 6,249,277 | 24,360,454 | 92,915,323 |
+
+The figures are exact counts by a second program of the evidence; they
+agree with those of the reading named above. They are data, and bound
+nothing.
 
 ## Arguments that treat every interval alike
 
@@ -397,6 +545,8 @@ here.
   [[theory/spine_potential/L11956_uniform_band_moment_consumer/_index|L11956 (tier 0) turns a uniform bound for the sum over the starts of one bit length, at every time, into L529]];
   [[theory/spine_potential/L11959_dyadic_band_horizon_windows/_index|L11959 (tier 0) is the equality up to the bit length there, and a finite comparison up to 12 steps past it]];
   [[theory/spine_potential/L11958_uniform_band_future_comparison/_index|L11958 is the open comparison past the bit length]].
+- **On every interval, a little past the bit length.**
+  [[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533 (tier 0), clause (c), bounds the sum on every set of `2^h` consecutive integers, at every horizon and tilt, by a rate that a finite program bounds; clause (e) is the result at the tilt `8/5` and the horizons `133/100` and `181/100`]].
 - **With a loss.**
   [[theory/spine_potential/L8959_labelled_second_window_bounds/_index|L8959 (tier 0) bounds a weighted form of the sum over the times from h to 2h - 1, with a loss]];
   [[theory/models_computation/moving_scale_hubs/L5441_doubled_parity_horizon/_index|L5441 (tier 0) counts through all the words of the longer time]].
@@ -408,12 +558,15 @@ here.
   `1 - H_2(theta) > 1/21`, and the paper proves it for a frequency of
   odd terms up to `0.609` on stretches with distinct terms.
 
-No claim on file states `M(z, L, eps)`, the lower bound from `-1` for
-the sum itself, or the consequence at the horizon 21.
+No claim on file states `M(z, L, eps)` at a horizon 2 or beyond, the
+lower bound from `-1` for the sum itself, or the consequence at the
+horizon 21.
 
 ## What is not known
 
-- Whether `M(z, L, eps)` holds for any `L > 1` and a small `eps`.
+- Whether `M(z, L, eps)` holds for any `L >= 2` and a small `eps`.
+  Clause (e) of L13533 has it at `L = 133/100` with `eps = 0.0097...`
+  and at `L = 181/100` with `eps = 0.0694...`.
 - Whether the entries of the tables on `[0, 2^h)` tend to 0 at a fixed
   horizon. They rise towards 0 at the horizons 2 to 12.
 - Whether the factor of the mirror interval stays bounded.
@@ -421,8 +574,9 @@ the sum itself, or the consequence at the horizon 21.
 ## Checks
 
 [[research/g1_tower/mixed_mass_past_bit_length/evidence/_index|The evidence]]
-holds the program, its histograms for every size, and a checker. The
+holds two programs, their retained outputs, and a checker. The
 checker replays the definition one step at a time at 16 bits, reruns
-the program at 16, 20 and 24 bits against the retained histograms, and
-recomputes every figure of this page. The histograms from 28 to 36
-bits are retained output of the same program.
+the first program at 16, 20 and 24 bits and the second at 16, 20 and
+22 bits against the retained outputs, and recomputes every figure of
+this page. The outputs at larger sizes are retained output of the
+same programs.

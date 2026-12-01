@@ -7,11 +7,11 @@ desc: |
   bound that are closed (copying one orbit, and counting arrivals), and
   a barrier: a head of half the bits need not reach the same last term.
   Each result is marked as derived again or read once. No bound for the
-  count below the exponent 0.96928 is proved.
+  count below the exponent 0.9654 is proved.
 tags: []
 sources: []
 created: 2026-12-01T15:06:49Z
-updated: 2026-12-01T20:05:53Z
+updated: 2026-12-01T21:55:00Z
 ---
 
 # research/g1_tower/starts_above_floor_l13528
@@ -28,12 +28,13 @@ the page are asymptotic.
 
 ***
 
-These notes concern five claims.
+These notes concern six claims.
 [[theory/spine_potential/L13528_starts_above_floor_counts/_index|L13528 (tier 0) counts, with no hypothesis, the odd starts whose odd terms stay above a floor]].
 [[theory/spine_potential/L13529_core_above_floor_slope/_index|L13529 (tier 0) ties the slope `16/7` of L13523 to the starts with a long core above half their bit length]].
 [[theory/spine_potential/L13530_no_long_core_above_half_floor/_index|L13530 is the open statement that there is no such start]].
 [[theory/spine_potential/L13531_two_parity_windows_half_floor/_index|L13531 (tier 0) lowers the exponent of the count at the half floor, with a second window of parities longer than the bit length]].
 [[theory/spine_potential/L13532_block_energy_half_floor/_index|L13532 (tier 0) lowers it again, to `0.96928`, with the energy of blocks of letters]].
+[[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533 (tier 0) lowers it to `0.9654`, by separating many pieces of the word at once and charging them together]].
 The cards own the statements and the proofs. This page records what is
 measured, where the count stands, which ways to bound it are closed,
 and one barrier. It proves nothing about L527.
@@ -126,22 +127,24 @@ The upper exponent of `D(h)`, that is, the upper limit of
 
 | What | Value | Kind |
 |---|---|---|
-| Proved, with no hypothesis | at most `0.96928`; at most `0.97518` by an elementary argument | theorems |
-| The least that separate fourth moments of chunks can give | `(1 + 2E)/3 = 0.96663...`, with `E = 0.94995...` | the ceiling of a calculation |
+| Proved, with no hypothesis | at most `0.9654`; at most `0.97518` by an elementary argument | theorems |
+| The least that separate fourth moments of chunks can give | `(1 + 2E)/3 = 0.96663...`, with `E = 0.94995...` | the ceiling of a calculation, which the first row has passed |
 | Enough for the slope `16/7` and L527 | any value below `21/64 = 0.328125` | a threshold |
 | The least that one block of free parities can give | about `0.9499...` | the ceiling of a method |
 | The model of independent parities | no such start at large size | a heuristic |
 
 The first row is
-[[theory/spine_potential/L13532_block_energy_half_floor/_index|L13532 (tier 0)]],
-whose clause (b) gives `0.96928` with a constant that is not
+[[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533 (tier 0)]],
+whose clause (d) gives `0.9654` with a constant that is not
 effective, after
+[[theory/spine_potential/L13532_block_energy_half_floor/_index|L13532 (tier 0)]],
+whose clause (b) gives `0.96928`, and
 [[theory/spine_potential/L13531_two_parity_windows_half_floor/_index|L13531 (tier 0)]]:
 its clause (c) gives `0.9739` with a constant that is not effective,
 and its clause (b) gives `0.97518` with an effective one. The second
-row is the remark on the card of L13532: the calculation of the first
-row bounds each chunk of the second window apart from the others, and
-no bound of that form gives less. The third row is clause (b) of
+row is the remark on the card of L13532: its calculation bounds each
+chunk of the second window apart from the others, and no bound of
+that form gives less. The third row is clause (b) of
 L13529. The card of L13530 explains the fourth and the fifth: a count
 that charges one word of free parities is limited
 by the words on which an orbit does not descend, which are a
@@ -149,7 +152,7 @@ proportion `2^(-0.05004... q)` of all words of length q, a count that
 [[../library/lagarias_1985_generalizations/_index|goes back to Theorem D of Lagarias's 1985 survey]];
 and in the model a start of h bits must pay about `1.062... h` bits of
 probability to keep 16 odd terms per bit above half its bits. The
-distance to cover is from the first row to the second.
+distance to cover is from the first row to the third.
 
 ## Two windows
 
@@ -183,7 +186,32 @@ drift above the largest one, and the letters cut are paid by an
 identity on the suffix that attains it. The exponent becomes
 `0.96928`. The ceiling of the second row says that this plan has
 `0.0026` left to give.
-[[research/g1_tower/mixed_mass_past_bit_length/_index|What would pass the ceiling is a bound for the whole sum over the interval, which keeps what the chunks do together]].
+
+**Many pieces, charged together.** L13533 reads `5/3` of the bit
+length and gives up the plan of four chunks. Three things change.
+
+- **The separation holds for several pieces at once**, by the same
+  Subspace theorem in more variables: differences of offsets that are
+  small against the gaps between the pieces, and small together
+  against the relative length of the interval, cannot cancel.
+- **The pieces are charged through projections.** A pair of words
+  that falls in one bin is known from its differences on any set of
+  pieces whose complement is narrow enough. Averaging over such sets,
+  a piece kept one time in k is charged a moment of order k of its
+  pairs: the order 1 costs every word and no width, and the largest
+  orders cost about the square root of the number of words and the
+  whole width of the piece. A budget of widths, `2 (1 - 1/L)` per
+  letter at the horizon L, says how the orders can be mixed.
+- **Every word is treated.** A word is cut at a scale where its
+  blocks have a nearly constant density, and the cost of each block
+  depends on its density only. The estimate needs no condition on the
+  head and holds on every set of `2^h` consecutive integers.
+
+The exponent becomes `0.9654`, which is `0.0012` below the ceiling of
+the second row. The certificate is a finite computation on blocks of 8
+letters, with twelve orders; what the method can reach with other
+parameters is not known.
+[[research/g1_tower/mixed_mass_past_bit_length/_index|The same estimate bounds the sum over the interval at the horizons `1.33` and `1.81`, and the page says why no estimate of this kind reaches the horizon 3]].
 
 **The visits of one orbit.** For the number of terms below X of a list
 of distinct terms of one orbit, the same two windows do pass the

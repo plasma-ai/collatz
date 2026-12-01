@@ -39,7 +39,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13528]
 created: 2026-12-01T18:08:51Z
-updated: 2026-12-01T20:05:53Z
+updated: 2026-12-01T21:55:00Z
 ---
 
 # theory/spine_potential/L13531_two_parity_windows_half_floor
@@ -327,6 +327,9 @@ statement of clauses (a), (c) or (d), and these neighbours.
   [[theory/spine_potential/L13532_block_energy_half_floor/_index|L13532 (tier 0) lowers the exponent of `N(H)` to `0.96928`]],
   with the lemmas of the proof page here and the energy taken on
   blocks of letters.
+  [[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533 (tier 0) lowers it to `0.9654`]],
+  with the separation lemma of the proof page here extended to
+  several pieces at once.
   [[theory/spine_potential/L13530_no_long_core_above_half_floor/_index|L13530 sets the exponents side by side]].
 - **The energy.**
   [[theory/g2_divergence/L13503_fourfold_band_endpoint_count/_index|L13503 bounds an energy of strings of tolls]],
@@ -354,7 +357,7 @@ statement of clauses (a), (c) or (d), and these neighbours.
 
 - **Nothing about L527.** The count `N(H)` is an upper bound for the
   count of L13529, and the exponent that L13529 asks for is `21/64`.
-  The distance is from `0.9739` here, and `0.96928` by L13532, to
+  The distance is from `0.9739` here, and `0.9654` by L13533, to
   `0.328`.
 - **Nothing at any explicit size in (c) and (d).**
 - **The second window is not a large gain.** What is new is that a

@@ -5,10 +5,10 @@ desc: |
   16 G <= 7 j, whose terms all stay above half the bit length of y. By
   L13529 this gives the slope 16/7 of L13523, hence L527; an exponent
   below 21/64 for the number of such y of h bits is already enough. The
-  exponent proved is 0.96928, the calculation that gives it cannot go
-  below 0.96664, one block of free parities cannot give less than about
-  0.95, and the model of independent parities predicts no such y at
-  large size. No such y exists below 2^40.
+  exponent proved is 0.9654, below the 0.96664 that separate fourth
+  moments of chunks cannot pass; one block of free parities cannot give
+  less than about 0.95, and the model of independent parities predicts
+  no such y at large size. No such y exists below 2^40.
 tags: []
 sources: []
 id: L13530
@@ -25,7 +25,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-12-01T15:03:21Z
-updated: 2026-12-01T20:05:53Z
+updated: 2026-12-01T21:55:00Z
 ---
 
 # theory/spine_potential/L13530_no_long_core_above_half_floor
@@ -59,8 +59,8 @@ the upper limit of `log2(1 + D(h)) / h`. The claim says `D(h) = 0`.
 
 | The exponent of `D(h)` | Value | What kind of statement |
 |---|---|---|
-| Proved, with no hypothesis | at most `0.96928`; at most `0.97518` by an elementary argument | theorems: clause (b) of L13532, and clauses (c) and (b) of L13531 for `0.9739` and `0.97518`; only the last has an effective constant |
-| The least that separate fourth moments of chunks can give | `(1 + 2E)/3 = 0.96663...`, with `E = 0.94995...` | the ceiling of the calculation of the first row, in outline on the card of L13532 |
+| Proved, with no hypothesis | at most `0.9654`; at most `0.97518` by an elementary argument | theorems: clause (d) of L13533; clause (b) of L13532 for `0.96928`; and clauses (c) and (b) of L13531 for `0.9739` and `0.97518`; only the last has an effective constant |
+| The least that separate fourth moments of chunks can give | `(1 + 2E)/3 = 0.96663...`, with `E = 0.94995...` | the ceiling of the calculation of L13532, in outline on its card; the first row is below it |
 | Enough for the slope `16/7` and L527 | any value below `21/64 = 0.328125` | a threshold: clause (b) of L13529 |
 | The least that one block of free parities can give | about `1 - eta = 0.9499...` | the ceiling of the method of one window |
 | The model of independent parities | no such y at large size: a cost of about `1.062... h` bits against the h bits of the start | a heuristic |
@@ -82,18 +82,24 @@ the upper limit of `log2(1 + D(h)) / h`. The claim says `D(h) = 0`.
   blocks of 16 letters, starts the last chunk at the bit length and
   trims the others, and gets `0.96928`, again with a constant that is
   not effective.
-- **The row of the ceiling.** The second window is paid by the
-  additive energy of four chunks, each bounded apart from the others.
-  A bound of that form cannot give less than `(1 + 2E)/3`, whatever the
-  chunks and the tilts; the first row is about `0.0026` above it. Below it a
-  bound must keep what the chunks do together.
+  [[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533, clause (d),]]
+  reads `5/3` of the bit length, cuts the word into many pieces,
+  separates them all at once and charges them together through
+  projections, with moments of several orders, and gets `0.9654`; its
+  constant is not effective either.
+- **The row of the ceiling.** In L13532 the second window is paid by
+  the additive energy of four chunks, each bounded apart from the
+  others. A bound of that form cannot give less than `(1 + 2E)/3`,
+  whatever the chunks and the tilts; L13532 is about `0.0026` above
+  it. L13533 is about `0.0012` below it, because it keeps what the
+  pieces do together.
   [[research/g1_tower/mixed_mass_past_bit_length/_index|A bound for the whole sum over the interval at three bit lengths would give `0.94685...`]].
-- **The second row.** If a slope above `16/7` fails, `D(h)` is at
+- **The row of the threshold.** If a slope above `16/7` fails, `D(h)` is at
   least `2^((21/64 - o(1)) h)` along a sequence of h. The exponent
   `21/32` is that of the predecessor count of
   [[theory/models_computation/moving_scale_hubs/L5432_boxed_floor_mod243/_index|L5432]],
   and the factor `1/2` is the floor.
-- **The third row.** The method of one window charges one block: the
+- **The row of one block.** The method of one window charges one block: the
   word of parities of one term of the orbit, which is free because
   the terms of one bit length realise every word equally often. A word
   on which the orbit does not descend has more than `1/log2 3` of odd
@@ -111,7 +117,7 @@ the upper limit of `log2(1 + D(h)) / h`. The claim says `D(h) = 0`.
   another count, the terms of one orbit below a bound, it does pass
   the same value: clause (d) of L13531 has the exponent `0.94932`,
   against `0.94995...`
-- **The fourth row.** Treat the parities of the orbit as independent
+- **The row of the model.** Treat the parities of the orbit as independent
   fair bits. To take 16h odd steps while losing at most `h/2` bits the
   orbit takes at most `(16 log2 3 + 1/2) h = 25.859... h` steps, with a
   proportion `0.6187...` of odd ones, and that many steps with that
@@ -155,7 +161,7 @@ score of the core and not the arrival.
 ## Current standing
 
 Open. Nothing proved excludes one start, and nothing proved brings the
-exponent of `D(h)` below `0.96928`. The implication from the claim to
+exponent of `D(h)` below `0.9654`. The implication from the claim to
 L527 is proved, at tier 0, on the cards of L13529 and L13523. The
 partial results above are author-recorded.
 

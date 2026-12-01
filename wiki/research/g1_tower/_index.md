@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-01T20:05:53Z
+updated: 2026-12-01T21:55:00Z
 ---
 
 # research/g1_tower
@@ -81,9 +81,14 @@ over 2^h consecutive starts, for horizons L past the bit length:
 exact tables at two tilts up to 36 bits on [0, 2^h) and on the mirror
 interval [-2^h, -1]; the lower bound that the start -1 gives on the
 mirror interval, which stops an argument that treats every interval
-alike at the horizon 1/log2(2z/(1+z)); what a bound at the horizons 3
-and 21 would give; and the claims on file about the same sum. No
-bound past the horizon 1 is proved.
+alike at the horizon 1/log2(2z/(1+z)); the two limits of such
+arguments for the starts that do not descend, 3.995 at the tilt 8/5
+from the start -1 and 6.528 at every tilt from starts that merge;
+where the interval [0, 2^h) differs, in the endpoint after h steps;
+what a bound at the horizons 3 and 21 would give; and the claims on
+file about the same sum, of which one bounds it on every interval at
+the horizons 133/100 and 181/100. No bound at the horizon 2 or
+beyond is proved.
 
 [[research/g1_tower/power_saving_count_l13523/_index|power_saving_count_l13523/]]: The measured state of the count E_(A,L)(H) of L13523, whose power
 saving at one pair (A, L) would give L527: an exact census of every
@@ -133,7 +138,7 @@ five exponents for the count of L13529 side by side, two routes to a
 bound that are closed (copying one orbit, and counting arrivals), and
 a barrier: a head of half the bits need not reach the same last term.
 Each result is marked as derived again or read once. No bound for the
-count below the exponent 0.96928 is proved.
+count below the exponent 0.9654 is proved.
 
 [[research/g1_tower/tape_infinitude_form_l601/_index|tape_infinitude_form_l601/]]: Studies of the tape-infinitude form TIF*: what the pd-free stratum
 of parity words does to its hypothesis class (material yet harmless,

@@ -38,7 +38,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13522]
 created: 2026-12-01T07:38:08Z
-updated: 2026-12-01T20:03:03Z
+updated: 2026-12-01T21:55:00Z
 ---
 
 # theory/spine_potential/L13523_power_saving_run_slope_reduction
@@ -368,31 +368,57 @@ power saving for the count therefore makes the slope `23/10`
 admissible.
 
 **The plane of slope and horizon.** Three facts place the count
-`E_(A,L)` in the plane of the slope A and the horizon L. The
-[proof page](_proof.md) proves the first at the end of its section 4;
-the other two are arithmetic on `a_c`.
+`E_(A,L)` in the plane of the slope A and the horizon L, read for a
+real `L > 0`. The [proof page](_proof.md) proves the first two at the
+end of its section 4; the third is arithmetic.
 
 - **Where a power saving is proved.** For every real `A > 2` and
   every real `0 < L < kappa A/2`,
   `E_(A,L)(H) = O(2^((1 - delta) H))` for some `delta > 0`, with no
   hypothesis. Clause (e) is the case `L = 2`. At `A = 9/4` the region
   is `L < 9 kappa/8 = 2.71059...`.
-- **Where a power saving would give L527.** Clause (b) gives an
-  admissible slope at most `7/3` exactly when `a_c(A, L) < 7/3`. For
-  `A <= 2`, `a_c = A`, and every `L > kappa` does. For `2 < A < 7/3`,
-  `a_c(A, L) = A (L - kappa)/(L - kappa A/2)`, and `a_c < 7/3` exactly
-  when `L > kappa A/(14 - 6A)`. At `A = 9/4` that is
-  `L > 9 kappa/2 = 10.84239...`; clause (d) takes `L = 32`.
-- **The two regions do not meet.** For `A > 2`, `14 - 6A < 2`, so
+- **Where a power saving would give L527.** Clause (b) has a
+  quantitative form, on the same input. If
+  `E_(A,L)(H) = O(2^((1 - delta) H))` with `0 < delta < 1`, then a
+  slope `a > A` is admissible whenever
+
+      L > (1 - delta) kappa (1 + max(A/2 - 1, 0)/(1 - A/a)).
+
+  As `delta` tends to 0 the condition becomes `a > a_c(A, L)`, which is
+  clause (b). Because `1 - delta < 1`, a saving of any size gives an
+  admissible slope below `7/3` on a closed region: `L >= kappa` for
+  `A <= 2`, and `L >= kappa A/(14 - 6A)` for `2 < A < 7/3`. On the
+  lower edge of that region `a_c` is exactly `7/3` when `A > 2`, and
+  clause (b) alone would give only the slopes above `7/3`. At `A = 9/4`
+  the region is `L >= 9 kappa/2 = 10.84239...`; clause (d) takes
+  `L = 32`.
+
+- **The two regions do not meet, and their closures meet at one
+  point.** For `A > 2`, `14 - 6A < 2`, so
   `kappa A/(14 - 6A) > kappa A/2`. Both bounds tend to `kappa` as A
   tends to 2 from above, and the saving proved in the first region
-  disappears there. For `A <= 2` no saving is proved at any `L > kappa`.
+  disappears there. The closures meet only at `(A, L) = (2, kappa)`. A
+  saving of any size for `E_(2,kappa)` would make every slope above 2
+  admissible; none is proved. For `A <= 2` no saving is proved at any
+  `L >= kappa`.
 
-The horizon need not be an integer. The proofs of clauses (b) and (c)
-use of L only that `L > kappa max(1, A/2)`, and the definition of
-`E_(A,L)` reads the same for a real L. The statement keeps an integer
-`L >= 3`, the form that the Lean file and the readings on record are
-tied to.
+The horizon need not be an integer. The quantitative form holds for
+every real `L > 0`, the proof of clause (c) uses of L only that
+`L > kappa max(1, A/2)`, and the definition of `E_(A,L)` reads the same
+for a real L. The statement keeps an integer `L >= 3`, the form that
+the Lean file and the readings on record are tied to.
+
+The quantitative form and the closed edges come from work by the
+outside model `gpt-6.2-astra` on the open step of this claim, with one
+adversarial reading by that model on 2026-12-01, whose verdict was
+that they stand; the reading is not independent in the sense of the
+corpus and is not a filed review. The form was derived again for the
+proof page by a model of another family, Claude Fable 5.2. The same
+work states, with an estimate on the letters of the integers of a
+progression that is not on file, that for `1 < A < 2` and
+`0 < L <= kappa` the count `E_(A,L)` has exponent one, so that no
+saving exists on that edge; that statement was read once and is not
+derived here.
 
 **The corpus's own route, for comparison.** The corpus has a
 predecessor count of its own, with exponent `21/32` in place of one:
@@ -436,8 +462,9 @@ the corpus's route at `21/32` would all remain.
   above half the bit length of the start. There an exponent below
   `21/64` is asked for in place of any saving, and
   [[theory/spine_potential/L13531_two_parity_windows_half_floor/_index|L13531 proves the exponent `0.9739`]],
+  [[theory/spine_potential/L13532_block_energy_half_floor/_index|L13532 the exponent `0.96928`]],
   and
-  [[theory/spine_potential/L13532_block_energy_half_floor/_index|L13532 the exponent `0.96928`]].
+  [[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533 the exponent `0.9654`]].
   The predecessors that copy one core, as in section 3 of the proof
   here, do not stay above such a floor in number: one target receives
   at most about `2^(H/2)` starts that are still above it.

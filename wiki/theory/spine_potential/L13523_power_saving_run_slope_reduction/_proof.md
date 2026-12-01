@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T07:27:01Z
-updated: 2026-12-01T20:03:03Z
+updated: 2026-12-01T21:09:34Z
 ---
 
 # theory/spine_potential/L13523_power_saving_run_slope_reduction/_proof
@@ -216,18 +216,56 @@ start is counted, and $E_{A,L}(H)=O(2^{(1-\delta)H})$ with no
 hypothesis, for every real $A>2$ and $0<L<\kappa A/2$. Clause (e) is
 the case $L=2$.
 
-Sections 3 and 4 use of $L$ only that $L>\kappa\max(1,A/2)$, which
-makes the denominator of $a_c$ positive. In section 3,
-$h=\lfloor q/L\rfloor$ gives $Lh\le q<L(h+1)$ for a real $L$, and the
-margin is $\gamma(L-\kappa)>d\kappa$. In section 4 the cut precedes
-the endpoint because $L>\kappa$. So clauses (b) and (c) hold with the
-same $a_c$ for every real $L>\kappa\max(1,A/2)$ and $1<A<7/3$; the
-statement keeps an integer $L\ge3$. For $2<A<7/3$,
-$a_c(A,L)=A(L-\kappa)/(L-\kappa A/2)$ is below $7/3$ exactly when
-$L>\kappa A/(14-6A)$, which is above $\kappa A/2$ since $14-6A<2$: the
-horizons at which the saving is proved and those at which it would
-give a slope below $7/3$ are disjoint, and the two bounds meet only in
-the limit $A\to2$.
+**Remark (a quantitative form of clause (b)).** Let $L>0$ be real,
+$1<A<7/3$ and $0<\delta<1$, and suppose
+$E_{A,L}(H)=O(2^{(1-\delta)H})$. Let $a>A$, and put $\gamma=1-A/a$ and
+$d=(A/2-1)_+$ as in section 3. If
+
+$$
+L>(1-\delta)\,\kappa\,\Bigl(1+\frac d\gamma\Bigr), \tag{5}
+$$
+
+then $a$ is admissible. To see it, run section 3 with
+$B=\lfloor j/u\rfloor$ for a fixed real $u$ such that
+
+$$
+\max\Bigl(0,\ L-\kappa,\ \frac{d\kappa}{\gamma}\Bigr)<u<\frac L{1-\delta}-\kappa ,
+$$
+
+in place of $u=L-\kappa+\xi$. The three bounds do what they do there.
+Since $u>d\kappa/\gamma$, the score $\gamma j$ of the record exceeds
+the cost $d\kappa B+O_A(\varepsilon B)$ of the incoming suffixes by a
+fixed multiple of $B$. The number of odd sources through the record is
+$q=j+p+2=(u+\kappa)B+O(\varepsilon B)$, and
+$h=\lfloor q/L\rfloor$ satisfies $Lh\le q<L(h+1)$; since $u>L-\kappa$,
+$h\ge b(v)+12$ for large $B$, so the two arcs can be prepended. The
+starts obtained, $2^{B-o(B)}$ in number, are counted at
+$H=h+O(1)=\frac{\kappa+u}{L}B+O(\varepsilon B+1)$; since
+$u<L/(1-\delta)-\kappa$, $(1-\delta)H<(1-c)B$ for a fixed $c>0$ and a
+small $\varepsilon$, against the hypothesis. A real $u$ with the three
+bounds exists exactly when (5) holds.
+
+As $\delta\to0$, (5) becomes $\gamma(L-\kappa)>d\kappa$, that is
+$a>a_c(A,L)$: clause (b). Because $1-\delta<1$, (5) holds for some
+$a<7/3$ as soon as $L\ge\kappa\,(1+d/(1-3A/7))$, that is
+
+$$
+L\ge\kappa\quad(A\le2),\qquad
+L\ge\frac{\kappa A}{14-6A}\quad(2<A<7/3) .
+$$
+
+So on this closed region a power saving of any size gives an
+admissible slope below $7/3$. For $2<A<7/3$ its lower edge is where
+$a_c(A,L)=A(L-\kappa)/(L-\kappa A/2)$ equals $7/3$, and it lies above
+$\kappa A/2$ since $14-6A<2$: the horizons at which the saving is
+proved and those at which it would give a slope below $7/3$ are
+disjoint, and the closures of the two regions meet only at
+$(A,L)=(2,\kappa)$.
+
+Section 4 uses of $L$ only that $L>\kappa\max(1,A/2)$: the cut
+precedes the endpoint because $L>\kappa$, and the denominator of $a_c$
+is positive. So clause (c) holds with the same $a_c$ for every real
+$L>\kappa\max(1,A/2)$. The statement keeps an integer $L\ge3$.
 
 ## 5. A slope at most 7/3 gives L527
 

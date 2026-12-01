@@ -62,10 +62,33 @@ Checks:
    1 - (3 (1 - H_2(p)) - 1/100)/2 = 0.94685..., below
    H_2(theta) = 0.94995..., as for every eps < 0.0162. The cycles of -5 and
    -17 have 2 odd terms in 3 and 7 in 11.
+9. The two limits. With kappa = 1/(2 - log2 3) and p* = 1/log2 3:
+   kappa/(1 - p*) = 6.52835... and kappa log2(4/3) = 1. At each of the two
+   tilts, 1/((1 - p*) log2 z) is 3.995... and 3.502..., and it is the
+   horizon at which the loss L g(z) - 1 forced by the start -1 equals the
+   critical saving L (p* log2 z - D(z)); the loss
+   L g(z) - kappa log2 z forced by the merging starts equals it at
+   kappa/(1 - p*). The critical saving per step at 8/5 is 0.0493...;
+   at the horizons 133/100 and 181/100 it is 0.0655... and 0.0892...,
+   above the losses of the two bounds of clause (e) of L13533.
+10. The endpoint and the starts that end high. For h <= 10, every
+   0 <= r < 2^h and -3 <= k <= 3: k 3^a <= T^h(r + 2^h k) < (k + 1) 3^a
+   with a = a_h(r). For 1 <= n < 2^12 and q <= 60:
+   3^(a_q(n)) n <= 2^q T^q(n). The cutoff
+   v_0 = (3 D(8/5) + 1/100)/log_3(8/5) - 2 = 0.67763.... The retained
+   files assets/high_end_<h>.txt, h = 16, 20, 22, 24, 26, 28, 30, written
+   by util/high_end.c, hold for the horizon 3 the histogram of the odd
+   count over [0, 2^h) and over the starts whose endpoint is above
+   floor(2^(v_0 h)): the thresholds are right, the shares of the mass and
+   the numbers of starts agree with the page, the first histogram is that
+   of the first program wherever both exist, the split at 16 bits agrees
+   with the map applied step by step, and the program, compiled and run
+   again at 16, 20 and 22 bits, writes the retained files byte for byte.
 
 What the run cannot show. The tables are data up to 36 bits. They bound the
 mass at no other size, and no estimate for it is proved here beyond the
-horizon 1 and the lower bound from the start -1.
+horizon 1 and the lower bounds from the start -1 and from the merging
+starts, whose proof is on the page.
 
 The run needs a C compiler with __int128 and POSIX threads. The compiled
 program and its outputs go to the ignored folder output/. With --quick the
@@ -512,6 +535,139 @@ def check_consequence(checker: Checker) -> None:
     )
 
 
+def check_limits(checker: Checker) -> None:
+    """Check the constants of the two limits for a bound on every interval."""
+    beta = log2_ball(arb(3))
+    kappa = 1 / (2 - beta)
+    crit = 1 / beta
+    checker.check(
+        'kappa/(1 - p*) = 6.52835..., and kappa log2(4/3) = 1',
+        bool(abs(kappa / (1 - crit) - arb('6.528353')) < arb('1e-6'))
+        and bool(abs(kappa * log2_ball(arb(4) / 3) - 1) < arb('1e-40')),
+    )
+    pins = {'8/5': '3.995905', '3419/2000': '3.502586'}
+    good = True
+    for name, z in TILTS.items():
+        tilt = arb(z.numerator) / z.denominator
+        horizon = 1 / ((1 - crit) * log2_ball(tilt))
+        good = good and bool(abs(horizon - arb(pins[name])) < arb('1e-6'))
+        gain = log2_ball(2 * tilt / (1 + tilt))
+        saving = crit * log2_ball(tilt) - log2_ball((1 + tilt) / 2)
+        # the loss forced by the start -1 meets the critical saving exactly at that horizon
+        good = good and bool(abs(horizon * gain - 1 - horizon * saving) < arb('1e-40'))
+        # and the loss forced by the merging starts meets it at kappa/(1 - p*)
+        last = kappa / (1 - crit)
+        good = good and bool(abs(last * gain - kappa * log2_ball(tilt) - last * saving) < arb('1e-40'))
+    checker.check(
+        'the start -1 stops a uniform bound at 3.995... (z = 8/5) and 3.502... (z = 3419/2000); the merging'
+        ' starts at kappa/(1 - p*) for both',
+        good,
+    )
+    tilt = arb(8) / 5
+    step = crit * log2_ball(tilt) - log2_ball((1 + tilt) / 2)
+    checker.check(
+        'the critical saving per step at z = 8/5 is 0.0493...',
+        bool(abs(step - arb('0.049304')) < arb('1e-6')),
+    )
+    checker.check(
+        'at z = 8/5 the critical saving is 0.0655... at the horizon 133/100 and 0.0892... at 181/100, above the'
+        ' losses 0.009701 and 0.069494 of clause (e) of L13533',
+        bool(abs(arb(133) / 100 * step - arb('0.065574')) < arb('1e-6'))
+        and bool(abs(arb(181) / 100 * step - arb('0.089240')) < arb('1e-6'))
+        and bool(arb(133) / 100 * step > arb('0.009701'))
+        and bool(arb(181) / 100 * step > arb('0.069494')),
+    )
+
+
+HIGH_SIZES = (16, 20, 22, 24, 26, 28, 30)
+HIGH_SHARES = ('0.606', '0.672', '0.704', '0.737', '0.755', '0.777', '0.791')
+HIGH_STARTS = (8317, 117464, 436329, 1711645, 6249277, 24360454, 92915323)
+
+
+def read_high(path: Path) -> tuple[int, dict[int, int], dict[int, int]]:
+    """Return the threshold and the two histograms of one output of util/high_end.c."""
+    lines = path.read_text().split('\n')
+    words = lines[0].split()
+    if int(words[5]) != 0:
+        raise ValueError(f'{path.name}: the run is not complete')
+    rows = [tuple(int(word) for word in line.split()) for line in lines[1:] if line]
+    return int(words[3]), {odd: count for odd, count, _ in rows}, {odd: count for odd, _, count in rows if count}
+
+
+def check_endpoints(checker: Checker, replay_bits: int, sizes: tuple[int, ...]) -> None:
+    """Check the endpoint of a start, the bound by size, and the starts that end high."""
+    good = True
+    for bits in range(1, 11):
+        for r in range(1 << bits):
+            x, odd = r, 0
+            for _ in range(bits):
+                odd += x % 2
+                x = shortcut(x)
+            for k in range(-3, 4):
+                y = r + (k << bits)
+                for _ in range(bits):
+                    y = shortcut(y)
+                good = good and k * 3**odd <= y < (k + 1) * 3**odd
+    checker.check('k 3^a <= T^h(r + 2^h k) < (k + 1) 3^a for h <= 10, every r and -3 <= k <= 3', good)
+    good = True
+    for n in range(1, 1 << 12):
+        x, odd = n, 0
+        for q in range(1, 61):
+            odd += x % 2
+            x = shortcut(x)
+            good = good and 3**odd * n <= 2**q * x
+    checker.check('3^(a_q(n)) n <= 2^q T^q(n) for 1 <= n < 2^12 and q <= 60', good)
+    z = TILTS['8/5']
+    tilt = arb(8) / 5
+    cutoff = (3 * log2_ball((1 + tilt) / 2) + arb(1) / 100) / (tilt.log() / arb(3).log()) - 2
+    checker.check('v_0 = (3 D(8/5) + 1/100)/log_3(8/5) - 2 = 0.67763...', bool(abs(cutoff - arb('0.677636')) < arb('1e-6')))
+    shares = True
+    agree = True
+    for bits, pin, starts in zip(HIGH_SIZES, HIGH_SHARES, HIGH_STARTS, strict=True):
+        threshold, every, high = read_high(ASSETS / f'high_end_{bits}.txt')
+        power = (arb(2).log() * cutoff * bits).exp()
+        shares = shares and bool(power > threshold) and bool(power < threshold + 1)
+        length = 3 * bits
+        part = Fraction(numerator(length, high, z), numerator(length, every, z))
+        shares = shares and sum(high.values()) == starts
+        shares = shares and abs(part - Fraction(pin)) < Fraction(51, 100000)
+        if bits in SIZES:
+            agree = agree and every == retained(bits, 0)[3]
+    checker.check('the thresholds, shares and numbers of the starts that end above 2^(v_0 h) agree with the page', shares)
+    checker.check('the second program and the first give one histogram at the horizon 3, 16 to 30 bits', agree)
+    threshold, every, high = read_high(ASSETS / f'high_end_{replay_bits}.txt')
+    counts: Counter[int] = Counter()
+    above: Counter[int] = Counter()
+    for n in range(1 << replay_bits):
+        x, odd = n, 0
+        for _ in range(3 * replay_bits):
+            odd += x % 2
+            x = shortcut(x)
+        counts[odd] += 1
+        if x > threshold:
+            above[odd] += 1
+    checker.check(
+        f'the map applied step by step gives the retained split at {replay_bits} bits',
+        dict(counts) == every and dict(above) == high,
+    )
+    compiler = shutil.which('cc')
+    if compiler is not None:
+        OUTPUT.mkdir(exist_ok=True)
+        binary = OUTPUT / 'high_end'
+        subprocess.run(  # noqa: S603 -- the compiler on this folder's own source, no shell
+            [compiler, '-O2', '-o', str(binary), str(HERE / 'util' / 'high_end.c'), '-lpthread'], check=True
+        )
+        same = True
+        for bits in sizes:
+            name = f'high_end_{bits}.txt'
+            limit = read_high(ASSETS / name)[0]
+            done = subprocess.run(  # noqa: S603 -- the program just compiled, no shell
+                [str(binary), str(bits), str(limit), '4'], check=True, capture_output=True
+            )
+            same = same and done.stdout == (ASSETS / name).read_bytes()
+        checker.check(f'util/high_end.c, run again at {sizes}, writes the retained files byte for byte', same)
+
+
 def main() -> int:
     """Run every check and return the exit status."""
     args = evidence_parser(__doc__.split('\n')[0]).parse_args()
@@ -526,6 +682,8 @@ def main() -> int:
     check_mirror(checker)
     check_long_horizon(checker)
     check_consequence(checker)
+    check_limits(checker)
+    check_endpoints(checker, 16, (16,) if args.quick else (16, 20, 22))
     return checker.finish()
 
 

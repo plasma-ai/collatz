@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-01T20:03:03Z
+updated: 2026-12-01T21:55:00Z
 ---
 
 # standing
@@ -5739,3 +5739,4 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13530 | [no long core above half floor](theory/spine_potential/L13530_no_long_core_above_half_floor/_index.md) | spine_potential | open |  |  |
 | L13531 | [two parity windows half floor](theory/spine_potential/L13531_two_parity_windows_half_floor/_index.md) | spine_potential | proved | 0 |  |
 | L13532 | [block energy half floor](theory/spine_potential/L13532_block_energy_half_floor/_index.md) | spine_potential | proved | 0 |  |
+| L13533 | [joint projection half floor](theory/spine_potential/L13533_joint_projection_half_floor/_index.md) | spine_potential | proved | 0 |  |
