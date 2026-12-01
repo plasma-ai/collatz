@@ -1,0 +1,128 @@
+== build.log: head
+machine: Apple M5 Max, 18 cores, macOS 27.0.1
+commit: c2e1f71e5ac8f54292d633cda70d23853c4e2c42
+toolchain file: leanprover/lean4:v4.35.0-rc2
+lean: Lean (version 4.35.0-rc2, arm64-apple-darwin24.6.0, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
+lake: Lake version 5.0.0-src+11acb17 (Lean version 4.35.0-rc2)
+mathlib: 065356127b1dc0016f66b7283ce0ce2c4055aa55
+threads: LEAN_NUM_THREADS=6
+build start 2026-12-01T06:49:58Z
+== build.log: warnings
+warning: Challenge/Basic.lean:31:8: declaration uses `sorry`
+warning: Challenge/Basic.lean:45:8: declaration uses `sorry`
+warning: Challenge/Basic.lean:63:8: declaration uses `sorry`
+warning: Challenge/Basic.lean:75:8: declaration uses `sorry`
+== build.log: 1049 lines of the form "✔ [n/4419] Built <module> (<time>)" omitted
+== build.log: last lines
+✔ [4418/4419] Built Solution (1.4s)
+Build completed successfully (4419 jobs).
+build exit: 0
+build seconds: 443
+build end 2026-12-01T06:57:21Z
+
+== axioms.log (the check file AxiomCheck.lean)
+axiom check start 2026-12-01T06:57:21Z
+positive_density_collatz_reaches_one : ∀ (N : ℕ),
+  ⌊collatzDensity * ↑N⌋₊ ≤ {n ∈ Finset.range N | ReachWithin collatz 1 n ⌊10.46 * Real.log ↑n⌋₊}.card
+'positive_density_collatz_reaches_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+positive_density_collatz_and_collatzAccel_reaches_one : ∀ (N : ℕ),
+  ⌊collatzDensity * ↑N⌋₊ ≤
+    {n ∈ Finset.range N |
+        Odd n ∧
+          ReachWithin collatz 1 n ⌊10.46 * Real.log ↑n⌋₊ ∧ ReachWithin collatzAccel 1 n ⌊3.4881 * Real.log ↑n⌋₊}.card
+'positive_density_collatz_and_collatzAccel_reaches_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@positive_density_collatz_and_collatzAccel_reaches_of_coprime_six : ∀ {t : ℕ},
+  t.Coprime 6 →
+    ∀ (N : ℕ),
+      ⌊collatzDensityDep t * ↑N⌋₊ ≤
+        {n ∈ Finset.range N |
+            Odd n ∧
+              ReachWithin collatz t n ⌊10.46 * Real.log (↑n / ↑t)⌋₊ ∧
+                ReachWithin collatzAccel t n ⌊3.4881 * Real.log (↑n / ↑t)⌋₊}.card
+'positive_density_collatz_and_collatzAccel_reaches_of_coprime_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@positive_density_collatz_and_collatzAccel_reaches_of_not_three_dvd : ∀ {t : ℕ},
+  ¬3 ∣ t →
+    ∀ (N : ℕ),
+      ⌊collatzDensityDep t * ↑N⌋₊ ≤
+        {n ∈ Finset.range N |
+            Odd n ∧
+              ReachWithin collatz t n ⌊10.46 * Real.log (↑n / ↑t)⌋₊ ∧
+                ReachWithin collatzAccel (t / 2 ^ padicValNat 2 t) n ⌊3.4881 * Real.log (↑n / ↑t)⌋₊}.card
+'positive_density_collatz_and_collatzAccel_reaches_of_not_three_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@CollatzPosDens.div_rpow_mul_towerConstant_le_ncard_reach : ∀ {t : ℕ},
+  ¬3 ∣ t →
+    ∀ {X : ℝ},
+      ↑CollatzPosDens.towerConstant * ↑t ≤ X →
+        X / (↑t ^ ↑CollatzPosDens.targetExp * ↑CollatzPosDens.towerConstant) ≤
+          ↑{n |
+                1 ≤ n ∧
+                  ↑n < X ∧
+                    Odd n ∧
+                      ReachWithin collatz t n ⌊523 / 50 * Real.log (↑n / ↑t)⌋₊ ∧
+                        ReachWithin collatzAccel (t / 2 ^ padicValNat 2 t) n
+                          ⌊34881 / 10000 * Real.log (↑n / ↑t)⌋₊}.ncard
+'CollatzPosDens.div_rpow_mul_towerConstant_le_ncard_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CollatzPosDens.sources_subset_Ico_of_odd : ∀ {j : ℕ} {X : ℝ} {t : ℤ},
+  Odd t →
+    ↑CollatzPosDens.targetFloor ≤ t →
+      CollatzPosDens.IsAdmissibleScale (↑t) j X → Int.cast '' CollatzPosDens.sources j X ↑t ⊆ Set.Ico X (32 * X)
+'CollatzPosDens.sources_subset_Ico_of_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzPosDens.exists_goodSeed : ∀ (t : ℕ), 0 < t → ¬3 ∣ t → ∃ M, CollatzPosDens.GoodSeed t M
+'CollatzPosDens.exists_goodSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CollatzPosDens.historyEndpointAt_large : ∀ {n : ℕ} {t : ℤ},
+  Odd t →
+    ↑CollatzPosDens.targetFloor ≤ t →
+      ∀ {h : Fin n → CollatzPosDens.Word},
+        h ∈ CollatzPosDens.centralHistories (↑t) n →
+          ∀ {j : ℕ},
+            j ≤ n → ∃ m, CollatzPosDens.historyEndpointAt (↑t) h j = ↑m ∧ Odd m ∧ 16 ^ CollatzPosDens.scale j ≤ m
+'CollatzPosDens.historyEndpointAt_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CollatzPosDens.length_le_hb_of_mem_firstCrossing : ∀ {b : ℕ} {u : ℤ} {K : ℕ} {w : CollatzPosDens.Word},
+  w ∈ CollatzPosDens.firstCrossing b u K → List.length w ≤ CollatzPosDens.hb b
+'CollatzPosDens.length_le_hb_of_mem_firstCrossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzPosDens.hb_eq : ∀ (b : ℕ), CollatzPosDens.hb b = b + 3 * b / 5
+'CollatzPosDens.hb_eq' does not depend on any axioms
+CollatzPosDens.hundred_one_mul_scale_le : ∀ (t : ℕ), 101 * CollatzPosDens.scale t ≤ 100 * CollatzPosDens.scale (t + 1)
+'CollatzPosDens.hundred_one_mul_scale_le' depends on axioms: [propext, Quot.sound]
+CollatzPosDens.sum_range_scale_add_le : ∀ (n : ℕ),
+  ∑ j ∈ Finset.range n, CollatzPosDens.scale j + 100 * CollatzPosDens.scale 0 ≤ 100 * CollatzPosDens.scale n
+'CollatzPosDens.sum_range_scale_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CollatzPosDens.four_thousand_ninety_six_le_inverseOrbit_fullWord : ∀ {n : ℕ} {t₁ : ℤ},
+  Odd t₁ →
+    ↑CollatzPosDens.targetFloor ≤ t₁ →
+      ∀ {X : ℝ} {h : Fin n → CollatzPosDens.Word} {w : CollatzPosDens.Word},
+        CollatzPosDens.IsSelectedPair n X (↑t₁) h w →
+          ∀ {i : ℕ},
+            i ≤ List.length (CollatzPosDens.fullWord h w) →
+              4096 ≤ CollatzPosDens.inverseOrbit (CollatzPosDens.fullWord h w) (↑t₁) i
+'CollatzPosDens.four_thousand_ninety_six_le_inverseOrbit_fullWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+axiom check exit: 0
+axiom check end 2026-12-01T06:57:25Z
+
+== link_deduction.log (the file LinkDeduction.lean)
+start 2026-12-01T07:13:52Z
+file: <build>/LinkDeduction.lean
+'LinkDeduction.exists_goodSeed_sources' depends on axioms: [propext, Classical.choice, Quot.sound]
+@LinkDeduction.exists_odd_starts_arc_bound : ∀ {t : ℕ},
+  ¬3 ∣ t →
+    ∀ {X : ℝ},
+      2 ^ 2 ^ 2 ^ 163 * ↑t ≤ X →
+        ∃ S,
+          X / (↑t ^ (25 / 11) * 2 ^ 2 ^ 2 ^ 163) ≤ ↑S.card ∧
+            ∀ x ∈ S,
+              Odd x ∧
+                X / 32 ≤ ↑x ∧
+                  ↑x < X ∧
+                    ∃ p,
+                      collatzAccel^[p] x = t / 2 ^ padicValNat 2 t ∧
+                        ∀ s ≤ p, 2 ^ (3 * (p - s)) ≤ collatzAccel^[s] x ^ 202
+'LinkDeduction.exists_odd_starts_arc_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean exit: 0
+seconds: 4
+end 2026-12-01T07:13:56Z

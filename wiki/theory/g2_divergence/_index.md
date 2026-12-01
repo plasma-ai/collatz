@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-11-30T22:54:33Z
+updated: 2026-12-01T07:37:59Z
 ---
 
 # theory/g2_divergence
@@ -450,6 +450,23 @@ a bound on 2-adic valuations, and to power Fourier decay for biased
 digits at ratio 2/3. It implies a floor of order sqrt(t) on even
 steps, uniform in the seed, and it follows from power decay of the
 transform. Neither hypothesis is proved.
+
+[[theory/g2_divergence/L13522_counted_predecessor_paths_arc_bound/_index|L13522_counted_predecessor_paths_arc_bound/]]: For every t not divisible by 3 and every X >= 2^2^2^163 t, at least
+X / (t^(25/11) 2^2^2^163) odd starts in [X/32, X) reach the odd part
+of t by accelerated steps, and the value y that stands i steps before
+the end of each path has 2^(3i) <= y^202. Checked by Lean against the
+public formal development behind Lau's preprint; the statement names
+only the accelerated map. Tier 0: the check is outside the corpus's
+Lean tree.
+
+[[theory/g2_divergence/L13524_finite_horizon_criterion/_index|L13524_finite_horizon_criterion/]]: Count the n <= X that reach, within 10.46 log n steps, a value y >= 3
+that stays at or above y for kappa log n further steps. If this count
+is o(X) along one sequence, every orbit reaches 1; with strict
+inequality, no orbit is unbounded. Conditional on Theorem 1.3 of
+Lau's preprint, whose formal statement a local Lean build checked.
+The part of the count with witness time below (3/(2 log 2)) log n
+saves a power unconditionally. The converses are not part of the
+claim.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally

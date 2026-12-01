@@ -12,7 +12,7 @@ sources:
   Hexagon preprint hexagon:2610.00249, version 2, Theorem 1.3, Remarks 1.4
   and 1.5, Lemma 7.2 and Propositions 7.3 and 7.4.
 created: 2026-11-02T19:52:09Z
-updated: 2026-11-25T14:39:13Z
+updated: 2026-12-01T07:38:10Z
 ---
 
 # Theorem 1.3: effective positive density of the predecessors of every target
@@ -49,8 +49,19 @@ modulo 3^q exactly once, so two candidates fall in the required class, and
 since both have the same image under S, at most one of them is S-periodic.
 The resulting seed t1 satisfies 16^16544 t < t1 < D_A t, and
 Proposition 7.4 (pages 23–24) carries the count from t1 back to t, every
-source of t1 being a source of t. Claims checked against the print; the
-proofs of Propositions 7.1 and 8.4 and their inputs are not verified here.
+source of t1 being a source of t. Claims checked against the print.
+
+The formal statement of this theorem, in the public development that the
+preprint names, was checked by a local Lean build on 2026-12-01, on the
+axioms `propext`, `Classical.choice` and `Quot.sound`. Two readings of the
+written proof are also on record: they followed Propositions 7.3 and 7.4 and
+the lemmas between Theorem 14.6 and this theorem and found no wrong step, and
+neither followed the explicit Fourier bound of Theorem 14.6 to the end by
+hand.
+[[lau_2026_explicit_positive_lower_density/_index|The source digest]] lists
+these checks under "Checks on record", with what each does not cover. The
+build checks the formal statement, not the written proof; it is outside the
+corpus's Lean tree.
 
 ## Scope
 
@@ -73,5 +84,15 @@ For
 literature-transfer door]], the theorem is effective and covers targets on
 cycles, two of the three losses that door records against the imports, but
 its floor ⌊c(t)x⌋ is zero below x = t^(25/11) D_A, so it gives nothing at the
-scales of L40's root-uniform bound. The hook is prospective; no corpus page
-consumes the theorem.
+scales of L40's root-uniform bound. That hook is prospective.
+
+Two claims use the theorem.
+[[../wiki/theory/g2_divergence/L13524_finite_horizon_criterion/_index|L13524
+uses it as stated]], for the ordinary map: a start that fails the conjecture
+would send a positive proportion of all starts through a value that does not
+drop.
+[[../wiki/theory/g2_divergence/L13522_counted_predecessor_paths_arc_bound/_index|L13522
+is a statement about the counted paths themselves]]: the count in the window
+[X/32, X) and a bound for the steps left at every value of a path. It is
+proved in Lean on top of the same development and is not a consequence of
+the theorem as stated.

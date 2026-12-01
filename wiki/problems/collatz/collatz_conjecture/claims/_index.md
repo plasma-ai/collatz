@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T05:20:48Z
-updated: 2026-11-25T08:45:01Z
+updated: 2026-12-01T07:40:54Z
 ---
 
 # Claims on the Collatz conjecture
@@ -95,7 +95,8 @@ analogue for negative ones. Unrefereed, unbuilt here; partial.
 [[problems/collatz/collatz_conjecture/claims/2026_10_14_lau|2026_10_14_lau]]: Lau's Corollary 1.2 and Theorem 1.3 (Hexagon, version 2): for every N at
 least floor(N/D_A) odd n < N, D_A = 2^(2^(2^163)), reach 1 within
 floor(10.46 log n) ordinary steps, and each target t not divisible by 3 has
-the effective constant t^(-25/11)/D_A. Unrefereed, unbuilt here; partial.
+the effective constant t^(-25/11)/D_A. Unrefereed; built here once,
+outside the corpus's Lean tree; partial.
 
 ***
 

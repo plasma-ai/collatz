@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-11-29T09:40:00Z
+updated: 2026-12-01T07:38:10Z
 ---
 
 # library
@@ -3321,8 +3321,9 @@ floor(N/D_A) odd n < N reach 1 within floor(10.46 log n) ordinary steps,
 D_A = 2^(2^(2^163)), and that every target t with 3 not dividing t gets the
 effective constant t^(-25/11)/D_A; Appendix B bounds Mazur's constants by a
 seven-fold tower. The paper says AxiomProver produced and formalized its
-mathematics in Lean. Statements checked against the print; proof not
-verified here.
+mathematics in Lean. Statements checked against the print. A local Lean
+build checked the formal statement of Theorem 1.3, and two readings of the
+written proof are on record; the proof is not otherwise verified here.
 
 [[laurent_2008_two_logs_interpolation_ii/_index|laurent_2008_two_logs_interpolation_ii/]]: Michel Laurent, *Linear forms in two logarithms and interpolation
 determinants II*, Acta Arithmetica 133(4) (2008), 325-348

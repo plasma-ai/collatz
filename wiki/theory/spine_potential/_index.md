@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-11-11T03:04:35Z
+updated: 2026-12-01T07:37:59Z
 ---
 
 # theory/spine_potential
@@ -173,6 +173,13 @@ n_0 exact on prefixes. Proved; map: Syr.
 [[theory/spine_potential/L11978_partial_sum_green_supplier/_index|L11978_partial_sum_green_supplier/]]: The complete Green partial-sum comparison is a sufficient alternative to the residual stopped supplier; its uniform bound is open.
 
 [[theory/spine_potential/L13350_distinct_prefix_carry_bound/_index|L13350_distinct_prefix_carry_bound/]]: On a distinct shortcut orbit prefix the odd-step carry factor satisfies E_t^6<=6(t+1), bounding each state by its coefficient times a slowly growing factor.
+
+[[theory/spine_potential/L13523_power_saving_run_slope_reduction/_index|L13523_power_saving_run_slope_reduction/]]: A bound of slope at most 7/3 for the odd terms per maximal odd run,
+on every orbit segment without repeat, gives L527; and any power
+saving for the count E_(9/4,32)(H) of exceptional odd starts below
+2^H gives such a bound with slope 23/10, while a slope below
+2.27313... gives the saving back. The count itself is not estimated:
+the power saving is open.
 
 [[theory/spine_potential/L142_syracuse_wedge_price/_index|L142_syracuse_wedge_price/]]: L142 (Syracuse wedge price): on 3n+1, every off-base
 non-descending span of p odd steps has total halvings

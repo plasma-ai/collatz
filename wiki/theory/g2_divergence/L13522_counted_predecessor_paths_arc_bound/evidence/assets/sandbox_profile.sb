@@ -1,0 +1,15 @@
+; Sandbox profile for the build of the cloned repository.
+; No network. File writes only inside the build directory, and to the
+; terminal and null devices.
+(version 1)
+(allow default)
+(deny network*)
+(deny file-write*)
+(allow file-write*
+    (subpath "BUILD_DIRECTORY")
+    (literal "/dev/null")
+    (literal "/dev/zero")
+    (literal "/dev/tty")
+    (literal "/dev/dtracehelper")
+    (regex #"^/dev/ttys[0-9]+$")
+    (regex #"^/dev/fd/[0-9]+$"))

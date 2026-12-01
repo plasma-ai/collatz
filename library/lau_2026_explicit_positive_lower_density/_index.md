@@ -7,15 +7,16 @@ desc: |
   D_A = 2^(2^(2^163)), and that every target t with 3 not dividing t gets the
   effective constant t^(-25/11)/D_A; Appendix B bounds Mazur's constants by a
   seven-fold tower. The paper says AxiomProver produced and formalized its
-  mathematics in Lean. Statements checked against the print; proof not
-  verified here.
+  mathematics in Lean. Statements checked against the print. A local Lean
+  build checked the formal statement of Theorem 1.3, and two readings of the
+  written proof are on record; the proof is not otherwise verified here.
 tags: []
 sources:
 - Kenny Lau, Explicit positive lower density for the Collatz Conjecture,
   Hexagon preprint hexagon:2610.00249, version 2, October 21, 2026, 71 pages.
 license: CC-BY-4.0
 created: 2026-11-02T19:52:09Z
-updated: 2026-11-25T14:39:13Z
+updated: 2026-12-01T07:38:10Z
 ---
 
 # Lau (2026): explicit positive lower density for the Collatz conjecture
@@ -76,8 +77,73 @@ statements and conclusions of the introduction and wrote the summary in
 Section 2. Appendix C (page 71) names the formal development,
 https://github.com/AxiomMath/CollatzPositiveDensity, whose human-written
 challenge file fixes the definitions and hypotheses, and which reports a
-successful check with the Lean comparator. The corpus has not built or
-replayed it.
+successful check with the Lean comparator. A local build of it is recorded
+under "Checks on record"; the comparator was not run.
+
+## Checks on record
+
+**A local Lean build, 2026-12-01.** The development named in Appendix C,
+https://github.com/AxiomMath/CollatzPositiveDensity (Apache 2.0), was built at
+commit `c2e1f71e5ac8f54292d633cda70d23853c4e2c42` with Lean
+`leanprover/lean4:v4.35.0-rc2` and Mathlib at commit
+`065356127b1dc0016f66b7283ce0ce2c4055aa55`, the versions its own files pin,
+with no network and with writes confined to the build folder. The build ended
+without error. Lean reports that its four main theorems depend on the axioms
+`propext`, `Classical.choice` and `Quot.sound` and on nothing else. They are
+the formal statements of Corollary 1.2, with the ordinary clock alone and with
+both clocks, and of Theorem 1.3, for a target prime to 6 and for a target not
+divisible by 3. The record, with the commands, the outputs and the statement
+of Theorem 1.3 as Lean prints it, is on
+[[../wiki/theory/g2_divergence/L13522_counted_predecessor_paths_arc_bound/evidence/_index|the
+evidence page of L13522]].
+
+What the build checks is the formal statement, in the development's own
+definitions of the two maps. It does not check that the development's proof is
+the proof of the print, and its inner definitions were not compared with the
+text. It is one run of Lean's kernel: the comparator and the independent
+checkers were not run. It is outside the corpus's Lean tree and confers no
+tier.
+
+**Two readings of the written proof, 2026-11-30 and 2026-12-01.** Each was
+made by the model Claude Fable 5.2 in a fresh session, independent of the
+other, from the PDF and its text layer and without the Lean development.
+Neither is a review filed under the corpus's verification rules.
+
+- **A reading of the parts that bound the time left on a counted path:**
+  Theorem 1.3 with Remark 1.4, Propositions 7.3 and 7.4, the definitions of
+  Section 5 and the set-up of Section 8, Lemma 5.3, Lemma 8.2(1) and
+  Lemma 15.1(1). It read Sections 3 to 8, 15 and 16 and Appendices A.3, A.4, C
+  and D line by line and found no wrong step. It did not follow Theorem 14.6,
+  the explicit Fourier bound of Sections 9 to 14 and Appendices A.1 and A.2,
+  on which the count rests. It ran 148 exact checks of constants and
+  identities, followed 39 sampled block paths at the preprint's scales, and
+  recomputed the integer tables, with no failure. It notes that the placement
+  of the sources in `[X/32, X)` and the bound `2^(12 δ/5)` on the values of a
+  block come from inside proofs, not from statements.
+- **A reading of the architecture:** every section, with Sections 3 to 8, 15
+  and 16 and Appendix B derived again, and Sections 9 to 14 derived again in
+  part and tested by computation. Its findings: Theorem 1.3 rests on no
+  unproved statement of Mazur's; Appendix B's arithmetic recomputes; and the
+  three places with least margin are in the proof of Theorem 14.6. These are
+  Lemma 12.14 at gap 0, with room `4.0e-3` under the bound `77/100`; the
+  budget of Case 3, with slack 0.245 percent; and four table lemmas that the
+  reading confirmed in floating point only. It also found that the numerical
+  mixing coefficient of Mazur's logarithmic-time manuscript, its Lemma 8.1,
+  has no written proof there, only a pointer to that manuscript's Lean
+  development; this feeds display (1.1) and Mazur's own theorems, not
+  Theorem 1.3.
+
+Both readings found that the proof builds on
+[[mazur_2026_positive_density_log_time/_index|Mazur's logarithmic-time
+manuscript]], the preprint's reference [7], which its proofs cite about forty
+times. The predecessors manuscript, reference [6], is cited once, in the
+introduction.
+
+**How the two kinds of check relate.** The readings could not follow the
+explicit Fourier bound by hand to the end, and could confirm some of its
+tables only in floating point. The Lean build covers those steps as part of a
+formal proof of the main statements. The build cannot say that the written
+proof is correct, and the readings found no error in the parts they followed.
 
 ## Digest and reading status
 
@@ -103,8 +169,9 @@ Lemma 6.13 and the census (6.13) (pages 21–22); Proposition 8.4 with displays
 (8.3)–(8.4) (page 25); the three cases of the Fourier bound set out on page 40,
 with Lemma 13.26 (page 57) and Lemmas 14.2 and 14.3 (page 58); and Theorem 14.6
 (page 59). The Fourier bound of Sections 9–14, the proofs of the estimates of
-Sections 4–6, 8, 15 and 16, the finite computations of Appendix A and the Lean
-development were not checked or replayed here.
+Sections 4–6, 8, 15 and 16 and the finite computations of Appendix A were not
+checked in this reading; "Checks on record" lists what the Lean build and the
+two further readings cover.
 
 **Results.**
 

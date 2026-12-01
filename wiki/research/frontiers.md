@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-11-30T22:58:20Z
+updated: 2026-12-01T07:37:59Z
 ---
 
 # research/frontiers
@@ -1977,6 +1977,26 @@ not follow from the alignment recurrence alone: the missing theorem
 must control the cofinal family, not isolated packets. L822's value
 argument excludes the particular cascade word without establishing
 that general amortization law.
+
+A separate route goes through a count of exceptional starts.
+[[theory/spine_potential/L13523_power_saving_run_slope_reduction/_index|L13523 (tier 0) reduces L527 to a bound on the odd terms per maximal odd run]]:
+if on every orbit segment without repeat the odd terms are at most `a`
+times the runs started, up to a multiple of the bit length of the
+start, with `a <= 7/3`, then L527 holds. The same claim shows that the
+slope `23/10` follows from any power saving in the number
+`E_(9/4,32)(H)` of odd starts below `2^H` that keep, over about 32 odd
+terms per bit, more odd terms than `9/4` times the gaps on every
+suffix, and that a slope below `2.2731` gives the saving back. The
+passage from the count to the slope uses
+[[theory/g2_divergence/L13522_counted_predecessor_paths_arc_bound/_index|L13522 (tier 0), the counted predecessor paths of Lau's preprint with a bound for the steps left at every value]],
+which is checked by Lean against the preprint's public formal
+development and is outside the corpus's Lean tree. What is proved for
+every orbit is unchanged:
+[[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501 bounds the bit heights of run starts subexponentially in the number of runs]],
+and no slope is known to hold. The open step is the power saving. The
+count is zero for every start below `2^35`, which decides nothing: no
+start that small has 32 odd terms per bit before a repeat. No case of
+L527 is removed.
 
 ## G2 prime: no bounded-depth horn
 
