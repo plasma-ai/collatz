@@ -38,7 +38,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13522]
 created: 2026-12-01T07:38:08Z
-updated: 2026-12-01T14:08:27Z
+updated: 2026-12-01T18:16:43Z
 ---
 
 # theory/spine_potential/L13523_power_saving_run_slope_reduction
@@ -225,11 +225,13 @@ than the proof page. No gap of the proof page was met in sections 1 to
   [`evidence/assets/CountStatement.lean`](evidence/assets/CountStatement.lean),
   which was fixed and compiled before the proofs existed; the evidence
   compares them at every run.
-- **Same meaning.** An independent reading of the file against this
-  card's statement and the Setting of the proof page, named under "On
-  record" below, gave the verdict "same meaning, with notes": every
+- **Same meaning.** Two readings of the file against this card's
+  statement and the Setting of the proof page, named under "On record"
+  below, each gave the verdict "same meaning, with notes": every
   definition has the page's meaning on the range the theorems use.
-  Four points stand beside that verdict.
+  The two readers are models of two families, and each ran a program
+  of its own against the census. Four points stand beside that
+  verdict.
   - `Reduction.Admissible` does not require `a >= 0`. The two forms
     are equivalent: `N_t(n) >= 0`, so a negative admissible slope
     makes 0 admissible.
@@ -254,8 +256,8 @@ than the proof page. No gap of the proof page was met in sections 1 to
   reading of the definitions is not a filed review. The check is one
   run of Lean's own kernel on one machine.
 
-**On record.** Five readings, each in a fresh session, on 2026-12-01:
-three by one outside model and two by another. None is a filed review,
+**On record.** Six readings, each in a fresh session, on 2026-12-01:
+four by one outside model and two by another. None is a filed review,
 so none gives a tier.
 
 - **A short reading at the end of the step** judged what the step
@@ -324,6 +326,33 @@ so none gives a tier.
   - **The text it read.** The file as it stood before two comments
     were corrected and before the closing `#print` commands were added.
     Nothing else differs from the file kept here.
+- **A second reading of the meaning of the Lean file**, by the model
+  `gpt-6.2-astra`, of another family than the model that wrote the
+  file. It was given the file kept here with the output of its run,
+  this card, the Setting of the proof page, the corpus's three Lean
+  files of the copied statements and the census table, and not the
+  first reading's notes. It did not run Lean. Its verdict: same
+  meaning, with notes.
+  - **The definitions.** All seventeen printed definitions have the
+    page's meaning. The one nominal difference is again that
+    `Reduction.Admissible` does not require `a >= 0`. It leaves
+    clauses (a), (b) and (d) as on the page: a negative slope that
+    satisfies the bound gives the same bound at the slope 0, and in
+    clause (b) the slope exceeds `a_c > 0`.
+  - **A test by program.** Its own program, written from the Lean
+    text, gives the census's count and least counted start in every
+    cell it compared: the slopes 2 and `9/4`, the horizons 2, 3, 5, 8
+    and 32, at 15 and 20 bits. It names two starts for which the
+    inclusive ends of the window of q decide: 41 and 103 at
+    `(9/4, 2)`.
+  - **The conclusion.** The copied statement of L527, the map and the
+    definition of a divergent orbit are byte for byte the corpus's,
+    and nothing later in the file redefines them.
+  - **Outside the page's range.** At the horizon `L = 0`, which the
+    page does not allow, the file's definition would count every odd
+    start.
+  - **Taken as given.** The recorded run of Lean and the libraries it
+    imports.
 
 **What it says.** Suppose the slope `23/10` fails. Then some orbit
 segments have a surplus of odd terms over runs that no multiple of the
@@ -375,6 +404,14 @@ the corpus's route at `21/32` would all remain.
   admissible.
 - [[research/g1_tower/power_saving_count_l13523/_index|A research page records the count as measured]],
   on every odd start below `2^40`, with a model of it.
+- [[theory/spine_potential/L13529_core_above_floor_slope/_index|L13529 gets the slope `16/7` from another count]]:
+  the starts with a core of at least 16 odd terms per bit that stays
+  above half the bit length of the start. There an exponent below
+  `21/64` is asked for in place of any saving, and
+  [[theory/spine_potential/L13531_two_parity_windows_half_floor/_index|L13531 proves the exponent `0.9739`]].
+  The predecessors that copy one core, as in section 3 of the proof
+  here, do not stay above such a floor in number: one target receives
+  at most about `2^(H/2)` starts that are still above it.
 
 **What must not be concluded.**
 

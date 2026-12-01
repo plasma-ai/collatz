@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-12-01T11:19:41Z
+updated: 2026-12-01T18:16:43Z
 ---
 
 # theory/spine_potential
@@ -188,6 +188,38 @@ long cores at the critical score. The counted starts whose orbits
 repeat have logarithmic density zero. With an exact threshold for the
 power saving and a bound on one bit shell. The density of the whole
 set is not estimated.
+
+[[theory/spine_potential/L13528_starts_above_floor_counts/_index|L13528_starts_above_floor_counts/]]: Counts, with no hypothesis, of the odd starts of H bits whose odd
+terms stay above a floor of about tau H bits: at most
+2 + 2^(H-1) p/M reach one target at one clock, the exponent
+min(1, 1 - tau + sigma) for a set of targets is attained, those that
+stay above the floor for 16H odd terms number O(H^2 2^((1 - I tau) H)),
+and those that meet one orbit before falling below the floor number
+O(H^2 2^((1 - tau/40) H)). Nothing is said of what follows a target.
+
+[[theory/spine_potential/L13529_core_above_floor_slope/_index|L13529_core_above_floor_slope/]]: The odd starts with a long core above a floor, and the slope 16/7. If
+no odd y has a core of at least 16 b(y) odd terms above half its bit
+length with 16 G <= 7 j, the slope 16/7 of L13523 is admissible and
+L527 holds. If a slope above 16/7 fails, the number of such starts of
+h bits has upper exponent at least max((21/32)(1 - tau),
+1 - 25 tau/11): 21/64 at the half floor. With no hypothesis the
+exponent is at most 1 - I tau. The gap between the two is open.
+
+[[theory/spine_potential/L13530_no_long_core_above_half_floor/_index|L13530_no_long_core_above_half_floor/]]: Open: no odd y has a core of at least 16 b(y) odd terms, with
+16 G <= 7 j, whose terms all stay above half the bit length of y. By
+L13529 this gives the slope 16/7 of L13523, hence L527; an exponent
+below 21/64 for the number of such y of h bits is already enough. The
+exponent proved is 0.9739, one block of free parities cannot give
+less than about 0.95, and the model of independent parities predicts
+no such y at large size. No such y exists below 2^40.
+
+[[theory/spine_potential/L13531_two_parity_windows_half_floor/_index|L13531_two_parity_windows_half_floor/]]: The odd starts of H bits whose first 16H odd terms stay above half
+their bit length number O(H^3 2^(0.97518 H)) by an elementary
+argument and O(H^c 2^(0.9739 H)) by one that reads more parities than
+the start has bits; and one orbit with distinct values has at most
+C X^0.94932 terms below X. The second and third bounds rest on a
+bound for the additive energy of parity words and on a published
+Subspace theorem, and their constants are not effective.
 
 [[theory/spine_potential/L142_syracuse_wedge_price/_index|L142_syracuse_wedge_price/]]: L142 (Syracuse wedge price): on 3n+1, every off-base
 non-descending span of p odd steps has total halvings

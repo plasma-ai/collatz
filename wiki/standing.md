@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-01T11:19:41Z
+updated: 2026-12-01T18:16:43Z
 ---
 
 # standing
@@ -5734,3 +5734,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13525 | [finite horizon converse](theory/g2_divergence/L13525_finite_horizon_converse/_index.md) | g2_divergence | proved | 0 |  |
 | L13526 | [strict finite horizon converse](theory/g2_divergence/L13526_strict_finite_horizon_converse/_index.md) | g2_divergence | open |  |  |
 | L13527 | [exceptional starts logarithmic density](theory/spine_potential/L13527_exceptional_starts_logarithmic_density/_index.md) | spine_potential | proved | 0 |  |
+| L13528 | [starts above floor counts](theory/spine_potential/L13528_starts_above_floor_counts/_index.md) | spine_potential | proved | 0 |  |
+| L13529 | [core above floor slope](theory/spine_potential/L13529_core_above_floor_slope/_index.md) | spine_potential | proved | 0 |  |
+| L13530 | [no long core above half floor](theory/spine_potential/L13530_no_long_core_above_half_floor/_index.md) | spine_potential | open |  |  |
+| L13531 | [two parity windows half floor](theory/spine_potential/L13531_two_parity_windows_half_floor/_index.md) | spine_potential | proved | 0 |  |

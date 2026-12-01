@@ -18,7 +18,7 @@ status: proved
 tier: 0
 depends_on: [L6000, L6001]
 created: 2026-10-30T00:00:00Z
-updated: 2026-10-30T02:29:55Z
+updated: 2026-12-01T18:16:43Z
 ---
 
 # L12950: Entropy visit bounds with the terminal correction
@@ -30,6 +30,8 @@ updated: 2026-10-30T02:29:55Z
 ***
 
 The [complete author argument](_proof.md) is recorded at tier 0. It has no independent review or formal verification.
+
+[[theory/spine_potential/L13531_two_parity_windows_half_floor/_index|L13531, clause (d), has an exponent below `H(log_3 2)` for the same count]]: `0.94932`, with a constant that is not effective. It adds a second window of parities to the recurrence of the proof here.
 
 [[theory/models_computation/pair_trace/L6000_finite_prefix_reciprocal_bound/_index|L6000 bounds the source carry product in the excursion consequence]]; [[theory/models_computation/pair_trace/L6001_coefficient_stopping_divergence_bridge/_index|L6001 supplies distinct survivor states and the no-divergence bridge]].
 

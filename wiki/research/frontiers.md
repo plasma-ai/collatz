@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-01T11:19:41Z
+updated: 2026-12-01T18:16:43Z
 ---
 
 # research/frontiers
@@ -2004,6 +2004,23 @@ the slope. The count is zero for every start below `2^40`, which
 decides nothing: no start that small has 32 odd terms per bit before a
 repeat.
 [[research/g1_tower/power_saving_count_l13523/_index|A research page records the count as measured and a model of it]].
+[[theory/spine_potential/L13529_core_above_floor_slope/_index|L13529 (tier 0) gives a second count, with a floor]]:
+if no odd start keeps, for 16 odd terms per bit, more odd terms than
+`9/4` times the gaps on every suffix without falling below half its
+bit length, then the slope `16/7` holds; and a failing slope above
+`16/7` gives at least `2^(21h/64)` such starts of h bits along a
+sequence of h, so an exponent below `21/64` for their number is
+enough.
+[[theory/spine_potential/L13530_no_long_core_above_half_floor/_index|L13530 is the open statement that there is no such start]].
+[[theory/spine_potential/L13528_starts_above_floor_counts/_index|L13528 (tier 0) bounds their number with no hypothesis]],
+with an exponent below 1, and shows that starts above a floor cannot
+be produced in number through one target or along one orbit.
+[[theory/spine_potential/L13531_two_parity_windows_half_floor/_index|L13531 (tier 0) brings that exponent to `0.9739`]],
+by reading more parities of a term than it has bits, through a
+published Subspace theorem and with a constant that is not effective;
+the same argument bounds the terms of one orbit below X by
+`C X^0.94932`, below the entropy bound `0.94995...` of one window.
+[[research/g1_tower/starts_above_floor_l13528/_index|A research page records the measured shells, the two closed routes and a barrier]].
 No case of L527 is removed.
 
 ## G2 prime: no bounded-depth horn

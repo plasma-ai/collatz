@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-01T11:19:41Z
+updated: 2026-12-01T18:16:43Z
 ---
 
 # research/g1_tower
@@ -117,6 +117,14 @@ the corpus fences. The single approach pins the constant c to one
 named hyperbola form (E-form 0.2205 or N+2-form about 0.11) and
 writes the AM-GM join as one auditable statement for independent
 checking; the bracket [0.11, 0.22] stands until the pin is ruled.
+
+[[research/g1_tower/starts_above_floor_l13528/_index|starts_above_floor_l13528/]]: The starts whose orbit stays above a floor, as a route to the open
+step of L13523: what is measured on whole shells of 18 to 32 bits,
+four exponents for the count of L13529 side by side, two routes to a
+bound that are closed (copying one orbit, and counting arrivals), and
+a barrier: a head of half the bits need not reach the same last term.
+Each result is marked as derived again or read once. No bound for the
+count below the exponent 0.9739 is proved.
 
 [[research/g1_tower/tape_infinitude_form_l601/_index|tape_infinitude_form_l601/]]: Studies of the tape-infinitude form TIF*: what the pd-free stratum
 of parity words does to its hypothesis class (material yet harmless,

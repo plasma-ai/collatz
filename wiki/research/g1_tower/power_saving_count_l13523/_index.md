@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T11:38:38Z
-updated: 2026-12-01T11:52:06Z
+updated: 2026-12-01T15:12:21Z
 ---
 
 # research/g1_tower/power_saving_count_l13523
@@ -344,6 +344,11 @@ The two ends of the reduction differ in kind.
   one integer with a divergent orbit and long cores at the critical
   score. The sum of the reciprocals of the counted starts below `2^40`
   is zero at that pair.
+
+[[research/g1_tower/starts_above_floor_l13528/_index|A second research page treats another count, with a floor]]:
+the starts that keep 16 odd terms per bit above half their bit
+length, which L13529 ties to the slope `16/7`. The census here bears
+on it in one way: no start below `2^40` has 16 odd terms per bit.
 
 ## What must not be concluded
 
