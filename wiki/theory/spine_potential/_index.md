@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-12-01T18:16:43Z
+updated: 2026-12-01T20:05:53Z
 ---
 
 # theory/spine_potential
@@ -209,9 +209,10 @@ exponent is at most 1 - I tau. The gap between the two is open.
 16 G <= 7 j, whose terms all stay above half the bit length of y. By
 L13529 this gives the slope 16/7 of L13523, hence L527; an exponent
 below 21/64 for the number of such y of h bits is already enough. The
-exponent proved is 0.9739, one block of free parities cannot give
-less than about 0.95, and the model of independent parities predicts
-no such y at large size. No such y exists below 2^40.
+exponent proved is 0.96928, the calculation that gives it cannot go
+below 0.96664, one block of free parities cannot give less than about
+0.95, and the model of independent parities predicts no such y at
+large size. No such y exists below 2^40.
 
 [[theory/spine_potential/L13531_two_parity_windows_half_floor/_index|L13531_two_parity_windows_half_floor/]]: The odd starts of H bits whose first 16H odd terms stay above half
 their bit length number O(H^3 2^(0.97518 H)) by an elementary
@@ -220,6 +221,14 @@ the start has bits; and one orbit with distinct values has at most
 C X^0.94932 terms below X. The second and third bounds rest on a
 bound for the additive energy of parity words and on a published
 Subspace theorem, and their constants are not effective.
+
+[[theory/spine_potential/L13532_block_energy_half_floor/_index|L13532_block_energy_half_floor/]]: The odd starts of H bits whose first 16H odd terms stay above half
+their bit length number O(H^c 2^(0.96927697 H)). The bound of L13531
+for the additive energy of parity words is taken on blocks of 16
+letters, where it is computed exactly, the last chunk of the second
+window starts at the bit length and needs no separation, and the
+chunks are trimmed by their largest suffix drift. The constant is not
+effective.
 
 [[theory/spine_potential/L142_syracuse_wedge_price/_index|L142_syracuse_wedge_price/]]: L142 (Syracuse wedge price): on 3n+1, every off-base
 non-descending span of p odd steps has total halvings

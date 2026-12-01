@@ -23,7 +23,7 @@ tier: 0
 lean: Collatz.L11962.claim
 depends_on: []
 created: 2026-10-29T07:10:00Z
-updated: 2026-11-24T18:27:42Z
+updated: 2026-12-01T19:17:33Z
 ---
 
 # theory/spine_potential/L11962_fourier_absolute_norm_obstructions
@@ -43,7 +43,7 @@ stays as recorded.
 
 The complete argument is [[theory/spine_potential/L11962_fourier_absolute_norm_obstructions/_proof|the author proof]].
 
-**Significance.** [[research/spine_potential/late_source_green/band_renewal/_index|The complete band-renewal sketch]] locates this claim, its controls, and the remaining global comparison.
+**Significance.** [[research/spine_potential/late_source_green/band_renewal/_index|The complete band-renewal sketch]] locates this claim, its controls, and the remaining global comparison. The same atom gives a lower bound for the sum itself: [[research/g1_tower/mixed_mass_past_bit_length/_index|on the interval `[-2^h, -1]` the start `-1` alone makes the sum of `z^(o_n)` over `2^h` consecutive starts exceed its free-letter value by the factor `(2z/(1+z))^n / 2^h`]], so a bound that holds for every such interval stops at `n = h / log2(2z/(1+z))`.
 
 **How to verify.** Read the argument and [[research/spine_potential/late_source_green/band_renewal/evidence/_index|the exact evidence scope]], then run:
 

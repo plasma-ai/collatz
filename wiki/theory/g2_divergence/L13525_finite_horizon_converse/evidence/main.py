@@ -2,8 +2,9 @@
 """Checks for L13525 (the converse of the finite-horizon criterion).
 
 C is the ordinary map: n/2 for even n and 3n + 1 for odd n. The claim is
-conditional on two preprint statements and assumes the conjecture, so no
-computation tests it. The run checks the steps of its proof that are exact.
+conditional on a preprint statement, uses an asymptotic clause of L13524 and
+assumes the conjecture, so no computation tests it. The run checks the steps
+of its proof that are exact.
 
 Checks:
 

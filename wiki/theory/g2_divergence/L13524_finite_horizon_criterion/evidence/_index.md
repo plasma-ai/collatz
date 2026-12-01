@@ -3,13 +3,14 @@ name: theory/g2_divergence/L13524_finite_horizon_criterion/evidence
 desc: |
   Exact checks for the finite-horizon criterion: the constants, the
   residues modulo 3 along orbits, the bijection of parity words on the
-  shells up to 15 bits, the windows of clause (c) on one shell, and a
-  control on the map with 3n - 1, whose cycles hold the weak count
-  above half of the starts. The clauses themselves cannot be tested.
+  shells up to 15 bits, the windows of clause (c) on one shell, two
+  steps of clause (d) on small cases, and a control on the map with
+  3n - 1, whose cycles hold the weak count above half of the starts.
+  The clauses themselves cannot be tested.
 tags: []
 sources: []
 created: 2026-12-01T07:38:08Z
-updated: 2026-12-01T09:38:07Z
+updated: 2026-12-01T20:03:03Z
 ---
 
 # theory/g2_divergence/L13524_finite_horizon_criterion/evidence
@@ -33,7 +34,15 @@ With `--quick` the bijection is checked on the shells up to 13 bits.
 
 1. **The constants.** `3/log(4/3)` lies between 10.42817 and 10.42818,
    below the clock 10.46; `p = log 2 / log(10/3) = 0.5757... > 1/2`,
-   so `1 - H(p) > 0`; `3/(2 log 2) = 2.16404...`.
+   so `1 - H(p) > 0`; `3/(2 log 2) = 2.16404...`;
+   `3/((2 - log2 3) log 2) = 3/log(4/3)`;
+   `eta = 1 - H_2(1/log2 3) = 0.0500444...`; `z^theta < 2`; and
+   `10.46 log 2 / 2 < 3.63`. **Two steps of clause (d).** For every
+   `8 <= n < 2^12` and `kappa = 1`, whenever a time holds a witness the
+   least value of the orbit up to that time is odd and is a witness.
+   For `4 <= h <= 20` and every `q <= h - 1`, the odd values of h bits
+   that stay at or above themselves for q shortcut steps number at
+   most `2^(h - eta q)`.
 2. **The residues.** For every start below 20,000, no term after the
    first odd term is divisible by 3. The cycle of 1 is 4, 2, 1, and its
    one term at least 3 falls at once.
@@ -65,7 +74,9 @@ the card, which this program does not use.
 
 **What the run cannot show.** Clauses (a) and (b) rest on a theorem on
 predecessors whose density constant is `1/2^(2^(2^163))`; no
-computation reaches it. Clause (c) is asymptotic. The control shows the
+computation reaches it. Clauses (c) and (d) are asymptotic, and the
+descent of a typical path that clause (c) uses is not tested here: it
+is section 1 of the proof of L13523. The control shows the
 mechanism on a map that has other cycles: the weak count keeps a
 positive proportion there, and the strict count does not see cycles.
 The counts for the map with `3n + 1` are data at one small size, where

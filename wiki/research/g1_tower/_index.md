@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-01T18:16:43Z
+updated: 2026-12-01T20:05:53Z
 ---
 
 # research/g1_tower
@@ -76,6 +76,15 @@ extend it to long-range germ returns, where per-return Diophantine
 floors bound only a rate (X^{-1/2}) and cannot give emptiness
 against growing words.
 
+[[research/g1_tower/mixed_mass_past_bit_length/_index|mixed_mass_past_bit_length/]]: The sum of z to the number of odd terms among the first L h terms,
+over 2^h consecutive starts, for horizons L past the bit length:
+exact tables at two tilts up to 36 bits on [0, 2^h) and on the mirror
+interval [-2^h, -1]; the lower bound that the start -1 gives on the
+mirror interval, which stops an argument that treats every interval
+alike at the horizon 1/log2(2z/(1+z)); what a bound at the horizons 3
+and 21 would give; and the claims on file about the same sum. No
+bound past the horizon 1 is proved.
+
 [[research/g1_tower/power_saving_count_l13523/_index|power_saving_count_l13523/]]: The measured state of the count E_(A,L)(H) of L13523, whose power
 saving at one pair (A, L) would give L527: an exact census of every
 odd start below 2^40 on a grid of slopes and horizons, the bound that
@@ -120,11 +129,11 @@ checking; the bracket [0.11, 0.22] stands until the pin is ruled.
 
 [[research/g1_tower/starts_above_floor_l13528/_index|starts_above_floor_l13528/]]: The starts whose orbit stays above a floor, as a route to the open
 step of L13523: what is measured on whole shells of 18 to 32 bits,
-four exponents for the count of L13529 side by side, two routes to a
+five exponents for the count of L13529 side by side, two routes to a
 bound that are closed (copying one orbit, and counting arrivals), and
 a barrier: a head of half the bits need not reach the same last term.
 Each result is marked as derived again or read once. No bound for the
-count below the exponent 0.9739 is proved.
+count below the exponent 0.96928 is proved.
 
 [[research/g1_tower/tape_infinitude_form_l601/_index|tape_infinitude_form_l601/]]: Studies of the tape-infinitude form TIF*: what the pd-free stratum
 of parity words does to its hypothesis class (material yet harmless,

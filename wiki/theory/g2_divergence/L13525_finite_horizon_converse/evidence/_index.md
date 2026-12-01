@@ -4,12 +4,12 @@ desc: |
   Exact checks of the steps of the converse that can be checked: the
   constants of the clock of a hit, the ordinary time of the first small
   odd term and its bound on 16,384 cases, and the finite set of values
-  on the orbits of 1 to 64. The two preprint statements and the claim
-  cannot be tested.
+  on the orbits of 1 to 64. The preprint statement, the clause of
+  L13524 for the early times and the claim cannot be tested.
 tags: []
 sources: []
 created: 2026-12-01T09:38:15Z
-updated: 2026-12-01T09:38:15Z
+updated: 2026-12-01T20:03:03Z
 ---
 
 # theory/g2_divergence/L13525_finite_horizon_converse/evidence
@@ -45,5 +45,6 @@ ball arithmetic at 200 bits; the rest is exact, in integers. With
    value at least 3 reaches a smaller one, after at most 96 steps.
 
 **What the run cannot show.** The claim assumes that every orbit
-reaches 1 and rests on two preprint statements whose content begins far
-beyond any computation. Nothing here bears on them.
+reaches 1 and rests on a preprint statement and on an asymptotic clause
+of L13524, whose content begins far beyond any computation. Nothing
+here bears on them.

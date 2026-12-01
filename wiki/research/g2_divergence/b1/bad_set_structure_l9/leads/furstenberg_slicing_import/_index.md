@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-11-25T08:44:18Z
+updated: 2026-12-01T19:17:33Z
 ---
 
 # research/g2_divergence/b1/bad_set_structure_l9/leads/furstenberg_slicing_import
@@ -236,3 +236,35 @@ count, no rate and nothing joint between 2 and 3, so it does nothing
 for the invariance transport the bridge obligation names. This reading
 of the declaration is the corpus's own and has not been independently
 reviewed. No verdict changes.
+
+**Read against the mixed mass.**
+[[research/g1_tower/mixed_mass_past_bit_length/_index|The page on the mixed mass past the bit length]]
+states an estimate for the weighted law of the parities over an
+interval of starts: under the weight `(8/5)^a`, a being the number of
+odd letters, every set of `2^h` consecutive residues modulo `2^(3h)`
+has mass at most `C h^C 2^(h/100)` times its share. The slicing
+theorems were read against it in one session of the model Claude
+Fable 5.2, on 2026-12-01, with exact checks at small sizes; the reading
+is not a filed review. It answers the upgrade condition's question,
+which self-similar structure plays the x2-invariant role, for this law:
+none on the real line. The transport fails on both sides. The inverse
+branches `x -> 2x` and `x -> (2x - 1)/3` of the map contract only in
+the 2-adic metric. There an interval of starts is also a condition on
+base-2 digits, so the two bases are 2 and 2, and for a residue class
+the theorems would return the bijection of clause (A) of
+[[theory/g0_cycles/L118_joint_local_blindness/_index|L118]]. On the
+circle, where an interval is a ball, each piece of a word is spread
+over the whole circle and the never-dip class meets every dyadic arc,
+so the invariant set that the proof builds around it is the whole
+circle, as for
+[[theory/g0_cycles/L13060_paired_digit_hulls/_index|the paired digit hulls of L13060 (tier 0)]].
+The separation lemma of
+[[theory/spine_potential/L13531_two_parity_windows_half_floor/_index|L13531]],
+Lemma 4.1 of its proof, gives the theorems' separation hypothesis for
+one piece of a word and for every interval alike. It supplies neither
+the invariance nor the sign. A statement that holds for every interval
+alike is also stopped at the horizon `1/log2(2z/(1+z))` by the start
+`-1`, as that page shows. Of these points, the ratios of the two
+branches and the bound from `-1` were derived again for that page; the
+rest was read once. The bridge obligation stays unpaid. No verdict
+changes.

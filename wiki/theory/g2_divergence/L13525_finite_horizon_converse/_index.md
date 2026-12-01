@@ -3,15 +3,13 @@ name: theory/g2_divergence/L13525_finite_horizon_converse
 desc: |
   The converse of clause (b) of L13524: if every orbit reaches 1, the
   count N'_kappa(X) of L13524 is o(X) for every kappa > 0. Conditional
-  on two preprint statements, Theorem 3.7 of Inselmann and Theorem 1.3
-  of Allikvere. With L13524 the smallness of that count, for any one
-  kappa, is then equivalent to the conjecture, on three preprints. The
-  count itself is not estimated.
+  on one preprint statement, Theorem 1.3 of Allikvere; the early
+  witness times are clause (c) of L13524, which has no hypothesis.
+  With L13524 the smallness of that count, for any one kappa, is then
+  equivalent to the conjecture, on two preprints. The count itself is
+  not estimated.
 tags: []
 sources:
-  - Manuel Inselmann, An approximation of the Collatz map and a lower
-    bound for the average total stopping time, arXiv:2402.03276,
-    version 3, Theorem 3.7 and Definition 2.6.
   - Jaan Allikvere, Almost all Collatz orbits attain almost bounded
     values in natural density, Zenodo preprint, version 2,
     doi:10.5281/zenodo.21499244, Theorem 1.3.
@@ -24,8 +22,7 @@ statement: |
   y = C^s(n) >= 3 with C^k(y) >= y for every integer
   1 <= k <= kappa log n, as in L13524. If every orbit of C reaches 1,
   then N'_kappa(X)/X tends to 0 as X tends to infinity, for every
-  kappa > 0. Conditional on Theorem 3.7 of Inselmann's paper
-  arXiv:2402.03276v3 and on Theorem 1.3 of Allikvere's preprint
+  kappa > 0. Conditional on Theorem 1.3 of Allikvere's preprint
   doi:10.5281/zenodo.21499244. With clause (b) of L13524, which is
   conditional on Theorem 1.3 of Lau's preprint hexagon:2610.00249v2:
   for each kappa > 0, N'_kappa(X) = o(X) if and only if every orbit of
@@ -34,7 +31,7 @@ status: proved
 tier: 0
 depends_on: [L13524]
 created: 2026-12-01T09:39:11Z
-updated: 2026-12-01T09:39:11Z
+updated: 2026-12-01T20:03:03Z
 ---
 
 # theory/g2_divergence/L13525_finite_horizon_converse
@@ -44,8 +41,8 @@ updated: 2026-12-01T09:39:11Z
 [[theory/g2_divergence/L13525_finite_horizon_converse/evidence/_index|evidence/]]: Exact checks of the steps of the converse that can be checked: the
 constants of the clock of a hit, the ordinary time of the first small
 odd term and its bound on 16,384 cases, and the finite set of values
-on the orbits of 1 to 64. The two preprint statements and the claim
-cannot be tested.
+on the orbits of 1 to 64. The preprint statement, the clause of
+L13524 for the early times and the claim cannot be tested.
 
 ***
 
@@ -62,25 +59,29 @@ and the value `y = C^s(n) >= 3` such that `C^k(y) >= y` for every
 
     N'_kappa(X) / X -> 0    as X -> infinity.
 
-The claim is conditional on two preprint statements, given below.
-With clause (b) of L13524 it gives, for each `kappa > 0`:
+The claim is conditional on one preprint statement, given below. With
+clause (b) of L13524 it gives, for each `kappa > 0`:
 
     N'_kappa(X) = o(X)    if and only if    every orbit of C reaches 1,
 
-conditional on those two statements and on Theorem 1.3 of Lau's
-preprint.
+conditional on that statement and on Theorem 1.3 of Lau's preprint.
 
-## The two statements used
+**What each direction rests on.**
+
+- **If the count is small, every orbit reaches 1:** clause (b) of
+  L13524, on Lau's theorem on predecessors. Its formal statement, in
+  the public development that the preprint names, was checked by a
+  local Lean build; the record is on the evidence page of L13522.
+- **If every orbit reaches 1, the count is small:** this claim, on
+  Allikvere's Theorem 1.3. That theorem rests in turn on results of
+  Tao's paper and on a measure of the irrationality of `log2 3` due to
+  Rhin. One reading of Allikvere's own argument is on record; it did
+  not open those two sources, and no reading on record has.
+
+## The statement used
 
 Write `d = 3 / log(4/3) = 10.4281...`.
 
-- **(I) Inselmann, Theorem 3.7 with Definition 2.6.** For every
-  `eps > 0` there are `delta > 0` and `C_eps` such that, for all but
-  `C_eps X^(1 - delta)` of the integers `1 <= n <= X`, the bounds
-  `n^(1 - eps) e^(-j/d) <= C^j(n) <= n^(1 + eps) e^(-j/d)` hold
-  for every integer `0 <= j <= d log n`. The paper prints the factor as
-  the cube root of `3/4` to the power j, and the range as
-  `3 log2 n / (2 - log2 3)`; these are `e^(-j/d)` and `d log n`.
 - **(A) Allikvere, version 2, Theorem 1.3.** `Syr` is the accelerated
   map on odd numbers. There are absolute constants `C_K`, `C_0` such
   that, with `K(N) = ln N / ln(4/3) + C_K (ln(N + 2))^(4/5)`, for all
@@ -93,16 +94,11 @@ Write `d = 3 / log(4/3) = 10.4281...`.
 Suppose every orbit reaches 1. Fix `kappa > 0` and
 `0 < eta < min(kappa/3, 10.46 - d)`.
 
-**Early times.** Take `eps` with `2 eps < eta/d` and put
-`r = floor(eta log n)`. Let n satisfy the bounds of (I), and let
-`s <= (d - eta) log n`. Then `s + r <= d log n`, and
-
-    C^(s+r)(n) / C^s(n) <= n^(2 eps) e^(-r/d) <= e^(1/d) n^(2 eps - eta/d) < 1
-
-for large n. Since `1 <= r <= kappa log n` for large n, the value
-`y = C^s(n)` is not a witness. So a start with a witness time
-`s <= (d - eta) log n` is small or is one of the `C_eps X^(1 - delta)`
-exceptions of (I).
+**Early times.** By clause (c) of
+[[theory/g2_divergence/L13524_finite_horizon_criterion/_index|L13524]]
+with `alpha = d - eta`, the starts `n <= X` with a witness time
+`s <= (d - eta) log n` number `O(X^(1 - delta))` for some
+`delta > 0`. That clause has no hypothesis.
 
 **The clock of a hit, in ordinary steps.** Write `n = 2^a m` with m
 odd, and let `u_0 = m, u_1, ...` be the odd terms of its orbit, with
@@ -144,8 +140,8 @@ number at most `2 C_0 (log B)^(-1/29) X + O(X^(1 - 1/2000)) + O(log X)`.
   is a witness.
 
 **Conclusion.** For fixed B and all large X, the starts `n <= X` with
-a witness are exceptions of (I), exceptions of (A), or below a bound
-that depends on B only. So
+a witness are among those of the early times, are exceptions of (A),
+or are below a bound that depends on B only. So
 
     limsup N'_kappa(X) / X <= 2 C_0 (log B)^(-1/29),
 
@@ -156,40 +152,50 @@ its exponent.
 
 ## Standing
 
-Proved, tier 0: author-recorded, and conditional on two preprint
-statements. No independent review is filed, and no Lean declaration
+Proved, tier 0: author-recorded, and conditional on one preprint
+statement. No independent review is filed, and no Lean declaration
 covers the claim.
 
-- **Derived again for this card.** The proof above, from the two
-  statements as given. The argument was first written by an
-  adversarial reading of L13524's converses, on 2026-12-01, with the
-  same two inputs; the card's proof follows it.
-- **(I): read once, independently.** On 2026-12-01 a reading by the
+- **Derived again for this card.** The proof above, from (A) as given
+  and from clause (c) of L13524 by its statement. The argument was
+  first written by an adversarial reading of L13524's converses, on
+  2026-12-01, with (A) and a preprint theorem for the early times; the
+  card's proof follows it for the late times.
+- **(A): read once, independently.** On 2026-12-01 a reading by the
   model Claude Fable 5.2, which had not seen this argument, compared
-  the form (I) with the print and read the proof. Its findings: the
-  theorem as printed gives (I) exactly, for the ordinary map, with the
-  bounds simultaneous in j and a power saving that is not explicit;
-  Theorem 1.9 of the same paper gives only density one, so the
-  citation must be to Theorem 3.7; and it found no gap and no wrong
-  step in the proof of Theorem 3.7, which it followed back to
-  Hoeffding's inequality and to the bijection of parity words. Its
-  repairs are minor: ranges of parameters, and one bound stated
-  without proof, which it proved. The library holds no card for the
-  paper.
-- **(A): read once, independently.** The same day another reading by
-  the same model compared (A) with the print: the statement is (A)
-  word for word. It found no defect in the paper's own argument. That
-  argument is not self-contained: it rests on results of
+  (A) with the print: the statement is (A) word for word. It found no
+  defect in the paper's own argument. That argument is not
+  self-contained: it rests on results of
   [[../library/tao_2019_almost_all_orbits/_index|Tao's paper]] and on a
   measure of the irrationality of `log2 3` due to Rhin, which the
   reading did not open. The record is on the
   [[../library/allikvere_2026_almost_bounded_natural_density/_index|library card]].
-- **Neither reading is a filed review.** The proofs behind (I) and (A)
-  are not verified here.
+  The reading is not a filed review, and the proof behind (A) is not
+  verified here.
 - **The other direction** is clause (b) of
   [[theory/g2_divergence/L13524_finite_horizon_criterion/_index|L13524]],
   conditional on Theorem 1.3 of Lau's preprint, whose formal statement
   a local Lean build checked.
+
+**The early times through Inselmann's theorem.** The early times also
+follow from a preprint theorem.
+[[../library/inselmann_2024_approximation_collatz_map/theorem_3_7|Theorem 3.7 of Inselmann's paper]],
+with its Definition 2.6, says: for every `eps > 0` there are
+`delta > 0` and `C_eps` such that, for all but `C_eps X^(1 - delta)` of
+the integers `1 <= n <= X`, the bounds
+`n^(1 - eps) e^(-j/d) <= C^j(n) <= n^(1 + eps) e^(-j/d)` hold for
+every integer `0 <= j <= d log n`. Take `eps` with `2 eps < eta/d` and
+`r = floor(eta log n)`. For such an n and `s <= (d - eta) log n`,
+
+    C^(s+r)(n) / C^s(n) <= n^(2 eps) e^(-r/d) <= e^(1/d) n^(2 eps - eta/d) < 1
+
+for large n, and `1 <= r <= kappa log n`, so `C^s(n)` is not a
+witness. The claim does not rest on this theorem. One reading of its
+proof, by the model Claude Fable 5.2 on 2026-12-01, found no gap; the
+record is on the
+[[../library/inselmann_2024_approximation_collatz_map/_index|library card]].
+Clause (c) of L13524 reaches the same conclusion from the descent of a
+typical path, proved in the corpus.
 
 **A third route, for one large horizon.** For `kappa > 436` the claim
 follows from
@@ -211,23 +217,26 @@ failures of the conjecture, up to a set of density zero.
 - **Nothing is proved about the count.** The claim assumes the
   conjecture. It gives no bound for `N'_kappa(X)` without it.
 - **No rate.** The bound of (A) is `(log B)^(-1/29)` with unknown
-  constants, and the saving of (I) is not explicit. The reading of (A)
-  finds that it says nothing until `log B` is astronomically large.
+  constants, and the saving of clause (c) of L13524 is not explicit.
+  The reading of (A) finds that it says nothing until `log B` is
+  astronomically large.
 - **Not the strict count.** For `N_kappa`, with strict inequality, the
   converse of clause (a) of L13524 is open:
   [[theory/g2_divergence/L13526_strict_finite_horizon_converse/_index|L13526]].
-- **Three preprints.** The equivalence rests on Lau's, Inselmann's and
-  Allikvere's statements. None is published in a journal.
+- **Two preprints.** The equivalence rests on Lau's and Allikvere's
+  statements. Neither is published in a journal.
 
-**How to verify.** Read the proof above with the two statements. Then
-rerun the evidence from the repository root:
+**How to verify.** Read the proof above with the statement (A) and
+clause (c) of L13524. Then rerun the evidence from the repository
+root:
 
     uv run --no-sync python \
       wiki/theory/g2_divergence/L13525_finite_horizon_converse/evidence/main.py
 
 ## Roadmap
 
-To raise the standing: an independent check of (I) and (A), by a formal
-proof or by a review under the corpus's rules; for (A) this includes
-the results of Tao's paper that it uses. A library card for Inselmann's
-paper is wanted.
+To raise the standing: an independent check of (A), by a formal proof
+or by a review under the corpus's rules, including the results of
+Tao's paper and the measure of Rhin that it uses, which no reading on
+record has opened; and a review of clause (c) of L13524 with section 1
+of the proof of L13523.

@@ -38,7 +38,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13522]
 created: 2026-12-01T07:38:08Z
-updated: 2026-12-01T18:16:43Z
+updated: 2026-12-01T20:03:03Z
 ---
 
 # theory/spine_potential/L13523_power_saving_run_slope_reduction
@@ -367,6 +367,33 @@ steps that sets the bit length. The count then has exponent one. A
 power saving for the count therefore makes the slope `23/10`
 admissible.
 
+**The plane of slope and horizon.** Three facts place the count
+`E_(A,L)` in the plane of the slope A and the horizon L. The
+[proof page](_proof.md) proves the first at the end of its section 4;
+the other two are arithmetic on `a_c`.
+
+- **Where a power saving is proved.** For every real `A > 2` and
+  every real `0 < L < kappa A/2`,
+  `E_(A,L)(H) = O(2^((1 - delta) H))` for some `delta > 0`, with no
+  hypothesis. Clause (e) is the case `L = 2`. At `A = 9/4` the region
+  is `L < 9 kappa/8 = 2.71059...`.
+- **Where a power saving would give L527.** Clause (b) gives an
+  admissible slope at most `7/3` exactly when `a_c(A, L) < 7/3`. For
+  `A <= 2`, `a_c = A`, and every `L > kappa` does. For `2 < A < 7/3`,
+  `a_c(A, L) = A (L - kappa)/(L - kappa A/2)`, and `a_c < 7/3` exactly
+  when `L > kappa A/(14 - 6A)`. At `A = 9/4` that is
+  `L > 9 kappa/2 = 10.84239...`; clause (d) takes `L = 32`.
+- **The two regions do not meet.** For `A > 2`, `14 - 6A < 2`, so
+  `kappa A/(14 - 6A) > kappa A/2`. Both bounds tend to `kappa` as A
+  tends to 2 from above, and the saving proved in the first region
+  disappears there. For `A <= 2` no saving is proved at any `L > kappa`.
+
+The horizon need not be an integer. The proofs of clauses (b) and (c)
+use of L only that `L > kappa max(1, A/2)`, and the definition of
+`E_(A,L)` reads the same for a real L. The statement keeps an integer
+`L >= 3`, the form that the Lean file and the readings on record are
+tied to.
+
 **The corpus's own route, for comparison.** The corpus has a
 predecessor count of its own, with exponent `21/32` in place of one:
 [[theory/models_computation/moving_scale_hubs/L5432_boxed_floor_mod243/_index|L5432 gives at least `2^(-46) (X/b)^(21/32)` predecessors of every fertile odd b, with a clock]].
@@ -408,7 +435,9 @@ the corpus's route at `21/32` would all remain.
   the starts with a core of at least 16 odd terms per bit that stays
   above half the bit length of the start. There an exponent below
   `21/64` is asked for in place of any saving, and
-  [[theory/spine_potential/L13531_two_parity_windows_half_floor/_index|L13531 proves the exponent `0.9739`]].
+  [[theory/spine_potential/L13531_two_parity_windows_half_floor/_index|L13531 proves the exponent `0.9739`]],
+  and
+  [[theory/spine_potential/L13532_block_energy_half_floor/_index|L13532 the exponent `0.96928`]].
   The predecessors that copy one core, as in section 3 of the proof
   here, do not stay above such a floor in number: one target receives
   at most about `2^(H/2)` starts that are still above it.

@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-19T00:02:22Z
-updated: 2026-10-26T07:09:34Z
+updated: 2026-12-01T19:18:10Z
 ---
 
 # Shmerkin (2019): On Furstenberg's intersection conjecture, self-similar measures, and the L^q norms of convolutions
@@ -171,6 +171,17 @@ those diagonals after summing the translation counts yields a sufficient
 collision criterion, but neither source theorem supplies its all-scale
 arithmetic bound. This use imports no exclusion theorem or asymptotic
 estimate from the paper.
+
+[[../wiki/research/g1_tower/mixed_mass_past_bit_length/_index|The page on the mixed mass past the bit length]]
+records a reading of Theorems 1.2, 1.11 and 2.1 against an estimate for
+the weighted law of the parities of a shortcut word over an interval of
+starts. The model (1.3) of Theorem 1.11 (pages 10 and 11) is not met:
+the independent pieces of a word are dilates by 2-adic units, with no
+small size on the circle, and the digits whose sizes are in geometric
+progression are not independent. Theorem 2.1 applies to the pieces and
+gives no bound for an interval. The slicing statement of Theorem 1.2
+needs a real ratio, and the law is self-similar in the 2-adic metric
+only. This use imports nothing from the paper.
 
 **Read status: claims checked** — Theorem 1.2 (page 5), Theorems 1.3 and
 1.5 (page 6), Definitions 1.6, 1.9 and 1.10 and Theorem 1.11 (pages 8–12),

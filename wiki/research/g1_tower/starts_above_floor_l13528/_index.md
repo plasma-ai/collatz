@@ -3,15 +3,15 @@ name: research/g1_tower/starts_above_floor_l13528
 desc: |
   The starts whose orbit stays above a floor, as a route to the open
   step of L13523: what is measured on whole shells of 18 to 32 bits,
-  four exponents for the count of L13529 side by side, two routes to a
+  five exponents for the count of L13529 side by side, two routes to a
   bound that are closed (copying one orbit, and counting arrivals), and
   a barrier: a head of half the bits need not reach the same last term.
   Each result is marked as derived again or read once. No bound for the
-  count below the exponent 0.9739 is proved.
+  count below the exponent 0.96928 is proved.
 tags: []
 sources: []
 created: 2026-12-01T15:06:49Z
-updated: 2026-12-01T18:16:43Z
+updated: 2026-12-01T20:05:53Z
 ---
 
 # research/g1_tower/starts_above_floor_l13528
@@ -28,11 +28,12 @@ the page are asymptotic.
 
 ***
 
-These notes concern four claims.
+These notes concern five claims.
 [[theory/spine_potential/L13528_starts_above_floor_counts/_index|L13528 (tier 0) counts, with no hypothesis, the odd starts whose odd terms stay above a floor]].
 [[theory/spine_potential/L13529_core_above_floor_slope/_index|L13529 (tier 0) ties the slope `16/7` of L13523 to the starts with a long core above half their bit length]].
 [[theory/spine_potential/L13530_no_long_core_above_half_floor/_index|L13530 is the open statement that there is no such start]].
 [[theory/spine_potential/L13531_two_parity_windows_half_floor/_index|L13531 (tier 0) lowers the exponent of the count at the half floor, with a second window of parities longer than the bit length]].
+[[theory/spine_potential/L13532_block_energy_half_floor/_index|L13532 (tier 0) lowers it again, to `0.96928`, with the energy of blocks of letters]].
 The cards own the statements and the proofs. This page records what is
 measured, where the count stands, which ways to bound it are closed,
 and one barrier. It proves nothing about L527.
@@ -118,24 +119,31 @@ are not recomputed.
   hypothesis of the clause is known to hold: the figures measure how
   much room the constant 32 leaves, and test nothing beyond that.
 
-## Four exponents
+## Five exponents
 
 The upper exponent of `D(h)`, that is, the upper limit of
 `log2(1 + D(h)) / h`:
 
 | What | Value | Kind |
 |---|---|---|
-| Proved, with no hypothesis | at most `0.9739`; at most `0.97518` by an elementary argument | theorems |
+| Proved, with no hypothesis | at most `0.96928`; at most `0.97518` by an elementary argument | theorems |
+| The least that separate fourth moments of chunks can give | `(1 + 2E)/3 = 0.96663...`, with `E = 0.94995...` | the ceiling of a calculation |
 | Enough for the slope `16/7` and L527 | any value below `21/64 = 0.328125` | a threshold |
 | The least that one block of free parities can give | about `0.9499...` | the ceiling of a method |
 | The model of independent parities | no such start at large size | a heuristic |
 
 The first row is
+[[theory/spine_potential/L13532_block_energy_half_floor/_index|L13532 (tier 0)]],
+whose clause (b) gives `0.96928` with a constant that is not
+effective, after
 [[theory/spine_potential/L13531_two_parity_windows_half_floor/_index|L13531 (tier 0)]]:
 its clause (c) gives `0.9739` with a constant that is not effective,
 and its clause (b) gives `0.97518` with an effective one. The second
-row is clause (b) of L13529. The card of L13530 explains the third and
-the fourth: a count that charges one word of free parities is limited
+row is the remark on the card of L13532: the calculation of the first
+row bounds each chunk of the second window apart from the others, and
+no bound of that form gives less. The third row is clause (b) of
+L13529. The card of L13530 explains the fourth and the fifth: a count
+that charges one word of free parities is limited
 by the words on which an orbit does not descend, which are a
 proportion `2^(-0.05004... q)` of all words of length q, a count that
 [[../library/lagarias_1985_generalizations/_index|goes back to Theorem D of Lagarias's 1985 survey]];
@@ -163,6 +171,19 @@ that the separation fails at small sizes.
 
 **What it gains.** For the count of the first row above, `0.0013`:
 from `0.97518` to `0.9739`. That is far from the ceiling of one block.
+
+**The same window, sharpened.** L13532 keeps the plan and changes
+three steps. The energy of the parity words is taken on blocks of 16
+letters, where it is computed exactly: the saving per letter rises
+from `0.24949...` to `0.24992...` of a bit at `z = 1.48`. The last of
+the four chunks starts at the bit length, where its bin is its exact
+residue, so it needs neither a bound on its offset nor the separation
+lemma. The other three are cut to the suffix on which no suffix has a
+drift above the largest one, and the letters cut are paid by an
+identity on the suffix that attains it. The exponent becomes
+`0.96928`. The ceiling of the second row says that this plan has
+`0.0026` left to give.
+[[research/g1_tower/mixed_mass_past_bit_length/_index|What would pass the ceiling is a bound for the whole sum over the interval, which keeps what the chunks do together]].
 
 **The visits of one orbit.** For the number of terms below X of a list
 of distinct terms of one orbit, the same two windows do pass the

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-01T18:16:43Z
+updated: 2026-12-01T20:05:53Z
 ---
 
 # research/frontiers
@@ -2020,6 +2020,9 @@ by reading more parities of a term than it has bits, through a
 published Subspace theorem and with a constant that is not effective;
 the same argument bounds the terms of one orbit below X by
 `C X^0.94932`, below the entropy bound `0.94995...` of one window.
+[[theory/spine_potential/L13532_block_energy_half_floor/_index|L13532 (tier 0) brings the exponent of the count to `0.96928`]],
+with the energy of the parity words taken on blocks of letters; a
+calculation of that kind cannot go below `0.96663...`.
 [[research/g1_tower/starts_above_floor_l13528/_index|A research page records the measured shells, the two closed routes and a barrier]].
 No case of L527 is removed.
 

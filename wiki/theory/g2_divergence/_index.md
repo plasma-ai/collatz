@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-01T09:38:07Z
+updated: 2026-12-01T20:03:03Z
 ---
 
 # theory/g2_divergence
@@ -464,16 +464,19 @@ that stays at or above y for kappa log n further steps. If this count
 is o(X) along one sequence, every orbit reaches 1; with strict
 inequality, no orbit is unbounded. Conditional on Theorem 1.3 of
 Lau's preprint, whose formal statement a local Lean build checked.
-The part of the count with witness time below (3/(2 log 2)) log n
-saves a power unconditionally. The converses are the separate claims
-L13525 and L13526.
+With no hypothesis: the part of the count with witness time below
+alpha log n saves a power for every alpha < 3/log(4/3), the time at
+which a typical orbit has come down; and the starts whose orbit stays
+above a power of log n up to a witness number O(X (log X)^(-A)). The
+converses are the separate claims L13525 and L13526.
 
 [[theory/g2_divergence/L13525_finite_horizon_converse/_index|L13525_finite_horizon_converse/]]: The converse of clause (b) of L13524: if every orbit reaches 1, the
 count N'_kappa(X) of L13524 is o(X) for every kappa > 0. Conditional
-on two preprint statements, Theorem 3.7 of Inselmann and Theorem 1.3
-of Allikvere. With L13524 the smallness of that count, for any one
-kappa, is then equivalent to the conjecture, on three preprints. The
-count itself is not estimated.
+on one preprint statement, Theorem 1.3 of Allikvere; the early
+witness times are clause (c) of L13524, which has no hypothesis.
+With L13524 the smallness of that count, for any one kappa, is then
+equivalent to the conjecture, on two preprints. The count itself is
+not estimated.
 
 [[theory/g2_divergence/L13526_strict_finite_horizon_converse/_index|L13526_strict_finite_horizon_converse/]]: The converse of clause (a) of L13524: if no orbit is unbounded, is the
 strict count N_kappa(X) of L13524 o(X) for every kappa? Open. On the

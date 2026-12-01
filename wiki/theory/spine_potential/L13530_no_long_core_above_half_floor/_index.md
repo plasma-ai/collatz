@@ -5,9 +5,10 @@ desc: |
   16 G <= 7 j, whose terms all stay above half the bit length of y. By
   L13529 this gives the slope 16/7 of L13523, hence L527; an exponent
   below 21/64 for the number of such y of h bits is already enough. The
-  exponent proved is 0.9739, one block of free parities cannot give
-  less than about 0.95, and the model of independent parities predicts
-  no such y at large size. No such y exists below 2^40.
+  exponent proved is 0.96928, the calculation that gives it cannot go
+  below 0.96664, one block of free parities cannot give less than about
+  0.95, and the model of independent parities predicts no such y at
+  large size. No such y exists below 2^40.
 tags: []
 sources: []
 id: L13530
@@ -24,7 +25,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-12-01T15:03:21Z
-updated: 2026-12-01T18:16:43Z
+updated: 2026-12-01T20:05:53Z
 ---
 
 # theory/spine_potential/L13530_no_long_core_above_half_floor
@@ -52,13 +53,14 @@ on every suffix, without losing half of its bits.
 
 ## Known partial results
 
-**The exponent of the count, four figures side by side.** Write
+**The exponent of the count, five figures side by side.** Write
 `D(h)` for the number of odd y of h bits with such a core, and take
 the upper limit of `log2(1 + D(h)) / h`. The claim says `D(h) = 0`.
 
 | The exponent of `D(h)` | Value | What kind of statement |
 |---|---|---|
-| Proved, with no hypothesis | at most `0.9739`; at most `0.97518` by an elementary argument | theorems: clauses (c) and (b) of L13531; the constant of the first is not effective |
+| Proved, with no hypothesis | at most `0.96928`; at most `0.97518` by an elementary argument | theorems: clause (b) of L13532, and clauses (c) and (b) of L13531 for `0.9739` and `0.97518`; only the last has an effective constant |
+| The least that separate fourth moments of chunks can give | `(1 + 2E)/3 = 0.96663...`, with `E = 0.94995...` | the ceiling of the calculation of the first row, in outline on the card of L13532 |
 | Enough for the slope `16/7` and L527 | any value below `21/64 = 0.328125` | a threshold: clause (b) of L13529 |
 | The least that one block of free parities can give | about `1 - eta = 0.9499...` | the ceiling of the method of one window |
 | The model of independent parities | no such y at large size: a cost of about `1.062... h` bits against the h bits of the start | a heuristic |
@@ -75,6 +77,17 @@ the upper limit of `log2(1 + D(h)) / h`. The claim says `D(h) = 0`.
   clause (c) reads a second window, longer than the bit length of the
   minimum, and gets `0.9739`; that step uses a published Subspace
   theorem, and its constant is not effective.
+  [[theory/spine_potential/L13532_block_energy_half_floor/_index|L13532, clause (b),]]
+  keeps the second window, takes the energy of the parity words on
+  blocks of 16 letters, starts the last chunk at the bit length and
+  trims the others, and gets `0.96928`, again with a constant that is
+  not effective.
+- **The row of the ceiling.** The second window is paid by the
+  additive energy of four chunks, each bounded apart from the others.
+  A bound of that form cannot give less than `(1 + 2E)/3`, whatever the
+  chunks and the tilts; the first row is about `0.0026` above it. Below it a
+  bound must keep what the chunks do together.
+  [[research/g1_tower/mixed_mass_past_bit_length/_index|A bound for the whole sum over the interval at three bit lengths would give `0.94685...`]].
 - **The second row.** If a slope above `16/7` fails, `D(h)` is at
   least `2^((21/64 - o(1)) h)` along a sequence of h. The exponent
   `21/32` is that of the predecessor count of
@@ -142,7 +155,7 @@ score of the core and not the arrival.
 ## Current standing
 
 Open. Nothing proved excludes one start, and nothing proved brings the
-exponent of `D(h)` below `0.9739`. The implication from the claim to
+exponent of `D(h)` below `0.96928`. The implication from the claim to
 L527 is proved, at tier 0, on the cards of L13529 and L13523. The
 partial results above are author-recorded.
 

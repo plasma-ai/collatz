@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T23:13:06Z
-updated: 2026-11-27T03:46:26Z
+updated: 2026-12-01T19:18:10Z
 ---
 
 # Formalization: the ProofAtlas Lean package
@@ -471,6 +471,22 @@ defect (https://openwall.com/lists/oss-security/2026/08/02/1) states as
 affected: all Lean 4 versions up to and including v4.31.0, with nightlies
 through 2026-07-27, fixed in nightly-2026-07-29. A check on an affected
 version does not rule the defect out; no sign of it was looked for here.
+
+**A text inspection of the held archive, 2026-12-01, and why nothing was
+built.** Its 599 Lean files were searched for everything that could act at
+build time: `#eval`, `run_cmd`, `run_elab`, `elab`, `macro`, `initialize`,
+`native_decide`, `unsafe`, `@[extern`, `@[implemented_by`, `axiom`, and
+file, process and environment calls. The search found two `initialize`
+commands, both in `FormalConjectures/Util/ProblemImports.lean`, each
+registering an attribute whose handler does nothing, and nothing else. It
+found one `sorry`, in `FormalConjectures/Wikipedia/CollatzConjecture.lean`,
+at the statement of the Collatz conjecture, which is recorded there as an
+open problem and is not a step of the development. No build was made, for
+two reasons. The archive ships no build file, so one would have to be
+written here. And its toolchain lies inside the advisory's range, so a
+build on it would not settle the defect, while a check on a fixed version
+would mean moving the 599 files and their Mathlib to a later Lean, which
+was not attempted.
 
 This is the publisher's evidence about its own build of the distributed
 commit. It is distinct from any check made here: the Lean sources were read

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-12-01T11:20:35Z
+updated: 2026-12-01T19:18:10Z
 ---
 
 # library
@@ -2836,6 +2836,14 @@ sums-of-squares hierarchy in generalized Chebyshev bases, and computes
 spectral bounds for the measurable chromatic number of symmetric set
 avoiding graphs. A possible tool, weakly tied, for the corpus's certified
 character-sum and Chebyshev-basis bounds (L492's spectral door, L178).
+
+[[inselmann_2024_approximation_collatz_map/_index|inselmann_2024_approximation_collatz_map/]]: arXiv preprint in three versions: outside a set of n <= N of size at
+most C N^(1-D), the first d log n ordinary Collatz steps of n stay
+within n^(+-eps) of n e^(-j/d), d = 3/log(4/3), for every step j at
+once (Theorem 3.7), with the same for the shortcut and Syracuse maps,
+and a lower bound for the average total stopping time. Statements
+checked against the print. One independent reading of the proof of
+Theorem 3.7 is on record; the proof is not otherwise verified here.
 
 [[iskra_2026_finite_orders_products_two_class_transpositions_divide_840/_index|iskra_2026_finite_orders_products_two_class_transpositions_divide_840/]]: Iskra's unrefereed preprint, read as arXiv:2610.01793v1, which the Kourovka
 Notebook cites as the answer to Kohl's 18.48: a product of two class

@@ -39,7 +39,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13528]
 created: 2026-12-01T18:08:51Z
-updated: 2026-12-01T18:16:43Z
+updated: 2026-12-01T20:05:53Z
 ---
 
 # theory/spine_potential/L13531_two_parity_windows_half_floor
@@ -116,7 +116,13 @@ Clauses (a) and (b) do not use the theorem; (a) is exact and (b) is
 effective. The step that needs the theorem holds "for all large h"
 and not for all h: the evidence records a case with `h = 90` in which
 it fails, four regular words whose bins are in additive relation and
-whose offsets are not.
+whose offsets are not. The step is elementary, at every size, when
+`3^(a_t) < M/8`, with `a_t` the number of ones before the end of the
+chunk and `1/M` the relative length of the interval:
+[[research/g1_tower/mixed_mass_past_bit_length/_index|the page on the mixed mass past the bit length proves this in three lines]].
+In the layout of this proof every chunk that the step treats has
+`3^(a_t) > M`, so that range is never met and no part of clauses (c)
+and (d) becomes effective by it.
 
 **What clause (a) uses.** One property of the words: changing the
 binary digit of n at the position t changes the letter at t and no
@@ -318,6 +324,9 @@ statement of clauses (a), (c) or (d), and these neighbours.
   [[theory/spine_potential/L13529_core_above_floor_slope/_index|L13529, clause (c),]]
   takes its bound from L13528; at the half floor the count of L13529
   is at most `N(h)`, so its upper exponent is at most `0.9739`.
+  [[theory/spine_potential/L13532_block_energy_half_floor/_index|L13532 (tier 0) lowers the exponent of `N(H)` to `0.96928`]],
+  with the lemmas of the proof page here and the energy taken on
+  blocks of letters.
   [[theory/spine_potential/L13530_no_long_core_above_half_floor/_index|L13530 sets the exponents side by side]].
 - **The energy.**
   [[theory/g2_divergence/L13503_fourfold_band_endpoint_count/_index|L13503 bounds an energy of strings of tolls]],
@@ -345,7 +354,8 @@ statement of clauses (a), (c) or (d), and these neighbours.
 
 - **Nothing about L527.** The count `N(H)` is an upper bound for the
   count of L13529, and the exponent that L13529 asks for is `21/64`.
-  The distance is from `0.9739` to `0.328`.
+  The distance is from `0.9739` here, and `0.96928` by L13532, to
+  `0.328`.
 - **Nothing at any explicit size in (c) and (d).**
 - **The second window is not a large gain.** What is new is that a
   proved count uses letters beyond the bit length at all.

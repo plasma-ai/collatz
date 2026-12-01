@@ -22,7 +22,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-12-01T09:39:16Z
-updated: 2026-12-01T09:39:16Z
+updated: 2026-12-01T20:03:03Z
 ---
 
 # theory/g2_divergence/L13526_strict_finite_horizon_converse
@@ -45,8 +45,8 @@ conjecture. Without it, the strict count may also see cycles.
 ## Known partial results
 
 All three are conditional on the preprint statements that L13524 and
-L13525 name: Theorem 1.3 of Lau's preprint, Theorem 3.7 of Inselmann's
-paper and Theorem 1.3 of Allikvere's preprint.
+L13525 name: Theorem 1.3 of Lau's preprint and Theorem 1.3 of
+Allikvere's preprint.
 
 - **If every orbit reaches 1, the claim holds.** Then
   `N_kappa <= N'_kappa = o(X)` by L13525.

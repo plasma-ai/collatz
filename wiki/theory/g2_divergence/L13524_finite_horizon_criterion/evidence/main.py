@@ -11,7 +11,14 @@ Checks:
 
 1. The constants, in ball arithmetic: 3/log(4/3) = 10.42817... < 10.46;
    p = log 2 / log(10/3) = 0.5757... > 1/2 and 1 - H_2(p) > 0;
-   3/(2 log 2) = 2.16404....
+   3/(2 log 2) = 2.16404...; 3/((2 - log2 3) log 2) = 3/log(4/3);
+   eta = 1 - H_2(1/log2 3) = 0.0500444...; z^theta < 2 for
+   theta = 1/log2 3 and z = theta/(1 - theta); 10.46 log 2 / 2 < 3.63.
+   Two steps of clause (d) on small cases. For every 8 <= n < 2^12 and
+   kappa = 1: whenever a time s <= 10.46 log n holds a witness, the least
+   value of the orbit up to s is odd and is a witness. For 4 <= h <= 20
+   and every q <= h - 1: the odd values of h bits that stay at or above
+   themselves for q shortcut steps number at most 2^(h - eta q).
 2. The residues modulo 3. For every start below 20000: after the first
    odd term no term of the orbit is divisible by 3. In the cycle 4, 2, 1
    the only term at least 3 is 4, and it falls at once.
@@ -44,7 +51,8 @@ Checks:
 
 What the run cannot show: clauses (a) and (b) rest on a theorem on
 predecessors whose density constant is 1/2^(2^(2^163)), and no computation
-reaches it; clause (c) is asymptotic. The counts of check 7 are data at one
+reaches it; clauses (c) and (d) are asymptotic, and the descent of a typical
+path that clause (c) uses is not tested here. The counts of check 7 are data at one
 small size. The program reads no input and writes no file. Exit status 0
 means every check passed.
 
@@ -95,6 +103,67 @@ def check_constants(checker: Checker) -> None:
     checker.check(
         '3/(2 log 2) = 2.16404...',
         bool(abs(3 / (2 * ln2) - arb('2.16404')) < arb('1e-5')),
+    )
+    nu = 2 - arb(3).log() / ln2
+    checker.check(
+        'with nu = 2 - log2 3: 3/(nu log 2) = 3/log(4/3), the clock of clause (c)',
+        bool(abs(3 / (nu * ln2) - d) < arb('1e-40')),
+    )
+    theta = ln2 / arb(3).log()
+    eta = 1 + (theta * theta.log() + (1 - theta) * (1 - theta).log()) / ln2
+    tilt = theta / (1 - theta)
+    checker.check(
+        'eta = 1 - H_2(1/log2 3) = 0.0500444..., and z^theta < 2 for z = theta/(1 - theta)',
+        bool(abs(eta - arb('0.0500444')) < arb('1e-7')) and bool((theta * tilt.log()).exp() < 2),
+    )
+    checker.check(
+        '10.46 log 2 / 2 < 3.63, the bound on the odd clock of clause (d)',
+        bool(arb('10.46') * ln2 / 2 < arb('3.63')),
+    )
+
+
+def check_height(checker: Checker, top: int) -> None:
+    """Check two steps of clause (d) on small cases."""
+    ctx.prec = 200
+    theta = arb(2).log() / arb(3).log()
+    eta = 1 + (theta * theta.log() + (1 - theta) * (1 - theta).log()) / arb(2).log()
+    # the least value up to a witness time is an odd witness
+    good = True
+    kappa = 1
+    for n in range(8, 1 << 12):
+        horizon = int(kappa * math.log(n))
+        last = int(10.46 * math.log(n))
+        orbit = [n]
+        for _ in range(last + horizon):
+            orbit.append(ordinary(orbit[-1]))
+        least, at = n, 0
+        for s in range(last + 1):
+            if orbit[s] < least:
+                least, at = orbit[s], s
+            y = orbit[s]
+            if y >= 3 and all(orbit[s + k] >= y for k in range(1, horizon + 1)):
+                tail = [least]
+                for _ in range(horizon):
+                    tail.append(ordinary(tail[-1]))
+                good = good and least % 2 == 1 and at <= s and all(value >= least for value in tail)
+    checker.check('below 2^12, kappa = 1: the least value up to a witness time is an odd witness', good)
+    # the values of h bits that stay at or above themselves for q shortcut steps
+    few = True
+    for bits in range(4, top + 1):
+        stay = [0] * bits
+        for m in range((1 << (bits - 1)) + 1, 1 << bits, 2):
+            x = m
+            for q in range(1, bits):
+                x = shortcut(x)
+                if x < m:
+                    break
+                stay[q] += 1
+        for q in range(1, bits):
+            few = few and bool(arb(stay[q]) <= (arb(2).log() * (bits - eta * q)).exp())
+    checker.check(
+        f'for 4 <= h <= {top} and q <= h - 1, at most 2^(h - eta q) odd values of h bits stay at or above'
+        ' themselves for q shortcut steps',
+        few,
     )
 
 
@@ -279,6 +348,7 @@ def main() -> int:
     args = evidence_parser(__doc__.split('\n')[0]).parse_args()
     checker = Checker()
     check_constants(checker)
+    check_height(checker, 14 if args.quick else 20)
     check_residues(checker)
     check_words(checker, 12 if args.quick else 14)
     check_windows(checker)

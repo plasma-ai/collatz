@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T07:27:01Z
-updated: 2026-12-01T09:38:07Z
+updated: 2026-12-01T20:03:03Z
 ---
 
 # theory/spine_potential/L13523_power_saving_run_slope_reduction/_proof
@@ -197,6 +197,37 @@ $$
 
 The second bound subtracts the first $p_0$ gaps from the whole-prefix inequality. Its local run count is $r+1$. For $A\le2$ use the first bound and $a<A=a_c$. For $A>2$ use the second and $a(L/A-\kappa/2)< L-\kappa$. In either case $j-a(r+1)\ge c'B-O_{A,a}(\varepsilon B)-O(1)$ for a fixed $c'>0$. Equation (1) at the cut bounds this by $2|\Lambda|\varepsilon B+|B_0|$, a contradiction for sufficiently small fixed $\varepsilon$ and large $B$. Only the power-saving exceptional set from (2) survives; summing over shells gives the asserted upper bound. For $A>2,L=2$, (2) alone covers the entire horizon before the cut since $\kappa>2$. It gives $r\ge(q-1)/2-O(\varepsilon B)>q/A$, and therefore an unconditional power saving on $E_{A,2}$,
 which is clause (e).
+
+**Remark (the plane of slope and horizon).** The argument of clause
+(e) uses only the whole-prefix inequality, the case $i=0$, and it gives
+more. Let $A>2$ and let $L$ be real with $0<L<\kappa A/2$; read the
+definition of $E_{A,L}$ with this $L$. Take a $B$-bit start outside the
+error of (2) and an integer $q$ with $LB\le q\le L(B+1)$.
+
+- If $q-1\le p_0$, then (2) gives $G_{q-1}\ge(q-1)/2-O(\varepsilon B)$,
+  and $q>A\,G_{q-1}$ would give
+  $(A/2-1)LB\le A/2+O_A(\varepsilon B)$.
+- If $q-1>p_0$, then $G_{q-1}\ge G_{p_0}\ge\kappa B/2-O(\varepsilon B)$,
+  and $q>A\,G_{q-1}$ would give
+  $L(B+1)>A\kappa B/2-O_A(\varepsilon B)$.
+
+Both fail for a small fixed $\varepsilon$ and large $B$. So no such
+start is counted, and $E_{A,L}(H)=O(2^{(1-\delta)H})$ with no
+hypothesis, for every real $A>2$ and $0<L<\kappa A/2$. Clause (e) is
+the case $L=2$.
+
+Sections 3 and 4 use of $L$ only that $L>\kappa\max(1,A/2)$, which
+makes the denominator of $a_c$ positive. In section 3,
+$h=\lfloor q/L\rfloor$ gives $Lh\le q<L(h+1)$ for a real $L$, and the
+margin is $\gamma(L-\kappa)>d\kappa$. In section 4 the cut precedes
+the endpoint because $L>\kappa$. So clauses (b) and (c) hold with the
+same $a_c$ for every real $L>\kappa\max(1,A/2)$ and $1<A<7/3$; the
+statement keeps an integer $L\ge3$. For $2<A<7/3$,
+$a_c(A,L)=A(L-\kappa)/(L-\kappa A/2)$ is below $7/3$ exactly when
+$L>\kappa A/(14-6A)$, which is above $\kappa A/2$ since $14-6A<2$: the
+horizons at which the saving is proved and those at which it would
+give a slope below $7/3$ are disjoint, and the two bounds meet only in
+the limit $A\to2$.
 
 ## 5. A slope at most 7/3 gives L527
 

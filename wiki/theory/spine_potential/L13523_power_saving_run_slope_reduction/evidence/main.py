@@ -13,7 +13,10 @@ Checks:
 1. The constants of clause (d), in ball arithmetic: kappa, a_c(9/4, 32)
    to twelve digits, a_c(9/4, 32) < 23/10 < 7/3, the threshold
    a_c(9/4, L) < 7/3 exactly for L >= 11 (L up to 200), the positive
-   denominator of a_c, and the margin 0.342095855 at slope 23/10.
+   denominator of a_c, and the margin 0.342095855 at slope 23/10. And
+   the plane of slope and horizon: 9 kappa/8 = 2.71059... and
+   9 kappa/2 = 10.84239...; for A = 2.01, ..., 2.32, a_c(A, L) < 7/3
+   exactly for real L above kappa A/(14 - 6A), which is above kappa A/2.
 2. The definition, two ways. For every odd start below 4000 and every q
    up to its number of odd terms: the test "q - A G_(q-1) exceeds every
    i - A G_i" agrees with a direct count, on the orbit itself, of the odd
@@ -192,6 +195,25 @@ def check_constants(checker: Checker) -> None:
         'at A = 9/4, L = 32, a = 23/10: gamma = 1/46 and the margin is 0.342095855...',
         bool(abs(gamma - arb(1) / 46) < arb('1e-40'))
         and bool(abs(margin - arb('0.342095855')) < arb('1e-9')),
+    )
+    checker.check(
+        'at A = 9/4 the two bounds of the plane are 9 kappa/8 = 2.71059... and 9 kappa/2 = 10.84239...',
+        bool(abs(9 * kappa / 8 - arb('2.710598')) < arb('1e-6'))
+        and bool(abs(9 * kappa / 2 - arb('10.842393')) < arb('1e-6')),
+    )
+    plane = True
+    for numerator in range(201, 233):
+        slope = arb(numerator) / 100
+        proved = kappa * slope / 2
+        useful = kappa * slope / (14 - 6 * slope)
+        plane = plane and bool(useful > proved)
+        for step in (-2, -1, 1, 2):
+            horizon = useful * (1 + arb(step) / 100)
+            value = slope * (horizon - kappa) / (horizon - kappa * slope / 2)
+            plane = plane and bool(value < arb(7) / 3) == (step > 0) and bool(value > arb(7) / 3) == (step < 0)
+    checker.check(
+        'for A = 2.01, ..., 2.32: a_c(A, L) < 7/3 exactly for L > kappa A/(14 - 6A), which is above kappa A/2',
+        plane,
     )
 
 
