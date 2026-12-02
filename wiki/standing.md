@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-02T00:15:12Z
+updated: 2026-12-02T02:44:08Z
 ---
 
 # standing
@@ -5741,3 +5741,5 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13532 | [block energy half floor](theory/spine_potential/L13532_block_energy_half_floor/_index.md) | spine_potential | proved | 0 |  |
 | L13533 | [joint projection half floor](theory/spine_potential/L13533_joint_projection_half_floor/_index.md) | spine_potential | proved | 0 |  |
 | L13534 | [squared log even step floor](theory/g2_divergence/L13534_squared_log_even_step_floor/_index.md) | g2_divergence | proved | 0 |  |
+| L13535 | [linear even floor equivalent forms](theory/g2_divergence/L13535_linear_even_floor_equivalent_forms/_index.md) | g2_divergence | proved | 0 |  |
+| L13536 | [few even steps counts and fibers](theory/g2_divergence/L13536_few_even_steps_counts_and_fibers/_index.md) | g2_divergence | proved | 0 |  |

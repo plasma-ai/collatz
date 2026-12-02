@@ -20,7 +20,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-12-02T00:15:12Z
+updated: 2026-12-02T00:45:28Z
 ---
 
 # theory/g2_divergence/L984_no_odd_density_one_orbit
@@ -79,6 +79,17 @@ of two open hypotheses on file.
   `3^K < 2^p` for a cycle of period p with K odd steps. No slope is
   known to be admissible, and a slope asks more than the uniform form:
   it counts runs, not even steps.
+
+[[theory/g2_divergence/L13535_linear_even_floor_equivalent_forms/_index|L13535 (tier 0) proves that the uniform form is equivalent to four other open statements]]:
+a uniform saving in the height of a term, by a fixed factor in the
+exponent; the staircase bound `v_2(3^(e_N) y + D_N) <= C (N + log2 y)`
+of the research page, for every increasing list of positions; the
+statement that, for some D and every large h, no
+positive start below `2^h` has at most `h/100` even steps among its
+first `D h`, which is also a signed sum over ternary digits; and, with
+L13522 for one direction, a bound for the mixed moment over `[0, 2^h)`
+at the horizon `6.528...` with a loss below the critical saving. No
+implication from this claim to the uniform form is proved.
 
 ## Known partial results
 

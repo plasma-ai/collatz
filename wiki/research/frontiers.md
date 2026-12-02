@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-02T00:15:12Z
+updated: 2026-12-02T00:45:28Z
 ---
 
 # research/frontiers
@@ -2614,7 +2614,14 @@ convolution of ratio `2/3`, and would give `E_t >= c' sqrt(t)` up to a term
 in the seed. Neither hypothesis is proved. The estimate `M_k <= A^(k+1)` is at
 least as strong as the link it replaces, and it asks for the same thing, a
 2-adic bound for ordered sums of terms `2^a 3^b` that is uniform in the number
-of terms. No link toward L984 has moved.
+of terms.
+[[theory/g2_divergence/L13535_linear_even_floor_equivalent_forms/_index|L13535 (tier 0) proves that the uniform linear floor, `E_t(n) >= c t - B (1 + b(n))`, is equivalent to four other open statements]]:
+a uniform saving in the height; the 2-adic bound for the staircase
+sums, uniform in the number of terms; an empty count of the positive starts
+below `2^h` with at most `h/100` even steps among their first `D h`,
+which is also a signed sum over ternary digits; and, with L13522 for
+one direction, a bound for the mixed moment over `[0, 2^h)` at the
+horizon `6.528...`. No link toward L984 has moved.
 
 ## Scope barriers and kernel work
 

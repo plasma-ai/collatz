@@ -55,11 +55,35 @@ Checks:
 10. Where the floor starts to say something, for U = 2^1000:
    ((L - 2)^2 - 10^6)/400 is below 1.505 L at L = 1340 and above it at
    L = 1350.
+11. The steps of Proposition 7.1, in exact rationals, on windows of length
+   32 to 3000 and pseudo-random grids: at least N/10 integers of a window
+   are at distance at least d'/3 from a grid of the mesh, the first
+   floor(N/d') d' of the window being at least N/2 long; each of them is
+   at distance at least d/4 from the grid that was rounded to the mesh;
+   and the numbers of the proof (1/6 - 1/31 - 1/N >= 1/10 from N = 31;
+   (4N + 5)(4N + 1) 100 N^2 <= 2500 N^4 from N = 3; N/8 - 1 >= N/9 from
+   N = 72; 32/12 > 1/4 + 1/300; 1/8 + (N/32 + 2)/(100 N) < 1/4;
+   1200 ln(5N + 2)/(5N + 2) >= 200 ln N/N; the exponents 4 - 10 and
+   1 - 200/9).
+12. Lemma 7.2 for a spacing above the window, in exact rationals: on
+   pseudo-random windows with one member in each eighth, every grid of
+   spacing d > N, the grid centred on the members included, has a member
+   at distance at least N/4 from it. And the height bound of Corollary
+   7.3 on every start below 2^10 for 200 steps:
+   3^(s - E) (n + 1) <= 2^s (T^s(n) + 1).
+13. A pseudo-random set, as data, with the constant 100 in place of 1200:
+   for N = 4000 and the starts 0, N, 2N and 4N, every one of 500
+   pseudo-random grids with 32 <= d <= N leaves at least 16 members of the
+   window at distance at least d/4, each eighth of each window holds a
+   member, and the set has fewer than 60 ln^2(t + 2) members below t.
 
 What the run cannot show. Clause (a) says that certain data do not exist,
 and the run finds none; it checks the steps of the proof on data that do
 not satisfy the hypotheses. Clause (b) starts at 2^1000 steps, and no
 computation reaches a size at which it says more than one even step.
+Proposition 7.1 is proved by a count of probabilities and its set is not
+computed; checks 11 and 12 test the deterministic steps, and check 13
+shows the mechanism at one size with a smaller constant.
 
 Run from the repository root:
 
@@ -465,6 +489,111 @@ def check_small_sizes(checker: Checker, bits: int) -> None:
     )
 
 
+def grid_distance(x: Fraction, origin: Fraction, spacing: Fraction) -> Fraction:
+    """Return the distance from x to the grid origin + spacing Z."""
+    rest = (x - origin) % spacing
+    return min(rest, spacing - rest)
+
+
+def check_reach_steps(checker: Checker) -> None:
+    """Checks 11 and 12: the deterministic steps of section 7."""
+    rng = random.Random(7)
+    bad_count = bad_round = grids = 0
+    for length in (32, 33, 100, 997, 3000):
+        pairs = [(Fraction(32), Fraction(0)), (Fraction(length), Fraction(0)), (Fraction(length), Fraction(1, 8))]
+        for _ in range(22):
+            spacing = Fraction(rng.randrange(32 * 977, 977 * length + 1), 977)
+            pairs.append((spacing, Fraction(rng.randrange(10**6), 10**6) * spacing))
+        for spacing, phase in pairs:
+            grids += 1
+            start = rng.randrange(4 * length + 1)
+            mesh_spacing = Fraction(math.floor(spacing * 100 * length), 100 * length)
+            mesh_phase = Fraction(round(4 * phase), 4)
+            bad_count += not (31 <= mesh_spacing <= spacing and abs(mesh_phase - phase) <= Fraction(1, 8))
+            bad_count += 2 * math.floor(length / mesh_spacing) * mesh_spacing < length
+            far = [
+                x
+                for x in range(start, start + length)
+                if 3 * grid_distance(Fraction(x), start + mesh_phase, mesh_spacing) >= mesh_spacing
+            ]
+            bad_count += 10 * len(far) < length
+            bad_round += sum(4 * grid_distance(Fraction(x), start + phase, spacing) < spacing for x in far)
+        for mesh_spacing in (Fraction(31), Fraction(length)):
+            for mesh_phase in (Fraction(0), Fraction(1, 4), Fraction(round(2 * mesh_spacing), 4)):
+                grids += 1
+                count = sum(
+                    3 * grid_distance(Fraction(x), mesh_phase, mesh_spacing) >= mesh_spacing for x in range(length)
+                )
+                bad_count += 10 * count < length
+    good = bad_count == 0 and bad_round == 0
+    good = good and (Fraction(1, 6) - Fraction(1, 31) - Fraction(1, 10)) * 31 >= 1
+    good = good and all((4 * n + 5) * (4 * n + 1) * 100 * n * n <= 2500 * n**4 for n in range(3, 2000))
+    good = good and Fraction(72, 8) - 1 == Fraction(72, 9) and Fraction(1, 8) > Fraction(1, 9)
+    good = good and Fraction(32, 12) > Fraction(1, 4) + Fraction(1, 300)
+    good = good and all(Fraction(1, 8) + (Fraction(n, 32) + 2) / (100 * n) < Fraction(1, 4) for n in (1, 2, 32, 10**6))
+    good = good and 4 - 10 < -1 and 1 - Fraction(200, 9) < -1 and Fraction(1200, 6 * 10 * 2) == 10
+    for n in (10**3, 10**6, 10**12):
+        good = good and bool(1200 * arb(5 * n + 2).log() / (5 * n + 2) >= 200 * arb(n).log() / n)
+    checker.check(
+        f'Proposition 7.1, its steps on {grids} grids in exact rationals: at least N/10 integers of a window are at'
+        " distance >= d'/3 from a grid of the mesh, and each of them at distance >= d/4 from the grid that was"
+        ' rounded to it; and the numbers of the proof',
+        good,
+        f'{bad_count} failures in the count, {bad_round} in the rounding',
+    )
+    bad = 0
+    for _ in range(300):
+        length = rng.randrange(64, 4097)
+        members = [rng.randrange(-(-i * length // 8), -(-(i + 1) * length // 8)) for i in range(8)]
+        spacing = length + Fraction(rng.randrange(1, 35 * length), 7)
+        origins = [Fraction(rng.randrange(10**6), 10**6) * spacing, Fraction(members[0] + members[-1], 2)]
+        for origin in origins:
+            largest = max(grid_distance(Fraction(x), origin, spacing) for x in members)
+            bad += 4 * largest < length
+    for n in range(1, 1 << 10):
+        x, evens = n, 0
+        for s in range(1, 201):
+            evens += x % 2 == 0
+            x = shortcut(x)
+            bad += 3 ** (s - evens) * (n + 1) > 2**s * (x + 1)
+    checker.check(
+        'Lemma 7.2 above the window: with one member in each eighth, every grid of spacing d > N tried has a member'
+        ' at distance >= N/4; and the height bound of Corollary 7.3 on every start below 2^10 for 200 steps',
+        bad == 0,
+        f'{bad} failures',
+    )
+
+
+def check_reach_data(checker: Checker) -> None:
+    """Check 13: a pseudo-random set with a smaller constant, as data."""
+    rng = random.Random(13534)
+    length = 4000
+    selected = [i for i in range(5 * length) if rng.random() < 100 * math.log(i + 2) / (i + 2)]
+    least = len(selected)
+    eighths = True
+    for start in (0, length, 2 * length, 4 * length):
+        window = [x for x in selected if start <= x < start + length]
+        for i in range(8):
+            eighths = eighths and any(start + i * length / 8 <= x < start + (i + 1) * length / 8 for x in window)
+        for _ in range(500):
+            spacing = rng.uniform(32, length)
+            phase = rng.uniform(0, spacing)
+            far = 0
+            for x in window:
+                rest = (x - start - phase) % spacing
+                far += min(rest, spacing - rest) >= spacing / 4
+            least = min(least, far)
+    ratio = max(
+        sum(1 for x in selected if x < t) / math.log(t + 2) ** 2 for t in (10, 100, 1000, 10000, 5 * length)
+    )
+    checker.check(
+        f'data, with the constant 100: for N = {length}, every one of 2000 pseudo-random grids leaves at least 16'
+        f' members of its window at distance >= d/4 (least found: {least}); each eighth holds a member; and the set'
+        f' has at most {ratio:.1f} ln^2(t + 2) members below t at the sizes tried',
+        least >= 16 and eighths and ratio < 60,
+    )
+
+
 def main() -> int:
     """Run every check and return the exit status."""
     args = evidence_parser(__doc__.split('\n')[0]).parse_args()
@@ -476,6 +605,8 @@ def main() -> int:
     check_numbers(checker)
     check_controls(checker)
     check_small_sizes(checker, 12 if args.quick else 16)
+    check_reach_steps(checker)
+    check_reach_data(checker)
     return checker.finish()
 
 

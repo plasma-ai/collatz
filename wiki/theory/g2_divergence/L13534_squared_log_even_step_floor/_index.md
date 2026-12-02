@@ -38,7 +38,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-02T00:13:26Z
-updated: 2026-12-02T00:15:12Z
+updated: 2026-12-02T02:44:08Z
 ---
 
 # theory/g2_divergence/L13534_squared_log_even_step_floor
@@ -49,15 +49,17 @@ updated: 2026-12-02T00:15:12Z
 shifted coordinate; one coarse grid for few even positions; an
 abstract statement on a polynomial with small coefficients at
 (2/3)^d, proved with approximants at two orders; the local floor;
-the sum over the intervals [s, 4s); the programs; and what the
-argument uses.
+the sum over the intervals [s, 4s); the programs; what the argument
+uses; and a remark on its reach, a sparse set of positions that no
+grid fits.
 
 [[theory/g2_divergence/L13534_squared_log_even_step_floor/evidence/_index|evidence/]]: Exact checks for the squared-logarithm floor: the identity of a
 segment on real orbits, the grid, the pairs of approximants and
 their sizes on pseudo-random polynomials by exact linear algebra,
-every numerical inequality of the proof, two controls, and counts at
-computable sizes. The claim starts at 2^1000 steps and cannot be
-tested.
+every numerical inequality of the proof, two controls, counts at
+computable sizes, and the deterministic steps of the remark on the
+reach of the argument. The claim starts at 2^1000 steps and cannot
+be tested.
 
 ***
 
@@ -131,6 +133,20 @@ corpus.
   [[theory/g2_divergence/L984_no_odd_density_one_orbit/_index|L984, which is open, asks for `E_t >= delta' t`]].
   By its construction the argument sees at most `(log2 N)/100` even
   steps among N, so it cannot give a power of t.
+- **The order `(log t)^2` is the reach of the argument.** Section 7 of
+  the proof page gives a set P of positions with at most
+  `C ln^2(t + 2)` members below t that no grid fits: in every window
+  `[s, s + N)` with `s <= 4N`, for every spacing d and every
+  labelling, `4R + 2e >= min(d, N)`, where R is the largest residual
+  and e the number of members. The local argument needs
+  `4R + 2e < d/10^4`. On a start that follows P the height hypothesis
+  fails in the windows with `s > 4N`. So, apart from finitely many
+  windows, the hypotheses of clause (a) fail on every window of such a
+  start, and no choice of windows, grids and labels, with whatever
+  sum over windows, gives a floor of larger order by this argument.
+  This limits the size hypotheses that the argument uses. It does not
+  say that a start follows P for long, and it does not bound what the
+  exact heights or valuations of the reduced pairs could give.
 - **At the sizes that can be computed the claim says nothing.** There
   `(log2 N)/100 < 1`. On every start below `2^22` the first
   `5 (1 + b(n))` steps hold at least `0.257` of even ones.
@@ -229,6 +245,17 @@ its argument, isolated here. The two further statements of the source
 that were read once are passed by the reading, with one qualification
 on a remark that follows the second.
 
+**The remark on the reach of the argument**, section 7 of the proof
+page, is no part of the claim. It comes from a second text of the same
+outside model, and it was derived again for the proof page, with other
+constants; its set P exists by a count of probabilities and is not
+computed. An adversarial reading of that text by `gpt-6.2-astra`, in a
+fresh session, on 2026-12-02, which is not independent, found it
+correct for the allowance that the argument uses, and noted that it is
+no ceiling for the exact heights of the pairs on orbits. Its verdict
+on that text as a whole was negative, for a part that is not used
+here.
+
 **Relation to the literature.**
 [[research/g2_divergence/growth_ceiling_l984/_index|The research page on the growth ceiling]]
 records that bounds of the kind of
@@ -251,6 +278,15 @@ the proof page proves what it uses.
 - [[theory/g2_divergence/L984_no_odd_density_one_orbit/_index|L984]]
   stays open. Its card has the uniform linear form that this floor is
   far from.
+- [[theory/g2_divergence/L13536_few_even_steps_counts_and_fibers/_index|L13536 (tier 0), clause (e), uses clauses (b) and (c) as the least number of even steps of a positive start below `2^h`]],
+  with counts of the starts that have few even steps. It bounds the
+  mixed moment on `[0, 2^h)` below the weight of the start `-1` in
+  three cases; each bound fails on the mirror interval.
+- [[theory/g2_divergence/L13535_linear_even_floor_equivalent_forms/_index|L13535 (tier 0) sets that uniform linear form beside four equivalent statements]],
+  and reads this claim in their terms in its clause (g): a logarithmic
+  budget of even steps at the clock `6h`, or the budget `h/100` at the
+  clock `2^(3 sqrt(h))`, where the open statement asks for the budget
+  `h/100` at a clock `D h`.
 - [[theory/g2_divergence/L13506_paid_move_game_even_step_floor/_index|L13506 and L13512 bound a game of which the orbits are a thin part]].
   This claim says nothing about the game: its identity belongs to a
   true orbit, with the same integer at every junction. So

@@ -38,7 +38,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13522]
 created: 2026-12-01T07:38:08Z
-updated: 2026-12-01T23:46:10Z
+updated: 2026-12-02T00:45:28Z
 ---
 
 # theory/spine_potential/L13523_power_saving_run_slope_reduction
@@ -452,6 +452,8 @@ the corpus's route at `21/32` would all remain.
   derivation. No slope is known to be admissible.
 - [[theory/g2_divergence/L984_no_odd_density_one_orbit/_index|L984 would follow from any admissible slope]]:
   the runs before time t number at most one more than the even terms.
+  [[theory/g2_divergence/L13535_linear_even_floor_equivalent_forms/_index|L13535 (tier 0), clause (b), gives from an admissible slope a the uniform linear floor at every time, past a repeat too, with the coefficient `min(1/(1 + a), 1 - 1/log2 3)`]],
+  and sets that floor beside four equivalent statements.
 - [[theory/spine_potential/L13527_exceptional_starts_logarithmic_density/_index|L13527 shows that L527 needs less than the saving]]:
   a lower logarithmic density zero for the starts counted at
   `(9/4, 32)` is enough. It also sharpens clauses (b) and (c) at that

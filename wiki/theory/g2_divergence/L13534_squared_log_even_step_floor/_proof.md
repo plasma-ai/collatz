@@ -5,12 +5,13 @@ desc: |
   shifted coordinate; one coarse grid for few even positions; an
   abstract statement on a polynomial with small coefficients at
   (2/3)^d, proved with approximants at two orders; the local floor;
-  the sum over the intervals [s, 4s); the programs; and what the
-  argument uses.
+  the sum over the intervals [s, 4s); the programs; what the argument
+  uses; and a remark on its reach, a sparse set of positions that no
+  grid fits.
 tags: []
 sources: []
 created: 2026-12-02T00:13:26Z
-updated: 2026-12-02T00:13:26Z
+updated: 2026-12-02T02:24:18Z
 ---
 
 # theory/g2_divergence/L13534_squared_log_even_step_floor/_proof
@@ -21,7 +22,9 @@ This page holds the argument for
 [[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534]].
 It is author-recorded, elementary and effective: it uses no published
 theorem and no other claim of the corpus. Section 2 proves clause (a),
-section 3 clause (b), and section 4 clauses (c) and (d).
+section 3 clause (b), and section 4 clauses (c) and (d). Section 7 is
+a remark on the reach of the argument. It is no part of the claim, and
+its constants are not computed.
 
 ## Setting
 
@@ -317,7 +320,11 @@ polynomials, by exact linear algebra; the 2-adic and real sizes of
 Lemma 2.4 on the same; every numerical inequality of sections 2 to 4,
 those at $N=2^{1000}$ included, in exact or ball arithmetic; the
 identity of the sum in section 4; and two controls. It also counts
-even steps at computable sizes, where the claim says nothing.
+even steps at computable sizes, where the claim says nothing. For the
+remark of section 7 it checks the deterministic steps of Proposition
+7.1 and of Lemma 7.2 in exact rationals, and it shows a pseudo-random
+set with a smaller constant as data; the set of the proposition is not
+computed.
 
 ## 6. What the argument uses, and what it does not give
 
@@ -333,7 +340,8 @@ enters once, for the grid: $Q^e\le N^{1/5}$.
   floor of (c) is positive only for $t>4U\ge2^{1002}$.
 - **No linear floor, and no power of $t$.** By its construction the
   argument sees at most $(\log_2N)/100$ even terms in a segment of $N$
-  steps.
+  steps. Section 7 shows that no other choice of windows and grids
+  takes it past the order $(\log t)^2$.
 - **Nothing for a start that is long against the segment.** Clause (b)
   needs $N\ge5(1+b(n))$; the method needs $N$ above
   $2(1+b(n))/(2-\alpha)=4.82\ldots(1+b(n))$, and a start $2^N-1$ has
@@ -341,3 +349,131 @@ enters once, for the grid: $Q^e\le N^{1/5}$.
 - **Nothing for negative starts or for walks that are not orbits.**
   The start $-3$ has two even terms for ever; there the sum of Lemma
   1.1 is 0.
+
+## 7. The reach of the argument
+
+The floor of clause (c) has the order $(\log t)^2$. This section shows
+that the argument of section 3 gives no larger order, whatever the
+windows, the grids and the labels. It is a statement about the
+hypotheses that section 3 feeds to clause (a). It is not a statement
+about orbits.
+
+**Proposition 7.1 (a sparse set that no grid fits).** There are a set
+$P$ of nonnegative integers and constants $C$ and $N_0$ such that:
+
+- **(i)** $|P\cap[0,t)|\le C\ln^2(t+2)$ for every $t\ge0$;
+- **(ii)** for every integer $N\ge N_0$, every integer $0\le s\le4N$,
+  every real $d$ with $32\le d\le N$ and every real $a$, at least 16
+  members of $P\cap[s,s+N)$ are at distance at least $d/4$ from the
+  grid $s+a+d\mathbb Z$;
+- **(iii)** for the same $N$ and $s$, each of the eight intervals
+  $[s+iN/8,\,s+(i+1)N/8)$, $0\le i<8$, holds a member of $P$.
+
+*Proof.* Select each integer $i\ge0$ independently with probability
+$p_i=\min(1,\,1200\ln(i+2)/(i+2))$. Since $\ln x/x$ decreases for
+$x\ge e$, for large $N$ every $i<5N$ has $p_i\ge200\ln N/N$.
+
+*One grid.* Fix an integer $0\le s\le4N$ and reals $31\le d'\le N$ and
+$a'$. In the first $\lfloor N/d'\rfloor d'\ge N/2$ of the window
+$[s,s+N)$, the real numbers at distance at least $d'/3$ from
+$s+a'+d'\mathbb Z$ have total length a third, so at least $N/6$, in at
+most $N/d'+1$ intervals. So at least $N/6-N/31-1\ge N/10$ integers of
+the window are that far from the grid, for $N\ge31$. Let $X$ be the
+number of them that are selected; its mean $\mu$ is at least $20\ln N$.
+By independence $\mathbb E\,2^{-X}=\prod(1-p_i/2)\le e^{-\mu/2}$, so
+
+$$
+\Pr(X\le15)\le2^{15}\,\mathbb E\,2^{-X}\le2^{15}N^{-10}.
+$$
+
+*A mesh of grids.* Take $d'$ among the multiples of $1/(100N)$ in
+$[31,N]$, $a'$ among the multiples of $1/4$ in $[0,N+1]$, and every
+$s$: at most $2500N^4$ triples for large $N$. The sum over $N$ of
+$2500N^4\cdot2^{15}N^{-10}$ converges, so with probability one, for
+every large $N$ every triple of the mesh has $X\ge16$.
+
+*Every grid.* Let $32\le d\le N$ and $a$ be real; reduce $a$ to
+$[0,d)$. Let $d'$ be the largest value of the mesh with $d'\le d$, and
+$a'$ the nearest multiple of $1/4$ to $a$. For an integer $x$ of the
+window let $g=s+a+kd$ be a nearest point of the grid; then
+$|k|\le N/d+2$, and $g'=s+a'+kd'$ has
+$|g-g'|\le\tfrac18+(N/d+2)/(100N)<\tfrac14$. So if $x$ is at distance
+at least $d'/3$ from the grid of the mesh, its distance from
+$s+a+d\mathbb Z$ is at least $d'/3-\tfrac14\ge d/4$, because
+$d\ge32$. This gives (ii).
+
+*The eighths.* An eighth of a window holds at least $N/9$ integers,
+and none is selected with probability at most
+$\exp(-(N/9)\cdot200\ln N/N)\le N^{-22}$. There are $8(4N+1)$ eighths
+for each $N$, so (iii) holds for every large $N$ with probability one.
+
+*The count.* The mean $\mu_j$ of $Y_j=|P\cap[0,2^j)|$ is at most
+$c_1(j+1)^2$, for an absolute $c_1$, and
+$\mathbb E\,2^{Y_j}=\prod(1+p_i)\le e^{\mu_j}$. So
+$\Pr(Y_j>C(j+1)^2)\le e^{(c_1-C\ln2)(j+1)^2}$, which is summable in
+$j$ when $C>c_1/\ln2$. With probability one $Y_j\le C(j+1)^2$ for every
+large $j$, and (i) follows with a larger constant. Fix one set $P$ in
+the intersection of the three events. $\blacksquare$
+
+**Lemma 7.2 (no grid).** Let $N\ge N_0$ and $0\le s\le4N$. Give each
+member of $P\cap[s,s+N)$ a point of a grid $s+a+d\mathbb Z$, with any
+real $d\ge1$ and $a$. Let $e$ be the number of members and $R$ the
+largest distance from a member to its point. Then
+$4R+2e\ge\min(d,N)$.
+
+*Proof.* If $32\le d\le N$, by (ii) a member is at distance at least
+$d/4$ from every point of the grid, so $4R\ge d$. If $d<32$, by (ii)
+$e\ge16$, so $2e>d$. Let $d>N$ and suppose $R<N/4$. Take one member in
+each eighth, by (iii). Two members with different points are more than
+$d-2R>N/2$ apart, and neighbours among the eight are less than $N/4$
+apart, so the eight have one point. Then they lie within $2R<N/2$ of
+each other, while the first and the last are at least $3N/4$ apart.
+So $4R\ge N$. $\blacksquare$
+
+**Corollary 7.3.** There is $s_1\ge4N_0$ with the following property.
+Let $n\ge1$, $s\ge0$ and $N\ge1$ be integers such that the even terms
+of $n$ at positions below $s+N$ are exactly at the members of $P$ below
+$s+N$. Suppose that $s\ge s_1$, or that $s\le4N$ and $N\ge N_0$; this
+leaves out finitely many pairs $(s,N)$. Then no choice of integers
+$m\ge1$ and $d\ge1$ with $dm\le N$ and of labels $l_j$ makes the data
+of section 3 for the window $[s,s+N)$ satisfy the hypotheses of clause
+(a).
+
+*Proof.* Let $y=T^s(n)$; section 3 takes $Z=6^R(y+1)$ and
+$\beta\ge4R+2e$. In the coordinate $x+1$ an odd term multiplies by
+$\tfrac32$ and an even term by more than $\tfrac12$, so by (i)
+
+$$
+\log_2(y+1)\ge1+(\alpha-1)s-\alpha\,|P\cap[0,s)|\ge s/4
+$$
+
+for $s\ge s_1$, with $s_1$ large; take $s_1\ge4N_0$. If $s\le4N$, then
+$N\ge N_0$ in both cases of the hypothesis, and Lemma 7.2 for the grid
+$s+d\mathbb Z$ gives $4R+2e\ge\min(d,N)=d$. So $K\ge m\beta\ge md$,
+and the hypothesis $K+\beta+\log_2(4(m+1))+2\le md/10^4$ fails. If
+$s>4N$, then $s\ge s_1$ and $\log_2Z\ge s/4>N\ge dm$, so the
+hypothesis $\log_2Z\le0.2001\,md$ fails. The pairs left out have
+$s<s_1$ and $N<\max(N_0,s_1/4)$. $\blacksquare$
+
+So for all but finitely many windows, the argument of section 3 cannot
+show that a start leaves the word that is even exactly on $P$,
+whatever is added over windows; and that word has at most
+$C\ln^2(t+2)$ even positions below $t$. For each $t$ some positive
+integer follows it up to $t$, by the correspondence between residues
+modulo $2^t$ and words of $t$ parities, which is clause (A) of
+[[theory/g0_cycles/L118_joint_local_blindness/_index|L118]];
+nothing says that this integer is small. Only this sentence of the
+remark uses another claim.
+
+**What this does not say.**
+
+- **Nothing about orbits.** It does not say that a start follows $P$
+  for a time that is long against its bit length. A uniform linear
+  floor for the even steps would forbid it.
+- **Nothing about a finer use of the pairs.** The reduced pairs of
+  section 2 may have smaller heights or larger valuations than the
+  allowances $K$ and $\beta$ bound. The corollary concerns the
+  hypotheses of clause (a) as section 3 supplies them: the allowance
+  $4R+2e$ against the spacing, and the height of the start.
+- **No explicit set.** $P$ comes from a count of probabilities, and
+  $C$, $N_0$ and $s_1$ are not computed.

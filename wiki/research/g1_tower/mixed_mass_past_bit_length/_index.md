@@ -17,7 +17,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T19:08:23Z
-updated: 2026-12-01T21:55:00Z
+updated: 2026-12-02T02:44:08Z
 ---
 
 # research/g1_tower/mixed_mass_past_bit_length
@@ -545,6 +545,20 @@ here.
   [[theory/spine_potential/L11956_uniform_band_moment_consumer/_index|L11956 (tier 0) turns a uniform bound for the sum over the starts of one bit length, at every time, into L529]];
   [[theory/spine_potential/L11959_dyadic_band_horizon_windows/_index|L11959 (tier 0) is the equality up to the bit length there, and a finite comparison up to 12 steps past it]];
   [[theory/spine_potential/L11958_uniform_band_future_comparison/_index|L11958 is the open comparison past the bit length]].
+- **On the first interval, at the horizon `6.528...`.**
+  [[theory/g2_divergence/L13535_linear_even_floor_equivalent_forms/_index|L13535 (tier 0) proves that the estimate on `[0, 2^h)` at the horizon `kappa/(1 - p*)`, for some tilt above 1 and a loss below the critical saving, is equivalent to a uniform linear floor for the even steps of every orbit, with L13522 for one direction]].
+  Neither is proved. The statement is about the first interval: by
+  the second limit of "Two limits for a bound on every interval", no
+  bound on every interval has a loss below the critical saving at
+  this horizon.
+- **On the first interval, past that horizon, below the mass of
+  `-1`.**
+  [[theory/g2_divergence/L13536_few_even_steps_counts_and_fibers/_index|L13536 (tier 0), clause (e), on L13534, bounds the sum on `[0, 2^h)` by `z^(L h)` times a factor that tends to 0, in three cases: the horizon 7 with the tilt `sqrt(h)`; the horizon 7 with the tilt `8/5`, for the starts that end in one set of `2^(17h/10)` consecutive integers; and the tilt `8/5` from the clock `h^64` on]].
+  The factor is `exp(-c (ln h)^2)` or `h^(-c)`. On the mirror
+  interval the start `-1` alone gives `z^(L h)`, so each of these
+  bounds fails there. They are far above the free value, so they are
+  not the estimate `M(z, L, eps)`; the whole sum at a fixed tilt and a
+  fixed horizon is not bounded by them.
 - **On every interval, a little past the bit length.**
   [[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533 (tier 0), clause (c), bounds the sum on every set of `2^h` consecutive integers, at every horizon and tilt, by a rate that a finite program bounds; clause (e) is the result at the tilt `8/5` and the horizons `133/100` and `181/100`]].
 - **With a loss.**
@@ -558,9 +572,9 @@ here.
   `1 - H_2(theta) > 1/21`, and the paper proves it for a frequency of
   odd terms up to `0.609` on stretches with distinct terms.
 
-No claim on file states `M(z, L, eps)` at a horizon 2 or beyond, the
-lower bound from `-1` for the sum itself, or the consequence at the
-horizon 21.
+No claim on file proves `M(z, L, eps)` at a horizon 2 or beyond, and
+none states the lower bound from `-1` for the sum itself or the
+consequence at the horizon 21.
 
 ## What is not known
 

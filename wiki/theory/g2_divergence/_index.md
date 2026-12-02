@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-02T00:15:12Z
+updated: 2026-12-02T02:44:08Z
 ---
 
 # theory/g2_divergence
@@ -494,6 +494,30 @@ than (log2 N)/100 even ones. The proof is elementary and effective,
 by rational approximants at two orders to a sparse polynomial at a
 power of 2/3; it uses positivity and integrality once each. L984
 stays open.
+
+[[theory/g2_divergence/L13535_linear_even_floor_equivalent_forms/_index|L13535_linear_even_floor_equivalent_forms/]]: Five open statements about the shortcut map stand or fall together:
+a uniform linear floor for the even steps of every orbit,
+E_t(n) >= c t - B (1 + b(n)); a uniform saving in the height of a
+term; the staircase bound, a uniform bound for the 2-adic valuation
+of y plus a sum of terms 3^(j-1) (2/3)^(p_j); a bound, with a loss
+below the critical saving, for the mixed moment over [0, 2^h) at
+the horizon kappa/(1 - p) = 6.528...; and the statement that, for
+some D and every large h, no positive start below 2^h has at most
+h/100 even steps among its first D h, which is also a signed sum
+over the last ternary digits of an endpoint. The passage from the
+moment to the floor uses L13522; the others use no hypothesis. Any
+admissible slope of L13523 gives them all. None is proved; L984 is
+weaker.
+
+[[theory/g2_divergence/L13536_few_even_steps_counts_and_fibers/_index|L13536_few_even_steps_counts_and_fibers/]]: Counts of the starts of the shortcut map with few even steps. In any
+set of 2^h consecutive integers, at most K^(s+1) starts have at most
+s even steps among their first h^(1+eta). The integers with one
+clock, one endpoint and s even steps number at most C v^s for every
+v > 2^gamma = 1.581383..., gamma = max H_2(p)(1 - alpha p)/(1 - p),
+and at least (3/2)^s/(3s/2 + 1) for some endpoints; the same upper
+bound holds for a short interval of endpoints. With L13534 these give
+three bounds for the mixed moment on [0, 2^h) past the horizon
+6.528, each of which fails on the mirror interval.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally

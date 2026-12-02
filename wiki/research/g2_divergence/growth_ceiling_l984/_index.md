@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-12-02T00:15:12Z
+updated: 2026-12-02T02:24:18Z
 ---
 
 # research/g2_divergence/growth_ceiling_l984
@@ -373,7 +373,13 @@ order twice their degree, above the `log_2 3` that the post-mortem on
 Padé pairs asks for, at negligible heights; that is possible only
 because at most `(log2 N)/100` positions fit one coarse grid, so the
 argument reads no more even steps than that in a window and cannot
-give a power of t. It says nothing about the canonical word.
+give a power of t. Nor does another choice of windows and grids take
+it past the squared logarithm: a remark on the proof page of L13534
+gives a set of positions with at most `C ln^2 t` members below t that
+no grid fits in any window, so that the size hypotheses of the
+argument fail on every start that follows it. That limits those
+hypotheses, not what the exact heights of the approximants could
+give. The argument says nothing about the canonical word.
 
 ### A finite game, and the Fourier transform of a self-similar measure
 
@@ -567,11 +573,15 @@ restatement of the polynomial bound, not a step toward it.
   `D_N = sum_(n<=N) 2^(p_n) 3^(e_N - e_n)`, with `p_n` the `n`-th even
   step and `e_n = p_n - n + 1`, of the form
   `v_2(3^(e_N) y + D_N) <= C (N + log_2 y)` uniformly in the number of
-  terms. On the orbit of `y` that valuation is the position of the next
-  even step, so such an inequality gives the explicit form of L984 with
-  `delta' = 1/C`; it restates the target in Diophantine form rather than
-  reducing it. The missing ingredient is uniformity in the number of
-  terms, which Subspace-type results do not give.
+  terms. On the orbit of `y - 1` that valuation is the position of the
+  next even step, so such an inequality gives the explicit form of L984
+  with `delta' = 1/C`; it restates the target in Diophantine form rather
+  than reducing it. The missing ingredient is uniformity in the number
+  of terms, which Subspace-type results do not give.
+  [[theory/g2_divergence/L13535_linear_even_floor_equivalent_forms/_index|L13535 (tier 0), clause (f), proves that the inequality is equivalent to the uniform form of L984's card, whether it is asked for the even steps of the orbit or for every increasing list of positions]]:
+  for any list, the valuation is the first position at which the orbit
+  of `y - 1` leaves the word that is even exactly at the listed
+  positions.
 - A bound `M_k <= A^(k+1)` for the game of L13506, or the power decay of
   its transform at the integers. Either gives the explicit form. A bound
   `ln M_k <= C (k + 1)^D` gives `E_t > t^delta` for every
