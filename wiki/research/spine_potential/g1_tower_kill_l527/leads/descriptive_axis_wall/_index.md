@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T02:30:00Z
-updated: 2026-10-07T22:34:31Z
+updated: 2026-12-02T14:57:50Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/descriptive_axis_wall
@@ -132,6 +132,63 @@ criterion can exclude a divergent integer orbit — the algorithmic-information
 analog of the almost-all/all wall) is judged *known in spirit, unlocated in
 print*; a literature search must settle the print question before any
 mint from this page.
+
+## (W2) on a ramp: the bound is quadratic, and it is still a count
+
+Let a word have odd runs of depths `4j + 5 + w_j` with bits `w_j`,
+each followed by one even step. Its first s runs with their even
+steps are `N_s = 2s^2 + 4s + w_0 + ... + w_(s-1)` letters.
+
+> **(W2′) (proved here in a few lines; no review filed.)** There is a
+> machine constant `a` with the following property. If a positive
+> integer `M < 2^(N_s)` realizes the first `k > s` runs of such a
+> word, then `K(w_0 ... w_(k-1) | k) <= s + a log2(s + 2)`. So a
+> positive integer that realizes the first k runs has more than
+> `N_s >= 2s^2` bits for every s with
+> `s + a log2(s + 2) < K(w_0 ... w_(k-1) | k)`.
+
+*Proof.* By (W1) the integers that follow the first `N_s` letters are
+one residue class modulo `2^(N_s)`, and its least nonnegative member is
+computed from the bits `w_0, ..., w_(s-1)`. A positive integer below
+`2^(N_s)` in that class is that member. A fixed machine reads s in a
+self-delimiting code and then the s bits, computes that member,
+iterates the map, and reads the first k depths. ∎
+
+**What it gives.** If every prefix `w_0 ... w_(k-1)` has complexity at
+least `theta k`, a realizer of k runs has at least
+`2 theta^2 k^2 (1 - o(1))` bits. Those k runs are `2k^2 + O(k)` steps,
+so this is `theta^2` bits for each step. A count of forbidden factors
+gives a closed shift-invariant class of such words with topological
+entropy at least `log2(3/2)` at `theta = 1/3`, and classes with
+`theta` as close to 1 as wanted. The square comes from the ramp alone:
+s bits of the word fix about `2s^2` letters.
+
+**Why it is the wall and not a way through it.**
+
+- **It does not see the map.** The proof uses the cylinder of (W1) and
+  that the map can be computed. Both hold for `3x - 1` and for
+  `5x + 1`, where the corresponding statements about orbits are false
+  or unknown.
+- **It excludes no candidate.** The classes hold no computable word.
+  The word of an integer is computable, and so are the arithmetic
+  ramp and the ramp perturbed by the Thue–Morse sequence.
+- **What it says about the open problem.** Every word that a start of
+  b bits follows is determined by its first b letters. On a ramp that
+  is about `sqrt(b/2)` run bits. The words left to exclude are the
+  ones whose bits a short prefix determines.
+
+**The classes exist, in print.** Read on 2 December 2026 in the
+version arXiv:2204.00394v3 (its page 20), not in the journal: M.
+Rosenfeld, *Finding lower bounds on the growth and entropy of
+subshifts over countable groups* (Groups, Geometry, and Dynamics 19
+(2025), 989–1011, as the journal lists it), Theorem 23: "Let d < 1 and
+β such that 2^d < β < 2. Then there exists a constant C > 0 and a
+subshift X ⊆ {0,1}^Z such that h(X) ≥ log(β) and for all connected
+pattern τ that appears in X, K(τ) > d|τ| − C." The same without the
+entropy is quoted there as a theorem of Durand and others, with a
+shorter proof by Miller. At `d = 1/3` and `β = 3/2` it gives the class
+of the paragraph above. Its proof was not read here; only the
+statement is used, and only to say that the classes are not empty.
 
 ## (W3) The wall
 

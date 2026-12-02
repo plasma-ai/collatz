@@ -3,7 +3,7 @@ name: research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/irregular
 title: The irregular-source height gap
 desc: Exact tests of perturbed Gaussian pairs, phase-supported repair and complete primitive determinants locate the unresolved height estimate beyond arithmetic ramps; a count bounds the product denominator for increments of every period.
 created: 2026-10-28T15:31:21Z
-updated: 2026-12-02T10:54:37Z
+updated: 2026-12-02T14:54:42Z
 ---
 
 # The irregular-source height gap
@@ -313,6 +313,7 @@ Their median margins are $-31,-89,-147$. The best margin is attained
 by a contiguous block. Thus adaptivity within these tables does not
 retain the desired growing height surplus. Larger sizes, non-sum index
 patterns and products of pencils are outside this result's scope.
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/certificate_barriers|The page on barriers for certificates shows, on the ramp of slope 4 with the Thue–Morse bits, that the determinants on the grids $L(i+j+1)-1$ have a negative margin at infinitely many sizes, and bounds the number of levels that a grid can separate on that tape]].
 
 The [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/evidence/_index|evidence entry point]]
 recomputes the entire seven-menu census. A polynomial still needs a

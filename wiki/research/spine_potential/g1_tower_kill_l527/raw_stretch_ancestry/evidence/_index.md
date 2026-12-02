@@ -3,12 +3,14 @@ name: research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/evidence
 title: Exact evidence for complete ancestry and source-charge tests
 desc: Optimization-safe finite checks of raw words, primitive debts, paid companion cuts, source bounds and precisely scoped failed repairs.
 created: 2026-10-28T15:31:21Z
-updated: 2026-10-29T10:46:51Z
+updated: 2026-12-02T14:54:42Z
 ---
 
 # Exact evidence for complete ancestry and source-charge tests
 
 [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/_index|..]]
+
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/evidence/barriers/_index|barriers/]]: Exact checks for the page on three barriers for certificates, namely the valuations of its two theorems on grid determinants at small sizes, the runs of its proposition on the Thue–Morse bits, its family of words with a positive rational follower on six sets of parameters, and its word on which a guard against every integer root loses.
 
 [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/evidence/cubic/_index|cubic/]]: Exact cubic-anchor squares, complete linear projection indices, first-jet corrections and the finite repair obtained by spending the initial depth on contact.
 

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-02T13:48:25Z
+updated: 2026-12-02T17:25:58Z
 ---
 
 # research/g1_tower
@@ -134,9 +134,12 @@ d gives the conjecture by L13522. The first step of a proof by
 shifts, at d = 2^floor(h/8), is tested on the mirror map 3x - 1,
 where two starts that end in different cycles never meet: the
 sampled share of such pairs falls from 0.44 at 64 bits to 0.16 at
-16384 bits and stays there to 65536 bits. As far as the sample goes
+16384 bits and stays there to 131072 bits. As far as the sample goes
 the first step is false for the mirror map, so a proof of it for
-3x + 1 must use the sign. No step is proved.
+3x + 1 must use the sign. For 3x + 1 itself, a share of the pairs
+that is bounded below at every size measured first meet only near
+the cycle of 1, so for them the first step is the statement that
+both starts reach 1. No step is proved.
 
 [[research/g1_tower/sqrt_recycling_cost_l426/_index|sqrt_recycling_cost_l426/]]: How to join L376's PW leg and L377's SQ leg into one
 square-root-of-height window bound for u = 1 mantissa returns below

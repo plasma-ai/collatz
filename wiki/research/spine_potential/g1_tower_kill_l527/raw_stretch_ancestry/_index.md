@@ -3,7 +3,7 @@ name: research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry
 title: Complete raw ancestry and the original-source charge
 desc: A full actual-word L527 sketch with charged normalization, paid integer companions, exact failed local suppliers and an open cumulative source bound.
 created: 2026-10-28T15:31:21Z
-updated: 2026-12-02T09:33:32Z
+updated: 2026-12-02T14:54:42Z
 ---
 
 # Complete raw ancestry and the original-source charge
@@ -15,6 +15,8 @@ updated: 2026-12-02T09:33:32Z
 [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/anchored_square_lifts|anchored_square_lifts]]: A fixed initial gap of six permits cofinal positive cubic anchors with cutoff two; paying fewer linear contact equations repairs finite prices but leaves the selected asymptotic price open.
 
 [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/arithmetic_escape|arithmetic_escape]]: Cofinal rank and paid factor removal leave one precise arithmetic gap, the price of a direction transverse to a fixed integer root.
+
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/certificate_barriers|certificate_barriers]]: Where three ways of certifying that no small integer follows a word give nothing. Grid determinants for the ramps 4j + 5 + b_j with a negative margin of precision over height, on the Thue–Morse bits at Hankel grids of dyadic stride and on every periodic tape at translated grids of stride five or more, with the bound that no grid of linear span separates the levels of the Thue–Morse tape. A family of words that a positive rational of small height follows while every positive integer follower is large, so that a floor read from the word alone fails there. A sparse word on which every polynomial with no integer root has a small margin while a form with a negative integer root has a linear one. No tape is excluded.
 
 [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/equal_clock_kernels|equal_clock_kernels]]: Complete denominator clearing extends the short-kernel price to a sparse dyadic series, without supplying cheap modular escape or a lattice comparison.
 

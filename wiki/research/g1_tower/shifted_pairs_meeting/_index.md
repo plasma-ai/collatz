@@ -8,13 +8,16 @@ desc: |
   shifts, at d = 2^floor(h/8), is tested on the mirror map 3x - 1,
   where two starts that end in different cycles never meet: the
   sampled share of such pairs falls from 0.44 at 64 bits to 0.16 at
-  16384 bits and stays there to 65536 bits. As far as the sample goes
+  16384 bits and stays there to 131072 bits. As far as the sample goes
   the first step is false for the mirror map, so a proof of it for
-  3x + 1 must use the sign. No step is proved.
+  3x + 1 must use the sign. For 3x + 1 itself, a share of the pairs
+  that is bounded below at every size measured first meet only near
+  the cycle of 1, so for them the first step is the statement that
+  both starts reach 1. No step is proved.
 tags: []
 sources: []
 created: 2026-12-02T10:59:00Z
-updated: 2026-12-02T11:24:29Z
+updated: 2026-12-02T17:25:58Z
 ---
 
 # research/g1_tower/shifted_pairs_meeting
@@ -25,8 +28,9 @@ updated: 2026-12-02T11:24:29Z
 target up to 20 bits, the arithmetic of its two propositions, the
 three cycles of the mirror map with exact counts of pairs that end
 apart at 16 and 20 bits, a rerun of the first three rows of the
-sampled census with their seed, and the figures the page derives
-from the retained rows.
+sampled census with their seed, the figures the page derives from
+the retained rows, and exact counts at 8, 12 and 16 bits of where
+the pairs of the map itself first share a value.
 
 ***
 
@@ -45,7 +49,10 @@ has read them and no review is filed. The numbers of "The test on the mirror
 map" are data: exact counts at 16 and 20 bits and a sampled census
 above, computed for this page by the program under `evidence/`. The
 reading of "What the test says about the route" rests on that
-sample. Nothing on this page has a tier.
+sample. In "Where the pairs of T first share a value" the exact
+counts are computed by the same program, and the rows at larger sizes
+are measurements of an outside work, read once and not recomputed
+here. Nothing on this page has a tier.
 
 ## The target
 
@@ -178,6 +185,7 @@ the basins have the shares `0.33`, `0.32`, `0.35`.
 | 16384 | `2^2048` | 4000 | 659 | `0.1648` | `0.0059` | `0.25` |
 | 32768 | `2^4096` | 10000 | 1583 | `0.1583` | `0.0037` | `0.24` |
 | 65536 | `2^8192` | 2500 | 408 | `0.1632` | `0.0074` | `0.25` |
+| 131072 | `2^16384` | 2500 | 400 | `0.1600` | `0.0073` | `0.24` |
 
 The row at 32768 bits adds two samples with different seeds: 410 of
 2500 and 1173 of 7500.
@@ -187,26 +195,35 @@ The row at 32768 bits adds two samples with different seeds: 410 of
 - **A steady fall to 8192 bits.** Each doubling of h multiplies
   `sigma_h` by a factor between `0.87` and `0.90`, at all seven steps;
   their mean is `0.887`.
-- **No fall from 16384 to 65536 bits.** The three shares are `0.1648`,
-  `0.1583` and `0.1632`. Together they are 2650 of 16500 pairs, a share
-  `0.1606` with error `0.0029`, and each size is within one error of
-  it. A fall at the mean factor of the earlier steps would give `0.133`
-  at 65536 bits, and at the slowest of the seven factors `0.140`; the
-  sampled share is 4.1 and 3.2 errors above these.
-- **What the sample cannot show.** Three sizes do not tell a level
+- **No fall from 16384 to 131072 bits.** The four shares are `0.1648`,
+  `0.1583`, `0.1632` and `0.1600`. Together they are 3050 of 19000
+  pairs, a share `0.1605` with error `0.0027`, and each size is within
+  one error of it. A fall at the mean factor of the earlier steps
+  would give `0.118` at 131072 bits, and at the slowest of the seven
+  factors `0.126`; the sampled share is 5.7 and 4.6 errors above these.
+- **What the sample cannot show.** Four sizes do not tell a level
   near `0.16` from a fall much slower than the earlier one.
 - **The basins.** The three basins hold `0.33`, `0.32` and `0.35` of
-  the sampled starts at every size, up to 65536 bits.
+  the sampled starts at every size up to 65536 bits, and `0.34`,
+  `0.32` and `0.34` at 131072 bits.
+- **A second sample.** *Report: measurements of an outside work with
+  the model `gpt-6.2-astra` on 2 December 2026, read once and not
+  recomputed here; unrefereed.* With starts drawn among all
+  `n < 2^h - d`, not only those of exactly h bits, it finds `16.5`,
+  `13.7` and `15.0` percent of the pairs in different cycles at 131072,
+  262144 and 524288 bits, on 1200, 600 and 320 pairs, with 95 percent
+  intervals `[14.5, 18.7]`, `[11.1, 16.6]` and `[11.5, 19.3]`. These
+  agree with the level and do not exclude a slow fall.
 
 ## What the test says about the route
 
 This is a reading of the evidence above, not a proved statement.
 
 - **The first step fails on the mirror map, as far as the sample
-  goes.** From 16384 to 65536 bits about one pair in six at this shift
-  ends in different cycles, and such a pair shares no term at any
-  time. If that level persists, the analogue of the first step for the
-  mirror map is false.
+  goes.** From 16384 to 131072 bits about one pair in six at this
+  shift ends in different cycles, and such a pair shares no term at
+  any time. If that level persists, the analogue of the first step for
+  the mirror map is false.
 - **So a proof of the first step for T must use the sign.** An
   argument that uses only what the two maps share, such as the first k
   parities of `2^k` consecutive integers, would prove the step for the
@@ -219,7 +236,7 @@ This is a reading of the evidence above, not a proved statement.
   each hold about a third of the starts, so the pairs at a typical
   large shift end apart with probability near `0.666`.
 - **How far the evidence goes.** It is a sample, on the mirror map,
-  at one family of shifts, with three sizes past the fall. It does not
+  at one family of shifts, with four sizes past the fall. It does not
   show that `sigma_h` has a positive limit.
 
 **No step of the route is proved for T.** Up to 20 bits the target
@@ -233,10 +250,69 @@ would not be a place where the sign enters.
 **What stays.** Propositions 1 and 2, which place the target between
 the count of L13538 (a) and the conjecture. Both are unrefereed.
 
+## Where the pairs of T first share a value
+
+For T every pair examined shares a term, because both starts reach 1.
+What matters for the route is where they first do.
+
+A *formal merger* of a pair is a clock t at which the two orbits have
+the same value and the same number of odd steps behind them. The
+orbits then agree from t on. This is the mechanism the route hopes to
+use: the shift is cancelled in the low bits. The *first meeting* of a
+pair is the pair of clocks `(i, j)` with `T^i(n) = T^j(n + d)` that is
+least for `max(i, j)`, then for `i + j`; its *value* is that common
+term.
+
+**Exact counts.** All pairs `(n, n + d)` with `1 <= n < 2^h - d` and
+`d = 2^floor(h/8)`. The last four columns are about the pairs with no
+formal merger at any clock.
+
+| h | pairs | formal by the clock h | formal later | never formal | first value at most 32 | at most 256 | at most `sqrt(n)` | largest first value |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 8 | 253 | 43 | 13 | 197 | 157 | 195 | 33 | 911 |
+| 12 | 4093 | 900 | 212 | 2981 | 2280 | 2780 | 2163 | 3644 |
+| 16 | 65531 | 11076 | 6507 | 47948 | 36040 | 44374 | 42297 | 4616 |
+
+**Larger sizes.** *Report: measurements of an outside work with the
+model `gpt-6.2-astra` on 2 December 2026, read once and not recomputed
+here; unrefereed.* The same quantities on samples of starts below
+`2^h`, in percent, with 95 percent intervals. The program of that work
+gives the exact rows above at `h <= 16`, and the evidence of this page
+recomputes those rows with a program of its own.
+
+| h | pairs | never formal | of these, first value at most 32 | at most 256 | at most `sqrt(n)` | largest |
+|---:|---:|---:|---:|---:|---:|---:|
+| 64 | 2500 | 64.0 [62.1, 65.9] | 71.2 [69.0, 73.4] | 90.9 [89.4, 92.2] | 100.0 | 3077 |
+| 512 | 1800 | 47.2 [44.9, 49.5] | 70.8 [67.7, 73.8] | 91.3 [89.2, 93.0] | 100.0 | 14762 |
+| 4096 | 420 | 31.7 [27.4, 36.3] | 70.7 [62.4, 77.7] | 90.2 [84.0, 94.2] | 100.0 | 6500 |
+| 16384 | 2592 | 27.6 [25.9, 29.4] | 70.8 [67.4, 74.0] | 90.8 [88.4, 92.7] | 100.0 | 41303 |
+| 65536 | 1824 | 24.2 [22.3, 26.3] | 69.2 [64.8, 73.4] | 89.4 [86.1, 91.9] | 100.0 | 5840 |
+| 131072 | 1200 | 20.2 [18.1, 22.6] | 65.8 [59.7, 71.5] | 91.4 [87.2, 94.3] | 100.0 | 4124 |
+| 262144 | 600 | 23.7 [20.4, 27.2] | 65.5 [57.4, 72.8] | 90.1 [84.1, 94.0] | 100.0 | 5690 |
+| 524288 | 320 | 20.6 [16.6, 25.4] | 72.7 [61.0, 82.0] | 89.4 [79.7, 94.8] | 100.0 | 3068 |
+
+At the nine sizes it measured from 16384 to 524288 bits, between
+`13.3` and `19.6` percent of all pairs never merge formally and first
+share a value at most 32. The largest first value in any of its
+samples is 54830, at 24576 bits.
+
+**What this says about the route.** The share of pairs with no formal
+merger falls with the size, but among them the first value stays
+small: about seven in ten meet at 32 or below, nine in ten at 256 or
+below, and from 48 bits on every sampled one at `sqrt(n)` or below.
+Such a pair shares a term only because both of its starts come down to
+the cycle of 1. For these pairs the first step of the route is the
+statement that both starts reach 1. The pair adds no mechanism, and
+nothing here is a step toward that statement. At every size measured
+they are a share of all pairs that is bounded below.
+
 ## What is not known
 
 - Whether `sigma_h` has a positive limit, and whether the basins of
   the mirror map keep their shares at larger sizes.
+- Whether the share of the pairs of T with no formal merger tends to
+  0. In the samples it falls from 64 percent at 64 bits to about 21
+  percent at 524288 bits.
 - Whether the mirror map has a fourth cycle or an orbit that tends to
   infinity. Every start examined enters one of the three cycles.
 - Whether the target holds, at any shift that grows with h.
@@ -248,4 +324,5 @@ checks the clock of the target up to 20 bits, the arithmetic of the
 two propositions, the three cycles and the exact counts at 16 and 20
 bits, and reruns the first three rows of the census with their seed.
 The other rows are retained output of the same function; the evidence
-page gives the command that recomputes them.
+page gives the command that recomputes them. It also recomputes the
+exact counts of first meetings at 8, 12 and 16 bits.

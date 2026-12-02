@@ -17,7 +17,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-12-02T13:23:14Z
+updated: 2026-12-02T14:54:42Z
 ---
 
 # research/g2_divergence/growth_ceiling_l984
@@ -285,6 +285,7 @@ series and open estimates.
 The phase identity that L13539 and L13541 use belongs to periodic
 bits, and the margin it gives is positive only up to period three. It
 is not available here.
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/certificate_barriers|The page on barriers for certificates records the grids on which the determinant of this kind has a negative margin on the ramp of slope 4 with these bits, and a bound on the levels that any grid can separate there]].
 
 ## Methods tried and why they stop
 

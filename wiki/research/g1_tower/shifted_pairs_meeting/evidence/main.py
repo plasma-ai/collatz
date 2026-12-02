@@ -26,10 +26,19 @@ Checks:
    pairs end in different cycles.
 5. The retained rows of the page's table: each share and its standard
    error, with the two streams at h = 32768 added; the ratio of consecutive
-   shares up to h = 8192; what a fall at that rate would give at h = 65536,
-   and how many errors the sampled share lies above it; the shares at
-   h = 16384, 32768, 65536 taken together; and the share that independent
-   starts would give.
+   shares up to h = 8192; what a fall at that rate would give at
+   h = 131072, and how many errors the sampled share lies above it; the
+   shares at h = 16384, 32768, 65536, 131072 taken together; and the share
+   that independent starts would give.
+6. Where the pairs of T first share a value, exactly. For h = 8, 12, 16
+   (8 and 12 with --quick), d = 2^floor(h/8) and every pair (n, n + d) with
+   1 <= n < 2^h - d: the number with a formal merger by the clock h, with
+   one later, and with none; and among the last, the number whose first
+   common value is at most 32, at most 256, at most sqrt(n), and the
+   largest first common value. A formal merger at the clock t means equal
+   values and equal numbers of odd steps at t. The first meeting is the
+   pair of clocks (i, j) with T^i(n) = T^j(n + d) that is least for
+   (max(i, j), i + j).
 
 The rows above h = 256 are data. They were computed once by the function
 census below, with the seeds and the orders listed in ROWS, and the default
@@ -77,7 +86,16 @@ ROWS = (
     (20261203, 1, 32768, 2500, 410),
     (20261204, 0, 32768, 7500, 1173),
     (20261204, 1, 65536, 2500, 408),
+    (20261205, 0, 131072, 2500, 400),
 )
+
+# h: (pairs, formal by the clock h, formal later, never formal; among the last: first common value at most 32,
+# at most 256, at most sqrt(n), and the largest first common value)
+MEETINGS = {
+    8: (253, 43, 13, 197, 157, 195, 33, 911),
+    12: (4093, 900, 212, 2981, 2280, 2780, 2163, 3644),
+    16: (65531, 11076, 6507, 47948, 36040, 44374, 42297, 4616),
+}
 
 
 def end_cycle(x: int) -> int:
@@ -202,33 +220,98 @@ def check_rows(checker: Checker) -> None:
     rounded = {h: round(share, 4) for h, share in shares.items()}
     checker.check(f'the shares are {rounded}',
                   rounded == {64: 0.4413, 128: 0.3981, 256: 0.3587, 512: 0.3125, 1024: 0.2710, 2048: 0.2444,
-                              4096: 0.2127, 8192: 0.1906, 16384: 0.1648, 32768: 0.1583, 65536: 0.1632})
+                              4096: 0.2127, 8192: 0.1906, 16384: 0.1648, 32768: 0.1583, 65536: 0.1632,
+                              131072: 0.16})
     checker.check(f'the standard errors are {[round(error, 4) for error in errors.values()]}',
                   [round(error, 4) for error in errors.values()]
-                  == [0.0035, 0.0035, 0.0034, 0.0033, 0.0041, 0.0048, 0.0053, 0.0056, 0.0059, 0.0037, 0.0074])
+                  == [0.0035, 0.0035, 0.0034, 0.0033, 0.0041, 0.0048, 0.0053, 0.0056, 0.0059, 0.0037, 0.0074,
+                      0.0073])
     sizes = [64, 128, 256, 512, 1024, 2048, 4096, 8192]
     ratios = [shares[2 * h] / shares[h] for h in sizes[:-1]]
     checker.check(f'up to h = 8192 each doubling multiplies the share by {[round(r, 3) for r in ratios]}',
                   all(0.86 < ratio < 0.91 for ratio in ratios))
     mean = (shares[8192] / shares[64]) ** (1 / 7)
-    fall_mean, fall_slow = shares[8192] * mean**3, shares[8192] * max(ratios) ** 3
-    above = [(shares[65536] - fall) / errors[65536] for fall in (fall_mean, fall_slow)]
+    fall_mean, fall_slow = shares[8192] * mean**4, shares[8192] * max(ratios) ** 4
+    above = [(shares[131072] - fall) / errors[131072] for fall in (fall_mean, fall_slow)]
     checker.check(f'a fall at the mean factor {mean:.3f} or at the slowest factor {max(ratios):.3f} would give'
-                  f' {fall_mean:.3f} or {fall_slow:.3f} at h = 65536; the share is {above[0]:.1f} or {above[1]:.1f}'
+                  f' {fall_mean:.3f} or {fall_slow:.3f} at h = 131072; the share is {above[0]:.1f} or {above[1]:.1f}'
                   ' errors above',
-                  abs(mean - 0.887) < 0.001 and abs(fall_mean - 0.133) < 0.001 and abs(fall_slow - 0.140) < 0.001
-                  and above[0] > 4 and above[1] > 3)
-    large = [16384, 32768, 65536]
+                  abs(mean - 0.887) < 0.001 and abs(fall_mean - 0.118) < 0.001 and abs(fall_slow - 0.126) < 0.001
+                  and above[0] > 5.5 and above[1] > 4.5)
+    large = [16384, 32768, 65536, 131072]
     pairs, split = (sum(totals[h][i] for h in large) for i in (0, 1))
     level = split / pairs
     level_error = math.sqrt(level * (1 - level) / pairs)
     checker.check(f'the sizes {large} together: {split} of {pairs}, a share {level:.4f} with error {level_error:.4f};'
                   ' each size is within one error of it',
-                  (pairs, split) == (16500, 2650) and round(level, 4) == 0.1606 and round(level_error, 4) == 0.0029
+                  (pairs, split) == (19000, 3050) and round(level, 4) == 0.1605 and round(level_error, 4) == 0.0027
                   and all(abs(shares[h] - level) < errors[h] for h in large))
     independent = 1 - (0.33**2 + 0.32**2 + 0.35**2)
     checker.check('basins of shares 0.33, 0.32, 0.35 split independent pairs with probability 0.666',
                   abs(independent - 0.666) < 0.001)
+
+
+def path_to_one(start: int) -> tuple[list[int], list[int]]:
+    """Return the values of the orbit of start under T up to its first term in {1, 2}, and the odd counts."""
+    values, odds, x, odd = [start], [0], start, 0
+    while x > 2:
+        odd += x & 1
+        x = (3 * x + 1) >> 1 if x & 1 else x >> 1
+        values.append(x)
+        odds.append(odd)
+    return values, odds
+
+
+def state(path: tuple[list[int], list[int]], t: int) -> tuple[int, int]:
+    """Return the value and the number of odd steps at the clock t, on a path that ends in the cycle 1, 2."""
+    values, odds = path
+    last = len(values) - 1
+    if t <= last:
+        return values[t], odds[t]
+    extra = t - last
+    # from 1 the odd steps fall on the even extra clocks, from 2 on the odd ones
+    value = values[last] if extra % 2 == 0 else 3 - values[last]
+    return value, odds[last] + ((extra + 1) // 2 if values[last] == 1 else extra // 2)
+
+
+def check_meetings(checker: Checker, sizes: tuple[int, ...]) -> None:
+    """Count, for every pair at the shift, the formal mergers and where the other pairs first meet."""
+    for h in sizes:
+        shift = 1 << (h // 8)
+        paths: dict[int, tuple[list[int], list[int]]] = {}
+        early = later = never = small = medium = root = largest = 0
+        for n in range(1, (1 << h) - shift):
+            for start in (n, n + shift):
+                if start not in paths:
+                    paths[start] = path_to_one(start)
+            left, right = paths.pop(n), paths[n + shift]
+            horizon = max(len(left[0]), len(right[0])) + 2
+            if state(left, h) == state(right, h):
+                early += 1
+                continue
+            if any(state(left, t) == state(right, t) for t in range(horizon)):
+                later += 1
+                continue
+            never += 1
+            first = {}
+            for t in range(len(left[0]) + 2):
+                first.setdefault(state(left, t)[0], t)
+            best = None
+            for j in range(len(right[0]) + 2):
+                value = state(right, j)[0]
+                if value in first:
+                    candidate = (max(first[value], j), first[value] + j, first[value], j, value)
+                    if best is None or candidate < best:
+                        best = candidate
+            value = best[4]
+            small += value <= 32
+            medium += value <= 256
+            root += value * value <= n
+            largest = max(largest, value)
+        found = ((1 << h) - shift - 1, early, later, never, small, medium, root, largest)
+        checker.check(f'h = {h}: pairs, formal by the clock h, formal later, never formal, and among the last the'
+                      f' first common value at most 32, at most 256, at most sqrt(n), and its largest: {found}',
+                      found == MEETINGS[h])
 
 
 def main() -> int:
@@ -250,6 +333,7 @@ def main() -> int:
     check_mirror(checker, 16 if args.quick else 20)
     check_census(checker, 1 if args.quick else 3)
     check_rows(checker)
+    check_meetings(checker, (8, 12) if args.quick else (8, 12, 16))
     return checker.finish()
 
 
