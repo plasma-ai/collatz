@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T23:02:38Z
-updated: 2026-10-07T20:44:47Z
+updated: 2026-12-02T09:47:43Z
 ---
 
 # research/g0_cycles/area1_shell_l372/leads/demand_set_published_frontier
@@ -164,6 +164,27 @@ theorem — gap: one must prove its slow-growth and nondegeneracy
 alternatives uniformly for the growing-rank Collatz staircase rho,
 control the exceptional locus, and obtain the quantitative threshold
 the door consumes.`
+
+The slow-growth gap does not close in the direct encoding. For a
+parity word of length m with K odd letters at the positions
+`j_1 < ... < j_K`, the cycle equation is `Delta x = rho` with
+`Delta = 2^m - 3^K` and `rho = sum_i 2^(j_i) 3^(K-i)`. Take the one
+unit `u = 2^m/3^K`, with `S = {2, 3, infinity}`, and the coprime pair
+`f = X - 1`, `g = X - 1 + rho/3^K`. Their values at u are
+`Delta/3^K` and `(Delta + rho)/3^K`, and outside S their common
+divisor is `gcd(Delta, rho)`. Theorem 1.2 of Grieve and Wang asks that
+the heights of f and g be `o` of the height of u (its statement, read
+on 2026-12-02 in arXiv:1902.09109v2). But `rho = 2^(j_K) mod 3`, so
+`rho/3^K` has reduced denominator `3^K` and `h(g) >= K ln 3`; and on a
+positive integer cycle `2^m` is the product of `3 + 1/x` over the odd
+terms x, at most `4^K`, so `h(u) = m ln 2 <= K ln 4`. On every
+positive integer cycle, therefore,
+
+    h(g)/h(u) >= ln 3/ln 4 = 0.7924...,
+
+a fixed share of the height and not a vanishing one. Writing rho as
+the sum of its K units removes the tall coefficient and makes the
+number of coordinates grow with K, where the theorem fixes it.
 
 The confirmed shelf state behind both lines: Bugeaud-Corvaja-Zannier
 proves gcd(2^n - 1, 3^n - 1) < exp(eps n) for all large n with NO

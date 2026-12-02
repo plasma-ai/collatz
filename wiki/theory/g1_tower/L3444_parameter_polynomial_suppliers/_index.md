@@ -28,7 +28,7 @@ tier: 0
 lean: Collatz.L3444.claim
 depends_on: [L3435]
 created: 2026-10-26T23:45:00Z
-updated: 2026-11-23T20:33:20Z
+updated: 2026-12-02T10:39:17Z
 ---
 
 # theory/g1_tower/L3444_parameter_polynomial_suppliers
@@ -53,6 +53,14 @@ or two independent evaluations within the short coefficient body. It also
 records the finite tests and the separate shallow-burst cost in transferring
 the construction to arbitrary H1 tapes. Neither calibrated nonvanishing
 nor L527 is claimed here.
+
+The nonvanishing that the statement does not assert holds for this
+tape, because its bank is irrational.
+[[research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/primitive_joint/word_phases/run_series/two_phase|A research page derives that from Theorem 1.1 of Rochev (2011), taken as a premise from outside, for every reset tape whose depths are eventually `a + D t` and `b + D t` in turn]];
+this tape is the case `(a, b, D) = (5, 10, 8)`.
+[[theory/g1_tower/L13539_alternating_ramp_exclusion/_index|L13539 (tier 0) proves it with no outside premise]],
+and its clause (d) is the consequence here: `P(h) - Q(h) F(h)` is not
+zero for every pair with `(P(h), Q(h))` not `(0, 0)`.
 
 The [[theory/g1_tower/L3435_bordered_bit_bank_pairs/_index|binary reset clocks]]
 identify the series with one original bank. Integrality of that same bank

@@ -1,9 +1,9 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/irregular_sources
 title: The irregular-source height gap
-desc: Exact tests of perturbed Gaussian pairs, phase-supported repair and complete primitive determinants locate the unresolved height estimate beyond arithmetic ramps.
+desc: Exact tests of perturbed Gaussian pairs, phase-supported repair and complete primitive determinants locate the unresolved height estimate beyond arithmetic ramps; a count bounds the product denominator for increments of every period.
 created: 2026-10-28T15:31:21Z
-updated: 2026-10-28T18:17:03Z
+updated: 2026-12-02T10:54:37Z
 ---
 
 # The irregular-source height gap
@@ -126,6 +126,110 @@ This is a failure of these explicit estimates. It leaves open additional
 primitive content or a different auxiliary, rather than forbidding all
 phase-supported constructions.
 
+**Every period.** The same count holds for increments of every period.
+Let the increments of the depth schedule have period $k$, so that the
+source splits into $k$ Gaussian series
+$\gamma_j\sum_{t\ge0}Q^{\binom t2}z_j^tW^t$, $0\le j<k$, with one common $Q$.
+Take $\nu\ge1$ and $m\ge k\nu-1$. The denominator of degree $k\nu$ that
+kills the coefficients $m+1,\ldots,m+\nu$ of its product with each series
+is explicit:
+
+$$
+\sum_{i=0}^{k\nu}b_iW^i,\qquad
+b_i=Q^{-i(i+1)/2}\,[Y^i]\prod_{j<k}\ \prod_{t=m+1}^{m+\nu}(1-z_jQ^tY).
+$$
+
+Indeed $\binom{t-i}2=\binom t2-ti+i(i+1)/2$, so for $t\ge k\nu$ the
+coefficient of $W^t$ in the product with the $j$th series is
+
+$$
+\gamma_jQ^{\binom t2}z_j^t\prod_{j'<k}\ \prod_{s=m+1}^{m+\nu}
+\bigl(1-(z_{j'}/z_j)Q^{s-t}\bigr),
+$$
+
+and the factor $j'=j$, $s=t$ vanishes for $m<t\le m+\nu$. Put
+$m=\mu\nu$ with $\mu\ge k$, and suppose $|v_2(z_{j'}/z_j)|<v_2(Q)$, as
+holds for the phases of one ramp. At $t=m+\nu+1$ each of the $k\nu$
+factors has a negative valuation, $v_2(z_{j'}/z_j)-(t-s)v_2(Q)$, and
+later coefficients are deeper because $t>k\nu$. So the residual has
+valuation
+
+$$
+V=v_2(Q)\,\nu^2\,\frac{(\mu+1)^2-k}{2}+O(\nu).
+$$
+
+For the height, the term $b_i\,\gamma_jQ^{\binom{t-i}2}z_j^{t-i}$ of a
+numerator coefficient has the power of 3 in its denominator largest at
+$t=m$, $i=k\nu$, and the denominator itself needs less by
+$v_3(1/Q)\nu^2(\mu-k)^2/2$. So the least power of 3 that clears the pair
+has exponent
+
+$$
+E=v_3(1/Q)\,\nu^2\,\frac{\mu^2+k}{2}+O(\nu),
+$$
+
+and the cleared entries are at most $3^{E}$ times a constant. In units
+of $v_2(Q)$ for the valuation and $v_3(1/Q)$ for the height,
+
+$$
+\frac VE\longrightarrow\frac{(\mu+1)^2-k}{\mu^2+k}
+\le\frac{(\mu+1)^2-2}{\mu^2+2}\le\frac{1+\sqrt{17}}4=1.2808\ldots
+\qquad(k\ge2),
+$$
+
+since the middle expression decreases in $k$. At $k=1$ the ratio is
+that of the
+[[theory/g1_tower/L10444_arithmetic_ramp_source_height/_index|arithmetic-ramp pair]],
+at most $1.618\ldots$. At $k=2$ it is the limit displayed above, with
+$z=\mu$. The exponents stated in
+[[theory/g2_divergence/L776_interlaced_weighted_exclusion/_index|L776 (tier 0), at $\mu=2$]],
+and in
+[[theory/g1_tower/L3967_mixed_gap_certificates/_index|L3967 (tier 0), at $\mu=4$]],
+are its values $7/6$ and $23/18$, at bases where less is needed:
+$\log_89=1.0566\ldots$ for $Q$ a power of $8/9$, and
+$(4/5)\log_23=1.2679\ldots$ for $Q=2^{10}/3^8$.
+
+The largest value of the ratio over $\mu$ is $(s+2k+1)/(s+2k-1)$ with
+$s=\sqrt{1+4k^2}$, at $\mu=(2k-1+s)/2$. It equals $1/(1-\Gamma(k,0))$
+for the window $\Gamma(l,\sigma)$ of
+[[../library/vaananen_wallisser_1989_tschakaloff_independence/satz|the Satz of Väänänen and Wallisser (1989), whose statement was read on the print and whose proof was not]].
+In that theorem's terms, with one point for each phase, the condition
+that the best ratio exceed the need is
+$\gamma=1-v_2(Q)/\log_2\operatorname{den}(Q)<\Gamma(k,0)$. So the
+product denominator reaches exactly the window of the Satz, which gives
+the linear independence of 1 and the $k$ values with a measure, and
+this count adds nothing to its reach. For $Q$ a power of $2/3$,
+$\gamma=0.3690\ldots$ lies between $\Gamma(2,0)=0.2192\ldots$ and
+$\Gamma(1,0)=0.3819\ldots$. For $Q$ a power of $8/9$,
+$\gamma=0.0536\ldots$ lies between $\Gamma(10,0)=0.0487\ldots$ and
+$\Gamma(9,0)=0.0540\ldots$: nine phases pass and ten do not.
+
+For the reset tapes of this page $Q$ is a power of $2/3$, and an
+exclusion needs a ratio above $\log_23=1.5849\ldots$. So a product
+denominator with $\nu$ zeros for each phase excludes no schedule whose
+increments have period $k\ge2$, at any $\mu\ge k$, unless the two
+cleared entries share a factor whose bit length grows like $\nu^2$. The
+count above bounds the primitive height from above only and does not
+exclude such a factor. It is a statement about this one construction:
+the mixed-grid determinants of the next section, and pairs that are not
+fully determined, are not covered by it.
+
+**What reaches period two.** Theorem 1.1 of Rochev (2011) does, where
+the Satz and the product denominator stop at one value.
+[[../library/rochev_2011_q_series_linear_independence/theorem_1_1|Its threshold]]
+for two values without derivatives has $\alpha=5/24$ and
+$\gamma>\beta=7/54$, so it exceeds
+$(2/3+5/24)/(2/3-7/54)=189/116>8/5>\log_23$.
+[[research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/primitive_joint/word_phases/run_series/two_phase|The page on two-phase schedules applies it to every reset tape whose depths are eventually $a+Dt$ and $b+Dt$ in turn]],
+with the printed theorem as a premise from outside: its statement was
+checked against the print and its proof was not read. So increments of
+period two are excluded on that premise.
+[[theory/g1_tower/L13539_alternating_ramp_exclusion/_index|L13539 (tier 0) proves the cases $(a,b,D)=(d,\,c+d+1,\,2c)$, the depths $cj+d+(j\bmod2)$, with no outside premise]],
+by a mixed-grid determinant of the kind in the next section. For three
+values the threshold has $\alpha=7/54$, $\beta=3/32$ and
+$\gamma<829/7200$, so it is below $17200/11913<3/2<\log_23$:
+[[research/spine_potential/g1_tower_kill_l527/leads/hankel_window_period_perimeter/_index|increments of period three are outside the theorem's threshold, as the lead on its perimeter records]].
+
 ## Full primitive determinant repair
 
 Keep the entire inhomogeneous source pencil
@@ -157,7 +261,10 @@ reproduced before interpreting the new finite tests.
 
 For the alternating schedule, $r=1,s=2,\ell=0$ gives
 $(V,H)=(133,98),(794,606),(2343,1764)$ at $n=3,6,9$.
-This repairs the tested linear margins but is only a finite calibration.
+This repairs the tested linear margins. These are the determinants of
+L13539's proof at slope 1 and offset 4, and clause (e) of that claim
+excludes the schedule, the case $(a,b,D)=(4,6,2)$ of "What reaches
+period two".
 For $d_i=4+i+t_i$, the same primitive construction gives:
 
 | $n$ | $r=1,s=1,\ell=0$: $V-H$ | $r=1,s=2,\ell=0$: $V-H$ | $r=1,s=3,\ell=0$: $V-H$ |

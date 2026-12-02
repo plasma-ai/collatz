@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-02T04:45:23Z
+updated: 2026-12-02T10:53:18Z
 ---
 
 # standing
@@ -5744,3 +5744,5 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13535 | [linear even floor equivalent forms](theory/g2_divergence/L13535_linear_even_floor_equivalent_forms/_index.md) | g2_divergence | proved | 0 |  |
 | L13536 | [few even steps counts and fibers](theory/g2_divergence/L13536_few_even_steps_counts_and_fibers/_index.md) | g2_divergence | proved | 0 |  |
 | L13537 | [guarded count horizon 171](theory/spine_potential/L13537_guarded_count_horizon_171/_index.md) | spine_potential | proved | 0 |  |
+| L13538 | [odd count horizon criterion](theory/g2_divergence/L13538_odd_count_horizon_criterion/_index.md) | g2_divergence | proved | 0 |  |
+| L13539 | [alternating ramp exclusion](theory/g1_tower/L13539_alternating_ramp_exclusion/_index.md) | g1_tower | proved | 0 |  |

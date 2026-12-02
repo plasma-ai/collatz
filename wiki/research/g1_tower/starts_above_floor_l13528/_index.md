@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T15:06:49Z
-updated: 2026-12-02T04:45:23Z
+updated: 2026-12-02T09:47:43Z
 ---
 
 # research/g1_tower/starts_above_floor_l13528
@@ -260,6 +260,27 @@ plan fails, by L13528:
 
 Both are derived again, on the proof page of L13528. They restrict how
 starts above a floor can be produced. They say nothing about one start.
+
+**Two exact forms, for consecutive starts.** The plan has another
+shape: copy one path to a block of consecutive starts through a common
+affine map, and fill an interval with the starts of one root. Two
+facts bound it.
+
+- **A block with one slope is short.** Among `2^d` consecutive
+  integers one is divisible by `2^d` and begins with d even steps, and
+  one is `-1` modulo `2^d` and begins with d odd steps. If the two have
+  the same number of odd terms among their first s, with `s >= d`,
+  that number is at least d and at most `s - d`, so `2d <= s`. A block
+  of consecutive integers that share the slope `3^a/2^s` at the clock
+  s therefore has fewer than `2^(floor(s/2) + 1)` members.
+- **Two roots look alike.** The integers 5 and 85 are one odd step from
+  1, since `3*5 + 1 = 16` and `3*85 + 1 = 256`. So no orbit holds both,
+  and the starts that reach 5 and the starts that reach 85 are
+  disjoint sets. Neither root is divisible by 3. By
+  [[theory/g2_divergence/L13522_counted_predecessor_paths_arc_bound/_index|L13522 (tier 0)]]
+  each set holds a positive share of `[X/32, X)` for every large X. A
+  count that fills an interval with the starts of one root, and uses
+  of the root only what 5 and 85 share, is therefore false for both.
 
 ## Closed: arrivals as a source of the estimate
 

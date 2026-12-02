@@ -10,14 +10,16 @@ desc: |
   arguments for the starts that do not descend, 3.995 at the tilt 8/5
   from the start -1 and 6.528 at every tilt from starts that merge;
   where the interval [0, 2^h) differs, in the endpoint after h steps;
-  what a bound at the horizons 3 and 21 would give; and the claims on
+  what a bound at the horizons 3 and 21 would give, and by L13538 at
+  any horizon past 4.82 with a loss that no bound on every interval
+  has; and the claims on
   file about the same sum, of which one bounds it on every interval at
   the horizons 133/100 and 181/100. No bound at the horizon 2 or
   beyond is proved.
 tags: []
 sources: []
 created: 2026-12-01T19:08:23Z
-updated: 2026-12-02T04:45:23Z
+updated: 2026-12-02T10:22:44Z
 ---
 
 # research/g1_tower/mixed_mass_past_bit_length
@@ -126,8 +128,20 @@ the same holds.
 
 A positive orbit that tends to infinity has terms n of unbounded size
 after which it never goes below n. So `M(z*, 21, eps)` with
-`eps < 0.0509` would give L529. It would also bound the least term of
-every cycle, by a bound that depends on C; nothing here computes C.
+`eps < 0.0509` would give L529.
+
+**All three pillars, from a smaller horizon.**
+[[theory/g2_divergence/L13538_odd_count_horizon_criterion/_index|L13538 (tier 0) proves, on L13522, that `M(z, L, eps)` with a loss below an explicit allowance gives that every positive orbit reaches 1]].
+One orbit that does not reach 1 puts a fixed share of the starts below
+`2^h` on paths that never go below 7, and those paths have many odd
+terms. The allowance is
+`(kappa + (3/5)(L - 2 kappa)) log2 z - L D(z)` at a horizon
+`L > 2 kappa = 4.818...`, with `kappa = 1/(2 - log2 3)` and
+`D(z) = log2((1 + z)/2)`; without the descent of a typical path it is
+`(3/5)(L - 1) log2 z - L D(z)`. So `M(3419/2000, 21, 1/20)` is enough,
+and so is `M(17/16, 6, 1/256)`, at a horizon below `6.528...` and a
+tilt next to 1. A count is enough as well: few starts below `2^h` with
+at least `2.51 h` odd terms among their first `5h`.
 
 **At the horizon 3.** A bound at a short horizon already moves a
 filed count. `N(H)` is the number of odd starts of H bits whose first
@@ -382,6 +396,17 @@ A uniform bound therefore has `eps >= L g(z) - kappa log2 z` for
 
 whatever the tilt.
 
+The same floor closes the consequence of L13538 to uniform bounds
+earlier. Its clause (c) is the family above, and the floor
+`L g(z) - kappa log2 z` exceeds the allowance of that claim by exactly
+`(2/5)(L - 2 kappa) log2 z`, at every tilt and every `L > 2 kappa`. At
+`z = 17/16` and `L = 6` the floor is `0.0476...` against an allowance
+of `0.00635...`. So a bound that holds on every set of `2^h`
+consecutive integers gives the conjecture through that claim at no
+horizon. Between `2 kappa` and `6.528...` it can still say something
+about the starts that do not descend, and nothing that reaches the
+allowance.
+
 **The two side by side.** The start `-1` gives the sum the exponent
 `L log2 z`, and the merging starts give `1 + (L - kappa) log2 z`. The
 second is the larger exactly when `kappa log2 z < 1`, that is for
@@ -541,6 +566,8 @@ here.
 
 ## The claims on file
 
+- **What a bound on the first interval would give.**
+  [[theory/g2_divergence/L13538_odd_count_horizon_criterion/_index|L13538 (tier 0): a loss below an explicit allowance at a horizon past `2 kappa` gives the conjecture, on L13522, and no bound on every interval has so small a loss]].
 - **The same sum, another question.** L7774, as above; L7777 asks only
   that the sum of L7774 stays bounded along some sequence of times,
   for each interval.
@@ -589,8 +616,8 @@ here.
   odd terms up to `0.609` on stretches with distinct terms.
 
 No claim on file proves `M(z, L, eps)` at a horizon 2 or beyond, and
-none states the lower bound from `-1` for the sum itself or the
-consequence at the horizon 21.
+none states the lower bound from `-1` for the sum itself. What such a
+bound would give is L13538.
 
 ## What is not known
 

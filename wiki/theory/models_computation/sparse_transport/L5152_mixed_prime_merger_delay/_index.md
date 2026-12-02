@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-26T12:31:46Z
-updated: 2026-10-26T12:31:46Z
+updated: 2026-12-02T09:47:43Z
 ---
 
 # L5152: mixed-prime delay for smaller-integer mergers
@@ -30,6 +30,44 @@ This is a delay theorem. It rules out finite bounded-radius catalogues,
 not variable-depth mergers, another ordering of sources, or global
 positive transport. It supplies no nonterminating integer orbit.
 The proof and finite checks are author-recorded, tier 0.
+
+## A consequence for common factors
+
+Let B be the set of positive integers that reach 1. Every odd
+`n >= 1` divides a member of B one odd step from 1: with
+`4^k = 1 mod 3n`, the integer `R_k = (4^k - 1)/3` is a multiple of n
+and `3 R_k + 1 = 4^k`. So B is closed under positive divisors exactly
+when every positive integer reaches 1. A descent on common factors at
+a bounded cost fails, by this claim.
+
+For `k >= 1` put `u = 4^k` and
+
+    A = (u^3 - 1)/3,    H = (4 u^3 - 1)/3,    B' = (u^2 H - 1)/3.
+
+These are odd positive integers, because `u^3 = 1 mod 9`. Since
+`3A + 1 = u^3`, `3H + 1 = 4 u^3` and `3B' + 1 = u^2 H`, A reaches 1 in
+one odd step and `B'` in two. Put `Q = (u^2 + u + 1)/3` and
+`J = (4 u^2 Q + u + 1)/3`, both integers. Then `A = (u - 1) Q` and
+`B' = (u - 1) J`. From `3J - 4 u^2 Q = u + 1` and
+`3Q = u (u + 1) + 1`, Q and J are coprime. So
+
+    gcd(A, B') = u - 1 = 4^k - 1.
+
+Take `k = 3^(2s)` with `s >= 1`, and `g = 4^k - 1`. Then g is `-1`
+modulo `2^(2k)` and is divisible by `3^(2s + 1)`, so the claim applies
+with `D = 2s`: no smaller positive integer lies within 2s edges of g.
+Suppose `m < g` is positive and `T^i(g) = T^l(m)`, with at most s odd
+steps on the two paths together. The first 2k steps from g are odd and
+rise, so `i <= s` and the common value is at least g. If the path from
+m has b odd steps, then `2^l g <= 4^b m`, because `3x + 1 <= 4x`. So
+`l < 2b` and `i + l < 2 (i + b) <= 2s`, against the claim.
+
+So for every s there are two members of B, one and two odd steps from
+1, whose greatest common divisor meets no smaller positive integer
+within s odd steps in all, whatever the number of even steps. This
+extends "no universal finite radius" to the common factor of two
+members of the basin. It does not show that such a factor fails to
+reach 1.
 
 ## Roadmap
 

@@ -3,7 +3,7 @@ name: research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry
 title: Complete raw ancestry and the original-source charge
 desc: A full actual-word L527 sketch with charged normalization, paid integer companions, exact failed local suppliers and an open cumulative source bound.
 created: 2026-10-28T15:31:21Z
-updated: 2026-10-29T10:46:51Z
+updated: 2026-12-02T09:33:32Z
 ---
 
 # Complete raw ancestry and the original-source charge
@@ -26,7 +26,7 @@ updated: 2026-10-29T10:46:51Z
 
 [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/image_price_controls|image_price_controls]]: A literal four-term family separates full-basis height from two cheap image directions; a paid block repair fails at the dense original head.
 
-[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/irregular_sources|irregular_sources]]: Exact tests of perturbed Gaussian pairs, phase-supported repair and complete primitive determinants locate the unresolved height estimate beyond arithmetic ramps.
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/irregular_sources|irregular_sources]]: Exact tests of perturbed Gaussian pairs, phase-supported repair and complete primitive determinants locate the unresolved height estimate beyond arithmetic ramps; a count bounds the product denominator for increments of every period.
 
 [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/literal_orbit_series|literal_orbit_series]]: The exact original-exit convention identifies escape with an integral coefficient; a paid image closes the fixed-profile implication without a real convergence premise.
 

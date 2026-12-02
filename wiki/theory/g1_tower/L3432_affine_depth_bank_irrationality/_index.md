@@ -19,7 +19,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-26T13:45:00Z
-updated: 2026-10-26T14:35:58Z
+updated: 2026-12-02T09:53:57Z
 ---
 
 # theory/g1_tower/L3432_affine_depth_bank_irrationality
@@ -44,8 +44,13 @@ normalization with explicit exponents for every positive integer slope
 A, including odd A; it does not treat the known ramp case as a new open
 target. The retained
 [[../library/vaananen_wallisser_1989_tschakaloff_independence/satz|Vaananen--Wallisser theorem statement]]
-places the one-value case within its window. Neither that statement nor
-an unread source proof is used as a premise here.
+places the one-value case within its window. In its terms every base
+(2/3)^A has gamma=1-1/log2(3)=0.3690..., below
+Gamma(1,0)=(3-sqrt(5))/2=0.3819.... So the printed theorem gives the
+irrationality of the one value, with a measure. Its window for two
+values at points with no ratio a power of the base,
+Gamma(2,0)=(5-sqrt(17))/4=0.2192..., is not met at these bases. Neither
+that statement nor an unread source proof is used as a premise here.
 
 **Calibrated consequence.** For g_j=1 and d_j=4j+5, write
 f(z)=sum_(k>=0)(16/81)^(k(k-1)/2)z^k and z=1024/19683. Then

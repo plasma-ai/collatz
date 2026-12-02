@@ -44,7 +44,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13523, L13528]
 created: 2026-12-01T07:38:08Z
-updated: 2026-12-01T20:03:03Z
+updated: 2026-12-02T10:22:44Z
 ---
 
 # theory/g2_divergence/L13524_finite_horizon_criterion
@@ -400,6 +400,11 @@ density.
   on the same statements the strict count is `o(X)` under boundedness
   exactly when no number below a cycle other than that of 1 falls into
   that cycle, and boundedness alone gives no such comparison.
+- **The same criterion with another count.**
+  [[theory/g2_divergence/L13538_odd_count_horizon_criterion/_index|L13538 (tier 0) counts the starts below `2^h` with many odd terms among their first `L h` steps, at a horizon `L > 2 kappa`]],
+  in place of the witnesses that stay above a value, and deduces the
+  same conclusion from the same count of predecessors; a bound for a
+  weighted sum of the odd counts then suffices.
 - **A height bound is not enough.**
   [[../library/shaik_2026_polylogarithmic_descent_natural_density/corollary_1_2|Shaik's Corollary 1.2]]
   bounds the height of almost every orbit through the whole clock. A

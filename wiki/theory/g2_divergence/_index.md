@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-02T02:44:08Z
+updated: 2026-12-02T10:22:44Z
 ---
 
 # theory/g2_divergence
@@ -518,6 +518,17 @@ and at least (3/2)^s/(3s/2 + 1) for some endpoints; the same upper
 bound holds for a short interval of endpoints. With L13534 these give
 three bounds for the mixed moment on [0, 2^h) past the horizon
 6.528, each of which fails on the mirror interval.
+
+[[theory/g2_divergence/L13538_odd_count_horizon_criterion/_index|L13538_odd_count_horizon_criterion/]]: Count the starts below 2^h that have at least tau h odd terms among
+their first L h. If the count is o(2^h) along one sequence, for a
+threshold tau below (3/5)(L - 1), or below kappa + (3/5)(L - 2 kappa)
+at a horizon L past 2 kappa = 4.82, every orbit reaches 1. The same
+follows from a bound for the mixed mass with a loss below an explicit
+allowance, such as M(3419/2000, 21, 1/20) or M(17/16, 6, 1/256).
+These two clauses rest on L13522. With no hypothesis: past the
+horizon 2 kappa, a bound that holds on every set of 2^h consecutive
+integers has a loss above the allowance at every tilt, by
+(2/5)(L - 2 kappa) log2 z.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally

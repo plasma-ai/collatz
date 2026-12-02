@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-02T08:13:47Z
+updated: 2026-12-02T10:54:37Z
 ---
 
 # research/frontiers
@@ -2606,9 +2606,12 @@ lengths `A j + D` with a constant number of even steps between them.
 The linear ramp `1 0 11 0 111 0 ...` is among them, and its 2-adic
 seed is irrational.
 [[theory/g1_tower/L3335_three_phase_mixed_grid_supplier/_index|L3335 (tier 0) excludes the ramps with run lengths `d + ceil(j/3)`]].
+Ramps whose run lengths are eventually `a + D t` and `b + D t` in turn
+are excluded on a published theorem, and
+[[theory/g1_tower/L13539_alternating_ramp_exclusion/_index|L13539 (tier 0) proves the cases `c j + d + (j mod 2)` with no outside premise, with a lower bound for the start of a finite prefix that is linear in the number of steps]].
 The ramp whose run lengths are perturbed by the Thue–Morse sequence
-is open: the pairs recomputed for it lose the margin at every order
-tested.
+is open, by the search recorded on the attack's page: the pairs
+recomputed for it lose the margin at every order tested.
 The attack records a separate reason for each of the
 other methods, and conditional reformulations through Rozier's Lower Bound
 Hypothesis and Mazur's predecessor theorem.
@@ -2659,6 +2662,12 @@ starts that end in one short interval, and at a clock that is a power
 of h. Each bound fails on the mirror interval, and none bounds the
 whole sum at a fixed tilt and a clock proportional to h.
 [[research/g1_tower/mixed_mass_past_bit_length/_index|A research page on the mixed mass records the limits of a bound on every interval, why a proof must use that the interval is the first one, and why a count by single endpoints says nothing about the starts with at most half of their steps even]].
+[[theory/g2_divergence/L13538_odd_count_horizon_criterion/_index|L13538 (tier 0) says what a bound on the first interval would give]]:
+on L13522, a loss below an explicit allowance at any horizon past
+`2 kappa = 4.818...` gives that every orbit reaches 1, and so does a
+count, few starts below `2^h` with `2.51 h` odd terms among their
+first `5h`. No bound on every interval has so small a loss, by
+`(2/5)(L - 2 kappa) log2 z`, and no such bound is proved.
 No link toward L984 has moved.
 
 ## Scope barriers and kernel work

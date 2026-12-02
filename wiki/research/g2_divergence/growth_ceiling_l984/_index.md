@@ -17,7 +17,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-12-02T08:13:47Z
+updated: 2026-12-02T10:54:37Z
 ---
 
 # research/g2_divergence/growth_ceiling_l984
@@ -137,11 +137,12 @@ surviving class.
 | the 222/322 depth substitutions with quadratic positions | [[theory/g2_divergence/L774_weighted_tschakaloff_pade/_index\|L774]]–L776 | Tschakaloff–Padé irrationality |
 | a tail of runs of lengths `A j + D`, with `A >= 1`, and a constant number of even steps between them; or selected runs of lengths `d + r i` joined by one fixed word that starts and ends with an even letter | [[theory/g1_tower/L3432_affine_depth_bank_irrationality/_index\|L3432]], [[theory/g1_tower/L3964_rectangular_single_component_certificates/_index\|L3964]], [[theory/g1_tower/L10444_arithmetic_ramp_source_height/_index\|L10444]] | an unbalanced Tschakaloff–Padé pair, of precision above `log_2 3` times its height |
 | runs of lengths `d + ceil(j/3)` with single even steps | [[theory/g1_tower/L3289_one_sided_three_phase_supplier/_index\|L3289]], [[theory/g1_tower/L3335_three_phase_mixed_grid_supplier/_index\|L3335]] | determinants on a mixed grid, with a cubic margin of precision over height |
+| a tail of runs of lengths `a + D t` and `b + D t` in turn, with single even steps | [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/primitive_joint/word_phases/run_series/two_phase\|the page on two-phase schedules]]; [[theory/g1_tower/L13539_alternating_ramp_exclusion/_index\|L13539]] for the run lengths `c j + d + (j mod 2)`, the cases `(a, b, D) = (d, c + d + 1, 2c)` | Theorem 1.1 of Rochev (2011) on two values of a q-series at the place 2, taken as a premise from outside; in L13539 a determinant on a mixed grid, with no outside premise |
 | runs of lengths `4j + 5 + b_j` with single even steps, the bits `b_j` constant on infinitely many intervals `[p, p')` with `p'/p >= R`, for a fixed `R > 2.569...` | [[theory/g1_tower/L3433_sparse_bit_bank_irrationality/_index\|L3433]], [[theory/g1_tower/L3438_long_constant_run_banks/_index\|L3438]] | a Gaussian construction on a window inside one interval |
 
 The row of L774 concerns words of odd density two thirds, not density
 one; it is listed because its method is tested at density one below. The
-last three rows hold words of density one with unboundedly many runs
+last four rows hold words of density one with unboundedly many runs
 per bit-length window: they are the explicit words of the class below
 that are excluded.
 
@@ -213,9 +214,20 @@ here keeps a finite control: no positive integer below `2^2048` has
 parity word `w_lin`.
 
 **Other ramps.** A ramp whose run lengths are not eventually in
-arithmetic progression is excluded in three cases on file, each of
-tier 0.
+arithmetic progression is excluded in four cases on file: three by
+claims of tier 0, and one on a published theorem.
 
+- [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/primitive_joint/word_phases/run_series/two_phase|A research page excludes every schedule whose run lengths are eventually `a + D t` and `b + D t` in turn, with single even steps]].
+  It applies Theorem 1.1 of Rochev (2011) to two values of one
+  q-series; the theorem's statement was checked against the print and
+  its proof is a premise from outside. The alternating ramp with run
+  lengths `4j + 5 + (j mod 2)` is the case `(a, b, D) = (5, 10, 8)`.
+  [[theory/g1_tower/L13539_alternating_ramp_exclusion/_index|L13539 (tier 0) proves that case with no outside premise, and shows that a start which follows k of its runs has more than `k^2/65536` bits]].
+  Its clause (e) does the same for the run lengths `c j + d + (j mod 2)`
+  at every slope and offset, the cases `(d, c + d + 1, 2c)`, with a
+  bound in the limit of `0.0149...` bits of the start for each step.
+  [[research/spine_potential/g1_tower_kill_l527/leads/hankel_window_period_perimeter/_index|The threshold of Rochev's theorem passes `log_2 3` for two values and not for three]],
+  so increments of period three or more are outside it.
 - [[theory/g1_tower/L3335_three_phase_mixed_grid_supplier/_index|L3335 excludes the ramps with run lengths `d + ceil(j/3)` and single even steps]],
   by determinants on a mixed grid whose precision exceeds their height
   by a cubic margin;
@@ -224,11 +236,8 @@ tier 0.
   for a fixed R above a threshold `R_0 = 2.569...`.
 - [[theory/g1_tower/L3312_plateau_normal_degree_gaps/_index|L3312 excludes one explicit word with single even steps whose run lengths tend to infinity by increments 0 and 1]].
 
-**Surviving words.** Two explicit ramps are open. The first is the
-alternating ramp with run lengths `4j + 5 + (j mod 2)` and single even
-steps:
-[[theory/g1_tower/L3444_parameter_polynomial_suppliers/_index|L3444 (tier 0) builds approximants for it whose precision exceeds their height by an unbounded amount, and does not prove that their values at the seed are nonzero]].
-The second has no periodic structure. It is the ramp perturbed by the
+**Surviving words.** One explicit ramp is open on file. Its run
+lengths have no periodic structure: it is the ramp perturbed by the
 Thue–Morse sequence,
 
 ```text
@@ -243,16 +252,26 @@ The Padé pair recomputed for `w_tm` loses its margin at the three
 orders tested: at the degrees 24 and 15, a valuation of 928 against
 1713 bits of height. So do the determinants on mixed grids and the
 complete menus of minors that the page tries, whose best margin falls
-from 7 to -8 as the size grows from 3 to 5. For the alternating ramp
-`4 + i + (i mod 2)` one determinant on a mixed grid keeps a positive
-margin at the three sizes tested, which is a finite calibration and
-not a proof. At `c = 6`,
+from 7 to -8 as the size grows from 3 to 5. The alternating ramp
+`4 + i + (i mod 2)` tested beside it is a two-phase schedule, the case
+`(a, b, D) = (4, 6, 2)`, and is excluded as above; clause (e) of
+L13539 covers it. At `c = 6`,
 [[theory/models_computation/L10914_compressed_reset_source_height/_index|L10914, a uniform estimate for the finite prefixes of the same ramp, is open]];
 its card records that
 [[theory/models_computation/L10912_grouped_reset_prices/_index|L10912 (tier 0)]]
 would turn it into a contradiction. None of this shows that the seed
-of `w_tm` is rational, or that no approximant works. No method on
-file decides whether a positive integer has the word `w_tm`.
+of `w_tm` is rational, or that no approximant works.
+
+No claim and no research page on file decides whether a positive
+integer has the word `w_tm`. That sentence rests on a search of the
+ledger and of the research pages on 2 December 2026, for "Thue" and
+for the run lengths as they are written in the corpus: `1 + j + t_j`,
+`4 + i + t_i`, `6 + j + tau(j)`, `d + j + e_j`, and `c + i + t_i`
+here. The pages found record finite tests, formal statements about the
+series and open estimates.
+[[research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/primitive_joint/word_phases/run_series/charged_modules/positive_prices/auxiliary_series|The page on the run series of this word gives an exact recursion in two variables for it, and states that no irrationality theorem for that system is imported or proved]].
+The phase identity that L13539 uses belongs to increments of period
+two and is not available here.
 
 ## Methods tried and why they stop
 
@@ -408,6 +427,18 @@ theorem needs a fixed multiplier, while here `Lambda 3^(O_t)/2^t` is
 multiplied by `3/2` or `1/2` as the word dictates. Inside a run the `y_t`
 are exact multiples, so all the approximation content sits at the even
 steps, where no fixed recurrence applies.
+
+Nor is there a general comparison of the two values of one series to
+fall back on. The series
+`F = (1/3) sum_(j>=0) binom(2j, j) (2/9)^j`, with terms
+`binom(2j, j) 2^j/3^(2j+1)`, converges in the reals and in `Q_2`, and it
+is 1 in the reals and `-1` in `Q_2`. Indeed
+`sum_j binom(2j, j) x^j` squares to `1/(1 - 4x)`, which is 9 at
+`x = 2/9`, so `F^2 = 1` in both fields; the terms are positive; and in
+`Z_2` every term past the first is divisible by 4, so `F = 1/3 = -1`
+modulo 4. For the series of a parity word the two values are tied
+through the word, by the identity above, and not by a property of
+series of this shape.
 
 ### abc and conjectures on sums of S-units
 
@@ -768,19 +799,18 @@ restatement of the polynomial bound, not a step toward it.
 
 ## Next attacks
 
-- Exclude the word `w_tm` of "The surviving class", or the alternating
-  ramp there. L3432, L3964 and L10444 settle the arithmetic ramps,
-  `w_lin` among them, with pairs whose precision is at most `1.0208`
-  times what the base mismatch demands. The pairs recomputed for
-  `w_tm` lose that margin at every order tested. This needs
-  approximants for a series whose consecutive terms are not in
-  geometric ratio, with heights within that factor of their precision,
-  or a different transcendence input at the place 2. For the
-  alternating ramp the approximants of L3444 have the margin, and what
-  is missing is that their values at the seed are nonzero.
-  [[theory/g1_tower/L3430_primitive_coset_rational_obstruction/_index|L3430 (tier 0) reduces that, for every ramp `4j + 5 + b_j` with bits `b_j`, to short members of one explicit lattice of polynomials that are nonzero modulo 3 at each residue]]:
+- Exclude the word `w_tm` of "The surviving class". L3432, L3964 and
+  L10444 settle the arithmetic ramps, `w_lin` among them, with pairs
+  whose precision is at most `1.0208` times what the base mismatch
+  demands. The two-phase schedules are settled too, as "Other ramps"
+  records. The pairs recomputed for `w_tm` lose that margin at every
+  order tested. This needs approximants for a series whose consecutive
+  terms are not in geometric ratio, with heights within that factor of
+  their precision, or a different transcendence input at the place 2.
+  [[theory/g1_tower/L3430_primitive_coset_rational_obstruction/_index|L3430 (tier 0) reduces the exclusion, for every ramp `4j + 5 + b_j` with bits `b_j`, to short members of one explicit lattice of polynomials that are nonzero modulo 3 at each residue]]:
   such members with unbounded margin exist exactly when the seed is
-  not a rational number with denominator prime to 6.
+  not a rational number with denominator prime to 6. For alternating
+  bits they exist, by L13539.
 - Rebuild the Siegel-lemma pairs of L777–L779, which handle arbitrary
   sources at density two thirds, for blocks of growing length. The
   balanced pair fails at density one and the unbalanced pair of L10444

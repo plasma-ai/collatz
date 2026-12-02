@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-11-30T22:04:39Z
+updated: 2026-12-02T10:54:37Z
 ---
 
 # theory/g1_tower
@@ -760,6 +760,17 @@ the word; no such box holds more than a^2 bits, so the method stops
 there. Grouping the blocks does not help: an explicit word passes
 many exact contacts and the next divisibility with a wrong next
 coefficient.
+
+[[theory/g1_tower/L13539_alternating_ramp_exclusion/_index|L13539_alternating_ramp_exclusion/]]: A self-contained proof that no positive integer follows the ramp with
+run lengths 4j + 5 + (j mod 2) and single even steps, with a bound
+for finite prefixes: a start that follows k runs has more than
+k^2/65536 bits. The same at every slope and offset, for run lengths
+c j + d + (j mod 2), with a limit bound. The exclusions themselves
+were on file, on a published theorem. The proof is the mixed-grid
+determinant of L3335 with column spacing two: a unique least term
+gives its exact valuation, column differences give a common power of
+the variable, and the valuation exceeds the height by a positive
+multiple of the cube of the size.
 
 [[theory/g1_tower/L1450_unequal_toll_pair_exclusion/_index|L1450_unequal_toll_pair_exclusion/]]: The fixed-gap schedule d_next = ceil(6d/5), g = ceil(3d/10)
 has no nonnegative integer realizer. An unequal-toll determinant

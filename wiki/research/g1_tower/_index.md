@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-02T04:45:23Z
+updated: 2026-12-02T10:22:44Z
 ---
 
 # research/g1_tower
@@ -85,7 +85,9 @@ alike at the horizon 1/log2(2z/(1+z)); the two limits of such
 arguments for the starts that do not descend, 3.995 at the tilt 8/5
 from the start -1 and 6.528 at every tilt from starts that merge;
 where the interval [0, 2^h) differs, in the endpoint after h steps;
-what a bound at the horizons 3 and 21 would give; and the claims on
+what a bound at the horizons 3 and 21 would give, and by L13538 at
+any horizon past 4.82 with a loss that no bound on every interval
+has; and the claims on
 file about the same sum, of which one bounds it on every interval at
 the horizons 133/100 and 181/100. No bound at the horizon 2 or
 beyond is proved.
