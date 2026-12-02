@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-01T21:55:00Z
+updated: 2026-12-02T00:15:12Z
 ---
 
 # research/frontiers
@@ -2571,8 +2571,15 @@ asks that every positive orbit have upper odd density below one; by
 ceiling `x_t + 1 <= (3/2)^t (x_0 + 1)`, and such orbits form the fast end of
 L529's divergent orbits.
 [[theory/g2_divergence/L983_superlogarithmic_even_step_floor/_index|L983]]
-(tier 0, from L823) gives the best unconditional even-step floor,
-`E_t / log t -> infinity`. The
+(tier 0, from L823) gives the even-step floor `E_t / log t -> infinity`,
+with no rate.
+[[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534 (tier 0) gives the best floor proved for the even steps]]:
+`E_t >= (log2 t)^2/400` up to a term in the seed, from `2^1000` steps
+on, by an elementary and effective argument that uses positivity and
+integrality together; it cannot give a power of t.
+[[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501 (tier 0), clause (i), gives the best floor proved for the runs]]:
+at least about `(ln t)(ln ln t)/530`, with explicit constants, at
+times too large to compute with. The
 [[research/g2_divergence/growth_ceiling_l984/_index|growth-ceiling attack]]
 records the surviving density-one words, with unboundedly many runs in
 every window of a fixed multiple of the bit length. Both approximation routes

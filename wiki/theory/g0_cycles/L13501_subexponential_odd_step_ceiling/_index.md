@@ -6,7 +6,9 @@ desc: |
   M circuits the bit height of circuit starts grows by a factor at most
   exp(530 M / ln(2 + M)). The proof counts crossings of factors 16 with
   L13500 and bounds the least element of a cycle with L328. The bound
-  is asymptotic: it beats the published ceiling only above e^2323.
+  is asymptotic: it beats the published ceiling only above e^2323. The
+  segment bound gives every orbit a floor of order ln t ln ln t for its
+  runs, with explicit constants: the best floor proved for the runs.
 tags: []
 sources: []
 id: L13501
@@ -27,7 +29,7 @@ depends_on:
   - L328
   - L13500
 created: 2026-11-29T09:42:17Z
-updated: 2026-11-30T19:38:10Z
+updated: 2026-12-02T00:15:12Z
 ---
 
 # theory/g0_cycles/L13501_subexponential_odd_step_ceiling
@@ -41,8 +43,8 @@ of a cycle from the cycle identity and L328, the ceiling, and the
 limits of the bound in numbers.
 
 [[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/evidence/_index|evidence/]]: Certified arithmetic for the subexponential ceiling: the constants 530
-and 1070, the thresholds against the published ceiling, and two
-controls.
+and 1070, the thresholds against the published ceiling, two controls,
+and the floor for runs and even steps that follows from clause (i).
 
 ***
 
@@ -106,6 +108,54 @@ the one-circuit estimate (F4) of the proof page. Claim (i) replaces
 that chaining, over long segments, by a count of the fast crossings;
 the segment bound uses no closure condition, and claim (ii) uses the
 closure of the cycle only to bound its least element.
+
+**A floor for the runs and the even steps of every orbit.** Claim (i)
+bounds how many odd terms a given number of runs can hold, so it
+bounds the number of runs from below. For `n >= 1` and `t >= 0` let
+`O_t` be the number of odd terms among the first t terms of the orbit
+of n, `E_t = t - O_t` the number of even ones, and `N_t` the number of
+maximal odd runs that start before time t. Whenever `N_t >= 1`,
+
+    O_t <= N_t h(n) exp(530 (N_t - 1) / ln(1 + N_t)),        E_t >= N_t - 1.
+
+*Proof.* The odd terms before t lie in the `N_t` runs that start
+before t, and by (F1) and (F3) of the proof page a run that starts at
+z has at most `h(z)` terms. The first run starts at some `z_0 <= n`.
+By claim (i) with `M = N_t - 1`, every later start has bit height at
+most `h(z_0) exp(530 M / ln(2 + M))`; when `N_t = 1` there is one run.
+Two consecutive runs are separated by at least one even term.
+
+- **The rate.** Suppose at least half of the first t terms are odd,
+  and put `L = ln(t / (2 h(n)))`. Then
+  `L <= ln N_t + 530 N_t / ln(1 + N_t)`. So
+  `N_t >= (1/530 - o(1)) L ln L` as L grows, and `N_t > L ln L / 1060`
+  as soon as `ln L >= 12`: at `N = L ln L / 1060` and `ln L >= 12`,
+  `ln N >= 0.6265 ln L`, so `530 N / ln(1 + N) <= 0.7981 L`, and
+  `ln N <= 0.00015 L`; the right side of the inequality increases
+  with N. If fewer than half of the terms are odd, `E_t > t/2`. So in
+  every case `E_t >= min(t/2, L ln L / 1060 - 1)` when `ln L >= 12`,
+  and on each orbit `E_t >= (1/530 - o(1)) ln t ln ln t`.
+- **Against the other floors on file.**
+  [[theory/g2_divergence/L983_superlogarithmic_even_step_floor/_index|L983 (tier 0) proves that the even steps of each orbit outgrow every multiple of `log t`, with no rate]],
+  and
+  [[theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512 (tier 0), clause (b), proves `E_t >= A ln t - C_A (1 + ln(n + 2))` for every A, with constants that are not effective]].
+  The floor here has a rate above every multiple of `ln t` and explicit
+  constants, and the seed enters it only through `ln h(n)`, which is of
+  the order of `ln ln n`. It does not give clause (i) of L983, on
+  clusters of runs, nor clause (a) of L13512, which bounds a game and
+  not orbits.
+  [[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534 (tier 0) proves more for the even steps: about `(log2 t)^2/400`, from `2^1000` steps on]].
+  That claim counts even steps and not runs, so for the number of runs
+  the floor here is the best proved.
+- **It is asymptotic only**, as claim (i) is. The bound of claim (i)
+  is below the elementary `(log2 3)^M` of (F4) only when
+  `ln(2 + M) > 530 / ln(log2 3) = 1150.7...`. So the floor exceeds the
+  elementary one, `ln t / ln(log2 3) = 2.171... ln t`, only when
+  `ln ln t` is above about 1151, and it exceeds `A ln t` only when
+  `ln ln t` is above about `530 A`.
+- **It is far from linear.**
+  [[theory/g2_divergence/L984_no_odd_density_one_orbit/_index|L984, which is open, asks for `E_t >= delta' t`]].
+  No floor `t^c` is proved, for the runs or for the even steps.
 
 **Limits, in numbers.** Each of the three limits below is derived on
 the [proof page](_proof.md), Section 4, and recomputed by the evidence.
@@ -172,7 +222,8 @@ L13500. Then rerun the evidence from the repository root:
 
 The [[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/evidence/_index|evidence]]
 checks, in ball arithmetic, the constants 530 and 1070 and every
-number in the limits above, and two controls: the rational cycles of
+number in the limits above, the floor for runs and even steps on
+small starts with its constants, and two controls: the rational cycles of
 the words `1^k 0 1 0^(n-k-2)`, on which one circuit more than doubles
 the bit height and m stays 2 while K grows, and a map without the
 odd-run identity whose cycles have one circuit and K unbounded. It does

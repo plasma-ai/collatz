@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-01T20:03:03Z
+updated: 2026-12-02T00:15:12Z
 ---
 
 # theory/g2_divergence
@@ -484,6 +484,16 @@ preprint statements behind L13524 and L13525 it holds exactly when no
 number below a cycle other than that of 1 falls into that cycle, and
 boundedness alone gives no such comparison. A counterexample would
 need a cycle other than that of 1.
+
+[[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534_squared_log_even_step_floor/]]: On every positive shortcut orbit the number of even steps before
+time t is at least about (log2 t)^2/400: for every start n and time
+t, E_t(n) >= (max(log2 t - 2, 0)^2 - (log2 U)^2)/400 with
+U = max(2^1000, 100 (2 + b(n))). It comes from a local floor: among
+N >= 2^1000 steps from a start of at most N/5 bits there are more
+than (log2 N)/100 even ones. The proof is elementary and effective,
+by rational approximants at two orders to a sparse polynomial at a
+power of 2/3; it uses positivity and integrality once each. L984
+stays open.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally
@@ -2217,14 +2227,16 @@ orbit, for every J and eta > 0, every late interval
 (t/(log_2 3 + eta), t] contains at least J starts of maximal odd runs,
 so the number E_t of even steps before time t satisfies
 E_t / log t -> infinity. L823's cluster law applied to an integer
-seed; ineffective. Proved; map: T.
+seed; ineffective. L13534 gives E_t the explicit floor
+(log2 t)^2/400 by another route. Proved; map: T.
 
 [[theory/g2_divergence/L984_no_odd_density_one_orbit/_index|L984_no_odd_density_one_orbit/]]: L984 (no odd-density-one orbit): every positive shortcut orbit has
 upper odd density below one; by L982 this is the growth ceiling
 limsup (log x_t)/t < log(3/2), the first improvement on the exponent
 of the trivial (3/2)^t ceiling. Its explicit form asks for one
-delta' > 0 for all orbits. Known: L983's superlogarithmic even-step
-floor. Open; map: T.
+delta' > 0 for all orbits, and a uniform form asks for
+E_t(n) >= c t - C (1 + b(n)) at every time. Known: a floor of about
+(log2 t)^2/400 for the even steps, from L13534. Open; map: T.
 
 [[theory/g2_divergence/b1/_index|b1/]]: Structural foundations of the bad set and the predecessor-pressure
 ladder: B's skeleton and floor, the parity-word calculus above it,

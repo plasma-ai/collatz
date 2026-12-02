@@ -2,12 +2,12 @@
 name: theory/g0_cycles/L13501_subexponential_odd_step_ceiling/evidence
 desc: |
   Certified arithmetic for the subexponential ceiling: the constants 530
-  and 1070, the thresholds against the published ceiling, and two
-  controls.
+  and 1070, the thresholds against the published ceiling, two controls,
+  and the floor for runs and even steps that follows from clause (i).
 tags: []
 sources: []
 created: 2026-11-29T10:34:35Z
-updated: 2026-11-30T19:01:03Z
+updated: 2026-12-01T23:46:10Z
 ---
 
 # theory/g0_cycles/L13501_subexponential_odd_step_ceiling/evidence
@@ -23,8 +23,8 @@ Run from the repository root:
     uv run --no-sync python \
         wiki/theory/g0_cycles/L13501_subexponential_odd_step_ceiling/evidence/main.py
 
-The full run takes under a second; `--quick` shortens one range. Exit
-status 0 means every check passed.
+The full run takes a few seconds; `--quick` shortens two ranges and
+takes under a second. Exit status 0 means every check passed.
 
 Integer and rational arithmetic is exact. Logarithms are taken in ball
 arithmetic, and a comparison counts only when it holds for every real
@@ -47,6 +47,12 @@ number in the balls.
 5. A control with the odd-run identity dropped: a map affine on residue
    classes modulo 30 has cycles with one circuit and `k + 1` odd
    elements for `k = 1..29`.
+6. The floor for runs and even steps that the claim's page derives
+   from clause (i): on every start below `2^12` and every time up to
+   400, the length of each run, `E_t >= N_t - 1` and the bound for
+   `O_t`; the constants `530 / ln(log2 3)` and `1 / ln(log2 3)`; and
+   the arithmetic of the explicit form at `ln L >= 12`.
+
 **What is not checked.** L13500, L328 and the published theorem behind
 L13500 are inputs and are not rerun. The finite checks accompany the
 proof and do not replace it.

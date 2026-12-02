@@ -38,7 +38,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13522]
 created: 2026-12-01T07:38:08Z
-updated: 2026-12-01T21:55:00Z
+updated: 2026-12-01T23:46:10Z
 ---
 
 # theory/spine_potential/L13523_power_saving_run_slope_reduction
@@ -446,8 +446,10 @@ the corpus's route at `21/32` would all remain.
   explicit slope, from a bound on orbits without repeat.
 - [[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501, clause (i), gives the best bound of this kind proved for every orbit]]:
   it bounds the bit heights of the run starts, and with them `O_t`,
-  subexponentially in the number of runs. No slope is known to be
-  admissible.
+  subexponentially in the number of runs. Read as a floor, it gives an
+  orbit that is at least half odd steps at least about
+  `(ln t)(ln ln t)/530` runs before time t; its card has the
+  derivation. No slope is known to be admissible.
 - [[theory/g2_divergence/L984_no_odd_density_one_orbit/_index|L984 would follow from any admissible slope]]:
   the runs before time t number at most one more than the even terms.
 - [[theory/spine_potential/L13527_exceptional_starts_logarithmic_density/_index|L13527 shows that L527 needs less than the saving]]:

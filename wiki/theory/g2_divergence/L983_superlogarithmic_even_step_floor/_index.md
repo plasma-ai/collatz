@@ -6,7 +6,8 @@ desc: |
   (t/(log_2 3 + eta), t] contains at least J starts of maximal odd runs,
   so the number E_t of even steps before time t satisfies
   E_t / log t -> infinity. L823's cluster law applied to an integer
-  seed; ineffective. Proved; map: T.
+  seed; ineffective. L13534 gives E_t the explicit floor
+  (log2 t)^2/400 by another route. Proved; map: T.
 tags: []
 sources: []
 id: L983
@@ -25,7 +26,7 @@ status: proved
 tier: 0
 depends_on: [L823]
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-30T21:36:18Z
+updated: 2026-12-02T00:15:12Z
 ---
 
 # theory/g2_divergence/L983_superlogarithmic_even_step_floor
@@ -50,10 +51,16 @@ The growth-ceiling target
 [[theory/g2_divergence/L984_no_odd_density_one_orbit/_index|L984]] asks
 whether every positive orbit has `E_t >= delta' t` along all large `t`,
 for some `delta' > 0` depending on the orbit (for an absolute `delta'`
-in its explicit form). This card records the strongest unconditional
-lower bound on `E_t` that the corpus supports: `E_t` grows faster than
-every multiple of `log t`.
-[[theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512 proves the same floor by another route, with one constant for every seed: E_t >= A log t - C_A (1 + log(n + 2)) for every A]].
+in its explicit form). This card proves that `E_t` grows faster than
+every multiple of `log t`, with no rate, and part (i) below, on
+clusters of runs. It is not the best floor proved for `E_t`.
+[[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534 (tier 0) proves `E_t >= (log2 t)^2/400` up to a term in the seed, from `2^1000` steps on]],
+by an elementary and effective argument that says nothing on clusters.
+[[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501 (tier 0), clause (i), gives every orbit at least about `(ln t)(ln ln t)/530` runs, with explicit constants]],
+by counting the fast crossings of the bit height; that floor passes
+the elementary one only at times with `ln ln t` above about 1151, and
+it says nothing on clusters either.
+[[theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512 proves the floor of this card by another route, with one constant for every seed: E_t >= A log t - C_A (1 + log(n + 2)) for every A]].
 It does not give part (i) below. The size bound on single odd runs (a run
 starting at value `x` has length at most `log_2(x + 1)`, together with
 the trivial ceiling of
@@ -64,7 +71,8 @@ time. Part (i) says that no fixed number `J` of consecutive runs and gaps
 can stretch across a window with ratio above `log_2 3`. On a convergent
 orbit both parts are immediate; the content concerns divergent orbits, and
 above all the hypothetical density-one orbits of L984, for which the gap
-between `E_t = omega(log t)` and `E_t >= delta' t` is the open problem.
+between a floor of order `(log t)^2` and `E_t >= delta' t` is the
+open problem.
 
 ## Proof and dependencies
 
@@ -110,9 +118,10 @@ review. No formalization is asserted.
 - [x] Superlogarithmic floor for the even-step count of every positive
       orbit, from L823 with `D = 1`
 - [ ] Independent fresh-context adversarial verification (tier 1)
-- [ ] An effective rate for `E_t / log t -> infinity`: it needs
-      effective bounds for the S-unit approximations that L823 obtains
-      from the Subspace Theorem
+- [ ] An effective form of part (i): it needs effective bounds for the
+      S-unit approximations that L823 obtains from the Subspace
+      Theorem. For part (ii), L13534 and L13501 (i) give explicit
+      rates by other routes
 - [ ] A floor of the form `E_t >= t^c`, or the linear floor of L984 on a
       density-one orbit; [[research/g2_divergence/growth_ceiling_l984/_index|the
       growth-ceiling attack]] records why fixed-cluster methods stop at

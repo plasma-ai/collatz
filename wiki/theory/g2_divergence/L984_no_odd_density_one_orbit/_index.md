@@ -5,8 +5,9 @@ desc: |
   upper odd density below one; by L982 this is the growth ceiling
   limsup (log x_t)/t < log(3/2), the first improvement on the exponent
   of the trivial (3/2)^t ceiling. Its explicit form asks for one
-  delta' > 0 for all orbits. Known: L983's superlogarithmic even-step
-  floor. Open; map: T.
+  delta' > 0 for all orbits, and a uniform form asks for
+  E_t(n) >= c t - C (1 + b(n)) at every time. Known: a floor of about
+  (log2 t)^2/400 for the even steps, from L13534. Open; map: T.
 tags: []
 sources: []
 id: L984
@@ -19,7 +20,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-30T17:00:43Z
+updated: 2026-12-02T00:15:12Z
 ---
 
 # theory/g2_divergence/L984_no_odd_density_one_orbit
@@ -53,12 +54,57 @@ integer `-1` is fixed by `T` with every step odd, and the 2-adic integer
 with any prescribed parity word exists, so a proof has to use positivity
 and integrality together.
 
+**The uniform form.** A stronger form holds at every time and is
+uniform in the seed: there are `c > 0` and C with
+
+    E_t(n) >= c t - C (1 + b(n))        for every n >= 1 and every t >= 0,
+
+where `E_t(n)` is the number of even steps of n before time t and
+`b(n)` is the bit length of n. It gives the explicit form with
+`delta' = c`. The term in the seed is needed: `2^t - 1` makes t odd
+steps before its first even one. It is open, and it is the conclusion
+of two open hypotheses on file.
+
+- [[theory/g2_divergence/L13506_paid_move_game_even_step_floor/_index|L13506 (tier 0), clause (c)]]:
+  if the largest state of its game satisfies `M_k <= A^(k+1)`, then
+  `E_t(n) >= ((t - 2) ln(3/2) - (1 + ceil(log10(n + 1))) ln A) / (ln 3 + ln A)`.
+- [[theory/spine_potential/L13523_power_saving_run_slope_reduction/_index|L13523 (tier 0)]]
+  calls a slope a admissible when
+  `O_t(n) <= a N_t(n) + Lambda log2(n + 1) + B_0` up to the first
+  repeat of the orbit, with `N_t` the number of odd runs started before
+  time t. The runs number at most one more than the even steps, so an
+  admissible slope gives the uniform form up to the first repeat, with
+  `c = 1/(a + 1)`. After a repeat the orbit is a cycle, on which more
+  than `1 - log_3 2 = 0.369...` of the steps are even, because
+  `3^K < 2^p` for a cycle of period p with K odd steps. No slope is
+  known to be admissible, and a slope asks more than the uniform form:
+  it counts runs, not even steps.
+
 ## Known partial results
 
+- [[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534 (tier 0)]]
+  gives the best floor proved for the even steps:
+  `E_t(n) >= (max(log2 t - 2, 0)^2 - (log2 U)^2)/400` with
+  `U = max(2^1000, 100 (2 + b(n)))`, for every start and every time.
+  It comes from a local floor, more than `(log2 N)/100` even steps
+  among `N >= 2^1000` steps from a start of at most `N/5` bits, added
+  over the intervals `[s, 4s)` of the orbit. It is elementary and
+  effective, and it uses positivity and integrality together. It says
+  nothing below `2^1000` steps, and its method cannot give a power of
+  t. The claim needs `E_t >= delta' t` along all large `t`.
+- [[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501 (tier 0), clause (i)]],
+  gives the best floor proved for the number of runs. On every orbit
+  the bit heights of the starts of `M + 1` consecutive odd runs grow by
+  a factor at most `exp(530 M / ln(2 + M))`. So an orbit with at least
+  half of its first t steps odd has at least about
+  `(ln t)(ln ln t)/530` runs before time t, with explicit constants.
+  That floor is asymptotic only: it passes the elementary
+  `2.171... ln t` only when `ln ln t` is above about 1151.
 - [[theory/g2_divergence/L983_superlogarithmic_even_step_floor/_index|L983]]:
   the even-step count of every positive orbit satisfies
-  `E_t / log t -> infinity`, with no rate; the claim needs `E_t >= delta' t`
-  along all large `t`.
+  `E_t / log t -> infinity`, with no rate, and no fixed number of
+  consecutive runs spans a late window of ratio above `log_2 3`.
+  [[theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512 (tier 0) gives `E_t >= A ln t - C_A (1 + ln(n + 2))` for every A, with one constant for every seed and no effective value]].
 - [[theory/g1_tower/L823_lacunary_run_seed_transcendence/_index|L823]] and
   [[theory/g1_tower/L824_normalized_cluster_seed_irrationality/_index|L824]]
   exclude every parity word in which, for some fixed number of consecutive
@@ -110,5 +156,5 @@ other card.
       many runs, such as the word with odd runs of lengths 1, 2, 3, ...
       separated by single even steps, whose seed is the theta-type series
       recorded on the research page; no corpus method reaches it.
-- [ ] An effective form of L983, or any floor `E_t >= t^c` with `c > 0` on
-      every positive orbit.
+- [ ] Any floor `E_t >= t^c` with `c > 0` on every positive orbit. The
+      best floor proved is about `(log2 t)^2/400`, from L13534.

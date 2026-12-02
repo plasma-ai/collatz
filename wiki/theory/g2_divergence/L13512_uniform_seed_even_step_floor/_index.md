@@ -31,7 +31,7 @@ status: proved
 tier: 0
 depends_on: [L13511, L13506, L982]
 created: 2026-11-30T21:33:00Z
-updated: 2026-11-30T22:54:33Z
+updated: 2026-12-02T00:15:12Z
 ---
 
 # theory/g2_divergence/L13512_uniform_seed_even_step_floor
@@ -124,6 +124,19 @@ before its first even one.
   makes the dependence on the seed explicit: one constant `C_A` serves
   every seed. It does not give L983 (i) or L983's statement on run
   starts.
+- [[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534 (tier 0) gives orbits the best floor proved]]:
+  `E_t(n) >= (log2 t)^2/800 - (1000 + log2(2 + b(n)))^2/400 - 1/100`
+  for every seed and time, with every constant explicit. It concerns
+  orbits and says nothing about the game, so clause (a) is not implied
+  by it.
+- [[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501 (tier 0), clause (i), also gives orbits a better floor than clause (b)]]:
+  an orbit with at least half of its first t steps odd has at least
+  about `(ln t)(ln ln t)/530` even steps before time t, with explicit
+  constants, and the seed enters only through `ln ln n`. That rate is
+  above `A ln t` for every A, at times with `ln ln t` above about
+  `530 A`. So clause (b) is not the best floor proved for orbits.
+  Clause (a) is not implied by L13501: it bounds every walk of the
+  game, and L13501 concerns orbits.
 - [[theory/g2_divergence/L984_no_odd_density_one_orbit/_index|L984, that no orbit has upper odd density one, stays open]].
   Its explicit form asks for a linear floor. Clause (b) is a
   logarithmic one, with every coefficient.

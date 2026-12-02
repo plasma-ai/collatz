@@ -33,6 +33,15 @@ Checks:
    x by 5/3 when 3 | x and by 2 otherwise, and an even x by 3/5 when 5 | x
    and by 1/2 otherwise, has for k = 1..29 a cycle through 3^k with one
    circuit and k + 1 odd elements, so no bound on K by m holds for it.
+6. The floor for runs and even steps on the card. On every start below
+   2^12 and every time t <= 400: a maximal odd run that starts at z has
+   exactly v2(z + 1) terms and 2^(v2(z + 1)) <= z + 1; E_t >= N_t - 1;
+   and O_t <= N_t h(n) exp(530 (N_t - 1) / ln(1 + N_t)), compared in
+   floating-point logarithms with a margin of 10^-9. The constants:
+   530 / ln(log2 3) lies in (1150.7, 1150.8) and 1 / ln(log2 3) in
+   (2.171, 2.172); at ln L = 12, 1 - (ln 1060 - ln 12)/12 > 0.6265,
+   1/(2 * 0.6265) < 0.7981 and 24/e^12 < 0.00015; and
+   ln N + 530 N / ln(1 + N) < L at N = L ln L / 1060 for sample L.
 What the run does not check: Theorem 3.1 of Evertse and Ferretti, L13500
 and L328, consumed as recorded; and the claim for every orbit and cycle,
 which the proof establishes. Finite checks accompany the proof and do not
@@ -43,9 +52,11 @@ Run from the repository root:
     uv run --no-sync python \
         wiki/theory/g0_cycles/L13501_subexponential_odd_step_ceiling/evidence/main.py
 
-Runtime: under 1 s, with --quick (the ratio check to 10^4) or full.
+Runtime: a few seconds; under 1 s with --quick (the ratio check to 10^4
+and the floor check on the starts below 2^8).
 """
 
+import math
 import sys
 from fractions import Fraction
 
@@ -60,6 +71,10 @@ RATIO_M = 10**5
 QUICK_RATIO_M = 10**4
 SAMPLE_LOG_M = (190, 191, 200, 500, 1000, 5000, 20000)
 SAMPLE_CROSS_LOG_M = (5, 50, 100, 101, 1000, 2000, 2322)
+FLOOR_BITS = 12
+QUICK_FLOOR_BITS = 8
+FLOOR_STEPS = 400
+FLOOR_LOG_L = (12, 13, 20, 50, 200)
 
 
 def check_segment(checker: Checker) -> None:
@@ -215,6 +230,68 @@ def check_controls(checker: Checker) -> None:
     )
 
 
+def check_floor(checker: Checker, bits: int) -> None:
+    """Check 6: the floor for runs and even steps on the card."""
+    bad = runs_seen = 0
+    for n in range(1, 1 << bits):
+        x, odd, runs, previous_odd = n, 0, 0, False
+        height = math.log2(n + 1)
+        for t in range(1, FLOOR_STEPS + 1):
+            if x & 1:
+                if not previous_odd:
+                    runs += 1
+                    # (F1): the run that starts at x has exactly v2(x + 1) terms
+                    depth = ((x + 1) & -(x + 1)).bit_length() - 1
+                    y = x
+                    for _ in range(depth):
+                        bad += not y & 1
+                        y = (3 * y + 1) // 2
+                    bad += bool(y & 1) or (1 << depth) > x + 1
+                odd += 1
+                previous_odd = True
+                x = (3 * x + 1) // 2
+            else:
+                previous_odd = False
+                x //= 2
+            # after t steps: E_t >= N_t - 1, and the bound for O_t
+            bad += (t - odd) < runs - 1
+            if runs >= 1:
+                limit = math.log(runs) + math.log(height) + SEGMENT * (runs - 1) / math.log(1 + runs)
+                bad += math.log(odd) > limit + 1e-9
+        runs_seen = max(runs_seen, runs)
+    checker.check(
+        f"on every start below 2^{bits} and every t <= {FLOOR_STEPS}: a run from z has"
+        " v2(z + 1) <= h(z) terms, E_t >= N_t - 1, and"
+        " O_t <= N_t h(n) exp(530 (N_t - 1) / ln(1 + N_t))",
+        bad == 0 and runs_seen >= 2,
+        f"{bad} failures; up to {runs_seen} runs",
+    )
+    ln_log2_3 = (arb(3).log() / arb(2).log()).log()
+    checker.check(
+        "530 / ln(log2 3) lies in (1150.7, 1150.8) and 1 / ln(log2 3) in (2.171, 2.172)",
+        bool(SEGMENT / ln_log2_3 > fmpq(11507, 10)) and bool(SEGMENT / ln_log2_3 < fmpq(11508, 10))
+        and bool(1 / ln_log2_3 > fmpq(2171, 1000)) and bool(1 / ln_log2_3 < fmpq(2172, 1000)),
+    )
+    shift = arb(1060).log() - arb(12).log()
+    slope = 1 - shift / 12
+    checker.check(
+        "at ln L = 12: 1 - (ln 1060 - ln 12)/12 > 0.6265, 1/(2 * 0.6265) < 0.7981,"
+        " 24/e^12 < 0.00015, and 0.7981 + 0.00015 < 1",
+        bool(slope > fmpq(6265, 10000)) and Fraction(10000, 2 * 6265) < Fraction(7981, 10000)
+        and bool(24 / arb(12).exp() < fmpq(15, 100000))
+        and Fraction(7981, 10000) + Fraction(15, 100000) < 1,
+    )
+    good = True
+    for log_l in FLOOR_LOG_L:
+        size = arb(log_l).exp()
+        runs = size * log_l / 1060
+        good = good and bool(runs.log() + SEGMENT * runs / (1 + runs).log() < size)
+    checker.check(
+        "ln N + 530 N / ln(1 + N) < L at N = L ln L / 1060, for ln L in " + ", ".join(map(str, FLOOR_LOG_L)),
+        good,
+    )
+
+
 def main() -> int:
     """Run every check and return the exit status."""
     args = evidence_parser(__doc__.split("\n")[0]).parse_args()
@@ -224,6 +301,7 @@ def main() -> int:
     check_ceiling(checker, QUICK_RATIO_M if args.quick else RATIO_M)
     check_thresholds(checker)
     check_controls(checker)
+    check_floor(checker, QUICK_FLOOR_BITS if args.quick else FLOOR_BITS)
     return checker.finish()
 
 

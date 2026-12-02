@@ -7,12 +7,13 @@ desc: |
   unboundedly many runs per bit-length window, seven methods with
   post-mortems, the base mismatch behind the log_2 3 and 0.9463...
   thresholds, and reformulations through Rozier's hypothesis, Mazur's
-  predecessor theorem and the finite game of L13506. No link toward the
-  target moved.
+  predecessor theorem and the finite game of L13506. The best floor
+  proved for the even steps is the squared logarithm of L13534. No
+  link toward the target moved.
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-30T22:54:33Z
+updated: 2026-12-02T00:15:12Z
 ---
 
 # research/g2_divergence/growth_ceiling_l984
@@ -64,6 +65,8 @@ proof). In `y`-coordinates the same seed reads
    `eta > 0`, eventually `r_(k+J) <= (log_2 3 + eta) r_k`: no cluster of `J`
    consecutive runs and gaps spans a window of end-to-start ratio above
    `log_2 3 + eta`. So `E_t / log t -> infinity` on every orbit.
+   [[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501 (tier 0), clause (i), gives the count of runs a rate: an orbit with at least half of its first t steps odd has at least about `(ln t)(ln ln t)/530` runs before time t, with explicit constants]].
+   [[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534 (tier 0) gives the even steps a squared logarithm: `E_t >= (log2 t)^2/400` up to a term in the seed, from `2^1000` steps on]].
 4. **Held** ([[theory/g1_tower/L824_normalized_cluster_seed_irrationality/_index|L824]],
    tier 1). For every fixed `J`, the `J + 1` runs starting at `r_k`, with
    the gaps between them, eventually span at most `1 + o(1)` times the bit
@@ -74,9 +77,12 @@ proof). In `y`-coordinates the same seed reads
    section, this gap is L984 itself restricted to the words that no corpus
    method reaches; no reduction of it to an easier statement was found.
 
-No link toward the target has moved. L983 is a proved floor that the target
-would improve from `omega(log t)` to linear, and
-[[theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512 gives that floor with one constant for every seed]];
+No link toward the target has moved. The best floor proved for the even
+steps is that of L13534, about `(log2 t)^2/400`, and the target would
+improve it to linear; for the runs it is that of L13501 (i), of order
+`log t log log t`. L983 gives `omega(log t)` together with the
+cluster law, and
+[[theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512 gives every multiple of `log t` with one constant for every seed]];
 the rest of the page is the
 obstruction map below, with the reason each method stops, and two
 reformulations.
@@ -95,6 +101,8 @@ surviving class.
 | a supercritical pattern repeated past the floor `2^(pR) <= D x + c` | L261 Theorem B | Liouville at the place 2 |
 | infinitely many `J`-clusters of runs with start ratio above `log_2 3 + eta` | L823 | Subspace Theorem on a moving tail |
 | on a divergent orbit, infinitely many `J`-clusters longer than `1 + eta` times the bit length at their start | L824 | normalized tail cancellation |
+| at most `(ln t)(ln ln t)/1100` runs before time t, at infinitely many times t before which at least half of the steps are odd | [[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index\|L13501]] (i) | a count of the fast crossings of the bit height, by a quantitative Subspace theorem |
+| fewer than `(max(log2 t - 2, 0)^2 - (log2 U)^2)/400` even steps before some time t, with `U = max(2^1000, 100 (2 + b))` and b the bit length of the realizer | [[theory/g2_divergence/L13534_squared_log_even_step_floor/_index\|L13534]] | approximants at two orders to a sparse polynomial at a power of `2/3`; positivity and integrality |
 | bounded odd mantissas at the run starts of a divergent orbit | [[theory/g1_tower/L579_bounded_recycling_exclusion/_index\|L579]], [[theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index\|L580]] | S-unit finiteness of the hop equation |
 | the 222/322 depth substitutions with quadratic positions | [[theory/g2_divergence/L774_weighted_tschakaloff_pade/_index\|L774]]–L776 | Tschakaloff–Padé irrationality |
 
@@ -114,6 +122,15 @@ run start and longer than `1 + eta` times the bit length there contains at
 least `J` runs. A single run may still be long, up to about `log_2(3/2)`
 times its start time; what the held links forbid is a bounded number of
 runs covering a window much longer than the bit length.
+
+L13501 (i) and L13534 remove more words than this definition does: by
+their rows in the table, a word of `S` with too few runs, at most
+`(ln t)(ln ln t)/1100` before infinitely many times t, or with too few
+even steps, belongs to no positive integer. Both bounds hold
+for every number of runs at once, with explicit constants, where L823
+and L824 hold for each fixed `J` from a threshold that is not
+effective. The canonical word below has about `(2t)^(1/2)` runs and
+even steps before time t and is not touched.
 
 `S` contains explicit words. The **canonical surviving word** is
 
@@ -342,6 +359,22 @@ window long enough to pin down `y_t` holds unboundedly many even steps on a
 word of `S`. Baker-type and Subspace-type bounds degrade with the number of
 terms, and Stewart's own bound grows only like `log log n`.
 
+A bound of that strength does give a floor when it is added over one
+orbit.
+[[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534 (tier 0) proves that N steps from a start of at most `N/5` bits hold more than `(log2 N)/100` even steps, for `N >= 2^1000`]]:
+a logarithm of the number of bits, as in Stewart's theorem, but for
+the sum of the identity of a segment and by an elementary argument
+with approximants at two orders. Applied to the intervals `[s, 4s)`
+of an orbit, each from the true state at its start, it gives
+`E_t >= (log2 t)^2/400` up to a term in the seed. The same sum applied
+to the elementary run bound, which gives 2 even steps in each
+interval, gives the floor of order `log t`. The approximants have
+order twice their degree, above the `log_2 3` that the post-mortem on
+Padé pairs asks for, at negligible heights; that is possible only
+because at most `(log2 N)/100` positions fit one coarse grid, so the
+argument reads no more even steps than that in a window and cannot
+give a power of t. It says nothing about the canonical word.
+
 ### A finite game, and the Fourier transform of a self-similar measure
 
 [[theory/g2_divergence/L13506_paid_move_game_even_step_floor/_index|L13506]]
@@ -429,7 +462,13 @@ theorem at a fixed number of terms does better:
 the floor of L983 with a constant that is uniform in the seed. Its
 constants are not effective, and it stops at every multiple of `ln t`:
 the argument takes R paid moves at a time, for any fixed R, and has no
-control of its constant as R grows. For general sums of terms
+control of its constant as R grows. For orbits, though not for the
+game,
+[[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501 (i) passes every multiple of `ln t` and reaches `ln t ln ln t`]]:
+it counts the fast crossings of the bit height over any number of
+runs, with a quantitative Subspace theorem; and L13534 reaches the
+squared logarithm, by the argument described under "Two-base digit
+methods" above. For general sums of terms
 `2^a 3^b`,
 [[theory/g1_tower/L1457_positive_sunit_uniformity_obstruction/_index|L1457 shows that no constant linear in the number of terms can hold]],
 so a proof must use the order of the terms and the bound on the

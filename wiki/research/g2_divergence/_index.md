@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-11-30T17:00:43Z
+updated: 2026-12-02T00:15:12Z
 ---
 
 # research/g2_divergence
@@ -195,8 +195,9 @@ words the corpus excludes, the surviving density-one words with
 unboundedly many runs per bit-length window, seven methods with
 post-mortems, the base mismatch behind the log_2 3 and 0.9463...
 thresholds, and reformulations through Rozier's hypothesis, Mazur's
-predecessor theorem and the finite game of L13506. No link toward the
-target moved.
+predecessor theorem and the finite game of L13506. The best floor
+proved for the even steps is the squared logarithm of L13534. No
+link toward the target moved.
 
 [[research/g2_divergence/kl/_index|kl/]]: The kl family, the interlock between the S_W witness families and the
 KL counting machinery of density exponents: the KL-Count interlock,
