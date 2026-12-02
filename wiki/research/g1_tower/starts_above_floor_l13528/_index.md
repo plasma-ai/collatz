@@ -7,11 +7,11 @@ desc: |
   bound that are closed (copying one orbit, and counting arrivals), and
   a barrier: a head of half the bits need not reach the same last term.
   Each result is marked as derived again or read once. No bound for the
-  count below the exponent 0.9654 is proved.
+  count below the exponent 0.96446 is proved.
 tags: []
 sources: []
 created: 2026-12-01T15:06:49Z
-updated: 2026-12-01T21:55:00Z
+updated: 2026-12-02T04:45:23Z
 ---
 
 # research/g1_tower/starts_above_floor_l13528
@@ -35,6 +35,7 @@ These notes concern six claims.
 [[theory/spine_potential/L13531_two_parity_windows_half_floor/_index|L13531 (tier 0) lowers the exponent of the count at the half floor, with a second window of parities longer than the bit length]].
 [[theory/spine_potential/L13532_block_energy_half_floor/_index|L13532 (tier 0) lowers it again, to `0.96928`, with the energy of blocks of letters]].
 [[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533 (tier 0) lowers it to `0.9654`, by separating many pieces of the word at once and charging them together]].
+[[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537 (tier 0) lowers it to `0.96446`, with the same estimate and other parameters]].
 The cards own the statements and the proofs. This page records what is
 measured, where the count stands, which ways to bound it are closed,
 and one barrier. It proves nothing about L527.
@@ -127,13 +128,17 @@ The upper exponent of `D(h)`, that is, the upper limit of
 
 | What | Value | Kind |
 |---|---|---|
-| Proved, with no hypothesis | at most `0.9654`; at most `0.97518` by an elementary argument | theorems |
+| Proved, with no hypothesis | at most `0.96446`; at most `0.97518` by an elementary argument | theorems |
 | The least that separate fourth moments of chunks can give | `(1 + 2E)/3 = 0.96663...`, with `E = 0.94995...` | the ceiling of a calculation, which the first row has passed |
 | Enough for the slope `16/7` and L527 | any value below `21/64 = 0.328125` | a threshold |
 | The least that one block of free parities can give | about `0.9499...` | the ceiling of a method |
 | The model of independent parities | no such start at large size | a heuristic |
 
 The first row is
+[[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537 (tier 0)]],
+which gives `0.96446` with the estimate of L13533 at the horizon
+`171/100`, the moments of blocks of 8, 14 and 16 letters and a finer
+clock, after
 [[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533 (tier 0)]],
 whose clause (d) gives `0.9654` with a constant that is not
 effective, after
@@ -211,6 +216,8 @@ The exponent becomes `0.9654`, which is `0.0012` below the ceiling of
 the second row. The certificate is a finite computation on blocks of 8
 letters, with twelve orders; what the method can reach with other
 parameters is not known.
+[[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537 (tier 0) changes the parameters: the horizon `171/100`, blocks of 8, 14 and 16 letters, and a clock of 10,000 cells whose thresholds lie between the points of the table of rates]].
+The exponent becomes `0.96446`, a gain of `0.00094`.
 [[research/g1_tower/mixed_mass_past_bit_length/_index|The same estimate bounds the sum over the interval at the horizons `1.33` and `1.81`, and the page says why no estimate of this kind reaches the horizon 3]].
 
 **The visits of one orbit.** For the number of terms below X of a list

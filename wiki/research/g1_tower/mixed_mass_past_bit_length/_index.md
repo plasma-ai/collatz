@@ -17,7 +17,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T19:08:23Z
-updated: 2026-12-02T02:44:08Z
+updated: 2026-12-02T04:45:23Z
 ---
 
 # research/g1_tower/mixed_mass_past_bit_length
@@ -132,9 +132,12 @@ every cycle, by a bound that depends on C; nothing here computes C.
 **At the horizon 3.** A bound at a short horizon already moves a
 filed count. `N(H)` is the number of odd starts of H bits whose first
 16H odd terms are at least `2^(floor(H/2))`, as in L13531. The best
-bound proved is `N(H) <= C H^c 2^(0.9654 H)`,
-[[theory/spine_potential/L13533_joint_projection_half_floor/_index|by L13533 (tier 0)]],
-from an estimate at the horizon `5/3` that holds on every interval.
+bound proved is `N(H) <= C H^3 2^(0.96446 H)`,
+[[theory/spine_potential/L13537_guarded_count_horizon_171/_index|by L13537 (tier 0)]],
+from the estimate of
+[[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533 (tier 0)]]
+at the horizon `171/100`, which holds on every interval; L13533 itself
+has `0.9654`, from the horizon `5/3`.
 Suppose `M(8/5, 3, eps)` holds and
 put `p = 8/13`, `beta = log2 3`. By Remark 1 with `tau = p`, at most
 `C h^C 2^((3 H_2(p) - 2 + eps) h)` of the `n < 2^h` have more than
@@ -559,6 +562,19 @@ here.
   bounds fails there. They are far above the free value, so they are
   not the estimate `M(z, L, eps)`; the whole sum at a fixed tilt and a
   fixed horizon is not bounded by them.
+- **One endpoint at a time gives no saving.** The starts of
+  `[0, 2^h)` with s even steps among q, `s <= h`, end at no more than
+  `2^(h+1) 3^(q-s)/2^q + 1` integers, by the identity of a segment,
+  and clause (c) of L13536 bounds the starts that reach one of them by
+  `C_v v^s`. With `beta = log2 3`, the product is below `2^h` only
+  when `s/q > (beta - 1)/(beta - log2 v)`. That is `0.633...` at the
+  base `2^gamma = 1.5814` of that clause, and it cannot go below
+  `beta - 1 = 0.585...`, because the base is at least `3/2`. The
+  typical share of even steps is `1/2`, which a base `4/3` would
+  reach. So a count by single endpoints says nothing about the starts
+  with at most half of their steps even. The starts that do not
+  descend are among them: they have fewer than
+  `1 - 1/beta = 0.369...` of their steps even.
 - **On every interval, a little past the bit length.**
   [[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533 (tier 0), clause (c), bounds the sum on every set of `2^h` consecutive integers, at every horizon and tilt, by a rate that a finite program bounds; clause (e) is the result at the tilt `8/5` and the horizons `133/100` and `181/100`]].
 - **With a loss.**

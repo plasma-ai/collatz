@@ -25,7 +25,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-29T09:42:17Z
-updated: 2026-11-29T11:44:49Z
+updated: 2026-12-02T07:01:40Z
 ---
 
 # theory/g0_cycles/L13500_fast_height_crossing_count
@@ -170,3 +170,6 @@ Theorem 3.1. A polynomial bound in r for the fast crossings of a single
 closed orbit would give a much stronger ceiling for cycles than
 L13501's; nothing here decides whether one holds, since the count of
 subspaces does not see that the crossings come from one cycle.
+[[research/g0_cycles/fast_crossing_count_l13500/_index|A research page records one route to a count `e^(o(r))` for every orbit, through an unproved lemma on semistable weight systems]]:
+the lemma would lower the constant `95/2` and not the order, and the
+step that was to lower the order is missing.

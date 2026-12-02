@@ -17,7 +17,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-28T15:31:21Z
-updated: 2026-10-28T15:31:21Z
+updated: 2026-12-02T08:13:47Z
 ---
 
 # Original-source height for arithmetic-depth unit-stretch prefixes
@@ -42,6 +42,11 @@ in [[theory/g2_divergence/L774_weighted_tschakaloff_pade/_index|L774's weighted 
 and [[theory/g1_tower/L3482_unsigned_theta_value/_index|L3482's unbalanced theta calculation]];
 no novelty of method is asserted. Those results are context, not premises
 for the self-contained proof here.
+
+For orbits of odd density one,
+[[research/g2_divergence/growth_ceiling_l984/_index|the growth-ceiling page reads this claim at $d=r=1$ with unit stretches, the word $1\,0\,11\,0\,111\,0\cdots$]].
+The irrationality of $F_q(x)$ in the proof makes the 2-adic integer with
+that word irrational, so no rational number with odd denominator has it.
 
 Standing is author-recorded, tier 0. The
 [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/evidence/_index|shared exact evidence]]

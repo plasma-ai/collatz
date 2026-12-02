@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-11-29T22:49:48Z
+updated: 2026-12-02T07:01:40Z
 ---
 
 # research/g0_cycles
@@ -151,6 +151,17 @@ order or positivity data per orbit; the tripwire is super-null
 concentration of a fixed type in random orbits at kappa >= 6, none
 seen. Skeleton-only arguments are walled: the exact 3n-1 twin mirror
 makes them sign-blind.
+
+[[research/g0_cycles/fast_crossing_count_l13500/_index|fast_crossing_count_l13500/]]: One route to lower the count of fast crossings of L13500 from
+e^(O(r)) to e^(o(r)), which would lower the order of the ceiling of
+L13501. The route is closed by a missing step, and that is not a
+proof that none exists. Granted an unproved lemma on semistable
+weight systems, the count becomes r^O(1) 4^r, a better constant and
+the same order; the recursion meant to remove the factor is not
+written, because its elimination step loses the bits prime to 6 of
+the eliminated coordinates and nothing keeps the eliminated point
+outside the next exceptional space. The page states what was read
+and not derived, and what would justify a new attempt.
 
 [[research/g0_cycles/full_u_weighted_selection/_index|full_u_weighted_selection/]]: Same-source S/U half-target sketch, positive-triple and weighted-pair obstructions, surviving mixed repairs, and exact structured S-conductor exclusions.
 

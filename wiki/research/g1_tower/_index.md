@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-01T21:55:00Z
+updated: 2026-12-02T04:45:23Z
 ---
 
 # research/g1_tower
@@ -138,7 +138,7 @@ five exponents for the count of L13529 side by side, two routes to a
 bound that are closed (copying one orbit, and counting arrivals), and
 a barrier: a head of half the bits need not reach the same last term.
 Each result is marked as derived again or read once. No bound for the
-count below the exponent 0.9654 is proved.
+count below the exponent 0.96446 is proved.
 
 [[research/g1_tower/tape_infinitude_form_l601/_index|tape_infinitude_form_l601/]]: Studies of the tape-infinitude form TIF*: what the pd-free stratum
 of parity words does to its hypothesis class (material yet harmless,

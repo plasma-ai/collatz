@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-02T00:15:12Z
+updated: 2026-12-02T08:22:06Z
 ---
 
 # research/g2_divergence
@@ -194,10 +194,14 @@ the growth ceiling below log(3/2)): held links L982 and L983, the
 words the corpus excludes, the surviving density-one words with
 unboundedly many runs per bit-length window, seven methods with
 post-mortems, the base mismatch behind the log_2 3 and 0.9463...
-thresholds, and reformulations through Rozier's hypothesis, Mazur's
+thresholds, which the unbalanced pairs of L3964 and L10444 pass on
+arithmetic ramps, and reformulations through Rozier's hypothesis, Mazur's
 predecessor theorem and the finite game of L13506. The best floor
-proved for the even steps is the squared logarithm of L13534. No
-link toward the target moved.
+proved for the even steps is the squared logarithm of L13534, which
+is the reach of its argument. The uniform linear form has five
+equivalent open forms (L13535), and the starts with few even steps
+are counted, in an interval and at one endpoint (L13536). No link
+toward the target moved.
 
 [[research/g2_divergence/kl/_index|kl/]]: The kl family, the interlock between the S_W witness families and the
 KL counting machinery of density exponents: the KL-Count interlock,

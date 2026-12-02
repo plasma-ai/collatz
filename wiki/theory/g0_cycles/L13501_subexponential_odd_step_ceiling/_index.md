@@ -29,7 +29,7 @@ depends_on:
   - L328
   - L13500
 created: 2026-11-29T09:42:17Z
-updated: 2026-12-02T00:15:12Z
+updated: 2026-12-02T07:01:40Z
 ---
 
 # theory/g0_cycles/L13501_subexponential_odd_step_ceiling
@@ -239,3 +239,4 @@ of Theorem 3.1 through L13500. A stronger ceiling would need fewer
 fast crossings than L13500 allows, for instance a bound polynomial in
 r for the crossings of one closed orbit; nothing here decides whether
 such a bound holds.
+[[research/g0_cycles/fast_crossing_count_l13500/_index|A research page records what a count `e^(o(r))` of the fast crossings would give here, a ceiling of lower order, and one route to such a count that is closed by a missing step]].

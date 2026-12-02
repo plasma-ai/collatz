@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-02T00:45:28Z
+updated: 2026-12-02T08:13:47Z
 ---
 
 # research/frontiers
@@ -1994,6 +1994,8 @@ development and is outside the corpus's Lean tree. What is proved for
 every orbit is unchanged:
 [[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501 bounds the bit heights of run starts subexponentially in the number of runs]],
 and no slope is known to hold.
+[[theory/g2_divergence/L13535_linear_even_floor_equivalent_forms/_index|L13535 (tier 0), clause (b), shows that a slope would also give the uniform linear floor for the even steps that the growth ceiling asks for]];
+a slope asks more, since it counts runs and not even steps.
 [[theory/spine_potential/L13527_exceptional_starts_logarithmic_density/_index|L13527 (tier 0) weakens the open step for L527 itself]]:
 it is enough that the counted starts have lower logarithmic density
 zero, and a positive upper logarithmic density would give one integer
@@ -2027,6 +2029,8 @@ calculation of that kind cannot go below `0.96663...`.
 below that value, by separating many pieces of the word at once and
 charging them together; its estimate holds on every set of `2^h`
 consecutive integers.
+[[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537 (tier 0) brings it to `0.96446`, with the same estimate at the horizon `171/100`, longer blocks and a finer clock]];
+the exponent that is needed is `21/64`.
 [[research/g1_tower/starts_above_floor_l13528/_index|A research page records the measured shells, the two closed routes and a barrier]].
 No case of L527 is removed.
 
@@ -2576,18 +2580,36 @@ with no rate.
 [[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534 (tier 0) gives the best floor proved for the even steps]]:
 `E_t >= (log2 t)^2/400` up to a term in the seed, from `2^1000` steps
 on, by an elementary and effective argument that uses positivity and
-integrality together; it cannot give a power of t.
+integrality together; it cannot give a power of t, and a remark on its
+proof page shows that its estimates give no larger order than
+`(log t)^2`, with any choice of windows and grids.
 [[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501 (tier 0), clause (i), gives the best floor proved for the runs]]:
 at least about `(ln t)(ln ln t)/530`, with explicit constants, at
 times too large to compute with. The
 [[research/g2_divergence/growth_ceiling_l984/_index|growth-ceiling attack]]
 records the surviving density-one words, with unboundedly many runs in
-every window of a fixed multiple of the bit length. Both approximation routes
+every window of a fixed multiple of the bit length. The approximants by
+truncation and the balanced Tschakaloff–Padé pair
 stop at one base mismatch: precision grows like `2^t` while heights grow like
 `3^(O_t)`. That mismatch fixes L823's cluster threshold `log_2 3` and the
 density threshold `3/(2 log_2 3) = 0.9463...` of the single-value
 Tschakaloff–Padé pair of L774's shape; the Siegel-lemma pairs of L777–L779 are
-untested at density one. The attack records a separate reason for each of the
+untested at density one.
+[[theory/g1_tower/L3964_rectangular_single_component_certificates/_index|L3964]],
+[[theory/g1_tower/L3432_affine_depth_bank_irrationality/_index|L3432]]
+and
+[[theory/g1_tower/L10444_arithmetic_ramp_source_height/_index|L10444]]
+(each of tier 0) pass the mismatch on arithmetic ramps: their
+unbalanced pairs have a precision up to `1.0208` times what the
+mismatch demands, and no positive integer has a tail of runs of
+lengths `A j + D` with a constant number of even steps between them.
+The linear ramp `1 0 11 0 111 0 ...` is among them, and its 2-adic
+seed is irrational.
+[[theory/g1_tower/L3335_three_phase_mixed_grid_supplier/_index|L3335 (tier 0) excludes the ramps with run lengths `d + ceil(j/3)`]].
+The ramp whose run lengths are perturbed by the Thue–Morse sequence
+is open: the pairs recomputed for it lose the margin at every order
+tested.
+The attack records a separate reason for each of the
 other methods, and conditional reformulations through Rozier's Lower Bound
 Hypothesis and Mazur's predecessor theorem.
 [[theory/g2_divergence/L13506_paid_move_game_even_step_floor/_index|L13506]]
@@ -2621,7 +2643,23 @@ sums, uniform in the number of terms; an empty count of the positive starts
 below `2^h` with at most `h/100` even steps among their first `D h`,
 which is also a signed sum over ternary digits; and, with L13522 for
 one direction, a bound for the mixed moment over `[0, 2^h)` at the
-horizon `6.528...`. No link toward L984 has moved.
+horizon `6.528...`. Toward the empty count, what is proved for the
+positive starts below `2^h` is a budget of the order of `log h` even
+steps at a clock proportional to h, and the budget `h/100` only at the
+clock `2^(3 sqrt(h))`.
+[[theory/g2_divergence/L13536_few_even_steps_counts_and_fibers/_index|L13536 (tier 0) counts the starts with few even steps]]:
+in any set of `2^h` consecutive integers, at most `K^(s+1)` have at
+most s even steps among their first `h^(1+eta)`; and the integers that
+reach one endpoint at one time with s even steps number at most
+`C v^s` for every `v > 1.5814`, and at least about `(3/2)^s` for some
+endpoints. With L13534 these counts bound the mixed moment on
+`[0, 2^h)` below the weight of the single start `-1`, past the horizon
+`6.528...`, in three cases: at a tilt that grows with h, for the
+starts that end in one short interval, and at a clock that is a power
+of h. Each bound fails on the mirror interval, and none bounds the
+whole sum at a fixed tilt and a clock proportional to h.
+[[research/g1_tower/mixed_mass_past_bit_length/_index|A research page on the mixed mass records the limits of a bound on every interval, why a proof must use that the interval is the first one, and why a count by single endpoints says nothing about the starts with at most half of their steps even]].
+No link toward L984 has moved.
 
 ## Scope barriers and kernel work
 

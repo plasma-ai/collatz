@@ -8,869 +8,545 @@ page carries the prose proof this module renders).
 
 Proof route:
 
-* Coefficient calculus for the row polynomial `A`, the prefix `E`, the
-  product `A E` and the low truncation (`coeff_rowPoly`, `coeff_bitPoly`,
-  `coeff_AE`, `coeff_AE_window`, `contactP_coeff`): the coefficient of
-  `X^(R+i)` in `A E` is the `i`-th window sum, so the zero relations give
-  `X^(R+k) ∣ A E - P` (`contact_dvd`) and the degree bounds.
-* The path: the expanded state `q^j y_j = p^j y_0 + c ∑ p^(j-1-t) q^t e_t`
-  (`state_formula`) and the digit-free bound
-  `q^j y_j ≤ p^j (y_0 + 1) - q^j` (`state_upper`).
-* The endpoint identity and the lower bound `B ≤ q^R W` both come from one
-  weighted expansion of `q^R y_r` (`eSum_identity`) whose convolution part
-  is reindexed to the coefficients of `P` (`Q_reindex`); the weights `λ_r`
-  give the identity (`core_identity`), the weights `|λ_r|` give the lower
-  bound by the triangle inequality on each convolution coefficient
-  (`core_cost_lower`). The upper bound `q^R W ≤ (1 + 1/y_0) B` uses
-  `state_upper` termwise (`q_pow_y_le`, `core_cost_upper`).
-* `q^k ∣ Φ`: the window relations `q Φ_(i+1) = p Φ_i` for the shifted
-  integer sums, then `gcd(p, q) = 1` (`core_qk`).
-* The chart: the original pair satisfies `a_o N + b_o = h q^R Φ`
-  (`chart_identity`); for a cleared row the pair is integral
-  (`alphaOf_rowPoly`, `etaOf_contactP`, `core_integral`) and divides
-  exactly by its gcd into a primitive pair, the cost comparison scaling
-  by the same positive factor (`normalizes_of`). `window_claim` composes
-  these.
-* The balanced contact at shift `s` is the window contact on the shifted
-  path with `R = d + 1`, `k = d - 1`, row `λ_r = A_(d+1-r)`
-  (`bal_path`, `bal_row`, `bal_contactP`, `bal_stateSum`, `bal_wSum`,
-  `bal_window`, `bal_windows`, `bal_core`); the shifted chart identity is
-  `bal_chart_identity`, and `balanced_claim` handles the cleared rows
-  `D A`, `D P`. `correspondence_claim` is the equivalence of an admissible
-  `P` with the window relations.
+* Windows as coefficients: the coefficient of `X^(R+t)` in `A E` is the
+  `t`-th window sum (`coeff_row`, `coeff_trunc`, `product_window_coeff`,
+  `window_dvd`).
+* Cost bounds: iterating the recurrence with `beta = q/p` gives the
+  endpoint identity; on the absolute row it gives the lower cost bound,
+  and `beta^r (y_r + 1) <= y_0 + 1` the upper one (`norm_row`,
+  `norm_contact`, `path_prefix`, `weighted_endpoint`, `weighted_upper`,
+  `row_bounds`).
+* Integral rows: the shifted sums satisfy `q Phi_(i+1) = p Phi_i`, so
+  coprimality gives `q^k | Phi_0`; clearing coefficients gives an integer
+  chart pair, and dividing by its positive gcd keeps both inequalities
+  (`IntegralQ`, `integral_state`, `window_divisible`, `normalize_pair`,
+  `chart_eq`).
+* Balanced windows: reversing the coefficients of `A` on the shifted path
+  gives the balanced bounds and the window correspondence (`reverseRow`,
+  `reverse_poly`, `balanced_windows`, `correspondence`, `balanced_bounds`,
+  `balanced`).
 -/
 import Collatz.ModelsComputation.L11295_PaidWindowContacts.Statement
 
+open Collatz.L11295 Polynomial Finset
+open scoped BigOperators
+
 namespace Collatz.L11295
 
-open Polynomial
-
-/-! Coefficient lemmas -/
-
-theorem coeff_bitPoly (n : ℕ) (e : ℕ → ℤ) (t : ℕ) :
-    (bitPoly n e).coeff t = if t < n then ((e t : ℤ) : ℚ) else 0 := by
-  unfold bitPoly
-  rw [finsetSum_coeff]
-  simp only [coeff_C_mul_X_pow]
-  rw [Finset.sum_ite_eq]
-  simp
-
-theorem coeff_rowPoly (R : ℕ) (lam : ℕ → ℚ) (m : ℕ) :
-    (rowPoly R lam).coeff m = if m ≤ R then lam (R - m) else 0 := by
-  unfold rowPoly
-  rw [finsetSum_coeff]
-  simp only [coeff_C_mul_X_pow]
-  split_ifs with h
-  · rw [Finset.sum_eq_single (R - m)]
-    · simp [Nat.sub_sub_self h]
-    · intro r hr hne
-      rw [Finset.mem_range] at hr
-      rw [ite_eq_right_iff]; intro h''; omega
-    · intro h'; exfalso; apply h'; rw [Finset.mem_range]; omega
-  · apply Finset.sum_eq_zero
-    intro r hr
-    rw [Finset.mem_range] at hr
-    rw [ite_eq_right_iff]; intro h''; omega
-
-theorem coeff_lowTrunc (R : ℕ) (F : ℚ[X]) (n : ℕ) :
-    (lowTrunc R F).coeff n = if n < R then F.coeff n else 0 := by
-  unfold lowTrunc
-  rw [finsetSum_coeff]
-  simp only [coeff_C_mul_X_pow]
-  rw [Finset.sum_ite_eq]
-  simp
-
-theorem coeff_mul_range (A E : ℚ[X]) (n : ℕ) :
-    (A * E).coeff n = ∑ m ∈ Finset.range (n + 1), A.coeff m * E.coeff (n - m) := by
-  rw [coeff_mul, Finset.Nat.sum_antidiagonal_eq_sum_range_succ (fun i j => A.coeff i * E.coeff j)]
-
-
-/-! The path: state formula and upper bound -/
-
-theorem state_formula {p q n : ℕ} {y e : ℕ → ℤ} (hp : IsPath p q n y e) :
-    ∀ j ≤ n, (q : ℚ) ^ j * y j = (p : ℚ) ^ j * y 0 +
-      ((p : ℚ) - q) * ∑ t ∈ Finset.range j, (p : ℚ) ^ (j - 1 - t) * (q : ℚ) ^ t * e t := by
-  intro j
-  induction j with
-  | zero => intro _; simp
-  | succ j ih =>
-    intro hj
-    have h1 := ih (by omega)
-    have h2' : (q : ℚ) * y (j + 1) = p * y j + ((p : ℚ) - q) * e j := by
-      exact_mod_cast hp.2.2 j (by omega)
-    rw [Finset.sum_range_succ]
-    have h3 : (q : ℚ) ^ (j + 1) * y (j + 1) =
-        p * ((q : ℚ) ^ j * y j) + ((p : ℚ) - q) * (q : ℚ) ^ j * e j := by
-      rw [pow_succ]; linear_combination (q : ℚ) ^ j * h2'
-    rw [h3, h1]
-    have hs : ∑ t ∈ Finset.range j, (p : ℚ) ^ (j + 1 - 1 - t) * (q : ℚ) ^ t * e t =
-        p * ∑ t ∈ Finset.range j, (p : ℚ) ^ (j - 1 - t) * (q : ℚ) ^ t * e t := by
-      rw [Finset.mul_sum]
-      apply Finset.sum_congr rfl
-      intro t ht
-      rw [Finset.mem_range] at ht
-      have : j + 1 - 1 - t = (j - 1 - t) + 1 := by omega
-      rw [this, pow_succ]; ring
-    rw [hs]
-    have h4 : j + 1 - 1 - j = 0 := by omega
-    rw [h4]; ring
-
-theorem state_upper {p q n : ℕ} {y e : ℕ → ℤ} (hq : q ≤ p) (hp : IsPath p q n y e) :
-    ∀ j ≤ n, (q : ℚ) ^ j * y j ≤ (p : ℚ) ^ j * y 0 + (p : ℚ) ^ j - (q : ℚ) ^ j := by
-  intro j
-  induction j with
-  | zero => intro _; simp
-  | succ j ih =>
-    intro hj
-    have h1 := ih (by omega)
-    have h2' : (q : ℚ) * y (j + 1) = p * y j + ((p : ℚ) - q) * e j := by
-      exact_mod_cast hp.2.2 j (by omega)
-    have he : (e j : ℚ) ≤ 1 := by
-      rcases hp.2.1 j (by omega) with h | h <;> simp [h]
-    have hc : (0 : ℚ) ≤ (p : ℚ) - q := by
-      have : (q : ℚ) ≤ p := by exact_mod_cast hq
-      linarith
-    have hqj : (0 : ℚ) ≤ (q : ℚ) ^ j := by positivity
-    have hp0 : (0 : ℚ) ≤ p := by positivity
-    have h3 : (q : ℚ) ^ (j + 1) * y (j + 1) =
-        p * ((q : ℚ) ^ j * y j) + ((p : ℚ) - q) * (q : ℚ) ^ j * e j := by
-      rw [pow_succ]; linear_combination (q : ℚ) ^ j * h2'
-    rw [h3, pow_succ, pow_succ]
-    nlinarith [mul_le_mul_of_nonneg_left h1 hp0,
-      mul_le_mul_of_nonneg_left he (mul_nonneg hc hqj)]
-
-theorem pow_mul_beta {p q : ℕ} (hp : 0 < p) {a b : ℕ} (h : a ≤ b) :
-    (p : ℚ) ^ b * ((q : ℚ) / p) ^ a = (p : ℚ) ^ (b - a) * (q : ℚ) ^ a := by
-  have hp' : (p : ℚ) ≠ 0 := by positivity
-  obtain ⟨c, rfl⟩ := Nat.exists_eq_add_of_le h
-  rw [Nat.add_sub_cancel_left, pow_add, div_pow]
-  field_simp
-
-
-/-! The endpoint identity with arbitrary weights -/
-
-theorem q_pow_y {p q n R r : ℕ} {y e : ℕ → ℤ} (hp0 : 0 < p) (hp : IsPath p q n y e)
-    (hR : R ≤ n) (hr : r ≤ R) :
-    (q : ℚ) ^ R * y r = (p : ℚ) ^ R * y 0 * ((q : ℚ) / p) ^ (R - r) +
-      ((p : ℚ) - q) * (p : ℚ) ^ (R - 1) *
-        ∑ t ∈ Finset.range r, (e t : ℚ) * ((q : ℚ) / p) ^ (R - r + t) := by
-  have hs := state_formula hp r (by omega)
-  have h1 : (q : ℚ) ^ R = (q : ℚ) ^ (R - r) * (q : ℚ) ^ r := by
-    rw [← pow_add]; congr 1; omega
-  have h2 := pow_mul_beta (q := q) hp0 (a := R - r) (b := R) (by omega)
-  rw [Nat.sub_sub_self hr] at h2
-  rw [h1, mul_assoc, hs, mul_add]
-  have h3 : (p : ℚ) ^ R * y 0 * ((q : ℚ) / p) ^ (R - r) =
-      (q : ℚ) ^ (R - r) * ((p : ℚ) ^ r * y 0) := by
-    linear_combination (y 0 : ℚ) * h2
-  have h4 : ∀ t ∈ Finset.range r, (q : ℚ) ^ (R - r) * ((p : ℚ) ^ (r - 1 - t) * (q : ℚ) ^ t * e t) =
-      (p : ℚ) ^ (R - 1) * ((e t : ℚ) * ((q : ℚ) / p) ^ (R - r + t)) := by
-    intro t ht
-    rw [Finset.mem_range] at ht
-    have h5 := pow_mul_beta (q := q) hp0 (a := R - r + t) (b := R - 1) (by omega)
-    have h6 : R - 1 - (R - r + t) = r - 1 - t := by omega
-    rw [h6, pow_add] at h5
-    linear_combination (-(e t : ℚ)) * h5
-  have hS : (q : ℚ) ^ (R - r) * ∑ t ∈ Finset.range r, (p : ℚ) ^ (r - 1 - t) * (q : ℚ) ^ t * e t =
-      (p : ℚ) ^ (R - 1) *
-        ∑ t ∈ Finset.range r, (e t : ℚ) * ((q : ℚ) / p) ^ (R - r + t) := by
-    rw [Finset.mul_sum, Finset.mul_sum]
-    exact Finset.sum_congr rfl h4
-  linear_combination (-1) * h3 + ((p : ℚ) - q) * hS
-
-theorem eSum_identity {p q n R : ℕ} {y e : ℕ → ℤ} (hp0 : 0 < p) (hp : IsPath p q n y e)
-    (hR : R ≤ n) (w : ℕ → ℚ) :
-    ∑ r ∈ Finset.range (R + 1), w r * ((q : ℚ) ^ R * y r) =
-      (p : ℚ) ^ R * y 0 * ∑ r ∈ Finset.range (R + 1), w r * ((q : ℚ) / p) ^ (R - r) +
-      ((p : ℚ) - q) * (p : ℚ) ^ (R - 1) *
-        ∑ r ∈ Finset.range (R + 1), w r *
-          ∑ t ∈ Finset.range r, (e t : ℚ) * ((q : ℚ) / p) ^ (R - r + t) := by
-  rw [Finset.mul_sum, Finset.mul_sum, ← Finset.sum_add_distrib]
-  apply Finset.sum_congr rfl
-  intro r hr
-  rw [Finset.mem_range] at hr
-  rw [q_pow_y hp0 hp hR (by omega)]
-  ring
-
-theorem Q_reindex (R : ℕ) (w ev : ℕ → ℚ) (β : ℚ) :
-    ∑ r ∈ Finset.range (R + 1), w r * ∑ t ∈ Finset.range r, ev t * β ^ (R - r + t) =
-      ∑ n ∈ Finset.range R, β ^ n *
-        ∑ m ∈ Finset.range (n + 1), w (R - m) * ev (n - m) := by
-  have h1 : ∑ r ∈ Finset.range (R + 1), w r * ∑ t ∈ Finset.range r, ev t * β ^ (R - r + t) =
-      ∑ m ∈ Finset.range (R + 1), w (R - m) * ∑ t ∈ Finset.range (R - m), ev t * β ^ (m + t) := by
-    rw [← Finset.sum_range_reflect
-      (fun r => w r * ∑ t ∈ Finset.range r, ev t * β ^ (R - r + t)) (R + 1)]
-    apply Finset.sum_congr rfl
-    intro m hm
-    rw [Finset.mem_range] at hm
-    have h0 : R + 1 - 1 - m = R - m := by omega
-    have h2 : R - (R - m) = m := by omega
-    simp only [h0, h2]
-  rw [h1, Finset.sum_range_succ]
-  simp only [Nat.sub_self, Finset.range_zero, Finset.sum_empty, mul_zero, add_zero]
-  have h3 := Finset.sum_range_diag_flip R (fun m t => w (R - m) * (ev t * β ^ (m + t)))
-  calc _ = ∑ m ∈ Finset.range R, ∑ k ∈ Finset.range (R - m),
-          (fun m t => w (R - m) * (ev t * β ^ (m + t))) m k := by
-        apply Finset.sum_congr rfl
-        intro m _
-        rw [Finset.mul_sum]
-    _ = ∑ n ∈ Finset.range R, ∑ k ∈ Finset.range (n + 1),
-          (fun m t => w (R - m) * (ev t * β ^ (m + t))) k (n - k) := h3.symm
+private lemma flip_sum {M : Type*} [AddCommMonoid M] (R : ℕ) (f : ℕ → ℕ → M) :
+    ∑ r ∈ range (R + 1), f (R - r) r = ∑ i ∈ range (R + 1), f i (R - i) := by
+  calc
+    _ = ∑ i ∈ range (R + 1), f (R - (R - i)) (R - i) := by
+      simpa using (sum_range_reflect (fun r => f (R - r) r) (R + 1)).symm
     _ = _ := by
-        apply Finset.sum_congr rfl
-        intro n _
-        rw [Finset.mul_sum]
-        apply Finset.sum_congr rfl
-        intro m hm
-        rw [Finset.mem_range] at hm
-        have : m + (n - m) = n := by omega
-        simp only [this]
-        ring
+      apply sum_congr rfl
+      intro i hi
+      rw [show R - (R - i) = i by have := mem_range.mp hi; omega]
 
-/-! Polynomial pieces -/
+private lemma coeff_bits (n i : ℕ) (e : ℕ → ℤ) :
+    (bitPoly n e).coeff i = if i < n then (e i : ℚ) else 0 := by
+  simp [bitPoly, finsetSum_coeff]
 
-theorem hNorm_eq (β : ℚ) (F : ℚ[X]) (M : ℕ) (h : ∀ i, M ≤ i → F.coeff i = 0) :
-    hNorm β F = ∑ i ∈ Finset.range M, |F.coeff i| * β ^ i := by
-  unfold hNorm
-  apply Finset.sum_subset
-  · intro i hi
-    rw [mem_support_iff] at hi
-    rw [Finset.mem_range]
-    by_contra hc
-    exact hi (h i (by omega))
-  · intro i _ hi
-    rw [notMem_support_iff] at hi
-    simp [hi]
+private lemma coeff_trunc (n i : ℕ) (F : ℚ[X]) :
+    (lowTrunc n F).coeff i = if i < n then F.coeff i else 0 := by
+  simp [lowTrunc, finsetSum_coeff]
 
-theorem eval_lowTrunc (R : ℕ) (F : ℚ[X]) (β : ℚ) :
-    (lowTrunc R F).eval β = ∑ i ∈ Finset.range R, F.coeff i * β ^ i := by
-  unfold lowTrunc
-  simp [eval_finsetSum]
-
-theorem eval_rowPoly (R : ℕ) (lam : ℕ → ℚ) (β : ℚ) :
-    (rowPoly R lam).eval β = ∑ r ∈ Finset.range (R + 1), lam r * β ^ (R - r) := by
+private lemma coeff_row (R i : ℕ) (l : ℕ → ℚ) :
+    (rowPoly R l).coeff i = if i ≤ R then l (R-i) else 0 := by
   unfold rowPoly
-  simp [eval_finsetSum]
+  rw [flip_sum R (fun i r => C (l r) * X ^ i)]
+  simp [finsetSum_coeff]
 
-theorem hNorm_rowPoly (R : ℕ) (lam : ℕ → ℚ) (β : ℚ) :
-    hNorm β (rowPoly R lam) = ∑ r ∈ Finset.range (R + 1), |lam r| * β ^ (R - r) := by
-  rw [hNorm_eq β _ (R + 1) (fun i hi => by rw [coeff_rowPoly]; simp only [show ¬ i ≤ R by omega, ↓reduceIte])]
-  rw [← Finset.sum_range_reflect (fun r => |lam r| * β ^ (R - r)) (R + 1)]
-  apply Finset.sum_congr rfl
-  intro m hm
-  rw [Finset.mem_range] at hm
-  rw [coeff_rowPoly]; simp only [show m ≤ R by omega, ↓reduceIte]
-  have h0 : R + 1 - 1 - m = R - m := by omega
-  have h2 : R - (R - m) = m := by omega
-  simp only [h0, h2]
+private lemma degree_row (R : ℕ) (l : ℕ → ℚ) : (rowPoly R l).natDegree ≤ R := by
+  exact natDegree_le_iff_coeff_eq_zero.mpr fun i hi => by simp [coeff_row, hi.not_ge]
 
+private lemma degree_trunc (n : ℕ) (F : ℚ[X]) : (lowTrunc n F).natDegree ≤ n - 1 := by
+  apply natDegree_le_iff_coeff_eq_zero.mpr
+  intro i hi
+  simp [coeff_trunc, show ¬ i < n by omega]
 
-/-! The product `A E` and the contact -/
+private lemma unique_trunc {F P : ℚ[X]} {R n : ℕ} (hR : R ≤ n) (hP : P.natDegree < R)
+    (hc : X ^ n ∣ F - P) : P = lowTrunc R F := by
+  ext i
+  by_cases hi : i < R
+  · have h := X_pow_dvd_iff.mp hc i (hi.trans_le hR)
+    simpa [coeff_trunc, hi] using (sub_eq_zero.mp ((coeff_sub F P i).symm.trans h)).symm
+  · simp [coeff_trunc, hi, coeff_eq_zero_of_natDegree_lt (lt_of_lt_of_le hP (le_of_not_gt hi))]
 
-theorem coeff_AE (R k : ℕ) (e : ℕ → ℤ) (lam : ℕ → ℚ) (n : ℕ) (hn : n < R + k) :
-    (rowPoly R lam * bitPoly (R + k) e).coeff n =
-      ∑ m ∈ Finset.range (n + 1), (if m ≤ R then lam (R - m) else 0) * (e (n - m) : ℚ) := by
-  rw [coeff_mul_range]
-  apply Finset.sum_congr rfl
-  intro m hm
-  rw [Finset.mem_range] at hm
-  rw [coeff_rowPoly, coeff_bitPoly]
-  simp only [show n - m < R + k by omega, ↓reduceIte]
-
-theorem coeff_AE_low (R k : ℕ) (e : ℕ → ℤ) (lam : ℕ → ℚ) (n : ℕ) (hn : n < R) :
-    (rowPoly R lam * bitPoly (R + k) e).coeff n =
-      ∑ m ∈ Finset.range (n + 1), lam (R - m) * (e (n - m) : ℚ) := by
-  rw [coeff_AE R k e lam n (by omega)]
-  apply Finset.sum_congr rfl
-  intro m hm
-  rw [Finset.mem_range] at hm
-  simp only [show m ≤ R by omega, ↓reduceIte]
-
-theorem coeff_AE_window (R k : ℕ) (e : ℕ → ℤ) (lam : ℕ → ℚ) (i : ℕ) (hi : i < k) :
-    (rowPoly R lam * bitPoly (R + k) e).coeff (R + i) =
-      ∑ r ∈ Finset.range (R + 1), lam r * (e (r + i) : ℚ) := by
-  rw [coeff_AE R k e lam (R + i) (by omega)]
-  rw [← Finset.sum_subset (Finset.range_subset_range.mpr (by omega : R + 1 ≤ R + i + 1))
-    (fun m hm hm' => by
-      rw [Finset.mem_range] at hm hm'
-      simp only [show ¬ m ≤ R by omega, ↓reduceIte, zero_mul])]
-  rw [← Finset.sum_range_reflect (fun r => lam r * (e (r + i) : ℚ)) (R + 1)]
-  apply Finset.sum_congr rfl
-  intro m hm
-  rw [Finset.mem_range] at hm
-  have h0 : R + 1 - 1 - m = R - m := by omega
-  have h2 : R - m + i = R + i - m := by omega
-  simp only [h0, h2, show m ≤ R by omega, ↓reduceIte]
-
-theorem contactP_coeff (R k : ℕ) (e : ℕ → ℤ) (lam : ℕ → ℚ) (n : ℕ) :
-    (contactP R k e lam).coeff n =
-      if n < R then ∑ m ∈ Finset.range (n + 1), lam (R - m) * (e (n - m) : ℚ) else 0 := by
-  unfold contactP
-  rw [coeff_lowTrunc]
-  split_ifs with h
-  · exact coeff_AE_low R k e lam n h
-  · rfl
-
-theorem contact_dvd (R k : ℕ) (e : ℕ → ℤ) (lam : ℕ → ℚ)
-    (hz : ∀ i < k, ∑ r ∈ Finset.range (R + 1), lam r * (e (r + i) : ℚ) = 0) :
-    X ^ (R + k) ∣ rowPoly R lam * bitPoly (R + k) e - contactP R k e lam := by
-  rw [X_pow_dvd_iff]
-  intro d hd
-  rw [coeff_sub]
-  unfold contactP
-  rw [coeff_lowTrunc]
-  by_cases h : d < R
-  · simp only [h, ↓reduceIte, sub_self]
-  · simp only [h, ↓reduceIte, sub_zero]
-    obtain ⟨i, rfl⟩ := Nat.exists_eq_add_of_le (not_lt.mp h)
-    rw [coeff_AE_window R k e lam i (by omega)]
-    exact hz i (by omega)
-
-theorem natDegree_rowPoly_le (R : ℕ) (lam : ℕ → ℚ) : (rowPoly R lam).natDegree ≤ R := by
-  rw [natDegree_le_iff_coeff_eq_zero]
-  intro N hN
-  rw [coeff_rowPoly]
-  simp only [show ¬ N ≤ R by omega, ↓reduceIte]
-
-theorem natDegree_lowTrunc_le (R : ℕ) (F : ℚ[X]) : (lowTrunc R F).natDegree ≤ R - 1 := by
-  rw [natDegree_le_iff_coeff_eq_zero]
-  intro N hN
-  rw [coeff_lowTrunc]
-  simp only [show ¬ N < R by omega, ↓reduceIte]
-
-
-/-! Endpoint identity and the norm comparison -/
-
-theorem eval_contactP (R k : ℕ) (e : ℕ → ℤ) (lam : ℕ → ℚ) (β : ℚ) :
-    (contactP R k e lam).eval β = ∑ n ∈ Finset.range R, β ^ n *
-      ∑ m ∈ Finset.range (n + 1), lam (R - m) * (e (n - m) : ℚ) := by
-  unfold contactP
-  rw [eval_lowTrunc]
-  apply Finset.sum_congr rfl
-  intro n hn
-  rw [Finset.mem_range] at hn
-  rw [coeff_AE_low R k e lam n hn]
-  ring
-
-theorem core_identity {p q R k : ℕ} {y e : ℕ → ℤ} (hp0 : 0 < p) (hp : IsPath p q (R + k) y e)
-    (lam : ℕ → ℚ) :
-    (q : ℚ) ^ R * stateSum R y lam =
-      alphaOf p q R (rowPoly R lam) * y 0 + etaOf p q R (contactP R k e lam) := by
-  have h := eSum_identity (R := R) hp0 hp (by omega) lam
-  rw [Q_reindex R lam (fun t => (e t : ℚ)) ((q : ℚ) / p)] at h
-  have hw : (q : ℚ) ^ R * stateSum R y lam =
-      ∑ r ∈ Finset.range (R + 1), lam r * ((q : ℚ) ^ R * y r) := by
-    unfold stateSum
-    rw [Finset.mul_sum]
-    apply Finset.sum_congr rfl
-    intro r _
-    ring
-  rw [hw, h]
-  unfold alphaOf etaOf
-  rw [eval_rowPoly, eval_contactP]
-  ring
-
-theorem hNorm_nonneg (β : ℚ) (hβ : 0 ≤ β) (F : ℚ[X]) : 0 ≤ hNorm β F := by
-  unfold hNorm
-  exact Finset.sum_nonneg (fun i _ => by positivity)
-
-theorem core_cost_lower {p q R k : ℕ} {y e : ℕ → ℤ} (hq : q ≤ p) (hp0 : 0 < p) (hp : IsPath p q (R + k) y e)
-    (lam : ℕ → ℚ) :
-    priceB p q R (y 0) (rowPoly R lam) (contactP R k e lam) ≤ (q : ℚ) ^ R * wSum R y lam := by
-  have h := eSum_identity (R := R) hp0 hp (by omega) (fun r => |lam r|)
-  rw [Q_reindex R (fun r => |lam r|) (fun t => (e t : ℚ)) ((q : ℚ) / p)] at h
-  have hw : (q : ℚ) ^ R * wSum R y lam =
-      ∑ r ∈ Finset.range (R + 1), |lam r| * ((q : ℚ) ^ R * y r) := by
-    unfold wSum
-    rw [Finset.mul_sum]
-    apply Finset.sum_congr rfl
-    intro r _
-    ring
-  have hβ : (0 : ℚ) ≤ (q : ℚ) / p := by positivity
-  have hc : (0 : ℚ) ≤ ((p : ℚ) - q) * (p : ℚ) ^ (R - 1) := by
-    have : (q : ℚ) ≤ p := by exact_mod_cast hq
-    have : (0 : ℚ) ≤ (p : ℚ) - q := by linarith
-    positivity
-  have hP : hNorm ((q : ℚ) / p) (contactP R k e lam) ≤
-      ∑ n ∈ Finset.range R, ((q : ℚ) / p) ^ n *
-        ∑ m ∈ Finset.range (n + 1), |lam (R - m)| * (e (n - m) : ℚ) := by
-    rw [hNorm_eq _ _ R (fun i hi => by rw [contactP_coeff]; simp only [show ¬ i < R by omega, ↓reduceIte])]
-    apply Finset.sum_le_sum
-    intro n hn
-    rw [Finset.mem_range] at hn
-    rw [contactP_coeff]
-    simp only [hn, ↓reduceIte]
-    rw [mul_comm]
-    apply mul_le_mul_of_nonneg_left _ (by positivity)
-    refine (Finset.abs_sum_le_sum_abs _ _).trans ?_
-    apply Finset.sum_le_sum
-    intro m hm
-    rw [Finset.mem_range] at hm
-    rw [abs_mul]
-    have : |(e (n - m) : ℚ)| = (e (n - m) : ℚ) := by
-      rcases hp.2.1 (n - m) (by omega) with h0 | h0 <;> simp [h0]
-    rw [this]
-  rw [hw, h]
-  unfold priceB
-  rw [hNorm_rowPoly]
-  have := mul_le_mul_of_nonneg_left hP hc
-  nlinarith [this]
-
-
-theorem q_pow_y_le {p q n R r : ℕ} {y e : ℕ → ℤ} (hq : q ≤ p) (hp0 : 0 < p)
-    (hp : IsPath p q n y e) (hR : R ≤ n) (hr : r ≤ R) :
-    (q : ℚ) ^ R * y r ≤ (p : ℚ) ^ R * ((q : ℚ) / p) ^ (R - r) * ((y 0 : ℚ) + 1) := by
-  have hs := state_upper hq hp r (by omega)
-  have h1 : (q : ℚ) ^ R = (q : ℚ) ^ (R - r) * (q : ℚ) ^ r := by
-    rw [← pow_add]; congr 1; omega
-  have h2 := pow_mul_beta (q := q) hp0 (a := R - r) (b := R) (by omega)
-  rw [Nat.sub_sub_self hr] at h2
-  have hqr : (0 : ℚ) ≤ (q : ℚ) ^ r := by positivity
-  have hqR : (0 : ℚ) ≤ (q : ℚ) ^ (R - r) := by positivity
-  have h3 : (q : ℚ) ^ r * y r ≤ (p : ℚ) ^ r * ((y 0 : ℚ) + 1) := by nlinarith
-  have h4 := mul_le_mul_of_nonneg_left h3 hqR
-  calc (q : ℚ) ^ R * y r = (q : ℚ) ^ (R - r) * ((q : ℚ) ^ r * y r) := by rw [h1]; ring
-    _ ≤ (q : ℚ) ^ (R - r) * ((p : ℚ) ^ r * ((y 0 : ℚ) + 1)) := h4
-    _ = (p : ℚ) ^ R * ((q : ℚ) / p) ^ (R - r) * ((y 0 : ℚ) + 1) := by rw [h2]; ring
-
-theorem core_cost_upper {p q R k : ℕ} {y e : ℕ → ℤ} (hq : q ≤ p) (hp0 : 0 < p)
-    (hp : IsPath p q (R + k) y e) (lam : ℕ → ℚ) :
-    (q : ℚ) ^ R * wSum R y lam ≤
-      (1 + 1 / (y 0 : ℚ)) * priceB p q R (y 0) (rowPoly R lam) (contactP R k e lam) := by
-  have hy0 : (0 : ℚ) < y 0 := by exact_mod_cast hp.1 0 (by omega)
-  have hβ : (0 : ℚ) ≤ (q : ℚ) / p := by positivity
-  have hc : (0 : ℚ) ≤ ((p : ℚ) - q) * (p : ℚ) ^ (R - 1) := by
-    have : (q : ℚ) ≤ p := by exact_mod_cast hq
-    have : (0 : ℚ) ≤ (p : ℚ) - q := by linarith
-    positivity
-  have hw : (q : ℚ) ^ R * wSum R y lam =
-      ∑ r ∈ Finset.range (R + 1), |lam r| * ((q : ℚ) ^ R * y r) := by
-    unfold wSum
-    rw [Finset.mul_sum]
-    apply Finset.sum_congr rfl
-    intro r _
-    ring
-  have h1 : ∑ r ∈ Finset.range (R + 1), |lam r| * ((q : ℚ) ^ R * y r) ≤
-      ∑ r ∈ Finset.range (R + 1),
-        (p : ℚ) ^ R * ((y 0 : ℚ) + 1) * (|lam r| * ((q : ℚ) / p) ^ (R - r)) := by
-    apply Finset.sum_le_sum
-    intro r hr
-    rw [Finset.mem_range] at hr
-    have := mul_le_mul_of_nonneg_left (q_pow_y_le hq hp0 hp (by omega : R ≤ R + k)
-      (by omega : r ≤ R)) (abs_nonneg (lam r))
-    nlinarith [this]
-  rw [← Finset.mul_sum, ← hNorm_rowPoly] at h1
-  have hP := hNorm_nonneg ((q : ℚ) / p) hβ (contactP R k e lam)
-  unfold priceB
-  have hA := hNorm_nonneg ((q : ℚ) / p) hβ (rowPoly R lam)
-  have hpR : (0 : ℚ) ≤ (p : ℚ) ^ R := by positivity
-  have h2 : (1 + 1 / (y 0 : ℚ)) * ((p : ℚ) ^ R * y 0 * hNorm ((q : ℚ) / p) (rowPoly R lam)) =
-      (p : ℚ) ^ R * ((y 0 : ℚ) + 1) * hNorm ((q : ℚ) / p) (rowPoly R lam) := by
-    field_simp
-  have h3 : (0 : ℚ) ≤ (1 + 1 / (y 0 : ℚ)) *
-      (((p : ℚ) - q) * (p : ℚ) ^ (R - 1) * hNorm ((q : ℚ) / p) (contactP R k e lam)) := by
-    have : (0 : ℚ) ≤ 1 + 1 / (y 0 : ℚ) := by positivity
-    exact mul_nonneg this (mul_nonneg hc hP)
-  rw [hw]
-  nlinarith [h1, h2, h3]
-
-
-/-! Divisibility by `q^k` -/
-
-theorem core_qk {p q R k : ℕ} {y e : ℕ → ℤ} (hcop : Nat.Coprime p q)
-    (hp : IsPath p q (R + k) y e) (lam : ℕ → ℚ)
-    (hz : ∀ i < k, ∑ r ∈ Finset.range (R + 1), lam r * (e (r + i) : ℚ) = 0)
-    (hint : ∀ r ≤ R, ∃ m : ℤ, lam r = m) :
-    ∃ m : ℤ, stateSum R y lam = (q : ℚ) ^ k * m := by
-  choose! ℓ hℓ using hint
-  have hlam : ∀ r ∈ Finset.range (R + 1), lam r = (ℓ r : ℚ) := fun r hr => by
-    rw [Finset.mem_range] at hr
-    exact hℓ r (by omega)
-  have hz' : ∀ i < k, ∑ r ∈ Finset.range (R + 1), ℓ r * e (r + i) = 0 := by
-    intro i hi
-    have h0 := hz i hi
-    have h1 : ((∑ r ∈ Finset.range (R + 1), ℓ r * e (r + i) : ℤ) : ℚ) = 0 := by
-      push_cast
-      rw [← h0]
-      apply Finset.sum_congr rfl
-      intro r hr
-      rw [hlam r hr]
-    exact_mod_cast h1
-  have hrec : ∀ i < k, (q : ℤ) * (∑ r ∈ Finset.range (R + 1), ℓ r * y (r + (i + 1))) =
-      p * ∑ r ∈ Finset.range (R + 1), ℓ r * y (r + i) := by
-    intro i hi
-    have h1 : (q : ℤ) * (∑ r ∈ Finset.range (R + 1), ℓ r * y (r + (i + 1))) =
-        p * (∑ r ∈ Finset.range (R + 1), ℓ r * y (r + i)) +
-          ((p : ℤ) - q) * ∑ r ∈ Finset.range (R + 1), ℓ r * e (r + i) := by
-      rw [Finset.mul_sum, Finset.mul_sum, Finset.mul_sum, ← Finset.sum_add_distrib]
-      apply Finset.sum_congr rfl
-      intro r hr
-      rw [Finset.mem_range] at hr
-      have h2 := hp.2.2 (r + i) (by omega)
-      rw [show r + (i + 1) = r + i + 1 by ring]
-      linear_combination (ℓ r) * h2
-    rw [h1, hz' i hi]
-    ring
-  have hpow : ∀ i ≤ k, (q : ℤ) ^ i * (∑ r ∈ Finset.range (R + 1), ℓ r * y (r + i)) =
-      (p : ℤ) ^ i * ∑ r ∈ Finset.range (R + 1), ℓ r * y (r + 0) := by
-    intro i
-    induction i with
-    | zero => intro _; simp
-    | succ i ih =>
-      intro hi
-      have h1 := ih (by omega)
-      have h2 := hrec i (by omega)
-      calc (q : ℤ) ^ (i + 1) * (∑ r ∈ Finset.range (R + 1), ℓ r * y (r + (i + 1)))
-          = (q : ℤ) ^ i * ((q : ℤ) * (∑ r ∈ Finset.range (R + 1), ℓ r * y (r + (i + 1)))) := by
-            ring
-        _ = (p : ℤ) * ((q : ℤ) ^ i * (∑ r ∈ Finset.range (R + 1), ℓ r * y (r + i))) := by
-            rw [h2]; ring
-        _ = _ := by rw [h1]; ring
-  have hdvd : (q : ℤ) ^ k ∣ (p : ℤ) ^ k * ∑ r ∈ Finset.range (R + 1), ℓ r * y (r + 0) :=
-    ⟨_, (hpow k le_rfl).symm⟩
-  have hcop' : IsCoprime ((q : ℤ) ^ k) ((p : ℤ) ^ k) :=
-    (Nat.isCoprime_iff_coprime.mpr hcop.symm).pow
-  obtain ⟨m, hm⟩ := hcop'.dvd_of_dvd_mul_left hdvd
-  refine ⟨m, ?_⟩
-  have h3 : stateSum R y lam = ((∑ r ∈ Finset.range (R + 1), ℓ r * y (r + 0) : ℤ) : ℚ) := by
-    unfold stateSum
-    push_cast
-    apply Finset.sum_congr rfl
-    intro r hr
-    rw [hlam r hr]
-    simp
-  rw [h3, hm]
-  push_cast
-  ring
-
-/-! Integrality of the original pair -/
-
-theorem alphaOf_rowPoly {p q : ℕ} (hp0 : 0 < p) (R : ℕ) (lam : ℕ → ℚ) :
-    alphaOf p q R (rowPoly R lam) =
-      ∑ r ∈ Finset.range (R + 1), lam r * ((p : ℚ) ^ r * (q : ℚ) ^ (R - r)) := by
-  unfold alphaOf
-  rw [eval_rowPoly, Finset.mul_sum]
-  apply Finset.sum_congr rfl
+private lemma product_window_coeff {R n t : ℕ} (l : ℕ → ℚ) (e : ℕ → ℤ)
+    (ht : R + t < n) :
+    (rowPoly R l * bitPoly n e).coeff (R+t) =
+      ∑ r ∈ range (R+1), l r * (e (r+t) : ℚ) := by
+  simp only [rowPoly, sum_mul, finsetSum_coeff, mul_assoc, coeff_C_mul, coeff_X_pow_mul',
+    coeff_bits]
+  apply sum_congr rfl
   intro r hr
-  rw [Finset.mem_range] at hr
-  have h := pow_mul_beta (q := q) hp0 (a := R - r) (b := R) (by omega)
-  rw [Nat.sub_sub_self (by omega)] at h
-  linear_combination (lam r) * h
+  have hr' := mem_range.mp hr
+  simp [show R-r ≤ R+t by omega, show R+t-(R-r) = r+t by omega, show r+t < n by omega]
 
-theorem etaOf_contactP {p q : ℕ} (hp0 : 0 < p) (R k : ℕ) (e : ℕ → ℤ) (lam : ℕ → ℚ) :
-    etaOf p q R (contactP R k e lam) = ((p : ℚ) - q) *
-      ∑ n ∈ Finset.range R, (∑ m ∈ Finset.range (n + 1), lam (R - m) * (e (n - m) : ℚ)) *
-        ((p : ℚ) ^ (R - 1 - n) * (q : ℚ) ^ n) := by
-  unfold etaOf
-  rw [eval_contactP, mul_assoc, Finset.mul_sum]
-  congr 1
-  apply Finset.sum_congr rfl
-  intro n hn
-  rw [Finset.mem_range] at hn
-  have h := pow_mul_beta (q := q) hp0 (a := n) (b := R - 1) (by omega)
-  linear_combination (∑ m ∈ Finset.range (n + 1), lam (R - m) * (e (n - m) : ℚ)) * h
+private lemma window_dvd {R k : ℕ} {l : ℕ → ℚ} {e : ℕ → ℤ}
+    (hw : ∀ t < k, ∑ r ∈ range (R+1), l r * (e (r+t) : ℚ) = 0) :
+    X^(R+k) ∣ rowPoly R l * bitPoly (R+k) e - contactP R k e l := by
+  apply X_pow_dvd_iff.mpr
+  intro i hi
+  rw [coeff_sub, contactP, coeff_trunc]
+  by_cases h : i < R
+  · simp [h]
+  · rw [ite_eq_right h, sub_zero]
+    obtain ⟨t, rfl⟩ := Nat.exists_eq_add_of_le (le_of_not_gt h)
+    rw [product_window_coeff l e hi, hw t (by omega)]
 
-theorem core_integral {p q : ℕ} (hp0 : 0 < p) (R k : ℕ) (e : ℕ → ℤ) (lam : ℕ → ℚ)
-    (hint : ∀ r ≤ R, ∃ m : ℤ, lam r = m) :
-    (∃ z : ℤ, alphaOf p q R (rowPoly R lam) = z) ∧
-      ∃ z : ℤ, etaOf p q R (contactP R k e lam) = z := by
-  choose! ℓ hℓ using hint
-  have hlam : ∀ r ∈ Finset.range (R + 1), lam r = (ℓ r : ℚ) := fun r hr => by
-    rw [Finset.mem_range] at hr
-    exact hℓ r (by omega)
-  constructor
-  · refine ⟨∑ r ∈ Finset.range (R + 1), ℓ r * ((p : ℤ) ^ r * (q : ℤ) ^ (R - r)), ?_⟩
-    rw [alphaOf_rowPoly hp0]
-    push_cast
-    apply Finset.sum_congr rfl
+private lemma trunc_columns (R k : ℕ) (e : ℕ → ℤ) (l : ℕ → ℚ) :
+    contactP R k e l = ∑ r ∈ range (R+1), C (l r) * X ^ (R-r) * bitPoly r e := by
+  ext i
+  simp only [contactP, coeff_trunc, rowPoly, sum_mul, finsetSum_coeff, mul_assoc, coeff_C_mul,
+    coeff_X_pow_mul', coeff_bits]
+  by_cases hi : i < R
+  · rw [ite_eq_left hi]
+    apply sum_congr rfl
     intro r hr
-    rw [hlam r hr]
-  · refine ⟨((p : ℤ) - q) * ∑ n ∈ Finset.range R,
-      (∑ m ∈ Finset.range (n + 1), ℓ (R - m) * e (n - m)) *
-        ((p : ℤ) ^ (R - 1 - n) * (q : ℤ) ^ n), ?_⟩
-    rw [etaOf_contactP hp0]
-    push_cast
-    congr 1
-    apply Finset.sum_congr rfl
-    intro n hn
-    rw [Finset.mem_range] at hn
-    congr 1
-    apply Finset.sum_congr rfl
-    intro m hm
-    rw [Finset.mem_range] at hm
-    rw [hlam (R - m) (by rw [Finset.mem_range]; omega)]
-
-/-! Normalization by the affine gcd -/
-
-theorem normalizes_of (a' b' : ℤ) (Bc Wc f : ℚ) (h1 : Bc ≤ Wc) (h2 : Wc ≤ f * Bc) :
-    Normalizes a' b' Bc Wc f := by
-  intro hg
-  have hgpos : (0 : ℚ) < (Int.gcd a' b' : ℚ) := by exact_mod_cast Nat.pos_of_ne_zero hg
-  refine ⟨a' / (Int.gcd a' b' : ℤ), b' / (Int.gcd a' b' : ℤ), ?_, ?_, ?_,
-    div_le_div_of_nonneg_right h1 hgpos.le, ?_⟩
-  · exact (Int.mul_ediv_cancel' (Int.gcd_dvd_left a' b')).symm
-  · exact (Int.mul_ediv_cancel' (Int.gcd_dvd_right a' b')).symm
-  · exact Int.gcd_div_gcd_div_gcd (Nat.pos_of_ne_zero hg)
-  · rw [← mul_div_assoc]
-    exact div_le_div_of_nonneg_right h2 hgpos.le
-
-
-/-! The window contact -/
-
-theorem chart_identity {p q R k : ℕ} {y e : ℕ → ℤ} (hp0 : 0 < p)
-    (hp : IsPath p q (R + k) y e) (lam : ℕ → ℚ) (a b : ℤ) (N h : ℕ)
-    (hchart : (h : ℚ) * y 0 = a * N + b) :
-    (a * alphaOf p q R (rowPoly R lam)) * N +
-        (b * alphaOf p q R (rowPoly R lam) + h * etaOf p q R (contactP R k e lam)) =
-      h * (q : ℚ) ^ R * stateSum R y lam := by
-  have hid := core_identity hp0 hp lam
-  linear_combination (-(alphaOf p q R (rowPoly R lam))) * hchart + (-(h : ℚ)) * hid
-
-theorem window_claim : windowContact := by
-  intro p q hq2 hqp hcop _ R k hR y e hp lam hz
-  have hp0 : 0 < p := by omega
-  have hq : q ≤ p := hqp.le
-  refine ⟨contact_dvd R k e lam hz, natDegree_rowPoly_le R lam, natDegree_lowTrunc_le _ _,
-    core_identity hp0 hp lam, core_cost_lower hq hp0 hp lam, core_cost_upper hq hp0 hp lam,
-    fun hint => core_qk hcop hp lam hz hint, ?_⟩
-  intro a b N h hN hh hchart
-  refine ⟨chart_identity hp0 hp lam a b N h hchart, ?_⟩
-  intro D hD hint
-  have hz' : ∀ i < k, ∑ r ∈ Finset.range (R + 1), (fun r => (D : ℚ) * lam r) r * (e (r + i) : ℚ) = 0 := by
-    intro i hi
-    have h0 := hz i hi
-    simp only
-    rw [← mul_zero (D : ℚ), ← h0, Finset.mul_sum]
-    apply Finset.sum_congr rfl
-    intro r _
-    ring
-  obtain ⟨⟨z1, hz1⟩, ⟨z2, hz2⟩⟩ := core_integral (q := q) hp0 R k e (fun r => (D : ℚ) * lam r) hint
-  refine ⟨a * z1, b * z1 + h * z2, ?_, ?_, ?_, ?_⟩
-  · push_cast; rw [hz1]
-  · push_cast; rw [hz1, hz2]
-  · have := chart_identity hp0 hp (fun r => (D : ℚ) * lam r) a b N h hchart
-    rw [← this]
-    push_cast
-    rw [hz1, hz2]
-  · exact normalizes_of _ _ _ _ _ (core_cost_lower hq hp0 hp _)
-      (core_cost_upper hq hp0 hp _)
-
-
-/-! The balanced contact: reduction to the window contact on the shifted path -/
-
-theorem reflect_shift (d : ℕ) (u v : ℕ → ℚ) (hu : u (d + 1) = 0) :
-    ∑ r ∈ Finset.range (d + 1 + 1), u (d + 1 - r) * v r =
-      ∑ i ∈ Finset.range (d + 1), u i * v (d + 1 - i) := by
-  calc ∑ r ∈ Finset.range (d + 1 + 1), u (d + 1 - r) * v r
-      = ∑ j ∈ Finset.range (d + 1 + 1), u j * v (d + 1 - j) := by
-        rw [← Finset.sum_range_reflect (fun r => u (d + 1 - r) * v r) (d + 1 + 1)]
-        apply Finset.sum_congr rfl
-        intro j hj
-        rw [Finset.mem_range] at hj
-        have h0 : d + 1 + 1 - 1 - j = d + 1 - j := by omega
-        have h2 : d + 1 - (d + 1 - j) = j := by omega
-        simp only [h0, h2]
-    _ = ∑ i ∈ Finset.range (d + 1), u i * v (d + 1 - i) + u (d + 1) * v (d + 1 - (d + 1)) :=
-        Finset.sum_range_succ (fun j => u j * v (d + 1 - j)) (d + 1)
-    _ = _ := by rw [hu]; simp
-
-theorem bal_row {d : ℕ} (A : ℚ[X]) (hA : A.natDegree ≤ d) :
-    rowPoly (d + 1) (fun r => A.coeff (d + 1 - r)) = A := by
-  ext m
-  rw [coeff_rowPoly]
-  by_cases hm : m ≤ d + 1
-  · simp only [hm, ↓reduceIte, Nat.sub_sub_self hm]
-  · simp only [hm, ↓reduceIte]
-    exact (coeff_eq_zero_of_natDegree_lt (by omega)).symm
-
-theorem bal_path {p q s d : ℕ} {y e : ℕ → ℤ} (hd : 1 ≤ d) (hp : IsPath p q (s + 2 * d) y e) :
-    IsPath p q (d + 1 + (d - 1)) (fun j => y (s + j)) (fun j => e (s + j)) := by
-  obtain ⟨h1, h2, h3⟩ := hp
-  refine ⟨fun j hj => h1 (s + j) (by omega), fun j hj => h2 (s + j) (by omega), fun j hj => ?_⟩
-  exact h3 (s + j) (by omega)
-
-theorem bal_contactP {d : ℕ} (hd : 1 ≤ d) (s : ℕ) (e : ℕ → ℤ) (A P : ℚ[X])
-    (hA : A.natDegree ≤ d) (hP : P.natDegree ≤ d)
-    (hdvd : X ^ (2 * d) ∣ A * bitPoly (2 * d) (fun j => e (s + j)) - P) :
-    contactP (d + 1) (d - 1) (fun j => e (s + j)) (fun r => A.coeff (d + 1 - r)) = P := by
-  have h2d : d + 1 + (d - 1) = 2 * d := by omega
-  unfold contactP
-  rw [bal_row A hA, h2d]
-  rw [X_pow_dvd_iff] at hdvd
-  ext n
-  rw [coeff_lowTrunc]
-  by_cases hn : n < d + 1
-  · simp only [hn, ↓reduceIte]
-    have := hdvd n (by omega)
-    rw [coeff_sub] at this
-    linarith
-  · simp only [hn, ↓reduceIte]
-    exact (coeff_eq_zero_of_natDegree_lt (by omega)).symm
-
-theorem bal_stateSum {d : ℕ} (s : ℕ) (y : ℕ → ℤ) (A : ℚ[X]) (hA : A.natDegree ≤ d) :
-    stateSum (d + 1) (fun j => y (s + j)) (fun r => A.coeff (d + 1 - r)) = balPhi s d y A := by
-  unfold stateSum balPhi
-  rw [reflect_shift d A.coeff (fun r => ((y (s + r) : ℤ) : ℚ))
-    (coeff_eq_zero_of_natDegree_lt (by omega))]
-  apply Finset.sum_congr rfl
-  intro i hi
-  rw [Finset.mem_range] at hi
-  have : s + (d + 1 - i) = s + d + 1 - i := by omega
-  rw [this]
-
-theorem bal_wSum {d : ℕ} (s : ℕ) (y : ℕ → ℤ) (A : ℚ[X]) (hA : A.natDegree ≤ d) :
-    wSum (d + 1) (fun j => y (s + j)) (fun r => A.coeff (d + 1 - r)) = balW s d y A := by
-  unfold wSum balW
-  rw [reflect_shift d (fun i => |A.coeff i|) (fun r => ((y (s + r) : ℤ) : ℚ))
-    (by simp [coeff_eq_zero_of_natDegree_lt (show A.natDegree < d + 1 by omega)])]
-  apply Finset.sum_congr rfl
-  intro i hi
-  rw [Finset.mem_range] at hi
-  have : s + (d + 1 - i) = s + d + 1 - i := by omega
-  rw [this]
-
-theorem bal_window {d : ℕ} (s : ℕ) (e : ℕ → ℤ) (A : ℚ[X]) (hA : A.natDegree ≤ d) (t : ℕ) :
-    ∑ r ∈ Finset.range (d + 1 + 1), (fun r => A.coeff (d + 1 - r)) r *
-        ((fun j => e (s + j)) (r + t) : ℚ) =
-      ∑ i ∈ Finset.range (d + 1), A.coeff i * (e (s + d + 1 - i + t) : ℚ) := by
-  rw [reflect_shift d A.coeff (fun r => ((e (s + (r + t)) : ℤ) : ℚ))
-    (coeff_eq_zero_of_natDegree_lt (by omega))]
-  apply Finset.sum_congr rfl
-  intro i hi
-  rw [Finset.mem_range] at hi
-  have : s + (d + 1 - i + t) = s + d + 1 - i + t := by omega
-  rw [this]
-
-
-theorem bal_windows {d : ℕ} (hd : 1 ≤ d) (s : ℕ) (e : ℕ → ℤ) (A P : ℚ[X])
-    (hA : A.natDegree ≤ d) (hP : P.natDegree ≤ d)
-    (hdvd : X ^ (2 * d) ∣ A * bitPoly (2 * d) (fun j => e (s + j)) - P) :
-    ∀ t < d - 1, ∑ i ∈ Finset.range (d + 1), A.coeff i * (e (s + d + 1 - i + t) : ℚ) = 0 := by
-  intro t ht
-  have h2d : d + 1 + (d - 1) = 2 * d := by omega
-  have h0 : (A * bitPoly (2 * d) (fun j => e (s + j))).coeff (d + 1 + t) = 0 := by
-    have := (X_pow_dvd_iff.mp hdvd) (d + 1 + t) (by omega)
-    rw [coeff_sub, coeff_eq_zero_of_natDegree_lt (by omega : P.natDegree < d + 1 + t)] at this
-    linarith
-  have h1 := coeff_AE_window (d + 1) (d - 1) (fun j => e (s + j))
-    (fun r => A.coeff (d + 1 - r)) t ht
-  rw [bal_row A hA, h2d, h0] at h1
-  rw [← bal_window s e A hA t]
-  exact h1.symm
-
-theorem bal_core {p q s d : ℕ} {y e : ℕ → ℤ} (hq : q ≤ p) (hp0 : 0 < p) (hd : 1 ≤ d)
-    (hp : IsPath p q (s + 2 * d) y e) (A P : ℚ[X]) (hA : A.natDegree ≤ d)
-    (hP : P.natDegree ≤ d)
-    (hdvd : X ^ (2 * d) ∣ A * bitPoly (2 * d) (fun j => e (s + j)) - P) :
-    (∀ t < d - 1, ∑ i ∈ Finset.range (d + 1),
-        A.coeff i * (e (s + d + 1 - i + t) : ℚ) = 0) ∧
-      P = lowTrunc (d + 1) (A * bitPoly (2 * d) (fun j => e (s + j))) ∧
-      alphaOf p q (d + 1) A * y s + etaOf p q (d + 1) P =
-        (q : ℚ) ^ (d + 1) * balPhi s d y A ∧
-      priceB p q (d + 1) (y s) A P ≤ (q : ℚ) ^ (d + 1) * balW s d y A ∧
-      (q : ℚ) ^ (d + 1) * balW s d y A ≤
-        (1 + 1 / (y s : ℚ)) * priceB p q (d + 1) (y s) A P := by
-  have hpath := bal_path hd hp
-  have hrow := bal_row A hA
-  have hPc := bal_contactP hd s e A P hA hP hdvd
-  have h2d : d + 1 + (d - 1) = 2 * d := by omega
-  have hst := bal_stateSum s y A hA
-  have hw := bal_wSum s y A hA
-  refine ⟨bal_windows hd s e A P hA hP hdvd, ?_, ?_, ?_, ?_⟩
-  · rw [← hPc]
-    unfold contactP
-    rw [hrow, h2d]
-  · have h := core_identity (R := d + 1) (k := d - 1) hp0 hpath (fun r => A.coeff (d + 1 - r))
-    rw [hrow, hPc, hst] at h
-    simpa only [Nat.add_zero] using h.symm
-  · have h := core_cost_lower (R := d + 1) (k := d - 1) hq hp0 hpath (fun r => A.coeff (d + 1 - r))
-    rw [hrow, hPc, hw] at h
-    simpa only [Nat.add_zero] using h
-  · have h := core_cost_upper (R := d + 1) (k := d - 1) hq hp0 hpath (fun r => A.coeff (d + 1 - r))
-    rw [hrow, hPc, hw] at h
-    simpa only [Nat.add_zero] using h
-
-theorem bal_chart_identity {p q s d : ℕ} {y : ℕ → ℤ} (a b : ℤ) (N h : ℕ) (A P : ℚ[X])
-    (hchart : (h : ℚ) * y 0 = a * N + b)
-    (hid : alphaOf p q (d + 1) A * y s + etaOf p q (d + 1) P =
-      (q : ℚ) ^ (d + 1) * balPhi s d y A) :
-    balPairA p q s d a A * N + balPairB p q s d b h y A P =
-      h * (q : ℚ) ^ (s + d + 1) * balPhi s d y A := by
-  unfold balPairA balPairB
-  rw [show s + d + 1 = s + (d + 1) by ring, pow_add]
-  linear_combination (-(alphaOf p q (d + 1) A * (p : ℚ) ^ s)) * hchart +
-    ((h : ℚ) * (q : ℚ) ^ s) * hid
-
-theorem balanced_claim : balancedContact := by
-  intro p q hq2 hqp hcop _ s d hd y e hp A P hA hP hdvd
-  have hp0 : 0 < p := by omega
-  have hq : q ≤ p := hqp.le
-  obtain ⟨hwin, hPlow, hid, hlo, hup⟩ := bal_core hq hp0 hd hp A P hA hP hdvd
-  refine ⟨hwin, hPlow, hid, hlo, hup, ?_⟩
-  intro a b N h hN hh hchart
-  refine ⟨bal_chart_identity a b N h A P hchart hid, ?_⟩
-  intro D hD hint
-  have hA' : (C (D : ℚ) * A).natDegree ≤ d := (natDegree_C_mul_le _ _).trans hA
-  have hP' : (C (D : ℚ) * P).natDegree ≤ d := (natDegree_C_mul_le _ _).trans hP
-  have hdvd' : X ^ (2 * d) ∣ C (D : ℚ) * A * bitPoly (2 * d) (fun j => e (s + j)) -
-      C (D : ℚ) * P := by
-    have : C (D : ℚ) * A * bitPoly (2 * d) (fun j => e (s + j)) - C (D : ℚ) * P =
-        C (D : ℚ) * (A * bitPoly (2 * d) (fun j => e (s + j)) - P) := by ring
-    rw [this]
-    exact Dvd.dvd.mul_left hdvd _
-  obtain ⟨_, _, hid', hlo', hup'⟩ := bal_core hq hp0 hd hp _ _ hA' hP' hdvd'
-  have hrow' := bal_row (C (D : ℚ) * A) hA'
-  have hPc' := bal_contactP hd s e _ _ hA' hP' hdvd'
-  have hint' : ∀ r ≤ d + 1, ∃ m : ℤ, (C (D : ℚ) * A).coeff (d + 1 - r) = m := by
-    intro r hr
-    rw [coeff_C_mul]
-    by_cases h0 : r = 0
-    · refine ⟨0, ?_⟩
-      rw [coeff_eq_zero_of_natDegree_lt (by omega : A.natDegree < d + 1 - r)]
-      simp
-    · exact hint (d + 1 - r) (by omega)
-  obtain ⟨⟨z1, hz1⟩, ⟨z2, hz2⟩⟩ := core_integral (q := q) hp0 (d + 1) (d - 1)
-    (fun j => e (s + j)) (fun r => (C (D : ℚ) * A).coeff (d + 1 - r)) hint'
-  rw [hrow'] at hz1
-  rw [hPc'] at hz2
-  refine ⟨a * (p : ℤ) ^ s * z1, z1 * ((p : ℤ) ^ s * b + h * ((q : ℤ) ^ s * y s - (p : ℤ) ^ s * y 0)) +
-    z2 * h * (q : ℤ) ^ s, ?_, ?_, ?_, ?_⟩
-  · unfold balPairA
-    push_cast
-    rw [hz1]
-  · unfold balPairB
-    push_cast
-    rw [hz1, hz2]
-  · have := bal_chart_identity a b N h (C (D : ℚ) * A) (C (D : ℚ) * P) hchart hid'
-    rw [← this]
-    unfold balPairA balPairB
-    push_cast
-    rw [hz1, hz2]
-  · exact normalizes_of _ _ _ _ _ hlo' hup'
-
-theorem correspondence_claim : balancedCorrespondence := by
-  intro s d e A hd hA
-  have h2d : d + 1 + (d - 1) = 2 * d := by omega
-  constructor
-  · rintro ⟨P, hP, hdvd⟩
-    exact bal_windows hd s e A P hA hP hdvd
-  · intro hw
-    refine ⟨lowTrunc (d + 1) (A * bitPoly (2 * d) (fun j => e (s + j))),
-      (natDegree_lowTrunc_le _ _).trans (by omega), ?_⟩
-    rw [X_pow_dvd_iff]
-    intro n hn
-    rw [coeff_sub, coeff_lowTrunc]
-    by_cases h : n < d + 1
+    have hr' := mem_range.mp hr
+    by_cases h : R-r ≤ i
+    · simp [h, show i-(R-r) < r by omega, show i-(R-r) < R+k by omega]
     · simp [h]
-    · simp only [h, ↓reduceIte, sub_zero]
-      obtain ⟨t, rfl⟩ := Nat.exists_eq_add_of_le (not_lt.mp h)
-      have h1 := coeff_AE_window (d + 1) (d - 1) (fun j => e (s + j))
-        (fun r => A.coeff (d + 1 - r)) t (by omega)
-      rw [bal_row A hA, h2d] at h1
-      rw [h1, bal_window s e A hA t]
-      exact hw t (by omega)
+  · rw [ite_eq_right hi]
+    symm
+    apply sum_eq_zero
+    intro r hr
+    have hr' := mem_range.mp hr
+    simp [show R-r ≤ i by omega, show ¬ i-(R-r) < r by omega]
 
-theorem claim : statement :=
-  ⟨window_claim, balanced_claim, correspondence_claim⟩
+private lemma row_eval (R : ℕ) (l : ℕ → ℚ) (b : ℚ) :
+    (rowPoly R l).eval b = ∑ r ∈ range (R+1), l r * b^(R-r) := by
+  simp [rowPoly, eval_finsetSum]
+
+private lemma contact_eval (R k : ℕ) (e : ℕ → ℤ) (l : ℕ → ℚ) (b : ℚ) :
+    (contactP R k e l).eval b =
+      ∑ r ∈ range (R+1), l r * b^(R-r) * (bitPoly r e).eval b := by
+  simp [trunc_columns, eval_finsetSum]
+
+private lemma norm_range {F : ℚ[X]} {n : ℕ} (hn : F.natDegree < n) (b : ℚ) :
+    hNorm b F = ∑ i ∈ range n, |F.coeff i| * b^i := by
+  unfold hNorm
+  apply sum_subset
+  · intro i hi
+    exact mem_range.mpr ((le_natDegree_of_ne_zero (mem_support_iff.mp hi)).trans_lt hn)
+  · intro i _ hi
+    have hz : F.coeff i = 0 := by simpa [mem_support_iff] using hi
+    simp [hz]
+
+private lemma norm_row (R : ℕ) (l : ℕ → ℚ) (b : ℚ) :
+    hNorm b (rowPoly R l) = (rowPoly R (fun r => |l r|)).eval b := by
+  rw [norm_range (Nat.lt_succ_of_le (degree_row R l)),
+    eval_eq_sum_range' (Nat.lt_succ_of_le (degree_row R (fun r => |l r|)))]
+  apply sum_congr rfl
+  intro i hi
+  simp [coeff_row, Nat.le_of_lt_succ (mem_range.mp hi)]
+
+private lemma norm_nonneg (F : ℚ[X]) {b : ℚ} (hb : 0 ≤ b) : 0 ≤ hNorm b F := by
+  exact sum_nonneg fun i _ => mul_nonneg (abs_nonneg _) (pow_nonneg hb i)
+
+private lemma norm_contact {R k : ℕ} (hR : 1 ≤ R) (e : ℕ → ℤ) (l : ℕ → ℚ)
+    (he : ∀ i < R+k, 0 ≤ e i) {b : ℚ} (hb : 0 ≤ b) :
+    hNorm b (contactP R k e l) ≤ (contactP R k e (fun r => |l r|)).eval b := by
+  have deg (l' : ℕ → ℚ) : (contactP R k e l').natDegree < R :=
+    (degree_trunc R _).trans_lt (by omega)
+  rw [norm_range (deg l), eval_eq_sum_range' (deg (fun r => |l r|))]
+  apply sum_le_sum
+  intro i hi
+  apply mul_le_mul_of_nonneg_right _ (pow_nonneg hb i)
+  simp only [contactP, coeff_trunc, ite_eq_left (mem_range.mp hi), rowPoly, sum_mul,
+    finsetSum_coeff, mul_assoc, coeff_C_mul]
+  refine (abs_sum_le_sum_abs _ _).trans (le_of_eq ?_)
+  apply sum_congr rfl
+  intro r _
+  have hn : 0 ≤ ((X : ℚ[X])^(R-r) * bitPoly (R+k) e).coeff i := by
+    rw [coeff_X_pow_mul', coeff_bits]
+    split_ifs with _ h
+    · exact_mod_cast he _ h
+    all_goals exact le_rfl
+  rw [abs_mul, abs_of_nonneg hn]
+
+private lemma path_prefix {p q n : ℕ} {y e : ℕ → ℤ} (hp : (p : ℚ) ≠ 0)
+    (hqp : (q : ℚ) ≤ p) (path : IsPath p q n y e) (r : ℕ) (hr : r ≤ n) :
+    let b := (q : ℚ)/p
+    b^r * (y r : ℚ) = y 0 + (1-b) * (bitPoly r e).eval b ∧
+    b^r * ((y r : ℚ) + 1) ≤ y 0 + 1 := by
+  let b : ℚ := q / (p : ℚ)
+  change b^r * _ = _ + (1-b) * (bitPoly r e).eval b ∧ b^r * _ ≤ _
+  have hp' : (0 : ℚ) < p := lt_of_le_of_ne (Nat.cast_nonneg _) hp.symm
+  have hb : 0 ≤ b := div_nonneg (Nat.cast_nonneg _) hp'.le
+  have hb' : b ≤ 1 := (div_le_one hp').mpr hqp
+  induction r with
+  | zero => simp [bitPoly]
+  | succ r ih =>
+    obtain ⟨ih1, ih2⟩ := ih (by omega)
+    have hrn : r < n := by omega
+    have hrec : (q : ℚ) * y (r+1) = p * (y r : ℚ) + ((p : ℚ)-q) * e r := by
+      exact_mod_cast path.2.2 r hrn
+    have step : b * (y (r+1) : ℚ) = y r + (1-b) * e r := by
+      dsimp [b]
+      field_simp [hp]
+      linarith only [hrec]
+    have bits : bitPoly (r+1) e = bitPoly r e + C (e r : ℚ) * X^r := by
+      simp [bitPoly, sum_range_succ]
+    constructor
+    · rw [pow_succ, mul_assoc, step, bits, eval_add, eval_mul, eval_C, eval_pow, eval_X]
+      linear_combination ih1
+    · have he : (e r : ℚ) ≤ 1 := by rcases path.2.1 r hrn with h | h <;> simp [h]
+      calc
+        b^(r+1) * ((y (r+1) : ℚ)+1) = b^r * (b * y (r+1) + b) := by rw [pow_succ]; ring
+        _ ≤ b^r * ((y r : ℚ)+1) := by
+          apply mul_le_mul_of_nonneg_left _ (pow_nonneg hb _)
+          rw [step]
+          linarith only [mul_le_mul_of_nonneg_left he (sub_nonneg.mpr hb')]
+        _ ≤ _ := ih2
+
+private lemma weighted_endpoint {R k : ℕ} {y e : ℕ → ℤ} {b : ℚ} (l : ℕ → ℚ)
+    (hf : ∀ r ≤ R, b^r * (y r : ℚ) = y 0 + (1-b) * (bitPoly r e).eval b) :
+    b^R * stateSum R y l =
+      (rowPoly R l).eval b * y 0 + (1-b) * (contactP R k e l).eval b := by
+  simp only [stateSum, row_eval, contact_eval, mul_sum, sum_mul, ← sum_add_distrib]
+  apply sum_congr rfl
+  intro r hr
+  have hr' := Nat.le_of_lt_succ (mem_range.mp hr)
+  rw [show b^R = b^(R-r) * b^r by rw [← pow_add, Nat.sub_add_cancel hr']]
+  linear_combination l r * b^(R-r) * hf r hr'
+
+private lemma weighted_upper {R : ℕ} {y : ℕ → ℤ} {b : ℚ} (hb : 0 ≤ b) (l : ℕ → ℚ)
+    (hf : ∀ r ≤ R, b^r * ((y r : ℚ) + 1) ≤ y 0 + 1) :
+    b^R * wSum R y l ≤ ((y 0 : ℚ) + 1) * hNorm b (rowPoly R l) := by
+  rw [norm_row, row_eval, wSum, mul_sum, mul_sum]
+  apply sum_le_sum
+  intro r hr
+  have hr' := Nat.le_of_lt_succ (mem_range.mp hr)
+  have h : b^r * (y r : ℚ) ≤ y 0 + 1 := by
+    linarith only [hf r hr', pow_nonneg hb r]
+  have hpw : b^R = b^(R-r) * b^r := by rw [← pow_add, Nat.sub_add_cancel hr']
+  rw [hpw]
+  calc
+    _ = (|l r| * b^(R-r)) * (b^r * y r) := by ring
+    _ ≤ (|l r| * b^(R-r)) * ((y 0 : ℚ) + 1) :=
+      mul_le_mul_of_nonneg_left h (mul_nonneg (abs_nonneg _) (pow_nonneg hb _))
+    _ = _ := mul_comm _ _
+
+private structure Bounds (p q R : ℕ) (y0 phi W : ℚ) (A P : ℚ[X]) : Prop where
+  endpoint : (q : ℚ)^R * phi = alphaOf p q R A * y0 + etaOf p q R P
+  lower : priceB p q R y0 A P ≤ (q : ℚ)^R * W
+  upper : (q : ℚ)^R * W ≤ (1 + 1/y0) * priceB p q R y0 A P
+
+private lemma row_bounds {p q R k : ℕ} (hq : 2 ≤ q) (hqp : q < p) (hR : 1 ≤ R)
+    {y e : ℕ → ℤ} (path : IsPath p q (R+k) y e) (l : ℕ → ℚ) :
+    Bounds p q R (y 0) (stateSum R y l) (wSum R y l) (rowPoly R l) (contactP R k e l) := by
+  let b : ℚ := q / (p : ℚ)
+  have hp : (0 : ℚ) < p := by exact_mod_cast (show 0 < p by omega)
+  have hb : 0 ≤ b := div_nonneg (Nat.cast_nonneg _) hp.le
+  have hqp' : (q : ℚ) ≤ p := by exact_mod_cast hqp.le
+  have hy : (0 : ℚ) < y 0 := by exact_mod_cast path.1 0 (Nat.zero_le _)
+  have hf (r : ℕ) (hr : r ≤ R) := path_prefix hp.ne' hqp' path r (by omega)
+  have scale : (p : ℚ)^R * b^R = (q : ℚ)^R := by
+    rw [← mul_pow, show (p : ℚ) * b = q by dsimp [b]; field_simp]
+  have scale' : (p : ℚ)^R * (1-b) = ((p : ℚ)-q)*p^(R-1) := by
+    rw [show (p : ℚ)^R = (p : ℚ)^(R-1)*p by rw [← pow_succ, show R-1+1 = R by omega]]
+    dsimp [b]
+    field_simp
+  have eqn (u : ℕ → ℚ) :
+      (q : ℚ)^R * stateSum R y u = alphaOf p q R (rowPoly R u) * y 0 +
+        etaOf p q R (contactP R k e u) := by
+    have H := weighted_endpoint (k := k) (b := b) u (fun r hr => (hf r hr).1)
+    change _ = (p : ℚ)^R * (rowPoly R u).eval b * y 0 +
+      (((p : ℚ) - q) * p^(R-1)) * (contactP R k e u).eval b
+    rw [← scale, ← scale', mul_assoc, H]
+    ring
+  have hc : 0 ≤ ((p : ℚ)-q)*(p : ℚ)^(R-1) := mul_nonneg (sub_nonneg.mpr hqp') (by positivity)
+  refine ⟨eqn l, ?_, ?_⟩
+  · have he (i : ℕ) (hi : i < R+k) : 0 ≤ e i := by
+      rcases path.2.1 i hi with hz | ho <;> simp [*]
+    have H := mul_le_mul_of_nonneg_left (norm_contact hR e l he hb) hc
+    change priceB p q R _ _ _ ≤ (q : ℚ)^R * stateSum R y (fun r => |l r|)
+    rw [eqn, priceB, alphaOf, etaOf, norm_row]
+    change _ ≤ (p : ℚ)^R * (rowPoly R (fun r => |l r|)).eval b * y 0 +
+      (((p : ℚ)-q)*p^(R-1)) * (contactP R k e (fun r => |l r|)).eval b
+    dsimp [b] at H ⊢
+    linarith only [H]
+  · have H := weighted_upper hb l (fun r hr => (hf r hr).2)
+    have main_le : (p : ℚ)^R * y 0 * hNorm b (rowPoly R l) ≤
+        priceB p q R (y 0) (rowPoly R l) (contactP R k e l) :=
+      le_add_of_nonneg_right (mul_nonneg hc (norm_nonneg _ hb))
+    calc
+      _ = (p : ℚ)^R * (b^R * wSum R y l) := by rw [← mul_assoc, scale]
+      _ ≤ (p : ℚ)^R * (((y 0 : ℚ)+1) * hNorm b (rowPoly R l)) :=
+        mul_le_mul_of_nonneg_left H (by positivity)
+      _ = (1 + 1/(y 0 : ℚ)) * ((p : ℚ)^R * y 0 * hNorm b (rowPoly R l)) := by
+        field_simp
+      _ ≤ _ := mul_le_mul_of_nonneg_left main_le (by positivity)
+
+private def IntegralQ (v : ℚ) : Prop := ∃ z : ℤ, v = z
+
+private lemma integral_sum {ι : Type*} (s : Finset ι) (f : ι → ℚ)
+    (hf : ∀ i ∈ s, IntegralQ (f i)) : IntegralQ (∑ i ∈ s, f i) := by
+  refine ⟨∑ i ∈ s, ⌊f i⌋, ?_⟩
+  push_cast
+  apply sum_congr rfl
+  intro i hi
+  obtain ⟨z, hz⟩ := hf i hi
+  simp [hz]
+
+private lemma integral_alpha {p q R : ℕ} {A : ℚ[X]} (hp : (p : ℚ) ≠ 0)
+    (hA : A.natDegree ≤ R) (hc : ∀ i ≤ R, IntegralQ (A.coeff i)) :
+    IntegralQ (alphaOf p q R A) := by
+  rw [alphaOf, eval_eq_sum_range' (Nat.lt_succ_of_le hA), mul_sum]
+  apply integral_sum
+  intro i hi
+  have h := Nat.le_of_lt_succ (mem_range.mp hi)
+  obtain ⟨m, hm⟩ := hc i h
+  refine ⟨(p : ℤ)^(R-i) * m * (q : ℤ)^i, ?_⟩
+  push_cast
+  rw [hm, div_pow]
+  calc
+    _ = ((p : ℚ)^(R-i) * p^i) * ((m : ℚ) * ((q : ℚ)^i / p^i)) := by
+      rw [← pow_add, Nat.sub_add_cancel h]
+    _ = _ := by field_simp
+
+private lemma integral_eta {p q R : ℕ} {A P : ℚ[X]} {y0 : ℤ} {phi W : ℚ}
+    (bd : Bounds p q R y0 phi W A P) (hphi : IntegralQ phi)
+    (halpha : IntegralQ (alphaOf p q R A)) : IntegralQ (etaOf p q R P) := by
+  obtain ⟨m, hm⟩ := hphi
+  obtain ⟨a, ha⟩ := halpha
+  refine ⟨(q : ℤ)^R*m - a*y0, ?_⟩
+  have hh := bd.endpoint
+  rw [hm, ha] at hh
+  push_cast
+  linarith only [hh]
+
+private lemma integral_state {R : ℕ} (y : ℕ → ℤ) {l : ℕ → ℚ}
+    (hl : ∀ r ≤ R, IntegralQ (l r)) : IntegralQ (stateSum R y l) := by
+  apply integral_sum
+  intro r hr
+  obtain ⟨z, hz⟩ := hl r (Nat.le_of_lt_succ (mem_range.mp hr))
+  exact ⟨z*y r, by simp [hz]⟩
+
+private lemma window_divisible {p q R k : ℕ} {y e : ℕ → ℤ} {l : ℕ → ℚ}
+    (cop : Nat.Coprime p q) (path : IsPath p q (R+k) y e)
+    (hw : ∀ t < k, ∑ r ∈ range (R+1), l r * (e (r+t) : ℚ) = 0)
+    (hl : ∀ r ≤ R, IntegralQ (l r)) :
+    ∃ m : ℤ, stateSum R y l = (q : ℚ)^k * m := by
+  let z (r : ℕ) : ℤ := ⌊l r⌋
+  have hz (r : ℕ) (hr : r ∈ range (R+1)) : (z r : ℚ) = l r := by
+    obtain ⟨m, hm⟩ := hl r (Nat.le_of_lt_succ (mem_range.mp hr))
+    simp [z, hm]
+  let F (i : ℕ) : ℤ := ∑ r ∈ range (R+1), z r * y (r+i)
+  have hzero (i : ℕ) (hi : i < k) : ∑ r ∈ range (R+1), z r * e (r+i) = 0 := by
+    have H : ∑ r ∈ range (R+1), (z r : ℚ) * e (r+i) = 0 := by
+      rw [← hw i hi]
+      exact sum_congr rfl fun r hr => by rw [hz r hr]
+    exact_mod_cast H
+  have step (i : ℕ) (hi : i < k) : (q : ℤ) * F (i+1) = (p : ℤ) * F i := by
+    calc
+      _ = ∑ r ∈ range (R+1), z r * ((q : ℤ) * y ((r+i)+1)) := by
+        simp only [F, mul_sum, Nat.add_assoc]
+        exact sum_congr rfl fun r _ => by ring
+      _ = ∑ r ∈ range (R+1), ((p : ℤ) * (z r * y (r+i)) + ((p : ℤ)-q) * (z r * e (r+i))) := by
+        apply sum_congr rfl
+        intro r hr
+        have hr' := mem_range.mp hr
+        rw [path.2.2 (r+i) (by omega)]
+        ring
+      _ = _ := by rw [sum_add_distrib, ← mul_sum, ← mul_sum, hzero i hi, mul_zero, add_zero]
+  have iter (i : ℕ) (hi : i ≤ k) : (q : ℤ)^i * F i = (p : ℤ)^i * F 0 := by
+    induction i with
+    | zero => simp
+    | succ i ih =>
+      calc
+        _ = (q : ℤ)^i * ((q : ℤ) * F (i+1)) := by rw [pow_succ, mul_assoc]
+        _ = (p : ℤ) * ((q : ℤ)^i * F i) := by rw [step i (by omega)]; ring
+        _ = _ := by rw [ih (by omega), pow_succ]; ring
+  have hd : (q : ℤ)^k ∣ (p : ℤ)^k * F 0 := ⟨F k, (iter k le_rfl).symm⟩
+  obtain ⟨m, hm⟩ := cop.symm.isCoprime.pow.dvd_of_dvd_mul_left hd
+  have hF : stateSum R y l = (F 0 : ℚ) := by
+    simp only [F, stateSum, Int.cast_sum, Int.cast_mul, Nat.add_zero]
+    exact sum_congr rfl fun r hr => by rw [hz r hr]
+  exact ⟨m, hF.trans (by exact_mod_cast hm)⟩
+
+private lemma normalize_pair (a b : ℤ) {B W f : ℚ} (h₁ : B ≤ W) (h₂ : W ≤ f*B) :
+    Normalizes a b B W f := by
+  intro hg
+  obtain ⟨a', b', hprim, ha, hb⟩ := Int.exists_gcd_one (Nat.pos_of_ne_zero hg)
+  refine ⟨a', b', ha.trans (mul_comm _ _), hb.trans (mul_comm _ _), hprim, ?_, ?_⟩
+  · exact div_le_div_of_nonneg_right h₁ (Nat.cast_nonneg _)
+  · rw [← mul_div_assoc]
+    exact div_le_div_of_nonneg_right h₂ (Nat.cast_nonneg _)
+
+private lemma chart_eq {p q R : ℕ} {A P : ℚ[X]} {y0 phi W : ℚ}
+    (bd : Bounds p q R y0 phi W A P) {a b : ℤ} {N h : ℕ}
+    (hy : (h : ℚ)*y0 = a*N + b) :
+    (a * alphaOf p q R A) * N + (b * alphaOf p q R A + h * etaOf p q R P) =
+      h * (q : ℚ)^R * phi := by
+  linear_combination -(alphaOf p q R A) * hy - (h : ℚ) * bd.endpoint
+
+private theorem windows : windowContact := by
+  intro p q hq hqp cop _ R k hR y e path l hw
+  have bd := row_bounds hq hqp hR path l
+  refine ⟨window_dvd hw, degree_row R l, degree_trunc R _, bd.endpoint, bd.lower, bd.upper,
+    window_divisible cop path hw, ?_⟩
+  intro a b N h _ _ hy
+  refine ⟨chart_eq bd hy, ?_⟩
+  intro D _ hD
+  let u (r : ℕ) : ℚ := D * l r
+  have bu := row_bounds hq hqp hR path u
+  have hp : (p : ℚ) ≠ 0 := by exact_mod_cast (show p ≠ 0 by omega)
+  have ha : IntegralQ (alphaOf p q R (rowPoly R u)) := by
+    apply integral_alpha hp (degree_row R u)
+    intro i hi
+    rw [coeff_row, ite_eq_left hi]
+    exact hD (R-i) (Nat.sub_le _ _)
+  obtain ⟨v, hv⟩ := integral_eta bu (integral_state y hD) ha
+  obtain ⟨z, hz⟩ := ha
+  have h1 : ((a*z : ℤ) : ℚ) = a * alphaOf p q R (rowPoly R u) := by simp [hz]
+  have h2 : ((b*z + (h : ℤ)*v : ℤ) : ℚ) =
+      b * alphaOf p q R (rowPoly R u) + h * etaOf p q R (contactP R k e u) := by simp [hz, hv]
+  exact ⟨_, _, h1, h2, by rw [h1, h2]; exact chart_eq bu hy,
+    normalize_pair _ _ bu.lower bu.upper⟩
+
+private noncomputable def reverseRow (R : ℕ) (A : ℚ[X]) (r : ℕ) : ℚ := A.coeff (R-r)
+
+private lemma reverse_poly {R : ℕ} (A : ℚ[X]) (hA : A.natDegree ≤ R) :
+    rowPoly R (reverseRow R A) = A := by
+  ext i
+  rw [coeff_row]
+  by_cases h : i ≤ R
+  · simp [h, reverseRow, show R-(R-i) = i by omega]
+  · simp [h, coeff_eq_zero_of_natDegree_lt (p := A) (show A.natDegree < i by omega)]
+
+private lemma balanced_sum {s d : ℕ} {A : ℚ[X]} (hA : A.natDegree ≤ d)
+    (g : ℚ → ℚ) (hg : g 0 = 0) (f : ℕ → ℚ) :
+    ∑ r ∈ range (d+1+1), g (reverseRow (d+1) A r) * f (s+r) =
+      ∑ i ∈ range (d+1), g (A.coeff i) * f (s+d+1-i) := by
+  unfold reverseRow
+  rw [flip_sum (d+1) (fun i r => g (A.coeff i) * f (s+r)), sum_range_succ]
+  have hz : A.coeff (d+1) = 0 := coeff_eq_zero_of_natDegree_lt (by omega)
+  simp only [hz, hg, zero_mul, add_zero]
+  apply sum_congr rfl
+  intro i hi
+  rw [show s+(d+1-i) = s+d+1-i by have := mem_range.mp hi; omega]
+
+private lemma balanced_coeff {s d t : ℕ} (e : ℕ → ℤ) {A : ℚ[X]} (hA : A.natDegree ≤ d)
+    (ht : d+1+t < 2*d) :
+    (A * bitPoly (2*d) (fun j => e (s+j))).coeff (d+1+t) =
+      ∑ i ∈ range (d+1), A.coeff i * (e (s+d+1-i+t) : ℚ) := by
+  calc
+    _ = (rowPoly (d+1) (reverseRow (d+1) A) * bitPoly (2*d) (fun j => e (s+j))).coeff
+        (d+1+t) := by rw [reverse_poly A (by omega)]
+    _ = ∑ r ∈ range (d+1+1), reverseRow (d+1) A r * (e (s+(r+t)) : ℚ) :=
+      product_window_coeff _ _ ht
+    _ = _ := by
+      simpa only [Nat.add_assoc] using
+        balanced_sum (s := s) hA (fun v => v) rfl (fun j => (e (j+t) : ℚ))
+
+private lemma balanced_windows {s d : ℕ} {e : ℕ → ℤ} {A P : ℚ[X]}
+    (hA : A.natDegree ≤ d) (hP : P.natDegree ≤ d)
+    (hc : X^(2*d) ∣ A * bitPoly (2*d) (fun j => e (s+j)) - P) :
+    ∀ t < d-1, ∑ i ∈ range (d+1), A.coeff i * (e (s+d+1-i+t) : ℚ) = 0 := by
+  intro t ht
+  have hn : d+1+t < 2*d := by omega
+  have H := X_pow_dvd_iff.mp hc _ hn
+  rw [coeff_sub, balanced_coeff e hA hn,
+    coeff_eq_zero_of_natDegree_lt (p := P) (show P.natDegree < d+1+t by omega), sub_zero] at H
+  exact H
+
+private theorem correspondence : balancedCorrespondence := by
+  intro s d e A hd hA
+  constructor
+  · rintro ⟨P, hP, hc⟩
+    exact balanced_windows hA hP hc
+  · intro hw
+    let F := A * bitPoly (2*d) (fun j => e (s+j))
+    refine ⟨lowTrunc (d+1) F, by simpa using degree_trunc (d+1) F, X_pow_dvd_iff.mpr ?_⟩
+    intro i hi
+    change (F - lowTrunc (d+1) F).coeff i = 0
+    rw [coeff_sub, coeff_trunc]
+    by_cases h : i < d+1
+    · simp [h]
+    · rw [ite_eq_right h, sub_zero]
+      obtain ⟨t, rfl⟩ := Nat.exists_eq_add_of_le (le_of_not_gt h)
+      exact (balanced_coeff e hA hi).trans (hw t (by omega))
+
+private lemma shift_path {p q s n : ℕ} {y e : ℕ → ℤ} (path : IsPath p q (s+n) y e) :
+    IsPath p q n (fun j => y (s+j)) (fun j => e (s+j)) := by
+  refine ⟨fun j hj => path.1 (s+j) (by omega), fun j hj => path.2.1 (s+j) (by omega), ?_⟩
+  intro j hj
+  simpa only [Nat.add_assoc] using path.2.2 (s+j) (by omega)
+
+private lemma balanced_bounds {p q s d : ℕ} (hq : 2 ≤ q) (hqp : q < p) (hd : 1 ≤ d)
+    {y e : ℕ → ℤ} (path : IsPath p q (s+2*d) y e) {A P : ℚ[X]} (hA : A.natDegree ≤ d)
+    (hP : P = lowTrunc (d+1) (A * bitPoly (2*d) (fun j => e (s+j)))) :
+    Bounds p q (d+1) (y s) (balPhi s d y A) (balW s d y A) A P := by
+  let u := reverseRow (d+1) A
+  let Y (j : ℕ) := y (s+j)
+  let E (j : ℕ) := e (s+j)
+  have hn : d+1+(d-1) = 2*d := by omega
+  have path' : IsPath p q (d+1+(d-1)) Y E := by rw [hn]; exact shift_path path
+  have bd := row_bounds (R := d+1) (k := d-1) hq hqp (by omega) path' u
+  have hrow : rowPoly (d+1) u = A := reverse_poly A (by omega)
+  have htr : contactP (d+1) (d-1) E u = P := by rw [contactP, hn, hrow]; exact hP.symm
+  have hphi : stateSum (d+1) Y u = balPhi s d y A :=
+    balanced_sum hA (fun v => v) rfl (fun j => (y j : ℚ))
+  have hW : wSum (d+1) Y u = balW s d y A :=
+    balanced_sum hA abs abs_zero (fun j => (y j : ℚ))
+  rwa [htr, hrow, hphi, hW, show Y 0 = y s by simp [Y]] at bd
+
+private lemma scale_trunc (u : ℚ) (n : ℕ) (F : ℚ[X]) :
+    C u * lowTrunc n F = lowTrunc n (C u * F) := by
+  ext i
+  by_cases h : i < n <;> simp [coeff_trunc, h]
+
+private lemma balanced_chart {p q s d : ℕ} {A P : ℚ[X]} {y : ℕ → ℤ}
+    (bd : Bounds p q (d+1) (y s) (balPhi s d y A) (balW s d y A) A P)
+    {a b : ℤ} {N h : ℕ} (hy : (h : ℚ) * y 0 = a*N + b) :
+    balPairA p q s d a A * N + balPairB p q s d b h y A P =
+      h * (q : ℚ)^(s+d+1) * balPhi s d y A := by
+  rw [balPairA, balPairB, Nat.add_assoc s d 1, pow_add]
+  linear_combination -((p : ℚ)^s * alphaOf p q (d+1) A) * hy -
+    ((h : ℚ) * (q : ℚ)^s) * bd.endpoint
+
+private theorem balanced : balancedContact := by
+  intro p q hq hqp _ _ s d hd y e path A P hA hP hc
+  have htr := unique_trunc (R := d+1) (by omega) (Nat.lt_succ_of_le hP) hc
+  have bd := balanced_bounds hq hqp hd path hA htr
+  refine ⟨balanced_windows hA hP hc, htr, bd.endpoint.symm, bd.lower, bd.upper, ?_⟩
+  intro a b N h _ _ hy
+  refine ⟨balanced_chart bd hy, ?_⟩
+  intro D _ hD
+  let A' := C (D : ℚ) * A
+  let P' := C (D : ℚ) * P
+  have hA' : A'.natDegree ≤ d := (natDegree_C_mul_le _ _).trans hA
+  have htr' : P' = lowTrunc (d+1) (A' * bitPoly (2*d) (fun j => e (s+j))) := by
+    dsimp [A', P']
+    rw [htr, scale_trunc, mul_assoc]
+  have bd' := balanced_bounds hq hqp hd path hA' htr'
+  have hc' (i : ℕ) (hi : i ≤ d) : IntegralQ (A'.coeff i) := by
+    simpa only [IntegralQ, A', coeff_C_mul] using hD i hi
+  have halpha : IntegralQ (alphaOf p q (d+1) A') := by
+    apply integral_alpha (by exact_mod_cast (show p ≠ 0 by omega)) (by omega)
+    intro i _
+    by_cases hi : i ≤ d
+    · exact hc' i hi
+    · exact ⟨0, by simp [coeff_eq_zero_of_natDegree_lt (p := A') (show A'.natDegree < i by omega)]⟩
+  have hphi : IntegralQ (balPhi s d y A') := by
+    apply integral_sum
+    intro i hi
+    obtain ⟨z, hz⟩ := hc' i (Nat.le_of_lt_succ (mem_range.mp hi))
+    exact ⟨z*y (s+d+1-i), by simp [hz]⟩
+  obtain ⟨v, hv⟩ := integral_eta bd' hphi halpha
+  obtain ⟨z, hz⟩ := halpha
+  let a' : ℤ := a*(p : ℤ)^s*z
+  let b' : ℤ := z * ((p : ℤ)^s*b + h*((q : ℤ)^s*y s - (p : ℤ)^s*y 0)) + v*h*(q : ℤ)^s
+  have h1 : (a' : ℚ) = balPairA p q s d a A' := by simp [a', balPairA, hz]
+  have h2 : (b' : ℚ) = balPairB p q s d b h y A' P' := by simp [b', balPairB, hz, hv]
+  exact ⟨a', b', h1, h2, by rw [h1, h2]; exact balanced_chart bd' hy,
+    normalize_pair _ _ bd'.lower bd'.upper⟩
+
+/-- Claim L11295. -/
+theorem claim : statement := ⟨windows, balanced, correspondence⟩
 
 end Collatz.L11295

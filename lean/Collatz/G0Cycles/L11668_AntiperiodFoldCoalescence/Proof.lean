@@ -8,1475 +8,992 @@ carries the prose proof this module renders).
 
 Proof route:
 
-* Carry algebra: `carry` of a concatenation, closed forms for runs of 1s
-  and 2s, the loop identity `4 C(Q_j) - C(P_j) = 3 D_j` and its extension
-  to a list of loops (`pair_identity`), giving `C(V) - C(U) = 2E`
-  (`carry_diff`); lengths and sums of the halves (`counts`).
-* The full conductor: `C(S) = E N`, `D(S) = H E` and the gcd reduction
-  `q(S) = H / gcd(H, C(U) + C(V))` (`conductor_eq`).
-* Exact forced orbits: for a positive word `W`, odd `d` and a seed `x`
-  with `x D(W) = d C(W)`, the forced step reads the letters of `W` with
-  exact exponents (`step_lemma`, `orbit_fixed`, `orbit_odd`,
-  `orbit_periodic`); at an admitting `d` the source phases satisfy
-  `X_i D(S) = d C(rot_i S)` (`phase_mul`).
-* The folded seed: `X_0 = 55d mod 64` from the oddness of `X_3`, the
-  exponents 1,2,1 and `v_2(C(U) + C(V)) = 2` (`fold_core`, `fold_chain`);
-  a carry equal to `(C(U) + C(V))/4` would give a period-`t` orbit
-  through the folded seed, contradicting `X_t = X_0 - 2d`
-  (`coalesce_aux`, `not_carry`).
-* The second seed for `u_1 = 0`: the first letters 11325 and 5113 give
-  the explicit relations, `J` is not the cyclic predecessor of
-  `X_{t+4}` (`J_facts`).
-* Cuts and primitivity: the clock difference of `U` and `V` never
-  vanishes strictly between 0 and `t`, tracked through the state rows of
-  the loops (`NZ_loop`, `NZ_main`), so only the cuts 0 and `t` have
-  equal half clocks (`cut_iff`); a proper power would force the cut at
-  its period and hence `U = V` (`isPrimitive_wordS`).
-* The unbounded family: loop lists `(0,0,4)^(a+1) (0,0,8)^(b+1)` have
-  runs of at most 11 equal letters in the cyclic word (`runs_bounded`,
-  through a block decomposition checked by `decide +kernel`); the
-  irrational rotation `log 3 / log 2` (Dirichlet approximation with the
-  loop increments of both signs, `exists_lam`, `close_pow`) gives `H`
-  as small a fraction of `3^t` as wanted, and the carry lower bound
-  `C >= 3^K - 2^K` for every rotation of a positive word turns this into
-  an unbounded normalized minimum (`phase_lower`, `unbounded`).
+* Carries: tracking an affine relation through each aligned pair of
+  letters gives the carry difference and shows the prefix sums agree only
+  at the half boundaries, which identifies the equal-half cuts and proves
+  primitivity (`walk`, `PairPath`, `halvesPath`, `carryDiff`, `cuts`,
+  `primitive`).
+* Source steps: rotating the integral cycle equation gives the exact
+  source steps, whose first exponents give the fold and the one-step
+  transient, and periodicity rules out the proposed carry (`CycleAt`,
+  `CycleAt.rotate`, `source`, `foldLocal`, `folded`, `cancelOnCycle`,
+  `noCarry`, `transient`, `allConsequences`).
+* Unboundedness: choosing between two fixed block types keeps the ratio
+  `2^sum / 3^length` between 1 and 2; the normalized carry grows with the
+  block count, and a uniform prefix bound carries the growth to every
+  phase, with cyclic run bound 32 (`Balanced`, `balancedExists`,
+  `Balanced.totalGrowth`, `PrefixBound`, `Balanced.prefixBound`,
+  `Balanced.runs`, `unboundedWords`).
 -/
 import Collatz.G0Cycles.L11668_AntiperiodFoldCoalescence.Statement
 
+set_option linter.unusedSimpArgs false
+set_option linter.unnecessarySeqFocus false
+
 namespace Collatz.L11668
 
-/-! Carry algebra -/
+namespace Calibration
+open Collatz.L11668
+abbrev Trip := ℕ × ℕ × ℕ
+abbrev P (x : Trip) := wordP x.1 x.2.1 x.2.2
+abbrev Q (x : Trip) := wordQ x.1 x.2.1 x.2.2
+abbrev blocks (f : Trip → List ℕ) (L : List Trip) := (L.map f).flatten
 
-theorem carry_append (A B : List ℕ) :
-    carry (A ++ B) = 3 ^ B.length * carry A + 2 ^ A.sum * carry B := by
+theorem pLen (x : Trip) : (P x).length = x.1 + x.2.1 + x.2.2 + 8 := by
+  simp [P, wordP]; omega
+theorem qLen (x : Trip) : (Q x).length = x.1 + x.2.1 + x.2.2 + 8 := by
+  simp [Q, wordQ]; omega
+theorem pSum (x : Trip) : (P x).sum = 2*x.1 + x.2.1 + x.2.2 + 17 := by
+  simp [P, wordP, List.sum_replicate_nat]; omega
+theorem qSum (x : Trip) : (Q x).sum = 2*x.1 + x.2.1 + x.2.2 + 17 := by
+  simp [Q, wordQ, List.sum_replicate_nat]; omega
+
+theorem dataCounts (L : List Trip) : Counts L := by
+  have aux (f : Trip → List ℕ) (hl : ∀ x, (f x).length = x.1+x.2.1+x.2.2+8)
+      (hs : ∀ x, (f x).sum = 2*x.1+x.2.1+x.2.2+17) :
+      (blocks f L).length = (L.map fun x => x.1+x.2.1+x.2.2+8).sum ∧
+      (blocks f L).sum = (L.map fun x => 2*x.1+x.2.1+x.2.2+17).sum := by
+    induction L with
+    | nil => simp [blocks]
+    | cons x l ih =>
+      simpa only [blocks, List.map_cons, List.flatten_cons, List.length_append, List.sum_append,
+        List.sum_cons, hl, hs, ih.1, ih.2, and_self] using And.intro
+          (congrArg ((x.1+x.2.1+x.2.2+8)+·) ih.1) (congrArg ((2*x.1+x.2.1+x.2.2+17)+·) ih.2)
+  obtain ⟨hp, hp'⟩ := aux P pLen pSum
+  obtain ⟨hq, hq'⟩ := aux Q qLen qSum
+  change ([1,1,3] ++ blocks P L ++ [2,1,3]).length = _ ∧
+    ([1,1,3] ++ blocks P L ++ [2,1,3]).sum = _ ∧
+    ([5,1,1] ++ blocks Q L ++ [1,1,2]).length = _ ∧
+    ([5,1,1] ++ blocks Q L ++ [1,1,2]).sum = _
+  simp only [List.length_append, List.length_cons, List.length_nil, List.sum_append,
+    List.sum_cons, List.sum_nil, hp, hp', hq, hq', halfLen, halfSum]
+  refine ⟨?_,?_,?_,?_⟩ <;> ring
+
+theorem tpos (L : List Trip) : 0 < halfLen L := by unfold halfLen; omega
+theorem rpos (L : List Trip) : 0 < halfSum L := by unfold halfSum; omega
+
+theorem carry_app (A B : List ℕ) :
+    carry (A ++ B) = 3^B.length * carry A + 2^A.sum * carry B := by
   induction A with
   | nil => simp [carry]
   | cons e A ih =>
-    simp only [List.cons_append, carry, ih, List.length_append, List.sum_cons]
+    simp only [List.cons_append, carry, List.length_append, List.sum_cons, pow_add, ih]
     ring
 
-theorem carry_replicate_one (r : ℕ) : carry (List.replicate r 1) = 3 ^ r - 2 ^ r := by
-  induction r with
-  | zero => simp [carry]
-  | succ r ih =>
-    simp only [List.replicate_succ, carry, ih, List.length_replicate]
-    ring
+def walk : List ℕ → ℚ → ℚ
+  | [], x => x
+  | e :: w, x => walk w ((3*x+1)/2^e)
 
-theorem carry_replicate_two (r : ℕ) : carry (List.replicate r 2) = 2 ^ (2 * r) - 3 ^ r := by
-  induction r with
-  | zero => simp [carry]
-  | succ r ih =>
-    simp only [List.replicate_succ, carry, ih, List.length_replicate]
-    ring
+theorem walk_app (A B : List ℕ) (x : ℚ) : walk (A ++ B) x = walk B (walk A x) := by
+  induction A generalizing x with
+  | nil => rfl
+  | cons e w ih => exact ih _
 
-theorem carry_replicate_one_append (r : ℕ) (X : List ℕ) :
-    carry (List.replicate r 1 ++ X) = 3 ^ X.length * (3 ^ r - 2 ^ r) + 2 ^ r * carry X := by
-  simp [carry_append, carry_replicate_one]
+theorem walk_eq (W : List ℕ) (x : ℚ) :
+    2^W.sum * walk W x = 3^W.length * x + (carry W : ℚ) := by
+  induction W generalizing x with
+  | nil => simp [walk, carry]
+  | cons e w ih =>
+    simp only [List.sum_cons, pow_add, walk, mul_assoc, ih, carry, Int.cast_add, Int.cast_pow,
+      Int.cast_ofNat, Int.cast_mul, List.length_cons, pow_succ]
+    field_simp
+    <;> ring
 
-theorem carry_replicate_two_append (r : ℕ) (X : List ℕ) :
-    carry (List.replicate r 2 ++ X) =
-      3 ^ X.length * (2 ^ (2 * r) - 3 ^ r) + 2 ^ (2 * r) * carry X := by
-  simp [carry_append, carry_replicate_two, List.sum_replicate, pow_mul, mul_comm]
+/-- Transport of an affine relation along a pair of equally long words.
+The integer index records the difference of their prefix sums. -/
+structure PairPath (g : ℤ) (c : ℚ) (h : ℤ) (b : ℚ) (A B : List ℕ) : Prop where
+  len : A.length = B.length
+  gap : g + B.sum - A.sum = h
+  interior : ∀ i, 0 < i → i < A.length → g + (B.take i).sum - (A.take i).sum ≠ 0
+  transport : ∀ x : ℚ, walk A ((2:ℚ)^g*x+c) = (2:ℚ)^h * walk B x + b
 
-/-! Loop blocks -/
+theorem emptyPath (g : ℤ) (c : ℚ) : PairPath g c g c [] [] := by
+  constructor <;> simp [walk]
+theorem singlePath {g h : ℤ} {c b : ℚ} {e f : ℕ} (hg : g + f - e = h)
+    (hc : ∀ x : ℚ, (3*(2^g*x+c)+1)/2^e = 2^h*((3*x+1)/2^f)+b) :
+    PairPath g c h b [e] [f] := by
+  exact ⟨rfl, by simpa using hg, by intro i hi hi'; simp only [List.length_singleton] at hi'; omega, hc⟩
 
-def Pf (L : List (ℕ × ℕ × ℕ)) : List ℕ := (L.map fun x => wordP x.1 x.2.1 x.2.2).flatten
-def Qf (L : List (ℕ × ℕ × ℕ)) : List ℕ := (L.map fun x => wordQ x.1 x.2.1 x.2.2).flatten
+theorem PairPath.join {g h j : ℤ} {c b k : ℚ} {A B C D : List ℕ}
+    (u : PairPath g c h b A B) (v : PairPath h b j k C D) (hn : h ≠ 0) :
+    PairPath g c j k (A ++ C) (B ++ D) := by
+  constructor
+  · simp [u.len, v.len]
+  · simp only [List.sum_append, Nat.cast_add]
+    linarith [u.gap, v.gap]
+  · intro i hi hi'
+    simp only [List.length_append] at hi'
+    rcases lt_trichotomy i A.length with hh|rfl|hh
+    · rw [List.take_append_of_le_length hh.le, List.take_append_of_le_length (u.len ▸ hh.le)]
+      exact u.interior i hi hh
+    · rw [List.take_append_length, u.len, List.take_append_length, u.gap]
+      exact hn
+    · let n := i - A.length
+      have hiA : i = A.length+n := by dsimp [n]; omega
+      have hiB : i = B.length+n := by rw [← u.len, ← hiA]
+      rw [show (A++C).take i = A ++ C.take n by rw [hiA, List.take_length_add_append],
+        show (B++D).take i = B ++ D.take n by rw [hiB, List.take_length_add_append]]
+      simp only [List.sum_append, Nat.cast_add]
+      have := v.interior n (by dsimp [n]; omega) (by dsimp [n]; omega)
+      intro he
+      apply this
+      linarith [u.gap]
+  · intro x
+    simp only [walk_app, u.transport, v.transport]
 
-theorem length_wordP (u v w : ℕ) : (wordP u v w).length = u + v + w + 8 := by
-  simp [wordP]; ring
+theorem loopPath {g : ℤ} {c : ℚ} {e : ℕ} (s : PairPath g c g c [e] [e])
+    (hg : g ≠ 0) (n : ℕ) : PairPath g c g c (List.replicate n e) (List.replicate n e) := by
+  induction n with
+  | zero => exact emptyPath .. 
+  | succ n ih => simpa only [List.replicate_succ, List.singleton_append] using s.join ih hg
 
-theorem sum_wordP (u v w : ℕ) : (wordP u v w).sum = 2 * u + v + w + 17 := by
-  simp [wordP]; ring
+theorem blockPath (u v w : ℕ) : PairPath 2 (-3) 2 (-3) (wordP u v w) (wordQ u v w) := by
+  have a : PairPath 2 (-3) 2 (-3) [2] [2] := by apply singlePath <;> norm_num <;> intro x <;> ring
+  have b : PairPath 2 (-3) 3 (-3) [2] [3] := by apply singlePath <;> norm_num <;> intro x <;> ring
+  have c : PairPath 3 (-3) (-1) (-1/2) [5] [1] := by apply singlePath <;> norm_num <;> intro x <;> ring
+  have d : PairPath (-1) (-1/2) (-1) (-1/2) [1] [1] := by apply singlePath <;> norm_num <;> intro x <;> ring
+  have e : PairPath (-1) (-1/2) (-4) (-1/16) [4] [1] := by apply singlePath <;> norm_num <;> intro x <;> ring
+  have f : PairPath (-4) (-1/16) (-3) (3/8) [1] [2] := by apply singlePath <;> norm_num <;> intro x <;> ring
+  have g : PairPath (-3) (3/8) 1 1 [1] [5] := by apply singlePath <;> norm_num <;> intro x <;> ring
+  have h : PairPath 1 1 1 1 [1] [1] := by apply singlePath <;> norm_num <;> intro x <;> ring
+  have j : PairPath 1 1 3 1 [1] [3] := by apply singlePath <;> norm_num <;> intro x <;> ring
+  have k : PairPath 3 1 2 (-1) [2] [1] := by apply singlePath <;> norm_num <;> intro x <;> ring
+  have m : PairPath 2 (-1) 2 (-3) [1] [1] := by apply singlePath <;> norm_num <;> intro x <;> ring
+  have s := (loopPath a (by decide) u).join b (by decide)
+  have s := (s.join c (by decide)).join (loopPath d (by decide) v) (by decide)
+  have s := ((s.join e (by decide)).join f (by decide)).join g (by decide)
+  have s := (s.join (loopPath h (by decide) w) (by decide)).join j (by decide)
+  have s := (s.join k (by decide)).join m (by decide)
+  unfold wordP wordQ
+  rw [List.replicate_succ' (n := u), List.replicate_succ (n := v+1), List.replicate_succ' (n := v),
+    List.replicate_succ (n := w+2), List.replicate_succ (n := w+1), List.replicate_succ' (n := w)]
+  simpa only [List.append_assoc, List.cons_append, List.nil_append] using s
 
-theorem length_wordQ (u v w : ℕ) : (wordQ u v w).length = u + v + w + 8 := by
-  simp [wordQ]; ring
+theorem halvesPath (L : List Trip) : PairPath 0 2 0 (-2) (wordU L) (wordV L) := by
+  have allBlocks : PairPath 2 (-3) 2 (-3) (blocks P L) (blocks Q L) := by
+    induction L with
+    | nil => exact emptyPath .. 
+    | cons x l ih => exact (blockPath ..).join ih (by decide)
+  have a : PairPath 0 2 4 3 [1] [5] := by apply singlePath <;> norm_num <;> intro x <;> ring
+  have b : PairPath 4 3 4 (-3) [1] [1] := by apply singlePath <;> norm_num <;> intro x <;> ring
+  have c : PairPath 4 (-3) 2 (-3) [3] [1] := by apply singlePath <;> norm_num <;> intro x <;> ring
+  have d : PairPath 2 (-3) 1 (-3) [2] [1] := by apply singlePath <;> norm_num <;> intro x <;> ring
+  have e : PairPath 1 (-3) 1 (-5) [1] [1] := by apply singlePath <;> norm_num <;> intro x <;> ring
+  have f : PairPath 1 (-5) 0 (-2) [3] [2] := by apply singlePath <;> norm_num <;> intro x <;> ring
+  have s := ((a.join b (by decide)).join c (by decide)).join allBlocks (by decide)
+  have s := ((s.join d (by decide)).join e (by decide)).join f (by decide)
+  simpa only [wordU, wordV, List.append_assoc, List.cons_append, List.nil_append] using s
 
-theorem sum_wordQ (u v w : ℕ) : (wordQ u v w).sum = 2 * u + v + w + 17 := by
-  simp [wordQ]; ring
+theorem carryDiff (L : List Trip) : carry (wordV L) - carry (wordU L) = 2*bigE L := by
+  obtain ⟨hl, hs, hl', hs'⟩ := dataCounts L
+  have he := (halvesPath L).transport 0
+  norm_num at he
+  have hu := walk_eq (wordU L) 2
+  have hv := walk_eq (wordV L) 0
+  rw [hl, hs] at hu
+  rw [hl', hs'] at hv
+  unfold bigE
+  exact_mod_cast (show (carry (wordV L):ℚ) - carry (wordU L) =
+      2*((2:ℚ)^halfSum L+3^halfLen L) by
+    linear_combination hu - hv - (2:ℚ)^halfSum L * he)
 
-theorem length_Pf (L : List (ℕ × ℕ × ℕ)) :
-    (Pf L).length = (L.map fun x => x.1 + x.2.1 + x.2.2 + 8).sum := by
-  induction L with
-  | nil => simp [Pf]
-  | cons x L ih => simp only [Pf, List.map_cons, List.flatten_cons, List.length_append, List.sum_cons, length_wordP] at ih ⊢; rw [ih]
+theorem window {A B : List ℕ} (hl : A.length = B.length) {i : ℕ} (hi : i ≤ A.length) :
+    (((A++B).rotate i).take A.length).sum + (A.take i).sum =
+      A.sum + (B.take i).sum := by
+  rw [List.rotate_eq_drop_append_take (by simp; omega),
+    List.drop_append_of_le_length hi, List.take_append_of_le_length hi, List.append_assoc]
+  have ht : A.length = (A.drop i).length + i := by simp; omega
+  conv_lhs => arg 1; arg 1; arg 1; rw [ht]
+  rw [List.take_length_add_append, List.take_append_of_le_length (hl ▸ hi), List.sum_append]
+  have hh := congrArg List.sum (List.take_append_drop i A)
+  rw [List.sum_append] at hh
+  omega
 
-theorem sum_Pf (L : List (ℕ × ℕ × ℕ)) :
-    (Pf L).sum = (L.map fun x => 2 * x.1 + x.2.1 + x.2.2 + 17).sum := by
-  induction L with
-  | nil => simp [Pf]
-  | cons x L ih => simp only [Pf, List.map_cons, List.flatten_cons, List.sum_append, List.sum_cons, sum_wordP] at ih ⊢; rw [ih]
+theorem lengthS (L : List Trip) : (wordS L).length = 2*halfLen L := by
+  obtain ⟨hl, -, hl', -⟩ := dataCounts L
+  simp [wordS, hl, hl', two_mul]
 
-theorem length_Qf (L : List (ℕ × ℕ × ℕ)) :
-    (Qf L).length = (L.map fun x => x.1 + x.2.1 + x.2.2 + 8).sum := by
-  induction L with
-  | nil => simp [Qf]
-  | cons x L ih => simp only [Qf, List.map_cons, List.flatten_cons, List.length_append, List.sum_cons, length_wordQ] at ih ⊢; rw [ih]
+theorem cuts (L : List Trip) (i : ℕ) (hi : i < 2*halfLen L) :
+    IsEqualHalfCut (wordS L) (halfLen L) (halfSum L) i ↔ i = 0 ∨ i = halfLen L := by
+  obtain ⟨ul, us, vl, vs⟩ := dataCounts L
+  let t := halfLen L
+  have hlen := ul.trans vl.symm
+  have inner (j : ℕ) (hj : 0 < j) (hj' : j < halfLen L) :
+      (wordV L |>.take j).sum ≠ (wordU L |>.take j).sum := by
+    intro eq
+    have h := (halvesPath L).interior j hj (ul ▸ hj')
+    simp [eq] at h
+  unfold IsEqualHalfCut wordS
+  constructor
+  · intro eq
+    by_contra! hn
+    by_cases h : i ≤ halfLen L
+    · have w := window hlen (i := i) (ul ▸ h)
+      rw [ul, us, eq] at w
+      exact inner i (by omega) (by omega) (by omega)
+    · let j := i-halfLen L
+      have hij : i = (wordU L).length + j := by dsimp [j]; omega
+      rw [hij, ← List.rotate_rotate, List.rotate_append_length_eq] at eq
+      have w := window hlen.symm (i := j) (by dsimp [j]; omega)
+      rw [vl, vs, eq] at w
+      exact inner j (by dsimp [j]; omega) (by dsimp [j]; omega) (by omega)
+  · rintro (rfl|rfl)
+    · simpa only [List.rotate_zero, ← ul, List.take_append_length] using us
+    · rw [← ul, List.rotate_append_length_eq, hlen, List.take_append_length, vs]
 
-theorem sum_Qf (L : List (ℕ × ℕ × ℕ)) :
-    (Qf L).sum = (L.map fun x => 2 * x.1 + x.2.1 + x.2.2 + 17).sum := by
-  induction L with
-  | nil => simp [Qf]
-  | cons x L ih => simp only [Qf, List.map_cons, List.flatten_cons, List.sum_append, List.sum_cons, sum_wordQ] at ih ⊢; rw [ih]
+theorem primitive (L : List Trip) : IsPrimitive (wordS L) := by
+  intro k V hk eq
+  have len := congrArg List.length eq
+  simp [lengthS] at len
+  have t := tpos L
+  have hv : 0 < V.length := by by_contra! hn; simp [Nat.eq_zero_of_le_zero hn] at len; omega
+  have hlt : V.length < 2*halfLen L := by
+    have := Nat.mul_le_mul_right V.length hk
+    nlinarith
+  obtain ⟨n, rfl⟩ := Nat.exists_eq_succ_of_ne_zero (show k ≠ 0 by omega)
+  have rot : (wordS L).rotate V.length = wordS L := by
+    rw [eq]
+    conv_lhs => rw [List.replicate_succ, List.flatten_cons, List.rotate_append_length_eq]
+    rw [List.replicate_succ', List.flatten_append, List.flatten_cons, List.flatten_nil,
+      List.append_nil]
+  have cut0 := (cuts L 0 (by omega)).2 (Or.inl rfl)
+  have hc : IsEqualHalfCut (wordS L) (halfLen L) (halfSum L) V.length := by
+    unfold IsEqualHalfCut at *
+    simpa only [rot, List.rotate_zero] using cut0
+  have hv' := (cuts L _ hlt).1 hc
+  obtain ⟨ul, -, -, -⟩ := dataCounts L
+  rw [show V.length = (wordU L).length by omega, wordS, List.rotate_append_length_eq] at rot
+  have bad := congrArg List.head? rot
+  exact (by decide : (some 5 : Option ℕ) ≠ some 1) bad
 
-theorem loop_identity (u v w : ℕ) :
-    4 * carry (wordQ u v w) - carry (wordP u v w) =
-      3 * (2 ^ (2 * u + v + w + 17) - 3 ^ (u + v + w + 8)) := by
-  simp only [wordP, wordQ, carry_append, carry_replicate_one, carry_replicate_two,
-    List.length_replicate, List.sum_append, List.sum_replicate,
-    List.length_cons, List.sum_cons, List.length_nil, List.sum_nil, carry]
-  simp only [smul_eq_mul]
+abbrev A2 (L : List Trip) : ℤ := 2^halfSum L
+abbrev B3 (L : List Trip) : ℤ := 3^halfLen L
+def topNum (L : List Trip) := carry (wordU L) + 2*A2 L
+
+theorem denS (L : List Trip) : denom (wordS L) = bigE L * bigH L := by
+  obtain ⟨ul, us, vl, vs⟩ := dataCounts L
+  simp only [wordS, denom, List.sum_append, List.length_append, us, vs, ul, vl, pow_add,
+    bigE, bigH]
   ring
 
-theorem Pf_cons (x : ℕ × ℕ × ℕ) (L : List (ℕ × ℕ × ℕ)) :
-    Pf (x :: L) = wordP x.1 x.2.1 x.2.2 ++ Pf L := by simp [Pf]
+theorem numS (L : List Trip) : carry (wordS L) = bigE L * topNum L := by
+  obtain ⟨ul, us, vl, vs⟩ := dataCounts L
+  have diff := carryDiff L
+  rw [wordS, carry_app, us, vl]
+  unfold bigE at *
+  unfold topNum A2
+  linear_combination (2:ℤ)^halfSum L * diff
 
-theorem Qf_cons (x : ℕ × ℕ × ℕ) (L : List (ℕ × ℕ × ℕ)) :
-    Qf (x :: L) = wordQ x.1 x.2.1 x.2.2 ++ Qf L := by simp [Qf]
+theorem numSwap (L : List Trip) : carry (wordV L ++ wordU L) = bigE L * (topNum L - 2*bigH L) := by
+  obtain ⟨ul, us, vl, vs⟩ := dataCounts L
+  have diff := carryDiff L
+  rw [carry_app, vs, ul]
+  unfold bigE at *
+  unfold topNum bigH A2
+  linear_combination (3:ℤ)^halfLen L * diff
 
-theorem pair_identity (L : List (ℕ × ℕ × ℕ)) :
-    4 * carry (Qf L) - carry (Pf L) =
-      3 * (2 ^ (L.map fun x => 2 * x.1 + x.2.1 + x.2.2 + 17).sum -
-        3 ^ (L.map fun x => x.1 + x.2.1 + x.2.2 + 8).sum) := by
-  induction L with
-  | nil => simp [Pf, Qf, carry]
-  | cons x L ih =>
-    have h := loop_identity x.1 x.2.1 x.2.2
-    rw [Pf_cons, Qf_cons, carry_append, carry_append, sum_wordP,
-      sum_wordQ, length_Pf, length_Qf]
-    simp only [List.map_cons, List.sum_cons, pow_add]
-    simp only [pow_add] at h
-    linear_combination (3 ^ (L.map fun x => x.1 + x.2.1 + x.2.2 + 8).sum) * h +
-      (2 ^ (2 * x.1 + x.2.1 + x.2.2 + 17)) * ih
-
-/-! The halves -/
-
-theorem wordU_eq (L : List (ℕ × ℕ × ℕ)) : wordU L = [1, 1, 3] ++ Pf L ++ [2, 1, 3] := rfl
-
-theorem wordV_eq (L : List (ℕ × ℕ × ℕ)) : wordV L = [5, 1, 1] ++ Qf L ++ [1, 1, 2] := rfl
-
-theorem counts (L : List (ℕ × ℕ × ℕ)) : Counts L := by
-  refine ⟨?_, ?_, ?_, ?_⟩
-  · simp only [wordU_eq, List.length_append, length_Pf, halfLen]; simp; ring
-  · simp only [wordU_eq, List.sum_append, sum_Pf, halfSum]; simp; ring
-  · simp only [wordV_eq, List.length_append, length_Qf, halfLen]; simp; ring
-  · simp only [wordV_eq, List.sum_append, sum_Qf, halfSum]; simp; ring
-
-theorem carry_wordU (L : List (ℕ × ℕ × ℕ)) :
-    carry (wordU L) = 19 * 3 ^ ((Pf L).length + 3) +
-      32 * (27 * carry (Pf L) + 29 * 2 ^ (Pf L).sum) := by
-  simp only [wordU_eq, List.append_assoc, carry_append]
-  simp [carry]
-  ring
-
-theorem carry_wordV (L : List (ℕ × ℕ × ℕ)) :
-    carry (wordV L) = 169 * 3 ^ ((Qf L).length + 3) +
-      128 * (27 * carry (Qf L) + 19 * 2 ^ (Qf L).sum) := by
-  simp only [wordV_eq, List.append_assoc, carry_append]
-  simp [carry]
-  ring
-
-theorem carry_diff (L : List (ℕ × ℕ × ℕ)) :
-    carry (wordV L) - carry (wordU L) = 2 * bigE L := by
-  have h := pair_identity L
-  rw [carry_wordU, carry_wordV, length_Pf, sum_Pf, length_Qf, sum_Qf]
-  simp only [bigE, halfLen, halfSum, pow_add, pow_succ]
-  linear_combination (864 : ℤ) * h
-
-/-! Positive words: oddness, positivity, lower bound -/
-
-theorem carry_odd {W : List ℕ} (hW : W ≠ []) (hpos : ∀ a ∈ W, 0 < a) : Odd (carry W) := by
-  induction W with
-  | nil => exact absurd rfl hW
-  | cons e t ih =>
-    have he : 0 < e := hpos e (by simp)
-    have h2 : Even (2 ^ e * carry t) := by
-      exact (Int.even_pow.mpr ⟨even_two, he.ne'⟩ : Even ((2:ℤ) ^ e)).mul_right _
-    have h3 : Odd ((3:ℤ) ^ t.length) := Odd.pow (by decide)
-    simpa [carry] using h3.add_even h2
-
-theorem carry_lower {W : List ℕ} (hpos : ∀ a ∈ W, 0 < a) :
-    (3:ℤ) ^ W.length - 2 ^ W.length ≤ carry W := by
-  induction W with
-  | nil => simp [carry]
-  | cons e t ih =>
-    have he : 0 < e := hpos e (by simp)
-    have ih := ih (fun a ha => hpos a (by simp [ha]))
-    have h2 : (2:ℤ) ≤ 2 ^ e := by
-      calc (2:ℤ) = 2 ^ 1 := by norm_num
-        _ ≤ 2 ^ e := pow_le_pow_right₀ (by norm_num) he
-    have hnn : (0:ℤ) ≤ 3 ^ t.length - 2 ^ t.length := by
-      have : (2:ℤ) ^ t.length ≤ 3 ^ t.length := pow_le_pow_left₀ (by norm_num) (by norm_num) _
-      linarith
-    simp only [carry, List.length_cons]
-    nlinarith [mul_le_mul h2 ih hnn (by norm_num), pow_succ (3:ℤ) t.length, pow_succ (2:ℤ) t.length]
-
-theorem carry_pos {W : List ℕ} (hW : W ≠ []) (hpos : ∀ a ∈ W, 0 < a) : 0 < carry W := by
-  have h := carry_lower hpos
-  have hl : 0 < W.length := List.length_pos_of_ne_nil hW
-  have : (2:ℤ) ^ W.length < 3 ^ W.length := pow_lt_pow_left₀ (by norm_num) (by norm_num) hl.ne'
+theorem sumNum (L : List Trip) : carry (wordU L) + carry (wordV L) =
+    2*topNum L + (-2)*bigH L := by
+  have h := carryDiff L
+  unfold topNum bigH bigE A2 at *
   linarith
 
-theorem denom_odd {W : List ℕ} (hW : W ≠ []) (hpos : ∀ a ∈ W, 0 < a) : Odd (denom W) := by
-  have hl : 0 < W.length := List.length_pos_of_ne_nil hW
-  have hs : 0 < W.sum := by
-    obtain ⟨a, ha⟩ := List.exists_mem_of_ne_nil W hW
-    exact lt_of_lt_of_le (hpos a ha) (List.le_sum_of_mem ha)
-  have h2 : Even ((2:ℤ) ^ W.sum) := Int.even_pow.mpr ⟨even_two, hs.ne'⟩
-  have h3 : Odd ((3:ℤ) ^ W.length) := Odd.pow (by decide)
-  exact h2.sub_odd h3
+theorem oddThree (k : ℕ) : Odd ((3:ℤ)^k) := (by decide : Odd (3:ℤ)).pow
+theorem evenTwo {k : ℕ} (h : 0 < k) : Even ((2:ℤ)^k) := (by decide : Even (2:ℤ)).pow_of_ne_zero h.ne'
+theorem oddH (L : List Trip) : Odd (bigH L) := (evenTwo (rpos L)).sub_odd (oddThree _)
+theorem oddCoprime {D : ℤ} (h : Odd D) : IsCoprime D 2 := by
+  obtain ⟨k,hk⟩ := h
+  exact ⟨1,-k,by linarith⟩
+theorem epos (L : List Trip) : 0 < bigE L := by unfold bigE; positivity
 
-/-! The forced exact step -/
+theorem cond (L : List Trip) : conductor (wordS L) =
+    bigH L / (Int.gcd (bigH L) (carry (wordU L) + carry (wordV L)) : ℤ) := by
+  rw [Collatz.L11668.conductor, denS, numS, Int.gcd_mul_left, Nat.cast_mul,
+    Int.natCast_natAbs, abs_of_pos (epos L), Int.mul_ediv_mul_of_pos _ _ (epos L),
+    sumNum, Int.gcd_add_mul_right_right,
+    Int.gcd_mul_right_right_of_gcd_eq_one (Int.isCoprime_iff_gcd_eq_one.mp (oddCoprime (oddH L)))]
 
-theorem padicValInt_two_pow_mul (e : ℕ) (y : ℤ) (hy : Odd y) :
-    padicValInt 2 (2 ^ e * y) = e := by
-  have hy0 : y ≠ 0 := by rintro rfl; simp at hy
-  rw [padicValInt.mul (by positivity) hy0]
-  have h1 : padicValInt 2 ((2:ℤ) ^ e) = e := by
-    simp [padicValInt]
-  have h2 : padicValInt 2 y = 0 := by
-    apply padicValInt.eq_zero_of_not_dvd
-    intro h
-    exact (Int.not_even_iff_odd.mpr hy) (even_iff_two_dvd.mpr (by exact_mod_cast h))
-  rw [h1, h2]; simp
+theorem admitsH {L : List Trip} (hh : 0 < bigH L) : Admits L (bigH L) :=
+  ⟨hh, oddH _, by rw [cond]; exact Int.ediv_dvd_of_dvd (Int.gcd_dvd_left ..)⟩
 
-theorem fstep_eq {d x y : ℤ} {e : ℕ} (h : 3 * x + d = 2 ^ e * y) (hy : Odd y) :
-    fstep d x = y ∧ padicValInt 2 (3 * x + d) = e := by
-  have hv : padicValInt 2 (3 * x + d) = e := by rw [h]; exact padicValInt_two_pow_mul e y hy
-  refine ⟨?_, hv⟩
-  unfold fstep
-  rw [hv, h]
-  exact Int.mul_ediv_cancel_left _ (by positivity)
+theorem denpos {L : List Trip} (h : 0 < bigH L) : 0 < denom (wordS L) := by
+  rw [denS]; exact mul_pos (epos _) h
 
-theorem denom_rotate (W : List ℕ) (n : ℕ) : denom (W.rotate n) = denom W := by
-  simp [denom, (List.rotate_perm W n).sum_eq]
+def Positive (W : List ℕ) := ∀ e ∈ W, 0 < e
 
-theorem carry_rotate_one (e : ℕ) (W : List ℕ) :
-    2 ^ e * carry (W ++ [e]) = 3 * carry (e :: W) + denom (e :: W) := by
-  simp only [carry_append, carry, denom, List.length_cons, List.sum_cons]
-  simp only [pow_succ, pow_add, List.length_nil, pow_zero]
-  ring
+theorem positiveBlocks (L : List Trip) (f : Trip → List ℕ) (hf : ∀ x, Positive (f x)) :
+    Positive (blocks f L) := by
+  intro e he
+  obtain ⟨l,hl,he⟩ := List.mem_flatten.mp he
+  obtain ⟨x,hx,rfl⟩ := List.mem_map.mp hl
+  exact hf x e he
 
-theorem step_lemma {e : ℕ} {W : List ℕ} (hpos : ∀ a ∈ e :: W, 0 < a) {d x : ℤ} (hd : Odd d)
-    (hx : x * denom (e :: W) = d * carry (e :: W)) :
-    Odd x ∧ padicValInt 2 (3 * x + d) = e ∧ fstep d x * denom (W ++ [e]) = d * carry (W ++ [e]) ∧
-      Odd (fstep d x) ∧ 3 * x + d = 2 ^ e * fstep d x := by
-  have hD : Odd (denom (e :: W)) := denom_odd (by simp) hpos
-  have hC : Odd (carry (e :: W)) := carry_odd (by simp) hpos
-  have hC' : Odd (carry (W ++ [e])) := carry_odd (by simp) (by
+theorem positiveS (L : List Trip) : Positive (wordS L) := by
+  have hp : ∀ x, Positive (P x) := by
+    intro x e he
+    simp [P, wordP, List.mem_replicate] at he
+    omega
+  have hq : ∀ x, Positive (Q x) := by
+    intro x e he
+    simp [Q, wordQ, List.mem_replicate] at he
+    omega
+  have pp := positiveBlocks L P hp
+  have pq := positiveBlocks L Q hq
+  intro e he
+  change e ∈ ([1,1,3] ++ blocks P L ++ [2,1,3]) ++ ([5,1,1] ++ blocks Q L ++ [1,1,2]) at he
+  simp only [List.mem_append, List.mem_cons, List.not_mem_nil, or_false] at he
+  have := pp e
+  have := pq e
+  rcases he with ((a|a)|a)|((a|a)|a)
+  all_goals first | solve_by_elim | omega
+
+theorem carryNonneg (W : List ℕ) : 0 ≤ carry W := by
+  induction W with
+  | nil => exact le_rfl
+  | cons e W ih => simp only [carry]; positivity
+
+theorem carryPos {W : List ℕ} (hn : W ≠ []) : 0 < carry W := by
+  cases W with
+  | nil => contradiction
+  | cons e W => simp only [carry]; have := carryNonneg W; positivity
+
+theorem carryOdd {W : List ℕ} (hn : W ≠ []) (hw : Positive W) : Odd (carry W) := by
+  cases W with
+  | nil => contradiction
+  | cons e W =>
+    exact (oddThree _).add_even ((evenTwo (hw e (by simp))).mul_right _)
+
+theorem sumPos {W : List ℕ} (hn : W ≠ []) (hw : Positive W) : 0 < W.sum := by
+  cases W with
+  | nil => contradiction
+  | cons e W => have := hw e (by simp); simp; omega
+
+theorem valOdd {y : ℤ} (hy : Odd y) (e : ℕ) : padicValInt 2 ((2:ℤ)^e*y) = e := by
+  have hy' := Int.odd_iff.mp hy
+  rw [padicValInt.mul (pow_ne_zero _ (by decide)) (by omega),
+    padicValInt.eq_zero_of_not_dvd (show ¬ ((2:ℕ):ℤ) ∣ y by omega), add_zero]
+  change padicValNat 2 (((2:ℤ)^e).natAbs) = e
+  rw [Int.natAbs_pow]
+  exact padicValNat.prime_pow e
+
+theorem exactStep {d x y : ℤ} {e : ℕ} (h : 3*x+d = 2^e*y) (hy : Odd y) :
+    padicValInt 2 (3*x+d) = e ∧ fstep d x = y := by
+  have hval : padicValInt 2 (3*x+d) = e := by rw [h, valOdd hy]
+  exact ⟨hval, by rw [fstep, hval, h, Int.mul_ediv_cancel_left _ (pow_ne_zero _ (by decide))]⟩
+
+/-- An integral solution of the cycle equation at a specified starting letter. -/
+structure CycleAt (d : ℤ) (W : List ℕ) (x : ℤ) : Prop where
+  dpos : 0 < d
+  dodd : Odd d
+  ne : W ≠ []
+  letters : Positive W
+  den : 0 < denom W
+  eqn : denom W*x = d*carry W
+
+theorem CycleAt.pos {d x : ℤ} {W : List ℕ} (s : CycleAt d W x) : 0 < x := by
+  have hh := mul_pos s.dpos (carryPos s.ne)
+  rw [← s.eqn] at hh
+  exact pos_of_mul_pos_right hh s.den.le
+
+theorem CycleAt.odd {d x : ℤ} {W : List ℕ} (s : CycleAt d W x) : Odd x := by
+  have hh := s.dodd.mul (carryOdd s.ne s.letters)
+  rw [← s.eqn] at hh
+  exact (Int.odd_mul.mp hh).2
+
+theorem CycleAt.advance {d x : ℤ} {e : ℕ} {W : List ℕ} (s : CycleAt d (e::W) x) :
+    CycleAt d (W++[e]) (fstep d x) ∧ 3*x+d = 2^e * fstep d x := by
+  let D := denom (e::W)
+  have hd : denom (W++[e]) = D := by simp [D, denom, Nat.add_comm]
+  have hodd : Odd D := (evenTwo (sumPos s.ne s.letters)).sub_odd (oddThree _)
+  have hnum : (2:ℤ)^e * carry (W++[e]) = 3*carry (e::W)+D := by
+    simp only [D, denom, carry_app, carry, List.sum_cons, List.length_cons, List.length_nil,
+      pow_zero, mul_zero, add_zero, pow_add, pow_succ, mul_one]
+    ring
+  have heq : D*(3*x+d) = 2^e*(d*carry (W++[e])) := by
+    linear_combination 3*s.eqn - d*hnum
+  have hdv : D ∣ d*carry (W++[e]) :=
+    ((oddCoprime hodd).pow_right (n := e)).dvd_of_dvd_mul_left ⟨3*x+d,heq.symm⟩
+  obtain ⟨y,hy⟩ := hdv
+  have sy : CycleAt d (W++[e]) y := by
+    refine ⟨s.dpos,s.dodd,by simp, ?_,hd ▸ s.den, hd ▸ hy.symm⟩
     intro a ha
-    rcases List.mem_append.mp ha with h | h
-    · exact hpos a (by simp [h])
-    · rw [List.mem_singleton] at h; rw [h]; exact hpos e (by simp))
-  have hxodd : Odd x := by
-    have : Odd (x * denom (e :: W)) := by rw [hx]; exact hd.mul hC
-    exact (Int.odd_mul.mp this).1
-  have hden : denom (W ++ [e]) = denom (e :: W) := by simp [denom]; ring
-  have key : (3 * x + d) * denom (e :: W) = 2 ^ e * (d * carry (W ++ [e])) := by
-    have := carry_rotate_one e W
-    calc (3 * x + d) * denom (e :: W) = 3 * (x * denom (e :: W)) + d * denom (e :: W) := by ring
-      _ = 3 * (d * carry (e :: W)) + d * denom (e :: W) := by rw [hx]
-      _ = d * (3 * carry (e :: W) + denom (e :: W)) := by ring
-      _ = 2 ^ e * (d * carry (W ++ [e])) := by rw [← this]; ring
-  have hcop : IsCoprime ((2:ℤ) ^ e) (denom (e :: W)) := by
-    apply IsCoprime.pow_left
-    exact (Int.isCoprime_iff_gcd_eq_one.mpr (by
-      obtain ⟨k, hk⟩ := hD
-      rw [hk]; simp [Int.gcd_comm]))
-  have hdvd : (2:ℤ) ^ e ∣ 3 * x + d := by
-    have : (2:ℤ) ^ e ∣ (3 * x + d) * denom (e :: W) := ⟨_, key⟩
-    exact hcop.dvd_of_dvd_mul_right this
-  obtain ⟨y, hy⟩ := hdvd
-  have hyD : y * denom (e :: W) = d * carry (W ++ [e]) := by
-    have h2 : (2:ℤ) ^ e * (y * denom (e :: W)) = 2 ^ e * (d * carry (W ++ [e])) := by
-      rw [← key, hy]; ring
-    exact mul_left_cancel₀ (by positivity) h2
-  have hyodd : Odd y := by
-    have : Odd (y * denom (e :: W)) := by rw [hyD]; exact hd.mul hC'
-    exact (Int.odd_mul.mp this).1
-  obtain ⟨h1, h2⟩ := fstep_eq hy hyodd
-  refine ⟨hxodd, h2, ?_, ?_, ?_⟩
-  · rw [h1, hden]; exact hyD
-  · rw [h1]; exact hyodd
-  · rw [h1]; exact hy
+    apply s.letters
+    simpa [or_comm] using ha
+  have hx : 3*x+d = 2^e*y := by
+    apply mul_left_cancel₀ (ne_of_gt s.den)
+    change D*(3*x+d) = D*(2^e*y)
+    rw [heq,hy]
+    ring
+  rw [(exactStep hx sy.odd).2]
+  exact ⟨sy,hx⟩
 
-/-! The orbit along a word -/
+theorem CycleAt.rotate {d x : ℤ} {W : List ℕ} (s : CycleAt d W x) (i : ℕ) :
+    CycleAt d (W.rotate i) ((fstep d)^[i] x) := by
+  induction i generalizing W x with
+  | zero => simpa
+  | succ i ih =>
+    cases W with
+    | nil => exact (s.ne rfl).elim
+    | cons e W =>
+      rw [List.rotate_cons_succ, Function.iterate_succ_apply]
+      exact ih s.advance.1
 
-theorem rotate_succ_cons (W : List ℕ) (n : ℕ) (e : ℕ) (W' : List ℕ) (h : W.rotate n = e :: W') :
-    W.rotate (n + 1) = W' ++ [e] := by
-  have : W.rotate (n + 1) = (W.rotate n).rotate 1 := by
-    rw [List.rotate_rotate]
-  rw [this, h]; simp
+theorem CycleAt.period {d x : ℤ} {W : List ℕ} (s : CycleAt d W x) :
+    Function.IsPeriodicPt (fstep d) W.length x := by
+  have h := (s.rotate W.length).eqn
+  rw [List.rotate_length] at h
+  exact mul_left_cancel₀ s.den.ne' (h.trans s.eqn.symm)
 
-theorem orbit_fixed {W : List ℕ} (hW : W ≠ []) (hpos : ∀ a ∈ W, 0 < a) {d x : ℤ} (hd : Odd d)
-    (hx : x * denom W = d * carry W) (n : ℕ) :
-    (fstep d)^[n] x * denom W = d * carry (W.rotate n) := by
-  induction n with
-  | zero => simpa using hx
-  | succ n ih =>
-    have hne : W.rotate n ≠ [] := fun h => hW (List.rotate_eq_nil_iff.mp h)
-    obtain ⟨e, W', hW'⟩ := List.exists_cons_of_ne_nil hne
-    have hpos' : ∀ a ∈ e :: W', 0 < a := by
-      intro a ha; rw [← hW'] at ha; exact hpos a (List.mem_rotate.mp ha)
-    have hx' : (fstep d)^[n] x * denom (e :: W') = d * carry (e :: W') := by
-      rw [← hW', denom_rotate]; exact ih
-    obtain ⟨-, -, h3, -, -⟩ := step_lemma hpos' hd hx'
-    have hd2 : denom (W' ++ [e]) = denom W := by
-      rw [← rotate_succ_cons W n e W' hW', denom_rotate]
-    rw [Function.iterate_succ_apply', rotate_succ_cons W n e W' hW']
-    rw [hd2] at h3
-    exact h3
+theorem source {L : List Trip} {d : ℤ} (hh : 0 < bigH L) (hd : Admits L d) :
+    CycleAt d (wordS L) (seed L d) := by
+  let D := denom (wordS L)
+  let C := carry (wordS L)
+  let g : ℤ := D.gcd C
+  obtain ⟨k,hk⟩ := hd.2.2
+  change d = D / g * k at hk
+  have h1 : D/g*g = D := Int.ediv_mul_cancel (Int.gcd_dvd_left ..)
+  have h2 : C/g*g = C := Int.ediv_mul_cancel (Int.gcd_dvd_right ..)
+  have hdv : D ∣ d*C := by
+    refine ⟨k*(C/g),?_⟩
+    calc
+      d*C = (D/g*k)*(C/g*g) := by rw [hk,h2]
+      _ = (D/g*g)*(k*(C/g)) := by ring
+      _ = D*(k*(C/g)) := by rw [h1]
+  exact ⟨hd.1,hd.2.1,by simp [wordS,wordU],positiveS _,denpos hh,Int.mul_ediv_cancel' hdv⟩
 
-theorem orbit_odd {W : List ℕ} (hW : W ≠ []) (hpos : ∀ a ∈ W, 0 < a) {d x : ℤ} (hd : Odd d)
-    (hx : x * denom W = d * carry W) (n : ℕ) :
-    Odd ((fstep d)^[n] x) ∧ padicValInt 2 (3 * (fstep d)^[n] x + d) = (W.rotate n).headD 0 ∧
-      3 * (fstep d)^[n] x + d = 2 ^ ((W.rotate n).headD 0) * (fstep d)^[n + 1] x := by
-  have hne : W.rotate n ≠ [] := fun h => hW (List.rotate_eq_nil_iff.mp h)
-  obtain ⟨e, W', hW'⟩ := List.exists_cons_of_ne_nil hne
-  have hpos' : ∀ a ∈ e :: W', 0 < a := by
-    intro a ha; rw [← hW'] at ha; exact hpos a (List.mem_rotate.mp ha)
-  have hx' : (fstep d)^[n] x * denom (e :: W') = d * carry (e :: W') := by
-    rw [← hW', denom_rotate]; exact orbit_fixed hW hpos hd hx n
-  obtain ⟨h1, h2, -, -, h5⟩ := step_lemma hpos' hd hx'
-  rw [hW', Function.iterate_succ_apply']
-  exact ⟨h1, h2, h5⟩
+theorem sourceHalf {L : List Trip} {d : ℤ} (hh : 0 < bigH L) (hd : Admits L d) :
+    CycleAt d (wordV L ++ wordU L) (phase L d (halfLen L)) := by
+  obtain ⟨ul, -, -, -⟩ := dataCounts L
+  simpa only [phase, ← ul, wordS, List.rotate_append_length_eq] using
+    (source hh hd).rotate (wordU L).length
 
-theorem orbit_periodic {W : List ℕ} (hW : W ≠ []) (hpos : ∀ a ∈ W, 0 < a) {d x : ℤ} (hd : Odd d)
-    (hx : x * denom W = d * carry W) (hD : 0 < denom W) :
-    (fstep d)^[W.length] x = x := by
-  have h := orbit_fixed hW hpos hd hx W.length
-  rw [List.rotate_length, ← hx] at h
-  exact mul_right_cancel₀ hD.ne' h
-
-/-! The source word -/
-
-theorem pos_wordP (u v w : ℕ) : ∀ a ∈ wordP u v w, 0 < a := by
-  intro a ha
-  simp [wordP, List.mem_replicate] at ha
-  omega
-
-theorem pos_wordQ (u v w : ℕ) : ∀ a ∈ wordQ u v w, 0 < a := by
-  intro a ha
-  simp [wordQ, List.mem_replicate] at ha
-  omega
-
-theorem pos_Pf (L : List (ℕ × ℕ × ℕ)) : ∀ a ∈ Pf L, 0 < a := by
-  induction L with
-  | nil => simp [Pf]
-  | cons x L ih =>
-    intro a ha
-    rw [Pf_cons] at ha
-    rcases List.mem_append.mp ha with h | h
-    · exact pos_wordP _ _ _ a h
-    · exact ih a h
-
-theorem pos_Qf (L : List (ℕ × ℕ × ℕ)) : ∀ a ∈ Qf L, 0 < a := by
-  induction L with
-  | nil => simp [Qf]
-  | cons x L ih =>
-    intro a ha
-    rw [Qf_cons] at ha
-    rcases List.mem_append.mp ha with h | h
-    · exact pos_wordQ _ _ _ a h
-    · exact ih a h
-
-theorem pos_wordU (L : List (ℕ × ℕ × ℕ)) : ∀ a ∈ wordU L, 0 < a := by
-  intro a ha
-  rw [wordU_eq] at ha
-  simp only [List.mem_append, List.mem_cons, List.not_mem_nil, or_false] at ha
-  rcases ha with (h | h) | h
-  · omega
-  · exact pos_Pf L a h
-  · omega
-
-theorem pos_wordV (L : List (ℕ × ℕ × ℕ)) : ∀ a ∈ wordV L, 0 < a := by
-  intro a ha
-  rw [wordV_eq] at ha
-  simp only [List.mem_append, List.mem_cons, List.not_mem_nil, or_false] at ha
-  rcases ha with (h | h) | h
-  · omega
-  · exact pos_Qf L a h
-  · omega
-
-theorem pos_wordS (L : List (ℕ × ℕ × ℕ)) : ∀ a ∈ wordS L, 0 < a := by
-  intro a ha
-  rcases List.mem_append.mp ha with h | h
-  · exact pos_wordU L a h
-  · exact pos_wordV L a h
-
-theorem wordS_ne_nil (L : List (ℕ × ℕ × ℕ)) : wordS L ≠ [] := by
-  simp [wordS, wordU]
-
-theorem length_wordS (L : List (ℕ × ℕ × ℕ)) : (wordS L).length = 2 * halfLen L := by
-  obtain ⟨h1, -, h3, -⟩ := counts L
-  simp [wordS, h1, h3]; ring
-
-theorem sum_wordS (L : List (ℕ × ℕ × ℕ)) : (wordS L).sum = 2 * halfSum L := by
-  obtain ⟨-, h2, -, h4⟩ := counts L
-  simp [wordS, h2, h4]; ring
-
-theorem denom_wordS (L : List (ℕ × ℕ × ℕ)) : denom (wordS L) = bigH L * bigE L := by
-  simp only [denom, length_wordS, sum_wordS, bigH, bigE]
-  ring
-
-theorem carry_wordS (L : List (ℕ × ℕ × ℕ)) :
-    carry (wordS L) = bigE L * (carry (wordU L) + 2 ^ (halfSum L + 1)) := by
-  obtain ⟨h1, h2, h3, h4⟩ := counts L
-  have h := carry_diff L
-  have hS : carry (wordS L) = 3 ^ halfLen L * carry (wordU L) + 2 ^ halfSum L * carry (wordV L) := by
-    simp only [wordS, carry_append, h3, h2]
-  rw [hS]
-  have : carry (wordV L) = carry (wordU L) + 2 * bigE L := by linarith
-  rw [this]
-  simp only [bigE, pow_succ]
-  ring
-
-theorem bigE_pos (L : List (ℕ × ℕ × ℕ)) : 0 < bigE L := by
-  unfold bigE; positivity
-
-theorem carry_rotate_pos (L : List (ℕ × ℕ × ℕ)) (n : ℕ) : 0 < carry ((wordS L).rotate n) :=
-  carry_pos (fun h => wordS_ne_nil L (List.rotate_eq_nil_iff.mp h))
-    (fun a ha => pos_wordS L a (List.mem_rotate.mp ha))
-
-/-! The conductor -/
-
-theorem gcd_two_mul_odd {H M : ℤ} (hH : Odd H) (N : ℤ) (hM : M = N - H) :
-    Int.gcd H (2 * M) = Int.gcd H N := by
-  rw [Int.gcd_right_eq_iff]
-  intro c hc
-  have hcodd : Odd c := by
-    have : Odd (c * (H / c)) := by
-      rw [Int.mul_ediv_cancel' hc]; exact hH
-    exact (Int.odd_mul.mp this).1
-  have hcop : IsCoprime c 2 := by
-    rw [Int.isCoprime_iff_gcd_eq_one]
-    obtain ⟨k, hk⟩ := hcodd
-    rw [hk]; simp [Int.gcd_comm]
+theorem sourceNums {L : List Trip} {d : ℤ} (hh : 0 < bigH L) (hd : Admits L d) :
+    bigH L * phase L d 0 = d*topNum L ∧
+    bigH L * phase L d (halfLen L) = d*(topNum L - 2*bigH L) := by
+  have a := (source hh hd).eqn
+  have b := (sourceHalf hh hd).eqn
+  have ds : denom (wordV L ++ wordU L) = denom (wordS L) := by simp [denom, wordS, add_comm]
+  rw [denS, numS] at a
+  rw [ds, denS, numSwap] at b
   constructor
-  · intro h
-    have h1 : c ∣ M := hcop.dvd_of_dvd_mul_left h
-    rw [hM] at h1
-    exact (dvd_sub_left hc).mp h1
-  · intro h
-    have h1 : c ∣ M := by rw [hM]; exact dvd_sub h hc
-    exact h1.mul_left 2
+  · apply mul_left_cancel₀ (epos L).ne'
+    change bigE L*(bigH L*seed L d) = _
+    linear_combination a
+  · apply mul_left_cancel₀ (epos L).ne'
+    linear_combination b
 
-theorem conductor_eq {L : List (ℕ × ℕ × ℕ)} (hH : 0 < bigH L) :
-    conductor (wordS L) = bigH L / (Int.gcd (bigH L) (carry (wordU L) + carry (wordV L)) : ℤ) := by
-  have hE := bigE_pos L
-  have hodd : Odd (bigH L) := by
-    have h2 : Even ((2:ℤ) ^ halfSum L) := Int.even_pow.mpr ⟨even_two, by simp [halfSum]⟩
-    exact h2.sub_odd (Odd.pow (by decide))
-  set N := carry (wordU L) + 2 ^ (halfSum L + 1) with hN
-  have hdiff := carry_diff L
-  have hsum : carry (wordU L) + carry (wordV L) = 2 * (N - bigH L) := by
-    have : carry (wordV L) = carry (wordU L) + 2 * bigE L := by linarith
-    rw [this, hN]; simp only [bigE, bigH, pow_succ]; ring
-  have hg : Int.gcd (bigH L) (carry (wordU L) + carry (wordV L)) = Int.gcd (bigH L) N := by
-    rw [hsum]; exact gcd_two_mul_odd hodd N rfl
-  rw [hg]
-  unfold conductor
-  rw [denom_wordS, carry_wordS, ← hN, mul_comm (bigE L) N]
-  rw [Int.gcd_mul_right, Nat.cast_mul, Int.natCast_natAbs, abs_of_pos hE]
-  have hgpos : 0 < (Int.gcd (bigH L) N : ℤ) := by
-    exact_mod_cast Int.gcd_pos_of_ne_zero_left N hH.ne'
-  obtain ⟨H1, hH1⟩ := Int.gcd_dvd_left (a := bigH L) (b := N)
-  generalize (Int.gcd (bigH L) N : ℤ) = g at hgpos hH1 ⊢
-  have e1 : bigH L * bigE L = (g * bigE L) * H1 := by rw [hH1]; ring
-  rw [e1, Int.mul_ediv_cancel_left _ (by positivity), hH1, Int.mul_ediv_cancel_left _ hgpos.ne']
+theorem phaseDiff {L : List Trip} {d : ℤ} (hh : 0 < bigH L) (hd : Admits L d) :
+    phase L d 0 - phase L d (halfLen L) = 2*d := by
+  obtain ⟨a,b⟩ := sourceNums hh hd
+  apply mul_left_cancel₀ hh.ne'
+  linear_combination a - b
 
-/-! Admitting forcings -/
+theorem phaseSucc (L : List Trip) (d : ℤ) (i : ℕ) :
+    phase L d (i+1) = fstep d (phase L d i) := Function.iterate_succ_apply' ..
 
-theorem denom_wordS_pos {L : List (ℕ × ℕ × ℕ)} (hH : 0 < bigH L) : 0 < denom (wordS L) := by
-  rw [denom_wordS]; exact mul_pos hH (bigE_pos L)
+theorem phaseAdd (L : List Trip) (d : ℤ) (i j : ℕ) :
+    phase L d (i+j) = (fstep d)^[j] (phase L d i) := by
+  rw [phase, Nat.add_comm, Function.iterate_add_apply]; rfl
 
-theorem denom_wordS_odd (L : List (ℕ × ℕ × ℕ)) : Odd (denom (wordS L)) :=
-  denom_odd (wordS_ne_nil L) (pos_wordS L)
+def Reads (d : ℤ) (x : ℤ) : List ℕ → Prop
+  | [] => True
+  | e :: W => 3*x+d = 2^e * fstep d x ∧ Odd (fstep d x) ∧ Reads d (fstep d x) W
 
-theorem dvd_of_conductor_dvd {D C d : ℤ} (hD : 0 < D) (h : D / (Int.gcd D C : ℤ) ∣ d) :
-    D ∣ d * C := by
-  have hg : 0 < (Int.gcd D C : ℤ) := by exact_mod_cast Int.gcd_pos_of_ne_zero_left C hD.ne'
-  obtain ⟨D', hD'⟩ := Int.gcd_dvd_left (a := D) (b := C)
-  obtain ⟨C', hC'⟩ := Int.gcd_dvd_right (a := D) (b := C)
-  obtain ⟨k, hk⟩ := h
-  generalize (Int.gcd D C : ℤ) = g at hg hD' hC' hk
-  have e1 : D / g = D' := by rw [hD', Int.mul_ediv_cancel_left _ hg.ne']
-  rw [e1] at hk
-  exact ⟨k * C', by rw [hk, hC', hD']; ring⟩
+theorem CycleAt.reads {d x : ℤ} {A B : List ℕ} (s : CycleAt d (A++B) x) : Reads d x A := by
+  induction A generalizing B x with
+  | nil => trivial
+  | cons e A ih =>
+    obtain ⟨s',h⟩ := (show CycleAt d (e::(A++B)) x from s).advance
+    exact ⟨h,s'.odd,ih (List.append_assoc .. ▸ s')⟩
 
-theorem seed_spec {L : List (ℕ × ℕ × ℕ)} (hH : 0 < bigH L) {d : ℤ} (hA : Admits L d) :
-    seed L d * denom (wordS L) = d * carry (wordS L) :=
-  Int.ediv_mul_cancel (dvd_of_conductor_dvd (denom_wordS_pos hH) hA.2.2)
+theorem startReads {L : List Trip} {d : ℤ} (hh : 0 < bigH L) (hd : Admits L d) :
+    Reads d (phase L d 0) [1,1,3] :=
+  (source hh hd).reads (A := [1,1,3]) (B := blocks P L ++ [2,1,3] ++ wordV L)
 
-theorem admits_conductor {L : List (ℕ × ℕ × ℕ)} (hH : 0 < bigH L) :
-    Admits L (conductor (wordS L)) := by
-  have hD := denom_wordS_pos hH
-  have hdvd : conductor (wordS L) ∣ denom (wordS L) := by
-    unfold conductor
-    exact ⟨(Int.gcd (denom (wordS L)) (carry (wordS L)) : ℤ),
-      (Int.ediv_mul_cancel (Int.gcd_dvd_left _ _)).symm⟩
-  refine ⟨?_, ?_, dvd_rfl⟩
-  · unfold conductor
-    exact Int.ediv_pos_of_pos_of_dvd hD (by positivity) (Int.gcd_dvd_left _ _)
-  · have h := denom_wordS_odd L
-    obtain ⟨k, hk⟩ := hdvd
-    rw [hk] at h
-    exact (Int.odd_mul.mp h).1
+theorem halfReads {L : List Trip} {d : ℤ} (hh : 0 < bigH L) (hd : Admits L d) :
+    Reads d (phase L d (halfLen L)) [5,1,1] := by
+  apply CycleAt.reads (B := blocks Q L ++ ([1,1,2] ++ wordU L))
+  simpa only [wordV, List.append_assoc] using sourceHalf hh hd
 
-/-! The source orbit -/
+abbrev foldSeed (x y : ℤ) := (x+y)/4
 
-theorem phase_mul {L : List (ℕ × ℕ × ℕ)} (hH : 0 < bigH L) {d : ℤ} (hA : Admits L d) (n : ℕ) :
-    phase L d n * denom (wordS L) = d * carry ((wordS L).rotate n) :=
-  orbit_fixed (wordS_ne_nil L) (pos_wordS L) hA.2.1 (seed_spec hH hA) n
+structure Folded (d x y : ℤ) : Prop where
+  dvd : 4 ∣ x+y
+  odd : Odd (foldSeed x y)
+  one : padicValInt 2 (3*foldSeed x y+d) = 1
+  two : padicValInt 2 (3*fstep d (foldSeed x y)+d) = 2
+  three : padicValInt 2 (3*fstep d (fstep d (foldSeed x y))+d) = 1
+  endsAt : (fstep d)^[3] (foldSeed x y) = (fstep d)^[3] x
 
-theorem phase_pos {L : List (ℕ × ℕ × ℕ)} (hH : 0 < bigH L) {d : ℤ} (hA : Admits L d) (n : ℕ) :
-    0 < phase L d n := by
-  have h := phase_mul hH hA n
-  have h1 : 0 < d * carry ((wordS L).rotate n) := mul_pos hA.1 (carry_rotate_pos L n)
-  rw [← h] at h1
-  exact (mul_pos_iff_of_pos_right (denom_wordS_pos hH)).mp h1
+theorem foldLocal {d x y : ℤ} (hd : Odd d) (hxy : x-y = 2*d)
+    (hx : Reads d x [1,1,3]) (hy : Reads d y [5,1,1]) : Folded d x y := by
+  obtain ⟨u1,_,u2,_,u3,_,_⟩ := hx
+  obtain ⟨v1,vo,_⟩ := hy
+  let b := fstep d y
+  change 3*y+d = 32*b at v1
+  change Odd b at vo
+  norm_num at u1 u2 u3
+  have od := Int.odd_iff.mp hd
+  have ob := Int.odd_iff.mp vo
+  have h1 := exactStep (d := d) (x := foldSeed x y) (y := 8*b+d) (e := 1)
+    (by dsimp [foldSeed]; omega) (Int.odd_iff.mpr (by omega))
+  have h2 := exactStep (d := d) (x := 8*b+d) (y := 6*b+d) (e := 2)
+    (by ring) (Int.odd_iff.mpr (by omega))
+  have h3 := exactStep (d := d) (x := 6*b+d) (y := 9*b+2*d) (e := 1)
+    (by ring) (Int.odd_iff.mpr (by omega))
+  refine ⟨by omega, Int.odd_iff.mpr (by dsimp [foldSeed]; omega), h1.1, ?_, ?_, ?_⟩
+  · rw [h1.2,h2.1]
+  · rw [h1.2,h2.2,h3.1]
+  · change fstep d (fstep d (fstep d (foldSeed x y))) = fstep d (fstep d (fstep d x))
+    rw [h1.2,h2.2,h3.2]
+    omega
 
-theorem phase_facts {L : List (ℕ × ℕ × ℕ)} (hH : 0 < bigH L) {d : ℤ} (hA : Admits L d) (n : ℕ) :
-    Odd (phase L d n) ∧ padicValInt 2 (3 * phase L d n + d) = ((wordS L).rotate n).headD 0 ∧
-      3 * phase L d n + d = 2 ^ (((wordS L).rotate n).headD 0) * phase L d (n + 1) :=
-  orbit_odd (wordS_ne_nil L) (pos_wordS L) hA.2.1 (seed_spec hH hA) n
+theorem folded {L : List Trip} {d : ℤ} (hh : 0 < bigH L) (hd : Admits L d) :
+    Folded d (phase L d 0) (phase L d (halfLen L)) :=
+  foldLocal hd.2.1 (phaseDiff hh hd) (startReads hh hd) (halfReads hh hd)
 
-theorem phase_period {L : List (ℕ × ℕ × ℕ)} (hH : 0 < bigH L) {d : ℤ} (hA : Admits L d) :
-    (fstep d)^[2 * halfLen L] (phase L d 0) = phase L d 0 := by
-  have h := orbit_periodic (wordS_ne_nil L) (pos_wordS L) hA.2.1 (seed_spec hH hA)
-    (denom_wordS_pos hH)
-  rw [length_wordS] at h
-  exact h
+theorem atH {L : List Trip} (hh : 0 < bigH L) :
+    phase L (bigH L) 0 + phase L (bigH L) (halfLen L) =
+      carry (wordU L) + carry (wordV L) := by
+  obtain ⟨a,b⟩ := sourceNums hh (admitsH hh)
+  rw [mul_left_cancel₀ hh.ne' a, mul_left_cancel₀ hh.ne' b, sumNum]
+  ring
 
-theorem phase_add_period {L : List (ℕ × ℕ × ℕ)} (hH : 0 < bigH L) {d : ℤ} (hA : Admits L d)
-    (n : ℕ) : phase L d (n + 2 * halfLen L) = phase L d n := by
-  unfold phase
-  rw [Function.iterate_add_apply]
-  exact congrArg _ (phase_period hH hA)
-
-theorem phase_sub_phase_t {L : List (ℕ × ℕ × ℕ)} (hH : 0 < bigH L) {d : ℤ} (hA : Admits L d) :
-    phase L d 0 - phase L d (halfLen L) = 2 * d := by
-  obtain ⟨h1, h2, h3, h4⟩ := counts L
-  have hD := denom_wordS_pos hH
-  have e0 := phase_mul hH hA 0
-  have et := phase_mul hH hA (halfLen L)
-  have hrot : (wordS L).rotate (halfLen L) = wordV L ++ wordU L := by
-    rw [wordS, ← h1]; exact List.rotate_append_length_eq _ _
-  rw [hrot, carry_append, h1, h4] at et
-  have hS : carry (wordS L) = 3 ^ halfLen L * carry (wordU L) + 2 ^ halfSum L * carry (wordV L) := by
-    simp only [wordS, carry_append, h3, h2]
-  rw [List.rotate_zero, hS] at e0
-  have hdiff := carry_diff L
-  have hden := denom_wordS L
-  rw [hden] at e0 et
-  have : (phase L d 0 - phase L d (halfLen L)) * (bigH L * bigE L) = 2 * d * (bigH L * bigE L) := by
-    have hCV : carry (wordV L) = carry (wordU L) + 2 * bigE L := by linarith
-    have hH' : bigH L = 2 ^ halfSum L - 3 ^ halfLen L := rfl
-    calc (phase L d 0 - phase L d (halfLen L)) * (bigH L * bigE L)
-        = phase L d 0 * (bigH L * bigE L) - phase L d (halfLen L) * (bigH L * bigE L) := by ring
-      _ = d * (3 ^ halfLen L * carry (wordU L) + 2 ^ halfSum L * carry (wordV L)) -
-          d * (3 ^ halfLen L * carry (wordV L) + 2 ^ halfSum L * carry (wordU L)) := by
-          rw [e0, et]
-      _ = 2 * d * (bigH L * bigE L) := by
-          rw [hCV, hH']; simp only [bigE]; ring
-  exact mul_right_cancel₀ (mul_pos hH (bigE_pos L)).ne' this
-
-/-! The first letters -/
-
-theorem wordS_head {L : List (ℕ × ℕ × ℕ)} (hL : L ≠ []) :
-    ∃ A, wordS L = 1 :: 1 :: 3 :: 2 :: A := by
-  obtain ⟨⟨u, v, w⟩, L', rfl⟩ := List.exists_cons_of_ne_nil hL
-  exact ⟨((wordS ((u, v, w) :: L')).drop 4), by simp [wordS, wordU, wordP, List.replicate_succ]⟩
-
-theorem bigH_odd (L : List (ℕ × ℕ × ℕ)) : Odd (bigH L) := by
-  have h2 : Even ((2:ℤ) ^ halfSum L) := Int.even_pow.mpr ⟨even_two, by simp [halfSum]⟩
-  exact h2.sub_odd (Odd.pow (by decide))
-
-theorem phase_zero {L : List (ℕ × ℕ × ℕ)} (d : ℤ) : phase L d 0 = seed L d := rfl
-
-theorem fold_core {L : List (ℕ × ℕ × ℕ)} (hL : L ≠ []) (hH : 0 < bigH L) {d : ℤ}
-    (hA : Admits L d) :
-    ∃ s m : ℤ, phase L d 0 = 55 * d + 64 * s ∧ phase L d 3 = 47 * d + 54 * s ∧
-      carry (wordU L) + carry (wordV L) = 4 * m ∧ Odd m ∧
-      d * m = bigH L * (27 * d + 32 * s) := by
-  obtain ⟨A, hAS⟩ := wordS_head hL
-  have hd := hA.2.1
-  have f0 := phase_facts hH hA 0
-  have f1 := phase_facts hH hA 1
-  have f2 := phase_facts hH hA 2
-  have f3 := phase_facts hH hA 3
-  rw [hAS] at f0 f1 f2
-  simp [List.rotate_cons_succ] at f0 f1 f2
-  have hdo : d % 2 = 1 := Int.odd_iff.mp hd
-  have h3o : phase L d 3 % 2 = 1 := Int.odd_iff.mp f3.1
-  obtain ⟨-, -, e0⟩ := f0
-  obtain ⟨-, -, e1⟩ := f1
-  obtain ⟨-, -, e2⟩ := f2
-  have hx : phase L d 0 = 55 * d + 64 * ((phase L d 0 - 55 * d) / 64) := by omega
-  have h3 : phase L d 3 = 47 * d + 54 * ((phase L d 0 - 55 * d) / 64) := by omega
-  set s := (phase L d 0 - 55 * d) / 64 with hs
-  -- the fixed-point relation
-  have hE := bigE_pos L
-  have hseed := seed_spec hH hA
-  rw [denom_wordS, carry_wordS] at hseed
-  set N := carry (wordU L) + 2 ^ (halfSum L + 1) with hN
-  have hxH : phase L d 0 * bigH L = d * N := by
-    have : (phase L d 0 * bigH L - d * N) * bigE L = 0 := by
-      rw [phase_zero]; linear_combination hseed
-    rcases mul_eq_zero.mp this with h | h
-    · linarith
-    · exact absurd h hE.ne'
-  have hdiff := carry_diff L
-  have hsum : carry (wordU L) + carry (wordV L) = 2 * (N - bigH L) := by
-    have : carry (wordV L) = carry (wordU L) + 2 * bigE L := by linarith
-    rw [this, hN]; simp only [bigE, bigH, pow_succ]; ring
-  have hM : d * (N - bigH L) = 2 * (bigH L * (27 * d + 32 * s)) := by
-    rw [hx] at hxH
-    linear_combination (-1 : ℤ) * hxH + 0 * hsum
-  have hMeven : Even (N - bigH L) := by
-    have h2 : Even (d * (N - bigH L)) := ⟨bigH L * (27 * d + 32 * s), by rw [hM]; ring⟩
-    rcases Int.even_mul.mp h2 with h | h
-    · exact absurd (Int.not_even_iff_odd.mpr hd) (by simpa using h)
-    · exact h
-  obtain ⟨m, hm⟩ := hMeven
-  have hdm : d * m = bigH L * (27 * d + 32 * s) := by
-    have : 2 * (d * m) = 2 * (bigH L * (27 * d + 32 * s)) := by
-      rw [← hM, hm]; ring
-    exact mul_left_cancel₀ (by norm_num) this
-  have hmo : Odd m := by
-    have hZo : Odd (27 * d + 32 * s) := by
-      rw [Int.odd_iff]; omega
-    have : Odd (d * m) := by rw [hdm]; exact (bigH_odd L).mul hZo
-    exact (Int.odd_mul.mp this).2
-  exact ⟨s, m, hx, h3, by rw [hsum, hm]; ring, hmo, hdm⟩
-
-theorem fold_chain {L : List (ℕ × ℕ × ℕ)} (hL : L ≠ []) (hH : 0 < bigH L) {d : ℤ}
-    (hA : Admits L d) :
-    phase L d 0 - phase L d (halfLen L) = 2 * d ∧
-    padicValInt 2 (carry (wordU L) + carry (wordV L)) = 2 ∧
-    4 ∣ phase L d 0 + phase L d (halfLen L) ∧
-    padicValInt 2 (3 * ((phase L d 0 + phase L d (halfLen L)) / 4) + d) = 1 ∧
-    padicValInt 2 (3 * fstep d ((phase L d 0 + phase L d (halfLen L)) / 4) + d) = 2 ∧
-    padicValInt 2 (3 * fstep d (fstep d ((phase L d 0 + phase L d (halfLen L)) / 4)) + d) = 1 ∧
-    (fstep d)^[3] ((phase L d 0 + phase L d (halfLen L)) / 4) = phase L d 3 := by
-  obtain ⟨s, m, hx0, hx3, hm, hmo, -⟩ := fold_core hL hH hA
-  have hsub := phase_sub_phase_t hH hA
-  have hdo : d % 2 = 1 := Int.odd_iff.mp hA.2.1
-  have hZ : (phase L d 0 + phase L d (halfLen L)) / 4 = 27 * d + 32 * s := by omega
-  have hdvd : 4 ∣ phase L d 0 + phase L d (halfLen L) := by omega
-  rw [hZ]
-  have s1 := fstep_eq (d := d) (x := 27 * d + 32 * s) (y := 41 * d + 48 * s) (e := 1)
-    (by ring) (by rw [Int.odd_iff]; omega)
-  have s2 := fstep_eq (d := d) (x := 41 * d + 48 * s) (y := 31 * d + 36 * s) (e := 2)
-    (by ring) (by rw [Int.odd_iff]; omega)
-  have s3 := fstep_eq (d := d) (x := 31 * d + 36 * s) (y := 47 * d + 54 * s) (e := 1)
-    (by ring) (by rw [Int.odd_iff]; omega)
-  refine ⟨hsub, ?_, hdvd, s1.2, ?_, ?_, ?_⟩
-  · have : carry (wordU L) + carry (wordV L) = 2 ^ 2 * m := by rw [hm]; norm_num
-    rw [this]; exact padicValInt_two_pow_mul 2 m hmo
-  · rw [s1.1]; exact s2.2
-  · rw [s1.1, s2.1]; exact s3.2
-  · simp only [Function.iterate_succ, Function.iterate_zero, Function.comp, id]
-    rw [s1.1, s2.1, s3.1, hx3]
-
-/-! The folded seed is not a carry -/
-
-theorem coalesce_aux (f : ℤ → ℤ) (x z : ℤ) (t : ℕ) (ht : 3 ≤ 2 * t) (hx : f^[2 * t] x = x)
-    (hz : f^[t] z = z) (h3 : f^[3] z = f^[3] x) : f^[t] x = x := by
-  have c1 : f^[3] (f^[t] x) = f^[3] x := by
-    calc f^[3] (f^[t] x) = f^[3 + t] x := (Function.iterate_add_apply f 3 t x).symm
-      _ = f^[t + 3] x := by rw [add_comm]
-      _ = f^[t] (f^[3] x) := Function.iterate_add_apply f t 3 x
-      _ = f^[t] (f^[3] z) := by rw [h3]
-      _ = f^[t + 3] z := (Function.iterate_add_apply f t 3 z).symm
-      _ = f^[3 + t] z := by rw [add_comm]
-      _ = f^[3] (f^[t] z) := Function.iterate_add_apply f 3 t z
-      _ = f^[3] z := by rw [hz]
-      _ = f^[3] x := h3
-  have c2 : f^[2 * t] (f^[t] x) = f^[t] x := by
-    calc f^[2 * t] (f^[t] x) = f^[2 * t + t] x := (Function.iterate_add_apply f _ _ x).symm
-      _ = f^[t + 2 * t] x := by rw [add_comm]
-      _ = f^[t] (f^[2 * t] x) := Function.iterate_add_apply f _ _ x
-      _ = f^[t] x := by rw [hx]
-  calc f^[t] x = f^[2 * t] (f^[t] x) := c2.symm
-    _ = f^[(2 * t - 3) + 3] (f^[t] x) := by rw [Nat.sub_add_cancel ht]
-    _ = f^[2 * t - 3] (f^[3] (f^[t] x)) := Function.iterate_add_apply f _ _ _
-    _ = f^[2 * t - 3] (f^[3] x) := by rw [c1]
-    _ = f^[(2 * t - 3) + 3] x := (Function.iterate_add_apply f _ _ x).symm
-    _ = x := by rw [Nat.sub_add_cancel ht]; exact hx
-
-theorem halfLen_ge (L : List (ℕ × ℕ × ℕ)) : 6 ≤ halfLen L := by
-  unfold halfLen; omega
-
-theorem not_carry {L : List (ℕ × ℕ × ℕ)} (hL : L ≠ []) (hH : 0 < bigH L) :
+theorem carryFour {L : List Trip} (hh : 0 < bigH L) :
     4 ∣ carry (wordU L) + carry (wordV L) ∧
-    ∀ W : List ℕ, (∀ a ∈ W, 0 < a) → W.length = halfLen L → W.sum = halfSum L →
-      carry W ≠ (carry (wordU L) + carry (wordV L)) / 4 := by
-  have hA := admits_conductor hH
-  set d := conductor (wordS L) with hd
-  obtain ⟨s, m, hx0, hx3, hm, hmo, hdm⟩ := fold_core hL hH hA
-  have hdiv : (carry (wordU L) + carry (wordV L)) / 4 = m := by
-    rw [hm]; exact Int.mul_ediv_cancel_left _ (by norm_num)
-  refine ⟨⟨m, hm⟩, ?_⟩
-  intro W hWpos hWlen hWsum hWc
-  rw [hdiv] at hWc
-  have hsub := phase_sub_phase_t hH hA
-  have hdo : d % 2 = 1 := Int.odd_iff.mp hA.2.1
-  have hZ : (phase L d 0 + phase L d (halfLen L)) / 4 = 27 * d + 32 * s := by omega
-  have hWne : W ≠ [] := by
-    intro h; have := halfLen_ge L; rw [h] at hWlen; simp at hWlen; omega
-  have hdenW : denom W = bigH L := by
-    simp only [denom, hWlen, hWsum, bigH]
-  have hZW : (27 * d + 32 * s) * denom W = d * carry W := by
-    rw [hdenW, hWc]; linear_combination (-1 : ℤ) * hdm
-  have hper := orbit_periodic hWne hWpos hA.2.1 hZW (by rw [hdenW]; exact hH)
-  rw [hWlen] at hper
-  have hchain := (fold_chain hL hH hA).2.2.2.2.2.2
-  rw [hZ] at hchain
-  have hx := phase_period hH hA
-  have key := coalesce_aux (fstep d) (phase L d 0) (27 * d + 32 * s) (halfLen L)
-    (by have := halfLen_ge L; omega) hx hper hchain
-  have : phase L d (halfLen L) = phase L d 0 := key
+    padicValInt 2 (carry (wordU L) + carry (wordV L)) = 2 := by
+  rw [← atH hh]
+  have f := folded hh (admitsH hh)
+  refine ⟨f.dvd,?_⟩
+  have h := valOdd f.odd 2
+  simpa only [show (2:ℤ)^2 = 4 by decide, foldSeed, Int.mul_ediv_cancel' f.dvd] using h
+
+theorem cancelOnCycle {α : Type*} {f : α → α} {n j : ℕ} {x y : α}
+    (hx : Function.IsPeriodicPt f n x) (hy : Function.IsPeriodicPt f n y)
+    (hj : j ≤ n) (he : f^[j] x = f^[j] y) : x = y := by
+  have eq := congrArg f^[n-j] he
+  simpa only [← Function.iterate_add_apply, Nat.sub_add_cancel hj, hx.eq, hy.eq] using eq
+
+theorem noCarry {L : List Trip} (hh : 0 < bigH L) (W : List ℕ) (hw : Positive W)
+    (hl : W.length = halfLen L) (hs : W.sum = halfSum L) :
+    carry W ≠ (carry (wordU L) + carry (wordV L))/4 := by
+  intro hc
+  let d := bigH L
+  let x := seed L d
+  let y := phase L d (halfLen L)
+  let z := foldSeed x y
+  have hd : Admits L d := admitsH hh
+  have s := source hh hd
+  have ht := tpos L
+  have hden : denom W = d := by simp [denom, d, bigH, hl, hs]
+  have hz : z = carry W := by rw [hc, ← atH hh]; rfl
+  have sz : CycleAt d W z := ⟨hh,oddH _,by intro h; simp [h] at hl; omega,
+    hw,hden ▸ hh,by rw [hden,hz]⟩
+  have per := sz.period
+  rw [hl] at per
+  have co : (fstep d)^[3] z = (fstep d)^[3] x := (folded hh hd).endsAt
+  have per3 := per.apply_iterate 3
+  rw [co] at per3
+  have eq3 : (fstep d)^[3] y = (fstep d)^[3] x := by
+    change (fstep d)^[3] (phase L d (halfLen L)) = phase L d 3
+    rw [← phaseAdd, Nat.add_comm, phaseAdd]
+    exact per3.eq
+  have yx : y = x := cancelOnCycle (s.period.apply_iterate _) s.period
+    (by rw [lengthS]; unfold halfLen; omega) eq3
+  have hdi : x-y = 2*d := phaseDiff hh hd
+  have dp : 0 < d := hh
   omega
 
-/-! The second coalescing seed -/
+theorem transientCalc {d x y a b c e : ℤ} (hd : 0 < d) (hy : 0 < y) (hxy : x-y = 2*d)
+    (v1 : 3*y+d = 32*a) (v2 : 3*a+d = 2*b) (v3 : 3*b+d = 2*c)
+    (v4 : 3*c+d = 8*e) (oc : Odd c) (oe : Odd e) :
+    let j := (27*x-13*d)/512
+    512 ∣ 27*x-13*d ∧ 0 < j ∧ Odd j ∧ padicValInt 2 (3*j+d) = 1 ∧
+    fstep d j = e ∧ j ≠ c := by
+  have hj : 27*x-13*d = 512*(c-2*e) := by linarith
+  dsimp only
+  refine ⟨⟨_,hj⟩,?_⟩
+  rw [hj, Int.mul_ediv_cancel_left _ (by decide)]
+  have eq : 3*(c-2*e)+d = 2^1*e := by linarith
+  have ex := exactStep eq oe
+  have hp : 0 < c-2*e := by linarith only [hj,hxy,hd,hy]
+  have hodd : Odd (c-2*e) := oc.sub_even (even_two_mul e)
+  have hne : c-2*e ≠ c := by
+    intro he
+    have he0 : e = 0 := by linarith only [he]
+    rw [he0] at oe
+    exact (by decide : ¬Odd (0:ℤ)) oe
+  exact ⟨hp,hodd,ex.1,ex.2,hne⟩
 
-theorem head_u0 (v w : ℕ) (L' : List (ℕ × ℕ × ℕ)) :
-    (∃ A, wordS ((0, v, w) :: L') = 1 :: 1 :: 3 :: 2 :: 5 :: A) ∧
-      ∃ B, wordV ((0, v, w) :: L') = 5 :: 1 :: 1 :: 3 :: B := by
-  refine ⟨⟨((wordS ((0, v, w) :: L')).drop 5), ?_⟩, ⟨((wordV ((0, v, w) :: L')).drop 4), ?_⟩⟩
-  · simp [wordS, wordU, wordP, List.replicate_succ]
-  · simp [wordV, wordQ]
+theorem transientLocal {d x y : ℤ} (hd : 0 < d) (hy : 0 < y) (hxy : x-y = 2*d)
+    (h : Reads d y [5,1,1,3]) :
+    let j := (27*x-13*d)/512
+    512 ∣ 27*x-13*d ∧ 0 < j ∧ Odd j ∧ padicValInt 2 (3*j+d) = 1 ∧
+    fstep d j = (fstep d)^[4] y ∧ j ≠ (fstep d)^[3] y := by
+  obtain ⟨v1,_,v2,_,v3,ho3,v4,ho4,_⟩ := h
+  exact transientCalc hd hy hxy v1 v2 v3 v4 ho3 ho4
 
-theorem rotate_t (L : List (ℕ × ℕ × ℕ)) (j : ℕ) :
-    (wordS L).rotate (halfLen L + j) = (wordV L ++ wordU L).rotate j := by
-  obtain ⟨h1, -, -, -⟩ := counts L
-  have hrot : (wordS L).rotate (halfLen L) = wordV L ++ wordU L := by
-    rw [wordS, ← h1]; exact List.rotate_append_length_eq _ _
-  rw [← hrot, List.rotate_rotate]
-
-theorem div512 (M x5 d : ℤ) (h : 9 * M = 512 * (8 * x5 - d)) : M = 512 * (M / 512) := by
-  omega
-
-theorem odd512 (J x5 d : ℤ) (h : 9 * (512 * J) = 512 * (8 * x5 - d)) (hx : x5 % 2 = 1)
-    (hd : d % 2 = 1) : J % 2 = 1 := by
-  omega
-
-theorem J_arith {d x0 x1 x2 x3 x4 x5 y0 y1 y2 y3 y4 : ℤ} (hd : d % 2 = 1) (hdp : 0 < d)
-    (hy0 : 0 < y0) (hsub : x0 - y0 = 2 * d) (e0 : 3 * x0 + d = 2 * x1)
-    (e1 : 3 * x1 + d = 2 * x2) (e2 : 3 * x2 + d = 8 * x3) (e3 : 3 * x3 + d = 4 * x4)
-    (e4 : 3 * x4 + d = 32 * x5) (hx5 : x5 % 2 = 1) (k0 : 3 * y0 + d = 32 * y1)
-    (k1 : 3 * y1 + d = 2 * y2) (k2 : 3 * y2 + d = 2 * y3) (k3 : 3 * y3 + d = 8 * y4) :
-    27 * x0 - 13 * d = 512 * ((27 * x0 - 13 * d) / 512) ∧ 0 < (27 * x0 - 13 * d) / 512 ∧
-      (27 * x0 - 13 * d) / 512 % 2 = 1 ∧ 3 * ((27 * x0 - 13 * d) / 512) + d = 2 * y4 ∧
-      (27 * x0 - 13 * d) / 512 ≠ y3 := by
-  have hM9 : 9 * (27 * x0 - 13 * d) = 512 * (8 * x5 - d) := by linarith
-  have hy3 : 128 * y3 = 27 * y0 + 169 * d := by linarith
-  have hy4 : 1024 * y4 = 81 * y0 + 635 * d := by linarith
-  have h1 : 27 * x0 - 13 * d = 512 * ((27 * x0 - 13 * d) / 512) := div512 _ x5 d hM9
-  have hJ := h1
-  generalize (27 * x0 - 13 * d) / 512 = J at hJ h1 ⊢
-  have hMpos : 0 < 27 * x0 - 13 * d := by linarith
-  refine ⟨h1, by linarith, ?_, by linarith, ?_⟩
-  · exact odd512 J x5 d (by rw [← h1]; exact hM9) hx5 hd
-  · intro h; subst h; linarith
-
-theorem J_facts {L : List (ℕ × ℕ × ℕ)} {v w : ℕ} {L' : List (ℕ × ℕ × ℕ)}
-    (hLe : L = (0, v, w) :: L') (hH : 0 < bigH L) {d : ℤ} (hA : Admits L d) :
+theorem transient {L : List Trip} (hh : 0 < bigH L) (v w : ℕ) (l : List Trip)
+    (hl : L = (0,v,w)::l) (d : ℤ) (hd : Admits L d) :
     512 ∣ 27 * phase L d 0 - 13 * d ∧
     0 < (27 * phase L d 0 - 13 * d) / 512 ∧
     Odd ((27 * phase L d 0 - 13 * d) / 512) ∧
     padicValInt 2 (3 * ((27 * phase L d 0 - 13 * d) / 512) + d) = 1 ∧
     fstep d ((27 * phase L d 0 - 13 * d) / 512) = phase L d (halfLen L + 4) ∧
     ∀ i, phase L d i ≠ (27 * phase L d 0 - 13 * d) / 512 := by
-  subst hLe
-  obtain ⟨⟨A, hAS⟩, ⟨B, hBV⟩⟩ := head_u0 v w L'
-  set L := (0, v, w) :: L' with hLdef
-  have hd := hA.2.1
-  have hdo : d % 2 = 1 := Int.odd_iff.mp hd
-  have hdpos := hA.1
-  have f0 := phase_facts hH hA 0
-  have f1 := phase_facts hH hA 1
-  have f2 := phase_facts hH hA 2
-  have f3 := phase_facts hH hA 3
-  have f4 := phase_facts hH hA 4
-  have f5 := phase_facts hH hA 5
-  have g0 := phase_facts hH hA (halfLen L + 0)
-  have g1 := phase_facts hH hA (halfLen L + 1)
-  have g2 := phase_facts hH hA (halfLen L + 2)
-  have g3 := phase_facts hH hA (halfLen L + 3)
-  have g4 := phase_facts hH hA (halfLen L + 4)
-  rw [hAS] at f0 f1 f2 f3 f4
-  simp [List.rotate_cons_succ] at f0 f1 f2 f3 f4
-  rw [rotate_t, hBV] at g0 g1 g2 g3
-  simp [List.rotate_cons_succ] at g0 g1 g2 g3
-  have hsub := phase_sub_phase_t hH hA
-  have hxt := phase_pos hH hA (halfLen L)
-  have hx5 : phase L d 5 % 2 = 1 := Int.odd_iff.mp f5.1
-  have hy4 : phase L d (halfLen L + 4) % 2 = 1 := Int.odd_iff.mp g4.1
-  obtain ⟨-, -, e0⟩ := f0
-  obtain ⟨-, -, e1⟩ := f1
-  obtain ⟨-, -, e2⟩ := f2
-  obtain ⟨-, -, e3⟩ := f3
-  obtain ⟨-, -, e4⟩ := f4
-  obtain ⟨-, -, k0⟩ := g0
-  obtain ⟨-, -, k1⟩ := g1
-  obtain ⟨-, -, k2⟩ := g2
-  obtain ⟨-, -, k3⟩ := g3
-  have ar := J_arith (x0 := phase L d 0) (x1 := phase L d 1) (x2 := phase L d 2)
-    (x3 := phase L d 3) (x4 := phase L d 4) (x5 := phase L d 5) (y0 := phase L d (halfLen L))
-    (y1 := phase L d (halfLen L + 1)) (y2 := phase L d (halfLen L + 2))
-    (y3 := phase L d (halfLen L + 3)) (y4 := phase L d (halfLen L + 4)) hdo hdpos hxt hsub
-    (by linarith) (by linarith) (by linarith) (by linarith)
-    (by linarith) hx5 (by linarith) (by linarith) (by linarith) (by linarith)
-  obtain ⟨hJ, hJpos, hJodd', hJ4, hJne⟩ := ar
-  have hdvd : 512 ∣ 27 * phase L d 0 - 13 * d := ⟨_, hJ⟩
-  set J := (27 * phase L d 0 - 13 * d) / 512 with hJdef
-  have hJodd : Odd J := Int.odd_iff.mpr hJodd'
-  have hstep := fstep_eq (d := d) (x := J) (y := phase L d (halfLen L + 4)) (e := 1)
-    (by rw [pow_one]; exact hJ4) g4.1
-  refine ⟨hdvd, hJpos, hJodd, hstep.2, hstep.1, ?_⟩
-  intro i hi
-  have hper := phase_period hH hA
-  -- J lies on the cycle, so its predecessor on the cycle is the phase t + 3
-  have h1 : (fstep d)^[2 * halfLen L] J = J := by
-    rw [← hi]
-    calc (fstep d)^[2 * halfLen L] (phase L d i) = phase L d (2 * halfLen L + i) :=
-          (Function.iterate_add_apply _ _ _ _).symm
-      _ = phase L d (i + 2 * halfLen L) := by rw [add_comm]
-      _ = phase L d i := phase_add_period hH hA i
-  have h2 : J = phase L d (halfLen L + 3) := by
-    have hpos2 : 1 ≤ 2 * halfLen L := by have := halfLen_ge L; omega
-    calc J = (fstep d)^[(2 * halfLen L - 1) + 1] J := by rw [Nat.sub_add_cancel hpos2]; exact h1.symm
-      _ = (fstep d)^[2 * halfLen L - 1] (fstep d J) := Function.iterate_succ_apply _ _ _
-      _ = (fstep d)^[2 * halfLen L - 1] (phase L d (halfLen L + 4)) := by rw [hstep.1]
-      _ = phase L d ((2 * halfLen L - 1) + (halfLen L + 4)) :=
-          (Function.iterate_add_apply _ _ _ _).symm
-      _ = phase L d ((halfLen L + 3) + 2 * halfLen L) := by
-          congr 1; have := halfLen_ge L; omega
-      _ = phase L d (halfLen L + 3) := phase_add_period hH hA _
-  exact hJne h2
+  let y := phase L d (halfLen L)
+  let j := (27*phase L d 0-13*d)/512
+  have sy := sourceHalf hh hd
+  have ht : (wordV L ++ wordU L).take 4 = [5,1,1,3] := by subst L; rfl
+  have read : Reads d y [5,1,1,3] := by
+    rw [← ht]
+    apply CycleAt.reads (B := (wordV L ++ wordU L).drop 4)
+    simpa only [List.take_append_drop] using sy
+  obtain ⟨dv,jp,jo,jv,je,jn⟩ := transientLocal hd.1 sy.pos (phaseDiff hh hd) read
+  refine ⟨dv,jp,jo,jv,by rw [phaseAdd]; exact je,?_⟩
+  intro i he
+  apply jn
+  rw [← he]
+  have per := (source hh hd).period
+  apply cancelOnCycle (j := 1) (per.apply_iterate i) ((per.apply_iterate (halfLen L)).apply_iterate 3)
+    (by rw [lengthS]; have := tpos L; omega)
+  change fstep d (phase L d i) = (fstep d)^[4] y
+  rw [he]
+  exact je
 
-/-! Prefix clocks and equal-half cuts -/
+theorem allConsequences {L : List Trip} (hh : 0 < bigH L) : Consequences L := by
+  refine ⟨carryDiff _,cond _,lengthS _,primitive _,cuts _,?_,⟨(carryFour hh).1,noCarry hh⟩,
+    transient hh⟩
+  intro d hd
+  have f := folded hh hd
+  exact ⟨phaseDiff hh hd,(carryFour hh).2,f.dvd,f.one,f.two,f.three,f.endsAt⟩
 
-def prefDiff (A B : List ℕ) (i : ℕ) : ℤ := ((B.take i).sum : ℤ) - ((A.take i).sum : ℤ)
+/-- The two coefficients after dividing the word equation by the power of three. -/
+def rate (W : List ℕ) : ℚ := 2^W.sum / 3^W.length
+def bias (W : List ℕ) : ℚ := (carry W : ℚ) / 3^W.length
 
-def NZ (δ : ℤ) (A B : List ℕ) : Prop :=
-  ∀ i, 0 < i → i ≤ A.length → δ + prefDiff A B i ≠ 0
+theorem ratePos (W : List ℕ) : 0 < rate W := by unfold rate; positivity
+theorem biasNonneg (W : List ℕ) : 0 ≤ bias W := by
+  unfold bias
+  have := carryNonneg W
+  positivity
 
-theorem prefDiff_append {A1 A2 B1 B2 : List ℕ} (hlen : A1.length = B1.length) {i : ℕ}
-    (hi : A1.length ≤ i) :
-    prefDiff (A1 ++ A2) (B1 ++ B2) i =
-      prefDiff A1 B1 A1.length + prefDiff A2 B2 (i - A1.length) := by
-  unfold prefDiff
-  have a1 : A1.take i = A1 := List.take_of_length_le hi
-  have b1 : B1.take i = B1 := List.take_of_length_le (hlen ▸ hi)
-  have a2 : A1.take A1.length = A1 := List.take_length
-  have b2 : B1.take A1.length = B1 := List.take_of_length_le hlen.ge
-  rw [List.take_append, List.take_append, a1, b1, a2, b2, ← hlen]
-  simp only [List.sum_append, Nat.cast_add]
+theorem rateApp (A B : List ℕ) : rate (A++B) = rate A * rate B := by
+  simp only [rate, List.sum_append, List.length_append, pow_add]
   ring
+theorem biasApp (A B : List ℕ) : bias (A++B) = bias A + rate A*bias B := by
+  simp only [bias, rate, carry_app, Int.cast_add, Int.cast_mul, Int.cast_pow, Int.cast_ofNat,
+    List.length_append, pow_add]
+  field_simp
 
-theorem NZ_append {δ : ℤ} {A1 A2 B1 B2 : List ℕ} (hlen : A1.length = B1.length)
-    (h1 : NZ δ A1 B1) (h2 : NZ (δ + prefDiff A1 B1 A1.length) A2 B2) :
-    NZ δ (A1 ++ A2) (B1 ++ B2) := by
-  intro i hi hle
-  by_cases hc : i ≤ A1.length
-  · have e1 : prefDiff (A1 ++ A2) (B1 ++ B2) i = prefDiff A1 B1 i := by
-      unfold prefDiff
-      rw [List.take_append_of_le_length hc, List.take_append_of_le_length (by omega)]
-    rw [e1]; exact h1 i hi hc
-  · have hc := not_le.mp hc
-    rw [prefDiff_append hlen hc.le]
-    rw [List.length_append] at hle
-    have := h2 (i - A1.length) (by omega) (by omega)
-    rw [← add_assoc]; exact this
-
-theorem NZ_same {δ : ℤ} (hδ : δ ≠ 0) (A : List ℕ) : NZ δ A A := by
-  intro i _ _
-  simpa [prefDiff] using hδ
-
-theorem prefDiff_full {A B : List ℕ} (hlen : A.length = B.length) :
-    prefDiff A B A.length = (B.sum : ℤ) - A.sum := by
-  unfold prefDiff
-  rw [List.take_length, List.take_of_length_le hlen.ge]
-
-theorem NZ_append' {δ δ' : ℤ} {A1 A2 B1 B2 : List ℕ} (hlen : A1.length = B1.length)
-    (hd : δ' = δ + prefDiff A1 B1 A1.length) (h1 : NZ δ A1 B1) (h2 : NZ δ' A2 B2) :
-    NZ δ (A1 ++ A2) (B1 ++ B2) := by
-  subst hd; exact NZ_append hlen h1 h2
-
-theorem wordP_aligned (u v w : ℕ) :
-    wordP u v w = List.replicate u 2 ++ [2, 5] ++ List.replicate v 1 ++ [4, 1, 1] ++
-      List.replicate w 1 ++ [1, 2, 1] := by
-  have h1 : List.replicate (u + 1) 2 = List.replicate u 2 ++ [2] := List.replicate_succ' ..
-  have h2 : List.replicate (w + 3) 1 = [1, 1] ++ List.replicate w 1 ++ [1] := by
-    rw [show w + 3 = (2 + w) + 1 by omega, List.replicate_add, List.replicate_add]; simp
-  simp [wordP, h1, h2]
-
-theorem wordQ_aligned (u v w : ℕ) :
-    wordQ u v w = List.replicate u 2 ++ [3, 1] ++ List.replicate v 1 ++ [1, 2, 5] ++
-      List.replicate w 1 ++ [3, 1, 1] := by
-  have h2 : List.replicate (v + 2) 1 = [1] ++ List.replicate v 1 ++ [1] := by
-    rw [show v + 2 = (1 + v) + 1 by omega, List.replicate_add, List.replicate_add]; simp
-  simp [wordQ, h2]
-
-theorem NZ_loop (u v w : ℕ) : NZ 2 (wordP u v w) (wordQ u v w) := by
-  rw [wordP_aligned, wordQ_aligned]
-  simp only [List.append_assoc]
-  refine NZ_append' (δ' := 2) (by simp) (by simp [prefDiff]) (NZ_same (by norm_num) _) ?_
-  refine NZ_append' (δ' := -1) (by simp) (by simp [prefDiff]) ?_ ?_
-  · intro i hi hle
-    simp only [List.length_cons, List.length_nil] at hle
-    interval_cases i <;> simp [prefDiff]
-  refine NZ_append' (δ' := -1) (by simp) (by simp [prefDiff]) (NZ_same (by norm_num) _) ?_
-  refine NZ_append' (δ' := 1) (by simp) (by simp [prefDiff]) ?_ ?_
-  · intro i hi hle
-    simp only [List.length_cons, List.length_nil] at hle
-    interval_cases i <;> simp [prefDiff]
-  refine NZ_append' (δ' := 1) (by simp) (by simp [prefDiff]) (NZ_same (by norm_num) _) ?_
-  intro i hi hle
-  simp only [List.length_cons, List.length_nil] at hle
-  interval_cases i <;> simp [prefDiff]
-
-theorem prefDiff_loop (u v w : ℕ) :
-    prefDiff (wordP u v w) (wordQ u v w) (wordP u v w).length = 0 := by
-  rw [prefDiff_full (by rw [length_wordP, length_wordQ]), sum_wordP, sum_wordQ]; simp
-
-theorem NZ_Pf (L : List (ℕ × ℕ × ℕ)) : NZ 2 (Pf L) (Qf L) := by
+theorem rateEq (L : List Trip) : rate (blocks Q L) = rate (blocks P L) := by
   induction L with
-  | nil => intro i hi hle; simp [Pf] at hle; omega
-  | cons x L ih =>
-    rw [Pf_cons, Qf_cons]
-    refine NZ_append' (δ' := 2) (by rw [length_wordP, length_wordQ]) ?_ (NZ_loop _ _ _) ih
-    rw [prefDiff_loop]; simp
+  | nil => rfl
+  | cons x l ih =>
+    change rate (Q x ++ blocks Q l) = rate (P x ++ blocks P l)
+    rw [rateApp,rateApp,ih]
+    simp [rate,pLen,pSum,qLen,qSum]
 
-theorem NZ_main (L : List (ℕ × ℕ × ℕ)) :
-    NZ 0 ([1, 1, 3] ++ Pf L ++ [2, 1]) ([5, 1, 1] ++ Qf L ++ [1, 1]) := by
-  simp only [List.append_assoc]
-  refine NZ_append' (δ' := 2) (by simp) (by simp [prefDiff]) ?_ ?_
-  · intro i hi hle
-    simp only [List.length_cons, List.length_nil] at hle
-    interval_cases i <;> simp [prefDiff]
-  refine NZ_append' (δ' := 2) (by simp [length_Pf, length_Qf]) ?_ (NZ_Pf L) ?_
-  · rw [prefDiff_full (by simp [length_Pf, length_Qf]), sum_Pf, sum_Qf]; simp
-  intro i hi hle
-  simp only [List.length_cons, List.length_nil] at hle
-  interval_cases i <;> simp [prefDiff]
-
-theorem window_sum (A B : List ℕ) (i : ℕ) (hi : i ≤ A.length) (hlen : A.length = B.length) :
-    (((A ++ B).rotate i).take A.length).sum + (A.take i).sum = A.sum + (B.take i).sum := by
-  have hi' : i ≤ (A ++ B).length := by rw [List.length_append]; omega
-  rw [List.rotate_eq_drop_append_take hi', List.drop_append_of_le_length hi,
-    List.take_append_of_le_length hi, List.take_append_of_le_length (by
-      rw [List.length_append, List.length_drop]; omega), List.take_append,
-    List.take_of_length_le (by rw [List.length_drop]; omega), List.length_drop]
-  have h1 : A.length - (A.length - i) = i := by omega
-  rw [h1, List.sum_append]
-  have := List.sum_take_add_sum_drop A i
-  omega
-
-theorem prefDiff_ne (L : List (ℕ × ℕ × ℕ)) {i : ℕ} (hi : 0 < i) (hlt : i < halfLen L) :
-    prefDiff (wordU L) (wordV L) i ≠ 0 := by
-  have hU : wordU L = ([1, 1, 3] ++ Pf L ++ [2, 1]) ++ [3] := by simp [wordU_eq]
-  have hV : wordV L = ([5, 1, 1] ++ Qf L ++ [1, 1]) ++ [2] := by simp [wordV_eq]
-  have hlen : ([1, 1, 3] ++ Pf L ++ [2, 1]).length + 1 = halfLen L := by
-    have := (counts L).1
-    rw [hU] at this; simpa using this
-  have hle : i ≤ ([1, 1, 3] ++ Pf L ++ [2, 1]).length := by omega
-  have h := NZ_main L i hi hle
-  have e : prefDiff (wordU L) (wordV L) i =
-      prefDiff ([1, 1, 3] ++ Pf L ++ [2, 1]) ([5, 1, 1] ++ Qf L ++ [1, 1]) i := by
-    unfold prefDiff
-    rw [hU, hV, List.take_append_of_le_length hle, List.take_append_of_le_length (by
-      have : ([5, 1, 1] ++ Qf L ++ [1, 1]).length = ([1, 1, 3] ++ Pf L ++ [2, 1]).length := by
-        simp [length_Pf, length_Qf]
-      omega)]
-  rw [e]; simpa using h
-
-theorem cut_iff (L : List (ℕ × ℕ × ℕ)) (i : ℕ) (hi : i < 2 * halfLen L) :
-    IsEqualHalfCut (wordS L) (halfLen L) (halfSum L) i ↔ i = 0 ∨ i = halfLen L := by
-  obtain ⟨h1, h2, h3, h4⟩ := counts L
-  have hlenUV : (wordU L).length = (wordV L).length := by rw [h1, h3]
-  have hS : wordS L = wordU L ++ wordV L := rfl
-  unfold IsEqualHalfCut
+theorem sourceRate (L : List Trip) :
+    rate (wordU L) = (2048/729)*rate (blocks P L) ∧ rate (wordV L) = rate (wordU L) := by
+  obtain ⟨ul,us,vl,vs⟩ := dataCounts L
   constructor
-  · intro hcut
-    by_contra hne
-    have hne1 : i ≠ 0 := fun h => hne (Or.inl h)
-    have hne2 : i ≠ halfLen L := fun h => hne (Or.inr h)
-    by_cases hlt : i < halfLen L
-    · have hws := window_sum (wordU L) (wordV L) i (by omega) hlenUV
-      rw [h1] at hws
-      rw [hS] at hcut
-      rw [hcut] at hws
-      apply prefDiff_ne L (by omega) hlt
-      unfold prefDiff
-      omega
-    · obtain ⟨k, hk⟩ : ∃ k, i = halfLen L + k := ⟨i - halfLen L, by omega⟩
-      subst hk
-      have hk' : k < halfLen L := by omega
-      have hk0 : 0 < k := by omega
-      rw [rotate_t] at hcut
-      have hws := window_sum (wordV L) (wordU L) k (by rw [h3]; omega) hlenUV.symm
-      rw [h3] at hws
-      rw [hcut] at hws
-      apply prefDiff_ne L hk0 hk'
-      unfold prefDiff
-      omega
-  · rintro (rfl | rfl)
-    · rw [List.rotate_zero, hS, ← h1, List.take_left]
-      exact h2
-    · have := rotate_t L 0
-      rw [add_zero] at this
-      rw [this, List.rotate_zero, ← h3, List.take_left]
-      exact h4
+  · change rate (([1,1,3] ++ blocks P L) ++ [2,1,3]) = _
+    rw [rateApp,rateApp]
+    rw [show rate [1,1,3] = 32/27 by decide +kernel,
+      show rate [2,1,3] = 64/27 by decide +kernel]
+    ring
+  · simp only [rate,ul,us,vl,vs]
 
-/-! Primitivity -/
+theorem readsFormula {d x : ℤ} {W : List ℕ} (h : Reads d x W) :
+    2^W.sum * (fstep d)^[W.length] x = 3^W.length * x + d*carry W := by
+  induction W generalizing x with
+  | nil => simp [carry]
+  | cons e W ih =>
+    obtain ⟨he,_,hr⟩ := h
+    simp only [List.sum_cons,pow_add,List.length_cons,Function.iterate_succ_apply,
+      pow_succ,carry]
+    linear_combination (2:ℤ)^e * ih hr - (3:ℤ)^W.length * he
 
-theorem flatten_replicate_comm (V : List ℕ) (j : ℕ) :
-    (List.replicate j V).flatten ++ V = V ++ (List.replicate j V).flatten := by
-  induction j with
-  | zero => simp
-  | succ j ih =>
-    rw [List.replicate_succ, List.flatten_cons, List.append_assoc, ih]
+theorem CycleAt.scaled {d x : ℤ} {W : List ℕ} (s : CycleAt d W x) :
+    (rate W-1)*(x:ℚ) = (d:ℚ)*bias W := by
+  have he := s.eqn
+  unfold denom at he
+  have eq : ((2:ℚ)^W.sum-3^W.length)*x = (d:ℚ)*carry W := by exact_mod_cast he
+  unfold rate bias
+  field_simp
+  linear_combination eq
 
-theorem isPrimitive_wordS (L : List (ℕ × ℕ × ℕ)) : IsPrimitive (wordS L) := by
-  intro k V hk hS
-  obtain ⟨h1, h2, h3, h4⟩ := counts L
-  have ht := halfLen_ge L
-  obtain ⟨j, rfl⟩ : ∃ j, k = j + 1 := ⟨k - 1, by omega⟩
-  have hlen : (wordS L).length = (j + 1) * V.length := by
-    rw [hS]; simp [List.length_flatten, List.map_replicate, List.sum_replicate]
-  rw [length_wordS] at hlen
-  have hVpos : 0 < V.length := by
-    rcases Nat.eq_zero_or_pos V.length with h | h
-    · rw [h] at hlen; omega
-    · exact h
-  have hrot : (wordS L).rotate V.length = wordS L := by
-    conv_lhs => rw [hS, List.replicate_succ, List.flatten_cons]
-    rw [List.rotate_append_length_eq, flatten_replicate_comm, ← List.flatten_cons,
-      ← List.replicate_succ, ← hS]
-  have hcut : IsEqualHalfCut (wordS L) (halfLen L) (halfSum L) V.length := by
-    unfold IsEqualHalfCut
-    rw [hrot]
-    have : wordS L = wordU L ++ wordV L := rfl
-    rw [this, ← h1, List.take_left]; exact h2
-  have hlt : V.length < 2 * halfLen L := by nlinarith
-  rcases (cut_iff L _ hlt).mp hcut with h | h
-  · omega
-  · have hj : j = 1 := by
-      rw [h] at hlen; nlinarith
-    subst hj
-    have hS2 : wordU L ++ wordV L = V ++ V := by
-      have : wordS L = wordU L ++ wordV L := rfl
-      rw [← this, hS]; simp
-    have hUV : wordU L = wordV L := by
-      have hinj := List.append_inj hS2 (by rw [h1, h])
-      exact hinj.1.trans hinj.2.symm
-    have hd := carry_diff L
-    rw [hUV] at hd
-    have := bigE_pos L
+theorem CycleAt.prefixLower {d x : ℤ} {W : List ℕ} (s : CycleAt d W x) (j : ℕ)
+    (hj : j ≤ W.length) : (x:ℚ) ≤ rate (W.take j) * ((fstep d)^[j] x : ℤ) := by
+  let A := W.take j
+  have ra : Reads d x A := by
+    apply CycleAt.reads (B := W.drop j)
+    simpa only [A, List.take_append_drop] using s
+  have ha : A.length = j := by simp [A, Nat.min_eq_left hj]
+  have eq := readsFormula ra
+  rw [ha] at eq
+  have le : x*3^j ≤ 2^A.sum*(fstep d)^[j] x := by
+    rw [eq,mul_comm x]
+    have := mul_nonneg s.dpos.le (carryNonneg A)
+    linarith
+  change (x:ℚ) ≤ rate A * _
+  rw [rate,ha,div_mul_eq_mul_div,le_div_iff₀ (by positivity)]
+  exact_mod_cast le
+
+def PrefixBound (W : List ℕ) (b : ℚ) := ∀ i, rate (W.take i) ≤ b
+
+theorem PrefixBound.mono {A : List ℕ} {b c : ℚ} (ha : PrefixBound A b) (h : b ≤ c) :
+    PrefixBound A c := fun i => (ha i).trans h
+
+theorem prefixApp {A B : List ℕ} {b c : ℚ} (ha : PrefixBound A c)
+    (hb : PrefixBound B b) (h : rate A*b ≤ c) : PrefixBound (A++B) c := by
+  intro i
+  by_cases hi : i ≤ A.length
+  · rw [List.take_append_of_le_length hi]; exact ha i
+  · rw [List.take_append,List.take_of_length_le (by omega),rateApp]
+    exact (mul_le_mul_of_nonneg_left (hb _) (ratePos _).le).trans h
+
+theorem prefixSmall {W : List ℕ} {m : ℕ} (hm : W.sum ≤ m) : PrefixBound W (2^m) := by
+  intro i
+  have h := congrArg List.sum (List.take_append_drop i W)
+  rw [List.sum_append] at h
+  exact (div_le_self (by positivity) (one_le_pow₀ (by norm_num : (1:ℚ) ≤ 3))).trans
+    (pow_le_pow_right₀ (by norm_num) (show (W.take i).sum ≤ m by omega))
+
+def Choice (x : Trip) := x = (0,7,0) ∨ x = (0,8,0)
+abbrev blockBound : ℚ := 67108864
+
+structure Balanced (L : List Trip) : Prop where
+  choices : ∀ x ∈ L, Choice x
+  lo : 1 ≤ rate (blocks P L)
+  hi : rate (blocks P L) ≤ 2
+  prefixP : PrefixBound (blocks P L) blockBound
+  prefixQ : PrefixBound (blocks Q L) blockBound
+  growth : (L.length:ℚ) ≤ 3*bias (blocks P L)
+
+theorem blocksSnoc (f : Trip → List ℕ) (L : List Trip) (x : Trip) :
+    blocks f (L++[x]) = blocks f L ++ f x := by simp [blocks]
+
+theorem Balanced.snoc {L : List Trip} (h : Balanced L) {x : Trip} (hx : Choice x)
+    (hr : 1 ≤ rate (blocks P L)*rate (P x) ∧ rate (blocks P L)*rate (P x) ≤ 2) :
+    Balanced (L++[x]) := by
+  have sp : (P x).sum ≤ 25 := by rcases hx with rfl|rfl <;> decide
+  have sq : (Q x).sum ≤ 25 := by rcases hx with rfl|rfl <;> decide
+  have bp : 1 ≤ 3*bias (P x) := by rcases hx with rfl|rfl <;> decide +kernel
+  constructor
+  · intro a ha
+    rcases List.mem_append.mp ha with hh|hh
+    · exact h.choices a hh
+    · simpa only [List.mem_singleton.mp hh] using hx
+  · rw [blocksSnoc,rateApp]; exact hr.1
+  · rw [blocksSnoc,rateApp]; exact hr.2
+  · rw [blocksSnoc]
+    exact prefixApp h.prefixP (prefixSmall sp) (by
+      have := h.hi
+      norm_num [blockBound]
+      linarith)
+  · rw [blocksSnoc]
+    exact prefixApp h.prefixQ (prefixSmall sq) (by
+      rw [rateEq]
+      have := h.hi
+      norm_num [blockBound]
+      linarith)
+  · rw [blocksSnoc,biasApp,List.length_append,Nat.cast_add]
+    have hmul := mul_le_mul_of_nonneg_right h.lo (biasNonneg (P x))
+    have hg := h.growth
+    norm_num at *
     linarith
 
-/-! The consequences for a single list -/
+theorem balancedExists (m : ℕ) : ∃ L : List Trip, L.length = m ∧ Balanced L := by
+  induction m with
+  | zero =>
+    refine ⟨[],rfl,?_⟩
+    constructor
+    · simp
+    · decide +kernel
+    · decide +kernel
+    · intro i; simp [blocks,rate,blockBound]
+    · intro i; simp [blocks,rate,blockBound]
+    · decide +kernel
+  | succ m ih =>
+    obtain ⟨L,hl,h⟩ := ih
+    have lo := h.lo
+    have hi := h.hi
+    by_cases hh : rate (blocks P L) ≤ 3/2
+    · refine ⟨L++[(0,7,0)],by simp [hl],h.snoc (Or.inl rfl) ?_⟩
+      rw [show rate (P (0,7,0)) = 16777216/14348907 by decide +kernel]
+      constructor <;> linarith
+    · refine ⟨L++[(0,8,0)],by simp [hl],h.snoc (Or.inr rfl) ?_⟩
+      rw [show rate (P (0,8,0)) = 33554432/43046721 by decide +kernel]
+      constructor <;> linarith
 
-theorem consequences {L : List (ℕ × ℕ × ℕ)} (hL : L ≠ []) (hH : 0 < bigH L) :
-    Consequences L :=
-  ⟨carry_diff L, conductor_eq hH, length_wordS L, isPrimitive_wordS L, cut_iff L,
-    fun _ hA => fold_chain hL hH hA, not_carry hL hH,
-    fun _ _ _ hLe _ hA => J_facts hLe hH hA⟩
-
-/-! Bounded runs -/
-
-def win (Y : List ℕ) (n k : ℕ) : List ℕ := (Y.drop n).take k
-
-theorem win_isInfix (Y : List ℕ) (n k : ℕ) : List.IsInfix (win Y n k) Y :=
-  (List.take_prefix k _).isInfix.trans (List.drop_suffix n Y).isInfix
-
-theorem infix_win {X Y : List ℕ} (h : List.IsInfix X Y) : ∃ n, X = win Y n X.length := by
-  obtain ⟨s, t, rfl⟩ := h
-  refine ⟨s.length, ?_⟩
-  simp [win]
-
-theorem infix_split {A B F X : List ℕ} (hX : List.IsInfix X (A ++ (B ++ F)))
-    (hk : X.length ≤ B.length) :
-    List.IsInfix X (A ++ B) ∨ List.IsInfix X (B ++ F) := by
-  obtain ⟨n, hn⟩ := infix_win hX
-  by_cases hnA : n < A.length
-  · left
-    have e : win (A ++ (B ++ F)) n X.length = win (A ++ B) n X.length := by
-      unfold win
-      rw [← List.append_assoc, List.drop_append_of_le_length (by rw [List.length_append]; omega),
-        List.take_append_of_le_length (by rw [List.length_drop, List.length_append]; omega)]
-    rw [hn, e]; exact win_isInfix _ _ _
-  · right
-    have hnA := not_lt.mp hnA
-    have e : win (A ++ (B ++ F)) n X.length = win (B ++ F) (n - A.length) X.length := by
-      unfold win
-      rw [List.drop_append, List.drop_of_length_le hnA]; simp
-    rw [hn, e]; exact win_isInfix _ _ _
-
-theorem not_infix_flatten (k a : ℕ) (hk : 1 ≤ k) (S : List (List ℕ))
-    (hlen : ∀ b ∈ S, k ≤ b.length)
-    (hpair : ∀ A ∈ S, ∀ B ∈ S, ¬ List.IsInfix (List.replicate k a) (A ++ B)) :
-    ¬ List.IsInfix (List.replicate k a) S.flatten := by
-  induction S with
-  | nil =>
-    intro h
-    have := h.length_le
-    simp at this; omega
-  | cons A T ih =>
-    cases T with
-    | nil =>
-      intro h
-      apply hpair A (by simp) A (by simp)
-      simp only [List.flatten_cons, List.flatten_nil, List.append_nil] at h
-      exact h.trans (List.prefix_append A A).isInfix
-    | cons B T' =>
-      intro h
-      simp only [List.flatten_cons] at h
-      rcases infix_split h (by simpa using hlen B (by simp)) with h1 | h1
-      · exact hpair A (by simp) B (by simp) h1
-      · refine ih (fun b hb => hlen b (by simp [hb])) (fun A' hA' B' hB' => ?_) ?_
-        · exact hpair A' (by simp [hA']) B' (by simp [hB'])
-        · simp only [List.flatten_cons]; exact h1
-
-def blockSet : List (List ℕ) :=
-  [[1, 1, 3] ++ wordP 0 0 4, wordP 0 0 4, wordP 0 0 8, wordP 0 0 8 ++ [2, 1, 3],
-   [5, 1, 1] ++ wordQ 0 0 4, wordQ 0 0 4, wordQ 0 0 8, wordQ 0 0 8 ++ [1, 1, 2]]
-
-theorem blockSet_pair_good : ∀ A ∈ blockSet, ∀ B ∈ blockSet, ∀ a ∈ [1, 2, 3, 4, 5],
-    ¬ List.IsInfix (List.replicate 12 a) (A ++ B) := by
-  decide +kernel
-
-theorem blockSet_len : ∀ A ∈ blockSet, 12 ≤ A.length := by decide +kernel
-
-theorem blockSet_letters : ∀ A ∈ blockSet, ∀ y ∈ A, y ∈ [1, 2, 3, 4, 5] := by decide +kernel
-
-/-- The word of the two-loop-type list with `a + 1` loops `(0,0,4)` and `b + 1` loops
-`(0,0,8)`. -/
-def loopList (a b : ℕ) : List (ℕ × ℕ × ℕ) :=
-  List.replicate (a + 1) (0, 0, 4) ++ List.replicate (b + 1) (0, 0, 8)
-
-def uBlocks (a b : ℕ) : List (List ℕ) :=
-  ([1, 1, 3] ++ wordP 0 0 4) ::
-    (List.replicate a (wordP 0 0 4) ++ List.replicate b (wordP 0 0 8) ++
-      [wordP 0 0 8 ++ [2, 1, 3]])
-
-def vBlocks (a b : ℕ) : List (List ℕ) :=
-  ([5, 1, 1] ++ wordQ 0 0 4) ::
-    (List.replicate a (wordQ 0 0 4) ++ List.replicate b (wordQ 0 0 8) ++
-      [wordQ 0 0 8 ++ [1, 1, 2]])
-
-theorem map_loopList_P (a b : ℕ) :
-    (loopList a b).map (fun x => wordP x.1 x.2.1 x.2.2) =
-      wordP 0 0 4 :: (List.replicate a (wordP 0 0 4) ++
-        (List.replicate b (wordP 0 0 8) ++ [wordP 0 0 8])) := by
-  simp only [loopList, List.map_append, List.map_replicate]
-  rw [List.replicate_succ, List.replicate_succ']
-  simp
-
-theorem map_loopList_Q (a b : ℕ) :
-    (loopList a b).map (fun x => wordQ x.1 x.2.1 x.2.2) =
-      wordQ 0 0 4 :: (List.replicate a (wordQ 0 0 4) ++
-        (List.replicate b (wordQ 0 0 8) ++ [wordQ 0 0 8])) := by
-  simp only [loopList, List.map_append, List.map_replicate]
-  rw [List.replicate_succ, List.replicate_succ']
-  simp
-
-theorem wordU_loopList (a b : ℕ) : wordU (loopList a b) = (uBlocks a b).flatten := by
-  rw [wordU_eq]
-  have := map_loopList_P a b
-  simp only [Pf, this, uBlocks, List.flatten_cons, List.flatten_append, List.flatten_nil, List.append_nil]
-  simp only [List.append_assoc]
-
-theorem wordV_loopList (a b : ℕ) : wordV (loopList a b) = (vBlocks a b).flatten := by
-  rw [wordV_eq]
-  have := map_loopList_Q a b
-  simp only [Qf, this, vBlocks, List.flatten_cons, List.flatten_append, List.flatten_nil, List.append_nil]
-  simp only [List.append_assoc]
-
-theorem runs_bounded (a b : ℕ) : RunsBounded 11 (wordS (loopList a b)) := by
-  intro x hx
-  have hSS : wordS (loopList a b) ++ wordS (loopList a b) =
-      (uBlocks a b ++ (vBlocks a b ++ (uBlocks a b ++ vBlocks a b))).flatten := by
-    simp only [wordS, wordU_loopList, wordV_loopList, List.flatten_append, List.append_assoc]
-  have hmem : ∀ A ∈ uBlocks a b ++ (vBlocks a b ++ (uBlocks a b ++ vBlocks a b)), A ∈ blockSet := by
-    intro A hA
-    simp only [uBlocks, vBlocks, List.mem_append, List.mem_cons, List.mem_replicate,
-      List.cons_append, List.nil_append] at hA
-    simp only [blockSet, List.mem_cons, List.not_mem_nil, or_false, List.cons_append,
-      List.nil_append]
-    tauto
-  rw [hSS] at hx
-  by_cases hxm : x ∈ [1, 2, 3, 4, 5]
-  · refine not_infix_flatten 12 x (by norm_num) _ (fun A hA => blockSet_len A (hmem A hA))
-      (fun A hA B hB => blockSet_pair_good A (hmem A hA) B (hmem B hB) x hxm) hx
-  · have hmx : x ∈ (uBlocks a b ++ (vBlocks a b ++ (uBlocks a b ++ vBlocks a b))).flatten :=
-      hx.subset (List.mem_replicate.mpr ⟨by norm_num, rfl⟩)
-    rw [List.mem_flatten] at hmx
-    obtain ⟨A, hA, hxA⟩ := hmx
-    exact hxm (blockSet_letters A (hmem A hA) x hxA)
-
-/-! Powers of two and three that are close: the irrational rotation -/
-
-theorem exists_step (g0 e δ : ℝ) (_he : e ≠ 0) (hδ : |e| < δ)
-    (h : (0 < e ∧ g0 ≤ 0) ∨ (e < 0 ∧ δ ≤ g0)) :
-    ∃ s : ℕ, 0 < g0 + s * e ∧ g0 + s * e < δ := by
-  rcases h with ⟨he0, hg⟩ | ⟨he0, hg⟩
-  · have hef : e < δ := by rwa [abs_of_pos he0] at hδ
-    refine ⟨⌊(-g0) / e⌋₊ + 1, ?_, ?_⟩
-    · have h1 : (-g0) / e < ⌊(-g0) / e⌋₊ + 1 := Nat.lt_floor_add_one _
-      have h2 : -g0 < (⌊(-g0) / e⌋₊ + 1 : ℕ) * e := by
-        rw [div_lt_iff₀ he0] at h1; push_cast; linarith
-      linarith
-    · have h1 : (⌊(-g0) / e⌋₊ : ℝ) ≤ (-g0) / e := Nat.floor_le (div_nonneg (by linarith) he0.le)
-      have h2 : (⌊(-g0) / e⌋₊ : ℝ) * e ≤ -g0 := by
-        rw [le_div_iff₀ he0] at h1; exact h1
-      push_cast
-      nlinarith
-  · have hu : 0 < -e := by linarith
-    have hef : -e < δ := by rwa [abs_of_neg he0] at hδ
-    refine ⟨⌊(g0 - δ) / (-e)⌋₊ + 1, ?_, ?_⟩
-    · have h1 : (⌊(g0 - δ) / (-e)⌋₊ : ℝ) ≤ (g0 - δ) / (-e) :=
-        Nat.floor_le (div_nonneg (by linarith) hu.le)
-      have h2 : (⌊(g0 - δ) / (-e)⌋₊ : ℝ) * (-e) ≤ g0 - δ := by
-        rw [le_div_iff₀ hu] at h1; exact h1
-      push_cast
-      nlinarith
-    · have h1 : (g0 - δ) / (-e) < ⌊(g0 - δ) / (-e)⌋₊ + 1 := Nat.lt_floor_add_one _
-      have h2 : g0 - δ < (⌊(g0 - δ) / (-e)⌋₊ + 1 : ℕ) * (-e) := by
-        rw [div_lt_iff₀ hu] at h1; push_cast; linarith
-      nlinarith
-
-theorem exp_le_one_add_two_mul {x : ℝ} (h0 : 0 ≤ x) (h1 : x ≤ 1 / 2) : Real.exp x ≤ 1 + 2 * x := by
-  have h2 : 1 - x ≤ Real.exp (-x) := by linarith [Real.add_one_le_exp (-x)]
-  have h3 : Real.exp x * Real.exp (-x) = 1 := by rw [← Real.exp_add]; simp
-  have h4 : 0 < Real.exp x := Real.exp_pos x
-  have h5 : Real.exp x * (1 - x) ≤ 1 := by nlinarith
-  nlinarith
-
-theorem log_facts :
-    0 < 21 * Real.log 2 - 12 * Real.log 3 ∧ 0 < 16 * Real.log 3 - 25 * Real.log 2 ∧
-      0 < 11 * Real.log 2 - 6 * Real.log 3 := by
-  have h1 : Real.log ((3:ℝ) ^ 4) < Real.log ((2:ℝ) ^ 7) :=
-    Real.log_lt_log (by positivity) (by norm_num)
-  have h2 : Real.log ((2:ℝ) ^ 25) < Real.log ((3:ℝ) ^ 16) :=
-    Real.log_lt_log (by positivity) (by norm_num)
-  have h3 : Real.log ((3:ℝ) ^ 6) < Real.log ((2:ℝ) ^ 11) :=
-    Real.log_lt_log (by positivity) (by norm_num)
-  rw [Real.log_pow, Real.log_pow] at h1 h2 h3
-  push_cast at h1 h2 h3
-  refine ⟨by linarith, by linarith, by linarith⟩
-
-theorem no_rel (j k : ℕ) (hk : 0 < k) :
-    (21 * Real.log 2 - 12 * Real.log 3) * j ≠ (16 * Real.log 3 - 25 * Real.log 2) * k := by
-  intro h
-  have h1 : ((21 * j + 25 * k : ℕ) : ℝ) * Real.log 2 = ((12 * j + 16 * k : ℕ) : ℝ) * Real.log 3 := by
-    push_cast; linarith
-  rw [← Real.log_pow, ← Real.log_pow] at h1
-  have h2 : (2:ℝ) ^ (21 * j + 25 * k) = 3 ^ (12 * j + 16 * k) :=
-    Real.log_injOn_pos (Set.mem_Ioi.mpr (by positivity)) (Set.mem_Ioi.mpr (by positivity)) h1
-  have h3 : (2:ℕ) ^ (21 * j + 25 * k) = 3 ^ (12 * j + 16 * k) := by exact_mod_cast h2
-  have h4 : Even ((2:ℕ) ^ (21 * j + 25 * k)) := Nat.even_pow.mpr ⟨even_two, by omega⟩
-  have h5 : Odd ((3:ℕ) ^ (12 * j + 16 * k)) := Odd.pow (by decide)
-  rw [h3] at h4
-  exact (Nat.not_even_iff_odd.mpr h5) h4
-
-theorem log_c0 : 0 < 57 * Real.log 2 - 34 * Real.log 3 := by
-  have h1 : Real.log ((3:ℝ) ^ 34) < Real.log ((2:ℝ) ^ 57) :=
-    Real.log_lt_log (by positivity) (by norm_num)
-  rw [Real.log_pow, Real.log_pow] at h1
-  push_cast at h1
+theorem halfPrefix {a C b : List ℕ} (ha : a.sum ≤ 7) (hb : b.sum ≤ 7)
+    (ar : rate a ≤ 5) (cr : rate C ≤ 2) (cp : PrefixBound C blockBound) :
+    PrefixBound (a++C++b) 1000000000 := by
+  have ap : PrefixBound a (1000000000:ℚ) := (prefixSmall ha).mono (by norm_num)
+  have acp := prefixApp ap cp (show rate a*blockBound ≤ 1000000000 by
+    dsimp [blockBound]; linarith)
+  apply prefixApp acp (prefixSmall hb)
+  have ac : rate (a++C) ≤ 10 := by
+    rw [rateApp]
+    exact (mul_le_mul ar cr (ratePos _).le (by norm_num)).trans (by norm_num)
+  norm_num
   linarith
 
-noncomputable def Lam (a b : ℕ) : ℝ :=
-  (57 + 21 * a + 25 * b : ℝ) * Real.log 2 - (34 + 12 * a + 16 * b : ℝ) * Real.log 3
+theorem Balanced.halfRange {L : List Trip} (h : Balanced L) :
+    1 < rate (wordU L) ∧ rate (wordU L) ≤ 6 := by
+  rw [(sourceRate L).1]
+  have := h.lo
+  have := h.hi
+  constructor <;> linarith
 
-theorem exists_lam (δ : ℝ) (hδ : 0 < δ) : ∃ a b : ℕ, 0 < Lam a b ∧ Lam a b < δ := by
-  obtain ⟨hα, hβ, -⟩ := log_facts
-  have hc0 := log_c0
-  obtain ⟨n, hn⟩ := exists_nat_gt ((21 * Real.log 2 - 12 * Real.log 3) / δ)
-  have hαδ : 0 < (21 * Real.log 2 - 12 * Real.log 3) / δ := div_pos hα hδ
-  have hn0 : 0 < n := by exact_mod_cast hαδ.trans hn
-  obtain ⟨j, k, hk0, hkn, hjk⟩ := Real.exists_int_int_abs_mul_sub_le
-    ((16 * Real.log 3 - 25 * Real.log 2) / (21 * Real.log 2 - 12 * Real.log 3)) hn0
-  have hξ : 0 < (16 * Real.log 3 - 25 * Real.log 2) / (21 * Real.log 2 - 12 * Real.log 3) :=
-    div_pos hβ hα
-  have hk0' : (0:ℝ) < k := by exact_mod_cast hk0
-  have hn1 : (0:ℝ) < n + 1 := by positivity
-  have hinv : 1 / ((n:ℝ) + 1) ≤ 1 := by
-    rw [div_le_one hn1]; have : (1:ℝ) ≤ n := by exact_mod_cast hn0
-    linarith
-  have hj0 : 0 ≤ j := by
-    have h1 : (-1:ℝ) < j := by
-      have := (abs_le.mp hjk).2
-      have h2 : 0 < (k:ℝ) * ((16 * Real.log 3 - 25 * Real.log 2) / (21 * Real.log 2 - 12 * Real.log 3)) :=
-        mul_pos hk0' hξ
-      linarith
-    have : (-1:ℤ) < j := by exact_mod_cast h1
-    omega
-  lift j to ℕ using hj0
-  lift k to ℕ using hk0.le
-  set α := 21 * Real.log 2 - 12 * Real.log 3 with hαdef
-  set β := 16 * Real.log 3 - 25 * Real.log 2 with hβdef
-  have hαne : α ≠ 0 := hα.ne'
-  have habs : |α * (j:ℝ) - β * k| < δ := by
-    have e1 : α * (j:ℝ) - β * k = -(α * ((k:ℝ) * (β / α) - j)) := by
-      field_simp; ring
-    rw [e1, abs_neg, abs_mul, abs_of_pos hα]
-    have h2 : α * |(k:ℝ) * (β / α) - j| ≤ α * (1 / ((n:ℝ) + 1)) := by
-      apply mul_le_mul_of_nonneg_left _ hα.le
-      simpa using hjk
-    have h3 : α * (1 / ((n:ℝ) + 1)) < δ := by
-      rw [mul_one_div, div_lt_iff₀ hn1]
-      rw [div_lt_iff₀ hδ] at hn
-      linarith
-    linarith
-  have hne : α * (j:ℝ) - β * k ≠ 0 := by
-    intro h
-    exact no_rel j k (by exact_mod_cast hk0) (by linarith)
-  have hLam : ∀ a b : ℕ, Lam a b = (57 * Real.log 2 - 34 * Real.log 3) + α * a - β * b := by
-    intro a b; unfold Lam; rw [hαdef, hβdef]; ring
-  rcases lt_or_gt_of_ne hne with hneg | hpos
-  · -- e < 0
-    obtain ⟨s, hs1, hs2⟩ := exists_step ((57 * Real.log 2 - 34 * Real.log 3) + α * ⌈δ / α⌉₊)
-      (α * j - β * k) δ hne habs (Or.inr ⟨hneg, by
-        have h1 : δ / α ≤ ⌈δ / α⌉₊ := Nat.le_ceil _
-        rw [div_le_iff₀ hα] at h1
-        nlinarith⟩)
-    refine ⟨⌈δ / α⌉₊ + s * j, s * k, ?_, ?_⟩ <;> rw [hLam] <;> push_cast <;> nlinarith
-  · obtain ⟨s, hs1, hs2⟩ := exists_step ((57 * Real.log 2 - 34 * Real.log 3) - β * ⌈(57 * Real.log 2 - 34 * Real.log 3) / β⌉₊)
-      (α * j - β * k) δ hne habs (Or.inl ⟨hpos, by
-        have h1 : (57 * Real.log 2 - 34 * Real.log 3) / β ≤ ⌈(57 * Real.log 2 - 34 * Real.log 3) / β⌉₊ :=
-          Nat.le_ceil _
-        rw [div_le_iff₀ hβ] at h1
-        nlinarith⟩)
-    refine ⟨s * j, ⌈(57 * Real.log 2 - 34 * Real.log 3) / β⌉₊ + s * k, ?_, ?_⟩ <;> rw [hLam] <;>
-      push_cast <;> nlinarith
+theorem Balanced.bigHPos {L : List Trip} (h : Balanced L) : 0 < bigH L := by
+  obtain ⟨ul,us,-,-⟩ := dataCounts L
+  have lo := h.halfRange.1
+  rw [rate,lt_div_iff₀ (by positivity),one_mul,ul,us] at lo
+  unfold bigH
+  apply sub_pos.mpr
+  exact_mod_cast lo
 
-theorem close_pow (K : ℕ) (hK : 1 ≤ K) :
-    ∃ a b : ℕ, 3 ^ (34 + 12 * a + 16 * b) < 2 ^ (57 + 21 * a + 25 * b) ∧
-      K * 2 ^ (57 + 21 * a + 25 * b) ≤ (K + 1) * 3 ^ (34 + 12 * a + 16 * b) := by
-  have hK0 : (0:ℝ) < K := by exact_mod_cast hK
-  have hK1 : (1:ℝ) ≤ K := by exact_mod_cast hK
-  obtain ⟨a, b, hpos, hlt⟩ := exists_lam (1 / (2 * K)) (by positivity)
-  set R := 57 + 21 * a + 25 * b with hR
-  set t := 34 + 12 * a + 16 * b with ht
-  have hLam : Lam a b = (R:ℝ) * Real.log 2 - (t:ℝ) * Real.log 3 := by
-    unfold Lam; rw [hR, ht]; push_cast; ring
-  rw [hLam] at hpos hlt
-  have h2R : Real.log ((2:ℝ) ^ R) = R * Real.log 2 := by rw [Real.log_pow]
-  have h3t : Real.log ((3:ℝ) ^ t) = t * Real.log 3 := by rw [Real.log_pow]
-  refine ⟨a, b, ?_, ?_⟩
-  · have : (3:ℝ) ^ t < 2 ^ R := by
-      rw [← Real.log_lt_log_iff (by positivity) (by positivity), h2R, h3t]; linarith
-    exact_mod_cast this
-  · have hhalf : 1 / (2 * (K:ℝ)) ≤ 1 / 2 := by
-      rw [div_le_div_iff₀ (by positivity) (by norm_num)]; linarith
-    have hexp := exp_le_one_add_two_mul (x := (R:ℝ) * Real.log 2 - (t:ℝ) * Real.log 3)
-      hpos.le (by linarith)
-    have e1 : (2:ℝ) ^ R = Real.exp ((R:ℝ) * Real.log 2 - (t:ℝ) * Real.log 3) * 3 ^ t := by
-      rw [Real.exp_sub, ← h2R, ← h3t, Real.exp_log (by positivity), Real.exp_log (by positivity)]
-      field_simp
-    have h3 : (0:ℝ) < 3 ^ t := by positivity
-    have h4 : (2:ℝ) ^ R ≤ (1 + 1 / (K:ℝ)) * 3 ^ t := by
-      rw [e1]
-      apply mul_le_mul_of_nonneg_right _ h3.le
-      have : 2 * ((R:ℝ) * Real.log 2 - (t:ℝ) * Real.log 3) < 1 / K := by
-        have : 2 * (1 / (2 * (K:ℝ))) = 1 / K := by field_simp
-        linarith
-      linarith
-    have h5 : (K:ℝ) * 2 ^ R ≤ (K + 1) * 3 ^ t := by
-      calc (K:ℝ) * 2 ^ R ≤ K * ((1 + 1 / (K:ℝ)) * 3 ^ t) := mul_le_mul_of_nonneg_left h4 hK0.le
-        _ = (K + 1) * 3 ^ t := by field_simp
-    exact_mod_cast h5
+theorem Balanced.rateBound {L : List Trip} (h : Balanced L) : rate (wordS L) ≤ 36 := by
+  rw [wordS,rateApp,(sourceRate L).2]
+  exact (mul_le_mul h.halfRange.2 h.halfRange.2 (ratePos _).le (by norm_num)).trans (by norm_num)
 
-/-! Assembly of the unbounded family -/
+theorem Balanced.prefixBound {L : List Trip} (h : Balanced L) :
+    PrefixBound (wordS L) 6000000000 := by
+  have hu : PrefixBound (wordU L) 1000000000 := halfPrefix (a := [1,1,3]) (b := [2,1,3])
+    (by decide) (by decide) (by decide +kernel) h.hi h.prefixP
+  have hv : PrefixBound (wordV L) 1000000000 := halfPrefix (a := [5,1,1]) (b := [1,1,2])
+    (by decide) (by decide) (by decide +kernel) (by rw [rateEq]; exact h.hi) h.prefixQ
+  apply prefixApp (hu.mono (by norm_num)) hv
+  linarith [h.halfRange.2]
 
-theorem halfLen_loopList (a b : ℕ) : halfLen (loopList a b) = 34 + 12 * a + 16 * b := by
-  simp [halfLen, loopList, List.map_append, List.map_replicate, List.sum_replicate]; ring
+theorem biasAppLeft (A B : List ℕ) : bias A ≤ bias (A++B) := by
+  rw [biasApp]
+  exact le_add_of_nonneg_right (mul_nonneg (ratePos _).le (biasNonneg _))
 
-theorem halfSum_loopList (a b : ℕ) : halfSum (loopList a b) = 57 + 21 * a + 25 * b := by
-  simp [halfSum, loopList, List.map_append, List.map_replicate, List.sum_replicate]; ring
+theorem Balanced.totalGrowth {L : List Trip} (h : Balanced L) :
+    (L.length:ℚ) ≤ 3*bias (wordS L) := by
+  have h0 : 1 ≤ rate [1,1,3] := by decide +kernel
+  have h1 := mul_le_mul_of_nonneg_right h0 (biasNonneg (blocks P L))
+  have h2 : bias (blocks P L) ≤ bias ([1,1,3]++blocks P L) := by
+    rw [biasApp]
+    linarith [biasNonneg [1,1,3]]
+  have h3 : bias (blocks P L) ≤ bias (wordS L) :=
+    (h2.trans (biasAppLeft _ [2,1,3])).trans (biasAppLeft (wordU L) (wordV L))
+  linarith [h.growth]
 
-theorem star_ineq (T H B K Q : ℤ) (hT : 0 < T) (hH : 1 ≤ H) (_hB : 0 ≤ B) (hK6 : 6 ≤ K)
-    (hK : 6 * B ≤ K) (hKH : K * H ≤ T) (hQ : 9 * Q ≤ 4 * T ^ 2) :
-    B * (H * (H + 2 * T)) < T ^ 2 - Q := by
-  have h1 : 6 * B * H ≤ T := by nlinarith
-  have h2 : 6 * H ≤ T := by nlinarith
-  have a1 : (6 * B * H) * (6 * H) ≤ T * T := mul_le_mul h1 h2 (by positivity) hT.le
-  have a2 : T * (6 * B * H) ≤ T * T := mul_le_mul_of_nonneg_left h1 hT.le
-  have key : 36 * (B * (H * (H + 2 * T))) ≤ 13 * T ^ 2 := by nlinarith
-  nlinarith [sq_pos_of_pos hT]
+def Chunk (C : List ℕ) := C.length ≤ 16 ∧ 1 ∈ C ∧ (2 ∈ C ∨ 3 ∈ C ∨ 5 ∈ C)
 
-theorem four_nine (t : ℕ) (ht : 1 ≤ t) : (9 : ℤ) * 2 ^ (2 * t) ≤ 4 * (3 ^ t) ^ 2 := by
-  obtain ⟨u, rfl⟩ : ∃ u, t = u + 1 := ⟨t - 1, by omega⟩
-  have h : (4 : ℤ) ^ u ≤ 9 ^ u := pow_le_pow_left₀ (by norm_num) (by norm_num) u
-  have e1 : (2 : ℤ) ^ (2 * (u + 1)) = 4 * 4 ^ u := by
-    rw [pow_mul]; ring
-  have e2 : ((3 : ℤ) ^ (u + 1)) ^ 2 = 9 * 9 ^ u := by
-    rw [← pow_mul, show (u + 1) * 2 = 2 * (u + 1) by ring, pow_mul]; ring
-  rw [e1, e2]; nlinarith
+theorem flatPrefix {cs : List (List ℕ)} (hc : ∀ C ∈ cs, Chunk C)
+    {n a : ℕ} (hp : List.IsPrefix (List.replicate n a) cs.flatten) : n ≤ 16 := by
+  cases cs with
+  | nil => have := hp.length_le; simp at this; omega
+  | cons C cs =>
+    obtain ⟨hlen,hone,hother⟩ := hc C (by simp)
+    by_contra! h
+    have cp : List.IsPrefix C (List.replicate n a) :=
+      List.prefix_of_prefix_length_le (List.prefix_append C cs.flatten) hp (by simp; omega)
+    have he (b : ℕ) (hb : b ∈ C) : b = a := List.eq_of_mem_replicate (cp.subset hb)
+    have := he 1 hone
+    rcases hother with h|h|h
+    · have := he 2 h; omega
+    · have := he 3 h; omega
+    · have := he 5 h; omega
 
-theorem phase_lower {L : List (ℕ × ℕ × ℕ)} (hH : 0 < bigH L) {d : ℤ} (hA : Admits L d) (B : ℤ)
-    (hB : B * (bigH L * bigE L) < (3 : ℤ) ^ (2 * halfLen L) - 2 ^ (2 * halfLen L)) (i : ℕ) :
-    B * d < phase L d i := by
-  have hD := denom_wordS_pos hH
-  have hm := phase_mul hH hA i
-  have hcar : (3 : ℤ) ^ (2 * halfLen L) - 2 ^ (2 * halfLen L) ≤ carry ((wordS L).rotate i) := by
-    have := carry_lower (W := (wordS L).rotate i) (fun a ha => pos_wordS L a (List.mem_rotate.mp ha))
-    rwa [List.length_rotate, length_wordS] at this
-  rw [denom_wordS] at hD hm
-  have h1 : B * d * (bigH L * bigE L) < phase L d i * (bigH L * bigE L) := by
-    rw [hm]
-    have : d * (B * (bigH L * bigE L)) < d * carry ((wordS L).rotate i) :=
-      mul_lt_mul_of_pos_left (lt_of_lt_of_le hB hcar) hA.1
-    linarith
-  exact lt_of_mul_lt_mul_right h1 hD.le
+theorem flatRun {cs : List (List ℕ)} (hc : ∀ C ∈ cs, Chunk C) {n a : ℕ}
+    (hi : List.IsInfix (List.replicate n a) cs.flatten) : n ≤ 32 := by
+  induction cs with
+  | nil => have := hi.length_le; simp at this; omega
+  | cons C cs ih =>
+    have hl := (hc C (by simp)).1
+    have tail (D : List ℕ) (hd : D ∈ cs) := hc D (List.mem_cons_of_mem _ hd)
+    rcases List.infix_append_iff.mp hi with h|h|⟨b,c,he,hb,hc'⟩
+    · have := h.length_le; simp at this; omega
+    · exact ih tail h
+    · obtain ⟨hs,_,hr⟩ := List.replicate_eq_append_iff.mp he
+      have hb' := hb.length_le
+      have hc'' := flatPrefix tail (hr ▸ hc')
+      omega
 
-theorem unbounded : Unbounded := by
-  refine ⟨11, fun B => ?_⟩
-  have h3B1 : 1 ≤ 3 ^ B := Nat.one_le_pow _ _ (by norm_num)
-  obtain ⟨a, b, hlt, hK⟩ := close_pow (6 * (B + 3 ^ B + 1)) (by omega)
-  set K := 6 * (B + 3 ^ B + 1) with hKdef
-  set t := 34 + 12 * a + 16 * b with ht
-  set R := 57 + 21 * a + 25 * b with hR
-  have hHdef : bigH (loopList a b) = 2 ^ R - 3 ^ t := by
-    unfold bigH; rw [halfLen_loopList, halfSum_loopList]
-  have hEdef : bigE (loopList a b) = 2 ^ R + 3 ^ t := by
-    unfold bigE; rw [halfLen_loopList, halfSum_loopList]
-  have hltZ : (3 : ℤ) ^ t < 2 ^ R := by exact_mod_cast hlt
-  have hKZ : (K : ℤ) * 2 ^ R ≤ (K + 1) * 3 ^ t := by exact_mod_cast hK
-  have hHpos : 0 < bigH (loopList a b) := by rw [hHdef]; linarith
-  -- the period is large: `3^t ≥ K > 3^B`
-  have hKT : K ≤ 3 ^ t := by
-    have h1 : (K : ℤ) * (3 ^ t + 1) ≤ (K : ℤ) * 2 ^ R :=
-      mul_le_mul_of_nonneg_left (by linarith) (by positivity)
-    have : (K : ℤ) ≤ 3 ^ t := by nlinarith
-    exact_mod_cast this
-  have hB3 : 3 ^ B < 3 ^ t := by
-    have : 3 ^ B < K := by omega
-    omega
-  have hBt : B < t := (Nat.pow_lt_pow_iff_right (by norm_num)).mp hB3
-  refine ⟨loopList a b, by simp [loopList], hHpos, ?_, runs_bounded a b, ?_⟩
-  · rw [halfLen_loopList]; omega
-  · intro d hA i
-    refine phase_lower hHpos hA B ?_ i
-    rw [halfLen_loopList, hHdef, hEdef]
-    have hT : (0 : ℤ) < 3 ^ t := by positivity
-    have hH1 : (1 : ℤ) ≤ 2 ^ R - 3 ^ t := by linarith
-    have hKH : (K : ℤ) * (2 ^ R - 3 ^ t) ≤ 3 ^ t := by linarith
-    have hstar := star_ineq (3 ^ t) (2 ^ R - 3 ^ t) (B : ℤ) (K : ℤ) (2 ^ (2 * t)) hT hH1
-      (by positivity) (by exact_mod_cast (by omega : 6 ≤ K)) (by exact_mod_cast (by omega : 6 * B ≤ K))
-      hKH (four_nine t (by omega))
-    have e1 : (2 : ℤ) ^ R + 3 ^ t = (2 ^ R - 3 ^ t) + 2 * 3 ^ t := by ring
-    have e2 : (3 : ℤ) ^ (2 * t) = (3 ^ t) ^ 2 := by rw [← pow_mul, mul_comm]
-    rw [e1, e2]
-    exact hstar
+def chunks (L : List Trip) : List (List ℕ) :=
+  [[1,1,3]] ++ L.map P ++ [[2,1,3],[5,1,1]] ++ L.map Q ++ [[1,1,2]]
 
-theorem claim : statement :=
-  ⟨fun L hL => ⟨counts L, fun hH => consequences hL hH⟩, unbounded⟩
+theorem chunksFlatten (L : List Trip) : (chunks L).flatten = wordS L := by
+  simp [chunks,wordS,wordU,wordV,List.append_assoc,P,Q]
+
+theorem Balanced.runs {L : List Trip} (h : Balanced L) : RunsBounded 32 (wordS L) := by
+  have okP (x : Trip) (hx : x ∈ L) : Chunk (P x) := by
+    rcases h.choices x hx with rfl|rfl <;> unfold Chunk <;> decide
+  have okQ (x : Trip) (hx : x ∈ L) : Chunk (Q x) := by
+    rcases h.choices x hx with rfl|rfl <;> unfold Chunk <;> decide
+  have good (c : List ℕ) (hc : c ∈ chunks L) : Chunk c := by
+    simp only [chunks,List.mem_append,List.mem_cons,List.not_mem_nil,or_false] at hc
+    rcases hc with (((rfl|hp)|hf)|hq)|rfl
+    · unfold Chunk; decide
+    · obtain ⟨x,hx,rfl⟩ := List.mem_map.mp hp; exact okP _ hx
+    · rcases hf with rfl|rfl <;> unfold Chunk <;> decide
+    · obtain ⟨x,hx,rfl⟩ := List.mem_map.mp hq; exact okQ _ hx
+    · unfold Chunk; decide
+  intro a ha
+  have eq : (chunks L ++ chunks L).flatten = wordS L ++ wordS L := by
+    rw [List.flatten_append, chunksFlatten]
+  rw [← eq] at ha
+  have hh := flatRun (cs := chunks L ++ chunks L) (by simpa using good) ha
+  omega
+
+theorem lenLower (L : List Trip) : L.length ≤ halfLen L := by
+  unfold halfLen
+  induction L with
+  | nil => simp
+  | cons x l ih => simp only [List.length_cons,List.map_cons,List.sum_cons]; omega
+
+theorem Balanced.minimum {L : List Trip} (h : Balanced L) (d : ℤ) (hd : Admits L d) (i : ℕ) :
+    (L.length:ℚ)*d ≤ 648000000000*(phase L d i:ℚ) := by
+  have s := source h.bigHPos hd
+  let N := (wordS L).length
+  let j := i % N
+  have hn : 0 < N := List.length_pos_iff.mpr s.ne
+  have hj : j ≤ N := (Nat.mod_lt _ hn).le
+  have ep : phase L d j = phase L d i := s.period.iterate_mod_apply i
+  have lower := s.prefixLower j hj
+  change (seed L d:ℚ) ≤ rate ((wordS L).take j)*(phase L d j:ℚ) at lower
+  rw [ep] at lower
+  have xp : 0 ≤ (seed L d:ℚ) := by exact_mod_cast s.pos.le
+  have dp : 0 ≤ (d:ℚ) := by exact_mod_cast hd.1.le
+  have ip : 0 ≤ (phase L d i:ℚ) := by exact_mod_cast (s.rotate i).pos.le
+  have low := lower.trans (mul_le_mul_of_nonneg_right (h.prefixBound j) ip)
+  have a := mul_le_mul_of_nonneg_right h.totalGrowth dp
+  have b := mul_le_mul_of_nonneg_right h.rateBound xp
+  have eq := s.scaled
+  calc
+    (L.length:ℚ)*d ≤ 3*bias (wordS L)*d := a
+    _ = 3*((rate (wordS L)-1)*(seed L d:ℚ)) := by rw [eq]; ring
+    _ ≤ 108*(seed L d:ℚ) := by linarith
+    _ ≤ 648000000000*(phase L d i:ℚ) := by linarith
+
+theorem unboundedWords : Unbounded := by
+  refine ⟨32,?_⟩
+  intro B
+  obtain ⟨L,hl,h⟩ := balancedExists (1000000000000*(B+1))
+  have hb := lenLower L
+  refine ⟨L,by intro he; simp [he] at hl, h.bigHPos, by omega, h.runs,?_⟩
+  intro d hd i
+  have hm := h.minimum d hd i
+  rw [hl] at hm
+  push_cast at hm
+  have dp : (0:ℚ) < d := by exact_mod_cast hd.1
+  have bp : (0:ℚ) ≤ B := by positivity
+  have bd := mul_nonneg bp dp.le
+  have gt : (B:ℚ)*d < (phase L d i:ℚ) := by linarith
+  exact_mod_cast gt
+
+end Calibration
+
+/-- Claim L11668. -/
+theorem claim : statement := by
+  exact ⟨fun L _ => ⟨Calibration.dataCounts L,fun hh => Calibration.allConsequences hh⟩,
+    Calibration.unboundedWords⟩
 
 end Collatz.L11668

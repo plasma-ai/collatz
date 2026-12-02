@@ -20,7 +20,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-12-02T00:45:28Z
+updated: 2026-12-02T08:13:47Z
 ---
 
 # theory/g2_divergence/L984_no_odd_density_one_orbit
@@ -163,9 +163,15 @@ other card.
 ## Roadmap
 
 - [ ] Prove the claim, or its explicit form with an absolute `delta'`.
-- [ ] Exclude a single explicit density-one word with superlogarithmically
-      many runs, such as the word with odd runs of lengths 1, 2, 3, ...
-      separated by single even steps, whose seed is the theta-type series
-      recorded on the research page; no corpus method reaches it.
+- [x] Exclude a single explicit density-one word with superlogarithmically
+      many runs.
+      [[theory/g1_tower/L3964_rectangular_single_component_certificates/_index|L3964 (tier 0) excludes the word with odd runs of lengths 1, 2, 3, ... separated by single even steps]],
+      and every word whose runs have lengths `d0 + h k` with a constant
+      number of even steps between them; the research page lists the
+      other claims on such words.
+- [ ] Exclude the ramp perturbed by the Thue–Morse sequence, recorded
+      on the research page, or another explicit density-one word with
+      no periodic structure in its run lengths; no method on file
+      reaches it.
 - [ ] Any floor `E_t >= t^c` with `c > 0` on every positive orbit. The
       best floor proved is about `(log2 t)^2/400`, from L13534.

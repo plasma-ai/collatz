@@ -38,7 +38,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-02T00:13:26Z
-updated: 2026-12-02T02:44:08Z
+updated: 2026-12-02T08:13:47Z
 ---
 
 # theory/g2_divergence/L13534_squared_log_even_step_floor
@@ -293,8 +293,10 @@ the proof page proves what it uses.
   `ln ln M_k = o(k)` stays the best bound for the game.
 - [[research/g2_divergence/growth_ceiling_l984/_index|The research page]]
   lists the words that no positive integer has. This claim adds the
-  words with too few even steps, and does not touch the canonical
-  surviving word, which has about `(2t)^(1/2)` of them.
+  words with too few even steps, and does not touch the ramp words
+  of that page, which have about `(2t)^(1/2)` of them. That page
+  records which ramps other claims exclude, by other arguments, and
+  which are open.
 
 **What must not be concluded.**
 

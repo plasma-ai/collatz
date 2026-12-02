@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-12-01T19:18:10Z
+updated: 2026-12-01T20:29:04Z
 ---
 
 # library
@@ -4541,6 +4541,13 @@ q/j ≤ r_H ≈ 0.609) and Lemma 6.1 (I_0(j, j−1) explicit, floor
 [[rozier_2023_abc/_index|rozier_2023_abc/]]: Conditional lower bounds for finite parity patterns with exactly one even term.
 
 [[rozier_terracol_2026_paradoxical_behavior/_index|rozier_terracol_2026_paradoxical_behavior/]]: Coefficient contraction can coexist with finite orbit growth; finiteness would imply Collatz.
+
+[[rstation_2026_almost_linear_valuation_budgets_modular_routing/_index|rstation_2026_almost_linear_valuation_budgets_modular_routing/]]: rStation web paper 37, version 4. Its Theorem D states that every positive
+odd integer prime to 3 reaches every unit class mod 3^k by legal inverse
+Syracuse steps of total valuation at most C_eps (k+1)^(1+eps), each step at
+most (3/2)(1+eps) log_2(k+1) + C_eps, with constants independent of the
+start and not computed. Theorem D checked against the web text; proof not
+verified.
 
 [[rstation_2026_syracuse_fourier_renewal/_index|rstation_2026_syracuse_fourier_renewal/]]: Unrefereed first-crossing decomposition motivating a re-derived joint-law identity; no external certificate or asymptotic premise is imported.
 

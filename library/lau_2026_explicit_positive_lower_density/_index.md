@@ -16,7 +16,7 @@ sources:
   Hexagon preprint hexagon:2610.00249, version 2, October 21, 2026, 71 pages.
 license: CC-BY-4.0
 created: 2026-11-02T19:52:09Z
-updated: 2026-12-01T07:38:10Z
+updated: 2026-12-01T18:06:41Z
 ---
 
 # Lau (2026): explicit positive lower density for the Collatz conjecture
@@ -62,9 +62,9 @@ flattens stacked exponents, D_A and D_M among them; the PDF governs wherever
 the two differ. Only the first page of version 1
 (https://hexagonmath.org/pdf/2610.00249v1, 70 pages) was read, for
 comparison: its Corollary 1.2 takes the cutoff 2^(D) and the density 1/D with
-D = 2^(2^87640), and its Theorem 1.3 the cutoff 2^(t^3 D) and the constant
+D = 2^(2^(2^87640)), and its Theorem 1.3 the cutoff 2^(t^3 D) and the constant
 t^(−4)/D, both with the same clocks. Version 2 replaces these with the
-cutoff-free forms below, whose density constant is far smaller; the record
+cutoff-free forms below, whose density constant is far larger; the record
 gives no reason, and the two proofs were not compared. File pages 1–71
 carry printed pages 1–71; every page number on this card and its result pages
 is both.

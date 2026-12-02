@@ -6,14 +6,18 @@ desc: |
   words the corpus excludes, the surviving density-one words with
   unboundedly many runs per bit-length window, seven methods with
   post-mortems, the base mismatch behind the log_2 3 and 0.9463...
-  thresholds, and reformulations through Rozier's hypothesis, Mazur's
+  thresholds, which the unbalanced pairs of L3964 and L10444 pass on
+  arithmetic ramps, and reformulations through Rozier's hypothesis, Mazur's
   predecessor theorem and the finite game of L13506. The best floor
-  proved for the even steps is the squared logarithm of L13534. No
-  link toward the target moved.
+  proved for the even steps is the squared logarithm of L13534, which
+  is the reach of its argument. The uniform linear form has five
+  equivalent open forms (L13535), and the starts with few even steps
+  are counted, in an interval and at one endpoint (L13536). No link
+  toward the target moved.
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-12-02T02:24:18Z
+updated: 2026-12-02T08:13:47Z
 ---
 
 # research/g2_divergence/growth_ceiling_l984
@@ -42,6 +46,30 @@ density ceiling `1 - delta'` gives the growth ceiling
 gives the density ceiling `1 - delta/log 3`. The target is open; no
 published bound beyond the trivial ceiling `x_t + 1 <= (3/2)^t (x_0 + 1)`
 was found in a literature search on 2026-11-03.
+
+The **uniform form** asks for `c > 0` and C with
+`E_t(n) >= c t - C (1 + b(n))` for every start n and every time t,
+where `E_t(n)` is the number of even steps before t and `b(n)` the bit
+length of n. It gives the explicit form with `delta' = c`.
+[[theory/g2_divergence/L13535_linear_even_floor_equivalent_forms/_index|L13535 (tier 0) proves that the uniform form is equivalent to four other open statements]]:
+
+- a uniform saving in the height of a term, by a fixed factor in the
+  exponent;
+- the staircase inequality of "What would reopen the target", asked
+  for the even steps of the orbit or for every increasing list of
+  positions;
+- for some D and every large h, no positive start below `2^h` has at
+  most `h/100` even steps among its first `D h`; this is also an
+  estimate for a signed sum over the last ternary digits of the
+  endpoints of the words of h parities;
+- with L13522 for one direction, a bound for the sum of `z^(a)` over
+  `[0, 2^h)`, with a the number of odd terms among the first
+  `6.528... h`, at some tilt `z > 1` and with a loss below the
+  critical saving.
+
+No implication from L984, or from its explicit form, to the uniform
+form is proved: L984 allows a density for each start, and its explicit
+form a threshold in time for each start.
 
 Notation. `y_t = x_t + 1`, in which an odd step is `y -> 3y/2` and an even
 step is `y -> (y + 1)/2`. The parity word is `w_t = x_t mod 2`;
@@ -79,7 +107,9 @@ proof). In `y`-coordinates the same seed reads
 
 No link toward the target has moved. The best floor proved for the even
 steps is that of L13534, about `(log2 t)^2/400`, and the target would
-improve it to linear; for the runs it is that of L13501 (i), of order
+improve it to linear; that order is the reach of the argument of
+L13534, by the remark described under "Two-base digit methods". For
+the runs the best floor is that of L13501 (i), of order
 `log t log log t`. L983 gives `omega(log t)` together with the
 cluster law, and
 [[theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512 gives every multiple of `log t` with one constant for every seed]];
@@ -105,9 +135,15 @@ surviving class.
 | fewer than `(max(log2 t - 2, 0)^2 - (log2 U)^2)/400` even steps before some time t, with `U = max(2^1000, 100 (2 + b))` and b the bit length of the realizer | [[theory/g2_divergence/L13534_squared_log_even_step_floor/_index\|L13534]] | approximants at two orders to a sparse polynomial at a power of `2/3`; positivity and integrality |
 | bounded odd mantissas at the run starts of a divergent orbit | [[theory/g1_tower/L579_bounded_recycling_exclusion/_index\|L579]], [[theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index\|L580]] | S-unit finiteness of the hop equation |
 | the 222/322 depth substitutions with quadratic positions | [[theory/g2_divergence/L774_weighted_tschakaloff_pade/_index\|L774]]–L776 | Tschakaloff–Padé irrationality |
+| a tail of runs of lengths `A j + D`, with `A >= 1`, and a constant number of even steps between them; or selected runs of lengths `d + r i` joined by one fixed word that starts and ends with an even letter | [[theory/g1_tower/L3432_affine_depth_bank_irrationality/_index\|L3432]], [[theory/g1_tower/L3964_rectangular_single_component_certificates/_index\|L3964]], [[theory/g1_tower/L10444_arithmetic_ramp_source_height/_index\|L10444]] | an unbalanced Tschakaloff–Padé pair, of precision above `log_2 3` times its height |
+| runs of lengths `d + ceil(j/3)` with single even steps | [[theory/g1_tower/L3289_one_sided_three_phase_supplier/_index\|L3289]], [[theory/g1_tower/L3335_three_phase_mixed_grid_supplier/_index\|L3335]] | determinants on a mixed grid, with a cubic margin of precision over height |
+| runs of lengths `4j + 5 + b_j` with single even steps, the bits `b_j` constant on infinitely many intervals `[p, p')` with `p'/p >= R`, for a fixed `R > 2.569...` | [[theory/g1_tower/L3433_sparse_bit_bank_irrationality/_index\|L3433]], [[theory/g1_tower/L3438_long_constant_run_banks/_index\|L3438]] | a Gaussian construction on a window inside one interval |
 
-The last row concerns words of odd density two thirds, not density one; it
-is listed because its method is tested at density one below.
+The row of L774 concerns words of odd density two thirds, not density
+one; it is listed because its method is tested at density one below. The
+last three rows hold words of density one with unboundedly many runs
+per bit-length window: they are the explicit words of the class below
+that are excluded.
 
 ## The surviving class
 
@@ -129,10 +165,10 @@ their rows in the table, a word of `S` with too few runs, at most
 even steps, belongs to no positive integer. Both bounds hold
 for every number of runs at once, with explicit constants, where L823
 and L824 hold for each fixed `J` from a threshold that is not
-effective. The canonical word below has about `(2t)^(1/2)` runs and
-even steps before time t and is not touched.
+effective. The ramp words below have about `(2t)^(1/2)` runs and
+even steps before time t and are not touched by these two bounds.
 
-`S` contains explicit words. The **canonical surviving word** is
+`S` contains explicit words. The simplest is the **linear ramp**
 
 ```text
 w_lin = 1 0 11 0 111 0 1111 0 ...,   d_j = j + 1,  g_j = 1,
@@ -153,9 +189,70 @@ nu(w_lin) = -(1 + T_q(4/3))/2   in Z_2,   q = 2/3,
 ```
 
 so a positive integer realizes `w_lin` exactly when `T_(2/3)(4/3)` is a
-negative odd integer in `Z_2`. Whether it is even rational is open; no
-corpus method decides it. As a finite control, no positive integer below
-`2^2048` has parity word `w_lin` (evidence below).
+negative odd integer in `Z_2`.
+
+**The arithmetic ramps are excluded.** Four claims of tier 0 cover
+them, and `w_lin` with them.
+
+- [[theory/g1_tower/L3964_rectangular_single_component_certificates/_index|L3964 proves that the 2-adic seed of `1^(d0) 0^g 1^(d0+h) 0^g 1^(d0+2h) 0^g ...` is irrational for all positive integers `d0`, h and g]],
+  also after any fixed complete prefix, with a certificate for every
+  integer that has its first `3n + 2` blocks.
+- [[theory/g1_tower/L3432_affine_depth_bank_irrationality/_index|L3432 proves the irrationality for every word whose run lengths are eventually `A j + D`, with a constant number of even steps between the runs]].
+- [[theory/g1_tower/L10444_arithmetic_ramp_source_height/_index|L10444 proves it when selected runs of lengths `d + r i` are joined by one fixed word that starts and ends with an even letter]],
+  and bounds from below the start of a finite prefix with single even
+  steps.
+- [[theory/g1_tower/L3484_triangular_tail_value/_index|L3484 treats `u w_lin` for every finite word u: its seed plus one is not a positive rational number]].
+
+With `d0 = h = g = 1` the word of L3964 is `w_lin`. So
+`T_(2/3)(4/3)` is irrational in `Q_2`, and no rational number with odd
+denominator has the parity word `w_lin`. The same holds for every
+arithmetic ramp `d_j = D + M j` with a constant number of even steps
+between its runs. "Tschakaloff–Padé pairs" below says why these
+arguments succeed where the pair of L774's shape fails. The evidence
+here keeps a finite control: no positive integer below `2^2048` has
+parity word `w_lin`.
+
+**Other ramps.** A ramp whose run lengths are not eventually in
+arithmetic progression is excluded in three cases on file, each of
+tier 0.
+
+- [[theory/g1_tower/L3335_three_phase_mixed_grid_supplier/_index|L3335 excludes the ramps with run lengths `d + ceil(j/3)` and single even steps]],
+  by determinants on a mixed grid whose precision exceeds their height
+  by a cubic margin;
+  [[theory/g1_tower/L3289_one_sided_three_phase_supplier/_index|L3289 is the case `d = 1`]].
+- [[theory/g1_tower/L3438_long_constant_run_banks/_index|L3438 excludes the ramps with run lengths `4j + 5 + b_j`, bits `b_j` and single even steps, when the bits are constant on infinitely many intervals `[p, p')` with `p'/p >= R`]],
+  for a fixed R above a threshold `R_0 = 2.569...`.
+- [[theory/g1_tower/L3312_plateau_normal_degree_gaps/_index|L3312 excludes one explicit word with single even steps whose run lengths tend to infinity by increments 0 and 1]].
+
+**Surviving words.** Two explicit ramps are open. The first is the
+alternating ramp with run lengths `4j + 5 + (j mod 2)` and single even
+steps:
+[[theory/g1_tower/L3444_parameter_polynomial_suppliers/_index|L3444 (tier 0) builds approximants for it whose precision exceeds their height by an unbounded amount, and does not prove that their values at the seed are nonzero]].
+The second has no periodic structure. It is the ramp perturbed by the
+Thue–Morse sequence,
+
+```text
+w_tm:   d_i = c + i + t_i,   g_i = 1,   t_i = the parity of the number of ones of i,
+```
+
+which has the same density, cluster ratios and count of runs as
+`w_lin`, and no three consecutive run lengths in arithmetic
+progression.
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/irregular_sources|The page on irregular sources tests it at `c = 4`, with `4 + i + (i mod 2)` and `4 + i^2`]].
+The Padé pair recomputed for `w_tm` loses its margin at the three
+orders tested: at the degrees 24 and 15, a valuation of 928 against
+1713 bits of height. So do the determinants on mixed grids and the
+complete menus of minors that the page tries, whose best margin falls
+from 7 to -8 as the size grows from 3 to 5. For the alternating ramp
+`4 + i + (i mod 2)` one determinant on a mixed grid keeps a positive
+margin at the three sizes tested, which is a finite calibration and
+not a proof. At `c = 6`,
+[[theory/models_computation/L10914_compressed_reset_source_height/_index|L10914, a uniform estimate for the finite prefixes of the same ramp, is open]];
+its card records that
+[[theory/models_computation/L10912_grouped_reset_prices/_index|L10912 (tier 0)]]
+would turn it into a contradiction. None of this shows that the seed
+of `w_tm` is rational, or that no approximant works. No method on
+file decides whether a positive integer has the word `w_tm`.
 
 ## Methods tried and why they stop
 
@@ -199,23 +296,29 @@ rational seed.
 
 **Post-mortem.** The obstruction is a mismatch of bases. Precision is
 measured in powers of 2 per step, heights in powers of 3 per odd step, and
-at odd density one the ratio is `log_3 2 = 0.6309...`, below what every
-approximation scheme here needs. Retrying this angle needs approximants
-whose heights are not governed by `3^(O)`; none is known.
+at odd density one the ratio is `log_3 2 = 0.6309...`, below what the
+approximants of this section need. Retrying this angle needs approximants
+that agree with the word for L steps at a height below `3^(0.6309 L)`.
+The unbalanced pair of L10444, in the next section, has them for
+arithmetic ramps, at height about `3^(0.6181 L)`; none is known for a
+word without arithmetic structure in its run lengths.
 
 ### Tschakaloff–Padé pairs
 
-The corpus's strongest exclusion machinery for structured words, L774–L779,
-evaluates Padé pairs of Tschakaloff functions at the place 2. Take the
-arithmetic family `d_j = D + M j`, `g_j = 1`, all of odd density one.
-Summing runs and using `T_q(Y) = 1 + Y T_q(qY)`, its seed is
+The corpus's strongest exclusion machinery for structured words, L774–L779
+and L10444, evaluates Padé pairs of Tschakaloff functions at the place 2.
+Take the arithmetic family `d_j = D + M j`, `g_j = 1`, all of odd density
+one. Summing runs and using `T_q(Y) = 1 + Y T_q(qY)`, its seed is
 `-(1 + T_q(a))/2` with `q = (2/3)^M` and `a = 2^(D+1)/3^D`; `w_lin` is
-`D = M = 1`. The pair of L774's shape at `q` has a remainder of 2-adic
-valuation `(3/2) v_2(q) n^2 + O(n)` against integral forms of
+`D = M = 1`.
+
+**The balanced pair fails at density one.** The pair of L774's shape at
+`q`, with numerator and denominator of the same degree n, has a remainder
+of 2-adic valuation `(3/2) v_2(q) n^2 + O(n)` against integral forms of
 `n^2 log_2 den(q) + O(n)` bits, so it proves irrationality only when
 `(3/2) v_2(q) > log_2 den(q)`. A `q` built from blocks of odd density
 `delta` has `v_2(q)/log_2 den(q) = 1/(delta log_2 3)`, so a single-value
-pair needs
+pair of that shape needs
 
 ```text
 delta < 3 / (2 log_2 3) = 0.9463...
@@ -228,17 +331,46 @@ valuation is exactly `n(3n+1)/2 + 2(2n+1)` for every `n <= 60`. The
 Liouville margin, valuation minus the bit size of the integral form, peaks
 between 24 and 25 at `n = 17` and is negative for `35 <= n <= 60`; its
 leading term is `-(log_2 3 - 3/2) n^2`, with `log_2 3 - 3/2 = 0.0849...`.
-So the pair can exclude realizers of `w_lin` only below about `2^24`,
+So this pair can exclude realizers of `w_lin` only below about `2^24`,
 which direct computation already exceeds.
 
-**Post-mortem.** This is the same base mismatch, multiplied by the pair's
-order-to-degree factor `3/2`. A Padé scheme with order-to-degree ratio
-above `log_2 3` at comparable coefficient heights would reopen this route
-on quadratic-position density-one words. Diagonal type II pairs reach
-ratio 2 in order, but in the Tschakaloff pair the extra order is spent on
-coefficient heights. Settling `T_(2/3)(4/3)` would be the first exclusion
-of a word of `S`. It would not decide L984, whose words need not have any
-q-series structure.
+**An unbalanced pair succeeds.** The pairs of
+[[theory/g1_tower/L3964_rectangular_single_component_certificates/_index|L3964]]
+and
+[[theory/g1_tower/L10444_arithmetic_ramp_source_height/_index|L10444]]
+(each of tier 0) have a numerator of degree m and a denominator of
+degree `n < m`, built from Gaussian coefficients. In the form of L10444,
+the remainder has 2-adic valuation
+`v_2(q) [m^2/2 + m n] + O(m)`, and the integral forms have
+`log_2 den(q) [m n + (m - n)^2/2] + O(m)` bits. With `n = rho m`, the
+valuation per unit of `v_2(q)` is `(1 + 2 rho)/(1 + rho^2)` times the
+height per unit of `log_2 den(q)`. That factor is `3/2` at `rho = 1`. It
+is largest at `rho = 0.618...`, where it is the golden ratio `1.618...`.
+L3964 takes `m = 2n`, where it is `8/5`, above `log_2 3 = 1.5849...`
+because `2^8 > 3^5`; the exponents on the card of
+[[theory/g1_tower/L3432_affine_depth_bank_irrationality/_index|L3432 (tier 0)]]
+have the same ratio. L10444 takes `m = 8t` and `n = 5t`, where it is
+`144/89 = 1.6179...`. So a pair of this shape needs only
+
+```text
+delta < 1.618... / log_2 3 = 1.0208...,
+```
+
+which density one satisfies. This gives the irrationality of `T_q(a)` in
+`Q_2` for the whole arithmetic family, and with it the exclusion of
+every arithmetic ramp with single even steps.
+
+**Post-mortem.** The balanced pair meets the base mismatch multiplied by
+its order-to-degree factor `3/2`. The unbalanced pair passes it, by a
+factor at most `1.0208`. So the mismatch is not absolute for words with
+this q-series structure. The argument needs the exact cancellation of
+the Gaussian coefficients, which an arithmetic progression of run
+lengths supplies. Other constructions reach the ramps with increments
+of period three and the ramps with long constant windows (L3335 and
+L3438 in the table).
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/irregular_sources|On ramps that are not arithmetic the recomputed pairs lose the margin at every order tested]],
+and nothing shows whether other approximants keep it. The route does
+not decide L984, whose words need not have any q-series structure.
 
 ### The real shadow, Mahler's problem and Pisot's theorem
 
@@ -305,6 +437,35 @@ residues modulo `2^t` qualify, so the starts below x with such a prefix
 of some length t between `t_0` and `12 log_2 x` number
 `O(x 2^(-0.9 t_0) + x^0.97)`. For `t > 12.4 log_2 x` the count exceeds
 x and says nothing.
+
+**Past the bit length.**
+[[theory/g2_divergence/L13536_few_even_steps_counts_and_fibers/_index|L13536 (tier 0) counts the starts with few even steps beyond their bit length]].
+Two integers of one set of `2^h` consecutive integers that agree on a
+late stretch of parities, and have the same number of even steps
+before it, are at the same state when it begins. So at most
+`2^s k (s + 1) (N + 1)^(s/k)` integers of the set have at most
+`s <= h` even steps among their first N, when k stretches fit below
+N, and at most `K^(s+1)` at `N = h^(1+eta)`. This holds on any
+interval and for either sign. It is useful when s is small against h;
+at a fixed odd density it is above `2^h`. The integers that reach one
+endpoint at one time with s even steps number at most `C v^s` for
+every `v > 1.5814`, and at least about `(3/2)^s` for some endpoints.
+[[research/g1_tower/mixed_mass_past_bit_length/_index|The page on the mixed mass records what these counts give for the sum over the first interval, and why a count by single endpoints says nothing about the starts with at most half of their steps even]].
+
+**Emptiness.** What is proved empty is less than what is counted. For
+the positive starts below `2^h`, the following numbers of even steps
+are excluded, for large h:
+
+- up to `(log2 N)/100` among `N >= 5 (1 + h)` steps, by clause (b) of
+  L13534;
+- any multiple `A log2 N` at the clock `N = D h`, once
+  `D >= 2^(200 A + 9)`, by its clause (c);
+- about `c (log2 h)^2` at the clock `h^(1+eta)`, by the same clause;
+- `h/100` at the clock `2^(3 sqrt(h))`, by clause (g) of L13535.
+
+The uniform form asks for `h/100` at a clock `D h`, by clause (e) of
+L13535. At a clock proportional to h, nothing proved passes the order
+`log h`.
 
 **Zero-one law (conditional).** By
 [[../library/mazur_2026_positive_lower_density_predecessors/theorem_1_1|Mazur's
@@ -379,7 +540,8 @@ gives a set of positions with at most `C ln^2 t` members below t that
 no grid fits in any window, so that the size hypotheses of the
 argument fail on every start that follows it. That limits those
 hypotheses, not what the exact heights of the approximants could
-give. The argument says nothing about the canonical word.
+give. The argument says nothing about the ramp words of "The surviving
+class", which have about `(2t)^(1/2)` even steps before time t.
 
 ### A finite game, and the Fourier transform of a self-similar measure
 
@@ -567,8 +729,16 @@ restatement of the polynomial bound, not a step toward it.
 ## What would reopen the target
 
 - An approximation scheme for rational 2-adic seeds whose precision per bit
-  of height exceeds `log_2 3` on windows with unboundedly many even steps.
-  Both approximation routes above stop at the base mismatch.
+  of height exceeds `log_2 3` on windows with more even steps than a
+  multiple of the logarithm of their length, and with no arithmetic
+  structure in those steps. The approximants by truncation and the
+  balanced pair above stop at the base mismatch. Two schemes pass it.
+  The approximants of L13534, with order twice their degree, pass it on
+  windows of N steps with at most `(log2 N)/100` even steps; the remark
+  on its proof page shows that its size estimates allow no more. The
+  unbalanced pair of L10444 passes it on arithmetic ramps, which have
+  of the order of `N^(1/2)` even steps in N steps, and on no other word
+  so far.
 - A 2-adic inequality for the staircase sums
   `D_N = sum_(n<=N) 2^(p_n) 3^(e_N - e_n)`, with `p_n` the `n`-th even
   step and `e_n = p_n - n + 1`, of the form
@@ -582,6 +752,12 @@ restatement of the polynomial bound, not a step toward it.
   for any list, the valuation is the first position at which the orbit
   of `y - 1` leaves the word that is even exactly at the listed
   positions.
+- Any other form of the uniform floor on the card of L13535: for some
+  D and every large h, no positive start below `2^h` with at most
+  `h/100` even steps among its first `D h`; or, with L13522, the bound
+  for the mixed moment over `[0, 2^h)` at the horizon `6.528...`. Each
+  is the uniform form, not a step toward it.
+  [[research/g1_tower/mixed_mass_past_bit_length/_index|The page on the mixed mass records why such a bound must use that the interval is the first one]].
 - A bound `M_k <= A^(k+1)` for the game of L13506, or the power decay of
   its transform at the integers. Either gives the explicit form. A bound
   `ln M_k <= C (k + 1)^D` gives `E_t > t^delta` for every
@@ -592,17 +768,24 @@ restatement of the polynomial bound, not a step toward it.
 
 ## Next attacks
 
-- Decide the rationality of `T_(2/3)(4/3)` in `Q_2`, the seed of `w_lin`.
-  This needs a Padé or Siegel-lemma scheme beating the threshold
-  `0.9463...` above, or a different transcendence input for theta-type
-  values at the place 2. A positive answer would show that the base
-  mismatch is not absolute, and would give the first exclusion of a
-  density-one word with superlogarithmically many runs.
+- Exclude the word `w_tm` of "The surviving class", or the alternating
+  ramp there. L3432, L3964 and L10444 settle the arithmetic ramps,
+  `w_lin` among them, with pairs whose precision is at most `1.0208`
+  times what the base mismatch demands. The pairs recomputed for
+  `w_tm` lose that margin at every order tested. This needs
+  approximants for a series whose consecutive terms are not in
+  geometric ratio, with heights within that factor of their precision,
+  or a different transcendence input at the place 2. For the
+  alternating ramp the approximants of L3444 have the margin, and what
+  is missing is that their values at the seed are nonzero.
+  [[theory/g1_tower/L3430_primitive_coset_rational_obstruction/_index|L3430 (tier 0) reduces that, for every ramp `4j + 5 + b_j` with bits `b_j`, to short members of one explicit lattice of polynomials that are nonzero modulo 3 at each residue]]:
+  such members with unbounded margin exist exactly when the seed is
+  not a rational number with denominator prime to 6.
 - Rebuild the Siegel-lemma pairs of L777–L779, which handle arbitrary
-  sources at density two thirds, for blocks of growing length. The base
-  mismatch predicts failure at density one; the outcome decides whether
-  any Padé-type route remains for words of `S` without q-series
-  structure.
+  sources at density two thirds, for blocks of growing length. The
+  balanced pair fails at density one and the unbalanced pair of L10444
+  passes with a margin of two percent; the outcome decides whether any
+  Padé-type route remains for words of `S` without q-series structure.
 
 ## Evidence
 

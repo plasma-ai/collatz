@@ -8,1164 +8,734 @@ page carries the prose proof this module renders).
 
 Proof route:
 
-* Closed forms of the append recursion: `P`, `Q` and `D` depend only on the
-  length and the B count (`run_fst_snd`, `wordD_eq`), and
-  `S = SUM_i 2^(422 i + b_i) 3^(266 (m - i) + n - b_i)` (`run_snd_snd`).
-* Feasibility (1): the discrepancy steps by `n - m x` (`disc_succ`); the
-  exponents have distinct residues because `gcd(m, n) = 1`
-  (`residue_inj`, `residue_surj`, `levels_exists`); the levels function
-  satisfies (1) (`levels_forward`), and conversely a nonnegative `k` with
-  `k 0 = 0` satisfying (1) reconstructs the word letter by letter from
-  `x = floor((rho + n)/m) + k(rho) - k((rho + n) mod m)`
-  (`levels_converse`).
-* Jump classification: `k(n) = k(m - n) = 0`, a terminal positive interval
-  wraps into level zero (`no_two_jumps`), and with three jumps the profile
-  is one interval of height one with `h < l <= min(n, m - n)`
-  (`three_jump_profile`, `jumps_three_iff`); each such profile satisfies (1)
-  (`feasible_profile`).
-* Selected root: in `ZMod G`, `G = gcd(D, S)`, the unit `tau = u^r lambda^s`
-  with `tau^n = u`, `tau^m = lambda` (`exists_tau`, `exists_t`) turns `S`
-  into `P * SUM_rho tau^rho lambda^(k rho)` up to a unit
-  (`term_identity`, `exists_root_mod`); summation by parts gives `G = 1`
-  for one jump and `1 - t^h + t^l = 0` for the profile
-  (`subsingleton_of_root`, `root_of_profile`).
-* Resultant: Mathlib's Bezout identity for the Sylvester resultant gives
-  `G | R` (`dvd_levelResultant`); `2X^m - 3` is irreducible by Eisenstein
-  at 3, so `R != 0` (`irreducible_f`, `levelResultant_ne_zero`); the product
-  formula over the roots in ℂ gives `R^2 < 25^m`
-  (`norm_g_le`, `abs_levelResultant_lt`).
+* Words from profiles: coprimality makes the boundary residues a
+  permutation modulo `m`, and following them in steps of `n` rebuilds a
+  word from any feasible profile (`residue`, `resEquiv`, `levels_exist`,
+  `edges_iff`, `realize`, `profile_feasible`).
+* Jump classification: the level inequalities for shifts by `n` and
+  `m - n` give the one-, two- and three-jump classes (`changes`,
+  `jump_count`, `const_between`, `first_change`, `classify`).
+* The gcd: modulo `gcd(D, S)` the word recurrence gives a vanishing sum of
+  powers of a unit `t` with `2 t^m = 3`; the flat profile forces gcd one,
+  and an interval profile gives `1 - t^h + t^l = 0`, so the gcd divides
+  the resultant (`bezout_unit`, `unit_ratio`, `modular_sum`, `gcd_flat`,
+  `profile_root`, `gcd_result`).
+* The resultant: reduction mod 3 shows it is nonzero, and bounding the
+  product over its complex roots gives the strict `5^m` bound
+  (`result_eq`, `result_ne`, `norm_prod_bound`, `result_bound`).
 -/
 import Collatz.G0Cycles.L11914_FeasibleDiscrepancyProfiles.Statement
-import Mathlib.Analysis.Complex.Polynomial.Basic
-import Mathlib.Data.Nat.Prime.Int
-import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
-import Mathlib.RingTheory.Polynomial.GaussLemma
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.FieldTheory.IsAlgClosed.Basic
-import Mathlib.Data.ZMod.Basic
-import Mathlib.NumberTheory.Padics.PadicVal.Basic
+import Mathlib
+
+open Collatz.L11914
+open scoped BigOperators
+
+set_option linter.unusedSimpArgs false
 
 namespace Collatz.L11914
 
-lemma mod_nowrap {m n ρ : ℕ} (h : ρ + n < m) : (ρ + n) % m = ρ + n :=
-  Nat.mod_eq_of_lt h
+private def height (m : ℕ) (k : ℕ → ℤ) (r : ℕ) : ℤ :=
+  (r : ℤ) + m * k r
 
-lemma mod_wrap {m n ρ : ℕ} (hρ : ρ < m) (hn : n < m) (h : m ≤ ρ + n) :
-    (ρ + n) % m = ρ + n - m := by
-  rw [Nat.mod_eq_sub_mod h]
-  exact Nat.mod_eq_of_lt (by omega)
+private def residue (m : ℕ) (x : ℤ) : ℕ := (x % m).toNat
 
-section Jumps
-
-variable {m n : ℕ} {k : ℕ → ℤ}
-
-lemma k_n_zero (hn : 0 < n) (hnm : n < m) (h0 : k 0 = 0)
-    (hk : ∀ ρ, ρ < m → 0 ≤ k ρ) (hF : Feasible m n k) : k n = 0 := by
-  have h := (hF 0 (by omega)).1 (by omega)
-  rw [mod_nowrap (by omega), h0] at h
-  have := hk (0 + n) (by omega)
-  simp only [zero_add] at h this
+private theorem res_lt {m : ℕ} (hm : 0 < m) (x : ℤ) : residue m x < m := by
+  have hp : 0 < (m : ℤ) := by exact_mod_cast hm
+  have := Int.emod_lt_of_pos x hp
+  have := Int.emod_nonneg x hp.ne'
+  unfold residue
   omega
 
-lemma k_sub_zero (hn : 0 < n) (hnm : n < m) (h0 : k 0 = 0)
-    (hk : ∀ ρ, ρ < m → 0 ≤ k ρ) (hF : Feasible m n k) : k (m - n) = 0 := by
-  have h := (hF (m - n) (by omega)).2 (by omega)
-  have e : (m - n + n) % m = 0 := by
-    rw [Nat.sub_add_cancel hnm.le]; simp
-  rw [e, h0] at h
-  have := hk (m - n) (by omega)
-  omega
+private theorem res_cast {m : ℕ} (hm : 0 < m) (x : ℤ) :
+    (residue m x : ℤ) = x % m :=
+  Int.toNat_of_nonneg (Int.emod_nonneg _ (by exact_mod_cast hm.ne'))
 
-lemma eq_of_no_jump (x : ℕ) :
-    ∀ y, x ≤ y → (∀ ρ, x < ρ → ρ ≤ y → k (ρ - 1) = k ρ) → k y = k x := by
-  intro y hxy
-  induction y, hxy using Nat.le_induction with
-  | base => intro _; rfl
-  | succ y hxy ih =>
-    intro h
-    have h1 := h (y + 1) (by omega) le_rfl
-    have h2 := ih (fun ρ h1 h2 => h ρ h1 (by omega))
-    simp only [Nat.add_sub_cancel] at h1
-    rw [← h1]; exact h2
+private theorem res_height {m r : ℕ} (hr : r < m) (k : ℕ → ℤ) :
+    residue m (height m k r) = r := by
+  simp [residue, height, ← Int.natCast_mod, Nat.mod_eq_of_lt hr]
 
-/-- The set of jump positions. -/
-def jumpSet (m : ℕ) (k : ℕ → ℤ) : Finset ℕ :=
-  (Finset.Icc 1 m).filter (fun ρ => k (ρ - 1) ≠ k ρ)
-
-lemma mem_jumpSet {ρ : ℕ} : ρ ∈ jumpSet m k ↔ 1 ≤ ρ ∧ ρ ≤ m ∧ k (ρ - 1) ≠ k ρ := by
-  simp [jumpSet, Finset.mem_filter, Finset.mem_Icc, and_assoc]
-
-lemma jumps_eq : jumps m k = (jumpSet m k).card := rfl
-
-lemma m_mem_jumpSet (hm : 0 < m) (hk : ∀ ρ, ρ < m → 0 ≤ k ρ) (hkm : k m = -1) :
-    m ∈ jumpSet m k := by
-  rw [mem_jumpSet]
-  have := hk (m - 1) (by omega)
-  exact ⟨hm, le_rfl, by omega⟩
-
-lemma jumps_one_iff (hm : 0 < m) (hk : ∀ ρ, ρ < m → 0 ≤ k ρ) (h0 : k 0 = 0)
-    (hkm : k m = -1) : jumps m k = 1 ↔ ∀ ρ, ρ < m → k ρ = 0 := by
-  constructor
-  · intro hJ ρ hρ
-    rw [jumps_eq, Finset.card_eq_one] at hJ
-    obtain ⟨a, ha⟩ := hJ
-    have hmem := m_mem_jumpSet hm hk hkm
-    rw [ha, Finset.mem_singleton] at hmem
-    have := eq_of_no_jump (k := k) 0 ρ (Nat.zero_le _) (fun r h1 h2 => by
-      by_contra hne
-      have : r ∈ jumpSet m k := by rw [mem_jumpSet]; exact ⟨by omega, by omega, hne⟩
-      rw [ha, Finset.mem_singleton] at this; omega)
-    rw [this, h0]
-  · intro h
-    rw [jumps_eq, Finset.card_eq_one]
-    refine ⟨m, ?_⟩
-    ext ρ
-    rw [mem_jumpSet, Finset.mem_singleton]
-    constructor
-    · rintro ⟨h1, h2, hne⟩
-      by_contra hρ
-      have h3 := h ρ (by omega)
-      have h4 := h (ρ - 1) (by omega)
-      exact hne (by omega)
-    · rintro rfl
-      have := h (ρ - 1) (by omega)
-      exact ⟨hm, le_rfl, by omega⟩
-
-lemma one_jump_pos (hm : 0 < m) (hk : ∀ ρ, ρ < m → 0 ≤ k ρ) (hkm : k m = -1)
-    (hJ : jumps m k = 2) :
-    ∃ p, 1 ≤ p ∧ p < m ∧ ∀ ρ, 1 ≤ ρ → ρ < m → (k (ρ - 1) ≠ k ρ ↔ ρ = p) := by
-  have hmem := m_mem_jumpSet hm hk hkm
-  have hc : ((jumpSet m k).erase m).card = 1 := by
-    rw [Finset.card_erase_of_mem hmem, ← jumps_eq, hJ]
-  obtain ⟨p, hp⟩ := Finset.card_eq_one.mp hc
-  have hpm : p ∈ (jumpSet m k).erase m := by rw [hp]; simp
-  rw [Finset.mem_erase, mem_jumpSet] at hpm
-  refine ⟨p, hpm.2.1, by omega, fun ρ h1 h2 => ?_⟩
-  have : ρ ∈ (jumpSet m k).erase m ↔ ρ = p := by rw [hp, Finset.mem_singleton]
-  rw [Finset.mem_erase, mem_jumpSet] at this
-  constructor
-  · intro hne; exact this.mp ⟨by omega, h1, by omega, hne⟩
-  · intro h; exact (this.mpr h).2.2.2
-
-lemma two_jump_pair (hm : 0 < m) (hk : ∀ ρ, ρ < m → 0 ≤ k ρ) (hkm : k m = -1)
-    (hJ : jumps m k = 3) :
-    ∃ p q, 1 ≤ p ∧ p < q ∧ q < m ∧
-      ∀ ρ, 1 ≤ ρ → ρ < m → (k (ρ - 1) ≠ k ρ ↔ ρ = p ∨ ρ = q) := by
-  have hmem := m_mem_jumpSet hm hk hkm
-  have hc : ((jumpSet m k).erase m).card = 2 := by
-    rw [Finset.card_erase_of_mem hmem, ← jumps_eq, hJ]
-  obtain ⟨a, b, hab, hp⟩ := Finset.card_eq_two.mp hc
-  have ha : a ∈ (jumpSet m k).erase m := by rw [hp]; simp
-  have hb : b ∈ (jumpSet m k).erase m := by rw [hp]; simp
-  rw [Finset.mem_erase, mem_jumpSet] at ha hb
-  have key : ∀ ρ, 1 ≤ ρ → ρ < m → (k (ρ - 1) ≠ k ρ ↔ ρ = a ∨ ρ = b) := by
-    intro ρ h1 h2
-    have : ρ ∈ (jumpSet m k).erase m ↔ ρ = a ∨ ρ = b := by
-      rw [hp]; simp
-    rw [Finset.mem_erase, mem_jumpSet] at this
-    constructor
-    · intro hne; exact this.mp ⟨by omega, h1, by omega, hne⟩
-    · intro h; exact (this.mpr h).2.2.2
-  rcases lt_or_gt_of_ne hab with h | h
-  · exact ⟨a, b, ha.2.1, h, by omega, key⟩
-  · exact ⟨b, a, hb.2.1, h, by omega, fun ρ h1 h2 => by rw [key ρ h1 h2]; tauto⟩
-
-
-lemma no_two_jumps (hn : 0 < n) (hnm : n < m) (h0 : k 0 = 0)
-    (hk : ∀ ρ, ρ < m → 0 ≤ k ρ) (hF : Feasible m n k) (hkm : k m = -1)
-    (hm : 0 < m) : jumps m k ≠ 2 := by
-  intro hJ
-  obtain ⟨p, hp1, hpm, hjp⟩ := one_jump_pos hm hk hkm hJ
-  have hz : ∀ ρ, ρ < p → k ρ = 0 := by
-    intro ρ hρ
-    have := eq_of_no_jump (k := k) 0 ρ (Nat.zero_le _) (fun r h1 h2 => by
-      by_contra hne
-      have := (hjp r (by omega) (by omega)).mp hne
-      omega)
-    rw [this, h0]
-  have hc : ∀ ρ, p ≤ ρ → ρ < m → k ρ = k p := by
-    intro ρ h1 h2
-    exact eq_of_no_jump (k := k) p ρ h1 (fun r h3 h4 => by
-      by_contra hne
-      have := (hjp r (by omega) (by omega)).mp hne
-      omega)
-  have hne : k (p - 1) ≠ k p := (hjp p hp1 hpm).mpr rfl
-  rw [hz (p - 1) (by omega)] at hne
-  have hcpos : 0 < k p := by have := hk p hpm; omega
-  -- the positive level at `max p (m - n)` wraps into level zero
-  have hwrap := (hF (max p (m - n)) (by omega)).2 (by omega)
-  rw [mod_wrap (by omega) hnm (by omega), hc (max p (m - n)) (by omega) (by omega),
-    hz (max p (m - n) + n - m) (by omega)] at hwrap
-  omega
-
-lemma three_jump_profile (hn : 0 < n) (hnm : n < m) (h0 : k 0 = 0)
-    (hk : ∀ ρ, ρ < m → 0 ≤ k ρ) (hF : Feasible m n k) {p q : ℕ} (hp : 1 ≤ p)
-    (hpq : p < q) (hqm : q < m) (hz : ∀ ρ, ρ < p → k ρ = 0)
-    (h1 : ∀ ρ, p ≤ ρ → ρ < q → k ρ = k p) (h2 : ∀ ρ, q ≤ ρ → ρ < m → k ρ = k q)
-    (hjp : k (p - 1) ≠ k p) (hjq : k (q - 1) ≠ k q) :
-    q ≤ min n (m - n) ∧ ∀ ρ, ρ < m → k ρ = profile p q ρ := by
-  rw [hz (p - 1) (by omega)] at hjp
-  have hc : 0 < k p := by have := hk p (by omega); omega
-  have hkq : k (q - 1) = k p := h1 (q - 1) (by omega) (by omega)
-  rw [hkq] at hjq
-  have hkn := k_n_zero hn hnm h0 hk hF
-  have hkmn := k_sub_zero hn hnm h0 hk hF
-  -- the first positive entry cannot wrap to a smaller index
-  have hwrap : p ≤ m - n := by
-    by_contra hlt
-    have h := (hF p (by omega)).2 (by omega)
-    rw [mod_wrap (by omega) hnm (by omega), hz (p + n - m) (by omega)] at h
-    omega
-  have hd : k q = 0 := by
-    by_contra hd
-    have hdpos : 0 < k q := by have := hk q hqm; omega
-    rcases lt_or_ge (m - n) q with h | h
-    · rw [h1 _ hwrap h] at hkmn; omega
-    · rw [h2 _ h (by omega)] at hkmn; omega
-  have hq1 : q ≤ m - n := by
-    by_contra hlt
-    rw [h1 _ hwrap (by omega)] at hkmn; omega
-  have hq2 : q ≤ n := by
-    by_contra hlt
-    rcases lt_or_ge n p with h | h
-    · have hh := (hF (p - n) (by omega)).1 (by omega)
-      have e : p - n + n = p := by omega
-      rw [e, Nat.mod_eq_of_lt (by omega : p < m), hz (p - n) (by omega)] at hh
-      omega
-    · rw [h1 _ h (by omega)] at hkn; omega
-  have hone : k p = 1 := by
-    have hh := (hF (p + m - n) (by omega)).2 (by omega)
-    have e : p + m - n + n = p + m := by omega
-    rw [e, Nat.add_mod_right, Nat.mod_eq_of_lt (by omega : p < m),
-      h2 (p + m - n) (by omega) (by omega), hd] at hh
-    omega
-  refine ⟨le_min hq2 hq1, fun ρ hρ => ?_⟩
-  unfold profile
-  by_cases hA : ρ < p
-  · rw [hz ρ hA]; simp; omega
-  · by_cases hB : ρ < q
-    · rw [h1 ρ (by omega) hB, hone]; simp; omega
-    · rw [h2 ρ (by omega) hρ, hd]; simp; omega
-
-
-lemma jumps_three_iff (hn : 0 < n) (hnm : n < m) (h0 : k 0 = 0)
-    (hk : ∀ ρ, ρ < m → 0 ≤ k ρ) (hF : Feasible m n k) (hkm : k m = -1) :
-    jumps m k = 3 ↔ ∃ h l, 1 ≤ h ∧ h < l ∧ l ≤ min n (m - n) ∧
-      ∀ ρ, ρ < m → k ρ = profile h l ρ := by
-  have hm : 0 < m := by omega
-  constructor
-  · intro hJ
-    obtain ⟨p, q, hp, hpq, hqm, key⟩ := two_jump_pair hm hk hkm hJ
-    have hz : ∀ ρ, ρ < p → k ρ = 0 := by
-      intro ρ hρ
-      have := eq_of_no_jump (k := k) 0 ρ (Nat.zero_le _) (fun r h1 h2 => by
-        by_contra hne
-        have := (key r (by omega) (by omega)).mp hne
-        omega)
-      rw [this, h0]
-    have h1 : ∀ ρ, p ≤ ρ → ρ < q → k ρ = k p := by
-      intro ρ h1 h2
-      exact eq_of_no_jump (k := k) p ρ h1 (fun r h3 h4 => by
-        by_contra hne
-        have := (key r (by omega) (by omega)).mp hne
-        omega)
-    have h2 : ∀ ρ, q ≤ ρ → ρ < m → k ρ = k q := by
-      intro ρ h1 h2
-      exact eq_of_no_jump (k := k) q ρ h1 (fun r h3 h4 => by
-        by_contra hne
-        have := (key r (by omega) (by omega)).mp hne
-        omega)
-    obtain ⟨hq, hprof⟩ := three_jump_profile hn hnm h0 hk hF hp hpq hqm hz h1 h2
-      ((key p hp (by omega)).mpr (Or.inl rfl)) ((key q (by omega) hqm).mpr (Or.inr rfl))
-    exact ⟨p, q, hp, hpq, hq, hprof⟩
-  · rintro ⟨h, l, hh, hhl, hl, hprof⟩
-    have hl1 := (le_min_iff.mp hl).1
-    have hl2 := (le_min_iff.mp hl).2
-    rw [jumps_eq, Finset.card_eq_three]
-    refine ⟨h, l, m, by omega, by omega, by omega, ?_⟩
-    ext ρ
-    rw [mem_jumpSet]
-    simp only [Finset.mem_insert, Finset.mem_singleton]
-    constructor
-    · rintro ⟨h1, h2, hne⟩
-      by_contra hcon
-      have e1 := hprof ρ (by omega)
-      have e2 := hprof (ρ - 1) (by omega)
-      unfold profile at e1 e2
-      split_ifs at e1 e2 <;> omega
-    · rintro (rfl | rfl | rfl)
-      · have e1 := hprof ρ (by omega)
-        have e2 := hprof (ρ - 1) (by omega)
-        unfold profile at e1 e2
-        split_ifs at e1 e2 <;> omega
-      · have e1 := hprof ρ (by omega)
-        have e2 := hprof (ρ - 1) (by omega)
-        unfold profile at e1 e2
-        split_ifs at e1 e2 <;> omega
-      · have e2 := hprof (ρ - 1) (by omega)
-        unfold profile at e2
-        split_ifs at e2 <;> omega
-
-lemma feasible_profile {h l : ℕ} (hh : 1 ≤ h) (_hhl : h < l) (hl : l ≤ min n (m - n))
-    (hnm : n < m) :
-    (∀ ρ, ρ < m → 0 ≤ profile h l ρ) ∧ profile h l 0 = 0 ∧
-      Feasible m n (profile h l) := by
-  have hl1 := (le_min_iff.mp hl).1
-  have hl2 := (le_min_iff.mp hl).2
-  refine ⟨fun ρ _ => ?_, ?_, fun ρ hρ => ⟨fun hlt => ?_, fun hge => ?_⟩⟩
-  · unfold profile; split_ifs <;> omega
-  · unfold profile; split_ifs <;> omega
-  · rw [mod_nowrap hlt]
-    unfold profile
-    split_ifs <;> omega
-  · rw [mod_wrap hρ hnm hge]
-    unfold profile
-    split_ifs <;> omega
-
-end Jumps
-
-lemma run_append (w : List Bool) (x : Bool) : run (w ++ [x]) = step (run w) x := by
-  simp [run, List.foldl_append]
-
-lemma count_append_singleton (w : List Bool) (x : Bool) :
-    (w ++ [x]).count true = w.count true + x.toNat := by
-  cases x <;> simp [List.count_append]
-
-lemma run_fst_snd (w : List Bool) :
-    (run w).1 = 3 ^ (266 * w.length + w.count true) ∧
-      (run w).2.1 = 2 ^ (422 * w.length + w.count true) := by
-  induction w using List.reverseRecOn with
-  | nil => simp [run]
-  | append_singleton w x ih =>
-    rw [run_append, count_append_singleton, List.length_append]
-    simp only [step, ih.1, ih.2, List.length_singleton]
-    constructor
-    · rw [← pow_add]; congr 1; ring
-    · rw [← pow_add]; congr 1; ring
-
-lemma wordD_eq (w : List Bool) :
-    wordD w = 2 ^ (422 * w.length + w.count true) - 3 ^ (266 * w.length + w.count true) := by
-  unfold wordD
-  rw [(run_fst_snd w).1, (run_fst_snd w).2]
-  push_cast; rfl
-
-lemma count_take_le (w : List Bool) (i : ℕ) : (w.take i).count true ≤ w.count true :=
-  (List.take_sublist i w).count_le true
-
-lemma run_snd_snd (w : List Bool) :
-    (run w).2.2 = ∑ i ∈ Finset.Icc 1 w.length,
-      2 ^ (422 * i + (w.take i).count true) *
-        3 ^ (266 * (w.length - i) + (w.count true - (w.take i).count true)) := by
-  induction w using List.reverseRecOn with
-  | nil => simp [run]
-  | append_singleton w x ih =>
-    rw [run_append, count_append_singleton, List.length_append, List.length_singleton]
-    simp only [step]
-    rw [ih, (run_fst_snd w).2, Finset.sum_Icc_succ_top (by omega), Finset.mul_sum]
-    have hlen : ∀ i, i ≤ w.length → (w ++ [x]).take i = w.take i := by
-      intro i hi
-      exact List.take_append_of_le_length hi
-    congr 1
-    · apply Finset.sum_congr rfl
-      intro i hi
-      rw [Finset.mem_Icc] at hi
-      rw [hlen i hi.2]
-      have h1 := count_take_le w i
-      have : 266 * (w.length + 1 - i) + (w.count true + x.toNat - (w.take i).count true)
-          = (266 + x.toNat) + (266 * (w.length - i) + (w.count true - (w.take i).count true)) := by
-        omega
-      rw [this, pow_add _ (266 + x.toNat)]
-      exact mul_left_comm _ _ _
-    · have : (w ++ [x]).take (w.length + 1) = w ++ [x] := by
-        apply List.take_of_length_le; simp
-      rw [this, count_append_singleton]
-      have e : 266 * (w.length + 1 - (w.length + 1)) +
-          (w.count true + x.toNat - (w.count true + x.toNat)) = 0 := by omega
-      rw [e, pow_zero, mul_one, ← pow_add]
-      congr 1; ring
-
-section Levels
-
-variable {m n : ℕ} {w : List Bool} {k : ℕ → ℤ}
-
-lemma disc_zero : discrepancy m n w 0 = 0 := by simp [discrepancy]
-
-lemma disc_len (hw : w.length = m) (hc : w.count true = n) : discrepancy m n w m = 0 := by
-  subst hw
-  simp [discrepancy, hc]
-  ring
-
-lemma disc_succ {j : ℕ} (hj : j < w.length) :
-    discrepancy m n w (j + 1) = discrepancy m n w j + n - m * (w[j]).toNat := by
-  have : (w.take (j + 1)).count true = (w.take j).count true + (w[j]).toNat := by
-    rw [List.take_add_one, List.getElem?_eq_getElem hj, Option.toList_some,
-      count_append_singleton]
-  unfold discrepancy
-  rw [this]
-  push_cast
-  ring
-
-lemma residue_inj (hcop : Nat.Coprime m n) {μ : ℤ} {i j : ℕ} (hi : i ∈ Set.Icc 1 m)
-    (hj : j ∈ Set.Icc 1 m)
+private theorem exponent_inj {m n : ℕ} (hc : Nat.Coprime m n) (w : List Bool) (μ : ℤ)
+    {i j : ℕ} (hi : i ∈ Set.Icc 1 m) (hj : j ∈ Set.Icc 1 m)
     (h : exponent m n w μ i % m = exponent m n w μ j % m) : i = j := by
-  have hd : (m : ℤ) ∣ exponent m n w μ j - exponent m n w μ i := Int.ModEq.dvd h
-  have h1 : (m : ℤ) ∣ (n : ℤ) * ((j : ℤ) - i) := by
-    have := dvd_add hd (dvd_mul_right (m : ℤ)
-      (((w.take j).count true : ℕ) - ((w.take i).count true : ℕ) : ℤ))
-    convert this using 1
-    unfold exponent discrepancy
-    ring
-  have hc : IsCoprime (m : ℤ) (n : ℤ) := Nat.isCoprime_iff_coprime.mpr hcop
-  have h2 : (m : ℤ) ∣ ((j : ℤ) - i) := hc.dvd_of_dvd_mul_left h1
-  have h3 : ((j : ℤ) - i) = 0 := by
-    apply Int.eq_zero_of_abs_lt_dvd h2
-    rw [abs_lt]
-    simp only [Set.mem_Icc] at hi hj
-    constructor <;> omega
+  have t (a : ℕ) : exponent m n w μ a ≡ (n : ℤ) * a - μ [ZMOD m] := by
+    apply Int.ModEq.sub_right
+    exact Int.modEq_iff_dvd.mpr ⟨(w.take a).count true, by unfold discrepancy; ring⟩
+  have e := ((t i).symm.trans (show exponent m n w μ i ≡ exponent m n w μ j [ZMOD m] from h)).trans (t j)
+  have e' := e.add_right μ
+  simp only [sub_add_cancel] at e'
+  have hnat : n * i ≡ n * j [MOD m] := Int.natCast_modEq_iff.mp (by push_cast; exact e')
+  apply (hnat.cancel_left_of_coprime hc).eq_of_abs_lt
+  obtain ⟨_, _⟩ := hi
+  obtain ⟨_, _⟩ := hj
+  rw [abs_lt]
   omega
 
-lemma exists_min_discrepancy (hm : 0 < m) : ∃ μ, IsMinDiscrepancy m n w μ := by
-  obtain ⟨i0, hi0, hmin⟩ := Set.exists_min_image (Set.Icc 1 m) (fun i => discrepancy m n w i)
-    (Set.finite_Icc 1 m) ⟨1, by simp; omega⟩
-  refine ⟨discrepancy m n w i0, ⟨i0, hi0, rfl⟩, ?_⟩
-  rintro _ ⟨i, hi, rfl⟩
-  exact hmin i hi
+-- Index i in Fin m represents the boundary after letter i+1.
+private noncomputable def resEquiv {m n : ℕ} (hm : 0 < m) (hc : Nat.Coprime m n)
+    (w : List Bool) (μ : ℤ) : Fin m ≃ Fin m :=
+  let f := fun i : Fin m => (⟨residue m (exponent m n w μ (i.val+1)), res_lt hm _⟩ : Fin m)
+  Equiv.ofBijective f (Finite.injective_iff_bijective.mp (by
+    intro i j h
+    have h' := congrArg (fun r : Fin m => (r.val : ℤ)) h
+    change (residue m _ : ℤ) = (residue m _ : ℤ) at h'
+    rw [res_cast hm, res_cast hm] at h'
+    have eq := exponent_inj hc w μ (i := i.val+1) (j := j.val+1)
+      ⟨by omega, by omega⟩ ⟨by omega, by omega⟩ h'
+    apply Fin.ext
+    omega))
 
-/-- Residues of the exponents are exactly `0, ..., m-1`. -/
-lemma residue_surj (hm : 0 < m) (hcop : Nat.Coprime m n) (μ : ℤ) :
-    ∀ ρ, ρ < m → ∃ i ∈ Set.Icc 1 m, (exponent m n w μ i % m).toNat = ρ := by
-  have hm0 : (0 : ℤ) < m := by exact_mod_cast hm
-  have hsub : (Finset.Icc 1 m).image (fun i => (exponent m n w μ i % m).toNat) ⊆
-      Finset.range m := by
-    intro ρ hρ
-    obtain ⟨i, hi, rfl⟩ := Finset.mem_image.mp hρ
-    rw [Finset.mem_range]
-    have := Int.emod_lt_of_pos (exponent m n w μ i) hm0
-    omega
-  have hinj : Set.InjOn (fun i => (exponent m n w μ i % m).toNat) (Finset.Icc 1 m : Set ℕ) := by
-    intro i hi j hj h
-    simp only [Finset.coe_Icc] at hi hj
-    apply residue_inj (w := w) (μ := μ) hcop hi hj
-    have a := Int.emod_nonneg (exponent m n w μ i) hm0.ne'
-    have b := Int.emod_nonneg (exponent m n w μ j) hm0.ne'
-    simp only at h
-    omega
-  have hcard : (Finset.range m).card ≤ ((Finset.Icc 1 m).image
-      (fun i => (exponent m n w μ i % m).toNat)).card := by
-    rw [Finset.card_image_of_injOn hinj]; simp
-  have heq := Finset.eq_of_subset_of_card_le hsub hcard
-  intro ρ hρ
-  have : ρ ∈ Finset.range m := Finset.mem_range.mpr hρ
-  rw [← heq] at this
-  obtain ⟨i, hi, h⟩ := Finset.mem_image.mp this
-  exact ⟨i, by simpa using hi, h⟩
+private theorem resEquiv_val {m n : ℕ} (hm : 0 < m) (hc : Nat.Coprime m n)
+    (w : List Bool) (μ : ℤ) (i : Fin m) :
+    (resEquiv hm hc w μ i).val = residue m (exponent m n w μ (i.val+1)) := rfl
 
-end Levels
+private theorem hits {m n : ℕ} (hm : 0 < m) (hc : Nat.Coprime m n) (w : List Bool) (μ : ℤ)
+    {r : ℕ} (hr : r < m) : ∃ i ∈ Set.Icc 1 m, residue m (exponent m n w μ i) = r := by
+  obtain ⟨i, hi⟩ := (resEquiv hm hc w μ).surjective ⟨r,hr⟩
+  exact ⟨i.val+1, ⟨by omega, by omega⟩, congrArg Fin.val hi⟩
 
-section Levels2
-
-variable {m n : ℕ} {w : List Bool} {k : ℕ → ℤ}
-
-lemma levels_forward (hn : 0 < n) (hnm : n < m) (hcop : Nat.Coprime m n)
-    (hw : w.length = m) (hc : w.count true = n) (hL : IsLevels m n w k) :
-    (∀ ρ, ρ < m → 0 ≤ k ρ) ∧ k 0 = 0 ∧ Feasible m n k := by
-  obtain ⟨μ, hμ, hk⟩ := hL
-  have hm : 0 < m := by omega
-  have hm0 : (0 : ℤ) < m := by exact_mod_cast hm
-  have hnn : ∀ i ∈ Set.Icc 1 m, 0 ≤ exponent m n w μ i := by
-    intro i hi
-    unfold exponent
-    have := hμ.2 ⟨i, hi, rfl⟩
-    linarith
-  have hcast : ∀ i, (((exponent m n w μ i % m).toNat : ℕ) : ℤ) = exponent m n w μ i % m :=
-    fun i => Int.toNat_of_nonneg (Int.emod_nonneg _ hm0.ne')
-  have hsurj := residue_surj (w := w) hm hcop μ
-  refine ⟨?_, ?_, ?_⟩
-  · intro ρ hρ
-    obtain ⟨i, hi, rfl⟩ := hsurj ρ hρ
-    have h1 := hk i hi
-    have h2 := hnn i hi
-    have hlt : (((exponent m n w μ i % m).toNat : ℕ) : ℤ) < m := by
-      rw [hcast]; exact Int.emod_lt_of_pos _ hm0
-    by_contra hneg
-    have hneg := not_le.mp hneg
-    have : (m : ℤ) * k (exponent m n w μ i % m).toNat ≤ (m : ℤ) * (-1) :=
-      mul_le_mul_of_nonneg_left (by omega) hm0.le
-    linarith
-  · obtain ⟨i0, hi0, hμ0⟩ := hμ.1
-    have h1 := hk i0 hi0
-    have e0 : exponent m n w μ i0 = 0 := by unfold exponent; have := hμ0; simp only at this; linarith
-    rw [e0] at h1
-    simp only [Int.zero_emod, Int.toNat_zero, Nat.cast_zero, zero_add] at h1
-    rcases mul_eq_zero.mp h1.symm with h | h
-    · omega
-    · exact h
-  · intro ρ hρ
-    obtain ⟨i, hi, hρi⟩ := hsurj ρ hρ
-    have hkρ := hk i hi
-    rw [hρi] at hkρ
-    -- an index `j < m` carrying residue `ρ`
-    have hj : ∃ j, j < m ∧ exponent m n w μ j = ρ + m * k ρ := by
-      by_cases him : i = m
-      · refine ⟨0, hm, ?_⟩
-        rw [← hkρ, him]
-        unfold exponent
-        rw [disc_zero, disc_len hw hc]
-      · exact ⟨i, by simp only [Set.mem_Icc] at hi; omega, hkρ⟩
-    obtain ⟨j, hjm, hej⟩ := hj
-    have hs := disc_succ (m := m) (n := n) (w := w) (j := j) (by omega)
-    have hx := Bool.toNat_le (w[j])
-    set x := (w[j]).toNat with hxdef
-    have hes : exponent m n w μ (j + 1) = ρ + n + m * (k ρ - x) := by
-      unfold exponent at hej ⊢
-      rw [hs]
-      linarith
-    have hmem : j + 1 ∈ Set.Icc 1 m := by simp only [Set.mem_Icc]; omega
-    have hkj := hk (j + 1) hmem
-    have hres : (exponent m n w μ (j + 1) % m).toNat = (ρ + n) % m := by
-      have h1 : exponent m n w μ (j + 1) % m = (((ρ + n) % m : ℕ) : ℤ) := by
-        rw [hes]
-        push_cast
-        rw [show (ρ : ℤ) + n + m * (k ρ - x) = (ρ + n) + m * (k ρ - x) from rfl,
-          Int.add_mul_emod_self_left]
-      rw [h1, Int.toNat_natCast]
-    rw [hres] at hkj
-    rw [hes] at hkj
-    constructor
-    · intro hlt
-      rw [mod_nowrap hlt] at hkj ⊢
-      push_cast at hkj
-      have : (m : ℤ) * (k ρ - x - k (ρ + n)) = 0 := by linarith
-      rcases mul_eq_zero.mp this with h | h
-      · omega
-      · omega
-    · intro hge
-      rw [mod_wrap hρ hnm hge] at hkj ⊢
-      have e : ((ρ + n - m : ℕ) : ℤ) = ρ + n - m := by omega
-      rw [e] at hkj
-      have : (m : ℤ) * (k ρ - x + 1 - k (ρ + n - m)) = 0 := by linarith
-      rcases mul_eq_zero.mp this with h | h
-      · omega
-      · omega
-
-end Levels2
-
-section Levels3
-
-variable {m n : ℕ} {w : List Bool} {k : ℕ → ℤ}
-
-lemma levels_exists (hm : 0 < m) (hcop : Nat.Coprime m n) : ∃ k, IsLevels m n w k := by
-  obtain ⟨μ, hμ⟩ := exists_min_discrepancy (m := m) (n := n) (w := w) hm
-  have hm0 : (0 : ℤ) < m := by exact_mod_cast hm
-  have hcast : ∀ i, (((exponent m n w μ i % m).toNat : ℕ) : ℤ) = exponent m n w μ i % m :=
-    fun i => Int.toNat_of_nonneg (Int.emod_nonneg _ hm0.ne')
-  have hsurj := residue_surj (w := w) hm hcop μ
+private theorem levels_exist {m n : ℕ} (hm : 0 < m) (hc : Nat.Coprime m n) (w : List Bool) :
+    ∃ k, IsLevels m n w k := by
   classical
-  refine ⟨fun ρ => exponent m n w μ
-    (Function.invFunOn (fun i => (exponent m n w μ i % m).toNat) (Set.Icc 1 m) ρ) / m,
-    μ, hμ, fun i hi => ?_⟩
-  have hex : ∃ a ∈ Set.Icc 1 m, (fun i => (exponent m n w μ i % m).toNat) a =
-      (exponent m n w μ i % m).toNat := ⟨i, hi, rfl⟩
-  obtain ⟨hmem, hval⟩ := Function.invFunOn_pos hex
-  set i' := Function.invFunOn (fun i => (exponent m n w μ i % m).toNat) (Set.Icc 1 m)
-    (exponent m n w μ i % m).toNat with hi'
-  have hii : i' = i := by
-    refine residue_inj (w := w) (μ := μ) hcop hmem hi ?_
-    have := congrArg (fun t : ℕ => (t : ℤ)) hval
-    simp only [hcast] at this
-    exact this
-  show exponent m n w μ i = (((exponent m n w μ i % m).toNat : ℕ) : ℤ) +
-    (m : ℤ) * (exponent m n w μ i' / m)
-  rw [hii]
-  have := Int.emod_add_mul_ediv (exponent m n w μ i) m
-  rw [hcast]
-  linarith
+  obtain ⟨a, ha, hmin⟩ := Set.exists_min_image (Set.Icc 1 m) (discrepancy m n w)
+    (Set.finite_Icc ..) ⟨m, ⟨hm,le_rfl⟩⟩
+  let μ := discrepancy m n w a
+  let e := resEquiv hm hc w μ
+  let k (r : ℕ) := if hr : r < m then exponent m n w μ ((e.symm ⟨r, hr⟩).val+1) / m else 0
+  refine ⟨k, μ, ⟨⟨a, ha, rfl⟩, ?_⟩, ?_⟩
+  · rintro _ ⟨j, hj, rfl⟩
+    exact hmin j hj
+  · intro i hi
+    obtain ⟨a',rfl⟩ := Nat.exists_eq_succ_of_ne_zero (show i ≠ 0 by have := hi.1; omega)
+    let j : Fin m := ⟨a', by have := hi.2; omega⟩
+    change exponent m n w μ (a'+1) = (e j).val + (m : ℤ) * k (e j).val
+    simp only [k, dite_eq_left (e j).isLt, Fin.eta, Equiv.symm_apply_apply]
+    rw [show ((e j).val : ℤ) = exponent m n w μ (a'+1) % m from res_cast hm _]
+    exact (Int.emod_add_mul_ediv ..).symm
 
-lemma levels_converse (hn : 0 < n) (hnm : n < m) (hk : ∀ ρ, ρ < m → 0 ≤ k ρ)
-    (hk0 : k 0 = 0) (hF : Feasible m n k) :
-    ∃ w' : List Bool, w'.length = m ∧ w'.count true = n ∧ IsLevels m n w' k := by
+private theorem wrap_mod {m n r : ℕ} (hn : n < m) (hr : r < m) (hw : m ≤ r+n) :
+    (r+n)%m = r+n-m := by
+  rw [Nat.mod_eq_sub_mod hw, Nat.mod_eq_of_lt (by omega)]
+
+private theorem edges_iff {m n : ℕ} (hn : n < m) (k : ℕ → ℤ) :
+    Feasible m n k ↔ ∀ r, r < m →
+      height m k ((r+n)%m) = height m k r + n ∨
+      height m k ((r+n)%m) = height m k r + n - m := by
+  have hm : (m : ℤ) ≠ 0 := by omega
+  constructor
+  · intro hf r hr
+    obtain ⟨ha,hb⟩ := hf r hr
+    unfold height
+    by_cases h : r+n < m
+    · rcases ha h with q | q
+      · left; rw [Nat.mod_eq_of_lt h] at *; push_cast; linear_combination (m : ℤ) * q
+      · right; rw [Nat.mod_eq_of_lt h] at *; push_cast; linear_combination (m : ℤ) * q
+    · rcases hb (by omega) with q | q
+      · right; rw [wrap_mod hn hr (by omega)] at *; rw [Nat.cast_sub (by omega)]; push_cast
+        linear_combination (m : ℤ) * q
+      · left; rw [wrap_mod hn hr (by omega)] at *; rw [Nat.cast_sub (by omega)]; push_cast
+        linear_combination (m : ℤ) * q
+  · intro he r hr
+    specialize he r hr
+    unfold height at he
+    constructor
+    · intro h
+      rw [Nat.mod_eq_of_lt h] at *
+      push_cast at he
+      rcases he with q | q
+      · left; apply mul_left_cancel₀ hm; linear_combination q
+      · right; apply mul_left_cancel₀ hm; linear_combination q
+    · intro h
+      rw [wrap_mod hn hr h] at *
+      rw [Nat.cast_sub h] at he
+      push_cast at he
+      rcases he with q | q
+      · right; apply mul_left_cancel₀ hm; linear_combination q
+      · left; apply mul_left_cancel₀ hm; linear_combination q
+
+private theorem disc_step {m n : ℕ} (w : List Bool) (i : ℕ) (hi : i < w.length) :
+    discrepancy m n w (i+1) = discrepancy m n w i + n - m * (w[i].toNat : ℤ) := by
+  unfold discrepancy
+  rw [List.take_succ_eq_append_getElem hi, List.count_append]
+  cases w[i] <;> simp <;> ring
+
+private theorem exp_end {m n : ℕ} {w : List Bool} (hw : IsPositiveClosing m n w) (μ : ℤ) :
+    exponent m n w μ m = exponent m n w μ 0 := by
+  simp [exponent, discrepancy, ← hw.1, List.take_length, hw.2.1, mul_comm]
+
+private theorem levels_props {m n : ℕ} (hn : n < m) (hc : Nat.Coprime m n)
+    {w : List Bool} (hw : IsPositiveClosing m n w) {k : ℕ → ℤ} (hk : IsLevels m n w k) :
+    (∀ r, r < m → 0 ≤ k r) ∧ k 0 = 0 ∧ Feasible m n k := by
+  obtain ⟨μ, hmin, hrep⟩ := hk
   have hm : 0 < m := by omega
-  have hm0 : (0 : ℤ) < m := by exact_mod_cast hm
-  obtain ⟨ρ, hρ⟩ : ∃ ρ : ℕ → ℕ, ∀ j, ρ j = n * j % m := ⟨_, fun _ => rfl⟩
-  have hρlt : ∀ j, ρ j < m := fun j => by rw [hρ]; exact Nat.mod_lt _ hm
-  have hρ0 : ρ 0 = 0 := by rw [hρ]; simp
-  have hρm : ρ m = 0 := by rw [hρ]; simp
-  have hρnext : ∀ j, (ρ j + n) % m = ρ (j + 1) := by
-    intro j
-    rw [hρ, hρ, Nat.mul_succ, Nat.mod_add_mod]
-  obtain ⟨wrap, hwrap⟩ : ∃ wrap : ℕ → ℤ, ∀ j, wrap j = if m ≤ ρ j + n then 1 else 0 :=
-    ⟨_, fun _ => rfl⟩
-  have hρs : ∀ j, (ρ (j + 1) : ℤ) = ρ j + n - m * wrap j := by
-    intro j
-    rw [← hρnext, hwrap]
-    split_ifs with h
-    · rw [mod_wrap (hρlt j) hnm h]; push_cast [show m ≤ ρ j + n from h]; ring
-    · rw [mod_nowrap (by omega)]; push_cast; ring
-  obtain ⟨xs, hxs⟩ : ∃ xs : ℕ → ℤ, ∀ j, xs j = wrap j + k (ρ j) - k (ρ (j + 1)) :=
-    ⟨_, fun _ => rfl⟩
-  have hx01 : ∀ j, xs j = 0 ∨ xs j = 1 := by
-    intro j
-    have h := hF (ρ j) (hρlt j)
-    rw [hρnext] at h
-    rw [hxs, hwrap]
-    split_ifs with hw
-    · have := h.2 hw; omega
-    · have := h.1 (by omega); omega
-  refine ⟨List.ofFn (fun j : Fin m => decide (xs j = 1)), by simp, ?_⟩
-  set w' : List Bool := List.ofFn (fun j : Fin m => decide (xs j = 1)) with hw'
-  have hlen : w'.length = m := by simp [hw']
-  have hget : ∀ j (hj : j < w'.length), ((w'[j]).toNat : ℤ) = xs j := by
-    intro j hj
-    have : w'[j] = decide (xs j = 1) := by simp [hw']
-    rw [this]
-    rcases hx01 j with h | h <;> simp [h]
-  have hdisc : ∀ i, i ≤ m → discrepancy m n w' i = ρ i + m * k (ρ i) := by
-    intro i
-    induction i with
-    | zero => intro _; rw [disc_zero, hρ0, hk0]; simp
-    | succ i ih =>
-      intro hi
-      rw [disc_succ (by omega), hget i (by omega), ih (by omega), hxs i, hρs i]
-      ring
-  have hdm : discrepancy m n w' m = 0 := by
-    rw [hdisc m le_rfl, hρm, hk0]; simp
-  have hcount : w'.count true = n := by
-    have h := hdm
-    unfold discrepancy at h
-    rw [← hlen, List.take_length] at h
-    rw [hlen] at h
-    have : (m : ℤ) * ((n : ℤ) - (w'.count true : ℕ)) = 0 := by linarith
-    rcases mul_eq_zero.mp this with h | h
-    · omega
-    · omega
-  refine ⟨hcount, 0, ⟨⟨m, by simp; omega, by simpa using hdm⟩, ?_⟩, fun i hi => ?_⟩
-  · rintro _ ⟨i, hi, rfl⟩
-    simp only [Set.mem_Icc] at hi
-    have := hdisc i hi.2
-    have h2 := hk (ρ i) (hρlt i)
-    have h3 : (0 : ℤ) ≤ ρ i := by positivity
-    show (0 : ℤ) ≤ discrepancy m n w' i
-    rw [this]
-    have := mul_nonneg hm0.le h2
+  let E := exponent m n w μ
+  have rep (i : ℕ) (hi : i ≤ m) : E i = height m k (residue m (E i)) := by
+    rcases Nat.eq_zero_or_pos i with rfl | h
+    · change exponent m n w μ 0 = height m k (residue m (exponent m n w μ 0))
+      rw [← exp_end hw μ]
+      exact hrep m ⟨hm, le_rfl⟩
+    · exact hrep i ⟨h,hi⟩
+  constructor
+  · intro r hr
+    obtain ⟨i,hi,ei⟩ := hits hm hc w μ hr
+    change residue m (E i) = r at ei
+    have hh := rep i hi.2
+    rw [ei] at hh
+    have he : 0 ≤ E i := sub_nonneg.mpr (hmin.2 ⟨i,hi,rfl⟩)
+    unfold height at hh
+    by_contra! neg
+    have := mul_le_mul_of_nonneg_left (show k r ≤ -1 by omega) (show 0 ≤ (m : ℤ) by omega)
     linarith
-  · simp only [Set.mem_Icc] at hi
-    have e : exponent m n w' 0 i = ρ i + m * k (ρ i) := by
-      unfold exponent; rw [sub_zero]; exact hdisc i hi.2
-    have hmod : exponent m n w' 0 i % m = ρ i := by
-      rw [e, Int.add_mul_emod_self_left]
-      exact Int.emod_eq_of_lt (by positivity) (by exact_mod_cast hρlt i)
-    rw [hmod, Int.toNat_natCast, e]
+  constructor
+  · obtain ⟨i,hi,he⟩ := hmin.1
+    have ei : E i = 0 := sub_eq_zero.mpr he
+    have hh := rep i hi.2
+    simp [ei, residue, height, hm.ne'] at hh
+    exact hh
+  · apply (edges_iff hn k).2
+    intro r hr
+    obtain ⟨a,ha,ea⟩ := hits hm hc w μ hr
+    obtain ⟨i,hi,ei⟩ : ∃ i < m, residue m (E i) = r := by
+      by_cases h : a = m
+      · exact ⟨0,hm, by simpa [E, h, exp_end hw μ] using ea⟩
+      · exact ⟨a,lt_of_le_of_ne ha.2 h,ea⟩
+    have hs := disc_step (m := m) (n := n) w i (by rw [hw.1]; exact hi)
+    have step' : E (i+1) = E i + n ∨ E (i+1) = E i + n - m := by
+      unfold E exponent
+      cases hbit : w[i]'(by rw [hw.1]; exact hi) <;> simp [hbit] at hs <;> omega
+    have er := rep i hi.le
+    rw [ei] at er
+    have eqres : residue m (E (i+1)) = (r+n)%m := by
+      rcases step' with h | h <;> rw [h, er] <;> unfold height residue
+      · rw [show (r : ℤ) + m * k r + n = (r+n : ℕ) + (m : ℤ) * k r by push_cast; ring]
+        simp only [Int.add_mul_emod_self_left, ← Int.natCast_mod, Int.toNat_natCast]
+      · rw [show (r : ℤ) + m * k r + n - m = (r+n : ℕ) + (m : ℤ) * (k r-1) by push_cast; ring]
+        simp only [Int.add_mul_emod_self_left, ← Int.natCast_mod, Int.toNat_natCast]
+    have es := rep (i+1) hi
+    rw [eqres] at es
+    simpa only [← es, ← er] using step'
 
-end Levels3
+private theorem run_snoc (w : List Bool) (b : Bool) :
+    run (w ++ [b]) = step (run w) b := by simp [run, List.foldl_append]
 
-section Resultant
+private theorem run_pq (w : List Bool) :
+    (run w).1 = 3 ^ (266 * w.length + w.count true) ∧
+    (run w).2.1 = 2 ^ (422 * w.length + w.count true) := by
+  induction w using List.reverseRecOn with
+  | nil => simp [run]
+  | append_singleton w b ih =>
+    rw [run_snoc]
+    rcases ih with ⟨hp,hq⟩
+    change 3 ^ (266 + b.toNat) * (run w).1 = _ ∧ 2 ^ (422 + b.toNat) * (run w).2.1 = _
+    rw [hp,hq,← pow_add,← pow_add]
+    constructor <;> apply congrArg _ <;> cases b <;> simp <;> omega
+
+-- Follow the residues 0, n, 2n, ... . The height increment determines each letter.
+private theorem realize {m n : ℕ} (hn : n < m) {w : List Bool} (hw : IsPositiveClosing m n w)
+    (k : ℕ → ℤ) (hk : ∀ r, r < m → 0 ≤ k r) (hk0 : k 0 = 0) (hf : Feasible m n k) :
+    ∃ v, IsPositiveClosing m n v ∧ IsLevels m n v k := by
+  let r (i : ℕ) := (i*n)%m
+  let H (i : ℕ) := height m k (r i)
+  have hm : 0 < m := by omega
+  have hr (i : ℕ) : r i < m := Nat.mod_lt _ hm
+  have rs (i : ℕ) : r (i+1) = (r i + n)%m := by simp [r, Nat.add_mul, Nat.mod_add_mod]
+  have edge (i : ℕ) : H (i+1) = H i + n ∨ H (i+1) = H i + n - m := by
+    simpa only [H,rs] using (edges_iff hn k).1 hf (r i) (hr i)
+  let v := List.ofFn (fun i : Fin m => decide (H (i.val+1) ≠ H i.val + n))
+  have hv : v.length = m := List.length_ofFn
+  have disc (i : ℕ) (hi : i ≤ m) : discrepancy m n v i = H i := by
+    induction i with
+    | zero => simp [discrepancy,H,height,r,hk0]
+    | succ i ih =>
+      have hlt : i < v.length := by omega
+      rw [disc_step v i hlt, ih (by omega)]
+      have get : v[i] = decide (H (i+1) ≠ H i + n) := by simp [v]
+      rw [get]
+      by_cases e : H (i+1) = H i + n
+      · simp [e]
+      · simp [e, (edge i).resolve_left e, hm.ne']
+  have Hend : H m = 0 := by simp [H,r,height,hk0]
+  have cnt : v.count true = n := by
+    have eq := disc m le_rfl
+    rw [Hend, discrepancy, List.take_of_length_le (le_of_eq hv)] at eq
+    apply Nat.cast_injective (R := ℤ)
+    apply mul_left_cancel₀ (show (m : ℤ) ≠ 0 by omega)
+    linarith
+  refine ⟨v, ⟨hv,cnt,?_⟩, 0, ⟨⟨m,⟨hm,le_rfl⟩, (disc m le_rfl).trans Hend⟩,?_⟩, ?_⟩
+  · have eq : wordD v = wordD w := by
+      simp only [wordD, (run_pq v).1,(run_pq w).1,(run_pq v).2,(run_pq w).2,
+        hv,cnt,hw.1,hw.2.1]
+    rw [eq]
+    exact hw.2.2
+  · rintro _ ⟨i,hi,rfl⟩
+    change 0 ≤ discrepancy m n v i
+    rw [disc i hi.2]
+    exact add_nonneg (by positivity) (mul_nonneg (by positivity) (hk _ (hr i)))
+  · intro i hi
+    simp only [exponent,sub_zero,disc i hi.2]
+    change height m k (r i) = height m k (residue m (height m k (r i)))
+    rw [res_height (hr i)]
+
+private def changes (m : ℕ) (k : ℕ → ℤ) : Finset ℕ :=
+  (Finset.Ico 1 m).filter (fun i => k (i-1) ≠ k i)
+
+private theorem mem_changes {m i : ℕ} {k : ℕ → ℤ} :
+    i ∈ changes m k ↔ 1 ≤ i ∧ i < m ∧ k (i-1) ≠ k i := by
+  simp [changes,and_assoc]
+
+private theorem jump_count {m : ℕ} (hm : 0 < m) {k : ℕ → ℤ}
+    (hk : ∀ r, r < m → 0 ≤ k r) (hend : k m = -1) :
+    jumps m k = (changes m k).card + 1 := by
+  unfold jumps
+  have neq : k (m-1) ≠ k m := by have := hk (m-1) (by omega); omega
+  have eq : ((Finset.Icc 1 m).filter (fun i => k (i-1) ≠ k i)) = insert m (changes m k) := by
+    ext i
+    simp only [Finset.mem_filter, Finset.mem_Icc, Finset.mem_insert, mem_changes]
+    by_cases h : i = m
+    · subst i; simp [show 1 ≤ m from hm, neq]
+    · grind
+  rw [eq, Finset.card_insert_of_notMem (by simp [mem_changes])]
+
+private theorem const_between {m a b : ℕ} {k : ℕ → ℤ} (hab : a ≤ b) (hb : b < m)
+    (hf : ∀ i, a < i → i ≤ b → i ∉ changes m k) : k b = k a := by
+  induction b,hab using Nat.le_induction with
+  | base => rfl
+  | succ b hab ih =>
+    have h := hf (b+1) (by omega) le_rfl
+    have eq : k b = k (b+1) := by
+      by_contra hn
+      exact h (mem_changes.mpr ⟨by omega,hb,by simpa using hn⟩)
+    exact eq.symm.trans (ih (by omega) (fun i hi hle => hf i hi (by omega)))
+
+-- Moving right by either n or m-n decreases the level by zero or one.
+private theorem descend {m n : ℕ} (hn : n < m) {k : ℕ → ℤ} (hf : Feasible m n k)
+    {d : ℕ} (hd : d = n ∨ d = m-n) (r : ℕ) (hr : r+d < m) :
+    k (r+d) ≤ k r ∧ k r ≤ k (r+d)+1 := by
+  rcases hd with rfl | rfl
+  · have h := (hf r (by omega)).1 hr
+    rw [Nat.mod_eq_of_lt hr] at h
+    omega
+  · have he : r + (m-n) + n = r+m := by omega
+    have h := (hf (r+(m-n)) hr).2 (by omega)
+    rw [he, Nat.add_mod_right, Nat.mod_eq_of_lt (by omega)] at h
+    omega
+
+private theorem first_change {m n a : ℕ} (hp : 0 < n) (hn : n < m) {k : ℕ → ℤ} (hf : Feasible m n k)
+    (apos : 0 < k a) (ha : a < m) (before : ∀ r, r < a → k r = 0) :
+    a < min n (m-n) := by
+  apply lt_min
+  all_goals
+    by_contra! ge
+  · have he : a-n+n = a := Nat.sub_add_cancel ge
+    have hs := descend hn hf (Or.inl rfl) (a-n) (by omega)
+    rw [he,before (a-n) (by omega)] at hs
+    omega
+  · have he : a-(m-n)+(m-n) = a := Nat.sub_add_cancel ge
+    have hs := descend hn hf (Or.inr rfl) (a-(m-n)) (by omega)
+    rw [he,before (a-(m-n)) (by omega)] at hs
+    omega
+
+private theorem classify {m n : ℕ} (hp : 0 < n) (hn : n < m) (k : ℕ → ℤ)
+    (hk : ∀ r, r < m → 0 ≤ k r) (k0 : k 0 = 0) (hf : Feasible m n k) (hend : k m = -1) :
+    (jumps m k = 1 ↔ ∀ r, r < m → k r = 0) ∧ jumps m k ≠ 2 ∧
+    (jumps m k = 3 ↔ ∃ h l, 1 ≤ h ∧ h < l ∧ l ≤ min n (m-n) ∧
+      ∀ r, r < m → k r = profile h l r) := by
+  have jc := jump_count (by omega : 0 < m) hk hend
+  have zeros {d : ℕ} (hd : d = n ∨ d = m-n) : k d = 0 := by
+    have hdlt : d < m := by rcases hd with h|h <;> omega
+    have e := (descend hn hf hd 0 (by simpa)).1
+    simp only [zero_add,k0] at e
+    have := hk d hdlt
+    omega
+  have init {a : ℕ} (ha : a ∈ changes m k)
+      (fst : ∀ i, i < a → i ∉ changes m k) :
+      (∀ i, i < a → k i = 0) ∧ 0 < k a ∧ a < min n (m-n) := by
+    obtain ⟨ha0,ham,hneq⟩ := mem_changes.mp ha
+    have before (i : ℕ) (hi : i < a) : k i = 0 :=
+      (const_between (Nat.zero_le i) (by omega : i < m)
+        (fun j _ hj => fst j (by omega))).trans k0
+    have pos : 0 < k a := by have := before (a-1) (by omega); have := hk a ham; omega
+    exact ⟨before,pos,first_change hp hn hf pos ham before⟩
+  constructor
+  · constructor
+    · intro j r hr
+      have emp : changes m k = ∅ := Finset.card_eq_zero.mp (by omega)
+      exact (const_between (Nat.zero_le r) hr (by simp [emp])).trans k0
+    · intro all0
+      have emp : changes m k = ∅ := by
+        apply Finset.eq_empty_iff_forall_notMem.mpr
+        intro r h
+        obtain ⟨h1,h2,ne⟩ := mem_changes.mp h
+        exact ne ((all0 _ (by omega)).trans (all0 _ h2).symm)
+      simp [emp] at jc
+      exact jc
+  constructor
+  · intro j
+    obtain ⟨a,eq⟩ := Finset.card_eq_one.mp (show (changes m k).card = 1 by omega)
+    obtain ⟨_,pos,lt⟩ := init (a := a) (by simp [eq]) (by intro i hi; simp [eq,hi.ne])
+    have han := lt_of_lt_of_le lt (min_le_left ..)
+    have e : k n = k a := const_between han.le hn (by intro i hi _; simp [eq, hi.ne'])
+    have z := zeros (Or.inl rfl : n = n ∨ n = m-n)
+    omega
+  constructor
+  · intro j
+    obtain ⟨a,b,ne,eq⟩ := Finset.card_eq_two.mp (show (changes m k).card = 2 by omega)
+    obtain ⟨h,l,hl,eq⟩ : ∃ h l : ℕ, h < l ∧ changes m k = {h,l} := by
+      rcases lt_or_gt_of_ne ne with h|h
+      · exact ⟨a,b,h,eq⟩
+      · exact ⟨b,a,h,eq.trans (Finset.pair_comm ..)⟩
+    obtain ⟨h1,hm,_⟩ := mem_changes.mp (show h ∈ changes m k by simp [eq])
+    obtain ⟨_,lm,_⟩ := mem_changes.mp (show l ∈ changes m k by simp [eq])
+    obtain ⟨before,pos,hlt⟩ := init (a := h) (by simp [eq]) (by intro i hi; simp [eq,hi.ne,(hi.trans hl).ne])
+    have mid (r : ℕ) (hr : h ≤ r) (rl : r < l) : k r = k h :=
+      const_between hr (by omega : r < m) (by intro i hi ir; simp [eq,hi.ne',show i ≠ l by omega])
+    have last' (r : ℕ) (hr : l ≤ r) (rm : r < m) : k r = k l :=
+      const_between hr rm (by intro i hi ir; simp [eq,hi.ne',(hl.trans hi).ne'])
+    have bound : l ≤ min n (m-n) := by
+      by_contra! e
+      have z : k (min n (m-n)) = 0 := zeros (min_choice ..)
+      have := mid _ hlt.le e
+      omega
+    have ln := bound.trans (min_le_left ..)
+    have lc := bound.trans (min_le_right ..)
+    have zl : k l = 0 := (last' n ln hn).symm.trans (zeros (Or.inl rfl))
+    have small := descend hn hf (Or.inl rfl) h (by omega)
+    have zhn : k (h+n) = 0 := (last' _ (by omega) (by omega)).trans zl
+    have one : k h = 1 := by omega
+    refine ⟨h,l,h1,hl,bound,?_⟩
+    intro r rm
+    by_cases rh : r < h
+    · simp [profile,not_le.mpr rh,before r rh]
+    by_cases rl : r < l
+    · simp [profile,le_of_not_gt rh,rl,mid r (by omega) rl,one]
+    · simp [profile,rl,last' r (by omega) rm,zl]
+  · rintro ⟨h,l,h1,hl,bound,prof⟩
+    have lm : l < m := lt_of_le_of_lt (bound.trans (min_le_left ..)) hn
+    have eq : changes m k = {h,l} := by
+      ext r
+      rw [mem_changes]
+      simp only [Finset.mem_insert,Finset.mem_singleton]
+      constructor
+      · rintro ⟨r1,rm,ne⟩
+        rw [prof _ (by omega),prof _ rm] at ne
+        unfold profile at ne
+        split_ifs at ne <;> omega
+      · rintro (rfl|rfl) <;> refine ⟨by omega,by omega,?_⟩ <;>
+          rw [prof _ (by omega),prof _ (by omega)] <;> unfold profile <;> split_ifs <;> omega
+    simp [eq,hl.ne] at jc
+    exact jc
+
+private theorem profile_feasible {m n h l : ℕ} (hn : n < m) (bd : l ≤ min n (m-n)) :
+    Feasible m n (profile h l) := by
+  have ln := bd.trans (min_le_left ..)
+  have lc := bd.trans (min_le_right ..)
+  intro r hr
+  constructor
+  · intro hlt
+    rw [Nat.mod_eq_of_lt hlt]
+    unfold profile
+    split_ifs <;> omega
+  · intro hge
+    rw [wrap_mod hn hr hge]
+    unfold profile
+    split_ifs <;> omega
 
 open Polynomial
 
-lemma f_eq (m : ℕ) : (2 * X ^ m - 3 : ℤ[X]) = C 2 * X ^ m - C 3 := by
-  simp
+private noncomputable def binomP (R : Type*) [CommRing R] (m : ℕ) : R[X] :=
+  C 2 * X^m - C 3
 
-lemma natDegree_f (m : ℕ) : (2 * X ^ m - 3 : ℤ[X]).natDegree = m := by
-  rw [f_eq]
-  rw [natDegree_sub_C, natDegree_C_mul_X_pow m 2 (by norm_num)]
+private noncomputable def trinP (R : Type*) [CommRing R] (h l : ℕ) : R[X] :=
+  1 - X^h + X^l
 
-lemma coeff_f (m j : ℕ) :
-    (2 * X ^ m - 3 : ℤ[X]).coeff j = (if j = m then 2 else 0) - (if j = 0 then 3 else 0) := by
-  rw [f_eq, coeff_sub, coeff_C_mul, coeff_X_pow, coeff_C]
-  simp
+private theorem binom_deg {R : Type*} [CommRing R] (h2 : (2 : R) ≠ 0) (m : ℕ) :
+    (binomP R m).natDegree = m := by
+  rw [binomP,natDegree_sub_C,natDegree_C_mul_X_pow _ _ h2]
 
-lemma isPrimitive_f {m : ℕ} (hm : 0 < m) : (2 * X ^ m - 3 : ℤ[X]).IsPrimitive := by
-  intro r hr
-  have hm0 : m ≠ 0 := hm.ne'
-  have hm0' : 0 ≠ m := hm.ne
-  have hd1 : r ∣ (2 * X ^ m - 3 : ℤ[X]).coeff m := by
-    obtain ⟨q, hq⟩ := hr
-    rw [hq, coeff_C_mul]; exact dvd_mul_right _ _
-  have hd2 : r ∣ (2 * X ^ m - 3 : ℤ[X]).coeff 0 := by
-    obtain ⟨q, hq⟩ := hr
-    rw [hq, coeff_C_mul]; exact dvd_mul_right _ _
-  rw [coeff_f] at hd1 hd2
-  simp [hm0, hm0'] at hd1 hd2
-  have : r ∣ 3 - 2 := dvd_sub hd2 hd1
-  exact isUnit_of_dvd_one (by norm_num at this; exact this)
+private theorem trin_deg (R : Type*) [CommRing R] [Nontrivial R] {h l : ℕ} (hl : h < l) :
+    (trinP R h l).natDegree = l := by
+  unfold trinP
+  rw [natDegree_add_eq_right_of_natDegree_lt, natDegree_X_pow]
+  exact (natDegree_sub_le ..).trans_lt (by simp [hl])
 
-lemma irreducible_f {m : ℕ} (hm : 0 < m) : Irreducible (2 * X ^ m - 3 : ℤ[X]) := by
-  have hdeg := natDegree_f m
-  have hm0 : m ≠ 0 := hm.ne'
-  have hm0' : 0 ≠ m := hm.ne
-  refine Polynomial.IsEisensteinAt.irreducible (𝓟 := Ideal.span {(3 : ℤ)}) ?_ ?_
-    (isPrimitive_f hm) (by omega)
-  · refine ⟨?_, fun {j} hj => ?_, ?_⟩
-    · rw [leadingCoeff, hdeg, coeff_f]
-      simp only [ite_true, hm0, ite_false, sub_zero]
-      rw [Ideal.mem_span_singleton]; norm_num
-    · rw [hdeg] at hj
-      rw [coeff_f, Ideal.mem_span_singleton]
-      by_cases h0 : j = 0
-      · subst h0; simp [hm0']
-      · simp [h0, Nat.ne_of_lt hj]
-    · rw [coeff_f, Ideal.span_singleton_pow, Ideal.mem_span_singleton]
-      simp [hm0']
-  · exact (Ideal.span_singleton_prime (by norm_num)).mpr
-      (by exact_mod_cast Nat.prime_iff_prime_int.mp Nat.prime_three)
-
-lemma natDegree_g {h l : ℕ} (hh : 1 ≤ h) (hhl : h < l) :
-    (1 - X ^ h + X ^ l : ℤ[X]).natDegree = l := by
-  have h1 : (1 - X ^ h : ℤ[X]).natDegree = h := by
-    rw [natDegree_sub_eq_right_of_natDegree_lt] <;> simp; omega
-  rw [natDegree_add_eq_right_of_natDegree_lt] <;> simp [h1, hhl]
-
-lemma levelResultant_eq {m h l : ℕ} (hh : 1 ≤ h) (hhl : h < l) :
-    levelResultant m h l =
-      Polynomial.resultant (2 * X ^ m - 3 : ℤ[X]) (1 - X ^ h + X ^ l : ℤ[X]) m l := by
+private theorem result_eq (m : ℕ) {h l : ℕ} (hl : h < l) :
+    levelResultant m h l = (binomP ℤ m).resultant (trinP ℤ h l) m l := by
+  have eq : (2*X^m-3 : ℤ[X]) = binomP ℤ m := by simp [binomP]
   unfold levelResultant
-  rw [natDegree_f m, natDegree_g hh hhl]
+  rw [eq]
+  change (binomP ℤ m).resultant (trinP ℤ h l) = _
+  rw [binom_deg (by decide : (2 : ℤ) ≠ 0), trin_deg ℤ hl]
 
-lemma levelResultant_ne_zero {m h l : ℕ} (hh : 1 ≤ h) (hhl : h < l) (hlm : l < m) :
+private theorem result_cast (R : Type*) [CommRing R] (m : ℕ) {h l : ℕ} (hl : h < l) :
+    (levelResultant m h l : R) = (binomP R m).resultant (trinP R h l) m l := by
+  rw [result_eq m hl]
+  change (Int.castRingHom R) _ = _
+  rw [← resultant_map_map]
+  congr 1 <;> simp [binomP,trinP,C_ofNat]
+
+-- In characteristic three the first polynomial is a monomial and the second has constant one.
+private theorem result_ne (m : ℕ) {h l : ℕ} (hh : 0 < h) (hl : h < l) :
     levelResultant m h l ≠ 0 := by
-  have hm : 0 < m := by omega
-  have hl : 0 < l := by omega
-  rw [levelResultant_eq hh hhl]
-  set f : ℤ[X] := 2 * X ^ m - 3 with hf
-  set g : ℤ[X] := 1 - X ^ h + X ^ l with hg
-  have hinj : Function.Injective (Int.castRingHom ℚ) := Int.cast_injective
-  have hgdeg : g.natDegree = l := natDegree_g hh hhl
-  have hg0 : g ≠ 0 := by
-    intro h0; rw [h0] at hgdeg; simp at hgdeg; omega
-  have hirr : Irreducible (f.map (Int.castRingHom ℚ)) :=
-    (Polynomial.IsPrimitive.Int.irreducible_iff_irreducible_map_cast (isPrimitive_f hm)).mp
-      (irreducible_f hm)
-  have hnd : ¬ (f.map (Int.castRingHom ℚ)) ∣ g.map (Int.castRingHom ℚ) := by
-    intro hd
-    have := Polynomial.natDegree_le_of_dvd hd ((Polynomial.map_ne_zero_iff hinj).mpr hg0)
-    rw [natDegree_map_eq_of_injective hinj, natDegree_map_eq_of_injective hinj,
-      hgdeg, natDegree_f m] at this
-    omega
-  have hcop := (Irreducible.coprime_iff_not_dvd hirr).mpr hnd
-  intro h0
-  have hmap := resultant_map_map f g m l (Int.castRingHom ℚ)
-  rw [h0, map_zero] at hmap
-  have := (resultant_eq_zero_iff (f := f.map (Int.castRingHom ℚ))
-    (g := g.map (Int.castRingHom ℚ))).mp (by
-      have hfdeg : f.natDegree = m := natDegree_f m
-      have e1 : (f.map (Int.castRingHom ℚ)).natDegree = m := by
-        rw [natDegree_map_eq_of_injective hinj, hfdeg]
-      have e2 : (g.map (Int.castRingHom ℚ)).natDegree = l := by
-        rw [natDegree_map_eq_of_injective hinj, hgdeg]
-      show resultant _ _ (f.map (Int.castRingHom ℚ)).natDegree
-        (g.map (Int.castRingHom ℚ)).natDegree = 0
-      rw [e1, e2]; exact hmap)
-  exact this.2 hcop
+  have eq := result_cast (ZMod 3) m hl
+  have bin : binomP (ZMod 3) m = C 2 * X^m := by
+    simp only [binomP,show (3 : ZMod 3) = 0 by decide,map_zero,sub_zero]
+  rw [bin,resultant_C_mul_left,resultant_X_pow_left _ _ _ (trin_deg _ hl).le] at eq
+  have coeff : (trinP (ZMod 3) h l).coeff 0 = 1 := by
+    simp [trinP,coeff_zero_eq_eval_zero,hh.ne',(hh.trans hl).ne']
+  rw [coeff, one_pow,mul_one] at eq
+  intro he
+  rw [he, Int.cast_zero] at eq
+  exact pow_ne_zero l (by decide : (2 : ZMod 3) ≠ 0) eq.symm
 
-lemma dvd_levelResultant {m h l G : ℕ} (hh : 1 ≤ h) (hhl : h < l) (t : ZMod G)
-    (ht1 : 2 * t ^ m = 3) (ht2 : 1 - t ^ h + t ^ l = 0) :
-    (G : ℤ) ∣ levelResultant m h l := by
-  rw [levelResultant_eq hh hhl]
-  have hfdeg : (2 * X ^ m - 3 : ℤ[X]).natDegree ≤ m := (natDegree_f m).le
-  have hgdeg : (1 - X ^ h + X ^ l : ℤ[X]).natDegree ≤ l := (natDegree_g hh hhl).le
-  obtain ⟨p, q, -, -, hpq⟩ := exists_mul_add_mul_eq_C_resultant
-    (2 * X ^ m - 3 : ℤ[X]) (1 - X ^ h + X ^ l : ℤ[X]) hfdeg hgdeg (Or.inr (by omega))
-  have e2 : Polynomial.eval₂ (Int.castRingHom (ZMod G)) t (2 : ℤ[X]) = 2 := by
-    simp
-  have e3 : Polynomial.eval₂ (Int.castRingHom (ZMod G)) t (3 : ℤ[X]) = 3 := by
-    simp
-  have h1 : Polynomial.eval₂ (Int.castRingHom (ZMod G)) t (2 * X ^ m - 3 : ℤ[X]) = 0 := by
-    simp only [eval₂_sub, eval₂_mul, eval₂_pow, eval₂_X, e2, e3]
-    linear_combination ht1
-  have h2 : Polynomial.eval₂ (Int.castRingHom (ZMod G)) t
-      (1 - X ^ h + X ^ l : ℤ[X]) = 0 := by
-    simp only [eval₂_add, eval₂_sub, eval₂_pow, eval₂_X, eval₂_one]
-    exact ht2
-  have := congrArg (Polynomial.eval₂ (Int.castRingHom (ZMod G)) t) hpq
-  rw [eval₂_add, eval₂_mul, eval₂_mul, eval₂_C, h1, h2] at this
-  simp only [zero_mul, add_zero, eq_intCast] at this
-  exact (ZMod.intCast_zmod_eq_zero_iff_dvd _ G).mp this.symm
-
-lemma norm_multiset_prod_le (s : Multiset ℂ) (g : ℂ → ℂ) (B : ℝ)
-    (hg : ∀ x ∈ s, ‖g x‖ ≤ B) : ‖(s.map g).prod‖ ≤ B ^ Multiset.card s := by
+private theorem norm_prod_bound (s : Multiset ℂ) (f : ℂ → ℂ) (B : ℝ)
+    (hB : ∀ z ∈ s, ‖f z‖ ≤ B) :
+    ‖(s.map f).prod‖ ≤ B ^ s.card := by
   induction s using Multiset.induction_on with
   | empty => simp
   | cons a s ih =>
-    rw [Multiset.map_cons, Multiset.prod_cons, Multiset.card_cons, pow_succ']
-    have h1 := hg a (Multiset.mem_cons_self a s)
-    have h2 := ih (fun x hx => hg x (Multiset.mem_cons_of_mem hx))
-    calc ‖g a * (s.map g).prod‖ ≤ ‖g a‖ * ‖(s.map g).prod‖ := norm_mul_le _ _
-      _ ≤ B * B ^ Multiset.card s :=
-        mul_le_mul h1 h2 (norm_nonneg _) ((norm_nonneg _).trans h1)
+    simp only [Multiset.map_cons,Multiset.prod_cons,norm_mul,Multiset.card_cons,pow_succ']
+    exact mul_le_mul (hB a (by simp)) (ih (fun z hz => hB z (by simp [hz])))
+      (norm_nonneg _) ((norm_nonneg _).trans (hB a (by simp)))
 
-lemma norm_g_le {m h l : ℕ} (hh : 1 ≤ h) (hhl : h < l) (hl : 2 * l ≤ m) (θ : ℂ)
-    (hθ : 2 * θ ^ m = 3) : ‖(1 - θ ^ h + θ ^ l)‖ ≤ 7 / 2 := by
-  have hnorm : ‖θ‖ ^ m = 3 / 2 := by
-    have := congrArg norm hθ
-    rw [norm_mul, norm_pow] at this
-    simp at this
-    linarith
-  have hge : 1 ≤ ‖θ‖ := by
-    by_contra hlt
-    have hlt' := not_le.mp hlt
-    have : ‖θ‖ ^ m < 1 := pow_lt_one₀ (norm_nonneg _) hlt' (by omega)
-    linarith
-  have h1 : ‖θ‖ ^ h ≤ ‖θ‖ ^ l := pow_le_pow_right₀ hge hhl.le
-  have h2 : (‖θ‖ ^ l) ^ 2 ≤ 3 / 2 := by
-    calc (‖θ‖ ^ l) ^ 2 = ‖θ‖ ^ (2 * l) := by ring
-      _ ≤ ‖θ‖ ^ m := pow_le_pow_right₀ hge hl
-      _ = 3 / 2 := hnorm
-  have h3 : ‖θ‖ ^ l ≤ 5 / 4 := by
-    have := pow_nonneg (norm_nonneg θ) l
-    nlinarith
-  calc ‖(1 - θ ^ h + θ ^ l)‖ ≤ ‖(1 - θ ^ h)‖ + ‖θ ^ l‖ := norm_add_le _ _
-    _ ≤ (‖(1 : ℂ)‖ + ‖θ ^ h‖) + ‖θ ^ l‖ := by gcongr; exact norm_sub_le _ _
-    _ ≤ 7 / 2 := by
-      rw [norm_pow, norm_pow, norm_one]
-      linarith
-
-lemma abs_levelResultant_lt {m h l : ℕ} (hh : 1 ≤ h) (hhl : h < l) (hl : 2 * l ≤ m) :
+private theorem result_bound {m h l : ℕ} (hh : 0 < h) (hl : h < l) (hlm : 2*l ≤ m) :
     |levelResultant m h l| < 5 ^ m := by
   have hm : 0 < m := by omega
-  rw [levelResultant_eq hh hhl]
-  set f : ℤ[X] := 2 * X ^ m - 3 with hf
-  set g : ℤ[X] := 1 - X ^ h + X ^ l with hg
-  have hinj : Function.Injective (Int.castRingHom ℂ) := Int.cast_injective
-  have hfdeg : f.natDegree = m := natDegree_f m
-  have hgdeg : g.natDegree = l := natDegree_g hh hhl
-  set fc : ℂ[X] := f.map (Int.castRingHom ℂ) with hfc
-  set gc : ℂ[X] := g.map (Int.castRingHom ℂ) with hgc
-  have hfcdeg : fc.natDegree = m := by rw [hfc, natDegree_map_eq_of_injective hinj, hfdeg]
-  have hgcdeg : gc.natDegree = l := by rw [hgc, natDegree_map_eq_of_injective hinj, hgdeg]
-  have hsplit : fc.Splits := IsAlgClosed.splits fc
-  have hprod := resultant_eq_prod_eval fc gc l hgcdeg.le hsplit
-  rw [hfcdeg] at hprod
-  have hmap := resultant_map_map f g m l (Int.castRingHom ℂ)
-  rw [← hfc, ← hgc, hprod] at hmap
-  have hlead : fc.leadingCoeff = 2 := by
-    rw [hfc, leadingCoeff_map_of_injective hinj]
-    have : f.leadingCoeff = 2 := by
-      rw [leadingCoeff, hfdeg, hf, coeff_f]
-      simp [hm.ne']
-    rw [this]; simp
-  rw [hlead] at hmap
-  have hcard : Multiset.card fc.roots = m := by
-    rw [← hfcdeg]; exact hsplit.natDegree_eq_card_roots.symm
-  have hbound : ‖(fc.roots.map gc.eval).prod‖ ≤ (7 / 2 : ℝ) ^ m := by
-    have := norm_multiset_prod_le fc.roots gc.eval (7 / 2) (fun θ hθ => by
-      have hroot := Polynomial.isRoot_of_mem_roots hθ
-      have hgθ : gc.eval θ = 1 - θ ^ h + θ ^ l := by
-        simp [hgc, hg]
-      rw [hgθ]
-      refine norm_g_le hh hhl hl θ ?_
-      have : fc.eval θ = 2 * θ ^ m - 3 := by simp [hfc, hf]
-      have h0 : fc.eval θ = 0 := hroot
-      linear_combination (by rw [this] at h0; exact h0 : 2 * θ ^ m - 3 = 0))
-    rwa [hcard] at this
-  set R := Polynomial.resultant f g m l with hR
-  have hRn : |(R : ℝ)| ≤ 2 ^ l * (7 / 2 : ℝ) ^ m := by
-    have h1 : ‖((R : ℤ) : ℂ)‖ = |(R : ℝ)| := Complex.norm_intCast R
-    have h2 : ((R : ℤ) : ℂ) = 2 ^ l * (fc.roots.map gc.eval).prod := by
-      rw [hmap]; simp
-    rw [← h1, h2, norm_mul, norm_pow]
-    simp only [Complex.norm_ofNat]
-    exact mul_le_mul_of_nonneg_left hbound (by positivity)
-  have hsq : (R : ℝ) ^ 2 < ((5 : ℝ) ^ m) ^ 2 := by
-    have h1 : |(R : ℝ)| ^ 2 ≤ (2 ^ l * (7 / 2 : ℝ) ^ m) ^ 2 :=
-      pow_le_pow_left₀ (abs_nonneg _) hRn 2
-    rw [sq_abs] at h1
-    have h2 : ((2 : ℝ) ^ l) ^ 2 ≤ 2 ^ m := by
-      rw [← pow_mul, mul_comm]
-      exact pow_le_pow_right₀ (by norm_num) hl
-    have hb : ((7 / 2 : ℝ) ^ m) ^ 2 = (49 / 4 : ℝ) ^ m := by
-      rw [← pow_mul, mul_comm, pow_mul]; norm_num
-    have h3 : (2 ^ l * (7 / 2 : ℝ) ^ m) ^ 2 ≤ (49 / 2 : ℝ) ^ m := by
-      calc (2 ^ l * (7 / 2 : ℝ) ^ m) ^ 2 = ((2 : ℝ) ^ l) ^ 2 * ((7 / 2 : ℝ) ^ m) ^ 2 := by ring
-        _ ≤ 2 ^ m * ((7 / 2 : ℝ) ^ m) ^ 2 :=
-            mul_le_mul_of_nonneg_right h2 (by positivity)
-        _ = (49 / 2 : ℝ) ^ m := by rw [hb, ← mul_pow]; norm_num
-    have h4 : (49 / 2 : ℝ) ^ m < 25 ^ m :=
-      pow_lt_pow_left₀ (by norm_num) (by norm_num) hm.ne'
-    calc (R : ℝ) ^ 2 ≤ _ := h1
-      _ ≤ _ := h3
-      _ < 25 ^ m := h4
-      _ = ((5 : ℝ) ^ m) ^ 2 := by rw [← pow_mul, mul_comm, pow_mul]; norm_num
-  have hlt : |(R : ℝ)| < (5 : ℝ) ^ m :=
-    abs_lt_of_sq_lt_sq hsq (by positivity)
-  exact_mod_cast hlt
+  let f := binomP ℂ m
+  let g := trinP ℂ h l
+  have df : f.natDegree = m := binom_deg (by norm_num) m
+  have split : f.Splits := IsAlgClosed.splits _
+  have lc : f.leadingCoeff = 2 := by
+    unfold f binomP
+    rw [leadingCoeff_sub_of_degree_lt, leadingCoeff_C_mul_X_pow]
+    apply degree_lt_degree
+    simpa [natDegree_C_mul_X_pow _ _ (by norm_num : (2 : ℂ) ≠ 0)] using hm
+  have val_bound (z : ℂ) (hz : z ∈ f.roots) : ‖g.eval z‖ ≤ 7/2 := by
+    have root := isRoot_of_mem_roots hz
+    have root' : (2 : ℂ)*z^m = 3 := by simpa [Polynomial.IsRoot,f,binomP,sub_eq_zero] using root
+    have nr := congrArg norm root'
+    rw [norm_mul,norm_pow] at nr
+    norm_num at nr
+    have one : 1 ≤ ‖z‖ := (one_le_pow_iff_of_nonneg (norm_nonneg z) hm.ne').mp (by linarith)
+    have bound (i : ℕ) (hi : i ≤ l) : ‖z‖ ^ i ≤ 5/4 := by
+      have le := pow_le_pow_right₀ one (show i*2 ≤ m by omega)
+      rw [pow_mul] at le
+      nlinarith
+    calc
+      ‖g.eval z‖ = ‖1 - z^h + z^l‖ := by simp [g,trinP]
+      _ ≤ ‖1 - z^h‖ + ‖z^l‖ := norm_add_le .. 
+      _ ≤ (‖(1 : ℂ)‖ + ‖z^h‖) + ‖z^l‖ := by gcongr; exact norm_sub_le .. 
+      _ ≤ 7/2 := by rw [norm_one,norm_pow,norm_pow]; linarith [bound h hl.le,bound l le_rfl]
+  have prod_le := norm_prod_bound f.roots g.eval (7/2) val_bound
+  rw [← split.natDegree_eq_card_roots,df] at prod_le
+  have small : (2 : ℝ)^l < (10/7 : ℝ)^m := calc
+    _ < ((10/7 : ℝ)^2)^l := pow_lt_pow_left₀ (by norm_num) (by norm_num) (by omega)
+    _ = (10/7 : ℝ)^(2*l) := (pow_mul ..).symm
+    _ ≤ _ := pow_le_pow_right₀ (by norm_num) hlm
+  have eq : (levelResultant m h l : ℂ) = f.leadingCoeff ^ l * (f.roots.map g.eval).prod := by
+    rw [result_cast ℂ m hl]
+    change f.resultant g m l = _
+    rw [← df]
+    exact resultant_eq_prod_eval _ _ _ (trin_deg _ hl).le split
+  have total : ‖(levelResultant m h l : ℂ)‖ < (5 : ℝ)^m := calc
+    _ = (2 : ℝ)^l * ‖(f.roots.map g.eval).prod‖ := by rw [eq,lc,norm_mul,norm_pow]; norm_num
+    _ ≤ 2^l * (7/2 : ℝ)^m := mul_le_mul_of_nonneg_left prod_le (by positivity)
+    _ < (10/7 : ℝ)^m * (7/2 : ℝ)^m := mul_lt_mul_of_pos_right small (by positivity)
+    _ = _ := by rw [← mul_pow]; norm_num
+  rw [Complex.norm_intCast] at total
+  exact_mod_cast total
 
-end Resultant
+private theorem bezout_unit {G : Type*} [CommGroup G] {m n : ℕ} (hc : Nat.Coprime m n)
+    (a c : G) (he : a ^ m = c ^ n) :
+    ∃ t : G, t ^ (m : ℤ) = c ∧ t ^ (n : ℤ) = a := by
+  let u := m.gcdA n
+  let v := m.gcdB n
+  have one : (m : ℤ)*u + (n : ℤ)*v = 1 := by
+    rw [← Nat.gcd_eq_gcd_ab, hc.gcd_eq_one]
+    rfl
+  have e : a ^ (m : ℤ) = c ^ (n : ℤ) := by simpa using he
+  refine ⟨c^u * a^v, ?_, ?_⟩
+  · rw [mul_zpow, ← zpow_mul c u, Int.mul_comm u, ← zpow_mul a v, Int.mul_comm v,
+      zpow_mul a (m : ℤ), e, ← zpow_mul, ← zpow_add, one,zpow_one]
+  · rw [mul_zpow, ← zpow_mul, Int.mul_comm u, zpow_mul, ← e, ← zpow_mul, ← zpow_mul,
+      ← zpow_add, Int.mul_comm v, one,zpow_one]
 
-section Algebra
+private theorem unit_ratio {G : Type*} [CommGroup G] (x y t : G) {m n : ℕ}
+    (tm : t^(m : ℤ) = y/x) (tn : t^(n : ℤ) = x^422/y^266) (i b : ℕ) :
+    t^((n : ℤ)*i - (m : ℤ)*b) = x^(422*i+b) / y^(266*i+b) := by
+  rw [zpow_sub,zpow_mul,zpow_mul,tm,tn,zpow_natCast,zpow_natCast]
+  rw [div_pow, div_pow, ← div_eq_mul_inv, div_div_div_eq, pow_add, pow_add, pow_mul, pow_mul]
 
-lemma exists_tau {Γ : Type} [CommGroup Γ] (α β : Γ) (m n : ℕ) (hcop : Nat.Coprime m n)
-    (h : α ^ m = β ^ n) : ∃ τ : Γ, τ ^ n = α ∧ τ ^ m = β := by
-  have hb := Nat.gcd_eq_gcd_ab m n
-  rw [hcop.gcd_eq_one] at hb
-  set s := Nat.gcdA m n
-  set r := Nat.gcdB m n
-  have hz : α ^ (m : ℤ) = β ^ (n : ℤ) := by simpa [zpow_natCast] using h
-  have h1 : α ^ ((m : ℤ) * s) = β ^ ((n : ℤ) * s) := by
-    rw [zpow_mul, zpow_mul, hz]
-  have h2 : β ^ ((n : ℤ) * r) = α ^ ((m : ℤ) * r) := by
-    rw [zpow_mul, zpow_mul, hz]
-  refine ⟨α ^ r * β ^ s, ?_, ?_⟩
-  · rw [← zpow_natCast, mul_zpow, ← zpow_mul, ← zpow_mul]
-    calc α ^ (r * (n : ℤ)) * β ^ (s * (n : ℤ))
-        = α ^ ((n : ℤ) * r) * β ^ ((n : ℤ) * s) := by rw [mul_comm r, mul_comm s]
-      _ = α ^ ((n : ℤ) * r) * α ^ ((m : ℤ) * s) := by rw [h1]
-      _ = α ^ ((n : ℤ) * r + (m : ℤ) * s) := (zpow_add _ _ _).symm
-      _ = α := by rw [show (n : ℤ) * r + (m : ℤ) * s = 1 by simpa [add_comm] using hb.symm, zpow_one]
-  · rw [← zpow_natCast, mul_zpow, ← zpow_mul, ← zpow_mul]
-    calc α ^ (r * (m : ℤ)) * β ^ (s * (m : ℤ))
-        = α ^ ((m : ℤ) * r) * β ^ ((m : ℤ) * s) := by rw [mul_comm r, mul_comm s]
-      _ = β ^ ((n : ℤ) * r) * β ^ ((m : ℤ) * s) := by rw [h2]
-      _ = β ^ ((n : ℤ) * r + (m : ℤ) * s) := (zpow_add _ _ _).symm
-      _ = β := by rw [show (n : ℤ) * r + (m : ℤ) * s = 1 by simpa [add_comm] using hb.symm, zpow_one]
+private theorem prefix_sum {R : Type*} [CommRing R] {m n : ℕ} {w : List Bool}
+    (t : Rˣ) (hl : w.length = m)
+    (hrel : ∀ i, i ≤ m → ((run (w.take i)).2.1 : R) =
+      ((run (w.take i)).1 : R) * (↑(t ^ discrepancy m n w i) : R)) :
+    ((run w).2.2 : R) = ((run w).1 : R) *
+      ∑ j ∈ Finset.range m, (↑(t ^ discrepancy m n w (j+1)) : R) := by
+  have aux (i : ℕ) (hi : i ≤ m) :
+      ((run (w.take i)).2.2 : R) = ((run (w.take i)).1 : R) *
+        ∑ j ∈ Finset.range i, (↑(t ^ discrepancy m n w (j+1)) : R) := by
+    induction i with
+    | zero => simp [run]
+    | succ i ih =>
+      have hlt : i < w.length := by omega
+      have newq := hrel (i+1) hi
+      have run' : run (w.take (i+1)) = step (run (w.take i)) w[i] := by
+        rw [List.take_succ_eq_append_getElem hlt,run_snoc]
+      rw [Finset.sum_range_succ, mul_add, ← newq, run']
+      simp only [step, Nat.cast_add,Nat.cast_mul]
+      rw [ih (by omega), mul_assoc]
+  simpa [← hl] using aux m le_rfl
 
-lemma term_identity {R : Type} [CommRing R] (A B T2 T3 t : R) (m n i b ν e : ℕ)
-    (hi : i ≤ m) (hb : b ≤ n) (hn : t ^ n * A = B) (hm : t ^ m * T2 = T3)
-    (he : e + m * b = n * i + ν) :
-    (B ^ i * T2 ^ b * A ^ (m - i) * T3 ^ (n - b)) * t ^ ν = A ^ m * T3 ^ n * t ^ e := by
-  obtain ⟨i', rfl⟩ := Nat.exists_eq_add_of_le hi
-  obtain ⟨b', rfl⟩ := Nat.exists_eq_add_of_le hb
-  rw [Nat.add_sub_cancel_left, Nat.add_sub_cancel_left]
-  subst hn hm
-  have : t ^ ((b + b') * i + (i + i') * b' + ν) = t ^ ((i + i') * (b + b') + e) := by
-    congr 1; nlinarith
-  calc ((t ^ (b + b') * A) ^ i * T2 ^ b * A ^ i' * (t ^ (i + i') * T2) ^ b') * t ^ ν
-      = A ^ (i + i') * T2 ^ (b + b') * t ^ ((b + b') * i + (i + i') * b' + ν) := by ring
-    _ = A ^ (i + i') * T2 ^ (b + b') * t ^ ((i + i') * (b + b') + e) := by rw [this]
-    _ = _ := by ring
-
-lemma exists_t {G m n : ℕ} (hcop : Nat.Coprime m n) (h2 : IsUnit (2 : ZMod G))
-    (h3 : IsUnit (3 : ZMod G)) (hPQ : (3 : ZMod G) ^ (266 * m + n) = 2 ^ (422 * m + n)) :
-    ∃ t : ZMod G, t ^ n * 3 ^ 266 = 2 ^ 422 ∧ t ^ m * 2 = 3 := by
-  obtain ⟨u2, hu2⟩ := h2
-  obtain ⟨u3, hu3⟩ := h3
-  have key : (u2 ^ 422) ^ m * u2 ^ n = u3 ^ n * (u3 ^ 266) ^ m := by
+-- Modulo a common divisor, both bases are units. The power t^f at each boundary
+-- is the ratio of its prefix products Q/P, so summing the powers recovers S/P.
+private theorem modular_sum {R : Type*} [CommRing R] {m n : ℕ} (hp : 0 < n)
+    (hc : Nat.Coprime m n) {w : List Bool} (hw : IsPositiveClosing m n w)
+    {k : ℕ → ℤ} (hk : IsLevels m n w k)
+    (hD : (wordD w : R) = 0) (hS : (wordS w : R) = 0) :
+    ∃ t : Rˣ, 2*(t : R)^m = 3 ∧
+      ∑ r ∈ Finset.range m, (↑(t ^ height m k r) : R) = 0 := by
+  classical
+  have hm : 0 < m := by
+    have le := List.count_le_length (a := true) (l := w)
+    rw [hw.1, hw.2.1] at le
+    omega
+  have eq : (2 : R)^(422*m+n) = 3^(266*m+n) := by
+    simpa [wordD,(run_pq w).1,(run_pq w).2,hw.1,hw.2.1,sub_eq_zero] using hD
+  have cop : IsCoprime (2 : R) 3 := ⟨-1,1,by ring⟩
+  have cp : IsCoprime ((2 : R)^(422*m+n)) (3^(266*m+n)) := cop.pow
+  have uu : IsUnit ((3 : R)^(266*m+n)) := isCoprime_self.mp (eq ▸ cp)
+  obtain ⟨x,hx⟩ := (isUnit_pow_iff (show 422*m+n ≠ 0 by omega)).mp (eq ▸ uu : IsUnit ((2 : R)^(422*m+n)))
+  obtain ⟨y,hy⟩ := (isUnit_pow_iff (show 266*m+n ≠ 0 by omega)).mp uu
+  have ep : x^(422*m+n) = y^(266*m+n) := by
     apply Units.ext
-    simp only [Units.val_mul, Units.val_pow_eq_pow_val, hu2, hu3]
-    rw [← pow_mul, ← pow_mul, ← pow_add, ← pow_add, add_comm n (266 * m)]
-    exact hPQ.symm
-  have hαβ : ((u2 ^ 422) / (u3 ^ 266)) ^ m = (u3 / u2) ^ n := by
-    rw [div_pow, div_pow, div_eq_div_iff_mul_eq_mul]
-    exact key
-  obtain ⟨τ, h1, h2⟩ := exists_tau _ _ m n hcop hαβ
-  refine ⟨(τ : ZMod G), ?_, ?_⟩
-  · have : τ ^ n * u3 ^ 266 = u2 ^ 422 := by
-      rw [h1, div_mul_cancel]
-    have := congrArg Units.val this
-    simpa [Units.val_mul, Units.val_pow_eq_pow_val, hu2, hu3] using this
-  · have : τ ^ m * u2 = u3 := by
-      rw [h2, div_mul_cancel]
-    have := congrArg Units.val this
-    simpa [Units.val_mul, Units.val_pow_eq_pow_val, hu2, hu3] using this
+    simpa only [Units.val_pow_eq_pow_val,hx,hy] using eq
+  have rel : (x^422/y^266)^m = (y/x)^n := by
+    rw [div_pow,div_pow,div_eq_div_iff_mul_eq_mul,mul_comm (y^n)]
+    simpa only [pow_add,pow_mul] using ep
+  obtain ⟨t,tm,tn⟩ := bezout_unit hc _ _ rel
+  refine ⟨t,?_,?_⟩
+  · have e : x*t^m = y := eq_div_iff_mul_eq''.mp (by simpa using tm)
+    simpa only [Units.val_mul,Units.val_pow_eq_pow_val,hx,hy] using congrArg Units.val e
+  have hrel (i : ℕ) (hi : i ≤ m) : ((run (w.take i)).2.1 : R) =
+      ((run (w.take i)).1 : R) * (↑(t ^ discrepancy m n w i) : R) := by
+    let b := (w.take i).count true
+    have e' : y^(266*i+b) * t^((n : ℤ)*i-(m : ℤ)*b) = x^(422*i+b) :=
+      eq_div_iff_mul_eq''.mp (unit_ratio x y t tm tn i b)
+    have el : (w.take i).length = i := by simp [hw.1,hi]
+    simpa only [(run_pq (w.take i)).1,(run_pq (w.take i)).2,el,Nat.cast_pow,Nat.cast_ofNat,
+      Units.val_mul,Units.val_pow_eq_pow_val,hx,hy,b,discrepancy] using (congrArg Units.val e').symm
+  have sum := prefix_sum t hw.1 hrel
+  have ps : IsUnit ((run w).1 : R) := by
+    rw [(run_pq w).1,Nat.cast_pow,Nat.cast_ofNat,← hy]
+    exact y.isUnit.pow _
+  have disc_zero : (∑ j ∈ Finset.range m, (↑(t ^ discrepancy m n w (j+1)) : R)) = 0 := by
+    apply ps.mul_left_cancel
+    rw [mul_zero,← sum]
+    simpa only [wordS, Int.cast_natCast] using hS
+  obtain ⟨μ,hmin,lev⟩ := hk
+  have exp_zero : ∑ j ∈ Finset.range m, (↑(t ^ exponent m n w μ (j+1)) : R) = 0 := by
+    simp only [exponent,sub_eq_add_neg,zpow_add,Units.val_mul,← Finset.sum_mul,disc_zero,zero_mul]
+  let e := resEquiv hm hc w μ
+  let F (r : ℕ) := (↑(t ^ height m k r) : R)
+  change ∑ r ∈ Finset.range m, F r = 0
+  rw [← Fin.sum_univ_eq_sum_range,← e.sum_comp (fun r : Fin m => F r.val)]
+  calc
+    _ = ∑ j : Fin m, (↑(t ^ exponent m n w μ (j.val+1)) : R) := by
+      apply Finset.sum_congr rfl
+      intro j _
+      have eqe := lev (j.val+1) ⟨by omega,by omega⟩
+      change (↑(t ^ height m k (residue m (exponent m n w μ (j.val+1)))) : R) = _
+      rw [show height m k (residue m (exponent m n w μ (j.val+1))) = exponent m n w μ (j.val+1) from eqe.symm]
+    _ = 0 := (Fin.sum_univ_eq_sum_range (fun j => (↑(t ^ exponent m n w μ (j+1)) : R)) m).trans exp_zero
 
-end Algebra
+private abbrev divisor (w : List Bool) := Int.gcd (wordD w) (wordS w)
 
-section Root
+private theorem gcd_data {m n : ℕ} (hp : 0 < n) (hc : Nat.Coprime m n) {w : List Bool}
+    (hw : IsPositiveClosing m n w) {k : ℕ → ℤ} (hk : IsLevels m n w k) :
+    ∃ t : (ZMod (divisor w))ˣ, 2*(t : ZMod (divisor w))^m = 3 ∧
+      ∑ r ∈ Finset.range m, (↑(t ^ height m k r) : ZMod (divisor w)) = 0 := by
+  apply modular_sum hp hc hw hk
+  · exact (ZMod.intCast_zmod_eq_zero_iff_dvd ..).mpr (Int.gcd_dvd_left ..)
+  · exact (ZMod.intCast_zmod_eq_zero_iff_dvd ..).mpr (Int.gcd_dvd_right ..)
 
-variable {m n : ℕ} {w : List Bool} {k : ℕ → ℤ}
-
-lemma wordS_cast (hw : w.length = m) (hc : w.count true = n) (G : ℕ) :
-    ((wordS w : ℤ) : ZMod G) = ∑ i ∈ Finset.Icc 1 m,
-      (2 : ZMod G) ^ (422 * i + (w.take i).count true) *
-        3 ^ (266 * (m - i) + (n - (w.take i).count true)) := by
-  unfold wordS
-  rw [run_snd_snd, hw, hc]
-  push_cast
-  rfl
-
-lemma exists_root_mod (hn : 0 < n) (hnm : n < m) (hcop : Nat.Coprime m n)
-    (hw : w.length = m) (hc : w.count true = n) (hL : IsLevels m n w k)
-    (hk : ∀ ρ, ρ < m → 0 ≤ k ρ) {G : ℕ} (hGD : (G : ℤ) ∣ wordD w)
-    (hGS : (G : ℤ) ∣ wordS w) :
-    ∃ t : ZMod G, 2 * t ^ m = 3 ∧
-      ∑ ρ ∈ Finset.range m, t ^ ρ * (t ^ m) ^ (k ρ).toNat = 0 := by
-  have hm : 0 < m := by omega
-  have hm0 : (0 : ℤ) < m := by exact_mod_cast hm
-  have ha : 422 * m + n ≠ 0 := by omega
-  have hb : 266 * m + n ≠ 0 := by omega
-  have hD := wordD_eq w
-  rw [hw, hc] at hD
-  have hPQ : (3 : ZMod G) ^ (266 * m + n) = 2 ^ (422 * m + n) := by
-    have := (ZMod.intCast_zmod_eq_zero_iff_dvd _ G).mpr hGD
-    rw [hD] at this
-    push_cast at this
-    exact (sub_eq_zero.mp this).symm
-  have h2G : ¬ 2 ∣ G := by
-    intro h
-    have h1 : (2 : ℤ) ∣ wordD w := dvd_trans (by exact_mod_cast h) hGD
-    rw [hD] at h1
-    have h3 : (2 : ℤ) ∣ 3 ^ (266 * m + n) := by
-      have := dvd_sub (dvd_pow_self (2 : ℤ) ha) h1
-      simpa using this
-    have := Int.prime_two.dvd_of_dvd_pow h3
-    omega
-  have h3G : ¬ 3 ∣ G := by
-    intro h
-    have h1 : (3 : ℤ) ∣ wordD w := dvd_trans (by exact_mod_cast h) hGD
-    rw [hD] at h1
-    have h3 : (3 : ℤ) ∣ 2 ^ (422 * m + n) := by
-      have := dvd_add (dvd_pow_self (3 : ℤ) hb) h1
-      have e : (3 : ℤ) ^ (266 * m + n) + (2 ^ (422 * m + n) - 3 ^ (266 * m + n)) =
-          2 ^ (422 * m + n) := by ring
-      rwa [e] at this
-    have := Int.prime_three.dvd_of_dvd_pow h3
-    omega
-  have h2u : IsUnit (2 : ZMod G) := by
-    simpa using ZMod.isUnit_prime_of_not_dvd Nat.prime_two h2G
-  have h3u : IsUnit (3 : ZMod G) := by
-    simpa using ZMod.isUnit_prime_of_not_dvd Nat.prime_three h3G
-  obtain ⟨t, htn, htm⟩ := exists_t hcop h2u h3u hPQ
-  refine ⟨t, by rw [mul_comm]; exact htm, ?_⟩
-  obtain ⟨μ, hμ, hk'⟩ := hL
-  have hμle : μ ≤ 0 := by
-    have := hμ.2 ⟨m, by simp only [Set.mem_Icc]; omega, rfl⟩
-    simp only at this
-    rw [disc_len hw hc] at this
-    exact this
-  have hnn : ∀ i ∈ Set.Icc 1 m, 0 ≤ exponent m n w μ i := by
-    intro i hi
-    unfold exponent
-    have := hμ.2 ⟨i, hi, rfl⟩
-    linarith
-  have hS0 : ((wordS w : ℤ) : ZMod G) = 0 := (ZMod.intCast_zmod_eq_zero_iff_dvd _ G).mpr hGS
-  have hν : (((-μ).toNat : ℕ) : ℤ) = -μ := Int.toNat_of_nonneg (by omega)
-  have hterm : ∀ i ∈ Finset.Icc 1 m,
-      (2 : ZMod G) ^ (422 * i + (w.take i).count true) *
-        3 ^ (266 * (m - i) + (n - (w.take i).count true)) * t ^ (-μ).toNat =
-      3 ^ (266 * m + n) * t ^ (exponent m n w μ i).toNat := by
-    intro i hi
-    rw [Finset.mem_Icc] at hi
-    have hbi := count_take_le w i
-    rw [hc] at hbi
-    have he : (exponent m n w μ i).toNat + m * (w.take i).count true = n * i + (-μ).toNat := by
-      have h1 : (((exponent m n w μ i).toNat : ℕ) : ℤ) = exponent m n w μ i :=
-        Int.toNat_of_nonneg (hnn i (by simp only [Set.mem_Icc]; exact hi))
-      zify
-      rw [h1, hν]
-      unfold exponent discrepancy
-      ring
-    have := term_identity (3 ^ 266 : ZMod G) (2 ^ 422) 2 3 t m n i ((w.take i).count true)
-      (-μ).toNat (exponent m n w μ i).toNat hi.2 hbi htn htm he
-    have e : (3 : ZMod G) ^ (266 * m + n) = (3 ^ 266) ^ m * 3 ^ n := by rw [pow_add, pow_mul]
-    rw [pow_add, pow_add, pow_mul, pow_mul, ← mul_assoc, e]
-    exact this
-  have hsum : ((wordS w : ℤ) : ZMod G) * t ^ (-μ).toNat =
-      3 ^ (266 * m + n) * ∑ i ∈ Finset.Icc 1 m, t ^ (exponent m n w μ i).toNat := by
-    rw [wordS_cast hw hc G, Finset.sum_mul, Finset.mul_sum]
-    exact Finset.sum_congr rfl hterm
-  rw [hS0, zero_mul] at hsum
-  have hzero : ∑ i ∈ Finset.Icc 1 m, t ^ (exponent m n w μ i).toNat = 0 :=
-    ((h3u.pow _).mul_right_eq_zero).mp hsum.symm
-  rw [← hzero]
-  symm
-  have hmem : ∀ i, i ∈ Finset.Icc 1 m → i ∈ Set.Icc 1 m := fun i hi => by simpa using hi
-  apply Finset.sum_bij (fun i _ => (exponent m n w μ i % m).toNat)
-  · intro i hi
-    rw [Finset.mem_range]
-    have := Int.emod_lt_of_pos (exponent m n w μ i) hm0
-    omega
-  · intro i hi j hj h
-    have a := Int.emod_nonneg (exponent m n w μ i) hm0.ne'
-    have b := Int.emod_nonneg (exponent m n w μ j) hm0.ne'
-    exact residue_inj (w := w) (μ := μ) hcop (hmem i hi) (hmem j hj) (by omega)
-  · intro ρ hρ
-    obtain ⟨i, hi, h⟩ := residue_surj (w := w) hm hcop μ ρ (Finset.mem_range.mp hρ)
-    exact ⟨i, by simpa using hi, h⟩
-  · intro i hi
-    have h1 := hk' i (hmem i hi)
-    set ρ := (exponent m n w μ i % m).toNat with hρ
-    have hρlt : ρ < m := by
-      have := Int.emod_lt_of_pos (exponent m n w μ i) hm0
-      have := Int.emod_nonneg (exponent m n w μ i) hm0.ne'
-      omega
-    have hkρ := hk ρ hρlt
-    have h2 : (exponent m n w μ i).toNat = ρ + m * (k ρ).toNat := by
-      zify
-      rw [Int.toNat_of_nonneg (hnn i (hmem i hi)), Int.toNat_of_nonneg hkρ]
-      exact h1
-    show t ^ (exponent m n w μ i).toNat = t ^ ρ * (t ^ m) ^ (k ρ).toNat
-    rw [h2, pow_add, pow_mul]
-
-end Root
-
-section Final
-
-lemma subsingleton_of_root {G m : ℕ} (t : ZMod G) (ht1 : 2 * t ^ m = 3)
-    (hsum : ∑ ρ ∈ Finset.range m, t ^ ρ = 0) : G = 1 := by
-  have hg := geom_sum_mul t m
-  rw [hsum, zero_mul] at hg
-  have h1 : (1 : ZMod G) = 0 := by linear_combination (-1 : ZMod G) * ht1 + 2 * hg.symm
-  exact ZMod.subsingleton_iff.mp (subsingleton_of_zero_eq_one h1.symm)
-
-lemma root_of_profile {G m h l : ℕ} (_hh : 1 ≤ h) (hhl : h < l) (hlm : l ≤ m) (t : ZMod G)
-    (ht1 : 2 * t ^ m = 3)
-    (hsum : ∑ ρ ∈ Finset.range m, t ^ ρ * (t ^ m) ^ (profile h l ρ).toNat = 0) :
-    1 - t ^ h + t ^ l = 0 := by
-  have hsplit : ∑ ρ ∈ Finset.range m, t ^ ρ * (t ^ m) ^ (profile h l ρ).toNat =
-      ∑ ρ ∈ Finset.range m, t ^ ρ +
-        ∑ ρ ∈ Finset.Ico h l, t ^ ρ * (t ^ m - 1) := by
-    have hfilter : (Finset.range m).filter (fun ρ => h ≤ ρ ∧ ρ < l) = Finset.Ico h l := by
-      ext ρ; simp only [Finset.mem_filter, Finset.mem_range, Finset.mem_Ico]; omega
-    rw [← hfilter, Finset.sum_filter, ← Finset.sum_add_distrib]
+private theorem gcd_flat {m n : ℕ} (hp : 0 < n) (hc : Nat.Coprime m n) {w : List Bool}
+    (hw : IsPositiveClosing m n w) {k : ℕ → ℤ} (hk : IsLevels m n w k)
+    (flat : ∀ r, r < m → k r = 0) : divisor w = 1 := by
+  obtain ⟨t,tx,hs⟩ := gcd_data hp hc hw hk
+  let x : ZMod (divisor w) := t
+  have sum0 : ∑ r ∈ Finset.range m, x^r = 0 := by
+    convert hs using 1
     apply Finset.sum_congr rfl
-    intro ρ _
-    unfold profile
-    by_cases hc : h ≤ ρ ∧ ρ < l
-    · simp only [hc, and_self, ite_true]; simp; ring
-    · simp only [hc, ite_false]; simp
-  rw [hsplit, ← Finset.sum_mul] at hsum
-  have gX := geom_sum_mul t m
-  have gY := geom_sum_Ico_mul t (show h ≤ l from hhl.le)
-  linear_combination (2 * (t - 1)) * hsum - 2 * gX - 2 * (t ^ m - 1) * gY -
-    (1 + t ^ l - t ^ h) * ht1
+    intro r hr
+    simp [height,flat r (Finset.mem_range.mp hr),x]
+  have geom := geom_sum_mul x m
+  rw [sum0,zero_mul] at geom
+  have zero : (1 : ZMod (divisor w)) = 0 := by
+    change 2*x^m = 3 at tx
+    linear_combination -tx - 2*geom
+  exact ZMod.one_eq_zero_iff.mp zero
 
-end Final
+-- The raised interval contributes an extra geometric sum multiplied by x^m-1.
+private theorem profile_root {R : Type*} [CommRing R] {m h l : ℕ}
+    (hl : h ≤ l) (hlm : l ≤ m) {k : ℕ → ℤ}
+    (hk : ∀ r, r < m → k r = profile h l r) (t : Rˣ)
+    (tx : 2*(t : R)^m = 3) (hs : ∑ r ∈ Finset.range m, (↑(t ^ height m k r) : R) = 0) :
+    1 - (t : R)^h + (t : R)^l = 0 := by
+  let x : R := t
+  change 2*x^m = 3 at tx
+  have point (i : ℕ) (hi : i < m) : (↑(t ^ height m k i) : R) =
+      x^i + (x^m-1) * (if h ≤ i ∧ i < l then x^i else 0) := by
+    unfold height
+    rw [hk i hi]
+    by_cases mem : h ≤ i ∧ i < l <;> simp [profile,mem,zpow_add,x]
+    ring
+  have fi : (Finset.range m).filter (fun i => h ≤ i ∧ i < l) = Finset.Ico h l := by
+    ext r
+    simp only [Finset.mem_filter,Finset.mem_range,Finset.mem_Ico]
+    omega
+  have zero : (∑ i ∈ Finset.range m, x^i) + (x^m-1)*(∑ i ∈ Finset.Ico h l, x^i) = 0 := by
+    rw [← hs]
+    symm
+    calc
+      _ = ∑ i ∈ Finset.range m, (x^i + (x^m-1) * (if h ≤ i ∧ i < l then x^i else 0)) :=
+        Finset.sum_congr rfl (fun i hi => point i (Finset.mem_range.mp hi))
+      _ = _ := by rw [Finset.sum_add_distrib, ← Finset.mul_sum, ← Finset.sum_filter, fi]
+  have vanish : (x^m-1)*(1-x^h+x^l) = 0 := by
+    linear_combination (x-1)*zero - geom_sum_mul x m - (x^m-1)*(geom_sum_Ico_mul x hl)
+  change 1-x^h+x^l = 0
+  linear_combination 2*vanish - (1-x^h+x^l)*tx
 
-lemma isPositiveClosing_of {m n : ℕ} {w w' : List Bool} (hw : IsPositiveClosing m n w)
-    (hl : w'.length = m) (hc : w'.count true = n) : IsPositiveClosing m n w' := by
-  obtain ⟨h1, h2, h3⟩ := hw
-  refine ⟨hl, hc, ?_⟩
-  rw [wordD_eq, hl, hc]
-  rw [wordD_eq, h1, h2] at h3
-  exact h3
+private theorem gcd_result {m n h l : ℕ} (hp : 0 < n) (hc : Nat.Coprime m n)
+    {w : List Bool} (hw : IsPositiveClosing m n w) {k : ℕ → ℤ} (hk : IsLevels m n w k)
+    (hl : h < l) (bd : l ≤ m) (pk : ∀ r, r < m → k r = profile h l r) :
+    (divisor w : ℤ) ∣ levelResultant m h l := by
+  obtain ⟨t,tx,hs⟩ := gcd_data hp hc hw hk
+  have root := profile_root hl.le bd pk t tx hs
+  obtain ⟨p,q,_,_,bez⟩ := exists_mul_add_mul_eq_C_resultant (binomP ℤ m) (trinP ℤ h l)
+    (m := m) (n := l) (binom_deg (by decide) _).le (trin_deg _ hl).le (Or.inl (by omega))
+  apply (ZMod.intCast_zmod_eq_zero_iff_dvd ..).mp
+  rw [result_eq m hl]
+  have e := congrArg (Polynomial.eval₂ (Int.castRingHom (ZMod (divisor w))) (t : ZMod (divisor w))) bez
+  rw [eval₂_C] at e
+  simpa [binomP,trinP,tx,root] using e.symm
 
+/-- Claim L11914. -/
 theorem claim : statement := by
-  intro m n hn hnm hcop w hpos
-  have hm : 0 < m := by omega
-  obtain ⟨hw, hc, hD⟩ := hpos
-  refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩
-  · intro μ _ i hi j hj h
-    exact residue_inj hcop hi hj h
-  · exact levels_exists hm hcop
-  · intro k hL
-    exact levels_forward hn hnm hcop hw hc hL
-  · intro k hk hk0 hF
-    obtain ⟨w', hl', hc', hL'⟩ := levels_converse hn hnm hk hk0 hF
-    exact ⟨w', isPositiveClosing_of ⟨hw, hc, hD⟩ hl' hc', hL'⟩
-  · intro k hL hkm
-    obtain ⟨hknn, hk0, hF⟩ := levels_forward hn hnm hcop hw hc hL
-    refine ⟨jumps_one_iff hm hknn hk0 hkm, ?_, no_two_jumps hn hnm hk0 hknn hF hkm hm,
-      jumps_three_iff hn hnm hk0 hknn hF hkm, ?_⟩
-    · intro hJ
-      have hz := (jumps_one_iff hm hknn hk0 hkm).mp hJ
-      obtain ⟨t, ht1, hsum⟩ := exists_root_mod hn hnm hcop hw hc hL hknn
-        (G := Int.gcd (wordD w) (wordS w)) (Int.gcd_dvd_left _ _) (Int.gcd_dvd_right _ _)
-      refine subsingleton_of_root t ht1 ?_
-      rw [← hsum]
-      exact Finset.sum_congr rfl (fun ρ hρ => by rw [hz ρ (Finset.mem_range.mp hρ)]; simp)
-    · intro h l hh hhl hl hprof
-      have hl1 := (le_min_iff.mp hl).1
-      have hl2 := (le_min_iff.mp hl).2
-      obtain ⟨t, ht1, hsum⟩ := exists_root_mod hn hnm hcop hw hc hL hknn
-        (G := Int.gcd (wordD w) (wordS w)) (Int.gcd_dvd_left _ _) (Int.gcd_dvd_right _ _)
-      have hsum' : ∑ ρ ∈ Finset.range m, t ^ ρ * (t ^ m) ^ (profile h l ρ).toNat = 0 := by
-        rw [← hsum]
-        exact Finset.sum_congr rfl (fun ρ hρ => by rw [hprof ρ (Finset.mem_range.mp hρ)])
-      exact ⟨levelResultant_ne_zero hh hhl (by omega),
-        dvd_levelResultant hh hhl t ht1 (root_of_profile hh hhl (by omega) t ht1 hsum'),
-        abs_levelResultant_lt hh hhl (by omega)⟩
-  · intro h l hh hhl hl
-    obtain ⟨hnn, h0, hF⟩ := feasible_profile hh hhl hl hnm
-    obtain ⟨w', hl', hc', hL'⟩ := levels_converse hn hnm hnn h0 hF
-    exact ⟨w', isPositiveClosing_of ⟨hw, hc, hD⟩ hl' hc', hL'⟩
+  intro m n hp hn hc w hw
+  refine ⟨fun μ _ _ hi _ hj => exponent_inj hc w μ hi hj,levels_exist (by omega) hc w,
+    fun _ hk => levels_props hn hc hw hk,realize hn hw,?_,?_⟩
+  · intro k hk hend
+    obtain ⟨nonneg,k0,feas⟩ := levels_props hn hc hw hk
+    obtain ⟨one,two,three⟩ := classify hp hn k nonneg k0 feas hend
+    refine ⟨one,fun hj => gcd_flat hp hc hw hk (one.mp hj),two,three,?_⟩
+    intro h l hh hl bd prof
+    have bl := bd.trans (min_le_left ..)
+    have br := bd.trans (min_le_right ..)
+    exact ⟨result_ne m hh hl,gcd_result hp hc hw hk hl (by omega) prof,
+      result_bound hh hl (by omega)⟩
+  · intro h l hh hl bd
+    apply realize hn hw
+    · intro r _; unfold profile; split <;> omega
+    · simp [profile,show ¬ h ≤ 0 by omega]
+    · exact profile_feasible hn bd
 
 end Collatz.L11914

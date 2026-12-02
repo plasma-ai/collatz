@@ -8,887 +8,489 @@ carries the prose proof this module renders).
 
 Proof route:
 
-* Prefix sums: the extended prefix sums satisfy `S (j + 1) = S j + w j`
-  and `S (j + K) = S j + A` (`prefixSum_succ`, `prefixSum_add_K`), so
-  every window sum of a periodic word is its period sum (`sum_rotate`).
-* Affine closure: the recursion makes `F_f h_i = h_(i+1) F_w` an algebraic
-  identity (`state_comm`); `h_i (x_i) = y_(k+i)` by induction from
-  `h_0 (x_0) = y_k` (`state_apply`); the slope returns to `alpha` because
-  the exponent sums agree and the constant returns because both literal
-  closures give the same value at `x_0` (`state_closed`).
-* Source projection: with `f_i = 2^S(i) / m^i`, `g_s = 2^H(s) / m^s`, the
-  convolution identity gives `sum_t beta_t m^(-t) f_(j-t) = g_(sigma j)`
-  (`part_A`); the weighted source past-sum `R` and the target past-sum
-  `Q` satisfy the same increments up to the permutation, and their
-  difference is the finite crossing sum `psi` (`core`, `psi_succ`,
-  `psi_shift`): both sides have the same increments and scale by
-  `rho = 2^A / m^K != 1` under `j -> j + K`, so their difference is zero.
-  The finite sum lies in `Z[1/(2m)]` (`psi_mem`).
-* Conductor: every phase has denominator dividing `D` by its literal
-  closure (`phase_den_dvd`); with `alpha`, `gamma` in the localization away
-  from `D` the recursion keeps all states there (`state_RD`), so `q y` is
-  integral for the source conductor `q` (`conductor_dvd`).
+* Intertwining: the affine recursion intertwines each pair of steps and
+  carries `x_i` to `y_(k+i)`; equal exponent sums make the slope periodic,
+  and the periodic phases make the intercept periodic (`prefix_period`,
+  `prefix_step`, `block_sum`, `intertwine`, `tracks`, `slope_formula`).
+* Phase correction: with `U(j) = m^(-j) 2^(H(j))` and `r = 2^A / m^K`,
+  `U(j+K) = r U(j)`, so the class of `U(j)/(r - 1)` modulo `Z[1/(2m)]` is
+  periodic; the carry map permutes these classes, and telescoping the
+  normalized phase recurrences gives the correction `E_j` (`density`,
+  `periodRatio`, `density_period`, `density_step`, `primitive`,
+  `convolve`, `density_translate`, `projection`).
+* Conductor: the closed-cycle equation makes every target denominator
+  divide `|D|`, coprimality of the initial slope and intercept
+  denominators gives `den(y_k) | den(x_0)`, and since `D` is odd this
+  propagates around the target cycle (`state_closed`, `int_multiple_den`,
+  `phase_den_bound`, `phase_den_step`, `conductor_transport`).
 -/
 import Collatz.G0Cycles.L2542_JointSourceProjectionTransport.Statement
 
+open Collatz.L2542
+
 namespace Collatz.L2542
 
-section PrefixSums
+namespace JointTransport
 
-variable {K : ℕ} {α : Type*}
+private theorem periodic_mod {B : Type*} {f : ℤ → B} {p : ℤ}
+    (hf : Function.Periodic f p) (j : ℤ) : f (j % p) = f j := by
+  rw [Int.emod_def, mul_comm p]
+  exact hf.sub_int_mul_eq _
 
-lemma periodic_add_mul {f : ℤ → α} (h : ∀ j, f (j + K) = f j) (j n : ℤ) :
-    f (j + n * K) = f j := by
-  induction n using Int.induction_on with
-  | zero => simp
-  | succ n ih =>
-    have : j + ((n : ℤ) + 1) * K = (j + n * K) + K := by ring
-    rw [this, h, ih]
-  | pred n ih =>
-    have h1 : j + (-(n : ℤ) - 1) * K + K = j + (-(n : ℤ)) * K := by ring
-    have := h (j + (-(n : ℤ) - 1) * K)
-    rw [h1, ih] at this
-    exact this.symm
-
-lemma prefixSum_succ (hK : 0 < K) (w : ℤ → ℕ) (hw : ∀ j, w (j + K) = w j) (j : ℤ) :
-    prefixSum K w (j + 1) = prefixSum K w j + w j := by
-  have hK' : (0 : ℤ) < K := by exact_mod_cast hK
-  have hdm := Int.mul_ediv_add_emod j K
-  have hr0 : 0 ≤ j % (K : ℤ) := Int.emod_nonneg _ hK'.ne'
-  have hr1 : j % (K : ℤ) < K := Int.emod_lt_of_pos _ hK'
-  have hwj : w j = w ((j % (K : ℤ)).toNat : ℤ) := by
-    rw [Int.toNat_of_nonneg hr0]
-    have := periodic_add_mul hw (j % (K : ℤ)) (j / K)
-    rw [← this]
-    congr 1
-    linarith
-  rcases lt_or_ge ((j % (K : ℤ)) + 1) (K : ℤ) with h | h
-  · have h1 : (j + 1) / (K : ℤ) = j / K ∧ (j + 1) % (K : ℤ) = j % K + 1 := by
-      rw [Int.ediv_emod_unique hK']
-      refine ⟨by linarith, by linarith, h⟩
-    unfold prefixSum
-    rw [h1.1, h1.2, hwj]
-    have : (j % (K : ℤ) + 1).toNat = (j % (K : ℤ)).toNat + 1 := by omega
-    rw [this, Finset.sum_range_succ]
-    ring
-  · have hr : j % (K : ℤ) + 1 = K := by omega
-    have h1 : (j + 1) / (K : ℤ) = j / K + 1 ∧ (j + 1) % (K : ℤ) = 0 := by
-      rw [Int.ediv_emod_unique hK']
-      refine ⟨by linarith, le_refl _, hK'⟩
-    have h2 : (j % (K : ℤ)).toNat + 1 = K := by omega
-    have h3 : ∑ i ∈ Finset.range K, (w (i : ℤ) : ℤ) =
-        ∑ i ∈ Finset.range (j % (K : ℤ)).toNat, (w (i : ℤ) : ℤ) +
-          w ((j % (K : ℤ)).toNat : ℤ) := by
-      conv_lhs => rw [← h2]
-      rw [Finset.sum_range_succ]
-    unfold prefixSum
-    rw [h1.1, h1.2, hwj]
-    simp only [Int.toNat_zero, Finset.range_zero, Finset.sum_empty]
-    rw [h3]
-    ring
-
-lemma prefixSum_add_K (hK : 0 < K) (w : ℤ → ℕ) (j : ℤ) :
-    prefixSum K w (j + K) = prefixSum K w j + ∑ i ∈ Finset.range K, (w (i : ℤ) : ℤ) := by
-  have hK' : (0 : ℤ) < K := by exact_mod_cast hK
-  have hdm := Int.mul_ediv_add_emod j K
-  have hr0 : 0 ≤ j % (K : ℤ) := Int.emod_nonneg _ hK'.ne'
-  have hr1 : j % (K : ℤ) < K := Int.emod_lt_of_pos _ hK'
-  have h1 : (j + K) / (K : ℤ) = j / K + 1 ∧ (j + K) % (K : ℤ) = j % K := by
-    rw [Int.ediv_emod_unique hK']
-    refine ⟨by linarith, hr0, hr1⟩
-  unfold prefixSum
-  rw [h1.1, h1.2]
+private theorem prefix_period {K A : ℕ} (hK : 0 < K) {w : ℤ → ℕ}
+    (hA : ∑ i ∈ Finset.range K, w (i : ℤ) = A) (j : ℤ) :
+    prefixSum K w (j + K) = prefixSum K w j + A := by
+  have h : (∑ i ∈ Finset.range K, (w (i : ℤ) : ℤ)) = (A : ℤ) := by
+    exact_mod_cast hA
+  simp only [prefixSum, Int.add_emod_right, Int.add_ediv_of_dvd_right,
+    dvd_refl, Int.ediv_self (show (K : ℤ) ≠ 0 by omega), h]
   ring
 
-lemma prefixSum_sub (hK : 0 < K) (w : ℤ → ℕ) (hw : ∀ j, w (j + K) = w j) (j : ℤ)
-    (n : ℕ) :
-    prefixSum K w (j + n) = prefixSum K w j + ∑ i ∈ Finset.range n, (w (j + i) : ℤ) := by
+private theorem prefix_nat {K i : ℕ} {w : ℤ → ℕ} (hi : i ≤ K) :
+    prefixSum K w (i : ℤ) = ∑ t ∈ Finset.range i, (w (t : ℤ) : ℤ) := by
+  obtain h | rfl := lt_or_eq_of_le hi
+  · have h' : (i : ℤ) < (K : ℤ) := by omega
+    simp [prefixSum, Int.emod_eq_of_lt (Int.natCast_nonneg _) h',
+      Int.ediv_eq_zero_of_lt (Int.natCast_nonneg _) h']
+  · by_cases hi0 : i = 0
+    · simp [hi0, prefixSum]
+    · simp [prefixSum, Int.ediv_self (show (i : ℤ) ≠ 0 by omega)]
+
+private theorem prefix_step {K A : ℕ} (hK : 0 < K) {w : ℤ → ℕ}
+    (hw : Function.Periodic w (K : ℤ))
+    (hA : ∑ i ∈ Finset.range K, w (i : ℤ) = A) (j : ℤ) :
+    prefixSum K w (j + 1) = prefixSum K w j + w j := by
+  let d (j : ℤ) := prefixSum K w (j + 1) - prefixSum K w j
+  have hd : Function.Periodic d (K : ℤ) := by
+    intro n
+    dsimp [d]
+    rw [show n + ↑K + 1 = n + 1 + ↑K by omega, prefix_period hK hA, prefix_period hK hA]
+    ring
+  let i := (j % (K : ℤ)).toNat
+  have h0 := Int.emod_nonneg j (show (K : ℤ) ≠ 0 by omega)
+  have hlt := Int.emod_lt_of_pos j (show (0 : ℤ) < K by omega)
+  have hi : i < K := by dsimp [i]; omega
+  have hi' : (i : ℤ) = j % (K : ℤ) := Int.toNat_of_nonneg h0
+  have hl : d (i : ℤ) = w (i : ℤ) := by
+    dsimp [d]
+    rw [← Nat.cast_succ, prefix_nat (Nat.succ_le_of_lt hi), prefix_nat hi.le,
+      Finset.sum_range_succ]
+    abel
+  rw [hi', periodic_mod hd, periodic_mod hw] at hl
+  exact sub_eq_iff_eq_add'.mp hl
+
+private theorem prefix_block {K A : ℕ} (hK : 0 < K) {w : ℤ → ℕ}
+    (hw : Function.Periodic w (K : ℤ))
+    (hA : ∑ i ∈ Finset.range K, w (i : ℤ) = A) (j : ℤ) (n : ℕ) :
+    prefixSum K w (j + n) = prefixSum K w j + ↑(∑ i ∈ Finset.range n, w (j + i)) := by
   induction n with
   | zero => simp
   | succ n ih =>
-    have : j + ((n + 1 : ℕ) : ℤ) = (j + n) + 1 := by push_cast; ring
-    rw [this, prefixSum_succ hK w hw, ih, Finset.sum_range_succ]
-    ring
+    rw [Nat.cast_succ, ← add_assoc, prefix_step hK hw hA, ih, Finset.sum_range_succ,
+      Nat.cast_add, add_assoc]
 
-lemma sum_rotate (hK : 0 < K) (w : ℤ → ℕ) (hw : ∀ j, w (j + K) = w j) (j : ℤ) :
-    ∑ i ∈ Finset.range K, (w (j + i) : ℤ) =
-      ∑ i ∈ Finset.range K, (w (i : ℤ) : ℤ) := by
-  have := prefixSum_sub hK w hw j K
-  rw [prefixSum_add_K hK] at this
-  linarith
+private theorem block_sum {K A : ℕ} (hK : 0 < K) {w : ℤ → ℕ}
+    (hw : Function.Periodic w (K : ℤ))
+    (hA : ∑ i ∈ Finset.range K, w (i : ℤ) = A) (j : ℤ) :
+    ∑ i ∈ Finset.range K, w (j + i) = A := by
+  have h := prefix_block hK hw hA j K
+  rw [prefix_period hK hA] at h
+  exact_mod_cast (add_left_cancel h).symm
 
-end PrefixSums
-
-section Core
-
-variable {K : ℕ}
-
-lemma exists_bound (hK : 0 < K) (σ : ℤ → ℤ) (hσ : ∀ j, σ (j + K) = σ j + K) :
-    ∃ M : ℕ, ∀ j, |σ j - j| ≤ M := by
-  have hK' : (0 : ℤ) < K := by exact_mod_cast hK
-  refine ⟨∑ r ∈ Finset.range K, (σ (r : ℤ) - r).natAbs, fun j => ?_⟩
-  have hper : ∀ j, (fun i => σ i - i) (j + K) = (fun i => σ i - i) j := by
-    intro j; simp only [hσ]; ring
-  have h1 := periodic_add_mul (K := K) (f := fun i => σ i - i) hper (j % (K : ℤ)) (j / K)
-  have h2 : j % (K : ℤ) + j / K * K = j := by
-    have := Int.mul_ediv_add_emod j K
-    linarith
-  rw [h2] at h1
-  rw [h1]
-  have hr0 : 0 ≤ j % (K : ℤ) := Int.emod_nonneg _ hK'.ne'
-  have hr1 : j % (K : ℤ) < K := Int.emod_lt_of_pos _ hK'
-  have hmem : (j % (K : ℤ)).toNat ∈ Finset.range K := by
-    rw [Finset.mem_range]; omega
-  have := Finset.single_le_sum (f := fun r : ℕ => (σ (r : ℤ) - r).natAbs)
-    (fun _ _ => Nat.zero_le _) hmem
-  simp only [Int.toNat_of_nonneg hr0] at this
-  have h3 : |σ (j % (K : ℤ)) - j % (K : ℤ)| =
-      (((σ (j % (K : ℤ)) - j % (K : ℤ)).natAbs : ℕ) : ℤ) := by
-    rw [Int.abs_eq_natAbs]
-  rw [h3]
-  exact_mod_cast this
-
-/-- telescoping over an integer interval -/
-lemma sum_Ico_tele (F : ℤ → ℚ) (a p : ℤ) (h : a ≤ p) :
-    ∑ s ∈ Finset.Ico a p, (F (s + 1) - F s) = F p - F a := by
-  induction p, h using Int.leInduction with
-  | base => simp
-  | succ p hp ih =>
-    have : Finset.Ico a (p + 1) = insert p (Finset.Ico a p) := by
-      ext s; simp only [Finset.mem_Ico, Finset.mem_insert]; omega
-    rw [this, Finset.sum_insert (by simp), ih]
-    ring
-
-lemma sum_Ico_tele_ind (F : ℤ → ℚ) (a b p : ℤ) (h1 : a ≤ p) (h2 : p ≤ b) :
-    ∑ s ∈ Finset.Ico a b, (F (s + 1) - F s) * (if s < p then 1 else 0) = F p - F a := by
-  have : ∑ s ∈ Finset.Ico a b, (F (s + 1) - F s) * (if s < p then 1 else 0) =
-      ∑ s ∈ Finset.Ico a p, (F (s + 1) - F s) := by
-    simp only [mul_ite, mul_one, mul_zero]
-    rw [← Finset.sum_filter]
-    congr 1
-    ext s
-    simp only [Finset.mem_filter, Finset.mem_Ico]
-    omega
-  rw [this, sum_Ico_tele F a p h1]
-
-/-- the crossing indicator of the finite correction -/
-def tInd (σ τ : ℤ → ℤ) (j s : ℤ) : ℚ :=
-  (if s < σ j then 1 else 0) - (if τ s < j then 1 else 0)
-
-/-- the finite correction sum -/
-def psi (M : ℕ) (σ τ : ℤ → ℤ) (g : ℤ → ℚ) (j : ℤ) : ℚ :=
-  ∑ s ∈ Finset.Ico (j - M) (j + M), g s * tInd σ τ j s
-
-lemma psi_window {M : ℕ} {σ τ : ℤ → ℤ} (hM : ∀ j, |σ j - j| ≤ M)
-    (hτ : ∀ s, σ (τ s) = s) (g : ℤ → ℚ) (j a b : ℤ) (ha : a ≤ j - M)
-    (hb : j + M ≤ b) :
-    ∑ s ∈ Finset.Ico a b, g s * tInd σ τ j s = psi M σ τ g j := by
-  symm
-  apply Finset.sum_subset (Finset.Ico_subset_Ico ha hb)
-  intro s hs hns
-  simp only [Finset.mem_Ico, not_and_or, not_lt, not_le] at hs hns
-  have h1 := hM j
-  have h2 := hM (τ s)
-  rw [hτ s] at h2
-  rw [abs_le] at h1 h2
-  have : tInd σ τ j s = 0 := by
-    unfold tInd
-    split_ifs <;> first | (exfalso; omega) | norm_num
-  rw [this, mul_zero]
-
-lemma psi_shift {M : ℕ} {σ τ : ℤ → ℤ} {K : ℕ}
-    (hσK : ∀ j, σ (j + K) = σ j + K) (hστ : ∀ j, τ (σ j) = j)
-    (hτσ : ∀ s, σ (τ s) = s) {ρ : ℚ} {g : ℤ → ℚ} (hg : ∀ s, g (s + K) = ρ * g s)
-    (j : ℤ) :
-    psi M σ τ g (j + K) = ρ * psi M σ τ g j := by
-  have hτK : ∀ s, τ (s + K) = τ s + K := by
-    intro s
-    have : s + K = σ (τ s + K) := by rw [hσK, hτσ]
-    rw [this, hστ]
-  unfold psi
-  have e1 : j + K - M = (j - M) + K := by ring
-  have e2 : j + K + M = (j + M) + K := by ring
-  rw [e1, e2, ← Finset.map_add_right_Ico, Finset.sum_map, Finset.mul_sum]
-  apply Finset.sum_congr rfl
-  intro s _
-  simp only [addRightEmbedding_apply]
-  unfold tInd
-  rw [hg, hσK, hτK]
-  have a1 : (s + K < σ j + K) ↔ s < σ j := by omega
-  have a2 : (τ s + K < j + K) ↔ τ s < j := by omega
-  simp only [a1, a2]
-  ring
-
-lemma psi_succ {M : ℕ} {σ τ : ℤ → ℤ} (hM : ∀ j, |σ j - j| ≤ M)
-    (hτ : ∀ s, σ (τ s) = s) (hστ : ∀ j, τ (σ j) = j) {κ : ℚ} {g Q : ℤ → ℚ}
-    (hQ : ∀ s, Q (s + 1) - Q s = κ * g s) (j : ℤ) :
-    κ * (psi M σ τ g (j + 1) - psi M σ τ g j) =
-      Q (σ (j + 1)) - Q (σ j) - κ * g (σ j) := by
-  have hb1 := hM j
-  have hb2 := hM (j + 1)
-  rw [abs_le] at hb1 hb2
-  rw [← psi_window hM hτ g (j + 1) (j - M) (j + M + 1) (by omega) (by omega),
-    ← psi_window hM hτ g j (j - M) (j + M + 1) (by omega) (by omega),
-    ← Finset.sum_sub_distrib, Finset.mul_sum]
-  have key : ∀ s ∈ Finset.Ico (j - (M : ℤ)) (j + M + 1),
-      κ * (g s * tInd σ τ (j + 1) s - g s * tInd σ τ j s) =
-        (Q (s + 1) - Q s) * (if s < σ (j + 1) then 1 else 0) -
-          (Q (s + 1) - Q s) * (if s < σ j then 1 else 0) -
-          (Q (s + 1) - Q s) * (if s = σ j then 1 else 0) := by
-    intro s _
-    have h3 : (if τ s < j + 1 then (1 : ℚ) else 0) - (if τ s < j then 1 else 0) =
-        if s = σ j then 1 else 0 := by
-      by_cases h : s = σ j
-      · subst h
-        rw [hστ]
-        simp
-      · have h4 : τ s ≠ j := fun h' => h (by rw [← h', hτ])
-        by_cases h2 : τ s < j
-        · have h5 : τ s < j + 1 := by omega
-          simp [h, h2, h5]
-        · have h5 : ¬ τ s < j + 1 := by omega
-          simp [h, h2, h5]
-    have hd : tInd σ τ (j + 1) s - tInd σ τ j s =
-        ((if s < σ (j + 1) then (1 : ℚ) else 0) - (if s < σ j then 1 else 0)) -
-          (if s = σ j then 1 else 0) := by
-      rw [← h3]
-      unfold tInd
-      ring
-    rw [show κ * (g s * tInd σ τ (j + 1) s - g s * tInd σ τ j s) =
-        (κ * g s) * (tInd σ τ (j + 1) s - tInd σ τ j s) by ring, hd, ← hQ s]
-    ring
-  rw [Finset.sum_congr rfl key, Finset.sum_sub_distrib, Finset.sum_sub_distrib,
-    sum_Ico_tele_ind Q _ _ _ (by omega) (by omega),
-    sum_Ico_tele_ind Q _ _ _ (by omega) (by omega)]
-  have hmem : σ j ∈ Finset.Ico (j - (M : ℤ)) (j + M + 1) := by
-    rw [Finset.mem_Ico]; omega
-  have : ∑ s ∈ Finset.Ico (j - (M : ℤ)) (j + M + 1),
-      (Q (s + 1) - Q s) * (if s = σ j then 1 else 0) = Q (σ j + 1) - Q (σ j) := by
-    simp only [mul_ite, mul_one, mul_zero]
-    rw [Finset.sum_ite_eq' _ _ _, ite_eq_left_iff.mpr (fun h => absurd hmem h)]
-  rw [this, hQ]
-  ring
-
-lemma psi_mem {M : ℕ} {σ τ : ℤ → ℤ} {g : ℤ → ℚ} (S : Subring ℚ)
-    (hS : ∀ s, g s ∈ S)
-    (j : ℤ) : psi M σ τ g j ∈ S := by
-  unfold psi
-  refine Subring.sum_mem _ (fun s _ => ?_)
-  unfold tInd
-  split_ifs <;> simp [hS s]
-
-/-- the finite-correction identity: the combined target minus source
-past sum is a finite sum of the target weights -/
-lemma core (hK : 0 < K) {ρ κ : ℚ} (hρ : ρ ≠ 1) {σ τ : ℤ → ℤ}
-    (hστ : ∀ j, τ (σ j) = j) (hτσ : ∀ s, σ (τ s) = s)
-    (hσK : ∀ j, σ (j + K) = σ j + K) {g Q R : ℤ → ℚ}
-    (hg : ∀ s, g (s + K) = ρ * g s) (hQ : ∀ s, Q (s + 1) - Q s = κ * g s)
-    (hR : ∀ j, R (j + 1) - R j = κ * g (σ j))
-    (hQK : ∀ s, Q (s + K) = ρ * Q s) (hRK : ∀ j, R (j + K) = ρ * R j)
-    (S : Subring ℚ) (hS : ∀ s, g s ∈ S) (j : ℤ) :
-    ∃ Ψ ∈ S, Q (σ j) - R j = κ * Ψ := by
-  obtain ⟨M, hM⟩ := exists_bound hK σ hσK
-  set C : ℤ → ℚ := fun j => (Q (σ j) - R j) - κ * psi M σ τ g j with hC
-  have hC1 : ∀ j, C (j + 1) = C j := by
-    intro j
-    have := psi_succ hM hτσ hστ hQ j
-    have h2 := hR j
-    simp only [hC]
-    linarith
-  have hCK : ∀ j, C (j + K) = ρ * C j := by
-    intro j
-    simp only [hC]
-    rw [psi_shift hσK hστ hτσ hg, hσK, hQK, hRK]
-    ring
-  have hconst : ∀ j, C j = C 0 := by
-    intro j
-    induction j using Int.induction_on with
-    | zero => rfl
-    | succ n ih => rw [hC1, ih]
-    | pred n ih =>
-      have := hC1 (-(n : ℤ) - 1)
-      rw [show -(n : ℤ) - 1 + 1 = -n by ring] at this
-      rw [← this]; exact ih
-  have hC0 : C 0 = 0 := by
-    have h1 := hCK 0
-    rw [zero_add, hconst K, hconst 0] at h1
-    have : (1 - ρ) * C 0 = 0 := by linarith
-    rcases mul_eq_zero.mp this with h | h
-    · exact absurd (by linarith) hρ
-    · exact h
-  refine ⟨psi M σ τ g j, psi_mem S hS j, ?_⟩
-  have := hconst j
-  rw [hC0] at this
-  simp only [hC] at this
-  linarith
-
-end Core
-
-section PartA
-
-variable {K : ℕ}
-
-/-- `f_i = 2^S(i) / m^i` (and `g_s = 2^H(s) / m^s` for the target word). -/
-def scal (m : ℤ) (K : ℕ) (u : ℤ → ℕ) (i : ℤ) : ℚ :=
-  (2 : ℚ) ^ (prefixSum K u i) * (m : ℚ) ^ (-i)
-
-lemma scal_succ {m : ℤ} (hm : (m : ℚ) ≠ 0) (hK : 0 < K) {u : ℤ → ℕ}
-    (hu : ∀ j, u (j + K) = u j) {b : ℤ} {z : ℤ → ℚ}
-    (hz : ∀ j, (m : ℚ) * z j + b = 2 ^ (u j) * z (j + 1)) (i : ℤ) :
-    scal m K u (i + 1) * z (i + 1) - scal m K u i * z i = (b / m) * scal m K u i := by
-  unfold scal
-  rw [prefixSum_succ hK u hu, zpow_add₀ (by norm_num : (2 : ℚ) ≠ 0),
-    show -(i + 1) = -i + -1 by ring, zpow_add₀ hm, zpow_neg_one, zpow_natCast]
-  have := hz i
+private theorem intertwine (m b : ℤ) (w v : ℤ → ℕ) (k : ℤ) (α γ : ℚ) (i : ℕ)
+    (z : ℚ) :
+    affineMap m b (v (k + i)) (stateMap m b w v k α γ i z) =
+      stateMap m b w v k α γ (i+1) (affineMap m b (w i) z) := by
+  simp only [stateMap, stateSeq, affineMap, zpow_sub₀ (by norm_num : (2 : ℚ) ≠ 0),
+    zpow_natCast]
   field_simp
-  linarith
-
-lemma scal_add_K {m : ℤ} (hm : (m : ℚ) ≠ 0) (hK : 0 < K) {u : ℤ → ℕ} {A : ℕ}
-    (hA : ∑ i ∈ Finset.range K, u (i : ℤ) = A) (i : ℤ) :
-    scal m K u (i + K) = (2 ^ A * ((m : ℚ) ^ K)⁻¹) * scal m K u i := by
-  unfold scal
-  have h1 : ∑ i ∈ Finset.range K, (u (i : ℤ) : ℤ) = (A : ℤ) := by
-    exact_mod_cast hA
-  rw [prefixSum_add_K hK u, h1, zpow_add₀ (by norm_num : (2 : ℚ) ≠ 0),
-    show -(i + (K : ℤ)) = -i + -(K : ℤ) by ring, zpow_add₀ hm]
-  simp only [zpow_neg, zpow_natCast]
   ring
 
-lemma sigma_bijective (hK : 0 < K) {c : ℤ → ℤ} (hc : ∀ j, c (j + K) = c j)
-    (hbij : bijMod K c) : Function.Bijective (fun j : ℤ => j - c j) := by
-  have hK' : (0 : ℤ) < K := by exact_mod_cast hK
-  constructor
-  · intro j j' h
-    have h1 : ((j - c j : ℤ) : ZMod K) = ((j' - c j' : ℤ) : ZMod K) := by
-      simp only at h; rw [h]
-    have h2 := hbij.1 j j' h1
-    rw [ZMod.intCast_eq_intCast_iff_dvd_sub] at h2
-    obtain ⟨n, hn⟩ := h2
-    have h3 : j' = j + n * K := by linarith
-    have h4 := periodic_add_mul hc j n
-    rw [← h3] at h4
-    simp only at h
-    have : n * (K : ℤ) = 0 := by linarith
-    have hn0 : n = 0 := by
-      rcases mul_eq_zero.mp this with h | h
-      · exact h
-      · omega
-    rw [h3, hn0]; simp
-  · intro s
-    obtain ⟨j, hj⟩ := hbij.2 (s : ZMod K)
-    rw [ZMod.intCast_eq_intCast_iff_dvd_sub] at hj
-    obtain ⟨n, hn⟩ := hj
-    refine ⟨j + n * K, ?_⟩
-    simp only
-    rw [periodic_add_mul hc j n]
-    linarith
-
-/-- the subring `Z[1/(2m)]` of `ℚ` -/
-abbrev lam (m : ℤ) : Subring ℚ :=
-  (Algebra.adjoin ℤ {((2 * (m : ℚ))⁻¹)}).toSubring
-
-lemma lam_inv_two {m : ℤ} (hm : (m : ℚ) ≠ 0) : (2 : ℚ)⁻¹ ∈ lam m := by
-  have h1 : ((2 * (m : ℚ))⁻¹) ∈ lam m := Algebra.subset_adjoin (Set.mem_singleton _)
-  have h2 : (m : ℚ) ∈ lam m := intCast_mem (lam m) m
-  have := (lam m).mul_mem h2 h1
-  rwa [show (m : ℚ) * (2 * (m : ℚ))⁻¹ = 2⁻¹ by field_simp] at this
-
-lemma lam_inv_m {m : ℤ} : (m : ℚ)⁻¹ ∈ lam m := by
-  have h1 : ((2 * (m : ℚ))⁻¹) ∈ lam m := Algebra.subset_adjoin (Set.mem_singleton _)
-  have h2 : (2 : ℚ) ∈ lam m := (natCast_mem (lam m) 2 : (((2 : ℕ) : ℚ)) ∈ lam m)
-  have := (lam m).mul_mem h2 h1
-  by_cases hm : (m : ℚ) = 0
-  · simp [hm]
-  · rwa [show (2 : ℚ) * (2 * (m : ℚ))⁻¹ = (m : ℚ)⁻¹ by field_simp] at this
-
-lemma lam_zpow {S : Subring ℚ} {a : ℚ} (ha : a ∈ S) (ha' : a⁻¹ ∈ S) (e : ℤ) :
-    a ^ e ∈ S := by
-  cases e with
-  | ofNat n => rw [Int.ofNat_eq_natCast, zpow_natCast]; exact S.pow_mem ha n
-  | negSucc n => rw [zpow_negSucc, ← inv_pow]; exact S.pow_mem ha' _
-
-lemma lam_two_zpow {m : ℤ} (hm : (m : ℚ) ≠ 0) (e : ℤ) : (2 : ℚ) ^ e ∈ lam m :=
-  lam_zpow ((natCast_mem (lam m) 2 : (((2 : ℕ) : ℚ)) ∈ lam m)) (lam_inv_two hm) e
-
-lemma lam_m_zpow {m : ℤ} (e : ℤ) : (m : ℚ) ^ e ∈ lam m :=
-  lam_zpow (intCast_mem (lam m) m) lam_inv_m e
-
-lemma scal_mem {m : ℤ} (hm : (m : ℚ) ≠ 0) (u : ℤ → ℕ) (i : ℤ) :
-    scal m K u i ∈ lam m :=
-  (lam m).mul_mem (lam_two_zpow hm _) (lam_m_zpow _)
-
-lemma scal_inv_mem {m : ℤ} (hm : (m : ℚ) ≠ 0) (u : ℤ → ℕ) (i : ℤ) :
-    (scal m K u i)⁻¹ ∈ lam m := by
-  unfold scal
-  rw [mul_inv, ← zpow_neg, ← zpow_neg]
-  exact (lam m).mul_mem (lam_two_zpow hm _) (lam_m_zpow _)
-
-lemma term_eq {m : ℤ} (hm : (m : ℚ) ≠ 0) (w : ℤ → ℕ) (β : ℕ → ℚ) (j : ℤ)
-    (t : ℕ) :
-    β t * (m : ℚ) ^ (-(t : ℤ)) * scal m K w (j - t) =
-      β t * (2 : ℚ) ^ (prefixSum K w (j - t)) * (m : ℚ) ^ (-j) := by
-  unfold scal
-  have h1 : (m : ℚ) ^ (-(j - (t : ℤ))) = (m : ℚ) ^ (t : ℤ) * (m : ℚ) ^ (-j) := by
-    rw [← zpow_add₀ hm]; congr 1; ring
-  rw [h1]
-  have h2 : (m : ℚ) ^ (-(t : ℤ)) * (m : ℚ) ^ (t : ℤ) = 1 := by
-    rw [← zpow_add₀ hm]; simp
-  linear_combination (β t * (2 : ℚ) ^ (prefixSum K w (j - t)) * (m : ℚ) ^ (-j)) * h2
-
-lemma conv_scal {m : ℤ} (hm : (m : ℚ) ≠ 0) (w : ℤ → ℕ) (β : ℕ → ℚ) (j : ℤ) :
-    ∑ t ∈ Finset.range K, β t * (m : ℚ) ^ (-(t : ℤ)) * scal m K w (j - t) =
-      (m : ℚ) ^ (-j) * convSum K w β j := by
-  unfold convSum
-  rw [Finset.mul_sum]
-  refine Finset.sum_congr rfl (fun t _ => ?_)
-  rw [term_eq hm]
-  ring
-
-lemma part_A {m b : ℤ} {A : ℕ} {w v : ℤ → ℕ} {x y : ℤ → ℚ} {β : ℕ → ℚ}
-    {c : ℤ → ℤ} (hm : (m : ℚ) ≠ 0) (hK : 0 < K)
-    (hw : ∀ j, w (j + K) = w j) (hv : ∀ j, v (j + K) = v j)
-    (hwA : ∑ i ∈ Finset.range K, w (i : ℤ) = A)
-    (hvA : ∑ i ∈ Finset.range K, v (i : ℤ) = A) (hD : (2 : ℤ) ^ A - m ^ K ≠ 0)
-    (hx : ∀ j, x (j + K) = x j) (hy : ∀ j, y (j + K) = y j)
-    (hxl : ∀ j, (m : ℚ) * x j + b = 2 ^ (w j) * x (j + 1))
-    (hyl : ∀ j, (m : ℚ) * y j + b = 2 ^ (v j) * y (j + 1))
-    (hc : ∀ j, c (j + K) = c j) (hbij : bijMod K c)
-    (hZ : ∀ j, convSum K w β j =
-      (m : ℚ) ^ (c j) * (2 : ℚ) ^ (prefixSum K v (j - c j))) (j : ℤ) :
-    ∃ E ∈ Algebra.adjoin ℤ {((2 * (m : ℚ))⁻¹)},
-      y (j - c j) =
-        ∑ t ∈ Finset.range K, weight K w β j t * x (j - (t : ℤ)) + b * E := by
-  obtain ⟨hinj, hsurj⟩ := sigma_bijective hK hc hbij
-  set σ : ℤ → ℤ := fun j => j - c j with hσdef
-  set τ : ℤ → ℤ := Function.surjInv hsurj with hτdef
-  have hστ : ∀ j, τ (σ j) = j := Function.leftInverse_surjInv ⟨hinj, hsurj⟩
-  have hτσ : ∀ s, σ (τ s) = s := Function.rightInverse_surjInv hsurj
-  have hσK : ∀ j, σ (j + K) = σ j + K := by
-    intro j; simp only [hσdef, hc]; ring
-  set ρ : ℚ := 2 ^ A * ((m : ℚ) ^ K)⁻¹ with hρdef
-  have hρ : ρ ≠ 1 := by
-    intro h
-    apply hD
-    have h1 : ((2 : ℚ) ^ A) = (m : ℚ) ^ K := by
-      rw [hρdef] at h
-      field_simp at h
-      exact h
-    have h2 : (((2 : ℤ) ^ A - m ^ K : ℤ) : ℚ) = 0 := by push_cast; rw [h1]; ring
-    exact_mod_cast h2
-  have hg : ∀ s, scal m K v (s + K) = ρ * scal m K v s := fun s => scal_add_K hm hK hvA s
-  have huj : ∀ j, ∑ t ∈ Finset.range K, β t * (m : ℚ) ^ (-(t : ℤ)) * scal m K w (j - t) =
-      scal m K v (σ j) := by
-    intro j
-    rw [conv_scal hm, hZ j]
-    unfold scal
-    simp only [hσdef]
-    rw [show -(j - c j) = -j + c j by ring, zpow_add₀ hm]
-    ring
-  set P : ℤ → ℚ := fun i => scal m K w i * x i with hP
-  set Q : ℤ → ℚ := fun i => scal m K v i * y i with hQdef
-  set R : ℤ → ℚ := fun j =>
-    ∑ t ∈ Finset.range K, β t * (m : ℚ) ^ (-(t : ℤ)) * P (j - t) with hR
-  have hQ : ∀ s, Q (s + 1) - Q s = ((b : ℚ) / m) * scal m K v s :=
-    fun s => scal_succ hm hK hv hyl s
-  have hRs : ∀ j, R (j + 1) - R j = ((b : ℚ) / m) * scal m K v (σ j) := by
-    intro j
-    rw [← huj j, Finset.mul_sum, ← Finset.sum_sub_distrib]
-    refine Finset.sum_congr rfl (fun t _ => ?_)
-    have := scal_succ hm hK hw hxl (j - t)
-    rw [show j + 1 - (t : ℤ) = (j - t) + 1 by ring]
-    simp only [hP]
-    linear_combination (β t * (m : ℚ) ^ (-(t : ℤ))) * this
-  have hQK : ∀ s, Q (s + K) = ρ * Q s := by
-    intro s
-    simp only [hQdef]
-    rw [hg, hy]; ring
-  have hRK : ∀ j, R (j + K) = ρ * R j := by
-    intro j
-    simp only [hR, hP]
-    rw [Finset.mul_sum]
-    refine Finset.sum_congr rfl (fun t _ => ?_)
-    rw [show j + K - (t : ℤ) = (j - t) + K by ring, scal_add_K hm hK hwA, hx]
-    ring
-  obtain ⟨Ψ, hΨ, hkey⟩ := core hK hρ hστ hτσ hσK hg hQ hRs hQK hRK (lam m)
-    (fun s => scal_mem hm v s) j
-  have hg0 : scal m K v (σ j) ≠ 0 := by
-    unfold scal
-    exact mul_ne_zero (zpow_ne_zero _ (by norm_num)) (zpow_ne_zero _ hm)
-  have hZg : convSum K w β j = (m : ℚ) ^ j * scal m K v (σ j) := by
-    rw [hZ j]
-    unfold scal
-    simp only [hσdef]
-    rw [show -(j - c j) = -j + c j by ring, zpow_add₀ hm]
-    have : (m : ℚ) ^ j * (m : ℚ) ^ (-j) = 1 := by
-      rw [← zpow_add₀ hm]; simp
-    linear_combination ((m : ℚ) ^ c j * (2 : ℚ) ^ (prefixSum K v (j - c j))) * (-this)
-  have hmj : (m : ℚ) ^ j ≠ 0 := zpow_ne_zero _ hm
-  have hRj : R j = (m : ℚ) ^ (-j) *
-      ∑ t ∈ Finset.range K, β t * (2 : ℚ) ^ (prefixSum K w (j - t)) * x (j - t) := by
-    simp only [hR, hP]
-    rw [Finset.mul_sum]
-    refine Finset.sum_congr rfl (fun t _ => ?_)
-    have := term_eq (K := K) hm w β j t
-    linear_combination (x (j - t)) * this
-  have hmm : (m : ℚ) ^ j * (m : ℚ) ^ (-j) = 1 := by
-    rw [← zpow_add₀ hm]; simp
-  have hsum : ∑ t ∈ Finset.range K, weight K w β j t * x (j - (t : ℤ)) =
-      R j / scal m K v (σ j) := by
-    have h1 : ∑ t ∈ Finset.range K, weight K w β j t * x (j - (t : ℤ)) =
-        (∑ t ∈ Finset.range K, β t * (2 : ℚ) ^ (prefixSum K w (j - t)) * x (j - t)) /
-          convSum K w β j := by
-      rw [Finset.sum_div]
-      refine Finset.sum_congr rfl (fun t _ => ?_)
-      unfold weight
-      ring
-    rw [h1, hZg, hRj, zpow_neg]
+private theorem tracks (m b : ℤ) (w v : ℤ → ℕ) (x y : ℤ → ℚ) (k : ℤ) (α γ : ℚ)
+    (hinit : α * x 0 + γ = y k)
+    (hx : ∀ j, (m : ℚ) * x j + b = 2 ^ (w j) * x (j + 1))
+    (hy : ∀ j, (m : ℚ) * y j + b = 2 ^ (v j) * y (j + 1)) (i : ℕ) :
+    stateMap m b w v k α γ i (x (i : ℤ)) = y (k + i) := by
+  have step {u : ℤ → ℚ} {a : ℤ → ℕ} (h : ∀ j, (m : ℚ) * u j + b = 2 ^ (a j) * u (j+1))
+      (j : ℤ) : affineMap m b (a j) (u j) = u (j+1) := by
+    dsimp [affineMap]
+    rw [h]
     field_simp
-  refine ⟨Ψ * (m : ℚ)⁻¹ * (scal m K v (σ j))⁻¹,
-    (lam m).mul_mem ((lam m).mul_mem hΨ lam_inv_m) (scal_inv_mem hm v _), ?_⟩
-  rw [hsum]
-  have hy0 : y (σ j) = Q (σ j) / scal m K v (σ j) := by
-    simp only [hQdef]; field_simp
-  have hQj : Q (σ j) = R j + (b : ℚ) / m * Ψ := by linarith
-  show y (σ j) = _
-  rw [hy0, hQj]
-  field_simp
-
-end PartA
-
-section PartB
-
-variable {K : ℕ}
-
-lemma state_comm (m b : ℤ) (w v : ℤ → ℕ) (k : ℤ) (α γ : ℚ) (i : ℕ) (z : ℚ) :
-    affineMap m b (v (k + (i : ℤ))) (stateMap m b w v k α γ i z) =
-      stateMap m b w v k α γ (i + 1) (affineMap m b (w (i : ℤ)) z) := by
-  unfold stateMap affineMap
-  simp only [stateSeq]
-  generalize (stateSeq m b w v k α γ i).1 = a
-  generalize (stateSeq m b w v k α γ i).2 = g
-  rw [zpow_sub₀ (by norm_num : (2 : ℚ) ≠ 0), zpow_natCast, zpow_natCast]
-  field_simp
-  ring
-
-lemma state_apply (m b : ℤ) (w v : ℤ → ℕ) (x y : ℤ → ℚ) (k : ℤ) (α γ : ℚ)
-    (hxl : ∀ j, (m : ℚ) * x j + b = 2 ^ (w j) * x (j + 1))
-    (hyl : ∀ j, (m : ℚ) * y j + b = 2 ^ (v j) * y (j + 1))
-    (h0 : α * x 0 + γ = y k) (i : ℕ) :
-    stateMap m b w v k α γ i (x (i : ℤ)) = y (k + (i : ℤ)) := by
   induction i with
-  | zero => simpa [stateMap, stateSeq] using h0
-  | succ n ih =>
-    have h1 : x ((n + 1 : ℕ) : ℤ) = affineMap m b (w (n : ℤ)) (x (n : ℤ)) := by
-      unfold affineMap
-      push_cast
-      have := hxl (n : ℤ)
-      field_simp
-      linarith
-    have h2 : y (k + ((n + 1 : ℕ) : ℤ)) =
-        affineMap m b (v (k + (n : ℤ))) (y (k + (n : ℤ))) := by
-      unfold affineMap
-      push_cast
-      have := hyl (k + (n : ℤ))
-      rw [← add_assoc]
-      field_simp
-      linarith
-    rw [h1, h2, ← ih, ← state_comm]
+  | zero => simpa [stateMap, stateSeq] using hinit
+  | succ i ih =>
+    rw [Nat.cast_succ, ← step hx, ← intertwine, ih, step hy, add_assoc]
 
-lemma state_slope (m b : ℤ) (w v : ℤ → ℕ) (k : ℤ) (α γ : ℚ) (i : ℕ) :
-    (stateSeq m b w v k α γ i).1 =
-      α * (2 : ℚ) ^
-        (∑ n ∈ Finset.range i, ((w (n : ℤ) : ℤ) - (v (k + (n : ℤ)) : ℤ))) := by
+private theorem slope_formula (m b : ℤ) {K A : ℕ} (hK : 0 < K) {w v : ℤ → ℕ}
+    (hw : Function.Periodic w (K : ℤ)) (hv : Function.Periodic v (K : ℤ))
+    (hAw : ∑ i ∈ Finset.range K, w (i : ℤ) = A)
+    (hAv : ∑ i ∈ Finset.range K, v (i : ℤ) = A) (k : ℤ) (α γ : ℚ) (i : ℕ) :
+    (stateSeq m b w v k α γ i).1 = α * (2 : ℚ) ^
+      (prefixSum K w i - prefixSum K w 0 - (prefixSum K v (k+i) - prefixSum K v k)) := by
   induction i with
   | zero => simp [stateSeq]
-  | succ n ih =>
-    simp only [stateSeq]
-    rw [ih, Finset.sum_range_succ, zpow_add₀ (by norm_num : (2 : ℚ) ≠ 0)]
+  | succ i ih =>
+    simp only [stateSeq, ih, mul_assoc, ← zpow_add₀ (by norm_num : (2 : ℚ) ≠ 0),
+      Nat.cast_succ, ← add_assoc k, prefix_step hK hw hAw, prefix_step hK hv hAv]
+    congr 2
     ring
 
-lemma state_closed_zero (hK : 0 < K) {m b : ℤ} {A : ℕ} {w v : ℤ → ℕ} {x y : ℤ → ℚ}
-    {k : ℤ} {α γ : ℚ} (hv : ∀ j, v (j + K) = v j)
-    (hwA : ∑ i ∈ Finset.range K, w (i : ℤ) = A)
-    (hvA : ∑ i ∈ Finset.range K, v (i : ℤ) = A)
-    (hx : ∀ j, x (j + K) = x j) (hy : ∀ j, y (j + K) = y j)
-    (hxl : ∀ j, (m : ℚ) * x j + b = 2 ^ (w j) * x (j + 1))
-    (hyl : ∀ j, (m : ℚ) * y j + b = 2 ^ (v j) * y (j + 1))
-    (h0 : α * x 0 + γ = y k) :
-    stateSeq m b w v k α γ K = stateSeq m b w v k α γ 0 := by
-  have hslope : (stateSeq m b w v k α γ K).1 = α := by
-    rw [state_slope]
-    have : ∑ n ∈ Finset.range K, ((w (n : ℤ) : ℤ) - (v (k + (n : ℤ)) : ℤ)) = 0 := by
-      rw [Finset.sum_sub_distrib, sum_rotate hK v hv k]
-      have h1 : ∑ i ∈ Finset.range K, (w (i : ℤ) : ℤ) = (A : ℤ) := by exact_mod_cast hwA
-      have h2 : ∑ i ∈ Finset.range K, (v (i : ℤ) : ℤ) = (A : ℤ) := by exact_mod_cast hvA
-      rw [h1, h2]; ring
-    rw [this]; simp
-  have happ := state_apply m b w v x y k α γ hxl hyl h0 K
-  have e1 : x ((K : ℕ) : ℤ) = x 0 := by simpa using hx 0
-  have e2 : y (k + ((K : ℕ) : ℤ)) = y k := hy k
-  rw [e1, e2] at happ
-  unfold stateMap at happ
-  rw [hslope] at happ
-  apply Prod.ext
-  · simpa [stateSeq] using hslope
-  · simp only [stateSeq]
-    linarith
+private theorem state_closed (m b : ℤ) {K A : ℕ} (hK : 0 < K) {w v : ℤ → ℕ}
+    (hw : Function.Periodic w (K : ℤ)) (hv : Function.Periodic v (K : ℤ))
+    (hAw : ∑ i ∈ Finset.range K, w (i : ℤ) = A)
+    (hAv : ∑ i ∈ Finset.range K, v (i : ℤ) = A) {x y : ℤ → ℚ}
+    (hxp : Function.Periodic x (K : ℤ)) (hyp : Function.Periodic y (K : ℤ))
+    (k : ℤ) (α γ : ℚ)
+    (ht : ∀ i : ℕ, stateMap m b w v k α γ i (x i) = y (k+i)) (i : ℕ) :
+    stateSeq m b w v k α γ (i+K) = stateSeq m b w v k α γ i := by
+  have h₁ : (stateSeq m b w v k α γ (i+K)).1 = (stateSeq m b w v k α γ i).1 := by
+    rw [slope_formula m b hK hw hv hAw hAv, slope_formula m b hK hw hv hAw hAv,
+      Nat.cast_add, ← add_assoc, prefix_period hK hAw, prefix_period hK hAv]
+    congr 2
+    ring
+  apply Prod.ext h₁
+  have h := ht (i+K)
+  simp only [stateMap, Nat.cast_add, ← add_assoc k, hxp _, hyp _, h₁] at h
+  exact add_left_cancel (h.trans (ht i).symm)
 
-lemma state_closed (hK : 0 < K) {m b : ℤ} {A : ℕ} {w v : ℤ → ℕ} {x y : ℤ → ℚ}
-    {k : ℤ} {α γ : ℚ} (hw : ∀ j, w (j + K) = w j) (hv : ∀ j, v (j + K) = v j)
-    (hwA : ∑ i ∈ Finset.range K, w (i : ℤ) = A)
-    (hvA : ∑ i ∈ Finset.range K, v (i : ℤ) = A)
-    (hx : ∀ j, x (j + K) = x j) (hy : ∀ j, y (j + K) = y j)
-    (hxl : ∀ j, (m : ℚ) * x j + b = 2 ^ (w j) * x (j + 1))
-    (hyl : ∀ j, (m : ℚ) * y j + b = 2 ^ (v j) * y (j + 1))
-    (h0 : α * x 0 + γ = y k) (i : ℕ) :
-    stateSeq m b w v k α γ (i + K) = stateSeq m b w v k α γ i := by
-  induction i with
-  | zero => simpa using state_closed_zero hK hv hwA hvA hx hy hxl hyl h0
-  | succ n ih =>
-    have e : n + 1 + K = (n + K) + 1 := by ring
-    rw [e]
-    simp only [stateSeq]
-    rw [ih]
-    have e1 : w (((n + K : ℕ)) : ℤ) = w (n : ℤ) := by
-      push_cast; exact hw n
-    have e2 : v (k + ((n + K : ℕ) : ℤ)) = v (k + (n : ℤ)) := by
-      push_cast; rw [← add_assoc]; exact hv _
-    rw [e1, e2]
+private theorem int_multiple_den {q : ℚ} {d z : ℤ} (he : (d : ℚ) * q = z) :
+    q.den ∣ d.natAbs := by
+  by_cases hd : d = 0
+  · simp [hd]
+  have hq : q = Rat.divInt z d := by
+    rw [Rat.divInt_eq_div, eq_div_iff (by exact_mod_cast hd), mul_comm]
+    exact he
+  rw [hq]
+  simpa only [Int.natAbs_natCast] using Int.natAbs_dvd_natAbs.mpr (Rat.den_dvd z d)
 
-end PartB
-
-section PartC
-
-variable {K : ℕ}
-
-/-- `r` lies in the localization of `ℤ` away from the primes of `D`:
-its reduced denominator is coprime to `D`. -/
-def RD (D : ℕ) (r : ℚ) : Prop :=
-  ∃ (n : ℤ) (u : ℕ), 0 < u ∧ Nat.Coprime u D ∧ r = n / u
-
-lemma RD.add {D : ℕ} {r s : ℚ} (hr : RD D r) (hs : RD D s) : RD D (r + s) := by
-  obtain ⟨n, u, hu, hcu, rfl⟩ := hr
-  obtain ⟨n', u', hu', hcu', rfl⟩ := hs
-  refine ⟨n * u' + n' * u, u * u', Nat.mul_pos hu hu', Nat.Coprime.mul_left hcu hcu', ?_⟩
-  have h1 : (u : ℚ) ≠ 0 := by exact_mod_cast hu.ne'
-  have h2 : (u' : ℚ) ≠ 0 := by exact_mod_cast hu'.ne'
-  push_cast
-  field_simp
-
-lemma RD.mul {D : ℕ} {r s : ℚ} (hr : RD D r) (hs : RD D s) : RD D (r * s) := by
-  obtain ⟨n, u, hu, hcu, rfl⟩ := hr
-  obtain ⟨n', u', hu', hcu', rfl⟩ := hs
-  refine ⟨n * n', u * u', Nat.mul_pos hu hu', Nat.Coprime.mul_left hcu hcu', ?_⟩
-  push_cast
-  rw [div_mul_div_comm]
-
-lemma RD.intCast (D : ℕ) (n : ℤ) : RD D (n : ℚ) :=
-  ⟨n, 1, one_pos, Nat.coprime_one_left _, by simp⟩
-
-lemma RD.sub {D : ℕ} {r s : ℚ} (hr : RD D r) (hs : RD D s) : RD D (r - s) := by
-  have : r - s = r + (-1 : ℤ) * s := by push_cast; ring
-  rw [this]
-  exact hr.add ((RD.intCast D (-1)).mul hs)
-
-lemma RD.two_zpow {D : ℕ} (hD : Nat.Coprime 2 D) (e : ℤ) : RD D ((2 : ℚ) ^ e) := by
-  cases e with
-  | ofNat k =>
-    refine ⟨2 ^ k, 1, one_pos, Nat.coprime_one_left _, ?_⟩
-    simp
-  | negSucc k =>
-    refine ⟨1, 2 ^ (k + 1), by positivity, Nat.Coprime.pow_left _ hD, ?_⟩
-    rw [zpow_negSucc]
-    simp
-
-lemma RD.den_coprime {D : ℕ} {r : ℚ} (h : RD D r) : Nat.Coprime r.den D := by
-  obtain ⟨n, u, hu, hcu, rfl⟩ := h
-  have h1 := Rat.den_dvd n u
-  have h2 : ((n : ℚ) / (u : ℚ)) = Rat.divInt n u := by
-    rw [Rat.divInt_eq_div]; push_cast; rfl
-  rw [h2]
-  have h3 : (Rat.divInt n (u : ℤ)).den ∣ u := by exact_mod_cast h1
-  exact Nat.Coprime.coprime_dvd_left h3 hcu
-
-lemma RD.of_den {D : ℕ} {r : ℚ} (h : Nat.Coprime r.den D) : RD D r :=
-  ⟨r.num, r.den, r.den_pos, h, (Rat.num_div_den r).symm⟩
-
-lemma state_RD {D : ℕ} (hD : Nat.Coprime 2 D) (m b : ℤ) (w v : ℤ → ℕ) (k : ℤ)
-    {α γ : ℚ}
-    (hα : RD D α) (hγ : RD D γ) (i : ℕ) :
-    RD D (stateSeq m b w v k α γ i).1 ∧ RD D (stateSeq m b w v k α γ i).2 := by
-  induction i with
-  | zero => exact ⟨hα, hγ⟩
-  | succ n ih =>
-    obtain ⟨h1, h2⟩ := ih
-    simp only [stateSeq]
-    refine ⟨h1.mul (RD.two_zpow hD _), ?_⟩
-    rw [div_eq_mul_inv, ← zpow_natCast, ← zpow_neg]
-    refine RD.mul ?_ (RD.two_zpow hD _)
-    exact (((RD.intCast D m).mul h2).add ((RD.intCast D b).mul
-      ((RD.intCast D 1).sub h1 |> fun h => by simpa using h)))
-
-lemma phase_aux {m b : ℤ} {u : ℤ → ℕ} {z : ℤ → ℚ}
-    (hzl : ∀ j, (m : ℚ) * z j + b = 2 ^ (u j) * z (j + 1)) (j : ℤ) (n : ℕ) :
-    ∃ N : ℤ, z (j + n) * (2 : ℚ) ^ (∑ i ∈ Finset.range n, u (j + i)) =
-      (m : ℚ) ^ n * z j + b * N := by
+private theorem phase_iterate {m b : ℤ} {v : ℤ → ℕ} {y : ℤ → ℚ}
+    (hy : ∀ j, (m : ℚ) * y j + b = 2 ^ (v j) * y (j+1)) (j : ℤ) (n : ℕ) :
+    ∃ z : ℤ, (2 : ℚ) ^ (∑ i ∈ Finset.range n, v (j+i)) * y (j+n) =
+      (m : ℚ) ^ n * y j + z := by
   induction n with
   | zero => exact ⟨0, by simp⟩
   | succ n ih =>
-    obtain ⟨N, hN⟩ := ih
-    refine ⟨m * N + 2 ^ (∑ i ∈ Finset.range n, u (j + i)), ?_⟩
-    have h := hzl (j + n)
-    rw [show j + ((n + 1 : ℕ) : ℤ) = (j + n) + 1 by push_cast; ring,
-      Finset.sum_range_succ, pow_add, pow_succ]
+    obtain ⟨z, hz⟩ := ih
+    refine ⟨m*z + b*(2 : ℤ)^(∑ i ∈ Finset.range n, v (j+i)), ?_⟩
     push_cast
-    linear_combination (2 : ℚ) ^ (∑ i ∈ Finset.range n, u (j + i)) * (-h) + (m : ℚ) * hN
+    rw [Finset.sum_range_succ, pow_add, ← add_assoc j, pow_succ]
+    linear_combination (m : ℚ) * hz - (2 : ℚ) ^ (∑ i ∈ Finset.range n, v (j+i)) * hy (j+n)
 
-lemma phase_den_dvd (hK : 0 < K) {m b : ℤ} {A : ℕ} {u : ℤ → ℕ} {z : ℤ → ℚ}
-    (hu : ∀ j, u (j + K) = u j) (huA : ∑ i ∈ Finset.range K, u (i : ℤ) = A)
-    (hz : ∀ j, z (j + K) = z j)
-    (hzl : ∀ j, (m : ℚ) * z j + b = 2 ^ (u j) * z (j + 1))
-    (hD : (2 : ℤ) ^ A - m ^ K ≠ 0) (j : ℤ) :
-    (z j).den ∣ ((2 : ℤ) ^ A - m ^ K).natAbs := by
-  obtain ⟨N, hN⟩ := phase_aux hzl j K
-  have hsum : ∑ i ∈ Finset.range K, u (j + i) = A := by
-    have h1 := sum_rotate hK u hu j
-    have h2 : ∑ i ∈ Finset.range K, (u (i : ℤ) : ℤ) = (A : ℤ) := by exact_mod_cast huA
-    rw [h2] at h1
-    exact_mod_cast h1
-  rw [hsum, hz j] at hN
-  have hDq : (((2 : ℤ) ^ A - m ^ K : ℤ) : ℚ) ≠ 0 := by exact_mod_cast hD
-  have hzj : z j = (((b * N : ℤ) : ℚ)) / (((2 : ℤ) ^ A - m ^ K : ℤ) : ℚ) := by
-    rw [eq_div_iff hDq]
-    push_cast
-    linear_combination hN
-  have h3 : z j = Rat.divInt (b * N) ((2 : ℤ) ^ A - m ^ K) := by
-    rw [Rat.divInt_eq_div]; exact hzj
-  have := Rat.den_dvd (b * N) ((2 : ℤ) ^ A - m ^ K)
-  rw [← h3, Int.natCast_dvd] at this
-  exact this
-
-lemma den_dvd_conductor (hK : 0 < K) {x : ℤ → ℚ} (hx : ∀ j, x (j + K) = x j) (j : ℤ) :
-    (x j).den ∣ conductor K x := by
-  have hK' : (0 : ℤ) < K := by exact_mod_cast hK
-  have h1 := periodic_add_mul hx (j % (K : ℤ)) (j / K)
-  have h2 : j % (K : ℤ) + j / K * K = j := by
-    have := Int.mul_ediv_add_emod j K
-    linarith
-  rw [h2] at h1
-  rw [h1]
-  have hr0 : 0 ≤ j % (K : ℤ) := Int.emod_nonneg _ hK'.ne'
-  have hr1 : j % (K : ℤ) < K := Int.emod_lt_of_pos _ hK'
-  have hmem : (j % (K : ℤ)).toNat ∈ Finset.range K := by
-    rw [Finset.mem_range]; omega
-  have := Finset.dvd_lcm (f := fun j : ℕ => (x (j : ℤ)).den) hmem
-  unfold conductor
-  simpa [Int.toNat_of_nonneg hr0] using this
-
-lemma conductor_ne_zero (x : ℤ → ℚ) : conductor K x ≠ 0 := by
-  unfold conductor
-  intro h
-  rw [Finset.lcm_eq_zero_iff] at h
-  obtain ⟨j, _, hj⟩ := h
-  exact (x (j : ℤ)).den_nz hj
-
-lemma mul_den_dvd_int {q : ℕ} {r : ℚ} (h : r.den ∣ q) : ∃ z : ℤ, (q : ℚ) * r = z := by
-  obtain ⟨d, hd⟩ := h
-  refine ⟨d * r.num, ?_⟩
-  have h3 := Rat.mul_den_eq_num r
-  rw [hd]
+private theorem phase_den_bound {m b : ℤ} {K A : ℕ} (hK : 0 < K)
+    {v : ℤ → ℕ} {y : ℤ → ℚ} (hv : Function.Periodic v (K : ℤ))
+    (hA : ∑ i ∈ Finset.range K, v (i : ℤ) = A) (hp : Function.Periodic y (K : ℤ))
+    (hy : ∀ j, (m : ℚ) * y j + b = 2 ^ (v j) * y (j+1)) (j : ℤ) :
+    (y j).den ∣ ((2 : ℤ)^A - m^K).natAbs := by
+  obtain ⟨z, hz⟩ := phase_iterate hy j K
+  rw [block_sum hK hv hA, hp j] at hz
+  apply int_multiple_den (z := z)
   push_cast
-  linear_combination (d : ℚ) * h3
+  linear_combination hz
 
-lemma conductor_dvd (hK : 0 < K) {m b : ℤ} {w v : ℤ → ℕ} {x y : ℤ → ℚ} {k : ℤ}
-    {α γ : ℚ} {D : ℕ} (hD2 : Nat.Coprime 2 D) (hDy : ∀ j, (y j).den ∣ D)
-    (hα : RD D α) (hγ : RD D γ) (hx : ∀ j, x (j + K) = x j) (hy : ∀ j, y (j + K) = y j)
-    (hxl : ∀ j, (m : ℚ) * x j + b = 2 ^ (w j) * x (j + 1))
-    (hyl : ∀ j, (m : ℚ) * y j + b = 2 ^ (v j) * y (j + 1))
-    (h0 : α * x 0 + γ = y k) : conductor K y ∣ conductor K x := by
-  have hK' : (0 : ℤ) < K := by exact_mod_cast hK
-  set q := conductor K x with hq
-  have hq0 : q ≠ 0 := conductor_ne_zero x
-  have hden : ∀ j : ℤ, (y j).den ∣ q := by
+private theorem phase_den_step {m b : ℤ} {v : ℤ → ℕ} {y : ℤ → ℚ}
+    (hy : ∀ j, (m : ℚ) * y j + b = 2 ^ (v j) * y (j+1)) (j : ℤ)
+    (hc : (y (j+1)).den.Coprime 2) : (y (j+1)).den ∣ (y j).den := by
+  apply (hc.pow_right (v j)).dvd_of_dvd_mul_left
+  let d := (2 ^ v j * (y j).den : ℕ)
+  have h : ((d : ℤ) : ℚ) * y (j+1) = ((m * (y j).num + b * (y j).den : ℤ) : ℚ) := by
+    dsimp [d]
+    push_cast
+    linear_combination (m : ℚ) * Rat.den_mul_eq_num (y j) - ((y j).den : ℚ) * hy j
+  simpa only [Int.natAbs_natCast] using int_multiple_den h
+
+private theorem conductor_transport {m b : ℤ} {K A : ℕ} (hK : 0 < K)
+    (hm : Odd m) {v : ℤ → ℕ} (hpos : ∀ j, 1 ≤ v j)
+    (hv : Function.Periodic v (K : ℤ)) (hA : ∑ i ∈ Finset.range K, v (i : ℤ) = A)
+    {x y : ℤ → ℚ} (hp : Function.Periodic y (K : ℤ))
+    (hy : ∀ j, (m : ℚ) * y j + b = 2 ^ (v j) * y (j+1))
+    (k : ℤ) (α γ : ℚ) (hinit : α * x 0 + γ = y k)
+    (hα : α.den.Coprime ((2 : ℤ) ^ A - m ^ K).natAbs)
+    (hγ : γ.den.Coprime ((2 : ℤ) ^ A - m ^ K).natAbs) :
+    conductor K y ∣ conductor K x := by
+  have hApos : 0 < A := by
+    rw [← hA]
+    apply lt_of_lt_of_le (show 0 < v (0 : ℤ) from hpos 0)
+    simpa only [Nat.cast_zero] using
+      (Finset.single_le_sum (f := fun i : ℕ => v (i : ℤ)) (fun i _ => Nat.zero_le _)
+        (Finset.mem_range.mpr hK))
+  have hDodd : Odd ((2 : ℤ)^A - m^K).natAbs :=
+    ((even_two.pow_of_ne_zero hApos.ne').sub_odd hm.pow).natAbs
+  have bound := phase_den_bound hK hv hA hp hy
+  have hd0 : (y k).den ∣ (x 0).den := by
+    apply (Nat.Coprime.of_dvd_left (bound k) hα.symm).dvd_of_dvd_mul_left
+    apply (Nat.Coprime.of_dvd_left (bound k) hγ.symm).dvd_of_dvd_mul_right
+    rw [← hinit]
+    exact (Rat.add_den_dvd _ _).trans
+      (Nat.mul_dvd_mul_right (Rat.mul_den_dvd _ _) _)
+  have hd (n : ℕ) : (y (k+n)).den ∣ (y k).den := by
+    induction n with
+    | zero => simp
+    | succ n ih =>
+      rw [Nat.cast_succ, ← add_assoc]
+      exact (phase_den_step hy (k+n) (.of_dvd_left (bound _) hDodd.coprime_two_right)).trans ih
+  have hp' : Function.Periodic (fun z => y (k+z)) (K : ℤ) := by
+    intro i
+    simpa only [← add_assoc] using hp (k+i)
+  apply Finset.lcm_dvd
+  intro j _
+  let r := ((j : ℤ) - k) % (K : ℤ)
+  have hr : 0 ≤ r := Int.emod_nonneg _ (by omega)
+  have hj : y (k + (r.toNat : ℤ)) = y (j : ℤ) := by
+    rw [Int.toNat_of_nonneg hr]
+    simpa [r] using periodic_mod hp' ((j : ℤ)-k)
+  have hsource : (x (0 : ℤ)).den ∣ conductor K x := by
+    simpa only [Nat.cast_zero, Collatz.L2542.conductor] using
+      (Finset.dvd_lcm (f := fun i : ℕ => (x (i : ℤ)).den) (Finset.mem_range.mpr hK))
+  rw [← hj]
+  exact ((hd r.toNat).trans hd0).trans hsource
+
+/-- For a periodic summand, the carry map permutes a complete period. -/
+private theorem reindex_period {B : Type*} [AddCommMonoid B] {K : ℕ} (hK : 0 < K)
+    {c : ℤ → ℤ} (hc : bijMod K c) {f : ℤ → B} (hf : Function.Periodic f (K : ℤ)) :
+    ∑ i ∈ Finset.range K, f ((i : ℤ) - c i) = ∑ i ∈ Finset.range K, f (i : ℤ) := by
+  classical
+  let : NeZero K := ⟨hK.ne'⟩
+  let p (i : Fin K) : Fin K := ⟨(((i : ℤ) - c i : ℤ) : ZMod K).val, ZMod.val_lt _⟩
+  have hinj : Function.Injective p := by
+    intro i j h
+    have hij := hc.1 i j (ZMod.val_injective K (congrArg Fin.val h))
+    have hv := congrArg ZMod.val hij
+    apply Fin.ext
+    simpa only [Int.cast_natCast, ZMod.val_natCast_of_lt i.isLt,
+      ZMod.val_natCast_of_lt j.isLt] using hv
+  let e := Equiv.ofBijective p hinj.bijective_of_finite
+  have hrepr (i : Fin K) : ((p i).val : ℤ) = ((i : ℤ) - c i) % K := ZMod.val_intCast _
+  calc
+    _ = ∑ i : Fin K, f ((i : ℤ) - c i) := (Fin.sum_univ_eq_sum_range _ K).symm
+    _ = ∑ i : Fin K, f ((p i).val : ℤ) := by
+      apply Finset.sum_congr rfl
+      intro i _
+      rw [hrepr, periodic_mod hf]
+    _ = ∑ i : Fin K, f (i : ℤ) := e.sum_comp (fun i : Fin K => f (i : ℤ))
+    _ = _ := Fin.sum_univ_eq_sum_range (fun n : ℕ => f (n : ℤ)) K
+
+/-- A primitive with period multiplier r is determined at zero by its increments. -/
+private theorem sum_increments {K : ℕ} {r : ℚ} (hr : r - 1 ≠ 0) {P U : ℤ → ℚ}
+    (hp : ∀ j, P (j+1) - P j = U j) (hc : P (K : ℤ) = r * P 0) :
+    P 0 = ∑ i ∈ Finset.range K, U (i : ℤ) / (r-1) := by
+  have h : ∑ i ∈ Finset.range K, U (i : ℤ) = P K - P 0 := by
+    simpa only [Nat.cast_succ, hp, Nat.cast_zero] using
+      Finset.sum_range_sub (fun n : ℕ => P (n : ℤ)) K
+  rw [← Finset.sum_div, eq_div_iff hr, h, hc]
+  ring
+
+/-- Compare the two primitives in the additive quotient by the localization.
+Dividing an increment by r-1 gives a periodic class, since the change over
+one period is the original increment. -/
+private theorem compare_primitives {K : ℕ} (hK : 0 < K) {c : ℤ → ℤ} (hc : bijMod K c)
+    (R : AddSubgroup ℚ) {r : ℚ} (hr : r - 1 ≠ 0) {U P Q : ℤ → ℚ}
+    (hmem : ∀ j, U j ∈ R) (hU : ∀ j, U (j+K) = r * U j)
+    (hP : ∀ j, P (j+1) - P j = U (j - c j)) (hPc : P (K : ℤ) = r * P 0)
+    (hQ : ∀ j, Q (j+1) - Q j = U j) (hQc : Q (K : ℤ) = r * Q 0)
+    (l j : ℤ) : Q l - P j ∈ R := by
+  let π := QuotientAddGroup.mk' R
+  have hper : Function.Periodic (fun j => π (U j / (r-1))) (K : ℤ) := by
     intro j
-    set i : ℕ := ((j - k) % (K : ℤ)).toNat with hi
-    have hr0 : 0 ≤ (j - k) % (K : ℤ) := Int.emod_nonneg _ hK'.ne'
-    have hj : j = (k + (i : ℤ)) + ((j - k) / K) * K := by
-      have := Int.mul_ediv_add_emod (j - k) K
-      rw [hi, Int.toNat_of_nonneg hr0]
-      linarith
-    have hyj : y j = y (k + (i : ℤ)) := by
-      rw [hj]; exact periodic_add_mul hy _ _
-    have hap := state_apply m b w v x y k α γ hxl hyl h0 i
-    unfold stateMap at hap
-    obtain ⟨z, hz⟩ := mul_den_dvd_int (den_dvd_conductor hK hx (i : ℤ))
-    have hRDx : RD D ((q : ℚ) * x (i : ℤ)) := by rw [hz]; exact RD.intCast D z
-    obtain ⟨hRa, hRg⟩ := state_RD hD2 m b w v k hα hγ i
-    have hRq : RD D ((q : ℚ) * y (k + (i : ℤ))) := by
-      rw [← hap]
-      have h1 : (q : ℚ) * ((stateSeq m b w v k α γ i).1 * x (i : ℤ) +
-          (stateSeq m b w v k α γ i).2) =
-          (stateSeq m b w v k α γ i).1 * ((q : ℚ) * x (i : ℤ)) +
-            ((q : ℤ) : ℚ) * (stateSeq m b w v k α γ i).2 := by
-        push_cast; ring
-      rw [h1]
-      exact (hRa.mul hRDx).add ((RD.intCast D (q : ℤ)).mul hRg)
-    rw [hyj]
-    have h1 := RD.den_coprime hRq
-    have h2 : ((q : ℚ) * y (k + (i : ℤ))).den ∣ (y (k + (i : ℤ))).den := by
-      have := Rat.mul_den_dvd (q : ℚ) (y (k + (i : ℤ)))
-      simpa using this
-    have h4 : ((q : ℚ) * y (k + (i : ℤ))).den = 1 :=
-      Nat.Coprime.eq_one_of_dvd h1 (h2.trans (hDy _))
-    have h5 := Rat.coe_int_num_of_den_eq_one h4
-    set zz := ((q : ℚ) * y (k + (i : ℤ))).num with hzz
-    have hqq : (q : ℚ) ≠ 0 := by exact_mod_cast hq0
-    have h6 : y (k + (i : ℤ)) = Rat.divInt zz (q : ℤ) := by
-      rw [Rat.divInt_eq_div, h5]
-      push_cast
-      field_simp
-    have := Rat.den_dvd zz (q : ℤ)
-    rw [← h6] at this
-    exact_mod_cast this
-  unfold conductor
-  exact Finset.lcm_dvd (fun j _ => hden (j : ℤ))
+    apply QuotientAddGroup.eq_iff_sub_mem.mpr
+    rw [hU, ← sub_div, show r * U j - U j = U j * (r-1) by ring, mul_div_cancel_right₀ _ hr]
+    exact hmem j
+  have hzero : π (P 0) = π (Q 0) := by
+    rw [sum_increments hr hP hPc, sum_increments hr hQ hQc, map_sum, map_sum]
+    exact reindex_period hK hc hper
+  have const (F : ℤ → ℚ) (h : ∀ i, F (i+1) - F i ∈ R) (i : ℤ) : π (F i) = π (F 0) := by
+    have h1 : Function.Periodic (fun i => π (F i)) 1 :=
+      fun t => QuotientAddGroup.eq_iff_sub_mem.mpr (h t)
+    simpa only [mul_one, Int.cast_id] using h1.int_mul_eq i
+  apply QuotientAddGroup.eq_iff_sub_mem.mp
+  calc
+    π (Q l) = π (Q 0) := const Q (by intro i; rw [hQ]; exact hmem _) l
+    _ = π (P 0) := hzero.symm
+    _ = π (P j) := (const P (by intro i; rw [hP]; exact hmem _) j).symm
 
-end PartC
+private def density (m : ℤ) (K : ℕ) (w : ℤ → ℕ) (j : ℤ) : ℚ :=
+  (m : ℚ)^(-j) * (2 : ℚ)^(prefixSum K w j)
 
+private def periodRatio (m : ℤ) (K A : ℕ) : ℚ := (2 : ℚ)^A / (m : ℚ)^K
+
+private theorem density_ne_zero {m : ℤ} (hm : (m : ℚ) ≠ 0) (K : ℕ) (w : ℤ → ℕ) (j : ℤ) :
+    density m K w j ≠ 0 := mul_ne_zero (zpow_ne_zero _ hm) (zpow_ne_zero _ (by norm_num))
+
+private theorem density_period {m : ℤ} (hm : (m : ℚ) ≠ 0) {K A : ℕ} (hK : 0 < K)
+    {w : ℤ → ℕ} (hA : ∑ i ∈ Finset.range K, w (i : ℤ) = A) (j : ℤ) :
+    density m K w (j+K) = periodRatio m K A * density m K w j := by
+  simp only [density, periodRatio, prefix_period hK hA, neg_add, zpow_add₀ hm,
+    zpow_add₀ (by norm_num : (2 : ℚ) ≠ 0), zpow_neg, zpow_natCast, div_eq_mul_inv]
+  ring
+
+private theorem density_step {m : ℤ} (hm : (m : ℚ) ≠ 0) {K A : ℕ} (hK : 0 < K)
+    {w : ℤ → ℕ} (hw : Function.Periodic w (K : ℤ))
+    (hA : ∑ i ∈ Finset.range K, w (i : ℤ) = A) (j : ℤ) :
+    density m K w (j+1) = density m K w j * (2 : ℚ)^(w j) / (m : ℚ) := by
+  simp only [density, prefix_step hK hw hA, neg_add, zpow_add₀ hm,
+    zpow_add₀ (by norm_num : (2 : ℚ) ≠ 0), zpow_neg_one, zpow_natCast, div_eq_mul_inv]
+  ring
+
+private def primitive (m b : ℤ) (K : ℕ) (w : ℤ → ℕ) (x : ℤ → ℚ) (j : ℤ) : ℚ :=
+  (m : ℚ)/b * density m K w j * x j
+
+private theorem primitive_step {m b : ℤ} (hm : (m : ℚ) ≠ 0) (hb : (b : ℚ) ≠ 0)
+    {K A : ℕ} (hK : 0 < K) {w : ℤ → ℕ} (hw : Function.Periodic w (K : ℤ))
+    (hA : ∑ i ∈ Finset.range K, w (i : ℤ) = A) {x : ℤ → ℚ}
+    (hx : ∀ j, (m : ℚ) * x j + b = 2 ^ (w j) * x (j+1)) (j : ℤ) :
+    primitive m b K w x (j+1) - primitive m b K w x j = density m K w j := by
+  simp only [primitive, density_step hm hK hw hA]
+  calc
+    _ = density m K w j / b * ((2 : ℚ)^(w j)*x (j+1) - (m : ℚ)*x j) := by
+      field_simp [hm, hb]
+    _ = _ := by rw [← hx]; field_simp [hb]; ring
+
+private theorem primitive_period {m b : ℤ} (hm : (m : ℚ) ≠ 0) {K A : ℕ} (hK : 0 < K)
+    {w : ℤ → ℕ} (hA : ∑ i ∈ Finset.range K, w (i : ℤ) = A) {x : ℤ → ℚ}
+    (hx : Function.Periodic x (K : ℤ)) (j : ℤ) :
+    primitive m b K w x (j+K) = periodRatio m K A * primitive m b K w x j := by
+  simp only [primitive, density_period hm hK hA, hx j]
+  ring
+
+private def convolve (K : ℕ) (a : ℕ → ℚ) (u : ℤ → ℚ) (j : ℤ) : ℚ :=
+  ∑ t ∈ Finset.range K, a t * u (j-t)
+
+private theorem convolve_step (K : ℕ) (a : ℕ → ℚ) {u f : ℤ → ℚ}
+    (h : ∀ j, u (j+1) - u j = f j) (j : ℤ) :
+    convolve K a u (j+1) - convolve K a u j = convolve K a f j := by
+  unfold convolve
+  rw [← Finset.sum_sub_distrib]
+  apply Finset.sum_congr rfl
+  intro t _
+  rw [← mul_sub, show j+1-t = (j-t)+1 by omega, h]
+
+private theorem convolve_period (K : ℕ) (a : ℕ → ℚ) {u : ℤ → ℚ} {r : ℚ}
+    (h : ∀ j, u (j+K) = r * u j) (j : ℤ) :
+    convolve K a u (j+K) = r * convolve K a u j := by
+  unfold convolve
+  rw [Finset.mul_sum]
+  apply Finset.sum_congr rfl
+  intro t _
+  rw [show j+K-t = (j-t)+K by omega, h]
+  ring
+
+private theorem density_translate {m : ℤ} (hm : (m : ℚ) ≠ 0) (K : ℕ) (w : ℤ → ℕ)
+    (j : ℤ) (t : ℕ) : (m : ℚ)^(-(t : ℤ)) * density m K w (j-t) =
+      (m : ℚ)^(-j) * (2 : ℚ)^(prefixSum K w (j-t)) := by
+  rw [density, ← mul_assoc, ← zpow_add₀ hm, show -(t : ℤ) + -(j-t) = -j by omega]
+
+private theorem local_zpow (R : Subring ℚ) {u : ℚ} (hu : u ∈ R) (hi : u⁻¹ ∈ R)
+    (i : ℤ) : u^i ∈ R := by
+  cases i with
+  | ofNat i => exact R.pow_mem hu i
+  | negSucc i =>
+    rw [zpow_negSucc, ← inv_pow]
+    exact R.pow_mem hi _
+
+private theorem projection {m b : ℤ} (hm : (m : ℚ) ≠ 0) (hb : (b : ℚ) ≠ 0)
+    {K A : ℕ} (hK : 0 < K) {w v : ℤ → ℕ}
+    (hw : Function.Periodic w (K : ℤ)) (hv : Function.Periodic v (K : ℤ))
+    (hAw : ∑ i ∈ Finset.range K, w (i : ℤ) = A)
+    (hAv : ∑ i ∈ Finset.range K, v (i : ℤ) = A)
+    (hD : (2 : ℤ)^A - m^K ≠ 0) {x y : ℤ → ℚ}
+    (hxp : Function.Periodic x (K : ℤ)) (hyp : Function.Periodic y (K : ℤ))
+    (hx : ∀ j, (m : ℚ) * x j + b = 2 ^ (w j) * x (j+1))
+    (hy : ∀ j, (m : ℚ) * y j + b = 2 ^ (v j) * y (j+1))
+    {β : ℕ → ℚ} {c : ℤ → ℤ} (hc : bijMod K c)
+    (hZ : ∀ j, convSum K w β j = (m : ℚ)^(c j) * (2 : ℚ)^(prefixSum K v (j-c j))) :
+    ∀ j : ℤ, ∃ E ∈ Algebra.adjoin ℤ {((2 * (m : ℚ))⁻¹)},
+      y (j-c j) = ∑ t ∈ Finset.range K, weight K w β j t * x (j-t) + b*E := by
+  let a (t : ℕ) := β t * (m : ℚ)^(-(t : ℤ))
+  let P := convolve K a (primitive m b K w x)
+  let Q := primitive m b K v y
+  have hcar (j : ℤ) : (m : ℚ)^(-j) * convSum K w β j = density m K v (j-c j) := by
+    rw [hZ, density, ← mul_assoc, ← zpow_add₀ hm, show -j + c j = -(j-c j) by omega]
+  have hZn (j : ℤ) : convSum K w β j ≠ 0 := by
+    rw [hZ]
+    exact mul_ne_zero (zpow_ne_zero _ hm) (zpow_ne_zero _ (by norm_num))
+  have hforce (j : ℤ) : convolve K a (density m K w) j = density m K v (j-c j) := by
+    rw [← hcar, convolve, convSum, Finset.mul_sum]
+    apply Finset.sum_congr rfl
+    intro t _
+    dsimp only [a]
+    rw [mul_assoc, density_translate hm]
+    ring
+  have hP (j : ℤ) : P (j+1) - P j = density m K v (j-c j) :=
+    (convolve_step K a (primitive_step hm hb hK hw hAw hx) j).trans (hforce j)
+  have hPc : P K = periodRatio m K A * P 0 := by
+    simpa only [P, zero_add] using
+      convolve_period K a (primitive_period (b := b) hm hK hAw hxp) 0
+  have hQc : Q K = periodRatio m K A * Q 0 := by
+    simpa only [Q, zero_add] using primitive_period (b := b) hm hK hAv hyp 0
+  have hr : periodRatio m K A - 1 ≠ 0 := by
+    intro he
+    have he' := sub_eq_zero.mp he
+    rw [periodRatio, div_eq_iff (pow_ne_zero _ hm), one_mul] at he'
+    apply hD
+    exact sub_eq_zero.mpr (by exact_mod_cast he')
+  let R := (Algebra.adjoin ℤ {((2 * (m : ℚ))⁻¹)}).toSubring
+  have hgen : (2 * (m : ℚ))⁻¹ ∈ R := Algebra.subset_adjoin (Set.mem_singleton _)
+  have htwo : (2 : ℚ) ∈ R := ofNat_mem R 2
+  have hmint : (m : ℚ) ∈ R := intCast_mem R m
+  have hmi : (m : ℚ)⁻¹ ∈ R := by
+    rw [show (m : ℚ)⁻¹ = 2 * (2 * (m : ℚ))⁻¹ by field_simp [hm]]
+    exact R.mul_mem htwo hgen
+  have hti : (2 : ℚ)⁻¹ ∈ R := by
+    rw [show (2 : ℚ)⁻¹ = (m : ℚ) * (2 * (m : ℚ))⁻¹ by field_simp [hm]]
+    exact R.mul_mem hmint hgen
+  have hmem (j : ℤ) : density m K v j ∈ R :=
+    R.mul_mem (local_zpow R hmint hmi _) (local_zpow R htwo hti _)
+  have hinv (j : ℤ) : (density m K v j)⁻¹ ∈ R := by
+    rw [density, mul_inv_rev, ← zpow_neg, ← zpow_neg]
+    exact R.mul_mem (local_zpow R htwo hti _) (local_zpow R hmint hmi _)
+  have hdiff (j : ℤ) : Q (j-c j) - P j ∈ R :=
+    compare_primitives hK hc R.toAddSubgroup hr hmem (density_period hm hK hAv)
+      hP hPc (primitive_step hm hb hK hv hAv hy) hQc (j-c j) j
+  have hweight (j : ℤ) (t : ℕ) : weight K w β j t * density m K v (j-c j) =
+      a t * density m K w (j-t) := by
+    calc
+      _ = (m : ℚ)^(-j) * (β t * (2 : ℚ)^(prefixSum K w (j-t))) := by
+        rw [← hcar, weight]
+        field_simp [hZn j]
+      _ = _ := by dsimp only [a]; rw [mul_assoc (β t), density_translate hm]; ring
+  let avg (j : ℤ) := ∑ t ∈ Finset.range K, weight K w β j t * x (j-t)
+  have hPavg (j : ℤ) : P j = (m : ℚ)/b * density m K v (j-c j) * avg j := by
+    dsimp only [P, convolve, primitive, avg]
+    rw [Finset.mul_sum]
+    apply Finset.sum_congr rfl
+    intro t _
+    calc
+      _ = (m : ℚ)/b * (a t * density m K w (j-t)) * x (j-t) := by ring
+      _ = _ := by rw [← hweight]; ring
+  intro j
+  refine ⟨(Q (j-c j) - P j) * (density m K v (j-c j))⁻¹ * (m : ℚ)⁻¹,
+    R.mul_mem (R.mul_mem (hdiff j) (hinv _)) hmi, ?_⟩
+  change y (j-c j) = avg j + b *
+    ((Q (j-c j) - P j) * (density m K v (j-c j))⁻¹ * (m : ℚ)⁻¹)
+  rw [hPavg]
+  dsimp only [Q, primitive]
+  field_simp [density_ne_zero hm, hm, hb]
+  ring
+
+end JointTransport
+
+open JointTransport
+
+/-- Claim L2542. -/
 theorem claim : statement := by
-  intro m b K A w v x y β c hm3 hmodd hb0 hbodd hw1 hv1 hw hv hwA hvA hD hx hy hxl hyl
-    hβ0 hβne hc hbij hZ
-  have hK : 0 < K := by
-    rcases Nat.eq_zero_or_pos K with h | h
-    · subst h
-      simp at hwA
-      subst hwA
-      simp at hD
-    · exact h
-  have hmq : (m : ℚ) ≠ 0 := by
-    have : (3 : ℚ) ≤ m := by exact_mod_cast hm3
-    linarith
-  have hA1 : 1 ≤ A := by
-    rw [← hwA]
-    have := Finset.single_le_sum (f := fun i : ℕ => w (i : ℤ)) (fun _ _ => Nat.zero_le _)
-      (Finset.mem_range.mpr hK)
-    exact le_trans (hw1 0) (by simpa using this)
-  have h0 : alphaInit m K w β * x 0 + gammaInit m K w β x y c = y (startIndex K c) := by
-    unfold gammaInit; ring
-  refine ⟨fun i => ⟨fun z => state_comm m b w v _ _ _ i z,
-    state_apply m b w v x y _ _ _ hxl hyl h0 i,
-    state_closed hK hw hv hwA hvA hx hy hxl hyl h0 i⟩,
-    fun j => part_A hmq hK hw hv hwA hvA hD hx hy hxl hyl hc hbij hZ j, ?_⟩
-  intro hα hγ
-  have hDodd : Odd ((2 : ℤ) ^ A - m ^ K) := by
-    have h1 : Even ((2 : ℤ) ^ A) := (Int.even_pow.mpr ⟨even_two, by omega⟩)
-    have h2 : Odd (m ^ K) := hmodd.pow
-    exact h1.sub_odd h2
-  have hD2 : Nat.Coprime 2 ((2 : ℤ) ^ A - m ^ K).natAbs := by
-    rw [Nat.Prime.coprime_iff_not_dvd Nat.prime_two]
-    obtain ⟨t, ht⟩ := hDodd
-    omega
-  have hdvd := conductor_dvd hK (m := m) (b := b) (w := w) (v := v) (x := x) (y := y)
-    (k := startIndex K c) hD2 (fun j => phase_den_dvd hK hv hvA hy hyl hD j)
-    (RD.of_den hα) (RD.of_den hγ) hx hy hxl hyl h0
-  exact ⟨hdvd, fun h => Nat.dvd_one.mp (h ▸ hdvd)⟩
+  intro m b K A w v x y β c hm hmodd hb _ _ hvpos hw hv hAw hAv hD hxp hyp hx hy _ hβ _ hc hZ
+  obtain ⟨t, ht, _⟩ := hβ
+  have hK : 0 < K := by omega
+  let k := startIndex K c
+  let α := alphaInit m K w β
+  let γ := gammaInit m K w β x y c
+  have hinit : α * x 0 + γ = y k := by dsimp only [α, γ, k, gammaInit]; ring
+  have htrack := tracks m b w v x y k α γ hinit hx hy
+  refine ⟨fun i => ⟨intertwine m b w v k α γ i, htrack i,
+    state_closed m b hK hw hv hAw hAv hxp hyp k α γ htrack i⟩, ?_, ?_⟩
+  · exact projection (by exact_mod_cast (show m ≠ 0 by omega)) (by exact_mod_cast hb)
+      hK hw hv hAw hAv hD hxp hyp hx hy hc hZ
+  · intro hα hγ
+    have hdiv := conductor_transport hK hmodd hvpos hv hAv hyp hy k α γ hinit hα hγ
+    exact ⟨hdiv, fun h => Nat.dvd_one.mp (h ▸ hdiv)⟩
 
 end Collatz.L2542

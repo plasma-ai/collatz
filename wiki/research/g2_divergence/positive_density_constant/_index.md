@@ -12,20 +12,21 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T17:44:56Z
-updated: 2026-11-10T22:34:55Z
+updated: 2026-12-01T20:12:28Z
 ---
 
 # research/g2_divergence/positive_density_constant
 
 [[research/g2_divergence/_index|..]]
 
-[[research/g2_divergence/positive_density_constant/evidence/_index|evidence/]]: Three programs. The entry point checks exhaustively that the backward
-tree with letters at most 6 reaches every unit class mod 3^K at the
-minimal depths 1, 7, 8 and 11 for K = 1 to 4, plus the target-side
-growth identity. One probe tabulates the offset law's Fourier decay
-and pointwise minima up to level 15. The other checks the partner
-cycle and its singular values and measures the coverage recursion
-against the independent model and against dilated intervals.
+[[research/g2_divergence/positive_density_constant/evidence/_index|evidence/]]: Four programs. The entry point checks that the backward tree with
+letters at most 6 reaches every unit class mod 3^K at the minimal
+depths 1, 7, 8 and 11 for K = 1 to 4, plus the target-side growth
+identity. One probe tabulates the offset law's Fourier decay and
+pointwise minima up to level 15. One checks the partner cycle and
+measures the coverage recursion against the independent model and
+dilated intervals. One finds the least depth at which the tree from
+1 alone meets every unit class, for K up to 14.
 
 [[research/g2_divergence/positive_density_constant/loss_ledger|loss_ledger]]: Loss ledger for the explicit density constants of Lau, Shaik and
 Mazur. It traces each exponential level to the estimate or
@@ -114,6 +115,12 @@ standing:
    residues and lg t1 ≤ λ d0, for an explicit λ. Such a t1 is not S-periodic,
    since the only cycle through 1 is {1}. The fixed-target form needs the same
    for every t with 3 ∤ t, with t1 not S-periodic and lg(t1/t) ≤ λ d0.
+   [[../library/rstation_2026_almost_linear_valuation_budgets_modular_routing/theorem_d|An
+   rStation web paper claims the every-target form with letters that grow
+   with the precision and constants it does not compute]] (claims checked;
+   proof not verified). As printed its proof needs a seed far longer than the
+   sketch tolerates, and for the constant D the sketch tolerates any length
+   up to about d0^2.
 4. **Proved here from links 1–3 for the count; the clock is conditional on the
    Section 8 recheck.** Carrying the count back as in Lau's
    Proposition 7.4 gives, for every X ≥ 32·2^(2^352) t1, at least
@@ -179,4 +186,8 @@ all sets, so the attack splits it in two. An inverse step would show that
 sets which fail to decorrelate carry dilated-interval structure, a sum-product
 statement in Z/3^m. A direct step would show that the recursion's uncovered
 sets carry none. The others are larger exhaustive K, to test the linear
-depth, and the step counts of the sharper predecessor floors.
+depth, and the step counts of the sharper predecessor floors. Four leads on
+the same page change what link 3 asks: the claimed route with a growing
+alphabet, routes built from two-letter blocks of one common letter sum, an
+entropy floor at a far smaller conductor than d0, and coverage from the root
+1 alone, which is cheap to enumerate.

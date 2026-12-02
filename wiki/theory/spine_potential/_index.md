@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-12-01T21:55:00Z
+updated: 2026-12-02T04:45:23Z
 ---
 
 # theory/spine_potential
@@ -209,7 +209,7 @@ exponent is at most 1 - I tau. The gap between the two is open.
 16 G <= 7 j, whose terms all stay above half the bit length of y. By
 L13529 this gives the slope 16/7 of L13523, hence L527; an exponent
 below 21/64 for the number of such y of h bits is already enough. The
-exponent proved is 0.9654, below the 0.96664 that separate fourth
+exponent proved is 0.96446, below the 0.96664 that separate fourth
 moments of chunks cannot pass; one block of free parities cannot give
 less than about 0.95, and the model of independent parities predicts
 no such y at large size. No such y exists below 2^40.
@@ -239,6 +239,13 @@ which it is projected; the result is an estimate, on every set of
 the first L h, and for the sums of z to that number. At the tilt 8/5
 it bounds the sum on every such set at the horizons 133/100 and
 181/100. The constants are not effective.
+
+[[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537_guarded_count_horizon_171/]]: The odd starts of H bits whose first 16H odd terms stay above half
+their bit length number at most C H^3 2^(0.96446 H). This lowers the
+exponent 0.9654 of L13533 by 0.00094, with the same estimate at the
+horizon 171/100, moments of blocks of 8, 14 and 16 letters, and a
+finer clock. The constant is not effective. The exponent that L13529
+needs is 21/64.
 
 [[theory/spine_potential/L142_syracuse_wedge_price/_index|L142_syracuse_wedge_price/]]: L142 (Syracuse wedge price): on 3n+1, every off-base
 non-descending span of p odd steps has total halvings

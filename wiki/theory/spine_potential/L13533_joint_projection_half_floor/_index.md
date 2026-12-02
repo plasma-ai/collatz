@@ -77,7 +77,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13528, L13531]
 created: 2026-12-01T21:51:45Z
-updated: 2026-12-01T21:55:00Z
+updated: 2026-12-02T04:45:23Z
 ---
 
 # theory/spine_potential/L13533_joint_projection_half_floor
@@ -314,7 +314,10 @@ The exponent moves from `0.96928` to `0.9654`.
 
 - [[theory/spine_potential/L13530_no_long_core_above_half_floor/_index|L13530]]
   is the open statement that no start has a long core above the half
-  floor; its ladder of exponents has this bound as the proved row.
+  floor; its ladder of exponents has this bound in its proved row.
+- [[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537 (tier 0) lowers the exponent of clause (d) to `0.96446`]],
+  with clauses (b) and (c) here at the horizon `171/100`, the moments
+  of blocks of 8, 14 and 16 letters, and a finer clock.
 - [[theory/spine_potential/L13529_core_above_floor_slope/_index|L13529 (tier 0)]]
   needs an exponent below `21/64 = 0.328125`. This claim is far from
   it.

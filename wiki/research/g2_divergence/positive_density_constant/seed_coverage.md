@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T17:45:00Z
-updated: 2026-11-10T22:34:55Z
+updated: 2026-12-01T19:52:09Z
 ---
 
 # research/g2_divergence/positive_density_constant/seed_coverage
@@ -259,7 +259,7 @@ of 2.
 ## Checked cases and numerics
 
 The [[research/g2_divergence/positive_density_constant/evidence/_index|evidence
-for this page]] holds three programs. Run the entry point from the repository
+for this page]] holds four programs. Run the entry point from the repository
 root:
 
 ```sh
@@ -404,6 +404,142 @@ every depth with 0.001 < u < 0.999:
 The sets V above carry 312 to 16399 on the low band and 266 to 14578 on the
 small chains. A split along this obstruction is the live link's next attack.
 
+## Leads that change the link
+
+The attempts above and the live link below keep the alphabet 6 and the
+averaged statement ACB. The four leads here change what link 3 asks. None
+closes the link, and each states its standing.
+
+### A growing alphabet
+
+[[../library/rstation_2026_almost_linear_valuation_budgets_modular_routing/theorem_d|Theorem D
+of an rStation web paper states routes of almost linear cost from every
+start]] (claims checked; proof not verified). In this page's terms it gives,
+for every ε > 0, a constant C_ε and for every K a length
+b ≤ C_ε(K + 1)^(1+ε) at which the following holds.
+
+**R(K, b).** For every positive odd integer x prime to 3 and every unit class
+r mod 3^K there is a word of length b and letter sum 2b, valid at x, whose
+source is ≡ r (mod 3^K).
+
+The letters are not bounded by 6: the theorem bounds them by
+(3/2)(1 + ε) lg(K + 1) + C_ε. No constant is computed. The paper leaves open
+the alphabet 6 at every depth, which is UCC, and a length linear in K.
+
+**Proposition A′ (proved here).** Assume R(K, b) and let r be a unit class mod
+3^K. Then every positive integer t with 3 ∤ t has a predecessor t1 with these
+properties:
+
+- t1 is odd and not S-periodic, and t1 ≡ r (mod 3^K);
+- 2^66177 ≤ t1 and lg(t1/t) < 66188 + 1.42 b;
+- C^k(t1) = t for some k ≤ 4b + 66200.
+
+*Proof.* Run the proof of Proposition A with b in place of L in step 1, so
+that 66180 + b ≤ a0 ≤ 66185 + b, and with R(K, b) at x = c_i in step 4. Only
+step 5 changes. A word of length b and letter sum 2b sends x to
+(4^b x − B)/3^b with B > 0, which is below (4/3)^b x, and each of its steps
+sends an input x ≥ 2 to at least x/2. Since c_i ≥ v/2 ≥ 2^(a0−3), this gives
+s_i ≥ 2^(a0−3−b) ≥ 2^66177 and
+lg(s_i/t) < a0 − lg 3 + lg(64/3) + b lg(4/3) < 66188 + 1.42 b. The path from
+s_i to c_i takes 3b steps of C, the path from c_i to v at most 7, and the path
+from v to t takes 1 + a0. ∎
+
+**What it would give.** At K = d0 and r = y0 this is link 3 for every target,
+with the clause about Section 8's clock that link 5 leaves unchecked. For the
+target 1 the cutoff-free constant must satisfy lg D ≥ 212 + (25/11) lg t1 and
+lg D ≥ 5 + 2^352 + lg t1, the ledger's assembly with t1 in place of Lau's
+seed. So D = 2^(2^353) holds for every b ≤ 2^350: the reachability threshold
+dominates, and the sketch's constant does not need a seed linear in d0. A
+length quadratic in d0, about 2^325, leaves D unchanged and lowers only the
+density above the cutoff, to about 2^(−3.23 b). The clock allows less. The
+margins quoted under link 5 are about 5·10^(−7) of log(n/t) > 2^352 log 2,
+near 2^330 steps, and the seed path here has about 4b.
+
+**What the proof as printed costs.** Its Lemma 11 reaches one fixed cylinder
+of depth h0 by a single first letter v ≤ 2·3^(h0), which is Lau's seed step at
+a fixed depth, and it needs |2 − v| ≤ 2√(b − 1). So b ≥ 1 + (3^(h0) − 1)^2,
+and the paper's scales give h0 ≥ 250000, hence b above 2^792480
+([[../library/rstation_2026_almost_linear_valuation_budgets_modular_routing/theorem_d|the
+result page reads that onset off the print]]). The theorem as proved
+therefore does not supply R(d0, b) in the range the sketch tolerates. The
+onset does not grow with K. Were it the only large constant, the seed would
+cost lg t1 near 2^792481 at every precision, and D would be 2^(2^k) with k
+near 792483, against Lau's k = 2^163. That is a reading of one step and not a
+bound, since the constants of the floor behind Lemma 11 are not computed.
+
+The lead needs one of two things: an explicit floor on a cylinder of depth
+h0 ≤ 100, which puts the onset below 2^320, or a spreading step cheaper than
+one letter.
+
+### Common-total blocks
+
+For m ≥ 1 put P = 2·3^(m+1), a multiple of the order of 2 mod 3^h for every
+h ≤ m + 2, and A = P + 1. For 1 ≤ a ≤ P the two-letter word (A − a, a) sends x
+to (2^A x − 2^a − 3)/9. All P words have the slope 2^A/9 and differ only in
+the translation (2^a + 3)/9. Read backwards, a block is the map
+y ↦ (9y + 2^a + 3)/2^A on the units mod 3^(K+2N). Apply N of them to a fixed
+unit y, with independent uniform labels. Because the slope is common, the
+law of the image has a Fourier transform that factors, up to a phase, into N
+sums φ_h(u) = P^(−1) Σ_(a ≤ P) e(u(2^a + 3)/3^h) with 3 ∤ u, at the conductors
+h, h − 2, h − 4 and so on. A full period gives φ_1 = −1/2, the value for Haar
+measure on the units, and φ_h = 0 for 2 ≤ h ≤ m + 2. If |φ_h| ≤ ρ for
+m + 3 ≤ h ≤ K + 2N and 3^(K+2N) ρ^N ≤ 1, every unit class mod 3^(K+2N) has
+positive mass. Take y in a unit class r mod 3^K and a positive integer x
+prime to 3: some choice of labels sends y into the class of x, and the
+reconstruction in Theorem D's proof makes the word of those 2N letters valid
+at x, with letter sum N(P + 1) and source ≡ r (mod 3^K).
+
+The identity and the two exact values are elementary. The bound ρ is not
+established here: it needs an explicit estimate of Korobov type for the sums
+of e(u·2^a/3^h) over a full period, at conductors above m + 2, and no such
+estimate is carded or checked. Unverified estimates with an explicit bound of
+that type need m near K/11. The letter sum is then near 3^(K/11), which is
+Lau's single letter with a smaller exponent and removes no level. Unlike
+Theorem D the route would come with explicit constants, and every word has
+the same letter sum, which a count at fixed total can use.
+
+### A smaller conductor
+
+The seed must reach a class mod 3^(d0) because Lau's good residues live at
+that depth, and d0 comes from the Fourier mixing constants, steps 1 to 5 of
+the [[research/g2_divergence/positive_density_constant/loss_ledger|loss
+ledger]]. A floor proved from the entropy of the offset law's refinements
+need not pass through those constants. That is the method of Leen's and
+El Jaouhari's Zenodo preprints of October 2026, which the rStation paper
+builds on; neither is carded here. Unverified estimates of this kind put a
+cylinder with a uniform floor on every lift at a depth near 3.6·10^6, about
+2^22 against d0 ≈ 2^162. No page derives that estimate. If it held, every
+route above would be needed only at K near 2^22, and the common-total blocks
+would give a letter sum below 3^327513 and a constant 2^(2^k) with k near
+519100. The count that consumes the seed would change too, since Lau's
+Proposition 7.1 is tied to his residues, so this lead replaces links 1 and 2
+as well as link 3.
+
+### Coverage from the root 1
+
+For the target 1 the coverage can start at 1 itself. Remove the loop at 1,
+whose letter 2 returns to 1, and call the rest the tree from 1: its root has
+the one live child 5, and every other node has two.
+
+**RC(K, L).** Every unit class mod 3^K contains a node of depth at most L of
+the tree from 1.
+
+UCC(K, L) at the target 1 implies RC(K, L), since a word of length L valid at
+1 is a run of letters 2 followed by a path in the tree. RC(d0, L) gives link 3
+for the target 1 directly. A class of G' contains a node n of depth at most
+L. As a positive integer in that class n is at least 2^66176, it reaches 1
+within 7L steps of C, lg n < 4.42 L, and it is not S-periodic because it
+reaches 1 and is not 1.
+
+RC asks about one tree where UCC asks about every target, so a check costs
+2^L nodes in place of 3^(K+L) classes. The probe `root_coverage_probe.py` of
+the
+[[research/g2_divergence/positive_density_constant/evidence/_index|evidence
+for this page]] checks that the least L is 1, 4, 6, 8, 10, 12, 14, 16, 18, 19,
+21, 23, 24 and 26 for K = 1 to 14. That is at most 2K, and within one step of
+the depth at which 2^L independent draws would cover the 2·3^(K−1) classes.
+These are finite facts; no finite range proves RC at K = d0.
+
 ## The live link: the endgame of ACB
 
 ACB, and so link 3 for the target 1, follows from two bounds uniform in K, in
@@ -466,3 +602,11 @@ gives no reason to expect one.
   worst classes. The K = 2 depth 7 is already above the trend.
 - **The ladder in Proposition D.** Check how L149's counted predecessors reach
   1; with them the endgame needs only a factor below 0.67.
+- **The root count.** Extend the check of RC past K = 14. The tree from 1 has
+  2^L nodes, so K near 17 is within reach of a compiled enumeration, far past
+  the K ≤ 4 of UCC.
+- **Constants for the growing alphabet.** Read the floor behind Lemma 11 of
+  the rStation paper for explicit constants and for the least cylinder depth
+  h0 it allows. R(d0, b) with b up to about 2^325 is enough for the sketch.
+- **The sums behind the common-total blocks.** Card an explicit Korobov-type
+  estimate and check the bound ρ at the conductors above m + 2.
