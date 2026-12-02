@@ -4,7 +4,7 @@ desc: Fair pair absorption yields a one-dimensional section quotient for both si
 tags: []
 sources: []
 created: 2026-10-26T06:45:18Z
-updated: 2026-10-26T06:45:18Z
+updated: 2026-12-02T17:47:14Z
 ---
 
 # research/basin_section_rigidity/quotient_failure
@@ -72,3 +72,6 @@ still imply the whole target and is not supplied. The
 [[research/basin_section_rigidity/_index|exact section route]] therefore
 keeps this as a failed repair, not a replacement density endpoint or a
 Fredholm argument.
+
+Density zero also gives no limit along the scales $2^h$.
+[[research/basin_section_rigidity/harmonic_criterion|The page on the harmonic criterion states the summability that gives one, and what then follows for the map $3x+1$]].

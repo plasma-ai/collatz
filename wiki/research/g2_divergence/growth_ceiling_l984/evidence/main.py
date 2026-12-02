@@ -2,8 +2,8 @@
 
 Run from the repository root with uv run --no-sync python and this path.
 Uses exact integers, fractions, numpy integer arrays and tools.Checker;
-writes no files. The default run takes under half a minute and --quick a
-few seconds. It checks:
+writes no files. The default run takes under a minute and --quick a few
+seconds. It checks:
 
 1. the canonical density-one word w_lin = 1 0 11 0 111 0 ...: its 2-adic
    seed reproduces w_lin, equals -(1 + T_q(4/3))/2 with q = 2/3, and is
@@ -15,7 +15,13 @@ few seconds. It checks:
 3. the window identity behind the real shadow on sample orbits;
 4. the window-density survey: for every start x_0 with 2^(b-1) <= x_0 < 2^b,
    4 <= b <= 20 (4 <= b <= 14 with --quick), the largest O_t/t over
-   t >= A log_2(x_0 + 1), with witness rows pinned.
+   t >= A log_2(x_0 + 1), with witness rows pinned;
+5. the least starts of sparse words: each pinned start follows its word
+   and has its bit length; the search of sparse_starts.py on the rows that
+   take seconds (s <= 4 with --quick), with the count of small starts,
+   the chains among them and the closure of each list under
+   n -> (2n - 1)/3; and the search against a run through all starts at
+   clocks 5 to 10 (5 to 8 with --quick).
 The page's mathematical statements rest on its arguments; these checks
 cover only the finite facts it quotes.
 """
@@ -26,11 +32,49 @@ import math
 from fractions import Fraction
 
 import numpy as np
+import sparse_starts
 
 from tools import Checker, evidence_parser
 
 Q = Fraction(2, 3)
 U = Fraction(4, 3)
+
+
+# (T, s, bits of the least start, its even positions, starts at most 64 * 2^T / C(T, s), chains among them)
+SPARSE_ROWS = (
+    (100, 10, 56, (10, 21, 32, 46, 52, 56, 63, 79, 84, 86), 42, 29),
+    (150, 10, 100, (9, 11, 13, 17, 31, 36, 42, 76, 95, 143), 74, 50),
+    (200, 10, 144, (6, 17, 46, 51, 66, 82, 99, 110, 129, 184), 79, 56),
+    (500, 1, 490, (133,), 46, 30),
+    (500, 2, 485, (90, 223), 46, 31),
+    (500, 3, 476, (238, 285, 433), 50, 28),
+    (500, 4, 471, (30, 161, 190, 432), 61, 44),
+    (500, 5, 463, (50, 279, 341, 419, 437), 57, 31),
+    (500, 6, 458, (100, 207, 338, 366, 429, 435), 52, 35),
+    (500, 7, 451, (38, 43, 83, 182, 357, 449, 470), 68, 44),
+    (500, 8, 445, (17, 52, 122, 183, 223, 254, 302, 461), 69, 41),
+    (550, 1, 540, (256,), 73, 41),
+    (550, 2, 534, (128, 327), 55, 38),
+    (550, 3, 523, (106, 408, 482), 69, 39),
+    (550, 4, 519, (8, 116, 476, 494), 71, 45),
+    (550, 5, 508, (239, 285, 359, 432, 548), 78, 54),
+    (600, 6, 556, (8, 40, 192, 194, 196, 381), 46, 34),
+    (700, 7, 647, (135, 149, 218, 450, 558, 596, 635), 56, 38),
+    (1000, 1, 989, (805,), 65, 44),
+    (1000, 2, 981, (37, 505), 69, 42),
+    (1000, 3, 974, (60, 377, 728), 74, 55),
+    (1000, 4, 966, (150, 330, 351, 601), 51, 42),
+    (1000, 5, 961, (20, 374, 513, 828, 920), 54, 37),
+    (1000, 6, 950, (44, 243, 514, 624, 733, 886), 83, 53),
+    (1000, 7, 943, (155, 249, 305, 421, 562, 694, 952), 49, 35),
+)
+# least count, largest count, sum of the counts and sum of the chains over the rows
+SPARSE_TOTALS = (42, 83, 1537, 1016)
+# the rows that the default run recomputes by the search
+SPARSE_SEARCHED = {
+    (100, 10), (500, 1), (500, 2), (500, 3), (500, 4), (500, 5), (500, 6), (550, 1), (550, 2), (550, 3),
+    (550, 4), (550, 5), (600, 6), (1000, 1), (1000, 2), (1000, 3), (1000, 4), (1000, 5),
+}  # fmt: skip
 
 
 def wlin(length: int) -> list[int]:
@@ -132,6 +176,86 @@ def window_survey(
             'some orbit had not reached the cycle 1 <-> 2 by the horizon'
         )
     return best
+
+
+def class_start(clock: int, positions: tuple[int, ...]) -> int:
+    """Return the least start whose first clock letters are even exactly at the positions."""
+    modulus = 1 << clock
+    ratio = 2 * pow(3, -1, modulus) % modulus
+    total = sum(pow(ratio, p - j, modulus) << j for j, p in enumerate(positions))
+    return (-1 - total) % modulus
+
+
+def check_sparse(checks: Checker, quick: bool) -> None:
+    """Check the table of least starts of sparse words and the chains among small starts."""
+    good = True
+    excess, needed = ([], [])
+    for clock, count, bits, positions, _, _ in SPARSE_ROWS:
+        start = class_start(clock, positions)
+        good = good and len(positions) == count and start.bit_length() == bits
+        good = good and sparse_starts.replay(start, clock) == list(positions)
+        ratio = count / clock
+        entropy = -ratio * math.log2(ratio) - (1 - ratio) * math.log2(1 - ratio)
+        excess.append(math.log2(start) - clock + math.log2(math.comb(clock, count)))
+        needed.append(max(0.0, ((1 - entropy) * clock - math.log2(start)) / math.log2(clock)))
+    checks.check(
+        f'each of the {len(SPARSE_ROWS)} pinned rows: the start of the pinned word has the'
+        ' pinned bit length, and its first T letters are even exactly at the pinned positions',
+        good,
+    )
+    checks.check(
+        f'the pinned starts lie between {min(excess):+.2f} and {max(excess):+.2f} bits of'
+        f' 2^T / C(T, s); Hypothesis 2.2 needs at most C = {max(needed):.3f} on them',
+        -4.06 < min(excess) < -4.04 and 3.25 < max(excess) < 3.27 and 0.169 < max(needed) < 0.171,
+    )
+    counts = [row[4] for row in SPARSE_ROWS]
+    chains = [row[5] for row in SPARSE_ROWS]
+    mean = sum(counts) / len(counts)
+    variance = sum((count - mean) ** 2 for count in counts) / (len(counts) - 1)
+    checks.check(
+        f'the starts at most 64 * 2^T / C(T, s) number between {min(counts)} and {max(counts)},'
+        f' mean {mean:.1f}, variance {variance:.0f}; {sum(chains)} of the {sum(counts)} begin'
+        ' a chain',
+        (min(counts), max(counts), sum(counts), sum(chains)) == SPARSE_TOTALS
+        and 146 < variance < 148,
+    )
+    for row in SPARSE_ROWS:
+        clock, count, bits, positions, expected, begin = row
+        cheap = count <= 4 if quick else (clock, count) in SPARSE_SEARCHED
+        if not cheap:
+            continue
+        found, _, _ = sparse_starts.search(clock, count, 6, count // 2, 1)
+        starts = {start: where for start, where in found}
+        least, where = found[0]
+        closed = all(
+            ((2 * start - 1) // 3 in starts) == (clock - 1 not in where)
+            for start, where in found
+            if start % 3 == 2
+        )
+        bottoms = sum(1 for start, where in found if start % 3 != 2 or clock - 1 in where)
+        checks.check(
+            f'T = {clock}, s = {count}: the search finds the least start of {bits} bits at'
+            f' {list(positions)}, {len(found)} starts at most 64 * 2^T / C(T, s), and'
+            f' {bottoms} chains; the list is closed under n -> (2n - 1)/3',
+            least == class_start(clock, positions)
+            and tuple(where) == positions
+            and (len(found), bottoms) == (expected, begin)
+            and closed,
+        )
+    good = True
+    for clock in range(5, 9 if quick else 11):
+        table: dict[int, list[int]] = {}
+        for start in range(1, 1 << clock):
+            table.setdefault(len(sparse_starts.replay(start, clock)), []).append(start)
+        for count in range(1, clock):
+            found, bound, _ = sparse_starts.search(clock, count, 6, count // 2, 1)
+            brute = [start for start in table.get(count, []) if start <= bound]
+            good = good and [start for start, _ in found] == brute
+    checks.check(
+        'for every clock from 5 to 10 (8 with --quick) and every number of even letters,'
+        ' the search returns the list that a run through all starts gives',
+        good,
+    )
 
 
 def main() -> int:
@@ -279,6 +403,9 @@ def main() -> int:
             [Fraction(overall[a][0], overall[a][1]) for a in (2.0, 3.0, 4.0, 6.0)]
             == [Fraction(32, 35), Fraction(15, 19), Fraction(17, 22), Fraction(3, 4)],
         )
+
+    # 5. the least starts of sparse words
+    check_sparse(checks, args.quick)
     return checks.finish()
 
 

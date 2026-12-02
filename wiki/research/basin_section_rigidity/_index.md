@@ -4,7 +4,7 @@ desc: An exact Boolean-section route to Collatz convergence, with its unresolved
 tags: []
 sources: []
 created: 2026-10-26T06:45:18Z
-updated: 2026-10-26T09:13:12Z
+updated: 2026-12-02T17:47:14Z
 ---
 
 # research/basin_section_rigidity
@@ -16,6 +16,8 @@ updated: 2026-10-26T09:13:12Z
 [[research/basin_section_rigidity/evidence/_index|evidence/]]: Reproducible finite section normalization, Boolean-model, control-basin, and pair-descent witnesses with no guessed basin labels.
 
 [[research/basin_section_rigidity/guarded_repair|guarded_repair]]: Exact pair and guarded-index descent repairs, a useful inverse block, all four control basins, and the remaining unbounded valuation-crossing problem.
+
+[[research/basin_section_rigidity/harmonic_criterion|harmonic_criterion]]: A one-sided harmonic criterion. Every positive orbit reaches 1 exactly when the sum of 1/n over the starts n that reach 1 while 2n + 1 does not is finite, and exactly when a sum over the pairs j, 6j + 1 with a ternary weight is finite. Proved on L12442 and L13522. The finiteness is open and equivalent to the target, and at the target 13 in place of 1 the same sum diverges.
 
 [[research/basin_section_rigidity/quotient_failure|quotient_failure]]: Fair pair absorption yields a one-dimensional section quotient for both signs, while exact control errors show that quotient closure is not faithful.
 
@@ -117,6 +119,10 @@ for both signs of the multiplier-3 map. The two minus basins exhibit
 nonzero elements of its exact kernel. Thus quotient closure does not
 supply exact closure; plus-specific faithfulness remains an open,
 target-equivalent assertion.
+
+[[research/basin_section_rigidity/harmonic_criterion|The harmonic criterion turns the quotient into a limit under one hypothesis: if the starts $n$ that reach 1 while $2n+1$ does not have a finite sum of $1/n$, every positive orbit reaches 1]].
+The hypothesis is again equivalent to convergence, and at the target
+13 in place of 1 the same sum diverges.
 
 The [[research/basin_section_rigidity/guarded_repair|integer descent repair]]
 retains actual endpoints. Universal pair descent and universal guarded

@@ -17,7 +17,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-12-02T14:54:42Z
+updated: 2026-12-02T19:04:57Z
 ---
 
 # research/g2_divergence/growth_ceiling_l984
@@ -26,8 +26,9 @@ updated: 2026-12-02T14:54:42Z
 
 [[research/g2_divergence/growth_ceiling_l984/evidence/_index|evidence/]]: Exact finite checks of the growth-ceiling research page: the canonical
 word's seed, its Tschakaloff form and a 2^2048 non-realization control,
-the margins of L774's pair at q = 2/3, the shadow window identity, and
-the window-density survey with pinned witness rows.
+the margins of L774's pair at q = 2/3, the shadow window identity,
+the window-density survey with pinned witness rows, and the table of
+the least starts of sparse words with the search that computes it.
 
 ***
 
@@ -551,6 +552,46 @@ with two or more.
 prediction, above it only at starts below `2^18`, and far from density
 one. Rozier's own numerics test his hypothesis much further, up to `10^9`.
 
+**Data on sparse words.** The least positive integer whose first T
+letters have exactly s even letters is `min I_0(T, T - s)` in the
+notation of Hypothesis 2.2. It is computed here exactly, over all
+`C(T, s)` words, by a search in which every start found is replayed
+letter by letter. Its bit length:
+
+| T | s = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 500 | 490 | 485 | 476 | 471 | 463 | 458 | 451 | 445 |
+| 550 | 540 | 534 | 523 | 519 | 508 | | | |
+| 1000 | 989 | 981 | 974 | 966 | 961 | 950 | 943 | |
+
+and 556 bits at `(T, s) = (600, 6)`, 647 at `(700, 7)`, and 56, 100
+and 144 bits at `s = 10` and `T = 100, 150, 200`.
+
+- **Against the number of words.** In all 25 rows the least start
+  is within `-4.05` and `+3.26` bits of `2^T / C(T, s)`.
+  Hypothesis 2.2 holds on every row with `C = 0.17`.
+- **At every scale tested.** The number of words whose start is at
+  most `64 * 2^T / C(T, s)` runs from 42 to 83 over the rows, with
+  mean `61.5`. Starts placed uniformly would give 64 on average.
+- **Chains.** An odd step sends `z + 1` to `3(z + 1)/2`. So if n is
+  the least start of a word, `3^j` divides `n + 1` and the last j
+  letters of the word are odd, then `(2/3)^j (n + 1) - 1` is the least
+  start of the word moved j places to the right, with the same number
+  of even letters. The small starts therefore come in chains of ratio
+  `3/2`. On these lists 1016 of the 1537 starts begin a
+  chain, close to the two thirds that a start with a random residue
+  modulo 3 gives; the least start always begins one; and the counts
+  have about twice the variance of a Poisson count, 147 over the 25
+  rows against 64.
+- **What this is.** The rows at `T = 500` and `550` with `s <= 5` were
+  first computed in an outside work with the model `gpt-6.2-astra` on
+  2 December 2026, and the search here, a different program, gives
+  them again bit for bit with the same positions. The table is
+  evidence that the hypothesis is true at these sizes, at one even
+  letter in a hundred and sparser. It is not a step toward a proof:
+  the search runs over all words and uses nothing that tells a small
+  start from a large one.
+
 ### Two-base digit methods
 
 [[../library/stewart_1980_two_bases/theorem_1|Stewart (1980)]] bounds an
@@ -845,6 +886,10 @@ positive integer below `2^2048` has this word; the exact order, remainder
 valuation and Liouville margin of L774's pair at `q = 2/3`, `Y = 4/3` for
 `n <= 60`, including the bound that makes every later remainder term
 2-adically deeper; the window identity of the shadow on five sample
-orbits; and the window-density survey for `4 <= b <= 20`, with witness
-rows pinned. It takes under half a minute, and `--quick` a few seconds
-on reduced ranges.
+orbits; the window-density survey for `4 <= b <= 20`, with witness
+rows pinned; and the table of the least starts of sparse words: each
+pinned start with its word by replay, the search itself on the rows
+that take seconds, the chains on each list, and the search against a
+run through all starts at clocks up to 10. It takes under a minute,
+and `--quick` a few seconds on reduced ranges. The evidence page gives
+the commands for the rows that take longer.
