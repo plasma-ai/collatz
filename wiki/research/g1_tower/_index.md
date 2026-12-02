@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-02T10:22:44Z
+updated: 2026-12-02T13:48:25Z
 ---
 
 # research/g1_tower
@@ -126,6 +126,17 @@ leads hold the cofactor law gcd(m, m') | 2^g - 1, the record-margin
 separation, and the dead lanes; the routes attack the rate via word
 oracles, coset-minimum duality, the depth-dlog ruler, and linear
 forms in logarithms.
+
+[[research/g1_tower/shifted_pairs_meeting/_index|shifted_pairs_meeting/]]: The share U_h(d) of the pairs of starts n and n + d below 2^h whose
+orbits share no value within 21h + 5 steps. A count of the kind in
+L13538 makes it small for every d, and its tending to zero for every
+d gives the conjecture by L13522. The first step of a proof by
+shifts, at d = 2^floor(h/8), is tested on the mirror map 3x - 1,
+where two starts that end in different cycles never meet: the
+sampled share of such pairs falls from 0.44 at 64 bits to 0.16 at
+16384 bits and stays there to 65536 bits. As far as the sample goes
+the first step is false for the mirror map, so a proof of it for
+3x + 1 must use the sign. No step is proved.
 
 [[research/g1_tower/sqrt_recycling_cost_l426/_index|sqrt_recycling_cost_l426/]]: How to join L376's PW leg and L377's SQ leg into one
 square-root-of-height window bound for u = 1 mantissa returns below

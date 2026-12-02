@@ -53,7 +53,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-02T10:31:27Z
-updated: 2026-12-02T10:54:37Z
+updated: 2026-12-02T13:55:59Z
 ---
 
 # theory/g1_tower/L13539_alternating_ramp_exclusion
@@ -134,6 +134,10 @@ and with it clause (d), were known on that premise.
   factor and its margin.
 - The limits of clause (e), linear in the number of steps at every
   slope.
+
+**Better constants.**
+[[theory/g1_tower/L13541_periodic_phase_ramp_exclusion/_index|L13541 (tier 0) proves clauses (b) and (c) on this word with larger constants, by a larger common power of the variable: the limit $0.0977$ in place of $0.0298$ in (b), and the cubic margin $\tfrac23(13-7\log_23)$ in place of $(52-31\log_23)/6$ in (c)]].
+The constants of clause (e) are not changed by it.
 
 ## Standing
 

@@ -17,7 +17,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-12-02T10:54:37Z
+updated: 2026-12-02T13:23:14Z
 ---
 
 # research/g2_divergence/growth_ceiling_l984
@@ -138,6 +138,7 @@ surviving class.
 | a tail of runs of lengths `A j + D`, with `A >= 1`, and a constant number of even steps between them; or selected runs of lengths `d + r i` joined by one fixed word that starts and ends with an even letter | [[theory/g1_tower/L3432_affine_depth_bank_irrationality/_index\|L3432]], [[theory/g1_tower/L3964_rectangular_single_component_certificates/_index\|L3964]], [[theory/g1_tower/L10444_arithmetic_ramp_source_height/_index\|L10444]] | an unbalanced Tschakaloff–Padé pair, of precision above `log_2 3` times its height |
 | runs of lengths `d + ceil(j/3)` with single even steps | [[theory/g1_tower/L3289_one_sided_three_phase_supplier/_index\|L3289]], [[theory/g1_tower/L3335_three_phase_mixed_grid_supplier/_index\|L3335]] | determinants on a mixed grid, with a cubic margin of precision over height |
 | a tail of runs of lengths `a + D t` and `b + D t` in turn, with single even steps | [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/primitive_joint/word_phases/run_series/two_phase\|the page on two-phase schedules]]; [[theory/g1_tower/L13539_alternating_ramp_exclusion/_index\|L13539]] for the run lengths `c j + d + (j mod 2)`, the cases `(a, b, D) = (d, c + d + 1, 2c)` | Theorem 1.1 of Rochev (2011) on two values of a q-series at the place 2, taken as a premise from outside; in L13539 a determinant on a mixed grid, with no outside premise |
+| runs of lengths `4j + 5 + b_j` with single even steps, the bits `b_j` of period at most three; or `001` or `011` on each triple of indices, with `001` on `[3 * 128^j, 192 * 128^j)` for every j; or alternating on a window from run s to run `3.9 s` for infinitely many s, as when the alternating phase is reversed once in every scale `4^m` | [[theory/g1_tower/L13541_periodic_phase_ramp_exclusion/_index\|L13541]] | the determinant of L13539 on the grid `i + hj`, with a larger common power of the variable |
 | runs of lengths `4j + 5 + b_j` with single even steps, the bits `b_j` constant on infinitely many intervals `[p, p')` with `p'/p >= R`, for a fixed `R > 2.569...` | [[theory/g1_tower/L3433_sparse_bit_bank_irrationality/_index\|L3433]], [[theory/g1_tower/L3438_long_constant_run_banks/_index\|L3438]] | a Gaussian construction on a window inside one interval |
 
 The row of L774 concerns words of odd density two thirds, not density
@@ -214,7 +215,7 @@ here keeps a finite control: no positive integer below `2^2048` has
 parity word `w_lin`.
 
 **Other ramps.** A ramp whose run lengths are not eventually in
-arithmetic progression is excluded in four cases on file: three by
+arithmetic progression is excluded in five cases on file: four by
 claims of tier 0, and one on a published theorem.
 
 - [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/primitive_joint/word_phases/run_series/two_phase|A research page excludes every schedule whose run lengths are eventually `a + D t` and `b + D t` in turn, with single even steps]].
@@ -232,6 +233,17 @@ claims of tier 0, and one on a published theorem.
   by determinants on a mixed grid whose precision exceeds their height
   by a cubic margin;
   [[theory/g1_tower/L3289_one_sided_three_phase_supplier/_index|L3289 is the case `d = 1`]].
+- [[theory/g1_tower/L13541_periodic_phase_ramp_exclusion/_index|L13541 (tier 0) excludes the ramps with run lengths `4j + 5 + b_j` and single even steps when the bits `b_j` have period one, two or three, for every phase, and two families of words with long windows of periodic bits]],
+  by the determinant of L13539 on the grid `i + hj`. In the limit a
+  start that follows k runs has at least `0.2138 k^2`, `0.0977 k^2`
+  and `0.01255 k^2` bits at the three periods. At period four the same
+  bound is negative, and nothing is claimed there. One family has free
+  choices on triples of indices. The other reverses the alternating
+  phase once in every scale `4^m`: its bits are not eventually
+  periodic and have linearly many factors, and a start that follows k
+  runs has more than `k^2/2^29` bits. Its clause (e) is local: a
+  window of alternating bits from run s to run `3.9 s` forces a height
+  of at least `2^(s^2/50)`, whatever the bits before it.
 - [[theory/g1_tower/L3438_long_constant_run_banks/_index|L3438 excludes the ramps with run lengths `4j + 5 + b_j`, bits `b_j` and single even steps, when the bits are constant on infinitely many intervals `[p, p')` with `p'/p >= R`]],
   for a fixed R above a threshold `R_0 = 2.569...`.
 - [[theory/g1_tower/L3312_plateau_normal_degree_gaps/_index|L3312 excludes one explicit word with single even steps whose run lengths tend to infinity by increments 0 and 1]].
@@ -270,8 +282,9 @@ for the run lengths as they are written in the corpus: `1 + j + t_j`,
 here. The pages found record finite tests, formal statements about the
 series and open estimates.
 [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/primitive_joint/word_phases/run_series/charged_modules/positive_prices/auxiliary_series|The page on the run series of this word gives an exact recursion in two variables for it, and states that no irrationality theorem for that system is imported or proved]].
-The phase identity that L13539 uses belongs to increments of period
-two and is not available here.
+The phase identity that L13539 and L13541 use belongs to periodic
+bits, and the margin it gives is positive only up to period three. It
+is not available here.
 
 ## Methods tried and why they stop
 

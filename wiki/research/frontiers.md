@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-02T10:54:37Z
+updated: 2026-12-02T14:09:34Z
 ---
 
 # research/frontiers
@@ -2609,6 +2609,7 @@ seed is irrational.
 Ramps whose run lengths are eventually `a + D t` and `b + D t` in turn
 are excluded on a published theorem, and
 [[theory/g1_tower/L13539_alternating_ramp_exclusion/_index|L13539 (tier 0) proves the cases `c j + d + (j mod 2)` with no outside premise, with a lower bound for the start of a finite prefix that is linear in the number of steps]].
+[[theory/g1_tower/L13541_periodic_phase_ramp_exclusion/_index|L13541 (tier 0) does the same on the ramp `4j + 5 + b_j` for bits of period at most three, in every phase, and for two families of words with long windows of periodic bits, one of them with bits that are not eventually periodic]].
 The ramp whose run lengths are perturbed by the Thue–Morse sequence
 is open, by the search recorded on the attack's page: the pairs
 recomputed for it lose the margin at every order tested.
@@ -2650,6 +2651,7 @@ horizon `6.528...`. Toward the empty count, what is proved for the
 positive starts below `2^h` is a budget of the order of `log h` even
 steps at a clock proportional to h, and the budget `h/100` only at the
 clock `2^(3 sqrt(h))`.
+[[theory/g2_divergence/L13540_neighbouring_row_repair_criterion/_index|L13540 (tier 0) reduces the empty count to an open bound on the quotients of one root descent, on a pair of short polynomial rows that it supplies from the word; it proves no floor]].
 [[theory/g2_divergence/L13536_few_even_steps_counts_and_fibers/_index|L13536 (tier 0) counts the starts with few even steps]]:
 in any set of `2^h` consecutive integers, at most `K^(s+1)` have at
 most s even steps among their first `h^(1+eta)`; and the integers that

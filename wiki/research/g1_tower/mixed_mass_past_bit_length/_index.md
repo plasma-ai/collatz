@@ -19,7 +19,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T19:08:23Z
-updated: 2026-12-02T10:22:44Z
+updated: 2026-12-02T11:26:03Z
 ---
 
 # research/g1_tower/mixed_mass_past_bit_length
@@ -568,6 +568,8 @@ here.
 
 - **What a bound on the first interval would give.**
   [[theory/g2_divergence/L13538_odd_count_horizon_criterion/_index|L13538 (tier 0): a loss below an explicit allowance at a horizon past `2 kappa` gives the conjecture, on L13522, and no bound on every interval has so small a loss]].
+- **A weaker target on pairs of starts.**
+  [[research/g1_tower/shifted_pairs_meeting/_index|The count of L13538 (a) at the horizon 21 implies that few pairs of starts at any fixed distance fail to merge within `21h + 5` steps, and that implies the conjecture; a census of the mirror map shows, as far as a sample goes, that the first step of a proof by shifts would have to use the sign, and no step is proved]].
 - **The same sum, another question.** L7774, as above; L7777 asks only
   that the sum of L7774 stays bounded along some sequence of times,
   for each interval.

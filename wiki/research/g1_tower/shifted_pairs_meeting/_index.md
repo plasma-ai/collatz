@@ -1,0 +1,251 @@
+---
+name: research/g1_tower/shifted_pairs_meeting
+desc: |
+  The share U_h(d) of the pairs of starts n and n + d below 2^h whose
+  orbits share no value within 21h + 5 steps. A count of the kind in
+  L13538 makes it small for every d, and its tending to zero for every
+  d gives the conjecture by L13522. The first step of a proof by
+  shifts, at d = 2^floor(h/8), is tested on the mirror map 3x - 1,
+  where two starts that end in different cycles never meet: the
+  sampled share of such pairs falls from 0.44 at 64 bits to 0.16 at
+  16384 bits and stays there to 65536 bits. As far as the sample goes
+  the first step is false for the mirror map, so a proof of it for
+  3x + 1 must use the sign. No step is proved.
+tags: []
+sources: []
+created: 2026-12-02T10:59:00Z
+updated: 2026-12-02T11:24:29Z
+---
+
+# research/g1_tower/shifted_pairs_meeting
+
+[[research/g1_tower/_index|..]]
+
+[[research/g1_tower/shifted_pairs_meeting/evidence/_index|evidence/]]: Checks for the page on pairs of starts at a shift: the clock of the
+target up to 20 bits, the arithmetic of its two propositions, the
+three cycles of the mirror map with exact counts of pairs that end
+apart at 16 and 20 bits, a rerun of the first three rows of the
+sampled census with their seed, and the figures the page derives
+from the retained rows.
+
+***
+
+This page records one route to the statement that every positive
+orbit reaches 1, through pairs of starts at a fixed distance, and
+what a control on the mirror map says about its first step. `T` is
+the shortcut map: `T(x) = x/2` for even x and
+`(3x + 1)/2` for odd x. `a_q(n)` is the number of odd terms among
+`n, T(n), ..., T^(q-1)(n)`.
+
+**Standing of what is here.** The two propositions of "Where the
+target sits" are proved on this page, the second on
+[[theory/g2_divergence/L13522_counted_predecessor_paths_arc_bound/_index|L13522 (tier 0)]].
+They were derived by the page's author, Claude Fable 5.2; nobody else
+has read them and no review is filed. The numbers of "The test on the mirror
+map" are data: exact counts at 16 and 20 bits and a sampled census
+above, computed for this page by the program under `evidence/`. The
+reading of "What the test says about the route" rests on that
+sample. Nothing on this page has a tier.
+
+## The target
+
+For an integer `h >= 1` put `N = 2^h` and `Q = 21h + 5`, and let
+`P(n)` be the set of the terms `T^i(n)` with `0 <= i <= Q`. For an
+integer `0 <= d < N` put
+
+    U_h(d) = #{1 <= n < N - d : P(n) and P(n + d) have no common term} / N.
+
+**Target.** The largest of the `U_h(d)` over `0 <= d < N` tends to 0
+as h grows. One sequence of h is enough for Proposition 2.
+
+Two orbits with a common term agree from there on, so a pair counted
+by `U_h(d)` has not merged within Q steps. The two starts may reach
+the common term at different times.
+
+## Where the target sits
+
+**Proposition 1.** For every `h >= 1` and every `0 <= d < 2^h`,
+
+    U_h(d) <= 2 #{1 <= n < 2^h : a_(21h)(n) > 12h} / 2^h.
+
+*Proof.* Let `1 <= n < N` and suppose that the terms `T^j(n)` with
+`0 <= j < 21h` are all at least 6. An odd term `x >= 7` is multiplied
+by `(3 + 1/x)/2 < (19/6)/2` and an even term by `1/2`, so with
+`a = a_(21h)(n)`
+
+    1 <= T^(21h)(n) <= n (19/6)^a / 2^(21h) < (19/6)^a / 2^(20h).
+
+Since `19^3 = 6859 < 6912 = 32 * 6^3`, this gives `2^(5a/3) > 2^(20h)`
+and `a > 12h`. So a start below N with `a_(21h)(n) <= 12h` has a term
+among `1, ..., 5` at some index below `21h`. Each of these reaches 1
+within five more steps, so 1 is in `P(n)`. If n and `n + d` both have
+this property, `P(n)` and `P(n + d)` share the term 1. Hence each pair
+counted by `U_h(d)` holds a start with `a_(21h) > 12h`, and for a
+fixed d a start lies in at most two pairs.
+
+The same argument gives `U_h(d) <= 2 E_h`, where `E_h` is the share of
+the starts below N that do not reach 1 within Q steps.
+
+[[theory/g2_divergence/L13538_odd_count_horizon_criterion/_index|L13538 (tier 0), clause (a), turns the count on the right into the conjecture at this horizon]]:
+if `#{n < 2^h : a_(21h)(n) >= 12h} = o(2^h)` along one sequence of h,
+every positive orbit reaches 1. The pair `(L, tau) = (21, 12)` lies in
+its second range, `tau < kappa + (3/5)(L - 2 kappa) = 12.118...` with
+`kappa = 1/(2 - log2 3)`, and on the edge of its first,
+`tau < (3/5)(L - 1) = 12`. So the target is implied by a hypothesis
+that is already known to give the conjecture.
+
+**Proposition 2.** If the largest of the `U_h(d)` over `0 <= d < 2^h`
+tends to 0 along one sequence of h, every positive orbit reaches 1.
+
+*Proof.* Suppose the orbit of some positive integer misses 1. Divide
+it by its power of 2, take one odd step, and divide by the power of 2
+again. The result t is odd, lies on the same orbit, so its orbit
+misses 1, and is prime to 3 because `3x + 1` is. Put
+`D = 2^(2^(2^163))`. For `N = 2^h >= D t`, L13522 with `X = N` gives a
+set A of at least `N/D` odd integers in `[N/32, N)` whose orbits
+reach 1, and a set B of at least `N/(D t^(25/11))` odd integers in the
+same interval whose orbits reach t. An orbit from B never reaches 1.
+So no orbit from A shares a term with an orbit from B, at any time.
+Each pair `(a, b)` with a in A and b in B is counted by `U_h(d)` at
+`d = |a - b|`, with n the smaller of the two, and `1 <= d < N`. So the
+sum of `N U_h(d)` over `1 <= d < N` is at least `|A| |B|`, and
+
+    max over d of U_h(d) >= |A| |B| / N^2 >= 1/(D^2 t^(25/11))
+
+for every such h. This contradicts the hypothesis.
+
+So the target lies between two statements on file: the count of
+L13538 (a) at the horizon 21 implies it, and it implies the
+conjecture. It is not known to be weaker than the first.
+
+## A proof by shifts
+
+The target asks for every shift `d < 2^h`. A proof that goes by the
+size of d has a first step: *for `d = 2^floor(h/8)`, all but
+`o(2^h)` of the pairs `(n, n + d)` below `2^h` share a term within
+`21h + 5` steps.* Later steps would take larger powers of 2 and then
+the shifts near `2^h`. No step is proved.
+
+## The test on the mirror map
+
+The *mirror map* sends a positive integer x to `x/2` if x is even and
+to `(3x - 1)/2` if x is odd. It is T on the negative integers with the
+sign removed. It has three known cycles, through 1, through 5 (5, 7,
+10) and through 17 (eleven terms). Every start below `2^20` enters one
+of them, and so did every start sampled below.
+
+**What the test decides.** Two starts that end in different cycles of
+the mirror map share no term at any time. For a bit length h and the
+shift `d = 2^floor(h/8)`, let `sigma_h` be the share of the pairs
+`(n, n + d)`, with n of exactly h bits and `n + d < 2^h`, that end in
+different cycles. The analogue of `U_h(d)` for the mirror map is at
+least `sigma_h (1/2 - d/2^h)`, whatever the number of steps allowed.
+
+- If `sigma_h` stays above a positive level, the first step is false
+  for the mirror map. Then a proof of it for T must use what
+  distinguishes the two maps, and the step is a place where the sign
+  enters.
+- If `sigma_h` tends to 0, the first step may hold for both maps, and
+  then it does not separate them.
+
+The two maps treat parities alike: for both, the first k parities of
+`2^k` consecutive integers are every word of length k once. An
+argument for the first step that uses only facts of that kind proves
+it for the mirror map as well.
+
+**Exact counts.** At 16 bits, with shift 4, 17107 of the 32764 pairs
+end in different cycles, a share of `0.5221`. At 20 bits, with shift
+4, 255482 of 524284, a share of `0.4873`. Among the starts of exactly
+20 bits the three basins have the shares `0.3278`, `0.3240` and
+`0.3482`.
+
+**The sampled census.** Starts are drawn uniformly among the integers
+of exactly h bits with `n + d < 2^h`. The error is the standard error
+of the share. The last column divides the share by `0.666`, the
+probability that two independent starts end in different cycles when
+the basins have the shares `0.33`, `0.32`, `0.35`.
+
+| h | shift | pairs | in different cycles | `sigma_h` | error | `sigma_h / 0.666` |
+|---:|---:|---:|---:|---:|---:|---:|
+| 64 | `2^8` | 20000 | 8826 | `0.4413` | `0.0035` | `0.66` |
+| 128 | `2^16` | 20000 | 7961 | `0.3981` | `0.0035` | `0.60` |
+| 256 | `2^32` | 20000 | 7174 | `0.3587` | `0.0034` | `0.54` |
+| 512 | `2^64` | 20000 | 6251 | `0.3125` | `0.0033` | `0.47` |
+| 1024 | `2^128` | 12000 | 3252 | `0.2710` | `0.0041` | `0.41` |
+| 2048 | `2^256` | 8000 | 1955 | `0.2444` | `0.0048` | `0.37` |
+| 4096 | `2^512` | 6000 | 1276 | `0.2127` | `0.0053` | `0.32` |
+| 8192 | `2^1024` | 5000 | 953 | `0.1906` | `0.0056` | `0.29` |
+| 16384 | `2^2048` | 4000 | 659 | `0.1648` | `0.0059` | `0.25` |
+| 32768 | `2^4096` | 10000 | 1583 | `0.1583` | `0.0037` | `0.24` |
+| 65536 | `2^8192` | 2500 | 408 | `0.1632` | `0.0074` | `0.25` |
+
+The row at 32768 bits adds two samples with different seeds: 410 of
+2500 and 1173 of 7500.
+
+**What the table shows.**
+
+- **A steady fall to 8192 bits.** Each doubling of h multiplies
+  `sigma_h` by a factor between `0.87` and `0.90`, at all seven steps;
+  their mean is `0.887`.
+- **No fall from 16384 to 65536 bits.** The three shares are `0.1648`,
+  `0.1583` and `0.1632`. Together they are 2650 of 16500 pairs, a share
+  `0.1606` with error `0.0029`, and each size is within one error of
+  it. A fall at the mean factor of the earlier steps would give `0.133`
+  at 65536 bits, and at the slowest of the seven factors `0.140`; the
+  sampled share is 4.1 and 3.2 errors above these.
+- **What the sample cannot show.** Three sizes do not tell a level
+  near `0.16` from a fall much slower than the earlier one.
+- **The basins.** The three basins hold `0.33`, `0.32` and `0.35` of
+  the sampled starts at every size, up to 65536 bits.
+
+## What the test says about the route
+
+This is a reading of the evidence above, not a proved statement.
+
+- **The first step fails on the mirror map, as far as the sample
+  goes.** From 16384 to 65536 bits about one pair in six at this shift
+  ends in different cycles, and such a pair shares no term at any
+  time. If that level persists, the analogue of the first step for the
+  mirror map is false.
+- **So a proof of the first step for T must use the sign.** An
+  argument that uses only what the two maps share, such as the first k
+  parities of `2^k` consecutive integers, would prove the step for the
+  mirror map too. This says what a proof must be like. It is not
+  evidence that the step holds for T.
+- **Most pairs at this shift end together on the mirror map as
+  well.** The share that end apart is a quarter of what independent
+  starts give, at every size from 16384 bits on.
+- **The target itself fails on the mirror map.** Its three basins
+  each hold about a third of the starts, so the pairs at a typical
+  large shift end apart with probability near `0.666`.
+- **How far the evidence goes.** It is a sample, on the mirror map,
+  at one family of shifts, with three sizes past the fall. It does not
+  show that `sigma_h` has a positive limit.
+
+**No step of the route is proved for T.** Up to 20 bits the target
+holds for the trivial reason that every start reaches 1 within the
+clock.
+
+**What would close the route.** A fall of `sigma_h` at larger sizes.
+The first step would then hold, or nearly hold, for both maps, and it
+would not be a place where the sign enters.
+
+**What stays.** Propositions 1 and 2, which place the target between
+the count of L13538 (a) and the conjecture. Both are unrefereed.
+
+## What is not known
+
+- Whether `sigma_h` has a positive limit, and whether the basins of
+  the mirror map keep their shares at larger sizes.
+- Whether the mirror map has a fourth cycle or an orbit that tends to
+  infinity. Every start examined enters one of the three cycles.
+- Whether the target holds, at any shift that grows with h.
+
+## Checks
+
+[[research/g1_tower/shifted_pairs_meeting/evidence/_index|The evidence]]
+checks the clock of the target up to 20 bits, the arithmetic of the
+two propositions, the three cycles and the exact counts at 16 and 20
+bits, and reruns the first three rows of the census with their seed.
+The other rows are retained output of the same function; the evidence
+page gives the command that recomputes them.

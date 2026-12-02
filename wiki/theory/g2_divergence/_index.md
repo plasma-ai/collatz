@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-02T10:22:44Z
+updated: 2026-12-02T11:57:52Z
 ---
 
 # theory/g2_divergence
@@ -529,6 +529,16 @@ These two clauses rest on L13522. With no hypothesis: past the
 horizon 2 kappa, a bound that holds on every set of 2^h consecutive
 integers has a loss above the allowance at every tilt, by
 (2/5)(L - 2 kappa) log2 z.
+
+[[theory/g2_divergence/L13540_neighbouring_row_repair_criterion/_index|L13540_neighbouring_row_repair_criterion/]]: A conditional statement: a linear floor for the even steps of every
+positive orbit follows from a bound on the quotients of one root
+descent of L772, on one pair of short rows that the proof supplies
+from the word alone. A start of few bits forces every short row onto
+one line of negative slope, positivity forces two neighbouring rows
+to be independent, and their descent must then be expensive. The
+bound on the quotients is open. Three rectangles of rows, a guard
+that puts a fixed factor in every value, and the common divisor of
+the values as a least common multiple of two orders.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally

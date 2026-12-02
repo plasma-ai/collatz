@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-12-02T10:54:37Z
+updated: 2026-12-02T13:55:59Z
 ---
 
 # theory/g1_tower
@@ -771,6 +771,19 @@ determinant of L3335 with column spacing two: a unique least term
 gives its exact valuation, column differences give a common power of
 the variable, and the valuation exceeds the height by a positive
 multiple of the cube of the size.
+
+[[theory/g1_tower/L13541_periodic_phase_ramp_exclusion/_index|L13541_periodic_phase_ramp_exclusion/]]: No positive integer follows a ramp with run lengths 4j + 5 + b_j and
+single even steps when the bits b_j have period one, two or three,
+with a bound of order k^2 bits for a start that follows k runs, for
+every phase. The same for a family with free choices: 001 or 011 on
+each triple of indices, with 001 forced on a window at every scale;
+it has exponentially many prefixes and one constant. And for a class
+of bits that are not eventually periodic and have linearly many
+factors: the alternating phase, reversed at one place in every
+scale 4^m. The proof is the determinant of L13539 on the grid
+i + hj, with a larger common power of the variable, used also on a
+window in the middle of a word. At period four the same bound is
+negative.
 
 [[theory/g1_tower/L1450_unequal_toll_pair_exclusion/_index|L1450_unequal_toll_pair_exclusion/]]: The fixed-gap schedule d_next = ceil(6d/5), g = ceil(3d/10)
 has no nonnegative integer realizer. An unequal-toll determinant

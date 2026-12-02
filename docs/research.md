@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-17T00:00:00Z
-updated: 2026-10-24T00:12:15Z
+updated: 2026-12-02T10:26:52Z
 ---
 
 # research
@@ -317,6 +317,16 @@ link rows, its rows do not follow a `desc` edit, so a change that adds, removes,
 moves or renames a shelf, or rewrites the opening of its `desc`, updates that
 row in the same change, and the page's `find` command lists the shelves to check
 it against.
+
+A sentence that says a question is open, or that no claim or method on file
+decides it, is a claim about the corpus, and is written with the search that
+supports it: the terms searched, where, and the date of the search. The search
+covers the ledger `wiki/lemmas.md`, the research pages and the library's cards,
+since a research page can settle a question on a published theorem without a
+claim of its own. It goes by the object's own formulas, in every notation the
+corpus uses for it and across every area, not by the area or the method of the
+page that asks. It is run again whenever the page is edited. A change that files
+a claim also corrects the pages that call its question open.
 
 The Collatz conjecture has resisted the known methods, and solving it will take
 a breakthrough. Every attack on the conjecture or one of its sub-problems works

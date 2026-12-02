@@ -77,7 +77,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13522, L13523, L13534]
 created: 2026-12-02T00:43:51Z
-updated: 2026-12-02T02:44:08Z
+updated: 2026-12-02T11:59:36Z
 ---
 
 # theory/g2_divergence/L13535_linear_even_floor_equivalent_forms
@@ -252,6 +252,10 @@ at a tilt that grows with h, for the starts that end in one short
 interval, or at a clock that is a power of h. They are below the
 weight of the start `-1` and far above the bound of (CM), which they
 do not give.
+
+**A criterion for (EC).**
+[[theory/g2_divergence/L13540_neighbouring_row_repair_criterion/_index|L13540 (tier 0) derives (EC) with `D = 10000`, and (LF) at the density `1/5000000`, from a bound on the quotients of one root descent of L772 on one pair of short rows that it supplies from the word]].
+The bound is open, and L13540 proves no floor.
 
 **Dependency roles.**
 

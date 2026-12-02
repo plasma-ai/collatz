@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-02T10:53:18Z
+updated: 2026-12-02T14:09:34Z
 ---
 
 # standing
@@ -5746,3 +5746,5 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13537 | [guarded count horizon 171](theory/spine_potential/L13537_guarded_count_horizon_171/_index.md) | spine_potential | proved | 0 |  |
 | L13538 | [odd count horizon criterion](theory/g2_divergence/L13538_odd_count_horizon_criterion/_index.md) | g2_divergence | proved | 0 |  |
 | L13539 | [alternating ramp exclusion](theory/g1_tower/L13539_alternating_ramp_exclusion/_index.md) | g1_tower | proved | 0 |  |
+| L13540 | [neighbouring row repair criterion](theory/g2_divergence/L13540_neighbouring_row_repair_criterion/_index.md) | g2_divergence | proved | 0 |  |
+| L13541 | [periodic phase ramp exclusion](theory/g1_tower/L13541_periodic_phase_ramp_exclusion/_index.md) | g1_tower | proved | 0 |  |
