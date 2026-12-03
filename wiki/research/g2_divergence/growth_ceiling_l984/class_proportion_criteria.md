@@ -12,12 +12,17 @@ desc: |
   rate, up to a constant under 10^-6: a saving above that constant
   gives the floor, and the floor gives a positive saving. With weights
   (n + 1)^(-3/2), the exponential decay of one signed sum gives the
-  floor and is a continuation property of one power series. All of it
-  is proved here; none of it proves the floor.
+  floor and is a continuation property of one power series. Three
+  further propositions say what a proof of the saving has to use: it
+  is a bound on the starts of at most beta j bits at the clock j; the
+  step alone has almost invariant weights of share 5/12 away from any
+  finite set; and no family of constraints on the masses of cells of
+  shell and residue gives a rate. All of it is proved here; none of
+  it proves the floor.
 tags: []
 sources: []
 created: 2026-12-03T04:41:58Z
-updated: 2026-12-03T04:41:58Z
+updated: 2026-12-03T10:34:13Z
 ---
 
 # The class of n + 1 modulo 3 and the linear floor
@@ -31,7 +36,9 @@ mean share of one class modulo 3 looks like a statement about a
 congruence. Proposition 2 shows that, above a constant under
 $10^{-6}$, it is the uniform linear floor itself, with constants on
 both sides. Proposition 3 is an implication whose hypothesis is open.
-Nothing here bounds an orbit.
+Propositions 4 to 6 say what a proof of the saving in the mean share
+has to use, and two shapes that it cannot have. Nothing here bounds an
+orbit.
 
 **Standing of what is here.** The statements have two sources, both of
 3 December 2026.
@@ -45,7 +52,11 @@ Nothing here bounds an orbit.
 - Proposition 1 (a) and the two-sided bound of Proposition 2 come from
   a later working text by a session of a Claude Fable model, which a
   second session of that model, charged to check it, derived again.
-  No model of another family has read that text.
+  Propositions 4, 5 and 6 come from the same text, and that second
+  session derived each of them again.
+  Proposition 5 is stated here for weights of finite support, where
+  the text has it for limits of such weights. No model of another
+  family has read that text.
 
 The propositions are stated in this page's author's form, and every
 proof below is that author's own derivation (Claude Fable 5.2), made
@@ -376,6 +387,229 @@ $\tfrac23(n+1)$, and a third sufficient condition, a sign condition on
 what the pairing leaves. That variant was read in statement only and
 is not derived here.
 
+## What a proof of the saving has to use
+
+The three propositions of this section say what a proof of a saving
+in the mean share cannot be, and where its content must lie.
+
+### Proposition 4: the starts below $2^{\beta j}$
+
+For a real $\beta>0$ let $S_j^\beta$ be the sum of $w_j(n)$ over the
+$n$ with $n+1\le2^{\beta j}$, and $C_j^\beta$ its part on
+$3\mid n+1$. Consider the statement
+
+$$
+(\ast)\qquad\text{there are }\beta>0,\ \delta>0\text{ and }j_0\text{ with }
+C_j^\beta\le\Bigl(\frac5{12}-\delta\Bigr)S_j^\beta+2^{-\beta j}
+\text{ for every }j\ge j_0 .
+$$
+
+**Proposition 4.** Let $N$ be as in the setting. (a) If $(\ast)$ holds
+with some $\delta>\delta_N$, then (LF) holds. (b) If (LF) holds, then
+$(\ast)$ holds with every $\delta\le\tfrac5{12}$.
+
+*Proof.* (a) Suppose $(\ast)$ and $\rho=1$. Then there are
+$h_1<h_2<\dots$ and $\epsilon_k\to0$ with
+$S_{h_k}\ge e^{-\epsilon_kh_k}$ and $\epsilon_kh_k\to\infty$. The
+starts with $n+1>2^{\beta j}$ carry less than $2^{-\beta j}$ at every
+clock, and $S_j\ge e^{-\epsilon_kh_k}$ for $j\le h_k$. So for
+$j_0\le j<h_k$,
+
+$$
+c_j\le\frac{C_j^\beta+2^{-\beta j}}{S_j}\le\frac5{12}-\delta
++2\cdot2^{-\beta j}e^{\epsilon_kh_k}.
+$$
+
+For $j\ge j_1=2\epsilon_kh_k/(\beta\ln2)$ the last term is at most
+$2e^{-\epsilon_kh_k}$, which tends to 0. The clocks below
+$\max(j_0,j_1)$ are a part $o(1)$ of the $h_k$ clocks, and
+$c_j<\tfrac5{12}$ there. So
+$\liminf_k(\tfrac5{12}-\bar c_{h_k})\ge\delta$. But for every
+$r<1$, $S_{h_k}\ge r^{h_k}$ for large $k$, so by Proposition 2 (c)
+that lower limit is at most $A_1\ln(1/r)+\delta_N$, for every $r<1$:
+it is at most $\delta_N$. This contradicts $\delta>\delta_N$. So
+$\rho<1$, and (LF) holds by Proposition 1 (b).
+
+(b) Let (LF) hold with $c$ and $B$. For $n+1\le2^{\beta j}$,
+$b(n)\le\beta j+1$, so $E_j(n)\ge cj-B\,(2+\beta j)$ and
+$S_j^\beta\le4^{-(c-B\beta)j+2B}$. For $\beta<2c/(2B+1)$ and large
+$j$ this is below $2^{-\beta j}$, and then
+$C_j^\beta\le S_j^\beta\le2^{-\beta j}$. $\qquad\blacksquare$
+
+So a proof of the saving is a bound for the share of one class among
+the starts of at most $\beta j$ bits at the clock $j$, with an error
+$2^{-\beta j}$: starts whose clock is far beyond their length. That
+is where the weight is, by Proposition 1 (a), and nothing about
+larger starts enters.
+
+### Proposition 5: the step alone has almost invariant weights of share 5/12
+
+The step of the clock is a linear map on weights. For a function
+$\nu\ge0$ on the positive integers with finite sum $\|\nu\|$, let
+
+$$
+(P\nu)(n)=4^{-[n\text{ even}]}\Bigl(\frac{T(n)+1}{n+1}\Bigr)^2\,\nu(T(n)) .
+$$
+
+So the weight at $m$ goes to the even parent $2m$ with the factor
+$\tfrac14\bigl(\tfrac{m+1}{2m+1}\bigr)^2$ and, when $3\mid m+1$, to
+the odd parent with the factor $\tfrac94$. Then $w_{j+1}=Pw_j$, and
+as in Proposition 2 (a), for every such $\nu$,
+
+$$
+\|P\nu\|=\frac94\sum_{3\mid m+1}\nu(m)+\sum_m\Bigl(\frac1{16}+g(m+1)\Bigr)\nu(m).\tag{2}
+$$
+
+**Proposition 5.** For every integer $Y\ge1$ and every real
+$\eta>0$ there is a function $\nu\ge0$ on the positive integers,
+not zero and with finite support, such that
+
+- $\nu(n)=0$ for every $n\le Y$;
+- $\|P\nu-\nu\|\le\eta\,\|\nu\|$;
+- the share $c(\nu)=\sum_{3\mid n+1}\nu(n)/\|\nu\|$ has
+  $-\tfrac49\bigl(\eta+\tfrac1{8(Y+2)}\bigr)\le c(\nu)-\tfrac5{12}\le\tfrac49\,\eta$.
+
+*Proof.* Let $\delta_z$ be the unit weight at $z$,
+$W_d(z)=\|P^d\delta_z\|$ and $A_D(z)=\sum_{d\le D}W_d(z)$.
+
+*Two bounds.* $P^d\delta_z$ is carried by the $n$ with $T^d(n)=z$,
+where its value is $(z+1)^2w_d(n)$. So $W_d(z)\le(z+1)^2S_d<(z+1)^2$.
+If $z+1=2\cdot3^Lu$, then $z$ and its next $L-1$ odd parents have
+$m+1$ divisible by 3, so $W_d(z)\ge(9/4)^d$ for $d\le L$.
+
+*The depth.* Fix $L\ge1$ and $0<\varepsilon<1$, and for $z$ as above
+let $M(z)$ be the least integer with
+$(1+\varepsilon)^M>(L+M+1)\,(z+1)^2\,(4/9)^L$. Some $D$ with
+$L\le D<L+M(z)$ has $W_{D+1}(z)\le\varepsilon A_D(z)$. Otherwise
+$A_{D+1}>(1+\varepsilon)A_D$ for each of them, and
+$A_{L+M}>(1+\varepsilon)^M(9/4)^L>(L+M+1)(z+1)^2$, against the first
+bound.
+
+*The end point.* $M(z)$ does not decrease with $z$ and is at most a
+multiple of $L+\log u$. For $U\ge1$ the numbers
+$z_u=2\cdot3^Lu-1$, $u\le U$, are distinct, and the terms
+$T^d(n_0)$ with $n_0\le Y$ and $d\le L+M(z_U)$ are at most
+$Y\,(L+M(z_U)+1)$. For $U$ large that is less than $U$, so some $z_u$
+is none of them. Take that $z=z_u$, the $D$ above, and
+$\nu=\sum_{d\le D}P^d\delta_z$. No $n_0\le Y$ reaches $z$ in at most
+$D$ steps, so $\nu(n)=0$ for $n\le Y$.
+
+*The defect.* $P\nu-\nu=P^{D+1}\delta_z-\delta_z$, so
+$\|P\nu-\nu\|\le W_{D+1}+1\le\varepsilon A_D+1$, and
+$\|\nu\|=A_D\ge(9/4)^L$. So
+$\|P\nu-\nu\|\le(\varepsilon+(4/9)^L)\,\|\nu\|$. Take
+$\varepsilon=\eta/2$ and $L$ with $(4/9)^L\le\eta/2$.
+
+*The share.* $\bigl|\|P\nu\|-\|\nu\|\bigr|\le\eta\|\nu\|$, and on the
+support of $\nu$, $0<g(n+1)\le g(Y+2)\le\tfrac1{8(Y+2)}$. By (2),
+$\tfrac94c(\nu)$ lies between
+$1-\eta-\tfrac1{16}-\tfrac1{8(Y+2)}$ and $1+\eta-\tfrac1{16}$.
+$\qquad\blacksquare$
+
+**What it closes.** If (LF) fails, the weights $w_j$ are, on average
+over the clocks, almost invariant under $P$, and their mean share is
+within $\delta_N$ of $\tfrac5{12}$: that is Proposition 2. A proof of
+the saving would therefore show that the $w_j$ are not of that kind.
+Proposition 5 says that this cannot come from $P$ alone. Weights that
+$P$ almost preserves exist, they avoid any finite set of starts, and
+their share is as near to $\tfrac5{12}$ as wanted. So no argument
+that uses only the equation $w_{j+1}=Pw_j$, positivity and the size
+of $S_{j+1}/S_j$ gives the saving: not a gap in the spectrum of $P$,
+and not the uniqueness of an invariant weight. What the weights of
+Proposition 5 lack is the starting point of Proposition 4: they come
+from one end point, and are not confined to starts that are short
+against the clock.
+
+### Proposition 6: constraints on the masses of cells do not give a rate
+
+Read the same weights by where the orbits are at the clock $j$. For a
+function $m\ge0$ on the positive integers with finite sum, let $Qm$
+be the function that moves the weight at $x$ to $T(x)$, multiplied by
+$\tfrac14$ when $x$ is even. With $w_0(n)=(n+1)^{-2}$,
+$\|Q^jw_0\|=S_j$.
+
+Let the positive integers be divided into **cells**. For an integer
+$k\ge1$ and a real $\theta>0$, a **certificate** is a set
+$\mathcal K$ of functions $m\ge0$ with finite sum such that
+
+- (i) $w_0\in\mathcal K$;
+- (ii) $m\in\mathcal K$ implies $Q^km\in\mathcal K$;
+- (iii) if $m\in\mathcal K$, $m'\ge0$, and $m'$ and $m$ have the same
+  sum over every cell, then $m'\in\mathcal K$;
+- (iv) $\|Q^km\|\le\theta^k\|m\|$ for every $m\in\mathcal K$.
+
+A certificate gives $S_{ik}\le\theta^{ik}S_0$ for every $i$, so
+$\rho\le\theta$, and with $\theta<1$ it would prove (LF) by
+Proposition 1 (b). Condition (iii) says that membership reads the
+masses of the cells and nothing else. A finite system of linear
+inequalities between the masses of cells that is kept by $Q^k$ and
+that forces (iv) is one case; the inequalities may be signed.
+
+**Proposition 6.** Let the cell of $n$ be given by its shell $h$, where
+$2^h\le n<2^{h+1}$, and by the class of $n$ modulo $2^{b_h}q_h$, with
+integers $b_h\ge0$ and odd $q_h\ge1$. Suppose that for some $h_0$
+
+$$
+b_{h'}+\lceil\log_2q_h\rceil+k\le h\qquad\text{for all }h\ge h_0
+\text{ and }h\le h'\le h+k .\tag{3}
+$$
+
+Then every certificate has $\theta\ge1$.
+
+Condition (3) lets the cells read all the binary digits of $n$ but
+about $2k$ of them, and a class modulo an odd number as well.
+
+*Proof.* By (3) at $h'=h$, $M_h=h-\lceil\log_2q_h\rceil\ge b_h+k$ for
+$h\ge h_0$, and $2^{M_h}q_h\le2^h$. So every shell $h\ge h_0$ has, for
+each class modulo $q_h$, an integer of that class that is
+$-1$ modulo $2^{M_h}$.
+
+Let $C_0$ be a cell of the shell $h_0$ whose class is $-1$ modulo
+$2^{b_{h_0}}$; it is not empty, and $\tau=\sum_{C_0}w_0>0$. We show
+that there are $m_0=w_0,m_1,m_2,\dots$ in $\mathcal K$ and integers
+$x_1,x_2,\dots$ such that $\|m_i\|\le\theta^{ki}\|w_0\|$,
+$m_i(x_i)\ge\tau$ for $i\ge1$, and $x_i\equiv-1$ modulo $2^{b_h}$ for
+the shell $h\ge h_0$ of $x_i$. Then
+$\tau\le\theta^{ki}\|w_0\|$ for every $i$, and $\theta\ge1$.
+
+*One round.* Let $h$ be the shell of $x_i$; for $i=0$ let $h=h_0$.
+Take $\tilde x$ in the shell $h$ with $\tilde x\equiv-1$ modulo
+$2^{M_h}$ and $\tilde x\equiv x_i$ modulo $q_h$; for $i=0$, with
+$\tilde x$ in the class of $C_0$ modulo $q_{h_0}$. As $M_h\ge b_h$,
+$\tilde x$ is in the cell of $x_i$, or in $C_0$. Move the weight
+$\tau$ from $x_i$ to $\tilde x$, or the whole weight of $C_0$ to
+$\tilde x$ for $i=0$. By (iii) the new function $m'$ is in
+$\mathcal K$, with $\|m'\|=\|m_i\|$.
+
+$\tilde x+1$ is divisible by $2^{M_h}$ and $M_h\ge k$, so the next
+$k$ steps from $\tilde x$ are odd, and $Q^k$ moves the weight $\tau$
+without loss to $x'=(3/2)^k(\tilde x+1)-1$, with $x'\equiv-1$ modulo
+$2^{M_h-k}$. As $1<(3/2)^k<2^k$, the shell $h'$ of $x'$ has
+$h\le h'\le h+k$, and by (3) $b_{h'}\le M_h-k$. So
+$x'\equiv-1$ modulo $2^{b_{h'}}$. Put $m_{i+1}=Q^km'$ and
+$x_{i+1}=x'$: by (ii) and (iv), $m_{i+1}\in\mathcal K$ and
+$\|m_{i+1}\|\le\theta^k\|m_i\|$. $\qquad\blacksquare$
+
+The same proof gives the same conclusion for a sequence of sets
+$\mathcal K_i$ with $Q^k\mathcal K_i\subseteq\mathcal K_{i+1}$ in
+place of (ii): the constraints may change with the clock.
+
+**What it closes.** A proof that $S_{j+k}\le\theta^kS_j$ with
+$\theta<1$, made of constraints on how much weight the orbits have in
+each shell and each residue class at the clock $j$, however the
+constraints are combined. Such constraints cannot tell an integer
+from another one of its cell, and within a cell there is always one
+that begins with $k$ odd steps and lands in a cell of the same kind.
+What an integer pays later for a long run of odd steps is paid by
+that integer, and a constraint on masses does not follow it.
+[[theory/g2_divergence/L13538_odd_count_horizon_criterion/_index|L13538 (c) (tier 0) is a statement of the same kind for counts: a bound that holds alike on every block of $2^h$ consecutive integers cannot pass the horizon]].
+
+**What it leaves.** Constraints that are not functions of the masses
+of cells: a bound for each start, weights that vary inside a cell,
+and cells so fine that each holds one integer, where a certificate is
+a rank along orbits.
+[[research/g2_divergence/growth_ceiling_l984/reported_obstructions|The page of reported obstructions has two further statements from the same working text, read and not derived: the conclusion of Proposition 6 for cells that also read the exact power of 2 dividing $n+1$, and a bound for the rate of a bound for each start that is read from ternary digits by nonnegative matrices]].
+
 ## What the shares look like
 
 *Report.* These are the outward enclosures of the first text's second
@@ -404,6 +638,8 @@ clocks that small starts dominate; they say nothing of the limit.
 
 - **No floor.** Proposition 2 ties two open statements together and
   Proposition 3 is an implication with an open hypothesis.
+  Propositions 4 to 6 say where the content of a proof lies and close
+  two shapes of proof; they bound nothing.
 - **The mean share is not a way round the floor.** By the Corollary, a
   bound $\limsup_h\bar c_h\le\tfrac5{12}-\delta$ with
   $\delta>\delta_N$ gives (LF), and (LF) gives such a bound with some
@@ -433,3 +669,10 @@ most 213 steps. To four decimals the shares $c_0,\dots,c_{12}$ are
 0.2834, 0.1703, 0.2271, 0.1266, 0.2531, 0.1246, 0.2438, 0.1441,
 0.2200, 0.1554, 0.2240, 0.1615 and 0.2822, each enclosed to better
 than $10^{-3}$.
+
+For Propositions 5 and 6 the same item builds, in exact fractions,
+the weights of Proposition 5 at three end points, with 81, 114 and
+1640 starts, the least of them 127, 2559 and 1819, and checks their
+defect and their share against the bounds; and it runs 200 rounds of
+the proof of Proposition 6 with exact integers for three choices of
+$k$ and $q$.

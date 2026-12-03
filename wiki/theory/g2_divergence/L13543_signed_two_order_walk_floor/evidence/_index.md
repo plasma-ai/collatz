@@ -6,12 +6,13 @@ desc: |
   signed polynomial of walks with few paid edges, the numerical
   margins of the two orders, the sizes of the local count, a control
   for the real hypothesis, the least costs of every m up to 20000
-  against the count of far phases and the rounded path, and the two
-  inequalities behind the explicit form.
+  against the count of far phases and the rounded path, the two
+  inequalities behind the explicit form, and the constants of the
+  remark on real x.
 tags: []
 sources: []
 created: 2026-12-02T22:10:00Z
-updated: 2026-12-02T22:10:00Z
+updated: 2026-12-03T06:08:14Z
 ---
 
 # theory/g2_divergence/L13543_signed_two_order_walk_floor/evidence
@@ -58,6 +59,11 @@ $2^3<3^2$ and $3^{200}<2^{317}$. The run takes a few seconds; with
    $m=9605$.
 8. **The explicit form:** $(m+2)/3\ge\sqrt m$ and
    $[v-2]_+^2\ge v^2/2-4$ on samples.
+9. **Remark 5.1, on real $x$:** its rational constants, with
+   $\ln2<0.693148$; and, on a grid of rational $x$ from 4 to 400 at
+   $\varepsilon=1/10$ and $1/25$, the two inequalities of the proof of
+   L13516 that it uses, with the sums cut at 60 terms and the rest
+   bounded.
 
 **What the run does not check.** Clause (a) needs $m\ge100$ and
 clauses (b) and (c) begin at $2^{1000}$ edges; no run reaches them.

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-02T20:55:00Z
-updated: 2026-12-02T20:55:00Z
+updated: 2026-12-03T09:44:51Z
 ---
 
 # theory/g2_divergence/L13542_discrete_digit_rank_obstruction/_proof
@@ -724,3 +724,79 @@ each needed.
 
 The third reader pays for each odd step with the growth of the number.
 The lower bound $G\ge0$ forbids that.
+
+## 7. The least rank
+
+This section is beside the claim and is not used by its proof. It
+shows that functions with (ii), (iii) and a ceiling of the kind (i)
+exist exactly when the linear floor for even steps holds, and names
+the least of them.
+
+$E_t(n)$ is the number of even terms among $n,T(n),\dots,T^{t-1}(n)$,
+and $b(n)$ is the bit length of $n\ge1$. **(LF)** with the constants
+$c>0$ and $B\ge0$ is: $E_t(n)\ge ct-B\,(1+b(n))$ for every $n\ge1$ and
+$t\ge0$. For a real $K\ge0$ put
+
+$$
+\Sigma_t(n)=t-(K+1)\,E_t(n),\qquad
+Q_K(n)=\sup_{t\ge0}\Sigma_t(n)\in[0,\infty].
+$$
+
+$\Sigma_t(n)$ is the number of odd steps among the first $t$, less $K$
+times the number of even ones, and $\Sigma_0(n)=0$.
+
+**Proposition 7.1.** Let $K\ge0$ be real, and $\sigma(n)=1$ for odd
+$n$, $\sigma(n)=-K$ for even $n$.
+
+- **(a)** $Q_K(n)=\max\bigl(0,\ \sigma(n)+Q_K(T(n))\bigr)$ for every
+  $n\ge1$. So $G_K(y)=Q_K(y-1)$, on the integers $y\ge2$, is at least
+  0 and has (ii) and (iii), with values in $[0,\infty]$.
+- **(b)** Every function $G\ge0$ on the integers $y\ge2$ with (ii) and
+  (iii) has $G(y)\ge Q_K(y-1)$ for every $y$.
+- **(c)** For a real $A\ge0$: $Q_K(n)\le A\,(1+b(n))$ for every
+  $n\ge1$ if and only if $E_t(n)\ge t/(K+1)-A\,(1+b(n))/(K+1)$ for
+  every $n\ge1$ and $t\ge0$.
+- **(d)** Suppose (LF) with the constants $c$ and $B$. If
+  $K+1\ge1/c$, then $Q_K(n)\le(K+1)B\,(1+b(n))$ for every $n$. If
+  $K+1\ge2/c$, then moreover $\Sigma_t(n)<0$ for every
+  $t>(K+1)B\,(1+b(n))$.
+
+*Proof.* (a) The first step counts $\sigma(n)$, so
+$\Sigma_{t+1}(n)=\sigma(n)+\Sigma_t(T(n))$ for $t\ge0$. Take the
+supremum over $t\ge0$ and add the term $\Sigma_0(n)=0$. For odd
+$n=2u-1$ this reads $G_K(2u)\ge1+G_K(3u)$, and for even $n=2u-2\ge2$
+it reads $G_K(2u-1)\ge G_K(u)-K$, by the two steps in $y=n+1$ of
+section 0.
+
+(b) Put $y_i=T^i(n)+1\ge2$. By (ii) at an odd step and (iii) at an
+even step, $G(y_i)\ge\sigma(T^i(n))+G(y_{i+1})$. Summed over $i<t$:
+$G(n+1)\ge\Sigma_t(n)+G(y_t)\ge\Sigma_t(n)$, for every $t\ge0$.
+
+(c) Both sides say that $t-(K+1)E_t(n)\le A\,(1+b(n))$ for every $n$
+and $t$.
+
+(d) By (LF),
+$\Sigma_t(n)\le\bigl(1-(K+1)c\bigr)\,t+(K+1)B\,(1+b(n))$. The first
+term is at most 0 when $(K+1)c\ge1$, and at most $-t$ when
+$(K+1)c\ge2$. ∎
+
+**What follows.**
+
+- *Ranks exist exactly when (LF) holds.* If $G\ge0$ has (ii), (iii)
+  and $G(y)\le B\log_2y$, then by (b)
+  $Q_K(n)\le B\log_2(n+1)\le B\,b(n)$, and by (c) (LF) holds with
+  $c=1/(K+1)$. Conversely, if (LF) holds with
+  $c$ and $B$ and $K+1\ge1/c$, then by (a) and (d) $G_K$ has (ii),
+  (iii) and $0\le G_K(y)\le3(K+1)B\log_2y$, because
+  $1+b(y-1)\le2+\log_2y\le3\log_2y$ for $y\ge2$. By (b) it is the
+  least such function.
+- *The lattice costs nothing.* For an integer $K$ the values of
+  $G_K$ are integers. So under (LF), $G_K$ has all of (i), (ii) and
+  (iii) for every integer $K\ge1/c-1$, and the claim says that it is
+  not a digit reader, of any size and in either order of the digits.
+  What the claim excludes is the form of the reader, not the rank.
+- *The least rank is a beginning of the orbit.* By (d), under (LF)
+  and for $K+1\ge2/c$, the supremum that defines $Q_K(n)$ is reached
+  at some $t\le(K+1)B\,(1+b(n))$: the least rank of $n+1$ is read
+  from a number of steps of $n$ that is linear in its number of
+  digits.

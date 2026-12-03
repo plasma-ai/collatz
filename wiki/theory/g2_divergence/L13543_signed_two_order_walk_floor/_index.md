@@ -44,7 +44,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-02T22:10:00Z
-updated: 2026-12-02T22:12:29Z
+updated: 2026-12-03T06:18:01Z
 ---
 
 # theory/g2_divergence/L13543_signed_two_order_walk_floor
@@ -63,8 +63,9 @@ one-ratio walks: the step inequalities, the telescoped identity, the
 signed polynomial of walks with few paid edges, the numerical
 margins of the two orders, the sizes of the local count, a control
 for the real hypothesis, the least costs of every m up to 20000
-against the count of far phases and the rounded path, and the two
-inequalities behind the explicit form.
+against the count of far phases and the rounded path, the two
+inequalities behind the explicit form, and the constants of the
+remark on real x.
 
 ***
 
@@ -127,7 +128,11 @@ about $(\ln\ln m)^2/769$ of them, for every integer $m$, with the
 constants written out.
 [[theory/models_computation/tao_power_rate/L13511_rational_ratio_every_log_power/_index|Clause (c) of L13511 (tier 0) gives $A\ln\ln x-C_A$ for every $A$ and every real $x$, at every rational ratio, with constants that exist and are not effective]].
 For integers at the ratio $3/2$ the bound here is larger and
-effective. It says nothing for real $x$ or another ratio.
+effective. It passes to real $x$ through two inequalities of the
+proof of L13516:
+$D_\varepsilon(x)\ge(\ln\ln(x-\tfrac12))^2/20602-60$ for every real
+$x\ge4$, which is Remark 5.1 of the proof page and not part of the
+statement. It says nothing for another ratio.
 
 **The signed clause.**
 [[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|Clause (a) of L13534 (tier 0) is the same statement for coefficients in $[0,2^\beta]$, with $d\ge2$ and without the condition $Z+S(x)\ge Z/3$]].
@@ -163,7 +168,7 @@ Proved, tier 0: author-recorded. No independent examination in the
 corpus's sense is filed, and no Lean declaration covers the claim.
 
 - **Who found and proved it.** The transfer from L13534 was proposed
-  on 2 December 2026 in a study run with Claude Opus models, one
+  on 2 December 2026 by two sessions of Claude Opus models, one
   proposing and one testing it. The proof was written the same day in
   one session of the outside model `gpt-6.2-astra`.
 - **Derived again for this page**, by hand, by the page's author,
@@ -175,9 +180,9 @@ corpus's sense is filed, and no Lean declaration covers the claim.
   a walk that starts at 1 or 2 with $k$ paid edges is at 3 or above by
   step $k+1$, not $k$, as the walk $1,2,3$ shows; section 3.1 of the
   proof page has $L/100+1$. The reader is independent of this page's
-  author by model family and not of the prover. The study's models are
-  of the author's family. No record of the reading is filed, so it
-  gives no tier.
+  author by model family and not of the prover. The two Opus sessions
+  are of the author's family. No record of the reading is filed, so
+  it gives no tier.
 - **Checked by program.** The
   [[theory/g2_divergence/L13543_signed_two_order_walk_floor/evidence/_index|evidence]]
   checks the step inequalities, the telescoped identity, the signed
@@ -186,6 +191,13 @@ corpus's sense is filed, and no Lean declaration covers the claim.
   and the rounded path for every $m\le20000$.
 - **Not checked by program:** clause (a) itself, which needs
   $m\ge100$, and clauses (b) and (c), which begin at $2^{1000}$ edges.
+- **Remark 5.1, on real $x$,** is not in the session's text. It was
+  found on 3 December 2026 in a working text by a session of a Claude
+  Fable model, which a second session of that model derived again; no
+  model of another family has read it. This page's author derived it
+  for the proof page. It uses section 5 of the proof of
+  [[theory/g2_divergence/L13516_one_ratio_digit_hypothesis/_index|L13516 (tier 0)]],
+  and so stands on that proof as well as on this one.
 
 ## What it gives
 
@@ -199,9 +211,10 @@ corpus's sense is filed, and no Lean declaration covers the claim.
 
 - **Not (T).** The count is the square of a logarithm of a logarithm
   of $m$. (T) asks for a multiple of the logarithm of $m$.
-- **Nothing for real $x$, another ratio, or larger corrections.** The
-  walks have ratio $3/2$, corrections of absolute value at most 2 and
-  positive integer states.
+- **Nothing for another ratio or larger corrections.** The walks have
+  ratio $3/2$, corrections of absolute value at most 2 and positive
+  integer states. For real $x$ in clause (d), Remark 5.1 of the proof
+  page gives the same order with other constants.
 - **Small sizes.** The bounds are negative until $J$ is far above
   $2^{1000}$ and $m$ is far above $\exp(2^{1000})$. For $m\le20000$
   the largest least cost is 14.
@@ -220,4 +233,4 @@ Read the proof page. Then rerun the evidence from the repository root:
 ## Roadmap
 
 The stated claim has no open step. Not attempted here: the cap of the
-method for signed coefficients, and real $x$ in clause (d).
+method for signed coefficients.

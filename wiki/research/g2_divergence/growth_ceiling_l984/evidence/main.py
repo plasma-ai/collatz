@@ -20,20 +20,31 @@ seconds. It checks:
    and has its bit length; the search of sparse_starts.py on the rows that
    take seconds (s <= 4 with --quick), with the count of small starts,
    the chains among them and the closure of each list under
-   n -> (2n - 1)/3; and the search against a run through all starts at
-   clocks 5 to 10 (5 to 8 with --quick);
+   n -> (2n - 1)/3; the search against a run through all starts at
+   clocks 5 to 10 (5 to 8 with --quick); and three starts with one even
+   letter at the clocks 85, 2858 and 643921, with their bit lengths and
+   the constant that the last one forces in Hypothesis 2.2;
 6. for the page on the class of n + 1 modulo 3: the step identity of
    the weights 4^(-E_j(n)) / (n + 1)^2 term by term, the convergence of
    every start up to 2^16 and the entrance of the starts 1 to 15 into
    {1, 2}, the constants of the proofs, and enclosures over all positive
    integers of the masses S_j and the shares c_j for j <= 12 (j <= 8
-   with --quick).
+   with --quick); the almost invariant weights of its Proposition 5 at
+   three end points, in exact fractions, with their defect and their
+   share; and 200 rounds of the proof of its Proposition 6 for three
+   choices of the block length and of the odd modulus;
+7. for the page on the assignment of marks to binary digits: its step 1
+   on every n < 2^11 at three clocks (n < 2^9 with --quick), the count
+   of its step 5 on the integers (x + 1) 2^t - 1, the two maps of its
+   step 4, and the two integers on which the statement (P) fails, with
+   their marks, their neighbourhoods and a largest assignment.
 The pages' mathematical statements rest on their arguments; these checks
 cover only the finite facts they quote.
 """
 
 from __future__ import annotations
 
+import itertools
 import math
 from fractions import Fraction
 
@@ -44,6 +55,33 @@ from tools import Checker, evidence_parser
 
 Q = Fraction(2, 3)
 U = Fraction(4, 3)
+
+# (T, p, bits of the start 2^p u - 1 with u = -3^(-p) mod 2^(T-p)): one even letter, at the position p
+ONE_EVEN_ROWS = ((85, 56, 72), (2858, 1270, 2836), (643921, 500108, 643878))
+
+# Proposition 5 of the class page: (L, u, eps) with the end point z = 2 * 3^L * u - 1, and (D, least start)
+ALMOST_INVARIANT = ((6, 1, Fraction(1, 100)), (8, 5, Fraction(1, 100)), (10, 1, Fraction(1, 1000)))
+ALMOST_INVARIANT_ROWS = ((8, 127), (9, 2559), (18, 1819))
+# Proposition 6 of the class page: (k, q), the block length and the odd modulus of the cells
+REARRANGEMENTS = ((1, 1), (3, 3), (8, 7))
+
+# the integer of 60 bits on which (P) fails, its clock, and its marks (height, row, column, neighbourhood)
+MARK_START = 762345303179641433
+MARK_CLOCK = 53
+MARK_ROWS = (
+    *((height, 0, 30 - height, (2, 3, *range(7, 31 - height))) for height in range(17, 24)),
+    (24, 6, 8, (8,)),
+    (25, 9, 13, (11, 13)),
+    (26, 9, 11, (11,)),
+)
+# the integer of 601 bits on which two rows fail, and its clock
+TWO_ROW_START = int(
+    '186032a3398aba3de0d4c8f947f7c73d000262919363e2dfdb34e809e7c2c340'
+    'f5ae305be11b429c3a7c409f755d486046b5cfbc68dc62f09ab4cedfe8c00228'
+    'c0a5455555555555555553b',
+    16,
+)
+TWO_ROW_CLOCK = 532
 
 
 # (T, s, bits of the least start, its even positions, starts at most 64 * 2^T / C(T, s), chains among them)
@@ -413,6 +451,298 @@ def check_class_criteria(checks: Checker, depth: int) -> None:
     )
 
 
+def push_weights(weights: dict[int, Fraction]) -> dict[int, Fraction]:
+    """Return P nu: the weight at m goes to 2m and, when 3 | m + 1, to (2m - 1)/3."""
+    out: dict[int, Fraction] = {}
+    for m, weight in weights.items():
+        even = 2 * m
+        out[even] = out.get(even, 0) + weight * Fraction((m + 1) ** 2, 4 * (2 * m + 1) ** 2)
+        if (m + 1) % 3 == 0:
+            odd = (2 * m - 1) // 3
+            out[odd] = out.get(odd, 0) + weight * Fraction(9, 4)
+    return out
+
+
+def check_class_barriers(checks: Checker) -> None:
+    """Check the weights of Proposition 5 and the round of Proposition 6 of the class page."""
+    good = True
+    for (depth_floor, u, eps), (depth_found, least_start) in zip(ALMOST_INVARIANT, ALMOST_INVARIANT_ROWS, strict=True):
+        z = 2 * 3**depth_floor * u - 1
+        level = {z: Fraction(1)}
+        total = dict(level)
+        masses = [Fraction(1)]
+        depth = 0
+        while True:
+            following = push_weights(level)
+            mass = sum(following.values())
+            if depth >= depth_floor and mass <= eps * sum(masses):
+                break
+            # the lower bound (9/4)^d along the odd parents, for d <= L
+            good = good and (depth + 1 > depth_floor or mass >= Fraction(9, 4) ** (depth + 1))
+            good = good and mass < (z + 1) ** 2
+            level = following
+            masses.append(mass)
+            depth += 1
+            for n, weight in level.items():
+                total[n] = total.get(n, 0) + weight
+        norm = sum(total.values())
+        pushed = push_weights(total)
+        defect = sum(abs(pushed.get(n, 0) - total.get(n, 0)) for n in set(pushed) | set(total))
+        share = sum(weight for n, weight in total.items() if (n + 1) % 3 == 0) / norm
+        formula = Fraction(9, 4) * share * norm + sum(
+            (Fraction(1, 16) + share_gap(n + 1)) * weight for n, weight in total.items()
+        )
+        eta = defect / norm
+        good = good and (depth, min(total)) == (depth_found, least_start)
+        good = good and defect == mass + 1 and eta <= eps + Fraction(4, 9) ** depth_floor
+        good = good and sum(pushed.values()) == formula
+        good = good and -Fraction(4, 9) * (eta + Fraction(1, 8 * (least_start + 1))) <= share - Fraction(5, 12)
+        good = good and share - Fraction(5, 12) <= Fraction(4, 9) * eta
+        print(
+            f'  L = {depth_floor}, u = {u}: D = {depth}, {len(total)} starts, the least {min(total)};'
+            f' defect {float(eta):.2e}, share - 5/12 = {float(share - Fraction(5, 12)):.2e}'
+        )
+    checks.check(
+        'Proposition 5 of the class page at (L, u, eps) = (6, 1, 1/100), (8, 5, 1/100), (10, 1, 1/1000):'
+        ' the weights sum of P^d delta_z over d <= D have D = 8, 9, 18 and least starts 127, 2559, 1819,'
+        ' defect W_(D+1) + 1 at most (eps + (4/9)^L) times their sum, and a share within the stated bounds',
+        good,
+    )
+
+    good = True
+    for k, q in REARRANGEMENTS:
+        log_q = (q - 1).bit_length()
+
+        def read(h: int, k: int = k) -> int:
+            return max(0, 9 * h // 10 - 2 * k - 8)
+
+        x = 2**60 - 1
+        for _ in range(200):
+            h = x.bit_length() - 1
+            free = h - log_q
+            good = good and (x + 1) % 2 ** read(h) == 0 and free >= read(h) + k
+            good = good and all(read(h + i) + log_q + k <= h for i in range(k + 1))
+            # the integer of the shell that is -1 modulo 2^free and x modulo q
+            moved = next(c for c in range(2**free - 1 + 2**h, 2 ** (h + 1), 2**free) if c % q == x % q)
+            good = good and (moved - x) % (2 ** read(h) * q) == 0
+            for _ in range(k):
+                good = good and moved % 2 == 1
+                moved = (3 * moved + 1) // 2
+            shell = moved.bit_length() - 1
+            good = good and h <= shell <= h + k and (moved + 1) % 2 ** read(shell) == 0
+            x = moved
+    checks.check(
+        'Proposition 6 of the class page, 200 rounds from 2^60 - 1 for (k, q) = (1, 1), (3, 3), (8, 7) with'
+        ' b_h = max(0, floor(9h/10) - 2k - 8): condition (3) holds, the moved integer is in the same cell, its'
+        ' next k steps are odd, and it lands in a shell h\' <= h + k in the class -1 modulo 2^(b_h\')',
+        good,
+    )
+
+
+def check_one_even(checks: Checker) -> None:
+    """Check the three starts with one even letter and the constant they force in Hypothesis 2.2."""
+    good = True
+    for clock, place, bits in ONE_EVEN_ROWS:
+        width = clock - place
+        u = (-pow(3, -place, 2**width)) % 2**width
+        start = (u << place) - 1
+        good = good and u & 1 == 1 and (3**place * u + 1) % 2**width == 0 and start.bit_length() == bits
+        if clock < 5000:
+            good = good and follows(start, [1] * place + [0] + [1] * (width - 1))
+    clock, _, bits = ONE_EVEN_ROWS[-1]
+    # (1 - H(r)) j > j - log2 j - 1.4427 at r = 1 - 1/j, because (j - 1) log2(j/(j - 1)) < 1/ln 2 < 1.4427;
+    # a start below 2^bits therefore forces j^C >= 2^(j - bits - 1.4427) / j, and C >= 1.15 as soon as
+    # j^2.15 <= 2^(j - bits - 1.4427)
+    slack = clock - bits
+    checks.check(
+        'one even letter: the starts 2^p u - 1 with u = -3^(-p) mod 2^(T - p) at (T, p) = (85, 56),'
+        ' (2858, 1270) and (643921, 500108) have the word 1^p 0 1^(T-p-1) and 72, 2836 and 643878 bits;'
+        ' the last forces C >= 1.15 in Hypothesis 2.2: 643921^215 <= 2^4155 and 41.55 <= 43 - 1.4427',
+        good and slack == 43 and clock**215 <= 2**4155 and Fraction(4155, 100) <= slack - Fraction(14427, 10**4),
+    )
+
+
+def mark_step(x: int) -> int:
+    """Return T(x) for the shortcut map."""
+    return (3 * x + 1) // 2 if x & 1 else x // 2
+
+
+def mark_counts(x: int, steps: int) -> list[int]:
+    """Return the numbers of even terms among the first 0, 1, ..., steps terms of the orbit of x."""
+    counts = [0]
+    for _ in range(steps):
+        counts.append(counts[-1] + (1 - (x & 1)))
+        x = mark_step(x)
+    return counts
+
+
+def band_marks(n: int, clock: int) -> tuple[list[tuple[int, int, int, frozenset[int]]], bool]:
+    """Return the marks (height, row, column, uncut neighbourhood) of the full band, and whether step 1 holds."""
+    bits = n.bit_length()
+    rows = [mark_counts(n >> i, clock) for i in range(bits)]
+    psi = [row[clock] for row in rows]
+    found = []
+    sound = True
+    missed: dict[int, int] = {}
+    for height in range(psi[0] + 1, clock // 2 + 1):
+        row = max(i for i in range(bits) if psi[i] < height)
+        here, above = rows[row], rows[row + 1]
+        splice = [here[j + 1] + above[clock - 1] - above[j] for j in range(clock)]
+        sound = sound and row <= bits - 2 and here[1] == 0 and splice[-1] == psi[row] and splice[0] >= height - 1
+        sound = sound and all(abs(b - a) <= 1 for a, b in itertools.pairwise(splice))
+        drops = [j for j in range(clock - 1) if splice[j] == height and splice[j + 1] == height - 1]
+        if not drops:
+            missed[row] = missed.get(row, 0) + 1
+            sound = sound and height == splice[0] + 1
+            continue
+        last = drops[-1]
+        column = row + 1 + last
+        odd = frozenset(row + 1 + k for k in range(last + 1) if here[k + 2] == here[k + 1])
+        sound = sound and column in odd
+        found.append((height, row, column, odd))
+    sound = sound and all(count <= 1 for count in missed.values())
+    sound = sound and len(found) >= (clock // 2 - psi[0]) - (bits - 1)
+    by_row: dict[int, list[int]] = {}
+    for _, row, column, _ in found:
+        by_row.setdefault(row, []).append(column)
+    sound = sound and all(len(set(columns)) == len(columns) for columns in by_row.values())
+    return (found, sound)
+
+
+def largest_matching(items: list[frozenset[int]]) -> int:
+    """Return the size of a largest assignment of the items to distinct members of their sets."""
+    owner: dict[int, int] = {}
+
+    def place(index: int, seen: set[int]) -> bool:
+        for column in sorted(items[index]):
+            if column in seen:
+                continue
+            seen.add(column)
+            if column not in owner or place(owner[column], seen):
+                owner[column] = index
+                return True
+        return False
+
+    return sum(1 for index in range(len(items)) if place(index, set()))
+
+
+def check_marks(checks: Checker, quick: bool) -> None:
+    """Check the finite facts of the page on the assignment of marks to binary digits."""
+    top = 2**9 if quick else 2**11
+    good = True
+    pairs = 0
+    for n in range(2, top):
+        bits = n.bit_length()
+        for clock in (bits, 2 * bits, 4 * bits):
+            _, sound = band_marks(n, clock)
+            good = good and sound
+            pairs += 1
+    checks.check(
+        f'marks, step 1, on {pairs} pairs (n < {top}, clocks b, 2b, 4b, full band): the row of a height is odd'
+        ' and at most b - 2; the splice moves by steps of at most 1 from at least h - 1 to psi_i; a row misses'
+        " only the height H_i(0) + 1; the marks number at least (hi - lo) - (b - 1); a mark's column is in its"
+        ' uncut neighbourhood; the marks of a row have different columns',
+        good,
+    )
+
+    lifts = True
+    for x in range(1, 2**6 if quick else 2**8):
+        for clock in (8, 16, 32):
+            n = (x + 1) * 2**clock - 1
+            bits = n.bit_length()
+            found, _ = band_marks(n, clock)
+            least = min(mark_counts(x >> k, clock)[clock] for k in range(x.bit_length()))
+            upper = [(h, row, col, cols) for h, row, col, cols in found if row >= clock]
+            lifts = lifts and n >> clock == x and mark_counts(n, clock)[clock] == 0
+            lifts = lifts and bits == x.bit_length() + clock
+            lifts = lifts and len(upper) >= clock // 2 - least - (x.bit_length() - 1)
+            lifts = lifts and all(clock < q for *_, cols in upper for q in cols)
+            lifts = lifts and all(row >= clock for h, row, _, _ in found if h > least)
+    checks.check(
+        'marks, step 5, on the integers (x + 1) 2^t - 1 with t = 8, 16, 32: E_t(n) = 0, the rows from t on are'
+        ' the prefixes of x, the heights above R* have their rows there, those rows carry at least'
+        ' hi - R* - (b(x) - 1) marks, and their neighbourhoods lie above the column t',
+        lifts,
+    )
+
+    toy = True
+    for k in range(2, 6 if quick else 8):
+        q = 2**k - 1
+        for start in range(1, 4 * q):
+            if math.gcd(start, q) != 1:
+                continue
+            value = start
+            even = 0
+            for clock in range(1, 6 * k + 1):
+                even += 1 - (value & 1)
+                value = value // 2 if value % 2 == 0 else (value + q) // 2
+                toy = toy and even >= (clock - start.bit_length()) // k
+        cycle = [q - 1]
+        for _ in range(k - 1):
+            last = cycle[-1]
+            cycle.append(last // 2 if last % 2 == 0 else (last + q) // 2)
+        back = cycle[-1] // 2 if cycle[-1] % 2 == 0 else (cycle[-1] + q) // 2
+        toy = toy and back == q - 1 and sum(1 for value in cycle if value % 2 == 0) == 1
+        toy = toy and sorted(cycle) == sorted(q - 2**j for j in range(k))
+    sign = True
+    for k in range(2, 8 if quick else 11):
+        q = 3**k - 2 ** (k + 1)
+        start = 3**k - 2**k
+        value = start
+        parities = []
+        for _ in range(k + 1):
+            parities.append(value & 1)
+            value = value // 2 if value % 2 == 0 else (3 * value - q) // 2
+        sign = sign and value == start and parities == [1] * k + [0] and math.gcd(start, q) == 1
+    checks.check(
+        'marks, step 4: for q = 2^k - 1 and the map x/2, (x + q)/2 on the integers prime to q,'
+        ' E_t(x) >= floor((t - b(x))/k), and q - 1 lies on the cycle of the q - 2^j with one even term;'
+        ' for q = 3^k - 2^(k+1) and the map x/2, (3x - q)/2, the start 3^k - 2^k is prime to q and lies on a'
+        ' cycle of k odd steps and one even step',
+        toy and sign,
+    )
+
+    found, sound = band_marks(MARK_START, MARK_CLOCK)
+    listed = [(h, row, col, tuple(sorted(cols))) for h, row, col, cols in found]
+    union = frozenset().union(*(cols for *_, cols in found))
+    checks.check(
+        'marks, the integer of 60 bits at the clock 53: psi_0 = 16, the ten heights 17 to 26 have the marks'
+        ' and neighbourhoods of the page, every column is below the top digit, the neighbourhoods have nine'
+        ' columns in all, and a largest assignment of one mark to a digit places nine',
+        sound
+        and MARK_START.bit_length() == 60
+        and mark_counts(MARK_START, MARK_CLOCK)[MARK_CLOCK] == 16
+        and listed == [(h, row, col, tuple(cols)) for h, row, col, cols in MARK_ROWS]
+        and union == frozenset({2, 3, *range(7, 14)})
+        and max(col for _, _, col, _ in found) <= 58
+        and largest_matching([cols for *_, cols in found]) == 9,
+    )
+
+    cut = frozenset({1, 3, 4, *range(7, 61)})
+    found, sound = band_marks(TWO_ROW_START, TWO_ROW_CLOCK)
+    family = [(h, row, col, cols) for h, row, col, cols in found if cols <= cut]
+    heights = {row: sorted(h for h, r, _, _ in family if r == row) for row in (0, 5)}
+    load: dict[int, int] = {}
+    for _, _, col, _ in family:
+        load[col] = load.get(col, 0) + 1
+    checks.check(
+        'marks, the integer of 601 bits at the clock 532: psi_0 = 160; the marks with neighbourhoods inside'
+        ' {1, 3, 4} and [7, 60] are the heights 170 to 182 on row 0 and 203 to 250 on row 5, 61 marks; their'
+        ' neighbourhoods have that set of 57 columns as union; a largest assignment of one mark to a digit'
+        ' places 57; and giving each mark its own column loads no digit more than twice',
+        sound
+        and TWO_ROW_START.bit_length() == 601
+        and mark_counts(TWO_ROW_START, TWO_ROW_CLOCK)[TWO_ROW_CLOCK] == 160
+        and {row for _, row, _, _ in family} == {0, 5}
+        and heights[0] == list(range(170, 183))
+        and heights[5] == list(range(203, 251))
+        and frozenset().union(*(cols for *_, cols in family)) == cut
+        and len(cut) == 57
+        and largest_matching([cols for *_, cols in family]) == 57
+        and max(load.values()) <= 2,
+    )
+
+
 def main() -> int:
     """Run the research-page checks and return the exit code."""
     args = evidence_parser(__doc__).parse_args()
@@ -561,9 +891,14 @@ def main() -> int:
 
     # 5. the least starts of sparse words
     check_sparse(checks, args.quick)
+    check_one_even(checks)
 
     # 6. the finite facts behind the two criteria from the class of n + 1 modulo 3
     check_class_criteria(checks, 8 if args.quick else 12)
+    check_class_barriers(checks)
+
+    # 7. the marks of the assignment page and the two integers on which (P) fails
+    check_marks(checks, args.quick)
     return checks.finish()
 
 

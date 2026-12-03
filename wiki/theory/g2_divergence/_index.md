@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-03T04:29:09Z
+updated: 2026-12-03T10:34:13Z
 ---
 
 # theory/g2_divergence
@@ -604,6 +604,80 @@ exponential-sum bound, Theorem 5.1 of Vandehey, whose proof is not
 verified here. The proof is the route's Section 9. A fresh-context
 review and a separate grade are filed: tier 1, for the implication
 from that bound to the statement.
+
+[[theory/g2_divergence/L13553_linear_floor_above_critical_density/_index|L13553_linear_floor_above_critical_density/]]: What a linear floor for the even steps would give if its constant
+were above c_0 = 1 - log_3 2 = 0.369...: no divergent orbit, so both
+halves of the divergence question at once; at most
+1/(3 (2^gamma - 1)) cycles, gamma = 1/(1 - c) - log2 3; and every
+start in a cycle within C (1 + b(n)) steps. And the same floor for
+positive rationals with odd denominator, with the height in place of
+the bit length, fails for every constant above c_0, on the periodic
+rationals (3^K - 2^K)/(2^N - 3^K). An implication from an open
+hypothesis, with a complete proof; it proves nothing about an orbit.
+
+[[theory/g2_divergence/L13554_top_reader_maximum_rank_obstruction/_index|L13554_top_reader_maximum_rank_obstruction/]]: No finite maximum of signed edge sums of one deterministic automaton
+that reads the binary digits of n + 1 from the top satisfies the two
+step inequalities of a rank for the even-step floor: if it falls by
+at least 1 at every odd step, its rise at even steps is unbounded.
+This covers a kind of reader that compares, which L13542 leaves out;
+it does not cover readers from the lowest digit or maxima over the
+runs of a nondeterministic automaton. The proof uses L5348 and
+L5983. It excludes a class of proofs and bounds no orbit.
+
+[[theory/g2_divergence/L13555_squared_log_floor_two_sided_walks_and_rationals/_index|L13555_squared_log_floor_two_sided_walks_and_rationals/]]: The squared-logarithm floor of L13534 in three wider settings, each
+with the constant 1/400: walks that may subtract one before halving
+y = n + 1 as well as add one; positive rationals with odd
+denominator, by the size of numerator plus denominator; and a form
+for words that are a product of few powers of short blocks, which a
+positive integer of at most N/5 bits follows for N steps only with
+a positive share of even letters. The clause behind them allows
+signed coefficients, a real loss of a bounded number of bits and an
+odd denominator. It gives no linear floor and nothing at the
+density 1 - log_3 2. An author-recorded proof, complete on its
+page.
+
+[[theory/g2_divergence/L13556_three_state_usage_record_pair/_index|L13556_three_state_usage_record_pair/]]: One explicit strict record pair, x' = T^84(x) with x + 1 and x' + 1
+odd, on which every automaton with at most three states that reads
+the binary digits of x + 1 from the top takes each of its edges
+equally often and ends in the same state. The two numerals have
+25,642,603 digits and differ by moving six ones across a fixed
+word. So no family of functions of such edge counts, with or
+without the depth v_2(x + 1), decreases along every record pair. A
+finite certificate, checked by program on the integers; nothing is
+claimed for four states or for readers from the lowest digit.
+
+[[theory/g2_divergence/L13559_pumping_record_pairs/_index|L13559_pumping_record_pairs/]]: Two explicit families of record pairs x, x' = T^t(x) whose binary
+numerals of x + 1 and x' + 1 differ in the length of one run and in
+nothing else: a run of zeros below the leading one, or the leading
+run of ones. The run can be as long as wanted and its growth a
+multiple of any period. So a family of max-plus readers of the
+digits, none with a cycle of negative weight on one of the two
+digits, with the depth v_2(x + 1), never falls along every record
+pair; this holds for every reader with weights at least 0. A signed
+reader with three states does fall on every pair of one family, so
+the condition on the cycles cannot be dropped. The least pair is
+1486, 2510.
+
+[[theory/g2_divergence/L13561_ceiling_three_halves_orbit_parity_floors/_index|L13561_ceiling_three_halves_orbit_parity_floors/]]: Floors for both parities along every orbit of x -> ceil(3x/2). The
+orbit is a walk of the kind of L13543 that pays exactly at its odd
+terms, and the orbit plus one is a walk that pays exactly at its
+even terms. So L13543 (c) gives at least about (log2 J)^2/400 odd
+terms and as many even terms among the first J terms, for every
+start; and the hypothesis (T) of L13516, which is not proved, would
+give both parities a share of at least 1/H. On the orbit of 1 the
+share of odd terms is 0.492, 0.5059 and 0.49998 at 10^3, 10^4 and
+10^5 terms. The first clause is of use only beyond 2^1002 terms.
+
+[[theory/g2_divergence/L13563_power_of_three_correction_walks/_index|L13563_power_of_three_correction_walks/]]: Scaled by 3 to the number of even steps, an orbit of the shortcut
+map is a walk 2 W' = 3 W + a whose j-th nonzero correction is
+exactly 3^j, and the linear floor for even steps says that such a
+walk with k corrections has length at most a multiple of k + log W_0.
+That bound fails for the walks whose j-th correction is only asked
+to be at most 3^j in absolute value, which reach the length
+0.79 k^2, and for those whose j-th correction is a signed power of
+3 with exponent at most j, which reach k log2 k - 0.45 k; with a
+free exponent it fails at one correction. So a proof of the floor
+in this form has to use the exact exponent of each correction.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally

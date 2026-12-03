@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T18:20:00Z
-updated: 2026-10-07T21:15:51Z
+updated: 2026-12-03T09:25:53Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/record_jump_termination
@@ -70,6 +70,14 @@ all consecutive sizes). The tropical limitedness toolbox does not import:
 value-function recognizability over a regular language fails at the
 non-regularity of the carry-bounded parity languages (L114, tier 0) and of
 the Terras coding relation (L69, tier 0).
+[[theory/g2_divergence/L13556_three_state_usage_record_pair/_index|L13556 (tier 0) gives one record pair on which the depth does not fall and every function of the edge counts of automata with at most three states, read from the highest digit, takes one value]]:
+the pieces of a cover beside `W_depth` cannot all be falls of such
+functions.
+[[theory/g2_divergence/L13559_pumping_record_pairs/_index|L13559 (tier 0) gives record pairs whose numerals differ in the length of one run, as long as wanted and by a multiple of any period]]:
+nor can they all be falls of max-plus readers of the digits that
+have no cycle of negative weight on one of the two digits, whatever
+their size. A signed reader with three states does fall on one of
+its two families.
 
 **Sign-site.** Records exist only through the odd step's +1 carry;
 `W_depth` is the depth-descent identity verbatim (erase the +1 and the

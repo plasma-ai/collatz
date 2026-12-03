@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-02T00:13:26Z
-updated: 2026-12-02T02:24:18Z
+updated: 2026-12-03T07:35:45Z
 ---
 
 # theory/g2_divergence/L13534_squared_log_even_step_floor/_proof
@@ -349,6 +349,8 @@ enters once, for the grid: $Q^e\le N^{1/5}$.
 - **Nothing for negative starts or for walks that are not orbits.**
   The start $-3$ has two even terms for ever; there the sum of Lemma
   1.1 is 0.
+  [[theory/g2_divergence/L13555_squared_log_floor_two_sided_walks_and_rationals/_index|L13555 (tier 0) proves the floor for positive rationals with odd denominator and for walks of positive integers that may subtract one before halving]],
+  by this argument with a loss and a denominator.
 
 ## 7. The reach of the argument
 

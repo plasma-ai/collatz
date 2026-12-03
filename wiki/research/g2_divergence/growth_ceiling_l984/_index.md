@@ -17,7 +17,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-12-03T05:22:10Z
+updated: 2026-12-03T10:37:02Z
 ---
 
 # research/g2_divergence/growth_ceiling_l984
@@ -34,23 +34,43 @@ n + 1 = 0 mod 3 is below 5/12 at every clock, and the saving
 rate, up to a constant under 10^-6: a saving above that constant
 gives the floor, and the floor gives a positive saving. With weights
 (n + 1)^(-3/2), the exponential decay of one signed sum gives the
-floor and is a continuation property of one power series. All of it
-is proved here; none of it proves the floor.
+floor and is a continuation property of one power series. Three
+further propositions say what a proof of the saving has to use: it
+is a bound on the starts of at most beta j bits at the clock j; the
+step alone has almost invariant weights of share 5/12 away from any
+finite set; and no family of constraints on the masses of cells of
+shell and residue gives a rate. All of it is proved here; none of
+it proves the floor.
 
 [[research/g2_divergence/growth_ceiling_l984/evidence/_index|evidence/]]: Exact finite checks of the growth-ceiling research page: the canonical
 word's seed, its Tschakaloff form and a 2^2048 non-realization control,
 the margins of L774's pair at q = 2/3, the shadow window identity,
 the window-density survey with pinned witness rows, and the table of
 the least starts of sparse words with the search that computes it;
-and the finite facts of the page on the class of n + 1 modulo 3.
+the finite facts of the page on the class of n + 1 modulo 3; and
+those of the page on the assignment of marks to binary digits, with
+the two integers on which its statement (P) fails.
 
-[[research/g2_divergence/growth_ceiling_l984/reported_obstructions|reported_obstructions]]: Six reports on ways of proving the uniform linear floor for the even
-steps that give nothing: ranks read from the binary digits of n + 1
-with matrix products bounded on both sides of a window or unitary on
-the prefix, and one rank that scans every ternary scale; a price
-charged between two congruent ends of an orbit; a price on late
-digits that fails on rationals; and phase scores invariant under the
-move from 2m to 3m. Each statement was
+[[research/g2_divergence/growth_ceiling_l984/mark_assignment|mark_assignment]]: A closed route to the linear floor of the even steps. Each height of
+a band of even counts puts a mark on one binary prefix of n, and the
+route asked for an assignment of the marks to the binary digits of n
+with bounded load. The assignment at density delta is equivalent to
+the floor at that density; at every clock it lies between the floor
+at 1/50 and that floor with a statement (P) on the marks below the
+top digit; and (P) is false, by an integer of 60 bits with ten marks
+on nine digits. The page derives the equivalences, checks the two
+counterexamples by program, and reports the rest as read. It proves
+nothing about an orbit.
+
+[[research/g2_divergence/growth_ceiling_l984/reported_obstructions|reported_obstructions]]: Eight reports on ways of proving the uniform linear floor for the
+even steps that give nothing: ranks read from the binary digits of
+n + 1 with matrix products bounded on both sides of a window or
+unitary on the prefix, and one rank that scans every ternary scale;
+a price charged between two congruent ends of an orbit; a price on
+late digits that fails on rationals; phase scores invariant under
+the move from 2m to 3m; and, for the weighted sum over the starts,
+constraints on the masses of cells that carry a counter, and bounds
+for each start by automaton weights. Each statement was
 proved in a working text and read by a second reader; this page's
 author read the statements and did not derive the proofs. Nothing
 here has a tier, and nothing here bounds an orbit.
@@ -598,6 +618,19 @@ and 144 bits at `s = 10` and `T = 100, 150, 200`.
 - **Against the number of words.** In all 25 rows the least start
   is within `-4.05` and `+3.26` bits of `2^T / C(T, s)`.
   Hypothesis 2.2 holds on every row with `C = 0.17`.
+- **One even letter at larger clocks.** The start `2^p u - 1` with
+  `u = -3^(-p) mod 2^(T-p)` has the word `1^p 0 1^(T-p-1)`: one even
+  letter among its first T. At `(T, p) = (85, 56)`, `(2858, 1270)`
+  and `(643921, 500108)` it has 72, 2836 and 643878 bits, which is
+  6.6, 10.5 and 23.7 bits below `2^T / T`. So the least start with
+  one even letter is not within a few bits of `2^T / C(T, 1)` at
+  every clock, and Hypothesis 2.2 needs `C >= 1.15`: the 25 rows
+  above need 0.17, and the integers below `10^9` force 0.98. The
+  three starts are computed here. They were found on 3 December 2026
+  by the second reader of an outside work with `gpt-6.2-astra`, in a
+  search of every clock below `2^20`, every position and both signs
+  of the correction; that search has its largest deficit at 643921.
+  Whether the deficit is unbounded is not known.
 - **At every scale tested.** The number of words whose start is at
   most `64 * 2^T / C(T, s)` runs from 42 to 83 over the rows, with
   mean `61.5`. Starts placed uniformly would give 64 on average.
@@ -619,6 +652,55 @@ and 144 bits at `s = 10` and `T = 100, 150, 200`.
   letter in a hundred and sparser. It is not a step toward a proof:
   the search runs over all words and uses nothing that tells a small
   start from a large one.
+
+**Data on the starts below `2^40`, across the density `1 - log_3 2`
+(report).** The statement is read here and not recomputed. It is from
+an outside work with the model `gpt-6.2-astra` of 3 December 2026,
+which searched every start below `2^40`; a second session of that
+model read it the same day, wrote two enumerations of its own, and
+found that it stands. For every `1 <= n < 2^40` and all integers
+`t >= 1` and s with `3t <= 10s <= 4t` and `E_t(n) <= s`,
+
+    2^t / (n C(t, s)) <= 70368744177664/5317584871221 < 16,
+
+with equality only at `(t, s, n) = (49, 15, 27)`. So when the even
+steps are between three and four tenths of the steps, on both sides
+of `1 - log_3 2`, a start below `2^40` is less than four bits below
+`2^t / C(t, s)`. For all positive starts and 64 in place of 16, the
+second reader finds the inequality at every `t <= 352` and at
+`t = 354, 355, 357`; the first cell that the search leaves open is
+`(t, s) = (353, 106)`. The law that the table above shows for sparse
+words is therefore the same at the density where
+[[theory/g2_divergence/L13553_linear_floor_above_critical_density/_index|L13553]]
+puts its mark, as far as starts of 40 bits show. This is data. It
+gives no floor.
+
+**Data on walks that may subtract one (report).** The statements are
+read here and not recomputed, except the three starts of the bullet
+"One even letter at larger clocks" above. They are from an outside
+work with the model `gpt-6.2-astra` of 3 December 2026 and from its
+second reader, a session of the same model that searched with
+programs of its own. For
+[[theory/g2_divergence/L13555_squared_log_floor_two_sided_walks_and_rationals/_index|the two-sided walks of L13555]],
+let `M(t, k)` be the least start of a walk with at most k paid steps
+among its first t, and `N(t, k) = 2^k (C(t, 0) + ... + C(t, k))` the
+number of words with their signs.
+
+- **A sparse range.** For every `t <= 200` and `k <= 5`, 1,191 pairs,
+  `M(t, k) N(t, k) / 2^t >= 2150645/134217728`, about `2^-6`, with
+  equality at `(85, 1)`.
+- **One paid step.** Over every clock below `2^20`, every position
+  and both signs, the least value of `M(t, 1) N(t, 1) / 2^t` is
+  about `2^-23.4`, at `t = 643921` with the sign plus; it is about
+  `1/71287` at `t = 7247` and about `1/429739` at `t = 19524`, both
+  with the sign minus. So no bound `M >= 2^t / (C N)` holds with
+  `C = 2^23`, and whether one holds with any constant is not known.
+- **A test for the floor.** The linear floor for two-sided walks
+  holds exactly when there is an integer `D >= 2` such that, for
+  every `h >= 1`, no walk from a start in `[2^h, 2^(h+1))` has
+  exactly h paid steps among its first `D h`. A `D` that passes gives
+  the floor with the constant `1/(D + 2)`. By the remark on the card
+  of L13553 that constant is at most `1/3`.
 
 ### Two-base digit methods
 
@@ -648,7 +730,10 @@ order twice their degree, above the `log_2 3` that the post-mortem on
 Padé pairs asks for, at negligible heights; that is possible only
 because at most `(log2 N)/100` positions fit one coarse grid, so the
 argument reads no more even steps than that in a window and cannot
-give a power of t. Nor does another choice of windows and grids take
+give a power of t.
+[[theory/g0_cycles/L13557_cycle_even_steps_outside_longest_gap/_index|Clause (a) of L13557 (tier 0) gives the grid one coordinate for each block of even steps]]:
+the even steps may then be many, and what is bounded below is the
+number of blocks, again by `(log2 N)/100`. Nor does another choice of windows and grids take
 it past the squared logarithm: a remark on the proof page of L13534
 gives a set of positions with at most `C ln^2 t` members below t that
 no grid fits in any window, so that the size hypotheses of the
@@ -851,18 +936,61 @@ gives a positive saving: up to that constant the saving lies between
 and that mass is the weight of the cheapest start to a square root. The exponential decay of one
 signed sum with the weights `(n + 1)^(-3/2)` would also give the
 floor. So the share of a class is the floor under another name, not a
-step toward it.
+step toward it. The page also proves what a proof of the saving has
+to use: it is a bound on the starts of at most `beta j` bits at the
+clock j; the step of the weights alone has almost invariant weights
+of share `5/12`; and constraints on the masses of cells of shell and
+residue class give no rate.
 
 ### Ranks, prices and scores that give nothing
 
-[[research/g2_divergence/growth_ceiling_l984/reported_obstructions|A page of six reports lists ways of proving the linear floor that give nothing]]:
+[[research/g2_divergence/growth_ceiling_l984/reported_obstructions|A page of eight reports lists ways of proving the linear floor that give nothing]]:
 ranks read from the binary digits of `n + 1` beyond those that
 [[theory/g2_divergence/L13542_discrete_digit_rank_obstruction/_index|L13542 (tier 0)]]
 excludes, a price charged in the game of L13506 between two congruent
-ends of an orbit, a price on late digits that fails on rationals, and
+ends of an orbit, a price on late digits that fails on rationals,
 phase scores for (T) that are invariant under the move from `2m` to
-`3m`. The statements were read there and their proofs were not
-derived; none is a step toward the target.
+`3m`, and, for the weighted sum over the starts, constraints on the
+masses of cells that carry a counter and bounds for each start by
+automaton weights. The statements were read there and their proofs
+were not derived; none is a step toward the target.
+[[theory/g2_divergence/L13554_top_reader_maximum_rank_obstruction/_index|L13554 (tier 0) proves one more exclusion of this kind: no maximum of finitely many signed edge sums of one automaton that reads the digits from the top is a rank]].
+
+### A matching of marks to binary digits
+
+[[research/g2_divergence/growth_ceiling_l984/mark_assignment|A page records a closed route that tried to prove the floor by assigning marks to the binary digits of n]].
+Each height of a band of even counts puts a mark on one binary prefix
+of n, and an integer with few even steps would carry more marks than
+it has digits. The assignment at a density `delta` is equivalent to
+the floor at that density, so at the route's own density `1/100` it
+asks for more than the floor with an unspecified constant gives. At
+every clock it lies between the floor at `1/50` and that floor with a
+statement on the marks below the top digit, which carries no floor
+and is false as posed: an integer of 60 bits has ten such marks on
+nine digits. The page derives the equivalences and checks the
+integer by program; the rest is read there and not derived.
+
+### What the floor would give above the constant 1 - log_3 2
+
+[[theory/g2_divergence/L13553_linear_floor_above_critical_density/_index|L13553 (tier 0) is an implication from the floor with a constant `c` above `1 - log_3 2 = 0.369...`]]:
+no positive orbit would diverge, at most `1/(3 (2^gamma - 1))` cycles
+would exist with `gamma = 1/(1 - c) - log2 3`, and every start would
+be in a cycle within `C (1 + b(n))` steps. A divergent orbit has even
+steps of density at most that constant and a cycle has them of
+density above it. The same floor for positive rationals with odd
+denominator fails for every constant above it. So the floor with an
+unspecified constant settles neither half of the divergence question,
+and a floor that would settle both has to use that the start is an
+integer. It has to use the sign of the correction as well. In
+`y = n + 1` a step sends an even y to `3y/2` and an odd y to
+`(y + 1)/2`; if an odd y may also go to `(y - 1)/2`, then 4, 6, 9 is
+a cycle with one halving in three steps, the mirror image of the
+cycle -5, -7, -10 on the negative integers, and `1/3` is below
+`1 - log_3 2`. The card of L13553 has this as a remark.
+[[theory/g2_divergence/L13555_squared_log_floor_two_sided_walks_and_rationals/_index|L13555 (tier 0) shows that the floor that is proved, the squared logarithm of L13534, uses neither]]:
+it holds with the same constant `1/400` for walks that may subtract
+one, and for every positive rational with odd denominator by the size
+of its numerator plus its denominator.
 
 ## What would reopen the target
 

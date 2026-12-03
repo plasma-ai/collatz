@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-02T22:10:00Z
-updated: 2026-12-02T22:10:00Z
+updated: 2026-12-03T06:08:14Z
 ---
 
 # theory/g2_divergence/L13543_signed_two_order_walk_floor/_proof
@@ -340,6 +340,53 @@ D_\varepsilon(m)\ge\frac{d(m)-1}2\ge\frac{(\ln\ln m)^2}{1600(\ln2)^2}-\frac{1000
 $$
 
 $\square$
+
+**Remark 5.1 (real $x$).** This is not part of the claim. For a real
+$x\ge1$ let $D_\varepsilon(x)$ be the number of integers $j\ge0$ with
+$xq^j\ge1$ and $\|xq^j\|\ge\varepsilon$, and put
+$S(x)=\sum_{j\ge0}\|xq^j\|^2$. Then for every real $x\ge4$ and
+$0<\varepsilon\le1/10$,
+
+$$
+D_\varepsilon(x)\ge\frac{\bigl(\ln\ln(x-\tfrac12)\bigr)^2}{20602}-60 .
+$$
+
+The proof uses two inequalities of
+[[theory/g2_divergence/L13516_one_ratio_digit_hypothesis/_proof|section 5 of the proof of L13516]],
+which are proved there for real $x\ge1$: display (5.2),
+
+$$
+\varepsilon^2D_\varepsilon(x)\le S(x)\le
+\frac{D_\varepsilon(x)}4+\frac{\varepsilon^2(D_\varepsilon(x)+1)+1}{1-q^2},
+$$
+
+and $|S(x)-S(m)|\le\tfrac32$ for the integer $m$ nearest to $x$. Let
+$m$ be that integer, so $m\ge4$ and $m\ge x-\tfrac12$. By clause (d)
+at $\varepsilon=\tfrac1{10}$ and the lower side of (5.2),
+
+$$
+S(m)\ge\frac{D_{1/10}(m)}{100}\ge
+\frac{(\ln\ln m)^2}{160000(\ln2)^2}-\frac{1000404}{80000},
+\qquad
+S(x)\ge\frac{(\ln\ln m)^2}{76873}-14.006,
+$$
+
+because $160000(\ln2)^2<76873$. For every $\varepsilon\le\tfrac1{10}$
+the upper side of (5.2), with $1-q^2=\tfrac59$, gives
+$S(x)\le\bigl(\tfrac14+\tfrac9{500}\bigr)D_\varepsilon(x)
++\tfrac95\cdot\tfrac{101}{100}=0.268\,D_\varepsilon(x)+1.818$. So
+$0.268\,D_\varepsilon(x)\ge(\ln\ln m)^2/76873-15.824$, and the bound
+follows from $76873\cdot0.268<20602$, $15.824<60\cdot0.268$ and
+$\ln\ln m\ge\ln\ln(x-\tfrac12)>0$.
+
+By display (5.1) of the same section,
+$-\ln|\widehat\nu_p(x)|\ge2hS(x)$ with $h=4p(1-p)$, for every
+$0<p<1$. So for every real $|\xi|\ge4$,
+
+$$
+|\widehat\nu_p(\xi)|\le e^{28.02\,h}
+\exp\Bigl(-\frac{h\,\bigl(\ln\ln(|\xi|-\tfrac12)\bigr)^2}{38437}\Bigr).
+$$
 
 ## 6. Where the hypotheses enter, and three controls
 

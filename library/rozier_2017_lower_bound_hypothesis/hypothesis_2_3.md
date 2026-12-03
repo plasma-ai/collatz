@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:03:29Z
-updated: 2026-11-10T22:11:42Z
+updated: 2026-12-03T08:58:24Z
 ---
 
 # Hypothesis 2.3: the Lower Bound Hypothesis, with Hypothesis 2.2
@@ -96,7 +96,10 @@ further; and
 [[../wiki/theory/g2_divergence/L984_no_odd_density_one_orbit/_index|L984's
 explicit form follows from any weak form of LBH at ones-ratios near one]], which
 [[../wiki/research/g2_divergence/growth_ceiling_l984/_index|the growth-ceiling
-research page]] derives, with nothing imported. Cautions: the exponent
+research page]] derives, with nothing imported. That page also computes
+a start with one even term among its first 643921, of 643878 bits, which
+forces C ≥ 1.15 if LBH holds, above the bound (19) that the integers
+below 10^9 force. Cautions: the exponent
 uses the ones-ratio of the first j iterates of n itself, not of a
 trajectory tail; the j = q case (n ≡ −1 mod 2^j) is included in
 Hypothesis 2.3 but excluded from Section 2.3's C = 0 verification and

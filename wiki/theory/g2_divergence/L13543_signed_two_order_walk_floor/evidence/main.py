@@ -36,6 +36,13 @@ Checks:
    cost is at most 2 D(m) + 1. The largest d(m) is printed.
 8. The explicit form: (m + 2)/3 >= sqrt(m) for 4 <= m <= 10^6 and
    [v - 2]_+^2 >= v^2/2 - 4 on a grid of v in [0, 40].
+9. The constants of Remark 5.1 (real x), with ln 2 < 0.693148:
+   160000 (ln 2)^2 < 76873; 1000404/80000 + 3/2 <= 14.006;
+   1/4 + 9/500 = 0.268 and (9/5)(101/100) = 1.818;
+   76873 * 0.268 < 20602; 14.006 + 1.818 < 60 * 0.268;
+   2 * 14.006 <= 28.02 and 76873/2 <= 38437. On a grid of real x from 4
+   to 400 the count D_eps(x) and the sum S(x) satisfy the two
+   inequalities of L13516 that the remark uses.
 """
 
 from __future__ import annotations
@@ -241,6 +248,53 @@ def check_explicit(checker: Checker) -> None:
                   ' v in [0, 40]', roots and squares)
 
 
+def check_real(checker: Checker) -> None:
+    """Check the constants of Remark 5.1 and the two inequalities of L13516 it uses, on a grid."""
+    ln2 = Fraction(693148, 10**6)
+    lower = Fraction(1000404, 80000) + Fraction(3, 2)
+    slope = Fraction(1, 4) + Fraction(9, 500)
+    shift = Fraction(9, 5) * Fraction(101, 100)
+    checker.check(
+        'Remark 5.1: 160000 (ln 2)^2 < 76873; 1000404/80000 + 3/2 <= 14.006; 1/4 + 9/500 = 0.268;'
+        ' (9/5)(101/100) = 1.818; 76873 * 0.268 < 20602; 14.006 + 1.818 < 60 * 0.268;'
+        ' 2 * 14.006 <= 28.02; 76873/2 <= 38437',
+        160000 * ln2**2 < 76873
+        and lower <= Fraction(14006, 1000)
+        and slope == Fraction(268, 1000)
+        and shift == Fraction(1818, 1000)
+        and 76873 * slope < 20602
+        and Fraction(14006, 1000) + shift < 60 * slope
+        and 2 * Fraction(14006, 1000) <= Fraction(2802, 100)
+        and Fraction(76873, 2) <= 38437,
+    )
+    q = Fraction(2, 3)
+    good = True
+    for numerator in range(4 * 37, 400 * 37 + 1, 5):
+        x = Fraction(numerator, 37)
+        nearest = int(x + Fraction(1, 2))
+        sums = []
+        for start in (x, Fraction(nearest)):
+            total, value = (Fraction(0), start)
+            for _ in range(60):
+                total += min(value % 1, 1 - value % 1) ** 2
+                value *= q
+            sums.append(total)
+        good = good and abs(sums[0] - sums[1]) <= Fraction(3, 2)
+        for eps in (Fraction(1, 10), Fraction(1, 25)):
+            count, value = (0, x)
+            while value >= 1:
+                count += min(value % 1, 1 - value % 1) >= eps
+                value *= q
+            tail = Fraction(4, 9) ** 60 / (1 - Fraction(4, 9)) * x**2
+            good = (good and eps**2 * count <= sums[0]
+                    and sums[0] <= Fraction(count, 4) + (eps**2 * (count + 1) + 1) * Fraction(9, 5) + tail)
+    checker.check(
+        'for real x on a grid from 4 to 400 and eps = 1/10, 1/25: eps^2 D_eps(x) <= S(x) <='
+        ' D_eps(x)/4 + (eps^2 (D_eps(x) + 1) + 1)/(1 - q^2), and |S(x) - S(m)| <= 3/2 at the nearest integer m',
+        good,
+    )
+
+
 def main() -> int:
     """Run every check and return the exit status."""
     args = evidence_parser(__doc__.split('\n')[0]).parse_args()
@@ -253,6 +307,7 @@ def main() -> int:
     check_control(checker)
     check_costs(checker, 4000 if args.quick else 20000)
     check_explicit(checker)
+    check_real(checker)
     return checker.finish()
 
 

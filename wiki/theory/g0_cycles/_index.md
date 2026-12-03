@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-12-03T03:13:03Z
+updated: 2026-12-03T10:18:01Z
 ---
 
 # theory/g0_cycles
@@ -763,6 +763,38 @@ once ln m >= 159, and m > (ln K)(ln ln K)/(C + delta) for large K,
 all with explicit thresholds. The proof keeps only the deepest half
 of the runs of a crossing and applies the 2013 quantitative Subspace
 Theorem of Evertse and Ferretti.
+
+[[theory/g0_cycles/L13552_low_head_return_count/_index|L13552_low_head_return_count/]]: In a nontrivial positive cycle of the shortcut map with K odd
+elements, the odd elements whose next run of odd elements starts at a
+value at most Y number at most 10 c Y^(19/20) L(K)^2 ln Y, with
+c = 72/(ln 3)^3 < 54.31 and L(K) = max(ln K + 2/5, 10 ln 3); so for
+K >= 2^4400 fewer than K^(24/25) of them return to a start at most
+K, whatever the number of runs. One run that returns to the head y
+has at most c L(K)^2 ln y elements. Conditional on Theorem 3 of
+Bugeaud and Laurent (1996) at the prime 3; uses the count of L13496
+(a). It is not shown to exclude a cycle that no other claim excludes.
+
+[[theory/g0_cycles/L13557_cycle_even_steps_outside_longest_gap/_index|L13557_cycle_even_steps_outside_longest_gap/]]: The floor of L13534 counted by blocks of even steps, and what it
+gives for cycles. In N steps from a start of at most N/5 bits,
+either the even steps come in more than (log2 N)/100 blocks or they
+are more than 2.25e-7 N 2^(-20 rho) with rho blocks. For a positive
+cycle with K odd elements, the even elements outside its longest
+block of even elements number at least (log2 K)^2/402 - 2500; and
+when they are fewer than a power of K below 4/5, the cycle has about
+(log2 K)^2/445 circuits or more. Unconditional, with explicit
+constants, and empty below 2^1000. It rests on L13534 and on Rhin's
+measure as L328 states it.
+
+[[theory/g0_cycles/L13562_block_power_cycle_word_length/_index|L13562_block_power_cycle_word_length/]]: A bound for the length of a positive cycle whose parity word is
+made of a few repeated blocks. For the word A^p H_1 B^q H_2, with
+S the total length of the two blocks and the two connectors, the
+cycle has at most 8 S + 500 terms, provided the points where the
+blocks begin are not the fixed points of the blocks, which holds
+at the least period. For r repeated blocks the length is below
+r Theta (14.3 log2 K + 7.5 + 2 S) + (log2 3) S, with Theta a
+product of one factor between 1 and log2 3 for each block. Both
+rest on the irrationality measure of L328. The trivial cycle,
+written (10)^p (10)^q, shows that the proviso is needed.
 
 [[theory/g0_cycles/L135_difference_lattice_autocorrelation/_index|L135_difference_lattice_autocorrelation/]]: L135 (difference lattice autocorrelation): the 2-adic difference
 lattice of a T-cycle IS the parity-word rotation autocorrelation;

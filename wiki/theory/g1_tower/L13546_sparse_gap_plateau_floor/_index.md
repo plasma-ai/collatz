@@ -46,7 +46,7 @@ status: proved
 tier: 0
 depends_on: ["L13486", "L13487"]
 created: 2026-12-02T23:48:00Z
-updated: 2026-12-03T03:37:30Z
+updated: 2026-12-03T09:11:21Z
 ---
 
 # theory/g1_tower/L13546_sparse_gap_plateau_floor
@@ -151,6 +151,9 @@ hypothesis.
 - **$M\le2^{d/2}$.** The proof uses
   $\tfrac12\log_2M<d/4$. It gives nothing for longer plateaus at the
   same depth.
+  [[theory/g1_tower/L13558_balanced_plateau_floor_every_length/_index|L13558 (tier 0) has the balanced plateaus at every length, for $d\ge4$ and for rational followers, by a repetition in the word of gap choices]];
+  a word of spread exactly one need not be balanced, and those stay
+  with this claim.
 - **No statement on the constant.** $1/25$ is what the five ranges of
   the proof allow. On three plateaus with $d=12$ and $M=64$ the least
   positive follower has 832 bits or more, against $dM/25<31$.

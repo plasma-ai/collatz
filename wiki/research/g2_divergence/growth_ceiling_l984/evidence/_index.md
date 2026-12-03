@@ -6,11 +6,13 @@ desc: |
   the margins of L774's pair at q = 2/3, the shadow window identity,
   the window-density survey with pinned witness rows, and the table of
   the least starts of sparse words with the search that computes it;
-  and the finite facts of the page on the class of n + 1 modulo 3.
+  the finite facts of the page on the class of n + 1 modulo 3; and
+  those of the page on the assignment of marks to binary digits, with
+  the two integers on which its statement (P) fails.
 tags: []
 sources: []
 created: 2026-11-03T19:56:24Z
-updated: 2026-12-03T05:22:10Z
+updated: 2026-12-03T10:34:13Z
 ---
 
 # research/g2_divergence/growth_ceiling_l984/evidence
@@ -57,7 +59,13 @@ survey to `b <= 14`, and the search of item 5 to the rows with
    number of starts at most `64 * 2^T / C(T, s)`, the number of chains
    among them, and that the list is closed under `n -> (2n - 1)/3`.
    For every clock from 5 to 10 and every number of even letters it
-   compares the search with a run through all starts.
+   compares the search with a run through all starts. For the three
+   starts with one even letter at `(T, p) = (85, 56)`, `(2858, 1270)`
+   and `(643921, 500108)` it builds `2^p u - 1` with
+   `u = -3^(-p) mod 2^(T-p)`, checks the word (by replay at the two
+   smaller clocks, by the divisibility `2^(T-p) | 3^p u + 1` at all
+   three) and the bit lengths 72, 2836 and 643878, and checks that
+   the last forces `C >= 1.15` in Hypothesis 2.2.
 6. For
    [[research/g2_divergence/growth_ceiling_l984/class_proportion_criteria|the page on the class of n + 1 modulo 3]]:
    the step identity for the weights `4^(-E_j(n)) / (n + 1)^2`, term
@@ -71,7 +79,33 @@ survey to `b <= 14`, and the search of item 5 to the rows with
    `S_(j+1) = ((9/4) c_j + e_j) S_j`, `1/16 < e_j <= 1/9`, and with
    `M_j <= S_j <= 2 sqrt(M_j)`. The enclosures sum each class modulo
    `3 * 2^12` exactly for 48 terms and bound the rest between two
-   integrals.
+   integrals. For Proposition 5 of that page: at
+   `(L, u, eps) = (6, 1, 1/100)`, `(8, 5, 1/100)` and
+   `(10, 1, 1/1000)`, with the end point `z = 2 * 3^L u - 1`, the
+   weights `sum of P^d delta_z over d <= D` are built in exact
+   fractions; they have `D = 8, 9, 18`, 81, 114 and 1640 starts, the
+   least of them 127, 2559 and 1819, a defect equal to
+   `W_(D+1) + 1` and at most `(eps + (4/9)^L)` times their sum, the
+   norm of their image as the page's formula has it, and a share
+   within the stated bounds of `5/12`. For Proposition 6: 200 rounds
+   from `2^60 - 1` for `(k, q) = (1, 1), (3, 3), (8, 7)` with
+   `b_h = max(0, floor(9h/10) - 2k - 8)`: the size condition holds,
+   the moved integer is in the same cell, its next k steps are odd,
+   and it lands in a shell `h' <= h + k` in the class `-1` modulo
+   `2^(b_h')`.
+7. For
+   [[research/g2_divergence/growth_ceiling_l984/mark_assignment|the page on the assignment of marks to binary digits]]:
+   its step 1 on every `n < 2^11` (`2^9` with `--quick`) at the
+   clocks b, 2b and 4b in the full band; the count of its step 5 on
+   the integers `(x + 1) 2^t - 1` with `x < 2^8` and t = 8, 16, 32;
+   the two maps of its step 4, for `k <= 7` and `k <= 10`; the integer
+   of 60 bits at the clock 53, with its ten marks, their
+   neighbourhoods of nine columns in all and a largest assignment of
+   nine; and the integer of 601 bits at the clock 532, with 61 marks
+   on rows 0 and 5, neighbourhoods of 57 columns in all and a largest
+   assignment of 57. The program computes the marks from the
+   definitions of the page and shares no code with the programs of
+   the texts that found the two integers.
 
 **The search.** `sparse_starts.py` in this folder finds, for one T and
 s, every start at most `64 * 2^T / C(T, s)` over all `C(T, s)` words.

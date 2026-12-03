@@ -44,7 +44,7 @@ status: proved
 tier: 0
 depends_on: ["L1201"]
 created: 2026-12-02T20:55:00Z
-updated: 2026-12-03T05:22:10Z
+updated: 2026-12-03T09:44:51Z
 ---
 
 # theory/g2_divergence/L13542_discrete_digit_rank_obstruction
@@ -127,6 +127,20 @@ That is the linear floor for even steps,
 [[theory/g2_divergence/L13535_linear_even_floor_equivalent_forms/_index|the statement (LF) whose equivalent forms L13535 (tier 0) proves]].
 The claim says that no proof of (LF) has this form with a digit reader
 whose values are discrete.
+
+**The converse, and the least rank.** This is beside the claim;
+section 7 of the proof page proves it. For $K\ge0$ let $Q_K(n)$ be the
+largest value, over the beginnings of the orbit of $n$, of the number
+of odd steps less $K$ times the number of even steps. Then
+$G_K(y)=Q_K(y-1)$ has (ii) and (iii), and every $G\ge0$ with (ii) and
+(iii) is at least $G_K$. It has a ceiling $B'\log_2y$ exactly when
+(LF) holds with $c=1/(K+1)$. So functions with (ii), (iii) and the
+bounds of (i) exist exactly when (LF) holds, and $G_K$ is the least of
+them; for an integer $K$ its values are integers. If (LF) holds, the
+claim therefore says that $G_K$ is not a digit reader: what is
+excluded is the form of the reader, not the rank. Under (LF), and for
+$K+1\ge2/c$, the value $G_K(n+1)$ is reached within a number of steps
+of $n$ that is linear in its number of digits.
 
 **What the class holds.** A fixed finite control and affine updates of
 a vector of counters are digit readers, by block matrices and one
@@ -286,6 +300,7 @@ claim falls with it.
   finite on every word, with the two step inequalities. The same page
   of reports has a statement for one rank that compares, a largest
   prefix sum over every ternary scale.
+  [[theory/g2_divergence/L13554_top_reader_maximum_rank_obstruction/_index|L13554 (tier 0) excludes the maxima of finitely many signed edge sums of one deterministic automaton that reads from the top]].
 - **Not other numerals.** The digits are binary. A reader of the
   ternary digits of $y$, or of a mixed numeral, is outside.
 - **Not growing size.** The size $D$ is fixed. A family of readers

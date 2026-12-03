@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-12-03T03:37:30Z
+updated: 2026-12-03T09:44:51Z
 ---
 
 # theory/g1_tower
@@ -814,6 +814,31 @@ identity at the places infinity, 2 and 3, forces a convergent of low
 degree, and bounds the orbit at its full contact. It covers two
 binary tapes of spread at most one, and every pair of binary tapes
 when M <= d/100.
+
+[[theory/g1_tower/L13558_balanced_plateau_floor_every_length/_index|L13558_balanced_plateau_floor_every_length/]]: A floor for the height of every positive rational that follows a
+balanced plateau, at every length. For d >= 4 and a balanced word b
+of length M, a rational p/s with odd denominator whose orbit begins
+1^d 0^(1+b_0) ... 1^d 0^(1+b_(M-1)) has
+log2 max(p, s) >= (1 - (log2 3)/2) d M - d - 2. It comes from two
+short facts: a word that begins like X Y Y ..., with a sparse period,
+forces every positive follower to be large; and a balanced word has
+two equal factors of half its length that start early. L13546 (c)
+had the plateau for integers, with M at most 2^(d/2) and the
+constant 1/25. The same statement for rotations coded by four arcs
+is reported and not derived. It is a statement about one family of
+words.
+
+[[theory/g1_tower/L13560_word_follower_elementary_floors/_index|L13560_word_follower_elementary_floors/]]: Elementary floors on the rationals that follow a word of parities.
+For each letter 0 of the word, one negative rational that ends at -1
+forces every positive follower to be large; together they give
+log2 max(p, s) >= delta_N L - N - 1 for a word of length L with N
+letters 0, with delta_N = (log2 3 - 1)/((log2 3)^(N+1) - 1). Two
+rationals of heights H, H' share at most log2(2 H H') first letters.
+If the least positive pair of a word is not its least integer
+follower, the product of the two exceeds 2^L. And one letter 0
+changes the least positive height of 1^(2m) from 2^(2m-1) to below
+2^m, and the least negative height from 2 to above 2^m. Complete on
+the page; a floor of logarithmic order on the even steps, no more.
 
 [[theory/g1_tower/L1450_unequal_toll_pair_exclusion/_index|L1450_unequal_toll_pair_exclusion/]]: The fixed-gap schedule d_next = ceil(6d/5), g = ceil(3d/10)
 has no nonnegative integer realizer. An unequal-toll determinant

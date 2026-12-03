@@ -29,7 +29,7 @@ depends_on:
   - L328
   - L13500
 created: 2026-11-29T09:42:17Z
-updated: 2026-12-03T03:13:03Z
+updated: 2026-12-03T08:24:06Z
 ---
 
 # theory/g0_cycles/L13501_subexponential_odd_step_ceiling
@@ -245,3 +245,4 @@ fast crossings than L13500 allows, for instance a bound polynomial in
 r for the crossings of one closed orbit; nothing here decides whether
 such a bound holds.
 [[research/g0_cycles/fast_crossing_count_l13500/_index|A research page records what a count `e^(o(r))` of the fast crossings would give here, a ceiling of lower order, and one route to such a count that is closed by a missing step]].
+[[theory/g0_cycles/L13557_cycle_even_steps_outside_longest_gap/_index|L13557 (tier 0) reaches the order `(ln K)^2` by another method, for the even elements of a cycle outside its longest gap, and for the circuits when those elements are few]].

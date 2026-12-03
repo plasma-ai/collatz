@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-03T04:29:09Z
+updated: 2026-12-03T10:34:13Z
 ---
 
 # standing
@@ -5758,3 +5758,15 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13549 | [common total modular bridge](theory/g2_divergence/L13549_common_total_modular_bridge/_index.md) | g2_divergence | proved | 1 |  |
 | L13550 | [deepest half crossing ceiling](theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_index.md) | g0_cycles | proved | 0 |  |
 | L13551 | [two band plateau floor](theory/g1_tower/L13551_two_band_plateau_floor/_index.md) | g1_tower | proved | 0 |  |
+| L13552 | [low head return count](theory/g0_cycles/L13552_low_head_return_count/_index.md) | g0_cycles | proved | 0 |  |
+| L13553 | [linear floor above critical density](theory/g2_divergence/L13553_linear_floor_above_critical_density/_index.md) | g2_divergence | proved | 0 |  |
+| L13554 | [top reader maximum rank obstruction](theory/g2_divergence/L13554_top_reader_maximum_rank_obstruction/_index.md) | g2_divergence | proved | 0 |  |
+| L13555 | [squared log floor two sided walks and rationals](theory/g2_divergence/L13555_squared_log_floor_two_sided_walks_and_rationals/_index.md) | g2_divergence | proved | 0 |  |
+| L13556 | [three state usage record pair](theory/g2_divergence/L13556_three_state_usage_record_pair/_index.md) | g2_divergence | proved | 0 |  |
+| L13557 | [cycle even steps outside longest gap](theory/g0_cycles/L13557_cycle_even_steps_outside_longest_gap/_index.md) | g0_cycles | proved | 0 |  |
+| L13558 | [balanced plateau floor every length](theory/g1_tower/L13558_balanced_plateau_floor_every_length/_index.md) | g1_tower | proved | 0 |  |
+| L13559 | [pumping record pairs](theory/g2_divergence/L13559_pumping_record_pairs/_index.md) | g2_divergence | proved | 0 |  |
+| L13560 | [word follower elementary floors](theory/g1_tower/L13560_word_follower_elementary_floors/_index.md) | g1_tower | proved | 0 |  |
+| L13561 | [ceiling three halves orbit parity floors](theory/g2_divergence/L13561_ceiling_three_halves_orbit_parity_floors/_index.md) | g2_divergence | proved | 0 |  |
+| L13562 | [block power cycle word length](theory/g0_cycles/L13562_block_power_cycle_word_length/_index.md) | g0_cycles | proved | 0 |  |
+| L13563 | [power of three correction walks](theory/g2_divergence/L13563_power_of_three_correction_walks/_index.md) | g2_divergence | proved | 0 |  |

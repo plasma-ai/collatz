@@ -38,7 +38,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-02T00:13:26Z
-updated: 2026-12-02T08:13:47Z
+updated: 2026-12-03T08:24:06Z
 ---
 
 # theory/g2_divergence/L13534_squared_log_even_step_floor
@@ -304,7 +304,9 @@ the proof page proves what it uses.
 - **Nothing at any size that can be computed.**
 - **Nothing for negative starts, for rational starts, or for walks of
   the game of L13506.**
+  [[theory/g2_divergence/L13555_squared_log_floor_two_sided_walks_and_rationals/_index|L13555 (tier 0) carries the argument to positive rationals with odd denominator and to walks that may subtract one before halving]].
 - **No floor for the number of runs.**
+  [[theory/g0_cycles/L13557_cycle_even_steps_outside_longest_gap/_index|Clause (a) of L13557 (tier 0) gives one for a window with few even steps: more than `(log2 N)/100` blocks of even steps when there are at most `N^(4/5)/10^7` of them]].
 
 **How to verify.** Read the [proof page](_proof.md); it needs nothing
 else. Then run the evidence:
