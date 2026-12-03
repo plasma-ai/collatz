@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-02T14:09:34Z
+updated: 2026-12-02T22:17:20Z
 ---
 
 # standing
@@ -5748,3 +5748,5 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13539 | [alternating ramp exclusion](theory/g1_tower/L13539_alternating_ramp_exclusion/_index.md) | g1_tower | proved | 0 |  |
 | L13540 | [neighbouring row repair criterion](theory/g2_divergence/L13540_neighbouring_row_repair_criterion/_index.md) | g2_divergence | proved | 0 |  |
 | L13541 | [periodic phase ramp exclusion](theory/g1_tower/L13541_periodic_phase_ramp_exclusion/_index.md) | g1_tower | proved | 0 |  |
+| L13542 | [discrete digit rank obstruction](theory/g2_divergence/L13542_discrete_digit_rank_obstruction/_index.md) | g2_divergence | proved | 0 |  |
+| L13543 | [signed two order walk floor](theory/g2_divergence/L13543_signed_two_order_walk_floor/_index.md) | g2_divergence | proved | 0 |  |

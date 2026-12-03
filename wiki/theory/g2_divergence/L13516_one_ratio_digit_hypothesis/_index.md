@@ -63,7 +63,7 @@ status: proved
 tier: 0
 depends_on: [L13506, L982]
 created: 2026-11-30T22:50:00Z
-updated: 2026-11-30T22:54:33Z
+updated: 2026-12-02T22:12:29Z
 ---
 
 # theory/g2_divergence/L13516_one_ratio_digit_hypothesis
@@ -209,6 +209,8 @@ floor on even steps; clause (b) makes this explicit for decay
   decay of `nu_p`, faster than every power of the logarithm. (T) asks
   for `ln x` in place of `ln ln x`, and clause (d) for a power of
   `|xi|`.
+- [[theory/g2_divergence/L13543_signed_two_order_walk_floor/_index|L13543 (d) proves D_eps(m) >= (ln ln m)^2/(1600 (ln 2)^2) - 1000404/800 for every integer m >= 4, with explicit constants, and L13543 (c) bounds the walks of clause (c) here: k paid edges allow at most 2^(2 + sqrt(400 k + 10^6)) edges]].
+  That is the square of `ln ln m` where (T) asks for `ln m`.
 - [[theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512 proves the floor A ln t for every A, uniformly in the seed]].
   Clause (e) with the bound of L13511 (c) for `psi` gives only
   `sqrt(ln t)`. The floors of clauses (b) and (e) are conditional and

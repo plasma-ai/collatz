@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T23:30:00Z
-updated: 2026-10-07T22:18:44Z
+updated: 2026-12-02T21:29:29Z
 ---
 
 # research/wall/wallb/connector/theorem_uc_undercut_ledger_l336/doors/v3_pre_repay_recurrence
@@ -68,13 +68,13 @@ produced it.
 **Recorded frontier (consult before fresh work here).** The typing
 of this residual is open clause (iv) of the sibling claim
 [[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402]]
-(AM-3), not proved in this tree. L402 proves only clause (i): every
-arrival mantissa is word-determined mod 3^o(s). Its open clauses,
-author-recorded, would add that past an explicit threshold every
-arrival mantissa is the CANONICAL representative of its
-word-determined 3-adic class (clause (ii)), so that the residual
-would be x2-x3 coset equidistribution, not irrationality measure
-and not word statistics (clause (iv)). The rest stands at recorded
+(AM-3), not proved in this tree. L402 proves clause (i), that every
+arrival mantissa is word-determined mod 3^o(s), and clause (ii),
+that past an explicit threshold every arrival mantissa is the
+CANONICAL representative of its word-determined 3-adic class. Its
+open clause (iv), author-recorded, reads the residual from this as
+x2-x3 coset equidistribution, not irrationality measure and not
+word statistics. The rest stands at recorded
 standing: (1) the SELF-FUNDING-WORD PIN (author-recorded; its
 demand ledger has no card here): the twin 17-cycle's parity word
 W = 11110111000 is self-funding with only 96/41 bits (~2.4%)

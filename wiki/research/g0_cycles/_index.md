@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-02T07:01:40Z
+updated: 2026-12-02T21:16:47Z
 ---
 
 # research/g0_cycles
@@ -373,6 +373,8 @@ total kill leaves: a superlinear floor K > ~14.3 m log_2 K (N1; known
 m-growing floors are linear), or an m-aware margin bound (N2;
 polynomial-type linear-forms bounds reproduce the log_2 K term, so
 constants cannot help).
+
+[[research/g0_cycles/second_cycle_density_criteria/_index|second_cycle_density_criteria/]]: Three statements, each equivalent to the absence of a second positive cycle of the shortcut map. A share of starts with a prescribed run of odd steps that stay away from 1 without enough odd steps; a variance of a time average on short intervals; and a one-sided sum over odd children. A second cycle gives each a positive lower bound, on Lau's theorem and the fair pair kernel of L1000. Each is a consumer whose supplier is the target, and none excludes a cycle.
 
 [[research/g0_cycles/shared_integer_values/_index|shared_integer_values/]]: One integer shared by incoming and outgoing rows supports adaptive tuple certificates and moment populations; global exact-zero exclusion and a unit-specific recurrence supplier remain open.
 

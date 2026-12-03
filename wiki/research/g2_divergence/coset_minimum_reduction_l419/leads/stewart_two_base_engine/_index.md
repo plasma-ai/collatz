@@ -15,7 +15,7 @@ sources: []
 research_state: blocked
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-10-07T20:44:37Z
+updated: 2026-12-02T21:29:29Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/leads/stewart_two_base_engine
@@ -108,9 +108,10 @@ requires):**
   (refuted as written) keeps the funnel weld to L419 as residual
   naming, and the defect record of
   [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]]
-  finds L402's canonical tail and typing source-only, so ST-ALIGN may
-  use only the raw 2-side ledger plus 3-adic valuations until a weld
-  is filed as its own claim.
+  finds L402's canonical tail and typing source-only; the tail is
+  proved on L402's card (its clause (ii)) and the typing is not. So
+  ST-ALIGN may use only the raw 2-side ledger plus 3-adic valuations,
+  and that tail, until a weld is filed as its own claim.
 - **ST-LOCALIZE (global mass to every anchored window).** Prove a
   window-distribution lemma for the nonzero digits ST-ALIGN
   produces: for every J in Omega_k, enough of Stewart's global digit

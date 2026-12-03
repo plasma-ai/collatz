@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-02T11:57:52Z
+updated: 2026-12-02T22:12:29Z
 ---
 
 # theory/g2_divergence
@@ -539,6 +539,27 @@ to be independent, and their descent must then be expensive. The
 bound on the quotients is open. Three rectangles of rows, a guard
 that puts a fixed factor in every value, and the common divisor of
 the values as a least common multiple of two orders.
+
+[[theory/g2_divergence/L13542_discrete_digit_rank_obstruction/_index|L13542_discrete_digit_rank_obstruction/]]: No function that reads the binary digits of y with one fixed real
+matrix for each digit, and takes its values in a discrete group, is
+at once nonnegative, at most a multiple of log y, lower by at least
+1 after every odd step of the shortcut map in y = n + 1, and higher
+by at most a constant after every even step. Such a function would
+prove the linear floor for even steps. Every size, both reading
+orders and all real entries are covered; values with unbounded
+denominators are not. An author-recorded argument; the card says
+what was derived again, what was read, and what the claim does not
+give.
+
+[[theory/g2_divergence/L13543_signed_two_order_walk_floor/_index|L13543_signed_two_order_walk_floor/]]: A signed form of the two-order estimate of L13534, and what it gives
+for walks of positive integers with 2 x' = 3 x + a, |a| <= 2: a walk
+from 1 with J edges has at least about (log2 J)^2/400 edges with a
+nonzero a, and an integer m has at least about
+(ln ln m)^2/(1600 (ln 2)^2) powers m (2/3)^j at distance at least
+eps from the integers. Every constant is explicit. The one-ratio
+hypothesis (T) of L13516 asks for ln m and stays open; this method
+stops at the square of a logarithm. An author-recorded proof,
+complete on its page.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally

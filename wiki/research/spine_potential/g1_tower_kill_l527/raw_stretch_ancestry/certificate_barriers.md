@@ -1,37 +1,45 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/certificate_barriers
-title: Three barriers for certificates on words
-desc: Where three ways of certifying that no small integer follows a word give nothing. Grid determinants for the ramps 4j + 5 + b_j with a negative margin of precision over height, on the Thue–Morse bits at Hankel grids of dyadic stride and on every periodic tape at translated grids of stride five or more, with the bound that no grid of linear span separates the levels of the Thue–Morse tape. A family of words that a positive rational of small height follows while every positive integer follower is large, so that a floor read from the word alone fails there. A sparse word on which every polynomial with no integer root has a small margin while a form with a negative integer root has a linear one. No tape is excluded.
+title: Barriers for certificates on words
+desc: Where several ways of certifying that no small integer follows a word give nothing. Grid determinants for the ramps 4j + 5 + b_j with a negative margin of precision over height, on the Thue–Morse bits at Hankel grids of dyadic stride and on every periodic tape at translated grids of stride five or more, with the bound that no grid of linear span separates the levels of the Thue–Morse tape. A family of words that a positive rational of small height follows while every positive integer follower is large, so that a floor read from the word alone fails there. A sparse word on which every polynomial with no integer root has a small margin while a form with a negative integer root has a linear one. On every class, polynomials of higher degree gain at most two bits per degree over the best affine form with no root at a positive follower. Sparse words on which a guard at any prime from a pair of nearby even letters caps the margin near the square root of the length. Heights estimated block by block, with absolute values added or with nonnegative pieces, which cannot certify a linear margin although a cheap form exists. Sparse staircase words on which every approximating row, of any height, has a denominator with as many changes of sign as its excess of order over degree allows. No tape is excluded.
 created: 2026-12-02T14:47:31Z
-updated: 2026-12-02T14:47:31Z
+updated: 2026-12-02T21:51:29Z
 ---
 
-# Three barriers for certificates on words
+# Barriers for certificates on words
 
 [[theory/g1_tower/L13539_alternating_ramp_exclusion/_index|L13539 (tier 0) excludes the ramps with run lengths $cj+d+(j\bmod2)$ by a determinant on the grid $i+2j$]],
 and
 [[theory/g1_tower/L3335_three_phase_mixed_grid_supplier/_index|L3335 (tier 0) excludes the ramps $d+\lceil j/3\rceil$ on the grid $i+3j$]].
-This page records three places where certificates of that kind give
+This page records places where certificates of that kind give
 nothing, with the class of each statement written out: determinants on
 named grids whose margin is negative; words that a rational of small
-height follows; and a guard against integer roots that is stronger
-than what is needed. It excludes no tape and proves nothing about an
+height follows; a guard against integer roots that is stronger than
+what is needed; polynomials of higher degree, which gain at most two
+bits per degree over affine forms; guards at the primes of pairs of
+even letters; heights estimated block by block; and denominators with
+few changes of sign. It excludes no
+tape and proves nothing about an
 orbit.
 
 **Standing of what is here.** The statements were found and proved on
-2 December 2026 in three works with the outside model
-`gpt-6.2-astra`: the statements on grids in one, the family of
-Proposition 6 in another, the word of Proposition 7 in a third.
-Theorems 1 and 2 and Propositions 3, 6 and 7 were derived again by
-hand for this page by its author, Claude Fable 5.2, and the proofs
-below are that derivation; Proposition 6 is stated in the author's
-form, with conditions under which it holds for every choice of
-parameters. Propositions 4 and 5 and the three passages marked as
-reports were read once and are not derived here. Each work was read on
-the same day by another session of the same model, with its own
-programs, and found correct in the parts used here. Those readers are
-independent of the page's author by model family and not of the works.
-No record is filed, and nothing on this page has a tier.
+2 December 2026 in six works with the outside model
+`gpt-6.2-astra`: the statements on grids and the report on the
+Thue–Morse reflection in one; the family of Proposition 6 in another;
+Propositions 7 to 10 in a third; Proposition 11, Proposition 12 and
+the two reports under it in a fourth; and the
+report under "A barrier is about its construction" and the report on
+the class of the start in two more. Theorems 1 and 2 and Propositions 3 and 6 to 12 were derived
+again by hand for this page by its author, Claude Fable 5.2, and the
+proofs below are that derivation; Propositions 6, 9 and 12 are stated
+in the author's form, with conditions under which they hold for every
+choice of parameters. Propositions 4 and 5 and the passages marked as
+reports were read once and are not derived here; each report says how
+far it was read. Each work was read on the same day by another session
+of the same model, with its own programs, and found correct in the
+parts used here. Those readers are independent of the page's author by
+model family and not of the works. No record is filed, and nothing on
+this page has a tier.
 
 ## The setting
 
@@ -534,14 +542,461 @@ coefficients.
 this example also computes, on a class $-1+2^aw$ modulo $2^{a+h}$ with
 $w$ odd and $a\ge h+2$, the best margin of a primitive affine form
 with no integer root: exactly $h$, attained with 3 in the reduced
-denominator. It bounds the margin per degree of every polynomial with
-no integer root by the best margin of an affine form whose root is not
-an integer, plus five bits. And it shows that the shortest vector of
-the lattice of a word of $T$ letters gives one of three things: an
-affine form of margin at least $T/2-1$ whose root is not an integer;
-one of the same margin whose integer root is not a positive follower;
-or a positive integer below $2^{1+T/2}$ that follows the word, the
-only case in which nothing is gained.
+denominator. And it shows that the shortest vector of the lattice of a
+word of $T$ letters gives one of three things: an affine form of
+margin at least $T/2-1$ whose root is not an integer; one of the same
+margin whose integer root is not a positive follower; or a positive
+integer below $2^{1+T/2}$ that follows the word, the only case in
+which nothing is gained.
+
+## Degree gives nothing beyond affine forms
+
+With the right guard, a polynomial of higher degree does no better
+than the best affine form on the same class, per unit of degree.
+
+Let a word have $T\ge4$ letters, $N=2^T$, and let $m$ be its least
+positive follower. Call a polynomial *eligible* if it vanishes at no
+positive integer that follows the word, and let $C_*$ be the largest
+margin of an eligible affine form with coprime coefficients.
+
+**Proposition 8.** Every eligible polynomial $P$ of degree $e\ge1$ has
+
+$$
+\nu(P)-\log_2H(P)<e\,(C_*+2).
+$$
+
+*Proof.* The pairs $(a,b)$ with $a+bm\equiv0\pmod N$ form a lattice of
+determinant $N$, and the form $a+bX$ of such a pair, divided by the
+common factor of its coefficients, has margin at least
+$T-\log_2(|a|+|b|)$. The square $|a|+|b|\le R$ has area $2R^2$, so by
+Minkowski's theorem there is a nonzero pair $u=(a,b)$ with
+$|a|+|b|\le\sqrt{2N}$; here $b\ne0$.
+
+*If $a+bX$ is not eligible,* its root is a positive follower below
+$N$, so it is $m$, and $m+1\le\sqrt{2N}$. An eligible $P$ has
+$P(m)\ne0$, divisible by $2^{\nu(P)}$ and at most $H(P)\,m^e$, so its
+margin is at most $e\log_2m$. Take $b'$ the integer nearest to $N/m$
+and $a'=N-mb'$. The form $a'+b'X$ has the root $m-N/b'<m$, so it is
+eligible, and $|a'|+b'\le N/m+(m+1)/2<2N/m$. Hence
+$C_*>\log_2m-1$.
+
+*If $a+bX$ is eligible,* then $C_*\ge T-\log_2(|a|+|b|)$, and since
+$(|a|+|b|)^2\le2N$ this gives $\log_2(|a|+|b|)\le C_*+1$. For an
+integer polynomial $S$ let $g(S)$ be the least valuation of the
+coefficients of $S(m+NY)$, and $\mathcal M(S)$ its Mahler measure.
+Four facts: $g$ is additive on products, by Gauss's lemma;
+$g(S)\le\nu(S)\le g(S)+v_2((\deg S)!)$, by the expansion in binomial
+coefficients; $\mathcal M$ is multiplicative and
+$\mathcal M(S)\le H(S)$; and if $S$ has degree $d$ and
+$S(-a/b)\ne0$, then
+
+$$
+g(S)-\log_2\mathcal M(S)\le d\log_2(|a|+|b|).
+$$
+
+For the last one, $-a/b=m+Nt/b$ with the integer $t=-(a+bm)/N$, so
+the nonzero integer $b^dS(-a/b)$ is the homogeneous form of $S(m+NY)$
+at $(t,b)$ and is divisible by $2^{g(S)}$; and it equals the leading
+coefficient of $S$ times the product of $-(a+bz)$ over the roots $z$,
+which is at most $\mathcal M(S)(|a|+|b|)^d$. Let $L$ be $a+bX$ divided
+by the common factor of its coefficients. Then $g(L)=\nu(L)$ and
+$H(L)\le2\mathcal M(L)$, so $g(L)-\log_2\mathcal M(L)\le C_*+1$.
+Write $P=L^kS$ with $S(-a/b)\ne0$. Adding,
+$g(P)-\log_2\mathcal M(P)\le e\,(C_*+1)$, and
+$\nu(P)\le g(P)+v_2(e!)<g(P)+e$. ∎
+
+So the search for a certificate on one class can stop at degree one:
+what a product or a determinant of higher degree can add to the final
+margin is at most two bits per degree. It may still be the way an
+affine margin is found.
+[[theory/g1_tower/L12070_positive_polynomial_affine_ceiling/_index|L12070 (tier 0) proves this for polynomials with nonnegative coefficients against positive affine forms]];
+here the coefficients have either sign and the guard is the one of the
+last section.
+
+## Primes from pairs of even letters
+
+A natural source of guards is the pairs of even letters of the word
+itself. For two even letters, the later one $j$ places after the
+earlier in the list of even letters and with $L$ odd letters between
+them, put $K=|3^L-2^{L+j}|$: the stretch between them, repeated,
+has a rational follower with this denominator. A prime of $K$ that
+divides the leading coefficient of a form and not its constant term
+leaves the form no integer root. The next proposition gives sparse
+words on which no such prime helps, for all pairs up to a distance
+that grows with the length.
+
+**The words.** Fix $L_0\ge4$ and $p\ge2$. One *period* is $p-1$ copies
+of an even letter followed by $L_0$ odd letters, and then one copy of
+an even letter followed by $L_0+1$ odd letters. It has $A=pL_0+1$ odd
+letters and $b=p(L_0+1)+1$ letters. Put $x=2/3$, $\rho=2x^{L_0}<1/2$,
+$S=\sum_{i<p}\rho^i$, $D=3^A-2^b$ and $H=3^AS$. The word is $R$
+periods, of $T=Rb$ letters.
+
+**Proposition 9.** (a) $D$ is a positive integer prime to 6, $H$ is an
+integer prime to $D$ with $H<2\cdot3^A$, and the rational
+$n_*=-1-H/D$ follows the word for every $R$.
+
+(b) The form $DX+D+H$ has $\nu=T$ exactly and height below
+$4\cdot3^A$. Every positive integer $n$ that follows the word has
+$Dn+D+H\ge2^T$.
+
+(c) Every polynomial $P$ of degree $e\ge1$ with $P(n_*)\ne0$ has
+$\nu(P)-\log_2H(P)\le e\log_2(D+H)<e\,(2+A\log_23)$.
+
+(d) Let $h\ge1$, let $M$ be the product of the numbers
+$|3^{L_0j+t}-2^{(L_0+1)j+t}|$ for $1\le j\le h$ and $t=0,1$, and take
+$p=(h+1)\varphi(M)$. Then every pair of even letters at most $h$
+places apart has its $K$ among these numbers, and $D$ is prime to
+$M$. So a polynomial with no root modulo some power of a prime of $M$
+has $P(n_*)\ne0$, and (c) applies to it.
+
+*Proof.* Within a period the even letters carry the terms
+$2^i x^{iL_0}=\rho^i$ of the class formula, and the next period begins
+after $A$ odd and $p$ even letters, so it carries the factor
+$2^px^A=x\rho^p$. The sum over all periods is $S/(1-x\rho^p)=H/D$, and
+it converges in $\mathbb Q_2$. So $n_*+1+{}$(the sum over the first
+$R$ periods) is divisible by $2^T$, and $n_*$ follows the word by the
+identity (3) of this page. $D$ is odd and prime to 3. Modulo $D$,
+$x\rho^p=1$ and $(1-\rho)S=1-\rho^p=1-x^{-1}=-1/2$, a unit, so $S$ is
+a unit and $H$ is prime to $D$. And $S<2$. This is (a). In (b) the
+slope $D$ is odd, so no higher power of 2 divides all values; a
+positive follower $n$ gives a positive multiple of $2^T$. For (c),
+$D^eP(n_*)$ is a nonzero integer; it is divisible by $2^{\nu(P)}$
+because the positive followers tend to $n_*$ in $\mathbb Z_2$; and it
+is at most $H(P)(D+H)^e$.
+
+For (d), two even letters $j\le h<p$ places apart have at most one
+long gap between them, so $L=L_0j$ or $L_0j+1$. Put $z=3/2$ and
+$r=z^{L_0}/2$ in the integers modulo $M$, where 2 and 3 are units. By
+Euler's theorem $r^p=1$, so
+
+$$
+2^{-b}D=z^A2^{A-b}-1=z\,r^p-1=z-1=\tfrac12 ,
+$$
+
+a unit. If $P$ has no root modulo a power of a prime $\ell$ of $M$,
+then $P(n_*)\ne0$, because $n_*$ has a residue modulo that power. ∎
+
+**What it says.** Since $\log_2M$ is of the order of $h^2$, the
+construction allows $h$ of the order of $\sqrt{\log T}$, with $A$ of
+the order of $\sqrt T$ when $R=p$. On these words a guard at any prime
+from a pair of even letters up to $h$ places apart caps the margin per
+degree at about $\sqrt T$, while the form $DX+D+H$ pays $T$ less about
+$\sqrt T$: its denominator has none of those primes. The mechanism is
+that of Propositions 6 and 7. A form that pays must vanish at the
+rational point that follows the word, and a guard that keeps it from
+vanishing there is a guard against the only forms that pay.
+
+*Report (read once, not derived here).* The same outside work has a
+second family, $k$ isolated even letters with one to three odd
+letters between them, padded with odd letters to $T=k^2$ letters,
+whose rational follower has a power of 3 as its denominator. There
+the primes of every pair of even letters, at any distance, are capped
+at a margin of the order of $\sqrt T$ per degree, and a guard has to
+use the prime 3 or the sign of the root. It also has identities for
+what a pair of even letters contributes to the denominator of a
+truncated product; those were not checked.
+
+*Report (read once, the first step checked).* For the word of
+complete periods of one even letter and $L\ge99$ odd letters, the
+same work shows that the rows of an approximation on a grid of cells
+of $d$ odd letters never vanish at the rational point of the period
+when the degree is below $L/\gcd(d,L)$ and enough cells are used: the
+sums of the cells satisfy a recurrence whose polynomial
+$Z^{L/\gcd(d,L)}-\rho^{d/\gcd(d,L)}$ is irreducible, because its
+roots have a 2-adic valuation with that denominator. So every such
+row has margin at most $\log_2(2\cdot3^L)$, while the grid with $d$ a
+multiple of $L$ gives the form that pays. For a prime $L$ one word
+defeats the $L-1$ grids between two multiples of $L$.
+
+## Heights estimated block by block
+
+Two ways of estimating the height of a form from pieces of the word
+lose on sparse words, although a form of small height exists.
+
+**Signed pieces, absolute values added.** Let the word have even
+letters at $p_0<\cdots<p_{s-1}$, put $p_s=T$, $U_j=p_j-j$,
+$U_{-1}=0$, and $F=\sum_{j<s}2^{p_j}/3^{U_j}$, so that every follower
+$m$ has $m+1+F\equiv0$ modulo $N=2^T$. With $F_{<i}$ the partial sums
+and $w_i=3^{U_{i-1}}/2^{p_i}$ for $0\le i\le s$, the pairs
+$(A_i,B_i)=Nw_i(1+F_{<i},1)$ are integers and $N$ divides
+$A_i+B_im$. A *filter* is an integer combination
+$(A,B)=\sum_ic_i(A_i,B_i)$. With the integers
+$K_j=2^{p_j}\sum_{i\le j}c_iw_i$,
+
+$$
+\frac{A+BX}N=\frac BN\,(X+1+F)-\sum_{j<s}\frac{K_j}{3^{U_j}},\qquad
+K_j\equiv2^{p_j-T}B\pmod{3^{U_j}}, \tag{4}
+$$
+
+and the $K_j$ are free subject to these congruences. Group the even
+letters into consecutive blocks $I$, and let $W$ be the largest
+distance between successive boundaries, the boundaries being 0, the
+place just after the last even letter of each block, and $T$. The
+*charge* of the filter is
+
+$$
+\frac{(2+F)\,|B|}N+\sum_I\Bigl|\sum_{j\in I}\frac{K_j}{3^{U_j}}\Bigr| .
+$$
+
+By (4) it is at least $(|A|+|B|)/N$: it is the bound for the height
+that keeps the cancellation inside each block and adds absolute values
+across blocks.
+
+**Proposition 10.** If $s\le T/100$ and $T\ge100(W+1)$, every filter
+with $B\ne0$ has charge at least $2^{-8(W+1)}$, for every choice of
+the blocks.
+
+*Proof.* Put $\theta_j=2^{p_j-T}/3^{U_j}$ modulo 1, with the power of
+2 inverted modulo $3^{U_j}$, and $\Theta_I=\sum_{j\in I}\theta_j$. The
+block sum is $B\Theta_I$ modulo 1. For $j\le l$,
+$3^{U_l-U_j}\theta_l=2^{p_l-p_j}\theta_j$. For a block $I=[a,b]$ put
+$H_I=\sum_{j\in I}2^{p_j-p_a}3^{U_b-U_j}$; then
+$2^{p_b-p_a}\Theta_I=H_I\theta_b$ and
+$3^{U_b-U_a}\Theta_I=H_I\theta_a$. For adjacent blocks $I=[a,b]$ and
+$J=[c,e]$, with $\psi_I$, $\psi_J$ the values of $B\Theta_I$,
+$B\Theta_J$ in $(-\tfrac12,\tfrac12]$, it follows that
+
+$$
+3^{U_e-U_b}H_I\,\psi_J-2^{p_c-p_a}H_J\,\psi_I
+$$
+
+is an integer. Each $H_I$ is at most $(W+1)6^W$, so its two
+coefficients add up to less than $2(W+1)54^W<2^{8(W+1)}$. Suppose the
+charge is below
+$2^{-8(W+1)}$. Then $|B|<N$ and every $|\psi_I|<2^{-8(W+1)}$. The
+first block ends before the place $W$, so its $\psi$ is a multiple of
+$3^{-W}$ and is 0. By the displayed integer, if $\psi_I=0$ then
+$\psi_J=0$. So $B\Theta_I$ is an integer on the last block, where the
+reduced denominator of $\Theta_I$ is $3^{U_e}/\gcd(3^{U_e},H_I)$ with
+$U_e\ge0.99T-W$. This denominator exceeds $2^T$ and divides $B$, a
+contradiction. ∎
+
+So blocks of span $o(T)$ cannot certify a linear margin by this
+estimate. On the word of $k$ periods of one even letter and 99 odd
+letters, the form $DX+D+3^{99}$ with $D=3^{99}-2^{100}$ has height
+below $3\cdot3^{99}$ at the full length, as in Proposition 9.
+
+**Nonnegative pieces.** Take the prefixes of the word of $R\ge100$
+odd letters and one even letter, repeated, and put $d=R+1$. At the
+length $t$ the even letters are at $p_j=R+jd<t$ and carry the terms
+$a_j=2^{p_j}/3^{p_j-j}$. Group them into consecutive blocks of at most
+$K$ terms. Let $B$ be a positive odd integer, and for each block $I$
+let $J_I\ge0$ be an integer congruent to $B\sum_{j\in I}a_j$ modulo
+$2^t$; put $J=\sum_IJ_I$. Then $B(n+1)+J$ is divisible by $2^t$ at
+every follower $n$.
+
+**Proposition 11.** With $A=3^R$, $C=2^d$, $q=C/A$,
+$\lambda=(1-q)/q$ and $\Omega=3+Kd/\log_2\lambda\le3+3K$, and with
+$m_*$ the number of blocks,
+
+$$
+\frac J{2^t}\ \ge\ A^{-2K}\Bigl(\frac{\log(m_*+1)}{\log\Omega}-1\Bigr),\qquad m_*\ge\frac{\lfloor t/d\rfloor}K .
+$$
+
+So $J/2^t$ tends to infinity when $RK=o(\log\log t)$, whatever the
+blocks, the multiplier and the choices of the $J_I$.
+
+*Proof.* $a_j=(2^R/A)q^j$ and $q<1/2$. A block sum that begins with
+$a_j$ has valuation exactly $p_j$, so the least nonnegative residue of
+$B$ times it, divided by $2^t$, is a number $z\ge2^{p_j-t}$, and
+$J/2^t$ is at least the sum of these $z$. For adjacent blocks of
+$\ell$ and $m$ terms the left sum divided by the right sum is
+
+$$
+\frac{(A^\ell-C^\ell)A^m}{C^\ell(A^m-C^m)}=\frac uv\ \ge\ \lambda>1,
+$$
+
+with positive integers $u,v\le A^{2K}$. So $vz_{\rm left}-uz_{\rm
+right}$ is an integer, and it is 0 when both $z$ are below $A^{-2K}$.
+Read the blocks from the end. In a stretch of consecutive blocks with
+$z<A^{-2K}$, each $z$ is at least $\lambda$ times the next, and the
+last one is at least $2^{-Kd(h+1)}$ if $h$ blocks come after it. So
+the stretch has at most $1+Kd(h+1)/\log_2\lambda$ blocks, and passing
+one stretch and one block with $z\ge A^{-2K}$ multiplies $h+1$ by at
+most $\Omega$. With $c$ blocks of the second kind,
+$m_*+1\le\Omega^{c+1}$, and $J/2^t\ge cA^{-2K}$. For $R\ge100$,
+$\log_2\lambda\ge R/2$, which gives $\Omega\le3+3K$. ∎
+
+On the same prefix a signed choice of the $J_I$ has total $2^R$ with
+$B=3^R-2^d$: with $h_j=2^Rq^j$ one has $Ba_j=h_j-h_{j+1}$, and the
+residues of the $h_j$ telescope. The resulting form $B(n+1)+2^R$ has
+height about $3^R$ and positive coefficients.
+[[theory/g1_tower/L12070_positive_polynomial_affine_ceiling/_index|L12070 (tier 0) bounds the certificates with nonnegative coefficients on a whole class]];
+here such a certificate exists and is cheap, and what fails is to
+build it from nonnegative pieces of bounded length.
+
+## Rows that change sign often
+
+[[theory/g2_divergence/L13540_neighbouring_row_repair_criterion/_index|L13540 (tier 0) turns the linear floor into an estimate on the rows of a word: pairs $(P,Q)$ of integer polynomials with $Q$ of degree at most $k$, $P$ the part of $QF$ of degree at most $k$, and $QF-P$ divisible by $X^M$, where $F$ is the polynomial of the word]].
+One way to supply rows with the signs its descent needs would be
+denominators $Q$ whose coefficients change sign at most once. Write
+$V(Q)$ for the number of changes of sign among the nonzero
+coefficients of $Q$. The letters of this section are its own.
+
+**The staircase.** Fix integers $m\ge2$, $R\ge1$ and
+$d>(R-1)(m-1)+Rm$, and put $T=md$. The word of length $T$ has $Rm$
+even letters: for $0\le i<m$ and $0\le j<R$, the even letter number
+$Ri+j$ stands after $di+ji$ odd letters, at the position
+$di+ji+Ri+j$. With $A=3^d$ and $v_j=2^{R+j}/3^j$, the polynomial of
+L13540 for this word and this $m$ is
+
+$$
+F(X)=\sum_{i<m}C_iX^i,\qquad C_i=A\sum_{j<R}2^jv_j^{\,i}.
+$$
+
+Indeed the even letter number $Ri+j$ has $di+ji$ odd letters before
+it, with $ji<d$, and contributes
+$2^{Ri+j+ji}3^{d-ji}X^i=A\,2^jv_j^{\,i}X^i$.
+
+**Proposition 12.** (a) Every row $(P,Q)$ of the staircase of order
+$M\le m$ and degree $k<M$, with real coefficients of any size, has
+$V(Q)\ge\min(R,\ M-k-1)$. If $M-k-1\le\min(k,R-1)$, some row of that
+order and degree has exactly $M-k-1$ changes of sign.
+
+(b) Suppose also $d(\log_23-1)>R+1$, and put
+
+$$
+D=\prod_{j<R}\bigl(3^{d+j}-2^{d+R+j}\bigr),\qquad
+J=D\sum_{j<R}\frac{2^j3^{d+j}}{3^{d+j}-2^{d+R+j}} .
+$$
+
+Then $D$ is odd and positive, $J$ is an integer with $0<J<2^{R+1}D$,
+an integer $n$ follows the staircase exactly when
+$D(n+1)+J\equiv0\pmod{2^T}$, and every positive integer $n$ that
+follows it has
+
+$$
+b(n)>T-\bigl(dR+\tfrac12R(R-1)\bigr)\log_23-R-2 .
+$$
+
+*In rectangle I of L13540* the orders are $308000\le M\le m=700000$
+and $k=\lfloor4M/7\rfloor$. Take $R=3m/7$ and $d\ge100R$. The
+staircase has $Rm\le T/100$ even letters, every row of the rectangle
+has at least $M-k-1$ changes of sign, which is more than 130000, and
+every positive follower has more than $0.32\,T$ bits. So rows with
+few changes of sign are not there to be supplied on every sparse
+word, whatever their height.
+
+*Proof.* (a) Put $k'=M-k-1$ and
+$\widehat Q(z)=z^kQ(1/z)=\sum_lq_lz^{k-l}$. For $k<t<M$ the
+coefficient of $X^t$ in $QF$ is
+
+$$
+\sum_{l\le k}q_lC_{t-l}=A\sum_{j<R}2^jv_j^{\,t-k}\,\widehat Q(v_j),
+$$
+
+and it is zero. So with the positive weights $w_j=2^jv_j$,
+
+$$
+\sum_{j<R}w_j\,\widehat Q(v_j)\,v_j^{\,u}=0\qquad(0\le u<k') :
+$$
+
+the vector $(w_j\widehat Q(v_j))_j$ is orthogonal to the values at
+the nodes $v_j$ of every polynomial of degree below $k'$. The nodes
+are positive and distinct. Suppose the values $\widehat Q(v_j)$ are
+not all zero and, read along the nodes in increasing order with the
+zeros left out, change sign fewer than $k'$ times. Take a polynomial
+with one simple zero strictly between each two consecutive nonzero
+values of opposite signs and no other zero, with the sign of the
+first nonzero value to the left of its zeros. Its degree is below
+$k'$, and at every node its value has the sign of $\widehat Q(v_j)$
+unless $\widehat Q(v_j)=0$. So its sum against $w_j\widehat Q(v_j)$
+is positive, a contradiction. Hence either $\widehat Q$ vanishes at
+all $R$ nodes, or its values change sign at least $k'$ times along
+them. In both cases $\widehat Q$ has at least $\min(R,k')$ distinct
+positive zeros. By Descartes' rule of signs
+$V(\widehat Q)\ge\min(R,k')$, and $V(Q)=V(\widehat Q)$ because the
+coefficients are the same in the opposite order.
+
+For the row with equality let $k'\le\min(k,R-1)$, and let $H$ be the
+monic polynomial of degree $k'$ that is orthogonal to
+$1,z,\dots,z^{k'-1}$ on the nodes with the weights
+$2^jv_j^{\,k+1-k'}$. It exists because a nonzero polynomial of degree
+below $k'$ does not vanish at $R>k'$ nodes. Then
+$\widehat Q(z)=z^{k-k'}H(z)$ satisfies the equations above, so
+$Q(X)=X^{k'}H(1/X)$, with $P$ the part of $QF$ of degree at most $k$,
+is a row. By the argument just given, applied to $H$, the values of
+$H$ change sign at least $k'$ times along the nodes. So $H$ has $k'$
+distinct positive zeros, and so has $Q$. A polynomial of degree $k'$
+has at most $k'$ changes of sign, so $V(Q)=k'$.
+
+(b) Let $x=(2/3)^d$, so that $v_jx=2^{d+R+j}/3^{d+j}$. By the
+hypothesis $0<v_jx<1/2$ for every $j$. So each factor of $D$ is odd
+and positive, $J/D=\sum_j2^j/(1-v_jx)$, and $0<J/D<2^{R+1}$. Now
+$F(x)/A=\sum_j2^j\sum_{i<m}(v_jx)^i$ differs from $J/D$ by
+$\sum_j2^j(v_jx)^m/(1-v_jx)$, whose valuation at 2 is at least
+$m(d+R)\ge T$. An integer $n$ follows a word of $T$ letters exactly
+when $n+1+\sum2^e(2/3)^u\equiv0\pmod{2^T}$, the sum over the even
+letters, with $e$ the number of the letter and $u$ the number of odd
+letters before it; here that sum is $F(x)/A$. So $n$ follows the
+staircase exactly when $D(n+1)+J\equiv0\pmod{2^T}$. For positive $n$
+this number is a positive multiple of $2^T$ and is below
+$D(n+1)2^{R+2}$, and $\log_2D<(dR+\tfrac12R(R-1))\log_23$. $\square$
+
+*What is in print.* The reader of the work named the theorem of
+Gantmakher and Krein: a nonzero vector orthogonal to a real plane of
+dimension $k'$ whose ordered maximal minors are positive has at least
+$k'$ changes of sign. The rows $v_j^{\,u}$ form such a plane, so the
+theorem gives the first half of (a) directly. It is not in the
+library, it was not opened for this page, and the proof above does
+not use it.
+
+*Report: one change of sign is too few on any word.* The same work
+states that, in rectangle I, a word with at most $T/100$ even letters
+that has a row with $V(Q)\le1$ has no positive follower of at most
+$T/10000$ bits, for large $T$. Take the first nonzero coefficient of
+$Q$ positive. When $Q(x)>0$ the statement is immediate from clause
+(a) of L13540: the partial sums of $Q$ at $x$ are then nonnegative,
+so $P(x)\ge0$, while a small follower forces $P(x)=-ZQ(x)$ with
+$Z>0$. The case $Q(x)\le0$ goes through a chain
+of the contact equations to an interval of cells with no even
+letter, hence a long run of odd steps. It was read once and is not
+derived here.
+
+*Report: precision against height.* The work also states that on the
+staircases, for approximants $U/V$ to $F/A$ of bounded degree $e\ge4$
+whose denominator has at most one distinct positive zero, the power
+of 2 in the value at a positive follower, divided by the logarithm to
+base 3 of the height of the reduced value, has upper limit at most
+$3/2$, below $\log_23$, and that $3/2$ is attained. It was read once
+and is not derived here.
+
+## Two further statements, as reports
+
+Of the next two only the statements were read; their proofs were not.
+Each was read in full by another session of the model that wrote it,
+which found the theorems correct.
+
+*Report: no further common divisor at a Thue–Morse reflection.* On the
+ramp with the Thue–Morse bits take a centre $s=4^\ell-1$, an integer
+orbit that realizes the block reflected about it, and let $x_j$ be its
+run starts, $m_j=(x_j+1)/2^{d_j}$ and $Y_j=-3^{d_j}m_j-1$. For even
+$i>0$ put
+
+$$
+W_i=2^{2i^2}\bigl(Y_{s-i}+Y_{s+i}+1\bigr)-3^{2i^2}\bigl(2Y_s+1\bigr).
+$$
+
+The statement is that the greatest common divisor of the ten numbers
+$W_i,W_{i+2},\ldots,W_{i+18}$, for any ten consecutive even offsets up
+to $s$, is exactly $M_s=3^{8s+15}-2^{8s+17}$. So after the division by
+$M_s$ that the reflection gives, no second common divisor is there to
+be used, on any orbit. The reader of the work added a control: on the
+alternating bits at the centre 63 the least integer that realizes the
+block has the common divisor $13M_{63}$, so the exactness belongs to
+the Thue–Morse bits.
+
+*Report: a guard on the class of the start protects nothing.* For a
+modulus $M$ and a class $s$ modulo $M$ that holds positive odd
+integers, there are $d$ and $K$, depending on $M$ and $s$ only, such
+that every finite path of odd steps without a repeat whose first term
+$y$ is prime to 3 can be preceded by exactly $d$ odd steps, with
+exponents at most $K$, from a start $n\equiv s\pmod M$ with
+$3^{-d}y\le n\le2^{Kd}y$. So a bound proved for the starts of one
+class holds for all starts at the cost of a constant number of bits,
+and a hypothesis that excludes a fixed class of starts cannot be what
+makes a bound true.
 
 ## Evidence
 
@@ -550,6 +1005,15 @@ compute, with exact integers: the three valuations of Theorem 1 at
 sizes 3, 5 and 9 with strides 2 and 8; the two valuations of Theorem 2
 at stride 5 and sizes 3 and 4 on two tapes; the runs of Proposition 3
 for gaps up to 8; Proposition 6 on six sets of parameters, with the
-rational and the least integer follower replayed letter by letter; and
+rational and the least integer follower replayed letter by letter;
 Proposition 7 on six words, with the margins of the affine forms and
-the quadratics of small height compared with the bound.
+the quadratics of small height compared with the bound; Proposition 8
+on all 64 classes modulo $2^6$, for quadratics and cubics of small
+height; Proposition 9 on one word of 64 letters, and its clause (d) by
+arithmetic modulo $M$ for $h=1,2$; the identities in the proofs of
+Propositions 10 and 11 on short words; and Proposition 12 on a
+staircase with seven cells of three even letters each, with the
+changes of sign of the rows of every order, the row with equality and
+the least start replayed letter by letter. The theorems of
+Propositions 10 and 11 are about long words and are not reached by
+these checks.

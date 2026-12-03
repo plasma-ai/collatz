@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-10-07T22:31:55Z
+updated: 2026-12-02T21:29:29Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/stewart_two_base_engine
@@ -58,13 +58,16 @@ polylog occupancy targets. **Bridge obligation:** the
 alignment lemma (windowed 2-side sparsity welded to 3-side arrival
 structure). The natural weld rides
 [[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402]] -- but
-L402's canonical tail and typing (its clauses (ii)-(iv)) are
-author-recorded, and
+of L402's canonical tail and typing only the tail is proved (its
+clause (ii)); the widening and the typing (its clauses (iii) and
+(iv)) are author-recorded, and
 [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]], which
-carries no RIDER clause, records them as source-only, relies on none of
+carries no RIDER clause, records the tail and the typing as source-only,
+relies on none of
 L402's results, and proves by its rider obstruction that the
 L548-to-L568 conductor weld is still needed. So the bridge may use only
-the raw 2-side ledger plus 3-adic valuations until that weld is filed.
+the raw 2-side ledger plus 3-adic valuations, and the canonical tail
+as L402 (ii) proves it, until that weld is filed.
 
 **Diverged copy.** This copy diverged from its twin at
 [[research/g2_divergence/coset_minimum_reduction_l419/leads/stewart_two_base_engine/_index|L419's copy]],

@@ -1,14 +1,17 @@
 ---
 name: theory/wall/wallb/connector/L402_am3_arrival_lock/_proof
 desc: |
-  Proof of L402 clause (i), the word-determination lock: the plus
-  lane's affine transport 2^s y_s = 3^o(s) y_0 + K_W with K_W fixed
-  by the parity word, read mod 3^o(s). Clauses (ii)-(iv) are the
-  statement's open part and are not proved here.
+  Proof of L402 clauses (i) and (ii). The word-determination lock:
+  the plus lane's affine transport 2^s y_s = 3^o(s) y_0 + K_W with
+  K_W fixed by the parity word, read mod 3^o(s). Canonicalization:
+  an even step multiplies y = x + 1 by at most 2/3, so the mantissa
+  is below 3^o(s) from the index log2(y_0)/(log2 3 - 1) on. Clauses
+  (iii) and (iv) are the statement's open part and are not proved
+  here.
 tags: []
 sources: []
 created: 2026-10-07T21:49:36Z
-updated: 2026-10-07T22:06:45Z
+updated: 2026-12-02T21:29:29Z
 ---
 
 # theory/wall/wallb/connector/L402_am3_arrival_lock/_proof
@@ -21,9 +24,10 @@ Setting as on the claim page: T(x) = (3x+1)/2 at odd x and x/2 at
 even x; y_k := x_k + 1; for an orbit stretch x_0, ..., x_s with
 parity word W = (w_0, ..., w_{s-1}) (w_k = 1 iff x_k is odd), o(s)
 is the number of odd steps, y_s = 2^{v_s} m_s with m_s odd, and
-v_s = v_2(x_s + 1). This page proves clause (i) only. Clauses (ii)
-CANONICALIZATION, (iii) GRQ-3 and (iv) TYPING are the statement's
-open part, author-recorded, and nothing below bears on them.
+v_s = v_2(x_s + 1). This page proves clauses (i) and (ii). Clause
+(iii) GRQ-3, clause (iv) TYPING and the sentence on riders of
+supercritical words are the statement's open part, author-recorded,
+and nothing below bears on them.
 
 ## 1. One step in the plus coordinate
 
@@ -84,10 +88,46 @@ the parity of x_s, so it holds for every start realizing W, odd
 starts included. When o(s) = 0 the modulus is 1 and the statement
 is empty. QED.
 
-## 4. Scope of the evidence
+## 4. Clause (ii)
+
+At an even step x_k is even and positive, so y_k = x_k + 1 >= 3,
+and by (2)
+
+  y_{k+1} = (y_k + 1)/2 <= (2/3) y_k.                       (7)
+
+By (1) an odd step gives y_{k+1} = (3/2) y_k. So after s steps,
+o = o(s) of them odd,
+
+  y_s <= (3/2)^o (2/3)^{s-o} y_0.                           (8)
+
+Since m_s = y_s / 2^{v_s}, it follows that m_s < 3^o whenever
+
+  2^{s-o} y_0 < 2^{o+v_s} 3^{s-o},                          (9)
+
+that is, with L3 = log2 3, whenever
+
+  (L3 - 1) s + (2 - L3) o + v_s > log2 y_0.                 (10)
+
+Both (2 - L3) o and v_s are nonnegative, so (10) holds for every
+s > log2(y_0) / (L3 - 1): the coefficient 1/(L3 - 1) is exact, not
+rounded. By clause (i), m_s lies in the class of
+2^{-(s+v_s)} C_W(s) modulo 3^o; since 1 <= m_s < 3^o, it is the
+canonical representative of that class in [1, 3^o). A larger v_s
+makes (10) hold earlier: deep arrivals canonicalize first. The
+argument uses only that the orbit is positive, so it holds for
+every positive start and every index s. Where (10) holds, o >= 1,
+because m_s >= 1. QED.
+
+Along an orbit, (10) holds from some index on, so every mantissa in
+the tail of every positive orbit is canonical.
+
+## 5. Scope of the evidence
 
 Sections 1-3 prove clause (i) for every word length s and every
-start. `evidence/main.py` checks the congruence (6) exhaustively
-for odd starts 3 <= x_0 < 60000 at s = 12 (`--full`:
-3 <= x_0 < 400000, s = 12 and 16). That computation tests the
-proof; it does not replace any step of it.
+start, and section 4 proves clause (ii) for every positive start
+and every index. `evidence/main.py` checks the congruence (6)
+exhaustively for odd starts 3 <= x_0 < 60000 at s = 12 (`--full`:
+3 <= x_0 < 400000, s = 12 and 16), and checks (8) and the
+implication from (9) at every index up to 64 for the odd starts
+3 <= x_0 < 10000 (`--full`: 3 <= x_0 < 100000). That computation
+tests the proofs; it does not replace any step of them.

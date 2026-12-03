@@ -42,7 +42,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-30T21:27:00Z
-updated: 2026-11-30T22:54:33Z
+updated: 2026-12-02T22:12:29Z
 ---
 
 # theory/models_computation/tao_power_rate/L13511_rational_ratio_every_log_power
@@ -210,6 +210,7 @@ corollary to inequality (1.1) and the treatment of vanishing subsums in
 section 2. What stays open:
 
 - an effective constant in clause (a);
+  [[theory/g2_divergence/L13543_signed_two_order_walk_floor/_index|at the ratio 3/2, for corrections of absolute value at most 2 and integer starts, L13543 gives an effective count of order (ln ln m)^2 by another method]];
 - a constant in clause (a) that is linear in R, which would give power
   decay in clause (d).
   [[theory/g2_divergence/L13516_one_ratio_digit_hypothesis/_index|L13516 states that strengthening at the ratio 3/2 as a hypothesis, (T), with its equivalent forms and what it would give for orbits]].

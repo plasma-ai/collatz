@@ -37,7 +37,7 @@ tier: 0
 depends_on:
   - L325
 created: 2026-07-27T12:52:50Z
-updated: 2026-11-11T03:54:09Z
+updated: 2026-12-02T22:15:14Z
 ---
 
 # theory/g2_divergence/L566_carry_four_gap_reduction
@@ -121,7 +121,7 @@ statement, each with the audit's finding:
 |---|---|
 | Carrier F1/F2 | L396 itself says both forced-structure arguments lack a fresh pass and remain owed. |
 | SAT imported structure | L540--L542 do not warrant the entropy/pin-ceiling theorem, Cesaro theorem, universal occupancy split, DRS dichotomy, or DFA use consumed by the superseded statement. |
-| DEEP imported structure | L402's canonical tail/typing, L544's quantitative objects, and L545's aggregate pricing are expressly source-only or undefined on their cards. |
+| DEEP imported structure | L402's typing, L544's quantitative objects, and L545's aggregate pricing are expressly source-only or undefined on their cards. The audit found the same of L402's canonical tail; that tail is proved on L402's card (its clause (ii)), which does not supply the typing that the superseded statement consumed. |
 | Branch exhaustiveness | The logical bounded/unbounded split does not imply that the listed consequences exhaust either branch. |
 | Universal design law | Prices/no-gos for named instruments do not entail that EVERY SAT kill must use the toll or EVERY DEEP kill must use one chosen coset datum. |
 | DEEP one-object bridge | L567 and L568 fail in the same batch; L548 stops at 3^{2k_1} and <8>, with no S-unit conductor transport or index-3 descent. |

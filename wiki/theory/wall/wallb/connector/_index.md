@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:24:20Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-02T21:29:29Z
 ---
 
 # theory/wall/wallb/connector
@@ -65,13 +65,14 @@ members, least 2139. Proved; map: T, q = 3.
 
 [[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402_am3_arrival_lock/]]: L402 (Theorem AM-3, the 3-adic arrival-mantissa lock): every
 arrival mantissa is word-determined mod 3^o(s), proved in-tree
-by the plus lane's affine transport and checked exhaustively.
-Open, not proved in this tree (author-recorded): past the
-threshold s* <= (1/(L3 - 1)) log2 y_0 (1.7095 is only its
-four-decimal floor) the mantissa equals the canonical
-representative in [1, 3^o(s)), the GRQ-3 widening, and the
-typing of the v3 wall as x2-x3 coset equidistribution. Map: T,
-plus lane, per L336's setting.
+by the plus lane's affine transport and checked exhaustively;
+and past the index (1/(L3 - 1)) log2 y_0, at the exact
+coefficient, the mantissa is the canonical representative of its
+class in [1, 3^o(s)), proved in-tree because an even step
+multiplies y = x + 1 by at most 2/3. Open, not proved in this
+tree (author-recorded): the GRQ-3 widening, and the reading of
+the v3 wall as x2-x3 coset equidistribution. Map: T, plus lane,
+per L336's setting.
 
 ***
 
