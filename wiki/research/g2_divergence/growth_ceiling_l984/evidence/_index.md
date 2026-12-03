@@ -5,11 +5,12 @@ desc: |
   word's seed, its Tschakaloff form and a 2^2048 non-realization control,
   the margins of L774's pair at q = 2/3, the shadow window identity,
   the window-density survey with pinned witness rows, and the table of
-  the least starts of sparse words with the search that computes it.
+  the least starts of sparse words with the search that computes it;
+  and the finite facts of the page on the class of n + 1 modulo 3.
 tags: []
 sources: []
 created: 2026-11-03T19:56:24Z
-updated: 2026-12-02T19:04:57Z
+updated: 2026-12-03T05:22:10Z
 ---
 
 # research/g2_divergence/growth_ceiling_l984/evidence
@@ -57,6 +58,20 @@ survey to `b <= 14`, and the search of item 5 to the rows with
    among them, and that the list is closed under `n -> (2n - 1)/3`.
    For every clock from 5 to 10 and every number of even letters it
    compares the search with a run through all starts.
+6. For
+   [[research/g2_divergence/growth_ceiling_l984/class_proportion_criteria|the page on the class of n + 1 modulo 3]]:
+   the step identity for the weights `4^(-E_j(n)) / (n + 1)^2`, term
+   by term, for `n <= 1200` and `j < 12`; that every start up to
+   `2^16` reaches 1, the entrance times of the starts 1 to 15 into
+   `{1, 2}` and `2 E_j(m) >= j - 13` for `j <= 400`; the constants of
+   the proofs, the rational ones exactly and those with a logarithm
+   in floating point; and, for `j <= 12` (`j <= 8` with `--quick`),
+   enclosures over all positive integers of the masses `S_j` and of
+   the shares `c_j`, which are below `5/12` and agree with
+   `S_(j+1) = ((9/4) c_j + e_j) S_j`, `1/16 < e_j <= 1/9`, and with
+   `M_j <= S_j <= 2 sqrt(M_j)`. The enclosures sum each class modulo
+   `3 * 2^12` exactly for 48 terms and bound the rest between two
+   integrals.
 
 **The search.** `sparse_starts.py` in this folder finds, for one T and
 s, every start at most `64 * 2^T / C(T, s)` over all `C(T, s)` words.

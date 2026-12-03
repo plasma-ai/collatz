@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-12-02T00:15:12Z
+updated: 2026-12-03T03:13:03Z
 ---
 
 # theory/g0_cycles
@@ -752,6 +752,17 @@ denominator q has no lower bound linear in the length n. One explicit
 word of 6,843,900 letters has log2 q below n/25 - 4 log2(2n), and an
 infinite family has log2 q = o(n) with q not dividing the least common
 multiple of the proper cell denominators. No word with q = 1 is built.
+
+[[theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_index|L13550_deepest_half_crossing_ceiling/]]: On any segment of a positive orbit of the shortcut map, fewer than
+r^22 e^(A r + 81) of the crossings of successive factors 16 in the
+bit height of circuit starts take at most r circuits each, with
+A = 17.66 against 47.5 in L13500. For cycles this gives
+ln K <= (C + delta) m / ln m once ln m >= T(delta), with C < 48.96
+against the constant 1070 of L13501, a ceiling below m ln(log2 3)
+once ln m >= 159, and m > (ln K)(ln ln K)/(C + delta) for large K,
+all with explicit thresholds. The proof keeps only the deepest half
+of the runs of a crossing and applies the 2013 quantitative Subspace
+Theorem of Evertse and Ferretti.
 
 [[theory/g0_cycles/L135_difference_lattice_autocorrelation/_index|L135_difference_lattice_autocorrelation/]]: L135 (difference lattice autocorrelation): the 2-adic difference
 lattice of a T-cycle IS the parity-word rotation autocorrelation;

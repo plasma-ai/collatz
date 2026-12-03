@@ -12,12 +12,22 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T17:44:56Z
-updated: 2026-12-01T20:12:28Z
+updated: 2026-12-03T04:29:09Z
 ---
 
 # research/g2_divergence/positive_density_constant
 
 [[research/g2_divergence/_index|..]]
+
+[[research/g2_divergence/positive_density_constant/entropy_route/_index|entropy_route/]]: An author-recorded derivation of an explicit
+lower density for the starts reaching 1: at least Delta > 2^(-3^327513)
+with every deadline above (3/log(4/3)) log n, and an all-scale count with
+denominator 2^(71 + (21/10) K) < 2^(2^(2^19)) at Lau's clocks. An entropy
+floor on a cylinder of depth 3561250 replaces Fourier mixing, and a routing
+theorem resting on Vandehey's exponential-sum bound replaces the
+single-letter seed. Claims L13547, L13548 and L13549 state the results.
+Each has a fresh-context review and a separate grade on file and stands
+at tier 1 for the implication from the statements it imports.
 
 [[research/g2_divergence/positive_density_constant/evidence/_index|evidence/]]: Four programs. The entry point checks that the backward tree with
 letters at most 6 reaches every unit class mod 3^K at the minimal
@@ -57,9 +67,19 @@ ideal is a constant and cutoff small enough to write down. Lowering the top
 exponent of a triple tower does not count. The fixed-target form, targets t
 with 3 ∤ t, is secondary.
 
-**Current status.** No corpus claim states a better constant than
-[[theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]],
-which keeps Mazur's Section 8 recipe. Lau's Appendix B puts that recipe's
+**Current status.** The target's form is met, and the attack stays open.
+Two corpus claims state constants of the form the target asks for. Each
+is conditional on imported statements and stands at tier 1 for the
+implication from them, after a fresh-context review and a separate grade:
+[[theory/g2_divergence/L13547_entropy_route_all_scale_count/_index|L13547, an all-scale constant 2^(2^k) with k near 519097 at Lau's clock, against k = 2^163 for Lau's constant]],
+and
+[[theory/g2_divergence/L13548_entropy_route_density_constant/_index|L13548, a lower density above 2^(−3^327513) at every clock above 3/log(4/3), in the limit]].
+Both rest on
+[[theory/g2_divergence/L13549_common_total_modular_bridge/_index|L13549 (tier 1 for its implication), the modular bridge, which is conditional on Vandehey's exponential-sum bound]].
+The attack stays open for a smaller k: the seed of these claims is still
+exponential in the precision it reaches.
+[[theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]
+(tier 2) keeps Mazur's Section 8 recipe. Lau's Appendix B puts that recipe's
 constants below a tower of seven 2s topped by 173. The record in the literature
 read is Lau's Corollary 1.2: D_A = 2^(2^(2^163)) at the clock 523/50 = 10.46.
 Its card records the statement as checked against the print, with the proof not
@@ -69,6 +89,10 @@ Theorem I.1]] reaches every clock above 3/log(4/3) with one constant c_*, which
 the paper never evaluates. Its recipe puts c_* near a tower of six 2s; this is
 derived on the [[research/g2_divergence/positive_density_constant/loss_ledger|loss
 ledger]], not stated by the paper. Lau's three-fold tower is the record.
+[[research/g2_divergence/positive_density_constant/entropy_route/_index|The
+entropy route is the derivation behind L13547 and L13548, author-recorded
+and reviewed claim by claim]]. The precision its seed must reach is about 2^22 in place
+of d0.
 
 **Where the levels come from.** The
 [[research/g2_divergence/positive_density_constant/loss_ledger|loss ledger]]

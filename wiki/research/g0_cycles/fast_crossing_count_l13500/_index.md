@@ -14,7 +14,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-02T07:00:28Z
-updated: 2026-12-02T07:00:28Z
+updated: 2026-12-03T03:13:03Z
 ---
 
 # research/g0_cycles/fast_crossing_count_l13500
@@ -42,6 +42,10 @@ every `eta > 0` then `F(r) <= e^(eta r)` for large r. Take
 `J < 2 eta M/ln M (1 + o(1))`. So `J = o(M/ln M)`, and the growth is
 `e^(o(M/ln M))`: a lower order than that of L13501. A better constant
 in the exponent of `F(r)` changes only the constant of L13501.
+[[theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_index|L13550 (tier 0) is such a change]]:
+its count is below `r^22 e^(A r + 81)` with `A < 17.66`, and its
+ceiling for cycles has a constant below 49 in the place of 1070 at
+large m.
 
 So the target of the route was `F(r) <= e^(o(r))`. It would be the
 first change of order in that ceiling. Nothing else on file depends on
@@ -89,8 +93,9 @@ scale modulo a period, and applying the lemma in each class:
 
     F(r) <= r^O(1) max_k binomial(q, k)^2 <= r^O(1) 4^r,        ln F(r) <= 2 ln 2 r + O(ln r).
 
-This is `1.386 r` in the place of `47.5 r`: a better constant, on an
-unproved lemma, and the same order. No choice at this level removes
+This is `1.386 r` in the place of the `47.5 r` of L13500 and of the
+`17.66 r` of L13550: a better constant, on an unproved lemma, and the
+same order. No choice at this level removes
 the factor `binomial(q, k)^2`: a profile with half of the infima at
 `Q^(-delta)` and half at `Q^(delta)` satisfies every hypothesis of the
 lemma.

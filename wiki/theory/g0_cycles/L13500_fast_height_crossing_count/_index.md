@@ -25,7 +25,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-29T09:42:17Z
-updated: 2026-12-02T07:01:40Z
+updated: 2026-12-03T03:13:03Z
 ---
 
 # theory/g0_cycles/L13500_fast_height_crossing_count
@@ -173,3 +173,6 @@ subspaces does not see that the crossings come from one cycle.
 [[research/g0_cycles/fast_crossing_count_l13500/_index|A research page records one route to a count `e^(o(r))` for every orbit, through an unproved lemma on semistable weight systems]]:
 the lemma would lower the constant `95/2` and not the order, and the
 step that was to lower the order is missing.
+[[theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_index|L13550 (tier 0) lowers the constant on proved statements alone, to an exponent `A r` with `A < 17.66` up to a factor polynomial in r]],
+by keeping only the deepest half of the runs of a crossing; the order
+is the same.

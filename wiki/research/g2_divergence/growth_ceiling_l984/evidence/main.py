@@ -21,9 +21,15 @@ seconds. It checks:
    take seconds (s <= 4 with --quick), with the count of small starts,
    the chains among them and the closure of each list under
    n -> (2n - 1)/3; and the search against a run through all starts at
-   clocks 5 to 10 (5 to 8 with --quick).
-The page's mathematical statements rest on its arguments; these checks
-cover only the finite facts it quotes.
+   clocks 5 to 10 (5 to 8 with --quick);
+6. for the page on the class of n + 1 modulo 3: the step identity of
+   the weights 4^(-E_j(n)) / (n + 1)^2 term by term, the convergence of
+   every start up to 2^16 and the entrance of the starts 1 to 15 into
+   {1, 2}, the constants of the proofs, and enclosures over all positive
+   integers of the masses S_j and the shares c_j for j <= 12 (j <= 8
+   with --quick).
+The pages' mathematical statements rest on their arguments; these checks
+cover only the finite facts they quote.
 """
 
 from __future__ import annotations
@@ -258,6 +264,155 @@ def check_sparse(checks: Checker, quick: bool) -> None:
     )
 
 
+def even_counts(start: int, clock: int) -> list[int]:
+    """Return E_0(start), ..., E_clock(start), the numbers of even terms before each step."""
+    counts = [0]
+    for _ in range(clock):
+        counts.append(counts[-1] + (start % 2 == 0))
+        start = start // 2 if start % 2 == 0 else (3 * start + 1) // 2
+    return counts
+
+
+def class_masses(depth: int) -> tuple[list[int], list[int], list[int], list[int], list[Fraction]]:
+    """Enclose S_j and its part on 3 | n + 1 for j <= depth, as integers over 2^200 4^depth.
+
+    The first depth parities of n depend on n modulo 2^depth alone, so the
+    sums run over the classes of n modulo 3 * 2^depth: 48 terms of each
+    class exactly, and the rest between two integrals. The last list is
+    4^depth M_j, the largest single weight, which the least member of a
+    class carries.
+    """
+    scale = 1 << 200
+    modulus = 3 << depth
+    low, high = ([0] * (depth + 1), [0] * (depth + 1))
+    marked_low, marked_high = ([0] * (depth + 1), [0] * (depth + 1))
+    largest = [Fraction(0)] * (depth + 1)
+    for residue in range(modulus):
+        first = residue + 1 if residue else modulus + 1
+        below = above = 0
+        for k in range(48):
+            term = scale // (first + k * modulus) ** 2
+            below += term
+            above += term + 1
+        below += scale // (modulus * (first + 48 * modulus))
+        above += scale // (modulus * (first + 47 * modulus)) + 1
+        marked = first % 3 == 0
+        for j, evens in enumerate(even_counts(residue, depth)):
+            weight = 4 ** (depth - evens)
+            low[j] += weight * below
+            high[j] += weight * above
+            largest[j] = max(largest[j], Fraction(weight, first**2))
+            if marked:
+                marked_low[j] += weight * below
+                marked_high[j] += weight * above
+    return (low, high, marked_low, marked_high, largest)
+
+
+def share_gap(y: int) -> Fraction:
+    """Return g(y) = (4y - 1) / (16 (2y - 1)^2), the excess over 1/16 of the even parent's factor."""
+    return Fraction(4 * y - 1, 16 * (2 * y - 1) ** 2)
+
+
+def check_class_criteria(checks: Checker, depth: int) -> None:
+    """Check the finite facts of the page on the class of n + 1 modulo 3."""
+    # the step identity, term by term: w_j(n) = 4^(-E_j(n)) / (n + 1)^2 and m = T(n)
+    good = True
+    for start in range(1, 1201):
+        image = start // 2 if start % 2 == 0 else (3 * start + 1) // 2
+        counts, after = (even_counts(start, 13), even_counts(image, 12))
+        for j in range(12):
+            ratio = Fraction(4 ** after[j], 4 ** counts[j + 1]) * Fraction(image + 1, start + 1) ** 2
+            if start % 2 == 0:
+                good = good and ratio == Fraction(1, 4) * Fraction(image + 1, 2 * image + 1) ** 2
+                good = good and Fraction(1, 16) < ratio <= Fraction(1, 9)
+            else:
+                good = good and ratio == Fraction(9, 4) and (image + 1) % 3 == 0
+    odd_parents = all(
+        ((image + 1) % 3 == 0) == ((2 * image - 1) % 3 == 0 and (2 * image - 1) // 3 % 2 == 1)
+        for image in range(1, 3001)
+    )
+    checks.check(
+        'for n <= 1200 and j < 12: w_(j+1)(n) / w_j(T(n)) is ((m+1)/(2m+1))^2 / 4, in (1/16, 1/9],'
+        ' at even n and 9/4 at odd n; m <= 3000 has an odd parent exactly when 3 | m + 1',
+        good and odd_parents,
+    )
+
+    # small starts: entrance into {1, 2}, and the even steps after it
+    limit = 1 << 16
+    entrance = [0] * (limit + 1)
+    for start in range(3, limit + 1):
+        value, steps = (start, 0)
+        while value >= start:
+            value = value // 2 if value % 2 == 0 else (3 * value + 1) // 2
+            steps += 1
+        entrance[start] = steps + entrance[value]
+    print(f'  the starts up to 2^16 enter {{1, 2}} after at most {max(entrance)} steps')
+    checks.check(
+        'every start up to 2^16 reaches 1; starts 1 to 15 enter {1, 2} after'
+        ' 0 0 4 1 3 5 10 2 12 4 9 6 6 11 11 steps, and 2 E_j(m) >= j - 13 for j <= 400',
+        entrance[1:16] == [0, 0, 4, 1, 3, 5, 10, 2, 12, 4, 9, 6, 6, 11, 11]
+        and all(2 * e >= j - 13 for m in range(1, 16) for j, e in enumerate(even_counts(m, 400))),
+    )
+
+    # the constants of Proposition 2 and its corollary
+    slope = 4 / 9 * (1 + 7 / (144 * math.log(2)))
+    checks.check(
+        'Proposition 2: (y/(2y-1))^2 / 4 - 1/16 = (4y-1)/(16 (2y-1)^2), which decreases and is at most'
+        ' 1/(8y), for 2 <= y <= 3000; its value at 2 is 7/144; delta_15 = 67/39204 and delta_N <='
+        ' 1/(18 (N + 2)) < 10^-6 at N = 2^16; 0.4756 < A_1 < 0.4757; 1/(3 ln 4) > 0.2404;'
+        ' A_1 ln(4)/100 < 0.0066 and 67/39204 + 0.0066 < 1/100',
+        all(
+            Fraction(1, 4) * Fraction(y, 2 * y - 1) ** 2 - Fraction(1, 16) == share_gap(y)
+            and share_gap(y + 1) < share_gap(y) <= Fraction(1, 8 * y)
+            for y in range(2, 3001)
+        )
+        and share_gap(2) == Fraction(7, 144)
+        and Fraction(4, 9) * share_gap(17) == Fraction(67, 39204)
+        and Fraction(4, 9) * share_gap(limit + 2) <= Fraction(1, 18 * (limit + 2)) < Fraction(1, 10**6)
+        and 0.4756 < slope < 0.4757
+        and 1 / (3 * math.log(4)) > 0.2404
+        and slope * math.log(4) / 100 < 0.0066
+        and Fraction(67, 39204) + Fraction(66, 10000) < Fraction(1, 100),
+    )
+    checks.check(
+        'Proposition 3: 3/8 < (49/80)^2; (17/33)^3 < (3/8)^2; 49/80 + 3/8 = 79/80',
+        Fraction(3, 8) < Fraction(49, 80) ** 2
+        and Fraction(17, 33) ** 3 < Fraction(3, 8) ** 2
+        and Fraction(49, 80) + Fraction(3, 8) == Fraction(79, 80),
+    )
+
+    # the masses S_j and the shares c_j, enclosed
+    low, high, marked_low, marked_high, largest = class_masses(depth)
+    scale = 1 << 200
+    below = [Fraction(marked_low[j], high[j]) for j in range(depth + 1)]
+    above = [Fraction(marked_high[j], low[j]) for j in range(depth + 1)]
+    print('  c_j for j = 0, 1, ...: ' + ' '.join(f'{float(below[j]):.4f}' for j in range(depth + 1)))
+    exact = (math.pi**2 / 54) / (math.pi**2 / 6 - 1)
+    checks.check(
+        f'for j <= {depth} the enclosure of c_j is narrower than 1/1000 and below 5/12,'
+        ' and c_0 = (pi^2/54) / (pi^2/6 - 1)',
+        all(above[j] - below[j] < Fraction(1, 1000) and above[j] < Fraction(5, 12) for j in range(depth + 1))
+        and float(below[0]) - 1e-9 <= exact <= float(above[0]) + 1e-9,
+    )
+    checks.check(
+        f'for j < {depth} the enclosures agree with S_(j+1) <= S_j and with'
+        ' S_j / 16 < S_(j+1) - (9/4) (S_j c_j) <= S_j / 9',
+        all(
+            low[j + 1] <= high[j]
+            and 16 * (4 * high[j + 1] - 9 * marked_low[j]) > 4 * low[j]
+            and 9 * (4 * low[j + 1] - 9 * marked_high[j]) <= 4 * high[j]
+            for j in range(depth)
+        ),
+    )
+    checks.check(
+        f'for j <= {depth} the enclosures agree with M_j <= S_j <= 2 sqrt(M_j)',
+        all(
+            largest[j] * scale <= high[j] and low[j] ** 2 <= 4 * largest[j] * scale**2 * 4**depth
+            for j in range(depth + 1)
+        ),
+    )
+
+
 def main() -> int:
     """Run the research-page checks and return the exit code."""
     args = evidence_parser(__doc__).parse_args()
@@ -406,6 +561,9 @@ def main() -> int:
 
     # 5. the least starts of sparse words
     check_sparse(checks, args.quick)
+
+    # 6. the finite facts behind the two criteria from the class of n + 1 modulo 3
+    check_class_criteria(checks, 8 if args.quick else 12)
     return checks.finish()
 
 

@@ -36,7 +36,7 @@ tier: 1
 depends_on:
   - L13486
 created: 2026-11-29T08:19:07Z
-updated: 2026-11-29T22:05:19Z
+updated: 2026-12-02T23:55:47Z
 ---
 
 # theory/g1_tower/L13487_bounded_spread_plateau_exclusion
@@ -250,6 +250,9 @@ contain no plateau of `2^(d-6)` runs of these two blocks, so they do not
 bear on the claim and are consistent with it. For comparison only,
 [[theory/g1_tower/L757_first_discrepancy_collision/_index|L757 bounds a colliding row's evaluated denominator through an exact first-discrepancy valuation]]
 (tier 0); Lemma G bounds `|Q(q)|` from below through integrality alone.
+[[theory/g1_tower/L13546_sparse_gap_plateau_floor/_index|L13546 reads the criterion at every block length down to one even step per block, bounds the orbit at the full contact of a forced convergent, and gets a floor for the entering integer without (F)]]
+(tier 0). At that block length (F) can fail where the floor holds:
+its evidence shows this at `d = 48`, `M = 2^24`.
 
 **Relation to the literature.** The search described on the card of
 L13486, made on 2026-11-29, found no source that states this exclusion,

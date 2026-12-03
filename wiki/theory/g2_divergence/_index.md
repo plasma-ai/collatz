@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-02T22:12:29Z
+updated: 2026-12-03T04:29:09Z
 ---
 
 # theory/g2_divergence
@@ -560,6 +560,50 @@ eps from the integers. Every constant is explicit. The one-ratio
 hypothesis (T) of L13516 asks for ln m and stays open; this method
 stops at the square of a logarithm. An author-recorded proof,
 complete on its page.
+
+[[theory/g2_divergence/L13545_path_cost_negative_base_weight/_index|L13545_path_cost_negative_base_weight/]]: The cost of the paths of L13516 is, up to the factor 5, the number
+of non-zero digits in base -3/2: d(m) + 1 <= w(m) <= 5 (d(m) + 1).
+So the one-ratio hypothesis (T) says that every integer has a
+positive proportion of non-zero digits in that base, and the floor
+of L13543 bounds the digit count from below. Costs of products are
+at most 34 times the product of the costs. The digit columns of
+consecutive squares are bounded from above by the cost of the root
+and from below by a second difference, and a polynomial floor for
+the cost is reduced, both ways, to a count of occupied columns. No
+hypothesis is proved. An author-recorded proof on two claims.
+
+[[theory/g2_divergence/L13547_entropy_route_all_scale_count/_index|L13547_entropy_route_all_scale_count/]]: The all-scale count of the entropy route, as a claim: for every
+X > 0 and every target t prime to 3, at least
+floor(X / (t^(21/10) D_all)) odd n < X reach t within
+10.46 log(n/t) ordinary steps and 3.4881 log(n/t) Syracuse steps,
+with D_all = 2^(71 + (21/10) K) < 2^(2^(2^19)). Conditional on one
+imported exponential-sum bound, through L13549, and on two lemmas of
+Lau's preprint. The proof is the route's Sections 2 to 8 and 10 to
+13, with clause (a) of L13549. A fresh-context review and a separate
+grade are filed: tier 1, for the implication from the imported
+statements to the statement, while L13549 stands at tier 1.
+
+[[theory/g2_divergence/L13548_entropy_route_density_constant/_index|L13548_entropy_route_density_constant/]]: The explicit lower density of the entropy route, as a claim: the
+starts whose Collatz orbit reaches 1 have lower natural density at
+least Delta = Lambda^N 3^(-q) 2^(-K) / (450 log(4/3)) >
+2^(-3^327513), with every deadline c log n for c > 3/log(4/3) and
+half of it at the critical deadline. Conditional on one imported
+exponential-sum bound, through L13549. No onset is given. The proof
+is the route's Sections 2 to 8 and 14, with clause (a) of L13549. A
+fresh-context review and a separate grade are filed: tier 1, for the
+implication from that bound to the statement, while L13549 stands at
+tier 1.
+
+[[theory/g2_divergence/L13549_common_total_modular_bridge/_index|L13549_common_total_modular_bridge/]]: The modular bridge of the entropy route, as a claim: from every
+positive integer prime to 3 there is a legal inverse path of exactly
+480000 odd steps and total valuation K = 240000 (2 * 3^327501 + 1)
+into any unit class mod 3^q, for every q up to 3570000, with
+K < 3^327513; and every unit class mod 3^(q + 480000) is reached by
+more than its share of the block words. Conditional on one imported
+exponential-sum bound, Theorem 5.1 of Vandehey, whose proof is not
+verified here. The proof is the route's Section 9. A fresh-context
+review and a separate grade are filed: tier 1, for the implication
+from that bound to the statement.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally

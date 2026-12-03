@@ -1,9 +1,9 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/certificate_barriers
 title: Barriers for certificates on words
-desc: Where several ways of certifying that no small integer follows a word give nothing. Grid determinants for the ramps 4j + 5 + b_j with a negative margin of precision over height, on the Thue–Morse bits at Hankel grids of dyadic stride and on every periodic tape at translated grids of stride five or more, with the bound that no grid of linear span separates the levels of the Thue–Morse tape. A family of words that a positive rational of small height follows while every positive integer follower is large, so that a floor read from the word alone fails there. A sparse word on which every polynomial with no integer root has a small margin while a form with a negative integer root has a linear one. On every class, polynomials of higher degree gain at most two bits per degree over the best affine form with no root at a positive follower. Sparse words on which a guard at any prime from a pair of nearby even letters caps the margin near the square root of the length. Heights estimated block by block, with absolute values added or with nonnegative pieces, which cannot certify a linear margin although a cheap form exists. Sparse staircase words on which every approximating row, of any height, has a denominator with as many changes of sign as its excess of order over degree allows. No tape is excluded.
+desc: Where several ways of certifying that no small integer follows a word give nothing. Grid determinants for the ramps 4j + 5 + b_j with a negative margin of precision over height, on the Thue–Morse bits at Hankel grids of dyadic stride and on every periodic tape at translated grids of stride five or more, with the bound that no grid of linear span separates the levels of the Thue–Morse tape. A family of words that a positive rational of small height follows while every positive integer follower is large, so that a floor read from the word alone fails there. A sparse word on which every polynomial with no integer root has a small margin while a form with a negative integer root has a linear one. On every class, polynomials of higher degree gain at most two bits per degree over the best affine form with no root at a positive follower. Sparse words on which a guard at any prime from a pair of nearby even letters caps the margin near the square root of the length. A report of sparse words on which every form of high margin needs a prime that divides no number 3^o - 2^l or 3^o + 2^l of a block of the word. Heights estimated block by block, with absolute values added or with nonnegative pieces, which cannot certify a linear margin although a cheap form exists. Sparse staircase words on which every approximating row, of any height, has a denominator with as many changes of sign as its excess of order over degree allows. No tape is excluded.
 created: 2026-12-02T14:47:31Z
-updated: 2026-12-02T21:51:29Z
+updated: 2026-12-03T05:22:10Z
 ---
 
 # Barriers for certificates on words
@@ -26,7 +26,8 @@ orbit.
 2 December 2026 in six works with the outside model
 `gpt-6.2-astra`: the statements on grids and the report on the
 Thue–Morse reflection in one; the family of Proposition 6 in another;
-Propositions 7 to 10 in a third; Proposition 11, Proposition 12 and
+Propositions 7 to 10 and the report on a prime that no block of the
+word shows in a third; Proposition 11, Proposition 12 and
 the two reports under it in a fourth; and the
 report under "A barrier is about its construction" and the report on
 the class of the start in two more. Theorems 1 and 2 and Propositions 3 and 6 to 12 were derived
@@ -708,6 +709,58 @@ roots have a 2-adic valuation with that denominator. So every such
 row has margin at most $\log_2(2\cdot3^L)$, while the grid with $d$ a
 multiple of $L$ gives the form that pays. For a prime $L$ one word
 defeats the $L-1$ grids between two multiples of $L$.
+
+*Report: a prime that every form of high margin needs, and that no
+block of the word shows.* The statement and its proof were read in
+full once and followed step by step; they are not derived here. The
+second reader of the work found that the obstruction stands, for the
+words it constructs.
+
+There are words of unbounded length $T$, each with exactly $3T/301$
+even letters, and primes $\pi>3$, with these properties, where $m$ is
+the least positive integer that follows the word.
+
+- **No block shows $\pi$.** For every block of consecutive letters of
+  the word, of length $l$ with $o$ odd letters, $\pi$ divides neither
+  $3^o-2^l$ nor $3^o+2^l$.
+- **Forms without $\pi$ earn almost nothing.** Every pair of integers
+  $A$, $B$ with $B>0$, $2^T\mid A+Bm$ and $\pi\nmid B$ has
+  $\lvert A\rvert+B\ge2^{T-h_T}$, with $h_T=o(T)$. That holds for every
+  $B$ built from 2, 3 and the prime factors of the numbers
+  $3^o\pm2^l$ of all the blocks, with any exponents.
+- **One form with $\pi$ earns almost everything.** There are integers
+  $p<0<q$ with $\pi\mid q$ and $\lvert p\rvert+q\le2^{h_T+1}$ such that
+  $qX-p$ has no integer root and its value at every positive follower
+  is a positive multiple of $2^T$. So every positive follower is at
+  least $2^{T-h_T-1}$.
+- **Degree does not help.** If a polynomial $G$ with integer
+  coefficients has degree $d\ge1$, leading coefficient prime to $\pi$
+  and $2^T\mid G(m)$, then $(T-\log_2H(G))/d\le h_T$, with the same
+  $h_T$ for every $d$ and $G$; and a polynomial above that margin is
+  divisible by $qX-p$.
+
+*The construction.* The word is made of cells of 301 letters with
+three even letters each, in three patterns that stand for the digits
+$-1$, 0 and 1. With $Q=2^{301}/3^{298}$ and $U=2^{100}/3^{99}$, a
+theorem of Chebotarev gives primes $\pi$ for which the order $P$ of
+$Q$ modulo $\pi$ is divisible by any prescribed finite set of primes,
+while $Q$ is an $s$-th power modulo $\pi$ and $U$ has order $s$
+modulo $s$-th powers, for one fixed prime $s>1806$; so $\varphi(P)/P$
+can be made as small as wanted. The digits
+are the coefficients of $\prod_{v\mid P}(1-z^{P/v})$ modulo $z^P-1$,
+with $v$ over the primes dividing $P$, repeated with period $P$, and
+the word has $T=301\lfloor(P-1)/2\rfloor$ letters. Its rational
+follower $p/q$ has $\pi\mid q$ and
+$h_T=\log_2\max(\lvert p\rvert,q)=O(1+\varphi(P))$. The work replays
+two instances letter by letter, the smaller with $\pi=1995421$,
+$P=420$ and 62909 letters.
+
+*What it says and does not say.* On these words the primes that the
+blocks of the word show are the wrong primes: every form built from
+them fails, and the form that pays uses a prime that no block shows.
+It is a statement about these words. It gives no bound for every
+sparse word, and a certificate that makes new primes by addition is
+outside it.
 
 ## Heights estimated block by block
 

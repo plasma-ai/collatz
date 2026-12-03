@@ -27,7 +27,7 @@ tier: 2
 lean: Collatz.L715.claim
 depends_on: []
 created: 2026-09-07T00:00:00Z
-updated: 2026-11-11T04:14:12Z
+updated: 2026-12-03T04:29:09Z
 ---
 
 # theory/g2_divergence/L715_explicit_positive_density_log_time
@@ -182,8 +182,13 @@ same author's predecessor-density note]], which reuses this construction's
 estimates without the clock; no corpus claim states it.
 [[research/g2_divergence/positive_density_constant/_index|The explicit-constant
 attack]] seeks a constant with fewer exponential levels than these recipe
-values and than Lau's later record; it reduces the needed seed to an open
-averaged coverage bound and claims no improved constant.
+values and than Lau's later record; its sketch reduces the needed seed to an
+open averaged coverage bound, and the entropy route filed under it gives the
+constants of
+[[theory/g2_divergence/L13547_entropy_route_all_scale_count/_index|L13547]]
+and
+[[theory/g2_divergence/L13548_entropy_route_density_constant/_index|L13548]]
+(tier 1 for the implication from the statements they import).
 
 - [x] Re-bind the warrant to the Lean v4.34.1 tree, whose L715 row's surface
   gained the boundary entry `PProd`: the fresh fidelity review and grade under

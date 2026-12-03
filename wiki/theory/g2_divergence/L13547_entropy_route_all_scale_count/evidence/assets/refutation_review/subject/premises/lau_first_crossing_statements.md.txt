@@ -1,0 +1,59 @@
+# Statements of Lau's preprint that the proof imports
+
+Source: Kenny Lau, *Explicit positive lower density for the Collatz
+Conjecture*, Hexagon preprint 2610.00249, version 2. The statements below
+were read on the page images of the print, pages 14, 15 and 61, on
+2 December 2026; the three page images are beside this file (`p-14.png`,
+`p-15.png`, `p-61.png`) and govern where this rendering differs from them.
+The library holds these statements at read status "claims checked"; their
+proofs are not verified in the corpus and are outside the subject.
+
+## Section 5.1, page 14: scales, the line and the families
+
+With `e_delta = ceil(delta/100)`. For an integer scale `delta >= 256`, put
+`l_delta = floor(3 delta/5)`, `d_lo = delta - l_delta`,
+`d_hi = delta + l_delta`, and, with `B_0(n) = ceil(n log2 3)`, the shift
+radius `r_delta = 2 l_delta - B_0(l_delta) - 2 e_delta`. For an integer
+shift `u` define the line
+
+    H_(delta,u)(d) = 2 delta + B_0((d - delta)_+) - B_0((delta - d)_+) + u - r_delta,
+
+where `x_+ = max(x, 0)`. For all integers `delta >= 256`, `u` and `d >= 0`,
+
+    |H_(delta,u)(d) - (2 delta + (d - delta) log2 3 + u - r_delta)| < 1.      (5.2)
+
+**Lemma 5.1 (Shift radius).** For `delta >= 256`,
+`(229/1000) delta - 4 < r_delta <= (23/100) delta`.
+
+A word `w` belongs to the first-crossing family `FC_u(delta, R)`, where `R`
+is a non-negative integer, if `d_lo < |w| <= d_hi`, its partial degrees stay
+strictly below the line at lengths `d_lo, ..., |w| - 1` (so `|w|` is the
+first crossing), and `H_(delta,u)(|w|) <= deg(w) <= H_(delta,u)(|w|) + R`.
+Such a family is finite and prefix-disjoint (the print cites its
+Lemma 15.2).
+
+## Page 15
+
+**Lemma 5.2 (Weight, offset and source of a first-crossing word).** Let
+`delta >= 256`, `u` and `R >= 0` be integers, and let `w` be in
+`FC_u(delta, R)`. Then
+
+1. `2^(-R-1+r_delta-u) (3/4)^delta < wt(w) < 2^(1+r_delta-u) (3/4)^delta`;
+2. `0 < off(w) < 2^delta`;
+3. if `u = r_delta`, then `16^(e_delta) wt(w) < 1/2`;
+4. for every odd `n >= 16^delta`,
+   `2^(u-r_delta-2) (4/3)^delta n < src(w, n) < 2^(R+1+u-r_delta) (4/3)^delta n`.   (5.4)
+
+In the print's proof of this lemma, `wt(w) = 3^(|w|) 2^(-deg(w))` and
+`wt(w) src(w, n) = n - off(w)`.
+
+## Page 61
+
+**Lemma 15.7 (First-crossing families and the mask).** Let `delta >= 256`,
+`R >= 0` and `0 <= u <= 2 r_delta` be integers. Then
+
+    1 - mass(FC_u(delta, R)) <= 2^116 delta^(-6) + 2^(-(R+1)),
+    mass({w in FC_u(delta, R) : 2|w| > H_(delta,u)(|w|) + floor(delta/8)}) <= 2^113 delta^(-6);
+
+the words of the second set are those failing the mask (5.9) of the print
+at scale `delta` and shift `u`.

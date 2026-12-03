@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-12-01T20:29:04Z
+updated: 2026-12-02T23:22:46Z
 ---
 
 # library
@@ -1552,6 +1552,12 @@ Lagarias's Conjecture A), so log pi_a(x)/log x -> 1. Positive targets come
 from Mazur's predecessor-density theorem; negative ones from a new 3x - 1
 analogue argued by porting Mazur's argument. Lean development on
 v4.30.0-rc2, not built here. Statements checked; proof not verified here.
+
+[[el_jaouhari_2026_uniform_syracuse_atoms/_index|el_jaouhari_2026_uniform_syracuse_atoms/]]: Zenodo preprint stating a lower bound c 3^-n for every atom of the Syracuse
+law mod 3^n at unit residues, the L^q regularity of the limiting density
+exactly for q < 2, and predecessor counts x^(1-o(1)) within a clock. Unread
+here beyond the record's abstract; the entropy route credits its
+selected-block framework and gives the arguments it uses.
 
 [[elia_tucker_2015_consecutive_integers_collatz/_index|elia_tucker_2015_consecutive_integers_collatz/]]: Counterexamples to Garner's proposed classification of adjacent equal-height trajectories; a source for testing exhaustive stem rules, with no universal convergence conclusion imported.
 
@@ -3353,6 +3359,18 @@ are polymatroid rank functions. Context for the sheaf max-flow/min-cut
 entry on the L528 DIV/CARRY door, which reopens on a cut functional
 separating 3n+1 from 5n+1.
 
+[[leen_2026_gaussian_law_collatz_total_stopping_times/_index|leen_2026_gaussian_law_collatz_total_stopping_times/]]: Zenodo preprint stating that the positive integers whose orbit reaches 1
+have a natural density h > 0 and that their total stopping times obey a
+Gaussian law around (2/log(4/3)) log n in shortcut steps. Unread here
+beyond the record's abstract; the entropy route uses it only to compare
+deadlines.
+
+[[leen_2026_tilted_3_adic_syracuse_laws/_index|leen_2026_tilted_3_adic_syracuse_laws/]]: Zenodo preprint on the 3-adic law of the Syracuse offset series under
+geometric gaps of parameter theta: absolute continuity with finite relative
+entropy at theta = 1/4 and on [1/2, 0.550024], by a carry-aware chi-square
+inequality for ternary digits. Unread here beyond the record's abstract; the
+entropy route credits its information rules and proves them itself.
+
 [[lefevre_et_al_2009_thin_sets_integers_harmonic_analysis_p_stable_random_fourier_series/_index|lefevre_et_al_2009_thin_sets_integers_harmonic_analysis_p_stable_random_fourier_series/]]: Characterizes Sidon and Rider sets through p-stable random Fourier norms and
 bounds the largest quasi-independent subset of a finite set, one with no
 vanishing sum with coefficients in {-1,0,1}, from below by those norms.
@@ -4551,6 +4569,12 @@ verified.
 
 [[rstation_2026_syracuse_fourier_renewal/_index|rstation_2026_syracuse_fourier_renewal/]]: Unrefereed first-crossing decomposition motivating a re-derived joint-law identity; no external certificate or asymptotic premise is imported.
 
+[[rstation_2026_uniform_linear_lower_bound_predecessor_counts/_index|rstation_2026_uniform_linear_lower_bound_predecessor_counts/]]: rStation web paper 10, version 3. It states that at least c x/a integers
+n <= x have a in their Collatz orbit, for every a prime to 3 and x >= a
+with one absolute c, from a floor for the joint law of the Syracuse offset
+and the total valuation, given one mixing input from other rStation papers.
+Theorems 1 and 2 read on the web page; no proof verified.
+
 [[ru_vojta_1997_subspace_moving_targets/_index|ru_vojta_1997_subspace_moving_targets/]]: Ru–Vojta (1997): Schmidt's subspace theorem for moving hyperplanes whose
 heights are o(h(x)), concluding on an infinite index subset, with Cartan's
 conjecture and Wirsing's theorem with moving targets.
@@ -5116,6 +5140,13 @@ divisor function irrational at 1/b for integers b below -1, and every sum of
 d(n) a_n/b^n with digits a_n from a finite set without 0 irrational, through
 long runs of zeros in the base-b expansion. Context for the corpus's
 irrationality line for Tschakaloff and Mahler values at rational points.
+
+[[vandehey_2016_differencing_methods_korobov_type_exponential_sums/_index|vandehey_2016_differencing_methods_korobov_type_exponential_sums/]]: arXiv preprint bounding the sums of e(a b^n/m) over n <= N by a variant of
+Weyl differencing, with every constant given by a recursion. Its Theorem 5.1
+is the estimate that the entropy route's routing theorem imports for powers
+of 2 modulo powers of 3. Theorem 5.1 checked against an HTML rendering of
+the arXiv version and against the page images of its PDF; proof not
+verified.
 
 [[vardi_1998_prime_percolation/_index|vardi_1998_prime_percolation/]]: Builds a random model of Gaussian primes and locates the critical step size
 for an unbounded walk, supporting the conjecture that no bounded-step walk

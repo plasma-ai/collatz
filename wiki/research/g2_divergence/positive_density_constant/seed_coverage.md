@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T17:45:00Z
-updated: 2026-12-01T19:52:09Z
+updated: 2026-12-03T04:29:09Z
 ---
 
 # research/g2_divergence/positive_density_constant/seed_coverage
@@ -489,14 +489,19 @@ prime to 3: some choice of labels sends y into the class of x, and the
 reconstruction in Theorem D's proof makes the word of those 2N letters valid
 at x, with letter sum N(P + 1) and source ≡ r (mod 3^K).
 
-The identity and the two exact values are elementary. The bound ρ is not
-established here: it needs an explicit estimate of Korobov type for the sums
-of e(u·2^a/3^h) over a full period, at conductors above m + 2, and no such
-estimate is carded or checked. Unverified estimates with an explicit bound of
-that type need m near K/11. The letter sum is then near 3^(K/11), which is
-Lau's single letter with a smaller exponent and removes no level. Unlike
-Theorem D the route would come with explicit constants, and every word has
-the same letter sum, which a count at fixed total can use.
+The identity and the two exact values are elementary.
+[[research/g2_divergence/positive_density_constant/entropy_route/s09_common_total_routing|Theorem 9.1
+of the entropy route carries the construction out for K ≤ 3570000, with
+m = 327500 and N = 240000]] (author-recorded; reviewed as L13549, at tier 1
+for the implication from the bound it imports). It takes
+ρ = e^(−19) from
+[[../library/vandehey_2016_differencing_methods_korobov_type_exponential_sums/theorem_5_1|Vandehey's
+explicit bound for the sums of e(u·2^a/3^h)]] (claims checked; proof not
+verified), and its letter sum N(P + 1) is below 3^327513. So m is near K/11
+and the letter sum near 3^(K/11), which is Lau's single letter with a
+smaller exponent and removes no level. Unlike Theorem D the route comes with
+explicit constants, and every word has the same letter sum, which a count at
+fixed total uses.
 
 ### A smaller conductor
 
@@ -504,16 +509,22 @@ The seed must reach a class mod 3^(d0) because Lau's good residues live at
 that depth, and d0 comes from the Fourier mixing constants, steps 1 to 5 of
 the [[research/g2_divergence/positive_density_constant/loss_ledger|loss
 ledger]]. A floor proved from the entropy of the offset law's refinements
-need not pass through those constants. That is the method of Leen's and
-El Jaouhari's Zenodo preprints of October 2026, which the rStation paper
-builds on; neither is carded here. Unverified estimates of this kind put a
-cylinder with a uniform floor on every lift at a depth near 3.6·10^6, about
-2^22 against d0 ≈ 2^162. No page derives that estimate. If it held, every
-route above would be needed only at K near 2^22, and the common-total blocks
-would give a letter sum below 3^327513 and a constant 2^(2^k) with k near
-519100. The count that consumes the seed would change too, since Lau's
-Proposition 7.1 is tied to his residues, so this lead replaces links 1 and 2
-as well as link 3.
+need not pass through those constants. That is the method of
+[[../library/leen_2026_tilted_3_adic_syracuse_laws/_index|Leen's paper on
+tilted Syracuse laws]] and
+[[../library/el_jaouhari_2026_uniform_syracuse_atoms/_index|El Jaouhari's
+paper on uniform Syracuse atoms]] (both unread here), which the rStation
+paper builds on.
+[[research/g2_divergence/positive_density_constant/entropy_route/_index|The
+entropy route derives such a floor]] (author-recorded; reviewed with L13547
+and L13548, each at tier 1 for the implication from what it imports): one
+cylinder of depth q = 3561250, about 2^22 against d0 ≈ 2^162, with a uniform
+floor on every lift. With the common-total blocks as its seed it gives a
+lower density above 2^(−3^327513) and an all-scale constant 2^(2^k) with k
+near 519097. Its count does not pass through Lau's Proposition 7.1, so it
+replaces links 1 and 2 as well as link 3. A shorter legal route from 1 into
+that cylinder would lower its constant: by the reading of its Section 14 on
+its index page, RC(q, L) with L linear in q would give a density 2^(−O(q)).
 
 ### Coverage from the root 1
 
@@ -608,5 +619,6 @@ gives no reason to expect one.
 - **Constants for the growing alphabet.** Read the floor behind Lemma 11 of
   the rStation paper for explicit constants and for the least cylinder depth
   h0 it allows. R(d0, b) with b up to about 2^325 is enough for the sketch.
-- **The sums behind the common-total blocks.** Card an explicit Korobov-type
-  estimate and check the bound ρ at the conductors above m + 2.
+- **The sums behind the common-total blocks.** Check Theorem 9.1 of the
+  entropy route, and the proof of Vandehey's Theorem 5.1 that its bound ρ
+  rests on.

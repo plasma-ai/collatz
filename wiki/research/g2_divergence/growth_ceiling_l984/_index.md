@@ -17,18 +17,43 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-12-02T19:04:57Z
+updated: 2026-12-03T05:22:10Z
 ---
 
 # research/g2_divergence/growth_ceiling_l984
 
 [[research/g2_divergence/_index|..]]
 
+[[research/g2_divergence/growth_ceiling_l984/class_proportion_criteria|class_proportion_criteria]]: Two restatements of the uniform linear floor of the even steps as
+statements about one congruence class, summed over every positive
+integer. With weights 4^(-E_j(n)) / (n + 1)^2 the total mass S_j is
+the weight of the cheapest start to a square root, the floor holds
+exactly when S_j decays exponentially, the share c_j of the class
+n + 1 = 0 mod 3 is below 5/12 at every clock, and the saving
+5/12 minus the mean share lies between two multiples of the decay
+rate, up to a constant under 10^-6: a saving above that constant
+gives the floor, and the floor gives a positive saving. With weights
+(n + 1)^(-3/2), the exponential decay of one signed sum gives the
+floor and is a continuation property of one power series. All of it
+is proved here; none of it proves the floor.
+
 [[research/g2_divergence/growth_ceiling_l984/evidence/_index|evidence/]]: Exact finite checks of the growth-ceiling research page: the canonical
 word's seed, its Tschakaloff form and a 2^2048 non-realization control,
 the margins of L774's pair at q = 2/3, the shadow window identity,
 the window-density survey with pinned witness rows, and the table of
-the least starts of sparse words with the search that computes it.
+the least starts of sparse words with the search that computes it;
+and the finite facts of the page on the class of n + 1 modulo 3.
+
+[[research/g2_divergence/growth_ceiling_l984/reported_obstructions|reported_obstructions]]: Six reports on ways of proving the uniform linear floor for the even
+steps that give nothing: ranks read from the binary digits of n + 1
+with matrix products bounded on both sides of a window or unitary on
+the prefix, and one rank that scans every ternary scale; a price
+charged between two congruent ends of an orbit; a price on late
+digits that fails on rationals; and phase scores invariant under the
+move from 2m to 3m. Each statement was
+proved in a working text and read by a second reader; this page's
+author read the statements and did not derive the proofs. Nothing
+here has a tier, and nothing here bounds an orbit.
 
 ***
 
@@ -95,6 +120,7 @@ proof). In `y`-coordinates the same seed reads
    consecutive runs and gaps spans a window of end-to-start ratio above
    `log_2 3 + eta`. So `E_t / log t -> infinity` on every orbit.
    [[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501 (tier 0), clause (i), gives the count of runs a rate: an orbit with at least half of its first t steps odd has at least about `(ln t)(ln ln t)/530` runs before time t, with explicit constants]].
+   [[theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_index|L13550 (tier 0), clause (b), raises the constant of that rate to `1/C` with `C < 48.96`, in the limit]].
    [[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534 (tier 0) gives the even steps a squared logarithm: `E_t >= (log2 t)^2/400` up to a term in the seed, from `2^1000` steps on]].
 4. **Held** ([[theory/g1_tower/L824_normalized_cluster_seed_irrationality/_index|L824]],
    tier 1). For every fixed `J`, the `J + 1` runs starting at `r_k`, with
@@ -110,8 +136,9 @@ No link toward the target has moved. The best floor proved for the even
 steps is that of L13534, about `(log2 t)^2/400`, and the target would
 improve it to linear; that order is the reach of the argument of
 L13534, by the remark described under "Two-base digit methods". For
-the runs the best floor is that of L13501 (i), of order
-`log t log log t`. L983 gives `omega(log t)` together with the
+the runs the best floor is of order `log t log log t`: that of
+L13501 (i), and that of L13550 (b), which has a larger constant in the
+limit. L983 gives `omega(log t)` together with the
 cluster law, and
 [[theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512 gives every multiple of `log t` with one constant for every seed]];
 the rest of the page is the
@@ -170,6 +197,7 @@ for every number of runs at once, with explicit constants, where L823
 and L824 hold for each fixed `J` from a threshold that is not
 effective. The ramp words below have about `(2t)^(1/2)` runs and
 even steps before time t and are not touched by these two bounds.
+[[theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_index|L13550 (tier 0), clause (b), lowers the 1100 of the first bound to 50, in the limit and without an explicit threshold in t]].
 
 `S` contains explicit words. The simplest is the **linear ramp**
 
@@ -811,6 +839,30 @@ integer polynomial P with non-zero constant term and coefficients at
 most 13 in absolute value, whatever its exponents. This is a statement
 about every positive integer and one division. It is open, and it is a
 restatement of the polynomial bound, not a step toward it.
+
+### The share of one class modulo 3
+
+[[research/g2_divergence/growth_ceiling_l984/class_proportion_criteria|A page restates the linear floor as a statement about the class of `n + 1` modulo 3, summed over every positive integer]].
+With the weights `4^(-E_j(n)) / (n + 1)^2` the share of the class 0 is
+below `5/12` at every clock. An upper mean of the shares below `5/12`
+by more than a constant under `10^-6` gives the floor, and the floor
+gives a positive saving: up to that constant the saving lies between
+`0.2404` and `0.4757` times the rate at which the total mass decays,
+and that mass is the weight of the cheapest start to a square root. The exponential decay of one
+signed sum with the weights `(n + 1)^(-3/2)` would also give the
+floor. So the share of a class is the floor under another name, not a
+step toward it.
+
+### Ranks, prices and scores that give nothing
+
+[[research/g2_divergence/growth_ceiling_l984/reported_obstructions|A page of six reports lists ways of proving the linear floor that give nothing]]:
+ranks read from the binary digits of `n + 1` beyond those that
+[[theory/g2_divergence/L13542_discrete_digit_rank_obstruction/_index|L13542 (tier 0)]]
+excludes, a price charged in the game of L13506 between two congruent
+ends of an orbit, a price on late digits that fails on rationals, and
+phase scores for (T) that are invariant under the move from `2m` to
+`3m`. The statements were read there and their proofs were not
+derived; none is a step toward the target.
 
 ## What would reopen the target
 

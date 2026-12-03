@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T17:10:00Z
-updated: 2026-11-29T10:34:35Z
+updated: 2026-12-03T03:13:03Z
 ---
 
 # research/g0_cycles/sdw_ceiling_anatomy_l116/doors/tower_kill
@@ -64,3 +64,5 @@ flat-case proof runs verbatim with log_2 R = log_2 f(m).
 it gives ln K < 1070 m / ln(2 + m), and for the spread only
 log_2 R <= exp(O(m / ln m)), which is not a partial kill in the sense
 above.
+[[theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_index|L13550 (tier 0) lowers the constant 1070 to below 49 at large m, and is below m ln(log_2 3) from ln m >= 159]];
+it gives no more for the spread.

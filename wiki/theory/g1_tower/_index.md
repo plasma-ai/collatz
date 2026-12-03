@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-12-02T13:55:59Z
+updated: 2026-12-03T03:37:30Z
 ---
 
 # theory/g1_tower
@@ -784,6 +784,36 @@ scale 4^m. The proof is the determinant of L13539 on the grid
 i + hj, with a larger common power of the variable, used also on a
 window in the middle of a word. At period four the same bound is
 negative.
+
+[[theory/g1_tower/L13544_uniform_ramp_suffix_floor/_index|L13544_uniform_ramp_suffix_floor/]]: A floor that holds for every binary tape of the ramp with run
+lengths 4j + 5 + w_j: a rational with odd denominator that writes
+the 2n runs from run s on, n = floor(sqrt(s)/20), s >= 1600, has
+height above 2^(s n), so a positive integer that starts there has
+more than s^(3/2)/40 bits. The start is at the cut: for an orbit
+that wrote the earlier runs the value at the cut is far larger
+anyway, and nothing follows for its own start. No tape is excluded.
+An author-recorded proof on one claim of the corpus.
+
+[[theory/g1_tower/L13546_sparse_gap_plateau_floor/_index|L13546_sparse_gap_plateau_floor/]]: A linear floor for the integer that enters a plateau with one even
+step per block: for 64 <= M <= 2^(d/2) and a binary tape of spread
+at most one, every positive integer whose orbit begins with the M
+blocks 1^d 0^(1 + b_i) is at least 2^(dM/25). The forcing criterion
+of L13486 is shown to hold for every gap from one even step up, a
+forced convergent bounds the orbit at its full contact, and the
+numerical condition of L13487 is not used: it fails at these
+parameters. The bound is for the entering integer only. An
+author-recorded proof on two claims.
+
+[[theory/g1_tower/L13551_two_band_plateau_floor/_index|L13551_two_band_plateau_floor/]]: A floor for the integer that enters a plateau whose odd and even run
+lengths vary: if the excess of the odd runs over d and of the even
+runs over 1 each stay within a band about a line, and the two widths
+are small against d, then every positive integer whose orbit begins
+with the M blocks is at least 2^(dM/25), for d >= 600 and
+64 <= M <= 2^(d/2). The proof weighs the coefficients of the block
+identity at the places infinity, 2 and 3, forces a convergent of low
+degree, and bounds the orbit at its full contact. It covers two
+binary tapes of spread at most one, and every pair of binary tapes
+when M <= d/100.
 
 [[theory/g1_tower/L1450_unequal_toll_pair_exclusion/_index|L1450_unequal_toll_pair_exclusion/]]: The fixed-gap schedule d_next = ceil(6d/5), g = ceil(3d/10)
 has no nonnegative integer realizer. An unequal-toll determinant

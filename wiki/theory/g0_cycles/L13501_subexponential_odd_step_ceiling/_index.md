@@ -29,7 +29,7 @@ depends_on:
   - L328
   - L13500
 created: 2026-11-29T09:42:17Z
-updated: 2026-12-02T07:01:40Z
+updated: 2026-12-03T03:13:03Z
 ---
 
 # theory/g0_cycles/L13501_subexponential_odd_step_ceiling
@@ -99,7 +99,9 @@ of
 [[theory/g0_cycles/L13499_few_circuit_cycle_finiteness/_index|L13499, ln K = o(m), with computable bounds]]:
 a positive cycle with `m < c ln K` has `ln(2 + m) < 1070 c`. L13499
 reaches its conclusion from the 1984 theorem of Evertse alone, without
-explicit bounds. Apart from L13499, no claim of the corpus bounds K,
+explicit bounds. Apart from L13499 and
+[[theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_index|L13550 (tier 0), which has the same two bounds with smaller constants at large m]],
+no claim of the corpus bounds K,
 the ratio of bit heights of circuit starts, or the spread of a cycle by
 a function of m that grows more slowly than every exponential. In
 [[theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116 (tier 0)]], the
@@ -145,8 +147,9 @@ Two consecutive runs are separated by at least one even term.
   clusters of runs, nor clause (a) of L13512, which bounds a game and
   not orbits.
   [[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534 (tier 0) proves more for the even steps: about `(log2 t)^2/400`, from `2^1000` steps on]].
-  That claim counts even steps and not runs, so for the number of runs
-  the floor here is the best proved.
+  That claim counts even steps and not runs. For the number of runs,
+  [[theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_index|L13550 (tier 0), clause (b), gives the same floor with `1/C`, `C < 48.96`, in the place of `1/530`, in the limit]];
+  the floor here has the explicit threshold `ln L >= 12`.
 - **It is asymptotic only**, as claim (i) is. The bound of claim (i)
   is below the elementary `(log2 3)^M` of (F4) only when
   `ln(2 + M) > 530 / ln(log2 3) = 1150.7...`. So the floor exceeds the
@@ -168,6 +171,8 @@ the proof uses the one-circuit estimate. Against
 which gives `ln K < 0.46057 m + ln m + 2.72` in every range `m >= 78`,
 claim (ii) is weaker for every `m >= 78` with `ln(2 + m) <= 2323`, and
 stronger only once `ln m >= 2324`.
+[[theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_index|L13550 (tier 0), clause (c2), is below the dominating term `(log2 3)^m` of that ceiling from `ln m >= 159`]],
+through a count of the fast crossings with a smaller exponent.
 
 **It gives nothing for the ladder of excluded m.**
 [[../library/hercher_2023_no_mcycles_91/_index|Hercher's Theorem 23]]

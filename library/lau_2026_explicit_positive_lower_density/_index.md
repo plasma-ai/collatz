@@ -16,7 +16,7 @@ sources:
   Hexagon preprint hexagon:2610.00249, version 2, October 21, 2026, 71 pages.
 license: CC-BY-4.0
 created: 2026-11-02T19:52:09Z
-updated: 2026-12-01T18:06:41Z
+updated: 2026-12-02T23:22:46Z
 ---
 
 # Lau (2026): explicit positive lower density for the Collatz conjecture
@@ -168,7 +168,11 @@ are Proposition 4.1 (pages 10 and 13) with Lemma 4.7 (page 12); the constraints
 Lemma 6.13 and the census (6.13) (pages 21–22); Proposition 8.4 with displays
 (8.3)–(8.4) (page 25); the three cases of the Fourier bound set out on page 40,
 with Lemma 13.26 (page 57) and Lemmas 14.2 and 14.3 (page 58); and Theorem 14.6
-(page 59). The Fourier bound of Sections 9–14, the proofs of the estimates of
+(page 59). For the terminal family that the entropy route takes over, the
+definitions of Section 5.1 with Lemma 5.1 and display (5.2) (page 14), the
+statement of Lemma 5.2 (page 15) and the statement of Lemma 15.7 (page 61)
+were read against the page images. The Fourier bound of Sections 9–14, the
+proofs of the estimates of
 Sections 4–6, 8, 15 and 16 and the finite computations of Appendix A were not
 checked in this reading; "Checks on record" lists what the Lean build and the
 two further readings cover.
@@ -272,3 +276,7 @@ section]] records from Mazur's predecessor note; the explicit constants come
 only through Theorem 1.3, as the
 [[lau_2026_explicit_positive_lower_density/corollary_1_6|Corollary 1.6 page]]
 derives.
+[[../wiki/research/g2_divergence/positive_density_constant/entropy_route/s10_terminal_crossing|Section 10
+of the entropy route takes over the terminal first-crossing family, the
+estimates of Lemma 5.2 and the omission bound of Lemma 15.7]], at this card's
+read status: the statements were read and their proofs were not verified.

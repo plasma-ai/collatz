@@ -44,7 +44,7 @@ status: proved
 tier: 0
 depends_on: ["L1201"]
 created: 2026-12-02T20:55:00Z
-updated: 2026-12-02T21:00:38Z
+updated: 2026-12-03T05:22:10Z
 ---
 
 # theory/g2_divergence/L13542_discrete_digit_rank_obstruction
@@ -277,12 +277,15 @@ claim falls with it.
   reader lie in no group $\gamma\mathbb Z$, the lattice of section 2.1
   of the proof is missing, and the unit drop too. The claim is silent
   on them.
+  [[research/g2_divergence/growth_ceiling_l984/reported_obstructions|A page of reports has two statements for such readers, with matrix products bounded on both sides of a window or unitary on the prefix, read once and not derived]].
 - **Not readers that compare.** A rank that updates counters by
   comparisons, or takes a maximum of several readers, is not a digit
   reader. One case is within reach of the proof and is not claimed:
   sections 4 and 5 use only a reader with weights in
   $\mathbb N\cup\{-\infty\}$ in the arithmetic of maximum and sum,
-  finite on every word, with the two step inequalities.
+  finite on every word, with the two step inequalities. The same page
+  of reports has a statement for one rank that compares, a largest
+  prefix sum over every ternary scale.
 - **Not other numerals.** The digits are binary. A reader of the
   ternary digits of $y$, or of a mixed numeral, is outside.
 - **Not growing size.** The size $D$ is fixed. A family of readers

@@ -6,7 +6,7 @@ tags: []
 sources:
 - Evertse and Ferretti, A further improvement of the Quantitative Subspace Theorem, Annals of Mathematics 177 (2013), 513-590.
 created: 2026-10-27T17:25:42Z
-updated: 2026-11-29T13:45:39Z
+updated: 2026-12-03T03:14:09Z
 ---
 
 # Theorem 3.1: absolute simultaneous inequalities
@@ -100,6 +100,13 @@ over $\mathbb Q$ with $S=\{\infty,2,3\}$, $R=n+1$, $H^*=1$, $D=1$ and
 $\varepsilon=1/16$, to count the fast crossings of a factor 16 in bit
 height on an orbit; its proof page checks each hypothesis against the
 statement above.
+
+[[../wiki/theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_index|L13550 consumes this theorem for the number of spaces alone]],
+over $\mathbb Q$ with $S=\{\infty,2,3\}$, in every dimension $n$ from 2
+to $\lceil r/2\rceil$ for a number $r$ of circuits, with $R=n+1$,
+$H^*=1$, $D=1$ and $\varepsilon=1/100$, to count the same crossings
+from the deepest half of their runs; its proof page checks each
+hypothesis against the statement above.
 
 [[../wiki/theory/g1_tower/L13502_depth_change_deviation_count/_index|L13502 consumes this theorem for the number of spaces alone]],
 over $\mathbb Q$ with $S=\{\infty,2,3\}$, in every dimension $n$ from 2

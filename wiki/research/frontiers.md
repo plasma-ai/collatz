@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-02T14:09:34Z
+updated: 2026-12-03T03:13:03Z
 ---
 
 # research/frontiers
@@ -2583,9 +2583,11 @@ on, by an elementary and effective argument that uses positivity and
 integrality together; it cannot give a power of t, and a remark on its
 proof page shows that its estimates give no larger order than
 `(log t)^2`, with any choice of windows and grids.
-[[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501 (tier 0), clause (i), gives the best floor proved for the runs]]:
+[[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501 (tier 0), clause (i), gives a floor for the runs]]:
 at least about `(ln t)(ln ln t)/530`, with explicit constants, at
-times too large to compute with. The
+times too large to compute with.
+[[theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_index|L13550 (tier 0), clause (b), gives the best constant proved for that floor, `1/C` with `C < 48.96`, in the limit]].
+The
 [[research/g2_divergence/growth_ceiling_l984/_index|growth-ceiling attack]]
 records the surviving density-one words, with unboundedly many runs in
 every window of a fixed multiple of the bit length. The approximants by

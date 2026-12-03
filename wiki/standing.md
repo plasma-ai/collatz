@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-02T22:17:20Z
+updated: 2026-12-03T04:29:09Z
 ---
 
 # standing
@@ -5750,3 +5750,11 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13541 | [periodic phase ramp exclusion](theory/g1_tower/L13541_periodic_phase_ramp_exclusion/_index.md) | g1_tower | proved | 0 |  |
 | L13542 | [discrete digit rank obstruction](theory/g2_divergence/L13542_discrete_digit_rank_obstruction/_index.md) | g2_divergence | proved | 0 |  |
 | L13543 | [signed two order walk floor](theory/g2_divergence/L13543_signed_two_order_walk_floor/_index.md) | g2_divergence | proved | 0 |  |
+| L13544 | [uniform ramp suffix floor](theory/g1_tower/L13544_uniform_ramp_suffix_floor/_index.md) | g1_tower | proved | 0 |  |
+| L13545 | [path cost negative base weight](theory/g2_divergence/L13545_path_cost_negative_base_weight/_index.md) | g2_divergence | proved | 0 |  |
+| L13546 | [sparse gap plateau floor](theory/g1_tower/L13546_sparse_gap_plateau_floor/_index.md) | g1_tower | proved | 0 |  |
+| L13547 | [entropy route all scale count](theory/g2_divergence/L13547_entropy_route_all_scale_count/_index.md) | g2_divergence | proved | 1 |  |
+| L13548 | [entropy route density constant](theory/g2_divergence/L13548_entropy_route_density_constant/_index.md) | g2_divergence | proved | 1 |  |
+| L13549 | [common total modular bridge](theory/g2_divergence/L13549_common_total_modular_bridge/_index.md) | g2_divergence | proved | 1 |  |
+| L13550 | [deepest half crossing ceiling](theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_index.md) | g0_cycles | proved | 0 |  |
+| L13551 | [two band plateau floor](theory/g1_tower/L13551_two_band_plateau_floor/_index.md) | g1_tower | proved | 0 |  |
